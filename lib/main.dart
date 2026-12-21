@@ -6,8 +6,8 @@ import 'data/contenu.dart';
 import 'data/progres.dart';
 import 'ecrans/accueil.dart';
 import 'ecrans/classes.dart';
+import 'ecrans/ecole.dart';
 import 'ecrans/jeux.dart';
-import 'ecrans/livre.dart';
 import 'ecrans/onboarding.dart';
 import 'ecrans/parents.dart';
 import 'widgets/voix.dart';
@@ -114,7 +114,7 @@ class _CoquilleState extends State<Coquille> {
   Widget build(BuildContext context) {
     final pages = [
       Accueil(contenu: widget.contenu, progres: widget.progres, allerA: (i) => setState(() => onglet = i)),
-      Livre(contenu: widget.contenu, progres: widget.progres),
+      MonEcole(contenu: widget.contenu, progres: widget.progres),
       SalleDeJeux(contenu: widget.contenu, progres: widget.progres, versActivites: () => setState(() => onglet = 1)),
       const Classes(),
       Parents(contenu: widget.contenu, progres: widget.progres),
@@ -126,7 +126,7 @@ class _CoquilleState extends State<Coquille> {
         onDestinationSelected: (i) => setState(() => onglet = i),
         destinations: const [
           NavigationDestination(icon: Icon(Icons.home_outlined), selectedIcon: Icon(Icons.home_rounded, color: Couleurs.orange), label: 'Accueil'),
-          NavigationDestination(icon: Icon(Icons.auto_stories_outlined), selectedIcon: Icon(Icons.auto_stories_rounded, color: Couleurs.orange), label: "L'IA"),
+          NavigationDestination(icon: Icon(Icons.map_outlined), selectedIcon: Icon(Icons.map_rounded, color: Couleurs.orange), label: 'Mon école'),
           NavigationDestination(icon: Icon(Icons.sports_esports_outlined), selectedIcon: Icon(Icons.sports_esports_rounded, color: Couleurs.orange), label: 'Jeux'),
           NavigationDestination(icon: Icon(Icons.school_outlined), selectedIcon: Icon(Icons.school_rounded, color: Couleurs.orange), label: 'Ma classe'),
           NavigationDestination(icon: Icon(Icons.family_restroom_outlined), selectedIcon: Icon(Icons.family_restroom_rounded, color: Couleurs.orange), label: 'Parents'),

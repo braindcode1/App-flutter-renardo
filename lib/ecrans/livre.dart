@@ -6,45 +6,48 @@ import '../data/progres.dart';
 import '../widgets/communs.dart';
 import 'activite.dart';
 
-/// « L'IA pour les enfants » : les 30 activités, chapitre par chapitre.
-class Livre extends StatelessWidget {
-  const Livre({super.key, required this.contenu, required this.progres});
+/// Une salle de classe de « Mon école » : ses chapitres et leurs activités, dans l'ordre du livre.
+/// Toutes les leçons restent toujours accessibles.
+class EcranClasse extends StatelessWidget {
+  const EcranClasse({super.key, required this.salle, required this.contenu, required this.progres});
+  final Salle salle;
   final Contenu contenu;
   final Progres progres;
 
   @override
   Widget build(BuildContext context) {
-    final t = Theme.of(context).textTheme;
-    return ListenableBuilder(
-      listenable: progres,
-      builder: (context, _) => ListView(
-        padding: const EdgeInsets.fromLTRB(18, 14, 18, 24),
-        children: [
-          Text("L'IA pour les enfants", style: t.headlineLarge),
-          Text(
-            '${contenu.activites.length} activités à faire avec un adulte',
-            style: TextStyle(
-              fontWeight: FontWeight.w700,
-              color: Couleurs.orange,
+    final couleur = couleurHex(salle.matiere.couleur);
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('La classe : ${salle.matiere.titre}'),
+        backgroundColor: couleurHex(salle.matiere.clair),
+        foregroundColor: Couleurs.encre,
+      ),
+      body: ListenableBuilder(
+        listenable: progres,
+        builder: (context, _) => ListView(
+          padding: const EdgeInsets.fromLTRB(18, 14, 18, 24),
+          children: [
+            Text(
+              '${salle.activites.length} activités à faire avec un adulte',
+              style: TextStyle(fontWeight: FontWeight.w700, color: couleur),
             ),
-          ),
-          const SizedBox(height: 14),
-          if (progres.diplome) ...[
-            _Diplome(surnom: progres.surnom),
             const SizedBox(height: 14),
+            for (final c in salle.chapitres) ...[
+              CarteChapitre(chapitre: c, contenu: contenu, progres: progres),
+              const SizedBox(height: 14),
+            ],
           ],
-          for (final c in contenu.chapitres) ...[
-            _Chapitre(chapitre: c, contenu: contenu, progres: progres),
-            const SizedBox(height: 14),
-          ],
-        ],
+        ),
       ),
     );
   }
 }
 
-class _Chapitre extends StatelessWidget {
-  const _Chapitre({
+/// Un chapitre et ses activités (titre, accroche, Renardeau, étoiles de chaque activité).
+class CarteChapitre extends StatelessWidget {
+  const CarteChapitre({
+    super.key,
     required this.chapitre,
     required this.contenu,
     required this.progres,
@@ -141,6 +144,7 @@ class _Chapitre extends StatelessWidget {
                   ),
                 ),
                 trailing: Etoiles(progres.etoiles(a.num)),
+                key: Key('activite-${a.num}'),
                 onTap: () => Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => EcranActivite(
@@ -159,8 +163,9 @@ class _Chapitre extends StatelessWidget {
   }
 }
 
-class _Diplome extends StatelessWidget {
-  const _Diplome({required this.surnom});
+/// Le diplôme de Champion de l'IA (les 30 activités du livre sur l'IA terminées).
+class Diplome extends StatelessWidget {
+  const Diplome({super.key, required this.surnom});
   final String surnom;
   @override
   Widget build(BuildContext context) => Carte(

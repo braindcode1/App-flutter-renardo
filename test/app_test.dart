@@ -271,9 +271,9 @@ void main() {
       final c = ControleurRenardeau();
       Widget ecran(String anim) => MaterialApp(home: Scaffold(body: Renardeau3D(controleur: c, animation: anim, pose2d: 'tableau', hauteur: 200)));
       await t.pumpWidget(ecran(Animations3D.coucou));
-      final scene = t.state(find.byType(SceneRenardeau));
+      final scene = t.state(find.byType(SceneWeb));
       await t.pumpWidget(ecran(Animations3D.bravo));
-      expect(t.state(find.byType(SceneRenardeau)), same(scene), reason: 'la scène n\'est pas recréée');
+      expect(t.state(find.byType(SceneWeb)), same(scene), reason: 'la scène n\'est pas recréée');
       expect(c.journal, ['window.renardeau.jouer("Wave_One_Hand",{})', 'window.renardeau.jouer("Victory_Cheer",{})']);
       expect(find.byType(Image), findsOneWidget, reason: 'image 2D officielle sans WebView');
     });

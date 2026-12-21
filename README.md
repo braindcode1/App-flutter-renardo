@@ -24,6 +24,8 @@ enfants » des Ateliers de Renardeau.
 | `lib/jeux/` | catalogue des jeux et petit serveur local (127.0.0.1) qui sert les jeux embarqués |
 | `jeux-src/` | sources des jeux 3D (three.js) : `moteur.js`, un fichier par jeu dans `jeux/`, `CONSIGNES.md` |
 | `assets/jeux/` | page et bundle des jeux, construits par `npm run build` dans `jeux-src/` |
+| `lib/ecrans/ecole.dart` | « Mon école » : carte 3D des salles de classe (une par matière) et sa version 2D de repli |
+| `jeux-src/scene-carte.js` | la carte 3D (décor dessiné en code : `carte-decor.js` ; modèles : `assets/3d/carte/`, générés par `outils/carte-3d.mjs`) |
 | `captures/` | maquettes : captures des vrais écrans (`tool/captures_test.dart`) |
 | `play/` | fiche Google Play : textes, icône, image de présentation, captures |
 | `docs/PROMPT-MUSE.md` | première publication sur Google Play en pilotant le navigateur |
@@ -38,7 +40,23 @@ flutter test tool/captures_test.dart --update-goldens   # refaire les maquettes
 cd jeux-src && npm ci
 npm run build              # reconstruit assets/jeux/jeu.bundle.js
 node tester.js <id>        # joue un jeu dans Chromium sans écran (captures-test/<id>.png)
+node tester.js carte       # la carte « Mon école » (CARTE_VIDE=1 : sans aucun modèle, décor dessiné en code)
 ```
+
+## Mon école : ajouter une matière (ou des chapitres)
+La carte est calculée à partir de `assets/data/ia-enfants.json`, rien n'est écrit en dur :
+- chaque chapitre porte `"matiere": "<id>"` ; une matière décrite dans la section `matieres` (id, titre, couleur,
+  clair, modele `salle-<id>`, pose 2D de Renardeau, `presentation` dite par Renardeau, `embleme` écrit sur la façade)
+  devient une salle de classe dès qu'elle a au moins un chapitre, dans l'ordre de la section `matieres` ;
+- `maths` et `geometrie` sont déjà prévues : il suffit de mettre `"matiere": "maths"` ou `"matiere": "geometrie"` sur
+  les nouveaux chapitres ;
+- un chapitre sans `matiere` (ou avec une matière inconnue) a sa propre salle générique `salle-libre`, à la couleur et
+  au titre du chapitre (les chapitres d'une même matière inconnue la partagent) ;
+- les résultats de chaque salle (leçons, étoiles, niveau, jeux ouverts via `activite` du catalogue, note sur 20
+  calculée uniquement avec les étoiles des activités) sont dans `lib/data/ecole.dart` ;
+- la voix de présentation utilise le clip `salle-<id>` de `assets/voix/index.json` s'il existe.
+La carte s'agrandit toute seule (deux salles par rangée, chemin en serpentin) ; un modèle `salle-<id>.glb` absent est
+remplacé par un bâtiment dessiné en code.
 
 ## Publication
 1. `./tool/creer-cle.sh` : crée la clé d'envoi et pose les secrets GitHub (`ANDROID_KEYSTORE_BASE64`,

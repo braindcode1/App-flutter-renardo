@@ -9,9 +9,13 @@ import 'anim.dart';
 import 'communs.dart';
 import 'voix.dart';
 
-/// Pilote de la scène 3D de Renardeau (jeux-src/scene-renardeau.js). Les commandes envoyées avant que la scène
-/// soit prête sont gardées puis rejouées dans l'ordre : on peut appeler [jouer] ou [parler] tout de suite.
-class ControleurRenardeau {
+/// Pilote commun des scènes three.js pilotées par l'application (`window.<objet>.<commande>(…)` dans la page). Les
+/// commandes envoyées avant que la scène soit prête sont gardées puis rejouées dans l'ordre.
+class ControleurScene {
+  ControleurScene(this.objet);
+
+  /// Objet JavaScript de la page qui reçoit les commandes (`renardeau`, `carte`).
+  final String objet;
   WebViewController? _web;
   bool _pret = false;
   final _attente = <String>[];
@@ -20,11 +24,8 @@ class ControleurRenardeau {
   @visibleForTesting
   final journal = <String>[];
 
-  /// Joue une animation d'origine du modèle ; [boucle] null : la scène choisit (repos et parole en boucle).
-  void jouer(String animation, {bool? boucle}) => _envoyer('jouer', [animation, {'boucle': ?boucle}]);
-
   /// Renardeau parle pendant [secondes] (gestes de parole au hasard), puis revient au repos.
-  void parler(double secondes) => _envoyer('parler', [double.parse(secondes.toStringAsFixed(2))]);
+  void parler(double secondes) => envoyer('parler', [double.parse(secondes.toStringAsFixed(2))]);
 
   /// Lit [texte] avec la voix de l'application pendant que Renardeau parle. Renvoie la durée de la lecture en
   /// secondes : celle de l'enregistrement si elle est connue, sinon une estimation.
@@ -40,16 +41,9 @@ class ControleurRenardeau {
     return duree;
   }
 
-  /// Bravo (réponse juste) ou encouragement, joué une seule fois.
-  void reagir(bool juste) => _envoyer('reagir', [juste]);
-
-  /// Fond de la scène : une couleur et/ou l'illustration d'une leçon (assets/images/…), floutée.
-  void fond({Color? couleur, String? image}) => _envoyer('fond', [
-        {'couleur': couleur == null ? null : '#${(couleur.toARGB32() & 0xFFFFFF).toRadixString(16).padLeft(6, '0')}', 'image': ServeurJeux.adresseFond(image)},
-      ]);
-
-  void _envoyer(String commande, List<Object?> args) {
-    final js = 'window.renardeau.$commande(${args.map(jsonEncode).join(',')})';
+  @protected
+  void envoyer(String commande, List<Object?> args) {
+    final js = 'window.$objet.$commande(${args.map(jsonEncode).join(',')})';
     journal.add(js);
     if (_pret && _web != null) {
       _web!.runJavaScript(js).catchError((Object _) {});
@@ -73,31 +67,40 @@ class ControleurRenardeau {
   }
 }
 
-/// Renardeau en 3D dans une seule WebView persistante : le modèle officiel est chargé une fois, puis les
-/// animations s'enchaînent en fondu. Tant que la scène charge, ou si WebGL ou le modèle échouent, l'image
-/// officielle 2D ([pose2d]) est affichée à sa place.
-class SceneRenardeau extends StatefulWidget {
-  const SceneRenardeau({super.key, required this.controleur, this.pose2d = 'eleve-marche', this.plein = false, this.entree = false, this.hauteur2d});
-  final ControleurRenardeau controleur;
-  final String pose2d;
+/// Pilote de la scène 3D de Renardeau (jeux-src/scene-renardeau.js) : on peut appeler [jouer] ou [parler] tout de suite.
+class ControleurRenardeau extends ControleurScene {
+  ControleurRenardeau() : super('renardeau');
 
-  /// Plein écran (place gardée pour les boutons) plutôt qu'un encadré.
-  final bool plein;
+  /// Joue une animation d'origine du modèle ; [boucle] null : la scène choisit (repos et parole en boucle).
+  void jouer(String animation, {bool? boucle}) => envoyer('jouer', [animation, {'boucle': ?boucle}]);
 
-  /// Renardeau arrive en marchant puis fait coucou.
-  final bool entree;
+  /// Bravo (réponse juste) ou encouragement, joué une seule fois.
+  void reagir(bool juste) => envoyer('reagir', [juste]);
 
-  /// Hauteur de l'image 2D de repli (par défaut : toute la place disponible).
-  final double? hauteur2d;
+  /// Fond de la scène : une couleur et/ou l'illustration d'une leçon (assets/images/…), floutée.
+  void fond({Color? couleur, String? image}) => envoyer('fond', [
+        {'couleur': couleur == null ? null : '#${(couleur.toARGB32() & 0xFFFFFF).toRadixString(16).padLeft(6, '0')}', 'image': ServeurJeux.adresseFond(image)},
+      ]);
+}
 
-  /// Coupé dans les tests (pas de WebView) : l'image 2D est affichée.
+/// Une scène three.js dans une seule WebView persistante, servie par le serveur local. Tant qu'elle charge, ou si
+/// WebGL, la page ou les modèles échouent, [repli] est affiché à sa place. Les messages de la page (canal
+/// « Renardeau ») sont passés à [surMessage] ; `pret` branche le contrôleur.
+class SceneWeb extends StatefulWidget {
+  const SceneWeb({super.key, required this.controleur, required this.adresse, required this.repli, this.surMessage});
+  final ControleurScene controleur;
+  final Uri Function(ServeurJeux serveur) adresse;
+  final Widget repli;
+  final void Function(Map<String, dynamic> message)? surMessage;
+
+  /// Coupé dans les tests (pas de WebView) : le repli est affiché.
   static bool actif = true;
 
   @override
-  State<SceneRenardeau> createState() => _SceneRenardeauState();
+  State<SceneWeb> createState() => _SceneWebState();
 }
 
-class _SceneRenardeauState extends State<SceneRenardeau> {
+class _SceneWebState extends State<SceneWeb> {
   WebViewController? web;
   bool pret = false, erreur = false;
   Timer? _delai;
@@ -105,7 +108,7 @@ class _SceneRenardeauState extends State<SceneRenardeau> {
   @override
   void initState() {
     super.initState();
-    if (SceneRenardeau.actif) _lancer();
+    if (SceneWeb.actif) _lancer();
   }
 
   Future<void> _lancer() async {
@@ -117,11 +120,11 @@ class _SceneRenardeauState extends State<SceneRenardeau> {
         ..addJavaScriptChannel('Renardeau', onMessageReceived: (m) => _recevoir(m.message))
         // la scène ne quitte jamais l'application : toute autre adresse est refusée
         ..setNavigationDelegate(NavigationDelegate(onNavigationRequest: (r) => r.url.startsWith('http://127.0.0.1:') ? NavigationDecision.navigate : NavigationDecision.prevent));
-      await c.loadRequest(serveur.adresseScene(cadre: widget.plein ? 'plein' : 'boite', entree: widget.entree));
+      await c.loadRequest(widget.adresse(serveur));
       if (!mounted) return;
       setState(() => web = c);
-      // pas de réponse de la scène : on garde l'image 2D
-      _delai = Timer(const Duration(seconds: 20), () => _echec());
+      // pas de réponse de la scène : on garde le repli
+      _delai = Timer(const Duration(seconds: 25), () => _echec());
     } catch (_) {
       _echec();
     }
@@ -152,6 +155,7 @@ class _SceneRenardeauState extends State<SceneRenardeau> {
           erreur = true;
         });
     }
+    widget.surMessage?.call(m);
   }
 
   @override
@@ -162,13 +166,39 @@ class _SceneRenardeauState extends State<SceneRenardeau> {
   }
 
   @override
-  Widget build(BuildContext context) {
-    final image = LayoutBuilder(
-      builder: (context, c) => Center(child: Flotte(child: Renardeau(widget.pose2d, hauteur: widget.hauteur2d ?? c.maxHeight * (widget.plein ? .62 : .95)))),
-    );
-    return Stack(fit: StackFit.expand, children: [
-      if (web != null && !erreur) WebViewWidget(controller: web!),
-      if (!pret) image,
-    ]);
-  }
+  Widget build(BuildContext context) => Stack(fit: StackFit.expand, children: [
+        if (web != null && !erreur) WebViewWidget(controller: web!),
+        if (!pret) widget.repli,
+      ]);
+}
+
+/// Renardeau en 3D dans une seule WebView persistante : le modèle officiel est chargé une fois, puis les
+/// animations s'enchaînent en fondu. Tant que la scène charge, ou si WebGL ou le modèle échouent, l'image
+/// officielle 2D ([pose2d]) est affichée à sa place.
+class SceneRenardeau extends StatelessWidget {
+  const SceneRenardeau({super.key, required this.controleur, this.pose2d = 'eleve-marche', this.plein = false, this.entree = false, this.hauteur2d});
+  final ControleurRenardeau controleur;
+  final String pose2d;
+
+  /// Plein écran (place gardée pour les boutons) plutôt qu'un encadré.
+  final bool plein;
+
+  /// Renardeau arrive en marchant puis fait coucou.
+  final bool entree;
+
+  /// Hauteur de l'image 2D de repli (par défaut : toute la place disponible).
+  final double? hauteur2d;
+
+  /// Coupé dans les tests (pas de WebView) : l'image 2D est affichée.
+  static bool get actif => SceneWeb.actif;
+  static set actif(bool v) => SceneWeb.actif = v;
+
+  @override
+  Widget build(BuildContext context) => SceneWeb(
+        controleur: controleur,
+        adresse: (serveur) => serveur.adresseScene(cadre: plein ? 'plein' : 'boite', entree: entree),
+        repli: LayoutBuilder(
+          builder: (context, c) => Center(child: Flotte(child: Renardeau(pose2d, hauteur: hauteur2d ?? c.maxHeight * (plein ? .62 : .95)))),
+        ),
+      );
 }

@@ -8,80 +8,35 @@
 // Paramètres d'adresse : ?cadre=plein (écran entier, place pour les boutons) | boite (encadré) ; &entree (il arrive
 // en marchant puis fait coucou).
 import * as THREE from 'three';
-import { envoyer, charger, normaliser } from './commun.js';
+import { envoyer, charger, normaliser, creerRendu, ombreDouce, creerAnimateur, piloteRenardeau, boucleImages, REPOS } from './commun.js';
 
-const REPOS = 'Idle_11';
-const PAROLES = ['Talk_with_Hands_Open', 'Talk_with_Left_Hand_Raised', 'Talk_with_Right_Hand_Open'];
-/** Animations jouées en boucle ; toutes les autres sont jouées une fois, puis retour en fondu à REPOS. */
-const BOUCLES = new Set([REPOS, 'Walking', 'Running', 'Listening_Gesture', ...PAROLES]);
-const FONDU = 0.35;
 const HAUTEUR = 1.7;
 
 const $ = (s) => document.querySelector(s);
 const params = new URLSearchParams(location.search);
 const plein = params.get('cadre') === 'plein';
 
-let renderer, scene, camera, mixer, groupe;
-const actions = {};
-let courante = null;
-let parleJusqua = 0; // temps (s) jusqu'auquel Renardeau parle
-let derniereParole = '';
+let renderer, scene, camera, groupe, pilote;
 let entreeFinie = !params.has('entree');
 const enAttente = []; // commandes reçues pendant le chargement ou l'entrée
-const horloge = new THREE.Clock(false);
 let temps = 0;
-
-// ---------- animations
-function lancer(nom, boucle) {
-  const a = actions[nom];
-  if (!a) return false;
-  if (a === courante && boucle) return true;
-  a.reset();
-  a.setLoop(boucle ? THREE.LoopRepeat : THREE.LoopOnce, Infinity);
-  a.clampWhenFinished = !boucle;
-  a.setEffectiveWeight(1);
-  a.play();
-  if (courante && courante !== a) courante.crossFadeTo(a, FONDU, false);
-  courante = a;
-  envoyer('animation', { nom });
-  return true;
-}
-
-function parlerEncore() {
-  const choix = PAROLES.filter((p) => p !== derniereParole);
-  derniereParole = choix[Math.floor(Math.random() * choix.length)];
-  lancer(derniereParole, false);
-}
-
-/** Ce qui suit une animation jouée une fois : la parole si elle continue, sinon le repos. */
-function suite() {
-  if (temps < parleJusqua) parlerEncore();
-  else lancer(REPOS, true);
-}
-
-const enBoucle = () => courante && courante.loop === THREE.LoopRepeat;
+const { animer, maj: majAnimations } = creerAnimateur();
 
 // ---------- commandes reçues de l'application
 function differer(fn) {
   return (...args) => {
-    if (!mixer || !entreeFinie) enAttente.push(() => fn(...args));
+    if (!pilote || !entreeFinie) enAttente.push(() => fn(...args));
     else fn(...args);
   };
 }
 
 const commandes = {
   /** Joue une animation d'origine ; `boucle` par défaut : vrai pour le repos, la marche, l'écoute et la parole. */
-  jouer: differer((nom, { boucle } = {}) => {
-    parleJusqua = 0;
-    lancer(nom, boucle ?? BOUCLES.has(nom));
-  }),
+  jouer: differer((nom, options) => pilote.jouer(nom, options)),
   /** Parle pendant `secondes` (les trois gestes de parole au hasard), puis revient au repos. Un geste en cours finit d'abord. */
-  parler: differer((secondes) => {
-    parleJusqua = temps + Math.max(0, Number(secondes) || 0);
-    if (enBoucle() && parleJusqua > temps) parlerEncore();
-  }),
+  parler: differer((secondes) => pilote.parler(secondes)),
   /** Réaction à une réponse : bravo (Victory_Cheer) ou encouragement (Motivational_Cheer), une seule fois. */
-  reagir: differer((juste) => lancer(juste ? 'Victory_Cheer' : 'Motivational_Cheer', false)),
+  reagir: differer((juste) => pilote.reagir(juste)),
   /** Fond : une couleur (#rrggbb) et/ou une image de la leçon (adresse locale /fond/…), floutée derrière Renardeau. */
   fond({ couleur = null, image = null } = {}) {
     document.body.style.background = couleur || 'transparent';
@@ -117,30 +72,8 @@ function respirer(t) {
   camera.lookAt(cible);
 }
 
-function ombreDouce() {
-  const c = document.createElement('canvas');
-  c.width = c.height = 128;
-  const g = c.getContext('2d');
-  const d = g.createRadialGradient(64, 64, 0, 64, 64, 64);
-  d.addColorStop(0, 'rgba(35,50,74,0.45)');
-  d.addColorStop(1, 'rgba(35,50,74,0)');
-  g.fillStyle = d;
-  g.fillRect(0, 0, 128, 128);
-  const m = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 1.1), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthWrite: false }));
-  m.rotation.x = -Math.PI / 2;
-  m.position.y = 0.002;
-  return m;
-}
-
 function preparerScene() {
-  renderer = new THREE.WebGLRenderer({ canvas: $('#scene'), antialias: true, alpha: true, powerPreference: 'high-performance' });
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-  renderer.setClearColor(0x000000, 0);
-  renderer.outputColorSpace = THREE.SRGBColorSpace;
-  renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.05;
-  renderer.shadowMap.enabled = true;
-  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer = creerRendu($('#scene'), { alpha: true });
   scene = new THREE.Scene();
   camera = new THREE.PerspectiveCamera(30, 1, 0.1, 50);
   // éclairage doux : ciel / sol, lumière principale chaude avec ombre, contre-jour léger pour détacher la silhouette
@@ -171,7 +104,7 @@ async function entrer() {
   const depart = -(base.z * tanV * camera.aspect + 0.8);
   groupe.position.x = depart;
   groupe.rotation.y = Math.PI / 2;
-  lancer('Walking', true);
+  pilote.lancer('Walking', true);
   const duree = Math.min(2.4, Math.abs(depart) / 1.1);
   await animer(duree, (k) => {
     groupe.position.x = depart * (1 - k);
@@ -179,29 +112,15 @@ async function entrer() {
   });
   groupe.position.x = 0;
   groupe.rotation.y = 0;
-  lancer('Wave_One_Hand', false);
+  pilote.lancer('Wave_One_Hand', false);
   entreeFinie = true;
   while (enAttente.length) enAttente.shift()();
 }
 
-const animations = [];
-const animer = (duree, fn) => new Promise((ok) => animations.push({ duree, t: 0, fn, ok }));
-
-function boucle() {
-  const dt = Math.min(horloge.getDelta(), 0.05);
+function image(dt) {
   temps += dt;
-  mixer.update(dt);
-  for (let i = animations.length - 1; i >= 0; i--) {
-    const a = animations[i];
-    a.t += dt;
-    a.fn(Math.min(1, a.t / a.duree));
-    if (a.t >= a.duree) { animations.splice(i, 1); a.ok(); }
-  }
-  // fin du temps de parole : retour au repos en fondu, sans attendre la fin du geste
-  if (parleJusqua && temps >= parleJusqua && PAROLES.includes(courante?.getClip().name)) {
-    parleJusqua = 0;
-    lancer(REPOS, true);
-  }
+  pilote.maj(dt);
+  majAnimations(dt);
   respirer(temps);
   renderer.render(scene, camera);
 }
@@ -212,23 +131,15 @@ async function demarrer() {
     const gltf = await charger('/3d/renardeau.glb');
     groupe = normaliser(gltf.scene, HAUTEUR);
     scene.add(groupe);
-    mixer = new THREE.AnimationMixer(gltf.scene);
-    for (const clip of gltf.animations) actions[clip.name] = mixer.clipAction(clip);
-    if (!actions[REPOS]) throw new Error('animation Idle_11 absente');
-    mixer.addEventListener('finished', (e) => { if (e.action === courante) suite(); });
-    horloge.start();
-    renderer.setAnimationLoop(boucle);
-    document.addEventListener('visibilitychange', () => {
-      if (document.hidden) renderer.setAnimationLoop(null);
-      else { horloge.getDelta(); renderer.setAnimationLoop(boucle); }
-    });
+    pilote = piloteRenardeau(gltf);
+    boucleImages(renderer, image);
     if (entreeFinie) {
-      lancer(REPOS, true);
+      pilote.lancer(REPOS, true);
       while (enAttente.length) enAttente.shift()();
     } else {
       entrer();
     }
-    envoyer('pret', { animations: Object.keys(actions) });
+    envoyer('pret', { animations: Object.keys(pilote.actions) });
   } catch (e) {
     envoyer('erreur', { message: String((e && e.stack) || e) });
   }
