@@ -13,7 +13,6 @@ import 'package:renardeau/ecrans/livre.dart';
 import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/jeux/serveur.dart';
 import 'package:renardeau/widgets/anim.dart';
-import 'package:renardeau/widgets/scene_renardeau.dart';
 import 'package:renardeau/widgets/scene_web.dart';
 import 'package:renardeau/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
