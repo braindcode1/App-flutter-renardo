@@ -55,3 +55,26 @@ class Bulle extends StatelessWidget {
         ]),
       );
 }
+
+/// Sous-titre court et lisible, sous Renardeau en grand (le texte reste accessible sans prendre tout l'écran).
+class SousTitre extends StatelessWidget {
+  const SousTitre(this.texte, {super.key, this.couleur = Couleurs.orange, this.ecouter = true});
+  final String texte;
+  final Color couleur;
+
+  /// Avec le bouton haut-parleur qui lit le texte.
+  final bool ecouter;
+  @override
+  Widget build(BuildContext context) => Container(
+        padding: EdgeInsets.fromLTRB(16, 10, ecouter ? 8 : 16, 10),
+        decoration: BoxDecoration(
+          color: Colors.white.withValues(alpha: .93),
+          borderRadius: BorderRadius.circular(20),
+          border: Border.all(color: couleur, width: 2),
+        ),
+        child: Row(children: [
+          Expanded(child: Text(texte, textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16.5, height: 1.3, color: Couleurs.encre))),
+          if (ecouter) ...[const SizedBox(width: 6), BoutonEcouter(texte, couleur: couleur, taille: 44)],
+        ]),
+      );
+}

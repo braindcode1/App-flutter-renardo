@@ -3,7 +3,7 @@
   "private": true,
   "description": "Sources des jeux 3D (three.js) embarqués dans l'application Flutter.",
   "scripts": {
-    "build": "esbuild jeu.js --bundle --minify --format=iife --target=es2019 --outfile=../assets/jeux/jeu.bundle.js"
+    "build": "esbuild jeu.js scene-renardeau.js --bundle --minify --format=iife --target=es2019 --outdir=../assets/jeux --entry-names=[name].bundle"
   },
   "devDependencies": {
     "esbuild": "^0.25.0",

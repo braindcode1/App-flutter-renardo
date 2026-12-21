@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Renardeau</title>
+<style>
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: transparent; touch-action: none; }
+#image { position: fixed; inset: -40px; background: center / cover no-repeat; filter: blur(16px) saturate(1.1) brightness(1.05); transform: scale(1.06); }
+#voile { position: fixed; inset: 0; background: radial-gradient(ellipse at 50% 55%, rgba(255,248,236,.35), rgba(255,248,236,0) 55%), linear-gradient(rgba(35,50,74,.18), rgba(35,50,74,0) 25%, rgba(35,50,74,0) 70%, rgba(35,50,74,.28)); pointer-events: none; }
+#image[hidden] + #voile { display: none; }
+#scene { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div id="image" hidden></div>
+<div id="voile"></div>
+<canvas id="scene"></canvas>
+<script src="/scene-renardeau.bundle.js"></script>
+</body>
+</html>

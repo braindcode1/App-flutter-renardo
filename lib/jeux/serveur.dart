@@ -19,10 +19,14 @@ class ServeurJeux {
   static String? fichier(String chemin) {
     if (chemin.contains('..')) return null;
     if (chemin == '/' || chemin == '/index.html') return 'assets/jeux/index.html';
-    if (chemin == '/jeu.bundle.js') return 'assets/jeux/jeu.bundle.js';
+    if (chemin == '/scene') return 'assets/jeux/scene.html';
+    if (chemin == '/jeu.bundle.js' || chemin == '/scene-renardeau.bundle.js') return 'assets/jeux$chemin';
     if (chemin == '/polices/Baloo2-ExtraBold.ttf') return 'assets/fonts/Baloo2-800.ttf';
     if (RegExp(r'^/3d/(objets/|animaux/|objets-anim/)?[a-z0-9-]+\.glb$').hasMatch(chemin)) return 'assets$chemin';
     if (RegExp(r'^/images/[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
+    // fond de la scène de Renardeau : l'illustration de la leçon
+    final fond = RegExp(r'^/fond/((histoire|anglais|francais)/[a-z0-9-]+\.webp)$').firstMatch(chemin);
+    if (fond != null) return 'assets/images/${fond.group(1)}';
     return null;
   }
 
@@ -33,6 +37,23 @@ class ServeurJeux {
   }
 
   Uri adresse(String jeu) => Uri.parse('http://127.0.0.1:${_serveur.port}/?jeu=$jeu');
+
+  static Future<ServeurJeux>? _partage;
+
+  /// Serveur commun à toutes les scènes de Renardeau, démarré une fois et gardé ouvert.
+  static Future<ServeurJeux> partage() => _partage ??= demarrer(const {}).catchError((Object e) {
+        _partage = null;
+        throw e;
+      });
+
+  /// Adresse de la scène de Renardeau (`cadre` : plein | boite ; `entree` : il arrive en marchant).
+  Uri adresseScene({String cadre = 'boite', bool entree = false}) => Uri.parse('http://127.0.0.1:${_serveur.port}/scene?cadre=$cadre${entree ? '&entree' : ''}');
+
+  /// Adresse locale d'une illustration de leçon (assets/images/…) pour le fond de la scène, ou null.
+  static String? adresseFond(String? image) {
+    final chemin = image == null ? null : '/fond/${image.replaceFirst('assets/images/', '')}';
+    return chemin != null && fichier(chemin) == image ? chemin : null;
+  }
 
   Future<void> _repondre(HttpRequest q) async {
     final r = q.response;
