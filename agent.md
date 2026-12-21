@@ -27,6 +27,33 @@ Réponses de l'I.A. : les 346 ont été générées en un lot (Opus 5.5, effort 
 Constat sur l'exemple : une imprécision (« élu par les habitants de sa **région**, qu'on appelle sa circonscription ») —
 la relecture est indispensable. 157 réponses dépassent 180 mots : à raccourcir.
 
+## 1 bis. Vidéos de cours (300 leçons) : méthode retenue
+
+Comparaison faite sur la leçon 34 (73,7 s, mêmes images Lovable, même voix Simon `eleven_v4`, même Renardeau 3D) :
+
+| | A. Moteur Renardeau (`tool/lecon-video/rendre.mjs`) | B. HyperFrames (dépôt `video`, `videos/renardeau-lecons/generer.mjs`) |
+|---|---|---|
+| Rendu (conteneur 4 cœurs, sans GPU) | 599 s, un seul processus | 601 s, 4 workers (la 3D en logiciel est le goulot) |
+| Fichier | 23 Mo | 42 Mo (qualité « standard ») |
+| Image | identique | identique |
+| Édition | code JS (fonctions par image) | timeline GSAP lisible, `preview`, `lint`, studio HyperFrames |
+| Montée en charge | séquentiel | workers parallèles, accélération GPU automatique |
+
+**Retenue : B (HyperFrames).** Le rendu est le même. B suit les conventions du dépôt `video`, se prévisualise et se corrige
+sans toucher au code, et accélère sur une machine avec GPU.
+
+Chaîne par leçon :
+1. Écrire `tool/lecon-video/<NN>/storyboard.json` : scènes, image Lovable, éléments ancrés sur un mot.
+2. Générer les voix Simon (`eleven_v4`, `mvhJVdVoTWVUtL4keT7W`) dans `tool/lecon-video/<NN>/voix/`, avec `mots.json` (timings des mots).
+3. Lancer `node jeux-src/outils/lecon-video-preparer.mjs <NN>`, qui produit la timeline, les lèvres et la bande-son.
+4. Construire la 3D avec `npm run build:lecon-hf` dans `jeux-src/`, une seule fois.
+5. Dans le dépôt `video`, lancer `node videos/renardeau-lecons/generer.mjs <NN>` puis `npx hyperframes render` dans `videos/renardeau-lecon-<NN>/`.
+
+Points à surveiller :
+- **Objets 3D Lovable** : `.glb` et `.zip` n'ont pas de lien de téléchargement. Relier le projet Lovable « Renardeau 3D Co-op » à GitHub pour les récupérer.
+- **Données de la page** : les données de la leçon vont dans `assets/lecon.js`, jamais en script en ligne, car HyperFrames change l'ordre des scripts.
+- **Application** : ne pas embarquer 300 MP4 dans l'APK (environ 7 Go). Diffuser en ligne, ou garder `LeconAnimee` hors ligne.
+
 ## 2. Tâches à répartir entre sessions
 
 Les tâches A sont indépendantes (une session par lot, aucun fichier en commun). B et C peuvent tourner en parallèle de A.
