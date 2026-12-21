@@ -201,13 +201,13 @@ phrases.forEach((mots, i) => {
   const debut = mots[0].debut - 0.25;
   let fin = mots[mots.length - 1].fin + 0.45;
   if (phrases[i + 1]) fin = Math.min(fin, phrases[i + 1][0].debut - 0.25);
-  html.push(`<div class="phrase" id="ph${i}">${mots.map((m, j) => `<span id="ph${i}m${j}">${echap(m.texte)}</span>`).join('')}</div>`);
+  html.push(`<div class="phrase" id="ph${i}">${mots.map((m, j) => `<span id="ph${i}m${j}">${echap(m.texte)}</span>`).join(' ')}</div>`);
   tw(`tl.fromTo("#ph${i}", {autoAlpha:0,y:16}, {autoAlpha:1,y:0,duration:0.3,ease:"power2.out"}, ${r3(debut)});`);
   tw(`tl.to("#ph${i}", {autoAlpha:0,duration:0.2}, ${r3(fin)});`);
   mots.forEach((m, j) => {
     const d = Math.max(0.12, m.fin - m.debut);
     tw(`tl.set("#ph${i}m${j}", {color:"#E8731A"}, ${r3(m.debut)});`);
-    tw(`tl.fromTo("#ph${i}m${j}", {scale:1}, {scale:1.12,duration:${r3(d / 2)},ease:"sine.out",yoyo:true,repeat:1}, ${r3(m.debut)});`);
+    tw(`tl.fromTo("#ph${i}m${j}", {scale:1}, {scale:1.07,duration:${r3(d / 2)},ease:"sine.out",yoyo:true,repeat:1}, ${r3(m.debut)});`);
     tw(`tl.set("#ph${i}m${j}", {color:"#23324A"}, ${r3(m.fin + 0.08)});`);
   });
 });

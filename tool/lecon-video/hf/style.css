@@ -55,4 +55,4 @@ html, body { width: 1280px; height: 720px; overflow: hidden; }
 .confettis i { position: absolute; width: 13px; height: 8px; border-radius: 2px; opacity: 0; }
 #sous-titres { position: absolute; left: 52px; top: 598px; width: 700px; height: 104px; display: grid; align-items: center; }
 .phrase { grid-area: 1 / 1; padding: 0 12px; text-align: center; font: 700 31px/1.22 Baloo, sans-serif; color: rgba(35,50,74,.34); visibility: hidden; }
-.phrase span { display: inline-block; margin: 0 .13em; }
+.phrase span { display: inline-block; transform-origin: 50% 70%; }
