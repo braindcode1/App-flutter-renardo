@@ -125,9 +125,9 @@ export default {
     tableau.visible = false;
     scene.add(tableau);
 
-    const p = partie(api, { total: PARTIE.reduce((a, b) => a + b), seuils: [12, 8] });
+    const p = partie(api, { total: PARTIE.reduce((a, b) => a + b, 0), seuils: [12, 8] });
     let courant = null;
-    const ecouter = () => { if (courant) p.dire(courant, { afficher: false, attendre: false }); };
+    const ecouter = () => { if (courant) void p.dire(courant, { afficher: false, attendre: false }); };
     api.touchable(etiquette, ecouter);
     caisses.forEach((c, k) => api.touchable(c, () => p.choisir(k)));
     const extra = [{ html: '🔊', classe: 'violet', action: ecouter, touche: ' ' }];
@@ -149,7 +149,7 @@ export default {
         await api.tween(etiquette.position, { x: X_ETIQ }, 0.6, 'sortie');
         hud.consigne(`Mot ${n + 1} / ${tirage.length} — dans quelle caisse ?`);
         hud.question(null);
-        p.dire(mot, { afficher: false, attendre: false });
+        void p.dire(mot, { afficher: false, attendre: false });
         p.compter(await p.demander({
           choix: CLASSES.map((c) => ({ texte: c.nom, classe: c.classe })), bon: k, points: X.map((x) => o.ecran(new THREE.Vector3(x, 0.5, 1.4))), extra,
           quandBon: async (i) => {

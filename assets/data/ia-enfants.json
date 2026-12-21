@@ -464,6 +464,176 @@
     "L'accord avec être",
     "Dialoguer et décrire"
    ]
+  },
+  {
+   "n": 26,
+   "titre": "Je compte jusqu'à 100",
+   "couleur": "#E8731A",
+   "clair": "#FDE7D3",
+   "pose": "eleve-tablette",
+   "accroche": "Compter, écrire et comparer les nombres jusqu'à 100, ajouter, retirer et résoudre mes premiers problèmes.",
+   "contenu": [
+    "Les nombres jusqu'à 100",
+    "Dizaines et unités",
+    "Ajouter et retirer",
+    "L'addition en colonnes",
+    "Mes premiers problèmes"
+   ],
+   "classe": "CP",
+   "matiere": "maths"
+  },
+  {
+   "n": 27,
+   "titre": "Formes, longueurs et monnaie",
+   "couleur": "#2E8B57",
+   "clair": "#DDF2E6",
+   "pose": "tableau",
+   "accroche": "Reconnaître les solides et les formes, mesurer avec une règle, payer avec des euros et se repérer dans le temps.",
+   "contenu": [
+    "Les solides",
+    "Les figures planes",
+    "Mesurer des longueurs",
+    "La monnaie",
+    "Les jours et les mois"
+   ],
+   "classe": "CP",
+   "matiere": "maths"
+  },
+  {
+   "n": 28,
+   "titre": "Les nombres jusqu'à 1 000",
+   "couleur": "#2864B7",
+   "clair": "#DCE8F8",
+   "pose": "reflechit",
+   "accroche": "Centaines, soustraction posée, multiplication et premières fractions : les nombres grandissent !",
+   "contenu": [
+    "Les centaines",
+    "La soustraction posée",
+    "Le signe ×",
+    "Pair ou impair",
+    "Les fractions d'un tout"
+   ],
+   "classe": "CE1",
+   "matiere": "maths"
+  },
+  {
+   "n": 29,
+   "titre": "Géométrie et mesures du CE1",
+   "couleur": "#7754BC",
+   "clair": "#E9E2F7",
+   "pose": "eleve-livre",
+   "accroche": "Angle droit, carré, rectangle, cercle, mètre et kilogramme, et l'heure sur l'horloge.",
+   "contenu": [
+    "L'angle droit et l'équerre",
+    "Carré, rectangle et cercle",
+    "Mètres et centimètres",
+    "Grammes et kilogrammes",
+    "Lire l'heure"
+   ],
+   "classe": "CE1",
+   "matiere": "maths"
+  },
+  {
+   "n": 30,
+   "titre": "Les nombres jusqu'à 10 000",
+   "couleur": "#C0392B",
+   "clair": "#F8DEDB",
+   "pose": "dictee",
+   "accroche": "Milliers, multiplication posée, partages et divisions, fractions sur une règle graduée.",
+   "contenu": [
+    "Les milliers",
+    "La multiplication posée",
+    "Partager : la division",
+    "Fractions sur une règle",
+    "Les tableaux et les diagrammes"
+   ],
+   "classe": "CE2",
+   "matiere": "maths"
+  },
+  {
+   "n": 31,
+   "titre": "Solides, symétrie et contenances",
+   "couleur": "#1F5B45",
+   "clair": "#DCEDE6",
+   "pose": "eleve-marche",
+   "accroche": "Faces, sommets et arêtes, patron du cube, losange, axe de symétrie, litres et durées.",
+   "contenu": [
+    "Faces, sommets, arêtes",
+    "Le patron du cube",
+    "Le losange et le triangle rectangle",
+    "L'axe de symétrie",
+    "Litres et durées"
+   ],
+   "classe": "CE2",
+   "matiere": "maths"
+  },
+  {
+   "n": 32,
+   "titre": "Grands nombres et décimaux",
+   "couleur": "#B27800",
+   "clair": "#FBF0D3",
+   "pose": "eleve-trophee",
+   "accroche": "Jusqu'à 999 999, fractions et nombres à virgule, division posée, proportionnalité et hasard.",
+   "contenu": [
+    "Les grands nombres",
+    "Les fractions décimales",
+    "Les nombres à virgule",
+    "La division posée",
+    "Le hasard et les probabilités"
+   ],
+   "classe": "CM1",
+   "matiere": "maths"
+  },
+  {
+   "n": 33,
+   "titre": "Périmètres, angles et parallèles",
+   "couleur": "#2864B7",
+   "clair": "#DCE8F8",
+   "pose": "tableau",
+   "accroche": "Droites perpendiculaires et parallèles, périmètre, aires en carreaux, angles et symétrie.",
+   "contenu": [
+    "Perpendiculaires et parallèles",
+    "Le périmètre",
+    "Les aires",
+    "Les angles",
+    "Les unités de mesure"
+   ],
+   "classe": "CM1",
+   "matiere": "maths"
+  },
+  {
+   "n": 34,
+   "titre": "Jusqu'au milliard… presque !",
+   "couleur": "#7754BC",
+   "clair": "#E9E2F7",
+   "pose": "lecture",
+   "accroche": "Millions, fractions d'une quantité, calculs avec les décimaux, proportionnalité et problèmes en étapes.",
+   "contenu": [
+    "Les millions",
+    "Prendre une fraction d'une quantité",
+    "Calculer avec les décimaux",
+    "La proportionnalité",
+    "Les problèmes en plusieurs étapes"
+   ],
+   "classe": "CM2",
+   "matiere": "maths"
+  },
+  {
+   "n": 35,
+   "titre": "Aires, angles et solides du CM2",
+   "couleur": "#E8731A",
+   "clair": "#FDE7D3",
+   "pose": "eleve-trophee",
+   "accroche": "Aire du rectangle, m² et cm², 90 degrés, prisme et pyramide, symétrie oblique et programmes de construction.",
+   "contenu": [
+    "L'aire du rectangle",
+    "Mesurer les angles",
+    "Prisme, pyramide et patrons",
+    "La symétrie",
+    "Programme de construction"
+   ],
+   "classe": "CM2",
+   "matiere": "maths"
   }
  ],
  "activites": [
@@ -5070,6 +5240,1806 @@
    "num": 126,
    "image": "assets/images/francais/cours-126.webp",
    "voix": "Pour un dialogue, j'ouvre les guillemets et je mets un tiret quand un autre personnage parle. Pour décrire, je choisis des mots précis."
+  },
+  {
+   "chap": 26,
+   "titre": "Je compte jusqu'à 100",
+   "pose": "eleve-tablette",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Un, deux, trois… jusqu'à cent ! Dans la forêt, je compte tout ce que je vois.",
+   "apprendre": "Dire, lire et écrire les nombres jusqu'à 100, et compter de un en un ou de dix en dix.",
+   "explication": "Pour compter beaucoup d'objets, on fait des <b>paquets de dix</b>. Dix paquets de dix, ça fait <b>cent</b>. Pour écrire un nombre, on utilise seulement dix <b>chiffres</b> : 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. On peut compter de un en un (37, 38, 39, 40) ou de <b>dix en dix</b> (10, 20, 30, 40…). Attention : 23 et 32 n'ont pas les mêmes chiffres à la même place, ce ne sont pas les mêmes nombres !",
+   "savais": "Les Romains écrivaient cent avec la lettre C, comme le début du mot latin centum.",
+   "etapes": [
+    "Compte à voix haute de 1 à 30 avec l'adulte.",
+    "Compte de 10 en 10 jusqu'à 100 en tapant dans tes mains.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi une devinette de nombre pour un enfant de CP, avec un indice sur les dizaines.",
+   "type": "vraifaux",
+   "conseil": "Compter de 10 en 10 en sautant à chaque nombre, c'est un excellent jeu de récréation !",
+   "num": 127,
+   "items": [
+    "Après 39, il y a 40.",
+    "Dix paquets de dix font cent.",
+    "23 et 32, c'est le même nombre.",
+    "On utilise dix chiffres pour écrire tous les nombres.",
+    "Après 69, il y a 80."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Après neuf vient dix, après dix-neuf vient vingt, et après quatre-vingt-dix-neuf vient cent.",
+   "image": "assets/images/maths/cours-127.webp"
+  },
+  {
+   "chap": 26,
+   "titre": "Dizaines et unités",
+   "pose": "tableau",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Un nombre, c'est comme une maison : les dizaines d'un côté, les unités de l'autre !",
+   "apprendre": "Comprendre qu'un nombre à deux chiffres s'écrit avec des dizaines et des unités.",
+   "explication": "Dans le nombre <b>47</b>, le chiffre 4 compte les <b>dizaines</b> (4 paquets de dix) et le chiffre 7 compte les <b>unités</b> (7 objets tout seuls). Donc 47, c'est <b>40 + 7</b>. Quand on a dix unités, on les échange contre <b>une dizaine</b>. Pour comparer deux nombres, on regarde d'abord les dizaines : 52 est plus grand que 48, car 5 dizaines, c'est plus que 4 dizaines. On écrit <b>52 > 48</b>.",
+   "savais": "Les dix chiffres viennent de l'Inde : ils ont voyagé jusqu'en Europe il y a plus de mille ans.",
+   "etapes": [
+    "Prends 35 petits objets (pâtes, jetons) et fais des paquets de 10.",
+    "Dis combien de paquets et combien d'objets seuls il te reste.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique-moi avec des bâtonnets pourquoi 61 est plus grand que 59, comme à un enfant de 6 ans.",
+   "type": "vraifaux",
+   "conseil": "Des élastiques et des bâtonnets de glace font un super matériel pour les paquets de dix.",
+   "num": 128,
+   "items": [
+    "Dans 47, il y a 4 dizaines.",
+    "Dans 47, il y a 4 unités.",
+    "Dix unités font une dizaine.",
+    "52 est plus grand que 48.",
+    "60, c'est 6 dizaines."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "voix": "Dans quarante-sept, il y a quatre dizaines et sept unités.",
+   "image": "assets/images/maths/cours-128.webp"
+  },
+  {
+   "chap": 26,
+   "titre": "Ajouter et retirer",
+   "pose": "applaudit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "J'avais cinq glands, l'écureuil m'en donne trois : j'en ai huit !",
+   "apprendre": "Comprendre l'addition et la soustraction et utiliser les signes plus, moins et égal.",
+   "explication": "<b>Ajouter</b>, c'est mettre ensemble : 5 + 3 = 8. <b>Retirer</b>, c'est enlever : 8 - 3 = 5. La soustraction défait l'addition : si 32 + 15 = 47, alors 47 - 15 = 32. Dans une addition, l'ordre ne change rien : 3 + 5 = 5 + 3. Mais dans une soustraction, si ! Le signe <b>=</b> veut dire « vaut autant que » : on le met seulement entre deux choses égales. Il faut connaître par cœur les <b>compléments à 10</b> : 7 + 3, 6 + 4, 8 + 2…",
+   "savais": "Le signe = a été inventé en 1557 par un savant gallois : deux traits pareils, « rien n'est plus égal ».",
+   "etapes": [
+    "Avec l'adulte, dis tous les compléments à 10 (1 + 9, 2 + 8…).",
+    "Invente une histoire où on ajoute des fruits, puis une où on en retire.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente trois petites histoires d'addition et de soustraction dans une forêt, pour un enfant de CP.",
+   "type": "vraifaux",
+   "conseil": "Les compléments à 10 se révisent partout : en voiture, au bain, en marchant !",
+   "num": 129,
+   "items": [
+    "5 + 3 = 8.",
+    "3 + 5 = 5 + 3.",
+    "8 - 3 = 3 - 8.",
+    "Si 32 + 15 = 47, alors 47 - 15 = 32.",
+    "7 + 3 = 11."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Ajouter, c'est l'addition. Retirer, c'est la soustraction. La soustraction défait l'addition.",
+   "image": "assets/images/maths/cours-129.webp"
+  },
+  {
+   "chap": 26,
+   "titre": "L'addition en colonnes",
+   "pose": "dictee",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Les unités sous les unités, les dizaines sous les dizaines : et hop, on calcule !",
+   "apprendre": "Poser et calculer une addition en colonnes avec une retenue.",
+   "explication": "Pour calculer <b>45 + 37</b>, on écrit les nombres l'un sous l'autre : les <b>unités sous les unités</b>, les <b>dizaines sous les dizaines</b>. On commence par la droite : 5 + 7 = 12. On écrit 2 et on garde <b>1 dizaine en retenue</b>, qu'on pose en haut de la colonne des dizaines. Puis 1 + 4 + 3 = 8. Résultat : <b>82</b>. Avant de poser, on peut toujours <b>estimer</b> : 45 + 37, c'est environ 40 + 40, donc à peu près 80.",
+   "savais": "Le mot « retenue » vient de « retenir » : on garde le chiffre en mémoire pour la colonne suivante.",
+   "etapes": [
+    "Sur une feuille quadrillée, pose 45 + 37 avec l'adulte.",
+    "Pose ensuite 28 + 56 et vérifie avec des paquets de dix.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi trois additions en colonnes avec une retenue pour un enfant de CP, et leurs corrections.",
+   "type": "vraifaux",
+   "conseil": "Le papier quadrillé aide beaucoup : un chiffre par carreau, et les colonnes restent bien droites.",
+   "num": 130,
+   "items": [
+    "On aligne les unités sous les unités.",
+    "On commence le calcul par la gauche.",
+    "45 + 37 = 82.",
+    "Quand les unités font 12, on garde 1 dizaine en retenue.",
+    "28 + 56 = 74."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Pour poser une addition, on aligne les unités sous les unités. Si les unités font dix ou plus, on fait une retenue.",
+   "image": "assets/images/maths/cours-130.webp"
+  },
+  {
+   "chap": 26,
+   "titre": "Mes premiers problèmes",
+   "pose": "reflechit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Un problème, c'est une petite histoire avec une question. Je lis, j'imagine, je calcule !",
+   "apprendre": "Résoudre un problème d'addition, de soustraction ou de « fois ».",
+   "explication": "Pour résoudre un problème : 1. je <b>lis</b> l'histoire deux fois ; 2. je <b>dessine</b> ou je fais un schéma ; 3. je choisis le <b>calcul</b> ; 4. je réponds par une <b>phrase</b>. Exemple : « Jan a 3 paquets de 20 biscuits. Combien a-t-il de biscuits ? » Jan a <b>trois fois vingt</b> biscuits : 20 + 20 + 20 = 60. Il a 60 biscuits. Le mot « fois » annonce la multiplication, que tu apprendras au CE1.",
+   "savais": "Les plus vieux problèmes de maths connus ont été écrits en Égypte il y a près de 4 000 ans.",
+   "etapes": [
+    "Lis avec l'adulte : « Lou a 12 billes, elle en gagne 7. Combien en a-t-elle ? »",
+    "Dessine les billes, écris le calcul et la phrase réponse.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente un problème de maths avec des animaux de la forêt pour un enfant de CP, sans donner la réponse.",
+   "type": "vraifaux",
+   "conseil": "Dessiner un problème, ce n'est pas tricher : c'est la meilleure façon de le comprendre.",
+   "num": 131,
+   "items": [
+    "Je lis l'histoire avant de calculer.",
+    "Trois fois vingt, c'est 20 + 20 + 20.",
+    "Un dessin peut m'aider à comprendre.",
+    "Je réponds par une phrase.",
+    "12 + 7 = 18."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "voix": "Je lis l'histoire, je la dessine, je choisis le calcul, puis je réponds par une phrase.",
+   "image": "assets/images/maths/cours-131.webp"
+  },
+  {
+   "chap": 27,
+   "titre": "Les solides",
+   "pose": "cartable",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Une boule roule, un cube se pose bien : ce sont des solides !",
+   "apprendre": "Reconnaître et nommer le cube, le pavé, la boule, le cylindre et le cône.",
+   "explication": "Les <b>solides</b> sont des objets en volume qu'on peut prendre dans la main. Le <b>cube</b> a 6 faces, toutes des carrés pareils, comme un dé. Le <b>pavé</b> ressemble à une boîte à chaussures. La <b>boule</b> roule dans tous les sens. Le <b>cylindre</b> ressemble à une boîte de conserve, le <b>cône</b> à un cornet de glace. Une <b>face</b>, c'est une partie plate du solide.",
+   "savais": "Un dé est un cube : la somme de deux faces opposées fait toujours sept !",
+   "etapes": [
+    "Cherche dans la maison un cube, une boule et un cylindre.",
+    "Compte les faces d'une boîte en carton avec l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi une liste d'objets de la maison qui ressemblent à un cube, une boule, un cylindre ou un cône.",
+   "type": "vraifaux",
+   "conseil": "Une chasse aux solides dans la cuisine marche toujours très bien !",
+   "num": 132,
+   "items": [
+    "Un dé a la forme d'un cube.",
+    "Le cube a 6 faces.",
+    "Une boule a des faces plates.",
+    "Une boîte de conserve ressemble à un cylindre.",
+    "Un cornet de glace ressemble à un cube."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Cube, pavé, boule, cylindre et cône sont des solides. Le cube a six faces carrées.",
+   "image": "assets/images/maths/cours-132.webp"
+  },
+  {
+   "chap": 27,
+   "titre": "Les figures planes",
+   "pose": "tableau",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Carré, rectangle, triangle, disque : les figures sont partout dans la forêt !",
+   "apprendre": "Reconnaître et nommer le carré, le rectangle, le triangle et le disque, et utiliser la règle pour tracer.",
+   "explication": "Les <b>figures planes</b> sont toutes plates, on les dessine sur une feuille. Le <b>triangle</b> a <b>3 côtés</b>. Le <b>carré</b> a 4 côtés de la même longueur. Le <b>rectangle</b> a 4 côtés, deux longs et deux courts. Le <b>disque</b> est rond, sans côté droit. Pour tracer un côté bien droit, on utilise la <b>règle</b> et on appuie bien avec les doigts écartés. Avec la règle, on vérifie aussi que des points sont <b>alignés</b>.",
+   "savais": "Les abeilles construisent leurs alvéoles avec des formes à six côtés : des hexagones !",
+   "etapes": [
+    "Dessine à la règle un carré, un rectangle et un triangle sur du papier quadrillé.",
+    "Cherche ces formes dans la pièce où tu es.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi un dessin de maison à faire seulement avec des carrés, des rectangles, des triangles et des disques.",
+   "type": "vraifaux",
+   "conseil": "Sur papier quadrillé, les carrés et les rectangles deviennent très faciles à tracer.",
+   "num": 133,
+   "items": [
+    "Un triangle a 3 côtés.",
+    "Un carré a 4 côtés de même longueur.",
+    "Un disque a 4 côtés.",
+    "Un rectangle a deux longs côtés et deux courts.",
+    "La règle sert à tracer des traits droits."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Le triangle a trois côtés, le carré et le rectangle en ont quatre, le disque est tout rond.",
+   "image": "assets/images/maths/cours-133.webp"
+  },
+  {
+   "chap": 27,
+   "titre": "Mesurer des longueurs",
+   "pose": "eleve-marche",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Quelle est la plus longue branche ? Je prends ma règle et je mesure !",
+   "apprendre": "Comparer et mesurer des longueurs en centimètres avec une règle.",
+   "explication": "Pour savoir quel objet est le plus <b>long</b>, on peut les poser côte à côte, en partant du même bout. Pour mesurer, on utilise une <b>règle graduée</b>. On place le <b>zéro</b> au bout de l'objet, puis on lit le nombre à l'autre bout. L'unité, c'est le <b>centimètre</b>, qu'on écrit <b>cm</b>. Un crayon neuf mesure environ 18 cm. Pour comparer des masses, on utilise une <b>balance</b> : le plateau le plus lourd descend.",
+   "savais": "Ta main ouverte, du pouce au petit doigt, mesure environ 15 cm : c'est ton empan !",
+   "etapes": [
+    "Mesure ton crayon, ta gomme et ta cuillère avec une règle.",
+    "Range-les du plus court au plus long.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi cinq objets de la maison à mesurer avec une règle et l'ordre de grandeur de leur longueur.",
+   "type": "vraifaux",
+   "conseil": "Le piège classique : commencer à mesurer au bout de la règle au lieu du zéro.",
+   "num": 134,
+   "items": [
+    "On place le zéro de la règle au bout de l'objet.",
+    "Le centimètre s'écrit cm.",
+    "Pour comparer, on pose les objets en partant du même bout.",
+    "Un crayon neuf mesure environ 18 mètres.",
+    "Sur une balance, le plateau le plus léger descend."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "voix": "On mesure une longueur avec une règle graduée, en partant du zéro. On compte en centimètres.",
+   "image": "assets/images/maths/cours-134.webp"
+  },
+  {
+   "chap": 27,
+   "titre": "La monnaie",
+   "pose": "famille",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Au marché de la forêt, je paye avec des pièces et des billets en euros !",
+   "apprendre": "Connaître les pièces et les billets en euros et payer une somme de plusieurs façons.",
+   "explication": "En France, on paye en <b>euros</b> (€). Il y a des <b>pièces</b> de 1 € et 2 €, et des <b>billets</b> de 5 €, 10 €, 20 €, 50 € et plus. Un billet de 10 € vaut autant que <b>10 pièces de 1 €</b>, ou 5 pièces de 2 €. Pour payer 13 €, on peut donner un billet de 10 € et 3 pièces de 1 €, ou un billet de 10 €, une pièce de 2 € et une pièce de 1 €. Il y a aussi des <b>centimes</b>, plus petits que l'euro.",
+   "savais": "Les pièces en euros ont une face commune et une face différente selon le pays qui les fabrique.",
+   "etapes": [
+    "Avec l'adulte, regarde de vraies pièces et trouve 1 € et 2 €.",
+    "Joue à la marchande : paye 7 € de deux façons différentes.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente un petit jeu de marchande avec des prix en euros pour un enfant de CP.",
+   "type": "vraifaux",
+   "conseil": "Jouer à la marchande avec de la monnaie fictive, c'est des maths très sérieuses !",
+   "num": 135,
+   "items": [
+    "Un billet de 10 € vaut autant que 10 pièces de 1 €.",
+    "Il existe une pièce de 2 €.",
+    "Pour payer 13 €, je peux donner 10 € et 3 €.",
+    "Il existe un billet de 3 €.",
+    "5 pièces de 2 € font 10 €."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un billet de dix euros vaut autant que dix pièces de un euro. On peut payer la même somme de plusieurs façons.",
+   "image": "assets/images/maths/cours-135.webp"
+  },
+  {
+   "chap": 27,
+   "titre": "Les jours et les mois",
+   "pose": "lecture",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Lundi, mardi, mercredi… Sept jours font une semaine, et douze mois font une année !",
+   "apprendre": "Connaître les jours de la semaine, les mois de l'année et utiliser un calendrier.",
+   "explication": "Une <b>semaine</b> a <b>7 jours</b> : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Une <b>année</b> a <b>12 mois</b>, de janvier à décembre. Sur un <b>calendrier</b>, on lit la date : par exemple « mardi 3 mars ». Hier, aujourd'hui, demain : ces mots disent si un jour est passé, présent ou à venir. On peut aussi lire les heures pile sur une horloge : quand la grande aiguille est sur le 12, la petite montre l'heure.",
+   "savais": "Le mot « lundi » vient de la Lune, et « mardi » de Mars, une planète.",
+   "etapes": [
+    "Récite les jours de la semaine avec l'adulte.",
+    "Sur un calendrier, montre la date d'aujourd'hui et celle de ton anniversaire.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Fais-moi une comptine pour retenir les douze mois de l'année.",
+   "type": "vraifaux",
+   "conseil": "Barrer chaque soir le jour qui finit sur un calendrier aide à sentir le temps qui passe.",
+   "num": 136,
+   "items": [
+    "Une semaine a 7 jours.",
+    "Une année a 12 mois.",
+    "Après jeudi vient samedi.",
+    "Janvier est le premier mois de l'année.",
+    "Demain, c'est le jour d'avant aujourd'hui."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Une semaine a sept jours. Une année a douze mois. Le calendrier m'aide à me repérer.",
+   "image": "assets/images/maths/cours-136.webp"
+  },
+  {
+   "chap": 28,
+   "titre": "Les centaines",
+   "pose": "reflechit",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Dix dizaines font une centaine ! Au CE1, je compte jusqu'à mille.",
+   "apprendre": "Lire, écrire, décomposer et comparer les nombres jusqu'à 1 000.",
+   "explication": "Dix dizaines font une <b>centaine</b>, et dix centaines font <b>mille</b>. Dans <b>345</b> : le 3 compte les <b>centaines</b>, le 4 les <b>dizaines</b>, le 5 les <b>unités</b>. Donc 345 = 300 + 40 + 5. Pour comparer deux nombres, on regarde d'abord les centaines, puis les dizaines, puis les unités : 412 > 398. Sur une <b>droite graduée</b>, chaque nombre a sa place : plus il est grand, plus il est loin à droite.",
+   "savais": "Le mot « mille » vient du latin mille, qui a aussi donné « millionnaire » et « millimètre ».",
+   "etapes": [
+    "Décompose 345, 607 et 890 en centaines, dizaines et unités.",
+    "Range-les du plus petit au plus grand.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi cinq nombres entre 100 et 1 000 à ranger, avec une astuce pour ne pas se tromper.",
+   "type": "vraifaux",
+   "conseil": "Un tableau à trois colonnes (centaines, dizaines, unités) évite bien des erreurs.",
+   "num": 137,
+   "items": [
+    "Dix dizaines font une centaine.",
+    "Dans 345, le 3 compte les centaines.",
+    "412 est plus petit que 398.",
+    "Dix centaines font mille.",
+    "607 = 600 + 7."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Dans trois cent quarante-cinq, il y a trois centaines, quatre dizaines et cinq unités.",
+   "image": "assets/images/maths/cours-137.webp"
+  },
+  {
+   "chap": 28,
+   "titre": "La soustraction posée",
+   "pose": "dictee",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Pour soustraire de grands nombres, je pose l'opération en colonnes !",
+   "apprendre": "Poser et calculer une soustraction en colonnes.",
+   "explication": "Pour calculer <b>72 - 38</b>, on pose les nombres en colonnes, le plus grand en haut. On commence par les <b>unités</b> : 2 - 8, impossible ! On <b>casse une dizaine</b> : 7 dizaines deviennent 6 dizaines, et 2 unités deviennent 12 unités. 12 - 8 = 4, puis 6 - 3 = 3. Résultat : <b>34</b>. Pour <b>vérifier</b>, on fait l'addition : 34 + 38 = 72. Ton école choisit une seule façon de poser la soustraction, de la CE1 au CM2.",
+   "savais": "La soustraction et l'addition sont des opérations « inverses » : l'une défait ce que fait l'autre.",
+   "etapes": [
+    "Pose 72 - 38 avec l'adulte en cassant une dizaine.",
+    "Vérifie ton résultat avec une addition.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi trois soustractions posées pour le CE1 avec leur vérification par une addition.",
+   "type": "vraifaux",
+   "conseil": "La vérification par l'addition rend l'enfant autonome : il sait tout seul si c'est juste.",
+   "num": 138,
+   "items": [
+    "On commence par les unités.",
+    "72 - 38 = 34.",
+    "On peut vérifier une soustraction avec une addition.",
+    "Dans une soustraction, l'ordre des nombres ne compte pas.",
+    "Casser une dizaine, c'est l'échanger contre 10 unités."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "On aligne les colonnes et on commence par les unités. Si on ne peut pas retirer, on casse une dizaine.",
+   "image": "assets/images/maths/cours-138.webp"
+  },
+  {
+   "chap": 28,
+   "titre": "Le signe ×",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Sept paquets de vingt biscuits ? Sept fois vingt ! Le signe × se lit « fois ».",
+   "apprendre": "Comprendre le sens de la multiplication, utiliser le signe × et commencer les tables.",
+   "explication": "Quand on ajoute plusieurs fois le même nombre, on peut <b>multiplier</b>. 20 + 20 + 20 + 20 + 20 + 20 + 20, c'est <b>7 × 20</b> (« sept fois vingt ») = 140. Dans un potager de 8 colonnes de 4 salades, il y a 8 × 4 salades, mais aussi 4 rangées de 8 salades : <b>8 × 4 = 4 × 8 = 32</b>. L'ordre ne change pas le résultat. On apprend les <b>tables</b> de 2, de 5 et de 10 au CE1.",
+   "savais": "Le signe × a été utilisé pour la première fois par un mathématicien anglais, William Oughtred, en 1631.",
+   "etapes": [
+    "Dessine un potager de 3 rangées de 5 salades et écris les deux multiplications.",
+    "Récite la table de 2 avec l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente une chanson pour apprendre la table de 5 avec des animaux de la forêt.",
+   "type": "vraifaux",
+   "conseil": "Des rangées de gommettes ou de légumes montrent très bien que 3 × 5 = 5 × 3.",
+   "num": 139,
+   "items": [
+    "× se lit « fois ».",
+    "7 × 20, c'est 20 ajouté sept fois.",
+    "8 × 4 = 4 × 8.",
+    "2 × 5 = 7.",
+    "10 × 3 = 30."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Sept fois vingt, c'est vingt ajouté sept fois. Huit fois quatre, c'est pareil que quatre fois huit.",
+   "image": "assets/images/maths/cours-139.webp"
+  },
+  {
+   "chap": 28,
+   "titre": "Pair ou impair",
+   "pose": "applaudit",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Deux par deux, tout le monde a un copain ? Alors le nombre est pair !",
+   "apprendre": "Savoir si un nombre est pair ou impair et connaître les doubles et les moitiés.",
+   "explication": "Un nombre est <b>pair</b> si on peut faire des paires sans qu'il reste personne : 8 lapins font 4 paires. Il est <b>impair</b> s'il reste quelqu'un tout seul : 7 lapins font 3 paires et il en reste 1. Un nombre pair se termine par <b>0, 2, 4, 6 ou 8</b>. Le <b>double</b> de 6, c'est 12 ; la <b>moitié</b> de 12, c'est 6. Les nombres pairs entre 767 et 778 sont : 768, 770, 772, 774, 776.",
+   "savais": "Un dé normal a autant de faces paires que de faces impaires : trois de chaque.",
+   "etapes": [
+    "Fais des paires avec 9 objets : est-ce qu'il en reste un ?",
+    "Dis les doubles de 1 à 10 avec l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi un jeu de cartes simple pour apprendre pair et impair à un enfant de CE1.",
+   "type": "vraifaux",
+   "conseil": "Les doubles se mémorisent vite avec les doigts : 3 + 3, 4 + 4, 5 + 5…",
+   "num": 140,
+   "items": [
+    "8 est un nombre pair.",
+    "7 est un nombre pair.",
+    "Un nombre qui finit par 4 est pair.",
+    "Le double de 6 est 12.",
+    "La moitié de 10 est 4."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Un nombre pair se partage en deux parts égales. Il finit par zéro, deux, quatre, six ou huit.",
+   "image": "assets/images/maths/cours-140.webp"
+  },
+  {
+   "chap": 28,
+   "titre": "Les fractions d'un tout",
+   "pose": "eleve-livre",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Je partage une tarte en quatre parts égales : chaque part, c'est un quart !",
+   "apprendre": "Comprendre les fractions comme des parts égales d'un tout et les comparer.",
+   "explication": "Quand on partage un tout en <b>parts égales</b>, chaque part est une <b>fraction</b> du tout. Partagé en 2 : chaque part est <b>un demi</b> (1/2). En 3 : <b>un tiers</b> (1/3). En 4 : <b>un quart</b> (1/4). Si une tarte est coupée en 8 parts égales et que j'en mange 3, j'ai mangé <b>trois huitièmes</b> (3/8) de la tarte. Attention : plus on coupe de parts, plus chaque part est petite. Un quart est plus petit qu'un demi !",
+   "savais": "Le mot « fraction » vient du latin frangere, qui veut dire « casser ».",
+   "etapes": [
+    "Plie une feuille en 2, puis en 4 : colorie un quart.",
+    "Avec l'adulte, partage une pomme en parts égales.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique-moi pourquoi un quart de pizza est plus petit qu'un demi, avec un dessin en mots.",
+   "type": "vraifaux",
+   "conseil": "Une pomme ou une galette coupée devant l'enfant vaut mieux que mille explications.",
+   "num": 141,
+   "items": [
+    "Un demi, c'est une part sur deux parts égales.",
+    "Les parts d'une fraction doivent être égales.",
+    "Un quart est plus grand qu'un demi.",
+    "Trois huitièmes, c'est 3 parts sur 8.",
+    "Un tiers, c'est une part sur trois."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Si on partage un tout en parts égales, chaque part est une fraction : un demi, un tiers, un quart.",
+   "image": "assets/images/maths/cours-141.webp"
+  },
+  {
+   "chap": 29,
+   "titre": "L'angle droit et l'équerre",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Le coin de ma feuille est un angle droit. Mon équerre sert à le vérifier !",
+   "apprendre": "Reconnaître un angle droit et utiliser l'équerre pour le vérifier.",
+   "explication": "Le coin d'une feuille, d'un livre ou d'une porte forme un <b>angle droit</b>. Pour vérifier qu'un angle est droit, on place l'<b>équerre</b> : son coin droit doit se coller parfaitement à l'angle. Sur un dessin, on code l'angle droit avec un <b>petit carré</b> dans le coin. Les angles plus petits sont « aigus », les plus grands sont « obtus ». On peut fabriquer une équerre en pliant deux fois une feuille !",
+   "savais": "On raconte que les bâtisseurs de l'Égypte ancienne vérifiaient les angles droits avec une corde à 13 nœuds.",
+   "etapes": [
+    "Fabrique une équerre en pliant une feuille en quatre.",
+    "Cherche trois angles droits dans la maison avec ton équerre.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi une liste d'objets de la maison qui ont des angles droits et d'autres qui n'en ont pas.",
+   "type": "vraifaux",
+   "conseil": "L'équerre en papier plié est un outil précieux : elle tient dans la poche !",
+   "num": 142,
+   "items": [
+    "Le coin d'une feuille est un angle droit.",
+    "L'équerre sert à vérifier un angle droit.",
+    "On code un angle droit avec un petit carré.",
+    "Un cercle a quatre angles droits.",
+    "On peut fabriquer une équerre en pliant une feuille."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un angle droit, c'est comme le coin d'une feuille. L'équerre permet de le vérifier et de le tracer.",
+   "image": "assets/images/maths/cours-142.webp"
+  },
+  {
+   "chap": 29,
+   "titre": "Carré, rectangle et cercle",
+   "pose": "eleve-livre",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Le carré a quatre angles droits et quatre côtés égaux. Le cercle se trace au compas !",
+   "apprendre": "Connaître les propriétés du carré et du rectangle, tracer un cercle au compas.",
+   "explication": "Le <b>rectangle</b> a <b>4 angles droits</b> et ses côtés opposés ont la même longueur. Le <b>carré</b> a 4 angles droits et <b>4 côtés de même longueur</b> : c'est un rectangle très spécial ! Le <b>triangle rectangle</b> a un angle droit. Le <b>cercle</b> se trace avec un <b>compas</b> : on pique la pointe au <b>centre</b> et on tourne. Tous les points du cercle sont à la même distance du centre.",
+   "savais": "Le mot « compas » vient du latin et veut dire « mesurer avec le pas ».",
+   "etapes": [
+    "Trace un carré de 4 carreaux de côté sur papier quadrillé.",
+    "Avec l'adulte, trace un cercle au compas.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi un joli dessin à faire avec un compas et une règle pour un enfant de CE1.",
+   "type": "vraifaux",
+   "conseil": "Pour le compas, tenir par le haut et tourner la feuille aide beaucoup les petites mains.",
+   "num": 143,
+   "items": [
+    "Le carré a 4 côtés de même longueur.",
+    "Le rectangle a 4 angles droits.",
+    "Le carré est un rectangle spécial.",
+    "On trace un cercle avec une équerre.",
+    "Le triangle rectangle a un angle droit."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Le rectangle a quatre angles droits. Le carré a en plus quatre côtés de même longueur. Le compas trace des cercles.",
+   "image": "assets/images/maths/cours-143.webp"
+  },
+  {
+   "chap": 29,
+   "titre": "Mètres et centimètres",
+   "pose": "eleve-marche",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Un mètre, c'est cent centimètres ! Combien mesure le grand chêne ?",
+   "apprendre": "Utiliser le mètre, le centimètre et le kilomètre et choisir la bonne unité.",
+   "explication": "Pour les petites longueurs, on utilise le <b>centimètre</b> (cm). Pour les plus grandes, le <b>mètre</b> (m) : <b>1 m = 100 cm</b>. Une porte mesure environ 2 m. Pour les très grandes distances, comme entre deux villages, on utilise le <b>kilomètre</b> (km) : <b>1 km = 1 000 m</b>. Pour mesurer une ligne brisée, on mesure chaque morceau et on <b>additionne</b>. Choisis toujours l'unité qui va bien : on ne mesure pas une fourmi en kilomètres !",
+   "savais": "Le mètre a été inventé en France en 1791, pendant la Révolution.",
+   "etapes": [
+    "Avec un mètre ruban, mesure la taille de quelqu'un de ta famille.",
+    "Mesure les 3 morceaux d'une ligne brisée et additionne.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi des exemples de choses qu'on mesure en centimètres, en mètres et en kilomètres.",
+   "type": "vraifaux",
+   "conseil": "Faire 10 pas, puis mesurer la distance, donne une bonne idée de la longueur d'un pas.",
+   "num": 144,
+   "items": [
+    "1 m = 100 cm.",
+    "1 km = 1 000 m.",
+    "Une porte mesure environ 2 km.",
+    "On mesure une ligne brisée en additionnant ses morceaux.",
+    "On mesure une fourmi en kilomètres."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Un mètre vaut cent centimètres. Un kilomètre vaut mille mètres. On choisit l'unité selon la taille.",
+   "image": "assets/images/maths/cours-144.webp"
+  },
+  {
+   "chap": 29,
+   "titre": "Grammes et kilogrammes",
+   "pose": "famille",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Plume ou citrouille ? Avec la balance, je compare les masses !",
+   "apprendre": "Comparer des masses, utiliser le gramme et le kilogramme.",
+   "explication": "La <b>masse</b> dit si un objet est lourd ou léger. On la mesure avec une <b>balance</b>. Les petites masses s'écrivent en <b>grammes</b> (g) : une pomme pèse environ 150 g. Les plus grandes en <b>kilogrammes</b> (kg) : un paquet de farine pèse 1 kg. <b>1 kg = 1 000 g</b>. Attention : un gros objet n'est pas toujours lourd ! Un ballon gonflé est gros mais léger.",
+   "savais": "Un litre d'eau pèse presque exactement un kilogramme.",
+   "etapes": [
+    "Avec l'adulte, pèse un fruit sur la balance de cuisine.",
+    "Range trois objets du plus léger au plus lourd en les soupesant.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi une recette simple de gâteau avec les masses en grammes pour la faire avec un enfant.",
+   "type": "vraifaux",
+   "conseil": "Cuisiner une recette en pesant les ingrédients est une leçon de mesures parfaite.",
+   "num": 145,
+   "items": [
+    "1 kg = 1 000 g.",
+    "On pèse avec une balance.",
+    "Un gros objet est toujours lourd.",
+    "Une pomme pèse environ 150 g.",
+    "Un paquet de farine pèse souvent 1 kg."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Un kilogramme vaut mille grammes. On pèse avec une balance.",
+   "image": "assets/images/maths/cours-145.webp"
+  },
+  {
+   "chap": 29,
+   "titre": "Lire l'heure",
+   "pose": "lecture",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Tic-tac ! La petite aiguille dit l'heure, la grande dit les minutes.",
+   "apprendre": "Lire l'heure sur une horloge à aiguilles et calculer des durées simples.",
+   "explication": "Sur une horloge, la <b>petite aiguille</b> montre l'<b>heure</b> et la <b>grande aiguille</b> les <b>minutes</b>. Quand la grande aiguille est sur le 12, c'est l'heure pile : 3 heures. Quand elle est sur le 6, c'est « et demie » : 3 h 30. <b>1 heure = 60 minutes</b>, et <b>1 jour = 24 heures</b>. Si le goûter commence à 4 h et dure 30 minutes, il finit à 4 h 30.",
+   "savais": "Les horloges tournent « dans le sens des aiguilles d'une montre »… parce que l'ombre des cadrans solaires tournait comme ça !",
+   "etapes": [
+    "Avec l'adulte, lis l'heure sur une horloge à aiguilles.",
+    "Place les aiguilles pour 7 h et pour 7 h 30.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente une journée d'un écureuil avec cinq horaires à lire sur une horloge, pour un enfant de CE1.",
+   "type": "vraifaux",
+   "conseil": "Une vieille horloge ou une montre-jouet à manipuler aide énormément.",
+   "num": 146,
+   "items": [
+    "La petite aiguille montre l'heure.",
+    "Une heure dure 60 minutes.",
+    "Un jour dure 12 heures.",
+    "Grande aiguille sur le 6, c'est « et demie ».",
+    "4 h + 30 minutes = 4 h 30."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Une heure dure soixante minutes. La petite aiguille montre l'heure, la grande montre les minutes.",
+   "image": "assets/images/maths/cours-146.webp"
+  },
+  {
+   "chap": 30,
+   "titre": "Les milliers",
+   "pose": "dictee",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Dix centaines font un millier ! Au CE2, je compte jusqu'à dix mille.",
+   "apprendre": "Lire, écrire, décomposer et comparer les nombres jusqu'à 10 000.",
+   "explication": "Dix centaines font un <b>millier</b>. Dans <b>4 250</b> : 4 milliers, 2 centaines, 5 dizaines, 0 unité. 4 250 = 4 000 + 200 + 50. On laisse un petit <b>espace</b> entre les milliers et les centaines pour bien lire. Pour comparer, on commence par le chiffre le plus à gauche : 5 012 > 4 998. Dix milliers font <b>dix mille</b> (10 000). Le zéro est très important : il garde la place d'un rang vide !",
+   "savais": "La tour Eiffel est faite d'environ 18 000 pièces de métal.",
+   "etapes": [
+    "Écris en chiffres : trois mille deux cent cinq.",
+    "Décompose 7 080 avec l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi cinq nombres entre 1 000 et 10 000 à écrire en lettres, avec la correction.",
+   "type": "vraifaux",
+   "conseil": "Le zéro « qui garde la place » est la clé : 3 205 n'est pas 325.",
+   "num": 147,
+   "items": [
+    "Dix centaines font un millier.",
+    "4 250 = 4 000 + 200 + 50.",
+    "5 012 est plus petit que 4 998.",
+    "3 205, c'est la même chose que 325.",
+    "Dix milliers font 10 000."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Dans quatre mille deux cent cinquante, il y a quatre milliers, deux centaines, cinq dizaines et zéro unité.",
+   "image": "assets/images/maths/cours-147.webp"
+  },
+  {
+   "chap": 30,
+   "titre": "La multiplication posée",
+   "pose": "tableau",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Les tables, je les connais : maintenant je pose de grandes multiplications !",
+   "apprendre": "Mémoriser les tables et poser une multiplication par un nombre à un chiffre.",
+   "explication": "Au CE2, on connaît les <b>tables de multiplication</b>. Dans 6 × 7 = 42, 6 et 7 sont les <b>facteurs</b> et 42 est le <b>produit</b>. Pour poser <b>124 × 3</b> : 3 × 4 = 12, j'écris 2 et je retiens 1 ; 3 × 2 = 6, plus 1 = 7 ; 3 × 1 = 3. Résultat : <b>372</b>. Avant, j'<b>estime</b> : 124 × 3, c'est environ 100 × 3 = 300. Si je trouve 3 720, je sais que je me suis trompé !",
+   "savais": "Les tables de multiplication sont apprises par cœur depuis plus de 2 000 ans, déjà en Chine ancienne.",
+   "etapes": [
+    "Récite la table de 6 avec l'adulte.",
+    "Pose 124 × 3, puis 215 × 4.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Fais-moi un défi de tables de multiplication en 10 questions pour un enfant de CE2, avec un rythme rigolo.",
+   "type": "vraifaux",
+   "conseil": "Cinq minutes de tables chaque jour valent mieux qu'une heure le dimanche.",
+   "num": 148,
+   "items": [
+    "Dans 6 × 7 = 42, 42 est le produit.",
+    "124 × 3 = 372.",
+    "On commence par les centaines.",
+    "Estimer permet de repérer une grosse erreur.",
+    "7 × 8 = 54."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Pour poser une multiplication, on multiplie chaque chiffre en commençant par les unités, sans oublier les retenues.",
+   "image": "assets/images/maths/cours-148.webp"
+  },
+  {
+   "chap": 30,
+   "titre": "Partager : la division",
+   "pose": "reflechit",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Vingt-quatre noisettes pour six amis : combien chacun ? C'est une division !",
+   "apprendre": "Comprendre le sens de la division et utiliser le signe ÷.",
+   "explication": "<b>Diviser</b>, c'est <b>partager en parts égales</b> ou chercher combien de fois un nombre entre dans un autre. 24 noisettes pour 6 amis : 24 ÷ 6 = <b>4</b>, car <b>6 × 4 = 24</b>. La division est liée à la multiplication : tes tables t'aident ! Parfois, il <b>reste</b> quelque chose : 25 noisettes pour 6 amis, chacun en a 4 et il en <b>reste 1</b>. On écrit 25 = (6 × 4) + 1.",
+   "savais": "Le signe ÷ s'appelle l'obélus : il ressemble à une fraction avec des points à la place des nombres.",
+   "etapes": [
+    "Partage 24 objets entre 6 tasses, un par un.",
+    "Recommence avec 25 objets : combien en reste-t-il ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente trois problèmes de partage avec des animaux pour un enfant de CE2, dont un avec un reste.",
+   "type": "vraifaux",
+   "conseil": "Distribuer réellement des objets « un pour toi, un pour moi » rend la division évidente.",
+   "num": 149,
+   "items": [
+    "24 ÷ 6 = 4.",
+    "Diviser, c'est partager en parts égales.",
+    "Les tables de multiplication aident à diviser.",
+    "25 noisettes pour 6 amis : il en reste 1.",
+    "Dans un partage, les parts peuvent être différentes."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "voix": "Partager en parts égales, c'est diviser. Vingt-quatre divisé par six égale quatre, car six fois quatre font vingt-quatre.",
+   "image": "assets/images/maths/cours-149.webp"
+  },
+  {
+   "chap": 30,
+   "titre": "Fractions sur une règle",
+   "pose": "eleve-livre",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Je plie une bande de papier en quatre : je fabrique une règle en quarts !",
+   "apprendre": "Trouver des fractions égales, placer des fractions sur une règle graduée et les comparer.",
+   "explication": "Si je coupe chaque part en deux, j'ai deux fois plus de parts, deux fois plus petites : <b>3/4 = 6/8</b>, et <b>1/2 = 5/10</b>. On peut graduer une <b>bande-unité</b> en quarts ou en dixièmes et mesurer des longueurs : « la bande mesure trois quarts d'unité » ou « 2 unités et un quart ». Pour comparer : <b>5/12 < 7/12</b> (même dénominateur : on compare les parts prises) et <b>5/8 > 5/12</b> (des huitièmes sont plus grands que des douzièmes).",
+   "savais": "Le nombre du bas s'appelle le dénominateur : il « dénomme », il donne le nom des parts (des quarts, des huitièmes…).",
+   "etapes": [
+    "Plie une bande de papier en 4 pour fabriquer une règle en quarts.",
+    "Mesure un crayon avec ta règle en quarts.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique-moi avec des bandes de papier pourquoi six huitièmes égalent trois quarts.",
+   "type": "vraifaux",
+   "conseil": "Une bande de papier pliée devient un instrument de mesure : idéal pour comprendre.",
+   "num": 150,
+   "items": [
+    "3/4 = 6/8.",
+    "1/2 = 5/10.",
+    "5/12 est plus grand que 7/12.",
+    "Un huitième est plus grand qu'un douzième.",
+    "Le dénominateur donne le nom des parts."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Six huitièmes, c'est la même chose que trois quarts. On peut placer les fractions sur une règle graduée.",
+   "image": "assets/images/maths/cours-150.webp"
+  },
+  {
+   "chap": 30,
+   "titre": "Les tableaux et les diagrammes",
+   "pose": "eleve-tablette",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Quel est le fruit préféré de la classe ? Je fais un diagramme en barres !",
+   "apprendre": "Lire et construire un tableau à double entrée et un diagramme en barres.",
+   "explication": "Pour présenter des <b>données</b>, on peut faire un <b>tableau</b> : des lignes et des colonnes. Dans un <b>tableau à double entrée</b>, on lit une case au croisement d'une ligne et d'une colonne. Un <b>diagramme en barres</b> montre les nombres par des barres : plus la barre est haute, plus le nombre est grand. On repère tout de suite le plus grand et le plus petit ! Il faut toujours lire le <b>titre</b> et les <b>graduations</b>.",
+   "savais": "Les diagrammes en barres ont été inventés par un Écossais, William Playfair, en 1786.",
+   "etapes": [
+    "Demande à ta famille son fruit préféré et note les réponses dans un tableau.",
+    "Dessine le diagramme en barres sur du papier quadrillé.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi une petite enquête à faire en famille pour construire un diagramme en barres.",
+   "type": "vraifaux",
+   "conseil": "Une enquête vraie (fruit, couleur, animal préféré) motive bien plus qu'un exemple inventé.",
+   "num": 151,
+   "items": [
+    "Dans un diagramme en barres, la plus haute barre montre le plus grand nombre.",
+    "Un tableau a des lignes et des colonnes.",
+    "On lit une case au croisement d'une ligne et d'une colonne.",
+    "Le titre d'un diagramme ne sert à rien.",
+    "Un diagramme permet de comparer d'un coup d'œil."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un tableau range les informations en lignes et en colonnes. Un diagramme en barres les montre en dessin.",
+   "image": "assets/images/maths/cours-151.webp"
+  },
+  {
+   "chap": 31,
+   "titre": "Faces, sommets, arêtes",
+   "pose": "cartable",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Un cube a six faces, huit sommets et douze arêtes. Je les compte avec toi !",
+   "apprendre": "Décrire un cube, un pavé et une pyramide avec les mots face, sommet et arête.",
+   "explication": "Sur un solide, une <b>face</b> est une partie plate, une <b>arête</b> est un bord où deux faces se rencontrent, un <b>sommet</b> est un coin pointu. Le <b>cube</b> a 6 faces carrées, 12 arêtes et 8 sommets. Le <b>pavé</b> a 6 faces rectangulaires (parfois deux carrées). La <b>pyramide</b> a une base et des faces triangulaires qui se rejoignent en haut. La boule, elle, n'a ni face plate, ni arête, ni sommet.",
+   "savais": "Les pyramides d'Égypte ont une base carrée et quatre faces triangulaires.",
+   "etapes": [
+    "Prends une boîte en carton : compte ses faces, ses arêtes et ses sommets.",
+    "Construis une pyramide avec de la pâte à modeler et des cure-dents.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique-moi comment construire un cube avec des cure-dents et de la pâte à modeler.",
+   "type": "vraifaux",
+   "conseil": "Cure-dents et pâte à modeler : les arêtes et les sommets deviennent visibles et comptables.",
+   "num": 152,
+   "items": [
+    "Un cube a 6 faces.",
+    "Un cube a 8 sommets.",
+    "Un cube a 10 arêtes.",
+    "Les faces d'une pyramide qui montent sont des triangles.",
+    "Une boule a des sommets."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Les faces sont les parties plates, les arêtes sont les bords, les sommets sont les pointes.",
+   "image": "assets/images/maths/cours-152.webp"
+  },
+  {
+   "chap": 31,
+   "titre": "Le patron du cube",
+   "pose": "eleve-livre",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Je déplie une boîte… et j'obtiens un patron ! Je replie, et revoilà le cube.",
+   "apprendre": "Reconnaître et construire un patron de cube.",
+   "explication": "Si on découpe une boîte en forme de cube le long de certaines arêtes et qu'on l'aplatit, on obtient un <b>patron</b>. Le patron du cube est fait de <b>6 carrés</b> identiques reliés par leurs côtés. Il existe <b>11 patrons</b> différents du cube ! Mais attention : 6 carrés mis n'importe comment ne font pas toujours un patron. Si deux carrés se superposent quand on plie, ça ne marche pas.",
+   "savais": "Il existe exactement 11 patrons différents du cube : les mathématiciens les ont tous comptés.",
+   "etapes": [
+    "Avec l'adulte, déplie doucement une petite boîte en carton.",
+    "Dessine un patron de cube sur papier quadrillé, découpe-le et plie-le.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Décris-moi en mots trois patrons différents du cube que je peux dessiner sur du papier quadrillé.",
+   "type": "vraifaux",
+   "conseil": "Prévoir des languettes de collage sur le patron rend le montage beaucoup plus facile.",
+   "num": 153,
+   "items": [
+    "Un patron de cube a 6 carrés.",
+    "Il existe plusieurs patrons du cube.",
+    "6 carrés collés n'importe comment font toujours un patron.",
+    "Un patron, c'est un solide déplié à plat.",
+    "En pliant un patron de cube, on obtient un cube."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Un patron, c'est un solide déplié à plat. Le patron du cube est fait de six carrés.",
+   "image": "assets/images/maths/cours-153.webp"
+  },
+  {
+   "chap": 31,
+   "titre": "Le losange et le triangle rectangle",
+   "pose": "tableau",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Le losange a quatre côtés égaux, comme le carré, mais il penche !",
+   "apprendre": "Reconnaître le losange, le triangle rectangle et coder les longueurs égales.",
+   "explication": "Le <b>losange</b> a <b>4 côtés de même longueur</b>, mais ses angles ne sont pas forcément droits : il a l'air de pencher, comme un cerf-volant bien régulier. Le <b>carré</b> est à la fois un rectangle et un losange ! Le <b>triangle rectangle</b> a un angle droit, qu'on vérifie avec l'équerre. Pour montrer que des segments ont la même longueur, on fait le même <b>petit trait</b> sur chacun : c'est le <b>codage</b>.",
+   "savais": "Le mot « losange » viendrait d'une pierre plate, la « lauze », que l'on taille pour couvrir les toits.",
+   "etapes": [
+    "Trace un losange sur papier pointé avec l'adulte.",
+    "Code les côtés égaux avec des petits traits.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi un motif de frise à dessiner avec des losanges et des triangles rectangles.",
+   "type": "vraifaux",
+   "conseil": "Le papier pointé ou quadrillé rend les losanges faciles à tracer sans compas.",
+   "num": 154,
+   "items": [
+    "Le losange a 4 côtés de même longueur.",
+    "Le carré est aussi un losange.",
+    "Le losange a toujours 4 angles droits.",
+    "Un triangle rectangle a un angle droit.",
+    "On code des longueurs égales avec le même petit trait."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Le losange a quatre côtés de même longueur. Le carré est un losange avec quatre angles droits.",
+   "image": "assets/images/maths/cours-154.webp"
+  },
+  {
+   "chap": 31,
+   "titre": "L'axe de symétrie",
+   "pose": "eleve-marche",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Je plie mon papillon en deux : les deux ailes se superposent. C'est la symétrie !",
+   "apprendre": "Reconnaître un axe de symétrie et compléter une figure symétrique sur quadrillage.",
+   "explication": "Une figure a un <b>axe de symétrie</b> si, quand on la <b>plie</b> le long de cette ligne, les deux moitiés se superposent parfaitement. Un papillon, une feuille d'arbre, un cœur ont un axe de symétrie. Le carré en a 4, le rectangle 2, le cercle une infinité ! Sur un <b>quadrillage</b>, pour compléter une figure symétrique, on compte les carreaux jusqu'à l'axe et on reporte <b>la même distance</b> de l'autre côté.",
+   "savais": "Ton visage est presque symétrique… mais pas tout à fait : personne n'est parfaitement symétrique !",
+   "etapes": [
+    "Plie une feuille, fais une tache de peinture, déplie : observe la symétrie.",
+    "Sur papier quadrillé, complète la moitié d'un sapin.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi une liste d'animaux et d'objets qui ont un axe de symétrie, et d'autres qui n'en ont pas.",
+   "type": "vraifaux",
+   "conseil": "La tache de peinture pliée (façon papillon) est la meilleure entrée dans la symétrie.",
+   "num": 155,
+   "items": [
+    "Un papillon a un axe de symétrie.",
+    "Le carré a 4 axes de symétrie.",
+    "Le rectangle a 4 axes de symétrie.",
+    "Plier le long de l'axe superpose les deux moitiés.",
+    "Pour compléter, on reporte la même distance de l'autre côté de l'axe."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Une figure a un axe de symétrie si, pliée le long de cet axe, ses deux moitiés se superposent exactement.",
+   "image": "assets/images/maths/cours-155.webp"
+  },
+  {
+   "chap": 31,
+   "titre": "Litres et durées",
+   "pose": "famille",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Combien de verres dans une bouteille d'un litre ? Je mesure les contenances !",
+   "apprendre": "Mesurer des contenances en litres et calculer des durées.",
+   "explication": "La <b>contenance</b>, c'est la quantité de liquide qu'un récipient peut contenir. On la mesure en <b>litres</b> (L) : une grande bouteille d'eau contient 1 L ou 1,5 L. Les petites contenances s'expriment en <b>centilitres</b> (cL) : <b>1 L = 100 cL</b>, et un verre contient environ 20 cL. Pour les durées : <b>1 h = 60 min</b>, <b>1 min = 60 s</b>. Si un film commence à 14 h 15 et dure 1 h 30, il finit à <b>15 h 45</b>.",
+   "savais": "Une baignoire pleine contient environ 150 litres d'eau.",
+   "etapes": [
+    "Avec l'adulte, remplis une bouteille d'un litre avec un verre : combien de verres ?",
+    "Calcule à quelle heure finit ton dessin animé préféré.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente trois problèmes de durées avec des horaires de train pour un enfant de CE2.",
+   "type": "vraifaux",
+   "conseil": "Transvaser de l'eau avec des verres et des bouteilles : un vrai labo de mesures !",
+   "num": 156,
+   "items": [
+    "1 L = 100 cL.",
+    "Une heure dure 60 minutes.",
+    "Une minute dure 100 secondes.",
+    "14 h 15 + 1 h 30 = 15 h 45.",
+    "Un verre contient environ 20 L."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "La contenance se mesure en litres. Une heure vaut soixante minutes, une minute vaut soixante secondes.",
+   "image": "assets/images/maths/cours-156.webp"
+  },
+  {
+   "chap": 32,
+   "titre": "Les grands nombres",
+   "pose": "eleve-trophee",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Au CM1, je lis des nombres jusqu'à 999 999 : des centaines de milliers !",
+   "apprendre": "Lire, écrire, décomposer et comparer les nombres jusqu'à 999 999.",
+   "explication": "On range les chiffres par <b>classes</b> de trois : la classe des <b>mille</b> et la classe des <b>unités simples</b>. <b>642 130</b> se lit « six cent quarante-deux <b>mille</b> cent trente ». Il y a 6 centaines de mille, 4 dizaines de mille, 2 unités de mille, 1 centaine, 3 dizaines, 0 unité. Pour comparer : d'abord le nombre de chiffres, puis les chiffres de gauche à droite. Un nombre est <b>divisible par 2</b> s'il est pair, <b>par 5</b> s'il finit par 0 ou 5, <b>par 10</b> s'il finit par 0.",
+   "savais": "Un éléphant pèse environ 6 000 kg, et une baleine bleue environ 150 000 kg !",
+   "etapes": [
+    "Écris en chiffres : trois cent cinq mille vingt.",
+    "Range 98 765, 120 004 et 99 999 du plus petit au plus grand.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi cinq grands nombres réels (populations de villes, distances) à lire pour un enfant de CM1.",
+   "type": "vraifaux",
+   "conseil": "Les espaces entre les classes sont indispensables : on lit 642 130 bien plus facilement que 642130.",
+   "num": 157,
+   "items": [
+    "642 130 se lit « six cent quarante-deux mille cent trente ».",
+    "Un nombre qui finit par 5 est divisible par 5.",
+    "98 765 est plus grand que 120 004.",
+    "Un nombre pair est divisible par 2.",
+    "Les chiffres se rangent par classes de trois."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Dans six cent quarante-deux mille cent trente, on lit d'abord la classe des mille, puis celle des unités.",
+   "image": "assets/images/maths/cours-157.webp"
+  },
+  {
+   "chap": 32,
+   "titre": "Les fractions décimales",
+   "pose": "eleve-livre",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Un dixième, un centième : je coupe l'unité en dix, puis encore en dix !",
+   "apprendre": "Comprendre les dixièmes et les centièmes, décomposer et comparer des fractions.",
+   "explication": "Une <b>fraction décimale</b> a pour dénominateur 10, 100 ou 1 000. Un <b>dixième</b> (1/10) : l'unité partagée en 10. Un <b>centième</b> (1/100) : l'unité partagée en 100. <b>10/10 = 1</b> et <b>10/100 = 1/10</b>. Une fraction peut dépasser 1 : 7/4 = 4/4 + 3/4 = <b>1 + 3/4</b>. On additionne des fractions de même dénominateur en ajoutant les numérateurs : 2/5 + 1/5 = <b>3/5</b>.",
+   "savais": "Au CM1, les fractions ont un dénominateur jusqu'à 20, sauf les centièmes.",
+   "etapes": [
+    "Sur une feuille quadrillée, dessine un carré de 10 × 10 et colorie 25 centièmes.",
+    "Écris 7/4 comme 1 + quelque chose.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique-moi les dixièmes et les centièmes avec de l'argent, pour un enfant de CM1.",
+   "type": "vraifaux",
+   "conseil": "Le carré de 100 cases est l'outil roi pour les centièmes.",
+   "num": 158,
+   "items": [
+    "10/10 = 1.",
+    "10/100 = 1/10.",
+    "7/4 = 1 + 3/4.",
+    "2/5 + 1/5 = 3/10.",
+    "Un centième est plus grand qu'un dixième."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "voix": "Un dixième, c'est une unité partagée en dix. Dix dixièmes font une unité, dix centièmes font un dixième.",
+   "image": "assets/images/maths/cours-158.webp"
+  },
+  {
+   "chap": 32,
+   "titre": "Les nombres à virgule",
+   "pose": "dictee",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "3,25 : trois unités, deux dixièmes et cinq centièmes. La virgule sépare les unités !",
+   "apprendre": "Lire, écrire, comparer et placer des nombres décimaux.",
+   "explication": "Un nombre <b>décimal</b> s'écrit avec une <b>virgule</b>, placée juste après le chiffre des <b>unités</b>. <b>3,25</b> = 3 + 2/10 + 5/100 = 3 + 25/100. À droite de la virgule : les <b>dixièmes</b>, puis les <b>centièmes</b>. Pour comparer, on compare d'abord la partie entière, puis les dixièmes, puis les centièmes : <b>3,4 > 3,25</b>, car 4 dixièmes, c'est plus que 2 dixièmes. Ajouter un zéro à la fin ne change rien : 3,4 = 3,40.",
+   "savais": "Ton prix au supermarché, 2,75 €, c'est 2 euros et 75 centimes : déjà un nombre décimal !",
+   "etapes": [
+    "Lis les prix sur un ticket de caisse avec l'adulte.",
+    "Range 3,4 ; 3,25 et 3,09 du plus petit au plus grand.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi un petit jeu de comparaison de nombres décimaux avec des prix, pour le CM1.",
+   "type": "vraifaux",
+   "conseil": "Le piège « 3,25 > 3,4 car 25 > 4 » se déjoue en écrivant 3,40.",
+   "num": 159,
+   "items": [
+    "3,25 = 3 + 25/100.",
+    "3,4 est plus grand que 3,25.",
+    "3,4 = 3,40.",
+    "La virgule se place après les dizaines.",
+    "2,75 € fait 2 euros et 75 centimes."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Trois virgule vingt-cinq, c'est trois unités et vingt-cinq centièmes. La virgule se met après les unités.",
+   "image": "assets/images/maths/cours-159.webp"
+  },
+  {
+   "chap": 32,
+   "titre": "La division posée",
+   "pose": "reflechit",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Je partage 157 glands entre 4 écureuils : je pose la division !",
+   "apprendre": "Poser une division euclidienne avec un diviseur à un chiffre.",
+   "explication": "Dans la division de <b>157 par 4</b> : 157 est le <b>dividende</b>, 4 le <b>diviseur</b>. On cherche le <b>quotient</b> et le <b>reste</b>. En 15 dizaines, combien de fois 4 ? 3 fois (12), il reste 3 dizaines. On abaisse le 7 : en 37, combien de fois 4 ? 9 fois (36), il reste 1. Donc <b>157 = (4 × 39) + 1</b> : chaque écureuil a 39 glands et il en reste 1. Le <b>reste</b> est toujours plus petit que le diviseur.",
+   "savais": "Nos chiffres et le calcul posé ont été popularisés en Europe par un livre italien de 1202, écrit par Fibonacci.",
+   "etapes": [
+    "Avec l'adulte, pose 157 ÷ 4.",
+    "Vérifie : 4 × 39 + 1 doit faire 157.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi trois divisions posées par un nombre à un chiffre, avec la vérification de chacune.",
+   "type": "vraifaux",
+   "conseil": "La vérification (diviseur × quotient + reste = dividende) doit devenir un réflexe.",
+   "num": 160,
+   "items": [
+    "157 = (4 × 39) + 1.",
+    "Le reste est plus petit que le diviseur.",
+    "Dans 157 ÷ 4, 4 est le dividende.",
+    "On peut vérifier une division avec une multiplication.",
+    "Le quotient de 157 ÷ 4 est 40."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "On cherche combien de fois le diviseur entre dans le dividende. Le reste est toujours plus petit que le diviseur.",
+   "image": "assets/images/maths/cours-160.webp"
+  },
+  {
+   "chap": 32,
+   "titre": "Le hasard et les probabilités",
+   "pose": "applaudit",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Pile ou face ? Personne ne peut le savoir à l'avance : c'est le hasard !",
+   "apprendre": "Utiliser le vocabulaire des probabilités et comparer des chances.",
+   "explication": "Quand on lance une pièce ou un dé, on ne peut pas prévoir le résultat : c'est une <b>expérience aléatoire</b>. Les résultats possibles sont les <b>issues</b>. Avec un dé, il y a 6 issues. Un évènement peut être <b>impossible</b> (faire 7 avec un dé), <b>possible</b> (faire 6) ou <b>certain</b> (faire moins de 7). Dans un sac avec 8 billes rouges et 2 bleues, tirer une rouge est <b>plus probable</b>. Attention : deux issues ne veulent pas toujours dire « une chance sur deux » !",
+   "savais": "Lancer une pièce 10 fois de suite ne donne pas forcément 5 piles et 5 faces.",
+   "etapes": [
+    "Lance un dé 20 fois avec l'adulte et note les résultats.",
+    "Dis un évènement impossible, un possible et un certain.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi trois expériences de hasard à faire à la maison avec un dé ou des billes.",
+   "type": "vraifaux",
+   "conseil": "Noter les tirages dans un tableau relie probabilités et gestion de données.",
+   "num": 161,
+   "items": [
+    "Faire 7 avec un dé à 6 faces est impossible.",
+    "Avec un dé, il y a 6 issues.",
+    "Avec 8 billes rouges et 2 bleues, tirer une bleue est plus probable.",
+    "On peut toujours prévoir le résultat d'un lancer de pièce.",
+    "Faire moins de 7 avec un dé est certain."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Un évènement peut être impossible, possible ou certain. Certains sont plus probables que d'autres.",
+   "image": "assets/images/maths/cours-161.webp"
+  },
+  {
+   "chap": 33,
+   "titre": "Perpendiculaires et parallèles",
+   "pose": "tableau",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Deux droites qui se croisent en angle droit sont perpendiculaires. Deux rails qui ne se croisent jamais sont parallèles !",
+   "apprendre": "Reconnaître et tracer des droites perpendiculaires et parallèles.",
+   "explication": "Deux droites qui se coupent en formant un <b>angle droit</b> sont <b>perpendiculaires</b> : on le vérifie avec l'équerre. Deux droites qui <b>ne se coupent jamais</b>, même si on les prolonge, sont <b>parallèles</b>, comme les rails d'un train. Pour tracer une parallèle, on peut tracer deux perpendiculaires à une même droite. On note (AB) la <b>droite</b> qui passe par A et B, et [AB] le <b>segment</b> qui va de A à B.",
+   "savais": "Les lignes d'un cahier sont parallèles, et la marge leur est perpendiculaire.",
+   "etapes": [
+    "Cherche dans ta chambre des lignes parallèles et des lignes perpendiculaires.",
+    "Trace deux droites perpendiculaires avec ton équerre.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi un programme de construction simple avec des droites parallèles et perpendiculaires pour le CM1.",
+   "type": "vraifaux",
+   "conseil": "Les rails, les lignes de cahier et les carrelages sont de parfaits exemples à montrer.",
+   "num": 162,
+   "items": [
+    "Des droites perpendiculaires forment un angle droit.",
+    "Des droites parallèles ne se croisent jamais.",
+    "Les rails d'un train sont perpendiculaires.",
+    "[AB] est un segment.",
+    "On vérifie la perpendicularité avec l'équerre."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Des droites perpendiculaires forment un angle droit. Des droites parallèles ne se croisent jamais.",
+   "image": "assets/images/maths/cours-162.webp"
+  },
+  {
+   "chap": 33,
+   "titre": "Le périmètre",
+   "pose": "eleve-marche",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Je fais le tour du jardin en mesurant chaque côté : c'est le périmètre !",
+   "apprendre": "Comprendre et calculer le périmètre d'un polygone.",
+   "explication": "Le <b>périmètre</b> d'une figure, c'est la <b>longueur de son tour</b>. Pour un <b>polygone</b>, on additionne les longueurs de tous ses côtés. Un rectangle de 5 m sur 3 m a pour périmètre 5 + 3 + 5 + 3 = <b>16 m</b>. Un carré de 4 cm de côté : 4 × 4 = <b>16 cm</b>. Le périmètre s'exprime dans une unité de <b>longueur</b> : mm, cm, m, km. On peut avoir le même périmètre avec des formes très différentes !",
+   "savais": "La grande muraille de Chine fait plus de 20 000 km de long.",
+   "etapes": [
+    "Avec l'adulte, mesure le tour d'une table avec un mètre ruban.",
+    "Calcule le périmètre d'un carré de 6 cm de côté.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente un problème de clôture de jardin pour des lapins avec un calcul de périmètre, niveau CM1.",
+   "type": "vraifaux",
+   "conseil": "Faire réellement le tour d'un objet avec une ficelle rend le périmètre concret.",
+   "num": 163,
+   "items": [
+    "Le périmètre est la longueur du tour d'une figure.",
+    "Un carré de 4 cm de côté a un périmètre de 16 cm.",
+    "Un rectangle de 5 m sur 3 m a un périmètre de 8 m.",
+    "On exprime un périmètre en mètres ou en centimètres.",
+    "Deux formes différentes peuvent avoir le même périmètre."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Le périmètre, c'est la longueur du tour d'une figure. On additionne les longueurs de tous les côtés.",
+   "image": "assets/images/maths/cours-163.webp"
+  },
+  {
+   "chap": 33,
+   "titre": "Les aires",
+   "pose": "eleve-livre",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Combien de carreaux pour couvrir le sol de la cabane ? C'est l'aire !",
+   "apprendre": "Comparer et mesurer des aires en carreaux et en centimètres carrés.",
+   "explication": "L'<b>aire</b> mesure la <b>surface</b> d'une figure : la place qu'elle occupe à plat. Pour la mesurer, on compte combien de <b>carreaux</b> identiques il faut pour la recouvrir. Un carré de 1 cm de côté a une aire de <b>1 centimètre carré</b> (1 cm²). Deux figures peuvent avoir la même aire mais des formes différentes, et un même périmètre mais des aires différentes ! Il ne faut pas confondre <b>aire</b> (la surface) et <b>périmètre</b> (le tour).",
+   "savais": "Les sols des maisons romaines étaient couverts de mosaïques : des milliers de petits carreaux !",
+   "etapes": [
+    "Sur papier quadrillé, dessine deux figures différentes de 12 carreaux chacune.",
+    "Compare leurs périmètres en comptant les côtés des carreaux.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique-moi la différence entre aire et périmètre avec un exemple de jardin.",
+   "type": "vraifaux",
+   "conseil": "Deux figures de même aire et de périmètres différents : l'exemple qui fait tout comprendre.",
+   "num": 164,
+   "items": [
+    "L'aire mesure la surface d'une figure.",
+    "1 cm² est l'aire d'un carré de 1 cm de côté.",
+    "L'aire et le périmètre, c'est la même chose.",
+    "Deux figures différentes peuvent avoir la même aire.",
+    "On mesure une aire en comptant des carreaux identiques."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "L'aire, c'est la mesure de la surface d'une figure. On peut compter les carreaux ou les centimètres carrés.",
+   "image": "assets/images/maths/cours-164.webp"
+  },
+  {
+   "chap": 33,
+   "titre": "Les angles",
+   "pose": "reflechit",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Quand j'ouvre une porte, je forme un angle. Petit ou grand, je compare !",
+   "apprendre": "Utiliser le vocabulaire des angles et comparer des angles.",
+   "explication": "Un <b>angle</b> est formé par deux <b>demi-droites</b> qui partent d'un même point : le <b>sommet</b>. Plus l'ouverture est grande, plus l'angle est grand ; la longueur des côtés ne compte pas ! L'angle <b>droit</b> est comme un coin de feuille. Un angle plus petit est <b>aigu</b>, un angle plus grand (mais moins qu'un demi-tour) est <b>obtus</b>. Pour comparer deux angles, on utilise un <b>gabarit</b> en papier calque : on superpose et on regarde lequel est le plus ouvert.",
+   "savais": "Les abeilles construisent des alvéoles dont tous les angles sont égaux.",
+   "etapes": [
+    "Ouvre un livre doucement : montre un angle aigu, droit, puis obtus.",
+    "Fabrique un gabarit en papier pour comparer deux angles.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi des exemples d'angles aigus, droits et obtus dans la nature et à la maison.",
+   "type": "vraifaux",
+   "conseil": "Les aiguilles d'une horloge montrent de beaux angles à toute heure.",
+   "num": 165,
+   "items": [
+    "Un angle a un sommet.",
+    "Un angle aigu est plus petit qu'un angle droit.",
+    "Plus les côtés sont longs, plus l'angle est grand.",
+    "Un angle obtus est plus grand qu'un angle droit.",
+    "On compare des angles avec un gabarit."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Un angle est formé par deux demi-droites qui partent d'un même point, le sommet. On compare les angles avec un gabarit.",
+   "image": "assets/images/maths/cours-165.webp"
+  },
+  {
+   "chap": 33,
+   "titre": "Les unités de mesure",
+   "pose": "famille",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Millimètre, gramme, millilitre : je choisis toujours la bonne unité !",
+   "apprendre": "Connaître les unités de longueur, de masse et de contenance et leurs relations.",
+   "explication": "Les unités ont des préfixes qui disent combien elles valent : <b>kilo</b> veut dire mille, <b>centi</b> un centième, <b>milli</b> un millième. Longueurs : 1 km = 1 000 m, 1 m = 100 cm = <b>1 000 mm</b>. Masses : 1 t (tonne) = 1 000 kg, 1 kg = 1 000 g, 1 g = 1 000 mg. Contenances : 1 L = 100 cL = <b>1 000 mL</b>, et 1 hL = 100 L. On choisit l'unité adaptée : la masse d'une fourmi en milligrammes, celle d'un camion en tonnes.",
+   "savais": "Le préfixe « kilo » vient du grec et veut dire « mille ».",
+   "etapes": [
+    "Lis sur des emballages de la cuisine des masses et des contenances.",
+    "Classe-les du plus petit au plus grand en convertissant.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Fais-moi un tableau de conversion des longueurs à recopier, avec trois exemples, pour le CM1.",
+   "type": "vraifaux",
+   "conseil": "Les emballages de la cuisine sont une mine d'exemples réels de mesures.",
+   "num": 166,
+   "items": [
+    "1 m = 1 000 mm.",
+    "1 kg = 1 000 g.",
+    "1 L = 1 000 mL.",
+    "Kilo veut dire cent.",
+    "On mesure la masse d'un camion en milligrammes."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "voix": "Un mètre vaut mille millimètres. Un kilogramme vaut mille grammes. Un litre vaut mille millilitres.",
+   "image": "assets/images/maths/cours-166.webp"
+  },
+  {
+   "chap": 34,
+   "titre": "Les millions",
+   "pose": "lecture",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Au CM2, je lis des nombres à neuf chiffres : des centaines de millions !",
+   "apprendre": "Lire, écrire, décomposer et comparer les nombres jusqu'à 999 999 999.",
+   "explication": "Au CM2, une nouvelle <b>classe</b> arrive : celle des <b>millions</b>. <b>1 million = 1 000 000</b> = mille milliers. <b>68 400 000</b> se lit « soixante-huit <b>millions</b> quatre cent <b>mille</b> ». On lit classe par classe : millions, mille, unités. Pour bien comparer, on aligne les nombres et on compare classe par classe. On peut aussi <b>arrondir</b> : 68 400 000, c'est environ 68 millions. Le milliard viendra en 6e !",
+   "savais": "La France compte environ 68 millions d'habitants.",
+   "etapes": [
+    "Écris en chiffres : deux millions trente mille cinq.",
+    "Cherche avec l'adulte la population de ta région et lis-la.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi cinq grands nombres réels à lire, comme des distances dans l'espace, pour le CM2.",
+   "type": "vraifaux",
+   "conseil": "Les données réelles (population, distances, planètes) donnent du sens aux millions.",
+   "num": 167,
+   "items": [
+    "1 million = 1 000 000.",
+    "Un million, c'est mille milliers.",
+    "68 400 000 se lit « six cent quatre-vingt-quatre mille ».",
+    "On lit les grands nombres classe par classe.",
+    "La France compte environ 68 millions d'habitants."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Dans deux millions trois cent mille, on lit la classe des millions, puis celle des mille, puis celle des unités.",
+   "image": "assets/images/maths/cours-167.webp"
+  },
+  {
+   "chap": 34,
+   "titre": "Prendre une fraction d'une quantité",
+   "pose": "eleve-livre",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Les trois quarts de 20 glands ? Je divise par 4, puis je multiplie par 3 !",
+   "apprendre": "Calculer une fraction d'une quantité et comparer, additionner des fractions.",
+   "explication": "Au CM2, une fraction peut <b>agir</b> sur une quantité. Les <b>3/4 de 20</b> : je partage 20 en 4 parts égales (20 ÷ 4 = 5), puis je prends 3 parts (3 × 5 = <b>15</b>). La moitié de 30 kg, c'est 15 kg ; le tiers de 30 kg, c'est 10 kg. Pour comparer ou additionner des fractions, on les écrit avec le <b>même dénominateur</b> : 1/2 + 1/4 = 2/4 + 1/4 = <b>3/4</b>. Au CM2, les dénominateurs vont jusqu'à 60.",
+   "savais": "Un quart d'heure, c'est 15 minutes : le quart de 60 minutes !",
+   "etapes": [
+    "Calcule les 2/3 de 12 bonbons en les partageant vraiment.",
+    "Calcule le quart d'une heure, puis les trois quarts d'une heure.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente trois problèmes de fractions d'une quantité dans une recette de cuisine, niveau CM2.",
+   "type": "vraifaux",
+   "conseil": "Les recettes (moitié de la farine, tiers du sucre) sont un terrain idéal.",
+   "num": 168,
+   "items": [
+    "Les 3/4 de 20, c'est 15.",
+    "Le tiers de 30, c'est 10.",
+    "1/2 + 1/4 = 3/4.",
+    "Les 2/3 de 12, c'est 6.",
+    "Un quart d'heure dure 25 minutes."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "voix": "Pour prendre les trois quarts d'une quantité, on la partage en quatre, puis on prend trois parts.",
+   "image": "assets/images/maths/cours-168.webp"
+  },
+  {
+   "chap": 34,
+   "titre": "Calculer avec les décimaux",
+   "pose": "tableau",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "2,5 + 1,75 : j'aligne les virgules et je calcule comme d'habitude !",
+   "apprendre": "Additionner, soustraire et multiplier des nombres décimaux, multiplier par 10, 100, 1 000.",
+   "explication": "Pour <b>poser</b> une addition ou une soustraction de décimaux, on <b>aligne les virgules</b> : 2,50 + 1,75 = <b>4,25</b>. On peut ajouter des zéros à droite pour avoir autant de chiffres. Pour <b>multiplier par 10</b>, chaque chiffre prend une valeur dix fois plus grande : 3,45 × 10 = <b>34,5</b> ; × 100 = <b>345</b>. On peut aussi multiplier un décimal par un entier : 2,4 × 3 = <b>7,2</b>.",
+   "savais": "Les distances des sauts en longueur aux Jeux olympiques se mesurent au centimètre : 8,95 m pour le record du monde.",
+   "etapes": [
+    "Avec l'adulte, additionne les prix de trois articles d'un ticket de caisse.",
+    "Calcule 3,45 × 10 et 3,45 × 100.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi une liste de courses avec des prix décimaux et demande-moi le total, niveau CM2.",
+   "type": "vraifaux",
+   "conseil": "Faire les comptes des courses est l'exercice le plus motivant pour les décimaux.",
+   "num": 169,
+   "items": [
+    "On aligne les virgules pour additionner des décimaux.",
+    "2,50 + 1,75 = 4,25.",
+    "3,45 × 10 = 34,5.",
+    "3,45 × 100 = 3 450.",
+    "2,4 × 3 = 6,12."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "voix": "Pour additionner des nombres décimaux, on aligne les virgules. Multiplier par dix déplace chaque chiffre d'un rang.",
+   "image": "assets/images/maths/cours-169.webp"
+  },
+  {
+   "chap": 34,
+   "titre": "La proportionnalité",
+   "pose": "reflechit",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Une crêpe demande 2 œufs pour 4 personnes. Pour 8 personnes ? Deux fois plus !",
+   "apprendre": "Reconnaître et résoudre des problèmes de proportionnalité.",
+   "explication": "Deux quantités sont <b>proportionnelles</b> quand on passe de l'une à l'autre en multipliant toujours par le <b>même nombre</b>. Si 3 cahiers coûtent 6 €, alors 6 cahiers coûtent 12 € (deux fois plus) et 1 cahier coûte 2 €. On peut utiliser un <b>tableau</b>, passer par l'<b>unité</b>, ou ajouter des colonnes : 3 cahiers + 6 cahiers = 9 cahiers, donc 6 € + 12 € = 18 €. Attention : ton âge et ta taille ne sont pas proportionnels !",
+   "savais": "Les cartes routières utilisent la proportionnalité : c'est l'échelle.",
+   "etapes": [
+    "Avec l'adulte, adapte une recette pour 4 personnes à 8 personnes.",
+    "Calcule le prix d'un seul objet quand 5 coûtent 15 €.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi trois situations : une proportionnelle et deux pas proportionnelles, à trier pour le CM2.",
+   "type": "vraifaux",
+   "conseil": "Doubler une vraie recette ensemble ancre la proportionnalité pour longtemps.",
+   "num": 170,
+   "items": [
+    "Si 3 cahiers coûtent 6 €, 6 cahiers coûtent 12 €.",
+    "Si 5 objets coûtent 15 €, un objet coûte 3 €.",
+    "L'âge et la taille sont proportionnels.",
+    "Une recette pour 8 demande deux fois plus que pour 4.",
+    "Proportionnel veut dire qu'on ajoute toujours le même nombre."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Quand deux quantités sont proportionnelles, si l'une double, l'autre double aussi.",
+   "image": "assets/images/maths/cours-170.webp"
+  },
+  {
+   "chap": 34,
+   "titre": "Les problèmes en plusieurs étapes",
+   "pose": "eleve-trophee",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Un grand problème, c'est plusieurs petits problèmes. Je les résous un par un !",
+   "apprendre": "Résoudre des problèmes en plusieurs étapes avec un schéma et une phrase réponse.",
+   "explication": "Pour un problème en <b>plusieurs étapes</b> : 1. je <b>reformule</b> l'histoire avec mes mots ; 2. je cherche les <b>questions intermédiaires</b> (ce qu'il faut trouver avant) ; 3. je fais un <b>schéma en barres</b> ; 4. je calcule étape par étape ; 5. je <b>vérifie</b> si le résultat est réaliste ; 6. je réponds par une <b>phrase</b>. Exemple : 3 billets à 12 € et un goûter à 5 € : 3 × 12 = 36, puis 36 + 5 = <b>41 €</b>.",
+   "savais": "Les grands chercheurs aussi découpent les gros problèmes en petits morceaux.",
+   "etapes": [
+    "Lis avec l'adulte : « 4 places de cinéma à 8 € et 2 pop-corns à 3 €. On paye avec 50 €. Combien rend-on ? »",
+    "Trouve les étapes, fais le schéma et calcule.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente un problème en trois étapes sur une sortie scolaire pour un élève de CM2, sans donner la réponse.",
+   "type": "vraifaux",
+   "conseil": "Le schéma en barres est l'outil le plus puissant pour les problèmes de l'école élémentaire.",
+   "num": 171,
+   "items": [
+    "Je cherche les questions intermédiaires.",
+    "3 × 12 + 5 = 41.",
+    "Un schéma peut m'aider.",
+    "Je vérifie que le résultat est réaliste.",
+    "Dans le problème du cinéma, on rend 10 €."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "voix": "Je cherche d'abord ce qu'il faut savoir pour répondre, puis je fais les calculs dans l'ordre.",
+   "image": "assets/images/maths/cours-171.webp"
+  },
+  {
+   "chap": 35,
+   "titre": "L'aire du rectangle",
+   "pose": "tableau",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Longueur fois largeur : je calcule l'aire du rectangle sans compter les carreaux !",
+   "apprendre": "Calculer l'aire d'un carré et d'un rectangle et utiliser cm², dm² et m².",
+   "explication": "Un rectangle de 5 cm sur 3 cm contient 3 rangées de 5 carreaux de 1 cm² : son aire est <b>5 × 3 = 15 cm²</b>. <b>Aire du rectangle = longueur × largeur</b>. <b>Aire du carré = côté × côté</b>. Les unités d'aire : le <b>centimètre carré</b> (cm²), le <b>décimètre carré</b> (dm²) et le <b>mètre carré</b> (m²). Attention : <b>1 m² = 100 dm²</b> et 1 dm² = 100 cm², car un carré de 1 dm de côté contient 10 × 10 carrés de 1 cm.",
+   "savais": "Un terrain de football mesure environ 7 000 m².",
+   "etapes": [
+    "Avec l'adulte, mesure ta chambre et calcule son aire en m².",
+    "Calcule l'aire d'un carré de 7 cm de côté.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi un problème d'aire pour carreler une pièce de la maison, niveau CM2.",
+   "type": "vraifaux",
+   "conseil": "Tracer un mètre carré au sol avec du ruban adhésif marque les esprits.",
+   "num": 172,
+   "items": [
+    "Aire du rectangle = longueur × largeur.",
+    "Un carré de 7 cm de côté a une aire de 49 cm².",
+    "1 m² = 10 dm².",
+    "1 dm² = 100 cm².",
+    "Un rectangle de 5 cm sur 3 cm a une aire de 16 cm²."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "L'aire d'un rectangle, c'est sa longueur multipliée par sa largeur. L'aire d'un carré, c'est côté fois côté.",
+   "image": "assets/images/maths/cours-172.webp"
+  },
+  {
+   "chap": 35,
+   "titre": "Mesurer les angles",
+   "pose": "reflechit",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Un angle droit mesure 90 degrés. Je plie pour trouver la moitié d'un angle !",
+   "apprendre": "Savoir qu'un angle droit mesure 90°, construire une somme d'angles et la moitié d'un angle.",
+   "explication": "Les angles se mesurent en <b>degrés</b> (°). Un <b>angle droit</b> mesure <b>90°</b>. Un demi-tour fait 180° et un tour complet <b>360°</b>. On peut construire un angle égal à la <b>somme</b> de deux angles en les plaçant côte à côte, sommet contre sommet. En <b>pliant</b> un angle en deux, on obtient sa <b>moitié</b> : la moitié d'un angle droit mesure 45°. Les angles s'écrivent avec un petit chapeau sur la lettre du sommet.",
+   "savais": "On compte 360 degrés dans un tour : un nombre choisi par les astronomes de Babylone.",
+   "etapes": [
+    "Plie un coin de feuille en deux : tu obtiens un angle de 45°.",
+    "Place deux angles côte à côte pour former leur somme.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique-moi pourquoi un tour complet fait 360 degrés, en version simple pour un enfant.",
+   "type": "vraifaux",
+   "conseil": "Le pliage des coins de feuille permet de construire 90°, 45° et 22,5° sans rapporteur.",
+   "num": 173,
+   "items": [
+    "Un angle droit mesure 90°.",
+    "Un tour complet mesure 360°.",
+    "La moitié d'un angle droit mesure 45°.",
+    "Un demi-tour mesure 90°.",
+    "Plier un angle en deux donne sa moitié."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un angle droit mesure quatre-vingt-dix degrés. On peut ajouter des angles ou les partager en deux par pliage.",
+   "image": "assets/images/maths/cours-173.webp"
+  },
+  {
+   "chap": 35,
+   "titre": "Prisme, pyramide et patrons",
+   "pose": "cartable",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Une tente ressemble à un prisme, une pointe de château à une pyramide !",
+   "apprendre": "Reconnaître et décrire le prisme droit et la pyramide, construire des patrons.",
+   "explication": "Le <b>prisme droit</b> a <b>deux bases identiques</b> (des triangles, par exemple) l'une en face de l'autre, reliées par des faces <b>rectangulaires</b> : une tente canadienne est un prisme. Le cube et le pavé sont des prismes particuliers. La <b>pyramide</b> a une base (triangle, carré…) et des faces <b>triangulaires</b> qui se rejoignent en un sommet. Pour construire un solide en carton, on dessine son <b>patron</b> : toutes ses faces dépliées, reliées par leurs arêtes.",
+   "savais": "La pyramide du Louvre, à Paris, est une pyramide à base carrée en verre.",
+   "etapes": [
+    "Cherche à la maison un objet en forme de prisme (boîte de chocolats, tente).",
+    "Dessine le patron d'une pyramide à base carrée et monte-la.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Décris-moi le patron d'un prisme à base triangulaire pour que je puisse le dessiner.",
+   "type": "vraifaux",
+   "conseil": "Une tente de camping ou un emballage triangulaire rend le prisme très concret.",
+   "num": 174,
+   "items": [
+    "Un prisme droit a deux bases identiques.",
+    "Les faces latérales d'un prisme droit sont des rectangles.",
+    "Une pyramide a deux bases.",
+    "Un cube est un prisme particulier.",
+    "Les faces latérales d'une pyramide sont des triangles."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Le prisme droit a deux bases identiques et des faces rectangulaires. La pyramide a une base et des faces triangulaires.",
+   "image": "assets/images/maths/cours-174.webp"
+  },
+  {
+   "chap": 35,
+   "titre": "La symétrie",
+   "pose": "eleve-marche",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Mon reflet dans l'étang est symétrique ! Même avec un axe penché, je sais construire.",
+   "apprendre": "Construire le symétrique d'une figure par rapport à un axe horizontal, vertical ou oblique.",
+   "explication": "Dans une <b>symétrie axiale</b>, chaque point a son <b>symétrique</b> de l'autre côté de l'<b>axe</b>, à la <b>même distance</b>, sur une ligne <b>perpendiculaire</b> à l'axe. Sur un quadrillage, avec un axe vertical ou horizontal, on compte les carreaux. Avec un axe <b>oblique</b> (en diagonale des carreaux), on compte en suivant les diagonales. La figure symétrique a la même forme et la même taille, mais elle est « retournée », comme dans un miroir.",
+   "savais": "Beaucoup de monuments, comme les châteaux de la Loire, ont une façade symétrique.",
+   "etapes": [
+    "Sur papier quadrillé, construis le symétrique d'un drapeau par rapport à un axe vertical.",
+    "Essaie ensuite avec un axe oblique.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi un exercice de symétrie sur quadrillage avec un axe oblique, et une astuce pour réussir.",
+   "type": "vraifaux",
+   "conseil": "Un petit miroir posé sur l'axe permet à l'enfant de vérifier tout seul sa construction.",
+   "num": 175,
+   "items": [
+    "Le symétrique est à la même distance de l'axe.",
+    "La figure symétrique a la même taille.",
+    "Un axe de symétrie est toujours vertical.",
+    "Le reflet dans l'eau ressemble à une symétrie.",
+    "La figure symétrique est retournée, comme dans un miroir."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Le symétrique d'un point est à la même distance de l'axe, de l'autre côté, sur une perpendiculaire.",
+   "image": "assets/images/maths/cours-175.webp"
+  },
+  {
+   "chap": 35,
+   "titre": "Programme de construction",
+   "pose": "eleve-tablette",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Trace un segment, puis un cercle, puis une perpendiculaire… Je suis le programme pas à pas !",
+   "apprendre": "Suivre et écrire un programme de construction avec le vocabulaire géométrique.",
+   "explication": "Un <b>programme de construction</b> est une liste d'instructions précises pour tracer une figure. Exemple : « Trace un segment [AB] de 6 cm. Trace le cercle de <b>centre</b> A et de <b>rayon</b> 3 cm. Trace la droite <b>perpendiculaire</b> à (AB) passant par B. » On suit les étapes <b>dans l'ordre</b>, avec la règle, l'équerre et le compas. C'est comme programmer un robot : chaque mot compte ! On peut aussi écrire soi-même un programme pour qu'un camarade reproduise sa figure.",
+   "savais": "Les architectes et les ingénieurs utilisent des programmes de construction pour dessiner des plans.",
+   "etapes": [
+    "Suis le programme de l'explication avec l'adulte, sur une feuille blanche.",
+    "Écris ton propre programme de 3 étapes et fais-le tracer par quelqu'un.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris-moi un programme de construction en 5 étapes pour dessiner une maison, niveau CM2.",
+   "type": "vraifaux",
+   "conseil": "Échanger les programmes entre enfants montre vite quand une consigne n'est pas assez précise.",
+   "num": 176,
+   "items": [
+    "On suit les étapes dans l'ordre.",
+    "Le rayon est la distance du centre au cercle.",
+    "[AB] et (AB), c'est exactement la même chose.",
+    "On utilise la règle, l'équerre et le compas.",
+    "Un programme de construction ressemble à un programme pour robot."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Un programme de construction est une liste d'instructions à suivre dans l'ordre pour tracer une figure.",
+   "image": "assets/images/maths/cours-176.webp"
   }
  ],
  "regles": [

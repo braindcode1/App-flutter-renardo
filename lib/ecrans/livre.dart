@@ -2,43 +2,46 @@ import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
 import '../data/contenu.dart';
+import '../data/matieres.dart';
 import '../data/progres.dart';
 import '../widgets/communs.dart';
 import 'activite.dart';
 
-/// Une salle de classe de « Mon école » : ses chapitres et leurs activités, dans l'ordre du livre.
-/// Toutes les leçons restent toujours accessibles.
-class EcranClasse extends StatelessWidget {
-  const EcranClasse({super.key, required this.salle, required this.contenu, required this.progres});
-  final Salle salle;
+/// « L'IA pour les enfants » : les 30 activités, chapitre par chapitre.
+class Livre extends StatelessWidget {
+  const Livre({super.key, required this.contenu, required this.progres, this.matiere});
   final Contenu contenu;
   final Progres progres;
 
+  /// Seulement les chapitres de cette matière (page ouverte depuis l'accueil).
+  final Matiere? matiere;
+
   @override
   Widget build(BuildContext context) {
-    final couleur = couleurHex(salle.matiere.couleur);
-    return Scaffold(
-      appBar: AppBar(
-        title: Text('La classe : ${salle.matiere.titre}'),
-        backgroundColor: couleurHex(salle.matiere.clair),
-        foregroundColor: Couleurs.encre,
-      ),
-      body: ListenableBuilder(
-        listenable: progres,
-        builder: (context, _) => ListView(
-          padding: const EdgeInsets.fromLTRB(18, 14, 18, 24),
-          children: [
-            Text(
-              '${salle.activites.length} activités à faire avec un adulte',
-              style: TextStyle(fontWeight: FontWeight.w700, color: couleur),
+    final t = Theme.of(context).textTheme;
+    return ListenableBuilder(
+      listenable: progres,
+      builder: (context, _) => ListView(
+        padding: const EdgeInsets.fromLTRB(18, 14, 18, 24),
+        children: [
+          Text(matiere?.titre ?? "L'IA pour les enfants", style: t.headlineLarge),
+          Text(
+            '${matiere?.activites(contenu).length ?? contenu.activites.length} activités à faire avec un adulte',
+            style: TextStyle(
+              fontWeight: FontWeight.w700,
+              color: Couleurs.orange,
             ),
+          ),
+          const SizedBox(height: 14),
+          if (progres.diplome && matiere == null) ...[
+            Diplome(surnom: progres.surnom),
             const SizedBox(height: 14),
-            for (final c in salle.chapitres) ...[
-              CarteChapitre(chapitre: c, contenu: contenu, progres: progres),
-              const SizedBox(height: 14),
-            ],
           ],
-        ),
+          for (final c in matiere?.chapitres(contenu) ?? contenu.chapitres) ...[
+            CarteChapitre(chapitre: c, contenu: contenu, progres: progres),
+            const SizedBox(height: 14),
+          ],
+        ],
       ),
     );
   }
@@ -197,4 +200,50 @@ class Diplome extends StatelessWidget {
       ],
     ),
   );
+}
+
+/// Les leçons d'une matière, ouvertes depuis l'accueil.
+class EcranMatiere extends StatelessWidget {
+  const EcranMatiere({super.key, required this.contenu, required this.progres, required this.matiere});
+  final Contenu contenu;
+  final Progres progres;
+  final Matiere matiere;
+  @override
+  Widget build(BuildContext context) => Scaffold(
+        backgroundColor: Couleurs.creme,
+        appBar: AppBar(backgroundColor: matiere.clair, title: Text(matiere.accroche)),
+        body: SafeArea(top: false, child: Livre(contenu: contenu, progres: progres, matiere: matiere)),
+      );
+}
+
+/// Une salle de classe de « Mon école » : ses chapitres et leurs activités, dans l'ordre du livre.
+/// Toutes les leçons restent toujours accessibles.
+class EcranClasse extends StatelessWidget {
+  const EcranClasse({super.key, required this.salle, required this.contenu, required this.progres});
+  final Salle salle;
+  final Contenu contenu;
+  final Progres progres;
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+        backgroundColor: Couleurs.creme,
+        appBar: AppBar(backgroundColor: couleurHex(salle.matiere.clair), title: Text('La classe : ${salle.matiere.titre}')),
+        body: SafeArea(
+          top: false,
+          child: ListenableBuilder(
+            listenable: progres,
+            builder: (context, _) => ListView(
+              padding: const EdgeInsets.fromLTRB(18, 14, 18, 24),
+              children: [
+                Text('${salle.activites.length} activités à faire avec un adulte', style: TextStyle(fontWeight: FontWeight.w700, color: couleurHex(salle.matiere.couleur))),
+                const SizedBox(height: 14),
+                for (final c in salle.chapitres) ...[
+                  CarteChapitre(chapitre: c, contenu: contenu, progres: progres),
+                  const SizedBox(height: 14),
+                ],
+              ],
+            ),
+          ),
+        ),
+      );
 }

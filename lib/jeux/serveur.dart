@@ -26,7 +26,7 @@ class ServeurJeux {
     if (RegExp(r'^/3d/(objets/|animaux/|objets-anim/|carte/)?[a-z0-9-]+\.glb$').hasMatch(chemin)) return 'assets$chemin';
     if (RegExp(r'^/images/[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
     // fond de la scène de Renardeau : l'illustration de la leçon
-    final fond = RegExp(r'^/fond/((histoire|anglais|francais)/[a-z0-9-]+\.webp)$').firstMatch(chemin);
+    final fond = RegExp(r'^/fond/((histoire|anglais|francais|maths|ia)/[a-z0-9-]+\.webp)$').firstMatch(chemin);
     if (fond != null) return 'assets/images/${fond.group(1)}';
     return null;
   }

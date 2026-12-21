@@ -10,7 +10,11 @@ import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/explication.dart';
 import 'package:renardeau/ecrans/jeux.dart';
+import 'package:renardeau/data/matieres.dart';
+import 'package:renardeau/ecrans/accueil.dart';
 import 'package:renardeau/ecrans/onboarding.dart';
+import 'package:renardeau/ecrans/presentation.dart';
+import 'package:renardeau/ecrans/video_lecon.dart';
 import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/jeux/serveur.dart';
 import 'package:renardeau/main.dart';
@@ -45,9 +49,9 @@ void main() {
   }
 
   group('contenu', () {
-    test('126 activités, 25 chapitres, 3 étapes chacune', () {
-      expect(contenu.activites, hasLength(126));
-      expect(contenu.chapitres, hasLength(25));
+    test('176 activités, 35 chapitres, 3 étapes chacune', () {
+      expect(contenu.activites, hasLength(176));
+      expect(contenu.chapitres, hasLength(35));
       for (final a in contenu.activites) {
         expect(a.etapes, hasLength(3), reason: a.titre);
         if (a.quiz) expect(a.reponses, hasLength(a.items.length), reason: a.titre);
@@ -171,9 +175,12 @@ void main() {
       for (final a in contenu.activites) {
         final clip = 'cours-${a.num.toString().padLeft(2, '0')}';
         expect(a.voix, isNotEmpty, reason: 'activité ${a.num}');
+        // les voix des cours de maths (127 et plus) arrivent par lots : sans enregistrement, la voix du téléphone lit
+        if (a.num >= 127 && !index.containsKey(clip)) continue;
         expect(index[clip], a.parole.replaceAll('IA', 'I.A.'), reason: clip);
       }
       for (final j in jeux) {
+        if ((j.activite ?? 0) >= 127 && !index.containsKey('jeu-${j.id}')) continue; // jeux de maths : voix par lots
         expect(index.containsKey('jeu-${j.id}'), isTrue, reason: j.id);
       }
       for (final p in [...pagesPresentation, ...pagesTutoriel, ...pagesCreerJeu]) {
@@ -246,6 +253,100 @@ void main() {
       expect(p.accueilVu, isTrue);
       expect(find.text('Bonjour Zorro !'), findsOneWidget);
       expect(find.byKey(const Key('jouer')), findsOneWidget);
+    });
+
+    test('les matières couvrent tous les chapitres, sans chevauchement', () {
+      for (final c in contenu.chapitres) {
+        expect(matieres.where((m) => m.contient(c)), hasLength(1), reason: 'chapitre ${c.n}');
+      }
+      final total = matieres.fold<int>(0, (s, m) => s + m.activites(contenu).length);
+      expect(total, contenu.activites.length);
+    });
+
+    testWidgets('accueil : Renardeau au centre, les matières et les jeux, puis sa visite en 3D', (t) async {
+      telephone(t);
+      final p = await progresAvec({});
+      var onglet = -1;
+      await t.pumpWidget(MaterialApp(home: Scaffold(body: Accueil(contenu: contenu, progres: p, allerA: (i) => onglet = i))));
+      await t.pumpAndSettle();
+      for (final m in matieres) {
+        expect(find.byKey(Key('bulle-${m.id}')), findsOneWidget, reason: m.id);
+      }
+      expect(find.byKey(const Key('jouer')), findsOneWidget);
+      // une matière ouvre ses seules leçons
+      await t.scrollUntilVisible(find.byKey(const Key('matiere-maths')), 300);
+      await t.ensureVisible(find.byKey(const Key('matiere-maths')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('matiere-maths')));
+      await t.pumpAndSettle();
+      expect(find.text('Les mathématiques'), findsOneWidget);
+      expect(find.text('${matieres.last.activites(contenu).length} activités à faire avec un adulte'), findsOneWidget);
+      await t.pageBack();
+      await t.pumpAndSettle();
+      // un jeu fermé mène à la salle de jeux
+      await t.scrollUntilVisible(find.byKey(Key('accueil-jeu-${jeux.first.id}')), 300, scrollable: find.byType(Scrollable).first);
+      await t.ensureVisible(find.byKey(Key('accueil-jeu-${jeux.first.id}')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(Key('accueil-jeu-${jeux.first.id}')));
+      await t.pumpAndSettle();
+      expect(onglet, 2);
+      // la visite guidée en 3D
+      await t.scrollUntilVisible(find.byKey(const Key('presentation')), -300, scrollable: find.byType(Scrollable).first);
+      await t.ensureVisible(find.byKey(const Key('presentation')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('presentation')));
+      await t.pumpAndSettle();
+      expect(find.byType(EcranPresentation), findsOneWidget);
+      expect(find.text('Bienvenue dans ma forêt !'), findsOneWidget);
+      await t.tap(find.byKey(const Key('suivant-presentation')));
+      await t.pumpAndSettle();
+      expect(find.text(matieres.first.titre), findsWidgets);
+      expect(find.byKey(const Key('ouvrir-etape')), findsOneWidget);
+      await t.tap(find.byKey(const Key('pause-presentation')));
+      await t.pumpAndSettle();
+      expect(find.text('Reprendre'), findsOneWidget);
+      await t.tap(find.byKey(const Key('precedent')));
+      await t.pumpAndSettle();
+      expect(find.text('Bienvenue dans ma forêt !'), findsOneWidget);
+      await t.tap(find.byKey(const Key('fermer-presentation')));
+      await t.pumpAndSettle();
+      expect(find.byType(EcranPresentation), findsNothing);
+    });
+
+    test('la visite présente toutes les matières puis les jeux', () {
+      final etapes = EcranPresentation.etapes(contenu, 'Zorro');
+      expect(etapes.first.texte, contains('Zorro'));
+      expect(etapes.where((e) => e.matiere != null), hasLength(matieres.length));
+      expect(etapes.where((e) => e.jeux), hasLength(1));
+    });
+
+    test('les cours de maths du CP au CM2 : 50 leçons, 5 questions chacune, une voix enregistrée par leçon présente', () {
+      final maths = contenu.activites.where((a) => a.num >= 127).toList();
+      expect(maths, hasLength(50));
+      final voix = jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map<String, dynamic>;
+      for (final a in maths) {
+        expect(a.items, hasLength(5), reason: a.titre);
+        final clip = 'cours-${a.num}';
+        if (File('assets/voix/$clip.mp3').existsSync()) expect(voix[clip], a.parole, reason: clip);
+      }
+    });
+
+    testWidgets('la leçon en vidéo s\'ouvre depuis l\'activité et se déroule jusqu\'au bout', (t) async {
+      telephone(t);
+      final p = await progresAvec({'accueil_vu_v1': true});
+      final a = contenu.activites.firstWhere((a) => a.num == 132);
+      await t.pumpWidget(MaterialApp(home: EcranActivite(contenu: contenu, progres: p, activite: a)));
+      await t.ensureVisible(find.byKey(const Key('voir-video')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('voir-video')));
+      await t.pumpAndSettle();
+      expect(find.byType(EcranVideoLecon), findsOneWidget);
+      expect(find.byKey(const Key('video-scene')), findsOneWidget);
+      expect(EcranVideoLecon.motsCles(a.explication), isNotEmpty);
+      expect(EcranVideoLecon.phrases(a.parole).length, greaterThan(1));
+      await t.tap(find.byKey(const Key('video-fermer')));
+      await t.pumpAndSettle();
+      expect(find.byType(EcranVideoLecon), findsNothing);
     });
 
     testWidgets('une activité : trois étapes cochées donnent trois étoiles', (t) async {

@@ -71,6 +71,7 @@ const jeux = [
   Jeu(id: 'collier-accords', titre: 'Le collier des accords', accroche: 'Enfile les bonnes perles !', regle: "Regarde s'il y a un objet ou plusieurs, puis choisis les bons mots pour écrire le groupe nominal, perle après perle.", pose: 'reflechit', couleur: Couleurs.violet, icone: Icons.link_rounded, seuil: 1, activite: 113),
   Jeu(id: 'grue-phrases', titre: 'La grue des phrases', accroche: 'Déplace le bon morceau !', regle: "Touche le morceau de phrase qu'on peut déplacer ou enlever sans abîmer la phrase : la grue de Renardeau le soulève !", pose: 'tableau', couleur: Couleurs.rouge, icone: Icons.construction_rounded, seuil: 1, activite: 118),
   Jeu(id: 'ports-complements', titre: 'Les trois ports', accroche: 'Quand ? Où ? Pourquoi ?', regle: "Lis le complément surligné en or sur la voile, puis envoie le bateau au bon port : Quand ?, Où ? ou Pourquoi ?", pose: 'reflechit', couleur: Couleurs.bleu, icone: Icons.anchor_rounded, seuil: 1, activite: 124),
+  Jeu(id: 'solides', titre: 'Les solides', accroche: 'Cube, boule ou cône ?', regle: "Écoute Renardeau, puis touche le bon solide. Regarde bien les faces plates, les pointes… et ce qui roule ! Touche Renardeau pour réentendre la question.", pose: 'reflechit', couleur: Couleurs.vert, icone: Icons.category_rounded, seuil: 1, activite: 132),
 ];
 
 /// Phrases en plus pour le jeu des portes, écrites à partir des cinq règles
