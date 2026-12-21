@@ -506,7 +506,7 @@ let ici = { s: 0, salle: null };
 function allerA(id, { instantane = false } = {}) {
   const p = plan?.salles.find((x) => x.id === id);
   if (!p || !renard) return;
-  if (ici.salle === id && !deplacement.points.length && !instantane) { arrivee(id); return; } // il y est déjà
+  if (ici.salle === id && !deplacement.points.length && !instantane) { void arrivee(id); return; } // il y est déjà
   const pos = renard.position.clone().setY(0);
   const points = [];
   if (ici.salle) points.push(plan.chemin.point(ici.s));
@@ -527,7 +527,7 @@ function allerA(id, { instantane = false } = {}) {
   deplacement.salle = id;
   ici = { s: p.s, salle: id };
   suivre = true;
-  if (long < 0.1) { arrivee(id); return; }
+  if (long < 0.1) { void arrivee(id); return; }
   pilote.jouer(court ? 'Running' : 'Walking');
 }
 
@@ -547,7 +547,7 @@ function majRenard(dt) {
     if (l <= reste) { renard.position.x = cible.x; renard.position.z = cible.z; deplacement.points.shift(); reste -= l; } else { renard.position.addScaledVector(d, reste / l); reste = 0; }
   }
   renard.position.y = hauteurSol(renard.position);
-  if (!deplacement.points.length) arrivee(deplacement.salle);
+  if (!deplacement.points.length) void arrivee(deplacement.salle);
 }
 
 async function arrivee(id) {
@@ -879,4 +879,4 @@ async function demarrer() {
   }
 }
 
-demarrer();
+void demarrer();
