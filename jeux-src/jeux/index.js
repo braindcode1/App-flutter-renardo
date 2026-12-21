@@ -31,9 +31,11 @@ import caravelle from './caravelle.js';
 import doleances from './doleances.js';
 import train from './train.js';
 import machine from './machine.js';
+import scribe from './scribe.js';
+import oppidum from './oppidum.js';
 import pontAnglais from './pont-anglais.js';
 import montgolfiereAnglais from './montgolfiere-anglais.js';
 import wagonsAnglais from './wagons-anglais.js';
 import cuisineAnglais from './cuisine-anglais.js';
 
-export default [course, tri, intrus, memoire, portes, lucioles, devinette, paires, saut, suite, gobelet, panier, robot, blocs, fruits, kart, republique, election, globe, paysages, drapeaux, capitales, saisons, frise, grotte, voie, chateau, jardins, caravelle, doleances, train, machine, pontAnglais, montgolfiereAnglais, wagonsAnglais, cuisineAnglais];
+export default [course, tri, intrus, memoire, portes, lucioles, devinette, paires, saut, suite, gobelet, panier, robot, blocs, fruits, kart, republique, election, globe, paysages, drapeaux, capitales, saisons, frise, grotte, voie, chateau, jardins, caravelle, doleances, train, machine, scribe, oppidum, pontAnglais, montgolfiereAnglais, wagonsAnglais, cuisineAnglais];
