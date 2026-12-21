@@ -1,0 +1,49 @@
+// Lance UN jeu dans un vrai navigateur (Chromium sans écran) pour vérifier qu'il démarre, se joue et se termine.
+//   node tester.js <id>            → capture dans captures-test/<id>.png, messages et erreurs affichés
+// Si jeux/<id>.test.js existe, il exporte `async (page) => {…}` : les gestes d'une partie (clics, attentes).
+// Le jeu tourne en accéléré (×4, paramètre ?vite) ; le test attend ensuite le message « fin ».
+const { chromium } = require('playwright');
+const esbuild = require('esbuild');
+const http = require('http'), fs = require('fs'), path = require('path'), os = require('os');
+const id = process.argv[2];
+if (!id) { console.error('usage : node tester.js <id>'); process.exit(2); }
+const racine = path.join(__dirname, '..', 'assets');
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), `jeu-${id}-`));
+fs.writeFileSync(path.join(tmp, 'entree.js'), `import jeu from ${JSON.stringify(path.join(__dirname, 'jeux', id + '.js'))};\nimport { lancer } from ${JSON.stringify(path.join(__dirname, 'moteur.js'))};\nlancer([jeu]);\n`);
+esbuild.buildSync({ entryPoints: [path.join(tmp, 'entree.js')], bundle: true, format: 'iife', target: 'es2019', outfile: path.join(tmp, 'jeu.bundle.js'), nodePaths: [path.join(__dirname, 'node_modules')], logLevel: 'warning' });
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.glb': 'model/gltf-binary', '.json': 'application/json', '.ttf': 'font/ttf', '.webp': 'image/webp' };
+const srv = http.createServer((q, r) => {
+  const p = decodeURIComponent(q.url.split('?')[0]);
+  const f = p === '/' ? path.join(racine, 'jeux', 'index.html') : p === '/jeu.bundle.js' ? path.join(tmp, 'jeu.bundle.js') : p === '/config.json' ? path.join(__dirname, 'config-test.json')
+    : p.startsWith('/polices/') ? path.join(racine, 'fonts', 'Baloo2-800.ttf') : p.startsWith('/3d/') ? path.join(racine, p) : /^\/images\/[a-z0-9-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : null;
+  if (!f || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
+  r.writeHead(200, { 'content-type': types[path.extname(f)] || 'application/octet-stream' });
+  fs.createReadStream(f).pipe(r);
+}).listen(0, async () => {
+  const base = `http://127.0.0.1:${srv.address().port}`;
+  const nav = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+  const page = await nav.newPage({ viewport: { width: 412, height: 870 }, deviceScaleFactor: 1 });
+  const erreurs = [], dehors = [];
+  page.on('pageerror', (e) => erreurs.push(String(e)));
+  page.on('console', (m) => m.type() === 'error' && erreurs.push(m.text()));
+  page.on('request', (q) => { if (!q.url().startsWith(base) && !q.url().startsWith('blob:') && !q.url().startsWith('data:')) dehors.push(q.url()); });
+  await page.goto(`${base}/?jeu=${id}&vite`);
+  const messages = () => page.evaluate(() => (window.__messages || []).map((m) => JSON.parse(m)));
+  await page.waitForFunction(() => (window.__messages || []).some((m) => /"type":"(pret|erreur)"/.test(m)), null, { timeout: 60000 }).catch(() => erreurs.push('le jeu ne démarre pas'));
+  await page.waitForTimeout(1500);
+  fs.mkdirSync(path.join(__dirname, 'captures-test'), { recursive: true });
+  await page.screenshot({ path: path.join(__dirname, 'captures-test', `${id}.png`) });
+  const scenario = path.join(__dirname, 'jeux', `${id}.test.js`);
+  let fin = null;
+  if (fs.existsSync(scenario)) {
+    try { await require(scenario)(page); } catch (e) { erreurs.push(`scénario : ${e}`); }
+    await page.screenshot({ path: path.join(__dirname, 'captures-test', `${id}-partie.png`) });
+    await page.waitForFunction(() => (window.__messages || []).some((m) => m.includes('"type":"fin"')), null, { timeout: 120000 }).catch(() => erreurs.push('pas de message « fin »'));
+    fin = (await messages()).find((m) => m.type === 'fin') || null;
+  }
+  const ms = await messages();
+  for (const m of ms) if (m.type === 'erreur') erreurs.push(m.message);
+  console.log(JSON.stringify({ jeu: id, pret: ms.some((m) => m.type === 'pret'), fin, phrasesLues: ms.filter((m) => m.type === 'dire').length, erreurs, requetesExternes: dehors }, null, 1));
+  await nav.close(); srv.close();
+  process.exit(erreurs.length || dehors.length ? 1 : 0);
+});

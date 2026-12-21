@@ -1,0 +1,1375 @@
+{
+ "chapitres": [
+  {
+   "n": 1,
+   "titre": "Découvrir l'IA",
+   "couleur": "#E8731A",
+   "clair": "#FFE7D1",
+   "pose": "reflechit",
+   "accroche": "Une IA, c'est quoi ? Un robot ? Un cerveau magique ? Mène l'enquête avec Renardeau !",
+   "contenu": [
+    "Ce qu'est (et n'est pas) une IA",
+    "Comment une machine apprend avec des exemples",
+    "Pourquoi l'IA peut se tromper"
+   ]
+  },
+  {
+   "n": 2,
+   "titre": "Parler avec une IA",
+   "couleur": "#2864B7",
+   "clair": "#DCEEFF",
+   "pose": "eleve-tablette",
+   "accroche": "Une IA comprend ce qu'on lui écrit. Mais pour avoir une bonne réponse, il faut une bonne question !",
+   "contenu": [
+    "Bien poser sa question",
+    "Demander une explication à sa taille",
+    "Vérifier ce que l'IA répond"
+   ]
+  },
+  {
+   "n": 3,
+   "titre": "Apprendre avec l'IA",
+   "couleur": "#2E8B57",
+   "clair": "#DDF3E6",
+   "pose": "lecture",
+   "accroche": "L'IA peut devenir une super partenaire de révision… à condition que ce soit toi qui réfléchisses !",
+   "contenu": [
+    "Réviser en jouant",
+    "Comprendre une leçon autrement",
+    "S'entraîner sans tricher"
+   ]
+  },
+  {
+   "n": 4,
+   "titre": "Créer avec l'IA",
+   "couleur": "#7754BC",
+   "clair": "#EDE4FA",
+   "pose": "dictee",
+   "accroche": "Histoires, chansons, jeux, cartes de Noël : l'IA donne des idées, toi tu crées !",
+   "contenu": [
+    "Inventer des histoires et des personnages",
+    "Écrire une chanson ou un poème",
+    "Fabriquer ton jeu et ta carte de Noël"
+   ]
+  },
+  {
+   "n": 5,
+   "titre": "Champion de l'IA responsable",
+   "couleur": "#C0392B",
+   "clair": "#FBE1DE",
+   "pose": "eleve-trophee",
+   "accroche": "Les vrais champions savent protéger leurs secrets, repérer le faux et faire des pauses.",
+   "contenu": [
+    "Garder ses informations secrètes",
+    "Repérer les images truquées",
+    "Équilibrer écrans, copains et jeux"
+   ]
+  },
+  {
+   "n": 6,
+   "titre": "Je crée mon jeu avec l'IA",
+   "couleur": "#0E7C86",
+   "clair": "#D6F1F3",
+   "pose": "eleve-tablette",
+   "accroche": "Un jeu, c'est une idée, des règles et beaucoup d'essais. Avec un adulte et une IA, tu peux fabriquer le tien !",
+   "contenu": [
+    "Trouver l'idée et écrire les règles",
+    "Décrire son jeu à l'IA, étape par étape",
+    "Tester, corriger, recommencer"
+   ]
+  },
+  {
+   "n": 7,
+   "titre": "Je découvre les élections",
+   "couleur": "#1F4E9C",
+   "clair": "#DCE6F7",
+   "pose": "tableau",
+   "accroche": "En France, ce sont les citoyens qui choisissent, par le vote, les personnes qui décident pour la commune et pour le pays.",
+   "contenu": [
+    "La mairie, l'Assemblée nationale, le Sénat, l'Élysée",
+    "Le vote : isoloir, enveloppe, urne",
+    "Pourquoi chaque voix compte"
+   ]
+  },
+  {
+   "n": 8,
+   "titre": "Je découvre le monde",
+   "couleur": "#B7791F",
+   "clair": "#F8ECD2",
+   "pose": "cartable",
+   "accroche": "La Terre, ses continents, ses océans, ses pays, leurs drapeaux et leurs capitales : en route pour un tour du monde !",
+   "contenu": [
+    "Le globe, les continents et les océans",
+    "Les paysages où vivent les humains",
+    "Les pays, les drapeaux, les capitales et les frontières"
+   ]
+  }
+ ],
+ "activites": [
+  {
+   "chap": 1,
+   "titre": "Une IA, c'est quoi ?",
+   "pose": "reflechit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Une IA, ce n'est pas un cerveau. C'est un programme qui a appris avec énormément d'exemples !",
+   "apprendre": "Comprendre ce que veut dire « intelligence artificielle ».",
+   "explication": "« IA » veut dire <b>intelligence artificielle</b>. C'est un programme d'ordinateur qui a regardé des milliers et des milliers d'exemples (des textes, des images, des sons) pour apprendre à faire une tâche : répondre à une question, reconnaître un dessin, traduire un mot… Une IA ne pense pas comme toi. Elle n'a pas de sentiments, pas de souvenirs de vacances et elle ne sait pas vraiment ce qui est vrai.",
+   "savais": "Le mot « artificiel » veut dire « fabriqué par les humains ». Une fleur en plastique est une fleur artificielle !",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Coche les phrases qui sont vraies.",
+    "Explique avec tes mots à quelqu'un de ta famille ce qu'est une IA."
+   ],
+   "magique": "Explique-moi ce qu'est une intelligence artificielle comme si j'avais 7 ans, en 3 phrases.",
+   "type": "vraifaux",
+   "conseil": "Quand on ne sait pas, on demande ! Même les grands posent des questions sur l'IA.",
+   "num": 1,
+   "items": [
+    "Une IA est un programme d'ordinateur.",
+    "Une IA a des sentiments comme moi.",
+    "Une IA apprend avec beaucoup d'exemples.",
+    "Une IA a toujours raison.",
+    "Une IA a été fabriquée par des humains."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Elle a vu des milliers d'images et de textes. Mais elle ne pense pas comme toi, et elle n'a pas de sentiments."
+  },
+  {
+   "chap": 1,
+   "titre": "Robot ou IA ?",
+   "pose": "eleve-marche",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Un robot a un corps qui bouge. Une IA, c'est le « cerveau » en programme. Parfois les deux vont ensemble !",
+   "apprendre": "Faire la différence entre un robot et une IA.",
+   "explication": "Un <b>robot</b> est une machine qui bouge : un bras qui fabrique des voitures, un aspirateur qui roule tout seul. Une <b>IA</b> est un programme : elle peut vivre dans un téléphone, un ordinateur ou une enceinte, sans bras ni jambes. Certains robots utilisent une IA pour voir les obstacles ou comprendre une phrase, mais beaucoup de robots n'en ont pas du tout !",
+   "savais": "Le mot « robot » vient d'une pièce de théâtre tchèque de 1920. Il vient d'un mot qui veut dire « travail ».",
+   "etapes": [
+    "Regarde chaque objet de la liste.",
+    "Écris R s'il a un corps qui bouge, I s'il utilise surtout un programme qui apprend, R+I s'il a les deux.",
+    "Compare tes réponses avec un adulte."
+   ],
+   "magique": "Donne-moi 3 exemples de robots qui n'utilisent pas d'IA et 3 exemples d'IA qui ne sont pas des robots.",
+   "type": "tableau",
+   "conseil": "Il n'y a pas toujours une seule bonne réponse : l'important, c'est d'expliquer pourquoi tu as choisi.",
+   "num": 2,
+   "items": [
+    "Un aspirateur qui roule tout seul",
+    "Un traducteur sur téléphone",
+    "Un bras de robot dans une usine",
+    "Une enceinte qui répond quand on lui parle",
+    "Une voiture télécommandée"
+   ],
+   "colonnes": [
+    "R",
+    "I",
+    "R + I"
+   ],
+   "voix": "Un aspirateur qui roule tout seul, c'est un robot. Une I.A. peut vivre dans un téléphone, sans bras ni jambes."
+  },
+  {
+   "chap": 1,
+   "titre": "Trie comme une IA",
+   "pose": "tableau",
+   "age": "dès 6 ans",
+   "duree": "15 min",
+   "bulle": "Pour apprendre, une IA trie des milliers d'exemples. Toi, tu vas en trier dix… sans ordinateur !",
+   "apprendre": "Découvrir comment une machine apprend en classant des exemples.",
+   "explication": "Pour apprendre à reconnaître un fruit, on montre à une IA beaucoup de photos avec leur nom : « ceci est une pomme », « ceci est une banane ». Elle cherche ce qui se ressemble : la couleur, la forme, la taille. Après assez d'exemples, elle peut deviner le nom d'un fruit qu'elle n'a jamais vu. C'est ce qu'on appelle <b>apprendre avec des exemples</b>.",
+   "savais": "Pour bien apprendre, une IA a besoin d'exemples variés : des pommes rouges, vertes, jaunes, entières et coupées !",
+   "etapes": [
+    "Dessine dans le cadre 5 objets ronds et 5 objets qui ne sont pas ronds.",
+    "Trouve la règle qui permet de les séparer.",
+    "Demande à un adulte de deviner ta règle, comme une IA qui cherche !"
+   ],
+   "magique": "Je trie des objets en deux groupes. Pose-moi des questions par oui ou non pour deviner ma règle.",
+   "type": "dessin",
+   "conseil": "Si ta règle est trop compliquée, personne ne la devine. Une IA aussi a besoin d'exemples clairs !",
+   "num": 3,
+   "legende": "Mes deux groupes : à gauche les ronds, à droite les autres",
+   "voix": "On lui montre des photos avec leur nom. Elle regarde la couleur, la forme et la taille. Après, elle devine toute seule."
+  },
+  {
+   "chap": 1,
+   "titre": "IA ou pas IA ?",
+   "pose": "eleve-tablette",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Il y a de l'IA cachée dans plein d'objets de la maison. Sauras-tu la trouver ?",
+   "apprendre": "Repérer où l'on rencontre l'IA dans la vie de tous les jours.",
+   "explication": "On trouve de l'IA dans des objets qu'on utilise sans y penser : le téléphone qui reconnaît un visage pour se déverrouiller, l'application qui propose la prochaine chanson, le correcteur qui souligne les fautes. Mais tout n'est pas de l'IA ! Une calculatrice suit des règles fixes : elle n'apprend rien avec des exemples.",
+   "savais": "Une calculatrice ne se trompe pas en calcul, mais elle ne saura jamais te raconter une histoire.",
+   "etapes": [
+    "Lis la liste des objets.",
+    "Coche ceux qui utilisent souvent une IA.",
+    "Cherche un autre exemple dans ta maison avec un adulte."
+   ],
+   "magique": "Quels objets d'une maison utilisent de l'intelligence artificielle ? Explique simplement pour un enfant.",
+   "type": "cocher",
+   "conseil": "En cas de doute, demande-toi : est-ce que cet objet a appris avec des exemples ?",
+   "num": 4,
+   "items": [
+    "Un téléphone qui se déverrouille avec le visage",
+    "Une calculatrice",
+    "Une application qui propose des dessins animés",
+    "Une lampe avec un interrupteur",
+    "Un traducteur qui écoute une phrase"
+   ],
+   "voix": "Le téléphone qui reconnaît un visage, c'est de l'I.A. La calculatrice, non : elle suit des règles et n'apprend rien."
+  },
+  {
+   "chap": 1,
+   "titre": "Comment l'IA reconnaît un chat",
+   "pose": "lecture",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Oreilles pointues, moustaches, queue… Les indices, c'est ce que l'IA cherche dans une image !",
+   "apprendre": "Comprendre que l'IA cherche des indices pour reconnaître une image.",
+   "explication": "Une IA ne « voit » pas un chat comme toi. Pour elle, une image est faite de petits points de couleur. En regardant des milliers de photos de chats, elle apprend quels indices reviennent souvent : la forme des oreilles, les moustaches, les yeux. Si on lui montre un renard, elle peut se tromper, parce que les renards aussi ont des oreilles pointues !",
+   "savais": "Les petits points qui forment une image sur un écran s'appellent des <b>pixels</b>.",
+   "etapes": [
+    "Écris 4 indices qui t'aident à reconnaître un chat.",
+    "Écris 4 indices pour reconnaître Renardeau.",
+    "Entoure les indices qui sont les mêmes : c'est là que l'IA pourrait se tromper !"
+   ],
+   "magique": "Quels indices une IA utilise-t-elle pour reconnaître un chat sur une photo ? Explique avec des mots simples.",
+   "type": "lignes",
+   "conseil": "Plus les indices sont précis, moins on se trompe. C'est vrai pour toi comme pour l'IA !",
+   "num": 5,
+   "lignes": [
+    "Indices du chat :",
+    "",
+    "Indices de Renardeau :",
+    "",
+    "Indices communs :"
+   ],
+   "voix": "Pour elle, une image, c'est plein de petits points de couleur. Avec un renard, elle peut se tromper : il ressemble un peu à un chat !"
+  },
+  {
+   "chap": 1,
+   "titre": "L'IA se trompe aussi",
+   "pose": "erreur",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Oups ! Même moi je me trompe parfois. Une IA aussi, et elle le fait avec beaucoup d'assurance !",
+   "apprendre": "Savoir qu'une IA peut donner une réponse fausse.",
+   "explication": "Une IA qui écrit des textes devine les mots qui vont bien ensemble. La plupart du temps, ça marche très bien. Mais parfois, elle <b>invente</b> : une date, un nom, un livre qui n'existe pas. Et elle le dit avec le même ton sûr que quand elle a raison ! C'est pour ça qu'on vérifie toujours ce qu'elle dit.",
+   "savais": "Quand une IA invente une information, on dit parfois qu'elle « hallucine ». Elle ne ment pas exprès : elle se trompe.",
+   "etapes": [
+    "Avec un adulte, pose à une IA une question dont tu connais déjà la réponse.",
+    "Note si elle a raison ou tort.",
+    "Cherche la bonne réponse dans un livre ou demande à ta maîtresse ou ton maître."
+   ],
+   "magique": "Combien de pattes a une araignée ? Explique comment tu le sais.",
+   "type": "lignes",
+   "conseil": "Se tromper, ce n'est pas grave. Ce qui compte, c'est de vérifier et de corriger.",
+   "num": 6,
+   "lignes": [
+    "Ma question :",
+    "La réponse de l'IA :",
+    "Juste ou fausse ?",
+    "Où j'ai vérifié :"
+   ],
+   "voix": "Parfois, elle invente une date ou un nom. Et elle le dit d'un ton très sûr. Alors on vérifie toujours."
+  },
+  {
+   "chap": 2,
+   "titre": "La bonne question",
+   "pose": "reflechit",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Une question floue donne une réponse floue. Une question précise donne une réponse utile !",
+   "apprendre": "Écrire une question claire et précise.",
+   "explication": "Quand on écrit à une IA, on lui donne une <b>consigne</b>. Plus elle est précise, meilleure est la réponse. « Parle-moi des animaux » est trop vague. « Donne-moi 3 animaux qui vivent dans la neige et dis où ils vivent » est beaucoup mieux ! Une bonne question dit : <b>quoi</b>, <b>combien</b> et <b>pour qui</b>.",
+   "savais": "Les grands appellent cette consigne un « prompt ». C'est un mot anglais qui veut dire « inciter, pousser à ».",
+   "etapes": [
+    "Lis les questions floues.",
+    "Réécris-les en ajoutant quoi, combien et pour qui.",
+    "Avec un adulte, compare la réponse à la question floue et à ta question précise."
+   ],
+   "magique": "Donne-moi 3 animaux qui vivent dans la neige, pour un enfant de 8 ans, avec une phrase pour chacun.",
+   "type": "lignes",
+   "conseil": "Avant d'écrire, demande-toi : qu'est-ce que je veux vraiment savoir ?",
+   "num": 7,
+   "lignes": [
+    "« Parle-moi de l'espace » devient :",
+    "",
+    "« Une histoire » devient :",
+    "",
+    "« Les dinosaures » devient :"
+   ],
+   "voix": "Dis quoi, combien et pour qui. Par exemple : donne-moi trois animaux qui vivent dans la neige."
+  },
+  {
+   "chap": 2,
+   "titre": "Explique-moi comme si j'avais 8 ans",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Tu as le droit de demander une explication plus simple. C'est même très malin !",
+   "apprendre": "Demander une explication adaptée à son âge.",
+   "explication": "Parfois, une explication est pleine de mots compliqués. Avec une IA, tu peux demander : « Explique-moi comme si j'avais 8 ans », « Donne-moi un exemple de la vie de tous les jours » ou « Fais un dessin avec des mots ». Ce n'est pas tricher : c'est apprendre à comprendre. Et tu peux redemander autant de fois que tu veux !",
+   "savais": "Expliquer une idée à quelqu'un d'autre est une très bonne façon de vérifier qu'on l'a comprise.",
+   "etapes": [
+    "Choisis un mot que tu ne comprends pas bien (par exemple « volcan » ou « électricité »).",
+    "Avec un adulte, demande une explication simple à l'IA.",
+    "Réexplique-la avec tes mots à quelqu'un de ta famille."
+   ],
+   "magique": "Explique-moi ce qu'est un volcan comme si j'avais 8 ans, avec un exemple de la cuisine.",
+   "type": "lignes",
+   "conseil": "Si tu ne comprends toujours pas, demande à ta maîtresse ou ton maître : c'est son métier et elle ou il te connaît !",
+   "num": 8,
+   "lignes": [
+    "Mon mot difficile :",
+    "L'explication simple :",
+    "",
+    "Mon exemple à moi :"
+   ],
+   "voix": "Demande un exemple de tous les jours. Ce n'est pas tricher : c'est apprendre à comprendre."
+  },
+  {
+   "chap": 2,
+   "titre": "Vérifie avec 3 sources",
+   "pose": "eleve-livre",
+   "age": "dès 8 ans",
+   "duree": "20 min",
+   "bulle": "Un vrai détective ne croit pas le premier témoin. Il vérifie avec au moins trois indices !",
+   "apprendre": "Vérifier une information dans plusieurs endroits.",
+   "explication": "Une <b>source</b>, c'est l'endroit d'où vient une information : un livre, un dictionnaire, une encyclopédie, ta maîtresse, un musée, un site sérieux. Quand une IA te dit quelque chose d'important, vérifie-le dans au moins deux autres sources. Si elles disent toutes la même chose, tu peux avoir confiance !",
+   "savais": "Les journalistes vérifient leurs informations auprès de plusieurs sources avant de les publier.",
+   "etapes": [
+    "Pose une question à l'IA avec un adulte (par exemple : quelle est la plus haute montagne de France ?).",
+    "Cherche la réponse dans un livre ou un dictionnaire.",
+    "Demande à un adulte ou à ta maîtresse. Coche quand c'est vérifié !"
+   ],
+   "magique": "Quelle est la plus haute montagne de France ? Donne aussi sa hauteur.",
+   "type": "tableau",
+   "conseil": "Si les sources ne disent pas la même chose, ce n'est pas un échec : c'est une enquête à continuer !",
+   "num": 9,
+   "items": [
+    "Ce que dit l'IA",
+    "Ce que dit le livre",
+    "Ce que dit un adulte"
+   ],
+   "colonnes": [
+    "Réponse",
+    "D'accord ?"
+   ],
+   "voix": "Une source, c'est d'où vient une info : un livre, ta maîtresse, un musée. Si elles disent pareil, tu peux avoir confiance."
+  },
+  {
+   "chap": 2,
+   "titre": "Mes secrets restent secrets",
+   "pose": "tete",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Mon adresse, mon école, mes mots de passe ? Je ne les donne jamais à une IA !",
+   "apprendre": "Savoir quelles informations ne jamais écrire.",
+   "explication": "Ce qu'on écrit à une IA peut être enregistré et lu par d'autres personnes. Alors certaines informations restent <b>toujours secrètes</b> : ton nom de famille, ton adresse, le nom de ton école, ton numéro de téléphone, tes mots de passe, et les photos de toi ou de ta famille. Pour parler de toi, tu peux utiliser un surnom : « un enfant de 8 ans qui aime le foot » suffit !",
+   "savais": "Un bon mot de passe ne se partage qu'avec ses parents, jamais avec ses copains ni avec une machine.",
+   "etapes": [
+    "Lis chaque information.",
+    "Colorie en vert ce qu'on peut dire, en rouge ce qui reste secret.",
+    "Invente ton surnom de détective pour parler à une IA."
+   ],
+   "magique": "Je suis un enfant de 8 ans qui adore les dinosaures. Propose-moi 3 livres sur les dinosaures pour mon âge.",
+   "type": "cocher",
+   "conseil": "Si une IA, un jeu ou un site te demande une information secrète, arrête et appelle un adulte.",
+   "num": 10,
+   "items": [
+    "Mon âge : « j'ai 8 ans »",
+    "Mon adresse",
+    "Ce que j'aime : « j'adore les chevaux »",
+    "Le nom de mon école",
+    "Mon mot de passe",
+    "Ma classe : « je suis en CE2 »"
+   ],
+   "voix": "Ce qu'on écrit à une I.A. peut être gardé. Pas de nom de famille, pas de photo. Utilise un surnom !"
+  },
+  {
+   "chap": 2,
+   "titre": "Poli avec l'IA ?",
+   "pose": "applaudit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Une IA n'a pas de sentiments. Mais la politesse, c'est une habitude qui te rend super partout !",
+   "apprendre": "Réfléchir à la façon dont on parle aux machines et aux personnes.",
+   "explication": "Une IA n'est pas triste si tu ne dis pas merci : elle n'a pas de sentiments. Mais tes habitudes, elles, te suivent partout ! Si tu t'entraînes à être clair et poli avec une machine, tu le seras aussi avec les gens. Et souvent, une demande calme et bien écrite donne une réponse plus claire.",
+   "savais": "Une IA qui répond gentiment n'est pas ton amie pour de vrai. Tes vrais amis, ce sont les personnes autour de toi.",
+   "etapes": [
+    "Lis les deux façons de demander.",
+    "Entoure celle que tu préfères et explique pourquoi.",
+    "Écris ta propre demande polie et précise."
+   ],
+   "magique": "Bonjour ! Peux-tu me proposer une devinette sur les animaux de la forêt, s'il te plaît ?",
+   "type": "lignes",
+   "conseil": "L'IA ne remplace pas un copain : pour rire, jouer et partager, rien ne vaut les vraies personnes !",
+   "num": 11,
+   "lignes": [
+    "Demande A : « DEVINETTE VITE »",
+    "Demande B : « Peux-tu me proposer une devinette sur la forêt, s'il te plaît ? »",
+    "Je préfère la demande :      parce que :",
+    "Ma demande à moi :"
+   ],
+   "voix": "Si tu es clair et poli avec une machine, tu le seras aussi avec les gens. Et la réponse est souvent plus claire."
+  },
+  {
+   "chap": 2,
+   "titre": "Quand l'IA ne sait pas",
+   "pose": "erreur",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Dire « je ne sais pas », c'est courageux. Apprends à l'IA à le dire aussi !",
+   "apprendre": "Demander à l'IA d'indiquer quand elle n'est pas sûre.",
+   "explication": "Une IA préfère souvent répondre quelque chose plutôt que rien. Tu peux l'aider en lui demandant : « Si tu n'es pas sûr, dis-le » ou « Indique ce que je dois vérifier ». Ainsi, tu sais quelles parties de la réponse sont solides et lesquelles il faut vérifier avec un adulte ou un livre.",
+   "savais": "Les scientifiques disent souvent « je ne sais pas encore ». C'est comme ça que commencent les découvertes !",
+   "etapes": [
+    "Avec un adulte, pose une question difficile à l'IA.",
+    "Ajoute : « Si tu n'es pas sûr, dis-le et dis-moi quoi vérifier. »",
+    "Note ce que l'IA conseille de vérifier."
+   ],
+   "magique": "Combien d'étoiles y a-t-il dans le ciel ? Si tu n'es pas sûr, dis-le et dis-moi ce que je dois vérifier.",
+   "type": "lignes",
+   "conseil": "Toi aussi, tu as le droit de dire « je ne sais pas encore » en classe. C'est le début d'un apprentissage !",
+   "num": 12,
+   "lignes": [
+    "Ma question difficile :",
+    "Ce que l'IA est sûre de savoir :",
+    "Ce qu'elle me conseille de vérifier :",
+    "Ce que j'ai trouvé :"
+   ],
+   "voix": "Demande-lui : si tu n'es pas sûre, dis-le. Comme ça, tu sais ce qu'il faut vérifier avec un adulte."
+  },
+  {
+   "chap": 3,
+   "titre": "Mes tables en s'amusant",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "3 × 4 ? Le défi est lancé ! C'est toi qui calcules, l'IA pose les questions.",
+   "apprendre": "Utiliser l'IA comme un maître du jeu pour s'entraîner.",
+   "explication": "L'IA peut poser des questions de calcul sans s'arrêter, une par une, et te dire si ta réponse est juste. Le secret : c'est <b>toi</b> qui calcules dans ta tête ou sur ton cahier. Demande-lui de poser une seule question à la fois et d'attendre ta réponse. Comme ça, l'IA devient ton entraîneur, pas ta calculatrice !",
+   "savais": "Répéter un peu chaque jour aide mieux à retenir que réviser beaucoup une seule fois.",
+   "etapes": [
+    "Avec un adulte, copie la phrase magique dans l'IA.",
+    "Réponds aux 10 questions, une par une.",
+    "Colorie une étoile par bonne réponse dans le tableau."
+   ],
+   "magique": "Pose-moi 10 questions sur la table de 3, une seule à la fois. Attends ma réponse et dis-moi si c'est juste avant la question suivante.",
+   "type": "tableau",
+   "conseil": "Vérifie quand même avec ta table écrite : l'IA peut aussi se tromper en calcul !",
+   "num": 13,
+   "items": [
+    "Questions 1 à 5",
+    "Questions 6 à 10"
+   ],
+   "colonnes": [
+    "☆",
+    "☆",
+    "☆",
+    "☆",
+    "☆"
+   ],
+   "voix": "Demande une seule question à la fois. C'est toi qui calcules dans ta tête. L'I.A. est ton entraîneur, pas ta calculatrice."
+  },
+  {
+   "chap": 3,
+   "titre": "Ma dictée sur mesure",
+   "pose": "dictee",
+   "age": "dès 7 ans",
+   "duree": "20 min",
+   "bulle": "Tu veux t'entraîner sur les mots de la semaine ? L'IA écrit, un adulte dicte, toi tu écris !",
+   "apprendre": "Préparer une dictée d'entraînement avec ses propres mots.",
+   "explication": "Ta maîtresse ou ton maître t'a donné des mots à apprendre ? Avec un adulte, demande à l'IA d'écrire de petites phrases qui utilisent ces mots. Ensuite, l'adulte te les dicte, tu les écris, puis vous corrigez ensemble. Tu t'entraînes sur <b>tes</b> mots, à <b>ton</b> niveau.",
+   "savais": "Écrire un mot à la main aide à mieux retenir son orthographe.",
+   "etapes": [
+    "Recopie tes mots de la semaine.",
+    "L'adulte demande à l'IA 3 phrases courtes avec ces mots.",
+    "L'adulte dicte, tu écris, vous corrigez ensemble."
+   ],
+   "magique": "Écris 3 phrases courtes pour une dictée de CE1 avec ces mots : maison, chemin, jardin. Une phrase de 8 mots maximum.",
+   "type": "lignes",
+   "conseil": "L'adulte relit les phrases avant la dictée : l'IA peut faire des fautes ou choisir des mots trop difficiles.",
+   "num": 14,
+   "lignes": [
+    "Mes mots de la semaine :",
+    "Phrase 1 :",
+    "Phrase 2 :",
+    "Phrase 3 :"
+   ],
+   "voix": "L'I.A. écrit de petites phrases avec tes mots. L'adulte dicte, tu écris, puis vous corrigez ensemble."
+  },
+  {
+   "chap": 3,
+   "titre": "Ma leçon autrement",
+   "pose": "lecture",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Une leçon pas claire ? On peut la raconter autrement : avec une histoire, un exemple ou un dessin !",
+   "apprendre": "Demander une autre explication d'une leçon déjà vue en classe.",
+   "explication": "Ta leçon, c'est en classe que tu l'apprends. Mais à la maison, une IA peut t'aider à la revoir d'une autre façon : avec une histoire, un exemple de la vie de tous les jours, ou une petite devinette. Attention : c'est toujours la leçon de ton cahier qui compte. Si l'IA dit autre chose, c'est ton cahier qui a raison !",
+   "savais": "Chez Renardeau, une leçon suit toujours le même chemin : expliquer, montrer, faire, corriger, puis continuer.",
+   "etapes": [
+    "Relis ta leçon dans ton cahier.",
+    "Avec un adulte, demande à l'IA de la raconter sous forme d'histoire.",
+    "Vérifie que l'histoire dit bien la même chose que ton cahier."
+   ],
+   "magique": "Raconte-moi une petite histoire de 5 phrases pour comprendre la différence entre les unités et les dizaines, pour un enfant de CE1.",
+   "type": "lignes",
+   "conseil": "Si tu ne comprends toujours pas, garde ta question pour ta maîtresse ou ton maître : c'est elle ou lui qui connaît ta classe.",
+   "num": 15,
+   "lignes": [
+    "Ma leçon parle de :",
+    "Ce que l'histoire m'a fait comprendre :",
+    "",
+    "C'est pareil que mon cahier ?  oui ☐  non ☐"
+   ],
+   "voix": "À la maison, l'I.A. peut t'aider à revoir. Mais attention : c'est toujours ton cahier qui a raison."
+  },
+  {
+   "chap": 3,
+   "titre": "Le quiz du détective",
+   "pose": "eleve-trophee",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Après la lecture, place au quiz ! Trois bonnes réponses et tu gagnes une étoile.",
+   "apprendre": "Vérifier qu'on a compris un texte grâce à des questions.",
+   "explication": "Après avoir lu un chapitre de ton livre préféré, demande à un adulte de faire préparer par l'IA quelques questions sur l'histoire : qui ? où ? quand ? pourquoi ? Réponds sans regarder le livre, puis vérifie dans le texte. Tu deviens un vrai détective de la lecture !",
+   "savais": "Se poser des questions après une lecture aide à mieux retenir l'histoire.",
+   "etapes": [
+    "Lis un chapitre de ton livre.",
+    "L'adulte demande 4 questions à l'IA (en donnant le titre et le résumé du chapitre).",
+    "Réponds, puis vérifie dans le livre."
+   ],
+   "magique": "Voici le résumé d'un chapitre : [résumé]. Pose-moi 4 questions simples dessus : qui, où, quand, pourquoi. Une question à la fois.",
+   "type": "tableau",
+   "conseil": "Si une question parle d'un détail qui n'est pas dans le livre, c'est que l'IA a inventé. Bien vu, détective !",
+   "num": 16,
+   "items": [
+    "Qui ?",
+    "Où ?",
+    "Quand ?",
+    "Pourquoi ?"
+   ],
+   "colonnes": [
+    "Ma réponse",
+    "✓"
+   ],
+   "voix": "Qui ? Où ? Quand ? Pourquoi ? Réponds sans regarder le livre. Puis vérifie dans le texte."
+  },
+  {
+   "chap": 3,
+   "titre": "Mes premiers mots d'anglais",
+   "pose": "cartable",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Hello ! L'IA peut t'aider à découvrir des mots d'anglais sur ton thème préféré.",
+   "apprendre": "Découvrir quelques mots d'une langue étrangère.",
+   "explication": "Les animaux, la nourriture, Noël… Une IA peut te proposer une petite liste de mots en anglais sur ton thème préféré, avec une phrase pour chacun. Un adulte peut t'aider à les prononcer, ou tu peux écouter la prononciation dans un dictionnaire en ligne avec lui. Le mieux : réutiliser ces mots en jouant !",
+   "savais": "Christmas veut dire Noël en anglais, et Santa Claus c'est le Père Noël !",
+   "etapes": [
+    "Choisis un thème (Noël, animaux, sport…).",
+    "Avec un adulte, demande 5 mots en anglais sur ce thème.",
+    "Dessine chaque mot et écris-le en anglais."
+   ],
+   "magique": "Donne-moi 5 mots en anglais sur le thème de Noël, avec leur traduction en français et une phrase très simple pour chacun.",
+   "type": "dessin",
+   "conseil": "Pour la prononciation, écoute une vraie voix (un adulte, un dictionnaire audio) plutôt que de deviner.",
+   "num": 17,
+   "legende": "Mon imagier anglais : 5 dessins et 5 mots",
+   "voix": "Choisis un thème : les animaux, la nourriture, Noël. Un adulte t'aide à dire les mots. Puis rejoue avec !"
+  },
+  {
+   "chap": 3,
+   "titre": "Je fais, je ne copie pas",
+   "pose": "reflechit",
+   "age": "dès 8 ans",
+   "duree": "10 min",
+   "bulle": "Si l'IA fait tes devoirs, c'est elle qui apprend… pas toi ! Le vrai pouvoir, c'est de réfléchir.",
+   "apprendre": "Utiliser l'IA pour comprendre, jamais pour copier.",
+   "explication": "Recopier une réponse de l'IA, c'est comme demander à quelqu'un de faire ton sport à ta place : tu ne deviens pas plus fort ! L'IA peut t'aider à <b>comprendre</b> une consigne ou te donner un <b>indice</b>. Mais la réponse, c'est toi qui la trouves. Et ta maîtresse ou ton maître veut voir <b>ton</b> travail, même avec des erreurs.",
+   "savais": "Chez Renardeau, on donne d'abord un petit indice, puis un plus grand, avant de montrer la réponse : c'est comme ça qu'on apprend.",
+   "etapes": [
+    "Lis les demandes ci-dessous.",
+    "Coche celles qui t'aident à apprendre.",
+    "Écris ta propre demande « indice »."
+   ],
+   "magique": "Je dois trouver combien font 27 + 15. Ne me donne pas la réponse : donne-moi juste un indice.",
+   "type": "cocher",
+   "conseil": "Une erreur que tu corriges toi-même t'apprend plus qu'une réponse juste recopiée.",
+   "num": 18,
+   "items": [
+    "« Fais mon exercice de maths à ma place. »",
+    "« Donne-moi un indice pour commencer. »",
+    "« Écris ma rédaction. »",
+    "« Explique-moi la consigne avec d'autres mots. »",
+    "« Vérifie si ma réponse est juste et dis-moi où chercher si elle est fausse. »"
+   ],
+   "voix": "L'I.A. peut te donner un indice. Mais la réponse, c'est toi qui la trouves. Même avec des erreurs, c'est ton travail."
+  },
+  {
+   "chap": 4,
+   "titre": "J'invente une histoire",
+   "pose": "lecture",
+   "age": "dès 6 ans",
+   "duree": "20 min",
+   "bulle": "Il était une fois… un renard qui voulait voler ! À toi de choisir la suite.",
+   "apprendre": "Créer une histoire en choisissant ses idées.",
+   "explication": "Une histoire a un <b>héros</b>, un <b>lieu</b>, un <b>problème</b> et une <b>solution</b>. Choisis-les toi-même ! L'IA peut ensuite t'aider à trouver des idées pour la suite ou des mots pour décrire. Mais c'est toi l'auteur : tu gardes ce que tu aimes, tu changes ce qui ne te plaît pas.",
+   "savais": "Les auteurs de livres réécrivent souvent leur histoire plusieurs fois avant d'être contents.",
+   "etapes": [
+    "Remplis la fiche : héros, lieu, problème, solution.",
+    "Avec un adulte, demande à l'IA 3 idées pour le début.",
+    "Choisis, change, et écris ton histoire avec tes mots."
+   ],
+   "magique": "Propose-moi 3 débuts d'histoire différents avec un renard qui veut voler, dans une forêt enneigée. 3 phrases chacun.",
+   "type": "lignes",
+   "conseil": "Lis ton histoire à voix haute à ta famille : c'est ça, le vrai moment magique !",
+   "num": 19,
+   "lignes": [
+    "Mon héros :",
+    "Le lieu :",
+    "Le problème :",
+    "La solution :",
+    "Le titre de mon histoire :"
+   ],
+   "voix": "Choisis le héros, le lieu, le problème et la solution. L'I.A. donne des idées. Mais l'auteur, c'est toi."
+  },
+  {
+   "chap": 4,
+   "titre": "Ma bande dessinée",
+   "pose": "dictee",
+   "age": "dès 7 ans",
+   "duree": "30 min",
+   "bulle": "L'IA peut t'aider à écrire les bulles. Mais les dessins, c'est ton talent à toi !",
+   "apprendre": "Construire une petite BD en 4 cases.",
+   "explication": "Une BD raconte une histoire en <b>cases</b>. Chaque case montre un moment : le début, l'action, le problème, la fin. Tu peux demander à une IA des idées de dialogues pour les bulles. Ensuite, tu dessines toi-même tes personnages : ce sont tes dessins qui rendent ta BD unique.",
+   "savais": "Dans une BD, les bulles en forme de nuage montrent ce qu'un personnage pense, pas ce qu'il dit.",
+   "etapes": [
+    "Choisis 2 personnages et un lieu.",
+    "Avec un adulte, demande des idées de dialogue pour 4 cases.",
+    "Dessine ta BD dans les cases et écris les bulles."
+   ],
+   "magique": "Propose-moi un petit dialogue drôle en 4 cases entre un renard et un bonhomme de neige qui fond. Une ou deux phrases par case.",
+   "type": "bd",
+   "conseil": "Ne mets jamais la photo ou le vrai nom d'un copain dans une BD faite avec l'IA sans lui demander.",
+   "num": 20,
+   "voix": "Une case montre un moment de l'histoire. Tes dessins rendent ta bande dessinée unique."
+  },
+  {
+   "chap": 4,
+   "titre": "Ma chanson de Noël",
+   "pose": "applaudit",
+   "age": "dès 6 ans",
+   "duree": "20 min",
+   "bulle": "Tralala ! Une chanson, ce sont des rimes et un rythme. On en fabrique une ensemble ?",
+   "apprendre": "Jouer avec les rimes et le rythme des mots.",
+   "explication": "Deux mots <b>riment</b> quand ils finissent par le même son : sapin / matin, neige / manège. Une IA peut te proposer une liste de rimes ou un couplet pour démarrer. Ensuite, chante-le sur un air que tu connais, comme « Vive le vent », et change les mots pour qu'ils te ressemblent !",
+   "savais": "Beaucoup de chansons se chantent sur le même air avec des paroles différentes.",
+   "etapes": [
+    "Trouve 4 paires de mots qui riment sur Noël.",
+    "Avec un adulte, demande un couplet de 4 lignes à l'IA.",
+    "Change au moins 2 lignes avec tes idées, puis chante !"
+   ],
+   "magique": "Écris un couplet de 4 lignes sur Noël et un renard, avec des rimes simples, qui peut se chanter sur l'air de « Vive le vent ».",
+   "type": "lignes",
+   "conseil": "Enregistrer ta famille en train de chanter ? Garde la vidéo pour vous, ne la publie pas sur internet.",
+   "num": 21,
+   "lignes": [
+    "Mes rimes :",
+    "Ligne 1 :",
+    "Ligne 2 :",
+    "Ligne 3 :",
+    "Ligne 4 :"
+   ],
+   "voix": "Deux mots riment quand ils finissent par le même son : sapin, matin. Chante sur un air que tu connais."
+  },
+  {
+   "chap": 4,
+   "titre": "J'imagine un personnage",
+   "pose": "famille",
+   "age": "dès 6 ans",
+   "duree": "20 min",
+   "bulle": "Un dragon qui a peur du noir ? Une licorne cuisinière ? Crée ton personnage unique !",
+   "apprendre": "Inventer et décrire un personnage.",
+   "explication": "Un bon personnage a un <b>nom</b>, une <b>apparence</b>, un <b>caractère</b> et un <b>rêve</b>. L'IA peut te poser des questions pour t'aider à l'imaginer : que mange-t-il ? de quoi a-t-il peur ? Mais c'est toi qui décides de tout, et c'est toi qui le dessines !",
+   "savais": "Renardeau a été imaginé avec ses lunettes, son sweat bleu et son cartable pour donner envie d'apprendre.",
+   "etapes": [
+    "Avec un adulte, demande à l'IA de te poser 5 questions sur ton personnage.",
+    "Réponds à chaque question.",
+    "Dessine ton personnage dans le cadre."
+   ],
+   "magique": "Pose-moi 5 questions, une à la fois, pour m'aider à inventer un personnage de conte. Ne propose pas les réponses.",
+   "type": "dessin",
+   "conseil": "Ton personnage peut avoir des défauts : c'est ce qui le rend attachant !",
+   "num": 22,
+   "legende": "Mon personnage : son nom, son caractère, son rêve",
+   "voix": "Donne-lui un nom, un caractère et un rêve. C'est toi qui décides de tout, et c'est toi qui le dessines."
+  },
+  {
+   "chap": 4,
+   "titre": "Mon jeu de société",
+   "pose": "eleve-trophee",
+   "age": "dès 8 ans",
+   "duree": "30 min",
+   "bulle": "Un plateau, des dés, des règles… et une partie en famille pendant les vacances !",
+   "apprendre": "Inventer les règles d'un jeu simple.",
+   "explication": "Un jeu de société a un <b>but</b> (arriver le premier, gagner des points), un <b>plateau</b> ou des cartes, et des <b>règles</b>. Une IA peut t'aider à trouver des idées de cases spéciales ou à vérifier que tes règles sont claires. Ensuite, tu fabriques le jeu avec du papier, des crayons et des dés !",
+   "savais": "Les créateurs de jeux testent leurs règles des dizaines de fois avec des joueurs avant de les terminer.",
+   "etapes": [
+    "Choisis le but du jeu et le thème (la forêt de Renardeau, l'espace…).",
+    "Avec un adulte, demande des idées de cases spéciales.",
+    "Dessine ton plateau et teste ton jeu en famille."
+   ],
+   "magique": "J'invente un jeu de plateau sur le thème de la forêt pour jouer en famille. Propose-moi 6 idées de cases spéciales simples.",
+   "type": "dessin",
+   "conseil": "Si une règle crée des disputes, change-la ! Un bon jeu, c'est un jeu où tout le monde s'amuse.",
+   "num": 23,
+   "legende": "Le plateau de mon jeu (départ, arrivée, cases spéciales)",
+   "voix": "Choisis un but et des règles. L'I.A. aide à voir si tes règles sont claires. Puis fabrique le jeu avec du papier et des dés."
+  },
+  {
+   "chap": 4,
+   "titre": "Ma carte de Noël",
+   "pose": "famille",
+   "age": "dès 6 ans",
+   "duree": "20 min",
+   "bulle": "Une carte écrite et dessinée par toi, c'est le plus beau des cadeaux !",
+   "apprendre": "Écrire un message personnel et le décorer.",
+   "explication": "Une IA peut te proposer des idées de petits poèmes ou de jolies formules pour souhaiter un joyeux Noël. Mais une carte réussie, c'est surtout <b>ton</b> message : un souvenir avec la personne, ce que tu aimes chez elle, un dessin. Une machine ne peut pas savoir tout ça, toi oui !",
+   "savais": "Les gens gardent souvent les cartes écrites à la main pendant des années.",
+   "etapes": [
+    "Choisis à qui tu offres ta carte.",
+    "Avec un adulte, demande 3 idées de formules de Noël.",
+    "Écris ton message à toi et décore ta carte."
+   ],
+   "magique": "Propose-moi 3 petites formules de Noël gentilles et simples pour une carte à ma grand-mère, de 2 lignes chacune.",
+   "type": "carte",
+   "conseil": "Ajoute un souvenir que vous avez vécu ensemble : c'est ce qui rend ta carte unique.",
+   "num": 24,
+   "voix": "Écris un souvenir avec la personne, et ce que tu aimes chez elle. Une machine ne peut pas savoir ça. Toi, oui !"
+  },
+  {
+   "chap": 5,
+   "titre": "Vrai ou truqué ?",
+   "pose": "erreur",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Un chat qui fait du ski ? Une image peut être fabriquée par une IA. Ouvre l'œil !",
+   "apprendre": "Savoir que des images et des vidéos peuvent être fabriquées par une IA.",
+   "explication": "Aujourd'hui, une IA peut fabriquer des images et des vidéos qui ont l'air vraies, mais qui ne le sont pas. Quelques indices peuvent aider : des mains bizarres, des lettres mélangées, des ombres étranges. Mais parfois, on ne voit rien ! Alors la bonne question est : <b>qui a publié cette image, et est-ce qu'une source sérieuse en parle ?</b>",
+   "savais": "Les fausses images et vidéos très réalistes fabriquées par une IA s'appellent parfois des « hypertrucages ».",
+   "etapes": [
+    "Lis les indices d'une image truquée.",
+    "Avec un adulte, regarde une image étonnante vue récemment.",
+    "Remplis la grille du détective."
+   ],
+   "magique": "Quels indices peuvent montrer qu'une image a été fabriquée par une IA ? Explique pour un enfant de 9 ans.",
+   "type": "cocher",
+   "conseil": "Une image te fait peur ou te choque ? Ne la partage pas et parles-en tout de suite à un adulte.",
+   "num": 25,
+   "items": [
+    "Les mains ont trop ou pas assez de doigts",
+    "Les lettres ou les panneaux sont illisibles",
+    "Les ombres vont dans des sens différents",
+    "Je ne sais pas qui a publié l'image",
+    "Une source sérieuse en parle aussi"
+   ],
+   "voix": "Regarde les mains, les lettres, les ombres. Et demande-toi : qui a publié cette image ?"
+  },
+  {
+   "chap": 5,
+   "titre": "Mon image, mon choix",
+   "pose": "tete",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Ta photo, c'est à toi. Celle de tes copains, c'est à eux. On demande toujours avant !",
+   "apprendre": "Respecter son image et celle des autres.",
+   "explication": "Une photo de ton visage est une information personnelle. Une fois envoyée sur internet ou à une IA, on ne sait pas toujours où elle va. Alors on ne met jamais sa photo ni celle d'un copain dans une application d'IA sans l'accord d'un adulte. Et on ne transforme jamais la photo de quelqu'un pour se moquer : ça peut faire très mal.",
+   "savais": "En France, chacun a un droit sur son image : on doit demander la permission avant de publier la photo de quelqu'un.",
+   "etapes": [
+    "Lis chaque situation.",
+    "Coche celles qui sont d'accord avec les règles.",
+    "Imagine ce que tu dirais à un copain qui veut transformer ta photo."
+   ],
+   "magique": "Pourquoi faut-il demander la permission avant d'utiliser la photo de quelqu'un ? Explique avec des mots simples.",
+   "type": "cocher",
+   "conseil": "Si quelqu'un utilise ton image sans ton accord, ce n'est pas ta faute : parles-en à un adulte de confiance.",
+   "num": 26,
+   "items": [
+    "Je demande à un adulte avant d'envoyer une photo.",
+    "Je transforme la photo d'un copain pour rire de lui.",
+    "Je dessine moi-même mon avatar.",
+    "Je demande à mon copain avant de montrer sa photo.",
+    "J'envoie la photo de ma classe à une application."
+   ],
+   "voix": "On ne donne jamais sa photo à une I.A. sans l'accord d'un adulte. Et on ne se moque jamais avec la photo de quelqu'un."
+  },
+  {
+   "chap": 5,
+   "titre": "Le bon temps d'écran",
+   "pose": "eleve-marche",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Écran, jeux dehors, lecture, copains : une bonne journée, c'est un bel équilibre !",
+   "apprendre": "Organiser son temps entre écrans et autres activités.",
+   "explication": "L'IA peut être passionnante, mais ton cerveau et ton corps ont besoin de plein d'autres choses : bouger, jouer dehors, lire, dormir, rire avec les copains. Avec tes parents, fixe un <b>moment</b> et une <b>durée</b> pour les écrans. Et le soir, l'écran se repose avant toi pour que tu dormes bien !",
+   "savais": "La lumière des écrans le soir peut rendre l'endormissement plus difficile.",
+   "etapes": [
+    "Remplis ton emploi du temps idéal d'un mercredi.",
+    "Colorie en bleu le temps d'écran, en vert le reste.",
+    "Montre-le à tes parents et mettez-vous d'accord."
+   ],
+   "magique": "Propose-moi 10 activités sans écran à faire en famille pendant les vacances de Noël.",
+   "type": "tableau",
+   "conseil": "Quand le temps d'écran est fini, on éteint sans râler… c'est ça, être un champion !",
+   "num": 27,
+   "items": [
+    "Matin",
+    "Midi",
+    "Après-midi",
+    "Soir"
+   ],
+   "colonnes": [
+    "Ce que je fais",
+    "Écran ?"
+   ],
+   "voix": "Ton corps a besoin de bouger, de lire, de dormir. Avec tes parents, choisis un moment pour les écrans."
+  },
+  {
+   "chap": 5,
+   "titre": "L'IA ne remplace pas les gens",
+   "pose": "famille",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "L'IA répond vite, mais elle ne peut pas te faire un câlin ni rire avec toi pour de vrai !",
+   "apprendre": "Comprendre ce que l'IA ne peut pas faire à la place des personnes.",
+   "explication": "Une IA peut répondre à des questions et proposer des idées. Mais elle ne te connaît pas vraiment, elle ne s'inquiète pas pour toi et elle ne peut pas te consoler. Tes parents, ta famille, tes amis, ta maîtresse ou ton maître sont là pour ça. Quand tu es triste, inquiet ou que quelque chose te gêne, parle à une <b>vraie personne</b>.",
+   "savais": "Raconter sa journée à quelqu'un qu'on aime aide à se sentir mieux.",
+   "etapes": [
+    "Écris le nom de 3 personnes à qui tu peux parler quand tu as un souci.",
+    "Coche ce qu'une IA ne peut pas faire.",
+    "Fais un dessin d'un moment heureux avec une personne que tu aimes."
+   ],
+   "magique": "Quelles choses une intelligence artificielle ne peut-elle pas faire à la place d'un ami ou d'un parent ?",
+   "type": "cocher",
+   "conseil": "Personne ne doit te demander de garder un secret qui te fait peur. Parles-en toujours à un adulte de confiance.",
+   "num": 28,
+   "items": [
+    "Me faire un câlin",
+    "Me proposer une devinette",
+    "Venir à mon anniversaire",
+    "Me consoler quand je suis triste",
+    "Me donner une idée de dessin"
+   ],
+   "voix": "Elle ne te connaît pas vraiment. Si tu es triste ou inquiet, parle à une vraie personne."
+  },
+  {
+   "chap": 5,
+   "titre": "Qui me parle derrière l'écran ?",
+   "pose": "reflechit",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Une machine ou une personne ? Sur internet, on ne le sait pas toujours. Alors on reste prudent !",
+   "apprendre": "Savoir réagir quand quelqu'un ou quelque chose nous écrit en ligne.",
+   "explication": "Dans un jeu ou une application, des messages peuvent venir d'une <b>IA</b> (un « robot qui discute ») ou d'une <b>vraie personne</b> qu'on ne connaît pas. Dans les deux cas, les règles sont les mêmes : on ne donne pas ses informations secrètes, on n'accepte pas de rendez-vous, on n'envoie pas de photo. Et si un message te met mal à l'aise, tu arrêtes et tu le montres à un adulte.",
+   "savais": "Un programme qui discute par écrit s'appelle un « chatbot » : « chat » veut dire « bavarder » en anglais et « bot » vient de « robot ».",
+   "etapes": [
+    "Lis chaque message reçu.",
+    "Coche ceux qu'il faut montrer tout de suite à un adulte.",
+    "Écris ce que tu répondrais (ou ne répondrais pas !)."
+   ],
+   "magique": "Quelles règles un enfant doit-il suivre quand quelqu'un qu'il ne connaît pas lui écrit dans un jeu en ligne ?",
+   "type": "cocher",
+   "conseil": "Tu n'auras jamais d'ennuis pour avoir montré un message à un adulte. C'est le bon réflexe !",
+   "num": 29,
+   "items": [
+    "« Tu habites où ? »",
+    "« Bravo pour ta partie ! »",
+    "« Envoie-moi une photo de toi. »",
+    "« Ne dis rien à tes parents. »",
+    "« On se retrouve au parc demain ? »"
+   ],
+   "voix": "On ne donne pas ses secrets. On n'envoie pas de photo. Si un message te gêne, dis-le à un adulte."
+  },
+  {
+   "chap": 5,
+   "titre": "Mon pacte de champion",
+   "pose": "eleve-trophee",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Bravo ! Tu connais maintenant les règles. Signe ton pacte et deviens champion de l'IA !",
+   "apprendre": "S'engager à utiliser l'IA de façon responsable.",
+   "explication": "Tu as appris beaucoup de choses : ce qu'est une IA, comment lui parler, comment vérifier, comment créer et comment te protéger. Il est temps de signer ton <b>pacte de champion</b> ! Relis-le avec tes parents, signez-le ensemble, et affichez-le près de l'ordinateur ou de la tablette.",
+   "savais": "Signer un engagement à plusieurs aide à s'en souvenir et à le respecter.",
+   "etapes": [
+    "Lis chaque règle du pacte avec un adulte.",
+    "Coche celles que tu promets de respecter.",
+    "Signe en bas avec un adulte de ta famille."
+   ],
+   "magique": "Aide-moi à écrire une règle de plus pour mon pacte d'enfant responsable avec l'IA, en une phrase simple.",
+   "type": "pacte",
+   "conseil": "Un champion n'est pas parfait : quand il se trompe, il en parle et il recommence mieux.",
+   "num": 30,
+   "items": [
+    "J'utilise l'IA avec un adulte.",
+    "Je garde mes informations secrètes.",
+    "Je vérifie ce que dit l'IA.",
+    "Je réfléchis par moi-même avant de demander.",
+    "Je respecte l'image des autres.",
+    "Je fais des pauses et je joue aussi sans écran."
+   ],
+   "voix": "Relis ton pacte avec tes parents. Signez-le ensemble, et affichez-le près de l'écran."
+  },
+  {
+   "chap": 6,
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "num": 31,
+   "titre": "Les règles de mon jeu",
+   "pose": "tableau",
+   "type": "vraifaux",
+   "bulle": "Un jeu, c'est d'abord des règles. L'ordinateur les suit toujours, sans jamais tricher !",
+   "apprendre": "Comprendre qu'un jeu vidéo est fait de règles simples écrites pour l'ordinateur.",
+   "explication": "Dans un jeu vidéo, rien n'arrive par magie. Quelqu'un a écrit des <b>règles</b> : « si la ligne est pleine, elle disparaît », « si je touche l'étoile, je gagne un point », « à zéro vie, la partie s'arrête ». L'ordinateur lit ces règles très vite, et il les suit toujours de la même façon. Fabriquer un jeu, c'est donc d'abord choisir de bonnes règles : un <b>but</b>, des <b>gestes</b> pour jouer, et ce qui fait <b>gagner</b> ou <b>perdre</b>.",
+   "savais": "Une suite de règles à suivre dans l'ordre s'appelle un « algorithme ». Une recette de gâteau en est un aussi !",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Choisis un jeu que tu aimes (même un jeu de cour de récré) et dis trois de ses règles à voix haute."
+   ],
+   "magique": "Explique-moi, comme si j'avais 8 ans, les 3 règles les plus importantes d'un jeu où des briques tombent et où il faut remplir des lignes.",
+   "conseil": "Un bon jeu a peu de règles. Si tu ne peux pas l'expliquer en trois phrases, enlève une règle !",
+   "items": [
+    "Un jeu vidéo suit des règles écrites par des personnes.",
+    "L'ordinateur invente tout seul les règles pendant la partie.",
+    "« Si la ligne est pleine, elle disparaît » est une règle.",
+    "Un jeu a besoin d'un but.",
+    "Plus il y a de règles, plus le jeu est facile à comprendre."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Par exemple : si la ligne est pleine, elle disparaît. Fabriquer un jeu, c'est d'abord choisir de bonnes règles."
+  },
+  {
+   "chap": 6,
+   "age": "dès 7 ans",
+   "duree": "20 min",
+   "num": 32,
+   "titre": "Je décris mon jeu à l'IA",
+   "pose": "eleve-tablette",
+   "type": "cocher",
+   "bulle": "Une IA ne devine pas ce que tu as dans la tête. Plus tu décris ton jeu avec précision, mieux elle t'aide !",
+   "apprendre": "Savoir décrire un jeu à une IA : le héros, le but, les gestes, ce qui fait gagner et perdre.",
+   "explication": "Avec un adulte, on peut demander à une IA d'écrire le <b>programme</b> d'un petit jeu. Mais elle a besoin d'une description claire. Dis-lui : <b>qui</b> est le héros, <b>quel est le but</b>, <b>comment on joue</b> (toucher, glisser le doigt, appuyer sur un bouton), <b>ce qui rapporte des points</b> et <b>ce qu'il faut éviter</b>. Demande une petite chose à la fois : d'abord le héros qui bouge, ensuite les fruits qui sautent, ensuite le score. Et n'écris jamais ton nom, ton adresse ou ton école dans la demande.",
+   "savais": "Les personnes qui fabriquent des jeux écrivent d'abord leur idée sur une seule page. Si l'idée ne tient pas sur une page, elle est trop compliquée !",
+   "etapes": [
+    "Invente ton jeu : dessine le héros et l'écran sur une feuille.",
+    "Coche tout ce que tu as décidé pour ton jeu.",
+    "Avec un adulte, dicte ta description à une IA et regardez ensemble ce qu'elle propose."
+   ],
+   "magique": "Je veux créer un petit jeu pour enfants. Le héros est un renard. Des fruits sautent en l'air et je les coupe en glissant le doigt. Un fruit coupé donne 1 point. Il ne faut pas toucher les cailloux. La partie dure 60 secondes. Écris d'abord seulement la liste des règles, en 5 phrases simples.",
+   "conseil": "Si la réponse de l'IA ne te plaît pas, ce n'est pas grave : change un mot de ta description et redemande.",
+   "items": [
+    "Mon héros : qui est-ce ?",
+    "Le but de mon jeu",
+    "Les gestes pour jouer (toucher, glisser, bouton)",
+    "Ce qui rapporte des points",
+    "Ce qu'il faut éviter",
+    "Quand la partie s'arrête"
+   ],
+   "voix": "Dis qui est le héros, quel est le but, et comment on joue. Demande une petite chose à la fois."
+  },
+  {
+   "chap": 6,
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "num": 33,
+   "titre": "Je teste et je corrige",
+   "pose": "reflechit",
+   "type": "vraifaux",
+   "bulle": "Un jeu ne marche jamais du premier coup. On joue, on trouve ce qui ne va pas, on corrige… et on rejoue !",
+   "apprendre": "Comprendre qu'on doit tester un jeu fait avec une IA, et dire précisément ce qu'il faut corriger.",
+   "explication": "Une IA peut se tromper, même quand elle écrit un jeu : un kart qui traverse le mur, un score qui ne monte pas, un bouton trop petit. Ces erreurs s'appellent des <b>bugs</b>. Alors on <b>teste</b> : on joue pour de vrai, plusieurs fois, et on note ce qui ne va pas. Ensuite on le dit à l'IA avec précision : « quand le kart touche l'herbe, il doit ralentir ». On change <b>une seule chose à la fois</b>, puis on rejoue pour vérifier. C'est toi, avec l'adulte, qui décides si le jeu est réussi, pas la machine.",
+   "savais": "Les jeux de cette application ont été fabriqués ainsi : décrits à une IA, puis joués, vérifiés et corrigés de nombreuses fois par des adultes.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Joue à un jeu de l'application et dis une chose que tu changerais pour l'améliorer."
+   ],
+   "magique": "Dans mon jeu de course, le kart ne ralentit pas quand il roule dans l'herbe. Explique-moi simplement pourquoi cela peut arriver et quelle règle il faut ajouter.",
+   "conseil": "Fais essayer ton jeu à quelqu'un d'autre sans rien lui expliquer : s'il ne comprend pas, c'est le jeu qu'il faut corriger, pas le joueur.",
+   "items": [
+    "Un jeu écrit par une IA marche toujours du premier coup.",
+    "Tester, c'est jouer pour chercher ce qui ne va pas.",
+    "Une erreur dans un programme s'appelle un bug.",
+    "Pour corriger, je change tout le jeu d'un seul coup.",
+    "C'est moi, avec un adulte, qui décide si le jeu est réussi."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Les erreurs d'un jeu s'appellent des bugs. Joue plusieurs fois, note ce qui ne va pas, et dis-le à l'I.A."
+  },
+  {
+   "chap": 7,
+   "titre": "Qui décide dans mon pays ?",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Dans ma commune, c'est le maire. Pour tout le pays, il y a le président, les députés et les sénateurs !",
+   "apprendre": "Connaître la mairie, l'Assemblée nationale, le Sénat et l'Élysée, et savoir qui y travaille.",
+   "explication": "La France est une <b>République</b> : ce sont les citoyens qui choisissent, par le vote, les personnes qui décident. Dans chaque commune, les habitants élisent le <b>conseil municipal</b> pour 6 ans, et le conseil municipal élit le <b>maire</b>, qui travaille à la <b>mairie</b>. Pour tout le pays, les citoyens élisent le <b>président de la République</b> pour 5 ans : il travaille au palais de l'<b>Élysée</b>, à Paris. Ils élisent aussi 577 <b>députés</b> pour 5 ans, qui siègent à l'<b>Assemblée nationale</b>. Les 348 <b>sénateurs</b> siègent au <b>Sénat</b> : ils sont élus pour 6 ans par des élus, comme les maires et les conseillers, appelés grands électeurs. Députés et sénateurs discutent et votent les <b>lois</b> : ensemble, ils forment le <b>Parlement</b>.",
+   "savais": "À la mairie, on déclare les naissances, on se marie et on s'inscrit pour voter.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Cherche avec un adulte le nom de ta commune et l'endroit où se trouve ta mairie."
+   ],
+   "magique": "Explique-moi, comme si j'avais 8 ans, la différence entre un maire, un député, un sénateur et le président de la République, en une phrase chacun.",
+   "type": "vraifaux",
+   "conseil": "Pour retenir : la mairie pour la commune, le Parlement pour les lois, l'Élysée pour le président.",
+   "num": 34,
+   "items": [
+    "Le maire travaille à la mairie.",
+    "Les députés siègent à l'Assemblée nationale.",
+    "Le président de la République est élu pour 10 ans.",
+    "Les sénateurs sont élus directement par tous les habitants.",
+    "Les députés et les sénateurs votent les lois."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "En France, les citoyens votent pour choisir ceux qui décident. Le maire travaille à la mairie."
+  },
+  {
+   "chap": 7,
+   "titre": "Voter, comment ça marche ?",
+   "pose": "eleve-livre",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Voter, c'est donner son avis en secret, avec un bulletin. Une personne, une voix !",
+   "apprendre": "Connaître les étapes du vote et les règles de l'élection présidentielle.",
+   "explication": "En France, on peut voter à partir de <b>18 ans</b>, si on est français et inscrit sur la liste des électeurs de sa commune. Le jour du vote, on va au <b>bureau de vote</b>. On prend les bulletins, on entre dans l'<b>isoloir</b> et on glisse en secret le bulletin choisi dans une enveloppe. Puis on met l'enveloppe dans l'<b>urne</b>, qui est transparente, et on signe : « A voté ! ». Le soir, on ouvre l'urne et on compte les bulletins devant tout le monde : c'est le <b>dépouillement</b>. Pour l'élection du président, il faut <b>plus de la moitié des voix</b> pour gagner. Si personne ne les a au premier tour, il y a un <b>second tour</b>, deux semaines plus tard, entre les deux premiers.",
+   "savais": "En France, les femmes ont obtenu le droit de vote en 1944 et ont voté pour la première fois en 1945.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Organise un vote en famille avec des petits papiers et une boîte : le dessert de dimanche, par exemple. Puis comptez les voix ensemble."
+   ],
+   "magique": "Explique-moi, comme si j'avais 8 ans, pourquoi le vote est secret et pourquoi l'urne est transparente.",
+   "type": "vraifaux",
+   "conseil": "Dans un vote, personne n'est obligé de dire pour qui il a voté. C'est une règle, pas un manque de politesse !",
+   "num": 35,
+   "items": [
+    "En France, on peut voter à partir de 18 ans.",
+    "L'isoloir sert à voter en secret.",
+    "Une personne riche a plus de voix qu'une autre.",
+    "L'urne est transparente.",
+    "À l'élection présidentielle, il y a toujours un seul tour."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "On vote à partir de dix-huit ans. On choisit son bulletin dans l'isoloir. Puis on le glisse dans l'urne."
+  },
+  {
+   "chap": 7,
+   "titre": "Pourquoi voter, c'est important ?",
+   "pose": "famille",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Si je ne vote pas, ce sont les autres qui choisissent à ma place. Chaque voix compte autant que les autres !",
+   "apprendre": "Comprendre pourquoi le vote est un droit précieux, et se méfier des fausses informations.",
+   "explication": "Voter, c'est <b>choisir ensemble</b> les personnes qui vont décider : construire une école, réparer une route, écrire une loi. Chaque citoyen a <b>une voix</b>, et toutes les voix comptent pareil. Ce droit n'a pas toujours existé pour tout le monde, et il n'existe pas dans tous les pays : c'est pour cela qu'on dit qu'il est précieux. Après le vote, on accepte le résultat, même si son candidat a perdu, et on pourra voter de nouveau à l'élection suivante. Avant de choisir, les adultes s'informent : ils lisent, écoutent et comparent les idées. Attention : pendant une élection, de <b>fausses informations</b> et de fausses images, parfois fabriquées avec une IA, peuvent circuler. On vérifie toujours avec plusieurs sources sérieuses.",
+   "savais": "À l'école aussi on vote : pour élire les délégués de classe au collège, ou pour choisir un projet dans le conseil des élèves.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Demande à un adulte de te raconter la première fois qu'il a voté."
+   ],
+   "magique": "Donne-moi 3 exemples de décisions qu'une classe de CE2 peut prendre en votant, et explique pourquoi c'est plus juste que de laisser une seule personne décider.",
+   "type": "vraifaux",
+   "conseil": "Les enfants ne votent pas encore aux élections, mais ils peuvent déjà apprendre à écouter, à donner leur avis et à respecter celui des autres.",
+   "num": 36,
+   "items": [
+    "Dans un vote, chaque voix compte autant que les autres.",
+    "Si mon candidat perd, je peux refuser le résultat.",
+    "Avant de voter, il est utile de s'informer et de comparer les idées.",
+    "Une image vue sur Internet pendant une élection est toujours vraie.",
+    "Le droit de vote n'existe pas dans tous les pays."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Voter, c'est choisir ensemble : une école, une route, une loi. Ce droit est précieux."
+  },
+  {
+   "chap": 8,
+   "titre": "La Terre, ses continents et ses océans",
+   "pose": "cartable",
+   "age": "dès 6 ans",
+   "duree": "15 min",
+   "bulle": "La Terre est une grosse boule bleue. Le bleu, c'est l'eau des océans. Le reste, ce sont les continents !",
+   "apprendre": "Reconnaître sur un globe les continents et les océans.",
+   "explication": "La Terre est une <b>planète</b> en forme de boule. Pour la représenter, on utilise un <b>globe</b> (une boule, comme la vraie Terre) ou un <b>planisphère</b> (une carte à plat). Les océans couvrent environ <b>70 %</b> de la Terre. Il y a cinq océans : le <b>Pacifique</b> (le plus grand), l'<b>Atlantique</b>, l'<b>Indien</b>, l'<b>Arctique</b> et l'<b>Austral</b>. Les grandes terres s'appellent les <b>continents</b> : l'<b>Europe</b>, l'<b>Afrique</b>, l'<b>Asie</b>, l'<b>Amérique</b>, l'<b>Océanie</b> et l'<b>Antarctique</b>. On sépare souvent l'Amérique en deux : l'Amérique du Nord et l'Amérique du Sud. La France se trouve en Europe.",
+   "savais": "L'Antarctique est un continent presque entièrement recouvert de glace. Personne n'y habite toute l'année, à part des scientifiques.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Sur un globe ou une carte du monde, montre du doigt l'Europe, l'Afrique et l'océan Atlantique."
+   ],
+   "magique": "Donne-moi une phrase amusante pour retenir le nom des continents, pour un enfant de 8 ans.",
+   "type": "vraifaux",
+   "conseil": "Sur une carte à plat, les terres près des pôles paraissent plus grandes qu'en vrai. Le globe, lui, ne déforme rien.",
+   "num": 37,
+   "items": [
+    "La Terre a la forme d'une boule.",
+    "Il y a plus de terres que d'eau à la surface de la Terre.",
+    "Le plus grand océan est l'océan Pacifique.",
+    "La France se trouve en Asie.",
+    "L'Antarctique est un continent recouvert de glace."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Il y a cinq océans. Le plus grand, c'est le Pacifique. Un globe, c'est la Terre en petit."
+  },
+  {
+   "chap": 8,
+   "titre": "Les paysages",
+   "pose": "eleve-marche",
+   "age": "dès 6 ans",
+   "duree": "15 min",
+   "bulle": "Montagne, bord de mer, campagne, ville… On ne vit pas pareil partout. Regarde bien autour de toi !",
+   "apprendre": "Reconnaître et décrire les grands types de paysages.",
+   "explication": "Un <b>paysage</b>, c'est ce qu'on voit quand on regarde un endroit. À la <b>montagne</b>, il y a des sommets, des pentes et souvent de la neige en hiver. Le <b>littoral</b>, c'est le bord de la mer : plages, falaises, ports. À la <b>campagne</b>, on voit des champs, des fermes et des villages. En <b>ville</b>, il y a beaucoup d'immeubles, de rues et de transports. Il existe aussi de grandes <b>forêts</b> et des <b>déserts</b>, où il pleut très peu. Les humains transforment les paysages : ils construisent des maisons, des routes, des ponts, ils cultivent la terre. Pour décrire un paysage, on dit ce qu'on voit devant, au milieu et au fond.",
+   "savais": "Un désert n'est pas toujours chaud : il y a aussi des déserts froids. Ce qui fait un désert, c'est qu'il n'y tombe presque pas de pluie.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Regarde par la fenêtre ou une photo de vacances : décris le paysage à un adulte (devant, au milieu, au fond)."
+   ],
+   "magique": "Décris-moi en 4 phrases simples la vie d'un enfant de 8 ans qui habite à la montagne, puis celle d'un enfant qui habite au bord de la mer.",
+   "type": "vraifaux",
+   "conseil": "Pour bien décrire, utilise des mots précis : sommet, vallée, plage, falaise, champ, immeuble.",
+   "num": 38,
+   "items": [
+    "Le littoral, c'est le bord de la mer.",
+    "En ville, il y a surtout des champs et des fermes.",
+    "Les humains transforment les paysages.",
+    "Un désert est un endroit où il pleut très peu.",
+    "À la montagne, le sol est toujours plat."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "À la montagne, il y a des sommets et de la neige. Au bord de la mer, des plages et des ports."
+  },
+  {
+   "chap": 8,
+   "titre": "Les pays et leurs drapeaux",
+   "pose": "eleve-trophee",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Chaque pays a son drapeau. Regarde bien les couleurs… et dans quel sens elles sont rangées !",
+   "apprendre": "Savoir ce qu'est un pays et reconnaître quelques drapeaux.",
+   "explication": "Un <b>pays</b>, c'est un territoire avec des <b>frontières</b>, des habitants, des lois et un gouvernement. Il y a près de <b>200 pays</b> dans le monde. Chaque pays a un <b>drapeau</b>, qui sert à le reconnaître : sur les bâtiments officiels, pendant les compétitions de sport… Le drapeau de la France a trois bandes verticales : <b>bleu, blanc, rouge</b>, le bleu du côté du mât. Celui de l'Italie est vert, blanc, rouge. Celui de l'Allemagne a trois bandes horizontales : noir, rouge, or. Celui du Japon est blanc avec un disque rouge, qui représente le soleil. Attention aux drapeaux qui se ressemblent : les Pays-Bas ont les mêmes couleurs que la France, mais en bandes horizontales.",
+   "savais": "Presque tous les drapeaux sont des rectangles. Celui de la Suisse est carré !",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Dessine le drapeau de la France, puis celui d'un autre pays de ton choix."
+   ],
+   "magique": "Explique-moi simplement pourquoi le drapeau de la France est bleu, blanc et rouge, pour un enfant de 8 ans.",
+   "type": "vraifaux",
+   "conseil": "Pour reconnaître un drapeau, regarde trois choses : les couleurs, leur ordre, et si les bandes sont debout ou couchées.",
+   "num": 39,
+   "items": [
+    "Le drapeau de la France est bleu, blanc, rouge.",
+    "Le drapeau du Japon est blanc avec un disque rouge.",
+    "Il y a seulement 20 pays dans le monde.",
+    "Le drapeau de l'Allemagne a des bandes horizontales.",
+    "Le drapeau des Pays-Bas a des bandes verticales, comme celui de la France."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Il y a près de deux cents pays. Le drapeau de la France est bleu, blanc, rouge."
+  },
+  {
+   "chap": 8,
+   "titre": "Les capitales",
+   "pose": "lecture",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "La capitale, c'est la ville où l'on décide pour tout le pays. Celle de la France, c'est Paris !",
+   "apprendre": "Savoir ce qu'est une capitale et en connaître quelques-unes.",
+   "explication": "La <b>capitale</b> d'un pays est la ville où se trouvent son gouvernement et son parlement. La capitale de la France est <b>Paris</b>. Celle de l'Espagne est <b>Madrid</b>, celle de l'Italie est <b>Rome</b>, celle de l'Allemagne est <b>Berlin</b>, celle de la Belgique est <b>Bruxelles</b>, celle du Royaume-Uni est <b>Londres</b>. La capitale n'est pas toujours la plus grande ville du pays : la capitale de la Suisse est <b>Berne</b> et non Zurich, celle de l'Australie est <b>Canberra</b> et non Sydney, celle des États-Unis est <b>Washington</b> et non New York.",
+   "savais": "La capitale du Brésil, Brasilia, a été construite exprès pour devenir la capitale. Elle a été inaugurée en 1960.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Sur une carte de l'Europe, retrouve Paris, Madrid, Rome et Berlin."
+   ],
+   "magique": "Fais-moi un petit quiz de 5 questions sur les capitales des pays voisins de la France, avec les réponses à la fin.",
+   "type": "vraifaux",
+   "conseil": "Pour retenir une capitale, associe-la à une image : Rome et son Colisée, Paris et sa tour Eiffel.",
+   "num": 40,
+   "items": [
+    "Paris est la capitale de la France.",
+    "La capitale de l'Italie est Madrid.",
+    "La capitale est toujours la plus grande ville du pays.",
+    "Berlin est la capitale de l'Allemagne.",
+    "La capitale de l'Australie est Canberra."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "voix": "Madrid pour l'Espagne, Rome pour l'Italie, Berlin pour l'Allemagne, Londres pour le Royaume-Uni."
+  },
+  {
+   "chap": 8,
+   "titre": "Comment les pays se sont formés ?",
+   "pose": "reflechit",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Les pays n'ont pas toujours existé comme aujourd'hui. Leurs frontières ont une longue histoire !",
+   "apprendre": "Comprendre ce qu'est une frontière et que les pays changent au fil de l'histoire.",
+   "explication": "Une <b>frontière</b> est la limite entre deux pays. Certaines suivent la nature : les montagnes des <b>Pyrénées</b> séparent la France et l'Espagne, et le fleuve <b>Rhin</b> sépare une partie de la France et de l'Allemagne. D'autres ont été décidées par des humains, souvent après des guerres, puis écrites dans des accords appelés <b>traités</b>. Les pays se sont formés peu à peu, pendant des siècles : la France n'a pas toujours eu la forme qu'elle a aujourd'hui. Et cela continue : des pays se réunissent, comme l'Allemagne en 1990, et d'autres naissent, comme le Soudan du Sud en 2011. Aujourd'hui, 193 pays sont membres de l'Organisation des Nations unies (ONU), où ils discutent pour régler leurs désaccords sans se battre.",
+   "savais": "Sur les cartes, les frontières sont des traits. Mais dans la vraie vie, on ne voit souvent rien du tout : parfois un simple panneau au bord de la route !",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Sur une carte, cherche avec un adulte les pays qui touchent la France et comptez-les."
+   ],
+   "magique": "Raconte-moi simplement, comme une histoire pour un enfant de 9 ans, comment les frontières de la France ont changé au fil du temps, en 6 phrases.",
+   "type": "vraifaux",
+   "conseil": "Les cartes anciennes sont passionnantes : compare une carte d'il y a cent ans avec une carte d'aujourd'hui.",
+   "num": 41,
+   "items": [
+    "Une frontière est la limite entre deux pays.",
+    "Les Pyrénées séparent la France et l'Espagne.",
+    "Les frontières des pays n'ont jamais changé.",
+    "De nouveaux pays peuvent encore naître aujourd'hui.",
+    "Toutes les frontières suivent un fleuve."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Une frontière, c'est la limite entre deux pays. Parfois c'est une montagne ou un fleuve. Parfois, des humains l'ont décidée."
+  }
+ ],
+ "regles": [
+  {
+   "titre": "J'utilise l'IA avec un adulte",
+   "texte": "Sur le compte et l'appareil d'un adulte, jamais seul."
+  },
+  {
+   "titre": "Mes secrets restent secrets",
+   "texte": "Pas de nom, d'adresse, d'école, de photo ni de mot de passe."
+  },
+  {
+   "titre": "Je vérifie toujours",
+   "texte": "L'IA peut se tromper : je vérifie dans un livre ou auprès d'un adulte."
+  },
+  {
+   "titre": "C'est moi qui réfléchis",
+   "texte": "L'IA m'aide à comprendre, elle ne fait pas mes devoirs."
+  },
+  {
+   "titre": "Je fais des pauses",
+   "texte": "Jouer dehors, lire, voir les copains : c'est important aussi !"
+  }
+ ],
+ "lexique": [
+  {
+   "mot": "IA",
+   "definition": "Intelligence artificielle : un programme qui a appris à faire une tâche avec beaucoup d'exemples."
+  },
+  {
+   "mot": "Programme",
+   "definition": "Une liste d'instructions qu'un ordinateur suit pour faire quelque chose."
+  },
+  {
+   "mot": "Données",
+   "definition": "Les informations qu'on donne à un ordinateur : des textes, des images, des sons, des nombres."
+  },
+  {
+   "mot": "Apprendre",
+   "definition": "Pour une IA : trouver ce qui se ressemble dans des milliers d'exemples."
+  },
+  {
+   "mot": "Consigne (prompt)",
+   "definition": "Ce qu'on écrit à une IA pour lui demander quelque chose."
+  },
+  {
+   "mot": "Robot",
+   "definition": "Une machine qui bouge. Certains utilisent une IA, d'autres non."
+  },
+  {
+   "mot": "Source",
+   "definition": "L'endroit d'où vient une information : un livre, une personne, un site sérieux."
+  },
+  {
+   "mot": "Inventer (halluciner)",
+   "definition": "Quand une IA donne une réponse fausse avec beaucoup d'assurance."
+  },
+  {
+   "mot": "Pixel",
+   "definition": "Un tout petit point de couleur. Une image d'écran en contient des milliers."
+  },
+  {
+   "mot": "Information personnelle",
+   "definition": "Ce qui permet de savoir qui tu es : nom, adresse, école, photo, mot de passe."
+  }
+ ]
+}

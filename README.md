@@ -1,1 +1,54 @@
-# App-flutter-renardo
+# Renardeau — l'IA des enfants (application Flutter)
+
+Application pour les 6-10 ans, à utiliser avec un adulte : 41 activités (l'intelligence artificielle, créer un jeu, les élections, la géographie) pour découvrir l'intelligence
+artificielle, 22 jeux en 3D avec Renardeau, lecture à voix haute. Elle accompagne le livre « L'IA pour les
+enfants » des Ateliers de Renardeau.
+
+## Principes
+- **Aucune IA dans l'application**, aucun compte, aucune publicité, aucun traceur. Les étoiles et le surnom
+  restent sur l'appareil (`shared_preferences`).
+- **Pas de micro** : Renardeau lit (synthèse vocale du téléphone, `flutter_tts`), il n'écoute jamais.
+- **Porte parentale** (une multiplication) avant tout lien vers l'extérieur.
+- **Mascotte officielle uniquement** : images de `assets/renardeau/` et modèle 3D `assets/3d/renardeau.glb`
+  (avec ses animations d'origine) repris du projet des Ateliers de Renardeau, jamais redessinés. Les objets
+  3D de `assets/3d/objets/` viennent du même projet.
+- **On apprend d'abord, on joue ensuite** : un jeu s'ouvre quand l'enfant a terminé assez d'activités
+  (`lib/jeux/catalogue.dart`). Les étoiles des jeux ne comptent pas dans le diplôme.
+
+## Où trouver quoi
+| Dossier | Contenu |
+| --- | --- |
+| `lib/ecrans/` | accueil, activités, activité, salle de jeux, classes, parents, présentation et tutoriel |
+| `lib/widgets/` | animations (`anim.dart`), voix, bouton écouter, Renardeau 3D, porte parentale |
+| `lib/jeux/` | catalogue des jeux et petit serveur local (127.0.0.1) qui sert les jeux embarqués |
+| `jeux-src/` | sources des jeux 3D (three.js) : `moteur.js`, un fichier par jeu dans `jeux/`, `CONSIGNES.md` |
+| `assets/jeux/` | page et bundle des jeux, construits par `npm run build` dans `jeux-src/` |
+| `captures/` | maquettes : captures des vrais écrans (`tool/captures_test.dart`) |
+| `play/` | fiche Google Play : textes, icône, image de présentation, captures |
+| `docs/PROMPT-MUSE.md` | première publication sur Google Play en pilotant le navigateur |
+
+## Commandes
+```bash
+flutter pub get
+flutter analyze --no-fatal-infos
+flutter test
+flutter test tool/captures_test.dart --update-goldens   # refaire les maquettes
+
+cd jeux-src && npm ci
+npm run build              # reconstruit assets/jeux/jeu.bundle.js
+node tester.js <id>        # joue un jeu dans Chromium sans écran (captures-test/<id>.png)
+```
+
+## Publication
+1. `./tool/creer-cle.sh` : crée la clé d'envoi et pose les secrets GitHub (`ANDROID_KEYSTORE_BASE64`,
+   `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_PASSWORD`, `ANDROID_KEY_ALIAS`). La clé n'entre jamais dans le dépôt.
+2. Sur `main`, la CI (`.github/workflows/build.yml`) publie `renardeau.apk`, `renardeau.aab` et les visuels
+   dans la pré-version `app-latest`.
+3. Première publication : `docs/PROMPT-MUSE.md`. Mises à jour : MCP ReleaseSync (aperçu, accord, envoi).
+
+## À valider avant publication
+- Accord de la propriétaire des Ateliers de Renardeau (et d'Emma) pour l'usage de la mascotte, du modèle 3D
+  et des objets 3D dans cette application.
+- La politique de confidentialité du site doit mentionner l'application.
+- Le rendu 3D (WebView) et la voix doivent être essayés sur un vrai téléphone Android : ils ne peuvent pas
+  l'être dans la CI.

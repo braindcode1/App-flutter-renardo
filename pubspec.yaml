@@ -1,0 +1,61 @@
+name: renardeau
+description: "Renardeau : apprendre, jouer, progresser — et découvrir l'IA en famille."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  audioplayers: ^6.8.1
+  flutter:
+    sdk: flutter
+  flutter_tts: ^4.2.5
+  model_viewer_plus: ^1.10.0
+  shared_preferences: ^2.5.3
+  url_launcher: ^6.3.2
+  webview_flutter: ^4.14.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/renardeau/
+    - assets/data/
+    - assets/3d/
+    - assets/3d/objets/
+    - assets/jeux/
+    - assets/jeux/images/
+    - assets/voix/
+  fonts:
+    - family: Baloo2
+      fonts:
+        - asset: assets/fonts/Baloo2-600.ttf
+          weight: 600
+        - asset: assets/fonts/Baloo2-700.ttf
+          weight: 700
+        - asset: assets/fonts/Baloo2-800.ttf
+          weight: 800
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito-400.ttf
+          weight: 400
+        - asset: assets/fonts/Nunito-600.ttf
+          weight: 600
+        - asset: assets/fonts/Nunito-700.ttf
+          weight: 700
+        - asset: assets/fonts/Nunito-800.ttf
+          weight: 800
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "play/icone-512.png"
+  adaptive_icon_background: "#FFE7D1"
+  adaptive_icon_foreground: "play/icone-premier-plan.png"
+  remove_alpha_ios: true
