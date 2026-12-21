@@ -66,6 +66,7 @@ const jeux = [
   Jeu(id: 'montgolfiere-anglais', titre: 'La montgolfière des phrases', accroche: 'Traduis la phrase !', regle: "Écoute la phrase anglaise, puis touche le ballon qui dit la même chose en français. Chaque bon ballon fait monter la montgolfière !", pose: 'reflechit', couleur: Couleurs.orange, icone: Icons.cloud_rounded, seuil: 1, activite: 83),
   Jeu(id: 'wagons-anglais', titre: 'Le train des phrases', accroche: 'Range les mots anglais !', regle: "Lis la phrase en français, puis touche les wagons dans le bon ordre pour l'écrire en anglais. Quand c'est juste, le train part !", pose: 'tableau', couleur: Couleurs.vert, icone: Icons.tram_rounded, seuil: 1, activite: 92),
   Jeu(id: 'cuisine-anglais', titre: 'La cuisine de Renardeau', accroche: 'Une recette en anglais', regle: "Écoute l'étape de la recette en anglais, puis touche le bon ingrédient. D'abord des crêpes, puis des biscuits écossais !", pose: 'famille', couleur: Couleurs.rouge, icone: Icons.restaurant_rounded, seuil: 1, activite: 85),
+  Jeu(id: 'solides', titre: 'Les solides', accroche: 'Cube, boule ou cône ?', regle: "Écoute Renardeau, puis touche le bon solide. Regarde bien les faces plates, les pointes… et ce qui roule ! Touche Renardeau pour réentendre la question.", pose: 'reflechit', couleur: Couleurs.vert, icone: Icons.category_rounded, seuil: 1, activite: 132),
 ];
 
 /// Phrases en plus pour le jeu des portes, écrites à partir des cinq règles

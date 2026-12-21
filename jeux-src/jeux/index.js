@@ -37,5 +37,6 @@ import pontAnglais from './pont-anglais.js';
 import montgolfiereAnglais from './montgolfiere-anglais.js';
 import wagonsAnglais from './wagons-anglais.js';
 import cuisineAnglais from './cuisine-anglais.js';
+import solides from './solides.js';
 
-export default [course, tri, intrus, memoire, portes, lucioles, devinette, paires, saut, suite, gobelet, panier, robot, blocs, fruits, kart, republique, election, globe, paysages, drapeaux, capitales, saisons, frise, grotte, voie, chateau, jardins, caravelle, doleances, train, machine, scribe, oppidum, pontAnglais, montgolfiereAnglais, wagonsAnglais, cuisineAnglais];
+export default [course, tri, intrus, memoire, portes, lucioles, devinette, paires, saut, suite, gobelet, panier, robot, blocs, fruits, kart, republique, election, globe, paysages, drapeaux, capitales, saisons, frise, grotte, voie, chateau, jardins, caravelle, doleances, train, machine, scribe, oppidum, pontAnglais, montgolfiereAnglais, wagonsAnglais, cuisineAnglais, solides];
