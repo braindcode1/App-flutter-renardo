@@ -6,11 +6,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/ecole.dart';
+import 'package:renardeau/data/matieres.dart' as app;
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/ecole.dart';
 import 'package:renardeau/ecrans/livre.dart';
 import 'package:renardeau/jeux/catalogue.dart';
+import 'package:renardeau/jeux/circuit.dart';
 import 'package:renardeau/jeux/serveur.dart';
 import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/scene_web.dart';
@@ -66,6 +68,19 @@ void main() {
       };
 
   group('salles de classe', () {
+    test('les 6 matières V3 : chapitres 70 à 81, une salle, une île du circuit', () {
+      const v3 = {'logique': 70, 'apprendre': 72, 'securite': 74, 'argent': 76, 'cuisine': 78, 'contes': 80};
+      for (final e in v3.entries) {
+        expect(contenu.matieres.map((m) => m.id), contains(e.key));
+        final m = app.matieres.firstWhere((m) => m.id == e.key);
+        expect([m.premier, m.dernier], [e.value, e.value + 1], reason: e.key);
+        expect(matiereDuChapitre(e.value), e.key);
+        expect(matiereDuChapitre(e.value + 1), e.key);
+        expect(iles.where((i) => i.matiere == e.key), hasLength(1), reason: e.key);
+      }
+      expect(matiereDuChapitre(82), 'libre');
+    });
+
     test('une salle par matière qui a des chapitres, dans l\'ordre des matières', () {
       expect([for (final s in contenu.salles) s.id], ['ia', 'citoyennete', 'monde', 'temps', 'histoire', 'anglais', 'francais', 'maths', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'techno']);
       expect(contenu.matieres.map((m) => m.id), contains('geometrie'), reason: 'prévue, sans chapitre : pas de salle');

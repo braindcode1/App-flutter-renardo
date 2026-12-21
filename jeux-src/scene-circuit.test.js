@@ -9,8 +9,8 @@ function donneesTest() {
   const chap = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(racine, 'assets/data/ia-enfants.json'), 'utf8')).activites.map((a) => [a.num, a.chap]));
   const source = fs.readFileSync(path.join(racine, 'lib/jeux/catalogue.dart'), 'utf8');
   const ile = (c) => (c === undefined ? 'foret' : c <= 6 ? 'foret' : ({ 7: 'ville', 8: 'monde', 9: 'temps' })[c] || (c <= 15 ? 'chateau' : c <= 20 ? 'londres-imaginaire' : c <= 25 ? 'bibliotheque' : c <= 35 ? 'geometrie'
-    : c <= 39 ? 'espagnol' : c <= 43 ? 'vivant' : c <= 47 ? 'laboratoire' : c <= 51 ? 'republique' : c <= 55 ? 'arts' : c <= 59 ? 'techno' : c <= 63 ? 'geographie' : c <= 67 ? 'espace' : c <= 69 ? 'stade' : 'atelier'));
-  const ordre = ['foret', 'ville', 'monde', 'temps', 'chateau', 'londres-imaginaire', 'bibliotheque', 'geometrie', 'espagnol', 'vivant', 'laboratoire', 'republique', 'arts', 'techno', 'geographie', 'espace', 'stade', 'atelier'];
+    : c <= 39 ? 'espagnol' : c <= 43 ? 'vivant' : c <= 47 ? 'laboratoire' : c <= 51 ? 'republique' : c <= 55 ? 'arts' : c <= 59 ? 'techno' : c <= 63 ? 'geographie' : c <= 67 ? 'espace' : c <= 69 ? 'stade' : c <= 71 ? 'logique' : c <= 73 ? 'apprendre' : c <= 75 ? 'securite' : c <= 77 ? 'argent' : c <= 79 ? 'cuisine' : c <= 81 ? 'contes' : 'atelier'));
+  const ordre = ['foret', 'ville', 'monde', 'temps', 'chateau', 'londres-imaginaire', 'bibliotheque', 'geometrie', 'espagnol', 'vivant', 'laboratoire', 'republique', 'arts', 'techno', 'geographie', 'espace', 'stade', 'logique', 'apprendre', 'securite', 'argent', 'cuisine', 'contes', 'atelier'];
   const stands = [...source.matchAll(/Jeu\(id: '([^']+)', titre: (['"])(.*?)\2.*?pose: '([^']+)'.*?seuil: \d+(?:, activite: (\d+))?\)/g)].map((m, i) => ({
     id: m[1], titre: m[3].replace(/\\'/g, "'"), pose: m[4], ile: ile(m[5] ? chap[m[5]] : undefined), couleur: ['#E8731A', '#7754BC', '#2864B7', '#C0392B', '#2E8B57'][i % 5],
     ouvert: i % 3 !== 2, etoiles: i % 4, record: i, animation: i % 2 ? 'Bubble_Dance' : 'Inconnue',

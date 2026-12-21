@@ -149,6 +149,96 @@
    "pose": "eleve-tablette",
    "embleme": "Techno",
    "presentation": "Voici la classe de technologie : on y découvre les objets, les machines et comment ils marchent."
+  },
+  {
+   "id": "geographie",
+   "titre": "La géographie",
+   "couleur": "#0E7490",
+   "clair": "#DBF1F6",
+   "modele": "salle-libre",
+   "pose": "cartable",
+   "embleme": "Cartes",
+   "presentation": "Voici la classe de géographie : on y apprend à lire des plans et des cartes."
+  },
+  {
+   "id": "terre",
+   "titre": "La Terre et l'espace",
+   "couleur": "#4338CA",
+   "clair": "#E4E3FB",
+   "modele": "salle-libre",
+   "pose": "reflechit",
+   "embleme": "Espace",
+   "presentation": "Voici la classe de la Terre et de l'espace : on y observe le ciel, la météo et les planètes."
+  },
+  {
+   "id": "sport",
+   "titre": "Le sport et le corps",
+   "couleur": "#BE185D",
+   "clair": "#FBE1EC",
+   "modele": "salle-libre",
+   "pose": "applaudit",
+   "embleme": "Sport",
+   "presentation": "Voici la classe du sport : on y bouge et on découvre son corps."
+  },
+  {
+   "id": "logique",
+   "titre": "Logique et échecs",
+   "couleur": "#6D28D9",
+   "clair": "#ECE4FC",
+   "modele": "salle-libre",
+   "pose": "reflechit",
+   "embleme": "Logique",
+   "presentation": "Voici la classe de logique : on y cherche des règles et on découvre les échecs."
+  },
+  {
+   "id": "apprendre",
+   "titre": "Apprendre à apprendre",
+   "couleur": "#0F766E",
+   "clair": "#D9F2EE",
+   "modele": "salle-libre",
+   "pose": "eleve-livre",
+   "embleme": "Apprendre",
+   "presentation": "Voici la classe pour apprendre à apprendre : on y découvre comment le cerveau retient."
+  },
+  {
+   "id": "securite",
+   "titre": "La sécurité",
+   "couleur": "#C2410C",
+   "clair": "#FCE5D8",
+   "modele": "salle-libre",
+   "pose": "eleve-marche",
+   "embleme": "Sécurité",
+   "presentation": "Voici la classe de la sécurité : on y apprend les bons réflexes, avec un adulte."
+  },
+  {
+   "id": "argent",
+   "titre": "L'argent",
+   "couleur": "#A16207",
+   "clair": "#FAEFD0",
+   "modele": "salle-libre",
+   "pose": "eleve-tablette",
+   "embleme": "Argent",
+   "presentation": "Voici la classe de l'argent : besoins, envies, prix et petites économies."
+  },
+  {
+   "id": "cuisine",
+   "titre": "La cuisine et le goût",
+   "couleur": "#B91C1C",
+   "clair": "#FBE0DE",
+   "modele": "salle-libre",
+   "pose": "applaudit",
+   "embleme": "Cuisine",
+   "presentation": "Voici la classe de cuisine : on y découvre les goûts et les recettes, avec un adulte."
+  },
+  {
+   "id": "contes",
+   "titre": "Contes, mythes et métiers",
+   "couleur": "#1D4ED8",
+   "clair": "#DEE7FC",
+   "modele": "salle-libre",
+   "pose": "lecture",
+   "embleme": "Contes",
+   "presentation": "Voici la classe des contes : il était une fois des héros, des fables et des métiers."
   }
  ],
  "chapitres": [

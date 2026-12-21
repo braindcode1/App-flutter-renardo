@@ -271,8 +271,9 @@ void main() {
       var onglet = -1;
       await t.pumpWidget(MaterialApp(home: Scaffold(body: Accueil(contenu: contenu, progres: p, allerA: (i) => onglet = i))));
       await t.pumpAndSettle();
+      // une matière sans leçon publiée (plan pas encore généré) reste cachée
       for (final m in matieres) {
-        expect(find.byKey(Key('bulle-${m.id}')), findsOneWidget, reason: m.id);
+        expect(find.byKey(Key('bulle-${m.id}')), m.chapitres(contenu).isEmpty ? findsNothing : findsOneWidget, reason: m.id);
       }
       expect(find.byKey(const Key('jouer')), findsOneWidget);
       // une matière ouvre ses seules leçons
@@ -318,7 +319,7 @@ void main() {
     test('la visite présente toutes les matières puis les jeux', () {
       final etapes = EcranPresentation.etapes(contenu, 'Zorro');
       expect(etapes.first.texte, contains('Zorro'));
-      expect(etapes.where((e) => e.matiere != null), hasLength(matieres.length));
+      expect(etapes.where((e) => e.matiere != null), hasLength(matieres.where((m) => m.chapitres(contenu).isNotEmpty).length));
       expect(etapes.where((e) => e.jeux), hasLength(1));
     });
 

@@ -141,7 +141,54 @@ NOUVEAUX = {
 }
 for m, jj in NOUVEAUX.items():
     J.setdefault(m, []).extend(jj)
+V3 = {
+ "logique": [
+  ("enquete-foret", "L'enquête de la forêt", 349, "Un goûter a disparu : quatre animaux officiels sont suspects. À chaque indice (« il a des plumes »), l'enfant écarte ceux qui ne correspondent pas, jusqu'au dernier. Le code vérifie qu'une seule solution reste."),
+  ("sudoku-fruits", "Le sudoku des fruits", 350, "Une grille 4 × 4 avec quatre fruits : chaque fruit une seule fois par ligne, par colonne et par carré. Grilles créées et vérifiées par le code (solution unique). Une erreur est expliquée en montrant la ligne concernée."),
+  ("derniere-etoile", "La dernière étoile", 351, "Jeu de Nim contre un animal : chacun prend 1, 2 ou 3 étoiles, celui qui prend la dernière gagne. L'animal joue d'abord au hasard, puis Renardeau montre l'astuce des multiples de 4."),
+  ("chemin-cavalier", "Le chemin du cavalier", 354, "Sur un petit échiquier 5 × 5, l'enfant déplace le cavalier en L pour ramasser les étoiles. Les cases possibles s'éclairent. Le code vérifie que chaque niveau est réalisable."),
+  ("echec-et-mat", "Échec et mat !", 355, "De petits problèmes de mat en 1 coup sur un échiquier 8 × 8 : l'enfant touche une pièce, puis sa case. Les coups légaux et le mat sont calculés par le code. Tout coup qui fait mat est accepté."),
+ ],
+ "apprendre": [
+  ("phare-attention", "Le phare de l'attention", 357, "Renardeau annonce une cible (par exemple les étoiles bleues) : l'enfant ne touche que la cible et laisse passer les distractions. La consigne change à mi-partie. Pas de chrono affiché."),
+  ("palais-memoire", "Le palais de la mémoire", 358, "Renardeau place des objets dans les pièces d'une maison. Ils se cachent, puis il demande où est chacun. L'enfant répond de mémoire avant de vérifier, d'abord 3 objets, puis 5."),
+  ("jardin-revisions", "Le jardin des révisions", 359, "Chaque plante est une petite question ; il faut l'arroser un peu, plusieurs jours de suite. L'enfant répartit les arrosages sur un calendrier de jeu et voit qu'une révision espacée fait mieux pousser que tout le même jour."),
+  ("cartable-demain", "Le cartable de demain", 362, "L'emploi du temps du lendemain est montré en images : l'enfant met les bonnes affaires dans le cartable et laisse le superflu."),
+  ("consigne-piege", "La bonne consigne", 364, "Une consigne à deux étapes est lue et écrite (« touche le plus petit, puis le rouge ») : l'enfant la suit dans l'ordre. Les mots importants s'éclairent après une erreur."),
+ ],
+ "securite": [
+  ("traverse-renardeau", "Traverse avec Renardeau", 367, "Au passage piéton, l'enfant choisit les gestes dans l'ordre : s'arrêter, donner la main à un adulte, regarder à gauche, à droite, encore à gauche, écouter, traverser sans courir. Aucun accident n'est montré."),
+  ("permis-velo", "Le permis vélo", 369, "L'enfant équipe le vélo (casque, freins, lumières, sonnette, gilet), puis suit un petit parcours en respectant le feu et le stop."),
+  ("perdu-trouve", "Si je suis perdu", 371, "Dans un parc, Renardeau est séparé de son adulte : l'enfant choisit les bons réflexes (rester sur place, appeler, demander de l'aide à une personne qui travaille là, ne suivre personne). Le ton reste rassurant."),
+  ("maison-dangers", "La maison sans danger", 372, "Dans une cuisine dessinée en code, l'enfant repère ce qui n'est pas sûr (manche de casserole qui dépasse, produit ouvert, couteau au bord) et choisit la bonne correction, faite par un adulte."),
+  ("numeros-urgence", "Le bon numéro", 376, "Une situation est lue : l'enfant choisit le numéro français utile (15 santé, 17 police, 18 pompiers, 112 partout en Europe, 119 enfance en danger). Le 112 est accepté pour toute urgence vitale. Rappel : jamais pour jouer."),
+ ],
+ "argent": [
+  ("besoin-envie", "Besoin ou envie ?", 377, "Des cartes arrivent (manger, se loger, un jouet, des bonbons, un manteau) : l'enfant les range. Certaines cartes dépendent de la situation : les deux choix sont alors acceptés et expliqués."),
+  ("juste-prix", "Le meilleur prix", 379, "Deux offres sont comparées (3 pommes pour 2 € ou 6 pommes pour 3 €) : l'enfant trouve la moins chère à l'unité avec l'aide d'un dessin. Les prix sont inventés et calculés par le code, sans marque."),
+  ("tirelire-projet", "La tirelire du projet", 381, "L'enfant veut un cerf-volant : chaque semaine de jeu, il choisit d'épargner ou de dépenser un peu, et voit la barre du projet avancer. Aucun choix n'est moqué. Aucun argent réel, aucun achat dans l'app."),
+  ("detective-pub", "Le détective des pubs", 382, "Des affiches inventées et sans marque défilent : l'enfant trouve l'astuce utilisée (couleurs vives, « vite, plus que 2 », un personnage amusant) et dit si c'est une publicité ou une information."),
+  ("kermesse-ecole", "La kermesse de l'école", 386, "L'enfant tient un stand : il choisit les achats, fixe un prix juste, sert des animaux et compte ce qui reste pour la classe. Dépenses, recettes et bénéfice sont calculés par le code et montrés avec des pièces."),
+ ],
+ "cuisine": [
+  ("labo-saveurs", "Le labo des saveurs", 387, "Un aliment apparaît : l'enfant choisit sa saveur principale parmi sucré, salé, acide et amer. Les exemples sont nets (citron, chocolat noir, chips, miel) et expliqués."),
+  ("marche-saisons", "Le marché des saisons", 388, "Un panier par saison : l'enfant range fraise, cerise, melon, pomme, poire, citrouille, poireau, orange selon la saison habituelle en France. Quand plusieurs saisons conviennent, elles sont toutes acceptées."),
+  ("mains-propres", "Les mains propres", 390, "Remettre les étapes dans l'ordre : mouiller, savonner, frotter partout pendant 30 secondes, rincer, sécher. L'enfant frotte ensuite l'écran pour faire disparaître les taches."),
+  ("recette-ordre", "La recette en ordre", 392, "Une recette illustrée est mélangée (crêpes, puis salade de fruits, puis pain) : l'enfant remet les étapes dans l'ordre. Les ordres équivalents sont acceptés. Couteau, four et feu : toujours avec un adulte."),
+  ("frigo-malin", "Le frigo malin", 395, "L'enfant choisit quoi manger en premier dans le frigo, puis invente un plat avec des restes. Il apprend que « à consommer jusqu'au » doit être respecté et que « à consommer de préférence avant » indique surtout la qualité."),
+ ],
+ "contes": [
+  ("conte-en-ordre", "Le conte en ordre", 397, "Un conte raconté avec nos mots est découpé en 5 tableaux : début, problème, aventures, solution, fin. L'enfant les remet dans l'ordre et les relie sur un grand livre."),
+  ("qui-dans-conte", "Qui est-ce dans le conte ?", 398, "Renardeau donne des indices sur un conte de Perrault (une chaussure de verre, des bottes, des cailloux) : l'enfant touche le bon objet et retrouve le titre."),
+  ("morale-fable", "La morale de la fable", 399, "Une fable de La Fontaine est résumée en deux phrases avec les animaux officiels : l'enfant choisit la leçon à retenir parmi trois phrases simples."),
+  ("labyrinthe-minotaure", "Le fil d'Ariane", 403, "Dans un labyrinthe vu de haut, l'enfant déroule le fil jusqu'au centre, prend l'étoile, puis suit le fil pour ressortir. Le Minotaure n'est pas montré : Renardeau raconte. Labyrinthes générés et vérifiés par le code."),
+  ("grand-forum-metiers", "Le forum des métiers", 404, "Un problème arrive (un mal de dents, un animal malade, un départ de feu, une personne à secourir en mer) : l'enfant appelle le bon métier. Les métiers sont toujours nommés au féminin et au masculin."),
+ ],
+}
+for m, jj in V3.items():
+    J.setdefault(m, []).extend(jj)
+
 liste = [{"id": i, "titre": t, "matiere": m, "activite": a, "mecanique": mec} for m, jj in J.items() for i, t, a, mec in jj]
-assert len(liste) == 90 and len({j["id"] for j in liste}) == 90
+assert len(liste) == 120 and len({j["id"] for j in liste}) == 120
 json.dump(liste, open("jeux-a-creer.json", "w"), ensure_ascii=False, indent=1)
 print(len(liste), "jeux")
