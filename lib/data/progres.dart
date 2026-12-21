@@ -71,6 +71,13 @@ class Progres extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Les bruitages du circuit des jeux (moteur, étoiles, fanfare). Par défaut : comme la musique de l'application.
+  bool get sonsCircuit => _prefs.getBool('sons_circuit_v1') ?? musique;
+  Future<void> changerSonsCircuit(bool v) async {
+    await _prefs.setBool('sons_circuit_v1', v);
+    notifyListeners();
+  }
+
   /// Renardeau lit les textes tout seul à l'ouverture d'un écran.
   bool get lectureAuto => _prefs.getBool(_cleVoix) ?? true;
   Future<void> changerLectureAuto(bool v) async {

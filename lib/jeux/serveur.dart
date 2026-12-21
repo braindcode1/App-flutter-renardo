@@ -21,8 +21,13 @@ class ServeurJeux {
     if (chemin == '/' || chemin == '/index.html') return 'assets/jeux/index.html';
     if (chemin == '/scene') return 'assets/jeux/scene.html';
     if (chemin == '/jeu.bundle.js' || chemin == '/scene-renardeau.bundle.js') return 'assets/jeux$chemin';
+    // circuit des jeux : page, modèles assets/3d/circuit/, affiches des jeux, Renardeau 2D officiel des affiches de repli
+    if (chemin == '/circuit') return 'assets/jeux/circuit.html';
+    if (chemin == '/scene-circuit.bundle.js') return 'assets/jeux$chemin';
+    if (RegExp(r'^/affiches/affiche-[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
+    if (RegExp(r'^/renardeau/renardeau-[a-z-]+\.webp$').hasMatch(chemin)) return 'assets$chemin';
     if (chemin == '/polices/Baloo2-ExtraBold.ttf') return 'assets/fonts/Baloo2-800.ttf';
-    if (RegExp(r'^/3d/(objets/|animaux/|objets-anim/)?[a-z0-9-]+\.glb$').hasMatch(chemin)) return 'assets$chemin';
+    if (RegExp(r'^/3d/(objets/|animaux/|objets-anim/|circuit/)?[a-z0-9-]+\.glb$').hasMatch(chemin)) return 'assets$chemin';
     if (RegExp(r'^/images/[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
     // fond de la scène de Renardeau : l'illustration de la leçon
     final fond = RegExp(r'^/fond/((histoire|anglais|francais|maths|ia|espagnol|biologie|chimie|emc|art|techno)/[a-z0-9-]+\.webp)$').firstMatch(chemin);
@@ -48,6 +53,18 @@ class ServeurJeux {
 
   /// Adresse de la scène de Renardeau (`cadre` : plein | boite ; `entree` : il arrive en marchant).
   Uri adresseScene({String cadre = 'boite', bool entree = false}) => Uri.parse('http://127.0.0.1:${_serveur.port}/scene?cadre=$cadre${entree ? '&entree' : ''}');
+
+  /// Adresse du circuit des jeux.
+  Uri adresseCircuit() => Uri.parse('http://127.0.0.1:${_serveur.port}/circuit');
+
+  /// Noms (sans extension) des fichiers embarqués d'un dossier, ex. `assets/3d/circuit/` → {kart-renardeau, …}.
+  static Future<Set<String>> fichiers(String dossier, String extension, [AssetBundle? bundle]) async {
+    final manifeste = await AssetManifest.loadFromAssetBundle(bundle ?? rootBundle);
+    return {
+      for (final a in manifeste.listAssets())
+        if (a.startsWith(dossier) && a.endsWith(extension) && !a.substring(dossier.length).contains('/')) a.substring(dossier.length, a.length - extension.length),
+    };
+  }
 
   /// Adresse locale d'une illustration de leçon (assets/images/…) pour le fond de la scène, ou null.
   static String? adresseFond(String? image) {

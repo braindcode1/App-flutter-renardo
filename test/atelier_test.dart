@@ -352,7 +352,7 @@ void main() {
       final contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync());
       await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2));
       await t.pumpAndSettle();
-      expect(find.text('Mon atelier de jeux'), findsOneWidget);
+      expect(find.byTooltip("Mon atelier de jeux : fabrique un jeu pour quelqu'un"), findsOneWidget);
       await t.tap(find.byKey(const Key('atelier')));
       await t.pumpAndSettle();
       expect(find.byKey(const Key('creer-jeu')), findsOneWidget);
