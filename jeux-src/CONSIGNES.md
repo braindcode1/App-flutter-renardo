@@ -23,6 +23,14 @@ Exemples à lire : `jeux/course.js` (course à 3 couloirs), `jeux/tri.js` (bouto
 - Objets officiels (`api.chargerObjets([...], taille)` puis `api.copie(nom)`) : bille, bocal-ferme, bocal-ouvert,
   boite-fermee, boite-ouverte, bonbon, champignon, coccinelle, crayon, crepe, domino, etoile, gobelet, lampion, luciole,
   papillon, poisson, pomme, sachet-ferme, sachet-ouvert, voiture. Ils sont posés sur y = 0 et centrés.
+- Animaux officiels (les 10 animaux 3D du propriétaire, `assets/3d/animaux/`, produits par `outils/animaux-3d.mjs`) :
+  souris, poule, poussin, mouton, cochon, canard, tortue, loup, lion, vache.
+  `const ami = await api.animal('vache', { taille: 0.9, position: [x, 0, z], tourne: 0, toucher: false })` : posé sur
+  y = 0, regarde vers +z, joue `Repos` en boucle. `ami?.reagir(juste)` joue `Bravo` (réussite) ou `Oups` (encourager
+  à réessayer) une seule fois, puis revient à `Repos` en fondu. `ami?.jouer(nom)` : Coucou, Saut, Danse, Bravo, Oups,
+  Roulade, Gigote, ClinOeil, FouRire (une fois chacune). `toucher: true` : l'enfant le touche pour revoir Coucou, Danse,
+  ClinOeil ou FouRire. Renvoie `null` si le modèle ne charge pas : écris toujours `ami?.` (le jeu continue sans lui).
+  Ce sont des compagnons : Renardeau reste le personnage principal. Jamais de récompense qui tourne en boucle.
 - Interface : `api.hud.score/vies/temps/consigne/question/jauge/bandeau`, `api.boutons([...])`,
   `api.touchable(objet, fn)` (toucher un objet 3D), `api.glisser(fn)`.
 - Animation : `api.tween(cible, vers, durée, ease)` (eases : lineaire, sortie, entreeSortie, rebond, elastique),
@@ -30,7 +38,8 @@ Exemples à lire : `jeux/course.js` (course à 3 couloirs), `jeux/tri.js` (bouto
 - Voix : `api.dire('phrase')` (Renardeau lit). Fin : `api.terminer(étoiles 1..3, 'phrase courte')`, une seule fois.
 
 ## Règles (non négociables)
-- Modèles 3D : UNIQUEMENT Renardeau et les objets officiels ci-dessus. Tout le reste (sol, paniers, cases, portes,
+- Modèles 3D : UNIQUEMENT Renardeau, les objets officiels et les 10 animaux officiels ci-dessus (fichiers du projet ;
+  ne jamais générer, redessiner ni modifier Renardeau). Tout le reste (sol, paniers, cases, portes,
   socles) est dessiné en code avec des formes simples three.js. Ne dessine jamais un personnage ou un animal en code,
   ne télécharge rien, aucune requête réseau, aucune image externe.
 - Pas de micro, pas de saisie de texte, pas de données personnelles. Aucune IA dans le jeu.
