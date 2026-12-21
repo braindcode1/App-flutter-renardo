@@ -270,6 +270,83 @@
     "Les fêtes des pays anglophones",
     "Je suis le traducteur"
    ]
+  },
+  {
+   "n": 21,
+   "titre": "J'apprends à lire et à écrire",
+   "couleur": "#C2410C",
+   "clair": "#FDE7DA",
+   "pose": "lecture",
+   "accroche": "Les sons et les lettres, les syllabes, la phrase, un et des : les clés pour lire et écrire tes premières phrases !",
+   "contenu": [
+    "Les sons, les lettres et les syllabes",
+    "Lire à voix haute",
+    "La phrase",
+    "Masculin, féminin, singulier, pluriel",
+    "Les contraires et les familles de mots",
+    "J'écris ma première phrase"
+   ]
+  },
+  {
+   "n": 22,
+   "titre": "Je lis et j'écris des phrases",
+   "couleur": "#15803D",
+   "clair": "#DCF3E3",
+   "pose": "dictee",
+   "accroche": "Comprendre une histoire, ranger les mots dans leur boîte, trouver le sujet du verbe et écrire en changeant des mots.",
+   "contenu": [
+    "Comprendre une histoire",
+    "Noms, verbes, adjectifs",
+    "Le sujet et le verbe",
+    "Mots de sens proche et expressions",
+    "Écrire à partir d'un modèle"
+   ]
+  },
+  {
+   "n": 23,
+   "titre": "Je lis seul et j'accorde",
+   "couleur": "#0369A1",
+   "clair": "#DAEEF8",
+   "pose": "eleve-livre",
+   "accroche": "Une fable lue avec le ton, un mot inconnu à deviner, les accords du groupe nominal et les temps du verbe.",
+   "contenu": [
+    "Les genres de textes et la fable",
+    "Le texte documentaire",
+    "Les accords dans le groupe nominal",
+    "Les temps du verbe",
+    "Écrire sans répéter"
+   ]
+  },
+  {
+   "n": 24,
+   "titre": "Je comprends et je transforme les phrases",
+   "couleur": "#A21CAF",
+   "clair": "#F7E1F8",
+   "pose": "reflechit",
+   "accroche": "Lire entre les lignes, jouer avec les sens des mots, déplacer les compléments et détecter les marques du verbe.",
+   "contenu": [
+    "L'explicite et l'implicite",
+    "Synonymes, antonymes et polysémie",
+    "Le complément circonstanciel",
+    "Temps et personne dans le verbe",
+    "Écrire au brouillon et améliorer"
+   ]
+  },
+  {
+   "n": 25,
+   "titre": "Je deviens lecteur et auteur",
+   "couleur": "#B91C1C",
+   "clair": "#FBE0E0",
+   "pose": "eleve-trophee",
+   "accroche": "Rapprocher des documents, enquêter sur les mots, analyser la phrase complexe et faire parler ses personnages.",
+   "contenu": [
+    "Lire des documents composites",
+    "Les mots inconnus et le dictionnaire",
+    "Phrase simple et phrase complexe",
+    "Temps, lieu et cause",
+    "L'accord avec être",
+    "Dialoguer et décrire"
+   ]
   }
  ],
  "activites": [
@@ -4054,6 +4131,828 @@
      "À bientôt !"
     ]
    ]
+  },
+  {
+   "chap": 21,
+   "titre": "Les sons et les lettres",
+   "pose": "tableau",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Une lettre, ou un groupe de lettres, sert à écrire un son. Le son « ou » s'écrit avec deux lettres : o et u !",
+   "apprendre": "Comprendre que les lettres écrivent des sons, et découper un mot en syllabes.",
+   "explication": "Quand on parle, on fait des <b>sons</b>. Pour les écrire, on utilise des <b>lettres</b>. Parfois, une seule lettre écrit un son : <b>a</b>, <b>i</b>, <b>l</b>, <b>m</b>. Parfois, il faut <b>deux lettres</b> pour un seul son : <b>ou</b> dans <b>loup</b>, <b>ch</b> dans <b>chat</b>, <b>on</b> dans <b>bonbon</b>. En assemblant les sons, on fabrique des <b>syllabes</b> : <b>m</b> et <b>o</b> font <b>mo</b>. Un mot se découpe en syllabes : <b>mo-to</b>, <b>la-pin</b>, <b>pa-pi-llon</b>. Tape dans tes mains à chaque syllabe !",
+   "savais": "En français, il y a 26 lettres mais environ 36 sons : c'est pour ça qu'on a besoin de groupes de lettres comme ou, ch ou on.",
+   "etapes": [
+    "Avec un adulte, dis lentement « loup » : quel son entends-tu à la fin ?",
+    "Tape dans tes mains à chaque syllabe : mo-to, la-pin, pa-pi-llon.",
+    "Coche les mots où l'on entend le son « ou »."
+   ],
+   "magique": "Propose-moi dix mots faciles avec le son « ou » pour un enfant de 6 ans qui apprend à lire, puis découpe-les en syllabes.",
+   "type": "cocher",
+   "conseil": "Le jeu du « j'entends, je n'entends pas » se joue partout : en voiture, au bain, à table.",
+   "num": 100,
+   "image": "assets/images/francais/cours-100.webp",
+   "items": [
+    "Un loup",
+    "Une roue",
+    "Un chat",
+    "Une poule",
+    "Un lit",
+    "Un hibou"
+   ],
+   "voix": "Une lettre ou un groupe de lettres écrit un son. Les sons forment des syllabes, et les syllabes forment des mots. Écoute : mo, to, moto !"
+  },
+  {
+   "chap": 21,
+   "titre": "Je lis des syllabes et des mots",
+   "pose": "lecture",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Je lis d'abord des syllabes, puis des mots, puis une petite phrase. Et je la lis à voix haute à un adulte !",
+   "apprendre": "Déchiffrer des syllabes et des mots fréquents, puis lire une courte phrase à voix haute.",
+   "explication": "Pour lire, on assemble les sons : <b>l</b> et <b>a</b> font <b>la</b>, <b>l</b> et <b>u</b> font <b>lu</b>. Avec des syllabes, on lit des mots : <b>la lune</b>, <b>un ami</b>. Certains mots reviennent très souvent, comme <b>le</b> et <b>la</b> : à force de les lire, on les reconnaît tout de suite. Une phrase se termine par un <b>point</b> : quand tu lis à voix haute, tu fais une <b>petite pause</b> sur le point. Attention aux lettres <b>muettes</b> : on écrit le <b>t</b> de chat, mais on ne l'entend pas. On l'entend dans <b>chaton</b> !",
+   "savais": "La lettre muette de « gros » s'entend dans « grossir » : un mot de la même famille aide à savoir comment écrire.",
+   "etapes": [
+    "Lis chaque ligne doucement, en suivant avec ton doigt.",
+    "Lis-les ensuite à voix haute à un adulte de la maison.",
+    "Relis la dernière phrase en faisant une petite pause sur le point."
+   ],
+   "magique": "Écris-moi cinq petites phrases faciles à lire avec les sons l, m, a, i, o et u, pour un enfant de 6 ans qui débute la lecture.",
+   "type": "lignes",
+   "conseil": "Lire un peu chaque jour, cinq minutes, vaut mieux qu'une longue séance le dimanche. L'application n'écoute pas l'enfant : c'est vous qui l'écoutez.",
+   "num": 101,
+   "image": "assets/images/francais/cours-101.webp",
+   "items": [
+    "la – li – lo – lu",
+    "ma – mi – mo – mu",
+    "la lune",
+    "un ami",
+    "Le chaton rit."
+   ],
+   "voix": "Pour lire, j'assemble les sons. L et a, la. L et u, lu. Puis je lis des mots, et une phrase. Lis-la à un adulte, en faisant une pause sur le point."
+  },
+  {
+   "chap": 21,
+   "titre": "La phrase",
+   "pose": "tableau",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Une phrase commence par une majuscule, se termine par un point, et elle veut dire quelque chose !",
+   "apprendre": "Reconnaître une phrase grâce à la majuscule, au point et au sens, et connaître les différents points.",
+   "explication": "Une <b>phrase</b> a trois marques : elle commence par une <b>majuscule</b>, elle se termine par un <b>point</b>, et elle a un <b>sens</b>. « Le chat dort. » est une phrase. « chat le dort » n'en est pas une : les mots sont mélangés. Il y a plusieurs points : le <b>point</b> (.) pour dire ou raconter, le <b>point d'interrogation</b> (?) pour poser une question, le <b>point d'exclamation</b> (!) pour montrer une émotion forte. Pour donner un ordre, on dit : « Ferme la porte. » Et « Le chat ne dort pas. » est à la <b>forme négative</b> : on a ajouté <b>ne</b> et <b>pas</b>.",
+   "savais": "Dans un livre, tu peux compter les phrases en comptant les majuscules au début et les points à la fin.",
+   "etapes": [
+    "Avec un adulte, ouvre un livre et cherche les majuscules et les points.",
+    "Compte les phrases d'une page.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Mélange les mots de trois phrases très simples, et demande à un enfant de 6 ans de les remettre dans l'ordre.",
+   "type": "vraifaux",
+   "conseil": "Des étiquettes-mots découpées dans du papier sont parfaites pour fabriquer et mélanger des phrases.",
+   "num": 102,
+   "image": "assets/images/francais/cours-102.webp",
+   "items": [
+    "Une phrase commence par une majuscule.",
+    "« chat le dort » est une phrase.",
+    "Le point d'interrogation sert à poser une question.",
+    "Une phrase se termine toujours par une virgule.",
+    "« Le chat ne dort pas. » est à la forme négative."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Une phrase commence par une majuscule. Elle finit par un point. Et elle a un sens. Le point d'interrogation sert à poser une question."
+  },
+  {
+   "chap": 21,
+   "titre": "Un, une, des : masculin, féminin, pluriel",
+   "pose": "reflechit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Un ballon rond, une balle ronde, des ballons ronds : les mots changent quand ils vont ensemble !",
+   "apprendre": "Comprendre masculin et féminin, singulier et pluriel, et voir les mots qui changent ensemble.",
+   "explication": "On dit <b>un</b> ballon : c'est <b>masculin</b>. On dit <b>une</b> balle : c'est <b>féminin</b>. Au féminin, on ajoute souvent un <b>e</b> : petit, petit<b>e</b> ; grand, grand<b>e</b> ; rond, rond<b>e</b>. Quand il y en a <b>un seul</b>, c'est le <b>singulier</b>. Quand il y en a <b>plusieurs</b>, c'est le <b>pluriel</b> : on ajoute souvent un <b>s</b>, qu'on n'entend pas : deux lapin<b>s</b>, des pomme<b>s</b>, mes ami<b>s</b>. Les mots qui vont ensemble changent ensemble : <b>des ballons ronds</b>. Pour les actions aussi : le chat miaule, les chats miaul<b>ent</b>.",
+   "savais": "Le s du pluriel est souvent muet : on ne l'entend pas, mais on doit l'écrire !",
+   "etapes": [
+    "Avec un adulte, montre un objet, puis plusieurs : dis « un », puis « des ».",
+    "Écoute la différence entre petit et petite.",
+    "Coche les groupes de mots au pluriel."
+   ],
+   "magique": "Propose un petit jeu pour apprendre à un enfant de 6 ans la différence entre un et des, avec des objets de la maison.",
+   "type": "cocher",
+   "conseil": "En faisant les courses, demandez : « une banane ou des bananes ? » C'est le singulier et le pluriel en vrai.",
+   "num": 103,
+   "image": "assets/images/francais/cours-103.webp",
+   "items": [
+    "des pommes",
+    "un lapin",
+    "deux lapins",
+    "mes amis",
+    "une balle ronde",
+    "des ballons ronds"
+   ],
+   "voix": "Un ballon, c'est masculin. Une balle, c'est féminin. Un seul, c'est le singulier. Plusieurs, c'est le pluriel : on ajoute souvent un s qu'on n'entend pas."
+  },
+  {
+   "chap": 21,
+   "titre": "Les contraires et les familles de mots",
+   "pose": "famille",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Lourd et léger sont des contraires. Chant et chanter sont de la même famille !",
+   "apprendre": "Trouver des mots de sens contraire et des mots de la même famille.",
+   "explication": "Des mots de <b>sens contraire</b> veulent dire l'inverse : <b>lourd</b> et <b>léger</b>, <b>visible</b> et <b>invisible</b>. On peut fabriquer un contraire avec un petit morceau au début du mot : <b>in</b>visible, <b>dé</b>coller. Le morceau <b>re</b> veut dire « encore » : <b>re</b>coller, c'est coller encore. Les mots d'une même <b>famille</b> se ressemblent et parlent de la même chose : <b>chant</b> et <b>chanter</b>, <b>dormeur</b> et <b>dormir</b>. Les mots de l'école, comme <b>trousse</b>, <b>colle</b>, <b>bureau</b> et <b>ardoise</b>, se rangent ensemble, eux aussi.",
+   "savais": "Un poirier, c'est l'arbre qui donne des poires, et un cerisier donne des cerises : le morceau « ier » indique l'arbre.",
+   "etapes": [
+    "Avec un adulte, joue aux contraires : il dit un mot, tu dis son contraire.",
+    "Cherchez ensemble des mots de la famille de « chanter ».",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Joue avec moi au jeu des contraires avec des mots très simples, pour un enfant de 6 ans.",
+   "type": "vraifaux",
+   "conseil": "Le jeu des contraires se joue sans matériel, en marchant vers l'école.",
+   "num": 104,
+   "image": "assets/images/francais/cours-104.webp",
+   "items": [
+    "Léger est le contraire de lourd.",
+    "Invisible veut dire qu'on le voit très bien.",
+    "Chant et chanter sont de la même famille.",
+    "Recoller, c'est coller encore.",
+    "Trousse et ardoise sont des mots de la cuisine."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Lourd et léger sont des contraires. Visible et invisible aussi. Chant et chanter sont de la même famille : ils se ressemblent."
+  },
+  {
+   "chap": 21,
+   "titre": "J'écris ma première phrase",
+   "pose": "dictee",
+   "age": "dès 6 ans",
+   "duree": "15 min",
+   "bulle": "J'ai un chat. J'ai un vélo. À toi d'écrire ta phrase, avec une majuscule et un point !",
+   "apprendre": "Écrire une courte phrase en suivant un modèle, avec une majuscule et un point.",
+   "explication": "Pour écrire une phrase, on peut partir d'un <b>modèle</b> : <b>J'ai un chat.</b> On garde le début et on change un mot : <b>J'ai un vélo.</b> <b>J'ai un ballon.</b> On commence par une <b>majuscule</b>, on laisse un <b>espace</b> entre les mots, et on finit par un <b>point</b>. Pendant que tu écris, <b>dis</b> doucement ce que tu écris : cela t'aide à ne pas oublier de son. Ensuite, <b>relis</b> ta phrase avec un adulte pour vérifier.",
+   "savais": "On n'écrit pas toujours comme on parle : à l'oral, on dit souvent « j'ai pas », mais à l'écrit, on écrit « je n'ai pas ».",
+   "etapes": [
+    "Écris la phrase modèle : J'ai un chat.",
+    "Change le dernier mot pour écrire ta propre phrase.",
+    "Dessine ce que tu as écrit, puis relis ta phrase à un adulte."
+   ],
+   "magique": "Propose cinq phrases modèles très simples, comme « J'ai un chat. », qu'un enfant de 6 ans peut recopier en changeant un mot.",
+   "type": "dessin",
+   "conseil": "Laissez l'enfant choisir le mot qu'il veut écrire : il écrit mieux ce qui lui tient à cœur. Aidez-le à épeler si besoin.",
+   "num": 105,
+   "image": "assets/images/francais/cours-105.webp",
+   "voix": "Pour écrire une phrase, je pars d'un modèle : j'ai un chat. Je change un mot. Je commence par une majuscule et je finis par un point."
+  },
+  {
+   "chap": 22,
+   "titre": "Comprendre une histoire",
+   "pose": "lecture",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Le lion, il, le roi de la savane : trois façons de parler du même animal ! Un bon lecteur les relie.",
+   "apprendre": "Comprendre qui fait quoi dans un texte, deviner ce qui n'est pas écrit, et lire avec le ton.",
+   "explication": "Lis ce petit texte : « <b>Le lion</b> se réveille. <b>Il</b> a très faim. <b>Le roi de la savane</b> part chercher à manger. » Les mots <b>il</b> et <b>le roi de la savane</b> parlent du <b>lion</b> : un bon lecteur relie ces mots entre eux. Un texte ne dit pas tout : il faut parfois <b>deviner</b> grâce aux indices. Si quelqu'un écrit « J'ai pris mon parapluie », on comprend qu'il <b>pleut</b>. Pour lire à voix haute, on fait une pause aux <b>points</b> et aux <b>virgules</b>, et on lit d'un seul souffle les mots qui vont ensemble.",
+   "savais": "Donner un titre à un texte, c'est montrer qu'on a compris l'essentiel de l'histoire.",
+   "etapes": [
+    "Lis le petit texte sur le lion, puis lis-le à voix haute à un adulte.",
+    "Raconte avec tes mots ce qui se passe, et invente un titre.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris une histoire de cinq phrases pour un enfant de 7 ans, où un animal est désigné de trois façons différentes, puis pose-moi trois questions.",
+   "type": "vraifaux",
+   "conseil": "Après une histoire du soir, demandez : « Qui est il, ici ? » C'est un excellent entraînement à la compréhension.",
+   "num": 106,
+   "image": "assets/images/francais/cours-106.webp",
+   "items": [
+    "Dans le texte, « il » veut dire le lion.",
+    "Le roi de la savane est un autre animal que le lion.",
+    "Le lion a faim.",
+    "« J'ai pris mon parapluie » fait penser qu'il pleut.",
+    "Quand on lit à voix haute, on ne s'arrête jamais aux points."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Le lion, il, le roi de la savane : c'est le même animal. Un texte ne dit pas tout : avec les indices, on devine. Un parapluie ? Il pleut !"
+  },
+  {
+   "chap": 22,
+   "titre": "Noms, verbes, adjectifs",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Dans la boîte des noms, il y a des animaux, des personnes, des objets. Dans la boîte des verbes, souvent des actions !",
+   "apprendre": "Reconnaître le nom, le déterminant, l'adjectif et le verbe.",
+   "explication": "Les mots se rangent en <b>classes</b>. Les <b>noms</b> désignent des animaux, des personnes, des objets, des sentiments : un <b>chat</b>, une <b>trousse</b>, la <b>peur</b>. Devant un nom, il y a souvent un <b>déterminant</b> : <b>le</b>, <b>la</b>, <b>un</b>, <b>des</b>, <b>cette</b>. Les noms qui commencent par une majuscule, comme <b>Marseille</b>, sont des <b>noms propres</b> : ils désignent une personne ou un lieu précis. L'<b>adjectif</b> dit comment est le nom : un renard <b>rusé</b>, un ogre <b>sévère</b>. Le <b>verbe</b> dit souvent une action : le chat <b>dort</b>, Léo <b>chante</b>. Il change avec la personne : je chante, nous chantons.",
+   "savais": "Le même mot peut changer de classe : dans « le dîner », dîner est un nom ; dans « je vais dîner », c'est un verbe.",
+   "etapes": [
+    "Lis l'explication avec un adulte.",
+    "Cherche trois noms d'objets dans ta chambre.",
+    "Coche les mots qui sont des noms."
+   ],
+   "magique": "Donne-moi quinze mots simples mélangés (noms, verbes, adjectifs) pour qu'un enfant de 7 ans les range dans trois boîtes.",
+   "type": "cocher",
+   "conseil": "Trois boîtes à chaussures et des étiquettes, et le tri des mots devient un jeu.",
+   "num": 107,
+   "image": "assets/images/francais/cours-107.webp",
+   "items": [
+    "chat",
+    "chanter",
+    "Marseille",
+    "rusé",
+    "trousse",
+    "dormir"
+   ],
+   "voix": "Le nom désigne un animal, une personne, un objet. Le déterminant est devant le nom. L'adjectif dit comment il est. Le verbe dit souvent une action."
+  },
+  {
+   "chap": 22,
+   "titre": "Qui fait l'action ? Le sujet et le verbe",
+   "pose": "reflechit",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Tu parles à Léa. Léo parle à Léa. Quand le sujet change, la fin du verbe change aussi !",
+   "apprendre": "Trouver le verbe et son sujet, et voir que la terminaison change avec la personne.",
+   "explication": "Dans « <b>Léo parle</b> à Léa », le verbe est <b>parle</b>. Pour trouver qui fait l'action, on se demande : <b>qui</b> parle ? C'est <b>Léo</b> : c'est le <b>sujet</b>. Si le sujet change, la fin du verbe change : <b>tu</b> parl<b>es</b>, <b>nous</b> parl<b>ons</b>, <b>vous</b> parl<b>ez</b>, <b>ils</b> parl<b>ent</b>. Le début, <b>parl</b>, ne bouge pas : c'est le <b>radical</b>. La fin qui change, c'est la <b>terminaison</b>. Pour nommer un verbe, on utilise son <b>infinitif</b> : ils plieront, tu as plié, vous pliez… c'est toujours le verbe <b>plier</b>.",
+   "savais": "Avec ils et elles, on écrit -ent à la fin du verbe, mais on ne l'entend pas : les chats miaulent.",
+   "etapes": [
+    "Lis les exemples avec un adulte, en changeant le sujet : je parle, tu parles…",
+    "Trouve le verbe dans : Le chat miaule.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente un petit jeu de cartes pour apprendre à un enfant de 7 ans à conjuguer le verbe chanter au présent avec je, tu, il, nous, vous, ils.",
+   "type": "vraifaux",
+   "conseil": "Une phrase qu'on transforme en chantant (« je chante, tu chantes… ») aide beaucoup à retenir les terminaisons.",
+   "num": 108,
+   "image": "assets/images/francais/cours-108.webp",
+   "items": [
+    "Dans « Léo parle à Léa », le sujet est Léo.",
+    "Dans « tu parles », la terminaison est -es.",
+    "L'infinitif de « vous pliez » est plier.",
+    "On écrit : les chats miaule.",
+    "Avec nous, le verbe finit souvent par -ons."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pour trouver le sujet, je demande : qui fait l'action ? Si le sujet change, la terminaison du verbe change. Nous parlons, vous parlez, ils parlent."
+  },
+  {
+   "chap": 22,
+   "titre": "Mots de sens proche et expressions",
+   "pose": "eleve-livre",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Avoir une peur bleue, ce n'est pas devenir bleu : c'est avoir très peur ! Certaines expressions ne disent pas ce que disent les mots.",
+   "apprendre": "Utiliser des mots de sens proche pour éviter les répétitions, ranger les mots du général au précis et comprendre des expressions.",
+   "explication": "Pour ne pas répéter le même mot, on peut utiliser un mot de <b>sens proche</b>, un <b>synonyme</b> : la <b>voiture</b>, l'<b>automobile</b>, le <b>véhicule</b>. Certains mots sont <b>généraux</b>, d'autres plus <b>précis</b> : un <b>aliment</b>, puis un <b>laitage</b>, puis un <b>fromage</b>, puis le <b>gruyère</b>. Certaines <b>expressions</b> ne veulent pas dire ce que disent les mots : <b>avoir une peur bleue</b>, c'est avoir très peur ; <b>prendre ses jambes à son cou</b>, c'est s'enfuir en courant ; <b>la nuit tombe</b> veut dire qu'il commence à faire nuit. On parle de <b>sens figuré</b>.",
+   "savais": "Le parapluie protège de la pluie, et l'antivol protège contre le vol : dans ces mots, para et anti veulent dire « contre ».",
+   "etapes": [
+    "Lis les expressions avec un adulte et imaginez-les en vrai : c'est drôle !",
+    "Relie chaque expression à son vrai sens : avoir très peur, s'enfuir en courant, il commence à faire nuit.",
+    "Range ces mots du plus général au plus précis : gruyère, aliment, fromage, laitage."
+   ],
+   "magique": "Explique à un enfant de 7 ans cinq expressions amusantes comme « avoir une peur bleue », avec un dessin à imaginer pour chacune.",
+   "type": "lignes",
+   "conseil": "Dessiner une expression « au pied de la lettre » (une personne toute bleue de peur) aide à comprendre le sens figuré.",
+   "num": 109,
+   "image": "assets/images/francais/cours-109.webp",
+   "items": [
+    "Avoir une peur bleue",
+    "Prendre ses jambes à son cou",
+    "La nuit tombe"
+   ],
+   "voix": "La voiture, l'automobile, le véhicule : ce sont des mots de sens proche. Avoir une peur bleue, c'est avoir très peur. Prendre ses jambes à son cou, c'est s'enfuir !"
+  },
+  {
+   "chap": 22,
+   "titre": "J'écris en changeant des mots",
+   "pose": "dictee",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Le petit chat est dans la cour de la ferme. Je change des mots, et voilà : les grosses poules sont dans la cour de la maison !",
+   "apprendre": "Écrire une phrase à partir d'un modèle, puis raconter en plusieurs phrases avec d'abord, puis, enfin.",
+   "explication": "On peut écrire en <b>transformant</b> une phrase modèle. <b>Le petit chat est dans la cour de la ferme.</b> Avec les mots poules, grosses et maison, on écrit : <b>Les grosses poules sont dans la cour de la maison.</b> Attention : quand on passe au <b>pluriel</b>, d'autres mots changent aussi : <b>les</b>, gross<b>es</b>, poul<b>es</b>, <b>sont</b>. Pour raconter dans l'ordre, on relie les phrases avec des mots comme <b>D'abord</b>… <b>Puis</b>… <b>Enfin</b>… Chaque phrase commence par une majuscule et finit par un point.",
+   "savais": "Les écrivains font des brouillons : ils écrivent une première fois, puis ils corrigent et améliorent.",
+   "etapes": [
+    "Recopie la phrase du petit chat.",
+    "Écris une nouvelle phrase en changeant deux ou trois mots, comme pour les poules.",
+    "Écris trois phrases sur ta journée (D'abord… Puis… Enfin…), dessine-la, puis relis à un adulte."
+   ],
+   "magique": "Propose trois phrases modèles très simples qu'un enfant de 7 ans peut transformer en changeant des mots, avec une liste de mots à utiliser.",
+   "type": "dessin",
+   "conseil": "Relisez la phrase à voix haute à l'enfant : il entend souvent tout seul un mot oublié ou une phrase qui ne va pas.",
+   "num": 110,
+   "image": "assets/images/francais/cours-110.webp",
+   "voix": "Je pars d'une phrase modèle et je change des mots. Au pluriel, d'autres mots changent aussi. Pour raconter dans l'ordre : d'abord, puis, enfin."
+  },
+  {
+   "chap": 23,
+   "titre": "Lire une fable avec le ton",
+   "pose": "lecture",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Une fable, un poème, une pièce de théâtre, un récit : chaque texte a sa forme. Et une fable se lit avec le ton !",
+   "apprendre": "Reconnaître quelques genres de textes et lire à voix haute en faisant parler les personnages.",
+   "explication": "Il existe plusieurs <b>genres</b> de textes. Un <b>récit</b> raconte une histoire. Un <b>poème</b> joue avec les mots et les sons, souvent en <b>vers</b>. Au <b>théâtre</b>, les personnages se parlent, et l'on écrit leur nom avant chaque réplique. Une <b>fable</b> est une courte histoire, souvent avec des animaux, qui se termine par une <b>leçon</b> : la <b>morale</b>. Jean de La Fontaine en a écrit beaucoup, comme <b>La Grenouille qui veut se faire aussi grosse que le Bœuf</b>. Pour bien la lire à voix haute, on respecte la <b>ponctuation</b> et on <b>change sa voix</b> pour chaque personnage.",
+   "savais": "La Fontaine s'est inspiré de fables très anciennes, écrites il y a plus de deux mille ans par un Grec nommé Ésope.",
+   "etapes": [
+    "Avec un adulte, lisez ensemble la fable de la grenouille et du bœuf.",
+    "Lis-la à l'adulte en changeant de voix pour la grenouille.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte à un enfant de 8 ans la fable de la grenouille qui veut se faire aussi grosse que le bœuf, avec des mots simples, puis explique sa morale.",
+   "type": "vraifaux",
+   "conseil": "Une fable de La Fontaine se trouve facilement à la bibliothèque : la lire à deux voix est un vrai petit spectacle.",
+   "num": 111,
+   "image": "assets/images/francais/cours-111.webp",
+   "items": [
+    "Une fable se termine souvent par une leçon, la morale.",
+    "Au théâtre, on écrit le nom du personnage avant ce qu'il dit.",
+    "Un poème ne joue jamais avec les sons des mots.",
+    "Jean de La Fontaine a écrit des fables.",
+    "Pour lire une fable, il faut lire sans pause et sans ton."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Une fable est une courte histoire qui finit par une leçon, la morale. Pour la lire à voix haute, je respecte la ponctuation et je change de voix."
+  },
+  {
+   "chap": 23,
+   "titre": "Comprendre un texte documentaire",
+   "pose": "eleve-livre",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Frugivore ? Je ne connais pas ce mot ! Mais la phrase qui suit me donne un indice…",
+   "apprendre": "Trouver une information dans un texte documentaire et deviner le sens d'un mot inconnu.",
+   "explication": "Un <b>texte documentaire</b> donne des <b>informations</b> sur le monde. Les <b>titres</b>, les <b>sous-titres</b> et les <b>paragraphes</b> aident à trouver ce qu'on cherche. Quand on rencontre un <b>mot inconnu</b>, on cherche des <b>indices</b>. Lis : « La chauve-souris géante d'Inde est <b>frugivore</b>. Elle se nourrit surtout de mangues, figues, goyaves et bananes. » La deuxième phrase donne un indice : elle mange des <b>fruits</b>. Et <b>fru</b>givore ressemble à <b>fru</b>it. Frugivore veut donc dire « qui mange des fruits ». On peut <b>vérifier</b> dans le <b>dictionnaire</b>.",
+   "savais": "Un animal qui mange de la viande est carnivore ; un animal qui mange des plantes est herbivore : la fin « vore » veut dire « qui mange ».",
+   "etapes": [
+    "Lis le texte sur la chauve-souris avec un adulte.",
+    "Explique avec tes mots comment on devine le sens de « frugivore ».",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris un court texte documentaire sur un animal pour un enfant de 8 ans, avec un mot difficile que l'on peut deviner grâce à la phrase suivante.",
+   "type": "vraifaux",
+   "conseil": "Un dictionnaire pour enfants près du coin lecture donne l'habitude de vérifier un mot tout seul.",
+   "num": 112,
+   "image": "assets/images/francais/cours-112.webp",
+   "items": [
+    "Frugivore veut dire « qui mange des fruits ».",
+    "La chauve-souris géante d'Inde mange surtout de la viande.",
+    "Les titres aident à trouver une information.",
+    "Pour comprendre un mot inconnu, on peut regarder les phrases autour.",
+    "Le dictionnaire ne sert jamais à vérifier le sens d'un mot."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Pour comprendre un mot inconnu, je cherche des indices dans les phrases autour, et dans le mot lui-même. Puis je vérifie dans le dictionnaire."
+  },
+  {
+   "chap": 23,
+   "titre": "Les accords dans le groupe nominal",
+   "pose": "reflechit",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Un cheval, des chevaux. Un lecteur, une lectrice. Joyeux, joyeuse : dans le groupe du nom, tous les mots s'accordent !",
+   "apprendre": "Accorder le déterminant, le nom et l'adjectif, y compris dans des cas particuliers.",
+   "explication": "Le <b>groupe nominal</b>, c'est le nom avec les mots qui l'accompagnent : <b>les petites filles</b>. Le déterminant, le nom et l'adjectif s'accordent ensemble : c'est la <b>chaîne d'accords</b>. Au pluriel, on ajoute souvent un <b>s</b> ; au féminin, un <b>e</b>. Mais il y a des cas particuliers : un jeu, des jeu<b>x</b> ; un oiseau, des oiseau<b>x</b> ; un cheval, des chev<b>aux</b>. Parfois, le féminin s'entend : un lect<b>eur</b>, une lect<b>rice</b> ; joy<b>eux</b>, joy<b>euse</b>.",
+   "savais": "Un bocal, des bocaux ; un journal, des journaux : beaucoup de mots en -al font leur pluriel en -aux. Mais on dit des festivals !",
+   "etapes": [
+    "Lis les exemples avec un adulte.",
+    "Transforme au pluriel : un cheval joyeux.",
+    "Coche les groupes bien accordés."
+   ],
+   "magique": "Propose dix groupes nominaux à mettre au pluriel pour un enfant de 8 ans, avec des mots en -al, -eau et -eu, puis donne les corrections.",
+   "type": "cocher",
+   "conseil": "Faire « voyager » le pluriel avec le doigt, du déterminant au nom puis à l'adjectif, aide à ne rien oublier.",
+   "num": 113,
+   "image": "assets/images/francais/cours-113.webp",
+   "items": [
+    "des chevaux",
+    "des oiseaus",
+    "une lectrice joyeuse",
+    "les petites filles",
+    "une amie joyeux",
+    "des jeux"
+   ],
+   "voix": "Dans le groupe nominal, le déterminant, le nom et l'adjectif s'accordent. Attention aux cas particuliers : un cheval, des chevaux. Un oiseau, des oiseaux."
+  },
+  {
+   "chap": 23,
+   "titre": "Hier, aujourd'hui, demain : les temps du verbe",
+   "pose": "tableau",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Je joue, je jouais, je jouerai, j'ai joué : le même verbe raconte le présent, le passé ou le futur !",
+   "apprendre": "Reconnaître le présent, l'imparfait, le futur et le passé composé.",
+   "explication": "Le verbe change selon le <b>moment</b> de l'action. <b>Présent</b> : je jou<b>e</b> au ballon. <b>Imparfait</b>, pour le passé : je jou<b>ais</b> au ballon. <b>Futur</b> : je jou<b>erai</b> au ballon. <b>Passé composé</b> : j'<b>ai joué</b> au ballon ; il est formé de deux mots, <b>avoir</b> ou <b>être</b>, puis le verbe. Certains verbes très utiles changent beaucoup : <b>faire</b>, <b>aller</b>, <b>dire</b>, <b>venir</b>, <b>pouvoir</b>, <b>voir</b>, <b>vouloir</b>, <b>prendre</b>. Par exemple : la petite fille <b>veut</b> boire un chocolat ; les petits garçons <b>veulent</b> boire un chocolat ; j'<b>ai voulu</b> boire un chocolat.",
+   "savais": "Au futur, les verbes en -er gardent tout leur infinitif : jouer, je jouerai ; chanter, je chanterai.",
+   "etapes": [
+    "Lis les exemples avec un adulte.",
+    "Relie chaque phrase à son temps : présent, imparfait, futur, passé composé.",
+    "Invente une phrase sur ton week-end au passé composé."
+   ],
+   "magique": "Fais-moi conjuguer le verbe aller au présent, à l'imparfait et au futur, sous forme de petite histoire pour un enfant de 8 ans.",
+   "type": "lignes",
+   "conseil": "« Hier, je…, aujourd'hui, je…, demain, je… » : ce petit jeu au coucher fait réviser les temps sans en avoir l'air.",
+   "num": 114,
+   "image": "assets/images/francais/cours-114.webp",
+   "items": [
+    "Je joue au ballon.",
+    "Je jouais au ballon.",
+    "Je jouerai au ballon.",
+    "J'ai joué au ballon."
+   ],
+   "voix": "Je joue, c'est le présent. Je jouais, c'est l'imparfait. Je jouerai, c'est le futur. J'ai joué, c'est le passé composé."
+  },
+  {
+   "chap": 23,
+   "titre": "Écrire sans répéter",
+   "pose": "dictee",
+   "age": "dès 8 ans",
+   "duree": "20 min",
+   "bulle": "Le lion, le félin, le carnivore, le roi de la savane : pour ne pas répéter, je change de mot !",
+   "apprendre": "Écrire un court texte pour un lecteur, sans répétitions, avec des mots pour relier les phrases, puis le relire.",
+   "explication": "Quand on écrit, on pense à son <b>lecteur</b> : le message doit être clair et bien orthographié. Pour ne pas répéter toujours le même mot, on utilise des <b>synonymes</b> ou des mots plus <b>généraux</b> : <b>le lion</b>, <b>le félin</b>, <b>le carnivore</b>, <b>le roi de la savane</b>. On relie les phrases avec des <b>connecteurs</b> : d'abord, ensuite, alors, parce que, enfin. On prépare ses idées sur un <b>brouillon</b>. À la fin, on <b>relit</b> : les accords sont-ils faits ? Chaque phrase a-t-elle une majuscule et un point ?",
+   "savais": "Un même mot peut avoir un sens propre et un sens figuré : on souffle ses bougies, mais on peut aussi souffler une réponse à un camarade !",
+   "etapes": [
+    "Choisis un animal et note sur un brouillon trois façons de le nommer.",
+    "Écris cinq phrases sur cet animal sans répéter son nom, avec d'abord, ensuite, enfin.",
+    "Dessine ton animal, puis relis ton texte à un adulte et corrige ce qui manque."
+   ],
+   "magique": "Donne-moi, pour un enfant de 8 ans, cinq façons différentes de nommer un chien dans un texte, pour éviter les répétitions.",
+   "type": "dessin",
+   "conseil": "Soulignez ensemble les mots répétés dans un texte de l'enfant, puis cherchez à deux un mot pour les remplacer.",
+   "num": 115,
+   "image": "assets/images/francais/cours-115.webp",
+   "voix": "Pour ne pas répéter, j'utilise des synonymes : le lion, le félin, le roi de la savane. Je relie mes phrases. Et à la fin, je relis !"
+  },
+  {
+   "chap": 24,
+   "titre": "Ce que le texte dit, ce qu'il laisse deviner",
+   "pose": "lecture",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Un texte dit certaines choses clairement. Il en laisse d'autres à deviner. Un bon lecteur trouve les deux !",
+   "apprendre": "Repérer les informations écrites et celles qu'il faut déduire, et préparer une lecture à voix haute.",
+   "explication": "Dans un texte, certaines informations sont <b>explicites</b> : elles sont écrites noir sur blanc. D'autres sont <b>implicites</b> : il faut les <b>déduire</b> grâce à des indices. Lis : « Lina pousse la porte, pose son parapluie qui dégouline et retire ses bottes pleines de boue. Elle file se réchauffer près du radiateur. » Le texte ne dit pas qu'il pleut ni qu'il fait froid, mais le <b>parapluie</b> qui dégouline, les <b>bottes</b> et le <b>radiateur</b> le font comprendre. Pour lire ce texte à voix haute, on le <b>prépare</b> : on repère la ponctuation et les <b>groupes de mots</b>, et on règle sa voix, ni trop vite ni trop bas.",
+   "savais": "Les auteurs de romans policiers cachent des indices partout : un lecteur attentif peut trouver le coupable avant la fin !",
+   "etapes": [
+    "Lis le texte sur Lina, prépare-le, puis lis-le à voix haute à un adulte.",
+    "Dis quels indices montrent le temps qu'il fait.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris un court texte de quatre phrases pour un enfant de 9 ans où l'on doit deviner la saison grâce à des indices, sans jamais la nommer.",
+   "type": "vraifaux",
+   "conseil": "Pendant une lecture du soir, demandez : « Comment le sais-tu ? » L'enfant apprend à justifier avec le texte.",
+   "num": 116,
+   "image": "assets/images/francais/cours-116.webp",
+   "items": [
+    "Le texte dit clairement qu'il pleut.",
+    "Le parapluie qui dégouline est un indice qu'il pleut.",
+    "Lina a sans doute froid.",
+    "Une information implicite est écrite noir sur blanc.",
+    "Pour bien lire à voix haute, on prépare le texte avant."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Une information explicite est écrite. Une information implicite se devine grâce aux indices. Un parapluie qui dégouline ? Il pleut dehors !"
+  },
+  {
+   "chap": 24,
+   "titre": "Synonymes, antonymes et mots à plusieurs sens",
+   "pose": "reflechit",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Une souris qui mange du fromage, une souris d'ordinateur : le même mot, deux sens ! Les mots autour me disent lequel.",
+   "apprendre": "Utiliser des synonymes et des antonymes, et comprendre un mot qui a plusieurs sens.",
+   "explication": "Des <b>synonymes</b> ont un sens proche : <b>content</b> et <b>joyeux</b>. Des <b>antonymes</b> ont un sens contraire : <b>content</b> et <b>triste</b>. Certains mots ont <b>plusieurs sens</b> : on dit qu'ils sont <b>polysémiques</b>. Une <b>souris</b>, c'est un petit animal, mais aussi l'objet qui fait bouger la flèche sur l'écran. Une <b>feuille</b> pousse sur un arbre, ou se glisse dans un cahier. Pour trouver le bon sens, on regarde le <b>contexte</b>, c'est-à-dire les mots autour. Les mots se construisent aussi avec un <b>radical</b> et des <b>préfixes</b> ou des <b>suffixes</b> : faire, <b>re</b>faire, <b>dé</b>faire.",
+   "savais": "En mathématiques, une « opération » est un calcul ; à l'hôpital, c'est une intervention du chirurgien : un mot change de sens selon la discipline.",
+   "etapes": [
+    "Lis l'explication avec un adulte.",
+    "Relie chaque phrase au bon sens du mot feuille ou souris.",
+    "Trouve un synonyme et un antonyme de « rapide »."
+   ],
+   "magique": "Propose dix mots qui ont plusieurs sens, avec deux phrases d'exemple pour chacun, pour un enfant de 9 ans.",
+   "type": "lignes",
+   "conseil": "Le jeu « un mot, deux phrases » se joue à table : chacun propose une phrase avec un autre sens du même mot.",
+   "num": 117,
+   "image": "assets/images/francais/cours-117.webp",
+   "items": [
+    "La feuille du chêne est tombée.",
+    "J'écris sur une feuille.",
+    "Le chat attrape la souris.",
+    "Je clique avec la souris."
+   ],
+   "voix": "Content et joyeux sont synonymes. Content et triste sont antonymes. Une souris peut être un animal ou un objet : le contexte me dit le bon sens."
+  },
+  {
+   "chap": 24,
+   "titre": "Le complément qu'on peut déplacer",
+   "pose": "tableau",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Chaque matin, le boulanger prépare le pain. « Chaque matin » peut changer de place, et même disparaître !",
+   "apprendre": "Repérer le sujet, le verbe, le complément d'objet et le complément circonstanciel, grâce au déplacement et à la suppression.",
+   "explication": "Dans « <b>Chaque matin</b>, <b>le boulanger</b> <b>prépare</b> <b>le pain</b>. », le verbe est <b>prépare</b> ; le <b>sujet</b> est <b>le boulanger</b> ; <b>le pain</b> complète le verbe : c'est un <b>complément d'objet</b>. Et <b>chaque matin</b> ? On peut le <b>déplacer</b> (« Le boulanger prépare le pain chaque matin. ») ou le <b>supprimer</b> (« Le boulanger prépare le pain. ») : la phrase garde son sens. C'est un <b>complément circonstanciel</b>. Le complément d'objet, lui, reste près du verbe : « Le pain, le boulanger prépare » ne se dit pas. Déplacer, supprimer, remplacer, ajouter : ces <b>manipulations</b> aident à analyser une phrase.",
+   "savais": "La nature d'un mot (nom, verbe…) ne change pas, mais sa fonction peut changer : « le pain » est complément ici, mais sujet dans « Le pain est chaud ».",
+   "etapes": [
+    "Lis la phrase du boulanger avec un adulte.",
+    "À l'oral, déplace puis supprime « chaque matin » : la phrase a-t-elle encore un sens ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi cinq phrases simples avec un complément circonstanciel, pour qu'un enfant de 9 ans s'entraîne à le déplacer et à le supprimer.",
+   "type": "vraifaux",
+   "conseil": "Écrire la phrase sur des bandes de papier découpées par groupes permet de déplacer les morceaux pour de vrai.",
+   "num": 118,
+   "image": "assets/images/francais/cours-118.webp",
+   "items": [
+    "Dans la phrase, le sujet est « le boulanger ».",
+    "« Chaque matin » peut être supprimé sans que la phrase perde son sens.",
+    "« Le pain » peut être placé au début de la phrase sans rien changer d'autre.",
+    "Le verbe de la phrase est « prépare ».",
+    "Un complément circonstanciel est toujours obligatoire."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Un complément circonstanciel peut souvent être déplacé ou supprimé. Le complément d'objet, lui, reste à sa place, près du verbe."
+  },
+  {
+   "chap": 24,
+   "titre": "La terminaison du verbe : temps et personne",
+   "pose": "eleve-tablette",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Nous chanterons : le r dit que c'est le futur, et ons dit que c'est nous ! La fin du verbe donne deux informations.",
+   "apprendre": "Repérer la marque du temps et la marque de la personne, et former le passé composé.",
+   "explication": "La <b>terminaison</b> d'un verbe conjugué donne deux informations. La <b>marque du temps</b> : <b>-ai-</b> ou <b>-i-</b> pour l'imparfait (je chant<b>ai</b>s, nous chant<b>i</b>ons), <b>-r-</b> pour le futur (nous chante<b>r</b>ons). La <b>marque de la personne</b> : nous chant<b>ons</b>, vous chant<b>ez</b>, ils chant<b>ent</b>. Le <b>passé composé</b> a deux parties : un <b>auxiliaire</b>, être ou avoir, et un <b>participe passé</b> : j'<b>ai chanté</b>, elle <b>est venue</b>. À la forme négative, ne et pas entourent l'auxiliaire : je <b>n'</b>ai <b>pas</b> chanté. Attention : il <b>élève</b> (verbe) et une <b>élève</b> (nom) s'écrivent pareil, mais au pluriel : ils élèv<b>ent</b>, des élève<b>s</b>.",
+   "savais": "Les verbes en -ger gardent un e devant a et o, pour garder le son « j » : nous mangeons, je mangeais.",
+   "etapes": [
+    "Lis les exemples avec un adulte, en cachant la marque du temps avec ton doigt.",
+    "Conjugue « chanter » au futur avec nous, puis à l'imparfait.",
+    "Coche les verbes conjugués au futur."
+   ],
+   "magique": "Invente un jeu de détectives pour un enfant de 9 ans : trouver la marque du temps et la marque de la personne dans dix verbes conjugués.",
+   "type": "cocher",
+   "conseil": "Colorier la marque du temps d'une couleur et la marque de la personne d'une autre rend la règle visible.",
+   "num": 119,
+   "image": "assets/images/francais/cours-119.webp",
+   "items": [
+    "nous chanterons",
+    "je chantais",
+    "vous danserez",
+    "ils jouent",
+    "tu prendras",
+    "elle est venue"
+   ],
+   "voix": "Dans nous chanterons, le r montre le futur. Dans nous chantions, le i montre l'imparfait. Le passé composé a deux parties : l'auxiliaire et le participe passé."
+  },
+  {
+   "chap": 24,
+   "titre": "J'écris, je relis, j'améliore",
+   "pose": "cartable",
+   "age": "dès 9 ans",
+   "duree": "20 min",
+   "bulle": "Un bon texte ne s'écrit pas d'un seul coup : on prépare au brouillon, on écrit, puis on améliore !",
+   "apprendre": "Raconter ou expliquer par écrit en utilisant un brouillon, puis améliorer son texte.",
+   "explication": "Écrire, c'est un <b>travail en plusieurs étapes</b>. D'abord, on <b>prépare</b> au <b>brouillon</b> : on note ses idées, en liste ou en schéma. Ensuite, on <b>écrit</b> son texte, pour <b>raconter</b> une histoire ou <b>expliquer</b> comment faire quelque chose. Un texte <b>cohérent</b> suit un ordre logique, ne change pas de personnage sans prévenir et garde le même temps. Enfin, on <b>améliore</b> : on relit, on corrige les accords (sujet et verbe, groupe nominal), on remplace les mots répétés, on ajoute un détail. Un lecteur, adulte ou camarade, peut aussi donner des <b>pistes</b>.",
+   "savais": "Les manuscrits de beaucoup d'écrivains célèbres sont couverts de ratures : même eux améliorent leur texte plusieurs fois.",
+   "etapes": [
+    "Au brouillon, note en liste tes idées pour raconter ta meilleure journée de vacances.",
+    "Écris ton texte de cinq à dix phrases, dans l'ordre, au même temps.",
+    "Relis-le à un adulte, améliore une phrase grâce à ses conseils, puis dessine la scène."
+   ],
+   "magique": "Donne trois conseils simples à un enfant de 9 ans pour améliorer un texte qu'il a écrit, sans le réécrire à sa place.",
+   "type": "dessin",
+   "conseil": "Commencez toujours par dire ce qui est réussi dans le texte, puis proposez une seule chose à améliorer.",
+   "num": 120,
+   "image": "assets/images/francais/cours-120.webp",
+   "voix": "J'écris en trois étapes. Je prépare mes idées au brouillon. J'écris mon texte dans l'ordre. Puis je relis et j'améliore, avec des pistes."
+  },
+  {
+   "chap": 25,
+   "titre": "Lire et rapprocher deux documents",
+   "pose": "eleve-livre",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Un texte et un schéma parlent du même sujet ? Je les rapproche : l'un complète l'autre !",
+   "apprendre": "Trouver des informations dans deux documents différents et les combiner pour mieux comprendre.",
+   "explication": "Un <b>document composite</b> mêle plusieurs éléments : un <b>titre</b>, un <b>texte</b>, une <b>image</b> avec sa <b>légende</b>, un <b>schéma</b>, un <b>tableau</b>. Pour bien le lire, on se demande d'abord quelle est sa <b>nature</b> (article, carte, photo…) et sa <b>source</b> (d'où il vient). On peut aussi <b>rapprocher deux documents</b> de genres différents : par exemple, un article sur les abeilles et un schéma de la ruche. Le texte explique que les ouvrières fabriquent le miel ; le schéma montre où il est stocké : dans les alvéoles. Ensemble, ils donnent une information <b>plus complète</b>. Parfois, il faut faire une <b>inférence</b> : relier deux indices pour trouver ce qui n'est écrit nulle part.",
+   "savais": "Une légende, sous une image, ce n'est pas une histoire de chevaliers : c'est le petit texte qui explique l'image !",
+   "etapes": [
+    "Avec un adulte, choisis un article de magazine pour enfants avec une image ou un schéma.",
+    "Lis le texte, puis la légende : qu'apprends-tu en plus grâce à l'image ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris pour un enfant de 10 ans un court texte sur les abeilles et décris un schéma de la ruche qui le complète, puis pose trois questions qui obligent à utiliser les deux.",
+   "type": "vraifaux",
+   "conseil": "Lire ensemble un magazine documentaire pour enfants est un excellent entraînement : texte, photos, légendes et schémas.",
+   "num": 121,
+   "image": "assets/images/francais/cours-121.webp",
+   "items": [
+    "Un document composite peut mêler texte, image et schéma.",
+    "La source d'un document indique d'où il vient.",
+    "Une légende est toujours une histoire inventée.",
+    "Deux documents différents peuvent se compléter.",
+    "Faire une inférence, c'est recopier une phrase du texte."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Un document composite mêle texte, image et schéma. Je cherche sa nature et sa source. Deux documents rapprochés se complètent."
+  },
+  {
+   "chap": 25,
+   "titre": "Un mot inconnu ? J'enquête !",
+   "pose": "reflechit",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Le contexte, la construction du mot, le dictionnaire : trois outils pour comprendre un mot que je ne connais pas !",
+   "apprendre": "Comprendre un mot inconnu grâce au contexte et à sa construction, et utiliser un dictionnaire.",
+   "explication": "Quand tu rencontres un <b>mot inconnu</b>, mène l'enquête en trois temps. D'abord, le <b>contexte</b> : relis la phrase, et celles d'avant et d'après. Ensuite, la <b>construction du mot</b> : cherche son <b>radical</b>, son <b>préfixe</b>, son <b>suffixe</b>. Dans <b>im</b>mobile, le préfixe <b>im</b> veut dire « pas » : c'est ce qui ne bouge pas. Dans <b>mal</b>habile, <b>mal</b> indique le contraire d'habile. Enfin, le <b>dictionnaire</b> : on cherche le mot dans l'ordre alphabétique, puis on choisit le sens qui correspond à la phrase, car un mot peut avoir <b>plusieurs sens</b>. Chaque domaine a ses mots précis : en sciences, en histoire, en sport…",
+   "savais": "En haut des pages d'un dictionnaire, les mots-repères indiquent le premier et le dernier mot de la page : ils font gagner beaucoup de temps.",
+   "etapes": [
+    "Lis la méthode en trois temps avec un adulte.",
+    "Cherche dans un dictionnaire un mot que tu ne connais pas, puis choisis le bon sens.",
+    "Coche les mots qui commencent par un préfixe qui veut dire « pas » ou « le contraire »."
+   ],
+   "magique": "Propose cinq phrases avec un mot rare pour un enfant de 10 ans, et guide-le pas à pas pour en deviner le sens, sans donner la réponse tout de suite.",
+   "type": "cocher",
+   "conseil": "Jouez au « faux dictionnaire » : chacun invente une définition d'un mot rare, et l'on vote pour la vraie.",
+   "num": 122,
+   "image": "assets/images/francais/cours-122.webp",
+   "items": [
+    "immobile",
+    "malhabile",
+    "invisible",
+    "maison",
+    "déranger",
+    "table"
+   ],
+   "voix": "Pour comprendre un mot inconnu, j'enquête : le contexte, puis la construction du mot, puis le dictionnaire, en choisissant le bon sens."
+  },
+  {
+   "chap": 25,
+   "titre": "Phrase simple ou phrase complexe ?",
+   "pose": "tableau",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Un verbe conjugué : phrase simple. Deux verbes conjugués ou plus : phrase complexe !",
+   "apprendre": "Distinguer phrase simple et phrase complexe en repérant les verbes conjugués.",
+   "explication": "Pour savoir si une phrase est <b>simple</b> ou <b>complexe</b>, on compte ses <b>verbes conjugués</b>. « Le chien <b>aboie</b>. » : un seul verbe conjugué, c'est une <b>phrase simple</b>. « Le chien <b>aboie</b> quand le facteur <b>arrive</b>. » : deux verbes conjugués, c'est une <b>phrase complexe</b>. Les parties d'une phrase complexe peuvent être reliées par une virgule, par une <b>conjonction de coordination</b> (mais, ou, et, donc, or, ni, car) ou par une <b>conjonction de subordination</b>, comme <b>quand</b>, <b>parce que</b>, <b>si</b> ou <b>lorsque</b>. Attention : un verbe à l'<b>infinitif</b> ne compte pas : « Je veux <b>jouer</b>. » est une phrase simple.",
+   "savais": "Mais, ou, et, donc, or, ni, car : beaucoup d'élèves retiennent ces conjonctions grâce à la phrase « Mais où est donc Ornicar ? »",
+   "etapes": [
+    "Lis les exemples avec un adulte en soulignant les verbes conjugués.",
+    "Invente une phrase complexe avec « parce que ».",
+    "Coche les phrases complexes."
+   ],
+   "magique": "Donne-moi dix phrases, simples ou complexes, pour qu'un enfant de 10 ans compte les verbes conjugués et les classe.",
+   "type": "cocher",
+   "conseil": "Entourer les verbes conjugués avant de répondre évite presque toutes les erreurs.",
+   "num": 123,
+   "image": "assets/images/francais/cours-123.webp",
+   "items": [
+    "Le chien aboie.",
+    "Le chien aboie quand le facteur arrive.",
+    "Je veux jouer.",
+    "Il pleut, nous restons à la maison.",
+    "Elle lit parce qu'elle aime les histoires.",
+    "Mon frère dort."
+   ],
+   "voix": "Je compte les verbes conjugués. Un seul ? Phrase simple. Deux ou plus ? Phrase complexe. Un verbe à l'infinitif ne compte pas."
+  },
+  {
+   "chap": 25,
+   "titre": "Quand ? Où ? Pourquoi ? Les compléments circonstanciels",
+   "pose": "eleve-marche",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Hier, au parc, à cause de la pluie : ces compléments disent quand, où et pourquoi !",
+   "apprendre": "Distinguer les compléments circonstanciels de temps, de lieu et de cause.",
+   "explication": "Les <b>compléments circonstanciels</b> donnent des précisions sur l'action. Le complément de <b>temps</b> répond à la question <b>quand ?</b> : <b>hier</b>, <b>chaque matin</b>, <b>en hiver</b>. Le complément de <b>lieu</b> répond à la question <b>où ?</b> : <b>au parc</b>, <b>dans la forêt</b>, <b>sous la table</b>. Le complément de <b>cause</b> répond à la question <b>pourquoi ?</b> : <b>à cause de la pluie</b>, <b>grâce à son courage</b>, <b>par peur</b>. Exemple : « <b>Hier</b>, les enfants sont restés <b>dans la classe</b> <b>à cause de la pluie</b>. » On peut souvent les déplacer ou les supprimer.",
+   "savais": "Un complément circonstanciel peut être un seul mot, comme « hier » ou « ici », ou tout un groupe de mots, comme « au fond du jardin ».",
+   "etapes": [
+    "Lis l'exemple avec un adulte et pose les questions : quand ? où ? pourquoi ?",
+    "Relie chaque complément à sa question : quand, où ou pourquoi.",
+    "Invente une phrase avec un complément de temps, un de lieu et un de cause."
+   ],
+   "magique": "Invente une histoire de cinq phrases pour un enfant de 10 ans, puis demande-lui de trouver les compléments de temps, de lieu et de cause.",
+   "type": "lignes",
+   "conseil": "Le jeu « quand, où, pourquoi » enrichit les phrases : partez de « Le chat dort » et ajoutez un complément à chaque tour.",
+   "num": 124,
+   "image": "assets/images/francais/cours-124.webp",
+   "items": [
+    "en hiver",
+    "sous la table",
+    "à cause de la pluie",
+    "chaque matin",
+    "dans la forêt",
+    "par peur"
+   ],
+   "voix": "Le complément de temps répond à la question quand. Le complément de lieu répond à où. Le complément de cause répond à pourquoi."
+  },
+  {
+   "chap": 25,
+   "titre": "Elles sont parties : l'accord avec être",
+   "pose": "tete",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Avec l'auxiliaire être, le participe passé s'accorde avec le sujet : il est parti, elles sont parties !",
+   "apprendre": "Accorder le participe passé avec être, et distinguer l'attribut du sujet du complément d'objet.",
+   "explication": "Au <b>passé composé</b> et au <b>plus-que-parfait</b>, le verbe a deux parties : l'<b>auxiliaire</b> et le <b>participe passé</b>. Avec l'auxiliaire <b>être</b>, le participe passé s'accorde avec le <b>sujet</b>, comme un adjectif : il est parti, elle est parti<b>e</b>, ils sont parti<b>s</b>, elles sont parti<b>es</b>. Avec l'auxiliaire <b>avoir</b>, il ne s'accorde pas avec le sujet : elles <b>ont</b> mangé. Dans « Les fleurs sont <b>fanées</b>. », <b>fanées</b> dit comment sont les fleurs : c'est un <b>attribut du sujet</b>, relié au sujet par le verbe être, et il s'accorde avec lui. Dans « Les fleurs attirent <b>les abeilles</b>. », <b>les abeilles</b> est un <b>complément d'objet</b> : ce ne sont pas les fleurs.",
+   "savais": "Le plus-que-parfait ressemble au passé composé, mais avec l'auxiliaire à l'imparfait : elle était partie, ils avaient mangé.",
+   "etapes": [
+    "Lis les exemples avec un adulte en entourant l'auxiliaire.",
+    "Accorde : Mes sœurs sont (venu).",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Fais-moi une dictée de cinq phrases courtes au passé composé avec l'auxiliaire être, pour un enfant de 10 ans, puis explique chaque accord.",
+   "type": "vraifaux",
+   "conseil": "Remplacer le participe par un adjectif (elles sont parties, elles sont contentes) aide à entendre et à vérifier l'accord.",
+   "num": 125,
+   "image": "assets/images/francais/cours-125.webp",
+   "items": [
+    "On écrit : elles sont parties.",
+    "Avec l'auxiliaire avoir, le participe passé s'accorde toujours avec le sujet.",
+    "Dans « Les fleurs sont fanées », fanées est attribut du sujet.",
+    "On écrit : ma sœur est venu.",
+    "Le passé composé a deux parties : l'auxiliaire et le participe passé."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Avec être, le participe passé s'accorde avec le sujet : elles sont parties. Avec avoir, il ne s'accorde pas avec le sujet : elles ont mangé."
+  },
+  {
+   "chap": 25,
+   "titre": "J'écris un dialogue et une description",
+   "pose": "dictee",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Guillemets, tirets, verbes de parole : grâce au dialogue, mes personnages prennent vie !",
+   "apprendre": "Enrichir un récit avec un court dialogue et une description, en respectant les codes de l'écrit.",
+   "explication": "Pour faire parler des personnages, on écrit un <b>dialogue</b>. On ouvre les <b>guillemets</b> « », puis on met un <b>tiret</b> chaque fois qu'un autre personnage prend la parole. On varie les <b>verbes de parole</b> : dit, demande, répond, s'écrie, murmure. Exemple : « Tu viens ? demande Sam. — J'arrive ! répond Inès. » Pour <b>décrire</b>, on aide le lecteur à voir : on choisit des <b>adjectifs</b> précis, des <b>couleurs</b>, des <b>sons</b>, des <b>odeurs</b>, et on décrit dans un ordre (de haut en bas, de loin à près). On prépare au brouillon, puis on relit en vérifiant les accords et la ponctuation.",
+   "savais": "Les guillemets français « » ne sont pas les mêmes partout : en anglais, on écrit plutôt “ ” pour faire parler les personnages.",
+   "etapes": [
+    "Au brouillon, choisis deux personnages et un lieu, et note trois mots pour décrire ce lieu.",
+    "Écris une scène d'une dizaine de lignes : la description du lieu, puis un dialogue de quatre répliques.",
+    "Relis ton texte à un adulte, vérifie les tirets et les guillemets, puis illustre-le."
+   ],
+   "magique": "Propose une courte scène de dialogue entre deux enfants qui découvrent un grenier, pour un enfant de 10 ans, avec des verbes de parole variés.",
+   "type": "dessin",
+   "conseil": "Lisez le dialogue à deux voix avec l'enfant : on entend tout de suite si les tirets sont au bon endroit.",
+   "num": 126,
+   "image": "assets/images/francais/cours-126.webp",
+   "voix": "Pour un dialogue, j'ouvre les guillemets et je mets un tiret quand un autre personnage parle. Pour décrire, je choisis des mots précis."
   }
  ],
  "regles": [
@@ -4182,6 +5081,30 @@
   {
    "mot": "Comptine",
    "definition": "Une petite chanson ou un petit poème que l'on récite ou que l'on chante, souvent pour jouer."
+  },
+  {
+   "mot": "Phonème",
+   "definition": "Un son de la langue, comme « ou » ou « ch ». On l'entend quand on parle."
+  },
+  {
+   "mot": "Graphème",
+   "definition": "Une lettre ou un groupe de lettres qui écrit un son : « ou » dans loup, « ch » dans chat."
+  },
+  {
+   "mot": "Syllabe",
+   "definition": "Un morceau de mot que l'on prononce d'un seul coup de voix : mo-to a deux syllabes."
+  },
+  {
+   "mot": "Déterminant",
+   "definition": "Le petit mot placé devant le nom : le, la, un, une, des, mon, cette…"
+  },
+  {
+   "mot": "Synonyme",
+   "definition": "Un mot qui a presque le même sens qu'un autre : content et joyeux."
+  },
+  {
+   "mot": "Antonyme",
+   "definition": "Un mot de sens contraire : lourd et léger, visible et invisible."
   }
  ]
 }

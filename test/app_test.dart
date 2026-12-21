@@ -41,9 +41,9 @@ void main() {
   }
 
   group('contenu', () {
-    test('99 activités, 20 chapitres, 3 étapes chacune', () {
-      expect(contenu.activites, hasLength(99));
-      expect(contenu.chapitres, hasLength(20));
+    test('126 activités, 25 chapitres, 3 étapes chacune', () {
+      expect(contenu.activites, hasLength(126));
+      expect(contenu.chapitres, hasLength(25));
       for (final a in contenu.activites) {
         expect(a.etapes, hasLength(3), reason: a.titre);
         if (a.quiz) expect(a.reponses, hasLength(a.items.length), reason: a.titre);
@@ -63,7 +63,7 @@ void main() {
 
     test('les activités d\'anglais ont leurs mots, et chaque mot a son enregistrement', () {
       final index = (jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map<String, dynamic>).cast<String, String>();
-      final anglais = contenu.activites.where((a) => a.chap >= 16).toList();
+      final anglais = contenu.activites.where((a) => a.chap >= 16 && a.chap <= 20).toList();
       expect(anglais, hasLength(22));
       for (final a in anglais) {
         expect(a.anglais.length, inInclusiveRange(4, 8), reason: 'activité ${a.num}');
