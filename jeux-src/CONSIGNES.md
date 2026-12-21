@@ -8,7 +8,8 @@ scènes three.js embarquées dans l'application Flutter (WebView, aucun accès �
   `creer` prépare la scène ; la fonction renvoyée est appelée à chaque image (`dt` en secondes de jeu).
 - `jeux/<id>.test.js` : `module.exports = async (page) => { … }` — les gestes Playwright d'une partie complète
   (le jeu tourne en accéléré ×4 pendant le test). Le test attend ensuite le message « fin ».
-- Rien d'autre : ne modifie ni `moteur.js`, ni `jeux/index.js`, ni `index.html`, ni les autres jeux, ni le code Flutter.
+- Rien d'autre : ne modifie ni `moteur.js`, ni `commun.js`, ni `scene-renardeau.js` (la scène plein écran de Renardeau,
+  pilotée par l'application), ni `jeux/index.js`, ni `index.html`, ni les autres jeux, ni le code Flutter.
   Ne lance ni `npm run build`, ni `flutter`, ni `git`.
 
 ## Le moteur (`moteur.js`, à lire en entier : tout est commenté dans l'objet `api`)

@@ -37,6 +37,9 @@ class Voix extends ChangeNotifier {
     await AudioPlayer.global.setAudioContext(AudioContextConfig(focus: AudioContextConfigFocus.mixWithOthers).build());
   }
 
+  /// Durée estimée d'une lecture, en secondes (environ 14 caractères par seconde).
+  static double estimation(String texte) => (texte.length / 14).clamp(2, 600).toDouble();
+
   /// Le texte d'un clip enregistré (pour l'afficher), ou null s'il n'existe pas.
   String? phrase(String clip) => _phraseDe[clip];
 
@@ -67,7 +70,16 @@ class Voix extends ChangeNotifier {
     }
   }
 
+  /// Vrai pendant une pause (la phrase en cours n'est pas terminée).
+  bool enPause = false;
+
+  /// Vrai si la phrase en cours est un enregistrement (et non la voix du téléphone).
+  bool _parClip = false;
+  String _langueEnCours = francais;
+  String? _clipEnCours;
+
   void _fin() {
+    if (enPause) return; // la voix du téléphone signale une fin quand on la met en pause
     enCours = null;
     notifyListeners();
   }
@@ -84,15 +96,20 @@ class Voix extends ChangeNotifier {
         return;
       }
       await _taire();
+      enPause = false;
       enCours = texte;
+      _clipEnCours = clip;
+      _langueEnCours = langue;
       notifyListeners();
       final nom = clip != null && _phraseDe.containsKey(clip) ? clip : _clipDe[_propre(texte)];
-      if (nom != null && _lecteur != null) {
+      _parClip = nom != null && _lecteur != null;
+      if (_parClip) {
         try {
           await _lecteur!.play(AssetSource('voix/$nom.mp3'));
           return;
         } catch (_) {
           // enregistrement illisible : la voix du téléphone prend le relais
+          _parClip = false;
         }
       }
       await _parler(langue == francais ? _propre(texte) : texte.trim(), langue);
@@ -136,8 +153,47 @@ class Voix extends ChangeNotifier {
   }
 
   Future<void> arreter() async {
+    enPause = false;
     await _taire();
     _fin();
+  }
+
+  /// Durée de l'enregistrement en cours, si elle est connue (null pour la voix du téléphone).
+  Future<Duration?> duree() async {
+    if (!_parClip || enCours == null) return null;
+    try {
+      return await _lecteur?.getDuration();
+    } catch (_) {
+      return null;
+    }
+  }
+
+  /// Met la phrase en cours en pause (un enregistrement reprend où il s'était arrêté).
+  Future<void> pause() async {
+    if (enCours == null || enPause) return;
+    enPause = true;
+    notifyListeners();
+    try {
+      _parClip ? await _lecteur?.pause() : await _tts?.stop();
+    } catch (_) {}
+  }
+
+  /// Reprend après [pause] ; la voix du téléphone relit la phrase depuis le début.
+  Future<void> reprendre() async {
+    final texte = enCours;
+    if (!enPause || texte == null) return;
+    enPause = false;
+    notifyListeners();
+    try {
+      if (_parClip) {
+        await _lecteur?.resume();
+      } else {
+        enCours = null;
+        await dire(texte, clip: _clipEnCours, langue: _langueEnCours);
+      }
+    } catch (_) {
+      _fin();
+    }
   }
 }
 
