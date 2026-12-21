@@ -71,6 +71,8 @@ export default {
     renard.groupe.position.set(1.75, 0, 1.6);
     renard.groupe.scale.setScalar(1.3);
     api.jouer('Wave_One_Hand');
+    // la vache de la campagne accompagne Renardeau et réagit aux réponses
+    const ami = await api.animal('vache', { taille: 1.0, position: [0.35, 0, 2.3], tourne: 0.25 });
 
     // dimensions d'une carte postale : image carrée (comme les illustrations), large bord bas pour écrire le nom
     const LI = 2.7, HI = 2.7, BORD = 0.13, BAS = 0.5, EP = 0.16;
@@ -210,6 +212,7 @@ export default {
         if (k === bon) { c.cadre.material.color.set('#2E8B57'); api.tween(c.g.scale, { x: 1.05, y: 1.05, z: 1.05 }, 0.35, 'rebond'); }
         else api.tween(c.g.scale, { x: 0.86, y: 0.86, z: 0.86 }, 0.3, 'entreeSortie');
       });
+      ami?.reagir(i === bon);
       if (i === bon) {
         hud.score(++juste);
         api.etinceler(new THREE.Vector3(cartes[bon].x, cartes[bon].y, 0.6));

@@ -105,6 +105,7 @@ void main() {
       expect(ServeurJeux.fichier('/'), 'assets/jeux/index.html');
       expect(ServeurJeux.fichier('/3d/renardeau.glb'), 'assets/3d/renardeau.glb');
       expect(ServeurJeux.fichier('/3d/objets/etoile.glb'), 'assets/3d/objets/etoile.glb');
+      expect(ServeurJeux.fichier('/3d/animaux/vache.glb'), 'assets/3d/animaux/vache.glb');
       expect(ServeurJeux.fichier('/3d/../data/ia-enfants.json'), isNull);
       expect(ServeurJeux.fichier('/autre.html'), isNull);
     });

@@ -1,8 +1,10 @@
 // Moteur commun des jeux 3D de Renardeau (three.js, embarqué dans l'application : aucun accès à Internet).
-// Modèles : uniquement les fichiers officiels du projet (renardeau.glb et ses animations, objets fournis).
+// Modèles : uniquement les fichiers officiels du projet (renardeau.glb et ses animations, objets fournis,
+// animaux du propriétaire dans animaux.js).
 // Chaque jeu est un module de jeux/<id>.js : `export default { id, async creer(api) { …; return (dt) => {…}; } }`.
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { creerAnimaux } from './animaux.js';
 
 const $ = (s) => document.querySelector(s);
 const params = new URLSearchParams(location.search);
@@ -76,6 +78,10 @@ async function chargerObjets(noms, taille = 0.8) {
 }
 /** Copie d'un objet chargé (géométrie et textures partagées). Posé sur y = 0, centré. */
 const copie = (nom) => { const o = modeles[nom].clone(true); o.userData.nom = nom; return o; };
+
+// ---------- animaux compagnons (souris, poule, poussin, mouton, cochon, canard, tortue, loup, lion, vache)
+const touchables = new Map();
+const animaux = creerAnimaux({ THREE, scene, charger, normaliser, touchable: (o, f) => touchables.set(o, f) });
 
 // ---------- Renardeau et ses animations d'origine
 const renard = { groupe: null, mixer: null, actions: {}, courante: null };
@@ -210,7 +216,6 @@ function boutons(liste) {
 addEventListener('keydown', (e) => touches[e.key]?.());
 
 // toucher un objet 3D (lancer de rayon) et glisser le doigt
-const touchables = new Map();
 let surGlisser = null;
 const rayon = new THREE.Raycaster();
 let depart = null;
@@ -302,6 +307,11 @@ export const api = {
   chargerObjets, copie,
   /** Renardeau : api.renard.groupe (THREE.Group, 1,7 m, regarde vers +z = la caméra). */
   renard, jouer,
+  /**
+   * Animal compagnon : `const ami = await api.animal('vache', { taille: 0.9, position: [x, 0, z], tourne: 0 })`.
+   * Il joue Repos ; `ami?.reagir(juste)` joue Bravo ou Oups une fois. `null` si le modèle ne charge pas.
+   */
+  animal: animaux.animal,
   boutons,
   /** touchable(objet3D, (objet) => …) : l'enfant peut toucher cet objet ; intouchable(objet) l'enlève. */
   touchable: (o, f) => touchables.set(o, f),
@@ -363,6 +373,7 @@ export async function lancer(jeux) {
       if (etat.enPause) return;
       etat.temps += dt;
       renard.mixer.update(dt);
+      animaux.maj(dt);
       majAnimations(dt);
       if (!etat.fini && maj) maj(dt);
       majEtincelles(dt);

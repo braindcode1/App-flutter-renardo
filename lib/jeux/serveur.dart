@@ -21,7 +21,7 @@ class ServeurJeux {
     if (chemin == '/' || chemin == '/index.html') return 'assets/jeux/index.html';
     if (chemin == '/jeu.bundle.js') return 'assets/jeux/jeu.bundle.js';
     if (chemin == '/polices/Baloo2-ExtraBold.ttf') return 'assets/fonts/Baloo2-800.ttf';
-    if (RegExp(r'^/3d/(objets/)?[a-z0-9-]+\.glb$').hasMatch(chemin)) return 'assets$chemin';
+    if (RegExp(r'^/3d/(objets/|animaux/)?[a-z0-9-]+\.glb$').hasMatch(chemin)) return 'assets$chemin';
     if (RegExp(r'^/images/[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
     return null;
   }

@@ -10,6 +10,8 @@ export default {
     api.cadrer({ debout: [[0, 4.4, 10.5], [0, 1.2, 0]], couche: [[0, 3.2, 8], [0, 1.5, 0]] });
     renard.groupe.position.set(0, 0, -2.2);
     api.jouer('Idle_11');
+    // le poussin, compagnon de Renardeau : il réagit aux réponses (on peut aussi le toucher)
+    const ami = await api.animal('poussin', { taille: 0.85, position: [-1.15, 0, -2.0], tourne: 0.3, toucher: true });
     // deux grands paniers dessinés en code, aux couleurs de la charte
     for (const [x, couleur] of [[-1.5, '#2E8B57'], [1.5, '#2864B7']]) {
       const p = new THREE.Mesh(new THREE.CylinderGeometry(0.95, 0.7, 0.8, 20, 1, true), new THREE.MeshLambertMaterial({ color: couleur, side: THREE.DoubleSide }));
@@ -40,6 +42,7 @@ export default {
       fait++;
       if (ok) { hud.score(++juste); api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' }); hud.bandeau('Bien vu !', '#2E8B57', 800); }
       else { api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' }); hud.bandeau(courant.animal ? "C'était un animal" : "C'était un objet", '#C0392B', 1200); }
+      ami?.reagir(ok);
       hud.jauge(`La machine apprend : ${fait} / ${TOTAL} exemples`, fait / TOTAL);
       vol = { o: courant.o, de: courant.o.position.clone(), vers: new THREE.Vector3(courant.animal ? -1.5 : 1.5, 0.5, 2), t: 0, ok };
       courant = null;
