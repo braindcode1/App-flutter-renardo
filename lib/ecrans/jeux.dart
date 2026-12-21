@@ -204,7 +204,9 @@ class _EcranJeuState extends State<EcranJeu> {
 
   Future<void> _lancer() async {
     try {
-      final s = await ServeurJeux.demarrer({'questions': questionsPortes(widget.contenu)});
+      // les activités terminées : certains jeux ont un niveau en plus ouvert par une autre activité (oppidum : 77)
+      final faites = [for (final a in widget.contenu.activites) if (widget.progres.faite(a.num)) a.num];
+      final s = await ServeurJeux.demarrer({'questions': questionsPortes(widget.contenu), 'activites': faites});
       final c = WebViewController()
         ..setJavaScriptMode(JavaScriptMode.unrestricted)
         ..setBackgroundColor(const Color(0xFFBFE6FF))
