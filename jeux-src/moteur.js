@@ -1,10 +1,10 @@
 // Moteur commun des jeux 3D de Renardeau (three.js, embarqué dans l'application : aucun accès à Internet).
 // Modèles : uniquement les fichiers officiels du projet (renardeau.glb et ses animations, objets fournis,
-// animaux du propriétaire dans animaux.js).
+// animaux et objets animés du propriétaire dans animaux.js).
 // Chaque jeu est un module de jeux/<id>.js : `export default { id, async creer(api) { …; return (dt) => {…}; } }`.
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
-import { creerAnimaux } from './animaux.js';
+import { creerCompagnons } from './animaux.js';
 
 const $ = (s) => document.querySelector(s);
 const params = new URLSearchParams(location.search);
@@ -79,9 +79,9 @@ async function chargerObjets(noms, taille = 0.8) {
 /** Copie d'un objet chargé (géométrie et textures partagées). Posé sur y = 0, centré. */
 const copie = (nom) => { const o = modeles[nom].clone(true); o.userData.nom = nom; return o; };
 
-// ---------- animaux compagnons (souris, poule, poussin, mouton, cochon, canard, tortue, loup, lion, vache)
+// ---------- compagnons : animaux (souris, poule, poussin…) et objets animés (fraise, train, nuage…)
 const touchables = new Map();
-const animaux = creerAnimaux({ THREE, scene, charger, normaliser, touchable: (o, f) => touchables.set(o, f) });
+const animaux = creerCompagnons({ THREE, scene, charger, normaliser, touchable: (o, f) => touchables.set(o, f) });
 
 // ---------- Renardeau et ses animations d'origine
 const renard = { groupe: null, mixer: null, actions: {}, courante: null };
@@ -312,6 +312,11 @@ export const api = {
    * Il joue Repos ; `ami?.reagir(juste)` joue Bravo ou Oups une fois. `null` si le modèle ne charge pas.
    */
   animal: animaux.animal,
+  /**
+   * Objet animé compagnon : `const ami = await api.objet('fraise', { taille: 0.7, position: [x, 0, z] })`.
+   * Même comportement que api.animal (Repos, reagir, jouer, toucher) ; `null` si le modèle ne charge pas.
+   */
+  objet: animaux.objet,
   boutons,
   /** touchable(objet3D, (objet) => …) : l'enfant peut toucher cet objet ; intouchable(objet) l'enlève. */
   touchable: (o, f) => touchables.set(o, f),
