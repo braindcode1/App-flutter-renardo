@@ -5,7 +5,7 @@
  "couleur": "#0891B2",
  "musique": "assets/musique/langues.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -36,14 +36,14 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "prefer",
+     "au": "prefer@2",
      "geste": "Coeur"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "prefer",
+     "au": "prefer@2",
      "texte": "I prefer…",
      "x": 0.06,
      "y": 0.08,
@@ -51,7 +51,7 @@
     },
     {
      "type": "badge",
-     "au": "préfère",
+     "au": "préfère@2",
      "texte": "je préfère…",
      "x": 0.4,
      "y": 0.78,

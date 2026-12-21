@@ -5,7 +5,7 @@
  "couleur": "#0891B2",
  "musique": "assets/musique/langues.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -63,7 +63,7 @@
   {
    "clip": "scene-3",
    "chapitre": "La question",
-   "texte": "[curious] L'ours demande : Brown bear, brown bear, what do you see? Ça veut dire : ours brun, ours brun, que vois-tu ?",
+   "texte": "[curious] On demande à l'ours : Brown bear, brown bear, what do you see? Ça veut dire : ours brun, ours brun, que vois-tu ?",
    "image": "lecon-84-ours-livre",
    "presenter": "PresenterADroite",
    "gestes": [
