@@ -11,7 +11,7 @@ import 'voix.dart';
 class ControleurRenardeau extends ControleurScene {
   ControleurRenardeau() : super('renardeau');
 
-  /// Joue une animation d'origine du modèle ; [boucle] null : la scène choisit (repos et parole en boucle).
+  /// Joue une animation d'origine du modèle ou un geste ajouté ; [boucle] null : la scène choisit (repos et parole en boucle).
   void jouer(String animation, {bool? boucle}) => envoyer('jouer', [animation, {'boucle': ?boucle}]);
 
   /// Renardeau parle pendant [secondes] (gestes de parole au hasard), puis revient au repos. Ses lèvres suivent la
@@ -64,6 +64,9 @@ class ControleurRenardeau extends ControleurScene {
     parler(duree - depuis, bouche: Voix.instance.bouche, depuis: depuis);
     return duree;
   }
+
+  /// Le geste par lequel il montre ce dont il parle, un geste de parole sur deux ; null : aucun.
+  void presenter(String? geste) => envoyer('presenter', [geste]);
 
   /// Bravo (réponse juste) ou encouragement, joué une seule fois.
   void reagir(bool juste) => envoyer('reagir', [juste]);

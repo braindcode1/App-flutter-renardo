@@ -1,15 +1,15 @@
 // Scène « Renardeau » : le modèle 3D officiel (assets/3d/renardeau.glb, jamais modifié) en grand, piloté par
 // l'application Flutter. Ce n'est pas un jeu : une seule page, chargée une fois, qui enchaîne les animations
-// d'origine en fondu sans jamais recharger le modèle.
+// d'origine et les gestes ajoutés (gestes.js) en fondu sans jamais recharger le modèle.
 //
 // Commandes (Flutter → page, par runJavaScript) : window.renardeau.jouer(nom, { boucle }), .parler(secondes, { bouche, debut }),
-// .reagir(juste), .regarder(x, y), .toucher(), .fond({ couleur, image }).
+// .presenter(geste), .reagir(juste), .regarder(x, y), .toucher(), .fond({ couleur, image }).
 // Messages (page → Flutter, canal « Renardeau ») : pret, animation { nom }, erreur { message }.
 // Paramètres d'adresse : ?cadre=plein (écran entier, place pour les boutons) | boite (encadré) ; &entree (il arrive
 // en marchant puis fait coucou).
 import * as THREE from 'three';
 import { animerBouche, poserBouche } from './bouche.js';
-import { envoyer, charger, normaliser, creerRendu, ombreDouce, creerAnimateur, piloteRenardeau, boucleImages, REPOS } from './commun.js';
+import { envoyer, charger, normaliser, creerRendu, ombreDouce, creerAnimateur, piloteRenardeau, boucleImages, BRAVOS, REPOS } from './commun.js';
 
 const HAUTEUR = 1.7;
 
@@ -39,7 +39,7 @@ const parlerQuandPret = differer(() => {
 });
 
 const commandes = {
-  /** Joue une animation d'origine ; `boucle` par défaut : vrai pour le repos, la marche, l'écoute et la parole. */
+  /** Joue une animation d'origine ou un geste ajouté ; `boucle` par défaut : vrai pour le repos, la marche, l'écoute et la parole. */
   jouer: differer((nom, options) => pilote.jouer(nom, options)),
   /** Parle pendant `secondes` (les trois gestes de parole au hasard), puis revient au repos. Un geste en cours finit d'abord.
    *  `bouche` : la piste labiale de l'enregistrement (tool/bouches.py), commencé à l'instant `debut` (Date.now()). */
@@ -48,7 +48,9 @@ const commandes = {
     parole = { bouche, depart, fin: Date.now() + secondes * 1000 };
     parlerQuandPret();
   },
-  /** Réaction à une réponse : bravo (Victory_Cheer) ou encouragement (Motivational_Cheer), une seule fois. */
+  /** Le geste pour montrer ce dont il parle (un écran, une image à côté de lui) ; null : aucun. */
+  presenter: differer((geste) => pilote.presenter(geste)),
+  /** Réaction à une réponse : bravo ou encouragement, une seule fois. */
   reagir: differer((juste) => pilote.reagir(juste)),
   /** Il suit le doigt : (x, y) de -1 à 1 depuis le centre de la scène, droite et haut positifs. */
   regarder(x, y) { if (pilote && entreeFinie) pilote.regarder(x, y); },
@@ -74,7 +76,7 @@ function cadrer() {
   camera.updateProjectionMatrix();
   // part de la hauteur occupée par Renardeau ; en plein écran on garde de la place pour la barre du haut et les boutons
   const part = plein ? (w < h ? 0.6 : 0.72) : 0.9;
-  const largeur = 1.0; // bras écartés et queue : assez large pour les gestes
+  const largeur = 1.08; // bras écartés et queue : assez large pour les gestes
   const tanV = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
   const dist = Math.max(HAUTEUR / part / 2 / tanV, largeur / 0.86 / 2 / (tanV * camera.aspect));
   const visible = 2 * dist * tanV;
@@ -182,7 +184,7 @@ function image(dt) {
   pilote.maj(dt);
   if (pilote.courante !== derniere) {
     derniere = pilote.courante;
-    if (derniere === 'Victory_Cheer') lancerConfettis();
+    if (BRAVOS.has(derniere)) lancerConfettis();
   }
   majAnimations(dt);
   majConfettis(dt);
@@ -198,7 +200,7 @@ async function demarrer() {
     scene.add(groupe);
     preparerConfettis();
     const regler = await poserBouche(gltf.scene);
-    pilote = piloteRenardeau(gltf);
+    pilote = piloteRenardeau(gltf, { vivant: true });
     if (regler) pilote.levres = animerBouche(regler);
     boucleImages(renderer, image);
     if (entreeFinie) {

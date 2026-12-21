@@ -8,7 +8,7 @@ import 'voix.dart';
 /// [animation] enchaîne la nouvelle animation en fondu, sans recharger le modèle. Tant que la 3D charge, ou si elle
 /// n'est pas disponible, l'image officielle 2D ([pose2d]) prend sa place.
 class Renardeau3D extends StatefulWidget {
-  const Renardeau3D({super.key, this.animation = Animations3D.repos, this.hauteur = 260, this.pose2d = 'eleve-marche', this.controleur, this.suitVoix = false});
+  const Renardeau3D({super.key, this.animation = Animations3D.repos, this.hauteur = 260, this.pose2d = 'eleve-marche', this.controleur, this.suitVoix = false, this.montre});
   final String animation, pose2d;
   final double hauteur;
 
@@ -18,6 +18,9 @@ class Renardeau3D extends StatefulWidget {
   /// Il dit lui-même tout ce que la voix de l'application lit sur l'écran : gestes de parole, et lèvres calées sur
   /// l'enregistrement.
   final bool suitVoix;
+
+  /// Le geste par lequel il montre ce dont il parle (l'image à côté de lui…), entre deux gestes de parole.
+  final String? montre;
 
   /// Coupé dans les tests (pas de WebView).
   static bool get actif => SceneRenardeau.actif;
@@ -34,6 +37,7 @@ class _Renardeau3DState extends State<Renardeau3D> with AutomaticKeepAliveClient
   void initState() {
     super.initState();
     controleur.jouer(widget.animation);
+    if (widget.montre != null) controleur.presenter(widget.montre);
     if (widget.suitVoix) {
       Voix.instance.addListener(controleur.suivre);
       controleur.suivre();
@@ -54,6 +58,7 @@ class _Renardeau3DState extends State<Renardeau3D> with AutomaticKeepAliveClient
   void didUpdateWidget(Renardeau3D ancien) {
     super.didUpdateWidget(ancien);
     if (ancien.animation != widget.animation) controleur.jouer(widget.animation);
+    if (ancien.montre != widget.montre) controleur.presenter(widget.montre);
   }
 
   @override
@@ -66,7 +71,8 @@ class _Renardeau3DState extends State<Renardeau3D> with AutomaticKeepAliveClient
   }
 }
 
-/// Noms des animations contenues dans le modèle officiel.
+/// Noms des animations contenues dans le modèle officiel, puis des gestes ajoutés (jeux-src/gestes.js) ; gauche et
+/// droite sont celles de Renardeau : sa gauche est à droite pour l'enfant.
 abstract final class Animations3D {
   static const repos = 'Idle_11';
   static const coucou = 'Wave_One_Hand';
@@ -80,4 +86,45 @@ abstract final class Animations3D {
   static const danse = 'Bubble_Dance';
   static const saute = 'Hop_with_Arms_Raised';
   static const doute = 'Confused_Scratch';
+
+  static const leverLesBras = 'LeverLesBras';
+  static const leverLaMain = 'LeverLaMain';
+  static const applaudir = 'Applaudir';
+  static const grimace = 'Grimace';
+  static const grimaceJoues = 'GrimaceJoues';
+  static const jouesGonflees = 'JouesGonflees';
+  static const presenterAGauche = 'PresenterAGauche';
+  static const presenterADroite = 'PresenterADroite';
+  static const presenterEcran = 'PresenterEcran';
+  static const montrerEnHaut = 'MontrerEnHaut';
+  static const montrerEnBas = 'MontrerEnBas';
+  static const pouceLeve = 'PouceLeve';
+  static const deuxPouces = 'DeuxPouces';
+  static const compter = 'Compter';
+  static const idee = 'Idee';
+  static const surpris = 'Surpris';
+  static const rire = 'Rire';
+  static const chatouilles = 'Chatouilles';
+  static const coeur = 'Coeur';
+  static const bisou = 'Bisou';
+  static const chut = 'Chut';
+  static const reflechir = 'Reflechir';
+  static const triste = 'Triste';
+  static const fache = 'Fache';
+  static const fort = 'Fort';
+  static const hourra = 'Hourra';
+  static const reverence = 'Reverence';
+  static const bailler = 'Bailler';
+  static const dormir = 'Dormir';
+  static const lire = 'Lire';
+  static const topLa = 'TopLa';
+  static const timide = 'Timide';
+  static const tourner = 'Tourner';
+
+  /// Les gestes ajoutés, dans l'ordre de jeux-src/gestes.js.
+  static const gestes = [
+    leverLesBras, leverLaMain, applaudir, grimace, grimaceJoues, jouesGonflees, presenterAGauche, presenterADroite, presenterEcran, //
+    montrerEnHaut, montrerEnBas, pouceLeve, deuxPouces, compter, idee, surpris, rire, chatouilles, coeur, bisou, chut, reflechir, //
+    triste, fache, fort, hourra, reverence, bailler, dormir, lire, topLa, timide, tourner,
+  ];
 }

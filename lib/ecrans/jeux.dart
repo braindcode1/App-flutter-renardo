@@ -418,7 +418,7 @@ class _FicheJeuState extends State<FicheJeu> {
           const SizedBox(height: 10),
           // Renardeau en 3D présente le jeu : il dit la règle avec la voix enregistrée
           Row(children: [
-            SizedBox(width: 112, child: Renardeau3D(key: const Key('presentateur'), pose2d: jeu.pose, hauteur: 170, suitVoix: true)),
+            SizedBox(width: 112, child: Renardeau3D(key: const Key('presentateur'), pose2d: jeu.pose, hauteur: 170, suitVoix: true, montre: Animations3D.presenterAGauche)),
             const SizedBox(width: 6),
             Expanded(child: Bulle(ouvert ? jeu.regle : phrase, clip: ouvert ? clip : 'jeu-ferme', couleur: jeu.couleur, taille: 15.5)),
           ]),
@@ -559,7 +559,7 @@ class _EcranJeuState extends State<EcranJeu> {
                 child: SizedBox(
                   width: 310,
                   child: Column(mainAxisSize: MainAxisSize.min, children: [
-                    Renardeau3D(animation: etoiles == 3 ? Animations3D.bravo : Animations3D.courage, pose2d: etoiles == 3 ? 'eleve-trophee' : 'applaudit', hauteur: 170),
+                    Renardeau3D(animation: etoiles == 3 ? Animations3D.leverLesBras : Animations3D.applaudir, pose2d: etoiles == 3 ? 'eleve-trophee' : 'applaudit', hauteur: 170),
                     Text(etoiles == 3 ? 'Bravo, champion !' : 'Bien joué !', style: Theme.of(context).textTheme.headlineMedium),
                     Row(mainAxisSize: MainAxisSize.min, children: [
                       for (var i = 0; i < 3; i++) Entree(ordre: 3 + i * 3, echelle: 0, dy: 0, child: Icon(i < etoiles ? Icons.star_rounded : Icons.star_outline_rounded, color: Couleurs.or, size: 56)),

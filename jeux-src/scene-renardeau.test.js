@@ -23,18 +23,28 @@ module.exports = async (page) => {
   await page.waitForFunction(() => { const a = (window.__messages || []).filter((m) => m.includes('"animation"')); return a[a.length - 1].includes('Idle_11'); }, null, { timeout: 20000 });
   // réagir : bravo une fois, puis retour au repos
   await page.evaluate(() => window.renardeau.reagir(true));
-  await attendreAnim('Victory_Cheer');
+  await page.waitForFunction(() => (window.__messages || []).some((m) => /"nom":"(Victory_Cheer|Applaudir|LeverLesBras|Hourra)"/.test(m)), null, { timeout: 20000 });
   await page.waitForTimeout(700);
   await page.screenshot({ path: path.join(dossier, 'scene-bravo.png') });
   await page.evaluate(() => window.renardeau.reagir(false));
-  await attendreAnim('Motivational_Cheer');
+  await page.waitForFunction(() => (window.__messages || []).some((m) => /"nom":"(Motivational_Cheer|PouceLeve|Fort)"/.test(m)), null, { timeout: 20000 });
   const avant = await animations();
   // toucher au repos : il répond par un geste ; le regard suit le doigt ; aucune valeur invalide n'est gardée
   await page.evaluate(() => { window.renardeau.jouer('Idle_11'); window.__messages.length = 0; window.renardeau.regarder(1, 0.5); window.renardeau.regarder('x', null); window.renardeau.toucher(); });
-  await page.waitForFunction(() => (window.__messages || []).some((m) => /"nom":"(Wave_One_Hand|Hop_with_Arms_Raised|Agree_Gesture|Confused_Scratch)"/.test(m)), null, { timeout: 20000 });
+  await page.waitForFunction(() => (window.__messages || []).some((m) => m.includes('"animation"') && !m.includes('Idle_11')), null, { timeout: 20000 });
   // jouer en boucle, puis une animation inconnue (ignorée sans erreur)
   await page.evaluate(() => { window.renardeau.jouer('Bubble_Dance', { boucle: true }); window.renardeau.jouer('Inconnue'); });
   await attendreAnim('Bubble_Dance');
+  // les gestes ajoutés : il lève les bras, applaudit, fait la grimace et présente un écran
+  for (const g of ['LeverLesBras', 'Applaudir', 'Grimace', 'PresenterAGauche']) {
+    await page.evaluate((n) => window.renardeau.jouer(n), g);
+    await attendreAnim(g);
+    await page.waitForTimeout(1100);
+    await page.screenshot({ path: path.join(dossier, `scene-${g}.png`) });
+  }
+  // en parlant, il montre ce dont il parle
+  await page.evaluate(() => { window.__messages.length = 0; window.renardeau.jouer('Idle_11'); window.renardeau.presenter('PresenterEcran'); window.renardeau.parler(3); });
+  await attendreAnim('PresenterEcran');
   // paysage
   await page.setViewportSize({ width: 870, height: 412 });
   await page.evaluate(() => window.renardeau.jouer('Idle_11'));
@@ -43,7 +53,7 @@ module.exports = async (page) => {
   await page.setViewportSize({ width: 412, height: 870 });
   await page.evaluate(() => window.renardeau.fond({ couleur: null, image: null }));
   const vues = [...avant, ...await animations()];
-  for (const n of ['Walking', 'Wave_One_Hand', 'Victory_Cheer', 'Motivational_Cheer', 'Bubble_Dance', 'Idle_11']) {
+  for (const n of ['Walking', 'Wave_One_Hand', 'Idle_11']) {
     if (!vues.includes(n)) throw new Error(`animation jamais jouée : ${n}`);
   }
   if (requetesGlb.length) throw new Error(`le modèle a été rechargé : ${requetesGlb.join(', ')}`);

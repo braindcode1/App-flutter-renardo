@@ -4,7 +4,9 @@
 // Chaque jeu est un module de jeux/<id>.js : `export default { id, async creer(api) { …; return (dt) => {…}; } }`.
 import * as THREE from 'three';
 import { creerCompagnons } from './animaux.js';
-import { envoyer, charger, normaliser, vieRenardeau } from './commun.js';
+import { envoyer, charger, normaliser, vieRenardeau, varier } from './commun.js';
+import { animerBouche, poserBouche } from './bouche.js';
+import { creerGestes } from './gestes.js';
 
 const $ = (s) => document.querySelector(s);
 const params = new URLSearchParams(location.search);
@@ -60,20 +62,31 @@ const copie = (nom) => { const o = modeles[nom].clone(true); o.userData.nom = no
 const touchables = new Map();
 const animaux = creerCompagnons({ THREE, scene, charger, normaliser, touchable: (o, f) => touchables.set(o, f) });
 
-// ---------- Renardeau et ses animations d'origine
-const renard = { groupe: null, mixer: null, vie: null, actions: {}, courante: null };
+// ---------- Renardeau : ses animations d'origine et les gestes ajoutés (gestes.js)
+const renard = { groupe: null, mixer: null, vie: null, gestes: null, actions: {}, courante: null, demande: null };
 async function chargerRenardeau() {
   const g = await charger('/3d/renardeau.glb');
   renard.groupe = normaliser(g.scene, 1.7);
   renard.mixer = new THREE.AnimationMixer(g.scene);
   renard.vie = vieRenardeau(g.scene);
   for (const clip of g.animations) renard.actions[clip.name] = renard.mixer.clipAction(clip);
+  renard.gestes = creerGestes(g.scene, g.animations.find((c) => c.name === 'Idle_11'));
+  const regler = await poserBouche(g.scene);
+  if (regler) renard.vie.levres = animerBouche(regler);
   scene.add(renard.groupe);
 }
-/** Joue une animation d'origine. `boucle: false` la joue une fois, puis enchaîne sur `puis`. */
+/** Joue une animation d'origine ou un geste ajouté ; un bravo ou un encouragement est varié au hasard. `boucle: false` la joue une fois, puis enchaîne sur `puis`. */
 function jouer(nom, { boucle = true, puis = null } = {}) {
+  if (renard.demande === nom) return;
+  const demande = nom;
+  nom = varier(nom);
+  if (!Object.hasOwn(renard.actions, nom)) {
+    const clip = renard.gestes?.clip(nom);
+    if (clip) renard.actions[nom] = renard.mixer.clipAction(clip);
+  }
   const a = renard.actions[nom];
   if (!a || renard.courante === a) return;
+  renard.demande = demande;
   a.reset();
   a.setLoop(boucle ? THREE.LoopRepeat : THREE.LoopOnce, Infinity);
   a.clampWhenFinished = !boucle;
@@ -376,7 +389,7 @@ export async function lancer(jeux) {
       etat.temps += dt;
       renard.vie.avant();
       renard.mixer.update(dt);
-      renard.vie.apres(dt, renard.courante?.getClip().name);
+      renard.vie.apres(dt, renard.courante?.getClip().name, false, renard.courante?.time);
       animaux.maj(dt);
       majAnimations(dt);
       if (!etat.fini && maj) maj(dt);

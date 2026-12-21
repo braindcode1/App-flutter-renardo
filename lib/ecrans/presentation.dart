@@ -45,7 +45,7 @@ class EcranPresentation extends StatefulWidget {
   /// Les étapes de la visite, construites à partir du contenu réel (nombres de leçons et de jeux).
   static List<EtapePresentation> etapes(Contenu contenu, String surnom) {
     final bonjour = surnom.isEmpty ? 'Coucou' : 'Coucou $surnom';
-    const gestes = [Animations3D.parle, Animations3D.parleGauche, Animations3D.parleDroite, Animations3D.daccord];
+    const gestes = [Animations3D.presenterEcran, Animations3D.idee, Animations3D.montrerEnHaut, Animations3D.leverLaMain, Animations3D.daccord, Animations3D.compter];
     return [
       EtapePresentation(
         titre: 'Bienvenue dans ma forêt !',

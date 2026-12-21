@@ -1,10 +1,14 @@
-"""Fabrique la bouche mobile de Renardeau : python3 tool/bouche.py  → assets/3d/bouche.json
+"""Fabrique le visage mobile de Renardeau : python3 tool/bouche.py  → assets/3d/bouche.json
 
 Le modèle officiel (assets/3d/renardeau.glb) a la bouche sculptée fermée. Il n'est PAS modifié : ce script le lit et
 écrit à côté une pièce que la scène pose dessus (jeux-src/bouche.js) :
   - `visage` : les triangles du museau, affinés et ouverts le long du pli des lèvres (même texture, mêmes os) ;
   - `interieur` et `langue` : ce qu'on voit quand la bouche s'ouvre ;
-  - quatre formes (« morphs ») pour chacun : ouvert (a), rond (o, ou), etire (é, i), sourire.
+  - `front` : les sourcils et la peau autour ; `paupieres` : quatre volets posés devant les yeux, derrière les verres.
+Chaque pièce a ses formes (« morphs »), à doser de 0 à 1 :
+  - bouche : ouvert (a), rond (o, ou), etire (é, i), sourire, triste, moue (de travers), joues (gonflées) ;
+    la langue a aussi `langue` : tirée ;
+  - sourcils : hausse, fronce, peine ; paupières : hautG, hautD (cligner), basG, basD (yeux rieurs). G : sa gauche.
 Unités de travail : le modèle mesure 1,2 de haut, x à sa gauche, y vers l'arrière, z vers le haut. Demande numpy et Pillow.
 """
 import base64
@@ -18,7 +22,7 @@ import numpy as np
 from PIL import Image
 
 RACINE = Path(__file__).resolve().parent.parent
-FORMES = ['ouvert', 'rond', 'etire', 'sourire']
+FORMES = ['ouvert', 'rond', 'etire', 'sourire', 'triste', 'moue', 'joues']
 TYPES = {5120: 'i1', 5121: 'u1', 5122: '<i2', 5123: '<u2', 5125: '<u4', 5126: '<f4'}
 TAILLES = {'SCALAR': 1, 'VEC2': 2, 'VEC3': 3, 'VEC4': 4}
 E = .6                               # demi-hauteur du modèle
@@ -55,11 +59,110 @@ def doux(x, a, b):
     return t * t * (3 - 2 * t)
 
 
+def haut_du_visage(A, T, os_):
+    """Les sourcils (peints sur le front : on fait glisser la peau) et les paupières (des volets devant les yeux)."""
+    q = A['POSITION']
+    P = np.stack([q[:, 0], -q[:, 2], q[:, 1]], 1) * E + DECAL
+    c = P[T].mean(1)
+    n = np.cross(P[T[:, 1]] - P[T[:, 0]], P[T[:, 2]] - P[T[:, 0]])
+    n /= np.linalg.norm(n, axis=1)[:, None] + 1e-12
+    # le front, sans la mèche (plus en avant) ni les lunettes : ce qui suit une surface lisse, ajustée en deux passes
+    large = (abs(c[:, 0]) < .2) & (c[:, 2] > .955) & (c[:, 2] < 1.1) & (c[:, 1] < -.03) & (n[:, 1] < -.2)
+
+    def base(x, z):
+        x, z = x / .2, (z - 1.02) / .08
+        return np.stack([x ** i * z ** k for i in range(5) for k in range(4) if i + k < 5], -1)
+    zone = large & (c[:, 1] > -.23)
+    for seuil in (.03, .02):
+        lisse = np.linalg.lstsq(base(c[zone, 0], c[zone, 2]), c[zone, 1], rcond=None)[0]
+        zone = large & (abs(c[:, 1] - base(c[:, 0], c[:, 2]) @ lisse) < seuil)
+    # les bords en relief des sourcils viennent avec : tout ce qui est près de la peau, quelle que soit son orientation
+    zone = (abs(c[:, 0]) < .2) & (c[:, 2] > .955) & (c[:, 2] < 1.1) & (abs(c[:, 1] - base(c[:, 0], c[:, 2]) @ lisse) < .03)
+    pts, inv = np.unique(T[zone], return_inverse=True)
+    index = inv.reshape(-1, 3)
+    p = P[pts]
+    # rien ne bouge au bord de la pièce (les arêtes qui la relient au reste du modèle)
+    cle = np.unique(np.round(P, 5), axis=0, return_inverse=True)[1].ravel()
+
+    def bords(tris):
+        a = np.sort(cle[tris][:, [[0, 1], [1, 2], [2, 0]]].reshape(-1, 2), 1)
+        return a[:, 0] * len(P) + a[:, 1]
+    couture = np.intersect1d(bords(T[zone]), bords(T[~zone]))
+    fixe = np.isin(cle[pts], np.concatenate([couture // len(P), couture % len(P)]))
+    print(len(pts), 'points de front,', int(fixe.sum()), 'au bord')
+    loin = np.sqrt(((p[:, None] - p[fixe][None]) ** 2).sum(2).min(1))
+    tenue = doux(loin, 0, .02)
+    # la courbe de chaque sourcil, du nez vers la tempe
+    k = np.linspace(0, 1, 12)
+    courbe = np.stack([.083 + .07 * k, 1.018 + .012 * np.sin(k * 2.2) - .05 * k ** 2], 1)
+    d2 = np.sqrt(((np.stack([abs(p[:, 0]), p[:, 2]], 1)[:, None] - courbe[None]) ** 2).sum(2))
+    w = (1 - doux(d2.min(1), .016, .055)) * tenue
+    s = np.clip((abs(p[:, 0]) - .083) / .07, 0, 1)      # 0 côté nez, 1 côté tempe
+    dz = np.stack([.026 + 0 * s, -.03 * (1 - s) + .012 * s, .026 * (1 - s) - .018 * s]) * w
+    dx = np.stack([0 * s, -.014 * (1 - s), -.006 * (1 - s)]) * np.sign(p[:, 0]) * w
+    dy = np.stack([(base(p[:, 0] + a, p[:, 2] + b) - base(p[:, 0], p[:, 2])) @ lisse for a, b in zip(dx, dz)])  # on glisse sur la peau
+    formes = np.stack([dx, dy, dz], -1)
+    front = {'triangles': np.flatnonzero(zone).tolist(), 'points': pts, 'index': index, 'formes': formes}
+
+    # ——— les paupières : la surface des yeux, lue de face, puis des volets un peu devant
+    devant = (abs(c[:, 2] - .88) < .1) & (abs(c[:, 0]) < .19) & (c[:, 1] < -.13) & (c[:, 1] > -.236) & (n[:, 1] < -.2)
+    a, b, d = np.moveaxis(P[T[devant]], 1, 0)
+    aire = (b[:, 0] - a[:, 0]) * (d[:, 2] - a[:, 2]) - (d[:, 0] - a[:, 0]) * (b[:, 2] - a[:, 2])
+
+    def surface(x, z):
+        """La profondeur du point le plus en avant, vu de face en (x, z)."""
+        X, Z = np.ravel(x)[:, None], np.ravel(z)[:, None]
+        v = ((X - a[:, 0]) * (d[:, 2] - a[:, 2]) - (d[:, 0] - a[:, 0]) * (Z - a[:, 2])) / aire
+        w = ((b[:, 0] - a[:, 0]) * (Z - a[:, 2]) - (X - a[:, 0]) * (b[:, 2] - a[:, 2])) / aire
+        y = np.where((v >= -.01) & (w >= -.01) & (v + w <= 1.01), a[:, 1] + v * (b[:, 1] - a[:, 1]) + w * (d[:, 1] - a[:, 1]), 0)
+        voisin = ((X - c[devant][:, 0]) ** 2 + (Z - c[devant][:, 2]) ** 2).argmin(1)
+        return np.where(y.min(1) < 0, y.min(1), c[devant][voisin, 1]).reshape(np.shape(x))
+    pos, morphs, tri, coul, norm, poids = [], [], [], [], [], []
+    yeux = np.unique(T[devant])
+    peau, trait = np.array([.94, .155, .012]), np.array([.012, .006, .008])
+    m, rangs = 25, 12
+    for i, (x0, z0) in enumerate(((.1035, .8785), (-.1015, .879))):       # sa gauche, puis sa droite
+        for bas in (0, 1):
+            u = np.linspace(-1, 1, m)
+            x = x0 + .0585 * u
+            h = .0575 * np.sqrt(np.clip(1 - u ** 2, 0, 1))
+            depart, arrivee = (z0 - h, z0 + h) if bas else (z0 + h, z0 - h)
+            v = np.append(np.linspace(0, 1, rangs - 2), [1, 1])[:, None]     # deux derniers rangs : le trait de cils
+            X = np.tile(x, (rangs, 1))
+            Z1 = depart + v * (arrivee - depart)
+            Z0 = np.tile(depart, (rangs, 1))
+            bord = np.zeros((rangs, 1)); bord[-1] = 1
+            ep = .012 * np.sqrt(np.clip(1 - u ** 4, 0, 1)) * (1 if bas else -1)
+            Z1 = Z1 + bord * ep * (.4 if bas else 1)
+            Y1, Y0 = surface(X, Z1) - .006 - .004 * bord, surface(X, Z0) - .006
+            # le chemin entre ouvert et fermé reste devant l'œil bombé
+            manque = max(float((Y0 + a * (Y1 - Y0) - surface(X, Z0 + a * (Z1 - Z0)) + .006).max()) for a in np.linspace(.05, .95, 10))
+            Y0 = Y0 - max(manque, 0)
+            Y1 = Y1 - max(manque, 0) * .6
+            base = sum(len(q) for q in pos)
+            # les mêmes os que l'œil juste derrière
+            g = np.exp(-((X.ravel()[:, None] - P[yeux, 0]) ** 2 + (Z1.ravel()[:, None] - P[yeux, 2]) ** 2) / (2 * .012 ** 2)) + 1e-30
+            poids.append(g @ os_[yeux] / g.sum(1)[:, None])
+            pos.append(np.stack([X, Y0, Z0], -1).reshape(-1, 3))
+            morphs.append((i + 2 * bas, np.stack([X * 0, Y1 - Y0, Z1 - Z0], -1).reshape(-1, 3)))
+            coul.append(np.where((np.arange(rangs) >= rangs - 2)[:, None, None], trait, peau * (1 - .12 * v[..., None])).repeat(m, 1).reshape(-1, 3))
+            norm.append(np.stack([.35 * (X - x0) / .0585, X * 0 - 1, .35 * (Z1 - z0) / .0575], -1).reshape(-1, 3))
+            volet = [(base + r * m + k, base + (r + 1) * m + k, base + r * m + k + 1) for r in range(rangs - 1) for k in range(m - 1)] + [(base + r * m + k + 1, base + (r + 1) * m + k, base + (r + 1) * m + k + 1) for r in range(rangs - 1) for k in range(m - 1)]
+            tri += [t[::-1] for t in volet] if bas else volet
+    total = sum(len(q) for q in pos)
+    f, deb = np.zeros((4, total, 3)), 0
+    for g, d in morphs:
+        f[g, deb:deb + len(d)] = d
+        deb += len(d)
+    norm = np.concatenate(norm)
+    return front, {'position': np.concatenate(pos), 'poids': np.concatenate(poids), 'formes': f, 'index': tri, 'couleur': np.concatenate(coul), 'normal': norm / np.linalg.norm(norm, axis=1)[:, None]}
+
+
 def main():
     A, T, image = lire(RACINE / 'assets/3d/renardeau.glb')
     nb_sommets, nb_indices = len(A['POSITION']), T.size
     q = A['POSITION']
-    P = np.stack([q[:, 0], -q[:, 2], q[:, 1]], 1) * E + DECAL
+    P = tout = np.stack([q[:, 0], -q[:, 2], q[:, 1]], 1) * E + DECAL
 
     # ——— le pli des lèvres : le chemin d'arêtes le plus creux d'un coin à l'autre
     _, w = np.unique(np.round(P, 5), axis=0, return_inverse=True)
@@ -109,7 +212,7 @@ def main():
     W = np.zeros((nb_sommets, os))
     for k in range(4):
         np.add.at(W, (np.arange(nb_sommets), A['JOINTS_0'][:, k].astype(int)), A['WEIGHTS_0'][:, k])
-    att['W'] = W
+    att['W'] = os_officiels = W
     del att['JOINTS_0'], att['WEIGHTS_0'], att['POSITION']
     garde, inv = np.unique(tris, return_inverse=True)
     tris = inv.reshape(-1, 3)
@@ -213,7 +316,7 @@ def main():
         lx = np.maximum(abs(x - cx) - demi, 0)
         aut = (1 - doux(np.hypot(lx / .045, dz / np.where(bas, .05, .026)), 0, 1)) * avant
         coins = np.exp(-((abs(u) - 1) / .42) ** 2) * aut
-        D = np.zeros((4, len(p), 3))
+        D = np.zeros((len(FORMES), len(p), 3))
         D[0, :, 2] = np.where(bas, -.043, .005) * chute
         D[0, :, 1] = np.where(bas, .006, 0) * chute
         D[0, :, 0] = -(x - cx) * .10 * aut
@@ -225,6 +328,15 @@ def main():
         D[3, :, 0] = np.sign(x - cx) * .007 * coins
         D[3, :, 2] = .012 * coins
         D[3, :, 1] = .004 * coins
+        D[4, :, 2] = np.where(bas, .009, .010) * aut * np.clip(1 - u ** 2, 0, 1) - .026 * coins
+        D[4, :, 0] = -np.sign(x - cx) * .004 * coins
+        # la bouche part d'un côté, un coin monte
+        D[5, :, 0] = .028 * aut
+        D[5, :, 2] = (.013 * np.exp(-((u - 1) / .6) ** 2) - .012 * np.exp(-((u + 1) / .6) ** 2)) * aut
+        # deux boules de part et d'autre de la bouche pincée
+        boule = np.exp(-(((abs(x - cx) - .075) / .04) ** 2 + ((z - .755) / .034) ** 2)) * avant
+        D[6, :, 0] = np.sign(x - cx) * .024 * boule - (x - cx) * .25 * aut * (1 - boule)
+        D[6, :, 1] = -.038 * boule
         return D
     D = champs(P, sens < 0)
     # les points soudés d'un même côté bougent ensemble
@@ -232,7 +344,7 @@ def main():
     _, g = np.unique(cle, return_inverse=True)
     g = g.ravel()
     nb = np.bincount(g)
-    for f in range(4):
+    for f in range(len(FORMES)):
         for k in range(3):
             D[f, :, k] = (np.bincount(g, D[f, :, k]) / nb)[g]
     comptes = {}
@@ -288,6 +400,11 @@ def main():
     ld[0, :, 2] *= .86
     ld[1, :, 0] = -(lp[:, 0] - cx) * .45
     ld[2:, :, 0] = 0
+    # tirée : la pointe sort et retombe sur le menton
+    avant_ = np.clip(.5 - np.array(ln)[:, 1] / 2, 0, 1)
+    tiree = np.stack([-(lp[:, 0] - cx) * .15 * avant_, -.058 * avant_, np.where(avant_ < .55, .019 * doux(avant_, 0, .5), .019 - .062 * np.clip(avant_ - .55, 0, 1) / .45)], 1)
+    ld = np.concatenate([ld, tiree[None]])
+    front, paupieres = haut_du_visage(A, T, W)
 
     # ——— écriture
     def b64(x, t):
@@ -304,26 +421,35 @@ def main():
     def vec(d):
         return np.stack([d[..., 0], d[..., 2], -d[..., 1]], -1) / E
 
-    def peau(W):
-        o = np.argsort(-W, 1)[:, :4]
-        v = np.take_along_axis(W, o, 1)
+    def peau(poids):
+        o = np.argsort(-poids, 1)[:, :4]
+        v = np.take_along_axis(poids, o, 1)
         return {'os': b64(o, 'u1'), 'poids': b64(np.round(v / v.sum(1, keepdims=True) * 65535), '<u2')}
 
-    def piece(p, d, tri, W, **plus):
-        return {'position': q16(geo(p)), 'formes': [q16(vec(x)) for x in d], 'index': b64(np.array(tri), '<u2'), **peau(W), **plus}
+    def piece(p, d, tri, poids, noms=FORMES, **plus):
+        return {'position': q16(geo(p)), 'formes': {n: q16(vec(x)) for n, x in zip(noms, d)}, 'index': b64(np.array(tri), '<u2'), **peau(poids), **plus}
+
+    def peau_officielle(pts):  # la même texture, les mêmes reliefs que le modèle
+        no = A['NORMAL'][pts] / np.linalg.norm(A['NORMAL'][pts], axis=1)[:, None]
+        ta = A['TANGENT'][pts].copy()
+        ta[:, :3] /= np.linalg.norm(ta[:, :3], axis=1)[:, None]
+        ta[:, 3] = np.sign(ta[:, 3])
+        return {'normal': q16(no), 'tangent': q16(ta), 'uv': q16(A['TEXCOORD_0'][pts])}
 
     norm = att['NORMAL'] / np.linalg.norm(att['NORMAL'], axis=1)[:, None]
     tan = att['TANGENT'].copy()
     tan[:, :3] /= np.linalg.norm(tan[:, :3], axis=1)[:, None]
     tan[:, 3] = np.sign(tan[:, 3])
     tete = np.tile(att['W'][hautI[M // 2]], (len(lp), 1))
+    P_ = tout[front['points']]
     sortie = {
         'source': {'sommets': nb_sommets, 'indices': int(nb_indices)},
-        'noms': FORMES,
-        'retirer': np.flatnonzero(zone).tolist(),
+        'retirer': np.flatnonzero(zone).tolist() + front['triangles'],
         'visage': piece(P, D, tris, att['W'], normal=q16(norm), tangent=q16(tan), uv=q16(att['TEXCOORD_0'])),
         'interieur': piece(np.concatenate(ip), np.concatenate(idd, 1), it, np.concatenate(iw), couleur=q16(np.concatenate(ic))),
-        'langue': piece(lp, ld, lt, tete, normal=q16(vec(np.array(ln)) * E)),
+        'langue': piece(lp, ld, lt, tete, [*FORMES, 'langue'], normal=q16(vec(np.array(ln)) * E)),
+        'front': piece(P_, front['formes'], front['index'], os_officiels[front['points']], ['hausse', 'fronce', 'peine'], **peau_officielle(front['points'])),
+        'paupieres': piece(paupieres['position'], paupieres['formes'], paupieres['index'], paupieres['poids'], ['hautG', 'hautD', 'basG', 'basD'], normal=q16(vec(paupieres['normal']) * E), couleur=q16(paupieres['couleur'])),
     }
     f = RACINE / 'assets/3d/bouche.json'
     f.write_text(json.dumps(sortie, separators=(',', ':')))

@@ -123,8 +123,8 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
     if (s == _geste) return;
     _geste = s;
     // le récit : il suit la voix (suitVoix)
-    if (s == Scene.savais) renard.jouer(Animations3D.daccord, boucle: false);
-    if (s == Scene.fin) renard.jouer(Animations3D.bravo, boucle: false);
+    if (s == Scene.savais) renard.jouer(Animations3D.idee, boucle: false);
+    if (s == Scene.fin) renard.jouer(Animations3D.applaudir, boucle: false);
   }
 
   void _pause() {
@@ -380,7 +380,7 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
       bottom: bas,
       width: large,
       height: haut,
-      child: IgnorePointer(child: Renardeau3D(controleur: renard, animation: Animations3D.coucou, pose2d: a.pose, hauteur: haut, suitVoix: true)),
+      child: IgnorePointer(child: Renardeau3D(controleur: renard, animation: Animations3D.coucou, pose2d: a.pose, hauteur: haut, suitVoix: true, montre: Animations3D.presenterAGauche)),
     );
   }
 }

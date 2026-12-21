@@ -1,19 +1,18 @@
-"""Fait d'un morceau une boucle sans raccord : python3 tool/boucle.py entree.mp3 assets/musique/sortie.mp3
+"""Fait d'un morceau une boucle sans raccord : python3 tool/boucle.py < entree.mp3 > assets/musique/sortie.mp3
 
 Cherche deux instants éloignés où la musique est la même (spectre des 2 s qui entourent chaque instant), coupe entre
 les deux et raccorde en fondu de 60 ms. Volume égalisé à -18 LUFS. Demande numpy et ffmpeg.
 """
 import subprocess
 import sys
-from pathlib import Path
 
 import numpy as np
 
 SR, PAS = 44100, 441
 
 
-def lire(p):
-    b = subprocess.run(['ffmpeg', '-v', 'error', '-i', '-', '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], input=Path(p).read_bytes(), capture_output=True, check=True).stdout
+def lire(mp3):
+    b = subprocess.run(['ffmpeg', '-v', 'error', '-i', '-', '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], input=mp3, capture_output=True, check=True).stdout
     return np.frombuffer(b, '<f4').reshape(-1, 2).copy()
 
 
@@ -62,15 +61,15 @@ def boucle(x):
     return y, c, s / SR, z / SR
 
 
-def main(entree, sortie):
-    y, c, s, z = boucle(lire(entree))
+def main():
+    y, c, s, z = boucle(lire(sys.stdin.buffer.read()))
     brut = ['-f', 'f32le', '-ac', '2', '-ar', str(SR), '-i', '-']
     m = subprocess.run(['ffmpeg', '-hide_banner', *brut, '-af', 'ebur128', '-f', 'null', '-'], input=y.astype('<f4').tobytes(), capture_output=True).stderr.decode()
     lufs = float(m.rsplit('I:', 1)[1].split('LUFS')[0])
     mp3 = subprocess.run(['ffmpeg', '-v', 'error', *brut, '-af', f'volume={-18 - lufs:.2f}dB,alimiter=limit=0.9:level=false', '-map_metadata', '-1', '-c:a', 'libmp3lame', '-b:a', '112k', '-f', 'mp3', '-'], input=y.astype('<f4').tobytes(), capture_output=True, check=True).stdout
-    Path(sortie).write_bytes(mp3)
-    print(f'{sortie} : {len(y) / SR:.1f} s (de {s:.2f} à {z:.2f}), ressemblance {c:.2f}, {lufs:.1f} LUFS à l\'origine')
+    sys.stdout.buffer.write(mp3)
+    print(f'{len(y) / SR:.1f} s (de {s:.2f} à {z:.2f}), ressemblance {c:.2f}, {lufs:.1f} LUFS à l\'origine', file=sys.stderr)
 
 
 if __name__ == '__main__':
-    main(*sys.argv[1:3])
+    main()

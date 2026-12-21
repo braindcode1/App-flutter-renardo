@@ -112,7 +112,21 @@ void main() {
       final p = gltf['meshes'][0]['primitives'][0];
       final bouche = jsonDecode(File('assets/3d/bouche.json').readAsStringSync()) as Map<String, dynamic>;
       expect(bouche['source'], {'sommets': gltf['accessors'][p['attributes']['POSITION']]['count'], 'indices': gltf['accessors'][p['indices']]['count']});
-      expect(bouche['noms'], ['ouvert', 'rond', 'etire', 'sourire']);
+      List<String> formes(String piece) => [...(bouche[piece]['formes'] as Map).keys.cast<String>()];
+      expect(formes('visage'), ['ouvert', 'rond', 'etire', 'sourire', 'triste', 'moue', 'joues']);
+      expect(formes('langue'), contains('langue'));
+      expect(formes('front'), ['hausse', 'fronce', 'peine']);
+      expect(formes('paupieres'), ['hautG', 'hautD', 'basG', 'basD']);
+    });
+
+    test('chaque geste ajouté de Renardeau existe dans la scène, et inversement', () {
+      final source = File('jeux-src/gestes.js').readAsStringSync();
+      final table = source.substring(source.indexOf('export const GESTES'), source.indexOf('\n};\n'));
+      expect([for (final m in RegExp(r'^  (\w+): \{', multiLine: true).allMatches(table)) m[1]], Animations3D.gestes);
+      final scene = File('assets/jeux/scene-renardeau.bundle.js').readAsStringSync();
+      for (final g in Animations3D.gestes) {
+        expect(scene, contains(g));
+      }
     });
 
     test('étoiles du vrai ou faux', () {
