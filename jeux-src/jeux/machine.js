@@ -33,7 +33,7 @@ const nb = (t) => t.replace(/ ([:!?])/g, '\u00a0$1'); // pas de « : » ou « ! 
 export default {
   id: 'machine',
   async creer(api) {
-    const { THREE, scene, camera, renard, hud } = api;
+    const { THREE, scene, renard, hud } = api;
     api.foret(false);
     api.cadrer({ debout: [[0, 4.5, 11.5], [0, 4.2, 0]], couche: [[0, 4.4, 13], [0, 4.0, 0]] });
     renard.groupe.position.set(0, 0.42, 0.2);

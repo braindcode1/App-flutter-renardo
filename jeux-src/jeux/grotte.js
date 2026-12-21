@@ -155,7 +155,11 @@ export default {
       if (p) cible.set(Math.max(-2.6, Math.min(2.6, p.x)), Math.max(1.3, Math.min(7, p.y)), Z_LUEUR);
     };
     let doigt = null;
-    toile.addEventListener('pointerdown', (e) => { if (!actif()) return; doigt = e.pointerId; viser(e); });
+    toile.addEventListener('pointerdown', (e) => {
+      if (!actif()) return;
+      doigt = e.pointerId;
+      viser(e);
+    });
     addEventListener('pointermove', (e) => { if (doigt === e.pointerId && actif()) viser(e); });
     const lever = (e) => { if (doigt === e.pointerId) doigt = null; };
     addEventListener('pointerup', lever);

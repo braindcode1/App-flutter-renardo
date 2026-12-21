@@ -61,7 +61,10 @@ export default {
       let t = taille;
       const police = () => `800 ${t}px Baloo2, system-ui, sans-serif`;
       g.font = police();
-      while (ajuster && t > 20 && Math.max(...lignes.map((x) => g.measureText(x).width)) > l * 0.92) { t -= 4; g.font = police(); }
+      const largeur = () => Math.max(...lignes.map((x) => g.measureText(x).width));
+      if (ajuster) {
+        while (t > 20 && largeur() > l * 0.92) { t -= 4; g.font = police(); }
+      }
       const pas = Math.min(t * 1.05, h / lignes.length);
       lignes.forEach((x, i) => g.fillText(x, l / 2, h / 2 + (i - (lignes.length - 1) / 2) * pas + t * 0.06));
       const tex = new THREE.CanvasTexture(c);
@@ -242,7 +245,7 @@ export default {
         hud.question(nb(`Oui ! ${p.fait}`));
         dire(p.fait);
         api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
-        ranger(c, k);
+        ranger(c, k).catch(() => {});
         exposer();
         api.apres(3.6, rouvrir);
       } else {
@@ -273,7 +276,7 @@ export default {
         api.apres(0.3 + k * 0.35, () => api.etinceler(centreCase(k, 0.3), '#7754BC'));
       }
       await api.attendre(4.4);
-      if (manche + 1 < MANCHES.length) nouvelleManche();
+      if (manche + 1 < MANCHES.length) nouvelleManche().catch(() => {});
       else finir();
     };
 

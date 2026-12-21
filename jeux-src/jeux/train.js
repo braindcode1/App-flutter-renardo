@@ -393,7 +393,7 @@ export default {
       let repondu = false;
       api.boutons(Q.rep.map((t, i) => ({
         html: t, classe: `texte ${i ? 'violet' : 'bleu'}`, touche: String(i + 1),
-        action: () => { if (!repondu) { repondu = true; repondre(i === Q.bonne); } },
+        action: () => { if (!repondu) { repondu = true; repondre(i === Q.bonne).catch(() => {}); } },
       })));
       occupe = false;
     };
