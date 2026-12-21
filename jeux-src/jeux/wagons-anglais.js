@@ -72,6 +72,8 @@ export default {
     train.add(loco);
     scene.add(train);
     api.jouer('Wave_One_Hand');
+    // un petit train jouet, compagnon de Renardeau, attend au bout du quai (on peut le toucher)
+    const ami = await api.objet('train', { taille: 0.85, position: [0.05, 0.25, 4.1], tourne: 0, toucher: true });
 
     // ---------- les wagons : une caisse de couleur et, dessus, un grand panneau avec le morceau de phrase anglaise
     let wagons = [], phrase = null, pose = 0;
@@ -124,6 +126,7 @@ export default {
       async mal(i) {
         // le wagon s'avance, puis revient doucement sur la voie de garage
         const w = wagons[i];
+        ami?.reagir(false);
         await api.tween(w.g.position, { x: XT, z: PLACES[pose] }, 0.6, 'entreeSortie');
         await api.attendre(0.4);
         await api.tween(w.g.position, { x: XG, z: PLACES[w.rang] }, 0.9, 'entreeSortie');
@@ -133,6 +136,7 @@ export default {
         k.ecouter(phrase.en);
         api.hud.question(phrase.en);
         api.jouer('Victory_Cheer', { boucle: false, puis: 'Idle_11' });
+        ami?.reagir(true);
         api.etinceler(new THREE.Vector3(XT, 2.2, LOCO - 0.6), '#FFFFFF');
         await api.attendre(0.8);
         await api.tween(train.position, { z: -14 }, 2.2, 'entreeSortie');

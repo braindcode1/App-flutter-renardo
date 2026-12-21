@@ -211,6 +211,8 @@ export default {
     renard.groupe.rotation.y = -0.45;
     renard.groupe.scale.setScalar(0.95);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
+    // la plume, compagne de Renardeau à l'atelier des scribes (on peut la toucher)
+    const ami = await api.objet('plume', { taille: 1.0, position: [0.8, 0, 4.3], tourne: -0.2, toucher: true });
 
     // ---------- les cartes-objets : illustration carrée et nom en dessous
     const images = {};
@@ -386,6 +388,7 @@ export default {
         hud.question(nb(o.oui));
         dire(o.oui);
         api.jouer('Clapping_Run', { boucle: false, puis: 'Idle_11' });
+        ami?.reagir(true);
         api.boutons([]);
         boutonsEls = [];
         exposer();
@@ -400,6 +403,7 @@ export default {
         hud.question(nb(o.indice));
         dire(o.indice);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
+        ami?.reagir(false);
         const panneau = tables[k].panneau;
         api.tween(panneau.scale, { x: 0.92, y: 0.92 }, 0.12).then(() => api.tween(panneau.scale, { x: 1, y: 1 }, 0.3, 'rebond')).catch(() => {});
         exposer();
@@ -536,6 +540,7 @@ export default {
         hud.question(nb(EVENEMENTS[k].fait));
         dire(EVENEMENTS[k].fait);
         api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
+        ami?.reagir(true);
         restants.splice(restants.indexOf(k), 1);
         api.boutons([]);
         boutonsEls = [];
@@ -563,6 +568,7 @@ export default {
         hud.question(nb(explication));
         dire(explication);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
+        ami?.reagir(false);
         const m = cartesEv[k];
         api.tween(m.rotation, { z: 0.1 }, 0.1).then(() => api.tween(m.rotation, { z: -0.1 }, 0.14)).then(() => api.tween(m.rotation, { z: 0 }, 0.1)).catch(() => {});
         exposer();

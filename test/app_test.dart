@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 import 'dart:math';
+import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -106,8 +107,26 @@ void main() {
       expect(ServeurJeux.fichier('/3d/renardeau.glb'), 'assets/3d/renardeau.glb');
       expect(ServeurJeux.fichier('/3d/objets/etoile.glb'), 'assets/3d/objets/etoile.glb');
       expect(ServeurJeux.fichier('/3d/animaux/vache.glb'), 'assets/3d/animaux/vache.glb');
+      expect(ServeurJeux.fichier('/3d/objets-anim/sac-a-dos.glb'), 'assets/3d/objets-anim/sac-a-dos.glb');
+      expect(ServeurJeux.fichier('/3d/objets-anim/../../data/ia-enfants.json'), isNull);
       expect(ServeurJeux.fichier('/3d/../data/ia-enfants.json'), isNull);
       expect(ServeurJeux.fichier('/autre.html'), isNull);
+    });
+
+    test('les 36 objets animés du propriétaire sont là, chacun avec ses 10 animations', () {
+      final source = File('jeux-src/animaux.js').readAsStringSync();
+      final liste = RegExp(r'OBJETS_ANIMES = \[([^\]]*)\]').firstMatch(source)!.group(1)!;
+      final noms = RegExp(r"'([a-z-]+)'").allMatches(liste).map((m) => m.group(1)!).toList();
+      expect(noms.length, 36);
+      for (final nom in noms) {
+        final glb = File('assets/3d/objets-anim/$nom.glb').readAsBytesSync();
+        expect(ascii.decode(glb.sublist(0, 4)), 'glTF', reason: nom);
+        final taille = ByteData.sublistView(glb, 12, 16).getUint32(0, Endian.little);
+        final json = jsonDecode(utf8.decode(glb.sublist(20, 20 + taille))) as Map<String, dynamic>;
+        final animations = (json['animations'] as List).map((a) => (a as Map)['name']).toSet();
+        expect(animations, {'Coucou', 'Saut', 'Danse', 'Bravo', 'Oups', 'Roulade', 'Gigote', 'Repos', 'ClinOeil', 'FouRire'}, reason: nom);
+        expect(ServeurJeux.fichier('/3d/objets-anim/$nom.glb'), 'assets/3d/objets-anim/$nom.glb');
+      }
     });
 
     test('chaque cours et chaque jeu a sa voix enregistrée, et la musique est là', () {
