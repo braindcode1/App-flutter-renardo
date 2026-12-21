@@ -76,6 +76,18 @@ function entreeSortie(sel, de, vers, a, b, duree = 0.5, ease = 'back.out(1.7)') 
 let uid = 0;
 const id = (p) => `${p}${++uid}`;
 const pos = (e) => `${e.x != null ? `left:${e.x * 100}%;` : ''}${e.y != null ? `top:${e.y * 100}%;` : ''}`;
+// Les textes tiennent toujours dans la carte (686 px de large) : corps réduit selon la longueur, estimée à 0,5 em par signe.
+const corps = (texte, max, largeur) => Math.round(Math.min(max, largeur / (0.5 * texte.length)));
+function rangeePuces(e) {
+  const signes = e.liste.reduce((t, [x]) => t + x.length, 0), n = e.liste.length;
+  const f = Math.floor((656 - n * 40 - (n - 1) * 14) / (0.5 * signes));
+  if (f >= 24) return { f: Math.min(32, f), y: Math.min(e.y, 0.8) };
+  return { f: 25, y: e.y > 0.64 ? 0.68 : e.y }; // trop long pour une ligne : deux rangées, remontées si elles sont en bas
+}
+const posBadge = (e) => {
+  const large = 0.5 * 27 * e.texte.length + (e.icone ? 78 : 40);
+  return pos(e.x == null ? e : { ...e, x: Math.max(0.02, Math.min(e.x, (672 - large) / 686)) });
+};
 
 // décor
 const couleursTaches = ['#FFD9A0', '#FFC6B4', '#BFE3D0', '#C9D9F7'];
@@ -126,12 +138,12 @@ function element(e, s, i) {
   const debut = quand(s, e.au), fin = e.fin ? quand(s, e.fin) : finScene(i) - 0.25;
   const n = id('el');
   if (e.type === 'titre') {
-    html.push(`<div class="grand-titre" id="${n}">${echap(e.texte)}</div>`);
+    html.push(`<div class="grand-titre" id="${n}" style="font-size:${Math.max(38, corps(e.texte, 46, 600))}px">${echap(e.texte)}</div>`);
     entreeSortie(`#${n}`, { opacity: 0, y: 60, scale: 0.7 }, { opacity: 1, y: 0, scale: 1 }, debut, fin, 0.7);
   } else if (['badge', 'lieu', 'duree'].includes(e.type)) {
     const icone = e.type === 'lieu' ? 'lieu' : e.type === 'duree' ? 'horloge' : e.icone;
     const c = e.couleur || (e.type === 'lieu' ? '#E0393E' : e.type === 'duree' ? '#23324A' : '#2B6CD4');
-    html.push(`<div class="badge ${e.type}" id="${n}" style="${pos(e)}--c:${c}">${icone ? `<i>${ICONES[icone]}</i>` : ''}<span>${echap(e.texte)}</span></div>`);
+    html.push(`<div class="badge ${e.type}" id="${n}" style="${e.type === 'duree' ? pos({ ...e, y: Math.min(e.y, 0.73) }) : posBadge(e)}--c:${c}">${icone ? `<i>${ICONES[icone]}</i>` : ''}<span>${echap(e.texte)}</span></div>`);
     if (e.type === 'duree') entreeSortie(`#${n}`, { opacity: 0, scale: 0, rotation: -40 }, { opacity: 1, scale: 1, rotation: 0 }, debut, fin);
     else entreeSortie(`#${n}`, { opacity: 0, y: 30, scale: 0.6 }, { opacity: 1, y: 0, scale: 1 }, debut, fin);
   } else if (e.type === 'compteur') {
@@ -140,7 +152,8 @@ function element(e, s, i) {
     entreeSortie(`#${n}`, { opacity: 0, scale: 0.5, xPercent: -50, yPercent: -50 }, { opacity: 1, scale: 1, xPercent: -50, yPercent: -50 }, debut - 0.15, fin2, 0.55);
     tw(`(function(){var o={v:0},b=document.getElementById("${n}v");tl.fromTo(o,{v:0},{v:${e.valeur},duration:1.1,ease:"power3.out",onUpdate:function(){b.textContent=Math.round(o.v);}},${r3(debut)});})();`);
   } else if (e.type === 'puces') {
-    html.push(`<div class="puces" style="${pos(e)}">`);
+    const rang = rangeePuces(e);
+    html.push(`<div class="puces" style="${pos({ ...e, y: rang.y })}font-size:${rang.f}px">`);
     e.liste.forEach(([texte, au]) => {
       const p = id('puce');
       html.push(`<div class="puce" id="${p}">${echap(texte)}</div>`);
@@ -157,7 +170,8 @@ function element(e, s, i) {
     tw(`tl.fromTo("#${n}", {opacity:0,clipPath:"inset(0% 100% 0% 0%)"}, {opacity:0.92,clipPath:"inset(0% 0% 0% 0%)",duration:0.9,ease:"power3.out"}, ${r3(debut)});`);
     tw(`tl.to("#${n}", {opacity:0,duration:0.35}, ${r3(fin)});`);
   } else if (e.type === 'equation') {
-    html.push(`<div class="equation" style="${pos(e)}">`);
+    const f = Math.min(1, 370 / (0.5 * 31 * `${e.gauche}${e.droite}${e.resultat}`.length));
+    html.push(`<div class="equation" style="${pos(e)}font-size:${(31 * f).toFixed(1)}px">`);
     [['pilule bleu', e.gauche], ['signe', '+'], ['pilule rouge', e.droite], ['signe', '='], ['pilule or', e.resultat]].forEach(([c, texte], j) => {
       const p = id('eq');
       html.push(`<div class="${c}" id="${p}">${echap(texte)}</div>`);
@@ -168,7 +182,7 @@ function element(e, s, i) {
     html.push('<div class="recap">');
     e.cartes.forEach((c, j) => {
       const p = id('mini');
-      html.push(`<div class="mini" id="${p}"><div class="photo" style="background-image:url('${image(c.image)}')"></div><b>${echap(c.texte)}</b><span>${echap(c.detail)}</span></div>`);
+      html.push(`<div class="mini" id="${p}"><div class="photo" style="background-image:url('${image(c.image)}')"></div><b style="font-size:${corps(c.texte, 30, 280)}px">${echap(c.texte)}</b><span>${echap(c.detail)}</span></div>`);
       entreeSortie(`#${p}`, { opacity: 0, y: 70, rotation: j % 2 ? 8 : -8, scale: 0.6 }, { opacity: 1, y: 0, rotation: 0, scale: 1 }, quand(s, c.au) - 0.15, null, 0.6);
     });
     html.push('</div>');
@@ -194,13 +208,16 @@ S.forEach((s) => {
   let p = [];
   s.mots.forEach(([texte, debut, fin], j) => {
     p.push({ texte, debut: s.debut + debut, fin: s.debut + fin });
-    if (/[.!?]$/.test(texte) || j === s.mots.length - 1) { phrases.push(p); p = []; }
+    // phrase trop longue pour deux lignes : coupée à une virgule ou un deux-points, sinon avant de déborder
+    const dit = p.reduce((t, m) => t + m.texte.length + 1, 0), reste = s.mots.slice(j + 1).findIndex(([m]) => /[.!?]$/.test(m)) + 1;
+    const coupe = reste > 2 && ((/[,;:]$/.test(texte) && dit > 38) || dit > 82);
+    if (/[.!?]$/.test(texte) || coupe || j === s.mots.length - 1) { phrases.push(p); p = []; }
   });
 });
 phrases.forEach((mots, i) => {
   const debut = mots[0].debut - 0.25;
   let fin = mots[mots.length - 1].fin + 0.45;
-  if (phrases[i + 1]) fin = Math.min(fin, phrases[i + 1][0].debut - 0.25);
+  if (phrases[i + 1]) fin = Math.min(fin, phrases[i + 1][0].debut - 0.42);
   html.push(`<div class="phrase" id="ph${i}">${mots.map((m, j) => `<span id="ph${i}m${j}">${echap(m.texte)}</span>`).join(' ')}</div>`);
   tw(`tl.fromTo("#ph${i}", {autoAlpha:0,y:16}, {autoAlpha:1,y:0,duration:0.3,ease:"power2.out"}, ${r3(debut)});`);
   tw(`tl.to("#ph${i}", {autoAlpha:0,duration:0.2}, ${r3(fin)});`);
