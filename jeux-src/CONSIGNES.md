@@ -9,7 +9,7 @@ scènes three.js embarquées dans l'application Flutter (WebView, aucun accès �
 - `jeux/<id>.test.js` : `module.exports = async (page) => { … }` — les gestes Playwright d'une partie complète
   (le jeu tourne en accéléré ×4 pendant le test). Le test attend ensuite le message « fin ».
 - Rien d'autre : ne modifie ni `moteur.js`, ni `commun.js`, ni `scene-renardeau.js` (la scène plein écran de Renardeau,
-  pilotée par l'application), ni `jeux/index.js`, ni `index.html`, ni les autres jeux, ni le code Flutter.
+  pilotée par l'application), ni `scene-carte.js` / `carte-decor.js` (la carte « Mon école »), ni `jeux/index.js`, ni `index.html`, ni les autres jeux, ni le code Flutter.
   Ne lance ni `npm run build`, ni `flutter`, ni `git`.
 
 ## Le moteur (`moteur.js`, à lire en entier : tout est commenté dans l'objet `api`)
@@ -76,3 +76,14 @@ Un bloc JSON : `{ "id", "titre" (≤ 30 caractères), "accroche" (≤ 28 caract�
 l'enfant avant la partie), "idee" (l'idée sur l'IA, une phrase), "pose" (image 2D de la carte du jeu, parmi :
 applaudit, cartable, dictee, eleve-livre, eleve-marche, eleve-tablette, eleve-trophee, famille, lecture, reflechit,
 tableau), "test" (sortie de tester.js), "limites" (ce qui n'a pas pu être vérifié) }`.
+
+## La carte « Mon école » (pour qui ajoute des leçons, des chapitres ou une matière)
+La carte (`scene-carte.js`) n'est pas un jeu : elle montre une salle de classe par matière, calculée à partir de
+`assets/data/ia-enfants.json`. Pour qu'un nouveau chapitre aille dans la bonne salle, mets-lui `"matiere": "<id>"`
+(`ia`, `citoyennete`, `monde`, `temps`, `histoire`, `anglais`, `francais`, et déjà prévues : `maths`, `geometrie`).
+Une matière nouvelle s'ajoute dans la section `matieres` du JSON (id, titre, couleur, clair, modele `salle-<id>`,
+pose, presentation, embleme). Un chapitre sans matière connue a sa propre salle générique (`salle-libre`, couleur et
+titre du chapitre). Une matière sans chapitre n'apparaît pas. Ne touche pas aux numéros des activités.
+Modèles attendus dans `assets/3d/carte/` : salles `salle-<id>.glb` (matériau « Accent », animations Repos, Ouverture,
+Fete, Verrou), décors (tuiles, arbres, bancs…) et élèves `eleve-1` à `eleve-6` ; un modèle absent est dessiné en code
+(décor et bâtiments seulement) ou remplacé par un animal ou objet animé officiel (élèves).
