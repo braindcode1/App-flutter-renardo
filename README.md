@@ -13,6 +13,9 @@ enfants » des Ateliers de Renardeau.
 - **Mascotte officielle uniquement** : images de `assets/renardeau/` et modèle 3D `assets/3d/renardeau.glb`
   (avec ses animations d'origine) repris du projet des Ateliers de Renardeau, jamais redessinés. Les objets
   3D de `assets/3d/objets/` viennent du même projet.
+- **Mon atelier de jeux** (onglet Jeux) : l'enfant fabrique un petit jeu (vrai ou faux, quiz à 3 réponses, remettre
+  dans l'ordre) pour un parent ou un copain, sur le même téléphone. Ses jeux restent sur l'appareil, ne donnent ni
+  étoiles ni diplôme ; ils sont joués par le jeu 3D générique `jeux-src/jeux/atelier.js` (`lib/ecrans/atelier.dart`).
 - **On apprend d'abord, on joue ensuite** : un jeu s'ouvre quand l'enfant a terminé assez d'activités
   (`lib/jeux/catalogue.dart`). Les étoiles des jeux ne comptent pas dans le diplôme.
 

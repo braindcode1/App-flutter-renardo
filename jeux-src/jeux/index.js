@@ -43,5 +43,8 @@ import collierAccords from './collier-accords.js';
 import gruePhrases from './grue-phrases.js';
 import portsComplements from './ports-complements.js';
 import solides from './solides.js';
+import atelier from './atelier.js';
+import vivantOuPas from './vivant-ou-pas.js';
+import circuitAmpoule from './circuit-ampoule.js';
 
-export default [course, tri, intrus, memoire, portes, lucioles, devinette, paires, saut, suite, gobelet, panier, robot, blocs, fruits, kart, republique, election, globe, paysages, drapeaux, capitales, saisons, frise, grotte, voie, chateau, jardins, caravelle, doleances, train, machine, scribe, oppidum, pontAnglais, montgolfiereAnglais, wagonsAnglais, cuisineAnglais, pecheSyllabes, caissesMots, collierAccords, gruePhrases, portsComplements, solides];
+export default [course, tri, intrus, memoire, portes, lucioles, devinette, paires, saut, suite, gobelet, panier, robot, blocs, fruits, kart, republique, election, globe, paysages, drapeaux, capitales, saisons, frise, grotte, voie, chateau, jardins, caravelle, doleances, train, machine, scribe, oppidum, pontAnglais, montgolfiereAnglais, wagonsAnglais, cuisineAnglais, pecheSyllabes, caissesMots, collierAccords, gruePhrases, portsComplements, solides, atelier, vivantOuPas, circuitAmpoule];

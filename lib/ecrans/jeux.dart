@@ -18,6 +18,7 @@ import '../widgets/renardeau3d.dart';
 import '../widgets/scene_web.dart';
 import '../widgets/voix.dart';
 import 'activite.dart';
+import 'atelier.dart';
 import 'onboarding.dart';
 
 /// Pilote du circuit des jeux (jeux-src/scene-circuit.js) ; commandes gardées tant que la scène n'est pas prête.
@@ -158,6 +159,14 @@ class _SalleDeJeuxState extends State<SalleDeJeux> {
                 ),
               ),
             ),
+            _BoutonRond(
+              key: const Key('atelier'),
+              icone: Icons.construction_rounded,
+              couleur: Couleurs.violet,
+              aide: 'Mon atelier de jeux : fabrique un jeu pour quelqu\'un',
+              onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => Atelier(progres: widget.progres))),
+            ),
+            const SizedBox(width: 8),
             _BoutonRond(
               key: const Key('fabriquer-un-jeu'),
               icone: Icons.lightbulb_rounded,

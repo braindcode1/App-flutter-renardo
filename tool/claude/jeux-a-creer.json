@@ -1,0 +1,352 @@
+[
+ {
+  "id": "hola-amigos",
+  "titre": "¡Hola, los animales!",
+  "matiere": "espagnol",
+  "activite": 177,
+  "mecanique": "Chaque animal officiel salue (Hola / Adiós / Buenos días) : l'enfant touche le panneau de la bonne traduction."
+ },
+ {
+  "id": "numeros-estrellas",
+  "titre": "Los números",
+  "matiere": "espagnol",
+  "activite": 179,
+  "mecanique": "Renardeau dit un nombre de 1 à 10 en espagnol (voix du téléphone, es-ES) : l'enfant touche le tas avec autant d'étoiles."
+ },
+ {
+  "id": "colores-lampions",
+  "titre": "Los colores",
+  "matiere": "espagnol",
+  "activite": 181,
+  "mecanique": "Des lampions s'allument dans une couleur : l'enfant choisit le mot espagnol (rojo, azul, verde, amarillo)."
+ },
+ {
+  "id": "granja-espanol",
+  "titre": "La granja",
+  "matiere": "espagnol",
+  "activite": 183,
+  "mecanique": "Les animaux de la ferme apparaissent un à un : l'enfant choisit leur nom en espagnol parmi 3 panneaux."
+ },
+ {
+  "id": "casa-pieces",
+  "titre": "Mi casa",
+  "matiere": "espagnol",
+  "activite": 184,
+  "mecanique": "Renardeau doit ranger des objets animés (lit, table, tasse, lampe) dans la bonne pièce nommée en espagnol."
+ },
+ {
+  "id": "semana-train",
+  "titre": "El tren de la semana",
+  "matiere": "espagnol",
+  "activite": 187,
+  "mecanique": "Un train de wagons à remettre dans l'ordre des jours en espagnol."
+ },
+ {
+  "id": "tiempo-meteo",
+  "titre": "¿Qué tiempo hace?",
+  "matiere": "espagnol",
+  "activite": 189,
+  "mecanique": "Un décor change (soleil, nuage, pluie, neige) : l'enfant choisit la phrase espagnole de la météo."
+ },
+ {
+  "id": "cuerpo-renardeau",
+  "titre": "El cuerpo",
+  "matiere": "espagnol",
+  "activite": 194,
+  "mecanique": "Renardeau montre une partie du corps (tête, bras, jambes, pieds) : l'enfant touche le mot espagnol."
+ },
+ {
+  "id": "vivant-ou-pas",
+  "titre": "Vivant ou pas ?",
+  "matiere": "biologie",
+  "activite": 197,
+  "mecanique": "Des éléments défilent (animaux, fleur, arbre, robot, voiture, crayon) : l'enfant les classe dans 2 paniers : vivant / non vivant."
+ },
+ {
+  "id": "graine-plante",
+  "titre": "De la graine à la fleur",
+  "matiere": "biologie",
+  "activite": 200,
+  "mecanique": "Remettre dans l'ordre les étapes de croissance d'une plante (graine, pousse, plante, fleur) dessinées en code."
+ },
+ {
+  "id": "menu-animaux",
+  "titre": "Le menu des animaux",
+  "matiere": "biologie",
+  "activite": 202,
+  "mecanique": "Chaque animal a faim : herbe, viande ou graines ? L'enfant donne le bon repas (herbivore, carnivore, granivore)."
+ },
+ {
+  "id": "cycle-poule",
+  "titre": "De l'œuf au poussin",
+  "matiere": "biologie",
+  "activite": 204,
+  "mecanique": "Remettre dans l'ordre : œuf, poussin, poule ; puis repérer qui naît d'un œuf parmi les animaux officiels."
+ },
+ {
+  "id": "milieux-animaux",
+  "titre": "Chacun chez soi",
+  "matiere": "biologie",
+  "activite": 206,
+  "mecanique": "Placer chaque animal dans son milieu (pré, mare, forêt) dessiné en code."
+ },
+ {
+  "id": "squelette-puzzle",
+  "titre": "Le puzzle du squelette",
+  "matiere": "biologie",
+  "activite": 207,
+  "mecanique": "Un squelette en formes simples à compléter : crâne, côtes, bras, jambes, au bon endroit."
+ },
+ {
+  "id": "assiette-equilibree",
+  "titre": "L'assiette équilibrée",
+  "matiere": "biologie",
+  "activite": 210,
+  "mecanique": "Remplir une assiette équilibrée avec les aliments animés (pain, fruits, légumes, chocolat avec modération)."
+ },
+ {
+  "id": "chaine-alimentaire",
+  "titre": "Qui mange qui ?",
+  "matiere": "biologie",
+  "activite": 212,
+  "mecanique": "Relier dans l'ordre une chaîne alimentaire : plante → mouton → loup ; plusieurs manches."
+ },
+ {
+  "id": "classer-animaux",
+  "titre": "Plumes, poils ou écailles ?",
+  "matiere": "biologie",
+  "activite": 213,
+  "mecanique": "Trier les animaux officiels selon ce qu'ils ont : plumes, poils, carapace."
+ },
+ {
+  "id": "trois-etats",
+  "titre": "Solide, liquide, gaz",
+  "matiere": "chimie",
+  "activite": 217,
+  "mecanique": "Des objets et substances apparaissent : l'enfant les range en 3 bocaux (solide, liquide, gaz)."
+ },
+ {
+  "id": "glacon-fond",
+  "titre": "Le glaçon voyageur",
+  "matiere": "chimie",
+  "activite": 218,
+  "mecanique": "Faire passer un glaçon (dessiné en code) au chaud ou au froid pour obtenir glace, eau ou vapeur demandée."
+ },
+ {
+  "id": "flotte-coule",
+  "titre": "Ça flotte ou ça coule ?",
+  "matiere": "chimie",
+  "activite": 221,
+  "mecanique": "Lâcher des objets (bois, clé, plume, bille, pomme) dans un bassin : prédire puis voir."
+ },
+ {
+  "id": "filtre-eau",
+  "titre": "L'eau propre",
+  "matiere": "chimie",
+  "activite": 224,
+  "mecanique": "Construire un filtre en empilant sable, cailloux, coton dans le bon ordre pour rendre l'eau claire."
+ },
+ {
+  "id": "melange-sucre",
+  "titre": "Où est passé le sucre ?",
+  "matiere": "chimie",
+  "activite": 223,
+  "mecanique": "Choisir ce qui se dissout dans l'eau (sucre, sel) et ce qui ne se dissout pas (sable, bille)."
+ },
+ {
+  "id": "thermometre",
+  "titre": "Le thermomètre",
+  "matiere": "chimie",
+  "activite": 227,
+  "mecanique": "Lire un grand thermomètre en code : l'enfant fait monter la colonne à la température demandée."
+ },
+ {
+  "id": "cycle-eau",
+  "titre": "Le voyage de la goutte",
+  "matiere": "chimie",
+  "activite": 230,
+  "mecanique": "Suivre la goutte : mer → évaporation → nuage → pluie → rivière, en touchant l'étape suivante."
+ },
+ {
+  "id": "pictogrammes",
+  "titre": "Danger ou pas danger ?",
+  "matiere": "chimie",
+  "activite": 235,
+  "mecanique": "Associer des pictogrammes (dessinés en code) à leur signification ; repérer les produits à ne pas toucher."
+ },
+ {
+  "id": "emotions-amis",
+  "titre": "La météo des émotions",
+  "matiere": "emc",
+  "activite": 237,
+  "mecanique": "Un animal ami montre une émotion (Bravo, Oups, FouRire…) avec une situation dite : l'enfant choisit l'émotion."
+ },
+ {
+  "id": "regles-classe",
+  "titre": "Les règles de la classe",
+  "matiere": "emc",
+  "activite": 239,
+  "mecanique": "Vrai ou faux en passant par la bonne porte : des comportements en classe sont-ils respectueux ?"
+ },
+ {
+  "id": "devise-republique",
+  "titre": "Liberté, Égalité, Fraternité",
+  "matiere": "emc",
+  "activite": 242,
+  "mecanique": "Reconstituer la devise et associer chaque mot à une situation simple."
+ },
+ {
+  "id": "drapeau-tricolore",
+  "titre": "Le drapeau",
+  "matiere": "emc",
+  "activite": 243,
+  "mecanique": "Peindre le drapeau français dans le bon ordre (bleu, blanc, rouge) puis reconnaître Marianne et le 14 Juillet par questions."
+ },
+ {
+  "id": "cooperer-pont",
+  "titre": "Le pont de la coopération",
+  "matiere": "emc",
+  "activite": 247,
+  "mecanique": "Plusieurs animaux doivent porter des planches ensemble : l'enfant choisit qui aide qui pour finir le pont."
+ },
+ {
+  "id": "vote-classe",
+  "titre": "On vote !",
+  "matiere": "emc",
+  "activite": 249,
+  "mecanique": "Les animaux votent pour une sortie : compter les bulletins dans l'urne et trouver la majorité."
+ },
+ {
+  "id": "non-harcelement",
+  "titre": "Je réagis",
+  "matiere": "emc",
+  "activite": 250,
+  "mecanique": "Des situations courtes : l'enfant choisit la bonne réaction (en parler à un adulte, aider, ne pas se moquer)."
+ },
+ {
+  "id": "ecrans-malins",
+  "titre": "Les écrans malins",
+  "matiere": "emc",
+  "activite": 255,
+  "mecanique": "Choisir les bons réflexes avec les écrans : demander à un adulte, ne pas donner son adresse, faire des pauses."
+ },
+ {
+  "id": "primaires-melange",
+  "titre": "Le mélange des couleurs",
+  "matiere": "art",
+  "activite": 258,
+  "mecanique": "Mélanger deux pots de couleurs primaires pour obtenir la couleur demandée (orange, vert, violet)."
+ },
+ {
+  "id": "chaud-froid",
+  "titre": "Chaud ou froid ?",
+  "matiere": "art",
+  "activite": 259,
+  "mecanique": "Trier des tâches de couleur dans 2 paniers : couleurs chaudes / couleurs froides."
+ },
+ {
+  "id": "rythme-tambour",
+  "titre": "Le rythme du tambour",
+  "matiere": "art",
+  "activite": 261,
+  "mecanique": "Le tambour animé joue un rythme : l'enfant le répète en touchant au bon moment (sans chrono stressant)."
+ },
+ {
+  "id": "musee-renardeau",
+  "titre": "Au musée",
+  "matiere": "art",
+  "activite": 262,
+  "mecanique": "Dans un musée dessiné en code, reconnaître portrait, paysage ou nature morte (cadres construits avec objets officiels)."
+ },
+ {
+  "id": "familles-instruments",
+  "titre": "Les familles d'instruments",
+  "matiere": "art",
+  "activite": 267,
+  "mecanique": "Classer des instruments dessinés en code : cordes, vents, percussions."
+ },
+ {
+  "id": "aigu-grave",
+  "titre": "Aigu ou grave ?",
+  "matiere": "art",
+  "activite": 268,
+  "mecanique": "Écouter un son généré (WebAudio, pas de fichier) : aigu ou grave ? fort ou doux ?"
+ },
+ {
+  "id": "orchestre-chef",
+  "titre": "Chef d'orchestre",
+  "matiere": "art",
+  "activite": 270,
+  "mecanique": "Renardeau dirige : l'enfant fait jouer les animaux dans l'ordre d'une partition simple."
+ },
+ {
+  "id": "grotte-peinte",
+  "titre": "La grotte peinte",
+  "matiere": "art",
+  "activite": 273,
+  "mecanique": "Éclairer une grotte avec une lampe pour découvrir des formes de peintures préhistoriques dessinées en code et répondre aux questions."
+ },
+ {
+  "id": "objet-fonction",
+  "titre": "À quoi ça sert ?",
+  "matiere": "techno",
+  "activite": 277,
+  "mecanique": "Associer chaque objet animé (parapluie, montre, ciseaux, lampe) à sa fonction."
+ },
+ {
+  "id": "matieres-objets",
+  "titre": "De quoi c'est fait ?",
+  "matiere": "techno",
+  "activite": 278,
+  "mecanique": "Classer des objets par matériau : bois, métal, plastique, tissu."
+ },
+ {
+  "id": "circuit-ampoule",
+  "titre": "Allume l'ampoule !",
+  "matiere": "techno",
+  "activite": 282,
+  "mecanique": "Relier pile, fils et ampoule dessinés en code pour fermer le circuit ; l'ampoule s'allume."
+ },
+ {
+  "id": "conducteur-isolant",
+  "titre": "Conducteur ou isolant ?",
+  "matiere": "techno",
+  "activite": 284,
+  "mecanique": "Placer un objet dans le circuit : l'ampoule s'allume-t-elle ? Classer clé, crayon en bois, bille, gomme."
+ },
+ {
+  "id": "levier-balance",
+  "titre": "Le levier",
+  "matiere": "techno",
+  "activite": 287,
+  "mecanique": "Déplacer le point d'appui d'une balançoire pour soulever un gros animal avec un petit."
+ },
+ {
+  "id": "engrenages",
+  "titre": "Les engrenages",
+  "matiere": "techno",
+  "activite": 289,
+  "mecanique": "Placer des roues dentées pour faire tourner la dernière dans le sens demandé."
+ },
+ {
+  "id": "poulie-puits",
+  "titre": "La poulie",
+  "matiere": "techno",
+  "activite": 290,
+  "mecanique": "Monter un seau avec ou sans poulie : comparer l'effort (jauge)."
+ },
+ {
+  "id": "robot-chemin",
+  "titre": "Programme le robot",
+  "matiere": "techno",
+  "activite": 293,
+  "mecanique": "Le robot animé avance sur un quadrillage : l'enfant compose une suite de flèches (algorithme) pour atteindre l'étoile."
+ },
+ {
+  "id": "capteurs-robot",
+  "titre": "Les capteurs du robot",
+  "matiere": "techno",
+  "activite": 295,
+  "mecanique": "Le robot doit éviter les obstacles : choisir le bon capteur (lumière, contact, distance) pour chaque situation."
+ }
+]
