@@ -214,7 +214,7 @@ export default {
       api.dire(`Les animaux ont voté. ${maj1(qui)} ? On compte !`);
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Listening_Gesture' });
       // dépouillement : les bulletins dans un ordre au hasard
-      const bulletins = api.melanger(voix.flatMap((v, i) => Array(v).fill(i)));
+      const bulletins = api.melanger(voix.flatMap((v, i) => new Array(v).fill(i)));
       bulletins.forEach((c, k) => api.apres(1.2 + k * 0.45, () => tirer(c)));
       api.apres(1.2 + bulletins.length * 0.45 + 0.6, poser);
     };

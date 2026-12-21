@@ -251,7 +251,7 @@ export default {
         hud.question(depart.fait);
         api.dire(`Bravo ! ${depart.fait}`);
         api.jouer('Agree_Gesture', { boucle: false, puis: 'Talk_with_Right_Hand_Open' });
-        voler(bon).then(() => api.etinceler(V(suite.goutte)));
+        void voler(bon).then(() => api.etinceler(V(suite.goutte)));
         api.apres(5.5, nouvelle);
       } else {
         const faux = stations[i].g;
@@ -260,7 +260,7 @@ export default {
         hud.question(`Ici, c'est ${ETAPES[i].nom}. ${depart.indice}`);
         api.dire(`Pas tout à fait : ici, c'est ${ETAPES[i].nom}. ${depart.indice}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Talk_with_Left_Hand_Raised' });
-        api.apres(1.4, () => { pulser(bon); voler(bon); });
+        api.apres(1.4, () => { pulser(bon); void voler(bon); });
         api.apres(7.5, nouvelle);
       }
     };

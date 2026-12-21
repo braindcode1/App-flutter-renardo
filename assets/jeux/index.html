@@ -20,8 +20,8 @@ html, body { margin: 0; height: 100%; overflow: hidden; background: #bfe6ff; fon
 #jauge div { height: 14px; background: #FFE7D1; border-radius: 8px; overflow: hidden; margin-top: 4px; }
 #jauge i { display: block; height: 100%; width: 0; background: #7754BC; border-radius: 8px; transition: width .4s cubic-bezier(.34,1.56,.64,1); }
 #bas { position: fixed; bottom: max(18px, env(safe-area-inset-bottom)); left: 14px; right: 14px; display: flex; gap: 14px; }
-.gros { flex: 1; height: 96px; border: 0; border-radius: 28px; background: #E8731A; color: #fff; font: inherit; font-size: 54px; box-shadow: 0 8px 0 #a94f0c; transition: transform .14s cubic-bezier(.34,1.56,.64,1), box-shadow .14s; }
-.gros.texte { font-size: 34px; }
+.gros { flex: 1; min-width: 0; overflow: hidden; height: 96px; border: 0; border-radius: 28px; background: #E8731A; color: #fff; font: inherit; font-size: 54px; box-shadow: 0 8px 0 #a94f0c; transition: transform .14s cubic-bezier(.34,1.56,.64,1), box-shadow .14s; }
+.gros.texte { font-size: 34px; line-height: 1.05; padding: 0 6px; overflow-wrap: normal; }
 .gros.vert { background: #2E8B57; box-shadow: 0 8px 0 #1c5a37; }
 .gros.rouge { background: #C0392B; box-shadow: 0 8px 0 #7f241b; }
 .gros.bleu { background: #2864B7; box-shadow: 0 8px 0 #183f77; }

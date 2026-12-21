@@ -141,6 +141,13 @@ function defiler(dz) {
 
 // ---------- état, interface
 const etat = { score: 0, vies: null, fini: false, enPause: true, temps: 0 };
+/** La jauge se met sous la question quand les deux sont affichées, sinon à sa place habituelle. */
+function placerJauge() {
+  const q = $('#question'), j = $('#jauge');
+  if (!j || j.hidden) return;
+  j.style.top = q && !q.hidden ? `${q.getBoundingClientRect().bottom + 8}px` : '';
+}
+
 const hud = {
   /** Score affiché en haut à gauche (⭐ n). */
   score(n) { etat.score = n; $('#score').textContent = `⭐ ${n}`; },
@@ -151,9 +158,9 @@ const hud = {
   /** Petite consigne sous la barre du haut. */
   consigne(t) { $('#consigne').textContent = t; },
   /** Grand cartouche blanc (question, phrase à lire) ; `null` le cache. */
-  question(t) { $('#question').hidden = t === null; if (t !== null) $('#question').textContent = t; },
+  question(t) { $('#question').hidden = t === null; if (t !== null) $('#question').textContent = t; placerJauge(); },
   /** Jauge violette avec un texte (« La machine apprend : 3 / 12 ») ; `null` la cache. */
-  jauge(texte, ratio = 0) { $('#jauge').hidden = texte === null; if (texte !== null) { $('#jauge span').textContent = texte; $('#jauge i').style.width = `${ratio * 100}%`; } },
+  jauge(texte, ratio = 0) { $('#jauge').hidden = texte === null; if (texte !== null) { $('#jauge span').textContent = texte; $('#jauge i').style.width = `${ratio * 100}%`; placerJauge(); } },
   /** Message qui rebondit au milieu de l'écran (« Bravo ! »). Vert par défaut, rouge '#C0392B' pour une erreur. */
   bandeau(texte, couleur = '#1F5B45', duree = 1100) {
     const b = $('#bandeau');
@@ -187,7 +194,19 @@ function boutons(liste) {
     el.addEventListener('pointerdown', (e) => { e.preventDefault(); faire(); el.classList.add('appuye'); setTimeout(() => el.classList.remove('appuye'), 140); });
     if (b.touche) touches[b.touche] = faire;
     bas.appendChild(el);
+    ajusterTexte(el);
     return el;
+  });
+}
+
+/** Réduit le texte d'un bouton jusqu'à ce qu'il tienne entier (jamais sous 14 px), une fois la mise en page faite. */
+function ajusterTexte(el) {
+  requestAnimationFrame(() => {
+    let taille = parseFloat(getComputedStyle(el).fontSize);
+    while (taille > 14 && (el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1)) {
+      taille -= 2;
+      el.style.fontSize = `${taille}px`;
+    }
   });
 }
 addEventListener('keydown', (e) => touches[e.key]?.());

@@ -130,7 +130,9 @@ export default {
       },
       nuit(g) {
         nuit(true);
-        g.add(Object.assign(new THREE.Mesh(new THREE.SphereGeometry(0.35, 24, 16), new THREE.MeshBasicMaterial({ color: '#FFF8EC' })), { position: new THREE.Vector3(1.4, 2.6, -3.5) }));
+        const lune = new THREE.Mesh(new THREE.SphereGeometry(0.35, 24, 16), new THREE.MeshBasicMaterial({ color: '#FFF8EC' }));
+        lune.position.set(1.4, 2.6, -3.5);
+        g.add(lune);
         for (const [x, y, z] of [[-1.6, 2.7, -4], [-0.9, 3.1, -4.5], [0.7, 3.0, -4.5], [-1.9, 2.2, -3.6]]) {
           const e = new THREE.Mesh(new THREE.SphereGeometry(0.06, 8, 6), new THREE.MeshBasicMaterial({ color: '#F2B33D' }));
           e.position.set(x, y, z);

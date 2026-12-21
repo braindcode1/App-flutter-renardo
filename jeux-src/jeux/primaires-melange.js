@@ -329,7 +329,7 @@ export default {
       pots[i].anneau.visible = true;
       if (choix.length === 1) hud.consigne(`${cap(pots[i].id)} + … = ?`);
       exposer();
-      verser(i).then(() => {
+      void verser(i).then(() => {
         occupe = false;
         if (choix.length === 2) juger();
         exposer();
