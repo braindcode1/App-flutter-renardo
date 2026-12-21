@@ -198,6 +198,78 @@
     "Le monde grec et Athènes",
     "Les mondes celtes"
    ]
+  },
+  {
+   "n": 16,
+   "titre": "Mes premiers mots d'anglais",
+   "couleur": "#0891B2",
+   "clair": "#D7F3F9",
+   "pose": "applaudit",
+   "accroche": "Bonjour, merci, les nombres, les couleurs et ton corps : tes tout premiers mots d'anglais, en comptines et en jeux !",
+   "contenu": [
+    "Dire bonjour et dire comment je vais",
+    "Les nombres et les couleurs",
+    "Les parties du corps",
+    "Ce que j'aime"
+   ]
+  },
+  {
+   "n": 17,
+   "titre": "Je me présente en anglais",
+   "couleur": "#65A30D",
+   "clair": "#ECF7D9",
+   "pose": "dictee",
+   "accroche": "Dire son nom et son âge, parler de la météo, chanter avec les animaux et cuisiner des pancakes !",
+   "contenu": [
+    "Me présenter",
+    "La météo et les jours de la semaine",
+    "Les animaux en chansons",
+    "Une recette : les pancakes"
+   ]
+  },
+  {
+   "n": 18,
+   "titre": "Je lis mes premiers mots anglais",
+   "couleur": "#DB2777",
+   "clair": "#FCE4F0",
+   "pose": "eleve-livre",
+   "accroche": "Une chenille gourmande, l'heure, la maison, l'alphabet et une carte postale venue d'Australie !",
+   "contenu": [
+    "Une histoire qui se répète",
+    "L'heure et ma journée",
+    "Ma maison et ma famille",
+    "Épeler et demander de l'aide",
+    "Lire une carte postale"
+   ]
+  },
+  {
+   "n": 19,
+   "titre": "Je parle de ma vie en anglais",
+   "couleur": "#4F46E5",
+   "clair": "#E4E3FB",
+   "pose": "cartable",
+   "accroche": "Ce qu'on a le droit de faire, ma journée, une recette écossaise et ma première carte postale en anglais.",
+   "contenu": [
+    "Autorisé ou interdit ?",
+    "Ma journée",
+    "Une recette : le shortbread",
+    "J'écris une carte postale"
+   ]
+  },
+  {
+   "n": 20,
+   "titre": "Je découvre le monde en anglais",
+   "couleur": "#9333EA",
+   "clair": "#F1E4FD",
+   "pose": "eleve-trophee",
+   "accroche": "Comparer, trouver son chemin, donner son avis, découvrir les fêtes des pays anglophones et devenir traducteur !",
+   "contenu": [
+    "Comparer et préférer",
+    "Trouver son chemin",
+    "Mes loisirs et mon avis",
+    "Les fêtes des pays anglophones",
+    "Je suis le traducteur"
+   ]
   }
  ],
  "activites": [
@@ -2556,6 +2628,1432 @@
     "Les Arvernes"
    ],
    "voix": "Les Celtes vivent dans des fermes et des oppidums. Ils commercent avec les Grecs. En cinquante-deux avant Jésus-Christ, César bat Vercingétorix."
+  },
+  {
+   "chap": 16,
+   "titre": "Hello ! Comment vas-tu ?",
+   "pose": "applaudit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "En anglais, bonjour se dit Hello ! Et pour dire au revoir : Goodbye !",
+   "apprendre": "Comprendre et dire les mots pour saluer, remercier et dire comment on se sent.",
+   "explication": "Pour dire <b>bonjour</b> en anglais, on dit <b>Hello!</b> Pour dire <b>au revoir</b> : <b>Goodbye!</b> ou <b>See you soon!</b> (à bientôt). Pour dire <b>merci</b> : <b>Thank you!</b> Pour demander comment ça va : <b>How are you today?</b> (comment vas-tu aujourd'hui ?). On peut répondre <b>I'm fine!</b> (je vais bien), <b>I'm happy.</b> (je suis content), <b>I'm sad.</b> (je suis triste) ou <b>I'm tired.</b> (je suis fatigué). Montre aussi ton humeur avec ton visage : un sourire, ça se comprend dans toutes les langues !",
+   "savais": "En anglais, il n'y a qu'un seul mot pour « tu » et pour « vous » : you. On le dit à un copain comme à la maîtresse !",
+   "etapes": [
+    "Écoute les mots en anglais, puis répète-les.",
+    "Salue un adulte de la maison en anglais : Hello! How are you today?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente une petite chanson très simple pour apprendre Hello, Goodbye et Thank you à un enfant de 6 ans.",
+   "type": "vraifaux",
+   "conseil": "Dites Hello! le matin et Goodbye! le soir, en anglais, pendant une semaine : c'est comme ça qu'on retient.",
+   "num": 78,
+   "image": "assets/images/anglais/cours-78.webp",
+   "items": [
+    "Hello veut dire bonjour.",
+    "Goodbye veut dire merci.",
+    "Thank you veut dire merci.",
+    "I'm tired veut dire je suis content.",
+    "See you soon veut dire à bientôt."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "En anglais, bonjour se dit Hello. Merci se dit Thank you. Au revoir se dit Goodbye. Et toi, comment vas-tu aujourd'hui ?",
+   "anglais": [
+    [
+     "Hello!",
+     "Bonjour !"
+    ],
+    [
+     "Goodbye!",
+     "Au revoir !"
+    ],
+    [
+     "Thank you!",
+     "Merci !"
+    ],
+    [
+     "See you soon!",
+     "À bientôt !"
+    ],
+    [
+     "How are you today?",
+     "Comment vas-tu aujourd'hui ?"
+    ],
+    [
+     "I'm happy.",
+     "Je suis content."
+    ],
+    [
+     "I'm sad.",
+     "Je suis triste."
+    ],
+    [
+     "I'm tired.",
+     "Je suis fatigué."
+    ]
+   ]
+  },
+  {
+   "chap": 16,
+   "titre": "One, two, three ! Les nombres et les couleurs",
+   "pose": "tableau",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Avec une vieille comptine anglaise, on apprend à compter jusqu'à cinq et à dire les couleurs !",
+   "apprendre": "Reconnaître les nombres de 1 à 5 et quelques couleurs, et dire sa couleur préférée.",
+   "explication": "Pour compter en anglais : <b>one</b> (1), <b>two</b> (2), <b>three</b> (3), <b>four</b> (4), <b>five</b> (5). Une vieille comptine anglaise dit : <b>One, two, buckle my shoe</b> (un, deux, j'attache ma chaussure), <b>three, four, shut the door</b> (trois, quatre, je ferme la porte). Les couleurs : <b>red</b> (rouge), <b>blue</b> (bleu), <b>green</b> (vert), <b>white</b> (blanc), <b>brown</b> (marron). Pour dire ta couleur préférée : <b>My favourite colour is green.</b> Dans <b>green</b>, on fait durer le son « i » très longtemps !",
+   "savais": "En anglais, la couleur se place avant le mot : on dit a red apple, mot à mot « une rouge pomme » !",
+   "etapes": [
+    "Compte sur tes doigts de one à five.",
+    "Chante la comptine : One, two, buckle my shoe ; three, four, shut the door.",
+    "Coche les mots qui sont des couleurs."
+   ],
+   "magique": "Propose-moi un jeu très simple pour apprendre à compter jusqu'à cinq en anglais, pour un enfant de 6 ans.",
+   "type": "cocher",
+   "conseil": "Montrez des objets de la maison et demandez leur couleur en anglais : red, blue, green…",
+   "num": 79,
+   "image": "assets/images/anglais/cours-79.webp",
+   "items": [
+    "Red",
+    "Five",
+    "Blue",
+    "Green",
+    "Two",
+    "White"
+   ],
+   "voix": "Pour compter en anglais, écoute bien la comptine et montre les nombres avec tes doigts. Puis apprends les couleurs. Quelle est ta couleur préférée ?",
+   "anglais": [
+    [
+     "one",
+     "un"
+    ],
+    [
+     "two",
+     "deux"
+    ],
+    [
+     "three",
+     "trois"
+    ],
+    [
+     "four",
+     "quatre"
+    ],
+    [
+     "five",
+     "cinq"
+    ],
+    [
+     "red",
+     "rouge"
+    ],
+    [
+     "blue",
+     "bleu"
+    ],
+    [
+     "green",
+     "vert"
+    ]
+   ]
+  },
+  {
+   "chap": 16,
+   "titre": "Head, shoulders, knees and toes",
+   "pose": "eleve-marche",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Une comptine pour apprendre ton corps : chante et touche ta tête, tes épaules, tes genoux et tes pieds !",
+   "apprendre": "Reconnaître les parties du corps et réagir à des consignes simples, comme au jeu Simon says.",
+   "explication": "Dans la comptine <b>Head, Shoulders, Knees and Toes</b>, on touche chaque partie du corps en chantant : <b>head</b> (la tête), <b>shoulders</b> (les épaules), <b>knees</b> (les genoux), <b>toes</b> (les doigts de pied), <b>eyes</b> (les yeux), <b>ears</b> (les oreilles), <b>mouth</b> (la bouche) et <b>nose</b> (le nez). Au jeu <b>Simon says</b>, c'est comme « Jacques a dit » : <b>Simon says: Touch your nose!</b> (touche ton nez), <b>Simon says: Clap your hands!</b> (tape dans tes mains). Si on ne dit pas « Simon says », on ne bouge pas !",
+   "savais": "Le jeu Simon says existe aussi en France : chez nous, on l'appelle « Jacques a dit ».",
+   "etapes": [
+    "Chante la comptine en touchant ta tête, tes épaules, tes genoux et tes pieds.",
+    "Joue à Simon says avec un adulte : c'est lui qui donne les ordres en anglais.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi 6 ordres très simples en anglais pour jouer à Simon says avec un enfant de 6 ans, avec leur traduction.",
+   "type": "vraifaux",
+   "conseil": "Jouez à Simon says en chaussettes dans le salon : c'est encore plus drôle quand l'adulte se trompe !",
+   "num": 80,
+   "image": "assets/images/anglais/cours-80.webp",
+   "items": [
+    "Head veut dire la tête.",
+    "Nose veut dire le genou.",
+    "Touch your nose veut dire touche ton nez.",
+    "Eyes veut dire les yeux.",
+    "Clap your hands veut dire saute en l'air."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Chante la comptine et touche ta tête, tes épaules, tes genoux et tes pieds. Au jeu Simon says, on bouge seulement si Simon le dit !",
+   "anglais": [
+    [
+     "head",
+     "la tête"
+    ],
+    [
+     "shoulders",
+     "les épaules"
+    ],
+    [
+     "knees",
+     "les genoux"
+    ],
+    [
+     "toes",
+     "les doigts de pied"
+    ],
+    [
+     "eyes",
+     "les yeux"
+    ],
+    [
+     "nose",
+     "le nez"
+    ],
+    [
+     "Touch your nose!",
+     "Touche ton nez !"
+    ],
+    [
+     "Clap your hands!",
+     "Tape dans tes mains !"
+    ]
+   ]
+  },
+  {
+   "chap": 16,
+   "titre": "In my lunch box : ce que j'aime",
+   "pose": "famille",
+   "age": "dès 6 ans",
+   "duree": "15 min",
+   "bulle": "En anglais, je dis ce que j'aime… et ce que je n'aime pas !",
+   "apprendre": "Comprendre et dire ce que l'on aime et ce que l'on n'aime pas, avec I like et I don't like.",
+   "explication": "Pour dire <b>j'aime</b>, on dit <b>I like</b>. Pour dire <b>je n'aime pas</b> : <b>I don't like</b>. Par exemple : <b>I like apples.</b> (j'aime les pommes), <b>I don't like bananas.</b> (je n'aime pas les bananes), <b>I like blue.</b> (j'aime le bleu). Au Royaume-Uni, beaucoup d'enfants apportent à l'école une <b>lunch box</b>, une boîte-déjeuner. On peut dire ce qu'il y a dedans : <b>In my lunch box, I have an apple.</b> (dans ma boîte-déjeuner, j'ai une pomme) ou <b>a chicken sandwich</b> (un sandwich au poulet).",
+   "savais": "Sandwich est un mot anglais ! On raconte qu'il vient d'un lord anglais, le comte de Sandwich.",
+   "etapes": [
+    "Dessine une grande boîte-déjeuner sur une feuille.",
+    "Dessine dedans ce que tu aimes manger.",
+    "Montre ton dessin à un adulte et dis : In my lunch box, I have…"
+   ],
+   "magique": "Aide-moi à dire en anglais ce que j'aime et ce que je n'aime pas manger, avec 5 phrases très simples pour un enfant de 6 ans.",
+   "type": "dessin",
+   "conseil": "Au goûter, demandez à l'enfant : Do you like apples? Il répond Yes ou No.",
+   "num": 81,
+   "image": "assets/images/anglais/cours-81.webp",
+   "voix": "Pour dire j'aime, on dit I like. Pour dire je n'aime pas, on dit I don't like. Et toi, qu'est-ce que tu aimes manger ?",
+   "anglais": [
+    [
+     "I like apples.",
+     "J'aime les pommes."
+    ],
+    [
+     "I don't like bananas.",
+     "Je n'aime pas les bananes."
+    ],
+    [
+     "apple",
+     "pomme"
+    ],
+    [
+     "banana",
+     "banane"
+    ],
+    [
+     "lunch box",
+     "boîte-déjeuner"
+    ],
+    [
+     "In my lunch box, I have an apple.",
+     "Dans ma boîte-déjeuner, j'ai une pomme."
+    ],
+    [
+     "a chicken sandwich",
+     "un sandwich au poulet"
+    ],
+    [
+     "I like blue.",
+     "J'aime le bleu."
+    ]
+   ]
+  },
+  {
+   "chap": 17,
+   "titre": "My name's… Je me présente",
+   "pose": "lecture",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "En anglais, je dis mon prénom, mon âge et la ville où j'habite.",
+   "apprendre": "Se présenter avec des phrases toutes faites et poser des questions très simples à un camarade.",
+   "explication": "Pour demander le prénom de quelqu'un : <b>What's your name?</b> On répond : <b>My name's Charlie.</b> (je m'appelle Charlie). Pour dire son âge : <b>I'm seven years old.</b> (j'ai sept ans) : en anglais, on utilise le verbe être, mot à mot « je suis sept ans ». Pour demander où l'on habite : <b>Where do you live?</b> On répond : <b>I live in Lyon.</b> (j'habite à Lyon). Pour présenter un ami : <b>This is my friend.</b> (voici mon ami). Et pour parler de son animal préféré : <b>My favourite animal is the tiger.</b>",
+   "savais": "Le prénom se dit first name en anglais, et le nom de famille, surname.",
+   "etapes": [
+    "Sur une feuille, recopie : My name's… / I'm … years old. / I live in…",
+    "Complète chaque phrase avec ton prénom, ton âge et ta ville.",
+    "Présente-toi à un adulte en lisant ta fiche."
+   ],
+   "magique": "Joue avec moi : pose-moi 4 questions très simples en anglais pour que je me présente, comme à un enfant de 7 ans.",
+   "type": "lignes",
+   "conseil": "Une petite fiche d'identité en anglais, accrochée sur le frigo, se relit tous les jours sans effort.",
+   "num": 82,
+   "image": "assets/images/anglais/cours-82.webp",
+   "items": [
+    "My name's …",
+    "I'm … years old.",
+    "I live in …",
+    "My favourite animal is …"
+   ],
+   "voix": "Pour te présenter en anglais, dis ton prénom, ton âge et ta ville. Puis demande son prénom à ton ami !",
+   "anglais": [
+    [
+     "What's your name?",
+     "Comment t'appelles-tu ?"
+    ],
+    [
+     "My name's Charlie.",
+     "Je m'appelle Charlie."
+    ],
+    [
+     "I'm seven years old.",
+     "J'ai sept ans."
+    ],
+    [
+     "Where do you live?",
+     "Où habites-tu ?"
+    ],
+    [
+     "I live in Lyon.",
+     "J'habite à Lyon."
+    ],
+    [
+     "This is my friend.",
+     "Voici mon ami."
+    ],
+    [
+     "What's your favourite animal?",
+     "Quel est ton animal préféré ?"
+    ],
+    [
+     "My favourite animal is the tiger.",
+     "Mon animal préféré est le tigre."
+    ]
+   ]
+  },
+  {
+   "chap": 17,
+   "titre": "How's the weather ?",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Chaque matin, on dit bonjour, le jour de la semaine et le temps qu'il fait, en anglais !",
+   "apprendre": "Saluer selon le moment de la journée, dire le jour et dire le temps qu'il fait.",
+   "explication": "Le matin, on se salue avec <b>Good morning!</b> L'après-midi : <b>Good afternoon!</b> En partant : <b>See you tomorrow!</b> (à demain). Pour dire le jour : <b>Today is Monday.</b> (aujourd'hui, c'est lundi). Dans <b>Monday</b>, on appuie plus fort sur la première syllabe : <b>MON</b>-day. Pour demander le temps qu'il fait : <b>How's the weather?</b> On répond : <b>It's sunny.</b> (il y a du soleil), <b>It's rainy.</b> (il pleut), <b>It's windy.</b> (il y a du vent), <b>It's cloudy.</b> (c'est nuageux) ou <b>It's snowy.</b> (il neige).",
+   "savais": "En anglais, les jours de la semaine s'écrivent toujours avec une majuscule : Monday, Tuesday, Wednesday…",
+   "etapes": [
+    "Regarde par la fenêtre : quel temps fait-il ?",
+    "Dis-le en anglais : It's sunny, It's rainy, It's windy…",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris une toute petite comptine en anglais sur la météo, avec sa traduction, pour un enfant de 7 ans.",
+   "type": "vraifaux",
+   "conseil": "Chaque matin au petit-déjeuner, l'enfant peut annoncer la météo en anglais, comme à la télévision !",
+   "num": 83,
+   "image": "assets/images/anglais/cours-83.webp",
+   "items": [
+    "It's sunny veut dire il y a du soleil.",
+    "Good morning se dit le soir.",
+    "It's rainy veut dire il pleut.",
+    "Monday veut dire lundi.",
+    "It's snowy veut dire il fait chaud."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Le matin, on dit Good morning. Pour la météo, regarde par la fenêtre : il y a du soleil, de la pluie, du vent ou de la neige ?",
+   "anglais": [
+    [
+     "Good morning!",
+     "Bonjour ! (le matin)"
+    ],
+    [
+     "Good afternoon!",
+     "Bonjour ! (l'après-midi)"
+    ],
+    [
+     "Today is Monday.",
+     "Aujourd'hui, c'est lundi."
+    ],
+    [
+     "How's the weather?",
+     "Quel temps fait-il ?"
+    ],
+    [
+     "It's sunny.",
+     "Il y a du soleil."
+    ],
+    [
+     "It's rainy.",
+     "Il pleut."
+    ],
+    [
+     "It's windy.",
+     "Il y a du vent."
+    ],
+    [
+     "It's snowy.",
+     "Il neige."
+    ]
+   ]
+  },
+  {
+   "chap": 17,
+   "titre": "Brown bear, what do you see ?",
+   "pose": "lecture",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Un ours brun, un oiseau rouge… Dans cette histoire, chaque animal en voit un autre !",
+   "apprendre": "Reconnaître des noms d'animaux et de couleurs dans une histoire qui se répète, et entendre une question.",
+   "explication": "Dans l'album <b>Brown Bear, Brown Bear, What Do You See?</b>, chaque animal en voit un autre : <b>Brown bear, brown bear, what do you see?</b> (ours brun, ours brun, que vois-tu ?) <b>I see a red bird looking at me.</b> (je vois un oiseau rouge qui me regarde). Quand la voix monte à la fin, c'est une <b>question</b>. Dans la chanson <b>Old MacDonald Had a Farm</b>, on trouve les animaux de la ferme : <b>a cow</b> (une vache), <b>a horse</b> (un cheval), <b>a dog</b> (un chien), <b>a cat</b> (un chat). Attention aux mots qui se ressemblent : <b>cat</b> (chat) et <b>rat</b> (rat), <b>three</b> (trois) et <b>tree</b> (arbre) !",
+   "savais": "En anglais, la vache fait moo ! C'est pour ça que la chanson dit : with a moo-moo here and a moo-moo there.",
+   "etapes": [
+    "Écoute la phrase de l'ours brun et répète-la.",
+    "Invente la suite : I see a … looking at me, avec un animal et une couleur.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente une histoire qui se répète, avec 5 animaux et 5 couleurs en anglais, pour un enfant de 7 ans.",
+   "type": "vraifaux",
+   "conseil": "Les livres d'images en anglais se trouvent souvent à la médiathèque : lisez-les ensemble, même sans tout comprendre.",
+   "num": 84,
+   "image": "assets/images/anglais/cours-84.webp",
+   "items": [
+    "Brown bear veut dire ours brun.",
+    "Cow veut dire cheval.",
+    "What do you see veut dire que vois-tu.",
+    "Cat veut dire chat.",
+    "Tree veut dire trois."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Dans cette histoire, chaque animal en voit un autre, d'une autre couleur. Écoute bien : quand la voix monte, c'est une question !",
+   "anglais": [
+    [
+     "brown bear",
+     "ours brun"
+    ],
+    [
+     "red bird",
+     "oiseau rouge"
+    ],
+    [
+     "What do you see?",
+     "Que vois-tu ?"
+    ],
+    [
+     "I see a red bird.",
+     "Je vois un oiseau rouge."
+    ],
+    [
+     "cow",
+     "vache"
+    ],
+    [
+     "horse",
+     "cheval"
+    ],
+    [
+     "dog",
+     "chien"
+    ],
+    [
+     "cat",
+     "chat"
+    ]
+   ]
+  },
+  {
+   "chap": 17,
+   "titre": "Pancake Day : des crêpes en anglais",
+   "pose": "famille",
+   "age": "dès 7 ans",
+   "duree": "20 min",
+   "bulle": "De la farine, des œufs et du lait : pour Pancake Day, on fait des crêpes en anglais !",
+   "apprendre": "Comprendre des consignes simples pour suivre les étapes d'une recette.",
+   "explication": "Au Royaume-Uni, le jour de Mardi gras s'appelle <b>Pancake Day</b> : on y mange des <b>pancakes</b>, des crêpes. Pour la pâte, <b>you need</b> (il te faut) : <b>flour</b> (de la farine), <b>eggs</b> (des œufs) et <b>milk</b> (du lait). Les étapes : <b>Take a bowl.</b> (prends un bol), <b>Put the flour in.</b> (mets la farine dedans), <b>Crack two eggs.</b> (casse deux œufs), <b>Add the milk.</b> (ajoute le lait), <b>Mix them all.</b> (mélange tout). Ces phrases donnent un ordre : elles commencent par un verbe, take, put, crack, add, mix.",
+   "savais": "À Londres, le jour de Pancake Day, il y a des courses où l'on court en faisant sauter une crêpe dans une poêle : la pancake race !",
+   "etapes": [
+    "Avec un adulte, prépare la farine, les œufs et le lait.",
+    "L'adulte lit chaque étape en anglais, et toi, tu fais le geste.",
+    "Coche les ingrédients des pancakes."
+   ],
+   "magique": "Écris une recette de crêpes très simple en anglais, en 5 étapes avec leur traduction, pour un enfant de 7 ans.",
+   "type": "cocher",
+   "conseil": "Cuisiner en anglais marche très bien : l'adulte montre l'ingrédient en disant son nom, l'enfant répète.",
+   "num": 85,
+   "image": "assets/images/anglais/cours-85.webp",
+   "items": [
+    "Flour",
+    "Eggs",
+    "Milk",
+    "A ball",
+    "A shoe"
+   ],
+   "voix": "Pour faire des crêpes, il faut de la farine, des œufs et du lait. Écoute chaque étape en anglais et fais le geste !",
+   "anglais": [
+    [
+     "flour",
+     "farine"
+    ],
+    [
+     "eggs",
+     "des œufs"
+    ],
+    [
+     "milk",
+     "lait"
+    ],
+    [
+     "Take a bowl.",
+     "Prends un bol."
+    ],
+    [
+     "Put the flour in.",
+     "Mets la farine dedans."
+    ],
+    [
+     "Crack two eggs.",
+     "Casse deux œufs."
+    ],
+    [
+     "Add the milk.",
+     "Ajoute le lait."
+    ],
+    [
+     "Mix them all.",
+     "Mélange tout."
+    ]
+   ]
+  },
+  {
+   "chap": 18,
+   "titre": "La chenille qui avait toujours faim",
+   "pose": "lecture",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Lundi une pomme, mardi deux poires… Cette petite chenille a toujours faim !",
+   "apprendre": "Associer les jours de la semaine, les nombres et les fruits dans une histoire qui se répète, et en redire une partie.",
+   "explication": "Dans l'album <b>The Very Hungry Caterpillar</b> d'Eric Carle, une petite chenille mange chaque jour un peu plus : <b>On Monday, he ate through one apple</b> (lundi, il a mangé une pomme de part en part), <b>but he was still hungry</b> (mais il avait encore faim). <b>On Tuesday</b> (mardi) : <b>two pears</b> (deux poires). <b>On Wednesday</b> (mercredi) : <b>three plums</b> (trois prunes). <b>On Thursday</b> (jeudi) : <b>four strawberries</b> (quatre fraises). <b>On Friday</b> (vendredi) : <b>five oranges</b> (cinq oranges). Au pluriel, on ajoute souvent un <b>s</b> : one apple, two pears.",
+   "savais": "En anglais, les jours de la semaine finissent tous par day, qui veut dire « jour » : Monday, Tuesday, Friday…",
+   "etapes": [
+    "Lis les phrases avec un adulte et répète-les.",
+    "Redis sans aide la phrase du lundi, puis celle du mardi.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente une petite histoire en anglais où un animal mange un fruit différent chaque jour de la semaine, pour un enfant de 8 ans.",
+   "type": "vraifaux",
+   "conseil": "Ce livre existe souvent en bibliothèque, en anglais comme en français : comparer les deux versions est passionnant.",
+   "num": 86,
+   "image": "assets/images/anglais/cours-86.webp",
+   "items": [
+    "Monday veut dire lundi.",
+    "Pears veut dire pommes.",
+    "Hungry veut dire qui a faim.",
+    "Strawberries veut dire fraises.",
+    "Friday veut dire mercredi."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Chaque jour de la semaine, la chenille mange un fruit de plus. Mais elle a encore faim ! Lundi une pomme, mardi deux poires, mercredi trois prunes…",
+   "anglais": [
+    [
+     "Monday",
+     "lundi"
+    ],
+    [
+     "Tuesday",
+     "mardi"
+    ],
+    [
+     "Wednesday",
+     "mercredi"
+    ],
+    [
+     "pear",
+     "poire"
+    ],
+    [
+     "plum",
+     "prune"
+    ],
+    [
+     "strawberry",
+     "fraise"
+    ],
+    [
+     "On Monday, he ate through one apple.",
+     "Lundi, il a mangé une pomme."
+    ],
+    [
+     "But he was still hungry.",
+     "Mais il avait encore faim."
+    ]
+   ]
+  },
+  {
+   "chap": 18,
+   "titre": "What's the time, Mr Wolf ?",
+   "pose": "eleve-marche",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Quelle heure est-il, monsieur le loup ? Huit heures, l'heure du petit-déjeuner !",
+   "apprendre": "Comprendre et dire une heure simple, et parler des moments de sa journée.",
+   "explication": "Pour demander l'heure : <b>What's the time?</b> ou <b>What time is it?</b> (quelle heure est-il ?). On répond : <b>It's eight o'clock.</b> (il est huit heures). Le matin, on écrit <b>a.m.</b> et l'après-midi <b>p.m.</b> : <b>7 a.m.</b>, c'est 7 heures du matin. Pour raconter sa journée : <b>I wake up at 7 a.m.</b> (je me réveille à 7 heures), <b>I have breakfast.</b> (je prends mon petit-déjeuner), <b>I go to school.</b> (je vais à l'école), <b>I eat lunch at noon.</b> (je déjeune à midi). Au jeu <b>What's the time, Mr Wolf?</b>, le loup répond une heure, et à <b>Dinner time!</b> (l'heure du dîner), il court attraper les enfants : <b>Let's run!</b>",
+   "savais": "Dans les pays anglophones, on compte souvent les heures de 1 à 12 seulement, avec a.m. pour le matin et p.m. pour l'après-midi.",
+   "etapes": [
+    "Joue avec un adulte au jeu du loup : What's the time, Mr Wolf?",
+    "Le loup répond une heure : avance d'autant de pas.",
+    "Coche les phrases qui parlent de ton matin."
+   ],
+   "magique": "Explique-moi comment jouer à What's the time, Mr Wolf? dans la cour, avec les phrases en anglais, pour un enfant de 8 ans.",
+   "type": "cocher",
+   "conseil": "Une horloge en carton avec des aiguilles aide beaucoup : l'enfant place les aiguilles en disant It's … o'clock.",
+   "num": 87,
+   "image": "assets/images/anglais/cours-87.webp",
+   "items": [
+    "I wake up.",
+    "I have breakfast.",
+    "I go to school.",
+    "I eat dinner.",
+    "I go to bed."
+   ],
+   "voix": "Au jeu du loup, les enfants demandent l'heure. Le loup répond : il est trois heures, et on avance de trois pas. Mais à l'heure du dîner… on court !",
+   "anglais": [
+    [
+     "What's the time?",
+     "Quelle heure est-il ?"
+    ],
+    [
+     "It's eight o'clock.",
+     "Il est huit heures."
+    ],
+    [
+     "Time for breakfast!",
+     "C'est l'heure du petit-déjeuner !"
+    ],
+    [
+     "I wake up at 7 a.m.",
+     "Je me réveille à 7 heures du matin."
+    ],
+    [
+     "I have breakfast.",
+     "Je prends mon petit-déjeuner."
+    ],
+    [
+     "I go to school.",
+     "Je vais à l'école."
+    ],
+    [
+     "I eat lunch at noon.",
+     "Je déjeune à midi."
+    ],
+    [
+     "Let's run!",
+     "Courons !"
+    ]
+   ]
+  },
+  {
+   "chap": 18,
+   "titre": "My house, my family",
+   "pose": "famille",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Je prépare le dîner ? Alors je suis dans la cuisine ! Et toi, dans quelle pièce es-tu ?",
+   "apprendre": "Nommer les pièces de la maison et les membres de la famille, et dire ce que l'on est en train de faire.",
+   "explication": "Les pièces de la maison : <b>the kitchen</b> (la cuisine), <b>the bedroom</b> (la chambre), <b>the living room</b> (le salon). Pour dire où l'on est : <b>I'm in the kitchen.</b> (je suis dans la cuisine). Pour dire ce que l'on fait en ce moment : <b>I'm sleeping.</b> (je dors), <b>I'm watching TV.</b> (je regarde la télé), <b>I'm cooking dinner.</b> (je prépare le dîner). La famille : <b>mum</b> (maman), <b>dad</b> (papa), <b>sister</b> (sœur), <b>brother</b> (frère). Pour dire combien on a de sœurs : <b>I've got two sisters.</b> (j'ai deux sœurs).",
+   "savais": "Mum, c'est maman en Angleterre. Aux États-Unis, on dit plutôt mom ou mommy.",
+   "etapes": [
+    "Dessine le plan de ta maison avec la cuisine, ta chambre et le salon.",
+    "Écris le nom anglais de chaque pièce : kitchen, bedroom, living room.",
+    "Relie chaque action à sa pièce : I'm sleeping, I'm cooking dinner, I'm watching TV."
+   ],
+   "magique": "Joue avec moi : décris une action en anglais, et je devine dans quelle pièce de la maison tu es. Pour un enfant de 8 ans.",
+   "type": "lignes",
+   "conseil": "Collez de petites étiquettes en anglais sur les portes : kitchen, bedroom… L'enfant les lit sans s'en rendre compte.",
+   "num": 88,
+   "image": "assets/images/anglais/cours-88.webp",
+   "items": [
+    "I'm sleeping.",
+    "I'm cooking dinner.",
+    "I'm watching TV.",
+    "The bedroom",
+    "The kitchen",
+    "The living room"
+   ],
+   "voix": "Dans la maison, il y a la cuisine, la chambre et le salon. Quand je dors, je suis dans ma chambre. Quand je cuisine, je suis dans la cuisine !",
+   "anglais": [
+    [
+     "kitchen",
+     "cuisine"
+    ],
+    [
+     "bedroom",
+     "chambre"
+    ],
+    [
+     "living room",
+     "salon"
+    ],
+    [
+     "I'm sleeping.",
+     "Je dors."
+    ],
+    [
+     "I'm cooking dinner.",
+     "Je prépare le dîner."
+    ],
+    [
+     "sister",
+     "sœur"
+    ],
+    [
+     "brother",
+     "frère"
+    ],
+    [
+     "I've got two sisters.",
+     "J'ai deux sœurs."
+    ]
+   ]
+  },
+  {
+   "chap": 18,
+   "titre": "Can you spell it, please ?",
+   "pose": "dictee",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "En anglais aussi, on a le droit de ne pas comprendre, et de demander de répéter !",
+   "apprendre": "Épeler son prénom, dire qu'on ne comprend pas, demander de répéter et demander comment se dit un mot.",
+   "explication": "Quand on ne comprend pas, on peut dire : <b>I don't understand.</b> (je ne comprends pas). Pour faire répéter : <b>Can you repeat, please?</b> (peux-tu répéter, s'il te plaît ?). Pour demander un mot : <b>What's the English for « recyclage » ?</b> (comment dit-on « recyclage » en anglais ?). Réponse : <b>Recycling!</b> Pour faire épeler : <b>Can you spell it, please?</b> (peux-tu l'épeler ?). En anglais, les lettres ne se disent pas comme en français : le A se dit « eï », le E se dit « i » et le I se dit « aï ». Pour te présenter : <b>Hello, my name's Nicolas. N-I-C-O-L-A-S.</b>",
+   "savais": "En anglais, la lettre W se dit « double you » : un double U, alors qu'en français on dit « double V » !",
+   "etapes": [
+    "Écoute l'alphabet anglais avec un adulte.",
+    "Épelle ton prénom en anglais, lettre par lettre.",
+    "Coche les phrases qui servent quand on n'a pas compris."
+   ],
+   "magique": "Aide-moi à épeler mon prénom en anglais, lettre par lettre, en écrivant comment se prononce chaque lettre pour un enfant français de 8 ans.",
+   "type": "cocher",
+   "conseil": "Dire « je ne comprends pas » est une vraie compétence : félicitez l'enfant chaque fois qu'il ose le dire.",
+   "num": 89,
+   "image": "assets/images/anglais/cours-89.webp",
+   "items": [
+    "I don't understand.",
+    "Can you repeat, please?",
+    "Happy birthday!",
+    "Can you spell it, please?",
+    "I like apples."
+   ],
+   "voix": "Quand tu ne comprends pas, tu as le droit de le dire et de demander de répéter. Et pour épeler ton prénom, dis chaque lettre à l'anglaise !",
+   "anglais": [
+    [
+     "I don't understand.",
+     "Je ne comprends pas."
+    ],
+    [
+     "Can you repeat, please?",
+     "Peux-tu répéter, s'il te plaît ?"
+    ],
+    [
+     "Can you spell it, please?",
+     "Peux-tu l'épeler, s'il te plaît ?"
+    ],
+    [
+     "What's the English for 'recyclage'?",
+     "Comment dit-on « recyclage » en anglais ?"
+    ],
+    [
+     "Recycling!",
+     "Le recyclage !"
+    ],
+    [
+     "Hello, my name's Nicolas.",
+     "Bonjour, je m'appelle Nicolas."
+    ]
+   ]
+  },
+  {
+   "chap": 18,
+   "titre": "Une carte postale d'Australie",
+   "pose": "eleve-livre",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Une carte postale arrive d'Australie : au zoo, Tom a vu des kangourous !",
+   "apprendre": "Lire une courte carte postale et y retrouver des mots connus, puis découvrir des pays où l'on parle anglais.",
+   "explication": "Voici une carte postale envoyée d'Australie : <b>Hello everyone! I am in Australia. At the zoo, I can see kangaroos, koalas, snakes and crocodiles. See you soon. Tom.</b> En français : « Bonjour à tous ! Je suis en Australie. Au zoo, je peux voir des kangourous, des koalas, des serpents et des crocodiles. À bientôt. Tom. » Beaucoup de mots ressemblent au français : <b>koala</b>, <b>crocodile</b>, <b>kangaroo</b>. Sur une carte de vœux, on écrit : <b>Happy New Year!</b> (bonne année !). L'anglais se parle dans beaucoup de pays : le Royaume-Uni, l'Irlande, les États-Unis, le Canada, l'Australie, l'Inde…",
+   "savais": "En Australie, les saisons sont à l'envers des nôtres : à Noël, c'est l'été !",
+   "etapes": [
+    "Lis la carte postale de Tom avec un adulte.",
+    "Retrouve les noms d'animaux que tu reconnais.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris une très courte carte postale en anglais, envoyée d'un pays où l'on parle anglais, avec sa traduction, pour un enfant de 8 ans.",
+   "type": "vraifaux",
+   "conseil": "Sur une carte du monde, cherchez ensemble les pays où l'on parle anglais.",
+   "num": 90,
+   "image": "assets/images/anglais/cours-90.webp",
+   "items": [
+    "Tom est en Australie.",
+    "Tom a vu des kangourous au zoo.",
+    "See you soon veut dire bonne nuit.",
+    "Snakes veut dire serpents.",
+    "Happy New Year veut dire joyeux anniversaire."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Tom écrit une carte postale depuis l'Australie. Au zoo, il voit des kangourous, des koalas, des serpents et des crocodiles !",
+   "anglais": [
+    [
+     "Hello everyone!",
+     "Bonjour à tous !"
+    ],
+    [
+     "I am in Australia.",
+     "Je suis en Australie."
+    ],
+    [
+     "At the zoo, I can see kangaroos.",
+     "Au zoo, je peux voir des kangourous."
+    ],
+    [
+     "kangaroo",
+     "kangourou"
+    ],
+    [
+     "koala",
+     "koala"
+    ],
+    [
+     "snake",
+     "serpent"
+    ],
+    [
+     "crocodile",
+     "crocodile"
+    ],
+    [
+     "Happy New Year!",
+     "Bonne année !"
+    ]
+   ]
+  },
+  {
+   "chap": 19,
+   "titre": "Can I ? You can't !",
+   "pose": "tableau",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "À la piscine, on ne court pas ! En anglais aussi, il y a des règles.",
+   "apprendre": "Comprendre et dire ce qu'on a le droit de faire ou pas, avec can et can't.",
+   "explication": "Pour dire qu'on <b>peut</b> faire quelque chose, on utilise <b>can</b> ; pour dire qu'on <b>ne peut pas</b>, <b>can't</b>. À la piscine : <b>You can't run in the swimming pool.</b> (tu ne peux pas courir à la piscine). <b>Can you jump in the water?</b> (peux-tu sauter dans l'eau ?) <b>Yes, you can.</b> (oui, tu peux). Au basket : <b>You can dribble!</b> (tu peux dribbler), <b>You can't push your friends.</b> (tu ne peux pas pousser tes camarades). Pour demander poliment : <b>Can I have the scissors, please?</b> (je peux avoir les ciseaux, s'il te plaît ?).",
+   "savais": "Can sert aussi pour ce qu'on sait faire : I can swim, je sais nager.",
+   "etapes": [
+    "Lis les règles avec un adulte.",
+    "Invente une règle pour ta chambre, avec can ou can't.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide-moi à écrire en anglais 5 règles de la cour de récréation avec can et can't, et leur traduction, pour un enfant de 9 ans.",
+   "type": "vraifaux",
+   "conseil": "Écrire ensemble les règles de la maison en anglais sur une affiche donne un vrai but à la leçon.",
+   "num": 91,
+   "image": "assets/images/anglais/cours-91.webp",
+   "items": [
+    "You can't run veut dire tu ne peux pas courir.",
+    "Can I have the scissors veut dire je peux avoir les ciseaux.",
+    "Yes, you can veut dire non, c'est interdit.",
+    "Can sert à dire ce qu'on a le droit de faire.",
+    "Swimming pool veut dire salle de sport."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Can, c'est pour ce qu'on a le droit de faire. Can't, c'est pour ce qui est interdit. À la piscine, on ne court pas !",
+   "anglais": [
+    [
+     "You can't run in the swimming pool.",
+     "Tu ne peux pas courir à la piscine."
+    ],
+    [
+     "Can you jump in the water?",
+     "Peux-tu sauter dans l'eau ?"
+    ],
+    [
+     "Yes, you can.",
+     "Oui, tu peux."
+    ],
+    [
+     "You can't push your friends.",
+     "Tu ne peux pas pousser tes camarades."
+    ],
+    [
+     "Can I have the scissors, please?",
+     "Je peux avoir les ciseaux, s'il te plaît ?"
+    ],
+    [
+     "scissors",
+     "ciseaux"
+    ],
+    [
+     "swimming pool",
+     "piscine"
+    ]
+   ]
+  },
+  {
+   "chap": 19,
+   "titre": "My day : ma journée",
+   "pose": "eleve-marche",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Le matin, je me réveille à sept heures. Et mon frère ? Je raconte nos journées en anglais !",
+   "apprendre": "Raconter sa journée et celle d'un proche au présent, avec les moments de la journée.",
+   "explication": "Les moments de la journée : <b>in the morning</b> (le matin), <b>at lunchtime</b> (à midi), <b>in the afternoon</b> (l'après-midi), <b>in the evening</b> (le soir). Pour raconter ses habitudes : <b>I wake up at 7 o'clock.</b> (je me réveille à 7 heures), <b>I have breakfast.</b> (je prends mon petit-déjeuner), <b>I go to school.</b> (je vais à l'école), <b>I play basketball.</b> (je joue au basket). Pour parler de quelqu'un d'autre, on ajoute un <b>s</b> au verbe : <b>He wakes up at 8 o'clock.</b> (il se réveille à 8 heures), <b>She goes to school.</b> (elle va à l'école). Pour relier deux phrases : <b>and</b> (et), <b>or</b> (ou).",
+   "savais": "En anglais, on dit in the morning pour le matin, mais at night pour la nuit !",
+   "etapes": [
+    "Écris 4 phrases sur ta journée : In the morning, I…",
+    "Écris 2 phrases sur la journée de quelqu'un de ta famille : He… ou She…",
+    "Lis tes phrases à voix haute à un adulte."
+   ],
+   "magique": "Corrige gentiment mes 4 phrases en anglais sur ma journée et explique-moi mes erreurs simplement, comme à un enfant de 9 ans.",
+   "type": "lignes",
+   "conseil": "Lire ses phrases à voix haute, même lentement, aide à bien placer l'accent et l'intonation.",
+   "num": 92,
+   "image": "assets/images/anglais/cours-92.webp",
+   "items": [
+    "In the morning, I …",
+    "At lunchtime, I …",
+    "In the afternoon, I …",
+    "In the evening, I …"
+   ],
+   "voix": "Pour raconter ta journée en anglais, commence par le matin, puis le midi, l'après-midi et le soir. Pour parler de quelqu'un d'autre, ajoute un s au verbe !",
+   "anglais": [
+    [
+     "in the morning",
+     "le matin"
+    ],
+    [
+     "in the afternoon",
+     "l'après-midi"
+    ],
+    [
+     "in the evening",
+     "le soir"
+    ],
+    [
+     "I wake up at 7 o'clock.",
+     "Je me réveille à 7 heures."
+    ],
+    [
+     "I have breakfast.",
+     "Je prends mon petit-déjeuner."
+    ],
+    [
+     "I play basketball.",
+     "Je joue au basket."
+    ],
+    [
+     "He wakes up at 8 o'clock.",
+     "Il se réveille à 8 heures."
+    ],
+    [
+     "She goes to school.",
+     "Elle va à l'école."
+    ]
+   ]
+  },
+  {
+   "chap": 19,
+   "titre": "Une recette écossaise : le shortbread",
+   "pose": "famille",
+   "age": "dès 9 ans",
+   "duree": "20 min",
+   "bulle": "Du beurre, du sucre, de la farine : le shortbread, c'est un biscuit d'Écosse !",
+   "apprendre": "Comprendre les ingrédients, les ustensiles et les étapes d'une recette écrite en anglais.",
+   "explication": "Le <b>shortbread</b> est un biscuit traditionnel d'<b>Écosse</b>, avec beaucoup de beurre. Les ingrédients : <b>flour</b> (farine), <b>butter</b> (beurre), <b>sugar</b> (sucre). Les ustensiles : <b>a bowl</b> (un saladier), <b>a spoon</b> (une cuillère), <b>an oven</b> (un four). Une recette donne des ordres : <b>Take a bowl.</b> (prends un saladier), <b>Mix the butter and the sugar.</b> (mélange le beurre et le sucre), <b>Add the flour.</b> (ajoute la farine), <b>Bake for 20 minutes.</b> (fais cuire 20 minutes). Le verbe est au début de la phrase, et on ne dit pas « tu ».",
+   "savais": "En Écosse, on mange souvent du shortbread pour Noël et pour le Nouvel An.",
+   "etapes": [
+    "Lis la recette avec un adulte et retrouve les ingrédients.",
+    "Coche les ustensiles de cuisine.",
+    "Si un adulte est d'accord, préparez les biscuits ensemble : c'est lui qui s'occupe du four."
+   ],
+   "magique": "Écris une recette de shortbread très simple en anglais, avec la traduction de chaque étape, pour un enfant de 9 ans.",
+   "type": "cocher",
+   "conseil": "Le four reste l'affaire de l'adulte ; l'enfant peut peser, mélanger et lire les étapes à voix haute.",
+   "num": 93,
+   "image": "assets/images/anglais/cours-93.webp",
+   "items": [
+    "A bowl",
+    "A spoon",
+    "A bike",
+    "An oven",
+    "A dog"
+   ],
+   "voix": "Le shortbread est un biscuit d'Écosse, avec beaucoup de beurre. Dans une recette, chaque phrase commence par un verbe : prends, mélange, ajoute !",
+   "anglais": [
+    [
+     "butter",
+     "beurre"
+    ],
+    [
+     "sugar",
+     "sucre"
+    ],
+    [
+     "flour",
+     "farine"
+    ],
+    [
+     "a bowl",
+     "un saladier"
+    ],
+    [
+     "a spoon",
+     "une cuillère"
+    ],
+    [
+     "Mix the butter and the sugar.",
+     "Mélange le beurre et le sucre."
+    ],
+    [
+     "Add the flour.",
+     "Ajoute la farine."
+    ],
+    [
+     "Bake for 20 minutes.",
+     "Fais cuire 20 minutes."
+    ]
+   ]
+  },
+  {
+   "chap": 19,
+   "titre": "J'écris une carte postale",
+   "pose": "dictee",
+   "age": "dès 9 ans",
+   "duree": "20 min",
+   "bulle": "Cher Léo, je suis à Londres, il fait beau ! J'écris ma première carte postale en anglais.",
+   "apprendre": "Écrire une carte postale courte en anglais en suivant un modèle, avec la date et des phrases simples.",
+   "explication": "Une carte postale en anglais commence par <b>Dear</b> et le prénom : <b>Dear Leo,</b> (cher Léo). Puis on écrit quelques phrases simples : <b>I am in London.</b> (je suis à Londres), <b>It's sunny.</b> (il fait beau), <b>I like the parks.</b> (j'aime les parcs). On termine par <b>See you soon!</b> (à bientôt !) ou <b>Love,</b> (bisous) et son prénom. On peut écrire la date en haut : <b>Monday, December 11th</b> (lundi 11 décembre).",
+   "savais": "En anglais, on dit la date avec un nombre « ordinal » : the 25th of April, mot à mot « le 25e d'avril ».",
+   "etapes": [
+    "Sur un carton, dessine un endroit que tu aimes.",
+    "Au dos, écris ta carte en anglais : Dear…, I am in…, It's…, See you soon!",
+    "Envoie-la ou offre-la à quelqu'un de ta famille."
+   ],
+   "magique": "Relis ma carte postale en anglais et propose-moi une phrase en plus, très simple, pour un enfant de 9 ans.",
+   "type": "dessin",
+   "conseil": "Une vraie carte envoyée par la poste à un grand-parent donne beaucoup de fierté à l'enfant.",
+   "num": 94,
+   "image": "assets/images/anglais/cours-94.webp",
+   "voix": "Pour écrire une carte postale en anglais, commence par Dear et le prénom. Raconte où tu es et le temps qu'il fait. Puis dis à bientôt !",
+   "anglais": [
+    [
+     "Dear Leo,",
+     "Cher Léo,"
+    ],
+    [
+     "I am in London.",
+     "Je suis à Londres."
+    ],
+    [
+     "It's sunny.",
+     "Il fait beau."
+    ],
+    [
+     "I like the parks.",
+     "J'aime les parcs."
+    ],
+    [
+     "See you soon!",
+     "À bientôt !"
+    ],
+    [
+     "Love,",
+     "Bisous,"
+    ],
+    [
+     "Monday, December 11th",
+     "Lundi 11 décembre"
+    ]
+   ]
+  },
+  {
+   "chap": 20,
+   "titre": "Bigger, the biggest : je compare",
+   "pose": "reflechit",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Un chien est plus grand qu'un chat. Et la baleine bleue ? C'est la plus grande de toutes !",
+   "apprendre": "Dire ce que l'on préfère, comparer deux choses et dire laquelle est la plus grande.",
+   "explication": "Pour dire ce que l'on préfère : <b>I prefer chocolate ice cream.</b> (je préfère la glace au chocolat). Pour comparer, on ajoute <b>-er</b> à l'adjectif et on dit <b>than</b> (que) : <b>A dog is bigger than a cat.</b> (un chien est plus grand qu'un chat). Pour dire « le plus », on ajoute <b>-est</b> : <b>the biggest</b> (le plus grand). Avec big, on double le g : bi<b>gg</b>er, bi<b>gg</b>est. Quelques adjectifs utiles : <b>big</b> (grand), <b>small</b> (petit), <b>fast</b> (rapide), <b>slow</b> (lent). Attention, <b>good</b> (bon) est spécial : il devient <b>better</b> (meilleur). <b>Chocolate is better!</b>",
+   "savais": "La baleine bleue est le plus grand animal qui ait jamais vécu sur Terre : the biggest animal !",
+   "etapes": [
+    "Lis les exemples avec un adulte.",
+    "Compare deux animaux en anglais : A … is bigger than a …",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Pose-moi 5 devinettes en anglais qui comparent des animaux, avec bigger, smaller ou faster, pour un enfant de 10 ans.",
+   "type": "vraifaux",
+   "conseil": "Les comparaisons se pratiquent partout : en promenade, comparez deux arbres, deux voitures ou deux chiens en anglais.",
+   "num": 95,
+   "image": "assets/images/anglais/cours-95.webp",
+   "items": [
+    "Bigger veut dire plus grand.",
+    "Than veut dire que, dans une comparaison.",
+    "The biggest veut dire le plus petit.",
+    "Good devient better.",
+    "Slow veut dire rapide."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Pour comparer en anglais, on ajoute un petit bout à la fin du mot : plus grand se dit bigger, et le plus grand, the biggest. Et bon devient better !",
+   "anglais": [
+    [
+     "I prefer chocolate ice cream.",
+     "Je préfère la glace au chocolat."
+    ],
+    [
+     "A dog is bigger than a cat.",
+     "Un chien est plus grand qu'un chat."
+    ],
+    [
+     "the biggest",
+     "le plus grand"
+    ],
+    [
+     "big",
+     "grand"
+    ],
+    [
+     "small",
+     "petit"
+    ],
+    [
+     "fast",
+     "rapide"
+    ],
+    [
+     "Chocolate is better!",
+     "Le chocolat, c'est meilleur !"
+    ],
+    [
+     "elephant",
+     "éléphant"
+    ]
+   ]
+  },
+  {
+   "chap": 20,
+   "titre": "Excuse me, where is the museum ?",
+   "pose": "eleve-marche",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Excusez-moi, où est le musée ? Tout droit, puis à gauche ! J'apprends à trouver mon chemin.",
+   "apprendre": "Demander son chemin poliment, comprendre des indications et situer un lieu.",
+   "explication": "Pour aborder quelqu'un poliment : <b>Excuse me, please.</b> (excusez-moi, s'il vous plaît). Pour demander son chemin : <b>Can you tell me the way to the museum?</b> (pouvez-vous m'indiquer le chemin du musée ?). Les réponses : <b>Go straight ahead.</b> (allez tout droit), <b>Turn left.</b> (tournez à gauche), <b>Turn right.</b> (tournez à droite). Pour situer : <b>It's next to the park.</b> (c'est à côté du parc), <b>on the left</b> (sur la gauche), <b>on the right</b> (sur la droite). On n'oublie pas de remercier : <b>Thank you so much!</b> On vous répond : <b>You're welcome.</b> (de rien).",
+   "savais": "À Londres, l'entrée du British Museum est gratuite : on peut y voir des trésors venus du monde entier.",
+   "etapes": [
+    "Dessine le plan d'un petit quartier avec un parc, une école et un musée.",
+    "Écris le chemin en anglais : Go straight ahead, turn left…",
+    "Un adulte suit ton chemin du doigt : arrive-t-il au bon endroit ?"
+   ],
+   "magique": "Joue avec moi : je suis perdu dans une ville anglaise, donne-moi des indications simples en anglais pour aller au parc, pour un enfant de 10 ans.",
+   "type": "lignes",
+   "conseil": "En promenade, laissez l'enfant guider la famille en anglais : turn left, turn right, stop!",
+   "num": 96,
+   "image": "assets/images/anglais/cours-96.webp",
+   "items": [
+    "Go straight ahead.",
+    "Turn left.",
+    "Turn right.",
+    "It's next to the park."
+   ],
+   "voix": "Pour demander ton chemin, commence par excusez-moi. Puis écoute bien : tout droit, à gauche, à droite. Et n'oublie pas de dire merci !",
+   "anglais": [
+    [
+     "Excuse me, please.",
+     "Excusez-moi, s'il vous plaît."
+    ],
+    [
+     "Can you tell me the way to the museum?",
+     "Pouvez-vous m'indiquer le chemin du musée ?"
+    ],
+    [
+     "Go straight ahead.",
+     "Allez tout droit."
+    ],
+    [
+     "Turn left.",
+     "Tournez à gauche."
+    ],
+    [
+     "Turn right.",
+     "Tournez à droite."
+    ],
+    [
+     "It's next to the park.",
+     "C'est à côté du parc."
+    ],
+    [
+     "Thank you so much!",
+     "Merci beaucoup !"
+    ],
+    [
+     "You're welcome.",
+     "De rien."
+    ]
+   ]
+  },
+  {
+   "chap": 20,
+   "titre": "I love swimming : mes loisirs et mon avis",
+   "pose": "applaudit",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "J'adore nager, j'aime beaucoup la musique… Et toi ? Es-tu d'accord avec moi ?",
+   "apprendre": "Dire ce que l'on aime plus ou moins, donner son avis et dire si l'on est d'accord.",
+   "explication": "Pour parler de ses loisirs, on peut nuancer : <b>I love swimming.</b> (j'adore nager), <b>I really like music.</b> (j'aime beaucoup la musique), <b>I like football.</b> (j'aime le foot), <b>I don't like rugby.</b> (je n'aime pas le rugby). Pour relier deux idées : <b>and</b> (et), <b>or</b> (ou), <b>but</b> (mais). Pour donner son avis : <b>It's fantastic!</b> (c'est génial !), <b>It's funny.</b> (c'est drôle), <b>It's boring.</b> (c'est ennuyeux). Pour dire si l'on est d'accord : <b>I agree.</b> (je suis d'accord) ou <b>I don't agree.</b> (je ne suis pas d'accord).",
+   "savais": "Le football se dit football en Angleterre, mais soccer aux États-Unis, où le mot football désigne un autre sport !",
+   "etapes": [
+    "Coche les loisirs que tu aimes.",
+    "Écris une phrase pour chacun : I love…, I like…, I don't like…",
+    "Demande à un adulte : Do you like football? Es-tu d'accord avec lui ?"
+   ],
+   "magique": "Interviewe-moi en anglais sur mes loisirs avec 5 questions très simples, pour un enfant de 10 ans.",
+   "type": "cocher",
+   "conseil": "Donner son avis en anglais, même en deux mots, comme It's fantastic!, c'est déjà parler pour de vrai.",
+   "num": 97,
+   "image": "assets/images/anglais/cours-97.webp",
+   "items": [
+    "Swimming",
+    "Football",
+    "Music",
+    "Dance",
+    "Drawing",
+    "Cooking"
+   ],
+   "voix": "Pour parler de tes loisirs, dis ce que tu adores, ce que tu aimes et ce que tu n'aimes pas. Et donne ton avis : c'est génial, ou c'est ennuyeux ?",
+   "anglais": [
+    [
+     "I love swimming.",
+     "J'adore nager."
+    ],
+    [
+     "I really like music.",
+     "J'aime beaucoup la musique."
+    ],
+    [
+     "I don't like rugby.",
+     "Je n'aime pas le rugby."
+    ],
+    [
+     "It's fantastic!",
+     "C'est génial !"
+    ],
+    [
+     "It's boring.",
+     "C'est ennuyeux."
+    ],
+    [
+     "I agree.",
+     "Je suis d'accord."
+    ],
+    [
+     "I don't agree.",
+     "Je ne suis pas d'accord."
+    ],
+    [
+     "football",
+     "le football"
+    ]
+   ]
+  },
+  {
+   "chap": 20,
+   "titre": "Les fêtes des pays anglophones",
+   "pose": "eleve-livre",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Crêpes, trèfles verts et dinde : découvre les fêtes des pays où l'on parle anglais !",
+   "apprendre": "Repérer des traditions et des fêtes des pays anglophones, et les comparer avec les nôtres.",
+   "explication": "Au <b>Royaume-Uni</b>, le repas de Noël comporte souvent de la <b>turkey</b> (dinde), des <b>sprouts</b> (choux de Bruxelles) et un <b>Christmas pudding</b>, un gâteau aux fruits secs. Le jour de Mardi gras, c'est <b>Pancake Day</b>. Le <b>17 mars</b>, l'<b>Irlande</b> fête <b>Saint Patrick's Day</b>, avec des danses traditionnelles et beaucoup de vert. Aux <b>États-Unis</b>, on fête <b>Thanksgiving</b> en famille à la fin de l'automne, avec souvent une tarte, comme l'<b>apple pie</b> (tarte aux pommes). Et pour un anniversaire, on chante <b>Happy birthday!</b>",
+   "savais": "Le jour de la Saint-Patrick, on porte du vert, la couleur de l'Irlande, et on voit partout des trèfles.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Compare avec une fête de chez toi : qu'est-ce qui est pareil, qu'est-ce qui est différent ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique-moi en 5 phrases simples comment on fête la Saint-Patrick en Irlande, pour un enfant de 10 ans.",
+   "type": "vraifaux",
+   "conseil": "Fêter une petite fête anglophone à la maison, des crêpes pour Pancake Day ou du vert pour la Saint-Patrick, rend l'anglais vivant.",
+   "num": 98,
+   "image": "assets/images/anglais/cours-98.webp",
+   "items": [
+    "Turkey veut dire dinde.",
+    "La Saint-Patrick se fête le 17 mars.",
+    "Pancake Day est le jour de Noël.",
+    "Thanksgiving se fête aux États-Unis.",
+    "Happy birthday veut dire bonne année."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Au Royaume-Uni, on mange de la dinde à Noël et des crêpes à Mardi gras. En Irlande, le dix-sept mars, tout le monde s'habille en vert !",
+   "anglais": [
+    [
+     "turkey",
+     "dinde"
+    ],
+    [
+     "Christmas pudding",
+     "pudding de Noël"
+    ],
+    [
+     "Pancake Day",
+     "le jour des crêpes (Mardi gras)"
+    ],
+    [
+     "Saint Patrick's Day",
+     "la Saint-Patrick"
+    ],
+    [
+     "Thanksgiving",
+     "Thanksgiving, la fête de remerciement"
+    ],
+    [
+     "apple pie",
+     "tarte aux pommes"
+    ],
+    [
+     "Happy birthday!",
+     "Joyeux anniversaire !"
+    ],
+    [
+     "Happy New Year!",
+     "Bonne année !"
+    ]
+   ]
+  },
+  {
+   "chap": 20,
+   "titre": "Je suis le traducteur !",
+   "pose": "eleve-trophee",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Un ami reçoit une invitation en anglais : tu la traduis pour lui ?",
+   "apprendre": "Comprendre une invitation en anglais et dire en français le jour, l'heure et le lieu ; dire ce dont un ami a besoin.",
+   "explication": "Être <b>médiateur</b>, c'est aider deux personnes à se comprendre. Voici une invitation : <b>Dear friend, I will see you on Friday, 7th of May at 8 a.m., in Kensington Gardens, next to Peter Pan statue. See you soon!</b> Pour la traduire, cherche les informations importantes : le jour (<b>Friday</b>, vendredi 7 mai), l'heure (<b>8 a.m.</b>, 8 heures du matin) et le lieu (<b>Kensington Gardens</b>, un grand parc de Londres, à côté de la statue de Peter Pan). On peut aussi dire ce dont un ami a besoin : <b>He's hungry.</b> (il a faim), <b>She's cold.</b> (elle a froid), <b>Can you help me?</b> (peux-tu m'aider ?).",
+   "savais": "Peter Pan, le garçon qui ne voulait pas grandir, a sa statue dans le parc de Kensington Gardens, à Londres.",
+   "etapes": [
+    "Lis l'invitation avec un adulte.",
+    "Trouve le jour, l'heure et le lieu, et dis-les en français.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris une petite invitation d'anniversaire en anglais, avec le jour, l'heure et le lieu, puis demande-moi de la traduire. Pour un enfant de 10 ans.",
+   "type": "vraifaux",
+   "conseil": "Quand l'enfant traduit pour quelqu'un, il apprend deux fois : laissez-le expliquer un mot anglais au reste de la famille.",
+   "num": 99,
+   "image": "assets/images/anglais/cours-99.webp",
+   "items": [
+    "Le rendez-vous est un vendredi.",
+    "8 a.m. veut dire 8 heures du soir.",
+    "Le rendez-vous est dans un parc de Londres.",
+    "He's hungry veut dire il a faim.",
+    "Can you help me veut dire peux-tu chanter."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Être traducteur, c'est aider un ami à comprendre. Dans une invitation, cherche trois choses : le jour, l'heure et le lieu !",
+   "anglais": [
+    [
+     "Dear friend,",
+     "Cher ami,"
+    ],
+    [
+     "I will see you on Friday.",
+     "Je te verrai vendredi."
+    ],
+    [
+     "at 8 a.m.",
+     "à 8 heures du matin"
+    ],
+    [
+     "next to the statue",
+     "à côté de la statue"
+    ],
+    [
+     "He's hungry.",
+     "Il a faim."
+    ],
+    [
+     "She's cold.",
+     "Elle a froid."
+    ],
+    [
+     "Can you help me?",
+     "Peux-tu m'aider ?"
+    ],
+    [
+     "See you soon!",
+     "À bientôt !"
+    ]
+   ]
   }
  ],
  "regles": [
@@ -2668,6 +4166,22 @@
   {
    "mot": "Domestication",
    "definition": "Le fait d'apprivoiser et d'élever des animaux, ou de cultiver des plantes sauvages, pour les utiliser."
+  },
+  {
+   "mot": "Anglophone",
+   "definition": "Se dit d'une personne ou d'un pays où l'on parle anglais : le Royaume-Uni, l'Irlande, les États-Unis, l'Australie…"
+  },
+  {
+   "mot": "Épeler",
+   "definition": "Dire un mot lettre par lettre."
+  },
+  {
+   "mot": "Traduire",
+   "definition": "Dire la même chose dans une autre langue."
+  },
+  {
+   "mot": "Comptine",
+   "definition": "Une petite chanson ou un petit poème que l'on récite ou que l'on chante, souvent pour jouer."
   }
  ]
 }
