@@ -328,7 +328,10 @@ def cmd_jeux(c, e, args):
         return print("rien à générer")
     id_lot = lancer_lot(c, e, "jeux", requetes)
     attendre_lot(c, id_lot)
+    restants = {j["id"] for j in a_faire}
     for r in c.messages.batches.results(id_lot):
+        if r.custom_id not in restants:  # déjà écrit lors d'une récupération interrompue
+            continue
         if r.result.type != "succeeded":
             e["jeux"][r.custom_id] = {"etat": r.result.type}
             continue
@@ -382,7 +385,7 @@ def cmd_integrer_jeux(c, e, args):
             continue
         carte = json.loads((SORTIE / "cartes" / f"{jid}.json").read_text())
         var = re.sub(r"-(\w)", lambda m: m.group(1).upper(), jid)
-        js = js.replace("\n\nexport default [", f"\nimport {var} from './{jid}.js';\n\nexport default [", 1)
+        js = js.replace("\nexport default [", f"\nimport {var} from './{jid}.js';\nexport default [", 1)
         js = re.sub(r"(export default \[.*?)\];", lambda m: m.group(1) + f", {var}];", js, count=1, flags=re.S)
         icone = re.sub(r"[^a-z0-9_]", "", carte.get("icone", "")) or "videogame_asset_rounded"
         d = lambda t: json.dumps(t, ensure_ascii=False).replace("$", "\\$")  # noqa: E731
