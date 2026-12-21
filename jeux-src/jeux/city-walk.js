@@ -284,8 +284,6 @@ export default {
         return { juste: false, explication: `« ${d.en} » veut dire « ${d.fr} ». Tu as touché la flèche ${DIRS[i].fleche}. Écoute encore !` };
       },
       async bien(i) {
-        const m = chemin.seq.indexOf(bon) >= 0 ? null : null; // (manche courante lue ci-dessous)
-        void m;
         const p = pads[i];
         p.userData.disque.material.color.set('#2E8B57');
         api.etinceler(new THREE.Vector3(p.position.x, 0.4, p.position.z));

@@ -200,7 +200,7 @@ export default {
 
     const nouvelle = () => {
       manche++;
-      if (manche >= MANCHES) { traverser(); return; }
+      if (manche >= MANCHES) { void traverser(); return; }
       item = tirage[manche];
       erreurs = 0;
       const pieges = item.pieges.filter((p) => p.m !== item.contraire && p.m !== item.mot).slice(0, 2);

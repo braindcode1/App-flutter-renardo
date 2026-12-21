@@ -266,7 +266,7 @@ export default {
         hud.question(nb(carte.e));
         api.dire(`Bravo ! ${carte.e}`);
         api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
-        ranger(m, carte.secret);
+        void ranger(m, carte.secret);
         api.apres(3.8, nouvelle);
       } else {
         hud.bandeau(carte.secret ? "C'était un secret" : 'Ça, tu peux le dire', '#C0392B', 2000);

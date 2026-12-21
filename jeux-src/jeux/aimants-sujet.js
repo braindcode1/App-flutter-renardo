@@ -254,7 +254,7 @@ export default {
         colorer(t, etape);
         await api.attendre(0.3);
         api.tween(t.mesh.position, { y: t.base.y }, 0.4, 'rebond');
-        rentrer();
+        void rentrer();
         if (etape === 'verbe') {
           hud.bandeau('Le verbe !', '#2E8B57', 800);
           hud.question(nb(`« ${verbeDe(p)} », c'est le verbe ${p.inf}. Qui est-ce qui ${q3(p)} ?`));
@@ -290,7 +290,7 @@ export default {
       rateEtape = true;
       rateManche = true;
       api.tween(t.mesh.rotation, { z: 0.15 }, 0.1, 'sortie').then(() => api.tween(t.mesh.rotation, { z: 0 }, 0.5, 'elastique'));
-      rentrer();
+      void rentrer();
       const mot = propre(p.mots[i]);
       const bonMot = etape === 'verbe' ? verbeDe(p) : propre(p.mots[p.s]);
       const expl = etape === 'verbe'

@@ -169,7 +169,7 @@ export default {
 
     const nouvelle = () => {
       manche++;
-      if (manche >= MANCHES) { decoller(); return; }
+      if (manche >= MANCHES) { void decoller(); return; }
       erreurs = 0;
       const q = tirage[manche];
       choix = api.melanger([q.r, ...pieges(q)]);

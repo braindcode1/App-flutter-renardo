@@ -282,7 +282,7 @@ export default {
         api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
         ami?.reagir(true);
         api.boutons([]);
-        dessiner(courant.e.dessin()).then(() => {
+        void dessiner(courant.e.dessin()).then(() => {
           if (manche % 4 === 3) api.apres(1.2, encadrer);
           else api.apres(1.8, nouvelle);
         });

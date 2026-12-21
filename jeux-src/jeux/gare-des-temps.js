@@ -277,7 +277,7 @@ export default {
       api.apres(bien ? 3.2 : 4.6, async () => {
         await api.tween(train.scale, { x: 0.01, y: 0.01, z: 0.01 }, 0.4, 'entreeSortie');
         train.visible = false;
-        nouvelle();
+        void nouvelle();
       });
     }
 

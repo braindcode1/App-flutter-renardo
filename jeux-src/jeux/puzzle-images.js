@@ -291,7 +291,7 @@ export default {
       api.dire(manche === 2 ? 'Bravo ! Tu as refait l\'image point par point.' : 'Bravo, l\'image est refaite !');
       exposer();
       await api.attendre(2.2);
-      lancerManche();
+      void lancerManche();
     }
 
     function finir() {

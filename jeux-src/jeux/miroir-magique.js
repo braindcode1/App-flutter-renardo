@@ -191,7 +191,7 @@ export default {
       ami?.reagir(true);
       await plier(axeCourant, coteModele, modeleCourant);
       await api.attendre(1.6);
-      nouvelle();
+      void nouvelle();
     };
 
     const nouvelle = async () => {
@@ -252,7 +252,7 @@ export default {
         k.etat = 'fait';
         surgir(k);
         if (explication) { explication = false; hud.question(consigneManche); }
-        if (!restants.size) finManche();
+        if (!restants.size) void finManche();
         else exposer();
         return;
       }
@@ -314,9 +314,9 @@ export default {
       for (const p of demo) { const [r, c] = miroir('v', p); const k = cases[r * N + c]; k.etat = 'fait'; colorer(k); }
       await api.attendre(3);
       api.jouer('Idle_11');
-      nouvelle();
+      void nouvelle();
     };
-    intro();
+    void intro();
 
     let t = 0;
     return (dt) => {

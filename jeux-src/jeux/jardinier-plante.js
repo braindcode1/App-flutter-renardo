@@ -353,13 +353,13 @@ export default {
       u.flaque.scale.set(1, 1, 0.7);
       u.eauMat.opacity = 0.8;
       u.terreMat.color.set(TERRES[s.terre || 'normale']);
-      appliquer(plante, s.etat, 0);
+      void appliquer(plante, s.etat, 0);
       jumelle.visible = !!s.jumelle;
       if (s.jumelle) {
         const w = jumelle.userData;
         w.fissures.visible = w.eauPot.visible = w.flaque.visible = false;
         w.terreMat.color.set(TERRES.normale);
-        appliquer(jumelle, 'bien', 0);
+        void appliquer(jumelle, 'bien', 0);
         jumelle.scale.setScalar(0.01);
       }
       await Promise.all([
@@ -487,7 +487,7 @@ export default {
         await reparer(s);
         await api.attendre(3.5);
       }
-      nouvelle();
+      void nouvelle();
     };
 
     // présentation : une belle plante au soleil
@@ -496,7 +496,7 @@ export default {
     hud.consigne('Le petit jardinier');
     hud.question(IDEE);
     scene.background.set(CIEL);
-    appliquer(plante, 'bien', 0);
+    void appliquer(plante, 'bien', 0);
     plante.userData.fissures.visible = plante.userData.eauPot.visible = plante.userData.flaque.visible = false;
     api.dire(`Le petit jardinier ! ${IDEE} Regarde l'indice, puis donne à ta plante ce qui lui manque.`);
     exposer();

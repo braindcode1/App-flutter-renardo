@@ -398,7 +398,7 @@ export default {
         api.dire(`Bravo ! ${e.explication}`);
         api.jouer('Clapping_Run', { boucle: false, puis: 'Idle_11' });
         vache?.reagir(true);
-        ranger(objet, e.type);
+        void ranger(objet, e.type);
         api.apres(4.2, nouvelle);
       } else {
         const bonType = TYPES[indexType(e.type)];

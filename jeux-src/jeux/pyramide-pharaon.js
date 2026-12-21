@@ -179,7 +179,7 @@ export default {
         api.dire(`${erreurs === 0 ? 'Bravo' : 'Bien joué'} ! ${q.fait}`);
         api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
         els.forEach((el, k) => { if (k !== bon) el.style.opacity = '0.35'; });
-        poser(manche);
+        void poser(manche);
         if (manche === MANCHES - 1) api.apres(3.2, finir);
         else api.apres(4.2, nouvelle);
       } else {

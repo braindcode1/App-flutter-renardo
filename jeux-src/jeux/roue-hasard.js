@@ -274,7 +274,7 @@ export default {
     api.dire(`La roue du hasard ! ${IDEE}`);
     colorer(roueDe(['rouge', 'bleu', 'vert', 'jaune'], [2, 2, 2, 2]));
     exposer();
-    api.apres(1.2, () => { lancer(); });
+    api.apres(1.2, () => { void lancer(); });
     api.apres(7, nouvelle);
 
     return () => {};

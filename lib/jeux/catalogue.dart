@@ -170,6 +170,7 @@ const jeux = [
   Jeu(id: 'pont-contraires', titre: "Le pont des contraires", accroche: "Trouve le mot inverse !", regle: "Un mot est écrit sur le panneau de la rive. Touche la planche qui porte son contraire pour construire le pont.", pose: 'lecture', couleur: Couleurs.orange, icone: Icons.swap_horiz_rounded, seuil: 1, activite: 104),
   Jeu(id: 'aimants-sujet', titre: "Les aimants du verbe", accroche: "Attrape verbe et sujet !", regle: "Lis la phrase. Avec l'aimant, attrape d'abord le verbe, puis son sujet : demande-toi « Qui est-ce qui… ? ».", pose: 'tableau', couleur: Couleurs.orange, icone: Icons.spellcheck_rounded, seuil: 1, activite: 108),
   Jeu(id: 'gare-des-temps', titre: "La gare des temps", accroche: "Passé, présent ou futur ?", regle: "Un train arrive avec une phrase. Regarde le verbe et envoie le train au bon quai : Hier, Aujourd'hui ou Demain.", pose: 'tableau', couleur: Couleurs.orange, icone: Icons.train_rounded, seuil: 1, activite: 114),
+  Jeu(id: 'facteur-quartier', titre: "Le facteur du quartier", accroche: "Livre les lettres !", regle: "Aide Renardeau à porter la lettre jusqu'au bon bâtiment. À chaque carrefour, choisis : à gauche, tout droit ou à droite.", pose: 'eleve-marche', couleur: Couleurs.vert, icone: Icons.local_post_office_rounded, seuil: 1, activite: 298),
 ];
 
 /// Phrases en plus pour le jeu des portes, écrites à partir des cinq règles

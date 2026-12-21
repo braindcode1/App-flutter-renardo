@@ -121,7 +121,7 @@ export default {
         gauche: option(dG, 1, 'la rampe orange', 'Rampe orange', 'texte'),
         droite: option(dD, -1, 'la rampe verte', 'Rampe verte', 'vert texte'),
       };
-      [rG, rD].forEach((r, i) => api.touchable(r, () => { if (!TYPES[plan[manche]]?.lacets) choisir(i); }));
+      [rG, rD].forEach((r, i) => api.touchable(r, () => { if (!TYPES[plan[manche]]?.lacets) void choisir(i); }));
 
       caisse.position.set(x0, C / 2, 1.5);
       caisse.rotation.set(0, 0, 0);
