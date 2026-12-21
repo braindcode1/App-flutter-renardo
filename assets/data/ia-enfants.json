@@ -149,6 +149,36 @@
    "pose": "eleve-tablette",
    "embleme": "Techno",
    "presentation": "Voici la classe de technologie : on y découvre les objets, les machines et comment ils marchent."
+  },
+  {
+   "id": "geographie",
+   "titre": "La géographie",
+   "couleur": "#0E7490",
+   "clair": "#DBF1F6",
+   "modele": "salle-libre",
+   "pose": "cartable",
+   "embleme": "Géo",
+   "presentation": "Voici la classe de géographie : on y lit des plans et on découvre comment les êtres humains habitent la Terre."
+  },
+  {
+   "id": "terre",
+   "titre": "La Terre et l'espace",
+   "couleur": "#4338CA",
+   "clair": "#E4E3FB",
+   "modele": "salle-libre",
+   "pose": "reflechit",
+   "embleme": "Espace",
+   "presentation": "Voici la classe de la Terre et de l'espace : le ciel, les ombres, les planètes et les volcans."
+  },
+  {
+   "id": "sport",
+   "titre": "Le sport et le corps",
+   "couleur": "#BE185D",
+   "clair": "#FBE1EC",
+   "modele": "salle-libre",
+   "pose": "applaudit",
+   "embleme": "Sport",
+   "presentation": "Voici la classe du sport et du corps : on bouge, on joue ensemble et on prend soin de son corps."
   }
  ],
  "chapitres": [
@@ -1102,6 +1132,176 @@
    ],
    "classe": "CM1-CM2",
    "matiere": "techno"
+  },
+  {
+   "n": 60,
+   "titre": "Je me repère",
+   "couleur": "#0E7490",
+   "clair": "#DBF1F6",
+   "pose": "cartable",
+   "accroche": "Le plan de la classe, le chemin de l'école, le globe et le planisphère.",
+   "contenu": [
+    "Le plan de ma classe",
+    "Le chemin de l'école",
+    "Devant, derrière, à gauche, à droite",
+    "Du globe au planisphère",
+    "Nord, sud, est, ouest"
+   ],
+   "classe": "CP",
+   "matiere": "geographie"
+  },
+  {
+   "n": 61,
+   "titre": "Où vivent les êtres humains ?",
+   "couleur": "#0E7490",
+   "clair": "#DBF1F6",
+   "pose": "eleve-marche",
+   "accroche": "Les lieux peuplés, les lieux presque vides et les manières d'habiter.",
+   "contenu": [
+    "Où habite-t-on sur la Terre ?",
+    "Ville, village ou campagne ?",
+    "Vivre à la montagne ou au bord de la mer",
+    "Vivre dans le froid ou dans le désert",
+    "Décrire un paysage"
+   ],
+   "classe": "CE1",
+   "matiere": "geographie"
+  },
+  {
+   "n": 62,
+   "titre": "Vivre en France",
+   "couleur": "#0E7490",
+   "clair": "#DBF1F6",
+   "pose": "famille",
+   "accroche": "Où vit la population, se loger et travailler en France.",
+   "contenu": [
+    "Où vivent les habitants de la France ?",
+    "Se loger : maison ou immeuble ?",
+    "Les quartiers d'une ville",
+    "Travailler aux champs, à l'usine, au bureau",
+    "Tourisme et loisirs en France"
+   ],
+   "classe": "CE2",
+   "matiere": "geographie"
+  },
+  {
+   "n": 63,
+   "titre": "La France, l'Europe et le monde",
+   "couleur": "#0E7490",
+   "clair": "#DBF1F6",
+   "pose": "tableau",
+   "accroche": "Se nourrir, se déplacer, Internet, les régions, l'eau douce et l'Union européenne.",
+   "contenu": [
+    "Du champ à l'assiette",
+    "Se déplacer en France et dans le monde",
+    "Internet relie le monde",
+    "Les régions et l'eau douce en France",
+    "L'Union européenne"
+   ],
+   "classe": "CM1-CM2",
+   "matiere": "geographie"
+  },
+  {
+   "n": 64,
+   "titre": "Le ciel au-dessus de moi",
+   "couleur": "#4338CA",
+   "clair": "#E4E3FB",
+   "pose": "reflechit",
+   "accroche": "Observer le Soleil, la Lune, les étoiles et la météo sans danger.",
+   "contenu": [
+    "Le Soleil, notre étoile",
+    "La Lune change de forme",
+    "Les étoiles et les constellations",
+    "Quel temps fait-il ?",
+    "Nuages, pluie, neige et vent"
+   ],
+   "classe": "CP-CE1",
+   "matiere": "terre"
+  },
+  {
+   "n": 65,
+   "titre": "Ombre et lumière",
+   "couleur": "#4338CA",
+   "clair": "#E4E3FB",
+   "pose": "eleve-tablette",
+   "accroche": "Sources de lumière, ombres, phases de la Lune et mesures de la météo.",
+   "contenu": [
+    "D'où vient la lumière ?",
+    "Transparent, translucide ou opaque ?",
+    "Comment se forme une ombre ?",
+    "Les phases de la Lune",
+    "La station météo"
+   ],
+   "classe": "CE2-CM1",
+   "matiere": "terre"
+  },
+  {
+   "n": 66,
+   "titre": "Le système solaire",
+   "couleur": "#4338CA",
+   "clair": "#E4E3FB",
+   "pose": "eleve-trophee",
+   "accroche": "Les planètes, la Terre qui tourne et l'exploration de l'espace.",
+   "contenu": [
+    "Les huit planètes",
+    "La Terre tourne sur elle-même",
+    "La Terre tourne autour du Soleil",
+    "Les astronautes et les fusées",
+    "Les satellites et les robots de l'espace"
+   ],
+   "classe": "CM1-CM2",
+   "matiere": "terre"
+  },
+  {
+   "n": 67,
+   "titre": "La Terre active",
+   "couleur": "#4338CA",
+   "clair": "#E4E3FB",
+   "pose": "lecture",
+   "accroche": "Volcans, séismes, fossiles, risques naturels, météo et climat.",
+   "contenu": [
+    "Les volcans",
+    "Les séismes",
+    "Les fossiles racontent le passé",
+    "Tempêtes et inondations : se protéger",
+    "Météo ou climat ?"
+   ],
+   "classe": "CM2",
+   "matiere": "terre"
+  },
+  {
+   "n": 68,
+   "titre": "Je bouge",
+   "couleur": "#BE185D",
+   "clair": "#FBE1EC",
+   "pose": "applaudit",
+   "accroche": "Courir, sauter, garder l'équilibre et jouer ensemble, avec un adulte.",
+   "contenu": [
+    "Je m'échauffe",
+    "Courir, sauter, lancer",
+    "L'équilibre et la gymnastique",
+    "Danser et suivre un rythme",
+    "Jouer en équipe et respecter les règles"
+   ],
+   "classe": "CP-CE2",
+   "matiere": "sport"
+  },
+  {
+   "n": 69,
+   "titre": "Mon corps en action",
+   "couleur": "#BE185D",
+   "clair": "#FBE1EC",
+   "pose": "eleve-marche",
+   "accroche": "Le cœur, les cinq sens, le cerveau, la sécurité et le repos.",
+   "contenu": [
+    "Mon cœur bat plus vite",
+    "Les cinq sens",
+    "Le cerveau, chef d'orchestre",
+    "Nager, rouler, marcher en sécurité",
+    "Récupérer : boire, respirer, dormir"
+   ],
+   "classe": "CE2-CM2",
+   "matiere": "sport"
   }
  ],
  "activites": [
@@ -11869,6 +12069,1756 @@
    "type": "vraifaux",
    "num": 296,
    "image": "assets/images/techno/cours-296.webp"
+  },
+  {
+   "chap": 60,
+   "titre": "Le plan de ma classe",
+   "pose": "tableau",
+   "age": "dès 6 ans",
+   "duree": "12 min",
+   "bulle": "Si j'étais un oiseau au plafond, je verrais toute la classe vue de dessus !",
+   "apprendre": "Comprendre qu'un plan est un dessin vu de dessus et savoir lire sa légende.",
+   "explication": "Un <b>plan</b>, c'est le dessin d'un lieu <b>vu de dessus</b>, comme si tu étais un oiseau perché au plafond. Sur le plan de la classe, on ne dessine pas les pieds des tables. On voit seulement leur dessus : des <b>rectangles</b>. Le plan est beaucoup plus <b>petit</b> que la vraie classe, mais chaque chose reste à sa place. Pour comprendre un plan, on lit la <b>légende</b>. Elle explique ce que veut dire chaque couleur ou chaque dessin. Par exemple, un rectangle marron, c'est une table, et un trait bleu, c'est une fenêtre. Sur le plan, tu retrouves la <b>porte</b>, le <b>tableau</b>, le bureau de la maîtresse ou du maître, et même ta place !",
+   "savais": "Avant de construire une maison ou une école, des architectes dessinent son plan vu de dessus.",
+   "etapes": [
+    "Regarde une boîte de dessus, puis de côté : que vois-tu de différent ?",
+    "Dessine le plan de ta table vue de dessus, avec ta trousse et ton cahier.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi un jeu simple pour aider un enfant de CP à dessiner le plan de sa chambre vue de dessus.",
+   "conseil": "Posez un objet sur la table et regardez-le d'en haut ensemble : comprendre la vue de dessus est la clé du plan.",
+   "items": [
+    "Un plan montre un lieu vu de dessus.",
+    "Sur un plan, on dessine les pieds des chaises.",
+    "La légende explique les dessins du plan.",
+    "Le plan est plus grand que la vraie classe.",
+    "Sur le plan, la porte est au même endroit que dans la vraie classe."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un plan, c'est un dessin vu de dessus, comme un oiseau qui regarde d'en haut. La légende explique ce que veut dire chaque dessin.",
+   "type": "vraifaux",
+   "num": 297
+  },
+  {
+   "chap": 60,
+   "titre": "Le chemin de l'école",
+   "pose": "cartable",
+   "age": "dès 6 ans",
+   "duree": "12 min",
+   "bulle": "Le grand chêne, le pont, le parc : mes repères me guident jusqu'à l'école !",
+   "apprendre": "Décrire un trajet dans l'ordre en utilisant des repères et le représenter avec une flèche.",
+   "explication": "Pour aller à l'école, tu fais un <b>trajet</b> : tu as un point de <b>départ</b> et un point d'<b>arrivée</b>. Sur ce chemin, tu vois des <b>repères</b> : un grand arbre, une boulangerie, un parc, une fontaine. Les repères t'aident à ne pas te perdre. On peut raconter le trajet dans l'<b>ordre</b> : « Je sors, je passe devant le parc, je tourne au feu, je traverse au <b>passage piéton</b> et j'arrive à l'école. » On peut aussi dessiner ce chemin sur un <b>plan</b>, avec une flèche qui va du départ à l'arrivée. Pour traverser, on attend le petit bonhomme vert, puis on regarde à gauche, à droite et encore à gauche.",
+   "savais": "Au Royaume-Uni, on appelle le passage piéton « zebra crossing », le passage zèbre, à cause de ses bandes blanches.",
+   "etapes": [
+    "Nomme trois repères que tu vois sur ton chemin de l'école.",
+    "Dessine ton trajet avec une flèche, du départ jusqu'à l'arrivée.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente une courte histoire où un hérisson raconte son chemin de l'école avec des repères, pour un enfant de six ans.",
+   "conseil": "Sur le trajet, laissez l'enfant vous guider en nommant les repères : il gagnera en confiance et en autonomie.",
+   "items": [
+    "Un repère aide à ne pas se perdre.",
+    "On traverse la rue n'importe où.",
+    "On peut dessiner son trajet sur un plan.",
+    "Un trajet n'a ni départ ni arrivée.",
+    "Un grand arbre peut être un repère."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Les repères, comme un grand arbre ou un parc, t'aident à trouver ton chemin. Pour traverser, on utilise le passage piéton.",
+   "type": "vraifaux",
+   "num": 298
+  },
+  {
+   "chap": 60,
+   "titre": "Devant, derrière, à gauche, à droite",
+   "pose": "eleve-marche",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Lève ta main droite avec moi : c'est parti pour le jeu des positions !",
+   "apprendre": "Utiliser les mots de position et distinguer sa gauche de sa droite.",
+   "explication": "Pour dire où se trouve un objet, on utilise des <b>mots de position</b>. Le lapin est <b>devant</b> l'arbre, l'écureuil est <b>derrière</b>. Le hibou est <b>au-dessus</b> du buisson, la souris est <b>au-dessous</b>. Le crayon est <b>entre</b> la gomme et la règle. Pour la <b>gauche</b> et la <b>droite</b>, on part de son propre corps : lève ta main droite, puis ta main gauche. Pour t'aider, tu peux mettre une gommette sur ta main droite. Attention : si un ami est <b>en face</b> de toi, sa main droite est du côté de ta main gauche ! Pour être d'accord, mettez-vous côte à côte, tournés dans le même sens.",
+   "savais": "Environ neuf personnes sur dix écrivent avec la main droite.",
+   "etapes": [
+    "Place une peluche devant toi, puis derrière toi, puis à côté de toi.",
+    "Joue avec l'adulte : lève la main droite, puis le pied gauche, puis la main gauche.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi un jeu de « Jacques a dit » pour apprendre la gauche et la droite à un enfant de CP.",
+   "conseil": "Pour montrer la droite, placez-vous à côté de l'enfant, dans le même sens, et non en face de lui.",
+   "items": [
+    "Si un ami est en face de moi, sa droite est du côté de ma gauche.",
+    "Au-dessus veut dire en bas.",
+    "On trouve sa gauche et sa droite à partir de son corps.",
+    "Derrière veut dire la même chose que devant.",
+    "Si le crayon est entre la gomme et la règle, il est au milieu."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Lève ta main droite, puis ta main gauche. Si un ami est en face de toi, sa droite est du côté de ta gauche.",
+   "type": "vraifaux",
+   "num": 299
+  },
+  {
+   "chap": 60,
+   "titre": "Du globe au planisphère",
+   "pose": "reflechit",
+   "age": "dès 6 ans",
+   "duree": "15 min",
+   "bulle": "La Terre est ronde comme une balle, mais on peut la dessiner à plat !",
+   "apprendre": "Savoir que le globe représente la Terre ronde et que le planisphère la montre à plat.",
+   "explication": "La Terre a la forme d'une <b>boule</b>. Le <b>globe</b> est une petite maquette de la Terre : on peut le faire tourner. On y voit en bleu les <b>océans</b> et les mers. On y voit aussi les <b>continents</b> : ce sont de très grandes terres. Le <b>planisphère</b>, c'est une carte de toute la Terre mise à plat sur une feuille, comme si on avait déplié la boule. Sur le globe, tu ne vois qu'une moitié de la Terre à la fois. Sur le planisphère, tu vois toute la Terre d'un seul coup d'œil ! Sur la Terre, il y a <b>plus d'eau que de terre</b>. La <b>France</b> se trouve sur le continent européen : l'<b>Europe</b>.",
+   "savais": "L'océan Pacifique est le plus grand océan : il est plus grand que tous les continents réunis.",
+   "etapes": [
+    "Prends une orange : c'est ta Terre ronde ! Épluche-la avec l'adulte et pose la peau à plat.",
+    "Sur un planisphère, montre le bleu des océans, puis cherche la France.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de six ans, avec une orange, pourquoi un planisphère est une Terre mise à plat.",
+   "conseil": "Posez un globe et un planisphère côte à côte et montrez le même continent sur les deux.",
+   "items": [
+    "Le globe est une maquette de la Terre.",
+    "Le planisphère montre toute la Terre à plat.",
+    "Sur la Terre, il y a plus de terre que d'eau.",
+    "La Terre est plate comme une feuille.",
+    "La France se trouve en Europe."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Le globe est une boule qui représente la Terre. Le planisphère montre toute la Terre à plat, sur une seule feuille.",
+   "type": "vraifaux",
+   "num": 300
+  },
+  {
+   "chap": 60,
+   "titre": "Nord, sud, est, ouest",
+   "pose": "famille",
+   "age": "dès 6 ans",
+   "duree": "12 min",
+   "bulle": "Le Soleil se lève à l'est : il m'aide à trouver mon chemin !",
+   "apprendre": "Connaître les quatre points cardinaux et les retrouver sur une carte et grâce au Soleil.",
+   "explication": "Pour se repérer sur la Terre, on utilise quatre directions : les <b>points cardinaux</b>. Ce sont le <b>nord</b>, le <b>sud</b>, l'<b>est</b> et l'<b>ouest</b>. Le matin, le Soleil se lève du côté de l'<b>est</b>. Le soir, il se couche du côté de l'<b>ouest</b>. En France, au milieu de la journée, il est du côté du <b>sud</b>. Sur la plupart des cartes, le nord est <b>en haut</b>, le sud en bas, l'est à droite et l'ouest à gauche. Ces directions sont dessinées sur une <b>rose des vents</b>, une étoile à quatre branches. La <b>boussole</b> a une aiguille qui se tourne vers le nord.",
+   "savais": "L'aiguille d'une boussole est un petit aimant : c'est pour cela qu'elle se tourne toujours vers le nord.",
+   "etapes": [
+    "Le matin, repère avec l'adulte de quel côté le Soleil se lève, sans jamais le regarder en face : c'est l'est.",
+    "Dessine une rose des vents et écris N, S, E et O au bout des branches.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi une chasse au trésor dans un jardin avec le nord, le sud, l'est et l'ouest pour un enfant de CP.",
+   "conseil": "Rappelez qu'on ne regarde jamais le Soleil directement : on observe simplement de quel côté il éclaire.",
+   "items": [
+    "Le Soleil se lève du côté de l'est.",
+    "Sur la plupart des cartes, le nord est en bas.",
+    "Il y a quatre points cardinaux.",
+    "Le Soleil se couche du côté du nord.",
+    "Une boussole aide à trouver le nord."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Le Soleil se lève à l'est et se couche à l'ouest. Sur une carte, le nord est souvent en haut.",
+   "type": "vraifaux",
+   "num": 301
+  },
+  {
+   "chap": 61,
+   "titre": "Où habite-t-on sur la Terre ?",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Regarde le globe : les êtres humains ne vivent pas partout de la même façon !",
+   "apprendre": "Savoir que certains lieux de la Terre sont très peuplés et d'autres presque vides, et comprendre pourquoi.",
+   "explication": "Sur la Terre, il y a plus de <b>8 milliards</b> d'êtres humains. Mais ils ne vivent pas partout de la même façon. Certains lieux sont <b>très peuplés</b> : il y a beaucoup d'habitants, comme dans les grandes villes ou dans les plaines près des fleuves. D'autres lieux sont <b>presque vides</b> : les grands déserts, les très hautes montagnes et les régions glacées. Il y fait trop chaud, trop froid ou trop sec pour que beaucoup de gens s'y installent. Les êtres humains aiment vivre là où il y a de l'<b>eau</b>, un <b>climat doux</b> et des terres pour cultiver. Beaucoup habitent aussi au <b>bord de la mer</b>. Par exemple, il y a beaucoup d'habitants le long des côtes, mais très peu au milieu du Sahara.",
+   "savais": "En Antarctique, le continent glacé du pôle Sud, personne n'habite toute sa vie : seuls des scientifiques y séjournent quelques mois dans des bases.",
+   "etapes": [
+    "Cherche sur un globe ou une carte du monde un désert, une région glacée et une grande ville.",
+    "Dis avec l'adulte pourquoi les gens aiment vivre près de l'eau.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi une activité simple avec un globe ou une carte du monde pour montrer à un enfant de CE1 où vivent beaucoup de gens et où il y en a très peu.",
+   "conseil": "Un globe ou une carte du monde aide beaucoup : montrez ensemble les zones glacées, les déserts et les grandes villes.",
+   "items": [
+    "Il y a beaucoup d'habitants au milieu des déserts.",
+    "Les êtres humains aiment s'installer près de l'eau.",
+    "L'Antarctique est un continent très peuplé.",
+    "Les grandes villes regroupent beaucoup d'habitants.",
+    "Un lieu presque vide a très peu d'habitants."
+   ],
+   "reponses": [
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Sur la Terre, il y a plus de huit milliards d'êtres humains. Ils vivent surtout là où il fait doux et où il y a de l'eau.",
+   "type": "vraifaux",
+   "num": 302
+  },
+  {
+   "chap": 61,
+   "titre": "Ville, village ou campagne ?",
+   "pose": "eleve-marche",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Moi, j'habite dans la forêt… et toi, en ville, au village ou à la campagne ?",
+   "apprendre": "Reconnaître et comparer la ville, le village et la campagne.",
+   "explication": "On peut habiter en <b>ville</b>, dans un <b>village</b> ou à la <b>campagne</b>. En ville, il y a beaucoup d'habitants, des <b>immeubles</b>, des magasins, des rues animées et des transports comme le bus, le tramway ou le métro. Un village est plus petit : quelques rues, des maisons et souvent une <b>mairie</b>, une école et une place. Autour du village, c'est la campagne : des <b>champs</b>, des prés, des <b>fermes</b> et des forêts. Les agriculteurs y cultivent du blé ou élèvent des vaches. En ville, beaucoup de choses sont proches, mais il y a du bruit. À la campagne, c'est calme, mais il faut parfois prendre la voiture ou le car pour aller à l'école ou faire les courses.",
+   "savais": "En France, il y a environ 35 000 communes, et la plupart sont des villages de moins de mille habitants.",
+   "etapes": [
+    "Dis si tu habites en ville, dans un village ou à la campagne.",
+    "Cite avec l'adulte trois choses qu'on voit en ville et trois choses qu'on voit à la campagne.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente un petit jeu de devinettes pour aider un enfant de CE1 à distinguer la ville, le village et la campagne.",
+   "conseil": "Lors d'une promenade, nommez ce que vous voyez : immeuble, maison, champ, ferme, mairie.",
+   "items": [
+    "En ville, on trouve souvent des immeubles.",
+    "Un village a plus d'habitants qu'une grande ville.",
+    "À la campagne, on voit des champs et des fermes.",
+    "Il y a un métro dans tous les villages.",
+    "Un village a souvent une mairie."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "On peut vivre en ville, dans un village ou à la campagne. En ville, il y a beaucoup d'immeubles, et à la campagne, il y a des champs et des fermes.",
+   "type": "vraifaux",
+   "num": 303
+  },
+  {
+   "chap": 61,
+   "titre": "Vivre à la montagne ou au bord de la mer",
+   "pose": "famille",
+   "age": "dès 7 ans",
+   "duree": "13 min",
+   "bulle": "Là-haut la neige, en bas les vagues : où aimerais-tu habiter ?",
+   "apprendre": "Décrire la vie à la montagne et au bord de la mer, et comparer ces deux manières d'habiter.",
+   "explication": "À la <b>montagne</b>, on vit en <b>altitude</b> : plus on monte, plus il fait froid. En hiver, il neige beaucoup. Les villages sont souvent dans les <b>vallées</b>, et les routes font beaucoup de virages : ce sont des routes en <b>lacets</b>. Les <b>chalets</b> ont des toits en pente pour que la neige glisse. On y élève des vaches et on y fait du ski. Au bord de la mer, on vit sur le <b>littoral</b>, c'est-à-dire la côte. On y trouve des plages, des falaises et des <b>ports</b> où arrivent les bateaux de pêche. En été, beaucoup de touristes viennent se baigner. En France, les Alpes et les Pyrénées sont des montagnes, et la Bretagne a un long littoral.",
+   "savais": "Le mont Blanc, dans les Alpes, est le plus haut sommet de France : il mesure environ 4 800 mètres.",
+   "etapes": [
+    "Dessine un chalet avec un toit en pente et explique pourquoi il est ainsi.",
+    "Cherche avec l'adulte sur une carte de France une montagne et une côte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris une courte histoire pour un enfant de CE1 où deux amis, l'un vivant à la montagne et l'autre au bord de la mer, comparent leur vie.",
+   "conseil": "Comparez avec des photos de vacances ou de livres : neige et chalets d'un côté, plage et bateaux de l'autre.",
+   "items": [
+    "Plus on monte en montagne, plus il fait froid.",
+    "Les toits des chalets sont en pente pour que la neige glisse.",
+    "Un port se trouve en haut d'une montagne.",
+    "Les bateaux de pêche arrivent dans les ports.",
+    "Il ne neige jamais à la montagne."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "À la montagne, plus on monte, plus il fait froid. Au bord de la mer, on trouve des plages et des ports.",
+   "type": "vraifaux",
+   "num": 304
+  },
+  {
+   "chap": 61,
+   "titre": "Vivre dans le froid ou dans le désert",
+   "pose": "reflechit",
+   "age": "dès 7 ans",
+   "duree": "14 min",
+   "bulle": "Brrr ou ouf ! On part voir comment on vit dans le grand froid et dans le désert brûlant.",
+   "apprendre": "Découvrir comment les êtres humains s'adaptent pour vivre dans des lieux très froids ou très secs.",
+   "explication": "Certaines personnes vivent dans des lieux aux <b>conditions difficiles</b>. Dans le <b>Grand Nord</b>, près du pôle Nord, l'hiver est très long et très froid, et la mer gèle. Les <b>Inuits</b> y vivent depuis très longtemps. Autrefois, ils chassaient le phoque et construisaient parfois des <b>igloos</b> en blocs de neige. Aujourd'hui, ils habitent dans des maisons chauffées et se déplacent souvent en motoneige. Dans le <b>désert</b>, comme le <b>Sahara</b>, il pleut très peu. Il fait très chaud le jour et froid la nuit. Les habitants s'installent près des <b>oasis</b>, des lieux où il y a de l'eau et des palmiers. Certains sont <b>nomades</b> : ils se déplacent avec leurs tentes et leurs dromadaires.",
+   "savais": "Le Sahara, en Afrique, est le plus grand désert chaud du monde.",
+   "etapes": [
+    "Cherche avec l'adulte le Sahara et le Grand Nord sur un globe ou une carte.",
+    "Dis ce que tu emporterais pour aller dans le froid, puis dans le désert.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de CE1, avec des mots simples, comment les habitants d'une oasis trouvent de l'eau dans le désert.",
+   "conseil": "Insistez sur l'idée d'adaptation : vêtements, maisons et déplacements changent selon le climat.",
+   "items": [
+    "Dans le désert, il pleut très peu.",
+    "Une oasis est un endroit du désert où il y a de l'eau.",
+    "Aujourd'hui, les Inuits vivent tous dans des igloos.",
+    "Le dromadaire peut marcher longtemps sans boire.",
+    "Dans le désert, il fait toujours chaud, même la nuit."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Dans le Grand Nord, l'hiver est très long et très froid. Dans le désert, il pleut très peu et les habitants vivent près des oasis.",
+   "type": "vraifaux",
+   "num": 305
+  },
+  {
+   "chap": 61,
+   "titre": "Décrire un paysage",
+   "pose": "eleve-tablette",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Ouvre bien les yeux : un paysage se lit comme une image, du plus près au plus loin !",
+   "apprendre": "Décrire un paysage en utilisant les plans et en distinguant les éléments naturels et les éléments construits.",
+   "explication": "Un <b>paysage</b>, c'est tout ce que l'on voit quand on regarde autour de soi, ou sur une photo. Pour le décrire, on le découpe en <b>plans</b>. Au <b>premier plan</b>, il y a ce qui est le plus près : un chemin, une barrière. Au <b>second plan</b>, un peu plus loin : un village, des champs. À l'<b>arrière-plan</b>, tout au fond : des collines, le ciel. On cherche ensuite les <b>éléments naturels</b>, comme une rivière, une montagne ou la mer, et les éléments <b>construits par les humains</b>, comme les maisons, les routes ou les ponts. Pour situer les choses, on utilise des mots : à gauche, à droite, au centre, au fond.",
+   "savais": "Le mot « paysage » vient du mot « pays ».",
+   "etapes": [
+    "Regarde par la fenêtre ou une photo et nomme ce qui est au premier plan.",
+    "Trouve avec l'adulte deux éléments naturels et deux éléments construits.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Décris-moi un paysage de campagne en trois plans, avec des phrases simples, pour qu'un enfant de CE1 le dessine.",
+   "conseil": "Faites décrire une photo en suivant toujours le même ordre : du plus près au plus loin, puis de gauche à droite.",
+   "items": [
+    "Un pont est un élément construit par les humains.",
+    "Une montagne est un élément naturel.",
+    "Au premier plan, on voit ce qui est le plus près.",
+    "L'arrière-plan montre ce qui est tout près de nous.",
+    "Une route est un élément naturel."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "voix": "Pour décrire un paysage, on regarde du plus près au plus loin. On cherche les éléments naturels et ceux construits par les humains.",
+   "type": "vraifaux",
+   "num": 306
+  },
+  {
+   "chap": 62,
+   "titre": "Où vivent les habitants de la France ?",
+   "pose": "tableau",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "bulle": "Regarde la carte : là où il y a beaucoup de lumières la nuit, il y a beaucoup d'habitants !",
+   "apprendre": "Savoir que la population de la France vit surtout en ville et repérer les régions très peuplées et peu peuplées.",
+   "explication": "La France compte environ <b>68 millions d'habitants</b>. Ils ne sont pas répartis de la même façon partout. La plupart vivent <b>en ville</b> : on dit que la population est surtout <b>urbaine</b>. Les plus grandes villes sont <b>Paris</b>, Marseille, Lyon et Toulouse. Beaucoup de gens vivent aussi au bord de la mer, sur le <b>littoral</b>, et dans les grandes vallées. Les <b>montagnes</b> et certaines <b>campagnes</b> ont moins d'habitants : les villages y sont petits et souvent éloignés les uns des autres. Quand beaucoup de personnes vivent sur un petit espace, on dit que la région est <b>très peuplée</b>. Quand il y a peu de monde, elle est <b>peu peuplée</b>.",
+   "savais": "La France compte près de 35 000 communes : certaines sont de très grandes villes, d'autres de tout petits villages.",
+   "etapes": [
+    "Sur une carte de France, montre Paris, Marseille, Lyon et Toulouse avec l'adulte.",
+    "Cherche une région de montagne et dis si elle est très peuplée ou peu peuplée.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi un petit jeu avec une carte de France pour montrer à un enfant de CE2 où vivent beaucoup d'habitants et où il y en a peu.",
+   "conseil": "Montrez une image satellite de la France la nuit : les lumières des villes rendent les zones très peuplées faciles à voir.",
+   "items": [
+    "La plupart des habitants de la France vivent en ville.",
+    "Paris est la plus grande ville de France.",
+    "Les montagnes sont les régions les plus peuplées.",
+    "Le littoral, c'est le bord de la mer.",
+    "Une région peu peuplée a beaucoup d'habitants."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "La France compte environ soixante-huit millions d'habitants. La plupart vivent en ville, et Paris est la plus grande ville du pays.",
+   "type": "vraifaux",
+   "num": 307
+  },
+  {
+   "chap": 62,
+   "titre": "Se loger : maison ou immeuble ?",
+   "pose": "famille",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "bulle": "Mon terrier est petit, mais toi, tu vis plutôt dans une maison ou dans un immeuble ?",
+   "apprendre": "Distinguer la maison individuelle et l'immeuble, et comprendre pourquoi on construit en hauteur en ville.",
+   "explication": "Pour vivre, chacun a besoin d'un <b>logement</b>. En France, il y a deux grands types de logements. La <b>maison individuelle</b> accueille une seule famille ; elle a souvent un jardin. On en trouve beaucoup à la campagne et autour des villes, dans les <b>lotissements</b>. L'<b>immeuble</b> est un grand bâtiment avec plusieurs <b>étages</b>. Il contient des <b>appartements</b> où vivent plusieurs familles, qui partagent l'entrée, l'escalier et parfois un ascenseur. On trouve surtout des immeubles en ville, car la place manque : on construit en hauteur. Le logement s'adapte aussi au climat : à la montagne, les <b>chalets</b> ont des toits solides pour supporter le poids de la neige.",
+   "savais": "En France, un peu plus de la moitié des familles vivent dans une maison, les autres vivent surtout en appartement.",
+   "etapes": [
+    "Dessine ton logement et dis si c'est une maison ou un appartement.",
+    "Pendant une promenade, compte les étages d'un immeuble avec l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de CE2, avec des exemples simples, les avantages d'une maison et ceux d'un appartement.",
+   "conseil": "Observez les logements pendant un trajet : comparer le centre-ville et les quartiers de maisons aide beaucoup à comprendre.",
+   "items": [
+    "Une maison individuelle accueille une seule famille.",
+    "Un immeuble a souvent plusieurs étages.",
+    "En ville, on construit en hauteur parce qu'il y a beaucoup de place.",
+    "Un appartement se trouve dans un immeuble.",
+    "Il y a plus d'immeubles à la campagne qu'en ville."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Une maison accueille une seule famille. Un immeuble a plusieurs étages et des appartements pour plusieurs familles.",
+   "type": "vraifaux",
+   "num": 308
+  },
+  {
+   "chap": 62,
+   "titre": "Les quartiers d'une ville",
+   "pose": "eleve-marche",
+   "age": "dès 8 ans",
+   "duree": "13 min",
+   "bulle": "Suis-moi, on va traverser la ville du vieux centre jusqu'aux grands magasins !",
+   "apprendre": "Reconnaître les différents quartiers d'une ville et leurs fonctions : habiter, acheter, travailler.",
+   "explication": "Une ville est faite de plusieurs <b>quartiers</b>, qui n'ont pas tous la même fonction. Le <b>centre-ville</b> est souvent la partie la plus ancienne : on y trouve la <b>mairie</b>, des monuments, des rues étroites et beaucoup de <b>commerces</b>. Les <b>quartiers résidentiels</b> servent surtout à habiter : on y voit des maisons, des immeubles, des écoles et des parcs. À la sortie de la ville, en <b>périphérie</b>, on trouve des <b>zones commerciales</b> avec de grands magasins et des parkings, et des <b>zones d'activités</b> avec des entrepôts et des usines. Les communes autour d'une grande ville forment sa <b>banlieue</b>. Pour aller d'un quartier à l'autre, on prend le bus, le tramway, le vélo ou la voiture.",
+   "savais": "Autrefois, beaucoup de villes françaises étaient entourées de remparts ; quand on les a démolis, on a souvent tracé de larges boulevards à leur place.",
+   "etapes": [
+    "Sur le plan d'une ville proche, cherche la mairie avec l'adulte.",
+    "Nomme trois lieux d'un quartier que tu connais : un commerce, une école, un parc…",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi une promenade d'observation en ville pour faire découvrir à un enfant de CE2 les différents quartiers et leurs fonctions.",
+   "conseil": "Un plan de ville gratuit, disponible en mairie ou à l'office de tourisme, est un excellent support pour repérer les quartiers.",
+   "items": [
+    "La mairie se trouve souvent dans le centre-ville.",
+    "Le centre-ville est souvent la partie la plus récente de la ville.",
+    "Un quartier résidentiel sert surtout à habiter.",
+    "Les grandes zones commerciales sont souvent en périphérie.",
+    "Tous les quartiers d'une ville se ressemblent."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Le centre-ville est souvent la partie la plus ancienne de la ville. Autour, il y a des quartiers pour habiter, acheter et travailler.",
+   "type": "vraifaux",
+   "num": 309
+  },
+  {
+   "chap": 62,
+   "titre": "Travailler aux champs, à l'usine, au bureau",
+   "pose": "reflechit",
+   "age": "dès 8 ans",
+   "duree": "14 min",
+   "bulle": "Le blaireau cultive, le castor fabrique et la chouette fait la classe : chacun son métier !",
+   "apprendre": "Classer les métiers en trois grands groupes : l'agriculture, l'industrie et les services.",
+   "explication": "En France, les gens font des métiers très variés. On les classe en trois grands groupes. Certains travaillent <b>aux champs</b> : ce sont les <b>agriculteurs</b> et les éleveurs, qui produisent notre nourriture. Ils sont aujourd'hui peu nombreux, car les machines les aident beaucoup. D'autres travaillent à l'<b>usine</b> : c'est l'<b>industrie</b>. On y fabrique des objets, comme des voitures, des avions ou des médicaments. Enfin, la plupart des personnes travaillent dans les <b>services</b> : elles rendent service aux autres. Ce sont les enseignants, les médecins, les vendeurs, les chauffeurs de bus ou les employés de <b>bureau</b>. Aujourd'hui, environ <b>trois travailleurs sur quatre</b> travaillent dans les services, surtout en ville.",
+   "savais": "Il y a environ cent ans, à peu près quatre travailleurs sur dix étaient agriculteurs en France ; aujourd'hui, c'est moins de trois sur cent.",
+   "etapes": [
+    "Cite trois métiers que tu connais et classe-les : champs, usine ou services.",
+    "Demande à l'adulte de te raconter un métier qu'il connaît bien.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente un jeu de devinettes sur les métiers pour aider un enfant de CE2 à les classer en agriculture, industrie et services.",
+   "conseil": "Partez des métiers du quotidien de l'enfant (boulanger, médecin, enseignant…) pour rendre les trois groupes concrets.",
+   "items": [
+    "Un agriculteur travaille dans les services.",
+    "Dans une usine, on fabrique des objets.",
+    "La plupart des travailleurs en France travaillent dans les services.",
+    "Un médecin travaille dans l'industrie.",
+    "Les machines aident les agriculteurs à travailler."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Les agriculteurs produisent notre nourriture et les usines fabriquent des objets. Mais la plupart des travailleurs en France travaillent dans les services.",
+   "type": "vraifaux",
+   "num": 310
+  },
+  {
+   "chap": 62,
+   "titre": "Tourisme et loisirs en France",
+   "pose": "applaudit",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "bulle": "Mer, montagne ou campagne : où aimerais-tu partir pour tes prochaines vacances ?",
+   "apprendre": "Connaître les principaux lieux de tourisme en France et comprendre que le tourisme fait vivre de nombreuses personnes.",
+   "explication": "Pendant les <b>vacances</b> et les week-ends, beaucoup de personnes voyagent pour se reposer et découvrir de nouveaux lieux : c'est le <b>tourisme</b>. La France attire énormément de touristes, venus de France et du monde entier. L'été, beaucoup vont au <b>bord de la mer</b>, sur le <b>littoral</b>, pour se baigner. L'hiver, on part à la <b>montagne</b> pour faire du ski ; l'été, on y fait de la randonnée. D'autres visitent les <b>villes</b> et leurs <b>monuments</b>, ou se promènent à la <b>campagne</b> et dans les <b>parcs naturels</b>. Le tourisme crée de nombreux <b>emplois</b> dans les hôtels, les campings, les restaurants ou les stations de ski. Mais trop de visiteurs peuvent abîmer la nature : il faut la respecter.",
+   "savais": "La France est le pays qui accueille le plus de touristes étrangers au monde : environ 100 millions chaque année.",
+   "etapes": [
+    "Avec l'adulte, cite une activité de vacances à la mer, à la montagne et à la campagne.",
+    "Cherche sur une carte de France une côte et une chaîne de montagnes.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi une petite activité pour qu'un enfant de CE2 prépare un voyage imaginaire en France : mer, montagne ou campagne.",
+   "conseil": "Les souvenirs de sorties ou de vacances, même tout près de chez vous, sont de très bons exemples pour parler du tourisme.",
+   "items": [
+    "Le tourisme, c'est voyager pour se reposer et découvrir.",
+    "On va à la montagne seulement en hiver.",
+    "Le tourisme crée des emplois.",
+    "Très peu de touristes étrangers viennent en France.",
+    "Le littoral attire beaucoup de touristes en été."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "La France est le pays qui accueille le plus de touristes étrangers au monde. On y va à la mer, à la montagne, à la campagne ou en ville.",
+   "type": "vraifaux",
+   "num": 311
+  },
+  {
+   "chap": 63,
+   "titre": "Du champ à l'assiette",
+   "pose": "famille",
+   "age": "dès 9 ans",
+   "duree": "12 min",
+   "bulle": "Ta tartine a fait un long voyage avant d'arriver dans ton bol !",
+   "apprendre": "Comprendre comment les aliments sont produits, transformés, transportés et vendus, en France et dans le monde.",
+   "explication": "Nos aliments viennent de l'<b>agriculture</b> (blé, fruits, légumes), de l'<b>élevage</b> (lait, viande, œufs) et de la <b>pêche</b>. Le blé est récolté, puis moulu en farine, et le boulanger en fait du pain : c'est la <b>transformation</b>. Des camions, des trains et des bateaux <b>transportent</b> ensuite les produits jusqu'aux magasins. Certains aliments viennent de loin : la banane ou le cacao poussent dans des pays chauds, ils sont <b>importés</b>. D'autres sont achetés directement à l'agriculteur, au marché ou à la ferme : c'est un <b>circuit court</b>, avec moins de transport. Manger des fruits et des légumes de <b>saison</b>, produits près de chez soi, limite la pollution.",
+   "savais": "Le cacao du chocolat ne pousse pas en France : il vient surtout d'Afrique de l'Ouest, et la Côte d'Ivoire en est le premier producteur au monde.",
+   "etapes": [
+    "Choisis un aliment dans la cuisine et cherche sur l'étiquette d'où il vient.",
+    "Raconte avec l'adulte le voyage du blé, du champ jusqu'au pain.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte à un enfant de CM1 le voyage d'une banane, de la plantation jusqu'à son goûter, étape par étape.",
+   "conseil": "Au marché ou au magasin, lisez ensemble les provenances : c'est une leçon de géographie grandeur nature.",
+   "items": [
+    "Le lait vient de l'élevage.",
+    "La banane pousse partout en France métropolitaine.",
+    "Acheter directement à l'agriculteur, c'est un circuit court.",
+    "La farine est fabriquée à partir du blé.",
+    "Un aliment importé est toujours produit dans notre ville."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Nos aliments viennent de l'agriculture, de l'élevage et de la pêche. Ils sont transformés, transportés, puis vendus dans les magasins.",
+   "type": "vraifaux",
+   "num": 312
+  },
+  {
+   "chap": 63,
+   "titre": "Se déplacer en France et dans le monde",
+   "pose": "eleve-marche",
+   "age": "dès 9 ans",
+   "duree": "12 min",
+   "bulle": "À pied, à vélo, en train ou en avion : comment vas-tu voyager aujourd'hui ?",
+   "apprendre": "Connaître les façons de se déplacer au quotidien, de ville en ville et dans le monde, et leurs effets sur l'environnement.",
+   "explication": "Chaque jour, on se déplace pour aller à l'école, au travail ou faire les courses : c'est la <b>mobilité du quotidien</b>. On peut marcher, prendre le vélo, la voiture ou les <b>transports en commun</b> (bus, tramway, métro). Pour aller de ville en ville, on utilise l'autoroute ou le <b>train à grande vitesse</b>. En France, beaucoup de lignes partent de Paris : le réseau a une forme d'<b>étoile</b>. Pour aller loin dans le monde, on prend l'<b>avion</b> depuis un <b>aéroport</b>. Les marchandises voyagent surtout en camion et en bateau. La voiture et l'avion polluent beaucoup : la marche, le vélo et le train sont plus respectueux de l'environnement.",
+   "savais": "Le tunnel sous la Manche, ouvert en 1994, relie la France au Royaume-Uni : il mesure environ 50 kilomètres, dont près de 38 sous la mer.",
+   "etapes": [
+    "Liste avec l'adulte tous les moyens de transport que tu as déjà utilisés.",
+    "Trace sur une carte de France le trajet entre deux grandes villes.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose à un enfant de CM2 un petit jeu pour comparer la pollution de la voiture, du train, du vélo et de l'avion sur un même trajet.",
+   "conseil": "Observez ensemble votre trajet habituel vers l'école : quels autres moyens de transport seraient possibles ?",
+   "items": [
+    "Le bus et le métro sont des transports en commun.",
+    "Le vélo pollue plus que l'avion.",
+    "En France, beaucoup de lignes de train partent de Paris.",
+    "Pour traverser un océan, on prend le plus souvent l'avion.",
+    "Le tunnel sous la Manche relie la France à l'Espagne."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "On peut se déplacer à pied, à vélo, en bus, en train ou en avion. La marche, le vélo et le train polluent moins que la voiture et l'avion.",
+   "type": "vraifaux",
+   "num": 313
+  },
+  {
+   "chap": 63,
+   "titre": "Internet relie le monde",
+   "pose": "eleve-tablette",
+   "age": "dès 9 ans",
+   "duree": "12 min",
+   "bulle": "Ton message fait le tour du monde en un clin d'œil, sais-tu par où il passe ?",
+   "apprendre": "Comprendre comment Internet relie les habitants du monde et savoir que tout le monde n'y a pas accès de la même façon.",
+   "explication": "<b>Internet</b> est un immense <b>réseau</b> qui relie des milliards d'ordinateurs, de tablettes et de téléphones dans le monde. Quand tu envoies un message, il voyage très vite, sous forme de signaux, dans des <b>câbles</b>. Certains câbles sont en <b>fibre optique</b> : la lumière y transporte les informations. D'énormes <b>câbles sous-marins</b> traversent les océans pour relier les continents. Les vidéos et les photos sont stockées dans des <b>centres de données</b>, de grands bâtiments remplis d'ordinateurs qui consomment beaucoup d'électricité. Tout le monde n'a pas accès à Internet de la même façon : dans certaines régions isolées, la connexion est lente ou absente. On parle de <b>fracture numérique</b>.",
+   "savais": "Presque toutes les informations qui passent d'un continent à l'autre sur Internet voyagent dans des câbles posés au fond des océans, et non par satellite.",
+   "etapes": [
+    "Dessine le chemin d'un message envoyé à quelqu'un qui vit sur un autre continent.",
+    "Cherche avec l'adulte une carte des câbles sous-marins et nomme les océans traversés.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de CM2, avec une histoire simple, le voyage d'un message envoyé de France jusqu'en Australie.",
+   "conseil": "Profitez de cette leçon pour rappeler les règles : limiter le temps d'écran et ne jamais donner d'informations personnelles en ligne.",
+   "items": [
+    "Internet relie des appareils du monde entier.",
+    "Des câbles d'Internet sont posés au fond des océans.",
+    "Les centres de données ne consomment pas d'électricité.",
+    "Partout dans le monde, tout le monde a une connexion rapide.",
+    "La fibre optique transporte les informations grâce à la lumière."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Internet est un immense réseau qui relie le monde entier. Les messages voyagent dans des câbles, même au fond des océans.",
+   "type": "vraifaux",
+   "num": 314
+  },
+  {
+   "chap": 63,
+   "titre": "Les régions et l'eau douce en France",
+   "pose": "tableau",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Je cherche ma région sur la carte, puis je suis le fleuve jusqu'à la mer !",
+   "apprendre": "Connaître les régions françaises, les grands fleuves, et comprendre d'où vient l'eau douce et comment on la protège.",
+   "explication": "La France est découpée en <b>18 régions</b> : <b>13</b> en France métropolitaine, comme la Bretagne ou l'Occitanie, et <b>5</b> en outre-mer : la Guadeloupe, la Martinique, la Guyane, La Réunion et Mayotte. Chaque région s'occupe par exemple des lycées et des trains régionaux. L'<b>eau douce</b> vient de la pluie, des fleuves, des lacs et des nappes souterraines. Les grands fleuves français sont la <b>Loire</b>, la <b>Seine</b>, le <b>Rhône</b> et la <b>Garonne</b>. L'eau est pompée, puis rendue <b>potable</b> dans une usine de traitement. Après usage, les eaux sales sont nettoyées dans une <b>station d'épuration</b> avant de retourner dans la nature. L'eau douce est précieuse : il faut l'<b>économiser</b>.",
+   "savais": "La Loire est le plus long fleuve de France : elle parcourt environ 1 000 kilomètres sans jamais quitter le pays.",
+   "etapes": [
+    "Trouve ta région sur une carte de France et nomme une région voisine.",
+    "Repère avec l'adulte la Loire, la Seine, le Rhône et la Garonne sur la carte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi cinq gestes simples pour économiser l'eau à la maison, expliqués à un enfant de CM1.",
+   "conseil": "Une carte des régions affichée dans la maison aide à mémoriser : cherchez-y les lieux de vacances ou de la famille.",
+   "items": [
+    "La France compte 18 régions.",
+    "La Martinique est une région d'outre-mer.",
+    "La Loire est un fleuve français.",
+    "L'eau des rivières peut toujours se boire sans traitement.",
+    "Une station d'épuration salit l'eau."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "voix": "La France compte dix-huit régions, dont cinq en outre-mer. L'eau douce est précieuse : on la rend potable, puis on la nettoie avant de la rendre à la nature.",
+   "type": "vraifaux",
+   "num": 315
+  },
+  {
+   "chap": 63,
+   "titre": "L'Union européenne",
+   "pose": "applaudit",
+   "age": "dès 9 ans",
+   "duree": "12 min",
+   "bulle": "Vingt-sept pays qui travaillent ensemble, c'est comme une grande forêt d'amis !",
+   "apprendre": "Savoir ce qu'est l'Union européenne, connaître ses symboles et quelques pays qui en font partie.",
+   "explication": "L'<b>Union européenne</b> est un groupe de <b>27 pays</b> d'Europe qui travaillent ensemble. La France en fait partie, avec par exemple l'Allemagne, l'Italie, l'Espagne ou la Belgique. Ces pays ont décidé de coopérer pour vivre en <b>paix</b> et commercer plus facilement. Son drapeau est <b>bleu avec 12 étoiles dorées</b> en cercle. Beaucoup de ces pays utilisent la même monnaie : l'<b>euro</b>. Dans une grande partie de l'Union, on peut passer d'un pays à l'autre sans contrôle à la frontière. Les habitants élisent des députés au <b>Parlement européen</b>, qui siège à <b>Strasbourg</b>, en France. D'autres pays d'Europe, comme la Suisse ou la Norvège, n'en font pas partie.",
+   "savais": "Le drapeau européen a toujours 12 étoiles, quel que soit le nombre de pays : ce nombre est un symbole de perfection et d'unité.",
+   "etapes": [
+    "Dessine le drapeau européen avec ses étoiles dorées sur fond bleu.",
+    "Cherche avec l'adulte sur une carte trois pays voisins de la France qui font partie de l'Union.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose un petit quiz de dix questions sur l'Union européenne pour un enfant de CM2, avec les réponses.",
+   "conseil": "Regardez ensemble des pièces d'euro : leur face nationale change selon le pays qui les a fabriquées.",
+   "items": [
+    "La France fait partie de l'Union européenne.",
+    "L'Union européenne compte 27 pays.",
+    "Le drapeau européen est rouge avec une seule étoile.",
+    "Tous les pays d'Europe font partie de l'Union européenne.",
+    "L'euro est une monnaie utilisée dans de nombreux pays de l'Union."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "L'Union européenne réunit vingt-sept pays qui coopèrent pour vivre en paix. Son drapeau est bleu, avec douze étoiles dorées.",
+   "type": "vraifaux",
+   "num": 316
+  },
+  {
+   "chap": 64,
+   "titre": "Le Soleil, notre étoile",
+   "pose": "tableau",
+   "age": "dès 6 ans",
+   "duree": "12 min",
+   "bulle": "Le Soleil me réchauffe le museau, mais je ne le regarde jamais en face !",
+   "apprendre": "Savoir que le Soleil est une étoile qui nous donne lumière et chaleur, et l'observer sans danger.",
+   "explication": "Le <b>Soleil</b> est une <b>étoile</b>, la plus proche de la Terre. C'est une énorme boule de gaz très chaude qui nous donne de la <b>lumière</b> et de la <b>chaleur</b>. Sans lui, les plantes ne pousseraient pas. Attention : on ne le regarde <b>jamais en face</b>, même avec des lunettes de soleil, car il abîme les yeux. Le matin, le Soleil semble se lever du côté de l'<b>est</b>. Au milieu de la journée, il est haut dans le ciel. Le soir, il se couche du côté de l'<b>ouest</b>. En vrai, il ne tourne pas autour de nous : c'est la Terre qui <b>tourne sur elle-même</b>. C'est pour cela qu'il y a le <b>jour</b> et la <b>nuit</b>. Ton ombre change aussi : elle est longue le matin et plus courte au milieu de la journée.",
+   "savais": "La lumière du Soleil met environ 8 minutes pour arriver jusqu'à la Terre.",
+   "etapes": [
+    "Le matin, puis l'après-midi, observe ton ombre dehors, sans regarder le Soleil.",
+    "Plante un bâton dans le sol et trace son ombre à la craie à deux moments de la journée.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi une expérience simple avec une lampe et une balle pour montrer à un enfant de CP pourquoi il y a le jour et la nuit.",
+   "conseil": "Répétez la règle d'or : on ne regarde jamais le Soleil, ni à l'œil nu, ni avec des lunettes de soleil, ni avec des jumelles. On observe les ombres à la place.",
+   "items": [
+    "Le Soleil est une étoile.",
+    "On peut regarder le Soleil en face avec des lunettes de soleil.",
+    "Le Soleil nous donne de la lumière et de la chaleur.",
+    "Le soir, le Soleil se couche du côté de l'est.",
+    "Il y a le jour et la nuit parce que la Terre tourne sur elle-même."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Le Soleil est une étoile qui nous éclaire et nous réchauffe. Ne le regarde jamais en face, même avec des lunettes de soleil.",
+   "type": "vraifaux",
+   "num": 317
+  },
+  {
+   "chap": 64,
+   "titre": "La Lune change de forme",
+   "pose": "reflechit",
+   "age": "dès 6 ans",
+   "duree": "12 min",
+   "bulle": "Hier soir, la Lune était un fin croissant, et bientôt elle sera toute ronde !",
+   "apprendre": "Savoir que la Lune est éclairée par le Soleil et reconnaître ses principales phases.",
+   "explication": "La <b>Lune</b> ne brille pas toute seule : elle est <b>éclairée par le Soleil</b>, comme une balle sous une lampe. Elle <b>tourne autour de la Terre</b> et fait un tour en un peu moins d'un mois. Selon l'endroit où elle se trouve, on voit une partie plus ou moins grande de son côté éclairé. Ce sont les <b>phases de la Lune</b>. À la <b>nouvelle lune</b>, on ne la voit presque pas. Puis apparaît un fin <b>croissant</b>, ensuite un <b>quartier</b> (une moitié de disque), puis la <b>pleine lune</b>, toute ronde. Ensuite, la partie éclairée diminue à nouveau. Et devine : on peut parfois voir la Lune en plein jour, le matin ou l'après-midi !",
+   "savais": "La Lune montre toujours la même face à la Terre : on ne voit jamais son autre côté depuis chez nous.",
+   "etapes": [
+    "Plusieurs soirs de suite, regarde la Lune avec l'adulte.",
+    "Dessine sa forme dans un carnet et écris la date à côté.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique-moi comment montrer les phases de la Lune à un enfant de six ans avec une lampe et une balle blanche.",
+   "conseil": "Un calendrier des phases de la Lune aide à choisir les bons soirs ; quelques jours d'observation suffisent pour voir le croissant grossir.",
+   "items": [
+    "La Lune fabrique sa propre lumière.",
+    "La Lune est éclairée par le Soleil.",
+    "À la pleine lune, on voit un disque tout rond.",
+    "On ne peut jamais voir la Lune pendant la journée.",
+    "La Lune tourne autour de la Terre."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "La Lune ne brille pas toute seule : c'est le Soleil qui l'éclaire. Selon les jours, on la voit en croissant, en quartier ou toute ronde.",
+   "type": "vraifaux",
+   "num": 318
+  },
+  {
+   "chap": 64,
+   "titre": "Les étoiles et les constellations",
+   "pose": "famille",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Regarde là-haut : sept étoiles dessinent une casserole dans le ciel !",
+   "apprendre": "Savoir ce qu'est une étoile et une constellation, et repérer la Grande Ourse.",
+   "explication": "Les <b>étoiles</b> sont d'énormes boules de gaz très chaudes, comme le Soleil. Elles sont tellement <b>loin</b> qu'elles nous paraissent toutes petites, comme des points lumineux. Le jour, elles sont toujours là, mais la lumière du Soleil est trop forte pour qu'on les voie. Depuis très longtemps, les gens relient des étoiles en imaginant des dessins : ce sont les <b>constellations</b>. Dans la <b>Grande Ourse</b>, sept étoiles brillantes dessinent une <b>casserole</b>. En prolongeant le bord de la casserole, on trouve l'<b>étoile Polaire</b>, qui montre la direction du <b>nord</b>. Pour voir beaucoup d'étoiles, il faut une nuit sans nuages, loin des lumières de la ville.",
+   "savais": "Vénus, qu'on appelle souvent « l'étoile du Berger », n'est pas une étoile : c'est une planète éclairée par le Soleil.",
+   "etapes": [
+    "Un soir sans nuages, loin des lampadaires, observe le ciel avec l'adulte.",
+    "Cherche la casserole de la Grande Ourse et compte ses 7 étoiles.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte-moi une petite histoire pour enfant qui aide à retrouver la Grande Ourse et l'étoile Polaire dans le ciel.",
+   "conseil": "Laissez les yeux s'habituer au noir une dizaine de minutes, sans écran : on voit alors beaucoup plus d'étoiles.",
+   "items": [
+    "Les étoiles sont toujours là, même pendant le jour.",
+    "Une constellation est un groupe d'étoiles qui forme un dessin imaginaire.",
+    "On voit plus d'étoiles en pleine ville qu'à la campagne.",
+    "Les étoiles sont toutes petites, comme des billes.",
+    "Sept étoiles de la Grande Ourse dessinent une casserole."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Les étoiles sont des soleils très lointains. Une constellation, c'est un groupe d'étoiles qui dessine une figure dans le ciel.",
+   "type": "vraifaux",
+   "num": 319
+  },
+  {
+   "chap": 64,
+   "titre": "Quel temps fait-il ?",
+   "pose": "eleve-tablette",
+   "age": "dès 6 ans",
+   "duree": "12 min",
+   "bulle": "Chaque matin, je regarde le ciel et je note le temps qu'il fait !",
+   "apprendre": "Décrire le temps qu'il fait, lire un thermomètre simple et remplir un tableau météo.",
+   "explication": "Le <b>temps qu'il fait</b>, c'est la <b>météo</b> : il peut faire <b>beau</b>, ou le temps peut être <b>nuageux</b>, <b>pluvieux</b>, <b>venteux</b> ou <b>neigeux</b>. Il peut aussi y avoir un <b>orage</b>. Pour savoir s'il fait chaud ou froid, on utilise un <b>thermomètre</b>. Il mesure la <b>température</b> en degrés : à 5 degrés, il fait froid ; à 25 degrés, il fait chaud. Chaque jour, tu peux remplir un <b>tableau météo</b> avec des symboles : un soleil, un nuage, des gouttes de pluie ou un flocon. Le temps peut changer dans une même journée ! Les <b>prévisions météo</b> annoncent le temps qu'il fera demain : elles aident à choisir ses vêtements. Attention : le « temps qu'il fait » n'est pas le « temps qui passe ».",
+   "savais": "L'eau se transforme en glace quand la température descend à 0 degré.",
+   "etapes": [
+    "Regarde par la fenêtre et dis à l'adulte le temps qu'il fait.",
+    "Lis le thermomètre avec l'adulte et note la température dans un tableau météo.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide-moi à créer un tableau météo d'une semaine avec des symboles simples pour un enfant de CP.",
+   "conseil": "Remplir le tableau météo au même moment chaque jour permet ensuite de comparer et de compter les jours de pluie ou de soleil.",
+   "items": [
+    "Un thermomètre mesure la température.",
+    "Quand il fait 30 degrés, il fait froid.",
+    "Les prévisions météo annoncent le temps qu'il fera.",
+    "Sur un tableau météo, un soleil veut dire qu'il pleut.",
+    "Le temps peut changer dans une même journée."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Le matin, regarde le ciel et le thermomètre. Tu peux dessiner le temps qu'il fait chaque jour sur un tableau météo.",
+   "type": "vraifaux",
+   "num": 320
+  },
+  {
+   "chap": 64,
+   "titre": "Nuages, pluie, neige et vent",
+   "pose": "eleve-marche",
+   "age": "dès 6 ans",
+   "duree": "15 min",
+   "bulle": "Le vent fait danser les feuilles, même si personne ne peut le voir !",
+   "apprendre": "Savoir de quoi sont faits les nuages, d'où viennent la pluie et la neige, et ce qu'est le vent.",
+   "explication": "Un <b>nuage</b> est fait de milliards de minuscules <b>gouttelettes d'eau</b> ou de petits cristaux de glace. Quand ces gouttes se regroupent et deviennent trop lourdes, elles tombent : c'est la <b>pluie</b>. S'il fait très froid, l'eau tombe en <b>flocons</b> : c'est la <b>neige</b>. Parfois, ce sont des billes de glace : la <b>grêle</b>. Les gros nuages gris foncé annoncent souvent la pluie. Le <b>vent</b>, c'est de l'<b>air qui se déplace</b>. On ne le voit pas, mais on voit ce qu'il fait : les feuilles bougent, les nuages avancent, le linge sèche plus vite. La <b>girouette</b> montre d'où vient le vent. Pendant un <b>orage</b>, on s'abrite dans une maison, jamais sous un arbre.",
+   "savais": "Les cristaux de neige ont presque toujours six branches ou six côtés.",
+   "etapes": [
+    "Accroche un ruban dehors et observe de quel côté le vent le pousse.",
+    "Regarde les nuages avec l'adulte : sont-ils blancs ou gris foncé ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi une expérience sans danger pour montrer à un enfant de CE1 comment se forment les gouttes de pluie.",
+   "conseil": "Rappelez qu'en cas d'orage on s'abrite dans un bâtiment ou une voiture, jamais sous un arbre isolé.",
+   "items": [
+    "Les nuages sont faits de toutes petites gouttes d'eau ou de glace.",
+    "La neige tombe quand il fait très chaud.",
+    "Le vent, c'est de l'air qui se déplace.",
+    "On peut voir le vent avec ses yeux.",
+    "Une girouette montre d'où vient le vent."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Les nuages sont faits de toutes petites gouttes d'eau. Quand elles deviennent trop lourdes, elles tombent : c'est la pluie, ou la neige s'il fait très froid.",
+   "type": "vraifaux",
+   "num": 321
+  },
+  {
+   "chap": 65,
+   "titre": "D'où vient la lumière ?",
+   "pose": "tableau",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "bulle": "Le Soleil brille tout seul, mais la Lune, elle, renvoie la lumière qu'elle reçoit !",
+   "apprendre": "Distinguer les sources de lumière, qui produisent leur propre lumière, et les objets éclairés, qui la renvoient.",
+   "explication": "Une <b>source de lumière</b> produit sa propre lumière : le <b>Soleil</b>, la flamme d'une bougie, une lampe allumée, une luciole. On l'appelle aussi <b>source primaire</b>. D'autres objets ne produisent pas de lumière : ils <b>renvoient</b> celle qu'ils reçoivent. C'est le cas de la <b>Lune</b>, d'un miroir ou d'une feuille blanche. Ce sont des <b>objets éclairés</b>. Dans le noir complet, on ne voit rien du tout : pour voir un objet, il faut que de la lumière aille de cet objet jusqu'à nos <b>yeux</b>. La lumière se déplace en <b>ligne droite</b>. Attention : ne regarde jamais le Soleil directement, sa lumière abîme les yeux.",
+   "savais": "La lumière du Soleil met environ 8 minutes pour arriver jusqu'à la Terre.",
+   "etapes": [
+    "Dans une pièce sombre, allume une lampe de poche et observe ce que tu arrives à voir.",
+    "Cherche dans la maison 3 sources de lumière et 3 objets éclairés.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi un jeu de devinettes pour trier les sources de lumière et les objets éclairés avec un enfant de CE2.",
+   "conseil": "Rappelez la règle de sécurité : on ne regarde jamais le Soleil en face, même avec des lunettes de soleil.",
+   "items": [
+    "Le Soleil produit sa propre lumière.",
+    "Une bougie allumée est une source de lumière.",
+    "Un miroir produit sa propre lumière.",
+    "Dans le noir complet, on voit quand même les objets blancs.",
+    "La lumière se déplace en ligne droite."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Le Soleil et une bougie allumée produisent leur propre lumière. La Lune, elle, renvoie la lumière du Soleil.",
+   "type": "vraifaux",
+   "num": 322
+  },
+  {
+   "chap": 65,
+   "titre": "Transparent, translucide ou opaque ?",
+   "pose": "reflechit",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "bulle": "Je regarde à travers une vitre, un papier calque et un carton : je ne vois pas la même chose !",
+   "apprendre": "Classer les objets selon qu'ils laissent passer la lumière ou non : transparents, translucides, opaques.",
+   "explication": "Un objet <b>transparent</b> laisse passer la lumière et on voit <b>nettement</b> à travers : une vitre, de l'eau claire, un verre. Un objet <b>translucide</b> laisse passer la lumière, mais on ne voit pas nettement à travers : un papier calque, du verre dépoli, un papier sulfurisé. Les formes paraissent floues. Un objet <b>opaque</b> ne laisse <b>pas passer</b> la lumière : le bois, le carton, une pierre, ta main. Un objet opaque fait une <b>ombre</b> bien sombre ; un objet translucide fait une ombre plus pâle. Pour tester un objet, place-le devant une lampe et regarde ce qui passe de l'autre côté.",
+   "savais": "Le verre est fabriqué surtout à partir de sable chauffé à très haute température.",
+   "etapes": [
+    "Rassemble une vitre ou un verre, une feuille de papier calque et un morceau de carton.",
+    "Place chaque objet devant une lampe de poche et classe-le : transparent, translucide ou opaque.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi une liste de 10 objets de la maison à classer en transparents, translucides ou opaques, avec les réponses, pour un enfant de CE2.",
+   "conseil": "Laissez l'enfant formuler sa propre règle avant de donner les mots : « je vois bien », « je vois flou », « je ne vois rien ».",
+   "items": [
+    "Une vitre propre est transparente.",
+    "Le carton est opaque.",
+    "À travers un papier calque, on voit les objets nettement.",
+    "Un objet opaque laisse passer la lumière.",
+    "L'eau claire est transparente."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Un objet transparent laisse passer la lumière, un objet opaque l'arrête. Un objet translucide laisse passer la lumière, mais on ne voit pas nettement à travers.",
+   "type": "vraifaux",
+   "num": 323
+  },
+  {
+   "chap": 65,
+   "titre": "Comment se forme une ombre ?",
+   "pose": "eleve-livre",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Ma lampe, ma figurine et le mur : il ne m'en faut pas plus pour faire une ombre !",
+   "apprendre": "Comprendre comment se forme une ombre et comment sa taille et sa position changent.",
+   "explication": "Pour obtenir une ombre, il faut trois choses : une <b>source de lumière</b>, un <b>objet opaque</b> et un <b>écran</b>, comme un mur ou le sol. L'objet arrête la lumière : derrière lui, la zone qui n'est pas éclairée est l'<b>ombre portée</b>. La partie de l'objet qui n'est pas éclairée s'appelle l'<b>ombre propre</b>. L'ombre se trouve toujours <b>du côté opposé</b> à la source de lumière. Si tu approches l'objet de la lampe, son ombre <b>grandit</b>. Dehors, ton ombre est <b>courte</b> au milieu de la journée, quand le Soleil est haut, et <b>longue</b> le matin et le soir, quand il est bas.",
+   "savais": "Autrefois, on lisait l'heure grâce à l'ombre d'un bâton sur un cadran solaire.",
+   "etapes": [
+    "Avec une lampe de poche, fais l'ombre d'une figurine sur un mur.",
+    "Approche puis éloigne la figurine de la lampe et observe la taille de l'ombre.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi une idée de petit spectacle d'ombres chinoises facile à préparer avec un enfant de 8 ans.",
+   "conseil": "Un jour de soleil, tracez le contour de l'ombre d'un objet à la craie le matin puis l'après-midi : la comparaison est très parlante.",
+   "items": [
+    "Il faut une source de lumière pour obtenir une ombre.",
+    "L'ombre est du même côté que la lampe.",
+    "Si on approche l'objet de la lampe, son ombre grandit.",
+    "Au milieu de la journée, notre ombre est très longue.",
+    "Un objet opaque arrête la lumière."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Une ombre se forme quand un objet opaque arrête la lumière. Elle se trouve toujours du côté opposé à la source de lumière.",
+   "type": "vraifaux",
+   "num": 324
+  },
+  {
+   "chap": 65,
+   "titre": "Les phases de la Lune",
+   "pose": "famille",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Ce soir, la Lune ressemble à un D : elle est en train de grossir !",
+   "apprendre": "Comprendre pourquoi l'aspect de la Lune change et connaître ses principales phases.",
+   "explication": "La Lune ne produit pas de lumière : elle est <b>éclairée par le Soleil</b>. Une moitié de la Lune est toujours éclairée, mais nous ne la voyons pas toujours en entier. La Lune <b>tourne autour de la Terre</b>. Selon sa position, on voit une partie plus ou moins grande de sa face éclairée : ce sont les <b>phases</b> de la Lune. À la <b>nouvelle lune</b>, on ne la voit presque pas. Ensuite viennent le <b>premier quartier</b>, puis la <b>pleine lune</b>, toute ronde, puis le <b>dernier quartier</b>. Il se passe environ <b>29 jours et demi</b> entre deux pleines lunes. Astuce : la Lune est « menteuse » ! Quand elle forme un <b>D</b>, elle croît ; quand elle forme un <b>C</b>, elle décroît.",
+   "savais": "La Lune montre toujours la même face à la Terre : depuis chez nous, on ne voit jamais sa face cachée.",
+   "etapes": [
+    "Chaque soir pendant une semaine, observe la Lune avec l'adulte et dessine sa forme.",
+    "Dans le noir, éclaire une balle avec une lampe et tourne-la autour de ta tête : observe la partie éclairée.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique-moi avec une lampe et une balle comment montrer les phases de la Lune à un enfant de CM1.",
+   "conseil": "Un calendrier lunaire aide à choisir les bons soirs d'observation ; le premier quartier est visible dès le début de soirée.",
+   "items": [
+    "La Lune est éclairée par le Soleil.",
+    "À la pleine lune, on voit un disque entier éclairé.",
+    "La Lune change vraiment de forme chaque nuit.",
+    "Il se passe environ 29 jours et demi entre deux pleines lunes.",
+    "Quand la Lune ressemble à un C, elle grossit."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "La Lune est éclairée par le Soleil. Selon sa place autour de la Terre, on voit une partie plus ou moins grande de sa face éclairée.",
+   "type": "vraifaux",
+   "num": 325
+  },
+  {
+   "chap": 65,
+   "titre": "La station météo",
+   "pose": "eleve-marche",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Thermomètre, pluviomètre, girouette : avec mes instruments, je deviens météorologue !",
+   "apprendre": "Connaître les instruments qui mesurent le temps qu'il fait et relever des mesures régulières.",
+   "explication": "Pour décrire le temps qu'il fait, on utilise des <b>instruments de mesure</b>. Le <b>thermomètre</b> mesure la <b>température</b> de l'air en <b>degrés Celsius</b> (°C) ; on le place à l'ombre. L'eau gèle à 0 °C. Le <b>pluviomètre</b> recueille la pluie : on mesure la hauteur d'eau tombée en <b>millimètres</b>. La <b>girouette</b> indique la <b>direction du vent</b> et l'<b>anémomètre</b> mesure sa <b>vitesse</b>. Le <b>baromètre</b> mesure la <b>pression de l'air</b>. Les météorologues relèvent ces mesures chaque jour, à la même heure et au même endroit. Ils les notent dans un <b>tableau</b> pour comparer les jours et les saisons.",
+   "savais": "Un millimètre de pluie correspond à un litre d'eau tombé sur un mètre carré de sol.",
+   "etapes": [
+    "Avec l'adulte, coupe une bouteille en plastique et colle une règle dessus pour fabriquer un pluviomètre.",
+    "Pendant une semaine, note chaque jour à la même heure la température et la pluie dans un tableau.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi un tableau simple de relevés météo sur une semaine à remplir avec un enfant de CM1, avec des questions pour lire les résultats.",
+   "conseil": "La découpe de la bouteille est à faire par l'adulte ; insistez sur la régularité : même heure, même endroit, chaque jour.",
+   "items": [
+    "Le thermomètre mesure la température.",
+    "Le pluviomètre mesure la vitesse du vent.",
+    "La girouette indique la direction du vent.",
+    "On place le thermomètre en plein soleil.",
+    "La température se mesure en degrés Celsius."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Le thermomètre mesure la température et le pluviomètre mesure la pluie. La girouette indique la direction du vent.",
+   "type": "vraifaux",
+   "num": 326
+  },
+  {
+   "chap": 66,
+   "titre": "Les huit planètes",
+   "pose": "tableau",
+   "age": "dès 9 ans",
+   "duree": "12 min",
+   "bulle": "Huit planètes tournent autour du Soleil, et la nôtre est la troisième !",
+   "apprendre": "Connaître le Soleil et les huit planètes du système solaire, dans l'ordre, et distinguer les planètes rocheuses des planètes géantes.",
+   "explication": "Au centre du système solaire brille le <b>Soleil</b>. C'est une <b>étoile</b> : une énorme boule de gaz très chaude qui produit sa propre lumière. Autour de lui tournent <b>huit planètes</b>. Dans l'ordre, en partant du Soleil : Mercure, Vénus, la Terre, Mars, Jupiter, Saturne, Uranus et Neptune. Les quatre premières sont des <b>planètes rocheuses</b> : elles ont un sol dur. Les quatre suivantes sont des <b>planètes géantes</b>, bien plus grosses et faites surtout de gaz. Une planète ne produit pas de lumière : elle est éclairée par le Soleil. Pour retenir l'ordre, une phrase aide : « <b>Me Voici Toute Mouillée, J'ai Suivi Un Nuage</b> ». Depuis 2006, Pluton n'est plus classée parmi les planètes : c'est une <b>planète naine</b>.",
+   "savais": "Vénus est la planète la plus chaude du système solaire, encore plus chaude que Mercure, pourtant plus proche du Soleil : son épaisse atmosphère garde la chaleur.",
+   "etapes": [
+    "Récite l'ordre des planètes avec la phrase « Me Voici Toute Mouillée, J'ai Suivi Un Nuage ».",
+    "Fabrique les planètes en pâte à modeler : Jupiter la plus grosse, Mercure la plus petite.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi une maquette simple du système solaire à fabriquer avec un enfant de CM1, avec des fruits et des balles de tailles différentes.",
+   "conseil": "Faites mimer la phrase « Me Voici Toute Mouillée… » en alignant les planètes en pâte à modeler : le geste aide à mémoriser l'ordre.",
+   "items": [
+    "Le Soleil est une étoile.",
+    "Il y a dix planètes dans le système solaire.",
+    "Mars est plus proche du Soleil que la Terre.",
+    "Jupiter est une planète géante.",
+    "Une planète produit sa propre lumière."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    false
+   ],
+   "voix": "Le système solaire compte huit planètes qui tournent autour du Soleil. La Terre est la troisième planète en partant du Soleil.",
+   "type": "vraifaux",
+   "num": 327
+  },
+  {
+   "chap": 66,
+   "titre": "La Terre tourne sur elle-même",
+   "pose": "reflechit",
+   "age": "dès 9 ans",
+   "duree": "12 min",
+   "bulle": "Le Soleil ne bouge pas : c'est nous qui tournons comme une toupie !",
+   "apprendre": "Comprendre que la rotation de la Terre sur elle-même en 24 heures explique l'alternance du jour et de la nuit.",
+   "explication": "La Terre tourne sur elle-même comme une toupie, autour d'un <b>axe</b> imaginaire qui passe par le <b>pôle Nord</b> et le <b>pôle Sud</b>. Elle fait un tour complet en <b>24 heures</b> environ : c'est une <b>journée</b>. Le Soleil n'éclaire qu'une moitié de la Terre à la fois. Du côté éclairé, c'est le <b>jour</b> ; de l'autre côté, c'est la <b>nuit</b>. En tournant, nous passons de l'un à l'autre. Le matin, le Soleil semble se lever du côté de l'<b>est</b> ; le soir, il semble se coucher du côté de l'<b>ouest</b>. En réalité, ce n'est pas le Soleil qui tourne autour de nous : c'est la Terre qui tourne ! Quand il est midi en France, il fait nuit de l'autre côté de la Terre, en Nouvelle-Calédonie par exemple.",
+   "savais": "Près du pôle Nord, en été, le Soleil ne se couche pas pendant des semaines : on appelle cela le soleil de minuit.",
+   "etapes": [
+    "Dans une pièce sombre, éclaire un ballon avec une lampe : repère le côté jour et le côté nuit.",
+    "Colle une gommette sur le ballon et fais-le tourner lentement : regarde-la passer du jour à la nuit.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi une expérience avec une lampe et un ballon pour expliquer le jour et la nuit à un enfant de CM1.",
+   "conseil": "L'expression « le Soleil se lève » peut tromper : précisez que c'est la Terre qui tourne. L'expérience de la lampe vaut tous les discours.",
+   "items": [
+    "La Terre fait un tour sur elle-même en 24 heures environ.",
+    "C'est le Soleil qui tourne autour de la Terre chaque jour.",
+    "Quand il fait jour en France, il fait jour partout sur Terre.",
+    "Le Soleil semble se lever du côté de l'est.",
+    "L'axe de la Terre passe par les deux pôles."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "voix": "La Terre fait un tour sur elle-même en vingt-quatre heures environ. Le côté éclairé par le Soleil est dans le jour, l'autre côté est dans la nuit.",
+   "type": "vraifaux",
+   "num": 328
+  },
+  {
+   "chap": 66,
+   "titre": "La Terre tourne autour du Soleil",
+   "pose": "eleve-marche",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "À chaque anniversaire, tu as fait un tour complet autour du Soleil !",
+   "apprendre": "Savoir que la Terre fait le tour du Soleil en une année et comprendre que l'inclinaison de son axe explique les saisons.",
+   "explication": "En plus de tourner sur elle-même, la Terre tourne autour du Soleil. Ce grand voyage s'appelle la <b>révolution</b>. Il dure environ <b>365 jours et un quart</b> : c'est une <b>année</b>. Comme on ne compte pas les quarts de jour, on ajoute un jour tous les quatre ans : le <b>29 février</b>. Cette année de 366 jours s'appelle une <b>année bissextile</b>. L'axe de la Terre est <b>penché</b>. Selon la période de l'année, la France reçoit les rayons du Soleil plus ou moins directement : c'est ce qui crée les <b>saisons</b>. En été, le Soleil monte haut dans le ciel et les journées sont longues. En hiver, il reste bas et les journées sont courtes. Attention : les saisons ne viennent pas de la distance entre la Terre et le Soleil !",
+   "savais": "Début janvier, en plein hiver pour la France, la Terre est un peu plus proche du Soleil qu'en juillet.",
+   "etapes": [
+    "Pose une lampe au centre de la table et fais tourner un ballon autour, en le faisant aussi tourner sur lui-même.",
+    "Cherche sur un calendrier quelle sera la prochaine année avec un 29 février.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de CM2, avec une lampe et une orange, pourquoi il y a des saisons sur la Terre.",
+   "conseil": "Beaucoup d'adultes pensent que l'été vient de la proximité du Soleil. Rappelez que lorsque c'est l'hiver en France, c'est l'été en Australie.",
+   "items": [
+    "La Terre fait le tour du Soleil en un an environ.",
+    "Une année bissextile compte 366 jours.",
+    "En été, les journées sont plus courtes qu'en hiver.",
+    "Les saisons existent parce que l'axe de la Terre est penché.",
+    "Il fait chaud en été parce que la Terre est alors plus proche du Soleil."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "La Terre fait le tour du Soleil en trois cent soixante-cinq jours et un quart. Son axe penché nous donne les saisons.",
+   "type": "vraifaux",
+   "num": 329
+  },
+  {
+   "chap": 66,
+   "titre": "Les astronautes et les fusées",
+   "pose": "applaudit",
+   "age": "dès 9 ans",
+   "duree": "12 min",
+   "bulle": "Trois, deux, un… décollage ! Les fusées emmènent les astronautes dans l'espace.",
+   "apprendre": "Comprendre comment une fusée quitte la Terre et découvrir la vie des astronautes et les grandes dates de l'exploration spatiale.",
+   "explication": "Pour quitter la Terre, il faut une <b>fusée</b>. Ses moteurs brûlent du carburant et rejettent des gaz très chauds vers le bas : cela pousse la fusée vers le haut, comme un ballon de baudruche qu'on lâche. Pour tourner autour de la Terre sans retomber, elle doit atteindre environ <b>28 000 km/h</b> ! Les <b>astronautes</b> (on dit aussi <b>spationautes</b>) vivent dans la <b>Station spatiale internationale</b>, à environ 400 km au-dessus de nous. Elle fait le tour de la Terre en une heure et demie environ. À bord, tout <b>flotte</b> : les astronautes boivent avec une paille dans des poches fermées et dorment dans des sacs de couchage attachés au mur. En 1961, Youri Gagarine est le premier humain à voyager dans l'espace. En 1969, Neil Armstrong est le premier à marcher sur la <b>Lune</b>.",
+   "savais": "Dans l'espace, les astronautes grandissent de quelques centimètres, car leur dos n'est plus tassé par leur poids. Ils retrouvent leur taille en revenant sur Terre.",
+   "etapes": [
+    "Gonfle un ballon de baudruche, puis lâche-le : observe dans quel sens il part et d'où sort l'air.",
+    "Dessine la journée d'un astronaute dans la Station spatiale : repas, sport, sommeil.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte-moi une journée dans la vie d'un astronaute de la Station spatiale internationale, pour un enfant de CM2.",
+   "conseil": "La Station spatiale est visible à l'œil nu : c'est un point brillant qui traverse le ciel en quelques minutes, sans clignoter. Observez-la ensemble un soir.",
+   "items": [
+    "Une fusée monte en rejetant des gaz vers le bas.",
+    "Dans la Station spatiale, les objets flottent.",
+    "La Station spatiale internationale est posée sur la Lune.",
+    "Dans la Station spatiale, on boit dans un verre ouvert comme sur Terre.",
+    "Youri Gagarine a été le premier humain dans l'espace."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Une fusée monte en rejetant des gaz très chauds vers le bas. Dans la Station spatiale internationale, les astronautes flottent.",
+   "type": "vraifaux",
+   "num": 330
+  },
+  {
+   "chap": 66,
+   "titre": "Les satellites et les robots de l'espace",
+   "pose": "eleve-tablette",
+   "age": "dès 10 ans",
+   "duree": "12 min",
+   "bulle": "Là-haut, des milliers de satellites travaillent pour nous, même la nuit !",
+   "apprendre": "Distinguer satellite naturel et satellites artificiels, connaître leurs usages et découvrir les sondes et les robots qui explorent l'espace.",
+   "explication": "Un <b>satellite</b> est un objet qui tourne autour d'une planète. La <b>Lune</b> est le satellite naturel de la Terre. Les humains ont aussi lancé des milliers de <b>satellites artificiels</b>. Ils servent à prévoir la <b>météo</b>, à transmettre des appels et des images de télévision, à se repérer sur une carte ou à surveiller les forêts et les glaces. Pour aller plus loin, on envoie des <b>sondes spatiales</b> : ce sont des robots sans personne à bord. Des sondes ont visité toutes les planètes du système solaire. Sur <b>Mars</b>, des robots à roues, appelés <b>rovers</b> ou astromobiles, roulent, prennent des photos et analysent les roches. Les ordres envoyés depuis la Terre mettent plusieurs minutes à leur parvenir : le robot doit donc savoir éviter seul certains obstacles.",
+   "savais": "La sonde Voyager 1, lancée en 1977, est l'objet fabriqué par les humains le plus éloigné de la Terre. Elle continue de voyager loin du Soleil.",
+   "etapes": [
+    "Cherche avec l'adulte des choses de la vie de tous les jours qui utilisent des satellites : bulletin météo, carte pour se repérer…",
+    "Ce soir, observe la Lune et dessine la forme qu'elle a.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de CM1 comment un robot sur Mars reçoit les ordres envoyés depuis la Terre et pourquoi cela prend plusieurs minutes.",
+   "conseil": "Observez la Lune plusieurs soirs de suite : sa forme change, et l'enfant comprend qu'elle tourne autour de la Terre.",
+   "items": [
+    "La Lune est le satellite naturel de la Terre.",
+    "Les satellites artificiels aident à prévoir la météo.",
+    "Des astronautes conduisent les robots qui roulent sur Mars, assis à bord.",
+    "Une sonde spatiale est un robot sans personne à bord.",
+    "Un ordre envoyé vers Mars arrive instantanément."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Un satellite est un objet qui tourne autour d'une planète. La Lune est le satellite naturel de la Terre.",
+   "type": "vraifaux",
+   "num": 331
+  },
+  {
+   "chap": 67,
+   "titre": "Les volcans",
+   "pose": "tableau",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Sous la montagne, la roche fond : attention, le volcan se réveille !",
+   "apprendre": "Comprendre comment se forme une éruption et distinguer une éruption effusive d'une éruption explosive.",
+   "explication": "Sous nos pieds, à plusieurs dizaines de kilomètres de profondeur, il fait si chaud que des roches fondent : c'est le <b>magma</b>. Il remonte par la <b>cheminée</b> du volcan et sort par le <b>cratère</b> : c'est une <b>éruption</b>. En surface, le magma s'appelle la <b>lave</b>. Il existe deux grands types d'éruptions. Dans une éruption <b>effusive</b>, la lave est fluide et coule comme une rivière de feu : c'est le cas du Piton de la Fournaise, à La Réunion. Dans une éruption <b>explosive</b>, la lave est épaisse et bouche la cheminée ; les gaz la font exploser en <b>cendres</b> et en blocs. En 1902, la montagne Pelée, en Martinique, a ainsi détruit la ville de Saint-Pierre. Les <b>volcanologues</b> surveillent les volcans pour prévenir la population.",
+   "savais": "Le mot « volcan » vient de Vulcain, le dieu romain du feu et des forges.",
+   "etapes": [
+    "Dessine un volcan en coupe et écris : magma, cheminée, cratère, lave.",
+    "Compare avec l'adulte du miel qui coule et de la pâte épaisse : laquelle ressemble à une lave explosive ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de CM2, avec une expérience de cuisine sans danger, la différence entre une éruption effusive et une éruption explosive.",
+   "conseil": "Une bouteille de soda secouée aide à comprendre le rôle des gaz dans une éruption explosive : faites-le dehors, sans viser personne.",
+   "items": [
+    "Le magma est de la roche fondue.",
+    "La lave sort par le cratère.",
+    "Une lave très fluide donne surtout des éruptions explosives.",
+    "Le Piton de la Fournaise se trouve à La Réunion.",
+    "Les volcans n'existent que dans les pays chauds."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Le magma remonte par la cheminée et sort par le cratère : c'est une éruption. Une lave fluide coule doucement, une lave épaisse peut exploser.",
+   "type": "vraifaux",
+   "num": 332
+  },
+  {
+   "chap": 67,
+   "titre": "Les séismes",
+   "pose": "reflechit",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Le sol tremble ? Vite, sous une table solide, et on protège sa tête !",
+   "apprendre": "Comprendre l'origine d'un séisme, connaître le foyer et l'épicentre, et savoir comment se protéger.",
+   "explication": "La surface de la Terre est découpée en grandes <b>plaques</b> qui bougent très lentement, de quelques centimètres par an. Quand deux plaques se poussent ou frottent, les roches se tordent, puis cassent d'un coup le long d'une <b>faille</b>. Le sol vibre : c'est un <b>séisme</b>, ou tremblement de terre. Le point où la roche casse, en profondeur, est le <b>foyer</b> ; le point de la surface juste au-dessus est l'<b>épicentre</b>. Un <b>sismomètre</b> enregistre les secousses et permet de mesurer leur force, la <b>magnitude</b>. Sous la mer, un séisme peut créer une vague géante : un <b>tsunami</b>. En France, les Antilles sont les plus exposées, mais aussi les Alpes et les Pyrénées. Pendant une secousse, abrite-toi sous une table solide, loin des fenêtres ; dehors, éloigne-toi des bâtiments.",
+   "savais": "Les plaques de la Terre se déplacent à peu près à la vitesse à laquelle poussent nos ongles : quelques centimètres par an.",
+   "etapes": [
+    "Plie doucement une règle souple en plastique jusqu'à ce qu'elle se détende d'un coup : observe la secousse.",
+    "Avec l'adulte, trouve chez toi le meuble solide sous lequel tu t'abriterais.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose un petit jeu de rôle pour entraîner un enfant de CM2 aux bons gestes en cas de séisme, à la maison et à l'école.",
+   "conseil": "Rappelez les trois gestes clés : se baisser, s'abriter sous un meuble solide, se tenir et protéger sa tête.",
+   "items": [
+    "L'épicentre est le point de la surface situé au-dessus du foyer.",
+    "Pendant un séisme, il faut prendre l'ascenseur.",
+    "Les plaques de la Terre bougent de plusieurs mètres par jour.",
+    "Un séisme sous la mer peut provoquer un tsunami.",
+    "À l'intérieur, on s'abrite sous une table solide."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "voix": "Un séisme se produit quand les roches cassent brusquement en profondeur. Pendant la secousse, abrite-toi sous une table solide et protège ta tête.",
+   "type": "vraifaux",
+   "num": 333
+  },
+  {
+   "chap": 67,
+   "titre": "Les fossiles racontent le passé",
+   "pose": "eleve-livre",
+   "age": "dès 10 ans",
+   "duree": "12 min",
+   "bulle": "Dans cette pierre, je vois une coquille vieille de millions d'années !",
+   "apprendre": "Savoir ce qu'est un fossile, comment il se forme et ce qu'il nous apprend sur les êtres vivants disparus.",
+   "explication": "Un <b>fossile</b> est un reste ou une trace d'un être vivant très ancien, conservé dans la roche : une coquille, un os, une dent, l'empreinte d'une feuille ou d'un pas. Comment se forme-t-il ? Un animal meurt et il est vite recouvert de boue ou de sable, les <b>sédiments</b>. Les parties molles disparaissent, mais les parties dures restent. Pendant des millions d'années, les sédiments se transforment en <b>roche</b>. Les roches se déposent en <b>couches</b> : en général, les plus profondes sont les plus anciennes. Les fossiles prouvent que des espèces ont <b>disparu</b>, comme les <b>ammonites</b> ou les grands dinosaures, disparus il y a environ 66 millions d'années. Le <b>paléontologue</b> étudie les fossiles pour raconter l'histoire de la vie sur Terre.",
+   "savais": "On trouve des fossiles d'animaux marins près du sommet de l'Everest : ces roches se sont formées au fond d'une ancienne mer.",
+   "etapes": [
+    "Presse un coquillage ou une feuille dans de la pâte à modeler : observe l'empreinte.",
+    "Empile avec l'adulte trois couches de pâte de couleurs différentes : laquelle a été posée en premier ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte à un enfant de CM2, étape par étape, l'histoire d'une ammonite qui devient un fossile.",
+   "conseil": "En promenade, les pierres calcaires contiennent souvent de petits fossiles de coquillages : une loupe suffit pour les chercher.",
+   "items": [
+    "Un fossile peut être une empreinte de pas.",
+    "Les parties molles se conservent mieux que les os.",
+    "En général, les couches de roche les plus profondes sont les plus anciennes.",
+    "Les ammonites vivent encore aujourd'hui dans la mer.",
+    "Le paléontologue étudie les fossiles."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un fossile est une trace d'un être vivant très ancien conservée dans la roche. Les grands dinosaures ont disparu il y a environ soixante-six millions d'années.",
+   "type": "vraifaux",
+   "num": 334
+  },
+  {
+   "chap": 67,
+   "titre": "Tempêtes et inondations : se protéger",
+   "pose": "famille",
+   "age": "dès 10 ans",
+   "duree": "12 min",
+   "bulle": "Quand l'alerte est rouge, on reste bien à l'abri dans le terrier !",
+   "apprendre": "Comprendre ce que sont une tempête et une inondation, et connaître les bons réflexes pour se protéger.",
+   "explication": "Une <b>tempête</b> est un vent très violent, avec des rafales qui peuvent dépasser 100 km/h : des arbres tombent, des toits s'envolent. Une <b>inondation</b> se produit quand l'eau recouvre des terres habituellement sèches : après de fortes pluies, une rivière en <b>crue</b> déborde de son lit, ou la mer envahit la côte pendant une tempête. Ces <b>risques naturels</b> sont annoncés à l'avance sur la <b>carte de vigilance</b> : vert, jaune, orange, et <b>rouge</b> pour le danger le plus fort. Les bons réflexes : rester à l'abri, écouter la radio, ne pas s'approcher des rivières, monter à l'étage si l'eau entre. Ne traverse <b>jamais</b> une route inondée, à pied ou en voiture. Si tu es à l'école, tes parents ne viennent pas te chercher : l'école te protège.",
+   "savais": "Trente centimètres d'eau qui coule suffisent à emporter une voiture.",
+   "etapes": [
+    "Colorie les quatre niveaux de vigilance : vert, jaune, orange, rouge.",
+    "Prépare avec l'adulte une liste du sac d'urgence : lampe, radio à piles, eau, médicaments.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide-moi à préparer avec un enfant de CM2 un petit plan familial en cas de tempête ou d'inondation, expliqué simplement.",
+   "conseil": "Préparez ensemble un sac d'urgence : l'enfant retient mieux les consignes quand il participe.",
+   "items": [
+    "En vigilance rouge, le danger est très fort.",
+    "On peut traverser une route inondée en voiture sans danger.",
+    "Une crue, c'est quand une rivière monte et peut déborder.",
+    "Pendant une tempête, il vaut mieux aller se promener en forêt.",
+    "Si l'eau entre dans la maison, on monte à l'étage."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pendant une tempête ou une inondation, on reste à l'abri et on écoute la radio. On ne traverse jamais une route inondée.",
+   "type": "vraifaux",
+   "num": 335
+  },
+  {
+   "chap": 67,
+   "titre": "Météo ou climat ?",
+   "pose": "eleve-tablette",
+   "age": "dès 10 ans",
+   "duree": "12 min",
+   "bulle": "Il pleut aujourd'hui, c'est la météo ; il pleut souvent ici, c'est le climat !",
+   "apprendre": "Distinguer la météo et le climat, connaître les instruments de mesure et les climats de France.",
+   "explication": "La <b>météo</b>, c'est le temps qu'il fait à un endroit, à un moment précis : « demain, il pleuvra à Lille ». On mesure la <b>température</b> avec un thermomètre, la pluie avec un <b>pluviomètre</b>, la vitesse du vent avec un <b>anémomètre</b> et sa direction avec une <b>girouette</b>. Le <b>climat</b>, c'est le temps habituel d'une région, calculé sur de nombreuses années. En France, le climat <b>océanique</b> de la Bretagne est doux et humide ; le climat <b>méditerranéen</b> a des étés chauds et secs ; le climat <b>continental</b> de l'Est a des hivers froids ; le climat <b>montagnard</b> est frais, avec de la neige en hiver. Une journée froide ne change pas le climat. Mais depuis plus d'un siècle, le climat de la Terre se <b>réchauffe</b>, surtout à cause des activités humaines.",
+   "savais": "Pour décrire le climat d'un lieu, les scientifiques font des moyennes sur au moins trente ans de mesures.",
+   "etapes": [
+    "Fabrique un pluviomètre avec une bouteille coupée et une règle collée dessus.",
+    "Note avec l'adulte la température et la pluie chaque jour pendant une semaine.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose à un enfant de CM2 cinq phrases à classer : parlent-elles de météo ou de climat ? Donne ensuite les réponses expliquées.",
+   "conseil": "Une astuce : la météo, c'est ce qu'on met aujourd'hui (un manteau) ; le climat, c'est ce qu'on a dans son armoire.",
+   "items": [
+    "La météo décrit le temps d'un jour précis.",
+    "Le climat se calcule sur une seule semaine.",
+    "Le pluviomètre mesure la quantité de pluie.",
+    "Le thermomètre mesure la vitesse du vent.",
+    "Le climat méditerranéen a des étés chauds et secs."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "La météo, c'est le temps qu'il fait aujourd'hui ou demain. Le climat, c'est le temps habituel d'une région sur de nombreuses années.",
+   "type": "vraifaux",
+   "num": 336
+  },
+  {
+   "chap": 68,
+   "titre": "Je m'échauffe",
+   "pose": "eleve-marche",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Avant de courir, je réveille mon corps, de la tête aux pieds !",
+   "apprendre": "Savoir pourquoi et comment s'échauffer avant une activité physique, puis récupérer au calme.",
+   "explication": "Avant de faire du sport, on <b>s'échauffe</b>. L'échauffement prépare le corps : le cœur bat plus vite, les muscles deviennent plus chauds et plus souples. Sans échauffement, on risque de se faire mal. On commence <b>doucement</b> : on marche, puis on trottine. Ensuite, on fait bouger les <b>articulations</b> : on tourne les chevilles, les genoux, les poignets et les épaules, et on penche la tête lentement. On finit par de petits sauts sur place. Un bon échauffement dure environ <b>dix minutes</b>. Pendant l'effort, on <b>boit de l'eau</b> par petites gorgées. Après le sport, on <b>récupère au calme</b> : on marche et on respire lentement.",
+   "savais": "Le cœur est un muscle : quand tu cours, il bat plus vite pour envoyer plus de sang à tes muscles.",
+   "etapes": [
+    "Trottine sur place pendant une minute avec l'adulte.",
+    "Fais tourner tes chevilles, tes genoux et tes épaules : cinq tours chacun.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi un échauffement de dix minutes, sous forme de jeu, pour un enfant de CP à la maison.",
+   "conseil": "Faites l'échauffement en même temps que l'enfant : en vous imitant, il retient l'ordre des mouvements. Prévoyez de l'espace et une gourde d'eau.",
+   "items": [
+    "On s'échauffe avant de faire du sport.",
+    "L'échauffement commence par une course très rapide.",
+    "Pendant l'échauffement, on fait bouger les articulations.",
+    "Quand on court, le cœur bat moins vite.",
+    "Il faut boire de l'eau quand on fait du sport."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Avant de bouger, je m'échauffe pendant environ dix minutes. Je commence doucement, puis je fais tourner mes chevilles, mes genoux et mes épaules.",
+   "type": "vraifaux",
+   "num": 337
+  },
+  {
+   "chap": 68,
+   "titre": "Courir, sauter, lancer",
+   "pose": "eleve-trophee",
+   "age": "dès 6 ans",
+   "duree": "15 min",
+   "bulle": "Prêt ? Partez ! Aujourd'hui, on court, on saute et on lance comme des champions !",
+   "apprendre": "Connaître les bons gestes pour courir vite ou longtemps, sauter loin et lancer loin ou précis.",
+   "explication": "En athlétisme, on apprend trois grandes actions. <b>Courir vite</b> : on part au signal, on regarde droit devant, on lève les genoux et on balance les bras. Courir <b>longtemps</b>, c'est différent : on va moins vite, à son rythme, pour ne pas s'essouffler. <b>Sauter loin</b> : on prend de l'<b>élan</b>, on pousse sur un seul pied, puis on retombe sur les deux pieds en pliant les genoux. <b>Lancer loin</b> : on met le bras en arrière, le pied opposé devant (main droite, pied gauche devant), et on lance vers l'avant et vers le haut. On peut aussi lancer <b>précis</b> : on vise une cible, comme un cerceau posé au sol.",
+   "savais": "Le guépard est l'animal terrestre le plus rapide : il peut dépasser cent kilomètres à l'heure, mais seulement sur une courte distance.",
+   "etapes": [
+    "Fais une course de dix grands pas au signal « Partez ! » donné par l'adulte.",
+    "Lance une chaussette roulée en boule dans un panier posé à trois grands pas de toi.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente un petit parcours d'athlétisme sans matériel spécial pour un enfant de CE1, à faire dans un jardin ou un parc.",
+   "conseil": "Valorisez les progrès plutôt que la comparaison : notez la longueur d'un saut et refaites l'essai la semaine suivante.",
+   "items": [
+    "Pour courir vite, on balance les bras.",
+    "Pour courir longtemps, on part le plus vite possible.",
+    "Pour sauter loin, on prend de l'élan.",
+    "Après un saut, on retombe les jambes bien raides.",
+    "Pour lancer loin, on lance vers l'avant et vers le haut."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pour courir vite, je regarde devant moi et je balance les bras. Pour lancer loin, je mets mon bras en arrière, puis je lance vers le haut.",
+   "type": "vraifaux",
+   "num": 338
+  },
+  {
+   "chap": 68,
+   "titre": "L'équilibre et la gymnastique",
+   "pose": "reflechit",
+   "age": "dès 6 ans",
+   "duree": "12 min",
+   "bulle": "Regarde : je tiens sur une patte, comme le héron au bord de la rivière !",
+   "apprendre": "Garder l'équilibre sur un ou deux appuis et réaliser une roulade avant en sécurité.",
+   "explication": "Garder l'<b>équilibre</b>, c'est rester stable sans tomber. Plus on a d'<b>appuis</b> au sol, plus c'est facile : debout sur deux pieds, c'est simple ; sur un seul pied, c'est plus difficile. Pour bien tenir, on <b>gaine</b> son corps : on serre le ventre et les fesses, on regarde un <b>point fixe</b> devant soi et on écarte les bras. On peut marcher sur une ligne ou sur un banc, comme sur une poutre. En gymnastique, on apprend aussi la <b>roulade avant</b> : on pose les mains sur le tapis, on rentre bien le menton contre la poitrine et on roule sur le dos arrondi. On fait toujours les roulades sur un <b>tapis</b>, avec un adulte à côté.",
+   "savais": "Au fond de ton oreille, un petit organe appelé le vestibule aide ton cerveau à garder l'équilibre.",
+   "etapes": [
+    "Tiens sur un pied en comptant jusqu'à dix, puis recommence sur l'autre pied.",
+    "Marche sur une corde posée au sol sans mettre les pieds à côté.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi cinq défis d'équilibre faciles et sans danger pour un enfant de six ans, à faire dans le salon.",
+   "conseil": "Pour les roulades, utilisez un matelas épais et restez toujours à côté de l'enfant : la sécurité passe avant la performance.",
+   "items": [
+    "Sur un seul pied, l'équilibre est plus difficile que sur deux pieds.",
+    "Regarder un point fixe aide à garder l'équilibre.",
+    "Pour faire une roulade, on lève bien le menton.",
+    "On fait des roulades sur un sol dur, sans tapis.",
+    "Gainer, c'est serrer le ventre pour être solide."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Pour garder l'équilibre, je regarde un point fixe et je serre mon ventre. Pour faire une roulade, je rentre le menton et j'arrondis mon dos.",
+   "type": "vraifaux",
+   "num": 339
+  },
+  {
+   "chap": 68,
+   "titre": "Danser et suivre un rythme",
+   "pose": "famille",
+   "age": "dès 6 ans",
+   "duree": "12 min",
+   "bulle": "Écoute la musique : boum, boum… mes pattes suivent le rythme !",
+   "apprendre": "Bouger en suivant le rythme d'une musique et inventer un petit enchaînement dansé.",
+   "explication": "Danser, c'est <b>s'exprimer avec son corps</b>. On peut bouger vite ou lentement, se faire grand ou petit, être léger comme une plume ou lourd comme un ours. Pour danser en musique, on écoute le <b>rythme</b>. Le battement régulier de la musique s'appelle la <b>pulsation</b> : on peut frapper dans ses mains ou taper du pied sur chaque temps. Une danse est faite d'une suite de mouvements que l'on peut répéter : c'est un <b>enchaînement</b>. Par exemple : deux pas à droite, deux pas à gauche, un tour sur soi, puis on salue. On peut aussi danser à plusieurs en regardant les autres. Quand quelqu'un montre sa danse, le <b>public</b> regarde en silence et applaudit à la fin.",
+   "savais": "Les abeilles dansent en dessinant une sorte de huit pour indiquer à leurs compagnes où trouver des fleurs.",
+   "etapes": [
+    "Écoute une chanson et tape dans tes mains sur chaque temps avec l'adulte.",
+    "Invente un enchaînement de trois mouvements et montre-le à l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi trois jeux de danse et de rythme à faire en famille avec un enfant de CE1.",
+   "conseil": "Choisissez une musique au rythme bien marqué. Dansez avec l'enfant, sans juger : cela l'aide à oser s'exprimer.",
+   "items": [
+    "On peut danser en bougeant vite ou lentement.",
+    "La pulsation est le battement régulier de la musique.",
+    "Pour danser, il faut rester immobile.",
+    "Un enchaînement est une suite de mouvements.",
+    "Quand un camarade montre sa danse, on parle fort."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Quand je danse, j'écoute la musique et je bouge sur le rythme. Je peux taper dans mes mains sur chaque temps.",
+   "type": "vraifaux",
+   "num": 340
+  },
+  {
+   "chap": 68,
+   "titre": "Jouer en équipe et respecter les règles",
+   "pose": "applaudit",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Tout seul, on va vite ; en équipe, on s'amuse encore plus !",
+   "apprendre": "Coopérer avec ses partenaires, respecter les règles et l'arbitre, et savoir gagner ou perdre.",
+   "explication": "Dans un <b>jeu collectif</b>, on joue avec ses <b>partenaires</b>, c'est-à-dire son équipe, contre des <b>adversaires</b>. Pour réussir, on <b>coopère</b> : on se fait des passes, on s'aide et on se replace. Chaque jeu a des <b>règles</b> : elles disent comment on gagne, ce qui est permis et ce qui est interdit. Par exemple, au jeu du loup, si le loup te touche, c'est toi qui deviens le loup. L'<b>arbitre</b> fait respecter les règles, et on accepte ses décisions. Être <b>fair-play</b>, c'est jouer sans tricher, ne pas se moquer, aider un joueur tombé et dire « bravo » à la fin, qu'on gagne ou qu'on perde.",
+   "savais": "Le mot « fair-play » vient de l'anglais et signifie « jeu loyal ».",
+   "etapes": [
+    "Rappelle la règle du jeu du loup avec l'adulte, puis jouez une partie.",
+    "Faites-vous dix passes de balle sans la laisser tomber.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique-moi un jeu collectif simple pour quatre enfants de CE2, avec des règles claires et une idée pour apprendre le fair-play.",
+   "conseil": "Après le jeu, demandez à l'enfant ce qu'il a ressenti en gagnant ou en perdant : apprendre à perdre fait partie du sport.",
+   "items": [
+    "Les partenaires sont les joueurs de mon équipe.",
+    "Les règles disent ce qui est permis et ce qui est interdit.",
+    "Quand on perd, on se moque de l'équipe qui a gagné.",
+    "On accepte les décisions de l'arbitre.",
+    "On a le droit de tricher si personne ne regarde."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Dans un jeu collectif, je coopère avec mes partenaires et je respecte les règles. Que je gagne ou que je perde, je dis bravo aux autres joueurs.",
+   "type": "vraifaux",
+   "num": 341
+  },
+  {
+   "chap": 69,
+   "titre": "Mon cœur bat plus vite",
+   "pose": "applaudit",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "bulle": "Pose ta main sur ta poitrine après une course : boum, boum, ton cœur fait la fête !",
+   "apprendre": "Savoir que le cœur est un muscle qui envoie le sang dans le corps et comprendre pourquoi il bat plus vite pendant l'effort.",
+   "explication": "Le <b>cœur</b> est un <b>muscle</b> à peu près gros comme ton poing. Il est placé dans ta poitrine, un peu à gauche. Il fonctionne comme une <b>pompe</b> : il envoie le <b>sang</b> dans tout le corps. Le sang transporte l'<b>oxygène</b> de l'air que tu respires. Quand tu cours, tes muscles travaillent beaucoup et ont besoin de plus d'oxygène. Alors ton cœur bat <b>plus vite</b> et tu respires plus fort. Tu peux sentir chaque battement grâce au <b>pouls</b>, au poignet ou dans le cou. Au repos, le cœur d'un enfant bat environ 80 fois par minute. Après une course, il peut dépasser 150 battements par minute ! Quand tu te reposes, il ralentit peu à peu.",
+   "savais": "Le cœur d'un adulte bat environ 100 000 fois par jour, sans jamais s'arrêter pour se reposer.",
+   "etapes": [
+    "Pose deux doigts sur ton poignet et compte tes battements pendant 15 secondes avec l'adulte.",
+    "Fais 20 sauts sur place, puis compte à nouveau tes battements : que remarques-tu ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi une expérience simple pour montrer à un enfant de CE2 que le cœur bat plus vite pendant l'effort.",
+   "conseil": "Aidez l'enfant à trouver son pouls avec l'index et le majeur, pas avec le pouce. Multipliez par quatre le nombre de battements comptés en 15 secondes pour obtenir les battements par minute.",
+   "items": [
+    "Le cœur est un muscle.",
+    "Le cœur envoie le sang dans tout le corps.",
+    "Quand tu cours, ton cœur bat moins vite.",
+    "On peut sentir son pouls au poignet.",
+    "Le cœur est gros comme un ballon de foot."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Le cœur est un muscle qui envoie le sang dans tout le corps. Quand tu cours, il bat plus vite pour apporter de l'oxygène à tes muscles.",
+   "type": "vraifaux",
+   "num": 342
+  },
+  {
+   "chap": 69,
+   "titre": "Les cinq sens",
+   "pose": "reflechit",
+   "age": "dès 8 ans",
+   "duree": "10 min",
+   "bulle": "Mes oreilles entendent le hibou, mon nez sent les champignons : mes sens sont toujours en éveil !",
+   "apprendre": "Connaître les cinq sens et l'organe qui correspond à chacun.",
+   "explication": "Ton corps a <b>cinq sens</b> pour découvrir le monde. La <b>vue</b>, avec les yeux : tu vois le ballon arriver. L'<b>ouïe</b>, avec les oreilles : tu entends le coup de sifflet. L'<b>odorat</b>, avec le nez : tu sens l'herbe coupée du stade. Le <b>goût</b>, avec la langue : tu reconnais le sucré, le salé, l'acide ou l'amer. Le <b>toucher</b>, avec la peau : tu sens si le ballon est lisse ou rugueux, chaud ou froid. Les <b>organes des sens</b> envoient des informations au <b>cerveau</b>, qui les comprend. Quand on a le nez bouché, les aliments ont moins de goût : l'odorat et le goût travaillent ensemble.",
+   "savais": "La peau est le plus grand organe du corps humain : c'est grâce à elle que tu peux toucher.",
+   "etapes": [
+    "Ferme les yeux et devine trois objets en les touchant seulement.",
+    "Écoute pendant une minute en silence et nomme tous les bruits que tu entends.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente-moi un jeu de piste en forêt qui utilise les cinq sens, pour un enfant de huit ans.",
+   "conseil": "Pour le jeu du toucher, choisissez des objets sans danger et ne bandez les yeux de l'enfant que s'il est d'accord.",
+   "items": [
+    "On entend avec les oreilles.",
+    "On sent les odeurs avec la langue.",
+    "Le toucher passe par la peau.",
+    "Avec le nez bouché, les aliments ont plus de goût.",
+    "Les sens envoient des informations au cerveau."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Nous avons cinq sens : la vue, l'ouïe, l'odorat, le goût et le toucher. Ils envoient des informations à ton cerveau.",
+   "type": "vraifaux",
+   "num": 343
+  },
+  {
+   "chap": 69,
+   "titre": "Le cerveau, chef d'orchestre",
+   "pose": "tableau",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Le ballon arrive, mes yeux le voient, mon cerveau dit « attrape ! » et hop, je l'attrape !",
+   "apprendre": "Comprendre que le cerveau reçoit les informations des sens et commande les muscles grâce aux nerfs.",
+   "explication": "Ton <b>cerveau</b> est bien protégé dans ton <b>crâne</b>. C'est le chef d'orchestre du corps. Les <b>sens</b> lui envoient des informations par les <b>nerfs</b> : « le ballon arrive ! ». Le cerveau décide, puis il envoie un ordre aux <b>muscles</b>, toujours par les nerfs, en passant par la <b>moelle épinière</b>, cachée dans la colonne vertébrale. Les muscles se contractent et tirent sur les os : tu tends les bras et tu attrapes le ballon ! Tout cela se passe en une fraction de seconde. Certains gestes sont des <b>réflexes</b> : si tu touches un objet brûlant, ta main se retire toute seule, avant même que tu aies le temps d'y penser.",
+   "savais": "Le cerveau d'un adulte pèse environ 1,4 kilogramme et il continue de travailler pendant que tu dors.",
+   "etapes": [
+    "Joue au feu rouge, feu vert avec l'adulte : cours au signal vert, arrête-toi net au signal rouge.",
+    "Lance une balle à l'adulte puis attrape-la : dis quels sens et quels muscles ont travaillé.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique-moi simplement, pour un enfant de CM1, le trajet d'un message entre l'œil, le cerveau et les muscles quand on attrape une balle.",
+   "conseil": "Profitez de cette leçon pour rappeler que le casque, à vélo ou en roller, protège le crâne et donc le cerveau.",
+   "items": [
+    "Le cerveau est protégé par le crâne.",
+    "Les nerfs transportent les messages entre le cerveau et le corps.",
+    "Le cerveau se trouve dans le ventre.",
+    "Retirer sa main d'un objet brûlant est un réflexe.",
+    "Le cerveau s'arrête complètement quand on dort."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Le cerveau reçoit les messages des sens et donne des ordres aux muscles. Les nerfs transportent ces messages très vite.",
+   "type": "vraifaux",
+   "num": 344
+  },
+  {
+   "chap": 69,
+   "titre": "Nager, rouler, marcher en sécurité",
+   "pose": "eleve-marche",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "bulle": "Casque bien attaché, je regarde à gauche, à droite, puis encore à gauche : je suis prêt !",
+   "apprendre": "Connaître les règles de sécurité pour se baigner, faire du vélo et se déplacer à pied.",
+   "explication": "Bouger, c'est bien ; bouger en <b>sécurité</b>, c'est encore mieux ! À la piscine comme à la mer, baigne-toi seulement là où un <b>surveillant de baignade</b> peut te voir. À la plage, regarde le <b>drapeau</b> : vert, la baignade est surveillée ; rouge, elle est interdite. À <b>vélo</b>, le <b>casque</b> attaché est obligatoire avant 12 ans. Tes freins doivent bien marcher et, la nuit, il faut des lumières et des vêtements qui brillent. À pied, traverse sur le <b>passage piéton</b> : regarde à gauche, à droite, puis encore à gauche. Ne cours jamais entre deux voitures garées : les conducteurs ne peuvent pas te voir.",
+   "savais": "En France, depuis 2017, le casque à vélo est obligatoire pour les enfants de moins de 12 ans, qu'ils pédalent ou qu'ils soient passagers.",
+   "etapes": [
+    "Vérifie un casque avec l'adulte : il doit être attaché et ne pas bouger quand tu secoues la tête.",
+    "Avec l'adulte, devant un passage piéton, entraîne-toi à regarder à gauche, à droite, puis encore à gauche.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi un petit quiz sur la sécurité à vélo, à pied et à la baignade pour un enfant de CE2.",
+   "conseil": "Montrez l'exemple : l'enfant reproduit ce qu'il voit faire aux adultes, surtout pour traverser la rue et porter un casque.",
+   "items": [
+    "À vélo, le casque est obligatoire avant 12 ans.",
+    "Le drapeau rouge veut dire que la baignade est interdite.",
+    "On peut traverser en courant entre deux voitures garées.",
+    "On peut se baigner seul, loin de tout surveillant.",
+    "Avant de traverser, je regarde à gauche, à droite, puis encore à gauche."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "À vélo, je porte toujours un casque bien attaché. Pour traverser, je regarde à gauche, à droite, puis encore à gauche.",
+   "type": "vraifaux",
+   "num": 345
+  },
+  {
+   "chap": 69,
+   "titre": "Récupérer : boire, respirer, dormir",
+   "pose": "famille",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "bulle": "Après la course, une gorgée d'eau, une grande respiration, et ce soir, au lit !",
+   "apprendre": "Savoir récupérer après un effort en buvant, en respirant calmement et en dormant assez.",
+   "explication": "Après l'effort vient la <b>récupération</b>. D'abord, <b>bois de l'eau</b> : quand tu bouges, tu <b>transpires</b> et ton corps perd de l'eau. Bois par petites gorgées, avant, pendant et après le sport. Ensuite, <b>respire</b> calmement : inspire par le nez, souffle longtemps par la bouche. Ton cœur ralentit peu à peu. Tu peux aussi marcher doucement et t'<b>étirer</b> sans forcer. Enfin, le <b>sommeil</b> est le meilleur des repos : pendant la nuit, tes muscles récupèrent et ton cerveau range ce que tu as appris. À ton âge, il faut dormir environ <b>10 heures</b> par nuit. Les écrans juste avant le coucher retardent l'endormissement.",
+   "savais": "C'est surtout pendant le sommeil profond que le corps fabrique l'hormone de croissance, qui aide les enfants à grandir.",
+   "etapes": [
+    "Après 10 sauts, inspire par le nez en comptant jusqu'à 4, puis souffle par la bouche en comptant jusqu'à 6.",
+    "Avec l'adulte, calcule à quelle heure te coucher pour dormir 10 heures avant ton réveil.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose-moi une petite routine calme de cinq minutes, avec respiration et étirements doux, pour un enfant de CM1 après le sport.",
+   "conseil": "Gardez une gourde d'eau à portée de main pendant les activités et éteignez les écrans au moins une heure avant le coucher.",
+   "items": [
+    "Quand on transpire, le corps perd de l'eau.",
+    "Il faut attendre la fin du sport pour boire.",
+    "Respirer calmement aide le cœur à ralentir.",
+    "Un enfant de ton âge a besoin d'environ 5 heures de sommeil.",
+    "Pendant le sommeil, les muscles récupèrent."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Après le sport, je bois de l'eau et je respire calmement. La nuit, je dors environ dix heures pour bien récupérer.",
+   "type": "vraifaux",
+   "num": 346
   }
  ],
  "regles": [
