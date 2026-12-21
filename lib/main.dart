@@ -186,7 +186,7 @@ class _OuvertureState extends State<Ouverture> with SingleTickerProviderStateMix
                 offset: Offset(0, 260 * (1 - saut.value)),
                 child: Transform.rotate(
                   angle: .12 * (bascule.value < .5 ? bascule.value : 1 - bascule.value) * 2,
-                  child: Transform.scale(scale: .4 + .6 * saut.value.clamp(0, 1.2), child: Image.asset('assets/renardeau/eleve-marche.webp', height: 260)),
+                  child: Transform.scale(scale: .4 + .6 * saut.value.clamp(0, 1.2), child: Image.asset('assets/renardeau/renardeau-eleve-marche.webp', height: 260)),
                 ),
               ),
               const SizedBox(height: 18),
