@@ -69,7 +69,7 @@ class Accueil extends StatelessWidget {
                   ]),
                   const SizedBox(height: 6),
                   Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
-                    Column(children: [for (final (i, m) in gauche.indexed) _BulleMatiere(matiere: m, ordre: i, serre: presentes.length > 8, onTap: () => matiere(m))]),
+                    Column(children: [for (final (i, m) in gauche.indexed) _BulleMatiere(matiere: m, ordre: i, serre: presentes.length > 8, tresSerre: presentes.length > 14, onTap: () => matiere(m))]),
                     Expanded(
                       child: Semantics(
                         button: true,
@@ -81,7 +81,7 @@ class Accueil extends StatelessWidget {
                         ),
                       ),
                     ),
-                    Column(children: [for (final (i, m) in droite.indexed) _BulleMatiere(matiere: m, ordre: i + gauche.length, serre: presentes.length > 8, onTap: () => matiere(m))]),
+                    Column(children: [for (final (i, m) in droite.indexed) _BulleMatiere(matiere: m, ordre: i + gauche.length, serre: presentes.length > 8, tresSerre: presentes.length > 14, onTap: () => matiere(m))]),
                   ]),
                   const SizedBox(height: 6),
                   _BulleParole(contenu: contenu, matieres: presentes),
@@ -155,16 +155,19 @@ class Accueil extends StatelessWidget {
 
 /// Une matière en petite bulle flottante, autour de Renardeau.
 class _BulleMatiere extends StatelessWidget {
-  const _BulleMatiere({required this.matiere, required this.ordre, required this.onTap, this.serre = false});
+  const _BulleMatiere({required this.matiere, required this.ordre, required this.onTap, this.serre = false, this.tresSerre = false});
   final Matiere matiere;
   final int ordre;
 
   /// Beaucoup de matières : bulles plus petites.
   final bool serre;
+
+  /// Plus de 14 matières : bulles encore plus petites et jointives (toute la colonne reste une zone à toucher).
+  final bool tresSerre;
   final VoidCallback onTap;
   @override
   Widget build(BuildContext context) => Padding(
-        padding: EdgeInsets.symmetric(vertical: serre ? 2 : 5),
+        padding: EdgeInsets.symmetric(vertical: tresSerre ? 0 : serre ? 2 : 5),
         child: Entree(
           ordre: 2 + ordre,
           echelle: .4,
@@ -181,18 +184,18 @@ class _BulleMatiere extends StatelessWidget {
                   width: serre ? 66 : 74,
                   child: Column(children: [
                     Container(
-                      width: serre ? 42 : 54,
-                      height: serre ? 42 : 54,
+                      width: tresSerre ? 34 : serre ? 42 : 54,
+                      height: tresSerre ? 34 : serre ? 42 : 54,
                       decoration: BoxDecoration(
                         color: matiere.couleur,
                         shape: BoxShape.circle,
                         border: Border.all(color: Colors.white, width: 3),
                         boxShadow: const [BoxShadow(color: Colors.black26, blurRadius: 8, offset: Offset(0, 3))],
                       ),
-                      child: Icon(matiere.icone, color: Colors.white, size: serre ? 22 : 28),
+                      child: Icon(matiere.icone, color: Colors.white, size: tresSerre ? 18 : serre ? 22 : 28),
                     ),
-                    const SizedBox(height: 3),
-                    Text(matiere.court, textAlign: TextAlign.center, maxLines: 1, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: serre ? 12.5 : 14, height: 1, color: Colors.white)),
+                    SizedBox(height: tresSerre ? 2 : 3),
+                    Text(matiere.court, textAlign: TextAlign.center, maxLines: 1, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: tresSerre ? 11.5 : serre ? 12.5 : 14, height: 1, color: Colors.white)),
                   ]),
                 ),
               ),

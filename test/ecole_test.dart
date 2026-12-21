@@ -67,7 +67,7 @@ void main() {
 
   group('salles de classe', () {
     test('une salle par matière qui a des chapitres, dans l\'ordre des matières', () {
-      expect([for (final s in contenu.salles) s.id], ['ia', 'citoyennete', 'monde', 'temps', 'histoire', 'anglais', 'francais', 'maths', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'techno']);
+      expect([for (final s in contenu.salles) s.id], ['ia', 'citoyennete', 'monde', 'temps', 'histoire', 'anglais', 'francais', 'maths', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'techno', 'geographie', 'terre', 'sport']);
       expect(contenu.matieres.map((m) => m.id), contains('geometrie'), reason: 'prévue, sans chapitre : pas de salle');
       final ia = contenu.salles.first;
       expect(ia.chapitres.map((c) => c.n), [1, 2, 3, 4, 5, 6]);
@@ -86,7 +86,7 @@ void main() {
     test('repli : un chapitre sans matière connue a sa salle générique ; une matière ajoutée apparaît', () {
       final c = avecChapitres([chapitre(90, 'geometrie'), chapitre(91, 'geometrie'), chapitre(92, null), chapitre(93, 'sciences'), chapitre(94, 'sciences')], matieres: {9: null});
       final ids = [for (final s in c.salles) s.id];
-      expect(ids, ['ia', 'citoyennete', 'monde', 'histoire', 'anglais', 'francais', 'maths', 'geometrie', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'techno', 'chapitre-9', 'chapitre-92', 'chapitre-sciences']);
+      expect(ids, ['ia', 'citoyennete', 'monde', 'histoire', 'anglais', 'francais', 'maths', 'geometrie', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'techno', 'geographie', 'terre', 'sport', 'chapitre-9', 'chapitre-92', 'chapitre-sciences']);
       final geo = c.salles.firstWhere((s) => s.id == 'geometrie');
       expect(geo.matiere.titre, 'La géométrie');
       expect(geo.chapitres.map((x) => x.n), [90, 91]);
