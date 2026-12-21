@@ -27,7 +27,9 @@ Exemples à lire : `jeux/course.js` (course à 3 couloirs), `jeux/tri.js` (bouto
   `api.touchable(objet, fn)` (toucher un objet 3D), `api.glisser(fn)`.
 - Animation : `api.tween(cible, vers, durée, ease)` (eases : lineaire, sortie, entreeSortie, rebond, elastique),
   `api.apres(s, fn)`, `await api.attendre(s)`, `api.etinceler(position, couleur)`.
-- Voix : `api.dire('phrase')` (Renardeau lit). Fin : `api.terminer(étoiles 1..3, 'phrase courte')`, une seule fois.
+- Voix : `api.dire('phrase')` (Renardeau lit) ; `api.ecouter('en-cat', 'cat')` fait entendre un enregistrement
+  en anglais (`assets/voix/en-*.mp3`, voix anglaise du téléphone en secours). Les jeux d'anglais partagent
+  `anglais.js` (panneaux, images `en-*`, déroulé des manches) : ne recopie pas ce code dans un jeu. Fin : `api.terminer(étoiles 1..3, 'phrase courte')`, une seule fois.
 
 ## Règles (non négociables)
 - Modèles 3D : UNIQUEMENT Renardeau et les objets officiels ci-dessus. Tout le reste (sol, paniers, cases, portes,

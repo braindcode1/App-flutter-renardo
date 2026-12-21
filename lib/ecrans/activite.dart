@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 import '../app/theme.dart';
 import '../data/contenu.dart';
 import '../data/progres.dart';
+import '../widgets/anglais.dart';
 import '../widgets/anim.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
@@ -163,6 +164,10 @@ class _EcranActiviteState extends State<EcranActivite> {
                   TexteRiche(a.explication),
                 ]),
               ),
+              if (a.anglais.isNotEmpty) ...[
+                const SizedBox(height: 12),
+                ListeAnglais(key: const Key('anglais'), paires: a.anglais, couleur: couleur),
+              ],
               const SizedBox(height: 12),
               Carte(
                 couleur: Couleurs.papier,

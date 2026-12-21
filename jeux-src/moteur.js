@@ -311,6 +311,12 @@ export const api = {
   tween, apres, attendre, etinceler,
   /** Renardeau lit la phrase à voix haute (voix du téléphone, si la lecture est activée). */
   dire: (texte) => envoyer('dire', { texte }),
+  /**
+   * Fait entendre un enregistrement en anglais (assets/voix/<nom>.mp3, par exemple 'en-cat').
+   * `texte` (l'anglais écrit) est lu par la voix anglaise du téléphone si l'enregistrement manque.
+   * Joué même sans lecture automatique : c'est le contenu du jeu. Aucun micro : l'enfant écoute seulement.
+   */
+  ecouter: (nom, texte = '') => envoyer('clip', { nom, texte }),
   /** Fin de partie : 1 à 3 étoiles et une phrase courte (« Tu as trouvé 7 intrus ! »). */
   terminer(etoiles, phrase) {
     if (etat.fini) return;

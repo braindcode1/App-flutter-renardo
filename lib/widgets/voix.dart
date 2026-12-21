@@ -74,7 +74,8 @@ class Voix extends ChangeNotifier {
 
   /// Lit [texte]. Un second appui sur le même texte arrête la lecture.
   /// [clip] force un enregistrement précis (sinon il est retrouvé par le texte).
-  Future<void> dire(String texte, {String? clip}) async {
+  /// [langue] : la langue de la voix du téléphone, quand aucun enregistrement n'existe.
+  Future<void> dire(String texte, {String? clip, String langue = francais}) async {
     if (!disponible) return;
     try {
       await _preparer();
@@ -94,18 +95,35 @@ class Voix extends ChangeNotifier {
           // enregistrement illisible : la voix du téléphone prend le relais
         }
       }
-      await _tts?.speak(_propre(texte));
-      if (_tts == null) _fin();
+      await _parler(langue == francais ? _propre(texte) : texte.trim(), langue);
     } catch (_) {
       _fin(); // pas de moteur vocal sur l'appareil : l'application reste utilisable
     }
   }
 
-  /// Joue un enregistrement par son nom ; [secours] est lu par le téléphone s'il manque.
+  /// Joue un enregistrement par son nom ; [secours] est lu par le téléphone s'il manque,
+  /// en anglais pour les clips d'anglais (`en-…`), en français sinon.
   Future<void> direClip(String clip, {required String secours}) async {
     if (!disponible) return;
     await _preparer();
-    await dire(_phraseDe[clip] ?? secours, clip: clip);
+    await dire(_phraseDe[clip] ?? secours, clip: clip, langue: clip.startsWith('en-') ? anglais : francais);
+  }
+
+  static const francais = 'fr-FR', anglais = 'en-GB';
+  String _langue = francais;
+
+  /// La voix du téléphone, dans la bonne langue.
+  Future<void> _parler(String texte, String langue) async {
+    final tts = _tts;
+    if (tts == null) {
+      _fin();
+      return;
+    }
+    if (langue != _langue) {
+      _langue = langue;
+      await tts.setLanguage(langue);
+    }
+    await tts.speak(texte);
   }
 
   Future<void> _taire() async {
