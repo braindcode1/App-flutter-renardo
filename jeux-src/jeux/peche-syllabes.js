@@ -105,7 +105,7 @@ export default {
 
     const p = partie(api, { total: MANCHES, seuils: [8, 5] });
     let courant = null;
-    const ecouter = () => { if (courant) p.dire(courant, { afficher: false, attendre: false }); };
+    const ecouter = () => { if (courant) void p.dire(courant, { afficher: false, attendre: false }); };
     api.touchable(cadre, ecouter);
     const extra = [{ html: '🔊', classe: 'bleu', action: ecouter, touche: ' ' }];
     poissons.forEach((f, i) => api.touchable(f.p, () => p.choisir(i)));

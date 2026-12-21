@@ -226,7 +226,7 @@ async function demarrer() {
       lancer(REPOS, true);
       while (enAttente.length) enAttente.shift()();
     } else {
-      entrer();
+      void entrer();
     }
     envoyer('pret', { animations: Object.keys(actions) });
   } catch (e) {
@@ -234,4 +234,4 @@ async function demarrer() {
   }
 }
 
-demarrer();
+void demarrer();

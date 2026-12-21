@@ -149,7 +149,7 @@ export default {
         await api.tween(bateau.position, { x: 0 }, 0.9, 'sortie');
         const lu = texte.replace(/[[\]]/g, '');
         hud.consigne(`Voilier ${n + 1} / ${voiliers.length} — le complément en or`);
-        p.dire(lu, { afficher: false, attendre: false });
+        void p.dire(lu, { afficher: false, attendre: false });
         let erreurs = 0;
         for (const [k, c] of complements.entries()) {
           ecrire(k);
