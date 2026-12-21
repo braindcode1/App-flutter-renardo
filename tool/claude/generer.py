@@ -9,6 +9,9 @@ liée à aucun espace de travail demande en plus --espace wrkspc_… (ou ANTHROP
   python3 tool/claude/generer.py jeux             # les jeux sans fichier jeux-src/jeux/<id>.js, en un lot, puis tester.js
   python3 tool/claude/generer.py corriger         # renvoie les jeux en échec avec leurs erreurs (2 tours max)
   python3 tool/claude/generer.py integrer-jeux   # inscrit les jeux réussis dans index.js et catalogue.dart
+  python3 tool/claude/generer.py reponses-ia      # la réponse de l'I.A. à la « phrase magique » de chaque leçon → sortie/reponses-ia.json
+                                                  # (brutes : relues puis copiées dans assets/data/reponses-ia.json, voir agent.md)
+  python3 tool/claude/generer.py integrer-reponses  # réunit tool/claude/reponses-relues/lot-*.json dans assets/data/reponses-ia.json (contrôlé)
   python3 tool/claude/generer.py bilan            # état, jetons et coût estimé
 Options : --modele claude-opus-5-5 (défaut) | claude-sonnet-5-5, --effort high, --seulement id1,id2,
           --simuler (cours, jeux : liste les demandes et estime le coût, sans appeler l'API ni lire de clé)
@@ -34,6 +37,8 @@ ETAT = SORTIE / "etat.json"
 # lot (Message Batches) −50 %, cumulable avec le cache.
 PRIX = {"claude-opus-5-5": (4.0, 20.0, 0.05), "claude-sonnet-5-5": (2.0, 10.0, 0.05), "claude-fable-5-2": (8.0, 40.0, 0.025)}
 IA_ENFANTS = RACINE / "assets/data/ia-enfants.json"
+REPONSES_IA = RACINE / "assets/data/reponses-ia.json"  # réponses relues, embarquées dans l'application
+REPONSES_BRUTES = SORTIE / "reponses-ia.json"  # réponses telles que l'API les a données, à relire
 
 
 def Request(**kw):  # noqa: N802 - mêmes champs que anthropic.types.messages.batch_create_params.Request
@@ -400,6 +405,89 @@ def cmd_integrer_jeux(c, e, args):
 
 
 # ——————————————————————————— simulation ———————————————————————————
+# ——————————————————————— réponses de l'I.A. ———————————————————————
+
+def systeme_reponses():
+    return (
+        "Un enfant de 6 à 11 ans et un adulte utilisent ensemble l'application française « Renardeau » (« L'IA pour les "
+        "enfants »). À la fin de chaque leçon, ils tapent une « phrase magique » à une intelligence artificielle. Tu es "
+        "cette intelligence artificielle : réponds à la phrase, exactement comme tu le ferais, pour que l'application "
+        "puisse montrer ta réponse sans connexion.\n"
+        "Règles : français impeccable, tutoiement, ton chaleureux ; contenu exact et vérifiable (aucune invention, nombres "
+        "et dates justes, programmes de l'Éducation nationale) ; adapte-toi à l'âge demandé ; respecte la forme demandée "
+        "(nombre de phrases, liste, histoire, chanson, questions…) ; 180 mots au plus ; texte brut : pas de titres ni de "
+        "gras Markdown, pas d'émoji, pas de lien ni de marque ; pour une liste, une ligne par élément commençant par « - » "
+        "ou « 1. » ; pour des questions à l'enfant, ajoute à la fin une ligne « Réponses : … » pour l'adulte ; toute "
+        "expérience ou activité doit être sans danger et se faire avec l'adulte ; ne demande jamais d'information "
+        "personnelle ; ne pose pas de question de relance à la fin."
+    )
+
+
+def cmd_reponses_ia(c, e, args):
+    d = json.loads(IA_ENFANTS.read_text())
+    faites = json.loads(REPONSES_BRUTES.read_text()) if REPONSES_BRUTES.exists() else {}
+    sysr = [{"type": "text", "text": systeme_reponses(), "cache_control": {"type": "ephemeral"}}]
+    requetes = []
+    for a in d["activites"]:
+        if str(a["num"]) in faites or (args.seulement and str(a["num"]) not in args.seulement):
+            continue
+        demande = f"(Leçon « {a['titre']} », {a['age']}.)\n{a['magique']}"
+        requetes.append(Request(custom_id=f"rep-{a['num']}", params=MessageCreateParamsNonStreaming(
+            model=args.modele, max_tokens=4000, system=sysr, messages=[{"role": "user", "content": demande}],
+            output_config={"effort": args.effort})))
+    if args.simuler:
+        return simuler("reponses-ia", requetes, args, sortie_par_demande=350, ttl="5m")
+    if not requetes:
+        return print("rien à générer")
+    id_lot = lancer_lot(c, e, "reponses-ia" + ("-" + "-".join(args.seulement) if args.seulement else ""), requetes)
+    attendre_lot(c, id_lot)
+    for r in c.messages.batches.results(id_lot):
+        if r.result.type != "succeeded":
+            print(r.custom_id, r.result.type)
+            continue
+        compter(e, "reponses-ia", r.result.message.usage, True)
+        try:
+            faites[r.custom_id[4:]] = texte(r.result.message).strip()
+        except Exception as x:  # noqa: BLE001 - on note et on continue
+            print(r.custom_id, x)
+    SORTIE.mkdir(exist_ok=True)
+    REPONSES_BRUTES.write_text(json.dumps(dict(sorted(faites.items(), key=lambda kv: int(kv[0]))), ensure_ascii=False, indent=1) + "\n")
+    recupere(e, id_lot)
+    print(f"{len(faites)} réponses brutes dans {REPONSES_BRUTES.relative_to(RACINE)} : à relire avant assets/data/reponses-ia.json")
+
+
+def controler_reponse(num, texte_):
+    """Les défauts qui interdisent d'embarquer une réponse (liste vide : elle peut entrer dans l'application)."""
+    defauts = []
+    mots = len(texte_.split())
+    if mots > 180:
+        defauts.append(f"{mots} mots (180 au plus)")
+    if re.search(r"\*\*|^#|https?://|www\.", texte_, re.M):
+        defauts.append("Markdown, titre ou lien")
+    if re.search(r"[\U0001F300-\U0001FAFF\u2600-\u27BF]", texte_):
+        defauts.append("émoji")
+    if not texte_.strip():
+        defauts.append("vide")
+    return defauts
+
+
+def cmd_integrer_reponses(c, e, args):
+    nums = {str(a["num"]) for a in json.loads(IA_ENFANTS.read_text())["activites"]}
+    toutes = json.loads(REPONSES_IA.read_text()) if REPONSES_IA.exists() else {}
+    erreurs = 0
+    for f in sorted((ICI / "reponses-relues").glob("lot-*.json")):
+        for num, t in json.loads(f.read_text()).items():
+            defauts = ([] if num in nums else ["leçon inconnue"]) + controler_reponse(num, t)
+            if defauts:
+                erreurs += 1
+                print(f"{f.name} {num} : {', '.join(defauts)}")
+                continue
+            toutes[num] = t.strip()
+    REPONSES_IA.write_text(json.dumps(dict(sorted(toutes.items(), key=lambda kv: int(kv[0]))), ensure_ascii=False, indent=1) + "\n")
+    print(f"{len(toutes)} réponses relues dans {REPONSES_IA.relative_to(RACINE)}, {erreurs} refusées")
+    if erreurs:
+        sys.exit(1)
+
 
 def jetons(texte_):
     """Estimation sans appel : ~3 caractères par jeton (français et code, tokenizer récent)."""
@@ -468,7 +556,7 @@ def cmd_bilan(c, e, args):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("commande", choices=["cours", "integrer-cours", "jeux", "corriger", "integrer-jeux", "bilan"])
+    p.add_argument("commande", choices=["cours", "integrer-cours", "jeux", "corriger", "integrer-jeux", "reponses-ia", "integrer-reponses", "bilan"])
     p.add_argument("--modele", default="claude-opus-5-5")
     p.add_argument("--effort", default="high")
     p.add_argument("--espace")
@@ -476,7 +564,7 @@ if __name__ == "__main__":
     p.add_argument("--simuler", action="store_true", help="cours, jeux : liste les demandes et estime le coût, sans appeler l'API")
     a = p.parse_args()
     e = etat()
-    besoin_api = a.commande in ("cours", "jeux", "corriger") and not a.simuler
+    besoin_api = a.commande in ("cours", "jeux", "corriger", "reponses-ia") and not a.simuler
     globals()["cmd_" + a.commande.replace("-", "_")](client(a) if besoin_api else None, e, a)
     if not a.simuler:
         sauver(e)
