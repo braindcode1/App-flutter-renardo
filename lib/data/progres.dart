@@ -73,6 +73,10 @@ class Progres extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Renardeau a déjà présenté « Mon école » (à la première ouverture de la carte).
+  bool get ecoleVue => _prefs.getBool('ecole_v1') ?? false;
+  Future<void> marquerEcoleVue() => _prefs.setBool('ecole_v1', true);
+
   /// La petite musique de fond.
   bool get musique => _prefs.getBool('musique_v1') ?? true;
   Future<void> changerMusique(bool v) async {

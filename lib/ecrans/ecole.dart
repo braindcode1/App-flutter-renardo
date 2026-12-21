@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
@@ -6,17 +8,32 @@ import '../data/ecole.dart';
 import '../data/progres.dart';
 import '../widgets/carte_ecole.dart';
 import '../widgets/communs.dart';
+import '../widgets/renardeau3d.dart';
 import '../widgets/scene_web.dart';
+import '../widgets/voix.dart';
 import 'livre.dart';
+
+/// Ce que Renardeau dit en présentant son école (clip → phrase).
+const phrasesEcole = {
+  'ecole-intro': "Bienvenue dans mon école ! Je suis Renardeau, et ici, chaque maison est une classe. Touche une classe pour y entrer avec moi. Et si tu veux, je te fais la visite : touche le petit drapeau !",
+  'ecole-visite': "C'est parti pour la visite ! Suis-moi, je te montre toutes mes classes.",
+  'ecole-fin': "Et voilà, tu connais toute mon école ! Alors, par quelle classe on commence ?",
+};
 
 /// « Mon école » : la carte 3D du village scolaire, une salle de classe par matière, avec les résultats de
 /// chaque classe. Toucher une salle : Renardeau y marche, la présente, et sa feuille s'ouvre en bas. Si la 3D
 /// n'est pas disponible (ou pendant son chargement), une grille de cartes 2D donne les mêmes salles : les leçons
 /// restent toujours accessibles.
+///
+/// Renardeau présente son école à la première ouverture ; le petit drapeau lance la visite, classe par classe. Tout ce
+/// qu'il dit ici est enregistré ([phrasesEcole], et `salle-<id>` pour chaque classe) : jamais la voix du téléphone.
 class MonEcole extends StatefulWidget {
-  const MonEcole({super.key, required this.contenu, required this.progres});
+  const MonEcole({super.key, required this.contenu, required this.progres, this.visible = false});
   final Contenu contenu;
   final Progres progres;
+
+  /// L'onglet est à l'écran : Renardeau accueille l'enfant la première fois, et se tait quand on s'en va.
+  final bool visible;
 
   @override
   State<MonEcole> createState() => _MonEcoleState();
@@ -26,44 +43,163 @@ class _MonEcoleState extends State<MonEcole> {
   final carte = ControleurCarte();
   bool liste = false;
 
+  /// La visite guidée : la classe présentée ; -1 : le mot de départ ; null : pas de visite.
+  int? etape;
+
+  /// Une phrase suivie d'une attente est en cours ; un nouveau numéro annule ce qui devait suivre.
+  int _tour = 0;
+  bool _parle = false;
+  Timer? _minuteur;
+  Completer<void>? _arrivee;
+
+  List<Salle> get salles => widget.contenu.salles;
+
   @override
   void initState() {
     super.initState();
     widget.progres.addListener(_maj);
     _maj();
+    if (widget.visible) _accueillir();
+  }
+
+  @override
+  void didUpdateWidget(MonEcole ancien) {
+    super.didUpdateWidget(ancien);
+    if (widget.visible == ancien.visible) return;
+    if (widget.visible) {
+      _accueillir();
+    } else if (_parle || etape != null) {
+      _arreter();
+    }
   }
 
   @override
   void dispose() {
     widget.progres.removeListener(_maj);
+    _tour++;
+    _minuteur?.cancel();
     super.dispose();
   }
 
   void _maj() => carte.maj(widget.contenu, widget.progres);
 
   void _message(Map<String, dynamic> m) {
+    if (m['type'] == 'arrivee') {
+      final a = _arrivee;
+      if (a != null && !a.isCompleted) a.complete();
+      return;
+    }
     if (m['type'] != 'salle') return;
-    final salle = widget.contenu.salles.where((s) => s.id == m['id']).firstOrNull;
+    final salle = salles.where((s) => s.id == m['id']).firstOrNull;
     if (salle != null) _ouvrir(salle, depuisCarte: true);
   }
 
-  /// Renardeau présente la salle (voix : clip `salle-<id>` s'il existe), et sa feuille s'ouvre.
-  void _ouvrir(Salle salle, {bool depuisCarte = false}) {
+  /// Attend [secondes] (ou [avant] si c'est plus tôt). Faux si autre chose a commencé entre-temps.
+  Future<bool> _attendre(double secondes, int tour, {Completer<void>? avant}) async {
+    if (!mounted || tour != _tour) return false;
+    final fini = avant ?? Completer<void>();
+    _minuteur?.cancel();
+    _minuteur = Timer(Duration(milliseconds: (secondes * 1000).round()), () {
+      if (!fini.isCompleted) fini.complete();
+    });
+    await fini.future;
+    return mounted && tour == _tour;
+  }
+
+  Future<double> _lire(String texte, String clip) => carte.lire(texte, clip: clip, telephone: false);
+
+  /// Oublie ce qui devait suivre (la voix en cours continue).
+  int _nouveauTour() {
+    _minuteur?.cancel();
+    _parle = false;
+    if (etape != null) setState(() => etape = null);
+    return ++_tour;
+  }
+
+  /// Fin de la visite ou de l'accueil : silence, et toutes les classes à l'écran.
+  void _arreter() {
+    _tour++;
+    _minuteur?.cancel();
+    _parle = false;
+    etape = null;
+    unawaited(Voix.instance.arreter());
+    carte.presenter(null);
+    carte.parler(0);
+    carte.ensemble();
+  }
+
+  /// La première fois : Renardeau, en gros plan, souhaite la bienvenue, puis montre toutes ses classes.
+  Future<void> _accueillir() async {
+    if (widget.progres.ecoleVue || !widget.progres.lectureAuto) return;
+    unawaited(widget.progres.marquerEcoleVue());
+    final tour = ++_tour;
+    _parle = true;
+    carte.gros();
+    carte.presenter(Animations3D.montrerEnHaut);
+    final duree = await _lire(phrasesEcole['ecole-intro']!, 'ecole-intro');
+    if (!await _attendre(3.4, tour)) return; // « … chaque maison est une classe »
+    carte.ensemble();
+    if (!await _attendre(duree - 3.4, tour)) return;
+    carte.presenter(null);
+    _parle = false;
+  }
+
+  /// La visite guidée : il marche de classe en classe et les présente toutes, à partir de la [depuis]-ième.
+  Future<void> _visiter({int depuis = -1}) async {
+    const gestes = [Animations3D.presenterAGauche, Animations3D.montrerEnHaut, Animations3D.presenterADroite, Animations3D.leverLaMain, Animations3D.idee];
+    final tour = ++_tour;
+    _minuteur?.cancel();
+    _parle = true;
+    setState(() {
+      liste = false;
+      etape = depuis;
+    });
+    await Voix.instance.arreter();
+    if (depuis < 0) {
+      carte.gros();
+      final duree = await _lire(phrasesEcole['ecole-visite']!, 'ecole-visite');
+      if (!await _attendre(duree + .3, tour)) return;
+    }
+    for (var i = depuis < 0 ? 0 : depuis; i < salles.length; i++) {
+      if (!mounted || tour != _tour) return;
+      setState(() => etape = i);
+      final m = salles[i].matiere;
+      carte.presenter(gestes[i % gestes.length]);
+      final arrivee = _arrivee = Completer<void>();
+      carte.choisir(salles[i].id);
+      if (!await _attendre(6, tour, avant: arrivee)) return; // au plus 6 s, même sans carte 3D
+      final duree = m.presentation.isEmpty ? 1.5 : await _lire(m.presentation, 'salle-${m.id}');
+      if (!await _attendre(duree + .7, tour)) return;
+    }
+    carte.presenter(null);
+    carte.ensemble();
+    setState(() => etape = null);
+    final duree = await _lire(phrasesEcole['ecole-fin']!, 'ecole-fin');
+    if (!await _attendre(duree, tour)) return;
+    _parle = false;
+  }
+
+  /// Renardeau présente la salle (enregistrement `salle-<id>`), et sa feuille s'ouvre.
+  Future<void> _ouvrir(Salle salle, {bool depuisCarte = false}) async {
+    final tour = _nouveauTour();
+    carte.presenter(null);
     if (!depuisCarte) carte.choisir(salle.id);
     final m = salle.matiere;
-    if (m.presentation.isNotEmpty) carte.lire(m.presentation, clip: 'salle-${m.id}');
-    showModalBottomSheet<void>(
+    if (m.presentation.isNotEmpty && Voix.instance.enCours != m.presentation) unawaited(_lire(m.presentation, 'salle-${m.id}'));
+    await showModalBottomSheet<void>(
       context: context,
       isScrollControlled: true,
       backgroundColor: Colors.transparent,
       barrierColor: Colors.black12,
       builder: (_) => FeuilleSalle(salle: salle, contenu: widget.contenu, progres: widget.progres),
     );
+    if (mounted && tour == _tour) carte.ensemble(); // la feuille fermée : de nouveau toutes les classes
   }
 
   @override
   Widget build(BuildContext context) {
     final grille = GrilleSalles(contenu: widget.contenu, progres: widget.progres, ouvrir: _ouvrir);
+    final e = etape;
     return Stack(fit: StackFit.expand, children: [
       SceneWeb(controleur: carte, adresse: (s) => s.adresseCarte(), repli: grille, onMessage: _message),
       if (liste) grille,
@@ -75,19 +211,76 @@ class _MonEcoleState extends State<MonEcole> {
           contenu: widget.contenu,
           progres: widget.progres,
           liste: liste,
+          visiter: e == null ? _visiter : null,
           basculer: SceneWeb.actif ? () => setState(() => liste = !liste) : null,
         ),
       ),
+      if (e != null)
+        Positioned(
+          left: 12,
+          right: 12,
+          bottom: 12,
+          child: _BandeauVisite(
+            salle: e < 0 ? null : salles[e],
+            numero: e + 1,
+            total: salles.length,
+            arreter: () => setState(_arreter),
+            entrer: e < 0 ? null : () => _ouvrir(salles[e], depuisCarte: true), // il y est déjà
+            suivante: () => _visiter(depuis: e + 1 < salles.length ? e + 1 : 0),
+            derniere: e + 1 >= salles.length,
+          ),
+        ),
     ]);
   }
 }
 
+/// Pendant la visite : la classe présentée, ce que Renardeau en dit, et les boutons arrêter, entrer et suivante.
+class _BandeauVisite extends StatelessWidget {
+  const _BandeauVisite({required this.salle, required this.numero, required this.total, required this.arreter, required this.entrer, required this.suivante, required this.derniere});
+  final Salle? salle;
+  final int numero, total;
+  final VoidCallback arreter, suivante;
+  final VoidCallback? entrer;
+  final bool derniere;
+
+  @override
+  Widget build(BuildContext context) {
+    final m = salle?.matiere;
+    final couleur = m == null ? Couleurs.orange : couleurHex(m.couleur);
+    return Container(
+      key: const Key('bandeau-visite'),
+      padding: const EdgeInsets.fromLTRB(16, 12, 12, 12),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(24),
+        border: Border.all(color: couleur, width: 3),
+        boxShadow: const [BoxShadow(color: Color(0x3323324A), blurRadius: 12, offset: Offset(0, 4))],
+      ),
+      child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Row(children: [
+          Expanded(child: Text(m?.titre ?? 'Suis-moi !', style: Theme.of(context).textTheme.titleLarge!.copyWith(color: couleur))),
+          if (salle != null) Text('$numero / $total', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16, color: couleur)),
+        ]),
+        Text(m?.presentation ?? phrasesEcole['ecole-visite']!, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14.5, height: 1.3)),
+        const SizedBox(height: 8),
+        Row(children: [
+          _Rond(cle: 'arreter-visite', icone: Icons.stop_rounded, couleur: Couleurs.rouge, aide: 'Arrêter la visite', onTap: arreter),
+          const Spacer(),
+          if (entrer != null) _Rond(cle: 'entrer-visite', icone: Icons.door_front_door_rounded, couleur: couleur, aide: 'Voir cette classe', onTap: entrer!),
+          const Spacer(),
+          _Rond(cle: 'classe-suivante', icone: derniere ? Icons.replay_rounded : Icons.arrow_forward_rounded, couleur: Couleurs.vert, aide: derniere ? 'Recommencer la visite' : 'Classe suivante', onTap: suivante),
+        ]),
+      ]),
+    );
+  }
+}
+
 class _Entete extends StatelessWidget {
-  const _Entete({required this.contenu, required this.progres, required this.liste, this.basculer});
+  const _Entete({required this.contenu, required this.progres, required this.liste, this.visiter, this.basculer});
   final Contenu contenu;
   final Progres progres;
   final bool liste;
-  final VoidCallback? basculer;
+  final VoidCallback? visiter, basculer;
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(
@@ -115,6 +308,10 @@ class _Entete extends StatelessWidget {
                 aide: 'Mon diplôme',
                 onTap: () => showDialog<void>(context: context, builder: (_) => Dialog(backgroundColor: Colors.transparent, child: Diplome(surnom: progres.surnom))),
               ),
+            ],
+            if (visiter != null) ...[
+              const SizedBox(width: 8),
+              _Rond(cle: 'visiter', icone: Icons.flag_rounded, couleur: Couleurs.orange, aide: 'Visiter mon école avec Renardeau', onTap: visiter!),
             ],
             if (basculer != null) ...[
               const SizedBox(width: 8),

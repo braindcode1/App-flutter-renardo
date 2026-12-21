@@ -8,7 +8,7 @@ class Matiere {
   const Matiere({required this.id, required this.court, required this.titre, required this.accroche, required this.presentation, required this.couleur, required this.clair, required this.pose, required this.icone, required this.premier, required this.dernier});
   final String id, court, titre, accroche, pose;
 
-  /// Ce que dit Renardeau quand il présente la matière (lu avec la voix du téléphone).
+  /// Ce que dit Renardeau quand il présente la matière (enregistré : `presente-<id>` dans assets/voix/).
   final String presentation;
   final Color couleur, clair;
   final IconData icone;

@@ -143,7 +143,7 @@ class _CoquilleState extends State<Coquille> {
   Widget _application(BuildContext context) {
     final pages = [
       Accueil(contenu: widget.contenu, progres: widget.progres, allerA: (i) => setState(() => onglet = i)),
-      MonEcole(contenu: widget.contenu, progres: widget.progres),
+      MonEcole(contenu: widget.contenu, progres: widget.progres, visible: onglet == 1 && !visite),
       SalleDeJeux(contenu: widget.contenu, progres: widget.progres, versActivites: () => setState(() => onglet = 1)),
       const Classes(),
       Parents(contenu: widget.contenu, progres: widget.progres),

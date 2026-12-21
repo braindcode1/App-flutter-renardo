@@ -78,8 +78,11 @@ La carte est calculée à partir de `assets/data/ia-enfants.json`, rien n'est é
   au titre du chapitre (les chapitres d'une même matière inconnue la partagent) ;
 - les résultats de chaque salle (leçons, étoiles, niveau, jeux ouverts via `activite` du catalogue, note sur 20
   calculée uniquement avec les étoiles des activités) sont dans `lib/data/ecole.dart` ;
-- la voix de présentation utilise le clip `salle-<id>` de `assets/voix/index.json` s'il existe.
-La carte s'agrandit toute seule (deux salles par rangée, chemin en serpentin) ; un modèle `salle-<id>.glb` absent est
+- la présentation de chaque salle est un enregistrement `salle-<id>` de `assets/voix/`, mot pour mot sa `presentation`
+  (un test le vérifie) : « Mon école » ne se sert jamais de la voix du téléphone.
+À la première ouverture, Renardeau présente son école ; le petit drapeau lance la visite, classe par classe.
+La carte s'agrandit toute seule (trois salles par rangée, six en paysage, chemin en serpentin) et la vue d'ensemble
+montre toujours toutes les classes ; elle s'approche quand Renardeau en présente une. Un modèle `salle-<id>.glb` absent est
 remplacé par un bâtiment dessiné en code.
 
 ## Publication
