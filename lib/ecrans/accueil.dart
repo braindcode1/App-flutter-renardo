@@ -47,8 +47,11 @@ class Accueil extends StatelessWidget {
         void ouvrirJeu(Jeu j) => progres.jeuOuvert(j.seuil, activite: j.activite)
             ? Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranJeu(jeu: j, contenu: contenu, progres: progres)))
             : allerA(2);
-        final gauche = presentes.take((presentes.length + 1) ~/ 2).toList();
-        final droite = presentes.skip(gauche.length).toList();
+        // Au plus 4 bulles de chaque côté de Renardeau (sa hauteur) ; au-delà de 12 matières, les autres se rangent dessous.
+        final autour = presentes.length > 12 ? presentes.take(8).toList() : presentes;
+        final gauche = autour.take((autour.length + 1) ~/ 2).toList();
+        final droite = autour.skip(gauche.length).toList();
+        final dessous = presentes.skip(autour.length).toList();
 
         return ListView(
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 24),
@@ -83,6 +86,15 @@ class Accueil extends StatelessWidget {
                     ),
                     Column(children: [for (final (i, m) in droite.indexed) _BulleMatiere(matiere: m, ordre: i + gauche.length, serre: presentes.length > 8, onTap: () => matiere(m))]),
                   ]),
+                  if (dessous.isNotEmpty)
+                    // une rangée qui défile du bout du doigt
+                    SingleChildScrollView(
+                      key: const Key('autres-matieres'),
+                      scrollDirection: Axis.horizontal,
+                      child: Row(children: [
+                        for (final (i, m) in dessous.indexed) _BulleMatiere(matiere: m, ordre: i + autour.length, serre: true, onTap: () => matiere(m)),
+                      ]),
+                    ),
                   const SizedBox(height: 6),
                   _BulleParole(contenu: contenu, matieres: presentes),
                   const SizedBox(height: 12),

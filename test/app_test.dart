@@ -273,11 +273,11 @@ void main() {
       await t.pumpAndSettle();
       // une matière sans leçon publiée (plan pas encore généré) reste cachée
       for (final m in matieres) {
-        expect(find.byKey(Key('bulle-${m.id}')), m.chapitres(contenu).isEmpty ? findsNothing : findsOneWidget, reason: m.id);
+        expect(find.byKey(Key('bulle-${m.id}'), skipOffstage: false), m.chapitres(contenu).isEmpty ? findsNothing : findsOneWidget, reason: m.id);
       }
       expect(find.byKey(const Key('jouer')), findsOneWidget);
       // une matière ouvre ses seules leçons
-      await t.scrollUntilVisible(find.byKey(const Key('matiere-maths')), 300);
+      await t.scrollUntilVisible(find.byKey(const Key('matiere-maths')), 300, scrollable: find.byType(Scrollable).first);
       await t.ensureVisible(find.byKey(const Key('matiere-maths')));
       await t.pumpAndSettle();
       await t.tap(find.byKey(const Key('matiere-maths')));
