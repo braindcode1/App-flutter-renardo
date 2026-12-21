@@ -1,7 +1,7 @@
 # Renardeau — l'IA des enfants (application Flutter)
 
-Application pour les 6-11 ans, à utiliser avec un adulte : 346 activités (l'intelligence artificielle, créer un jeu, les élections, la géographie, l'histoire du CP à la 6e, l'anglais, le français, les maths, l'espagnol, les sciences, l'EMC, les arts et la technologie du CP au CM2) pour découvrir l'intelligence
-artificielle, 135 jeux en 3D avec Renardeau, lecture à voix haute (et enregistrements en anglais). Elle accompagne le livre « L'IA pour les
+Application pour les 6-11 ans, à utiliser avec un adulte : 406 activités (l'intelligence artificielle, créer un jeu, les élections, la géographie, l'histoire du CP à la 6e, l'anglais, le français, les maths, l'espagnol, les sciences, l'EMC, les arts et la technologie du CP au CM2) pour découvrir l'intelligence
+artificielle, 164 jeux en 3D avec Renardeau, lecture à voix haute (et enregistrements en anglais). Elle accompagne le livre « L'IA pour les
 enfants » des Ateliers de Renardeau.
 
 ## Principes

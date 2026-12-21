@@ -131,6 +131,18 @@ def schema_lecon():
     }
 
 
+REGLES_V3 = (
+    "Règles des nouvelles matières :\n"
+    "- Échecs, sudoku, labyrinthes et prix : tout est calculé et vérifié par le code (coups légaux, solution unique, "
+    "chemin existant, calculs exacts), jamais écrit de mémoire.\n"
+    "- Contes et fables : raconte avec tes propres mots, jamais une version moderne ni un personnage de film.\n"
+    "- Sécurité : ton rassurant, aucun accident montré, jamais d'essai réel ; un adulte est toujours présent.\n"
+    "- Cuisine : couteau, four et feu toujours avec un adulte ; pense aux allergies.\n"
+    "- Argent : aucun jugement sur les revenus d'une famille, aucun conseil de placement.\n"
+    "- Métiers : nomme-les au féminin et au masculin, sans cliché.\n"
+)
+
+
 def systeme_cours():
     d = json.loads((RACINE / "assets/data/ia-enfants.json").read_text())
     exemples = [a for a in d["activites"] if a["num"] in (140, 150)]
@@ -152,6 +164,7 @@ def systeme_cours():
         "eleve-trophee, famille, lecture, reflechit, tableau.\n"
         "Pour l'espagnol : écris les mots espagnols avec leurs accents et signes ¡ ¿, donne la traduction française entre "
         "parenthèses et une aide de prononciation simple (ex. « hola (o-la) »).\n"
+        + REGLES_V3 +
         "Exemples de leçons déjà publiées (même style attendu) :\n" + json.dumps(exemples, ensure_ascii=False, indent=1)
     )
 
@@ -235,7 +248,8 @@ def systeme_jeux():
         lire("CONSIGNES.md") +
         "\n\n## Adaptation pour cette série (remplace « Ce que tu écris », « Vérifier » et « Ta réponse finale »)\n"
         "Ces jeux illustrent une leçon d'une matière (I.A., temps, histoire, anglais, français, maths, espagnol, biologie, "
-        "chimie, EMC, arts, technologie, géographie, Terre et espace, sport), pas forcément une idée sur l'IA : "
+        "chimie, EMC, arts, technologie, géographie, Terre et espace, sport, logique et échecs, apprendre à apprendre, "
+        "sécurité, argent, cuisine, contes, mythes et métiers), pas forcément une idée sur l'IA : "
         "la phrase du début et celle de la fin rappellent la notion de la leçon, vraie et simple. Tu n'as pas d'outils : "
         "le jeu sera testé automatiquement avec tester.js. Expose l'état utile au test dans window.__<id> (comme solides.js) "
         "pour que le test Playwright clique aux bonnes coordonnées écran. Pour l'espagnol, api.dire lit en français : écris "
@@ -250,6 +264,7 @@ def systeme_jeux():
         "- N'affecte jamais `position`, `rotation` ou `scale` d'un objet three.js (ni par `=`, ni par Object.assign) : "
         "utilise `.set()` ou `.copy()`.\n"
         "- Jamais de carte, de frontière ou de drapeau dessiné de mémoire.\n"
+        + REGLES_V3 +
         "Enregistrements anglais disponibles : " + ", ".join(sorted(p.stem for p in (RACINE / "assets/voix").glob("en-*.mp3"))) + "\n"
         "Réponds avec exactement trois blocs, rien d'autre :\n```js jeu\n// jeux/<id>.js\n```\n```js test\n// jeux/<id>.test.js\n```\n"
         "```json carte\n{\"id\", \"titre\" (≤ 30 car.), \"accroche\" (≤ 28 car.), \"regle\", \"idee\", \"pose\", \"icone\" (nom d'une icône Material, ex. \"science_rounded\")}\n```\n\n"
@@ -368,6 +383,7 @@ def cmd_corriger(c, e, args):
 
 COULEURS = {"espagnol": "Couleurs.rouge", "biologie": "Couleurs.vert", "chimie": "Couleurs.bleu", "emc": "Couleurs.violet", "art": "Couleurs.or", "techno": "Couleurs.sapin",
             "maths": "Couleurs.bleu", "geographie": "Couleurs.vert", "terre": "Couleurs.violet", "sport": "Couleurs.rouge", "ia": "Couleurs.orange",
+            "logique": "Couleurs.violet", "apprendre": "Couleurs.sapin", "securite": "Couleurs.orange", "argent": "Couleurs.or", "cuisine": "Couleurs.rouge", "contes": "Couleurs.bleu",
             "temps": "Couleurs.sapin", "histoire": "Couleurs.rouge", "anglais": "Couleurs.violet", "francais": "Couleurs.orange"}
 
 

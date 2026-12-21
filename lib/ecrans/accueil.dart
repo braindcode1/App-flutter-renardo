@@ -88,9 +88,14 @@ class Accueil extends StatelessWidget {
                     Column(children: [for (final (i, m) in droite.indexed) _BulleMatiere(matiere: m, ordre: i + gauche.length, serre: serre, onTap: () => matiere(m))]),
                   ]),
                   if (dessous.isNotEmpty)
-                    Wrap(alignment: WrapAlignment.center, spacing: 4, children: [
-                      for (final (i, m) in dessous.indexed) _BulleMatiere(matiere: m, ordre: i + autour.length, serre: true, onTap: () => matiere(m)),
-                    ]),
+                    // une rangée qui défile du bout du doigt
+                    SingleChildScrollView(
+                      key: const Key('autres-matieres'),
+                      scrollDirection: Axis.horizontal,
+                      child: Row(children: [
+                        for (final (i, m) in dessous.indexed) _BulleMatiere(matiere: m, ordre: i + autour.length, serre: true, onTap: () => matiere(m)),
+                      ]),
+                    ),
                   const SizedBox(height: 6),
                   _BulleParole(contenu: contenu, matieres: presentes),
                   const SizedBox(height: 12),

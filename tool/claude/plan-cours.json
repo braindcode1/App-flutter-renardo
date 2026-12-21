@@ -1325,6 +1325,474 @@
      "titre": "Récupérer : boire, respirer, dormir"
     }
    ]
+  },
+  {
+   "n": 70,
+   "matiere": "logique",
+   "titre": "Je cherche la règle",
+   "classe": "CP-CE2",
+   "couleur": "#6D28D9",
+   "clair": "#ECE4FC",
+   "pose": "reflechit",
+   "accroche": "Observer, trouver une règle, déduire et choisir une stratégie.",
+   "contenu": [
+    "Trouver la règle d'une suite",
+    "Vrai, faux ou on ne sait pas ?",
+    "Déduire avec des indices",
+    "Le sudoku des images",
+    "Choisir une bonne stratégie"
+   ],
+   "lecons": [
+    {
+     "num": 347,
+     "titre": "Trouver la règle d'une suite"
+    },
+    {
+     "num": 348,
+     "titre": "Vrai, faux ou on ne sait pas ?"
+    },
+    {
+     "num": 349,
+     "titre": "Déduire avec des indices"
+    },
+    {
+     "num": 350,
+     "titre": "Le sudoku des images"
+    },
+    {
+     "num": 351,
+     "titre": "Choisir une bonne stratégie"
+    }
+   ]
+  },
+  {
+   "n": 71,
+   "matiere": "logique",
+   "titre": "Je découvre les échecs",
+   "classe": "CE1-CM2",
+   "couleur": "#6D28D9",
+   "clair": "#ECE4FC",
+   "pose": "tableau",
+   "accroche": "L'échiquier, le déplacement des pièces, l'échec, le mat et le respect de l'autre joueur.",
+   "contenu": [
+    "L'échiquier et ses cases",
+    "Le pion, la tour et le fou",
+    "La dame, le roi et le cavalier",
+    "Échec et mat",
+    "Bien jouer et respecter l'autre"
+   ],
+   "lecons": [
+    {
+     "num": 352,
+     "titre": "L'échiquier et ses cases"
+    },
+    {
+     "num": 353,
+     "titre": "Le pion, la tour et le fou"
+    },
+    {
+     "num": 354,
+     "titre": "La dame, le roi et le cavalier"
+    },
+    {
+     "num": 355,
+     "titre": "Échec et mat"
+    },
+    {
+     "num": 356,
+     "titre": "Bien jouer et respecter l'autre"
+    }
+   ]
+  },
+  {
+   "n": 72,
+   "matiere": "apprendre",
+   "titre": "Mon cerveau apprend",
+   "classe": "CP-CE2",
+   "couleur": "#0F766E",
+   "clair": "#D9F2EE",
+   "pose": "eleve-livre",
+   "accroche": "Se concentrer, mémoriser, se tromper et recommencer.",
+   "contenu": [
+    "Je me concentre",
+    "Je retiens en me posant des questions",
+    "Je révise un peu, plusieurs jours",
+    "Se tromper aide à apprendre",
+    "Je fais une vraie pause"
+   ],
+   "lecons": [
+    {
+     "num": 357,
+     "titre": "Je me concentre"
+    },
+    {
+     "num": 358,
+     "titre": "Je retiens en me posant des questions"
+    },
+    {
+     "num": 359,
+     "titre": "Je révise un peu, plusieurs jours"
+    },
+    {
+     "num": 360,
+     "titre": "Se tromper aide à apprendre"
+    },
+    {
+     "num": 361,
+     "titre": "Je fais une vraie pause"
+    }
+   ]
+  },
+  {
+   "n": 73,
+   "matiere": "apprendre",
+   "titre": "Je m'organise",
+   "classe": "CE2-CM2",
+   "couleur": "#0F766E",
+   "clair": "#D9F2EE",
+   "pose": "cartable",
+   "accroche": "Préparer son cartable, planifier, lire une consigne et demander de l'aide.",
+   "contenu": [
+    "Je prépare mon cartable",
+    "J'organise ma semaine",
+    "Je lis bien la consigne",
+    "Je me prépare à une évaluation",
+    "Je demande de l'aide"
+   ],
+   "lecons": [
+    {
+     "num": 362,
+     "titre": "Je prépare mon cartable"
+    },
+    {
+     "num": 363,
+     "titre": "J'organise ma semaine"
+    },
+    {
+     "num": 364,
+     "titre": "Je lis bien la consigne"
+    },
+    {
+     "num": 365,
+     "titre": "Je me prépare à une évaluation"
+    },
+    {
+     "num": 366,
+     "titre": "Je demande de l'aide"
+    }
+   ]
+  },
+  {
+   "n": 74,
+   "matiere": "securite",
+   "titre": "En sécurité dehors",
+   "classe": "CP-CE2",
+   "couleur": "#C2410C",
+   "clair": "#FCE5D8",
+   "pose": "eleve-marche",
+   "accroche": "À pied, à vélo, en voiture, au bord de l'eau, et quand on est perdu.",
+   "contenu": [
+    "Traverser la rue avec un adulte",
+    "Les feux et les panneaux",
+    "À vélo : casque et règles",
+    "Au bord de l'eau",
+    "Si je suis perdu"
+   ],
+   "lecons": [
+    {
+     "num": 367,
+     "titre": "Traverser la rue avec un adulte"
+    },
+    {
+     "num": 368,
+     "titre": "Les feux et les panneaux"
+    },
+    {
+     "num": 369,
+     "titre": "À vélo : casque et règles"
+    },
+    {
+     "num": 370,
+     "titre": "Au bord de l'eau"
+    },
+    {
+     "num": 371,
+     "titre": "Si je suis perdu"
+    }
+   ]
+  },
+  {
+   "n": 75,
+   "matiere": "securite",
+   "titre": "En sécurité à la maison",
+   "classe": "CE1-CM2",
+   "couleur": "#C2410C",
+   "clair": "#FCE5D8",
+   "pose": "famille",
+   "accroche": "Brûlures, produits dangereux, incendie, chutes et numéros d'urgence.",
+   "contenu": [
+    "Les dangers de la cuisine",
+    "Les produits à ne pas toucher",
+    "Que faire en cas de feu ?",
+    "Éviter les chutes et les coupures",
+    "Les numéros d'urgence"
+   ],
+   "lecons": [
+    {
+     "num": 372,
+     "titre": "Les dangers de la cuisine"
+    },
+    {
+     "num": 373,
+     "titre": "Les produits à ne pas toucher"
+    },
+    {
+     "num": 374,
+     "titre": "Que faire en cas de feu ?"
+    },
+    {
+     "num": 375,
+     "titre": "Éviter les chutes et les coupures"
+    },
+    {
+     "num": 376,
+     "titre": "Les numéros d'urgence"
+    }
+   ]
+  },
+  {
+   "n": 76,
+   "matiere": "argent",
+   "titre": "À quoi sert l'argent ?",
+   "classe": "CE1-CE2",
+   "couleur": "#A16207",
+   "clair": "#FAEFD0",
+   "pose": "eleve-tablette",
+   "accroche": "Besoins et envies, travail, prix, choix et épargne.",
+   "contenu": [
+    "Besoin ou envie ?",
+    "D'où vient l'argent ?",
+    "Comparer des prix",
+    "Choisir avec un petit budget",
+    "Épargner pour un projet"
+   ],
+   "lecons": [
+    {
+     "num": 377,
+     "titre": "Besoin ou envie ?"
+    },
+    {
+     "num": 378,
+     "titre": "D'où vient l'argent ?"
+    },
+    {
+     "num": 379,
+     "titre": "Comparer des prix"
+    },
+    {
+     "num": 380,
+     "titre": "Choisir avec un petit budget"
+    },
+    {
+     "num": 381,
+     "titre": "Épargner pour un projet"
+    }
+   ]
+  },
+  {
+   "n": 77,
+   "matiere": "argent",
+   "titre": "Je deviens un consommateur malin",
+   "classe": "CM1-CM2",
+   "couleur": "#A16207",
+   "clair": "#FAEFD0",
+   "pose": "reflechit",
+   "accroche": "Publicité, achats en ligne, réparation, partage et petit projet.",
+   "contenu": [
+    "Repérer une publicité",
+    "Les achats dans les jeux et sur Internet",
+    "Réparer, échanger, donner",
+    "Partager et aider",
+    "Organiser une kermesse"
+   ],
+   "lecons": [
+    {
+     "num": 382,
+     "titre": "Repérer une publicité"
+    },
+    {
+     "num": 383,
+     "titre": "Les achats dans les jeux et sur Internet"
+    },
+    {
+     "num": 384,
+     "titre": "Réparer, échanger, donner"
+    },
+    {
+     "num": 385,
+     "titre": "Partager et aider"
+    },
+    {
+     "num": 386,
+     "titre": "Organiser une kermesse"
+    }
+   ]
+  },
+  {
+   "n": 78,
+   "matiere": "cuisine",
+   "titre": "Je découvre les goûts",
+   "classe": "CP-CE2",
+   "couleur": "#B91C1C",
+   "clair": "#FBE0DE",
+   "pose": "applaudit",
+   "accroche": "Les saveurs, les saisons, l'origine des aliments et l'hygiène.",
+   "contenu": [
+    "Sucré, salé, acide, amer",
+    "Les fruits et légumes de saison",
+    "D'où viennent les aliments ?",
+    "Je me lave les mains",
+    "Goûter avec les cinq sens"
+   ],
+   "lecons": [
+    {
+     "num": 387,
+     "titre": "Sucré, salé, acide, amer"
+    },
+    {
+     "num": 388,
+     "titre": "Les fruits et légumes de saison"
+    },
+    {
+     "num": 389,
+     "titre": "D'où viennent les aliments ?"
+    },
+    {
+     "num": 390,
+     "titre": "Je me lave les mains"
+    },
+    {
+     "num": 391,
+     "titre": "Goûter avec les cinq sens"
+    }
+   ]
+  },
+  {
+   "n": 79,
+   "matiere": "cuisine",
+   "titre": "Petit chef",
+   "classe": "CE2-CM2",
+   "couleur": "#B91C1C",
+   "clair": "#FBE0DE",
+   "pose": "eleve-trophee",
+   "accroche": "Lire une recette, mesurer, cuisiner avec un adulte et ne pas gaspiller.",
+   "contenu": [
+    "Lire une recette",
+    "Mesurer les ingrédients",
+    "Cuisiner avec un adulte",
+    "Moins gaspiller",
+    "Les plats du monde"
+   ],
+   "lecons": [
+    {
+     "num": 392,
+     "titre": "Lire une recette"
+    },
+    {
+     "num": 393,
+     "titre": "Mesurer les ingrédients"
+    },
+    {
+     "num": 394,
+     "titre": "Cuisiner avec un adulte"
+    },
+    {
+     "num": 395,
+     "titre": "Moins gaspiller"
+    },
+    {
+     "num": 396,
+     "titre": "Les plats du monde"
+    }
+   ]
+  },
+  {
+   "n": 80,
+   "matiere": "contes",
+   "titre": "Il était une fois",
+   "classe": "CP-CE2",
+   "couleur": "#1D4ED8",
+   "clair": "#DEE7FC",
+   "pose": "lecture",
+   "accroche": "Les contes, les fables et l'art d'inventer une histoire.",
+   "contenu": [
+    "Comment un conte est-il construit ?",
+    "Les contes de Perrault",
+    "Les fables de La Fontaine",
+    "Les héros et leurs épreuves",
+    "J'invente mon conte"
+   ],
+   "lecons": [
+    {
+     "num": 397,
+     "titre": "Comment un conte est-il construit ?"
+    },
+    {
+     "num": 398,
+     "titre": "Les contes de Perrault"
+    },
+    {
+     "num": 399,
+     "titre": "Les fables de La Fontaine"
+    },
+    {
+     "num": 400,
+     "titre": "Les héros et leurs épreuves"
+    },
+    {
+     "num": 401,
+     "titre": "J'invente mon conte"
+    }
+   ]
+  },
+  {
+   "n": 81,
+   "matiere": "contes",
+   "titre": "Mythes et métiers",
+   "classe": "CE2-CM2",
+   "couleur": "#1D4ED8",
+   "clair": "#DEE7FC",
+   "pose": "dictee",
+   "accroche": "Les mythes grecs et les métiers d'hier et d'aujourd'hui.",
+   "contenu": [
+    "Les dieux grecs",
+    "Ulysse et le Minotaure",
+    "Les métiers qui soignent et protègent",
+    "Les métiers qui fabriquent et cultivent",
+    "Les métiers d'hier et de demain"
+   ],
+   "lecons": [
+    {
+     "num": 402,
+     "titre": "Les dieux grecs"
+    },
+    {
+     "num": 403,
+     "titre": "Ulysse et le Minotaure"
+    },
+    {
+     "num": 404,
+     "titre": "Les métiers qui soignent et protègent"
+    },
+    {
+     "num": 405,
+     "titre": "Les métiers qui fabriquent et cultivent"
+    },
+    {
+     "num": 406,
+     "titre": "Les métiers d'hier et de demain"
+    }
+   ]
   }
  ],
  "matieres": {
@@ -1336,6 +1804,12 @@
   "techno": "La technologie",
   "geographie": "La géographie",
   "terre": "La Terre et l'espace",
-  "sport": "Le sport et le corps"
+  "sport": "Le sport et le corps",
+  "logique": "Logique et échecs",
+  "apprendre": "Apprendre à apprendre",
+  "securite": "La sécurité",
+  "argent": "L'argent",
+  "cuisine": "La cuisine et le goût",
+  "contes": "Contes, mythes et métiers"
  }
 }

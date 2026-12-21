@@ -35,6 +35,12 @@ const iles = <Ile>[
   Ile('geographie', 'geographie', "L'île de la géographie", Color(0xFF0E7490), Icons.map_rounded),
   Ile('espace', 'terre', "L'île de la Terre et de l'espace", Color(0xFF4338CA), Icons.rocket_launch_rounded),
   Ile('stade', 'sport', "L'île du sport", Color(0xFFBE185D), Icons.sports_soccer_rounded),
+  Ile('logique', 'logique', "L'île de la logique", Color(0xFF6D28D9), Icons.extension_rounded),
+  Ile('apprendre', 'apprendre', "L'île pour apprendre", Color(0xFF0F766E), Icons.psychology_rounded),
+  Ile('securite', 'securite', "L'île de la sécurité", Color(0xFFC2410C), Icons.health_and_safety_rounded),
+  Ile('argent', 'argent', "L'île de l'argent", Color(0xFFA16207), Icons.savings_rounded),
+  Ile('cuisine', 'cuisine', "L'île de la cuisine", Color(0xFFB91C1C), Icons.restaurant_rounded),
+  Ile('contes', 'contes', "L'île des contes", Color(0xFF1D4ED8), Icons.auto_stories_rounded),
   Ile('atelier', 'libre', "L'atelier", Couleurs.encre, Icons.construction_rounded),
 ];
 
@@ -58,6 +64,12 @@ String matiereDuChapitre(int? chapitre) => switch (chapitre) {
       >= 60 && <= 63 => 'geographie',
       >= 64 && <= 67 => 'terre',
       >= 68 && <= 69 => 'sport',
+      >= 70 && <= 71 => 'logique',
+      >= 72 && <= 73 => 'apprendre',
+      >= 74 && <= 75 => 'securite',
+      >= 76 && <= 77 => 'argent',
+      >= 78 && <= 79 => 'cuisine',
+      >= 80 && <= 81 => 'contes',
       _ => 'libre',
     };
 

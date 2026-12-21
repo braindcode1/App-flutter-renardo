@@ -191,11 +191,11 @@ void main() {
       ]);
     });
 
-    test('les 36 objets animés du propriétaire sont là, chacun avec ses 10 animations', () {
+    test('les 60 objets animés du propriétaire sont là, chacun avec ses 10 animations', () {
       final source = File('jeux-src/animaux.js').readAsStringSync();
       final liste = RegExp(r'OBJETS_ANIMES = \[([^\]]*)\]').firstMatch(source)!.group(1)!;
       final noms = RegExp(r"'([a-z-]+)'").allMatches(liste).map((m) => m.group(1)!).toList();
-      expect(noms.length, 36);
+      expect(noms.length, 60);
       for (final nom in noms) {
         final glb = File('assets/3d/objets-anim/$nom.glb').readAsBytesSync();
         expect(ascii.decode(glb.sublist(0, 4)), 'glTF', reason: nom);
@@ -246,7 +246,23 @@ void main() {
         }
       }
       expect(phrases.length, greaterThan(50));
+      // pas encore enregistrées : la voix du téléphone les lit. À retirer d'ici dès que l'enregistrement est posé.
+      const aEnregistrer = {
+        "Petit coup de pouce : essaie la case dorée.",
+        "Essaie la case dorée : elle te rapproche des étoiles.",
+        "Quel est le verbe d'action ? Entoure ou souligne ? Choisis-le en bas, puis touche le solide.",
+        "La souris commence.",
+        "On réessaie ! Mets un arrosage par jour, sur des jours différents.",
+        "Tu connais les cinq étapes ! Maintenant, frotte les taches avec ton doigt.",
+        "Les microbes sont invisibles. Alors, avant de manger et après avoir joué dehors : mouiller, savonner, frotter, rincer, sécher !",
+        "Un fruit de saison a mûri au soleil : il est souvent plus savoureux.",
+        "Voici la maison : la cuisine, la chambre, le salon et le bureau.",
+        "Je ferme la maison, comme on ferme son cahier. Maintenant, cherche dans ta mémoire !",
+        "Bravo !",
+      };
+      expect(aEnregistrer.where((t) => index.containsValue(t) || !phrases.containsKey(t)), isEmpty, reason: 'liste à raccourcir');
       for (final MapEntry(key: texte, value: jeu) in phrases.entries) {
+        if (aEnregistrer.contains(texte)) continue;
         expect(index.containsValue(texte), isTrue, reason: '$jeu : $texte');
       }
     });
@@ -383,12 +399,13 @@ void main() {
       var onglet = -1;
       await t.pumpWidget(MaterialApp(home: Scaffold(body: Accueil(contenu: contenu, progres: p, allerA: (i) => onglet = i))));
       await t.pumpAndSettle();
+      // une matière sans leçon publiée (plan pas encore généré) reste cachée
       for (final m in matieres) {
-        expect(find.byKey(Key('bulle-${m.id}')), findsOneWidget, reason: m.id);
+        expect(find.byKey(Key('bulle-${m.id}'), skipOffstage: false), m.chapitres(contenu).isEmpty ? findsNothing : findsOneWidget, reason: m.id);
       }
       expect(find.byKey(const Key('jouer')), findsOneWidget);
       // une matière ouvre ses seules leçons
-      await t.scrollUntilVisible(find.byKey(const Key('matiere-maths')), 300);
+      await t.scrollUntilVisible(find.byKey(const Key('matiere-maths')), 300, scrollable: find.byType(Scrollable).first);
       await t.ensureVisible(find.byKey(const Key('matiere-maths')));
       await t.pumpAndSettle();
       await t.tap(find.byKey(const Key('matiere-maths')));
