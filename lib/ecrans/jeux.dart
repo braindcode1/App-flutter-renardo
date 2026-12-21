@@ -601,7 +601,9 @@ class _EcranJeuState extends State<EcranJeu> {
         backgroundColor: const Color(0xFFBFE6FF),
         body: Stack(children: [
           if (web != null) Positioned.fill(child: SafeArea(child: WebViewWidget(controller: web!))),
-          if (web == null)
+          if (web == null && SceneWeb.rendu != null)
+            Positioned.fill(child: SceneWeb.rendu!('jeu'))
+          else if (web == null)
             Center(
               child: Padding(
                 padding: const EdgeInsets.all(24),

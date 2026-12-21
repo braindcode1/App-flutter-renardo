@@ -234,6 +234,23 @@ void main() {
       expect(File('assets/voix/musique.mp3').existsSync(), isTrue);
     });
 
+    test('chaque phrase fixe dite dans un jeu a son enregistrement', () {
+      final index = (jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map<String, dynamic>).cast<String, String>();
+      final phrases = <String, String>{};
+      final appel = RegExp(r'''api\.dire\(\s*(?:'((?:[^'\\]|\\.)*)'|"((?:[^"\\]|\\.)*)")\s*[,)]''');
+      for (final f in Directory('jeux-src/jeux').listSync().whereType<File>()) {
+        if (!f.path.endsWith('.js') || f.path.endsWith('.test.js')) continue;
+        for (final m in appel.allMatches(f.readAsStringSync())) {
+          final texte = (m[1] ?? m[2]!).replaceAllMapped(RegExp(r'\\u([0-9a-fA-F]{4})'), (u) => String.fromCharCode(int.parse(u[1]!, radix: 16))).replaceAll(r"\'", "'").replaceAll(r'\"', '"');
+          phrases[texte] = f.path;
+        }
+      }
+      expect(phrases.length, greaterThan(50));
+      for (final MapEntry(key: texte, value: jeu) in phrases.entries) {
+        expect(index.containsValue(texte), isTrue, reason: '$jeu : $texte');
+      }
+    });
+
     test('chaque jeu a sa musique, sauf ceux où il faut écouter', () {
       final ids = {for (final j in jeux) j.id};
       final ranges = [for (final v in ambiances.values) ...v, ...jeuxSansMusique];
@@ -326,7 +343,7 @@ void main() {
       }
       expect(bulle, findsNothing);
       expect(p.visite, isFalse);
-      expect(find.text('Bonjour Zorro !'), findsOneWidget);
+      expect(find.text('Bonjour Zorro\u00a0!'), findsOneWidget);
       expect(find.byKey(const Key('jouer')), findsOneWidget);
     });
 
@@ -349,7 +366,7 @@ void main() {
       await t.pumpAndSettle();
       expect(find.byKey(const Key('visite')), findsNothing);
       expect(p.visite, isFalse);
-      expect(find.text('Bonjour !'), findsOneWidget, reason: 'retour à l\'accueil');
+      expect(find.text('Bonjour\u00a0!'), findsOneWidget, reason: 'retour à l\'accueil');
     });
 
     test('les matières couvrent tous les chapitres, sans chevauchement', () {
