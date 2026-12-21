@@ -8,6 +8,7 @@ liée à aucun espace de travail demande en plus --espace wrkspc_… (ou ANTHROP
   python3 tool/claude/generer.py integrer-cours   # ajoute les leçons à assets/data/ia-enfants.json
   python3 tool/claude/generer.py jeux             # 50 jeux en un lot, puis tester.js sur chacun
   python3 tool/claude/generer.py corriger         # renvoie les jeux en échec avec leurs erreurs (2 tours max)
+  python3 tool/claude/generer.py integrer-jeux   # inscrit les jeux réussis dans index.js et catalogue.dart
   python3 tool/claude/generer.py bilan            # état, jetons et coût estimé
 Options : --modele claude-opus-5-5 (défaut) | claude-sonnet-5-5, --effort high, --seulement id1,id2
 """
@@ -293,6 +294,37 @@ def cmd_corriger(c, e, args):
         sauver(e)
 
 
+COULEURS = {"espagnol": "Couleurs.rouge", "biologie": "Couleurs.vert", "chimie": "Couleurs.bleu", "emc": "Couleurs.violet", "art": "Couleurs.or", "techno": "Couleurs.sapin"}
+
+
+def cmd_integrer_jeux(c, e, args):
+    """Ajoute les jeux qui passent le test au registre des jeux (jeux-src/jeux/index.js) et au catalogue Flutter."""
+    jeux = json.loads((ICI / "jeux-a-creer.json").read_text())
+    index = JEUX_SRC / "jeux" / "index.js"
+    cat = RACINE / "lib/jeux/catalogue.dart"
+    js, dart = index.read_text(), cat.read_text()
+    fin_cat = dart.index("\n];", dart.index("const jeux = ["))
+    ajouts = 0
+    for j in jeux:
+        jid = j["id"]
+        if e["jeux"].get(jid, {}).get("etat") != "ok" or f"'./{jid}.js'" in js:
+            continue
+        carte = json.loads((SORTIE / "cartes" / f"{jid}.json").read_text())
+        var = re.sub(r"-(\w)", lambda m: m.group(1).upper(), jid)
+        js = js.replace("\n\nexport default [", f"\nimport {var} from './{jid}.js';\n\nexport default [", 1)
+        js = re.sub(r"(export default \[.*?)\];", lambda m: m.group(1) + f", {var}];", js, count=1, flags=re.S)
+        icone = re.sub(r"[^a-z0-9_]", "", carte.get("icone", "")) or "videogame_asset_rounded"
+        d = lambda t: json.dumps(t, ensure_ascii=False).replace("$", "\\$")  # noqa: E731
+        ligne = (f"\n  Jeu(id: '{jid}', titre: {d(carte['titre'][:30])}, accroche: {d(carte['accroche'][:28])}, regle: {d(carte['regle'])}, "
+                 f"pose: '{carte.get('pose', 'applaudit')}', couleur: {COULEURS[j['matiere']]}, icone: Icons.{icone}, seuil: 1, activite: {j['activite']}),")
+        dart = dart[:fin_cat] + ligne + dart[fin_cat:]
+        fin_cat += len(ligne)
+        ajouts += 1
+    index.write_text(js)
+    cat.write_text(dart)
+    print(ajouts, "jeux ajoutés au registre et au catalogue")
+
+
 def cmd_bilan(c, e, args):
     total = 0.0
     pe, ps = PRIX.get(args.modele, PRIX["claude-opus-5-5"])
@@ -310,7 +342,7 @@ def cmd_bilan(c, e, args):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("commande", choices=["cours", "integrer-cours", "jeux", "corriger", "bilan"])
+    p.add_argument("commande", choices=["cours", "integrer-cours", "jeux", "corriger", "integrer-jeux", "bilan"])
     p.add_argument("--modele", default="claude-opus-5-5")
     p.add_argument("--effort", default="high")
     p.add_argument("--espace")

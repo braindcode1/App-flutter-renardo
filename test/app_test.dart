@@ -49,9 +49,10 @@ void main() {
   }
 
   group('contenu', () {
-    test('176 activités, 35 chapitres, 3 étapes chacune', () {
-      expect(contenu.activites, hasLength(176));
-      expect(contenu.chapitres, hasLength(35));
+    test('les activités et les chapitres se suivent, 3 étapes chacune', () {
+      expect(contenu.activites.length, greaterThanOrEqualTo(176));
+      expect(contenu.chapitres.length, greaterThanOrEqualTo(35));
+      expect([for (final a in contenu.activites) a.num], List.generate(contenu.activites.length, (i) => i + 1));
       for (final a in contenu.activites) {
         expect(a.etapes, hasLength(3), reason: a.titre);
         if (a.quiz) expect(a.reponses, hasLength(a.items.length), reason: a.titre);
@@ -176,7 +177,7 @@ void main() {
         final clip = 'cours-${a.num.toString().padLeft(2, '0')}';
         expect(a.voix, isNotEmpty, reason: 'activité ${a.num}');
         // les voix des cours de maths (127 et plus) arrivent par lots : sans enregistrement, la voix du téléphone lit
-        if (a.num >= 127 && !index.containsKey(clip)) continue;
+        if (a.num >= 127 && !index.containsKey(clip)) continue; // idem pour les nouvelles matières (177 et plus)
         expect(index[clip], a.parole.replaceAll('IA', 'I.A.'), reason: clip);
       }
       for (final j in jeux) {
@@ -321,7 +322,7 @@ void main() {
     });
 
     test('les cours de maths du CP au CM2 : 50 leçons, 5 questions chacune, une voix enregistrée par leçon présente', () {
-      final maths = contenu.activites.where((a) => a.num >= 127).toList();
+      final maths = contenu.activites.where((a) => a.num >= 127 && a.num <= 176).toList();
       expect(maths, hasLength(50));
       final voix = jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map<String, dynamic>;
       for (final a in maths) {
