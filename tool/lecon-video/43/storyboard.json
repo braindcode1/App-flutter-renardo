@@ -1,0 +1,335 @@
+{
+ "num": 43,
+ "titre": "Le calendrier",
+ "matiere": "Le temps",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 43",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais te parler du calendrier. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-43.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le calendrier"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Se repérer",
+   "texte": "[warmly] Pour se repérer dans le temps, les humains ont inventé le calendrier.",
+   "image": "lecon-43-calendrier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "inventé",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "repérer",
+     "texte": "Se repérer dans le temps",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "calendrier",
+     "texte": "Le calendrier",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · L'année",
+   "texte": "[curious] Une année a 12 mois, de janvier à décembre.",
+   "image": "lecon-43-calendrier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "12",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "année",
+     "texte": "Une année",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "12",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 12,
+     "legende": "mois"
+    },
+    {
+     "type": "badge",
+     "au": "janvier",
+     "texte": "Janvier → décembre",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · La semaine",
+   "texte": "Un mois est fait de semaines. Une semaine a 7 jours : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.",
+   "image": "lecon-43-semaine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "7",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "semaines",
+     "texte": "Un mois = des semaines",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "7",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 7,
+     "legende": "jours"
+    },
+    {
+     "type": "badge",
+     "au": "lundi",
+     "texte": "Lundi → dimanche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · La journée",
+   "texte": "[excited] Et une journée dure 24 heures !",
+   "image": "lecon-43-journee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "24",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "journée",
+     "texte": "Une journée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "24",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 24,
+     "legende": "heures"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Les outils",
+   "texte": "Pour mesurer le temps, on utilise une montre, un réveil, une pendule ou un sablier.",
+   "image": "lecon-43-outils",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "utilise",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mesurer",
+     "texte": "Mesurer le temps",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "montre",
+     "y": 0.78,
+     "liste": [
+      [
+       "montre",
+       "montre"
+      ],
+      [
+       "réveil",
+       "réveil"
+      ],
+      [
+       "pendule",
+       "pendule"
+      ],
+      [
+       "sablier",
+       "sablier"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? Un sablier mesure le temps avec du sable qui coule tout doucement d'un côté à l'autre.",
+   "image": "lecon-43-sablier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "sable",
+     "texte": "Le sable coule",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pour retenir",
+   "texte": "[cheerfully] Le calendrier de la cuisine est parfait pour repérer les anniversaires de la famille.",
+   "image": "lecon-43-anniversaire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "anniversaires",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "cuisine",
+     "texte": "La cuisine",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "anniversaires",
+     "texte": "Les anniversaires",
+     "icone": "maison",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : 12 mois dans une année, 7 jours dans une semaine, 24 heures dans une journée. Et des outils pour mesurer le temps. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-43-calendrier",
+       "texte": "12 mois",
+       "detail": "une année",
+       "au": "12"
+      },
+      {
+       "image": "lecon-43-semaine",
+       "texte": "7 jours",
+       "detail": "une semaine",
+       "au": "7"
+      },
+      {
+       "image": "lecon-43-journee",
+       "texte": "24 heures",
+       "detail": "une journée",
+       "au": "24"
+      },
+      {
+       "image": "lecon-43-outils",
+       "texte": "Les outils",
+       "detail": "mesurer le temps",
+       "au": "outils"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

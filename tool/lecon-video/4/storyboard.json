@@ -1,0 +1,294 @@
+{
+ "num": 4,
+ "titre": "IA ou pas IA ?",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 4",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on joue à IA ou pas IA. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-4.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "IA ou pas IA ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'IA cachée",
+   "texte": "[curious] On trouve de l'IA dans des objets qu'on utilise sans y penser. Cherchons-les ensemble !",
+   "image": "assets/images/ia/cours-4.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Cherchons-les",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "objets",
+     "texte": "De l'IA dans les objets",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "penser",
+     "texte": "Sans y penser",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le téléphone",
+   "texte": "Le téléphone reconnaît un visage pour se déverrouiller. Ça, c'est de l'IA !",
+   "image": "lecon-4-telephone",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'IA",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "visage",
+     "texte": "Il reconnaît le visage",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "l'IA",
+     "texte": "C'est de l'IA",
+     "x": 0.45,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Chansons et fautes",
+   "texte": "L'application qui propose la prochaine chanson, c'est de l'IA. Le correcteur qui souligne les fautes, c'est encore de l'IA !",
+   "image": "lecon-4-chanson",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "correcteur",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "encore",
+     "texte": "Encore de l'IA",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "chanson",
+     "y": 0.78,
+     "liste": [
+      [
+       "la prochaine chanson",
+       "chanson"
+      ],
+      [
+       "les fautes soulignées",
+       "fautes"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-4-correcteur",
+    "au": "correcteur"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · La calculatrice",
+   "texte": "[softly] Mais attention, tout n'est pas de l'IA ! Une calculatrice suit des règles fixes. Elle n'apprend rien avec des exemples.",
+   "image": "lecon-4-calculatrice",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "attention",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tout",
+     "texte": "Pas de l'IA",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "règles",
+     "texte": "Des règles fixes",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "n'apprend",
+     "texte": "Elle n'apprend rien",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Une calculatrice ne se trompe pas en calcul. Mais elle ne saura jamais te raconter une histoire !",
+   "image": "lecon-4-histoire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    },
+    {
+     "au": "histoire",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "calcul",
+     "texte": "Calculs justes",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "histoire",
+     "texte": "Jamais d'histoire",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "[warmly] En cas de doute, demande-toi : est-ce que cet objet a appris avec des exemples ?",
+   "image": "lecon-4-question",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demande-toi",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "appris",
+     "texte": "Appris avec des exemples ?",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le téléphone, l'application de chansons et le correcteur utilisent l'IA. La calculatrice, non ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "téléphone",
+     "cartes": [
+      {
+       "image": "lecon-4-telephone",
+       "texte": "Le téléphone",
+       "detail": "IA",
+       "au": "téléphone"
+      },
+      {
+       "image": "lecon-4-chanson",
+       "texte": "Les chansons",
+       "detail": "IA",
+       "au": "l'application"
+      },
+      {
+       "image": "lecon-4-correcteur",
+       "texte": "Le correcteur",
+       "detail": "IA",
+       "au": "correcteur"
+      },
+      {
+       "image": "lecon-4-calculatrice",
+       "texte": "La calculatrice",
+       "detail": "pas d'IA",
+       "au": "calculatrice"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

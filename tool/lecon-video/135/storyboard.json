@@ -1,0 +1,332 @@
+{
+ "num": 135,
+ "titre": "La monnaie",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 135",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle de la monnaie : les pièces et les billets. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-135.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La monnaie"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Les pièces",
+   "texte": "[warmly] En France, on paye en euros. Il y a des pièces de 1 euro et de 2 euros.",
+   "image": "lecon-135-pieces",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pièces",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "euros",
+     "texte": "L'euro (€)",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "pièces",
+     "y": 0.78,
+     "liste": [
+      [
+       "pièce de 1 €",
+       "1"
+      ],
+      [
+       "pièce de 2 €",
+       "2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Les billets",
+   "texte": "Il y a aussi des billets de 5, 10, 20, 50 euros, et plus encore !",
+   "image": "lecon-135-billets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "5",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "billets",
+     "texte": "Les billets",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "5",
+     "y": 0.78,
+     "liste": [
+      [
+       "5 €",
+       "5"
+      ],
+      [
+       "10 €",
+       "10"
+      ],
+      [
+       "20 €",
+       "20"
+      ],
+      [
+       "50 €",
+       "50"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Autant !",
+   "texte": "[curious] Un billet de 10 euros vaut autant que 10 pièces de 1 euro. Ou bien 5 pièces de 2 euros !",
+   "image": "lecon-135-echange",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "autant",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "Ou",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "billet",
+     "texte": "Billet de 10 €",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "10@2",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 10,
+     "legende": "pièces de 1 €",
+     "fin": "Ou"
+    },
+    {
+     "type": "badge",
+     "au": "5",
+     "texte": "ou 5 pièces de 2 €",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Payer 13 €",
+   "texte": "Pour payer 13 euros, tu peux donner un billet de 10 euros et 3 pièces de 1 euro.",
+   "image": "lecon-135-marchande",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "13",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "payer",
+     "texte": "Payer 13 €",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "equation",
+     "au": "3",
+     "y": 0.62,
+     "gauche": "10 €",
+     "droite": "3 × 1 €",
+     "resultat": "13 €"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Une autre façon",
+   "texte": "[cheerfully] Ou alors, un billet de 10 euros, une pièce de 2 euros et une pièce de 1 euro. Ça fait aussi 13 euros !",
+   "image": "lecon-135-marchande",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aussi",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "alors",
+     "texte": "Une autre façon",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "equation",
+     "au": "1",
+     "y": 0.62,
+     "gauche": "10 €",
+     "droite": "2 € + 1 €",
+     "resultat": "13 €"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Les centimes",
+   "texte": "[softly] Il y a aussi des centimes. Ils sont plus petits que l'euro.",
+   "image": "assets/images/maths/cours-135.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "petits",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "centimes",
+     "texte": "Les centimes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "petits",
+     "texte": "Plus petits que l'euro",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Les pièces en euros ont une face commune, et une face différente selon le pays qui les fabrique.",
+   "image": "lecon-135-faces",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "commune",
+     "y": 0.78,
+     "liste": [
+      [
+       "une face commune",
+       "commune"
+      ],
+      [
+       "une face selon le pays",
+       "différente"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on paye en euros, avec des pièces et des billets. Et on peut payer une somme de plusieurs façons. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-135-pieces",
+       "texte": "Les pièces",
+       "detail": "1 € et 2 €",
+       "au": "pièces"
+      },
+      {
+       "image": "lecon-135-billets",
+       "texte": "Les billets",
+       "detail": "5 €, 10 €, 20 €, 50 €…",
+       "au": "billets"
+      },
+      {
+       "image": "lecon-135-marchande",
+       "texte": "Payer une somme",
+       "detail": "de plusieurs façons",
+       "au": "façons"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

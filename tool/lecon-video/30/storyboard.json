@@ -1,0 +1,320 @@
+{
+ "num": 30,
+ "titre": "Mon pacte de champion",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 30",
+   "texte": "[excited] Bonjour ! Aujourd'hui, c'est une leçon très spéciale : tu vas signer ton pacte de champion. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-30.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mon pacte de champion"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Tout ce que tu sais",
+   "texte": "[warmly] Tu as appris beaucoup de choses ! Ce qu'est une IA, comment lui parler, et comment vérifier.",
+   "image": "lecon-30-apprendre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "beaucoup",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Ce",
+     "y": 0.78,
+     "liste": [
+      [
+       "Ce qu'est une IA",
+       "Ce"
+      ],
+      [
+       "Lui parler",
+       "parler"
+      ],
+      [
+       "Vérifier",
+       "vérifier"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Tout ce que tu sais",
+   "texte": "Tu sais aussi comment créer, et comment te protéger. Quel beau chemin !",
+   "image": "lecon-30-apprendre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Quel",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "créer",
+     "y": 0.78,
+     "liste": [
+      [
+       "Créer",
+       "créer"
+      ],
+      [
+       "Te protéger",
+       "protéger"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le pacte",
+   "texte": "[cheerfully] Maintenant, il est temps de signer ton pacte de champion ! C'est ta promesse d'utiliser l'IA de façon responsable.",
+   "image": "lecon-30-pacte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "promesse",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pacte",
+     "texte": "Mon pacte de champion",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "responsable",
+     "texte": "IA responsable",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Relire et signer",
+   "texte": "D'abord, relis ton pacte avec tes parents. Ensuite, signez-le ensemble.",
+   "image": "lecon-30-signer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "relis",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "relis",
+     "texte": "Relire avec tes parents",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "signez-le",
+     "texte": "Signer ensemble",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Afficher",
+   "texte": "[cheerfully] Puis, affichez-le près de l'ordinateur ou de la tablette.",
+   "image": "lecon-30-affiche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "affichez-le",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "affichez-le",
+     "texte": "On l'affiche",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "l'ordinateur",
+     "texte": "Ordinateur ou tablette",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Signer un engagement à plusieurs aide à s'en souvenir et à le respecter.",
+   "image": "lecon-30-signer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plusieurs",
+     "texte": "Signer à plusieurs",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "souvenir",
+     "y": 0.78,
+     "liste": [
+      [
+       "On s'en souvient",
+       "souvenir"
+      ],
+      [
+       "On le respecte",
+       "respecter"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pour retenir",
+   "texte": "[softly] Et retiens bien : un champion n'est pas parfait. Quand il se trompe, il en parle, et il recommence mieux.",
+   "image": "lecon-30-recommencer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "retiens",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "parfait",
+     "texte": "Pas parfait",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "parle",
+     "y": 0.78,
+     "liste": [
+      [
+       "Il en parle",
+       "parle"
+      ],
+      [
+       "Il recommence mieux",
+       "recommence"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : tu relis ton pacte avec tes parents, vous le signez ensemble, puis vous l'affichez. Et si tu te trompes, tu en parles et tu recommences ! Bravo, champion ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-30-pacte",
+       "texte": "Relire",
+       "detail": "avec tes parents",
+       "au": "relis"
+      },
+      {
+       "image": "lecon-30-signer",
+       "texte": "Signer",
+       "detail": "tous ensemble",
+       "au": "signez"
+      },
+      {
+       "image": "lecon-30-affiche",
+       "texte": "Afficher",
+       "detail": "près de l'écran",
+       "au": "l'affichez"
+      },
+      {
+       "image": "lecon-30-recommencer",
+       "texte": "Recommencer",
+       "detail": "en parler, faire mieux",
+       "au": "trompes"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "num": 196,
+ "titre": "Décrire quelqu'un : alto, bajo, simpático",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 196",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à décrire quelqu'un en espagnol. Tu es prêt ? C'est parti !",
+   "image": "assets/images/espagnol/cours-196.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Décrire quelqu'un"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le mot es",
+   "texte": "[warmly] Pour décrire quelqu'un, on utilise es. Es veut dire « il est » ou « elle est ».",
+   "image": "assets/images/espagnol/cours-196.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Es",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "es",
+     "texte": "es",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "il",
+     "texte": "il est / elle est",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Alto et baja",
+   "texte": "El oso es alto : l'ours est grand. La tortuga es baja : la tortue est petite.",
+   "image": "lecon-196-oso-grand",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "alto",
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": "baja",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "alto",
+     "texte": "El oso es alto",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "baja",
+     "texte": "La tortuga es baja",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-196-tortue-petite",
+    "au": "La"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le féminin",
+   "texte": "[curious] Les adjectifs en o changent au féminin. Alto devient alta, bajo devient baja.",
+   "image": "lecon-196-tortue-petite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "féminin",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "féminin",
+     "texte": "Au féminin : o → a",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "Alto",
+     "y": 0.78,
+     "liste": [
+      [
+       "alto → alta",
+       "alta"
+      ],
+      [
+       "bajo → baja",
+       "baja"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Simpático",
+   "texte": "Et simpático devient simpática. Ça veut dire sympathique, gentil.",
+   "image": "lecon-196-simpatico",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gentil",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "simpática",
+     "texte": "simpático → simpática",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "sympathique",
+     "texte": "sympathique, gentil",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le mot tiene",
+   "texte": "Pour les cheveux et les yeux, on utilise tiene : « il a » ou « elle a ». Tiene el pelo largo : il a les cheveux longs.",
+   "image": "lecon-196-pelo-largo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tiene",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tiene",
+     "texte": "tiene = il a / elle a",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Tiene",
+     "texte": "Tiene el pelo largo",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les yeux",
+   "texte": "[excited] Tiene los ojos azules : il a les yeux bleus.",
+   "image": "lecon-196-ojos-azules",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bleus",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ojos",
+     "texte": "Tiene los ojos azules",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "yeux",
+     "texte": "les yeux bleus",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Un faux ami",
+   "texte": "[curious] Attention ! Largo veut dire long, et non large. C'est un faux ami !",
+   "image": "lecon-196-pelo-largo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "faux",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "long",
+     "texte": "largo = long",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "faux",
+     "texte": "Un faux ami !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : es, pour dire comment est quelqu'un. Tiene, pour les cheveux et les yeux. Et au féminin, le o devient a. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-196-oso-grand",
+       "texte": "es",
+       "detail": "il est, elle est",
+       "au": "es"
+      },
+      {
+       "image": "lecon-196-pelo-largo",
+       "texte": "tiene",
+       "detail": "cheveux et yeux",
+       "au": "Tiene"
+      },
+      {
+       "image": "lecon-196-tortue-petite",
+       "texte": "o → a",
+       "detail": "au féminin",
+       "au": "féminin"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

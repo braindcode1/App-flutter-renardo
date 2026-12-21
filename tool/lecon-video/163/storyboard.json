@@ -1,0 +1,320 @@
+{
+ "num": 163,
+ "titre": "Le périmètre",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 163",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part à la découverte du périmètre. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-163.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le périmètre"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "C'est quoi ?",
+   "texte": "[warmly] Le périmètre d'une figure, c'est la longueur de son tour. Imagine : tu fais le tour d'un jardin !",
+   "image": "lecon-163-jardin-tour",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Imagine",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "longueur",
+     "texte": "La longueur du tour",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le polygone",
+   "texte": "Pour un polygone, on additionne les longueurs de tous ses côtés.",
+   "image": "assets/images/maths/cours-163.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "côtés",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "polygone",
+     "texte": "Polygone",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "additionne",
+     "texte": "On additionne les côtés",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le rectangle",
+   "texte": "[curious] Prenons un rectangle de 5 mètres sur 3 mètres. On calcule 5 plus 3 plus 5 plus 3. Son périmètre fait 16 mètres !",
+   "image": "lecon-163-rectangle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "calcule",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rectangle",
+     "texte": "Rectangle 5 m sur 3 m",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "equation",
+     "au": "calcule",
+     "y": 0.62,
+     "gauche": "5 + 3",
+     "droite": "5 + 3",
+     "resultat": "16 m"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le carré",
+   "texte": "Et un carré de 4 centimètres de côté ? Ses côtés sont tous pareils. 4 fois 4, ça fait 16 centimètres !",
+   "image": "lecon-163-carre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "16",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "carré",
+     "texte": "Carré de 4 cm",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "fois",
+     "texte": "4 × 4 = 16 cm",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les unités",
+   "texte": "Le périmètre s'exprime dans une unité de longueur : millimètres, centimètres, mètres ou kilomètres.",
+   "image": "assets/images/maths/cours-163.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "unité",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "unité",
+     "texte": "Unité de longueur",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "millimètres",
+     "y": 0.78,
+     "liste": [
+      [
+       "mm",
+       "millimètres"
+      ],
+      [
+       "cm",
+       "centimètres"
+      ],
+      [
+       "m",
+       "mètres"
+      ],
+      [
+       "km",
+       "kilomètres."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Surprise !",
+   "texte": "[excited] Et voici une surprise : on peut avoir le même périmètre avec des formes très différentes !",
+   "image": "lecon-163-formes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "surprise",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "même",
+     "texte": "Même périmètre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "formes",
+     "texte": "Formes différentes",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? La grande muraille de Chine fait plus de 20 000 kilomètres de long ! Essaie de faire le tour d'un objet avec une ficelle.",
+   "image": "lecon-163-muraille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "20",
+     "geste": "Surpris"
+    },
+    {
+     "au": "ficelle",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "muraille",
+     "texte": "Grande muraille de Chine",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "compteur",
+     "au": "20",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 20000,
+     "legende": "kilomètres et plus",
+     "fin": "Essaie"
+    },
+    {
+     "type": "badge",
+     "au": "ficelle",
+     "texte": "Le tour avec une ficelle",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-163-ficelle",
+    "au": "Essaie"
+   }
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le périmètre, c'est la longueur du tour. On additionne les côtés, avec une unité de longueur. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-163-jardin-tour",
+       "texte": "Le périmètre",
+       "detail": "la longueur du tour",
+       "au": "périmètre"
+      },
+      {
+       "image": "lecon-163-rectangle",
+       "texte": "Les côtés",
+       "detail": "on les additionne",
+       "au": "additionne"
+      },
+      {
+       "image": "assets/images/maths/cours-163.webp",
+       "texte": "L'unité",
+       "detail": "mm, cm, m, km",
+       "au": "unité"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

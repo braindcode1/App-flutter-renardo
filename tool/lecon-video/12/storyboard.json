@@ -1,0 +1,279 @@
+{
+ "num": 12,
+ "titre": "Quand l'IA ne sait pas",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 12",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va voir ce qui se passe quand l'IA ne sait pas. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-12.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Quand l'IA ne sait pas"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Répondre à tout prix",
+   "texte": "[curious] Une IA préfère souvent répondre quelque chose plutôt que rien. Mais tu peux l'aider !",
+   "image": "lecon-12-ia-repond",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "préfère",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "l'aider",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "préfère",
+     "texte": "Plutôt que rien",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "l'aider",
+     "texte": "Tu peux l'aider",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ce que tu peux demander",
+   "texte": "Tu peux lui demander : « Si tu n'es pas sûr, dis-le. » Ou bien : « Indique ce que je dois vérifier. »",
+   "image": "lecon-12-question-ia",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demander",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Si",
+     "y": 0.78,
+     "liste": [
+      [
+       "Pas sûr ? Dis-le !",
+       "Si"
+      ],
+      [
+       "Quoi vérifier ?",
+       "Indique"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Solide ou à vérifier",
+   "texte": "[warmly] Ainsi, tu sais quelles parties de la réponse sont solides, et lesquelles il faut vérifier.",
+   "image": "lecon-12-tri-reponse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Ainsi",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "solides",
+     "texte": "Parties solides",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "vérifier",
+     "texte": "Parties à vérifier",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Vérifier",
+   "texte": "Pour vérifier, demande à un adulte, ou regarde dans un livre.",
+   "image": "lecon-12-verifier-livre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "livre",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "adulte",
+     "y": 0.78,
+     "liste": [
+      [
+       "Un adulte",
+       "adulte"
+      ],
+      [
+       "Un livre",
+       "livre."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Les scientifiques disent souvent « je ne sais pas encore ». C'est comme ça que commencent les découvertes !",
+   "image": "lecon-12-scientifiques",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "découvertes",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "sais",
+     "texte": "Je ne sais pas encore",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "découvertes",
+     "texte": "Début des découvertes",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Toi aussi !",
+   "texte": "[softly] Toi aussi, tu as le droit de dire « je ne sais pas encore » en classe. C'est le début d'un apprentissage !",
+   "image": "lecon-12-classe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "droit",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "droit",
+     "texte": "Tu as le droit",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "apprentissage",
+     "texte": "Début d'un apprentissage",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : demande à l'IA de dire quand elle n'est pas sûre. Vérifie avec un adulte ou un livre. Et « je ne sais pas encore », c'est le début d'un apprentissage. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "demande",
+     "cartes": [
+      {
+       "image": "lecon-12-question-ia",
+       "texte": "Demande-lui",
+       "detail": "si elle n'est pas sûre",
+       "au": "demande"
+      },
+      {
+       "image": "lecon-12-verifier-livre",
+       "texte": "Vérifie",
+       "detail": "un adulte ou un livre",
+       "au": "Vérifie"
+      },
+      {
+       "image": "lecon-12-classe",
+       "texte": "Je ne sais pas encore",
+       "detail": "début d'un apprentissage",
+       "au": "sais"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

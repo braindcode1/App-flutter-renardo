@@ -1,0 +1,304 @@
+{
+ "num": 111,
+ "titre": "Lire une fable avec le ton",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 111",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir les genres de textes, et lire une fable avec le ton. C'est parti !",
+   "image": "assets/images/francais/cours-111.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Lire une fable avec le ton"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les genres de textes",
+   "texte": "[curious] Il existe plusieurs genres de textes. Un récit raconte une histoire. Un poème joue avec les mots et les sons, souvent en vers.",
+   "image": "lecon-111-recit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plusieurs",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "genres",
+     "texte": "Les genres de textes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "récit",
+     "y": 0.78,
+     "liste": [
+      [
+       "Récit : une histoire",
+       "récit"
+      ],
+      [
+       "Poème : mots et sons",
+       "poème"
+      ],
+      [
+       "Souvent en vers",
+       "vers."
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-111-poeme",
+    "au": "poème"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le théâtre",
+   "texte": "Au théâtre, les personnages se parlent. On écrit leur nom avant chaque réplique.",
+   "image": "lecon-111-theatre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nom",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "théâtre",
+     "texte": "Le théâtre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "nom",
+     "texte": "Le nom avant la réplique",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La fable",
+   "texte": "[warmly] Une fable est une courte histoire, souvent avec des animaux. Elle se termine par une leçon : la morale.",
+   "image": "lecon-111-grenouille-boeuf",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "morale",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fable",
+     "texte": "La fable",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "animaux",
+     "texte": "Souvent des animaux",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "morale",
+     "texte": "Une leçon : la morale",
+     "icone": "loi",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La Fontaine",
+   "texte": "Jean de La Fontaine en a écrit beaucoup, comme La Grenouille qui veut se faire aussi grosse que le Bœuf.",
+   "image": "lecon-111-grenouille-boeuf",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grosse",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Jean",
+     "texte": "Jean de La Fontaine",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Grenouille",
+     "texte": "La Grenouille et le Bœuf",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? La Fontaine s'est inspiré de fables très anciennes, écrites il y a plus de 2000 ans par un Grec nommé Ésope.",
+   "image": "lecon-111-grece-antique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "2000",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "2000",
+     "texte": "+ de 2000 ans",
+     "x": 0.75,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "Ésope",
+     "texte": "Ésope, un Grec",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Lire avec le ton",
+   "texte": "[cheerfully] Pour bien lire une fable à voix haute, respecte la ponctuation et change ta voix pour chaque personnage. À deux voix, c'est un vrai petit spectacle !",
+   "image": "lecon-111-spectacle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "change",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "spectacle",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "voix",
+     "texte": "Lire à voix haute",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "ponctuation",
+     "y": 0.78,
+     "liste": [
+      [
+       "Respecter la ponctuation",
+       "ponctuation"
+      ],
+      [
+       "Une voix par personnage",
+       "change"
+      ],
+      [
+       "Lire à deux",
+       "deux"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : récit, poème, théâtre et fable. Une fable finit par une morale. Et pour la lire, on change sa voix ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récit",
+     "cartes": [
+      {
+       "image": "lecon-111-recit",
+       "texte": "Les genres",
+       "detail": "récit, poème, théâtre",
+       "au": "récit"
+      },
+      {
+       "image": "lecon-111-grenouille-boeuf",
+       "texte": "La fable",
+       "detail": "finit par une morale",
+       "au": "morale"
+      },
+      {
+       "image": "lecon-111-spectacle",
+       "texte": "Lire avec le ton",
+       "detail": "une voix par personnage",
+       "au": "voix"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

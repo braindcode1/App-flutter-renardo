@@ -1,0 +1,393 @@
+{
+ "num": 54,
+ "titre": "Le château et la seigneurie",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 54",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part au Moyen Âge pour découvrir le château et la seigneurie. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-54.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le château et la seigneurie"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le Moyen Âge",
+   "texte": "[curious] Le Moyen Âge va de 476 à 1492. Aux onzième, douzième et treizième siècles, les campagnes sont organisées en seigneuries.",
+   "image": "assets/images/histoire/cours-54.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "onzième",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Moyen",
+     "texte": "Le Moyen Âge",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "476",
+     "texte": "476 – 1492",
+     "x": 0.68,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "onzième",
+     "texte": "XIe, XIIe, XIIIe siècles",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "seigneuries",
+     "texte": "Les seigneuries",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le seigneur",
+   "texte": "Un seigneur domine un territoire et les gens qui y vivent. C'est sa seigneurie !",
+   "image": "lecon-54-seigneurie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "seigneur",
+     "texte": "Le seigneur",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "territoire",
+     "texte": "Un territoire",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "seigneurie",
+     "texte": "La seigneurie",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le château fort",
+   "texte": "[warmly] Son château fort a trois rôles. C'est un lieu de protection, un lieu de vie, et le symbole de sa puissance.",
+   "image": "lecon-54-chateau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trois",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "château",
+     "texte": "Le château fort",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "trois",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 3,
+     "legende": "rôles",
+     "fin": "C'est"
+    },
+    {
+     "type": "puces",
+     "au": "protection",
+     "y": 0.78,
+     "liste": [
+      [
+       "protection",
+       "protection"
+      ],
+      [
+       "lieu de vie",
+       "vie"
+      ],
+      [
+       "puissance",
+       "puissance"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Le donjon est la plus haute tour du château. C'était le dernier refuge en cas d'attaque !",
+   "image": "lecon-54-donjon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    },
+    {
+     "au": "haute",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "donjon",
+     "texte": "Le donjon",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "refuge",
+     "texte": "Dernier refuge",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Les paysans",
+   "texte": "Les paysans cultivent la terre. Ils doivent au seigneur des redevances : une part des récoltes, ou de l'argent.",
+   "image": "lecon-54-paysans",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "redevances",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "paysans",
+     "texte": "Les paysans",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "redevances",
+     "texte": "Les redevances",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "récoltes",
+     "y": 0.78,
+     "liste": [
+      [
+       "une part des récoltes",
+       "récoltes"
+      ],
+      [
+       "de l'argent",
+       "l'argent"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Les corvées",
+   "texte": "Ils doivent aussi des corvées : des journées de travail gratuit. En échange, le seigneur doit les protéger.",
+   "image": "lecon-54-corvee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "échange",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "corvées",
+     "texte": "Les corvées",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "gratuit",
+     "texte": "Travail gratuit",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "protéger",
+     "texte": "Le seigneur protège",
+     "icone": "maison",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pour retenir",
+   "texte": "[cheerfully] Aujourd'hui, beaucoup de châteaux forts proposent des visites et des fêtes médiévales en été.",
+   "image": "lecon-54-fete",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fêtes",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "visites",
+     "texte": "Des visites",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "fêtes",
+     "texte": "Fêtes médiévales",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "été",
+     "texte": "En été",
+     "x": 0.6,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le seigneur domine sa seigneurie. Son château fort le protège. Les paysans lui doivent des redevances et des corvées. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-54-seigneurie",
+       "texte": "Le seigneur",
+       "detail": "domine sa seigneurie",
+       "au": "seigneur"
+      },
+      {
+       "image": "lecon-54-chateau",
+       "texte": "Le château fort",
+       "detail": "protection et puissance",
+       "au": "château"
+      },
+      {
+       "image": "lecon-54-paysans",
+       "texte": "Les redevances",
+       "detail": "récoltes ou argent",
+       "au": "redevances"
+      },
+      {
+       "image": "lecon-54-corvee",
+       "texte": "Les corvées",
+       "detail": "travail gratuit",
+       "au": "corvées"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

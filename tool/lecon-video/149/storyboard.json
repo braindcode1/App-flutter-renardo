@@ -1,0 +1,282 @@
+{
+ "num": 149,
+ "titre": "Partager : la division",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 149",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va apprendre à partager avec la division. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-149.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Partager : la division"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Diviser, c'est quoi ?",
+   "texte": "[warmly] Diviser, c'est partager en parts égales. C'est aussi chercher combien de fois un nombre entre dans un autre.",
+   "image": "lecon-149-parts-egales",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "combien",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "partager",
+     "y": 0.78,
+     "liste": [
+      [
+       "Partager en parts égales",
+       "partager"
+      ],
+      [
+       "Combien de fois ?",
+       "combien"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les noisettes",
+   "texte": "[curious] Tu as 24 noisettes pour 6 amis. Tu distribues : un pour toi, un pour moi. Chacun en a 4 !",
+   "image": "lecon-149-distribution",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Chacun",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "24",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 24,
+     "legende": "noisettes",
+     "fin": "Tu@2"
+    },
+    {
+     "type": "badge",
+     "au": "6",
+     "texte": "6 amis",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "Chacun",
+     "texte": "4 chacun",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le signe ÷",
+   "texte": "On écrit : 24 divisé par 6 égale 4. Pourquoi ? Car 6 fois 4 égale 24 !",
+   "image": "lecon-149-rangees",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Pourquoi",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "divisé",
+     "texte": "24 ÷ 6 = 4",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Car",
+     "texte": "6 × 4 = 24",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Tes tables t'aident",
+   "texte": "[excited] La division est liée à la multiplication. Tes tables t'aident !",
+   "image": "lecon-149-rangees",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tables",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "multiplication",
+     "texte": "Liée à la multiplication",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "tables",
+     "texte": "Tes tables t'aident",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le reste",
+   "texte": "[curious] Parfois, il reste quelque chose. 25 noisettes pour 6 amis : chacun en a 4, et il en reste 1. On écrit : 25 égale 6 fois 4, plus 1.",
+   "image": "lecon-149-reste",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "reste@2",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "25",
+     "texte": "25 noisettes, 6 amis",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "reste@2",
+     "texte": "Il en reste 1",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "equation",
+     "au": "écrit",
+     "y": 0.62,
+     "gauche": "6 × 4",
+     "droite": "1",
+     "resultat": "25"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? Le signe de la division s'appelle l'obélus. Il ressemble à une fraction, avec des points à la place des nombres.",
+   "image": "lecon-149-obelus",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'obélus",
+     "texte": "÷ : l'obélus",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "points",
+     "texte": "Des points à la place",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : diviser, c'est partager en parts égales. Tes tables de multiplication t'aident. Et parfois, il y a un reste. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-149-parts-egales",
+       "texte": "Diviser",
+       "detail": "parts égales",
+       "au": "diviser"
+      },
+      {
+       "image": "lecon-149-rangees",
+       "texte": "Tes tables",
+       "detail": "elles t'aident",
+       "au": "tables"
+      },
+      {
+       "image": "lecon-149-reste",
+       "texte": "Le reste",
+       "detail": "parfois il en reste",
+       "au": "reste"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

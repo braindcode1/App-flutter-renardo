@@ -1,0 +1,293 @@
+{
+ "num": 333,
+ "titre": "Les séismes",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 333",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir les séismes, les tremblements de terre. Tu es prêt ? C'est parti !",
+   "image": "assets/images/terre/cours-333.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les séismes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Les plaques",
+   "texte": "[curious] La surface de la Terre est découpée en grandes plaques. Elles bougent très lentement, de quelques centimètres par an, à peu près comme poussent tes ongles !",
+   "image": "lecon-333-plaques",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ongles",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plaques",
+     "texte": "Les grandes plaques",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "centimètres",
+     "texte": "Quelques cm par an",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · La faille",
+   "texte": "Quand deux plaques se poussent ou frottent, les roches se tordent. Puis elles cassent d'un coup, le long d'une faille. Le sol vibre : c'est un séisme !",
+   "image": "lecon-333-faille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cassent",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "faille",
+     "texte": "Une faille",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "séisme",
+     "texte": "Le sol vibre : séisme",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Foyer et épicentre",
+   "texte": "Le point où la roche casse, en profondeur, s'appelle le foyer. Le point de la surface juste au-dessus, c'est l'épicentre.",
+   "image": "lecon-333-foyer-epicentre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "profondeur",
+     "geste": "MontrerEnBas"
+    },
+    {
+     "au": "l'épicentre",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "foyer",
+     "texte": "Foyer : en profondeur",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "l'épicentre",
+     "texte": "Épicentre : en surface",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Le sismomètre",
+   "texte": "Un sismomètre enregistre les secousses. Il permet de mesurer leur force : la magnitude.",
+   "image": "lecon-333-sismometre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "magnitude",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sismomètre",
+     "texte": "Le sismomètre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "magnitude",
+     "texte": "La force : magnitude",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · Tsunami et France",
+   "texte": "[softly] Sous la mer, un séisme peut créer une vague géante : un tsunami. En France, les Antilles sont les plus exposées, mais aussi les Alpes et les Pyrénées.",
+   "image": "lecon-333-tsunami",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "France",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tsunami",
+     "texte": "Un tsunami",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "Antilles",
+     "y": 0.78,
+     "liste": [
+      [
+       "Antilles",
+       "Antilles"
+      ],
+      [
+       "Alpes",
+       "Alpes"
+      ],
+      [
+       "Pyrénées",
+       "Pyrénées."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "6 · Se protéger",
+   "texte": "[warmly] Pendant une secousse, abrite-toi sous une table solide, loin des fenêtres. Dehors, éloigne-toi des bâtiments.",
+   "image": "lecon-333-abri",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "abrite-toi",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "abrite-toi",
+     "texte": "Mets-toi à l'abri",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "table",
+     "y": 0.78,
+     "liste": [
+      [
+       "Sous une table solide",
+       "table"
+      ],
+      [
+       "Loin des fenêtres",
+       "fenêtres."
+      ],
+      [
+       "Loin des bâtiments",
+       "bâtiments."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les plaques bougent et les roches cassent. Le foyer est en profondeur, l'épicentre en surface. Et pendant une secousse, on s'abrite ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-333-plaques",
+       "texte": "Les plaques",
+       "detail": "les roches cassent",
+       "au": "plaques"
+      },
+      {
+       "image": "lecon-333-foyer-epicentre",
+       "texte": "Foyer et épicentre",
+       "detail": "profondeur et surface",
+       "au": "foyer"
+      },
+      {
+       "image": "lecon-333-abri",
+       "texte": "Je m'abrite",
+       "detail": "sous une table solide",
+       "au": "s'abrite"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "num": 157,
+ "titre": "Les grands nombres",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 157",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les grands nombres, jusqu'à 999 999. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-157.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les grands nombres"
+    },
+    {
+     "type": "badge",
+     "au": "999",
+     "texte": "Jusqu'à 999 999",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les classes",
+   "texte": "[warmly] On range les chiffres par classes de 3 : la classe des mille et la classe des unités simples.",
+   "image": "lecon-157-classes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "classes",
+     "texte": "Classes de 3 chiffres",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "mille",
+     "texte": "Classe des mille",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "unités",
+     "texte": "Unités simples",
+     "x": 0.5,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Lire un grand nombre",
+   "texte": "Regarde ce nombre : 642 130. Il se lit six cent quarante-deux mille cent trente.",
+   "image": "assets/images/maths/cours-157.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lit",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "642",
+     "texte": "642 130",
+     "x": 0.3,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "six",
+     "texte": "six cent quarante-deux mille…",
+     "icone": "fleche",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Décomposer",
+   "texte": "Il y a 6 centaines de mille, 4 dizaines de mille, 2 unités de mille. Puis 1 centaine, 3 dizaines et 0 unité.",
+   "image": "lecon-157-decomposition",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "6",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "6",
+     "texte": "Mille : 6 · 4 · 2",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Puis",
+     "texte": "Unités : 1 · 3 · 0",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Comparer",
+   "texte": "[curious] Pour comparer deux nombres, regarde d'abord le nombre de chiffres. Puis compare les chiffres de gauche à droite.",
+   "image": "lecon-157-comparer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "d'abord",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "d'abord",
+     "y": 0.78,
+     "liste": [
+      [
+       "1. Nombre de chiffres",
+       "d'abord"
+      ],
+      [
+       "2. De gauche à droite",
+       "gauche"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Divisible par…",
+   "texte": "Un nombre est divisible par 2 s'il est pair, par 5 s'il finit par 0 ou 5, et par 10 s'il finit par 0.",
+   "image": "lecon-157-divisible",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "divisible",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "2",
+     "y": 0.78,
+     "liste": [
+      [
+       "Par 2 : pair",
+       "2"
+      ],
+      [
+       "Par 5 : 0 ou 5",
+       "5"
+      ],
+      [
+       "Par 10 : finit par 0",
+       "10"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Un éléphant pèse environ 6 000 kg, et une baleine bleue environ 150 000 kg !",
+   "image": "lecon-157-elephant",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "150",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "6",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 6000,
+     "legende": "kg",
+     "fin": "et"
+    },
+    {
+     "type": "compteur",
+     "au": "150",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 150000,
+     "legende": "kg"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-157-baleine",
+    "au": "baleine"
+   }
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Les espaces",
+   "texte": "[softly] Attention : les espaces entre les classes sont indispensables. On lit 642 130 bien plus facilement que 642130 !",
+   "image": "lecon-157-classes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "642",
+     "texte": "642 130 : facile !",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "642130",
+     "texte": "642130 : difficile",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on range les chiffres par classes de 3, on compare de gauche à droite, et on repère les nombres divisibles par 2, 5 ou 10. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-157-classes",
+       "texte": "Classes de 3",
+       "detail": "mille et unités",
+       "au": "classes"
+      },
+      {
+       "image": "lecon-157-comparer",
+       "texte": "Comparer",
+       "detail": "de gauche à droite",
+       "au": "compare"
+      },
+      {
+       "image": "lecon-157-divisible",
+       "texte": "Divisible",
+       "detail": "par 2, 5 ou 10",
+       "au": "divisibles"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

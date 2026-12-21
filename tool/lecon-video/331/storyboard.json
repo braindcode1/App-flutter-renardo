@@ -1,0 +1,356 @@
+{
+ "num": 331,
+ "titre": "Les satellites et les robots de l'espace",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 331",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part découvrir les satellites et les robots de l'espace. C'est parti !",
+   "image": "assets/images/terre/cours-331.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les satellites et les robots de l'espace"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un satellite",
+   "texte": "[curious] Un satellite, c'est un objet qui tourne autour d'une planète. La Lune est le satellite naturel de la Terre.",
+   "image": "lecon-331-lune",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tourne",
+     "geste": "Idee"
+    },
+    {
+     "au": "Lune",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tourne",
+     "texte": "Il tourne autour d'une planète",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "naturel",
+     "texte": "Satellite naturel",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les satellites artificiels",
+   "texte": "[excited] Les humains ont aussi lancé des milliers de satellites artificiels.",
+   "image": "lecon-331-satellites",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "milliers",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "milliers",
+     "texte": "Des milliers",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "artificiels",
+     "texte": "Satellites artificiels",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "À quoi ils servent",
+   "texte": "Ils servent à prévoir la météo, à transmettre des appels et la télévision, à se repérer sur une carte, ou à surveiller les forêts et les glaces.",
+   "image": "lecon-331-usages",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "météo",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "servent",
+     "texte": "Ils sont utiles",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "météo",
+     "y": 0.78,
+     "liste": [
+      [
+       "météo",
+       "météo"
+      ],
+      [
+       "appels et télé",
+       "appels"
+      ],
+      [
+       "se repérer",
+       "repérer"
+      ],
+      [
+       "forêts et glaces",
+       "forêts"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les sondes spatiales",
+   "texte": "[warmly] Pour aller plus loin, on envoie des sondes spatiales. Ce sont des robots sans personne à bord. Des sondes ont visité toutes les planètes du système solaire.",
+   "image": "lecon-331-sonde",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "loin",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sondes",
+     "texte": "Sondes spatiales",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "personne",
+     "texte": "Personne à bord",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "toutes",
+     "texte": "Toutes les planètes visitées",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les rovers sur Mars",
+   "texte": "Sur Mars, des robots à roues, les rovers ou astromobiles, roulent, prennent des photos et analysent les roches.",
+   "image": "lecon-331-rover",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "roulent",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Mars",
+     "texte": "Mars",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "rovers",
+     "texte": "Rovers ou astromobiles",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "roulent",
+     "y": 0.78,
+     "liste": [
+      [
+       "ils roulent",
+       "roulent"
+      ],
+      [
+       "des photos",
+       "photos"
+      ],
+      [
+       "les roches",
+       "roches"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Un robot autonome",
+   "texte": "[curious] Les ordres envoyés depuis la Terre mettent plusieurs minutes à arriver. Alors le robot doit savoir éviter seul certains obstacles.",
+   "image": "lecon-331-rover",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Alors",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "minutes",
+     "texte": "Plusieurs minutes",
+     "x": 0.7,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "éviter",
+     "texte": "Il évite seul les obstacles",
+     "icone": "fleche",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? La sonde Voyager 1, lancée en 1977, est l'objet fabriqué par les humains le plus éloigné de la Terre !",
+   "image": "lecon-331-voyager",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "éloigné",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Voyager",
+     "texte": "Voyager 1",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "1977",
+     "texte": "1977",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "éloigné",
+     "texte": "La plus éloignée",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la Lune, satellite naturel. Les satellites artificiels, très utiles. Les sondes et les rovers, qui explorent l'espace. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-331-lune",
+       "texte": "La Lune",
+       "detail": "satellite naturel",
+       "au": "Lune"
+      },
+      {
+       "image": "lecon-331-satellites",
+       "texte": "Satellites artificiels",
+       "detail": "très utiles",
+       "au": "satellites"
+      },
+      {
+       "image": "lecon-331-sonde",
+       "texte": "Les sondes",
+       "detail": "sans personne à bord",
+       "au": "sondes"
+      },
+      {
+       "image": "lecon-331-rover",
+       "texte": "Les rovers",
+       "detail": "explorent Mars",
+       "au": "rovers"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "num": 263,
+ "titre": "Le paysage",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 263",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre le paysage en peinture. Tu es prêt ? C'est parti !",
+   "image": "assets/images/art/cours-263.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le paysage"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un lieu",
+   "texte": "[warmly] Le mot paysage vient du mot pays. Un paysage est une œuvre qui représente un lieu : une forêt, une montagne, une plage ou une ville.",
+   "image": "lecon-263-paysages",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vient",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pays.",
+     "texte": "Paysage vient de pays",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "forêt",
+     "y": 0.78,
+     "liste": [
+      [
+       "forêt",
+       "forêt"
+      ],
+      [
+       "montagne",
+       "montagne"
+      ],
+      [
+       "plage",
+       "plage"
+      ],
+      [
+       "ville",
+       "ville."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La marine",
+   "texte": "Quand le peintre représente la mer, on parle d'une marine.",
+   "image": "lecon-263-marine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "marine",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "marine.",
+     "texte": "La mer = une marine",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le premier plan",
+   "texte": "[curious] Ce qui est proche est au premier plan : il paraît grand et détaillé.",
+   "image": "lecon-263-plans",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "premier",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "premier",
+     "texte": "Premier plan",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "grand",
+     "y": 0.78,
+     "liste": [
+      [
+       "grand",
+       "grand"
+      ],
+      [
+       "détaillé",
+       "détaillé"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "L'arrière-plan",
+   "texte": "Ce qui est loin est à l'arrière-plan : il paraît petit et plus pâle.",
+   "image": "lecon-263-plans",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "loin",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'arrière",
+     "texte": "Arrière-plan",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "petit",
+     "y": 0.78,
+     "liste": [
+      [
+       "petit",
+       "petit"
+      ],
+      [
+       "plus pâle",
+       "pâle."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La ligne d'horizon",
+   "texte": "La ligne d'horizon sépare le ciel de la terre ou de la mer. Si elle est placée bas, le ciel prend beaucoup de place.",
+   "image": "lecon-263-horizon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bas",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ligne",
+     "texte": "Ligne d'horizon",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "bas",
+     "texte": "Horizon bas : grand ciel",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "En plein air",
+   "texte": "[softly] Autrefois, les peintres travaillaient surtout dans leur atelier. Puis certains sont sortis peindre en plein air, devant la nature, pour saisir la lumière du moment.",
+   "image": "lecon-263-atelier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lumière",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "atelier.",
+     "texte": "L'atelier",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "plein",
+     "texte": "En plein air",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "lumière",
+     "texte": "La lumière du moment",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-263-plein-air",
+    "au": "sortis"
+   }
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un paysage représente un lieu. Devant, le premier plan, grand et détaillé. Au fond, l'arrière-plan, petit et pâle. Et entre le ciel et la terre, la ligne d'horizon. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-263-paysages",
+       "texte": "Le paysage",
+       "detail": "un lieu",
+       "au": "paysage"
+      },
+      {
+       "image": "lecon-263-plans",
+       "texte": "Premier plan",
+       "detail": "grand et détaillé",
+       "au": "premier"
+      },
+      {
+       "image": "lecon-263-marine",
+       "texte": "Arrière-plan",
+       "detail": "petit et pâle",
+       "au": "l'arrière"
+      },
+      {
+       "image": "lecon-263-horizon",
+       "texte": "Ligne d'horizon",
+       "detail": "ciel et terre",
+       "au": "ligne"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

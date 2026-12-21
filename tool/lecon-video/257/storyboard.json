@@ -1,0 +1,307 @@
+{
+ "num": 257,
+ "titre": "Les couleurs primaires",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 257",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir les couleurs primaires de la peinture. Tu es prêt ? C'est parti !",
+   "image": "assets/images/art/cours-257.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les couleurs primaires"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Trois couleurs",
+   "texte": "[warmly] En peinture, il existe 3 couleurs primaires : le rouge, le jaune et le bleu.",
+   "image": "lecon-257-pots-primaires",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "3",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 3,
+     "legende": "couleurs primaires",
+     "fin": "rouge"
+    },
+    {
+     "type": "puces",
+     "au": "rouge",
+     "y": 0.78,
+     "liste": [
+      [
+       "rouge",
+       "rouge"
+      ],
+      [
+       "jaune",
+       "jaune"
+      ],
+      [
+       "bleu",
+       "bleu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Pourquoi primaires ?",
+   "texte": "[curious] Pourquoi primaires ? Parce qu'on ne peut pas les fabriquer en mélangeant d'autres couleurs. Il faut les avoir dans son pot de peinture !",
+   "image": "lecon-257-pots-primaires",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Pourquoi",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "Il",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fabriquer",
+     "texte": "Impossible à fabriquer",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "pot",
+     "texte": "Dans ton pot",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Plein de couleurs",
+   "texte": "[excited] Avec ces 3 couleurs, on peut ensuite fabriquer beaucoup d'autres couleurs !",
+   "image": "lecon-257-palette-melange",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "beaucoup",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "beaucoup",
+     "texte": "Beaucoup d'autres couleurs",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Autour de toi",
+   "texte": "[cheerfully] Regarde autour de toi : une fraise est rouge, un citron est jaune, le ciel d'été est bleu.",
+   "image": "lecon-257-fraise-citron-ciel",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Regarde",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "fraise",
+     "y": 0.78,
+     "liste": [
+      [
+       "fraise rouge",
+       "fraise"
+      ],
+      [
+       "citron jaune",
+       "citron"
+      ],
+      [
+       "ciel bleu",
+       "ciel"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Pas primaires",
+   "texte": "Le vert, l'orange et le violet ne sont pas des couleurs primaires : on les obtient en mélangeant. Le blanc et le noir non plus !",
+   "image": "lecon-257-melanges",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mélangeant",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "vert",
+     "y": 0.78,
+     "liste": [
+      [
+       "vert",
+       "vert"
+      ],
+      [
+       "orange",
+       "l'orange"
+      ],
+      [
+       "violet",
+       "violet"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "mélangeant",
+     "texte": "On les mélange",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "blanc",
+     "texte": "Blanc et noir non plus",
+     "x": 0.06,
+     "y": 0.24,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Sur un écran, la lumière fabrique toutes les couleurs avec du rouge, du vert et du bleu. Ce ne sont pas les mêmes couleurs de base !",
+   "image": "lecon-257-ecran-lumiere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "écran",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "écran",
+     "texte": "Sur un écran",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "rouge",
+     "y": 0.78,
+     "liste": [
+      [
+       "rouge",
+       "rouge"
+      ],
+      [
+       "vert",
+       "vert"
+      ],
+      [
+       "bleu",
+       "bleu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les 3 couleurs primaires sont le rouge, le jaune et le bleu. On ne peut pas les fabriquer. Mais avec elles, on fabrique beaucoup d'autres couleurs ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-257-pots-primaires",
+       "texte": "3 couleurs primaires",
+       "detail": "rouge, jaune, bleu",
+       "au": "rouge"
+      },
+      {
+       "image": "assets/images/art/cours-257.webp",
+       "texte": "Impossibles à fabriquer",
+       "detail": "dans ton pot",
+       "au": "fabriquer"
+      },
+      {
+       "image": "lecon-257-palette-melange",
+       "texte": "Plein d'autres couleurs",
+       "detail": "en mélangeant",
+       "au": "elles"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

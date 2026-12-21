@@ -1,0 +1,317 @@
+{
+ "num": 60,
+ "titre": "1789 : les Lumières et les cahiers de doléances",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 60",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part en 1789, au début de la Révolution française. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-60.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "1789 : les Lumières et les cahiers de doléances"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un royaume en difficulté",
+   "texte": "[softly] En 1789, le royaume a des problèmes d'argent. Le pain est cher, et le tiers état paye presque tous les impôts.",
+   "image": "lecon-60-pain-cher",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "impôts",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "problèmes",
+     "texte": "Problèmes d'argent",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "pain",
+     "texte": "Le pain est cher",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "tiers",
+     "texte": "Le tiers état paye",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les Lumières",
+   "texte": "[curious] Des penseurs, les philosophes des Lumières, comme Voltaire ou Montesquieu, défendent la liberté, l'égalité et l'usage de la raison.",
+   "image": "lecon-60-lumieres",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Lumières",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Voltaire",
+     "texte": "Voltaire, Montesquieu",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "liberté",
+     "y": 0.78,
+     "liste": [
+      [
+       "liberté",
+       "liberté"
+      ],
+      [
+       "égalité",
+       "l'égalité"
+      ],
+      [
+       "raison",
+       "raison"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les États généraux",
+   "texte": "Au printemps 1789, le roi Louis XVI réunit les États généraux : des représentants des trois ordres.",
+   "image": "lecon-60-etats-generaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trois",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Louis",
+     "texte": "Le roi Louis XVI",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "trois",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 3,
+     "legende": "ordres"
+    },
+    {
+     "type": "badge",
+     "au": "États",
+     "texte": "États généraux",
+     "icone": "vote",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les cahiers de doléances",
+   "texte": "[warmly] Partout, les Français rédigent des cahiers de doléances pour dire ce qui ne va pas. Toi aussi, écris une doléance pour l'école : c'est une belle façon de comprendre !",
+   "image": "lecon-60-cahiers",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rédigent",
+     "geste": "Lire"
+    },
+    {
+     "au": "écris",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cahiers",
+     "texte": "Cahiers de doléances",
+     "icone": "loi",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "va",
+     "texte": "Ce qui ne va pas",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "écris",
+     "texte": "Une doléance pour l'école",
+     "icone": "maison",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "14 juillet 1789",
+   "texte": "[excited] Le 14 juillet 1789, le peuple de Paris prend la Bastille, une prison qui symbolise le pouvoir du roi.",
+   "image": "lecon-60-bastille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "prend",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "14",
+     "texte": "14 juillet 1789",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "pouvoir",
+     "texte": "Le pouvoir du roi",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "Bastille",
+     "texte": "La Bastille · Paris",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Le 14 juillet est devenu la fête nationale française en 1880.",
+   "image": "lecon-60-fete-nationale",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fête",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "française"
+    },
+    {
+     "type": "badge",
+     "au": "fête",
+     "texte": "Fête nationale",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "duree",
+     "au": "1880",
+     "texte": "en 1880",
+     "x": 0.8,
+     "y": 0.12
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les idées des Lumières, les cahiers de doléances, et la prise de la Bastille le 14 juillet 1789. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-60-lumieres",
+       "texte": "Les Lumières",
+       "detail": "liberté, égalité, raison",
+       "au": "Lumières"
+      },
+      {
+       "image": "lecon-60-cahiers",
+       "texte": "Les cahiers",
+       "detail": "ce qui ne va pas",
+       "au": "cahiers"
+      },
+      {
+       "image": "lecon-60-bastille",
+       "texte": "La Bastille",
+       "detail": "14 juillet 1789",
+       "au": "Bastille"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

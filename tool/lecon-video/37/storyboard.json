@@ -1,0 +1,395 @@
+{
+ "num": 37,
+ "titre": "La Terre, ses continents et ses océans",
+ "matiere": "Le monde",
+ "couleur": "#B7791F",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 37",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre la Terre, ses continents et ses océans. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-37.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La Terre, ses continents et ses océans"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une boule",
+   "texte": "[warmly] La Terre est une planète en forme de boule. Pour la représenter, on utilise un globe, une boule comme la vraie Terre, ou un planisphère, une carte à plat.",
+   "image": "lecon-37-terre-espace",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "boule",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "boule",
+     "texte": "Une planète en boule",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "globe",
+     "texte": "Globe : une boule",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "planisphère",
+     "texte": "Planisphère : à plat",
+     "x": 0.5,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-37-globe-carte",
+    "au": "représenter"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les océans",
+   "texte": "[curious] Regarde tout ce bleu ! Les océans couvrent environ 70 % de la Terre.",
+   "image": "lecon-37-oceans",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "70",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "océans",
+     "texte": "Les océans",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "70",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 70,
+     "legende": "% de la Terre"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "5 océans",
+   "texte": "Il y a 5 océans : le Pacifique, le plus grand, l'Atlantique, l'Indien, l'Arctique et l'Austral.",
+   "image": "assets/images/ia/cours-37.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "5",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "5",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 5,
+     "legende": "océans",
+     "fin": "l'Atlantique"
+    },
+    {
+     "type": "badge",
+     "au": "Pacifique",
+     "texte": "Pacifique : le plus grand",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "l'Atlantique",
+     "y": 0.78,
+     "liste": [
+      [
+       "Atlantique",
+       "l'Atlantique"
+      ],
+      [
+       "Indien",
+       "l'Indien"
+      ],
+      [
+       "Arctique",
+       "l'Arctique"
+      ],
+      [
+       "Austral",
+       "l'Austral"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les continents",
+   "texte": "[excited] Les grandes terres s'appellent les continents : l'Europe, l'Afrique, l'Asie, l'Amérique, l'Océanie et l'Antarctique.",
+   "image": "lecon-37-continents",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "continents",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "l'Europe",
+     "y": 0.78,
+     "liste": [
+      [
+       "Europe",
+       "l'Europe"
+      ],
+      [
+       "Afrique",
+       "l'Afrique"
+      ],
+      [
+       "Asie",
+       "l'Asie"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "l'Amérique",
+     "texte": "Amérique",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "l'Océanie",
+     "texte": "Océanie",
+     "x": 0.35,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "l'Antarctique",
+     "texte": "Antarctique",
+     "x": 0.62,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Amérique et France",
+   "texte": "On sépare souvent l'Amérique en deux : l'Amérique du Nord et l'Amérique du Sud. Et la France se trouve en Europe !",
+   "image": "lecon-37-continents",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    },
+    {
+     "au": "France",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'Amérique@2",
+     "texte": "Amérique du Nord",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Sud",
+     "texte": "Amérique du Sud",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "drapeau",
+     "au": "France"
+    },
+    {
+     "type": "lieu",
+     "au": "Europe",
+     "texte": "France · Europe",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ],
+   "image2": {
+    "nom": "lecon-37-europe",
+    "au": "France"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? L'Antarctique est presque entièrement recouvert de glace. Personne n'y habite toute l'année, à part des scientifiques.",
+   "image": "lecon-37-antarctique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "glace",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "L'Antarctique",
+     "texte": "Antarctique",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "glace",
+     "texte": "Presque tout en glace",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "scientifiques",
+     "texte": "Seulement des scientifiques",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pour retenir",
+   "texte": "[softly] Attention ! Sur une carte à plat, les terres près des pôles paraissent plus grandes qu'en vrai. Le globe, lui, ne déforme rien.",
+   "image": "lecon-37-deformation",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pôles",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "globe",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pôles",
+     "texte": "Près des pôles : trop grand",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "déforme",
+     "texte": "Le globe : juste",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la Terre est une boule, avec 5 océans et 6 continents. La France est en Europe. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-37-terre-espace",
+       "texte": "La Terre",
+       "detail": "une boule",
+       "au": "Terre"
+      },
+      {
+       "image": "lecon-37-oceans",
+       "texte": "5 océans",
+       "detail": "le Pacifique, le plus grand",
+       "au": "océans"
+      },
+      {
+       "image": "lecon-37-continents",
+       "texte": "6 continents",
+       "detail": "les grandes terres",
+       "au": "continents"
+      },
+      {
+       "image": "lecon-37-europe",
+       "texte": "La France",
+       "detail": "en Europe",
+       "au": "France"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

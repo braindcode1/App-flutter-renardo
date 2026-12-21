@@ -1,0 +1,283 @@
+{
+ "num": 154,
+ "titre": "Le losange et le triangle rectangle",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 154",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre deux figures : le losange et le triangle rectangle. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-154.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le losange et le triangle rectangle"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le losange",
+   "texte": "[curious] Le losange a 4 côtés de même longueur. Mais ses angles ne sont pas forcément droits : il a l'air de pencher, comme un cerf-volant bien régulier.",
+   "image": "lecon-154-losange",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "4",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "4",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 4,
+     "legende": "côtés égaux",
+     "fin": "Mais"
+    },
+    {
+     "type": "badge",
+     "au": "angles",
+     "texte": "Angles pas forcément droits",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "cerf-volant",
+     "texte": "Comme un cerf-volant",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[warmly] Le savais-tu ? Le mot losange viendrait d'une pierre plate, la lauze, que l'on taille pour couvrir les toits.",
+   "image": "lecon-154-lauze",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lauze",
+     "texte": "La lauze",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "toits",
+     "texte": "Une pierre pour les toits",
+     "icone": "maison",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le carré",
+   "texte": "[excited] Et le carré ? Il est à la fois un rectangle et un losange !",
+   "image": "lecon-154-carre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "carré",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "carré",
+     "texte": "Le carré",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "equation",
+     "au": "rectangle",
+     "y": 0.62,
+     "gauche": "Rectangle",
+     "droite": "Losange",
+     "resultat": "Carré"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le triangle rectangle",
+   "texte": "Le triangle rectangle, lui, a un angle droit. On le vérifie avec l'équerre.",
+   "image": "lecon-154-triangle-equerre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vérifie",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "angle",
+     "texte": "1 angle droit",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "l'équerre",
+     "texte": "On vérifie à l'équerre",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Le codage",
+   "texte": "[curious] Pour montrer que des segments ont la même longueur, on fait le même petit trait sur chacun. C'est le codage !",
+   "image": "lecon-154-codage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "codage",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "trait",
+     "texte": "Le même petit trait",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "codage",
+     "texte": "Le codage",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "[cheerfully] Une astuce : le papier pointé ou quadrillé rend les losanges faciles à tracer, sans compas.",
+   "image": "lecon-154-papier-pointe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "astuce",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "pointé",
+     "y": 0.78,
+     "liste": [
+      [
+       "papier pointé",
+       "pointé"
+      ],
+      [
+       "papier quadrillé",
+       "quadrillé"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "compas",
+     "texte": "Sans compas",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le losange a 4 côtés égaux. Le triangle rectangle a un angle droit. Et le codage montre les longueurs égales. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-154-losange",
+       "texte": "Le losange",
+       "detail": "4 côtés égaux",
+       "au": "losange"
+      },
+      {
+       "image": "lecon-154-triangle-equerre",
+       "texte": "Triangle rectangle",
+       "detail": "1 angle droit",
+       "au": "triangle"
+      },
+      {
+       "image": "lecon-154-codage",
+       "texte": "Le codage",
+       "detail": "longueurs égales",
+       "au": "codage"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

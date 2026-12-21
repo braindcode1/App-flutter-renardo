@@ -1,0 +1,324 @@
+{
+ "num": 215,
+ "titre": "Les micro-organismes : microbes et levures",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 215",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre des êtres vivants minuscules : les micro-organismes. C'est parti !",
+   "image": "assets/images/biologie/cours-215.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Microbes et levures"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Tout petits !",
+   "texte": "[curious] Les micro-organismes sont si petits qu'on ne les voit qu'au microscope. Ce sont par exemple des bactéries et des champignons microscopiques, comme les levures.",
+   "image": "lecon-215-microscope",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "microscope",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "microscope",
+     "texte": "Visibles au microscope",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "bactéries",
+     "y": 0.78,
+     "liste": [
+      [
+       "bactéries",
+       "bactéries"
+      ],
+      [
+       "champignons",
+       "champignons"
+      ],
+      [
+       "levures",
+       "levures."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les utiles",
+   "texte": "[cheerfully] Beaucoup sont utiles ! Des bactéries transforment le lait en yaourt. Les levures font gonfler la pâte à pain en produisant des bulles de gaz.",
+   "image": "lecon-215-yaourt-pain",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "utiles",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "utiles",
+     "texte": "Beaucoup sont utiles",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "yaourt",
+     "texte": "Lait → yaourt",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "bulles",
+     "texte": "Des bulles de gaz",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Sol et intestin",
+   "texte": "Dans le sol, des micro-organismes décomposent les feuilles mortes. Et dans ton intestin, des milliards de bactéries t'aident à digérer.",
+   "image": "lecon-215-sol",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "milliards",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "décomposent",
+     "texte": "Ils décomposent les feuilles",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "digérer",
+     "texte": "Ils aident à digérer",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Les dangereux",
+   "texte": "[softly] Mais d'autres sont pathogènes : ils peuvent rendre malade.",
+   "image": "lecon-215-malade",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pathogènes",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pathogènes",
+     "texte": "Pathogènes",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "malade",
+     "texte": "Ils rendent malade",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Se protéger",
+   "texte": "Pour t'en protéger, lave-toi les mains avec du savon, garde les aliments au froid et fais-toi vacciner. Le froid ralentit les micro-organismes, et la cuisson en détruit beaucoup.",
+   "image": "lecon-215-protection",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savon",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "savon",
+     "y": 0.78,
+     "liste": [
+      [
+       "savon",
+       "savon"
+      ],
+      [
+       "froid",
+       "froid"
+      ],
+      [
+       "vaccin",
+       "vacciner."
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "ralentit",
+     "texte": "Le froid ralentit",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "cuisson",
+     "texte": "La cuisson détruit",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Au XIXe siècle, le savant Louis Pasteur a montré que des micro-organismes sont responsables de la fermentation et de certaines maladies.",
+   "image": "lecon-215-laboratoire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Louis",
+     "texte": "Louis Pasteur",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "duree",
+     "au": "XIXe",
+     "texte": "XIXe siècle",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "puces",
+     "au": "fermentation",
+     "y": 0.78,
+     "liste": [
+      [
+       "fermentation",
+       "fermentation"
+      ],
+      [
+       "maladies",
+       "maladies."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les micro-organismes sont vivants et minuscules. Certains sont utiles, d'autres rendent malade. Le savon, le froid, le vaccin et la cuisson nous protègent. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-215-microscope",
+       "texte": "Vivants",
+       "detail": "et minuscules",
+       "au": "vivants"
+      },
+      {
+       "image": "lecon-215-yaourt-pain",
+       "texte": "Certains utiles",
+       "detail": "yaourt, pain, sol",
+       "au": "utiles"
+      },
+      {
+       "image": "lecon-215-malade",
+       "texte": "D'autres dangereux",
+       "detail": "ils rendent malade",
+       "au": "malade."
+      },
+      {
+       "image": "lecon-215-protection",
+       "texte": "Se protéger",
+       "detail": "savon, froid, vaccin",
+       "au": "savon"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,321 @@
+{
+ "num": 245,
+ "titre": "La commune et le maire",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 245",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais te parler de ta commune et de son maire. Tu es prêt ? C'est parti !",
+   "image": "assets/images/emc/cours-245.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La commune et le maire"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La commune",
+   "texte": "[warmly] La France est partagée en près de 35 000 communes : des villages et des villes. Chaque commune a sa mairie, aussi appelée hôtel de ville.",
+   "image": "lecon-245-mairie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "35",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "35",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 35000,
+     "legende": "communes",
+     "fin": "Chaque"
+    },
+    {
+     "type": "badge",
+     "au": "villages",
+     "texte": "Villages et villes",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "lieu",
+     "au": "mairie",
+     "texte": "Mairie · Hôtel de ville",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · L'élection",
+   "texte": "[curious] Comment choisit-on le maire ? Les électeurs de la commune élisent le conseil municipal, pour 6 ans. Ensuite, le conseil municipal élit le maire.",
+   "image": "lecon-245-conseil",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Comment",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "6",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "électeurs",
+     "texte": "Les électeurs votent",
+     "icone": "vote",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "conseil",
+     "texte": "Conseil municipal",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "duree",
+     "au": "6",
+     "texte": "6 ans",
+     "x": 0.8,
+     "y": 0.12
+    },
+    {
+     "type": "badge",
+     "au": "élit",
+     "texte": "Il élit le maire",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Son travail",
+   "texte": "Le maire et son conseil s'occupent de la vie de tous les jours : les écoles maternelles et élémentaires, la cantine, les parcs, les routes de la commune et la bibliothèque.",
+   "image": "lecon-245-ecole-cantine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "écoles",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vie",
+     "texte": "La vie de tous les jours",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "écoles",
+     "y": 0.78,
+     "liste": [
+      [
+       "écoles",
+       "écoles"
+      ],
+      [
+       "cantine",
+       "cantine"
+      ],
+      [
+       "parcs et routes",
+       "parcs"
+      ],
+      [
+       "bibliothèque",
+       "bibliothèque"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les cérémonies",
+   "texte": "Le maire célèbre aussi les mariages et enregistre les naissances. Lors des cérémonies, il porte une écharpe tricolore : bleu, blanc, rouge.",
+   "image": "lecon-245-mariage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mariages",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mariages",
+     "texte": "Les mariages",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "naissances",
+     "texte": "Les naissances",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "echarpe",
+     "au": "écharpe"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Les enfants aussi",
+   "texte": "[excited] Dans certaines communes, les élèves élisent même un conseil municipal des enfants !",
+   "image": "lecon-245-conseil-enfants",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "même",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "conseil",
+     "texte": "Conseil municipal des enfants",
+     "icone": "vote",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Certaines communes comptent moins de 10 habitants, alors que Paris en compte plus de 2 millions !",
+   "image": "lecon-245-village-ville",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    },
+    {
+     "au": "millions",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "10",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 10,
+     "legende": "habitants",
+     "fin": "alors"
+    },
+    {
+     "type": "badge",
+     "au": "Moins",
+     "texte": "Moins de 10 habitants",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "lieu",
+     "au": "Paris",
+     "texte": "Paris · plus de 2 millions",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : chaque commune a sa mairie. Le conseil municipal élit le maire. Et le maire s'occupe de la vie de tous les jours. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-245-mairie",
+       "texte": "La commune",
+       "detail": "a sa mairie",
+       "au": "mairie"
+      },
+      {
+       "image": "lecon-245-conseil",
+       "texte": "Le conseil municipal",
+       "detail": "élit le maire",
+       "au": "conseil"
+      },
+      {
+       "image": "lecon-245-ecole-cantine",
+       "texte": "Le maire",
+       "detail": "la vie de tous les jours",
+       "au": "vie"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

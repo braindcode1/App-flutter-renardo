@@ -1,0 +1,310 @@
+{
+ "num": 116,
+ "titre": "Ce que le texte dit, ce qu'il laisse deviner",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 116",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir ce que le texte dit, et ce qu'il laisse deviner. C'est parti !",
+   "image": "assets/images/francais/cours-116.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Ce que le texte dit, ce qu'il laisse deviner"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Explicite ou implicite",
+   "texte": "[warmly] Certaines informations sont explicites : elles sont écrites noir sur blanc. D'autres sont implicites : il faut les déduire grâce à des indices.",
+   "image": "lecon-116-indices",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "écrites",
+     "geste": "Lire"
+    },
+    {
+     "au": "déduire",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "explicites",
+     "texte": "Explicite : c'est écrit",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "implicites",
+     "texte": "Implicite : à déduire",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "indices",
+     "texte": "Grâce aux indices",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un exemple",
+   "texte": "[curious] Lis : Lina pousse la porte, pose son parapluie qui dégouline et retire ses bottes pleines de boue. Elle file se réchauffer près du radiateur.",
+   "image": "lecon-116-lina-entree",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Lis",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Lina",
+     "texte": "Lina",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "parapluie",
+     "y": 0.78,
+     "liste": [
+      [
+       "parapluie",
+       "parapluie"
+      ],
+      [
+       "bottes",
+       "bottes"
+      ],
+      [
+       "radiateur",
+       "radiateur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les indices",
+   "texte": "Le texte ne dit pas qu'il pleut, ni qu'il fait froid. Mais le parapluie qui dégouline, les bottes et le radiateur le font comprendre !",
+   "image": "lecon-116-radiateur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Mais",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pleut",
+     "texte": "Il pleut",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "froid",
+     "texte": "Il fait froid",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "comprendre",
+     "texte": "Les indices le disent",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Les auteurs de romans policiers cachent des indices partout. Un lecteur attentif peut trouver le coupable avant la fin !",
+   "image": "lecon-116-detective",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cachent",
+     "geste": "Chut"
+    },
+    {
+     "au": "coupable",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "romans",
+     "texte": "Romans policiers",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "coupable",
+     "texte": "Trouver le coupable",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Lire à voix haute",
+   "texte": "[softly] Pour lire ce texte à voix haute, on le prépare. On repère la ponctuation et les groupes de mots.",
+   "image": "assets/images/francais/cours-116.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "repère",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "voix",
+     "texte": "Lire à voix haute",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "ponctuation",
+     "y": 0.78,
+     "liste": [
+      [
+       "la ponctuation",
+       "ponctuation"
+      ],
+      [
+       "les groupes de mots",
+       "groupes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Régler sa voix",
+   "texte": "Puis on règle sa voix : ni trop vite, ni trop bas.",
+   "image": "lecon-116-lecture",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "voix",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vite",
+     "texte": "Pas trop vite",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "bas",
+     "texte": "Pas trop bas",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'explicite est écrit, l'implicite se devine avec des indices. Et pour lire à voix haute, on se prépare. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-116-indices",
+       "texte": "L'explicite",
+       "detail": "c'est écrit",
+       "au": "l'explicite"
+      },
+      {
+       "image": "lecon-116-radiateur",
+       "texte": "L'implicite",
+       "detail": "avec des indices",
+       "au": "l'implicite"
+      },
+      {
+       "image": "lecon-116-lecture",
+       "texte": "Voix haute",
+       "detail": "on se prépare",
+       "au": "voix"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

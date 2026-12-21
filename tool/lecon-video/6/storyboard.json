@@ -1,0 +1,275 @@
+{
+ "num": 6,
+ "titre": "L'IA se trompe aussi",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 6",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va voir que l'IA peut se tromper, elle aussi. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-6.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "L'IA se trompe aussi"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Elle devine les mots",
+   "texte": "[curious] Une IA qui écrit des textes devine les mots qui vont bien ensemble. La plupart du temps, ça marche très bien.",
+   "image": "lecon-6-devine-mots",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "devine",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "devine",
+     "texte": "Elle devine les mots",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "marche",
+     "texte": "Ça marche très bien",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Parfois, elle invente",
+   "texte": "Mais parfois, elle invente : une date, un nom, un livre qui n'existe pas.",
+   "image": "lecon-6-invente",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "invente",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "invente",
+     "texte": "Elle invente !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "date,",
+     "y": 0.78,
+     "liste": [
+      [
+       "une date",
+       "date,"
+      ],
+      [
+       "un nom",
+       "nom,"
+      ],
+      [
+       "un livre",
+       "livre"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le même ton sûr",
+   "texte": "[softly] Et elle le dit avec le même ton sûr que quand elle a raison !",
+   "image": "lecon-6-ton-sur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "raison",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ton",
+     "texte": "Même ton sûr",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "raison",
+     "texte": "Vrai ou faux ?",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[warmly] Quand une IA invente une information, on dit parfois qu'elle « hallucine ». Elle ne ment pas exprès : elle se trompe.",
+   "image": "lecon-6-hallucine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "hallucine",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "hallucine",
+     "texte": "Elle hallucine",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "exprès",
+     "texte": "Pas exprès",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On vérifie",
+   "texte": "C'est pour ça qu'on vérifie toujours ce qu'elle dit.",
+   "image": "lecon-6-verifier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vérifie",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vérifie",
+     "texte": "On vérifie toujours",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "[cheerfully] Se tromper, ce n'est pas grave. Ce qui compte, c'est de vérifier et de corriger.",
+   "image": "lecon-6-corriger",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grave",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "grave",
+     "texte": "Pas grave !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "vérifier",
+     "y": 0.78,
+     "liste": [
+      [
+       "vérifier",
+       "vérifier"
+      ],
+      [
+       "corriger",
+       "corriger."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'IA devine les mots. Parfois, elle invente, avec un ton sûr. Alors on vérifie toujours ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-6-devine-mots",
+       "texte": "Elle devine",
+       "detail": "les mots",
+       "au": "devine"
+      },
+      {
+       "image": "lecon-6-invente",
+       "texte": "Elle invente",
+       "detail": "parfois",
+       "au": "invente"
+      },
+      {
+       "image": "lecon-6-verifier",
+       "texte": "On vérifie",
+       "detail": "toujours",
+       "au": "vérifie"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

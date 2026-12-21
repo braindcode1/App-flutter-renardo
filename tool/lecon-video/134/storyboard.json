@@ -1,0 +1,287 @@
+{
+ "num": 134,
+ "titre": "Mesurer des longueurs",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 134",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à mesurer des longueurs. Prends ta règle, c'est parti !",
+   "image": "assets/images/maths/cours-134.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "c'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mesurer des longueurs"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Comparer",
+   "texte": "[curious] Quel objet est le plus long ? Pour le savoir, on les pose côte à côte, en partant du même bout.",
+   "image": "lecon-134-cote-a-cote",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Quel",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "côte",
+     "texte": "Côte à côte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "même",
+     "texte": "Le même bout",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La règle",
+   "texte": "Pour mesurer, on utilise une règle graduée. On place le zéro au bout de l'objet, puis on lit le nombre à l'autre bout.",
+   "image": "lecon-134-regle-zero",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lit",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "graduée",
+     "texte": "Règle graduée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "zéro",
+     "y": 0.78,
+     "liste": [
+      [
+       "Le zéro au bout",
+       "zéro"
+      ],
+      [
+       "Lire le nombre",
+       "lit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le centimètre",
+   "texte": "[cheerfully] L'unité, c'est le centimètre, qu'on écrit cm. Un crayon neuf mesure environ 18 cm.",
+   "image": "lecon-134-crayon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "centimètre",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cm",
+     "texte": "centimètre = cm",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "18",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 18,
+     "legende": "cm environ"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Attention au piège",
+   "texte": "[softly] Attention au piège ! Ne commence pas au bout de la règle. Commence toujours au zéro.",
+   "image": "lecon-134-piege",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "piège",
+     "geste": "Surpris"
+    },
+    {
+     "au": "toujours",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bout",
+     "texte": "Pas au bout",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "zéro",
+     "texte": "Toujours au zéro",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Ta main ouverte, du pouce au petit doigt, mesure environ 15 cm. C'est ton empan !",
+   "image": "assets/images/maths/cours-134.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "empan",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "15",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 15,
+     "legende": "cm environ"
+    },
+    {
+     "type": "badge",
+     "au": "empan",
+     "texte": "Ton empan",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La balance",
+   "texte": "Et pour comparer des masses, on utilise une balance : le plateau le plus lourd descend.",
+   "image": "lecon-134-balance",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "descend",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "balance",
+     "texte": "La balance",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "lourd",
+     "texte": "Le plus lourd descend",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on pose les objets côte à côte, on mesure avec une règle en partant du zéro, et on compte en centimètres. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-134-cote-a-cote",
+       "texte": "Côte à côte",
+       "detail": "le même bout",
+       "au": "côte"
+      },
+      {
+       "image": "lecon-134-regle-zero",
+       "texte": "La règle",
+       "detail": "partir du zéro",
+       "au": "règle"
+      },
+      {
+       "image": "lecon-134-crayon",
+       "texte": "Le centimètre",
+       "detail": "on écrit cm",
+       "au": "centimètres"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

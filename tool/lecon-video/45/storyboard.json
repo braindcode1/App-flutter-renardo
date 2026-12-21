@@ -1,0 +1,330 @@
+{
+ "num": 45,
+ "titre": "Le passé proche et le passé lointain",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 45",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle du passé proche et du passé lointain. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-45.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le passé proche et le passé lointain"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le passé proche",
+   "texte": "[warmly] Le passé proche, c'est il n'y a pas longtemps : la semaine dernière, ou l'année dernière.",
+   "image": "lecon-45-passe-proche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "semaine",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "proche",
+     "texte": "Passé proche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "semaine",
+     "y": 0.78,
+     "liste": [
+      [
+       "la semaine dernière",
+       "semaine"
+      ],
+      [
+       "l'année dernière",
+       "l'année"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le passé lointain",
+   "texte": "[curious] Le passé lointain, lui, c'est il y a très longtemps.",
+   "image": "lecon-45-passe-lointain",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "longtemps",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lointain",
+     "texte": "Passé lointain",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "longtemps",
+     "texte": "Il y a très longtemps",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La décennie",
+   "texte": "Pour compter le temps long, on utilise des mots spéciaux. Une décennie, c'est 10 ans.",
+   "image": "lecon-45-temps-long",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "10",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "compter",
+     "texte": "Compter le temps long",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "10",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 10,
+     "legende": "ans"
+    },
+    {
+     "type": "badge",
+     "au": "décennie",
+     "texte": "Une décennie",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Siècle et millénaire",
+   "texte": "[excited] Un siècle, c'est 100 ans. Et un millénaire, c'est 1 000 ans !",
+   "image": "lecon-45-temps-long",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "millénaire",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "100",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 100,
+     "legende": "ans · un siècle",
+     "fin": "Et"
+    },
+    {
+     "type": "compteur",
+     "au": "millénaire",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1000,
+     "legende": "ans · un millénaire"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Autrefois",
+   "texte": "[softly] Autrefois, il n'y avait ni téléphone portable, ni ordinateur. On s'éclairait avec des bougies et des lampes à huile.",
+   "image": "lecon-45-autrefois",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bougies",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Autrefois",
+     "texte": "Autrefois",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "téléphone",
+     "y": 0.78,
+     "liste": [
+      [
+       "Pas de portable",
+       "téléphone"
+      ],
+      [
+       "Pas d'ordinateur",
+       "ordinateur"
+      ],
+      [
+       "Bougies et lampes à huile",
+       "bougies"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Les premiers téléphones avaient un cadran rond qu'on faisait tourner avec le doigt pour composer le numéro !",
+   "image": "lecon-45-cadran",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    },
+    {
+     "au": "tourner",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "cadran",
+     "texte": "Un cadran rond",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pour retenir",
+   "texte": "[warmly] Et un vieil album photo de famille, c'est une vraie machine à remonter le temps !",
+   "image": "lecon-45-album",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "album",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "album",
+     "texte": "Un album photo",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "machine",
+     "texte": "Machine à remonter le temps",
+     "icone": "fleche",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le passé proche, le passé lointain, et les mots du temps long : décennie, siècle, millénaire. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-45-passe-proche",
+       "texte": "Passé proche",
+       "detail": "la semaine dernière",
+       "au": "proche"
+      },
+      {
+       "image": "lecon-45-passe-lointain",
+       "texte": "Passé lointain",
+       "detail": "il y a très longtemps",
+       "au": "lointain"
+      },
+      {
+       "image": "lecon-45-temps-long",
+       "texte": "Le temps long",
+       "detail": "10, 100, 1 000 ans",
+       "au": "décennie"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

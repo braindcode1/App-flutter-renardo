@@ -1,0 +1,330 @@
+{
+ "num": 40,
+ "titre": "Les capitales",
+ "matiere": "Le monde",
+ "couleur": "#B7791F",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 40",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part à la découverte des capitales. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-40.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les capitales"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une capitale ?",
+   "texte": "[curious] Une capitale, c'est quoi ? C'est la ville où se trouvent le gouvernement et le parlement d'un pays.",
+   "image": "lecon-40-gouvernement",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "quoi",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "gouvernement",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ville",
+     "texte": "La ville",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "equation",
+     "au": "parlement",
+     "y": 0.62,
+     "gauche": "Gouvernement",
+     "droite": "Parlement",
+     "resultat": "Capitale"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Quelques capitales",
+   "texte": "La capitale de la France est Paris. Celle de l'Espagne est Madrid, et celle de l'Italie est Rome.",
+   "image": "lecon-40-paris",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Madrid",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "France"
+    },
+    {
+     "type": "puces",
+     "au": "Paris",
+     "y": 0.78,
+     "liste": [
+      [
+       "France : Paris",
+       "Paris"
+      ],
+      [
+       "Espagne : Madrid",
+       "Madrid"
+      ],
+      [
+       "Italie : Rome",
+       "Rome"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-40-rome",
+    "au": "Rome"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Encore d'autres",
+   "texte": "[cheerfully] Celle de l'Allemagne est Berlin, celle de la Belgique est Bruxelles, et celle du Royaume-Uni est Londres.",
+   "image": "assets/images/ia/cours-40.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Berlin",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Berlin",
+     "y": 0.78,
+     "liste": [
+      [
+       "Allemagne : Berlin",
+       "Berlin"
+      ],
+      [
+       "Belgique : Bruxelles",
+       "Bruxelles"
+      ],
+      [
+       "Royaume-Uni : Londres",
+       "Londres"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Attention !",
+   "texte": "[curious] Attention ! La capitale n'est pas toujours la plus grande ville du pays. Celle de la Suisse est Berne, et non Zurich.",
+   "image": "assets/images/ia/cours-40.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "toujours",
+     "texte": "Pas toujours la plus grande",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "Berne",
+     "texte": "Suisse : Berne, pas Zurich",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Pas la plus grande",
+   "texte": "Celle de l'Australie est Canberra, et non Sydney. Celle des États-Unis est Washington, et non New York.",
+   "image": "lecon-40-washington",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Washington",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Canberra",
+     "texte": "Australie : Canberra",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Washington",
+     "texte": "États-Unis : Washington",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? La capitale du Brésil, Brasilia, a été construite exprès pour devenir la capitale. Elle a été inaugurée en 1960 !",
+   "image": "lecon-40-brasilia",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "exprès",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Brasilia",
+     "texte": "Brasilia · Brésil",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "construite",
+     "texte": "Construite exprès",
+     "icone": "maison",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "compteur",
+     "au": "1960",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1960,
+     "legende": "inaugurée en"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pour retenir",
+   "texte": "[warmly] Une astuce pour retenir une capitale : associe-la à une image. Rome et son Colisée, Paris et sa tour Eiffel !",
+   "image": "lecon-40-rome",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "astuce",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Rome",
+     "texte": "Rome : le Colisée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "Paris",
+     "texte": "Paris : la tour Eiffel",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-40-paris",
+    "au": "Paris"
+   }
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la capitale, c'est la ville du gouvernement et du parlement. Ce n'est pas toujours la plus grande ville. Et une image aide à la retenir ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-40-gouvernement",
+       "texte": "La capitale",
+       "detail": "gouvernement et parlement",
+       "au": "capitale"
+      },
+      {
+       "image": "lecon-40-washington",
+       "texte": "Pas toujours",
+       "detail": "la plus grande ville",
+       "au": "toujours"
+      },
+      {
+       "image": "lecon-40-rome",
+       "texte": "Une image",
+       "detail": "pour la retenir",
+       "au": "image"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

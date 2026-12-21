@@ -1,0 +1,306 @@
+{
+ "num": 23,
+ "titre": "Mon jeu de société",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 23",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas inventer ton propre jeu de société. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-23.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mon jeu de société"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le but",
+   "texte": "[curious] Un jeu de société a d'abord un but. Par exemple, arriver le premier, ou gagner des points.",
+   "image": "lecon-23-but",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "but",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "but",
+     "texte": "Un but",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "arriver",
+     "y": 0.78,
+     "liste": [
+      [
+       "Arriver le premier",
+       "arriver"
+      ],
+      [
+       "Gagner des points",
+       "gagner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Le matériel",
+   "texte": "Il faut aussi un plateau ou des cartes. Et surtout, des règles !",
+   "image": "lecon-23-plateau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "surtout",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "plateau",
+     "y": 0.78,
+     "liste": [
+      [
+       "Un plateau",
+       "plateau"
+      ],
+      [
+       "Des cartes",
+       "cartes."
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "règles",
+     "texte": "Des règles",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · L'IA t'aide",
+   "texte": "[cheerfully] Une IA peut t'aider. Elle peut te donner des idées de cases spéciales, ou vérifier que tes règles sont claires.",
+   "image": "lecon-23-ia-idees",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "idées",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "IA",
+     "texte": "L'IA t'aide",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "cases",
+     "y": 0.78,
+     "liste": [
+      [
+       "Cases spéciales",
+       "cases"
+      ],
+      [
+       "Règles claires",
+       "claires."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Je fabrique",
+   "texte": "Ensuite, tu fabriques le jeu avec du papier, des crayons et des dés !",
+   "image": "lecon-23-fabriquer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "papier",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fabriques",
+     "texte": "Je fabrique",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "papier",
+     "y": 0.78,
+     "liste": [
+      [
+       "Papier",
+       "papier"
+      ],
+      [
+       "Crayons",
+       "crayons"
+      ],
+      [
+       "Dés",
+       "dés"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Les créateurs de jeux testent leurs règles des dizaines de fois avec des joueurs, avant de les terminer.",
+   "image": "lecon-23-tester",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dizaines",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "dizaines",
+     "texte": "Des dizaines de tests",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "[warmly] Si une règle crée des disputes, change-la ! Un bon jeu, c'est un jeu où tout le monde s'amuse.",
+   "image": "lecon-23-amuser",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "change-la",
+     "geste": "Chut"
+    },
+    {
+     "au": "s'amuse",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "disputes",
+     "texte": "Dispute ? On change !",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "s'amuse",
+     "texte": "Tout le monde s'amuse",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un but, un plateau et des règles. L'IA t'aide à trouver des idées. Et tout le monde doit s'amuser ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "but",
+     "cartes": [
+      {
+       "image": "lecon-23-plateau",
+       "texte": "Mon jeu",
+       "detail": "but, plateau, règles",
+       "au": "but"
+      },
+      {
+       "image": "lecon-23-ia-idees",
+       "texte": "L'IA",
+       "detail": "elle donne des idées",
+       "au": "L'IA"
+      },
+      {
+       "image": "lecon-23-amuser",
+       "texte": "Un bon jeu",
+       "detail": "tout le monde s'amuse",
+       "au": "s'amuser"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

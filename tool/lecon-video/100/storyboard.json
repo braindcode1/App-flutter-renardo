@@ -1,0 +1,335 @@
+{
+ "num": 100,
+ "titre": "Les sons et les lettres",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 100",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir les sons et les lettres. Tu es prêt ? C'est parti !",
+   "image": "assets/images/francais/cours-100.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les sons et les lettres"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Sons et lettres",
+   "texte": "[warmly] Quand on parle, on fait des sons. Pour les écrire, on utilise des lettres.",
+   "image": "lecon-100-parler",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lettres",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sons",
+     "texte": "On parle : des sons",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "lettres",
+     "texte": "On écrit : des lettres",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Une lettre",
+   "texte": "[curious] Parfois, une seule lettre écrit un son : a, i, l, m.",
+   "image": "assets/images/francais/cours-100.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "a",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "seule",
+     "texte": "1 lettre = 1 son",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "a",
+     "y": 0.78,
+     "liste": [
+      [
+       "a",
+       "a"
+      ],
+      [
+       "i",
+       "i"
+      ],
+      [
+       "l",
+       "l"
+      ],
+      [
+       "m",
+       "m"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Deux lettres",
+   "texte": "Parfois, il faut deux lettres pour un seul son : ou dans loup, ch dans chat, on dans bonbon.",
+   "image": "lecon-100-loup-chat-bonbon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "deux",
+     "texte": "2 lettres = 1 son",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "loup",
+     "y": 0.78,
+     "liste": [
+      [
+       "ou : loup",
+       "loup"
+      ],
+      [
+       "ch : chat",
+       "chat"
+      ],
+      [
+       "on : bonbon",
+       "bonbon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] En français, il y a 26 lettres, mais environ 36 sons ! C'est pour ça qu'on a besoin de groupes de lettres.",
+   "image": "assets/images/francais/cours-100.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "36",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "26",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 26,
+     "legende": "lettres",
+     "fin": "mais"
+    },
+    {
+     "type": "compteur",
+     "au": "36",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 36,
+     "legende": "sons environ"
+    },
+    {
+     "type": "badge",
+     "au": "groupes",
+     "texte": "Groupes de lettres",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Les syllabes",
+   "texte": "En assemblant les sons, on fabrique des syllabes : m et o font mo.",
+   "image": "lecon-100-assembler",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mo",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "syllabes",
+     "texte": "Des syllabes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "equation",
+     "au": "m",
+     "y": 0.62,
+     "gauche": "m",
+     "droite": "o",
+     "resultat": "mo"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Découper un mot",
+   "texte": "Un mot se découpe en syllabes : mo-to, la-pin, pa-pi-llon.",
+   "image": "lecon-100-moto-lapin-papillon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pa-pi-llon",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "découpe",
+     "texte": "On découpe le mot",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "mo-to",
+     "y": 0.78,
+     "liste": [
+      [
+       "mo-to",
+       "mo-to"
+      ],
+      [
+       "la-pin",
+       "la-pin"
+      ],
+      [
+       "pa-pi-llon",
+       "pa-pi-llon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Tape dans tes mains",
+   "texte": "[cheerfully] Tape dans tes mains à chaque syllabe !",
+   "image": "lecon-100-taper-mains",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Tape",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chaque",
+     "texte": "1 syllabe = 1 clap",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les lettres écrivent des sons. Parfois, il faut deux lettres pour un son. Et un mot se découpe en syllabes. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-100-parler",
+       "texte": "Les lettres",
+       "detail": "écrivent des sons",
+       "au": "lettres"
+      },
+      {
+       "image": "lecon-100-loup-chat-bonbon",
+       "texte": "Deux lettres",
+       "detail": "pour un son",
+       "au": "deux"
+      },
+      {
+       "image": "lecon-100-moto-lapin-papillon",
+       "texte": "Les syllabes",
+       "detail": "mo-to, la-pin",
+       "au": "syllabes"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

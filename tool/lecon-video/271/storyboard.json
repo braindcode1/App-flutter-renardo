@@ -1,0 +1,331 @@
+{
+ "num": 271,
+ "titre": "Mozart, un enfant musicien",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 271",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais te présenter Mozart, un enfant musicien. Tu es prêt ? C'est parti !",
+   "image": "assets/images/art/cours-271.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mozart, un enfant musicien"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un compositeur",
+   "texte": "[warmly] Wolfgang Amadeus Mozart est un compositeur : il invente de la musique et l'écrit.",
+   "image": "lecon-271-partition",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compositeur",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "compositeur",
+     "texte": "Compositeur",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "invente",
+     "texte": "Il invente la musique",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Sa naissance",
+   "texte": "Il est né en 1756 à Salzbourg, une ville qui se trouve aujourd'hui en Autriche.",
+   "image": "lecon-271-salzbourg",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "1756",
+     "texte": "Né en 1756",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "Salzbourg",
+     "texte": "Salzbourg · Autriche",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Un tout jeune musicien",
+   "texte": "[curious] Très jeune, il joue du clavecin et du violon. Vers 5 ans, il compose ses premiers petits morceaux !",
+   "image": "lecon-271-clavecin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "5",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "clavecin",
+     "y": 0.78,
+     "liste": [
+      [
+       "clavecin",
+       "clavecin"
+      ],
+      [
+       "violon",
+       "violon."
+      ]
+     ]
+    },
+    {
+     "type": "duree",
+     "au": "5",
+     "texte": "5 ans",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "premiers",
+     "texte": "Premiers morceaux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Un enfant prodige",
+   "texte": "Avec son père et sa sœur Nannerl, il voyage dans toute l'Europe et joue devant des rois et des reines. On l'appelle un enfant prodige !",
+   "image": "lecon-271-cour-royale",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rois",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'Europe",
+     "texte": "Toute l'Europe",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "prodige",
+     "texte": "Enfant prodige",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Sa vie",
+   "texte": "[softly] Mozart meurt à Vienne en 1791, à 35 ans seulement. Il a vécu au XVIIIe siècle.",
+   "image": "assets/images/art/cours-271.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Vienne",
+     "texte": "Vienne · 1791",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "duree",
+     "au": "35",
+     "texte": "35 ans",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "XVIIIe",
+     "texte": "XVIIIe siècle",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Ses œuvres",
+   "texte": "[excited] Mais il laisse plus de 600 œuvres : des symphonies, des concertos et des opéras, comme La Flûte enchantée.",
+   "image": "lecon-271-opera",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "600",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "600",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 600,
+     "legende": "œuvres",
+     "fin": "des"
+    },
+    {
+     "type": "puces",
+     "au": "symphonies,",
+     "y": 0.78,
+     "liste": [
+      [
+       "symphonies",
+       "symphonies,"
+      ],
+      [
+       "concertos",
+       "concertos"
+      ],
+      [
+       "opéras",
+       "opéras,"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "Flûte",
+     "texte": "La Flûte enchantée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Mozart a écrit 12 variations sur une chanson française, Ah ! vous dirai-je, maman. Il n'a pas inventé l'air, mais il l'a transformé de mille façons.",
+   "image": "lecon-271-variations",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "12",
+     "texte": "12 variations",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "chanson",
+     "texte": "Ah ! vous dirai-je, maman",
+     "x": 0.25,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : Mozart, un compositeur né à Salzbourg, un enfant prodige, et plus de 600 œuvres ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "compositeur",
+     "cartes": [
+      {
+       "image": "lecon-271-partition",
+       "texte": "Compositeur",
+       "detail": "il invente la musique",
+       "au": "compositeur"
+      },
+      {
+       "image": "lecon-271-salzbourg",
+       "texte": "Salzbourg",
+       "detail": "né en 1756",
+       "au": "Salzbourg"
+      },
+      {
+       "image": "lecon-271-cour-royale",
+       "texte": "Enfant prodige",
+       "detail": "toute l'Europe",
+       "au": "prodige"
+      },
+      {
+       "image": "lecon-271-opera",
+       "texte": "600 œuvres",
+       "detail": "et même plus",
+       "au": "600"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

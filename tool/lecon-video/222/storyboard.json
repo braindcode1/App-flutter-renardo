@@ -1,0 +1,327 @@
+{
+ "num": 222,
+ "titre": "Mélanger : homogène ou hétérogène ?",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 222",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va mélanger des choses et bien observer. Homogène ou hétérogène ? C'est parti !",
+   "image": "assets/images/chimie/cours-222.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mélanger : homogène ou hétérogène ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un mélange",
+   "texte": "[warmly] Un mélange, c'est plusieurs choses mises ensemble. Mais attention, il y a deux sortes de mélanges !",
+   "image": "assets/images/chimie/cours-222.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plusieurs",
+     "texte": "Plusieurs choses ensemble",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Homogène",
+   "texte": "Quand tu ne vois qu'une seule chose à l'œil nu, le mélange est homogène. L'eau avec du sirop, par exemple, a partout la même couleur.",
+   "image": "lecon-222-verre-sirop",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seule",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "seule",
+     "texte": "Une seule chose visible",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "homogène",
+     "texte": "Homogène",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "partout",
+     "texte": "Partout la même couleur",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Hétérogène",
+   "texte": "[curious] Quand tu vois au moins 2 parties différentes, le mélange est hétérogène. Par exemple : l'eau et le sable, l'eau et l'huile, ou du riz avec des lentilles.",
+   "image": "lecon-222-verres-heterogenes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "2",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "moins",
+     "texte": "Au moins 2 parties",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "hétérogène",
+     "texte": "Hétérogène",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "sable",
+     "y": 0.78,
+     "liste": [
+      [
+       "eau et sable",
+       "sable"
+      ],
+      [
+       "eau et huile",
+       "l'huile"
+      ],
+      [
+       "riz et lentilles",
+       "riz"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le hérisson",
+   "texte": "Le hérisson met des cailloux dans l'eau. Il voit les cailloux au fond : c'est hétérogène !",
+   "image": "lecon-222-herisson-cailloux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fond",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fond",
+     "texte": "Cailloux au fond",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "hétérogène",
+     "texte": "Hétérogène",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le blaireau",
+   "texte": "Le blaireau verse du sirop de menthe dans l'eau et remue. Tout devient vert : c'est homogène !",
+   "image": "lecon-222-blaireau-menthe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vert",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vert",
+     "texte": "Tout devient vert",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "homogène",
+     "texte": "Homogène",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Comment décider ?",
+   "texte": "[curious] Pour décider, observe bien. Combien de parties différentes vois-tu ?",
+   "image": "lecon-222-observer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Combien",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "observe",
+     "texte": "Observe bien !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Combien",
+     "texte": "Combien de parties ?",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? L'air que tu respires est un mélange. Il contient surtout de l'azote et de l'oxygène, 2 gaz invisibles.",
+   "image": "lecon-222-air",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "L'air",
+     "texte": "L'air est un mélange",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "l'azote",
+     "y": 0.78,
+     "liste": [
+      [
+       "azote",
+       "l'azote"
+      ],
+      [
+       "oxygène",
+       "l'oxygène"
+      ],
+      [
+       "gaz invisibles",
+       "invisibles"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une seule chose visible, c'est homogène. Au moins 2 parties, c'est hétérogène. Et pour décider, on observe bien ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-222-blaireau-menthe",
+       "texte": "Homogène",
+       "detail": "une seule chose",
+       "au": "homogène"
+      },
+      {
+       "image": "lecon-222-herisson-cailloux",
+       "texte": "Hétérogène",
+       "detail": "au moins 2 parties",
+       "au": "hétérogène"
+      },
+      {
+       "image": "lecon-222-observer",
+       "texte": "Observer",
+       "detail": "combien de parties ?",
+       "au": "observe"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "num": 8,
+ "titre": "Explique-moi comme si j'avais 8 ans",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 8",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais te montrer comment demander une explication adaptée à ton âge. C'est parti !",
+   "image": "assets/images/ia/cours-8.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Explique-moi comme si j'avais 8 ans"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des mots compliqués",
+   "texte": "[softly] Parfois, une explication est pleine de mots compliqués. Pas facile !",
+   "image": "lecon-8-mots-compliques",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Parfois",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "compliqués",
+     "texte": "Mots compliqués",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Pour ton âge",
+   "texte": "[curious] Avec une IA, tu peux demander : « Explique-moi comme si j'avais 8 ans. »",
+   "image": "lecon-8-tablette-ia",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demander",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "IA",
+     "texte": "Demande à l'IA",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Explique-moi",
+     "texte": "Comme si j'avais 8 ans",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Exemple et dessin",
+   "texte": "Tu peux aussi dire : « Donne-moi un exemple de la vie de tous les jours », ou « Fais un dessin avec des mots ».",
+   "image": "lecon-8-exemple-dessin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "exemple",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "exemple",
+     "y": 0.78,
+     "liste": [
+      [
+       "Un exemple de tous les jours",
+       "exemple"
+      ],
+      [
+       "Un dessin avec des mots",
+       "dessin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Pas tricher",
+   "texte": "[warmly] Ce n'est pas tricher : c'est apprendre à comprendre. Et tu peux redemander autant de fois que tu veux !",
+   "image": "lecon-8-redemander",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "redemander",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "apprendre",
+     "texte": "Apprendre à comprendre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "redemander",
+     "texte": "Redemande autant que tu veux",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Expliquer une idée à quelqu'un d'autre est une très bonne façon de vérifier qu'on l'a comprise.",
+   "image": "lecon-8-expliquer-ami",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vérifier",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Expliquer",
+     "texte": "Explique à quelqu'un",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "[warmly] Et si tu ne comprends toujours pas, demande à ta maîtresse ou ton maître : c'est son métier, et elle ou il te connaît !",
+   "image": "lecon-8-maitresse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "connaît",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "maîtresse",
+     "texte": "Ta maîtresse ou ton maître",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "connaît",
+     "texte": "Il te connaît !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : demande une explication pour ton âge, redemande autant que tu veux, et parle à ta maîtresse ou ton maître. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-8-tablette-ia",
+       "texte": "Pour ton âge",
+       "detail": "demande à l'IA",
+       "au": "explication"
+      },
+      {
+       "image": "lecon-8-redemander",
+       "texte": "Redemande",
+       "detail": "autant que tu veux",
+       "au": "redemande"
+      },
+      {
+       "image": "lecon-8-maitresse",
+       "texte": "Ta maîtresse",
+       "detail": "ou ton maître",
+       "au": "parle"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

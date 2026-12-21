@@ -1,0 +1,284 @@
+{
+ "num": 9,
+ "titre": "Vérifie avec 3 sources",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 9",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas apprendre à vérifier une information avec 3 sources. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-9.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Vérifie avec 3 sources"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une source",
+   "texte": "[curious] Une source, c'est l'endroit d'où vient une information. Par exemple : un livre, un dictionnaire, une encyclopédie, ta maîtresse, un musée ou un site sérieux.",
+   "image": "lecon-9-sources",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "exemple",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "source",
+     "texte": "Une source",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "livre",
+     "y": 0.78,
+     "liste": [
+      [
+       "un livre",
+       "livre"
+      ],
+      [
+       "un dictionnaire",
+       "dictionnaire"
+      ],
+      [
+       "ta maîtresse",
+       "maîtresse"
+      ],
+      [
+       "un site sérieux",
+       "site"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'IA te répond",
+   "texte": "[warmly] Quand une IA te dit quelque chose d'important, ne t'arrête pas là. Vérifie-le dans au moins 2 autres sources.",
+   "image": "lecon-9-ia-ecran",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Vérifie-le",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "IA",
+     "texte": "L'IA te dit…",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Vérifie-le",
+     "texte": "Vérifie !",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 sources",
+   "texte": "Une IA, plus 2 autres sources : cela fait 3 sources en tout !",
+   "image": "lecon-9-trois-sources",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cela",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "cela",
+     "y": 0.62,
+     "gauche": "1 IA",
+     "droite": "2 sources",
+     "resultat": "3 sources"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Confiance",
+   "texte": "[cheerfully] Si elles disent toutes la même chose, tu peux avoir confiance !",
+   "image": "lecon-9-trois-sources",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "confiance",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "même",
+     "texte": "La même chose",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "confiance",
+     "texte": "Confiance !",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Les journalistes vérifient leurs informations auprès de plusieurs sources avant de les publier.",
+   "image": "lecon-9-journaliste",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "plusieurs",
+     "texte": "Plusieurs sources",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Une enquête",
+   "texte": "[softly] Et si les sources ne disent pas la même chose ? Ce n'est pas un échec : c'est une enquête à continuer !",
+   "image": "lecon-9-enquete",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Et",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "enquête",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "échec",
+     "texte": "Pas un échec",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "enquête",
+     "texte": "Enquête à continuer",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une source, c'est d'où vient une information. On vérifie dans 3 sources. Si elles sont d'accord, on peut avoir confiance. Sinon, on continue l'enquête ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-9-sources",
+       "texte": "Une source",
+       "detail": "d'où vient l'info",
+       "au": "source"
+      },
+      {
+       "image": "lecon-9-trois-sources",
+       "texte": "3 sources",
+       "detail": "on vérifie",
+       "au": "3"
+      },
+      {
+       "image": "assets/images/ia/cours-9.webp",
+       "texte": "D'accord",
+       "detail": "confiance",
+       "au": "d'accord"
+      },
+      {
+       "image": "lecon-9-enquete",
+       "texte": "Pas d'accord",
+       "detail": "on enquête",
+       "au": "l'enquête"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "num": 7,
+ "titre": "La bonne question",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 7",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à poser une bonne question à une IA. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-7.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La bonne question"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La consigne",
+   "texte": "[warmly] Quand tu écris à une IA, tu lui donnes une consigne. Plus ta consigne est précise, meilleure est la réponse.",
+   "image": "lecon-7-consigne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "précise",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "consigne",
+     "texte": "Une consigne",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "précise",
+     "texte": "Précise = meilleure réponse",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Trop vague",
+   "texte": "[curious] Par exemple, si tu écris : « Parle-moi des animaux. » C'est trop vague !",
+   "image": "lecon-7-vague",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Par",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "vague",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vague",
+     "texte": "Trop vague !",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Beaucoup mieux",
+   "texte": "[excited] Écris plutôt : « Donne-moi 3 animaux qui vivent dans la neige et dis où ils vivent. » C'est beaucoup mieux !",
+   "image": "lecon-7-neige",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mieux",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "3",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 3,
+     "legende": "animaux",
+     "fin": "C'est"
+    },
+    {
+     "type": "badge",
+     "au": "neige",
+     "texte": "Dans la neige",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "beaucoup",
+     "texte": "Beaucoup mieux !",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La bonne question",
+   "texte": "Une bonne question dit trois choses : quoi, combien, et pour qui.",
+   "image": "assets/images/ia/cours-7.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "quoi",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bonne",
+     "texte": "Une bonne question",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "quoi",
+     "y": 0.78,
+     "liste": [
+      [
+       "Quoi ?",
+       "quoi"
+      ],
+      [
+       "Combien ?",
+       "combien"
+      ],
+      [
+       "Pour qui ?",
+       "pour"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Les grands appellent cette consigne un prompt. C'est un mot anglais qui veut dire « inciter, pousser à ».",
+   "image": "lecon-7-prompt",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "prompt",
+     "texte": "Prompt",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "anglais",
+     "texte": "Un mot anglais",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "inciter",
+     "texte": "Inciter, pousser à",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "[softly] Avant d'écrire, demande-toi : qu'est-ce que je veux vraiment savoir ?",
+   "image": "lecon-7-reflechir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demande-toi",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vraiment",
+     "texte": "Que veux-tu savoir ?",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une consigne précise donne une meilleure réponse. Une bonne question dit quoi, combien et pour qui. Et avant d'écrire, réfléchis à ce que tu veux savoir. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-7-consigne",
+       "texte": "Consigne précise",
+       "detail": "meilleure réponse",
+       "au": "précise"
+      },
+      {
+       "image": "lecon-7-neige",
+       "texte": "Quoi, combien, pour qui",
+       "detail": "une bonne question",
+       "au": "quoi"
+      },
+      {
+       "image": "lecon-7-reflechir",
+       "texte": "Réfléchis avant",
+       "detail": "que veux-tu savoir ?",
+       "au": "réfléchis"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

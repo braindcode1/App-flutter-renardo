@@ -1,0 +1,320 @@
+{
+ "num": 52,
+ "titre": "Les premiers rois de France",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 52",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais te raconter l'histoire des premiers rois de France. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-52.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les premiers rois de France"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Hugues Capet",
+   "texte": "[curious] En 987, les grands seigneurs élisent Hugues Capet roi des Francs. Son royaume est encore tout petit, autour de Paris.",
+   "image": "lecon-52-hugues-capet",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "987",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "987",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 987,
+     "legende": "l'année",
+     "fin": "Son"
+    },
+    {
+     "type": "badge",
+     "au": "Hugues",
+     "texte": "Roi des Francs",
+     "icone": "vote",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "Paris",
+     "texte": "Autour de Paris",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Les Capétiens",
+   "texte": "[warmly] Ses descendants, les Capétiens, forment une dynastie. C'est une famille où le pouvoir passe de père en fils.",
+   "image": "lecon-52-dynastie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dynastie",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Capétiens",
+     "texte": "Les Capétiens",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "dynastie",
+     "texte": "Une dynastie",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "père",
+     "texte": "De père en fils",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Le sacre",
+   "texte": "Pour montrer que son pouvoir vient de Dieu, le roi est sacré dans la cathédrale de Reims.",
+   "image": "lecon-52-reims",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cathédrale",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Dieu",
+     "texte": "Un pouvoir de Dieu",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "sacré",
+     "texte": "Le sacre",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "lieu",
+     "au": "cathédrale",
+     "texte": "Cathédrale de Reims",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les objets du sacre",
+   "texte": "[excited] Pendant le sacre, on lui donne la couronne, le sceptre et l'épée.",
+   "image": "lecon-52-sacre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "couronne",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sacre",
+     "texte": "Le sacre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "couronne",
+     "y": 0.78,
+     "liste": [
+      [
+       "la couronne",
+       "couronne"
+      ],
+      [
+       "le sceptre",
+       "sceptre"
+      ],
+      [
+       "l'épée",
+       "l'épée"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Le sacre utilisait une petite fiole d'huile sainte, la Sainte Ampoule, conservée à Reims.",
+   "image": "lecon-52-sainte-ampoule",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Ampoule",
+     "texte": "La Sainte Ampoule",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "Reims",
+     "texte": "Conservée à Reims",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Le royaume grandit",
+   "texte": "Peu à peu, les rois agrandissent le royaume. Ils lèvent des impôts et frappent leur propre monnaie.",
+   "image": "lecon-52-monnaie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "agrandissent",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Peu",
+     "texte": "Peu à peu",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "agrandissent",
+     "y": 0.78,
+     "liste": [
+      [
+       "royaume agrandi",
+       "agrandissent"
+      ],
+      [
+       "des impôts",
+       "impôts"
+      ],
+      [
+       "leur monnaie",
+       "monnaie"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : en 987, Hugues Capet devient roi. Les Capétiens forment une dynastie. Et le roi est sacré à Reims. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-52-hugues-capet",
+       "texte": "Hugues Capet",
+       "detail": "roi en 987",
+       "au": "Hugues"
+      },
+      {
+       "image": "lecon-52-dynastie",
+       "texte": "Les Capétiens",
+       "detail": "une dynastie",
+       "au": "dynastie"
+      },
+      {
+       "image": "lecon-52-reims",
+       "texte": "Le sacre",
+       "detail": "à Reims",
+       "au": "sacré"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

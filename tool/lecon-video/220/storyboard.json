@@ -1,0 +1,360 @@
+{
+ "num": 220,
+ "titre": "Les matériaux : bois, métal, verre, plastique",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 220",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre de quoi sont faits les objets : le bois, le métal, le verre et le plastique. C'est parti !",
+   "image": "assets/images/chimie/cours-220.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Bois, métal, verre, plastique"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les matériaux",
+   "texte": "[warmly] Regarde autour de toi : tous les objets sont faits de matériaux.",
+   "image": "assets/images/chimie/cours-220.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Regarde",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "matériaux",
+     "texte": "Des matériaux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le bois",
+   "texte": "Le bois vient des arbres. Il est solide, on peut le scier, et il flotte souvent.",
+   "image": "lecon-220-bois",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bois",
+     "texte": "Le bois",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "arbres",
+     "texte": "Vient des arbres",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.22,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "solide",
+     "y": 0.78,
+     "liste": [
+      [
+       "solide",
+       "solide"
+      ],
+      [
+       "se scie",
+       "scier"
+      ],
+      [
+       "flotte",
+       "flotte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le métal",
+   "texte": "[curious] Le métal est dur et souvent brillant : une casserole, une clé, une cuillère.",
+   "image": "lecon-220-metal",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "casserole",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "métal",
+     "texte": "Le métal",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "dur",
+     "texte": "Dur et brillant",
+     "x": 0.06,
+     "y": 0.22,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "casserole",
+     "y": 0.78,
+     "liste": [
+      [
+       "casserole",
+       "casserole"
+      ],
+      [
+       "clé",
+       "clé"
+      ],
+      [
+       "cuillère",
+       "cuillère"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · L'aimant",
+   "texte": "Un aimant attire le fer, mais pas tous les métaux !",
+   "image": "lecon-220-aimant",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aimant",
+     "geste": "Idee"
+    },
+    {
+     "au": "pas",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "attire",
+     "texte": "L'aimant attire le fer",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "pas",
+     "texte": "Pas tous les métaux",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Le verre",
+   "texte": "Le verre est transparent : on voit à travers une vitre. Il est fragile, il se casse facilement. On le fabrique avec du sable.",
+   "image": "lecon-220-verre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "casse",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "transparent",
+     "texte": "Transparent",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "fragile",
+     "texte": "Fragile",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "sable",
+     "texte": "Fait avec du sable",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Le plastique",
+   "texte": "[cheerfully] Le plastique est léger et peut avoir toutes les couleurs : une bouteille, un seau de plage.",
+   "image": "lecon-220-plastique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "couleurs",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plastique",
+     "texte": "Le plastique",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "léger",
+     "texte": "Léger",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "bouteille",
+     "y": 0.78,
+     "liste": [
+      [
+       "bouteille",
+       "bouteille"
+      ],
+      [
+       "seau de plage",
+       "seau"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Bien choisir",
+   "texte": "On choisit le matériau selon ce que l'objet doit faire : une fenêtre en verre pour voir dehors, une casserole en métal pour cuire.",
+   "image": "lecon-220-choix",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "choisit",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "fenêtre",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fenêtre",
+     "texte": "Fenêtre en verre",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "casserole",
+     "texte": "Casserole en métal",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le bois flotte, le métal est dur, le verre est transparent, le plastique est léger. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-220-bois",
+       "texte": "Le bois",
+       "detail": "il flotte",
+       "au": "bois"
+      },
+      {
+       "image": "lecon-220-metal",
+       "texte": "Le métal",
+       "detail": "il est dur",
+       "au": "métal"
+      },
+      {
+       "image": "lecon-220-verre",
+       "texte": "Le verre",
+       "detail": "transparent",
+       "au": "verre"
+      },
+      {
+       "image": "lecon-220-plastique",
+       "texte": "Le plastique",
+       "detail": "il est léger",
+       "au": "plastique"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

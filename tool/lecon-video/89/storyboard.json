@@ -1,0 +1,323 @@
+{
+ "num": 89,
+ "titre": "Can you spell it, please ?",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 89",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas apprendre quoi dire en anglais quand tu ne comprends pas. Tu es prêt ? C'est parti !",
+   "image": "assets/images/anglais/cours-89.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Can you spell it, please ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Je ne comprends pas",
+   "texte": "[warmly] Quand tu ne comprends pas, tu peux dire : I don't understand. Ça veut dire : je ne comprends pas. Oser le dire, c'est une vraie compétence !",
+   "image": "lecon-89-ne-comprend-pas",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "I",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "Oser",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "I",
+     "texte": "I don't understand.",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "comprends@2",
+     "texte": "Je ne comprends pas",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Faire répéter",
+   "texte": "Pour faire répéter, tu dis : Can you repeat, please? Ça veut dire : peux-tu répéter, s'il te plaît ?",
+   "image": "lecon-89-repeter",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Can",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Can",
+     "texte": "Can you repeat, please?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "peux-tu",
+     "texte": "Peux-tu répéter ?",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Demander un mot",
+   "texte": "[curious] Tu cherches un mot ? Demande : What's the English for recyclage ? Réponse : Recycling !",
+   "image": "lecon-89-recyclage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cherches",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "Réponse",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "What's",
+     "texte": "What's the English for… ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "equation",
+     "au": "Réponse",
+     "y": 0.62,
+     "gauche": "recyclage",
+     "droite": "anglais",
+     "resultat": "Recycling"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Faire épeler",
+   "texte": "Pour faire épeler un mot, demande : Can you spell it, please? Ça veut dire : peux-tu l'épeler ?",
+   "image": "lecon-89-epeler",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Can",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Can",
+     "texte": "Can you spell it, please?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "peux-tu",
+     "texte": "Peux-tu l'épeler ?",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les lettres",
+   "texte": "[excited] Attention, en anglais, les lettres ne se disent pas comme en français ! Le A se dit eï, le E se dit i, et le I se dit aï.",
+   "image": "lecon-89-epeler",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Surpris"
+    },
+    {
+     "au": "A",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lettres",
+     "texte": "Les lettres en anglais",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "A",
+     "y": 0.78,
+     "liste": [
+      [
+       "A = eï",
+       "A"
+      ],
+      [
+       "E = i",
+       "E"
+      ],
+      [
+       "I = aï",
+       "I"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? En anglais, le W se dit double you : un double U ! En français, on dit double V.",
+   "image": "assets/images/anglais/cours-89.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "double",
+     "geste": "Surpris"
+    },
+    {
+     "au": "français",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "double",
+     "texte": "W = double you",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "français",
+     "texte": "En français : double V",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Me présenter",
+   "texte": "[cheerfully] Pour te présenter, tu dis : Hello, my name's Nicolas. Et tu épelles : N-I-C-O-L-A-S.",
+   "image": "lecon-89-presentation",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Hello",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Hello",
+     "texte": "Hello, my name's Nicolas.",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "N-I",
+     "texte": "N-I-C-O-L-A-S",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : I don't understand, Can you repeat, please? et Can you spell it, please? Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "I",
+     "cartes": [
+      {
+       "image": "lecon-89-ne-comprend-pas",
+       "texte": "I don't understand",
+       "detail": "je ne comprends pas",
+       "au": "I"
+      },
+      {
+       "image": "lecon-89-repeter",
+       "texte": "Can you repeat?",
+       "detail": "peux-tu répéter ?",
+       "au": "repeat"
+      },
+      {
+       "image": "lecon-89-epeler",
+       "texte": "Can you spell it?",
+       "detail": "peux-tu l'épeler ?",
+       "au": "spell"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

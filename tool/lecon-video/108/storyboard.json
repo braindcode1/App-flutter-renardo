@@ -1,0 +1,326 @@
+{
+ "num": 108,
+ "titre": "Qui fait l'action ? Le sujet et le verbe",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 108",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va chercher qui fait l'action dans une phrase : le sujet et le verbe. C'est parti !",
+   "image": "assets/images/francais/cours-108.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Qui fait l'action ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le verbe",
+   "texte": "[curious] Dans la phrase Léo parle à Léa, le verbe est parle. Pour trouver qui fait l'action, on se demande : qui parle ?",
+   "image": "lecon-108-conversation",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demande",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "verbe",
+     "texte": "Le verbe : parle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "qui@2",
+     "texte": "Qui parle ?",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le sujet",
+   "texte": "[cheerfully] C'est Léo ! Léo fait l'action : c'est le sujet.",
+   "image": "lecon-108-conversation",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sujet",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sujet",
+     "texte": "Le sujet : Léo",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La fin change",
+   "texte": "Si le sujet change, la fin du verbe change : tu parles, nous parlons, vous parlez, ils parlent.",
+   "image": "lecon-108-blocs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tu",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fin",
+     "texte": "La fin change",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "tu",
+     "y": 0.78,
+     "liste": [
+      [
+       "tu parles",
+       "tu"
+      ],
+      [
+       "nous parlons",
+       "nous"
+      ],
+      [
+       "vous parlez",
+       "vous"
+      ],
+      [
+       "ils parlent",
+       "ils"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Radical et terminaison",
+   "texte": "Le début, parl, ne bouge pas : c'est le radical. La fin qui change, c'est la terminaison.",
+   "image": "lecon-108-blocs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "terminaison",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "radical",
+     "texte": "Radical : parl",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "terminaison",
+     "texte": "Terminaison",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "equation",
+     "au": "terminaison",
+     "y": 0.62,
+     "gauche": "parl",
+     "droite": "ons",
+     "resultat": "parlons"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Avec ils et elles, on écrit e, n, t à la fin du verbe, mais on ne l'entend pas : les chats miaulent.",
+   "image": "lecon-108-chats",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ils",
+     "texte": "ils, elles : -ent",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "L'infinitif",
+   "texte": "Pour nommer un verbe, on utilise son infinitif. Ils plieront, tu as plié, vous pliez : c'est toujours le verbe plier.",
+   "image": "lecon-108-plier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "toujours",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "infinitif",
+     "texte": "L'infinitif",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "plier",
+     "texte": "Le verbe plier",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "Ils",
+     "y": 0.78,
+     "liste": [
+      [
+       "ils plieront",
+       "Ils"
+      ],
+      [
+       "tu as plié",
+       "tu"
+      ],
+      [
+       "vous pliez",
+       "vous"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "L'astuce",
+   "texte": "[cheerfully] Une astuce : transforme une phrase en chantant ! Je chante, tu chantes... Ça aide beaucoup à retenir les terminaisons.",
+   "image": "lecon-108-chorale",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chantant",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chantant",
+     "texte": "En chantant !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "Je",
+     "y": 0.78,
+     "liste": [
+      [
+       "je chante",
+       "Je"
+      ],
+      [
+       "tu chantes",
+       "tu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le sujet fait l'action du verbe. La terminaison change avec le sujet. Et on nomme un verbe par son infinitif. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "sujet",
+     "cartes": [
+      {
+       "image": "lecon-108-conversation",
+       "texte": "Le sujet",
+       "detail": "fait l'action",
+       "au": "sujet"
+      },
+      {
+       "image": "lecon-108-blocs",
+       "texte": "La terminaison",
+       "detail": "change avec le sujet",
+       "au": "terminaison"
+      },
+      {
+       "image": "lecon-108-plier",
+       "texte": "L'infinitif",
+       "detail": "le nom du verbe",
+       "au": "infinitif"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

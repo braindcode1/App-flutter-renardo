@@ -1,0 +1,348 @@
+{
+ "num": 72,
+ "titre": "La Mésopotamie, pays des premières cités",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 72",
+   "texte": "[excited] Bonjour ! Aujourd'hui, partons en Mésopotamie, le pays des premières cités. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-72.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La Mésopotamie, pays des premières cités"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Entre deux fleuves",
+   "texte": "[curious] La Mésopotamie est une région du Proche-Orient. Elle est située entre deux fleuves, le Tigre et l'Euphrate, dans le Croissant fertile.",
+   "image": "lecon-72-fleuves",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Proche-Orient",
+     "texte": "Proche-Orient",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "puces",
+     "au": "Tigre",
+     "y": 0.78,
+     "liste": [
+      [
+       "le Tigre",
+       "Tigre"
+      ],
+      [
+       "l'Euphrate",
+       "l'Euphrate"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "Croissant",
+     "texte": "Croissant fertile",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les premières cités",
+   "texte": "[warmly] Vers 3000 avant Jésus-Christ, les premières cités-États y apparaissent, comme Ur ou Uruk.",
+   "image": "lecon-72-cite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3000",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "3000",
+     "texte": "Vers 3000 av. J.-C.",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "Ur",
+     "y": 0.78,
+     "liste": [
+      [
+       "Ur",
+       "Ur"
+      ],
+      [
+       "Uruk",
+       "Uruk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · La cité-État",
+   "texte": "Une cité-État, c'est une ville et les terres qui l'entourent. Elle est gouvernée par un roi.",
+   "image": "lecon-72-cite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "roi",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "terres",
+     "y": 0.62,
+     "gauche": "Une ville",
+     "droite": "ses terres",
+     "resultat": "Cité-État"
+    },
+    {
+     "type": "badge",
+     "au": "roi",
+     "texte": "Gouvernée par un roi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Le temple",
+   "texte": "Au centre de la cité se dresse le temple. C'est la maison du dieu protecteur.",
+   "image": "lecon-72-temple",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "maison",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "temple",
+     "texte": "Le temple",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "dieu",
+     "texte": "Maison du dieu protecteur",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · L'écriture",
+   "texte": "[excited] À la même époque naît l'écriture cunéiforme : des signes en forme de clous, tracés dans l'argile fraîche.",
+   "image": "lecon-72-tablette",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "naît",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cunéiforme",
+     "texte": "Écriture cunéiforme",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "clous",
+     "y": 0.78,
+     "liste": [
+      [
+       "signes en clous",
+       "clous"
+      ],
+      [
+       "argile fraîche",
+       "l'argile"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Le scribe",
+   "texte": "Le scribe sait écrire. Il compte les récoltes, note les lois et les impôts.",
+   "image": "lecon-72-scribe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compte",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "scribe",
+     "texte": "Le scribe",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "récoltes",
+     "y": 0.78,
+     "liste": [
+      [
+       "récoltes",
+       "récoltes"
+      ],
+      [
+       "lois",
+       "lois"
+      ],
+      [
+       "impôts",
+       "impôts."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? L'épopée de Gilgamesh, un roi d'Uruk, est l'un des plus anciens récits écrits de l'humanité.",
+   "image": "lecon-72-gilgamesh",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "anciens",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Gilgamesh",
+     "texte": "Épopée de Gilgamesh",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "roi",
+     "texte": "Un roi d'Uruk",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "anciens",
+     "texte": "Un très ancien récit",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la Mésopotamie, entre le Tigre et l'Euphrate. Les cités-États, avec leur roi et leur temple. Et l'écriture cunéiforme, sur l'argile. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-72-fleuves",
+       "texte": "La Mésopotamie",
+       "detail": "Tigre et Euphrate",
+       "au": "Mésopotamie"
+      },
+      {
+       "image": "lecon-72-temple",
+       "texte": "Les cités-États",
+       "detail": "un roi, un temple",
+       "au": "cités-États"
+      },
+      {
+       "image": "lecon-72-tablette",
+       "texte": "Le cunéiforme",
+       "detail": "sur l'argile",
+       "au": "cunéiforme"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

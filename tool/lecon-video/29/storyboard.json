@@ -1,0 +1,282 @@
+{
+ "num": 29,
+ "titre": "Qui me parle derrière l'écran ?",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 29",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir qui te parle derrière l'écran. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-29.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Qui me parle derrière l'écran ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un message arrive",
+   "texte": "[curious] Dans un jeu ou une application, tu reçois parfois des messages. Mais qui les écrit ?",
+   "image": "lecon-29-messages",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "qui",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "messages",
+     "texte": "Des messages",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "écrit",
+     "texte": "Qui les écrit ?",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "IA ou inconnu ?",
+   "texte": "Parfois, c'est une IA, un robot qui discute. Parfois, c'est une vraie personne que tu ne connais pas.",
+   "image": "lecon-29-robot",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vraie",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "IA",
+     "texte": "Une IA",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "personne",
+     "texte": "Une personne inconnue",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-29-inconnu",
+    "au": "vraie"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Un programme qui discute par écrit s'appelle un chatbot. En anglais, chat veut dire bavarder, et bot vient de robot.",
+   "image": "lecon-29-robot",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "equation",
+     "au": "anglais",
+     "y": 0.62,
+     "gauche": "chat",
+     "droite": "bot",
+     "resultat": "chatbot"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les mêmes règles",
+   "texte": "[warmly] Dans les deux cas, les règles sont les mêmes. On ne donne pas ses informations secrètes, on n'accepte pas de rendez-vous, on n'envoie pas de photo.",
+   "image": "lecon-29-secret",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "informations",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "règles",
+     "texte": "Mêmes règles",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "informations",
+     "y": 0.78,
+     "liste": [
+      [
+       "Pas de secrets",
+       "informations"
+      ],
+      [
+       "Pas de rendez-vous",
+       "rendez-vous"
+      ],
+      [
+       "Pas de photo",
+       "photo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Mal à l'aise ?",
+   "texte": "[softly] Et si un message te met mal à l'aise, tu arrêtes. Puis tu le montres à un adulte.",
+   "image": "lecon-29-montrer-adulte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "arrêtes",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "montres",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "arrêtes",
+     "texte": "Tu arrêtes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "montres",
+     "texte": "Montre à un adulte",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le bon réflexe",
+   "texte": "[warmly] Tu n'auras jamais d'ennuis pour avoir montré un message à un adulte. C'est le bon réflexe !",
+   "image": "lecon-29-montrer-adulte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "Coeur"
+    },
+    {
+     "au": "réflexe",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "réflexe",
+     "texte": "Le bon réflexe !",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une IA ou un inconnu, ce sont les mêmes règles. Pas de secrets, pas de rendez-vous, pas de photo. Et si tu es mal à l'aise, tu montres le message à un adulte. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-29-robot",
+       "texte": "IA ou inconnu",
+       "detail": "mêmes règles",
+       "au": "IA"
+      },
+      {
+       "image": "lecon-29-secret",
+       "texte": "Pas de secrets",
+       "detail": "ni rendez-vous, ni photo",
+       "au": "secrets"
+      },
+      {
+       "image": "lecon-29-montrer-adulte",
+       "texte": "Un adulte",
+       "detail": "le bon réflexe",
+       "au": "adulte"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

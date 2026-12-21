@@ -1,0 +1,311 @@
+{
+ "num": 206,
+ "titre": "Chaque animal dans son milieu",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 206",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir où vivent les animaux, et pourquoi leur corps est fait comme ça. Tu es prêt ? C'est parti !",
+   "image": "assets/images/biologie/cours-206.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Chaque animal dans son milieu"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le milieu de vie",
+   "texte": "[warmly] Le milieu de vie d'un animal, c'est l'endroit où il vit : la forêt, la mare, la prairie, la montagne, l'océan, le désert ou la banquise.",
+   "image": "lecon-206-milieux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "forêt",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "milieu",
+     "texte": "Le milieu de vie",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "forêt",
+     "y": 0.78,
+     "liste": [
+      [
+       "forêt",
+       "forêt"
+      ],
+      [
+       "montagne",
+       "montagne"
+      ],
+      [
+       "désert",
+       "désert"
+      ],
+      [
+       "banquise",
+       "banquise"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ce que le milieu apporte",
+   "texte": "Chaque milieu lui apporte de la nourriture, de l'eau et un abri pour se cacher et élever ses petits.",
+   "image": "assets/images/biologie/cours-206.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nourriture",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "apporte",
+     "texte": "Le milieu apporte",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "nourriture",
+     "y": 0.78,
+     "liste": [
+      [
+       "de la nourriture",
+       "nourriture"
+      ],
+      [
+       "de l'eau",
+       "l'eau"
+      ],
+      [
+       "un abri",
+       "abri"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'ours polaire",
+   "texte": "[curious] Le corps des animaux est adapté à leur milieu. L'ours polaire a une épaisse couche de graisse et un pelage dense pour supporter le froid. Le savais-tu ? Sous son pelage blanc, il a la peau noire !",
+   "image": "lecon-206-ours-polaire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "adapté",
+     "geste": "Idee"
+    },
+    {
+     "au": "noire",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "adapté",
+     "texte": "Un corps adapté",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "graisse",
+     "y": 0.78,
+     "liste": [
+      [
+       "graisse épaisse",
+       "graisse"
+      ],
+      [
+       "pelage dense",
+       "pelage"
+      ],
+      [
+       "peau noire",
+       "noire"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le canard et la taupe",
+   "texte": "Le canard a des pattes palmées pour nager. La taupe a de larges pattes avant en forme de pelle pour creuser la terre.",
+   "image": "lecon-206-canard",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "creuser",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "palmées",
+     "texte": "Pattes palmées",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "pelle",
+     "texte": "Pattes en pelle",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-206-taupe",
+    "au": "taupe"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le dromadaire",
+   "texte": "[excited] Et le dromadaire peut rester plusieurs jours sans boire dans le désert !",
+   "image": "lecon-206-dromadaire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plusieurs",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "désert",
+     "texte": "Le désert",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "jours",
+     "texte": "Des jours sans boire",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Un milieu abîmé",
+   "texte": "[softly] Attention : si un milieu est abîmé, les animaux qui y vivent sont en danger.",
+   "image": "lecon-206-milieu-abime",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "abîmé",
+     "texte": "Milieu abîmé",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "danger",
+     "texte": "Animaux en danger",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : chaque animal vit dans un milieu qui lui convient. Son corps y est adapté. Et un milieu abîmé met les animaux en danger. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-206-milieux",
+       "texte": "Son milieu",
+       "detail": "pour chaque animal",
+       "au": "milieu"
+      },
+      {
+       "image": "lecon-206-ours-polaire",
+       "texte": "Un corps adapté",
+       "detail": "à son milieu",
+       "au": "adapté"
+      },
+      {
+       "image": "lecon-206-milieu-abime",
+       "texte": "Milieu abîmé",
+       "detail": "animaux en danger",
+       "au": "abîmé"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

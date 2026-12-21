@@ -1,0 +1,334 @@
+{
+ "num": 65,
+ "titre": "La Première Guerre mondiale",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 65",
+   "texte": "[warmly] Bonjour ! Aujourd'hui, je vais te parler de la Première Guerre mondiale. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-65.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La Première Guerre mondiale"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "De 1914 à 1918",
+   "texte": "La Première Guerre mondiale dure de 1914 à 1918. En France, les combats ont lieu surtout dans le nord et l'est du pays.",
+   "image": "lecon-65-carte-front",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1914",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "1914",
+     "texte": "De 1914 à 1918",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "nord",
+     "texte": "Nord et est de la France",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les poilus",
+   "texte": "[softly] Les soldats français, appelés les poilus, vivent pendant des mois dans des tranchées. Il y a la boue, le froid et le danger.",
+   "image": "lecon-65-tranchee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tranchées",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "poilus",
+     "texte": "Les poilus",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "tranchées",
+     "texte": "Dans les tranchées",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "boue",
+     "y": 0.78,
+     "liste": [
+      [
+       "la boue",
+       "boue"
+      ],
+      [
+       "le froid",
+       "froid"
+      ],
+      [
+       "le danger",
+       "danger."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Verdun",
+   "texte": "[curious] Une grande bataille a lieu à Verdun, en 1916.",
+   "image": "lecon-65-verdun",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Verdun",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Verdun",
+     "texte": "Verdun",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "duree",
+     "au": "1916",
+     "texte": "1916",
+     "x": 0.8,
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Tout le monde participe",
+   "texte": "[warmly] Toute la population participe. Les femmes remplacent les hommes dans les champs et les usines, et des soldats viennent des colonies.",
+   "image": "lecon-65-usine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Toute",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "population",
+     "texte": "Toute la population",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "champs",
+     "y": 0.78,
+     "liste": [
+      [
+       "les champs",
+       "champs"
+      ],
+      [
+       "les usines",
+       "usines,"
+      ],
+      [
+       "soldats des colonies",
+       "colonies."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "L'armistice",
+   "texte": "L'armistice, qui arrête les combats, est signé le 11 novembre 1918.",
+   "image": "assets/images/histoire/cours-65.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "11",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "L'armistice",
+     "texte": "L'armistice",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "duree",
+     "au": "11",
+     "texte": "11 novembre 1918",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le bilan",
+   "texte": "[softly] La guerre a fait environ 10 millions de morts au combat, dont 1,4 million de Français.",
+   "image": "lecon-65-monument",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "10",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "10",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 10,
+     "legende": "millions de morts",
+     "fin": "dont"
+    },
+    {
+     "type": "badge",
+     "au": "1,4",
+     "texte": "1,4 million de Français",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le souvenir",
+   "texte": "[warmly] Le bleuet est la fleur du souvenir. Il rappelle la couleur de l'uniforme des jeunes soldats de 1915. Et chaque village a son monument aux morts.",
+   "image": "lecon-65-bleuet",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bleuet",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bleuet",
+     "texte": "Le bleuet",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "1915",
+     "texte": "1915",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "lieu",
+     "au": "monument",
+     "texte": "Monument aux morts",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ],
+   "image2": {
+    "nom": "lecon-65-monument",
+    "au": "monument"
+   }
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[warmly] On récapitule : la guerre dure de 1914 à 1918, les poilus vivent dans les tranchées, et l'armistice est signé le 11 novembre 1918. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-65-carte-front",
+       "texte": "1914 - 1918",
+       "detail": "nord et est",
+       "au": "1914"
+      },
+      {
+       "image": "lecon-65-tranchee",
+       "texte": "Les poilus",
+       "detail": "dans les tranchées",
+       "au": "poilus"
+      },
+      {
+       "image": "assets/images/histoire/cours-65.webp",
+       "texte": "L'armistice",
+       "detail": "11 novembre 1918",
+       "au": "l'armistice"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

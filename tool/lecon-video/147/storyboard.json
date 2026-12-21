@@ -1,0 +1,313 @@
+{
+ "num": 147,
+ "titre": "Les milliers",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 147",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les milliers et les nombres jusqu'à 10 000. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-147.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les milliers"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le millier",
+   "texte": "[warmly] Dix centaines font un millier. Un millier, c'est 1 000 !",
+   "image": "lecon-147-centaines-millier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Dix",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "centaines",
+     "texte": "10 centaines",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "millier.",
+     "texte": "= 1 millier",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "compteur",
+     "au": "1",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1000,
+     "legende": "un millier"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les rangs",
+   "texte": "[curious] Regarde le nombre 4 250. Il a 4 milliers, 2 centaines, 5 dizaines et 0 unité.",
+   "image": "assets/images/maths/cours-147.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "milliers",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Regarde",
+     "texte": "4 250",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "milliers",
+     "y": 0.78,
+     "liste": [
+      [
+       "4 milliers",
+       "milliers"
+      ],
+      [
+       "2 centaines",
+       "centaines"
+      ],
+      [
+       "5 dizaines",
+       "dizaines"
+      ],
+      [
+       "0 unité",
+       "unité"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Décomposer",
+   "texte": "On peut le décomposer : 4 250 = 4 000 + 200 + 50.",
+   "image": "lecon-147-decomposer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "décomposer",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "décomposer",
+     "y": 0.62,
+     "gauche": "4 000 + 200",
+     "droite": "50",
+     "resultat": "4 250"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Bien lire",
+   "texte": "Pour bien lire, on laisse un petit espace entre les milliers et les centaines.",
+   "image": "assets/images/maths/cours-147.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lire",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "espace",
+     "texte": "Un petit espace",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "milliers",
+     "texte": "4 250",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Comparer",
+   "texte": "[curious] Pour comparer, on commence par le chiffre le plus à gauche. 5 012 est plus grand que 4 998 !",
+   "image": "lecon-147-comparer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "comparer",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gauche",
+     "texte": "On commence à gauche",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "grand",
+     "texte": "5 012 > 4 998",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Dix mille",
+   "texte": "[excited] Et dix milliers font dix mille : 10 000 !",
+   "image": "lecon-147-dix-mille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "10",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "milliers",
+     "texte": "10 milliers",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "10",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 10000,
+     "legende": "dix mille"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le zéro",
+   "texte": "[softly] Le zéro est très important : il garde la place d'un rang vide. 3 205 n'est pas 325 !",
+   "image": "lecon-147-zero-place",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "zéro",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "garde",
+     "texte": "Le zéro garde la place",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "3",
+     "texte": "3 205 n'est pas 325",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : dix centaines font un millier. On compare en commençant par la gauche. Et le zéro garde la place ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-147-centaines-millier",
+       "texte": "Un millier",
+       "detail": "10 centaines",
+       "au": "millier"
+      },
+      {
+       "image": "lecon-147-comparer",
+       "texte": "Comparer",
+       "detail": "par la gauche",
+       "au": "compare"
+      },
+      {
+       "image": "lecon-147-zero-place",
+       "texte": "Le zéro",
+       "detail": "garde la place",
+       "au": "zéro"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

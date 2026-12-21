@@ -1,0 +1,298 @@
+{
+ "num": 330,
+ "titre": "Les astronautes et les fusées",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 330",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part dans l'espace avec les astronautes et les fusées. C'est parti !",
+   "image": "assets/images/terre/cours-330.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les astronautes et les fusées"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La fusée",
+   "texte": "[curious] Pour quitter la Terre, il faut une fusée. Ses moteurs brûlent du carburant et rejettent des gaz très chauds vers le bas.",
+   "image": "lecon-330-fusee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bas",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "carburant",
+     "texte": "Le carburant brûle",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "gaz",
+     "texte": "Gaz vers le bas",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Vers le haut",
+   "texte": "Cela pousse la fusée vers le haut, comme un ballon de baudruche qu'on lâche ! Pour tourner autour de la Terre, elle doit atteindre environ 28 000 km/h !",
+   "image": "lecon-330-ballon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "haut",
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": "28",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pousse",
+     "texte": "Poussée vers le haut",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "28",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 28000,
+     "legende": "km/h environ"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-330-fusee",
+    "au": "Pour"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · La Station spatiale",
+   "texte": "[warmly] Les astronautes, ou spationautes, vivent dans la Station spatiale internationale, à environ 400 km au-dessus de nous. Elle fait le tour de la Terre en une heure et demie environ.",
+   "image": "lecon-330-station",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tour",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Station",
+     "texte": "Station spatiale internationale",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "400",
+     "texte": "400 km de haut",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "heure",
+     "texte": "1 h 30",
+     "x": 0.4,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · La vie à bord",
+   "texte": "À bord, tout flotte ! Les astronautes boivent avec une paille dans des poches fermées. Ils dorment dans des sacs de couchage attachés au mur.",
+   "image": "lecon-330-a-bord",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "flotte",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "flotte",
+     "texte": "Tout flotte !",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "paille",
+     "y": 0.78,
+     "liste": [
+      [
+       "boire à la paille",
+       "paille"
+      ],
+      [
+       "dormir au mur",
+       "dorment"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Les astronautes grandissent de quelques centimètres dans l'espace ! Leur dos n'est plus tassé par leur poids.",
+   "image": "lecon-330-a-bord",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grandissent",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "grandissent",
+     "texte": "Quelques centimètres en plus",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "dos",
+     "texte": "Le dos n'est plus tassé",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Les grandes dates",
+   "texte": "[excited] En 1961, Youri Gagarine est le premier humain à voyager dans l'espace. En 1969, Neil Armstrong est le premier à marcher sur la Lune.",
+   "image": "lecon-330-fusee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "premier",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "marcher",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "1961",
+     "texte": "1961 · Youri Gagarine",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "1969",
+     "texte": "1969 · Neil Armstrong",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-330-lune",
+    "au": "1969"
+   }
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les gaz poussent la fusée, tout flotte dans la Station, et Armstrong a marché sur la Lune en 1969. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-330-fusee",
+       "texte": "La fusée",
+       "detail": "poussée par les gaz",
+       "au": "fusée"
+      },
+      {
+       "image": "lecon-330-a-bord",
+       "texte": "La Station",
+       "detail": "tout flotte",
+       "au": "Station"
+      },
+      {
+       "image": "lecon-330-lune",
+       "texte": "La Lune",
+       "detail": "1969",
+       "au": "Lune"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "num": 112,
+ "titre": "Comprendre un texte documentaire",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 112",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à comprendre un texte documentaire. Tu es prêt ? C'est parti !",
+   "image": "assets/images/francais/cours-112.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Comprendre un texte documentaire"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le texte documentaire",
+   "texte": "[warmly] Un texte documentaire donne des informations sur le monde. Les titres, les sous-titres et les paragraphes t'aident à trouver ce que tu cherches.",
+   "image": "lecon-112-documentaire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trouver",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "documentaire",
+     "texte": "Texte documentaire",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "titres,",
+     "y": 0.78,
+     "liste": [
+      [
+       "titres",
+       "titres,"
+      ],
+      [
+       "sous-titres",
+       "sous-titres"
+      ],
+      [
+       "paragraphes",
+       "paragraphes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un mot inconnu",
+   "texte": "[curious] Et quand tu rencontres un mot inconnu ? Pas de panique : tu cherches des indices.",
+   "image": "lecon-112-indices",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "inconnu",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "inconnu",
+     "texte": "Un mot inconnu",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "indices",
+     "texte": "Cherche des indices",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Lisons ensemble",
+   "texte": "Lis : « La chauve-souris géante d'Inde est frugivore. Elle se nourrit surtout de mangues, figues, goyaves et bananes. »",
+   "image": "lecon-112-chauve-souris",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Lis",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "frugivore.",
+     "texte": "Frugivore ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "mangues",
+     "y": 0.78,
+     "liste": [
+      [
+       "mangues",
+       "mangues"
+      ],
+      [
+       "figues",
+       "figues"
+      ],
+      [
+       "goyaves",
+       "goyaves"
+      ],
+      [
+       "bananes",
+       "bananes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les indices",
+   "texte": "[curious] La deuxième phrase donne un indice : elle mange des fruits. Et frugivore ressemble à fruit !",
+   "image": "lecon-112-chauve-souris",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ressemble",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fruits.",
+     "texte": "Indice : des fruits",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "ressemble",
+     "texte": "frugivore ressemble à fruit",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le sens du mot",
+   "texte": "[excited] Frugivore veut donc dire « qui mange des fruits ». Tu peux vérifier dans le dictionnaire.",
+   "image": "lecon-112-dictionnaire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vérifier",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mange",
+     "texte": "Qui mange des fruits",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "dictionnaire.",
+     "texte": "Vérifie au dictionnaire",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? La fin « vore » veut dire « qui mange ». Un carnivore mange de la viande, un herbivore mange des plantes.",
+   "image": "lecon-112-herbivore",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vore",
+     "texte": "vore = qui mange",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "carnivore",
+     "y": 0.78,
+     "liste": [
+      [
+       "carnivore : viande",
+       "carnivore"
+      ],
+      [
+       "herbivore : plantes",
+       "herbivore"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les titres t'aident à trouver une information. Pour un mot inconnu, cherche des indices, puis vérifie dans le dictionnaire. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-112-documentaire",
+       "texte": "Les titres",
+       "detail": "trouver une info",
+       "au": "titres"
+      },
+      {
+       "image": "lecon-112-indices",
+       "texte": "Les indices",
+       "detail": "deviner un mot",
+       "au": "indices"
+      },
+      {
+       "image": "lecon-112-dictionnaire",
+       "texte": "Le dictionnaire",
+       "detail": "vérifier",
+       "au": "dictionnaire"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

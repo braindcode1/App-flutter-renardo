@@ -1,0 +1,342 @@
+{
+ "num": 145,
+ "titre": "Grammes et kilogrammes",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 145",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle des grammes et des kilogrammes. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-145.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Grammes et kilogrammes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La masse",
+   "texte": "[warmly] La masse dit si un objet est lourd ou léger. On la mesure avec une balance.",
+   "image": "lecon-145-balance",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "balance",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lourd",
+     "texte": "Lourd ou léger ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "balance",
+     "texte": "Une balance",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le gramme",
+   "texte": "Les petites masses s'écrivent en grammes. Une pomme pèse environ 150 grammes.",
+   "image": "lecon-145-pomme",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "150",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "petites",
+     "texte": "Petites masses : g",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "150",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 150,
+     "legende": "grammes"
+    },
+    {
+     "type": "badge",
+     "au": "pomme",
+     "texte": "Une pomme",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le kilogramme",
+   "texte": "[cheerfully] Les plus grandes masses s'écrivent en kilogrammes. Un paquet de farine pèse 1 kilogramme.",
+   "image": "lecon-145-farine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "farine",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "grandes",
+     "texte": "Grandes masses : kg",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "1",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1,
+     "legende": "kilogramme"
+    },
+    {
+     "type": "badge",
+     "au": "paquet",
+     "texte": "Un paquet de farine",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · 1 kg = 1 000 g",
+   "texte": "[curious] Et 1 kilogramme, c'est combien de grammes ? 1 kilogramme, c'est 1 000 grammes !",
+   "image": "assets/images/maths/cours-145.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "combien",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "000",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "combien",
+     "texte": "1 kg = ? g",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "000",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1000,
+     "legende": "grammes"
+    },
+    {
+     "type": "badge",
+     "au": "grammes@2",
+     "texte": "1 kg = 1 000 g",
+     "x": 0.38,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Attention !",
+   "texte": "[curious] Attention : un gros objet n'est pas toujours lourd ! Un ballon gonflé est gros, mais léger.",
+   "image": "lecon-145-ballon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "léger.",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Attention",
+     "texte": "Attention !",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "gros@2",
+     "y": 0.78,
+     "liste": [
+      [
+       "Gros",
+       "gros@2"
+      ],
+      [
+       "mais léger",
+       "léger."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Un litre d'eau pèse presque exactement un kilogramme.",
+   "image": "lecon-145-eau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "litre",
+     "texte": "1 litre d'eau",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "kilogramme",
+     "texte": "Presque 1 kg",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "En cuisine",
+   "texte": "[warmly] Pour t'entraîner, cuisine une recette en pesant les ingrédients. C'est une leçon de mesures parfaite !",
+   "image": "lecon-145-cuisine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parfaite",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "recette",
+     "y": 0.78,
+     "liste": [
+      [
+       "Une recette",
+       "recette"
+      ],
+      [
+       "Peser les ingrédients",
+       "pesant"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "mesures",
+     "texte": "Leçon de mesures",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les petites masses en grammes, les grandes en kilogrammes, et 1 kilogramme, c'est 1 000 grammes. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-145-pomme",
+       "texte": "Les grammes",
+       "detail": "petites masses",
+       "au": "grammes"
+      },
+      {
+       "image": "lecon-145-farine",
+       "texte": "Les kilogrammes",
+       "detail": "grandes masses",
+       "au": "kilogrammes"
+      },
+      {
+       "image": "assets/images/maths/cours-145.webp",
+       "texte": "1 kg = 1 000 g",
+       "detail": "à retenir",
+       "au": "000"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

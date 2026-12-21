@@ -1,0 +1,323 @@
+{
+ "num": 159,
+ "titre": "Les nombres à virgule",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 159",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les nombres à virgule. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-159.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les nombres à virgule"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La virgule",
+   "texte": "[warmly] Un nombre décimal s'écrit avec une virgule. Elle se place juste après le chiffre des unités.",
+   "image": "assets/images/maths/cours-159.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "virgule",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "décimal",
+     "texte": "Nombre décimal",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "unités",
+     "texte": "Après les unités",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Dixièmes et centièmes",
+   "texte": "[curious] Regarde 3,25. À droite de la virgule, il y a d'abord les dixièmes, puis les centièmes.",
+   "image": "lecon-159-partage-gateau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Regarde",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "3,25",
+     "texte": "3,25",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "dixièmes",
+     "y": 0.78,
+     "liste": [
+      [
+       "Les dixièmes",
+       "dixièmes"
+      ],
+      [
+       "Les centièmes",
+       "centièmes"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-159-centiemes",
+    "au": "centièmes"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Décomposer",
+   "texte": "Donc 3,25, c'est 3 unités, plus 2 dixièmes, plus 5 centièmes. On peut aussi dire 3 plus 25 centièmes.",
+   "image": "lecon-159-centiemes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "unités",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "unités",
+     "texte": "3 + 2/10 + 5/100",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "equation",
+     "au": "aussi",
+     "y": 0.62,
+     "gauche": "3",
+     "droite": "25/100",
+     "resultat": "3,25"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Comparer",
+   "texte": "Pour comparer, on regarde d'abord la partie entière, puis les dixièmes, puis les centièmes.",
+   "image": "lecon-159-loupe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "comparer",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "comparer",
+     "texte": "Comparer",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "entière",
+     "y": 0.78,
+     "liste": [
+      [
+       "1. Partie entière",
+       "entière"
+      ],
+      [
+       "2. Dixièmes",
+       "dixièmes"
+      ],
+      [
+       "3. Centièmes",
+       "centièmes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Un exemple",
+   "texte": "[excited] 3,4 est plus grand que 3,25. Pourquoi ? Car 4 dixièmes, c'est plus que 2 dixièmes !",
+   "image": "lecon-159-balance",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Pourquoi",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "3,4",
+     "texte": "3,4 > 3,25",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "Car",
+     "texte": "4 dixièmes > 2 dixièmes",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le piège",
+   "texte": "[softly] Attention au piège ! 25 est plus grand que 4, mais ce n'est pas la bonne façon. Ajoute un zéro à la fin, ça ne change rien : 3,4, c'est 3,40.",
+   "image": "assets/images/maths/cours-159.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Chut"
+    },
+    {
+     "au": "Ajoute",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "piège",
+     "texte": "Piège !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "3,40",
+     "texte": "3,4 = 3,40",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Au supermarché, 2,75 euros, c'est 2 euros et 75 centimes. C'est déjà un nombre décimal !",
+   "image": "lecon-159-supermarche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "décimal",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "2,75",
+     "texte": "2,75 €",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "centimes",
+     "texte": "2 euros et 75 centimes",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la virgule, après les unités. Puis les dixièmes et les centièmes. Pour comparer, on commence par la partie entière. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/maths/cours-159.webp",
+       "texte": "La virgule",
+       "detail": "après les unités",
+       "au": "virgule"
+      },
+      {
+       "image": "lecon-159-partage-gateau",
+       "texte": "Dixièmes, centièmes",
+       "detail": "à droite de la virgule",
+       "au": "dixièmes"
+      },
+      {
+       "image": "lecon-159-balance",
+       "texte": "Comparer",
+       "detail": "partie entière d'abord",
+       "au": "comparer"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

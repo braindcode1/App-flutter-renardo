@@ -1,0 +1,321 @@
+{
+ "num": 210,
+ "titre": "Manger équilibré",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 210",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va apprendre à manger équilibré. Pour bien grandir, ton corps a besoin de plusieurs familles d'aliments. C'est parti !",
+   "image": "assets/images/biologie/cours-210.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Manger équilibré"
+    },
+    {
+     "type": "badge",
+     "au": "familles",
+     "texte": "Familles d'aliments",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Fruits et légumes",
+   "texte": "[cheerfully] Les fruits et légumes apportent des vitamines. On en mange au moins 5 par jour !",
+   "image": "lecon-210-fruits-legumes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "5",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vitamines",
+     "texte": "Des vitamines",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "5",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 5,
+     "legende": "par jour, au moins"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Les féculents",
+   "texte": "[curious] Les féculents, comme les pâtes, le riz, le pain et les pommes de terre, donnent de l'énergie. Attention : la pomme de terre ne compte pas dans les 5 fruits et légumes, c'est un féculent !",
+   "image": "lecon-210-feculents",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'énergie",
+     "texte": "De l'énergie",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "pâtes",
+     "y": 0.78,
+     "liste": [
+      [
+       "pâtes",
+       "pâtes"
+      ],
+      [
+       "riz",
+       "riz"
+      ],
+      [
+       "pain",
+       "pain"
+      ],
+      [
+       "pommes de terre",
+       "pommes"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "Attention",
+     "texte": "Pas dans les 5 !",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Protéines et calcium",
+   "texte": "La viande, le poisson, les œufs et les lentilles apportent des protéines pour construire les muscles. Les produits laitiers donnent du calcium pour les os.",
+   "image": "lecon-210-proteines",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "muscles",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "protéines",
+     "texte": "Protéines : muscles",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "calcium",
+     "texte": "Calcium : les os",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "viande",
+     "y": 0.78,
+     "liste": [
+      [
+       "viande",
+       "viande"
+      ],
+      [
+       "poisson",
+       "poisson"
+      ],
+      [
+       "œufs",
+       "œufs"
+      ],
+      [
+       "lentilles",
+       "lentilles"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-210-laitiers",
+    "au": "produits"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Aliments plaisir",
+   "texte": "[warmly] Les bonbons, les chips et les frites sont très sucrés, salés ou gras. Ce sont des aliments plaisir, à garder pour de temps en temps.",
+   "image": "lecon-210-plaisir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plaisir",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plaisir",
+     "texte": "Aliments plaisir",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "temps",
+     "texte": "De temps en temps",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · L'eau et les repas",
+   "texte": "La seule boisson indispensable, c'est l'eau. Et un enfant fait en général 4 repas : petit-déjeuner, déjeuner, goûter et dîner.",
+   "image": "lecon-210-eau-repas",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "4",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'eau",
+     "texte": "Boire de l'eau",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "4",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 4,
+     "legende": "repas"
+    },
+    {
+     "type": "puces",
+     "au": "petit-déjeuner",
+     "y": 0.78,
+     "liste": [
+      [
+       "petit-déjeuner",
+       "petit-déjeuner"
+      ],
+      [
+       "déjeuner",
+       "déjeuner"
+      ],
+      [
+       "goûter",
+       "goûter"
+      ],
+      [
+       "dîner",
+       "dîner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : des fruits et légumes, des féculents, des protéines et des produits laitiers, avec de l'eau. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-210-fruits-legumes",
+       "texte": "Fruits et légumes",
+       "detail": "5 par jour",
+       "au": "fruits"
+      },
+      {
+       "image": "lecon-210-feculents",
+       "texte": "Féculents",
+       "detail": "l'énergie",
+       "au": "féculents"
+      },
+      {
+       "image": "lecon-210-proteines",
+       "texte": "Protéines",
+       "detail": "les muscles",
+       "au": "protéines"
+      },
+      {
+       "image": "lecon-210-laitiers",
+       "texte": "Produits laitiers",
+       "detail": "les os",
+       "au": "produits"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

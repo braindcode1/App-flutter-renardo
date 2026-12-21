@@ -1,0 +1,347 @@
+{
+ "num": 39,
+ "titre": "Les pays et leurs drapeaux",
+ "matiere": "Le monde",
+ "couleur": "#B7791F",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 39",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part autour du monde pour découvrir les pays et leurs drapeaux. C'est parti !",
+   "image": "assets/images/ia/cours-39.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les pays et leurs drapeaux"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un pays",
+   "texte": "[curious] Qu'est-ce qu'un pays ? C'est un territoire avec des frontières, des habitants, des lois et un gouvernement.",
+   "image": "lecon-39-pays",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "frontières",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "territoire",
+     "texte": "Un territoire",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "frontières",
+     "y": 0.78,
+     "liste": [
+      [
+       "frontières",
+       "frontières"
+      ],
+      [
+       "habitants",
+       "habitants"
+      ],
+      [
+       "lois",
+       "lois"
+      ],
+      [
+       "gouvernement",
+       "gouvernement"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Près de 200 pays",
+   "texte": "[excited] Il y a près de 200 pays dans le monde ! Chaque pays a un drapeau, pour le reconnaître : sur les bâtiments officiels, ou pendant les compétitions de sport.",
+   "image": "lecon-39-stade",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "200",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "200",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 200,
+     "legende": "pays environ",
+     "fin": "Chaque"
+    },
+    {
+     "type": "badge",
+     "au": "drapeau",
+     "texte": "Un drapeau par pays",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "bâtiments",
+     "y": 0.78,
+     "liste": [
+      [
+       "bâtiments officiels",
+       "bâtiments"
+      ],
+      [
+       "compétitions de sport",
+       "compétitions"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "France et Italie",
+   "texte": "Le drapeau de la France a trois bandes verticales : bleu, blanc, rouge, le bleu du côté du mât. Celui de l'Italie est vert, blanc, rouge.",
+   "image": "lecon-39-france-italie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "France",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "France"
+    },
+    {
+     "type": "badge",
+     "au": "verticales",
+     "texte": "Bandes verticales",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "mât",
+     "texte": "Bleu côté mât",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "l'Italie",
+     "texte": "Italie : vert, blanc, rouge",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Allemagne et Japon",
+   "texte": "Celui de l'Allemagne a trois bandes horizontales : noir, rouge, or. Celui du Japon est blanc, avec un disque rouge qui représente le soleil.",
+   "image": "lecon-39-allemagne-japon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "soleil",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "l'Allemagne",
+     "texte": "Allemagne",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "horizontales",
+     "texte": "Noir, rouge, or",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "Japon",
+     "texte": "Japon",
+     "x": 0.65,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "soleil",
+     "texte": "Disque rouge : le soleil",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Attention !",
+   "texte": "[curious] Attention aux drapeaux qui se ressemblent ! Les Pays-Bas ont les mêmes couleurs que la France, mais en bandes horizontales.",
+   "image": "lecon-39-pays-bas",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ressemblent",
+     "texte": "Ils se ressemblent !",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "lieu",
+     "au": "Pays-Bas",
+     "texte": "Pays-Bas",
+     "x": 0.65,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "mêmes",
+     "texte": "Mêmes couleurs",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "horizontales",
+     "texte": "Bandes horizontales",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Presque tous les drapeaux sont des rectangles. Mais celui de la Suisse est carré !",
+   "image": "lecon-39-suisse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "carré",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "rectangles",
+     "texte": "Presque tous rectangles",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "carré",
+     "texte": "Suisse : carré !",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : pour reconnaître un drapeau, regarde trois choses. Les couleurs, leur ordre, et si les bandes sont debout ou couchées. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "couleurs",
+     "cartes": [
+      {
+       "image": "lecon-39-allemagne-japon",
+       "texte": "Les couleurs",
+       "detail": "noir, rouge, or",
+       "au": "couleurs"
+      },
+      {
+       "image": "lecon-39-france-italie",
+       "texte": "Leur ordre",
+       "detail": "le bleu côté mât",
+       "au": "ordre"
+      },
+      {
+       "image": "lecon-39-pays-bas",
+       "texte": "Debout ou couchées",
+       "detail": "verticales ou horizontales",
+       "au": "debout"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,339 @@
+{
+ "num": 64,
+ "titre": "Le temps des trains et des usines",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 64",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part au XIXe siècle, le temps des trains et des usines. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-64.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le temps des trains et des usines"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La machine à vapeur",
+   "texte": "Au XIXe siècle, la machine à vapeur, qui fonctionne au charbon, change tout !",
+   "image": "lecon-64-vapeur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "change",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "XIXe",
+     "texte": "XIXe siècle",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "vapeur",
+     "texte": "Machine à vapeur",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "charbon",
+     "texte": "Elle marche au charbon",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le chemin de fer",
+   "texte": "[curious] Au début du siècle, Stephenson invente la locomotive. Le chemin de fer relie les villes.",
+   "image": "lecon-64-locomotive",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "invente",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Stephenson",
+     "texte": "Stephenson",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "locomotive",
+     "texte": "La locomotive",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "relie",
+     "texte": "Il relie les villes",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les usines",
+   "texte": "On construit de grandes usines. Les ouvriers et les ouvrières, et même des enfants, travaillent très dur et très longtemps, dans les usines et les mines.",
+   "image": "lecon-64-usine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "enfants",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "grandes",
+     "texte": "Grandes usines",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "longtemps",
+     "texte": "Très dur, très longtemps",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "ouvriers",
+     "y": 0.78,
+     "liste": [
+      [
+       "ouvriers",
+       "ouvriers"
+      ],
+      [
+       "ouvrières",
+       "ouvrières"
+      ],
+      [
+       "enfants",
+       "enfants"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La grève et les syndicats",
+   "texte": "[warmly] Ils se battent pour de meilleures conditions. La grève est autorisée, puis les syndicats. Les bourgeois, plus riches, possèdent souvent les usines.",
+   "image": "lecon-64-greve",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "battent",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "grève",
+     "texte": "La grève",
+     "icone": "loi",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "syndicats",
+     "texte": "Les syndicats",
+     "icone": "loi",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "bourgeois",
+     "texte": "Les bourgeois, plus riches",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Pasteur",
+   "texte": "[excited] La médecine progresse ! À la fin du siècle, Pasteur invente le vaccin contre la rage. En 1885, il sauve un petit garçon, Joseph Meister.",
+   "image": "lecon-64-laboratoire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Pasteur",
+     "geste": "Idee"
+    },
+    {
+     "au": "sauve",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Pasteur",
+     "texte": "Pasteur",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "vaccin",
+     "texte": "Vaccin contre la rage",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "duree",
+     "au": "1885",
+     "texte": "1885",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "Joseph",
+     "texte": "Joseph Meister sauvé",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Une France rurale",
+   "texte": "Pourtant, la France reste surtout rurale. Et aujourd'hui, tu peux visiter d'anciennes mines, dans le Nord ou en Lorraine.",
+   "image": "lecon-64-campagne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Pourtant",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rurale",
+     "texte": "Surtout rurale",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "mines",
+     "texte": "Anciennes mines à visiter",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "Nord",
+     "texte": "Nord · Lorraine",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[cheerfully] On récapitule : la vapeur et les trains, les usines et les ouvriers, et le vaccin de Pasteur. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-64-locomotive",
+       "texte": "La vapeur",
+       "detail": "et les trains",
+       "au": "vapeur"
+      },
+      {
+       "image": "lecon-64-usine",
+       "texte": "Les usines",
+       "detail": "et les ouvriers",
+       "au": "usines"
+      },
+      {
+       "image": "lecon-64-laboratoire",
+       "texte": "Le vaccin",
+       "detail": "de Pasteur",
+       "au": "vaccin"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

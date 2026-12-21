@@ -1,0 +1,319 @@
+{
+ "num": 95,
+ "titre": "Bigger, the biggest : je compare",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 95",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas apprendre à dire ce que tu préfères et à comparer en anglais. C'est parti !",
+   "image": "assets/images/anglais/cours-95.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Bigger, the biggest : je compare"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Je préfère",
+   "texte": "[warmly] Pour dire ce que tu préfères, tu dis : I prefer chocolate ice cream. Ça veut dire : je préfère la glace au chocolat.",
+   "image": "lecon-95-glace",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "prefer",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "prefer",
+     "texte": "I prefer…",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "préfère",
+     "texte": "je préfère…",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Comparer",
+   "texte": "[curious] Pour comparer, on ajoute -er à l'adjectif, et on dit than, qui veut dire que. A dog is bigger than a cat : un chien est plus grand qu'un chat.",
+   "image": "lecon-95-chien-chat",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "comparer",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "bigger",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "than",
+     "texte": "than = que",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "equation",
+     "au": "bigger",
+     "y": 0.62,
+     "gauche": "big",
+     "droite": "-er",
+     "resultat": "bigger"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le plus",
+   "texte": "Pour dire le plus, on ajoute -est : the biggest, le plus grand. Attention, avec big, on double le g : bigger, biggest.",
+   "image": "lecon-95-tailles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "biggest",
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": "double",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "biggest",
+     "texte": "the biggest = le plus grand",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "double",
+     "texte": "On double le g",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Mots utiles",
+   "texte": "Voici quelques adjectifs utiles : big, grand. Small, petit. Fast, rapide. Et slow, lent.",
+   "image": "lecon-95-rapide-lent",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "quelques",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "big",
+     "y": 0.78,
+     "liste": [
+      [
+       "big · grand",
+       "big"
+      ],
+      [
+       "small · petit",
+       "Small"
+      ],
+      [
+       "fast · rapide",
+       "Fast"
+      ],
+      [
+       "slow · lent",
+       "slow"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Good, better",
+   "texte": "[excited] Attention, good, qui veut dire bon, est spécial : il devient better, meilleur. Chocolate is better!",
+   "image": "lecon-95-glace",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "Chocolate",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "better",
+     "texte": "good → better",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Chocolate",
+     "texte": "Chocolate is better!",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? La baleine bleue est le plus grand animal qui ait jamais vécu sur Terre : the biggest animal !",
+   "image": "lecon-95-baleine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "baleine",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "biggest",
+     "texte": "the biggest animal",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "En promenade",
+   "texte": "[cheerfully] En promenade, compare deux arbres, deux voitures ou deux chiens en anglais !",
+   "image": "lecon-95-promenade",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compare",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "arbres",
+     "y": 0.78,
+     "liste": [
+      [
+       "deux arbres",
+       "arbres"
+      ],
+      [
+       "deux voitures",
+       "voitures"
+      ],
+      [
+       "deux chiens",
+       "chiens"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on ajoute -er et than pour comparer, -est pour dire le plus, et good devient better. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-95-chien-chat",
+       "texte": "-er + than",
+       "detail": "pour comparer",
+       "au": "comparer"
+      },
+      {
+       "image": "lecon-95-tailles",
+       "texte": "-est",
+       "detail": "le plus",
+       "au": "plus"
+      },
+      {
+       "image": "lecon-95-glace",
+       "texte": "good → better",
+       "detail": "meilleur",
+       "au": "better"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

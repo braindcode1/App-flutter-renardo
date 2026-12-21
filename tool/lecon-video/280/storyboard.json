@@ -1,0 +1,310 @@
+{
+ "num": 280,
+ "titre": "Les outils et leur usage",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 280",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les outils et leur usage. Tu es prêt ? C'est parti !",
+   "image": "assets/images/techno/cours-280.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les outils et leur usage"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un outil, c'est quoi ?",
+   "texte": "[warmly] Un outil est un objet qui aide à faire un travail. Chaque outil a un usage précis.",
+   "image": "assets/images/techno/cours-280.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Chaque",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "aide",
+     "texte": "Il aide à travailler",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "usage",
+     "texte": "Un usage précis",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · À l'atelier",
+   "texte": "Le marteau sert à enfoncer un clou. Le tournevis sert à visser ou à dévisser une vis. Et la scie sert à couper le bois.",
+   "image": "lecon-280-atelier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "marteau",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "scie",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "marteau",
+     "texte": "L'atelier",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "puces",
+     "au": "marteau",
+     "y": 0.78,
+     "liste": [
+      [
+       "Marteau : clou",
+       "marteau"
+      ],
+      [
+       "Tournevis : vis",
+       "tournevis"
+      ],
+      [
+       "Scie : bois",
+       "scie"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Au jardin",
+   "texte": "[cheerfully] Au jardin, la pelle sert à creuser, et l'arrosoir sert à arroser.",
+   "image": "lecon-280-jardin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jardin",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "jardin",
+     "texte": "Le jardin",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "puces",
+     "au": "pelle",
+     "y": 0.78,
+     "liste": [
+      [
+       "Pelle : creuser",
+       "pelle"
+      ],
+      [
+       "Arrosoir : arroser",
+       "l'arrosoir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · En classe",
+   "texte": "En classe aussi, tu as des outils ! La règle sert à tracer un trait droit, et le taille-crayon à tailler ton crayon.",
+   "image": "lecon-280-classe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "classe",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "classe",
+     "texte": "En classe",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "puces",
+     "au": "règle",
+     "y": 0.78,
+     "liste": [
+      [
+       "Règle : trait droit",
+       "règle"
+      ],
+      [
+       "Taille-crayon : crayon",
+       "taille-crayon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · La bonne forme",
+   "texte": "[curious] Regarde bien leur forme ! La scie a des dents pour couper. Le marteau a une tête lourde pour taper fort.",
+   "image": "lecon-280-forme-outils",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Regarde",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "fort",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "forme",
+     "texte": "Une forme adaptée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "dents",
+     "texte": "Des dents pour couper",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "lourde",
+     "texte": "Tête lourde",
+     "x": 0.6,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? Les premiers outils étaient des pierres taillées. Ils ont été fabriqués il y a plus de 2 millions d'années !",
+   "image": "lecon-280-pierres-taillees",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "2",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pierres",
+     "texte": "Des pierres taillées",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "compteur",
+     "au": "2",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 2,
+     "legende": "millions d'années"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un outil aide à faire un travail. Chaque outil a son usage, et sa forme est adaptée. Alors, choisis toujours le bon outil ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "assets/images/techno/cours-280.webp",
+       "texte": "Un outil",
+       "detail": "aide à travailler",
+       "au": "outil"
+      },
+      {
+       "image": "lecon-280-atelier",
+       "texte": "Un usage",
+       "detail": "pour chaque outil",
+       "au": "usage"
+      },
+      {
+       "image": "lecon-280-forme-outils",
+       "texte": "La forme",
+       "detail": "adaptée au travail",
+       "au": "forme"
+      },
+      {
+       "image": "lecon-280-jardin",
+       "texte": "Le bon outil",
+       "detail": "pour chaque travail",
+       "au": "bon"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

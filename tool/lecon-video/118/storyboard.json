@@ -1,0 +1,285 @@
+{
+ "num": 118,
+ "titre": "Le complément qu'on peut déplacer",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 118",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre le complément qu'on peut déplacer. Tu es prêt ? C'est parti !",
+   "image": "assets/images/francais/cours-118.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le complément qu'on peut déplacer"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Sujet et verbe",
+   "texte": "[warmly] Regarde : Chaque matin, le boulanger prépare le pain. Le verbe, c'est prépare. Le sujet, c'est le boulanger.",
+   "image": "lecon-118-boulanger",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Regarde",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "prépare@2",
+     "texte": "Le verbe : prépare",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "boulanger@2",
+     "texte": "Le sujet : le boulanger",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le complément d'objet",
+   "texte": "Et le pain ? Il complète le verbe : c'est un complément d'objet.",
+   "image": "lecon-118-pain-four",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pain",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "complète",
+     "texte": "Il complète le verbe",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "complément",
+     "texte": "Complément d'objet",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le complément circonstanciel",
+   "texte": "[curious] Et chaque matin ? On peut le déplacer à la fin, ou le supprimer. La phrase garde son sens : c'est un complément circonstanciel !",
+   "image": "lecon-118-bandes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "déplacer",
+     "geste": "Idee"
+    },
+    {
+     "au": "circonstanciel",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "déplacer",
+     "y": 0.78,
+     "liste": [
+      [
+       "On le déplace",
+       "déplacer"
+      ],
+      [
+       "On le supprime",
+       "supprimer"
+      ],
+      [
+       "Le sens reste",
+       "sens"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "circonstanciel",
+     "texte": "Complément circonstanciel",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Près du verbe",
+   "texte": "Le complément d'objet, lui, reste près du verbe. Le pain, le boulanger prépare : ça ne se dit pas !",
+   "image": "lecon-118-boulanger",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dit",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "près",
+     "texte": "Il reste près du verbe",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "dit",
+     "texte": "Ça ne se dit pas !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les manipulations",
+   "texte": "Déplacer, supprimer, remplacer, ajouter : ces manipulations aident à analyser une phrase. Écris-la sur des bandes de papier, et bouge les morceaux pour de vrai !",
+   "image": "lecon-118-bandes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Déplacer",
+     "geste": "Compter"
+    },
+    {
+     "au": "bandes",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Déplacer",
+     "y": 0.78,
+     "liste": [
+      [
+       "Déplacer",
+       "Déplacer"
+      ],
+      [
+       "Supprimer",
+       "supprimer"
+      ],
+      [
+       "Remplacer",
+       "remplacer"
+      ],
+      [
+       "Ajouter",
+       "ajouter"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "bandes",
+     "texte": "Des bandes de papier",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? La nature d'un mot ne change pas, mais sa fonction peut changer. Dans Le pain est chaud, le pain devient sujet !",
+   "image": "lecon-118-pain-chaud",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sujet",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nature",
+     "texte": "Nature : ne change pas",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "fonction",
+     "texte": "Fonction : peut changer",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "sujet",
+     "texte": "Ici : sujet",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le sujet et le verbe, le complément d'objet près du verbe, et le complément circonstanciel qu'on déplace. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

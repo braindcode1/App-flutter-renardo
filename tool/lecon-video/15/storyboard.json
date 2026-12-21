@@ -1,0 +1,268 @@
+{
+ "num": 15,
+ "titre": "Ma leçon autrement",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 15",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais te montrer comment revoir ta leçon autrement, avec une IA. C'est parti !",
+   "image": "assets/images/ia/cours-15.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Ma leçon autrement"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "En classe, puis à la maison",
+   "texte": "[warmly] Ta leçon, c'est en classe que tu l'apprends. Mais à la maison, une IA peut t'aider à la revoir d'une autre façon.",
+   "image": "lecon-15-ia-maison",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "IA",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "classe",
+     "texte": "En classe",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "maison",
+     "texte": "À la maison",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "autre",
+     "texte": "Revoir autrement",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "3 façons",
+   "texte": "[curious] Par exemple, elle peut te la raconter avec une histoire, un exemple de la vie de tous les jours, ou une petite devinette.",
+   "image": "lecon-15-trois-facons",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "histoire",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "histoire",
+     "y": 0.78,
+     "liste": [
+      [
+       "Une histoire",
+       "histoire"
+      ],
+      [
+       "Un exemple",
+       "exemple@2"
+      ],
+      [
+       "Une devinette",
+       "devinette."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Attention !",
+   "texte": "[softly] Attention : c'est toujours la leçon de ton cahier qui compte. Si l'IA dit autre chose, c'est ton cahier qui a raison !",
+   "image": "lecon-15-cahier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cahier",
+     "texte": "Ton cahier compte",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "raison",
+     "texte": "Le cahier a raison",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Chez Renardeau, une leçon suit toujours le même chemin : expliquer, montrer, faire, corriger, puis continuer.",
+   "image": "lecon-15-chemin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chemin",
+     "texte": "Toujours le même chemin",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "expliquer",
+     "y": 0.78,
+     "liste": [
+      [
+       "Expliquer, montrer",
+       "expliquer"
+      ],
+      [
+       "Faire",
+       "faire"
+      ],
+      [
+       "Corriger",
+       "corriger"
+      ],
+      [
+       "Continuer",
+       "continuer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Pour retenir",
+   "texte": "[warmly] Et si tu ne comprends toujours pas ? Garde ta question pour ta maîtresse ou ton maître : c'est elle ou lui qui connaît ta classe.",
+   "image": "lecon-15-maitresse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "comprends",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "connaît",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "question",
+     "texte": "Garde ta question",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "connaît",
+     "texte": "Il connaît ta classe",
+     "icone": "maison",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'IA t'aide à revoir ta leçon autrement. Ton cahier a toujours raison. Et ta question, tu la gardes pour ta maîtresse ou ton maître. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-15-ia-maison",
+       "texte": "L'IA t'aide",
+       "detail": "revoir autrement",
+       "au": "l'IA"
+      },
+      {
+       "image": "lecon-15-cahier",
+       "texte": "Ton cahier",
+       "detail": "a toujours raison",
+       "au": "cahier"
+      },
+      {
+       "image": "lecon-15-maitresse",
+       "texte": "Ta question",
+       "detail": "pour ton maître",
+       "au": "question"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

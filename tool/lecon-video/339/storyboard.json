@@ -1,0 +1,326 @@
+{
+ "num": 339,
+ "titre": "L'équilibre et la gymnastique",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 339",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle d'équilibre et de gymnastique. Tu es prêt ? C'est parti !",
+   "image": "assets/images/sport/cours-339.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "L'équilibre et la gymnastique"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'équilibre",
+   "texte": "[warmly] Garder l'équilibre, c'est rester stable sans tomber. Plus tu as d'appuis au sol, plus c'est facile.",
+   "image": "lecon-339-equilibre-pied",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "stable",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "stable",
+     "texte": "Rester stable",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "d'appuis",
+     "texte": "Plus d'appuis, plus facile",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les appuis",
+   "texte": "[curious] Debout sur 2 pieds, c'est simple. Sur 1 seul pied, c'est plus difficile !",
+   "image": "lecon-339-equilibre-pied",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "2",
+     "geste": "Compter"
+    },
+    {
+     "au": "difficile",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "simple",
+     "texte": "2 pieds : facile",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "difficile",
+     "texte": "1 pied : difficile",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Bien tenir",
+   "texte": "Pour bien tenir, tu gaines ton corps : tu serres le ventre et les fesses. Tu regardes un point fixe devant toi et tu écartes les bras.",
+   "image": "lecon-339-gainage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "écartes",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gaines",
+     "texte": "Gainer son corps",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "ventre",
+     "y": 0.78,
+     "liste": [
+      [
+       "ventre et fesses serrés",
+       "ventre"
+      ],
+      [
+       "un point fixe",
+       "point"
+      ],
+      [
+       "bras écartés",
+       "écartes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Comme sur une poutre",
+   "texte": "Tu peux marcher sur une ligne ou sur un banc, comme sur une poutre.",
+   "image": "lecon-339-poutre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "marcher",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "ligne",
+     "y": 0.78,
+     "liste": [
+      [
+       "une ligne",
+       "ligne"
+      ],
+      [
+       "un banc",
+       "banc"
+      ],
+      [
+       "comme une poutre",
+       "poutre."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Au fond de ton oreille, un petit organe appelé le vestibule aide ton cerveau à garder l'équilibre.",
+   "image": "lecon-339-vestibule",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "oreille",
+     "texte": "Au fond de l'oreille",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "vestibule",
+     "texte": "Le vestibule",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La roulade avant",
+   "texte": "En gymnastique, on apprend aussi la roulade avant. Tu poses les mains sur le tapis, tu rentres bien le menton contre la poitrine, et tu roules sur le dos arrondi.",
+   "image": "lecon-339-roulade",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "roulade",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "roulade",
+     "texte": "La roulade avant",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "mains",
+     "y": 0.78,
+     "liste": [
+      [
+       "mains sur le tapis",
+       "mains"
+      ],
+      [
+       "menton rentré",
+       "menton"
+      ],
+      [
+       "dos arrondi",
+       "arrondi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "En sécurité",
+   "texte": "[softly] Attention : on fait toujours les roulades sur un tapis, avec un adulte à côté.",
+   "image": "lecon-339-securite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tapis",
+     "texte": "Sur un tapis",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "adulte",
+     "texte": "Avec un adulte",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : plus d'appuis, plus d'équilibre. On gaine son corps. Et la roulade se fait sur un tapis, avec un adulte. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-339-equilibre-pied",
+       "texte": "Les appuis",
+       "detail": "plus, c'est plus facile",
+       "au": "d'appuis"
+      },
+      {
+       "image": "lecon-339-gainage",
+       "texte": "Gainer",
+       "detail": "ventre et fesses serrés",
+       "au": "gaine"
+      },
+      {
+       "image": "lecon-339-securite",
+       "texte": "La roulade",
+       "detail": "tapis et adulte",
+       "au": "roulade"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

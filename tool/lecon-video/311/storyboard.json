@@ -1,0 +1,356 @@
+{
+ "num": 311,
+ "titre": "Tourisme et loisirs en France",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 311",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part en voyage pour découvrir le tourisme et les loisirs en France. Tu es prêt ? C'est parti !",
+   "image": "assets/images/geographie/cours-311.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Tourisme et loisirs en France"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le tourisme",
+   "texte": "[warmly] Pendant les vacances et les week-ends, beaucoup de personnes voyagent pour se reposer et découvrir de nouveaux lieux. C'est le tourisme !",
+   "image": "lecon-311-voyage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tourisme",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "reposer",
+     "texte": "Se reposer",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "découvrir",
+     "texte": "Découvrir",
+     "icone": "fleche",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "tourisme",
+     "texte": "Le tourisme",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] La France attire énormément de touristes, venus de France et du monde entier : environ 100 millions de touristes étrangers chaque année ! C'est le record du monde.",
+   "image": "lecon-311-voyage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "100",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "France"
+    },
+    {
+     "type": "compteur",
+     "au": "100",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 100,
+     "legende": "millions de touristes étrangers"
+    },
+    {
+     "type": "badge",
+     "au": "record",
+     "texte": "Record du monde !",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · La mer",
+   "texte": "[cheerfully] L'été, beaucoup vont au bord de la mer, sur le littoral, pour se baigner.",
+   "image": "lecon-311-plage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "baigner",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "L'été",
+     "texte": "L'été",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "lieu",
+     "au": "littoral",
+     "texte": "Le littoral",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "badge",
+     "au": "baigner",
+     "texte": "Se baigner",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · La montagne",
+   "texte": "L'hiver, on part à la montagne pour faire du ski. Et l'été, on y fait de la randonnée !",
+   "image": "lecon-311-ski",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "montagne",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "montagne",
+     "texte": "La montagne",
+     "x": 0.6,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "ski",
+     "texte": "L'hiver : le ski",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "randonnée",
+     "texte": "L'été : la randonnée",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-311-randonnee",
+    "au": "l'été"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Villes et campagne",
+   "texte": "D'autres visitent les villes et leurs monuments, ou se promènent à la campagne et dans les parcs naturels.",
+   "image": "lecon-311-monuments",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "villes",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "villes",
+     "y": 0.78,
+     "liste": [
+      [
+       "villes",
+       "villes"
+      ],
+      [
+       "monuments",
+       "monuments"
+      ],
+      [
+       "campagne",
+       "campagne"
+      ],
+      [
+       "parcs naturels",
+       "parcs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Des emplois",
+   "texte": "[curious] Le tourisme crée de nombreux emplois : dans les hôtels, les campings, les restaurants ou les stations de ski.",
+   "image": "lecon-311-emplois",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "emplois",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "emplois",
+     "texte": "Des emplois",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "hôtels",
+     "y": 0.78,
+     "liste": [
+      [
+       "hôtels",
+       "hôtels"
+      ],
+      [
+       "campings",
+       "campings"
+      ],
+      [
+       "restaurants",
+       "restaurants"
+      ],
+      [
+       "stations de ski",
+       "stations"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Respecter la nature",
+   "texte": "[softly] Mais trop de visiteurs peuvent abîmer la nature. Il faut la respecter !",
+   "image": "lecon-311-nature",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "respecter",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "visiteurs",
+     "texte": "Trop de visiteurs",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "respecter",
+     "texte": "Respecter la nature",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la mer, la montagne, les villes et la campagne attirent les touristes. Le tourisme donne du travail, et on respecte la nature. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-311-plage",
+       "texte": "La mer",
+       "detail": "se baigner",
+       "au": "mer"
+      },
+      {
+       "image": "lecon-311-ski",
+       "texte": "La montagne",
+       "detail": "ski et randonnée",
+       "au": "montagne"
+      },
+      {
+       "image": "lecon-311-emplois",
+       "texte": "Des emplois",
+       "detail": "hôtels, campings",
+       "au": "travail"
+      },
+      {
+       "image": "lecon-311-nature",
+       "texte": "La nature",
+       "detail": "on la respecte",
+       "au": "nature"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

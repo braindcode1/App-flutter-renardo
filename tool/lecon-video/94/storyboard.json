@@ -1,0 +1,329 @@
+{
+ "num": 94,
+ "titre": "J'écris une carte postale",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 94",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on écrit une carte postale en anglais. Tu es prêt ? C'est parti !",
+   "image": "assets/images/anglais/cours-94.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "J'écris une carte postale"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La date",
+   "texte": "[curious] En haut de la carte, on peut écrire la date : Monday, December 11th. Ça veut dire lundi 11 décembre.",
+   "image": "lecon-94-ecrire-carte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "haut",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "date",
+     "texte": "La date en haut",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Monday",
+     "texte": "Monday, December 11th",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "lundi",
+     "texte": "lundi 11 décembre",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Dear",
+   "texte": "[warmly] La carte commence par Dear et le prénom. Dear Leo, ça veut dire cher Léo.",
+   "image": "lecon-94-lire-carte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "commence",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Dear",
+     "texte": "Dear + prénom",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Leo",
+     "texte": "Dear Leo,",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "cher",
+     "texte": "cher Léo",
+     "x": 0.5,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Les phrases",
+   "texte": "Puis on écrit quelques phrases simples. I am in London : je suis à Londres. It's sunny : il fait beau.",
+   "image": "lecon-94-londres",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sunny",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "phrases",
+     "texte": "Phrases simples",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "Londres",
+     "texte": "Londres",
+     "x": 0.6,
+     "y": 0.08
+    },
+    {
+     "type": "puces",
+     "au": "London",
+     "y": 0.78,
+     "liste": [
+      [
+       "I am in London",
+       "London"
+      ],
+      [
+       "It's sunny",
+       "sunny"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Encore une phrase",
+   "texte": "[cheerfully] Et encore : I like the parks. Ça veut dire j'aime les parcs.",
+   "image": "lecon-94-parc-londres",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "j'aime",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "like",
+     "texte": "I like the parks.",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "j'aime",
+     "texte": "j'aime les parcs",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Pour finir",
+   "texte": "Pour finir, on écrit See you soon, à bientôt ! Ou bien Love, qui veut dire bisous. Puis on signe avec son prénom.",
+   "image": "lecon-94-poster-carte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Love",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bientôt",
+     "texte": "à bientôt",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "bisous",
+     "texte": "bisous",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "See",
+     "y": 0.78,
+     "liste": [
+      [
+       "See you soon!",
+       "See"
+      ],
+      [
+       "Love,",
+       "Love"
+      ],
+      [
+       "+ ton prénom",
+       "prénom"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? En anglais, on dit la date avec un nombre ordinal : the 25th of April. Mot à mot, le 25e d'avril !",
+   "image": "assets/images/anglais/cours-94.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ordinal",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "25th",
+     "texte": "the 25th of April",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "25e",
+     "texte": "le 25e d'avril",
+     "x": 0.5,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la date en haut, Dear et le prénom, des phrases simples, et See you soon pour finir. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-94-ecrire-carte",
+       "texte": "La date",
+       "detail": "en haut",
+       "au": "date"
+      },
+      {
+       "image": "lecon-94-lire-carte",
+       "texte": "Dear + prénom",
+       "detail": "pour commencer",
+       "au": "Dear"
+      },
+      {
+       "image": "lecon-94-londres",
+       "texte": "Phrases simples",
+       "detail": "I am in London",
+       "au": "phrases"
+      },
+      {
+       "image": "lecon-94-poster-carte",
+       "texte": "See you soon!",
+       "detail": "pour finir",
+       "au": "See"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

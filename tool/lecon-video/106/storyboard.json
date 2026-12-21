@@ -1,0 +1,308 @@
+{
+ "num": 106,
+ "titre": "Comprendre une histoire",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 106",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à bien comprendre une histoire. Tu es prêt ? C'est parti !",
+   "image": "assets/images/francais/cours-106.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Comprendre une histoire"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un petit texte",
+   "texte": "[curious] Lis ce petit texte : « Le lion se réveille. Il a très faim. Le roi de la savane part chercher à manger. »",
+   "image": "lecon-106-lion-reveil",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Lis",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lion",
+     "texte": "Le lion",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "faim",
+     "texte": "Il a très faim",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "lieu",
+     "au": "savane",
+     "texte": "La savane",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ],
+   "image2": {
+    "nom": "lecon-106-lion-chasse",
+    "au": "part"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Qui fait quoi ?",
+   "texte": "[warmly] Les mots il et le roi de la savane parlent du lion. Un bon lecteur relie ces mots entre eux.",
+   "image": "lecon-106-lion-chasse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "relie",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lion",
+     "texte": "Tout parle du lion",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "il",
+     "y": 0.78,
+     "liste": [
+      [
+       "il",
+       "il"
+      ],
+      [
+       "le roi de la savane",
+       "roi"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "relie",
+     "texte": "On relie les mots",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Deviner",
+   "texte": "Un texte ne dit pas tout. Il faut parfois deviner grâce aux indices.",
+   "image": "lecon-106-indices",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deviner",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tout",
+     "texte": "Le texte ne dit pas tout",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "indices",
+     "texte": "Chercher les indices",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Un indice",
+   "texte": "[curious] Si quelqu'un écrit « J'ai pris mon parapluie », on comprend qu'il pleut !",
+   "image": "lecon-106-parapluie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pleut",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "comprend",
+     "y": 0.62,
+     "gauche": "Parapluie",
+     "droite": "Indice",
+     "resultat": "Il pleut !"
+    },
+    {
+     "type": "badge",
+     "au": "parapluie",
+     "texte": "Indice : parapluie",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Lire avec le ton",
+   "texte": "[cheerfully] Pour lire à voix haute, on fait une pause aux points et aux virgules. Et on lit d'un seul souffle les mots qui vont ensemble.",
+   "image": "lecon-106-lecture",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pause",
+     "geste": "Chut"
+    },
+    {
+     "au": "souffle",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "voix",
+     "texte": "À voix haute",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "points",
+     "y": 0.78,
+     "liste": [
+      [
+       "pause aux points",
+       "points"
+      ],
+      [
+       "pause aux virgules",
+       "virgules"
+      ],
+      [
+       "mots ensemble",
+       "ensemble"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[warmly] Le savais-tu ? Donner un titre à un texte, c'est montrer qu'on a compris l'essentiel de l'histoire.",
+   "image": "lecon-106-titre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "titre",
+     "texte": "Donner un titre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "l'essentiel",
+     "texte": "J'ai compris l'essentiel",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on relie les mots, on devine grâce aux indices, et on lit avec le ton. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-106-lion-chasse",
+       "texte": "Relier les mots",
+       "detail": "il = le lion",
+       "au": "relie"
+      },
+      {
+       "image": "lecon-106-parapluie",
+       "texte": "Deviner",
+       "detail": "grâce aux indices",
+       "au": "indices"
+      },
+      {
+       "image": "lecon-106-lecture",
+       "texte": "Lire avec le ton",
+       "detail": "pauses et souffle",
+       "au": "ton"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

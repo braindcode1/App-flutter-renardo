@@ -1,0 +1,280 @@
+{
+ "num": 180,
+ "titre": "Tengo … años : dire son âge",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 180",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas apprendre à dire ton âge en espagnol, et à demander l'âge d'un ami. C'est parti !",
+   "image": "assets/images/espagnol/cours-180.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Tengo … años : dire son âge"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Tengo … años",
+   "texte": "[warmly] Pour dire ton âge, on dit Tengo … años. Mot à mot, cela veut dire « j'ai … ans », comme en français !",
+   "image": "lecon-180-gateau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "français",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Tengo",
+     "texte": "Tengo … años",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "j'ai",
+     "texte": "= j'ai … ans",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des exemples",
+   "texte": "Par exemple : Tengo seis años, j'ai 6 ans. Tengo siete años, j'ai 7 ans.",
+   "image": "lecon-180-gateau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seis",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Tengo",
+     "y": 0.78,
+     "liste": [
+      [
+       "Tengo seis años = 6 ans",
+       "Tengo"
+      ],
+      [
+       "Tengo siete años = 7 ans",
+       "Tengo@2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Demander l'âge",
+   "texte": "[curious] Pour demander l'âge de quelqu'un, on dit ¿Cuántos años tienes? Cela veut dire : quel âge as-tu ?",
+   "image": "lecon-180-question",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demander",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "¿Cuántos",
+     "texte": "¿Cuántos años tienes?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "quel",
+     "texte": "= Quel âge as-tu ?",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La lettre ñ",
+   "texte": "Attention à la lettre ñ ! Elle porte une petite vague et se prononce « gn », comme dans montagne.",
+   "image": "lecon-180-montagne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ñ",
+     "texte": "ñ = « gn »",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "montagne",
+     "texte": "comme montagne",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? En anglais, on dit « je suis » sept ans. Mais en espagnol, comme en français, on dit « j'ai » sept ans.",
+   "image": "assets/images/espagnol/cours-180.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "anglais",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "anglais",
+     "texte": "Anglais : je suis",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "espagnol",
+     "texte": "Espagnol : j'ai",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Tout d'un coup",
+   "texte": "[excited] Maintenant, tu peux tout dire d'un coup : ¡Hola! Me llamo Lapinou. Tengo ocho años. Bonjour, je m'appelle Lapinou, j'ai 8 ans.",
+   "image": "lecon-180-presentation",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "¡Hola!",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Bonjour",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "¡Hola!",
+     "y": 0.78,
+     "liste": [
+      [
+       "¡Hola!",
+       "¡Hola!"
+      ],
+      [
+       "Me llamo Lapinou.",
+       "Me"
+      ],
+      [
+       "Tengo ocho años.",
+       "Tengo"
+      ]
+     ]
+    },
+    {
+     "type": "duree",
+     "au": "8",
+     "texte": "8 ans",
+     "x": 0.8,
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : Tengo … años pour dire ton âge, ¿Cuántos años tienes? pour demander, et la ñ se dit « gn ». Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-180-gateau",
+       "texte": "Tengo … años",
+       "detail": "dire ton âge",
+       "au": "Tengo"
+      },
+      {
+       "image": "lecon-180-question",
+       "texte": "¿Cuántos años tienes?",
+       "detail": "demander l'âge",
+       "au": "¿Cuántos"
+      },
+      {
+       "image": "lecon-180-montagne",
+       "texte": "ñ = « gn »",
+       "detail": "comme montagne",
+       "au": "ñ"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "num": 67,
+ "titre": "La France depuis 1945",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 67",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre la France depuis 1945, après la guerre. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-67.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La France depuis 1945"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Se soigner",
+   "texte": "[warmly] Après la guerre, la France reconstruit. Elle crée la Sécurité sociale, qui aide à se soigner.",
+   "image": "lecon-67-soins",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Sécurité",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "reconstruit",
+     "texte": "La France reconstruit",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Sécurité",
+     "texte": "Sécurité sociale",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "soigner",
+     "texte": "Pour se soigner",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Droits des femmes",
+   "texte": "En 1944, les femmes obtiennent le droit de vote. Puis en 1965, elles peuvent travailler et ouvrir un compte en banque sans l'autorisation de leur mari.",
+   "image": "lecon-67-vote",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vote",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vote",
+     "texte": "Droit de vote",
+     "icone": "vote",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "duree",
+     "au": "1944",
+     "texte": "1944",
+     "x": 0.8,
+     "y": 0.08
+    },
+    {
+     "type": "duree",
+     "au": "1965",
+     "texte": "1965",
+     "x": 0.8,
+     "y": 0.27
+    },
+    {
+     "type": "puces",
+     "au": "travailler",
+     "y": 0.78,
+     "liste": [
+      [
+       "travailler",
+       "travailler"
+      ],
+      [
+       "compte en banque",
+       "compte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · La Ve République",
+   "texte": "[curious] En 1958, le général de Gaulle fonde la Cinquième République. C'est celle d'aujourd'hui !",
+   "image": "lecon-67-elysee",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "1958",
+     "texte": "1958",
+     "x": 0.8,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "général",
+     "texte": "Général de Gaulle",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Cinquième",
+     "texte": "Ve République",
+     "icone": "loi",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · La vie change",
+   "texte": "La vie change : voitures, télévision, vacances, puis ordinateurs et téléphones.",
+   "image": "lecon-67-vie-moderne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "voitures",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vie",
+     "texte": "La vie change",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "voitures",
+     "y": 0.78,
+     "liste": [
+      [
+       "voitures",
+       "voitures"
+      ],
+      [
+       "télévision",
+       "télévision"
+      ],
+      [
+       "vacances",
+       "vacances"
+      ],
+      [
+       "ordinateurs",
+       "ordinateurs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · L'Europe",
+   "texte": "[warmly] Pour vivre en paix, la France construit l'Europe avec ses voisins. En 1957, le traité de Rome crée la Communauté économique européenne.",
+   "image": "assets/images/histoire/cours-67.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "paix",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "paix",
+     "texte": "Vivre en paix",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "duree",
+     "au": "1957",
+     "texte": "1957",
+     "x": 0.8,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "traité",
+     "texte": "Traité de Rome",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Le drapeau européen a 12 étoiles. Ce nombre est un symbole de perfection et d'unité : il ne change pas avec le nombre de pays.",
+   "image": "lecon-67-drapeau-europe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    },
+    {
+     "au": "12",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "12",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 12,
+     "legende": "étoiles",
+     "fin": "Ce"
+    },
+    {
+     "type": "badge",
+     "au": "perfection",
+     "texte": "Perfection et unité",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "6 · L'euro",
+   "texte": "En 2000, l'euro remplace le franc. Les pièces et les billets arrivent en 2002. À table, une pièce d'euro permet de parler de l'Europe !",
+   "image": "lecon-67-euro",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pièce",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "remplace",
+     "texte": "L'euro remplace le franc",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "2000",
+     "texte": "2000",
+     "x": 0.8,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "2002",
+     "texte": "Pièces et billets : 2002",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "table",
+     "texte": "On en parle à table",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : de nouveaux droits, la Cinquième République, et l'Europe avec l'euro. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-67-vote",
+       "texte": "Nouveaux droits",
+       "detail": "1944 et 1965",
+       "au": "droits"
+      },
+      {
+       "image": "lecon-67-elysee",
+       "texte": "Ve République",
+       "detail": "depuis 1958",
+       "au": "Cinquième"
+      },
+      {
+       "image": "lecon-67-euro",
+       "texte": "L'Europe",
+       "detail": "et l'euro",
+       "au": "l'Europe"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

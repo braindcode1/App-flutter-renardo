@@ -1,0 +1,363 @@
+{
+ "num": 86,
+ "titre": "La chenille qui avait toujours faim",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 86",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on lit en anglais The Very Hungry Caterpillar, d'Eric Carle. C'est parti !",
+   "image": "assets/images/anglais/cours-86.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La chenille qui avait toujours faim"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Monday",
+   "texte": "[curious] On Monday, he ate through one apple. Lundi, il a mangé une pomme de part en part. But he was still hungry : mais il avait encore faim !",
+   "image": "lecon-86-pomme",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "one",
+     "geste": "Compter"
+    },
+    {
+     "au": "hungry",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Monday",
+     "texte": "Monday = lundi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "one",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1,
+     "legende": "apple",
+     "fin": "But"
+    },
+    {
+     "type": "badge",
+     "au": "still",
+     "texte": "still hungry = encore faim",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Tuesday",
+   "texte": "On Tuesday, mardi, two pears : deux poires. Chaque jour, elle mange un peu plus !",
+   "image": "lecon-86-poires",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "two",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Tuesday",
+     "texte": "Tuesday = mardi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "two",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 2,
+     "legende": "pears"
+    },
+    {
+     "type": "badge",
+     "au": "plus",
+     "texte": "Un peu plus",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Wednesday · Thursday",
+   "texte": "On Wednesday, mercredi, three plums : trois prunes. On Thursday, jeudi, four strawberries : quatre fraises.",
+   "image": "lecon-86-prunes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "three",
+     "geste": "Compter"
+    },
+    {
+     "au": "four",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Wednesday",
+     "texte": "Wednesday = mercredi",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "three",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 3,
+     "legende": "plums",
+     "fin": "On@2"
+    },
+    {
+     "type": "badge",
+     "au": "Thursday",
+     "texte": "Thursday = jeudi",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "compteur",
+     "au": "four",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 4,
+     "legende": "strawberries"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-86-fraises",
+    "au": "Thursday"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Friday",
+   "texte": "[excited] On Friday, vendredi, five oranges : cinq oranges ! Quel appétit !",
+   "image": "lecon-86-oranges",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "five",
+     "geste": "Compter"
+    },
+    {
+     "au": "appétit",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Friday",
+     "texte": "Friday = vendredi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "compteur",
+     "au": "five",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 5,
+     "legende": "oranges"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le pluriel",
+   "texte": "[warmly] Tu as remarqué ? Au pluriel, on ajoute souvent un s : one apple, two pears.",
+   "image": "lecon-86-poires",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "remarqué",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pluriel",
+     "texte": "Pluriel : + s",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "equation",
+     "au": "two",
+     "y": 0.62,
+     "gauche": "pear",
+     "droite": "s",
+     "resultat": "pears"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? En anglais, les jours de la semaine finissent tous par day, qui veut dire jour : Monday, Tuesday, Friday.",
+   "image": "assets/images/anglais/cours-86.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "day",
+     "texte": "day = jour",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "Monday",
+     "y": 0.78,
+     "liste": [
+      [
+       "Monday",
+       "Monday"
+      ],
+      [
+       "Tuesday",
+       "Tuesday"
+      ],
+      [
+       "Friday",
+       "Friday"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "À la bibliothèque",
+   "texte": "Ce livre existe souvent en bibliothèque, en anglais comme en français. Comparer les deux versions, c'est passionnant !",
+   "image": "lecon-86-bibliotheque",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "livre",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "bibliothèque",
+     "texte": "La bibliothèque",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "Comparer",
+     "texte": "Anglais et français",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les jours finissent par day. Monday, one apple. Tuesday, two pears. Au pluriel, on ajoute souvent un s. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/anglais/cours-86.webp",
+       "texte": "day",
+       "detail": "jour",
+       "au": "day"
+      },
+      {
+       "image": "lecon-86-pomme",
+       "texte": "Monday",
+       "detail": "one apple",
+       "au": "Monday"
+      },
+      {
+       "image": "lecon-86-poires",
+       "texte": "Tuesday",
+       "detail": "two pears",
+       "au": "Tuesday"
+      },
+      {
+       "image": "lecon-86-fraises",
+       "texte": "Le pluriel",
+       "detail": "+ s",
+       "au": "pluriel"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

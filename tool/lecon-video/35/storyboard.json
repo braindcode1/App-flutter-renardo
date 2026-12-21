@@ -1,0 +1,326 @@
+{
+ "num": 35,
+ "titre": "Voter, comment ça marche ?",
+ "matiere": "Citoyenneté",
+ "couleur": "#1F4E9C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 35",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre comment on vote. C'est parti !",
+   "image": "assets/images/ia/cours-35.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Voter, comment ça marche ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Qui peut voter ?",
+   "texte": "[warmly] En France, on peut voter dès 18 ans, si on est français et inscrit sur la liste des électeurs de sa commune.",
+   "image": "assets/images/ia/cours-35.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "18",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "18",
+     "texte": "18 ans",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "français",
+     "texte": "Être français",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "inscrit",
+     "texte": "Inscrit sur la liste",
+     "icone": "vote",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · L'isoloir",
+   "texte": "[curious] Le jour du vote, on va au bureau de vote. On prend les bulletins, on entre dans l'isoloir et on glisse en secret son bulletin dans une enveloppe.",
+   "image": "lecon-35-isoloir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "secret",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "bureau",
+     "texte": "Bureau de vote",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "puces",
+     "au": "bulletins",
+     "y": 0.78,
+     "liste": [
+      [
+       "les bulletins",
+       "bulletins"
+      ],
+      [
+       "l'isoloir",
+       "l'isoloir"
+      ],
+      [
+       "l'enveloppe",
+       "enveloppe."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · L'urne",
+   "texte": "Puis on met l'enveloppe dans l'urne, qui est transparente, et on signe : « A voté ! »",
+   "image": "lecon-35-urne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "voté",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "transparente",
+     "texte": "Urne transparente",
+     "icone": "vote",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "voté",
+     "texte": "A voté !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le dépouillement",
+   "texte": "Le soir, on ouvre l'urne et on compte les bulletins devant tout le monde. C'est le dépouillement !",
+   "image": "lecon-35-depouillement",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compte",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "devant",
+     "texte": "Devant tout le monde",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "dépouillement",
+     "texte": "Le dépouillement",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Le président",
+   "texte": "[excited] Pour l'élection du président, il faut plus de la moitié des voix. Si personne ne les a au premier tour, il y a un second tour, deux semaines plus tard, entre les deux premiers.",
+   "image": "lecon-35-second-tour",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Si",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "moitié",
+     "texte": "Plus de la moitié",
+     "icone": "vote",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "second",
+     "texte": "Second tour",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "duree",
+     "au": "deux",
+     "texte": "2 semaines",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "premiers.",
+     "texte": "Les 2 premiers",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? Les femmes ont obtenu le droit de vote en 1944, et ont voté pour la première fois en 1945.",
+   "image": "lecon-35-vote-ancien",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1944",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "1944",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1944,
+     "legende": "droit de vote",
+     "fin": "et"
+    },
+    {
+     "type": "compteur",
+     "au": "1945",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1945,
+     "legende": "premier vote"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le vote secret",
+   "texte": "Et personne n'est obligé de dire pour qui il a voté. C'est une règle, pas un manque de politesse !",
+   "image": "lecon-35-isoloir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "personne",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "règle",
+     "texte": "C'est une règle",
+     "icone": "loi",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on vote en secret, on compte les bulletins, et il faut plus de la moitié des voix. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-35-isoloir",
+       "texte": "En secret",
+       "detail": "dans l'isoloir",
+       "au": "secret"
+      },
+      {
+       "image": "lecon-35-depouillement",
+       "texte": "On compte",
+       "detail": "le dépouillement",
+       "au": "compte"
+      },
+      {
+       "image": "lecon-35-second-tour",
+       "texte": "Plus de la moitié",
+       "detail": "pour gagner",
+       "au": "moitié"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

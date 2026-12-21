@@ -1,0 +1,307 @@
+{
+ "num": 177,
+ "titre": "Hola, adiós : saluer en espagnol",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 177",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à saluer en espagnol. Tu es prêt ? C'est parti !",
+   "image": "assets/images/espagnol/cours-177.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Hola, adiós : saluer en espagnol"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Hola",
+   "texte": "[cheerfully] Pour dire bonjour ou salut, on dit hola. Attention, le h ne se prononce pas : on dit o-la !",
+   "image": "lecon-177-hola",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "prononce",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "hola",
+     "texte": "Hola = bonjour",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Attention",
+     "texte": "Le h est muet",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Dans la journée",
+   "texte": "Le matin, on dit buenos días. L'après-midi, buenas tardes. Et le soir, buenas noches.",
+   "image": "lecon-177-journee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "matin",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "matin",
+     "y": 0.78,
+     "liste": [
+      [
+       "Matin : buenos días",
+       "matin"
+      ],
+      [
+       "Après-midi : buenas tardes",
+       "L'après-midi"
+      ],
+      [
+       "Soir : buenas noches",
+       "soir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Qué tal ?",
+   "texte": "[curious] Pour demander si ça va, on dit qué tal ? Et on répond bien : ça va bien !",
+   "image": "lecon-177-que-tal",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demander",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "répond",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "qué",
+     "texte": "Qué tal ? = Ça va ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "bien",
+     "texte": "Bien = ça va bien",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Pour partir",
+   "texte": "Pour partir, on dit adiós : au revoir. Ou bien hasta luego : à plus tard !",
+   "image": "lecon-177-adios",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "partir",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "adiós",
+     "texte": "Adiós = au revoir",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "hasta",
+     "texte": "Hasta luego = à plus tard",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · Gracias",
+   "texte": "[warmly] Pour être poli, on dit gracias : merci.",
+   "image": "lecon-177-gracias",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "poli",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gracias",
+     "texte": "Gracias = merci",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Petite remarque",
+   "texte": "Petite remarque : en espagnol, une phrase qui s'exclame commence par un point d'exclamation à l'envers !",
+   "image": "assets/images/espagnol/cours-177.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'envers",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "remarque",
+     "texte": "¡Hola! ¡Adiós!",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "l'envers",
+     "texte": "¡ à l'envers",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? L'espagnol est la langue officielle d'une vingtaine de pays, en Europe et surtout en Amérique.",
+   "image": "lecon-177-monde",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vingtaine",
+     "texte": "Une vingtaine de pays",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "Europe",
+     "texte": "Europe",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "Amérique",
+     "texte": "Amérique",
+     "x": 0.55,
+     "y": 0.08
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : hola pour dire bonjour, qué tal pour demander si ça va, adiós pour partir, et gracias pour dire merci. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-177-hola",
+       "texte": "Hola",
+       "detail": "bonjour",
+       "au": "hola"
+      },
+      {
+       "image": "lecon-177-que-tal",
+       "texte": "Qué tal ?",
+       "detail": "ça va ?",
+       "au": "qué"
+      },
+      {
+       "image": "lecon-177-adios",
+       "texte": "Adiós",
+       "detail": "au revoir",
+       "au": "adiós"
+      },
+      {
+       "image": "lecon-177-gracias",
+       "texte": "Gracias",
+       "detail": "merci",
+       "au": "gracias"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "num": 143,
+ "titre": "Carré, rectangle et cercle",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 143",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre le carré, le rectangle et le cercle. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-143.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Carré, rectangle et cercle"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le rectangle",
+   "texte": "[curious] Regarde le rectangle. Il a 4 angles droits, et ses côtés opposés ont la même longueur.",
+   "image": "lecon-143-rectangle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "4",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "4",
+     "texte": "4 angles droits",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "opposés",
+     "texte": "Côtés opposés égaux",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Le carré",
+   "texte": "[excited] Le carré a 4 angles droits et 4 côtés de même longueur. C'est un rectangle très spécial !",
+   "image": "lecon-143-carre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "spécial",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "4",
+     "texte": "4 angles droits",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "4@2",
+     "texte": "4 côtés égaux",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "spécial",
+     "texte": "Un rectangle spécial",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Le triangle rectangle",
+   "texte": "Et le triangle rectangle ? Lui, il a un angle droit.",
+   "image": "lecon-143-triangle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "angle",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "angle",
+     "texte": "1 angle droit",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Le compas",
+   "texte": "[warmly] Le cercle se trace avec un compas. On pique la pointe au centre, et on tourne.",
+   "image": "lecon-143-compas",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compas",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "compas",
+     "texte": "Le compas",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "pique",
+     "y": 0.78,
+     "liste": [
+      [
+       "Piquer au centre",
+       "pique"
+      ],
+      [
+       "Tourner",
+       "tourne"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · Le cercle",
+   "texte": "Tous les points du cercle sont à la même distance du centre.",
+   "image": "lecon-143-cercle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "distance",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "même",
+     "texte": "Même distance du centre",
+     "x": 0.25,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Une astuce",
+   "texte": "[softly] Une astuce : tiens ton compas par le haut, et tourne la feuille. Ça aide beaucoup les petites mains !",
+   "image": "lecon-143-compas",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aide",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "haut",
+     "y": 0.78,
+     "liste": [
+      [
+       "Tenir par le haut",
+       "haut"
+      ],
+      [
+       "Tourner la feuille",
+       "tourne"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Le mot compas vient du latin et veut dire mesurer avec le pas.",
+   "image": "lecon-143-pas",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "latin",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "latin",
+     "texte": "Un mot latin",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "mesurer",
+     "texte": "Mesurer avec le pas",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le rectangle et le carré ont 4 angles droits. Le carré a 4 côtés égaux. Le cercle se trace au compas. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "rectangle",
+     "cartes": [
+      {
+       "image": "lecon-143-rectangle",
+       "texte": "Le rectangle",
+       "detail": "4 angles droits",
+       "au": "rectangle"
+      },
+      {
+       "image": "lecon-143-carre",
+       "texte": "Le carré",
+       "detail": "4 côtés égaux",
+       "au": "carré@2"
+      },
+      {
+       "image": "lecon-143-compas",
+       "texte": "Le cercle",
+       "detail": "tracé au compas",
+       "au": "cercle"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

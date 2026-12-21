@@ -1,0 +1,347 @@
+{
+ "num": 229,
+ "titre": "La condensation : la buée",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 229",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais t'expliquer d'où vient la buée. Tu es prêt ? C'est parti !",
+   "image": "assets/images/chimie/cours-229.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La condensation : la buée"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La vapeur d'eau",
+   "texte": "[curious] L'air contient de la vapeur d'eau, mais on ne la voit pas.",
+   "image": "assets/images/chimie/cours-229.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "voit",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vapeur",
+     "texte": "Vapeur d'eau dans l'air",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "voit",
+     "texte": "Invisible !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La condensation",
+   "texte": "Quand cette vapeur touche une surface froide, elle se refroidit et redevient de l'eau liquide. C'est la condensation !",
+   "image": "lecon-229-condensation",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "condensation",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "froide",
+     "texte": "Surface froide",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "equation",
+     "au": "redevient",
+     "y": 0.62,
+     "gauche": "Vapeur d'eau",
+     "droite": "Froid",
+     "resultat": "Eau liquide"
+    },
+    {
+     "type": "badge",
+     "au": "condensation",
+     "texte": "Condensation",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La buée",
+   "texte": "Les minuscules gouttes forment la buée. Comme sur le miroir de la salle de bain après la douche, ou sur la vitre où tu souffles en hiver.",
+   "image": "lecon-229-miroir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "buée",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "buée",
+     "texte": "La buée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "miroir",
+     "y": 0.78,
+     "liste": [
+      [
+       "le miroir",
+       "miroir"
+      ],
+      [
+       "la vitre",
+       "vitre"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-229-vitre",
+    "au": "vitre"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La bouteille",
+   "texte": "[excited] Une bouteille sortie du réfrigérateur se couvre de gouttes. Attention : l'eau ne traverse pas la bouteille. Elle vient de l'air !",
+   "image": "lecon-229-bouteille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "l'air",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "réfrigérateur",
+     "texte": "Bouteille froide",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "traverse",
+     "texte": "Elle ne traverse pas",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "l'air",
+     "texte": "L'eau vient de l'air !",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La rosée",
+   "texte": "Le matin, l'herbe froide se couvre de rosée, pour la même raison.",
+   "image": "lecon-229-rosee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rosée",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "matin",
+     "texte": "Le matin",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "rosée",
+     "texte": "La rosée",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La casserole",
+   "texte": "[curious] Et le petit nuage blanc au-dessus d'une casserole ? Ce n'est pas de la vapeur : ce sont des gouttelettes déjà condensées.",
+   "image": "lecon-229-casserole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nuage",
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": "gouttelettes",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nuage",
+     "texte": "Le petit nuage blanc",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "vapeur",
+     "texte": "Pas de la vapeur",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "gouttelettes",
+     "texte": "Des gouttelettes",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Quand la buée disparaît, l'eau s'évapore à nouveau. Et en hiver, ton souffle fait de la fumée : il contient de la vapeur d'eau !",
+   "image": "lecon-229-vitre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "souffle",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "s'évapore",
+     "texte": "Elle s'évapore",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "souffle",
+     "texte": "Ton souffle en hiver",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la vapeur d'eau touche le froid et redevient liquide. Ça donne la buée, les gouttes sur la bouteille et la rosée. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "vapeur",
+     "cartes": [
+      {
+       "image": "lecon-229-condensation",
+       "texte": "La condensation",
+       "detail": "froid → liquide",
+       "au": "vapeur"
+      },
+      {
+       "image": "lecon-229-miroir",
+       "texte": "La buée",
+       "detail": "miroir, vitre",
+       "au": "buée"
+      },
+      {
+       "image": "lecon-229-bouteille",
+       "texte": "Les gouttes",
+       "detail": "elles viennent de l'air",
+       "au": "bouteille"
+      },
+      {
+       "image": "lecon-229-rosee",
+       "texte": "La rosée",
+       "detail": "l'herbe du matin",
+       "au": "rosée"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

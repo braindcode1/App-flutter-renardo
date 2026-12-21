@@ -1,0 +1,330 @@
+{
+ "num": 342,
+ "titre": "Mon cœur bat plus vite",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 342",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre pourquoi ton cœur bat plus vite quand tu cours. C'est parti !",
+   "image": "assets/images/sport/cours-342.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mon cœur bat plus vite"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un muscle",
+   "texte": "[warmly] Ton cœur est un muscle, à peu près gros comme ton poing. Il est placé dans ta poitrine, un peu à gauche.",
+   "image": "lecon-342-coeur-poing",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "poing",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "muscle",
+     "texte": "Un muscle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "poing",
+     "texte": "Gros comme ton poing",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "gauche",
+     "texte": "Un peu à gauche",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Une pompe",
+   "texte": "[curious] Le cœur fonctionne comme une pompe : il envoie le sang dans tout le corps. Le sang transporte l'oxygène de l'air que tu respires.",
+   "image": "lecon-342-pompe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pompe",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pompe",
+     "texte": "Une pompe",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "envoie",
+     "texte": "Il envoie le sang",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "l'oxygène",
+     "texte": "L'oxygène",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Pendant l'effort",
+   "texte": "Quand tu cours, tes muscles travaillent beaucoup et ont besoin de plus d'oxygène. Alors ton cœur bat plus vite et tu respires plus fort.",
+   "image": "lecon-342-course",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Alors",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "muscles",
+     "texte": "Les muscles travaillent",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "bat",
+     "y": 0.78,
+     "liste": [
+      [
+       "Le cœur bat plus vite",
+       "bat"
+      ],
+      [
+       "On respire plus fort",
+       "respires"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le pouls",
+   "texte": "Tu peux sentir chaque battement grâce au pouls, au poignet ou dans le cou.",
+   "image": "lecon-342-pouls",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pouls",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pouls",
+     "texte": "Le pouls",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "poignet",
+     "y": 0.78,
+     "liste": [
+      [
+       "au poignet",
+       "poignet"
+      ],
+      [
+       "dans le cou",
+       "cou."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Combien de battements ?",
+   "texte": "[excited] Au repos, le cœur d'un enfant bat environ 80 fois par minute. Après une course, il peut dépasser 150 battements par minute !",
+   "image": "lecon-342-repos",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "80",
+     "geste": "Compter"
+    },
+    {
+     "au": "150",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "repos",
+     "texte": "Au repos",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "80",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 80,
+     "legende": "battements par minute",
+     "fin": "Après"
+    },
+    {
+     "type": "badge",
+     "au": "Après",
+     "texte": "Après une course",
+     "x": 0.06,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "compteur",
+     "au": "150",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 150,
+     "legende": "battements par minute"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-342-course",
+    "au": "Après"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Quand tu te reposes, il ralentit peu à peu. Le savais-tu ? Le cœur d'un adulte bat environ 100 000 fois par jour !",
+   "image": "lecon-342-repos",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "100",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ralentit",
+     "texte": "Il ralentit",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "100",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 100000,
+     "legende": "battements par jour"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le cœur est un muscle, une pompe qui envoie le sang. Pendant l'effort, il bat plus vite. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-342-coeur-poing",
+       "texte": "Un muscle",
+       "detail": "gros comme ton poing",
+       "au": "muscle"
+      },
+      {
+       "image": "lecon-342-pompe",
+       "texte": "Une pompe",
+       "detail": "elle envoie le sang",
+       "au": "pompe"
+      },
+      {
+       "image": "lecon-342-course",
+       "texte": "Pendant l'effort",
+       "detail": "il bat plus vite",
+       "au": "l'effort"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

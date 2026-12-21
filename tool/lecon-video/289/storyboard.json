@@ -1,0 +1,303 @@
+{
+ "num": 289,
+ "titre": "Les engrenages",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 289",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les engrenages. C'est parti !",
+   "image": "assets/images/techno/cours-289.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les engrenages"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les roues dentées",
+   "texte": "[warmly] Un engrenage, ce sont au moins 2 roues dentées. Leurs dents s'emboîtent les unes dans les autres.",
+   "image": "lecon-289-engrenage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "2",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "2",
+     "texte": "Au moins 2 roues",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "s'emboîtent",
+     "texte": "Les dents s'emboîtent",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le sens inverse",
+   "texte": "[curious] Quand une roue tourne, elle entraîne l'autre, qui tourne dans le sens inverse. Suis le mouvement avec ton doigt !",
+   "image": "lecon-289-engrenage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "inverse",
+     "geste": "Surpris"
+    },
+    {
+     "au": "Suis",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "entraîne",
+     "texte": "Elle entraîne l'autre",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "inverse",
+     "texte": "Sens inverse",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La vitesse",
+   "texte": "La taille compte ! Une petite roue de 10 dents fait 2 tours pendant qu'une grande roue de 20 dents n'en fait qu'un. La grande roue tourne donc moins vite.",
+   "image": "lecon-289-petite-grande",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tours",
+     "geste": "Compter"
+    },
+    {
+     "au": "donc",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "10",
+     "texte": "10 dents : 2 tours",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "20",
+     "texte": "20 dents : 1 tour",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "moins",
+     "texte": "Moins vite",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Partout autour de toi",
+   "texte": "[cheerfully] Tu trouves des engrenages dans le batteur à œufs à manivelle, l'horloge, la boîte à musique ou le moulin à eau.",
+   "image": "lecon-289-objets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "batteur",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "batteur",
+     "y": 0.78,
+     "liste": [
+      [
+       "batteur à œufs",
+       "batteur"
+      ],
+      [
+       "horloge",
+       "l'horloge"
+      ],
+      [
+       "boîte à musique",
+       "boîte"
+      ],
+      [
+       "moulin à eau",
+       "moulin"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-289-moulin",
+    "au": "moulin"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le vélo",
+   "texte": "Sur un vélo, le plateau et le pignon sont reliés par une chaîne. Là, les 2 roues tournent dans le même sens !",
+   "image": "lecon-289-velo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "même",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "chaîne",
+     "y": 0.62,
+     "gauche": "Plateau",
+     "droite": "Pignon",
+     "resultat": "Chaîne"
+    },
+    {
+     "type": "badge",
+     "au": "même",
+     "texte": "Même sens",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Le mécanisme d'Anticythère, retrouvé dans une épave en Grèce, a plus de 2 000 ans. Il contient déjà des dizaines de roues dentées !",
+   "image": "lecon-289-anticythere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "2",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Grèce",
+     "texte": "Grèce",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "compteur",
+     "au": "2",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 2000,
+     "legende": "ans et plus",
+     "fin": "Il"
+    },
+    {
+     "type": "badge",
+     "au": "dizaines",
+     "texte": "Des dizaines de roues",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : 2 roues qui se touchent tournent en sens inverse, la grande tourne moins vite, et avec une chaîne, c'est le même sens. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-289-engrenage",
+       "texte": "Sens inverse",
+       "detail": "roues qui se touchent",
+       "au": "touchent"
+      },
+      {
+       "image": "lecon-289-petite-grande",
+       "texte": "La grande roue",
+       "detail": "tourne moins vite",
+       "au": "grande"
+      },
+      {
+       "image": "lecon-289-velo",
+       "texte": "Avec une chaîne",
+       "detail": "même sens",
+       "au": "chaîne"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

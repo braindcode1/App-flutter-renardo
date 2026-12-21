@@ -1,0 +1,329 @@
+{
+ "num": 53,
+ "titre": "Capétiens et Valois",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 53",
+   "texte": "[excited] Bonjour ! Aujourd'hui, découvrons des rois, des reines et la guerre de Cent Ans. C'est parti !",
+   "image": "assets/images/histoire/cours-53.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Capétiens et Valois"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Agrandir le royaume",
+   "texte": "[curious] Comment les rois agrandissent-ils le royaume ? En se battant, en se mariant ou en achetant des terres. Philippe Auguste agrandit beaucoup le royaume.",
+   "image": "lecon-53-royaume",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "battant",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "battant",
+     "y": 0.78,
+     "liste": [
+      [
+       "se battre",
+       "battant"
+      ],
+      [
+       "se marier",
+       "mariant"
+      ],
+      [
+       "acheter des terres",
+       "achetant"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "Philippe",
+     "texte": "Philippe Auguste",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Aliénor d'Aquitaine",
+   "texte": "[warmly] Des femmes jouent aussi un grand rôle. Aliénor d'Aquitaine, très puissante, est reine de France, puis reine d'Angleterre.",
+   "image": "lecon-53-alienor",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "femmes",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Aliénor",
+     "texte": "Aliénor d'Aquitaine",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "France",
+     "texte": "Reine de France",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "d'Angleterre",
+     "texte": "Puis reine d'Angleterre",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Blanche de Castille",
+   "texte": "Blanche de Castille, elle, gouverne le royaume pendant l'enfance de son fils, Saint Louis.",
+   "image": "lecon-53-blanche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gouverne",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Blanche",
+     "texte": "Blanche de Castille",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Saint",
+     "texte": "Son fils : Saint Louis",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les Valois",
+   "texte": "Au quatorzième siècle, une nouvelle famille monte sur le trône : les Valois.",
+   "image": "assets/images/histoire/cours-53.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trône",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "quatorzième",
+     "texte": "XIVe siècle",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "Valois",
+     "texte": "Les Valois",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La guerre de Cent Ans",
+   "texte": "[excited] Aux quatorzième et quinzième siècles, la guerre de Cent Ans oppose la France et l'Angleterre. Le savais-tu ? Elle a en réalité duré plus de cent ans, avec de longues périodes de paix.",
+   "image": "lecon-53-cent-ans",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "réalité",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "guerre",
+     "texte": "Guerre de Cent Ans",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "oppose",
+     "texte": "France contre Angleterre",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "plus",
+     "texte": "Plus de 100 ans",
+     "x": 0.6,
+     "y": 0.27
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Jeanne d'Arc",
+   "texte": "Jeanne d'Arc aide le roi Charles sept. À la fin, le royaume de France est plus grand et plus fort.",
+   "image": "lecon-53-jeanne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fort",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Jeanne",
+     "texte": "Jeanne d'Arc",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Charles",
+     "texte": "Le roi Charles VII",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "grand",
+     "texte": "Plus grand, plus fort",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pour retenir",
+   "texte": "[softly] Aujourd'hui, les châteaux de la Loire et la cité de Carcassonne font revivre cette époque.",
+   "image": "lecon-53-carcassonne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "châteaux",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "châteaux",
+     "texte": "Châteaux de la Loire",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "Carcassonne",
+     "texte": "Cité de Carcassonne",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les rois agrandissent le royaume, des reines jouent un grand rôle, et la guerre de Cent Ans oppose la France et l'Angleterre. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-53-royaume",
+       "texte": "Les rois",
+       "detail": "agrandissent le royaume",
+       "au": "rois"
+      },
+      {
+       "image": "lecon-53-alienor",
+       "texte": "Les reines",
+       "detail": "un grand rôle",
+       "au": "reines"
+      },
+      {
+       "image": "lecon-53-cent-ans",
+       "texte": "Guerre de Cent Ans",
+       "detail": "France et Angleterre",
+       "au": "guerre"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

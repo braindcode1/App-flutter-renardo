@@ -1,0 +1,356 @@
+{
+ "num": 55,
+ "titre": "Paysans, villes et Église",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 55",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais te raconter la vie des paysans, des habitants des villes, et le rôle de l'Église. C'est parti !",
+   "image": "assets/images/histoire/cours-55.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Paysans, villes et Église"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Les paysans",
+   "texte": "[warmly] La plupart des gens sont paysans. Leur vie suit le calendrier des travaux des champs : les labours, les semailles, les moissons et les vendanges.",
+   "image": "lecon-55-champs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "labours",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "paysans",
+     "texte": "Les paysans",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "labours",
+     "y": 0.78,
+     "liste": [
+      [
+       "labours",
+       "labours"
+      ],
+      [
+       "semailles",
+       "semailles"
+      ],
+      [
+       "moissons",
+       "moissons"
+      ],
+      [
+       "vendanges",
+       "vendanges."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La dîme",
+   "texte": "[curious] Le savais-tu ? Les paysans donnaient à l'Église la dîme : une part des récoltes, environ un dixième.",
+   "image": "lecon-55-champs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dîme",
+     "texte": "La dîme",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "dixième.",
+     "texte": "Environ 1/10 des récoltes",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les villes",
+   "texte": "Dans les villes, on trouve des marchés, des foires et des artisans : des forgerons, des cordonniers, des tisserands.",
+   "image": "lecon-55-ville-artisans",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "artisans",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "marchés",
+     "texte": "Marchés et foires",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "artisans",
+     "texte": "Les artisans",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "forgerons",
+     "y": 0.78,
+     "liste": [
+      [
+       "forgerons",
+       "forgerons"
+      ],
+      [
+       "cordonniers",
+       "cordonniers"
+      ],
+      [
+       "tisserands",
+       "tisserands"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · L'Église",
+   "texte": "[softly] L'Église encadre toute la vie, dans la paroisse, du baptême à l'enterrement. Elle aide les pauvres, soigne les malades et enseigne.",
+   "image": "assets/images/histoire/cours-55.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aide",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "paroisse",
+     "texte": "La paroisse",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "baptême",
+     "texte": "Du baptême à l'enterrement",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "aide",
+     "y": 0.78,
+     "liste": [
+      [
+       "aider les pauvres",
+       "aide"
+      ],
+      [
+       "soigner les malades",
+       "soigne"
+      ],
+      [
+       "enseigner",
+       "enseigne."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Les moines",
+   "texte": "Les moines vivent dans des abbayes, comme celle de Cluny.",
+   "image": "lecon-55-abbaye-cluny",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Cluny",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "moines",
+     "texte": "Les moines",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "lieu",
+     "au": "Cluny.",
+     "texte": "Abbaye de Cluny",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Roman et gothique",
+   "texte": "On construit d'abord des églises romanes, aux murs épais et aux petites fenêtres. Puis des cathédrales gothiques, très hautes et lumineuses, comme Notre-Dame de Paris.",
+   "image": "lecon-55-eglise-romane",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "hautes",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "romanes",
+     "texte": "Roman : murs épais",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "gothiques",
+     "texte": "Gothique : haut et lumineux",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "Notre-Dame",
+     "texte": "Notre-Dame de Paris",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ],
+   "image2": {
+    "nom": "lecon-55-notre-dame",
+    "au": "Puis"
+   }
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "4 · L'astuce",
+   "texte": "[excited] Une astuce pour reconnaître le gothique : les arcs en pointe au-dessus des fenêtres !",
+   "image": "lecon-55-arcs-pointe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "astuce",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "arcs",
+     "texte": "Arcs en pointe",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les paysans travaillent aux champs, les artisans vivent en ville, et l'Église encadre toute la vie. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-55-champs",
+       "texte": "Les paysans",
+       "detail": "travaux des champs",
+       "au": "paysans"
+      },
+      {
+       "image": "lecon-55-ville-artisans",
+       "texte": "Les villes",
+       "detail": "marchés et artisans",
+       "au": "artisans"
+      },
+      {
+       "image": "lecon-55-notre-dame",
+       "texte": "L'Église",
+       "detail": "toute la vie",
+       "au": "l'Église"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,269 @@
+{
+ "num": 97,
+ "titre": "I love swimming : mes loisirs et mon avis",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 97",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas apprendre à parler de tes loisirs en anglais et à donner ton avis. C'est parti !",
+   "image": "assets/images/anglais/cours-97.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "I love swimming : mes loisirs et mon avis"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · J'adore",
+   "texte": "[cheerfully] Pour dire que tu adores, dis I love swimming : j'adore nager. Pour dire que tu aimes beaucoup, dis I really like music.",
+   "image": "lecon-97-nager",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "love",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "love",
+     "texte": "I love swimming",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "really",
+     "texte": "I really like music",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · J'aime, je n'aime pas",
+   "texte": "Un peu moins fort : I like football, j'aime le foot. Et si tu n'aimes pas : I don't like rugby.",
+   "image": "lecon-97-sports",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "football",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "football",
+     "texte": "I like football",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "don't",
+     "texte": "I don't like rugby",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Relier les idées",
+   "texte": "[curious] Pour relier deux idées, utilise and, qui veut dire et, or, qui veut dire ou, et but, qui veut dire mais.",
+   "image": "assets/images/anglais/cours-97.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "and",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "and",
+     "y": 0.78,
+     "liste": [
+      [
+       "and = et",
+       "and"
+      ],
+      [
+       "or = ou",
+       "or"
+      ],
+      [
+       "but = mais",
+       "but"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Mon avis",
+   "texte": "Pour donner ton avis, dis It's fantastic, c'est génial ! It's funny, c'est drôle. Et It's boring, c'est ennuyeux.",
+   "image": "lecon-97-avis",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "funny",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "fantastic",
+     "y": 0.78,
+     "liste": [
+      [
+       "It's fantastic!",
+       "fantastic"
+      ],
+      [
+       "It's funny",
+       "funny"
+      ],
+      [
+       "It's boring",
+       "boring"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · D'accord ?",
+   "texte": "[warmly] Ton ami donne son avis ? Dis I agree, je suis d'accord. Ou I don't agree, je ne suis pas d'accord.",
+   "image": "lecon-97-accord",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "agree",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "agree",
+     "texte": "I agree",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "agree@2",
+     "texte": "I don't agree",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Le football se dit football en Angleterre, mais soccer aux États-Unis, où le mot football désigne un autre sport !",
+   "image": "lecon-97-ballons",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "soccer",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Angleterre",
+     "texte": "Angleterre : football",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "soccer",
+     "texte": "États-Unis : soccer",
+     "x": 0.05,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : I love ou I don't like pour tes loisirs, It's fantastic pour ton avis, I agree pour être d'accord. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-97-nager",
+       "texte": "I love / I don't like",
+       "detail": "mes loisirs",
+       "au": "love"
+      },
+      {
+       "image": "lecon-97-avis",
+       "texte": "It's fantastic!",
+       "detail": "mon avis",
+       "au": "fantastic"
+      },
+      {
+       "image": "lecon-97-accord",
+       "texte": "I agree",
+       "detail": "je suis d'accord",
+       "au": "agree"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

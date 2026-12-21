@@ -1,0 +1,312 @@
+{
+ "num": 172,
+ "titre": "L'aire du rectangle",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 172",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va calculer l'aire d'un rectangle et d'un carré. C'est parti !",
+   "image": "assets/images/maths/cours-172.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "L'aire du rectangle"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Compter les carreaux",
+   "texte": "[curious] Regarde ce rectangle de 5 centimètres sur 3 centimètres. Il contient 3 rangées de 5 carreaux de 1 centimètre carré.",
+   "image": "lecon-172-quadrillage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rangées",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "5",
+     "texte": "5 cm sur 3 cm",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "rangées",
+     "texte": "3 rangées de 5",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "carreaux",
+     "texte": "Carreaux de 1 cm²",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'aire du rectangle",
+   "texte": "Son aire, c'est donc 5 fois 3, égale 15 centimètres carrés. Retiens bien : aire du rectangle égale longueur fois largeur.",
+   "image": "lecon-172-quadrillage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Retiens",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "15",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 15,
+     "legende": "cm²",
+     "fin": "Retiens"
+    },
+    {
+     "type": "badge",
+     "au": "5",
+     "texte": "5 × 3 = 15",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "longueur",
+     "texte": "Longueur × largeur",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'aire du carré",
+   "texte": "[cheerfully] Et pour le carré, c'est encore plus simple : aire du carré égale côté fois côté.",
+   "image": "lecon-172-carre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "simple",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "côté",
+     "texte": "Côté × côté",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les unités d'aire",
+   "texte": "Pour mesurer une aire, on utilise le centimètre carré, le décimètre carré et le mètre carré.",
+   "image": "lecon-172-unites",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "centimètre",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "centimètre",
+     "y": 0.78,
+     "liste": [
+      [
+       "cm²",
+       "centimètre"
+      ],
+      [
+       "dm²",
+       "décimètre"
+      ],
+      [
+       "m²",
+       "mètre"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Attention !",
+   "texte": "[curious] Attention ! Un carré de 1 décimètre de côté contient 10 fois 10 carrés de 1 centimètre. Donc 1 décimètre carré égale 100 centimètres carrés.",
+   "image": "lecon-172-decimetre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "100",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "10",
+     "texte": "10 × 10 carrés",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "Donc",
+     "texte": "1 dm² = 100 cm²",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le mètre carré",
+   "texte": "Et 1 mètre carré égale 100 décimètres carrés. Pour bien le voir, trace un mètre carré au sol avec du ruban adhésif !",
+   "image": "lecon-172-ruban",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sol",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mètre",
+     "texte": "1 m² = 100 dm²",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "ruban",
+     "texte": "Avec du ruban adhésif",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Un terrain de football mesure environ 7 000 mètres carrés !",
+   "image": "lecon-172-football",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "7",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "7",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 7000,
+     "legende": "m² environ"
+    },
+    {
+     "type": "badge",
+     "au": "terrain",
+     "texte": "Terrain de football",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : rectangle, longueur fois largeur. Carré, côté fois côté. Et 1 mètre carré égale 100 décimètres carrés. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-172-quadrillage",
+       "texte": "Rectangle",
+       "detail": "longueur × largeur",
+       "au": "rectangle"
+      },
+      {
+       "image": "lecon-172-carre",
+       "texte": "Carré",
+       "detail": "côté × côté",
+       "au": "Carré"
+      },
+      {
+       "image": "lecon-172-ruban",
+       "texte": "1 m²",
+       "detail": "= 100 dm²",
+       "au": "mètre"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

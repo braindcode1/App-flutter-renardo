@@ -1,0 +1,361 @@
+{
+ "num": 313,
+ "titre": "Se déplacer en France et dans le monde",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 313",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir comment on se déplace, en France et dans le monde. C'est parti !",
+   "image": "assets/images/geographie/cours-313.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Se déplacer en France et dans le monde"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La mobilité du quotidien",
+   "texte": "[warmly] Chaque jour, on se déplace pour aller à l'école, au travail ou faire les courses. C'est la mobilité du quotidien.",
+   "image": "lecon-313-quotidien",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mobilité",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "l'école",
+     "y": 0.78,
+     "liste": [
+      [
+       "l'école",
+       "l'école"
+      ],
+      [
+       "le travail",
+       "travail"
+      ],
+      [
+       "les courses",
+       "courses."
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "mobilité",
+     "texte": "Mobilité du quotidien",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Marcher, rouler…",
+   "texte": "On peut marcher, prendre le vélo, la voiture ou les transports en commun : le bus, le tramway et le métro.",
+   "image": "lecon-313-tramway",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "marcher",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "transports",
+     "texte": "Transports en commun",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "bus",
+     "y": 0.78,
+     "liste": [
+      [
+       "bus",
+       "bus"
+      ],
+      [
+       "tramway",
+       "tramway"
+      ],
+      [
+       "métro",
+       "métro."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "De ville en ville",
+   "texte": "[curious] Pour aller de ville en ville, on prend l'autoroute ou le train à grande vitesse. En France, beaucoup de lignes partent de Paris : le réseau a une forme d'étoile.",
+   "image": "lecon-313-tgv",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'autoroute",
+     "texte": "L'autoroute",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "train",
+     "texte": "Train à grande vitesse",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "Paris",
+     "texte": "Paris",
+     "x": 0.7,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "réseau",
+     "texte": "Un réseau en étoile",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Dans le monde",
+   "texte": "Pour aller loin dans le monde, on prend l'avion depuis un aéroport. Les marchandises, elles, voyagent surtout en camion et en bateau.",
+   "image": "lecon-313-aeroport",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "loin",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "aéroport",
+     "texte": "L'aéroport",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "marchandises",
+     "texte": "Les marchandises",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "camion",
+     "y": 0.78,
+     "liste": [
+      [
+       "en camion",
+       "camion"
+      ],
+      [
+       "en bateau",
+       "bateau."
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-313-cargo",
+    "au": "marchandises"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Le tunnel sous la Manche, ouvert en 1994, relie la France au Royaume-Uni. Il mesure environ 50 kilomètres, dont près de 38 sous la mer !",
+   "image": "lecon-313-tunnel",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "38",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "1994",
+     "texte": "Ouvert en 1994",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "lieu",
+     "au": "France",
+     "texte": "France · Royaume-Uni",
+     "x": 0.06,
+     "y": 0.27
+    },
+    {
+     "type": "compteur",
+     "au": "50",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 50,
+     "legende": "kilomètres environ",
+     "fin": "dont"
+    },
+    {
+     "type": "compteur",
+     "au": "38",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 38,
+     "legende": "km sous la mer"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Et la planète ?",
+   "texte": "[softly] Attention : la voiture et l'avion polluent beaucoup. La marche, le vélo et le train sont plus respectueux de l'environnement.",
+   "image": "lecon-313-quotidien",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "polluent",
+     "geste": "Chut"
+    },
+    {
+     "au": "respectueux",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "polluent",
+     "texte": "Ça pollue beaucoup",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "marche",
+     "y": 0.78,
+     "liste": [
+      [
+       "la marche",
+       "marche"
+      ],
+      [
+       "le vélo",
+       "vélo"
+      ],
+      [
+       "le train",
+       "train"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "respectueux",
+     "texte": "Bon pour la planète",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : au quotidien, on marche, on prend le vélo ou le bus. De ville en ville, le train. Dans le monde, l'avion. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-313-quotidien",
+       "texte": "Au quotidien",
+       "detail": "marche, vélo, bus",
+       "au": "quotidien"
+      },
+      {
+       "image": "lecon-313-tgv",
+       "texte": "De ville en ville",
+       "detail": "le train",
+       "au": "ville"
+      },
+      {
+       "image": "lecon-313-aeroport",
+       "texte": "Dans le monde",
+       "detail": "l'avion",
+       "au": "monde"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

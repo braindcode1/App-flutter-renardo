@@ -1,0 +1,360 @@
+{
+ "num": 90,
+ "titre": "Une carte postale d'Australie",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 90",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on lit une carte postale envoyée d'Australie, en anglais. C'est parti !",
+   "image": "assets/images/anglais/cours-90.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Une carte postale d'Australie"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La carte de Tom",
+   "texte": "[cheerfully] Tom écrit : Hello everyone! I am in Australia. Ça veut dire : bonjour à tous ! Je suis en Australie.",
+   "image": "lecon-90-carte-postale",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Hello",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Hello",
+     "texte": "Hello everyone!",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "Australia",
+     "texte": "Australia · Australie",
+     "x": 0.05,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "bonjour",
+     "texte": "Bonjour à tous !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Au zoo",
+   "texte": "[curious] At the zoo, I can see kangaroos, koalas, snakes and crocodiles. Au zoo, Tom voit des kangourous, des koalas, des serpents et des crocodiles.",
+   "image": "lecon-90-zoo-australie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "kangourous",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "At",
+     "texte": "At the zoo = Au zoo",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "kangourous",
+     "y": 0.78,
+     "liste": [
+      [
+       "kangaroos",
+       "kangourous"
+      ],
+      [
+       "koalas",
+       "koalas@2"
+      ],
+      [
+       "snakes",
+       "serpents"
+      ],
+      [
+       "crocodiles",
+       "crocodiles@2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · À bientôt",
+   "texte": "Puis il finit par : See you soon. Tom. Ça veut dire : à bientôt !",
+   "image": "lecon-90-carte-postale",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bientôt",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "See",
+     "texte": "See you soon",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "bientôt",
+     "texte": "À bientôt !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Des mots cousins",
+   "texte": "[excited] Tu as remarqué ? Beaucoup de mots ressemblent au français : koala, crocodile, kangaroo.",
+   "image": "lecon-90-zoo-australie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "remarqué",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ressemblent",
+     "texte": "Comme en français !",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "koala",
+     "y": 0.78,
+     "liste": [
+      [
+       "koala",
+       "koala"
+      ],
+      [
+       "crocodile",
+       "crocodile"
+      ],
+      [
+       "kangaroo",
+       "kangaroo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · Bonne année",
+   "texte": "Sur une carte de vœux, on écrit : Happy New Year! Ça veut dire : bonne année !",
+   "image": "lecon-90-carte-voeux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bonne",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Happy",
+     "texte": "Happy New Year!",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "bonne",
+     "texte": "Bonne année !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "6 · Les pays anglophones",
+   "texte": "[warmly] L'anglais se parle dans beaucoup de pays : le Royaume-Uni, l'Irlande, les États-Unis, le Canada, l'Australie, l'Inde et bien d'autres.",
+   "image": "lecon-90-globe-pays",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pays",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pays",
+     "texte": "Beaucoup de pays",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "l'Australie",
+     "texte": "Australie · Inde",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "Royaume-Uni",
+     "y": 0.78,
+     "liste": [
+      [
+       "Royaume-Uni",
+       "Royaume-Uni"
+      ],
+      [
+       "Irlande",
+       "l'Irlande"
+      ],
+      [
+       "États-Unis",
+       "États-Unis"
+      ],
+      [
+       "Canada",
+       "Canada"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? En Australie, les saisons sont à l'envers des nôtres : à Noël, c'est l'été !",
+   "image": "lecon-90-noel-plage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Noël",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "saisons",
+     "texte": "Saisons à l'envers",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Noël",
+     "texte": "À Noël, c'est l'été !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : tu sais lire une carte postale, beaucoup de mots ressemblent au français, et l'anglais se parle dans beaucoup de pays. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-90-carte-postale",
+       "texte": "Une carte postale",
+       "detail": "Hello everyone!",
+       "au": "carte"
+      },
+      {
+       "image": "lecon-90-zoo-australie",
+       "texte": "Des mots cousins",
+       "detail": "koala, crocodile",
+       "au": "mots"
+      },
+      {
+       "image": "lecon-90-globe-pays",
+       "texte": "L'anglais",
+       "detail": "beaucoup de pays",
+       "au": "l'anglais"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

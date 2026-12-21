@@ -1,0 +1,298 @@
+{
+ "num": 20,
+ "titre": "Ma bande dessinée",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 20",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va construire ensemble une petite bande dessinée en 4 cases. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-20.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Ma bande dessinée"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une histoire en cases",
+   "texte": "[warmly] Une BD raconte une histoire en cases. Chaque case montre un moment de l'histoire.",
+   "image": "lecon-20-cases",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Chaque",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cases",
+     "texte": "Une histoire en cases",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "moment",
+     "texte": "Une case, un moment",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les 4 moments",
+   "texte": "[curious] Dans ta BD de 4 cases, il y a le début, puis l'action, puis le problème, et enfin la fin.",
+   "image": "lecon-20-cases",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "début",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "4",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 4,
+     "legende": "cases",
+     "fin": "début"
+    },
+    {
+     "type": "puces",
+     "au": "début",
+     "y": 0.78,
+     "liste": [
+      [
+       "le début",
+       "début"
+      ],
+      [
+       "l'action",
+       "l'action"
+      ],
+      [
+       "le problème",
+       "problème"
+      ],
+      [
+       "la fin",
+       "fin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'IA et les bulles",
+   "texte": "Tu peux demander à une IA des idées de dialogues pour les bulles.",
+   "image": "lecon-20-bulles-ia",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "idées",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "IA",
+     "texte": "L'IA t'aide",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "dialogues",
+     "texte": "Des idées de dialogues",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Tes dessins",
+   "texte": "[cheerfully] Ensuite, tu dessines toi-même tes personnages. Ce sont tes dessins qui rendent ta BD unique !",
+   "image": "lecon-20-dessin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "unique",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dessines",
+     "texte": "Tu dessines toi-même",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "unique",
+     "texte": "Ta BD est unique",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Les bulles en forme de nuage montrent ce qu'un personnage pense, pas ce qu'il dit.",
+   "image": "lecon-20-bulle-pensee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    },
+    {
+     "au": "pense",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nuage",
+     "texte": "Bulle nuage",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "pense",
+     "texte": "Il pense, il ne parle pas",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "[softly] Attention ! Ne mets jamais la photo ou le vrai nom d'un copain dans une BD faite avec l'IA sans lui demander.",
+   "image": "lecon-20-copain",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "photo",
+     "y": 0.78,
+     "liste": [
+      [
+       "pas sa photo",
+       "photo"
+      ],
+      [
+       "pas son vrai nom",
+       "nom"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "demander",
+     "texte": "Demande-lui d'abord !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : 4 cases pour raconter ton histoire, l'IA pour des idées de bulles, et tes propres dessins. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-20-cases",
+       "texte": "4 cases",
+       "detail": "début, action, problème, fin",
+       "au": "cases"
+      },
+      {
+       "image": "lecon-20-bulles-ia",
+       "texte": "L'IA",
+       "detail": "des idées de bulles",
+       "au": "l'IA"
+      },
+      {
+       "image": "lecon-20-dessin",
+       "texte": "Tes dessins",
+       "detail": "ta BD unique",
+       "au": "dessins"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

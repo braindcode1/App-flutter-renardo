@@ -1,0 +1,321 @@
+{
+ "num": 22,
+ "titre": "J'imagine un personnage",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 22",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va inventer un personnage. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-22.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "J'imagine un personnage"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un bon personnage",
+   "texte": "[warmly] Un bon personnage a 4 choses : un nom, une apparence, un caractère et un rêve.",
+   "image": "lecon-22-personnage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "4",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "4",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 4,
+     "legende": "choses",
+     "fin": "nom"
+    },
+    {
+     "type": "puces",
+     "au": "nom",
+     "y": 0.78,
+     "liste": [
+      [
+       "un nom",
+       "nom"
+      ],
+      [
+       "une apparence",
+       "apparence"
+      ],
+      [
+       "un caractère",
+       "caractère"
+      ],
+      [
+       "un rêve",
+       "rêve."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les 4 choses",
+   "texte": "[curious] Le nom, c'est comment il s'appelle. L'apparence, c'est à quoi il ressemble. Le caractère, c'est comment il se comporte. Et le rêve, c'est ce qu'il souhaite très fort.",
+   "image": "lecon-22-personnage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rêve",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nom",
+     "texte": "Le nom",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "L'apparence",
+     "texte": "L'apparence",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "caractère",
+     "texte": "Le caractère",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "rêve",
+     "texte": "Le rêve",
+     "x": 0.5,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'IA t'aide",
+   "texte": "[curious] L'IA peut t'aider à l'imaginer. Elle te pose des questions : que mange-t-il ? De quoi a-t-il peur ?",
+   "image": "lecon-22-questions",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "questions",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "questions",
+     "texte": "L'IA pose des questions",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "mange-t-il",
+     "y": 0.78,
+     "liste": [
+      [
+       "Que mange-t-il ?",
+       "mange-t-il"
+      ],
+      [
+       "De quoi a-t-il peur ?",
+       "peur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "C'est toi qui décides",
+   "texte": "[warmly] Mais c'est toi qui décides de tout. Et c'est toi qui le dessines !",
+   "image": "lecon-22-dessin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "décides",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "décides",
+     "texte": "Tu décides",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "dessines",
+     "texte": "Tu le dessines",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Moi, Renardeau, j'ai été imaginé avec mes lunettes, mon sweat bleu et mon cartable. C'est pour te donner envie d'apprendre !",
+   "image": "lecon-22-tenue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Moi",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "lunettes",
+     "y": 0.78,
+     "liste": [
+      [
+       "lunettes",
+       "lunettes"
+      ],
+      [
+       "sweat bleu",
+       "sweat"
+      ],
+      [
+       "cartable",
+       "cartable."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "[softly] Ton personnage peut avoir des défauts. C'est ce qui le rend attachant !",
+   "image": "lecon-22-defauts",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "attachant",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "défauts",
+     "texte": "Des défauts",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "attachant",
+     "texte": "Attachant !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un nom, une apparence, un caractère et un rêve. L'IA pose des questions, mais c'est toi qui décides. Et les défauts rendent attachant ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-22-personnage",
+       "texte": "4 choses",
+       "detail": "nom, apparence, caractère, rêve",
+       "au": "nom"
+      },
+      {
+       "image": "lecon-22-questions",
+       "texte": "L'IA questionne",
+       "detail": "elle t'aide",
+       "au": "L'IA"
+      },
+      {
+       "image": "lecon-22-dessin",
+       "texte": "Tu décides",
+       "detail": "et tu dessines",
+       "au": "décides"
+      },
+      {
+       "image": "lecon-22-defauts",
+       "texte": "Des défauts",
+       "detail": "c'est attachant",
+       "au": "défauts"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

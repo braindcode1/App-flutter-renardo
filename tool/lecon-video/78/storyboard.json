@@ -1,0 +1,299 @@
+{
+ "num": 78,
+ "titre": "Hello ! Comment vas-tu ?",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 78",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à saluer, à remercier et à dire comment on se sent, en anglais. C'est parti !",
+   "image": "assets/images/anglais/cours-78.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Hello ! Comment vas-tu ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Bonjour et au revoir",
+   "texte": "[cheerfully] Pour dire bonjour en anglais, on dit Hello! Pour dire au revoir, on dit Goodbye! ou See you soon!, qui veut dire à bientôt.",
+   "image": "lecon-78-bonjour",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Hello",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Hello",
+     "texte": "Hello! = bonjour",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Goodbye",
+     "texte": "Goodbye! = au revoir",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "See",
+     "texte": "See you soon! = à bientôt",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-78-au-revoir",
+    "au": "Goodbye"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Merci",
+   "texte": "[warmly] Pour dire merci, c'est facile : on dit Thank you!",
+   "image": "lecon-78-merci",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Thank",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Thank",
+     "texte": "Thank you! = merci",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Comment ça va ?",
+   "texte": "[curious] Pour demander comment ça va, on dit How are you today? Ça veut dire : comment vas-tu aujourd'hui ?",
+   "image": "lecon-78-comment-ca-va",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "How",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "How",
+     "texte": "How are you today?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "veut",
+     "texte": "Comment vas-tu aujourd'hui ?",
+     "x": 0.25,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Je vais bien",
+   "texte": "[cheerfully] Pour répondre, tu peux dire I'm fine!, je vais bien. Ou I'm happy, je suis content.",
+   "image": "lecon-78-comment-ca-va",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fine",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "fine",
+     "y": 0.78,
+     "liste": [
+      [
+       "I'm fine! = je vais bien",
+       "fine"
+      ],
+      [
+       "I'm happy = content",
+       "happy"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Triste ou fatigué",
+   "texte": "[softly] Tu peux aussi dire I'm sad, je suis triste. Ou I'm tired, je suis fatigué.",
+   "image": "lecon-78-humeurs",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "sad",
+     "y": 0.78,
+     "liste": [
+      [
+       "I'm sad = triste",
+       "sad"
+      ],
+      [
+       "I'm tired = fatigué",
+       "tired"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le sourire",
+   "texte": "[warmly] Montre aussi ton humeur avec ton visage. Un sourire, ça se comprend dans toutes les langues !",
+   "image": "lecon-78-sourire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sourire",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "visage",
+     "texte": "Montre ton humeur",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "toutes",
+     "texte": "Toutes les langues",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? En anglais, il n'y a qu'un seul mot pour tu et pour vous : you. On le dit à un copain comme à la maîtresse !",
+   "image": "assets/images/anglais/cours-78.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "you",
+     "y": 0.62,
+     "gauche": "tu",
+     "droite": "vous",
+     "resultat": "you"
+    },
+    {
+     "type": "badge",
+     "au": "copain",
+     "texte": "Copain ou maîtresse",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : Hello! et Goodbye!, Thank you!, How are you today? et I'm fine! Dis Hello! le matin et Goodbye! le soir, pendant une semaine. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-78-bonjour",
+       "texte": "Hello! Goodbye!",
+       "detail": "saluer",
+       "au": "Hello"
+      },
+      {
+       "image": "lecon-78-merci",
+       "texte": "Thank you!",
+       "detail": "merci",
+       "au": "Thank"
+      },
+      {
+       "image": "lecon-78-comment-ca-va",
+       "texte": "How are you today?",
+       "detail": "comment ça va",
+       "au": "How"
+      },
+      {
+       "image": "lecon-78-humeurs",
+       "texte": "I'm fine!",
+       "detail": "je vais bien",
+       "au": "fine"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

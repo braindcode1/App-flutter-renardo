@@ -1,0 +1,330 @@
+{
+ "num": 187,
+ "titre": "Los días de la semana",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 187",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend les jours de la semaine en espagnol. Tu es prêt ? C'est parti !",
+   "image": "assets/images/espagnol/cours-187.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Los días de la semana"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La semaine",
+   "texte": "[warmly] En espagnol, la semaine compte 7 jours. Écoute bien et répète après moi !",
+   "image": "lecon-187-semaine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "7",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "7",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 7,
+     "legende": "jours",
+     "fin": "Écoute"
+    },
+    {
+     "type": "badge",
+     "au": "Écoute",
+     "texte": "Écoute et répète",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Lunes à jueves",
+   "texte": "[cheerfully] Lunes, lundi. Martes, mardi. Miércoles, mercredi. Jueves, jeudi.",
+   "image": "assets/images/espagnol/cours-187.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Lunes",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Lunes",
+     "y": 0.78,
+     "liste": [
+      [
+       "lunes · lundi",
+       "Lunes"
+      ],
+      [
+       "martes · mardi",
+       "Martes"
+      ],
+      [
+       "miércoles · mercredi",
+       "Miércoles"
+      ],
+      [
+       "jueves · jeudi",
+       "Jueves"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Viernes à domingo",
+   "texte": "Viernes, vendredi. Sábado, samedi. Et domingo, dimanche ! Comme en français, ils s'écrivent avec une minuscule.",
+   "image": "lecon-187-dimanche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "domingo",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Viernes",
+     "y": 0.78,
+     "liste": [
+      [
+       "viernes · vendredi",
+       "Viernes"
+      ],
+      [
+       "sábado · samedi",
+       "Sábado"
+      ],
+      [
+       "domingo · dimanche",
+       "domingo"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "minuscule",
+     "texte": "Une minuscule",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Bien prononcer",
+   "texte": "[curious] Attention ! Le j espagnol se dit en raclant le fond de la gorge, comme un « kh ». Et le v se dit presque comme un b.",
+   "image": "lecon-187-prononcer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "j",
+     "texte": "j = kh",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "v",
+     "texte": "v = presque b",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Dire le jour",
+   "texte": "[cheerfully] Pour dire quel jour on est : Hoy es lunes. Ça veut dire : aujourd'hui, c'est lundi.",
+   "image": "lecon-187-matin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Hoy",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Hoy",
+     "texte": "Hoy es lunes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "aujourd'hui",
+     "texte": "Aujourd'hui, c'est lundi",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Demander le jour",
+   "texte": "Pour le demander : ¿Qué día es hoy? Quel jour sommes-nous ? En espagnol, une question commence par un point d'interrogation à l'envers !",
+   "image": "lecon-187-question",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "¿Qué",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "¿Qué",
+     "texte": "¿Qué día es hoy?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Quel",
+     "texte": "Quel jour sommes-nous ?",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Lunes vient de la Lune, martes de la planète Mars, et viernes de la planète Vénus.",
+   "image": "lecon-187-astres",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    },
+    {
+     "au": "Lune",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "Lunes",
+     "y": 0.78,
+     "liste": [
+      [
+       "lunes · la Lune",
+       "Lunes"
+      ],
+      [
+       "martes · Mars",
+       "martes"
+      ],
+      [
+       "viernes · Vénus",
+       "viernes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : 7 jours, de lunes à domingo. Hoy es pour dire le jour, et ¿Qué día es hoy? pour le demander. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-187-semaine",
+       "texte": "7 jours",
+       "detail": "de lunes à domingo",
+       "au": "jours"
+      },
+      {
+       "image": "lecon-187-matin",
+       "texte": "Hoy es lunes",
+       "detail": "dire le jour",
+       "au": "Hoy"
+      },
+      {
+       "image": "lecon-187-question",
+       "texte": "¿Qué día es hoy?",
+       "detail": "demander le jour",
+       "au": "demander"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

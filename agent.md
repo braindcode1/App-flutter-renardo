@@ -54,6 +54,95 @@ Points à surveiller :
 - **Données de la page** : les données de la leçon vont dans `assets/lecon.js`, jamais en script en ligne, car HyperFrames change l'ordre des scripts.
 - **Application** : ne pas embarquer 300 MP4 dans l'APK (environ 7 Go). Diffuser en ligne, ou garder `LeconAnimee` hors ligne.
 
+## 1 ter. Production de nuit des vidéos de cours
+
+**345 leçons** à produire (346 moins la 34, faite). Les storyboards sont écrits (`tool/lecon-video/<NN>/storyboard.json`,
+`"statut": "brouillon"`, rédigés par l'API Claude en lot) et les **1 933 images** à créer sont listées dans
+`tool/lecon-video/images-a-creer.json` (champ `lot`). Lots de 50 dans `tool/lecon-video/lots.json`.
+
+Plan de la nuit du 21 au 22/12/2026 : **session 1 = leçons 1 à 100** (lots 1 et 2), **session 2 = leçons 101 à 200**
+(lots 3 et 4, départ 5 h 40). Leçons 201 à 346 : sessions suivantes, même message avec « 201 à 300 » puis « 301 à 346 ».
+
+Tout tient dans ce dépôt : le générateur HyperFrames est dans `tool/lecon-video/hf/` (copie de celui du dépôt `video`).
+
+### Outils (`tool/lecon-video/`)
+
+| Étape | Commande | Sortie |
+|---|---|---|
+| Storyboards (fait) | `storyboards.py brouillons` puis `storyboards.py ecrire` | `<NN>/storyboard.json`, `images-a-creer.json`, `lots.json` |
+| Images Lovable | `images.py lot <L>` (texte pour Lovable), `images.py placer <png>…`, `images.py manquantes <L>` | `build/lecon-video/<NN>/images/*.webp` |
+| Voix Simon | un appel ElevenLabs par scène, puis `voix.py importer <NN> <id1>,<id2>,…` | `<NN>/voix/scene-K.mp3`, `mots.json` |
+| Timeline | `node jeux-src/outils/lecon-video-preparer.mjs <NN>` | `build/lecon-video/<NN>/timeline.json`, `bande-son.wav` |
+| 3D (une fois) | `cd jeux-src && npm ci && npm run build:lecon-hf` | `build/lecon-video/renardeau-lecon.js` |
+| Projet HyperFrames | `node tool/lecon-video/hf/generer.mjs <NN>` | `build/lecon-video/<NN>/hf/` |
+| Rendu | dans `build/lecon-video/<NN>/hf/` : `npx --yes hyperframes@0.7.44 lint`, puis `npx --yes hyperframes@0.7.44 render -f 30 -q standard -w 4 -o renders/lecon-<NN>.mp4` | MP4 1280 × 720 |
+
+### Voix de Simon (connecteur ElevenLabs)
+
+- Voix **Simon** `mvhJVdVoTWVUtL4keT7W`, modèle **`eleven_v4`**, `generations_count: 1`, flow `eWWh0ohMHimzqp3OzJQe`.
+- **Un `creative_generate_speech` par scène**, texte exact de la scène, balise d'émotion comprise. Une leçon entière
+  d'un seul tenant revient sans les temps des mots : ne pas le faire.
+- Lancer les scènes d'une leçon en parallèle, puis `creative_get_flow_run_status` (toutes les `session_ids`) jusqu'à
+  `all_completed`. Ne jamais relancer une génération pour réessayer : elle est facturée deux fois.
+- `voix.py importer` retrouve les résultats dans l'historique de la session (`~/.claude/projects/`), télécharge les mp3
+  et écrit `mots.json` ; il signale tout écart entre mots dits et écrits.
+- Mesuré sur la leçon 5 : 431 crédits (8 scènes, 55 s). **~45 000 crédits par tranche de 100 leçons.**
+
+### Images Lovable
+
+- Projet images `0fe03c24-ec78-4ef4-b456-fa1986d23324`, fichiers `media/images/lecon-<NN>-<nom>.png`.
+- Chaque session envoie elle-même, en début de session, la liste de ses images à Lovable (`images.py lot <L>`, un message
+  par lot de 50 leçons), puis avance sur les voix sans attendre. Elle récupère ensuite ce qui existe
+  (`list_project_documents`, `get_project_document`, `curl` vers le scratchpad, `images.py placer`) et regarde chaque
+  image : aucun texte, aucun humain, aucun renard ni écureuil roux.
+- Image absente : `generer.mjs` met la couverture de la leçon. La vidéo sort ; une session de reprise la re-rendra.
+- Coût : ~0,23 crédit Lovable par image, ~450 crédits pour les 1 933.
+
+### Temps
+
+- Rendu sur un conteneur 4 cœurs (3D logicielle) : ~7 min par leçon. **100 leçons ≈ 12 h** : une session de nuit en
+  rend environ 45 à 55. Rendre en arrière-plan, une leçon à la fois, pendant que la suivante se prépare (voix, timeline).
+- Les MP4 ne vont pas dans git (`build/` est ignoré) et le conteneur est effacé en fin de session : chaque MP4 est
+  déposé dès sa sortie comme fichier de la pré-release GitHub `lecons-video` du dépôt.
+
+### Message de départ (session 1 : DEBUT=1, FIN=100 ; session 2 : DEBUT=101, FIN=200)
+
+```
+Tu produis les vidéos de cours de Renardeau, leçons DEBUT à FIN (dépôt braindcode1/App-flutter-renardo).
+Lis d'abord agent.md, sections 1 bis et 1 ter : la méthode et les outils y sont. Tout est dans ce dépôt.
+
+Règles :
+- Branche claude/lecons-video-DEBUT-FIN, créée depuis claude/lecons-animees. Jamais main. Pas de PR. Pousse cette
+  branche après chaque tranche de 10 leçons (git push -u origin claude/lecons-video-DEBUT-FIN), jamais une autre.
+- Chaque MP4 terminé est déposé comme fichier de la pré-release GitHub « lecons-video » (crée-la si absente,
+  prerelease true, sur claude/lecons-animees), nom lecon-NN.mp4. C'est le seul endroit où les vidéos survivent.
+- Aucune clé dans un fichier, un commit ou un log. Aucune IA, réseau, traceur ou micro dans l'app (jeux-src/CONSIGNES.md).
+- Ne génère aucune vidéo Higgsfield. Ne dessine jamais Renardeau ni un renard en code.
+
+Démarrage :
+1. cd jeux-src && npm ci && npm run build:lecon-hf
+2. Images : pour chaque lot de 50 de ta tranche (tool/lecon-video/lots.json), envoie à Lovable (projet
+   0fe03c24-ec78-4ef4-b456-fa1986d23324, travail sur les médias seulement, aucun changement de code) le texte de
+   python3 tool/lecon-video/images.py lot <L>. N'attends pas : continue.
+
+Pour chaque leçon, dans l'ordre (saute la 34, déjà faite) :
+1. Relis tool/lecon-video/<NN>/storyboard.json contre l'explication de la leçon (assets/data/ia-enfants.json) :
+   fidélité, français d'un enfant de 8 ans, ancres "au" présentes dans leur scène, image de chaque scène dans la liste.
+   Corrige si besoin, puis mets "statut": "relu".
+2. Images : récupère sur Lovable celles de la leçon qui existent déjà, regarde-les, range-les (images.py placer).
+3. Voix Simon : un creative_generate_speech par scène (voice_id mvhJVdVoTWVUtL4keT7W, model_id eleven_v4,
+   generations_count 1, flow_id eWWh0ohMHimzqp3OzJQe, texte exact de la scène), creative_get_flow_run_status jusqu'à
+   all_completed, puis python3 tool/lecon-video/voix.py importer <NN> <ids dans l'ordre des scènes>.
+4. node jeux-src/outils/lecon-video-preparer.mjs <NN>
+5. node tool/lecon-video/hf/generer.mjs <NN>, puis dans build/lecon-video/<NN>/hf : lint (0 erreur) et rendu en
+   arrière-plan. Un seul rendu à la fois ; prépare la leçon suivante pendant ce temps.
+6. Contrôle : planche de 9 images (ffmpeg). Regarde-la : Renardeau visible, sous-titres lisibles, images à leur place.
+7. Dépose le MP4 dans la pré-release lecons-video. Commit (storyboard relu, voix, mots.json), message en français.
+
+Tiens à jour tool/lecon-video/avancement-DEBUT-FIN.md : leçon, statut (fait / repli d'image / problème), durée,
+crédits. Si la session approche de sa fin, termine la leçon en cours, pousse, et écris où reprendre.
+```
+
 ## 2. Tâches à répartir entre sessions
 
 Les tâches A sont indépendantes (une session par lot, aucun fichier en commun). B et C peuvent tourner en parallèle de A.

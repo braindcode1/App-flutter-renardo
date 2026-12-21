@@ -1,0 +1,355 @@
+{
+ "num": 75,
+ "titre": "Le monde grec",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 75",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part découvrir le monde grec. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-75.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le monde grec"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Les cités-États",
+   "texte": "[curious] Le monde grec est fait de nombreuses cités-États indépendantes, autour de la mer Égée et de la Méditerranée. Elles se font souvent la guerre !",
+   "image": "lecon-75-cites",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "guerre",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cités-États",
+     "texte": "Des cités-États",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "Égée",
+     "texte": "Mer Égée · Méditerranée",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "badge",
+     "au": "guerre",
+     "texte": "Souvent en guerre",
+     "x": 0.55,
+     "y": 0.2,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Une culture commune",
+   "texte": "[warmly] Mais les Grecs partagent une culture commune : la même langue, les mêmes dieux, les mêmes mythes. Attention : ces sociétés sont esclavagistes.",
+   "image": "assets/images/histoire/cours-75.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "langue",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "culture",
+     "texte": "Une culture commune",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "langue",
+     "y": 0.78,
+     "liste": [
+      [
+       "la langue",
+       "langue"
+      ],
+      [
+       "les dieux",
+       "dieux"
+      ],
+      [
+       "les mythes",
+       "mythes."
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "esclavagistes",
+     "texte": "Sociétés esclavagistes",
+     "x": 0.5,
+     "y": 0.22,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Homère",
+   "texte": "Au VIIIe siècle avant Jésus-Christ, on met par écrit les poèmes d'Homère : l'Iliade et l'Odyssée.",
+   "image": "lecon-75-homere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "poèmes",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "VIIIe",
+     "texte": "VIIIe s. av. J.-C.",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "puces",
+     "au": "l'Iliade",
+     "y": 0.78,
+     "liste": [
+      [
+       "L'Iliade",
+       "l'Iliade"
+      ],
+      [
+       "L'Odyssée",
+       "l'Odyssée"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Olympie",
+   "texte": "Tous les Grecs se retrouvent dans des sanctuaires communs, comme Olympie, où ont lieu les Jeux olympiques, une fête en l'honneur de Zeus.",
+   "image": "lecon-75-olympie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Jeux",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Olympie",
+     "texte": "Olympie",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "Jeux",
+     "texte": "Les Jeux olympiques",
+     "x": 0.45,
+     "y": 0.22,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Zeus",
+     "texte": "Une fête pour Zeus",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Les Grecs fondent aussi des colonies tout autour de la Méditerranée, comme Massalia, l'actuelle Marseille.",
+   "image": "lecon-75-massalia",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Marseille",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "colonies",
+     "texte": "Des colonies",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "lieu",
+     "au": "Massalia",
+     "texte": "Massalia · Marseille",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Alexandre le Grand",
+   "texte": "[excited] De 336 à 323 avant Jésus-Christ, Alexandre le Grand règne. Il conquiert un immense empire jusqu'en Asie, où la culture grecque se diffuse.",
+   "image": "lecon-75-alexandre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "immense",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "336",
+     "texte": "336 - 323 av. J.-C.",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "Alexandre",
+     "texte": "Alexandre le Grand",
+     "x": 0.5,
+     "y": 0.22,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Asie",
+     "texte": "Jusqu'en Asie",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Des mots grecs",
+   "texte": "[curious] Beaucoup de mots français viennent du grec : géographie, théâtre, olympique. Cherche-en d'autres !",
+   "image": "assets/images/histoire/cours-75.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Cherche",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mots",
+     "texte": "Des mots grecs",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "géographie",
+     "y": 0.78,
+     "liste": [
+      [
+       "géographie",
+       "géographie"
+      ],
+      [
+       "théâtre",
+       "théâtre"
+      ],
+      [
+       "olympique",
+       "olympique"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : des cités-États avec une culture commune, Olympie et ses Jeux, puis l'empire d'Alexandre le Grand. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "cités-États",
+     "cartes": [
+      {
+       "image": "lecon-75-cites",
+       "texte": "Les cités-États",
+       "detail": "une culture commune",
+       "au": "cités-États"
+      },
+      {
+       "image": "lecon-75-olympie",
+       "texte": "Olympie",
+       "detail": "les Jeux olympiques",
+       "au": "Olympie"
+      },
+      {
+       "image": "lecon-75-alexandre",
+       "texte": "Alexandre le Grand",
+       "detail": "un immense empire",
+       "au": "l'empire"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

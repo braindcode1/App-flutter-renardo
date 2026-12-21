@@ -1,0 +1,330 @@
+{
+ "num": 82,
+ "titre": "My name's… Je me présente",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 82",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à se présenter en anglais. Tu es prêt ? C'est parti !",
+   "image": "assets/images/anglais/cours-82.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "My name's… Je me présente"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Ton prénom",
+   "texte": "[cheerfully] Pour demander le prénom de quelqu'un, on dit : What's your name? On répond : My name's Charlie. Je m'appelle Charlie !",
+   "image": "lecon-82-rencontre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "What's",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "What's",
+     "texte": "What's your name?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "My",
+     "texte": "My name's Charlie.",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Je",
+     "texte": "Je m'appelle Charlie",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Ton âge",
+   "texte": "Pour dire ton âge : I'm seven years old. J'ai 7 ans ! En anglais, on utilise le verbe être : mot à mot, je suis sept ans.",
+   "image": "lecon-82-age",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seven",
+     "geste": "Compter"
+    },
+    {
+     "au": "être",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "I'm",
+     "texte": "I'm seven years old",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "J'ai",
+     "texte": "7 ans",
+     "x": 0.8,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "être",
+     "texte": "Le verbe être",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Ta ville",
+   "texte": "[curious] Pour demander où quelqu'un habite : Where do you live? On répond : I live in Lyon. J'habite à Lyon.",
+   "image": "lecon-82-lyon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Where",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Where",
+     "texte": "Where do you live?",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "Lyon",
+     "texte": "Lyon",
+     "x": 0.7,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "J'habite",
+     "texte": "I live in Lyon.",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Ton ami",
+   "texte": "[warmly] Pour présenter un ami, on dit : This is my friend. Voici mon ami !",
+   "image": "lecon-82-ami",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "This",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "This",
+     "texte": "This is my friend.",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Voici",
+     "texte": "Voici mon ami",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · Ton animal",
+   "texte": "Et pour parler de ton animal préféré : My favourite animal is the tiger.",
+   "image": "lecon-82-tigre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "favourite",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "favourite",
+     "texte": "My favourite animal",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "tiger",
+     "texte": "is the tiger.",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Le prénom se dit first name, et le nom de famille, surname.",
+   "image": "assets/images/anglais/cours-82.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "first",
+     "y": 0.78,
+     "liste": [
+      [
+       "first name : prénom",
+       "first"
+      ],
+      [
+       "surname : nom de famille",
+       "surname"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pour retenir",
+   "texte": "[warmly] Une astuce : fais une petite fiche d'identité en anglais, et accroche-la sur le frigo. Tu la reliras tous les jours sans effort !",
+   "image": "lecon-82-fiche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "astuce",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fiche",
+     "texte": "Ma fiche d'identité",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "jours",
+     "texte": "Tous les jours",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : My name's pour ton prénom, I'm seven years old pour ton âge, I live in pour ta ville, et This is my friend pour un ami. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-82-rencontre",
+       "texte": "My name's…",
+       "detail": "ton prénom",
+       "au": "name's"
+      },
+      {
+       "image": "lecon-82-age",
+       "texte": "I'm seven years old",
+       "detail": "ton âge",
+       "au": "I'm"
+      },
+      {
+       "image": "lecon-82-lyon",
+       "texte": "I live in…",
+       "detail": "ta ville",
+       "au": "live"
+      },
+      {
+       "image": "lecon-82-ami",
+       "texte": "This is my friend",
+       "detail": "un ami",
+       "au": "This"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

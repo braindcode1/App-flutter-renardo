@@ -1,0 +1,299 @@
+{
+ "num": 48,
+ "titre": "Les chasseurs-cueilleurs",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 48",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on remonte très loin dans le temps, au Paléolithique, chez les chasseurs-cueilleurs. C'est parti !",
+   "image": "assets/images/histoire/cours-48.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les chasseurs-cueilleurs"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des nomades",
+   "texte": "[curious] Au Paléolithique, les humains sont nomades. Ils se déplacent pour suivre les animaux et trouver de la nourriture.",
+   "image": "lecon-48-nomades",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nomades",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Paléolithique",
+     "texte": "Paléolithique",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "nomades",
+     "texte": "Des nomades",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "suivre",
+     "texte": "Suivre les animaux",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Se nourrir",
+   "texte": "Pour manger, ils chassent, ils pêchent, et ils cueillent des fruits et des plantes.",
+   "image": "lecon-48-cueillette",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chassent",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "chassent",
+     "y": 0.78,
+     "liste": [
+      [
+       "chasser",
+       "chassent"
+      ],
+      [
+       "pêcher",
+       "pêchent"
+      ],
+      [
+       "cueillir",
+       "cueillent"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Outils et feu",
+   "texte": "[warmly] Ils taillent des outils en pierre. Ils maîtrisent le feu, et ils s'habillent de peaux.",
+   "image": "lecon-48-outils-feu",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "feu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "taillent",
+     "y": 0.78,
+     "liste": [
+      [
+       "outils en pierre",
+       "taillent"
+      ],
+      [
+       "le feu",
+       "feu"
+      ],
+      [
+       "habits de peaux",
+       "peaux."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "L'art pariétal",
+   "texte": "[excited] Sur les parois de certaines grottes, ils ont peint des chevaux, des aurochs et des cerfs. C'est l'art pariétal !",
+   "image": "lecon-48-art-parietal",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chevaux",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "chevaux",
+     "y": 0.78,
+     "liste": [
+      [
+       "chevaux",
+       "chevaux"
+      ],
+      [
+       "aurochs",
+       "aurochs"
+      ],
+      [
+       "cerfs",
+       "cerfs."
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "pariétal",
+     "texte": "L'art pariétal",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Lascaux",
+   "texte": "En France, la grotte de Lascaux, en Dordogne, est célèbre pour ses peintures.",
+   "image": "lecon-48-lascaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "célèbre",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "France"
+    },
+    {
+     "type": "lieu",
+     "au": "Lascaux",
+     "texte": "Grotte de Lascaux",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "Dordogne",
+     "texte": "Dordogne",
+     "x": 0.35,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? Pour protéger les peintures, la vraie grotte est fermée au public. On visite une copie fidèle.",
+   "image": "assets/images/histoire/cours-48.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "protéger",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fermée",
+     "texte": "Grotte fermée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "copie",
+     "texte": "Une copie fidèle",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[cheerfully] On récapitule : les chasseurs-cueilleurs sont nomades. Ils chassent, pêchent et cueillent. Ils taillent la pierre et maîtrisent le feu. Et ils ont peint les grottes, comme à Lascaux. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-48-nomades",
+       "texte": "Nomades",
+       "detail": "ils se déplacent",
+       "au": "nomades"
+      },
+      {
+       "image": "lecon-48-cueillette",
+       "texte": "Se nourrir",
+       "detail": "chasse, pêche, cueillette",
+       "au": "chassent"
+      },
+      {
+       "image": "lecon-48-outils-feu",
+       "texte": "Pierre et feu",
+       "detail": "outils et peaux",
+       "au": "taillent"
+      },
+      {
+       "image": "lecon-48-art-parietal",
+       "texte": "L'art pariétal",
+       "detail": "Lascaux",
+       "au": "peint"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

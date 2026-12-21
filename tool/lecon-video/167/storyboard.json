@@ -1,0 +1,347 @@
+{
+ "num": 167,
+ "titre": "Les millions",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 167",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les très grands nombres : les millions ! Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-167.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les millions"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une nouvelle classe",
+   "texte": "[curious] Au CM2, une nouvelle classe arrive : celle des millions. On peut alors aller jusqu'à 999 999 999 !",
+   "image": "lecon-167-classes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "999",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "CM2",
+     "texte": "Au CM2",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "millions",
+     "texte": "La classe des millions",
+     "x": 0.4,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "jusqu'à",
+     "texte": "Jusqu'à 999 999 999",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 million",
+   "texte": "[warmly] 1 million, ça s'écrit 1 000 000. C'est mille milliers ! Imagine mille paquets de mille.",
+   "image": "lecon-167-milliers",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Imagine",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "1",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1000000,
+     "legende": "1 million",
+     "fin": "C'est"
+    },
+    {
+     "type": "badge",
+     "au": "milliers",
+     "texte": "Mille milliers",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "paquets",
+     "texte": "1 000 paquets de 1 000",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Lire un grand nombre",
+   "texte": "Pour lire un grand nombre, on lit classe par classe : d'abord les millions, puis les mille, et enfin les unités.",
+   "image": "lecon-167-classes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "d'abord",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "classe",
+     "texte": "Classe par classe",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "millions",
+     "y": 0.78,
+     "liste": [
+      [
+       "millions",
+       "millions"
+      ],
+      [
+       "mille",
+       "mille"
+      ],
+      [
+       "unités",
+       "unités"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Un exemple",
+   "texte": "[cheerfully] Essayons avec ce nombre. Il se lit : soixante-huit millions quatre cent mille.",
+   "image": "assets/images/maths/cours-167.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Essayons",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nombre",
+     "texte": "68 400 000",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "soixante-huit",
+     "texte": "68 millions 400 mille",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Comparer",
+   "texte": "Pour comparer deux grands nombres, on les aligne bien, puis on compare classe par classe.",
+   "image": "lecon-167-comparer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aligne",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "aligne",
+     "texte": "On aligne",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "classe",
+     "texte": "Classe par classe",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Arrondir",
+   "texte": "[excited] On peut aussi arrondir : 68 400 000, c'est environ 68 millions. Justement, la France compte environ 68 millions d'habitants !",
+   "image": "lecon-167-foule",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Justement",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "arrondir",
+     "texte": "68 400 000",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "compteur",
+     "au": "environ",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 68,
+     "legende": "millions environ",
+     "fin": "Justement"
+    },
+    {
+     "type": "drapeau",
+     "au": "France"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Les vrais millions",
+   "texte": "Les habitants, les distances, les planètes : les vraies données donnent du sens aux millions. Et le milliard ? Il viendra en 6e !",
+   "image": "lecon-167-planetes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "planètes",
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": "milliard",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "habitants",
+     "y": 0.78,
+     "liste": [
+      [
+       "habitants",
+       "habitants"
+      ],
+      [
+       "distances",
+       "distances"
+      ],
+      [
+       "planètes",
+       "planètes"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "milliard",
+     "texte": "Le milliard : en 6e",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on lit classe par classe, on aligne pour comparer, et on peut arrondir. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-167-classes",
+       "texte": "Lire",
+       "detail": "classe par classe",
+       "au": "lit"
+      },
+      {
+       "image": "lecon-167-comparer",
+       "texte": "Comparer",
+       "detail": "on aligne",
+       "au": "aligne"
+      },
+      {
+       "image": "lecon-167-foule",
+       "texte": "Arrondir",
+       "detail": "environ 68 millions",
+       "au": "arrondir"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

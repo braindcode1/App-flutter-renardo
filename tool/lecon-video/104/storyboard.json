@@ -1,0 +1,349 @@
+{
+ "num": 104,
+ "titre": "Les contraires et les familles de mots",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 104",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va jouer avec les mots : les contraires et les familles de mots. C'est parti !",
+   "image": "assets/images/francais/cours-104.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les contraires et les familles de mots"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Les contraires",
+   "texte": "[warmly] Des mots de sens contraire veulent dire l'inverse. Lourd et léger, visible et invisible !",
+   "image": "lecon-104-contraires",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Lourd",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Lourd",
+     "texte": "lourd ↔ léger",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "visible",
+     "texte": "visible ↔ invisible",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Fabriquer un contraire",
+   "texte": "[curious] On peut fabriquer un contraire avec un petit morceau au début du mot : invisible, décoller.",
+   "image": "lecon-104-coller",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "morceau",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "morceau",
+     "texte": "Un petit morceau au début",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "invisible",
+     "texte": "in + visible",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "equation",
+     "au": "décoller",
+     "y": 0.62,
+     "gauche": "dé",
+     "droite": "coller",
+     "resultat": "décoller"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Le morceau re",
+   "texte": "Le morceau re veut dire encore. Recoller, c'est coller encore !",
+   "image": "lecon-104-coller",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Recoller",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "encore",
+     "texte": "re = encore",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "equation",
+     "au": "Recoller",
+     "y": 0.62,
+     "gauche": "re",
+     "droite": "coller",
+     "resultat": "recoller"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Les familles de mots",
+   "texte": "[cheerfully] Les mots d'une même famille se ressemblent et parlent de la même chose : chant et chanter, dormeur et dormir.",
+   "image": "lecon-104-chanter",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ressemblent",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "famille",
+     "texte": "Même famille",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "chant",
+     "y": 0.78,
+     "liste": [
+      [
+       "chant, chanter",
+       "chant"
+      ],
+      [
+       "dormeur, dormir",
+       "dormeur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Les mots de l'école",
+   "texte": "Les mots de l'école, comme trousse, colle, bureau et ardoise, se rangent ensemble, eux aussi.",
+   "image": "lecon-104-ecole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trousse",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'école",
+     "texte": "Les mots de l'école",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "trousse",
+     "y": 0.78,
+     "liste": [
+      [
+       "trousse",
+       "trousse"
+      ],
+      [
+       "colle",
+       "colle"
+      ],
+      [
+       "bureau",
+       "bureau"
+      ],
+      [
+       "ardoise",
+       "ardoise"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Un poirier, c'est l'arbre qui donne des poires, et un cerisier donne des cerises. Le morceau ier indique l'arbre !",
+   "image": "lecon-104-arbres",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    },
+    {
+     "au": "ier",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "ier",
+     "texte": "ier = l'arbre",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "poirier",
+     "y": 0.78,
+     "liste": [
+      [
+       "poirier → poires",
+       "poirier"
+      ],
+      [
+       "cerisier → cerises",
+       "cerisier"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pour retenir",
+   "texte": "[warmly] Une astuce : le jeu des contraires se joue sans matériel, en marchant vers l'école !",
+   "image": "lecon-104-chemin-ecole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "astuce",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "matériel",
+     "texte": "Sans matériel",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "marchant",
+     "texte": "En marchant vers l'école",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les contraires veulent dire l'inverse, un petit morceau peut fabriquer un contraire, et les mots d'une même famille se ressemblent. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "contraires",
+     "cartes": [
+      {
+       "image": "lecon-104-contraires",
+       "texte": "Les contraires",
+       "detail": "l'inverse",
+       "au": "contraires"
+      },
+      {
+       "image": "lecon-104-coller",
+       "texte": "Un petit morceau",
+       "detail": "dé, in, re",
+       "au": "morceau"
+      },
+      {
+       "image": "lecon-104-chanter",
+       "texte": "Les familles",
+       "detail": "ils se ressemblent",
+       "au": "famille"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,369 @@
+{
+ "num": 77,
+ "titre": "Les mondes celtes",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 77",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part à la découverte des mondes celtes. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-77.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les mondes celtes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les peuples celtes",
+   "texte": "[curious] À l'âge du fer, l'Europe tempérée est peuplée par une mosaïque de peuples celtes indépendants. Les Romains appellent Gaulois les Celtes des Gaules.",
+   "image": "assets/images/histoire/cours-77.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mosaïque",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fer",
+     "texte": "L'âge du fer",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "indépendants",
+     "texte": "Des peuples indépendants",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "Gaulois",
+     "texte": "Les Gaulois",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Fermes et oppidums",
+   "texte": "Les Celtes vivent dans des fermes et dans des oppidums, des villes fortifiées, comme Bibracte. Bibracte, en Bourgogne, se visite avec son musée.",
+   "image": "lecon-77-oppidum",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "oppidums",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "fermes",
+     "y": 0.78,
+     "liste": [
+      [
+       "fermes",
+       "fermes"
+      ],
+      [
+       "oppidums",
+       "oppidums"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "fortifiées",
+     "texte": "Villes fortifiées",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "Bourgogne",
+     "texte": "Bibracte · Bourgogne",
+     "x": 0.5,
+     "y": 0.2
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Artisans et druides",
+   "texte": "Ce sont d'habiles agriculteurs et artisans : ils travaillent le fer, le bronze et l'or. Leurs prêtres sont les druides.",
+   "image": "lecon-77-artisans",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fer",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "agriculteurs",
+     "texte": "Agriculteurs et artisans",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "fer",
+     "y": 0.78,
+     "liste": [
+      [
+       "le fer",
+       "fer"
+      ],
+      [
+       "le bronze",
+       "bronze"
+      ],
+      [
+       "l'or",
+       "l'or"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "druides",
+     "texte": "Les druides",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-77-druide",
+    "au": "prêtres"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Avec les Grecs",
+   "texte": "[warmly] Les Celtes commercent avec les Grecs. Vers 600 avant Jésus-Christ, des colons grecs fondent Massalia, c'est Marseille !",
+   "image": "lecon-77-massalia",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Marseille",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "commercent",
+     "texte": "Commerce avec les Grecs",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "duree",
+     "au": "600",
+     "texte": "vers 600 av. J.-C.",
+     "x": 0.6,
+     "y": 0.27
+    },
+    {
+     "type": "lieu",
+     "au": "Massalia",
+     "texte": "Massalia · Marseille",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les tombes de Vix",
+   "texte": "Les tombes princières de Vix contiennent des objets venus de Méditerranée.",
+   "image": "lecon-77-vix",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "objets",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Vix",
+     "texte": "Tombes de Vix",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "Méditerranée",
+     "texte": "Venus de Méditerranée",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "César et Vercingétorix",
+   "texte": "En 52 avant Jésus-Christ, Jules César est vainqueur de Vercingétorix. Les Gaules entrent peu à peu dans le monde romain.",
+   "image": "lecon-77-reddition",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vainqueur",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "52",
+     "texte": "52 av. J.-C.",
+     "x": 0.75,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "vainqueur",
+     "texte": "César bat Vercingétorix",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "romain",
+     "texte": "Le monde romain",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Paris vient des Parisii, Reims des Rèmes, Amiens des Ambiens et l'Auvergne des Arvernes !",
+   "image": "assets/images/histoire/cours-77.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "Arvernes",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Parisii",
+     "y": 0.78,
+     "liste": [
+      [
+       "Parisii : Paris",
+       "Parisii"
+      ],
+      [
+       "Rèmes : Reims",
+       "Rèmes"
+      ],
+      [
+       "Ambiens : Amiens",
+       "Ambiens"
+      ],
+      [
+       "Arvernes : Auvergne",
+       "Arvernes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les Celtes vivent dans des fermes et des oppidums. Ils commercent avec les Grecs. Puis les Gaules entrent dans le monde romain. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-77-oppidum",
+       "texte": "Les oppidums",
+       "detail": "villes fortifiées",
+       "au": "oppidums"
+      },
+      {
+       "image": "lecon-77-massalia",
+       "texte": "Les Grecs",
+       "detail": "Massalia",
+       "au": "Grecs"
+      },
+      {
+       "image": "lecon-77-reddition",
+       "texte": "Le monde romain",
+       "detail": "52 av. J.-C.",
+       "au": "romain"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

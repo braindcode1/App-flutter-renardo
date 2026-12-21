@@ -1,0 +1,306 @@
+{
+ "num": 155,
+ "titre": "L'axe de symétrie",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 155",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre l'axe de symétrie. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-155.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "L'axe de symétrie"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le papillon de peinture",
+   "texte": "[curious] Fais une tache de peinture sur une feuille, puis plie-la en deux. Quand tu l'ouvres, surprise : un joli papillon !",
+   "image": "lecon-155-papillon-peinture",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "surprise",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tache",
+     "texte": "Une tache de peinture",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "plie-la",
+     "texte": "On plie en deux",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "papillon",
+     "texte": "Un papillon !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'axe de symétrie",
+   "texte": "[warmly] La ligne du pli, c'est l'axe de symétrie. Quand on plie la figure le long de cette ligne, les deux moitiés se superposent parfaitement.",
+   "image": "lecon-155-pliage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "superposent",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'axe",
+     "texte": "Axe de symétrie",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "superposent",
+     "texte": "Les moitiés se superposent",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Dans la nature",
+   "texte": "Un papillon, une feuille d'arbre, un cœur : ils ont tous un axe de symétrie.",
+   "image": "lecon-155-nature-symetrie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tous",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "papillon",
+     "y": 0.78,
+     "liste": [
+      [
+       "un papillon",
+       "papillon"
+      ],
+      [
+       "une feuille",
+       "feuille"
+      ],
+      [
+       "un cœur",
+       "cœur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Plusieurs axes",
+   "texte": "[excited] Certaines figures en ont plusieurs ! Le carré en a 4, le rectangle 2, et le cercle… une infinité !",
+   "image": "lecon-155-formes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "4",
+     "geste": "Compter"
+    },
+    {
+     "au": "infinité",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "4",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 4,
+     "legende": "axes pour le carré",
+     "fin": "rectangle"
+    },
+    {
+     "type": "compteur",
+     "au": "2",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 2,
+     "legende": "axes pour le rectangle",
+     "fin": "cercle"
+    },
+    {
+     "type": "badge",
+     "au": "infinité",
+     "texte": "Cercle : une infinité !",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Sur un quadrillage",
+   "texte": "Sur un quadrillage, pour compléter une figure symétrique, compte les carreaux jusqu'à l'axe. Puis reporte la même distance de l'autre côté.",
+   "image": "lecon-155-quadrillage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compte",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "quadrillage",
+     "texte": "Le quadrillage",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "compte",
+     "y": 0.78,
+     "liste": [
+      [
+       "Compter les carreaux",
+       "compte"
+      ],
+      [
+       "Même distance",
+       "reporte"
+      ],
+      [
+       "De l'autre côté",
+       "l'autre"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? Ton visage est presque symétrique, mais pas tout à fait. Personne n'est parfaitement symétrique !",
+   "image": "lecon-155-miroir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "Personne",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "presque",
+     "texte": "Presque symétrique",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Personne",
+     "texte": "Jamais parfait !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on plie le long de l'axe, et les deux moitiés se superposent. Sur un quadrillage, on compte les carreaux. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "plie",
+     "cartes": [
+      {
+       "image": "lecon-155-pliage",
+       "texte": "On plie",
+       "detail": "le long de l'axe",
+       "au": "plie"
+      },
+      {
+       "image": "lecon-155-nature-symetrie",
+       "texte": "Deux moitiés",
+       "detail": "qui se superposent",
+       "au": "superposent"
+      },
+      {
+       "image": "lecon-155-quadrillage",
+       "texte": "Le quadrillage",
+       "detail": "on compte les carreaux",
+       "au": "quadrillage"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

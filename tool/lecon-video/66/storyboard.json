@@ -1,0 +1,341 @@
+{
+ "num": 66,
+ "titre": "La Seconde Guerre mondiale",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 66",
+   "texte": "[softly] Bonjour ! Aujourd'hui, je vais te parler de la Seconde Guerre mondiale. C'est un sujet grave. C'est parti !",
+   "image": "assets/images/histoire/cours-66.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grave",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La Seconde Guerre mondiale"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La France occupée",
+   "texte": "La Seconde Guerre mondiale dure de 1939 à 1945. En juin 1940, la France est battue par l'Allemagne nazie et occupée.",
+   "image": "assets/images/histoire/cours-66.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1939",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "1939",
+     "texte": "1939 – 1945",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "occupée",
+     "texte": "France occupée",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le régime de Vichy",
+   "texte": "Le maréchal Pétain dirige le régime de Vichy. Ce régime collabore avec les nazis.",
+   "image": "assets/images/histoire/cours-66.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Pétain",
+     "texte": "Maréchal Pétain",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "lieu",
+     "au": "Vichy",
+     "texte": "Vichy",
+     "x": 0.05,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "collabore",
+     "texte": "Collabore avec les nazis",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La Résistance",
+   "texte": "[warmly] Le 18 juin 1940, depuis Londres, le général de Gaulle appelle les Français à continuer le combat. C'est le début de la Résistance, avec des héros comme Jean Moulin.",
+   "image": "lecon-66-appel-radio",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "appelle",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "héros",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "18",
+     "texte": "18 juin 1940",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "Londres",
+     "texte": "Londres",
+     "x": 0.7,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "Résistance",
+     "texte": "La Résistance",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-66-resistance",
+    "au": "Résistance"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La persécution des Juifs",
+   "texte": "[softly] Les nazis veulent exterminer les Juifs d'Europe. Le régime de Vichy y participe, par exemple lors de la rafle du Vel d'Hiv, en 1942.",
+   "image": "lecon-66-souvenir",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Juifs",
+     "texte": "Persécution des Juifs",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "duree",
+     "au": "1942",
+     "texte": "1942",
+     "x": 0.8,
+     "y": 0.27
+    },
+    {
+     "type": "lieu",
+     "au": "rafle",
+     "texte": "Rafle du Vel d'Hiv",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les Justes",
+   "texte": "[warmly] Des Français, les Justes parmi les Nations, cachent et sauvent des Juifs.",
+   "image": "lecon-66-justes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sauvent",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Justes",
+     "texte": "Justes parmi les Nations",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "cachent",
+     "y": 0.78,
+     "liste": [
+      [
+       "Ils cachent",
+       "cachent"
+      ],
+      [
+       "Ils sauvent",
+       "sauvent"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La fin de la guerre",
+   "texte": "[warmly] Le 6 juin 1944, les Alliés débarquent en Normandie. Puis, le 8 mai 1945, l'Allemagne nazie capitule.",
+   "image": "lecon-66-debarquement",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "6",
+     "geste": "Compter"
+    },
+    {
+     "au": "capitule",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "6",
+     "texte": "6 juin 1944",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "Normandie",
+     "texte": "Normandie",
+     "x": 0.05,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "8",
+     "texte": "8 mai 1945",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-66-paix",
+    "au": "8"
+   }
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Se souvenir",
+   "texte": "[softly] La guerre a fait entre 60 et 70 millions de morts dans le monde, dont 6 millions de Juifs.",
+   "image": "lecon-66-souvenir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Juifs",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "60",
+     "texte": "60 à 70 millions de morts",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "compteur",
+     "au": "6",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 6,
+     "legende": "millions de Juifs"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[warmly] On récapitule : la France occupée, la Résistance, les Justes, et la fin de la guerre en 1945. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/histoire/cours-66.webp",
+       "texte": "La France occupée",
+       "detail": "juin 1940",
+       "au": "occupée"
+      },
+      {
+       "image": "lecon-66-resistance",
+       "texte": "La Résistance",
+       "detail": "18 juin 1940",
+       "au": "Résistance"
+      },
+      {
+       "image": "lecon-66-justes",
+       "texte": "Les Justes",
+       "detail": "ils sauvent des Juifs",
+       "au": "Justes"
+      },
+      {
+       "image": "lecon-66-paix",
+       "texte": "La fin de la guerre",
+       "detail": "8 mai 1945",
+       "au": "fin"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

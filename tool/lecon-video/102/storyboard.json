@@ -1,0 +1,342 @@
+{
+ "num": 102,
+ "titre": "La phrase",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 102",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre la phrase. Comment la reconnaître ? C'est parti !",
+   "image": "assets/images/francais/cours-102.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La phrase"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les 3 marques",
+   "texte": "[warmly] Une phrase a 3 marques. Elle commence par une majuscule, elle se termine par un point, et elle a un sens.",
+   "image": "assets/images/francais/cours-102.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "3",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 3,
+     "legende": "marques",
+     "fin": "Elle"
+    },
+    {
+     "type": "puces",
+     "au": "majuscule,",
+     "y": 0.78,
+     "liste": [
+      [
+       "Une majuscule",
+       "majuscule,"
+      ],
+      [
+       "Un point",
+       "point,"
+      ],
+      [
+       "Un sens",
+       "sens."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Phrase ou pas ?",
+   "texte": "« Le chat dort. » est une phrase. Mais « chat le dort » n'en est pas une : les mots sont mélangés.",
+   "image": "lecon-102-chat-dort",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Mais",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "est",
+     "texte": "Le chat dort.",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "Mais",
+     "texte": "chat le dort",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-102-etiquettes",
+    "au": "mélangés."
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les points",
+   "texte": "[curious] Il y a plusieurs points ! Le point, pour dire ou raconter. Le point d'interrogation, pour poser une question.",
+   "image": "lecon-102-question",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "question.",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dire",
+     "texte": "Le point .",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "d'interrogation,",
+     "texte": "Point d'interrogation ?",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le point d'exclamation",
+   "texte": "[excited] Le point d'exclamation, lui, sert à montrer une émotion forte !",
+   "image": "lecon-102-joie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "forte",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "d'exclamation,",
+     "texte": "Point d'exclamation !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "émotion",
+     "texte": "Émotion forte",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Ordre et négation",
+   "texte": "Pour donner un ordre, on dit : « Ferme la porte. » Et « Le chat ne dort pas. » est à la forme négative : on a ajouté ne et pas.",
+   "image": "lecon-102-porte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ajouté",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ordre,",
+     "texte": "Un ordre",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "négative",
+     "texte": "Forme négative",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "ne@2",
+     "y": 0.78,
+     "liste": [
+      [
+       "ne",
+       "ne@2"
+      ],
+      [
+       "pas",
+       "pas.@2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Dans un livre, tu peux compter les phrases en comptant les majuscules au début et les points à la fin.",
+   "image": "lecon-102-livre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "livre,",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "majuscules",
+     "y": 0.78,
+     "liste": [
+      [
+       "Majuscule au début",
+       "majuscules"
+      ],
+      [
+       "Point à la fin",
+       "fin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pour retenir",
+   "texte": "[cheerfully] Pour retenir, découpe des étiquettes-mots dans du papier. C'est parfait pour fabriquer et mélanger des phrases !",
+   "image": "lecon-102-etiquettes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parfait",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "étiquettes-mots",
+     "texte": "Étiquettes-mots",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "fabriquer",
+     "y": 0.78,
+     "liste": [
+      [
+       "Fabriquer",
+       "fabriquer"
+      ],
+      [
+       "Mélanger",
+       "mélanger"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une phrase a une majuscule, un point et un sens. Il y a le point, le point d'interrogation et le point d'exclamation. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-102.webp",
+       "texte": "Majuscule et point",
+       "detail": "au début, à la fin",
+       "au": "majuscule,"
+      },
+      {
+       "image": "lecon-102-chat-dort",
+       "texte": "Un sens",
+       "detail": "mots dans l'ordre",
+       "au": "sens."
+      },
+      {
+       "image": "lecon-102-question",
+       "texte": "Les points",
+       "detail": ". ? !",
+       "au": "d'interrogation"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

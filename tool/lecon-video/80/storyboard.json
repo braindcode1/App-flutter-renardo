@@ -1,0 +1,309 @@
+{
+ "num": 80,
+ "titre": "Head, shoulders, knees and toes",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 80",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend les parties du corps en anglais, avec une comptine et un jeu. C'est parti !",
+   "image": "assets/images/anglais/cours-80.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Head, shoulders, knees and toes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La comptine",
+   "texte": "[cheerfully] Dans la comptine Head, Shoulders, Knees and Toes, on touche chaque partie du corps en chantant.",
+   "image": "lecon-80-comptine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "touche",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "comptine",
+     "texte": "Une comptine",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "touche",
+     "texte": "On touche, on chante",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le corps",
+   "texte": "Head, c'est la tête. Shoulders, ce sont les épaules. Knees, les genoux. Et toes, les doigts de pied !",
+   "image": "lecon-80-corps",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Head",
+     "geste": "Compter"
+    },
+    {
+     "au": "toes",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Head",
+     "y": 0.78,
+     "liste": [
+      [
+       "head : la tête",
+       "Head"
+      ],
+      [
+       "shoulders : les épaules",
+       "Shoulders"
+      ],
+      [
+       "knees : les genoux",
+       "Knees"
+      ],
+      [
+       "toes : les orteils",
+       "toes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le visage",
+   "texte": "[curious] On chante aussi eyes, les yeux, et ears, les oreilles. Puis mouth, la bouche, et nose, le nez.",
+   "image": "lecon-80-visage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "eyes",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "eyes",
+     "y": 0.78,
+     "liste": [
+      [
+       "eyes : les yeux",
+       "eyes"
+      ],
+      [
+       "ears : les oreilles",
+       "ears"
+      ],
+      [
+       "mouth : la bouche",
+       "mouth"
+      ],
+      [
+       "nose : le nez",
+       "nose"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Simon says",
+   "texte": "[excited] Maintenant, un jeu : Simon says. Il existe aussi en France : chez nous, on l'appelle « Jacques a dit » !",
+   "image": "lecon-80-jeu",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Jacques",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Simon",
+     "texte": "Simon says",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "drapeau",
+     "au": "France"
+    },
+    {
+     "type": "badge",
+     "au": "Jacques",
+     "texte": "Jacques a dit",
+     "icone": "fleche",
+     "x": 0.38,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Les consignes",
+   "texte": "Simon says: Touch your nose! Ça veut dire : touche ton nez. Simon says: Clap your hands! Tape dans tes mains.",
+   "image": "lecon-80-jeu",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Touch",
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": "Tape",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Touch",
+     "texte": "Touch your nose!",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "Clap",
+     "texte": "Clap your hands!",
+     "x": 0.38,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-80-taper-mains",
+    "au": "Clap"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Attention !",
+   "texte": "[softly] Attention ! Si on ne dit pas Simon says, on ne bouge pas ! Joue en chaussettes dans le salon : c'est encore plus drôle quand l'adulte se trompe !",
+   "image": "lecon-80-immobile",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bouge",
+     "geste": "Chut"
+    },
+    {
+     "au": "drôle",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Si",
+     "texte": "Pas de Simon says ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "bouge",
+     "texte": "On ne bouge pas !",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "chaussettes",
+     "texte": "En chaussettes",
+     "icone": "maison",
+     "x": 0.55,
+     "y": 0.24,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : head, shoulders, knees and toes, ce sont des parties du corps. Simon says, c'est Jacques a dit. Et sans Simon says, on ne bouge pas ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-80-comptine",
+       "texte": "Head, shoulders…",
+       "detail": "les parties du corps",
+       "au": "head"
+      },
+      {
+       "image": "lecon-80-jeu",
+       "texte": "Simon says",
+       "detail": "Jacques a dit",
+       "au": "Simon"
+      },
+      {
+       "image": "lecon-80-immobile",
+       "texte": "Sans Simon says",
+       "detail": "on ne bouge pas",
+       "au": "sans"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

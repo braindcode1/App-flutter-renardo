@@ -1,0 +1,302 @@
+{
+ "num": 209,
+ "titre": "Respirer : les poumons",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 209",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir comment tu respires, grâce à tes poumons. Tu es prêt ? C'est parti !",
+   "image": "assets/images/biologie/cours-209.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Respirer : les poumons"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le trajet de l'air",
+   "texte": "[curious] Quand tu inspires, l'air entre par ton nez ou ta bouche. Il descend par la trachée, puis par les bronches, jusqu'à tes deux poumons.",
+   "image": "lecon-209-trajet-air",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "descend",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "inspires",
+     "texte": "J'inspire",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "nez",
+     "y": 0.78,
+     "liste": [
+      [
+       "nez ou bouche",
+       "nez"
+      ],
+      [
+       "trachée",
+       "trachée"
+      ],
+      [
+       "bronches",
+       "bronches"
+      ],
+      [
+       "poumons",
+       "poumons"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Les poumons",
+   "texte": "Tes deux poumons sont protégés par les côtes. Le savais-tu ? Le poumon gauche est un peu plus petit : il laisse de la place au cœur.",
+   "image": "lecon-209-cotes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "côtes",
+     "texte": "Protégés par les côtes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "gauche",
+     "texte": "Poumon gauche plus petit",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · L'oxygène",
+   "texte": "[warmly] Dans les poumons, l'oxygène de l'air passe dans le sang. Le cœur envoie ce sang dans tout le corps, car les muscles et le cerveau ont besoin d'oxygène.",
+   "image": "lecon-209-sang-oxygene",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cœur",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'oxygène",
+     "texte": "L'oxygène passe dans le sang",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "muscles",
+     "y": 0.78,
+     "liste": [
+      [
+       "les muscles",
+       "muscles"
+      ],
+      [
+       "le cerveau",
+       "cerveau"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Expirer",
+   "texte": "Quand tu expires, tu rejettes un gaz dont le corps ne veut plus : le dioxyde de carbone.",
+   "image": "lecon-209-expirer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dioxyde",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "expires",
+     "texte": "J'expire",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "dioxyde",
+     "texte": "Dioxyde de carbone",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · Le diaphragme",
+   "texte": "Sous les poumons, un grand muscle, le diaphragme, aide l'air à entrer et à sortir.",
+   "image": "lecon-209-diaphragme",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Sous",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "muscle",
+     "texte": "Un grand muscle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "diaphragme",
+     "texte": "Le diaphragme",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "6 · Après un effort",
+   "texte": "[excited] Quand tu cours, tu respires plus vite : tes muscles réclament plus d'oxygène. Essaie de comparer, au repos et après un effort !",
+   "image": "lecon-209-course",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vite",
+     "geste": "Surpris"
+    },
+    {
+     "au": "Essaie",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vite",
+     "texte": "Je respire plus vite",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "réclament",
+     "texte": "Plus d'oxygène",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "equation",
+     "au": "comparer",
+     "y": 0.62,
+     "gauche": "Repos",
+     "droite": "Effort",
+     "resultat": "Comparer"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'air descend jusqu'aux poumons. L'oxygène passe dans le sang. Et on rejette le dioxyde de carbone. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-209-trajet-air",
+       "texte": "L'air",
+       "detail": "jusqu'aux poumons",
+       "au": "l'air"
+      },
+      {
+       "image": "lecon-209-sang-oxygene",
+       "texte": "L'oxygène",
+       "detail": "dans le sang",
+       "au": "L'oxygène"
+      },
+      {
+       "image": "lecon-209-expirer",
+       "texte": "Dioxyde de carbone",
+       "detail": "on le rejette",
+       "au": "dioxyde"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

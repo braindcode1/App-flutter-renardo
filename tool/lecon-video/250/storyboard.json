@@ -1,0 +1,309 @@
+{
+ "num": 250,
+ "titre": "Dire non au harcèlement",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 250",
+   "texte": "[warmly] Bonjour ! Aujourd'hui, on va parler d'un sujet important : dire non au harcèlement. Tu es prêt ? C'est parti !",
+   "image": "assets/images/emc/cours-250.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "important",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Dire non au harcèlement"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "C'est quoi ?",
+   "texte": "Le harcèlement, c'est quand un ou plusieurs élèves font du mal à un autre, de façon répétée.",
+   "image": "assets/images/emc/cours-250.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "harcèlement",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plusieurs",
+     "texte": "Un ou plusieurs élèves",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "répétée.",
+     "texte": "Du mal répété",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ça peut être…",
+   "texte": "[softly] Ça peut être des moqueries, des surnoms blessants, des coups, la mise à l'écart, ou des messages méchants sur un écran.",
+   "image": "lecon-250-moqueries",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "moqueries",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "moqueries",
+     "y": 0.78,
+     "liste": [
+      [
+       "Moqueries, surnoms",
+       "moqueries"
+      ],
+      [
+       "Coups",
+       "coups"
+      ],
+      [
+       "Mise à l'écart",
+       "mise"
+      ],
+      [
+       "Messages méchants",
+       "messages"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-250-ecran",
+    "au": "messages"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Pas une dispute",
+   "texte": "Ce n'est pas une simple dispute : la victime se sent seule et a peur. Et le harcèlement est interdit par la loi.",
+   "image": "lecon-250-seul",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "interdit",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dispute",
+     "texte": "Pas une simple dispute",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "interdit",
+     "texte": "Interdit par la loi",
+     "icone": "loi",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Si tu es victime",
+   "texte": "[warmly] Si tu en es victime, parle à un adulte de confiance : un parent, ton enseignant. Ce n'est pas rapporter, c'est se protéger.",
+   "image": "lecon-250-adulte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "protéger",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "parle",
+     "texte": "Parle à un adulte",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "parent",
+     "texte": "Un parent, ton enseignant",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "protéger.",
+     "texte": "C'est se protéger",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Si tu es témoin",
+   "texte": "Si tu es témoin, ne ris pas et ne te tais pas. Reste près de la victime et préviens un adulte.",
+   "image": "lecon-250-temoin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ris",
+     "geste": "Chut"
+    },
+    {
+     "au": "préviens",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "témoin",
+     "texte": "Témoin",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "ris",
+     "y": 0.78,
+     "liste": [
+      [
+       "Ne ris pas",
+       "ris"
+      ],
+      [
+       "Ne te tais pas",
+       "tais"
+      ],
+      [
+       "Reste près de lui",
+       "Reste"
+      ],
+      [
+       "Préviens un adulte",
+       "préviens"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Ensemble",
+   "texte": "[cheerfully] Ensemble, on peut faire cesser le harcèlement. Chacun a le droit de se sentir en sécurité à l'école.",
+   "image": "lecon-250-ensemble",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Ensemble",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Ensemble",
+     "texte": "Tous ensemble !",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "sécurité",
+     "texte": "En sécurité à l'école",
+     "icone": "maison",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le harcèlement, c'est du mal répété. Victime, tu parles à un adulte. Témoin, tu restes près de la victime et tu préviens. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-250-moqueries",
+       "texte": "Le harcèlement",
+       "detail": "du mal répété",
+       "au": "harcèlement"
+      },
+      {
+       "image": "lecon-250-adulte",
+       "texte": "Victime",
+       "detail": "parle à un adulte",
+       "au": "Victime"
+      },
+      {
+       "image": "lecon-250-temoin",
+       "texte": "Témoin",
+       "detail": "reste et préviens",
+       "au": "Témoin"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

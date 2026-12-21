@@ -1,0 +1,274 @@
+{
+ "num": 297,
+ "titre": "Le plan de ma classe",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 297",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va apprendre à lire le plan de ta classe. Tu es prêt ? C'est parti !",
+   "image": "assets/images/geographie/cours-297.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le plan de ma classe"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Vu de dessus",
+   "texte": "[curious] Un plan, c'est le dessin d'un lieu vu de dessus. Comme si tu étais un oiseau perché au plafond !",
+   "image": "lecon-297-oiseau-plafond",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plafond",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dessus",
+     "texte": "Vu de dessus",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "oiseau",
+     "texte": "Comme un oiseau",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les tables",
+   "texte": "Sur le plan de la classe, on ne dessine pas les pieds des tables. On voit seulement leur dessus : des rectangles.",
+   "image": "lecon-297-tables-dessus",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seulement",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pieds",
+     "texte": "Pas les pieds",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "rectangles",
+     "texte": "Des rectangles",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Plus petit",
+   "texte": "[warmly] Le plan est beaucoup plus petit que la vraie classe. Mais chaque chose reste à sa place.",
+   "image": "lecon-297-plan-classe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Mais",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "petit",
+     "texte": "Beaucoup plus petit",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "place",
+     "texte": "Chaque chose à sa place",
+     "icone": "maison",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La légende",
+   "texte": "Pour comprendre un plan, on lit la légende. Elle explique ce que veut dire chaque couleur ou chaque dessin.",
+   "image": "lecon-297-legende",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lit",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "légende",
+     "texte": "La légende",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "couleur",
+     "y": 0.78,
+     "liste": [
+      [
+       "chaque couleur",
+       "couleur"
+      ],
+      [
+       "chaque dessin",
+       "dessin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Un exemple",
+   "texte": "Par exemple, un rectangle marron, c'est une table. Et un trait bleu, c'est une fenêtre.",
+   "image": "lecon-297-legende",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "exemple",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "marron",
+     "texte": "Rectangle marron : table",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "bleu",
+     "texte": "Trait bleu : fenêtre",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Ta classe",
+   "texte": "[cheerfully] Sur le plan, tu retrouves la porte, le tableau, le bureau de la maîtresse ou du maître, et même ta place !",
+   "image": "lecon-297-plan-classe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "place",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "porte",
+     "y": 0.78,
+     "liste": [
+      [
+       "la porte",
+       "porte"
+      ],
+      [
+       "le tableau",
+       "tableau"
+      ],
+      [
+       "le bureau",
+       "bureau"
+      ],
+      [
+       "ta place",
+       "place"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un plan, c'est un dessin vu de dessus. Et la légende explique chaque couleur et chaque dessin. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-297-oiseau-plafond",
+       "texte": "Vu de dessus",
+       "detail": "comme un oiseau",
+       "au": "dessus"
+      },
+      {
+       "image": "lecon-297-legende",
+       "texte": "La légende",
+       "detail": "couleurs et dessins",
+       "au": "légende"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

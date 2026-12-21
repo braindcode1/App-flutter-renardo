@@ -1,0 +1,309 @@
+{
+ "num": 170,
+ "titre": "La proportionnalité",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 170",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre ensemble la proportionnalité. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-170.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La proportionnalité"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "C'est quoi ?",
+   "texte": "[warmly] Deux quantités sont proportionnelles quand on passe de l'une à l'autre en multipliant toujours par le même nombre.",
+   "image": "assets/images/maths/cours-170.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "multipliant",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "proportionnelles",
+     "texte": "Proportionnelles",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "même",
+     "texte": "Toujours le même nombre",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un exemple",
+   "texte": "Par exemple, 3 cahiers coûtent 6 €. Alors 6 cahiers coûtent 12 €, c'est deux fois plus !",
+   "image": "lecon-170-cahiers",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "3",
+     "texte": "3 cahiers = 6 €",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Alors",
+     "texte": "6 cahiers = 12 €",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "deux",
+     "texte": "Deux fois plus",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Passer par l'unité",
+   "texte": "[curious] Et 1 cahier ? Il coûte 2 €. Ça, c'est passer par l'unité.",
+   "image": "lecon-170-cahiers",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "l'unité",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "2",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 2,
+     "legende": "€ pour 1 cahier",
+     "fin": "Ça"
+    },
+    {
+     "type": "badge",
+     "au": "l'unité",
+     "texte": "Passer par l'unité",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Tableau et colonnes",
+   "texte": "On peut aussi faire un tableau, ou ajouter des colonnes : 3 cahiers plus 6 cahiers, ça fait 9 cahiers. Donc 6 € plus 12 €, ça fait 18 € !",
+   "image": "lecon-170-tableau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "colonnes",
+     "geste": "Idee"
+    },
+    {
+     "au": "18",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tableau",
+     "texte": "Un tableau",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "3",
+     "texte": "3 + 6 = 9 cahiers",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "equation",
+     "au": "Donc",
+     "y": 0.62,
+     "gauche": "6 €",
+     "droite": "12 €",
+     "resultat": "18 €"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Attention !",
+   "texte": "[softly] Attention ! Ton âge et ta taille ne sont pas proportionnels !",
+   "image": "lecon-170-croissance",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pas",
+     "texte": "Pas proportionnels !",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Les cartes routières utilisent la proportionnalité : c'est l'échelle.",
+   "image": "lecon-170-carte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cartes",
+     "texte": "Cartes routières",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "l'échelle",
+     "texte": "L'échelle",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pour retenir",
+   "texte": "[cheerfully] Pour bien retenir, double une vraie recette avec quelqu'un de ta famille !",
+   "image": "lecon-170-recette",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "recette",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "double",
+     "texte": "Double la recette",
+     "icone": "maison",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on multiplie toujours par le même nombre. On peut passer par l'unité ou ajouter des colonnes. Et ton âge n'est pas proportionnel à ta taille ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-170-cahiers",
+       "texte": "Même nombre",
+       "detail": "on multiplie",
+       "au": "multiplie"
+      },
+      {
+       "image": "lecon-170-tableau",
+       "texte": "Unité ou colonnes",
+       "detail": "deux méthodes",
+       "au": "l'unité"
+      },
+      {
+       "image": "lecon-170-croissance",
+       "texte": "Âge et taille",
+       "detail": "pas proportionnels",
+       "au": "âge"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

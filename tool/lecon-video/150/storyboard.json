@@ -1,0 +1,319 @@
+{
+ "num": 150,
+ "titre": "Fractions sur une règle",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 150",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va placer des fractions sur une règle et les comparer. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-150.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Fractions sur une règle"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des fractions égales",
+   "texte": "[curious] Si je coupe chaque part en deux, j'ai deux fois plus de parts, deux fois plus petites. Trois quarts égalent six huitièmes !",
+   "image": "lecon-150-bande-pliee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "coupe",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "coupe",
+     "texte": "Chaque part en deux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Trois",
+     "texte": "3/4 = 6/8",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des fractions égales",
+   "texte": "[cheerfully] Et un demi égale cinq dixièmes. Ce sont des fractions égales.",
+   "image": "lecon-150-bande-pliee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "égales",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "demi",
+     "texte": "1/2 = 5/10",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "fractions",
+     "texte": "Fractions égales",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La bande-unité",
+   "texte": "On peut graduer une bande-unité en quarts ou en dixièmes. Elle devient un instrument de mesure !",
+   "image": "lecon-150-bande-graduee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "instrument",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bande-unité",
+     "texte": "La bande-unité",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "quarts",
+     "y": 0.78,
+     "liste": [
+      [
+       "en quarts",
+       "quarts"
+      ],
+      [
+       "en dixièmes",
+       "dixièmes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Mesurer",
+   "texte": "Par exemple, la bande mesure trois quarts d'unité. Ou encore 2 unités et un quart !",
+   "image": "lecon-150-mesure",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "2",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "trois",
+     "texte": "3/4 d'unité",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "2",
+     "texte": "2 unités et 1/4",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Comparer",
+   "texte": "[curious] Comparons cinq douzièmes et sept douzièmes. Même dénominateur ! Alors on compare les parts prises.",
+   "image": "lecon-150-comparer-parts",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Même",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cinq",
+     "texte": "5/12 < 7/12",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Même",
+     "texte": "Même dénominateur",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "parts",
+     "texte": "On compare les parts",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Comparer",
+   "texte": "[excited] Mais cinq huitièmes est plus grand que cinq douzièmes. Pourquoi ? Des huitièmes sont plus grands que des douzièmes !",
+   "image": "lecon-150-gateaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Pourquoi",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cinq",
+     "texte": "5/8 > 5/12",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Des",
+     "texte": "Huitièmes plus grands",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? Le nombre du bas s'appelle le dénominateur. Il donne le nom des parts : des quarts, des huitièmes…",
+   "image": "assets/images/maths/cours-150.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bas",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dénominateur",
+     "texte": "Le dénominateur",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "quarts",
+     "y": 0.78,
+     "liste": [
+      [
+       "des quarts",
+       "quarts"
+      ],
+      [
+       "des huitièmes",
+       "huitièmes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : des fractions peuvent être égales, une bande graduée sert à mesurer, et on compare avec le dénominateur. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-150-bande-pliee",
+       "texte": "Fractions égales",
+       "detail": "3/4 = 6/8",
+       "au": "égales"
+      },
+      {
+       "image": "lecon-150-mesure",
+       "texte": "Mesurer",
+       "detail": "avec une bande",
+       "au": "mesurer"
+      },
+      {
+       "image": "lecon-150-comparer-parts",
+       "texte": "Comparer",
+       "detail": "le dénominateur",
+       "au": "compare"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,322 @@
+{
+ "num": 47,
+ "titre": "Les traces du passé",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 47",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part à la recherche des traces du passé. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-47.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les traces du passé"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des traces partout",
+   "texte": "[curious] Le passé laisse des traces. Ce sont des fossiles, des ossements, des grottes peintes, des ruines et des monuments.",
+   "image": "lecon-47-grotte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fossiles",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "traces",
+     "texte": "Les traces du passé",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "fossiles",
+     "y": 0.78,
+     "liste": [
+      [
+       "fossiles",
+       "fossiles"
+      ],
+      [
+       "ossements",
+       "ossements"
+      ],
+      [
+       "grottes peintes",
+       "grottes"
+      ],
+      [
+       "ruines, monuments",
+       "ruines"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Encore des traces",
+   "texte": "Il y a aussi des objets, des écrits, des images, des œuvres d'art. Et même les témoignages des personnes âgées !",
+   "image": "lecon-47-objets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "témoignages",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "objets",
+     "y": 0.78,
+     "liste": [
+      [
+       "objets",
+       "objets"
+      ],
+      [
+       "écrits",
+       "écrits"
+      ],
+      [
+       "images",
+       "images"
+      ],
+      [
+       "œuvres d'art",
+       "œuvres"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "témoignages",
+     "texte": "Témoignages des anciens",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · L'archéologue",
+   "texte": "[excited] L'archéologue fouille la terre pour retrouver des objets anciens. Il fouille très doucement, avec un petit pinceau, pour ne rien abîmer.",
+   "image": "lecon-47-fouille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "doucement",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "L'archéologue",
+     "texte": "L'archéologue",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "fouille",
+     "texte": "Il fouille la terre",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "pinceau",
+     "texte": "Un petit pinceau",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · L'historien",
+   "texte": "[warmly] L'historien ou l'historienne étudie toutes ces traces pour raconter le passé.",
+   "image": "lecon-47-historien",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "étudie",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "L'historien",
+     "texte": "Historien, historienne",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "raconter",
+     "texte": "Il raconte le passé",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · L'archiviste",
+   "texte": "L'archiviste, lui, garde et range les vieux documents.",
+   "image": "lecon-47-archives",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "range",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "L'archiviste",
+     "texte": "L'archiviste",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "garde",
+     "texte": "Il garde et range",
+     "icone": "maison",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? En septembre, les journées européennes du patrimoine ouvrent beaucoup de monuments au public.",
+   "image": "lecon-47-patrimoine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "ouvrent",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "septembre",
+     "texte": "septembre",
+     "x": 0.75,
+     "y": 0.1
+    },
+    {
+     "type": "lieu",
+     "au": "journées",
+     "texte": "Journées du patrimoine",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "badge",
+     "au": "monuments",
+     "texte": "Monuments ouverts",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le passé laisse des traces. L'archéologue les retrouve, l'historien raconte le passé, et l'archiviste range les vieux documents. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-47-grotte",
+       "texte": "Les traces",
+       "detail": "le passé",
+       "au": "traces"
+      },
+      {
+       "image": "lecon-47-fouille",
+       "texte": "L'archéologue",
+       "detail": "retrouve les objets",
+       "au": "L'archéologue"
+      },
+      {
+       "image": "lecon-47-historien",
+       "texte": "L'historien",
+       "detail": "raconte le passé",
+       "au": "l'historien"
+      },
+      {
+       "image": "lecon-47-archives",
+       "texte": "L'archiviste",
+       "detail": "range les documents",
+       "au": "l'archiviste"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

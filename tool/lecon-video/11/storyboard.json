@@ -1,0 +1,258 @@
+{
+ "num": 11,
+ "titre": "Poli avec l'IA ?",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 11",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on se demande s'il faut être poli avec une IA. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-11.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Poli avec l'IA ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'IA et le merci",
+   "texte": "[curious] Une IA n'est pas triste si tu ne dis pas merci. Pourquoi ? Parce qu'elle n'a pas de sentiments.",
+   "image": "lecon-11-ia-sentiments",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Pourquoi",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "triste",
+     "texte": "Elle n'est pas triste",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "sentiments",
+     "texte": "Pas de sentiments",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Tes habitudes",
+   "texte": "[warmly] Mais tes habitudes, elles, te suivent partout ! Si tu t'entraînes à être clair et poli avec une machine, tu le seras aussi avec les gens.",
+   "image": "lecon-11-politesse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "habitudes",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "habitudes",
+     "texte": "Tes habitudes te suivent",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "clair",
+     "texte": "Clair et poli",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "gens",
+     "texte": "Aussi avec les gens",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Une demande claire",
+   "texte": "[cheerfully] Et souvent, une demande calme et bien écrite donne une réponse plus claire.",
+   "image": "lecon-11-demande-claire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "claire",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "donne",
+     "y": 0.62,
+     "gauche": "Demande calme",
+     "droite": "Bien écrite",
+     "resultat": "Réponse claire"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? Une IA qui répond gentiment n'est pas ton amie pour de vrai. Tes vrais amis, ce sont les personnes autour de toi.",
+   "image": "assets/images/ia/cours-11.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "amis",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "vrai",
+     "texte": "Pas une vraie amie",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "Tes",
+     "texte": "Tes vrais amis",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-11-vrais-amis",
+    "au": "Tes"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Pour retenir",
+   "texte": "[warmly] L'IA ne remplace pas un copain. Pour rire, jouer et partager, rien ne vaut les vraies personnes !",
+   "image": "lecon-11-jouer-ensemble",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rire",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "remplace",
+     "texte": "Rien ne remplace un copain",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "rire",
+     "y": 0.78,
+     "liste": [
+      [
+       "rire",
+       "rire"
+      ],
+      [
+       "jouer",
+       "jouer"
+      ],
+      [
+       "partager",
+       "partager"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'IA n'a pas de sentiments. Être poli, c'est une bonne habitude. Et tes vrais amis, ce sont les personnes autour de toi. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-11-ia-sentiments",
+       "texte": "Pas de sentiments",
+       "detail": "l'IA",
+       "au": "sentiments"
+      },
+      {
+       "image": "lecon-11-politesse",
+       "texte": "Être poli",
+       "detail": "une bonne habitude",
+       "au": "poli"
+      },
+      {
+       "image": "lecon-11-vrais-amis",
+       "texte": "Tes vrais amis",
+       "detail": "les personnes autour de toi",
+       "au": "amis"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

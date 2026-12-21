@@ -1,0 +1,332 @@
+{
+ "num": 221,
+ "titre": "Ça flotte ou ça coule ?",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 221",
+   "texte": "[excited] Bonjour ! Aujourd'hui, une grande question : ça flotte ou ça coule ? C'est parti !",
+   "image": "assets/images/chimie/cours-221.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Ça flotte ou ça coule ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Flotter ou couler",
+   "texte": "[curious] Dans l'eau, certains objets flottent : ils restent à la surface. D'autres coulent : ils tombent au fond.",
+   "image": "lecon-221-flotte-coule",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "surface",
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": "fond",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "flottent",
+     "texte": "Ça flotte : en surface",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "coulent",
+     "texte": "Ça coule : au fond",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des exemples",
+   "texte": "Un bouchon en liège, une pomme, un morceau de bois flottent. Une bille en verre, un caillou, une clé en métal coulent.",
+   "image": "lecon-221-objets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bouchon",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "flottent",
+     "texte": "Liège, pomme, bois : flottent",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "coulent",
+     "texte": "Verre, caillou, clé : coulent",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Pas que la taille",
+   "texte": "[excited] Attention : ce n'est pas seulement une question de taille ! Un gros tronc d'arbre flotte, alors qu'un petit caillou coule.",
+   "image": "lecon-221-tronc-caillou",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "taille",
+     "texte": "Pas seulement la taille !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "tronc",
+     "y": 0.78,
+     "liste": [
+      [
+       "Gros tronc : flotte",
+       "tronc"
+      ],
+      [
+       "Petit caillou : coule",
+       "caillou"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Matériau et forme",
+   "texte": "Le matériau compte. La forme compte aussi : une boule de pâte à modeler coule, mais si on l'aplatit en forme de barque, elle peut flotter.",
+   "image": "lecon-221-pate-barque",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "forme",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "matériau",
+     "texte": "Le matériau",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "forme",
+     "texte": "La forme",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "boule",
+     "y": 0.78,
+     "liste": [
+      [
+       "Boule : coule",
+       "boule"
+      ],
+      [
+       "Barque : flotte",
+       "barque"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les bateaux",
+   "texte": "C'est pour cela que d'énormes bateaux en métal flottent sur la mer.",
+   "image": "lecon-221-bateau",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bateaux",
+     "texte": "Bateaux en métal",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "flottent",
+     "texte": "Ils flottent !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? La glace flotte sur l'eau : c'est pour cela que les icebergs flottent sur la mer.",
+   "image": "lecon-221-iceberg",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "glace",
+     "texte": "La glace flotte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "icebergs",
+     "texte": "Les icebergs aussi",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Deviner, tester",
+   "texte": "[warmly] Pour savoir, on devine, puis on teste ! Et si tu te trompes, ce n'est pas grave : ça fait partie du jeu.",
+   "image": "assets/images/chimie/cours-221.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "devine",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "jeu",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "devine",
+     "y": 0.78,
+     "liste": [
+      [
+       "Je devine",
+       "devine"
+      ],
+      [
+       "Je teste",
+       "teste"
+      ],
+      [
+       "Se tromper, c'est le jeu",
+       "trompes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : certains objets flottent, d'autres coulent. Le matériau et la forme comptent, pas seulement la taille. On devine, puis on teste ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-221-flotte-coule",
+       "texte": "Flotter ou couler",
+       "detail": "surface ou fond",
+       "au": "flottent"
+      },
+      {
+       "image": "lecon-221-pate-barque",
+       "texte": "Matériau et forme",
+       "detail": "ils comptent",
+       "au": "matériau"
+      },
+      {
+       "image": "lecon-221-tronc-caillou",
+       "texte": "Pas que la taille",
+       "detail": "gros tronc, petit caillou",
+       "au": "taille"
+      },
+      {
+       "image": "assets/images/chimie/cours-221.webp",
+       "texte": "On devine",
+       "detail": "puis on teste",
+       "au": "devine"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

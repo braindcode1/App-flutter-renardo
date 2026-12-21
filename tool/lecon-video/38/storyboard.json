@@ -1,0 +1,381 @@
+{
+ "num": 38,
+ "titre": "Les paysages",
+ "matiere": "Le monde",
+ "couleur": "#B7791F",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 38",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part découvrir les paysages. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-38.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les paysages"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "C'est quoi ?",
+   "texte": "[warmly] Un paysage, c'est ce qu'on voit quand on regarde un endroit.",
+   "image": "assets/images/ia/cours-38.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "paysage",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "voit",
+     "texte": "Ce qu'on voit",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La montagne",
+   "texte": "[curious] À la montagne, il y a des sommets, des pentes et souvent de la neige en hiver.",
+   "image": "lecon-38-montagne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sommets",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "montagne",
+     "texte": "La montagne",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "puces",
+     "au": "sommets",
+     "y": 0.78,
+     "liste": [
+      [
+       "sommets",
+       "sommets"
+      ],
+      [
+       "pentes",
+       "pentes"
+      ],
+      [
+       "neige en hiver",
+       "neige"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le littoral",
+   "texte": "Le littoral, c'est le bord de la mer. On y voit des plages, des falaises et des ports.",
+   "image": "lecon-38-littoral",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "littoral",
+     "texte": "Le littoral",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "bord",
+     "texte": "Le bord de la mer",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "plages",
+     "y": 0.78,
+     "liste": [
+      [
+       "plages",
+       "plages"
+      ],
+      [
+       "falaises",
+       "falaises"
+      ],
+      [
+       "ports",
+       "ports"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Campagne et ville",
+   "texte": "À la campagne, on voit des champs, des fermes et des villages. En ville, il y a beaucoup d'immeubles, de rues et de transports.",
+   "image": "lecon-38-campagne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ville",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "campagne",
+     "texte": "La campagne",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "ville",
+     "texte": "La ville",
+     "x": 0.6,
+     "y": 0.08
+    },
+    {
+     "type": "puces",
+     "au": "champs",
+     "y": 0.78,
+     "liste": [
+      [
+       "champs",
+       "champs"
+      ],
+      [
+       "fermes",
+       "fermes"
+      ],
+      [
+       "immeubles",
+       "d'immeubles"
+      ],
+      [
+       "transports",
+       "transports"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-38-ville",
+    "au": "ville"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Forêts et déserts",
+   "texte": "[excited] Il existe aussi de grandes forêts et des déserts, où il pleut très peu. Attention, un désert n'est pas toujours chaud : il y a aussi des déserts froids !",
+   "image": "lecon-38-desert",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "forêts",
+     "texte": "Grandes forêts",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "pleut",
+     "texte": "Très peu de pluie",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "froids",
+     "texte": "Des déserts froids aussi",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les humains",
+   "texte": "Les humains transforment les paysages : ils construisent des maisons, des routes, des ponts, et ils cultivent la terre.",
+   "image": "lecon-38-construire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "construisent",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "transforment",
+     "texte": "Les humains transforment",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "maisons",
+     "y": 0.78,
+     "liste": [
+      [
+       "maisons",
+       "maisons"
+      ],
+      [
+       "routes",
+       "routes"
+      ],
+      [
+       "ponts",
+       "ponts"
+      ],
+      [
+       "cultures",
+       "cultivent"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Décrire",
+   "texte": "[curious] Pour décrire un paysage, dis ce que tu vois devant, au milieu et au fond. Utilise des mots précis : sommet, vallée, plage, falaise !",
+   "image": "assets/images/ia/cours-38.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "devant",
+     "geste": "Compter"
+    },
+    {
+     "au": "précis",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "devant",
+     "y": 0.78,
+     "liste": [
+      [
+       "devant",
+       "devant"
+      ],
+      [
+       "au milieu",
+       "milieu"
+      ],
+      [
+       "au fond",
+       "fond"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "précis",
+     "texte": "Des mots précis",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : montagne, littoral, campagne et ville. Et pour décrire, devant, au milieu, au fond. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "montagne",
+     "cartes": [
+      {
+       "image": "lecon-38-montagne",
+       "texte": "La montagne",
+       "detail": "sommets et pentes",
+       "au": "montagne"
+      },
+      {
+       "image": "lecon-38-littoral",
+       "texte": "Le littoral",
+       "detail": "bord de la mer",
+       "au": "littoral"
+      },
+      {
+       "image": "lecon-38-campagne",
+       "texte": "La campagne",
+       "detail": "champs et fermes",
+       "au": "campagne"
+      },
+      {
+       "image": "lecon-38-ville",
+       "texte": "La ville",
+       "detail": "immeubles et rues",
+       "au": "ville"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

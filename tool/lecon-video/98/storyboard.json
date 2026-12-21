@@ -1,0 +1,320 @@
+{
+ "num": 98,
+ "titre": "Les fêtes des pays anglophones",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 98",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les fêtes des pays anglophones, et on les compare avec les nôtres. C'est parti !",
+   "image": "assets/images/anglais/cours-98.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les fêtes des pays anglophones"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Noël au Royaume-Uni",
+   "texte": "[warmly] Au Royaume-Uni, le repas de Noël comporte souvent de la turkey, la dinde, des sprouts, les choux de Bruxelles, et un Christmas pudding, un gâteau aux fruits secs.",
+   "image": "lecon-98-noel-uk",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "turkey",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Royaume-Uni",
+     "texte": "Royaume-Uni",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "puces",
+     "au": "turkey",
+     "y": 0.78,
+     "liste": [
+      [
+       "turkey · dinde",
+       "turkey"
+      ],
+      [
+       "sprouts · choux",
+       "sprouts"
+      ],
+      [
+       "Christmas pudding",
+       "Christmas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Pancake Day",
+   "texte": "[cheerfully] Le jour de Mardi gras, c'est Pancake Day, le jour des crêpes !",
+   "image": "lecon-98-pancakes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Pancake",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Mardi",
+     "texte": "Mardi gras",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Pancake",
+     "texte": "Pancake Day",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Saint Patrick's Day",
+   "texte": "[excited] Le 17 mars, l'Irlande fête Saint Patrick's Day, avec des danses traditionnelles et beaucoup de vert.",
+   "image": "lecon-98-saint-patrick",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "17",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "17",
+     "texte": "17 mars",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "lieu",
+     "au": "l'Irlande",
+     "texte": "Irlande",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "puces",
+     "au": "danses",
+     "y": 0.78,
+     "liste": [
+      [
+       "danses",
+       "danses"
+      ],
+      [
+       "beaucoup de vert",
+       "vert"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Ce jour-là, on porte du vert, la couleur de l'Irlande, et on voit partout des trèfles.",
+   "image": "lecon-98-trefles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vert",
+     "texte": "Le vert de l'Irlande",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "trèfles",
+     "texte": "Des trèfles",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Thanksgiving",
+   "texte": "Aux États-Unis, on fête Thanksgiving en famille, à la fin de l'automne. Il y a souvent une tarte, comme l'apple pie, la tarte aux pommes.",
+   "image": "lecon-98-thanksgiving",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "famille",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "États-Unis",
+     "texte": "États-Unis",
+     "x": 0.06,
+     "y": 0.08
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · L'anniversaire",
+   "texte": "[cheerfully] Et pour un anniversaire, on chante Happy birthday !",
+   "image": "lecon-98-anniversaire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Happy",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Happy",
+     "texte": "Happy birthday!",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "À la maison",
+   "texte": "[warmly] Toi aussi, fête une petite fête anglophone à la maison : des crêpes pour Pancake Day, ou du vert pour la Saint-Patrick. Ça rend l'anglais vivant !",
+   "image": "assets/images/anglais/cours-98.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vivant",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "maison",
+     "texte": "À la maison",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "crêpes",
+     "y": 0.78,
+     "liste": [
+      [
+       "des crêpes",
+       "crêpes"
+      ],
+      [
+       "du vert",
+       "vert"
+      ],
+      [
+       "l'anglais vivant",
+       "vivant"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : Noël et Pancake Day au Royaume-Uni, Saint Patrick's Day en Irlande, Thanksgiving aux États-Unis. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-98-noel-uk",
+       "texte": "Noël",
+       "detail": "Royaume-Uni",
+       "au": "Noël"
+      },
+      {
+       "image": "lecon-98-pancakes",
+       "texte": "Pancake Day",
+       "detail": "Royaume-Uni",
+       "au": "Pancake"
+      },
+      {
+       "image": "lecon-98-saint-patrick",
+       "texte": "Saint Patrick's Day",
+       "detail": "Irlande",
+       "au": "Saint"
+      },
+      {
+       "image": "lecon-98-thanksgiving",
+       "texte": "Thanksgiving",
+       "detail": "États-Unis",
+       "au": "Thanksgiving"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

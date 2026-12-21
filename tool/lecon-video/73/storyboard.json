@@ -1,0 +1,343 @@
+{
+ "num": 73,
+ "titre": "L'Égypte des pharaons",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 73",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part chez les pharaons d'Égypte. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-73.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "L'Égypte des pharaons"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le Nil",
+   "texte": "[curious] L'Égypte s'étend le long du Nil. Chaque année, la crue du fleuve dépose une terre fertile. Elle permet de cultiver.",
+   "image": "lecon-73-nil",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fertile",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Nil",
+     "texte": "Le Nil",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "crue",
+     "texte": "La crue du fleuve",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "fertile",
+     "texte": "Une terre fertile",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le premier royaume",
+   "texte": "Vers 3000 avant Jésus-Christ naît le premier royaume unifié d'Égypte. Il est dirigé par le pharaon.",
+   "image": "assets/images/histoire/cours-73.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3000",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "3000",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 3000,
+     "legende": "avant Jésus-Christ",
+     "fin": "Il"
+    },
+    {
+     "type": "badge",
+     "au": "royaume",
+     "texte": "Premier royaume unifié",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "pharaon",
+     "texte": "Le pharaon dirige",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le pharaon",
+   "texte": "[warmly] Le pharaon est un roi, lien entre les dieux et les humains. Il commande l'armée et fait construire temples et tombeaux. Des scribes l'aident à gouverner.",
+   "image": "lecon-73-pharaon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "commande",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lien",
+     "texte": "Lien dieux-humains",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "scribes",
+     "texte": "Aidé des scribes",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "l'armée",
+     "y": 0.78,
+     "liste": [
+      [
+       "l'armée",
+       "l'armée"
+      ],
+      [
+       "temples",
+       "temples"
+      ],
+      [
+       "tombeaux",
+       "tombeaux."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Dieux et écriture",
+   "texte": "Les Égyptiens sont polythéistes : ils prient de nombreux dieux. Ils écrivent avec des hiéroglyphes.",
+   "image": "lecon-73-hieroglyphes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "écrivent",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "polythéistes",
+     "texte": "Polythéistes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "nombreux",
+     "texte": "De nombreux dieux",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "hiéroglyphes",
+     "texte": "Les hiéroglyphes",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Ramsès II",
+   "texte": "[excited] Ramsès II est un pharaon bâtisseur : il fait creuser le temple d'Abou Simbel.",
+   "image": "lecon-73-abou-simbel",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "creuser",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bâtisseur",
+     "texte": "Ramsès II, bâtisseur",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "d'Abou",
+     "texte": "Temple d'Abou Simbel",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Les grandes villes sont Memphis et Thèbes. Le savais-tu ? Le tombeau de Ramsès II a été creusé dans la roche, dans la vallée des Rois, près de Thèbes.",
+   "image": "lecon-73-vallee-rois",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Memphis",
+     "texte": "Memphis",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "Thèbes",
+     "texte": "Thèbes",
+     "x": 0.6,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "vallée",
+     "texte": "Vallée des Rois",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pour retenir",
+   "texte": "[cheerfully] Le musée du Louvre, à Paris, possède de très belles collections égyptiennes, visibles aussi en ligne !",
+   "image": "lecon-73-louvre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "belles",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Louvre",
+     "texte": "Musée du Louvre · Paris",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "badge",
+     "au": "ligne",
+     "texte": "Aussi en ligne",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le Nil et sa crue, le pharaon et ses pouvoirs, et Ramsès II, le bâtisseur d'Abou Simbel. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-73-nil",
+       "texte": "Le Nil",
+       "detail": "sa crue fertile",
+       "au": "Nil"
+      },
+      {
+       "image": "lecon-73-pharaon",
+       "texte": "Le pharaon",
+       "detail": "ses pouvoirs",
+       "au": "pharaon"
+      },
+      {
+       "image": "lecon-73-abou-simbel",
+       "texte": "Ramsès II",
+       "detail": "Abou Simbel",
+       "au": "Ramsès"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

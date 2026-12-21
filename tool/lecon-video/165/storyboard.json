@@ -1,0 +1,277 @@
+{
+ "num": 165,
+ "titre": "Les angles",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 165",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les angles. Tu vas apprendre à les nommer et à les comparer. C'est parti !",
+   "image": "assets/images/maths/cours-165.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les angles"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le sommet",
+   "texte": "[curious] Un angle est formé par deux demi-droites qui partent d'un même point. Ce point s'appelle le sommet.",
+   "image": "lecon-165-sommet",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sommet",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "demi-droites",
+     "texte": "Deux demi-droites",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "sommet",
+     "texte": "Le sommet",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'ouverture",
+   "texte": "Plus l'ouverture est grande, plus l'angle est grand. Attention, la longueur des côtés ne compte pas !",
+   "image": "lecon-165-ouverture",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'ouverture",
+     "texte": "L'ouverture compte",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "longueur",
+     "texte": "Pas la longueur",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'angle droit",
+   "texte": "[cheerfully] Voici l'angle droit. Il est comme un coin de feuille. C'est lui qui nous sert de repère.",
+   "image": "lecon-165-angle-droit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "coin",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "droit",
+     "texte": "Angle droit",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "coin",
+     "texte": "Un coin de feuille",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Aigu ou obtus",
+   "texte": "Un angle plus petit que l'angle droit est aigu. Un angle plus grand, mais moins qu'un demi-tour, est obtus.",
+   "image": "lecon-165-aigu-obtus",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aigu",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "aigu",
+     "y": 0.78,
+     "liste": [
+      [
+       "Aigu : plus petit",
+       "aigu"
+      ],
+      [
+       "Obtus : plus grand",
+       "obtus"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "demi-tour",
+     "texte": "Moins qu'un demi-tour",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Comparer",
+   "texte": "[curious] Pour comparer deux angles, on utilise un gabarit en papier calque. On superpose, et on regarde lequel est le plus ouvert.",
+   "image": "lecon-165-gabarit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "regarde",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "calque",
+     "texte": "Gabarit en calque",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "ouvert",
+     "texte": "Le plus ouvert",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[warmly] Le savais-tu ? Les abeilles construisent des alvéoles dont tous les angles sont égaux. Et les aiguilles d'une horloge montrent de beaux angles à toute heure !",
+   "image": "lecon-165-alveoles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "abeilles",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "égaux",
+     "texte": "Angles égaux",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-165-horloge",
+    "au": "aiguilles"
+   }
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un angle a un sommet et deux côtés. Plus il est ouvert, plus il est grand. Il peut être droit, aigu ou obtus. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-165-sommet",
+       "texte": "Le sommet",
+       "detail": "et deux côtés",
+       "au": "sommet"
+      },
+      {
+       "image": "lecon-165-ouverture",
+       "texte": "L'ouverture",
+       "detail": "plus ouvert, plus grand",
+       "au": "ouvert"
+      },
+      {
+       "image": "lecon-165-aigu-obtus",
+       "texte": "Droit, aigu, obtus",
+       "detail": "trois sortes",
+       "au": "droit"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

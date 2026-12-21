@@ -1,0 +1,343 @@
+{
+ "num": 307,
+ "titre": "Où vivent les habitants de la France ?",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 307",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir où vivent les habitants de la France. C'est parti !",
+   "image": "assets/images/geographie/cours-307.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Où vivent les habitants de la France ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "68 millions",
+   "texte": "[curious] La France compte environ 68 millions d'habitants. Mais ils ne vivent pas tous au même endroit !",
+   "image": "assets/images/geographie/cours-307.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "68",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "France"
+    },
+    {
+     "type": "compteur",
+     "au": "68",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 68,
+     "legende": "millions d'habitants",
+     "fin": "Mais"
+    },
+    {
+     "type": "badge",
+     "au": "endroit",
+     "texte": "Pas partout pareil",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "En ville",
+   "texte": "[warmly] La plupart vivent en ville : la population est surtout urbaine. Les plus grandes villes sont Paris, Marseille, Lyon et Toulouse.",
+   "image": "lecon-307-ville",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Paris,",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "urbaine",
+     "texte": "Population urbaine",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "Paris,",
+     "y": 0.78,
+     "liste": [
+      [
+       "Paris",
+       "Paris,"
+      ],
+      [
+       "Marseille",
+       "Marseille,"
+      ],
+      [
+       "Lyon",
+       "Lyon"
+      ],
+      [
+       "Toulouse",
+       "Toulouse."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Mer et vallées",
+   "texte": "Beaucoup de gens vivent aussi au bord de la mer, sur le littoral, et dans les grandes vallées.",
+   "image": "lecon-307-littoral",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mer,",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mer,",
+     "texte": "Au bord de la mer",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "littoral,",
+     "texte": "Le littoral",
+     "x": 0.06,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "vallées.",
+     "texte": "Les grandes vallées",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-307-vallee",
+    "au": "vallées."
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Montagnes et campagnes",
+   "texte": "[softly] Dans les montagnes et certaines campagnes, il y a moins d'habitants. Les villages sont petits et souvent éloignés les uns des autres.",
+   "image": "lecon-307-montagne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "montagnes",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "moins",
+     "texte": "Moins d'habitants",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "éloignés",
+     "texte": "Villages éloignés",
+     "icone": "maison",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Très ou peu peuplée",
+   "texte": "Quand beaucoup de personnes vivent sur un petit espace, la région est très peuplée. Quand il y a peu de monde, elle est peu peuplée.",
+   "image": "lecon-307-ville",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Quand",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "très",
+     "texte": "Très peuplée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "monde,",
+     "texte": "Peu peuplée",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-307-montagne",
+    "au": "monde,"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La France la nuit",
+   "texte": "[excited] Regarde la France la nuit, vue de l'espace : les lumières des villes montrent les régions très peuplées !",
+   "image": "lecon-307-france-nuit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Regarde",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lumières",
+     "texte": "Les lumières des villes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "peuplées",
+     "texte": "Régions très peuplées",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? La France compte près de 35 000 communes. Certaines sont de grandes villes, d'autres de tout petits villages.",
+   "image": "assets/images/geographie/cours-307.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "35",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "35",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 35000,
+     "legende": "communes",
+     "fin": "Certaines"
+    },
+    {
+     "type": "puces",
+     "au": "grandes",
+     "y": 0.78,
+     "liste": [
+      [
+       "grandes villes",
+       "grandes"
+      ],
+      [
+       "petits villages",
+       "petits"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on vit surtout en ville et au bord de la mer. Les montagnes sont peu peuplées. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-307-ville",
+       "texte": "En ville",
+       "detail": "très peuplé",
+       "au": "ville"
+      },
+      {
+       "image": "lecon-307-littoral",
+       "texte": "Au bord de la mer",
+       "detail": "le littoral",
+       "au": "mer."
+      },
+      {
+       "image": "lecon-307-montagne",
+       "texte": "Les montagnes",
+       "detail": "peu peuplées",
+       "au": "montagnes"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

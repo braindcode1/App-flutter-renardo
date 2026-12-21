@@ -1,0 +1,316 @@
+{
+ "num": 28,
+ "titre": "L'IA ne remplace pas les gens",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 28",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais t'expliquer ce qu'une IA ne peut pas faire à la place des personnes. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-28.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "L'IA ne remplace pas les gens"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Ce que l'IA sait faire",
+   "texte": "[curious] Une IA peut répondre à des questions. Elle peut aussi proposer des idées.",
+   "image": "lecon-28-ia-repond",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "idées",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "IA",
+     "texte": "Ce que l'IA sait faire",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "répondre",
+     "y": 0.78,
+     "liste": [
+      [
+       "Répondre aux questions",
+       "répondre"
+      ],
+      [
+       "Proposer des idées",
+       "proposer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ce qu'elle ne fait pas",
+   "texte": "[softly] Mais une IA ne te connaît pas vraiment. Elle ne s'inquiète pas pour toi, et elle ne peut pas te consoler.",
+   "image": "assets/images/ia/cours-28.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Mais",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Mais",
+     "texte": "Ce qu'elle ne fait pas",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "connaît",
+     "y": 0.78,
+     "liste": [
+      [
+       "Ne te connaît pas",
+       "connaît"
+      ],
+      [
+       "Ne s'inquiète pas",
+       "s'inquiète"
+      ],
+      [
+       "Ne console pas",
+       "consoler."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les vraies personnes",
+   "texte": "[warmly] Tes parents, ta famille, tes amis, ta maîtresse ou ton maître sont là pour ça.",
+   "image": "lecon-28-famille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "là",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "là",
+     "texte": "Ils sont là pour toi",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "parents",
+     "y": 0.78,
+     "liste": [
+      [
+       "Tes parents",
+       "parents"
+      ],
+      [
+       "Ta famille",
+       "famille"
+      ],
+      [
+       "Tes amis",
+       "amis"
+      ],
+      [
+       "Ta maîtresse, ton maître",
+       "maîtresse"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Parle à quelqu'un",
+   "texte": "Quand tu es triste, inquiet ou que quelque chose te gêne, parle à une vraie personne.",
+   "image": "lecon-28-parler",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parle",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "triste",
+     "y": 0.78,
+     "liste": [
+      [
+       "Triste",
+       "triste"
+      ],
+      [
+       "Inquiet",
+       "inquiet"
+      ],
+      [
+       "Gêné",
+       "gêne"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "parle",
+     "texte": "Parle à une vraie personne",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Raconter sa journée à quelqu'un qu'on aime aide à se sentir mieux.",
+   "image": "lecon-28-raconter",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aime",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "mieux",
+     "texte": "On se sent mieux",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "[softly] Et retiens bien : personne ne doit te demander de garder un secret qui te fait peur. Parles-en toujours à un adulte de confiance.",
+   "image": "lecon-28-adulte-confiance",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "retiens",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "adulte",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "secret",
+     "texte": "Un secret qui fait peur ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "adulte",
+     "texte": "Adulte de confiance",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'IA répond et propose des idées. Mais pour te consoler, il y a les vraies personnes. Et un secret qui fait peur, on en parle à un adulte. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "l'IA",
+     "cartes": [
+      {
+       "image": "lecon-28-ia-repond",
+       "texte": "L'IA",
+       "detail": "répond, propose",
+       "au": "l'IA"
+      },
+      {
+       "image": "lecon-28-famille",
+       "texte": "Les vraies personnes",
+       "detail": "te consolent",
+       "au": "vraies"
+      },
+      {
+       "image": "lecon-28-adulte-confiance",
+       "texte": "Un adulte",
+       "detail": "pour un secret qui fait peur",
+       "au": "adulte"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

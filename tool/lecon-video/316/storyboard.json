@@ -1,0 +1,343 @@
+{
+ "num": 316,
+ "titre": "L'Union européenne",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 316",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais te présenter l'Union européenne. Tu es prêt ? C'est parti !",
+   "image": "assets/images/geographie/cours-316.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "L'Union européenne"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "27 pays",
+   "texte": "[warmly] L'Union européenne est un groupe de 27 pays d'Europe qui travaillent ensemble.",
+   "image": "lecon-316-carte-europe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "27",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "27",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 27,
+     "legende": "pays"
+    },
+    {
+     "type": "badge",
+     "au": "travaillent",
+     "texte": "Ils travaillent ensemble",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Quelques pays",
+   "texte": "La France en fait partie, avec par exemple l'Allemagne, l'Italie, l'Espagne ou la Belgique.",
+   "image": "lecon-316-carte-europe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'Allemagne",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "France"
+    },
+    {
+     "type": "puces",
+     "au": "l'Allemagne",
+     "y": 0.78,
+     "liste": [
+      [
+       "Allemagne",
+       "l'Allemagne"
+      ],
+      [
+       "Italie",
+       "l'Italie"
+      ],
+      [
+       "Espagne",
+       "l'Espagne"
+      ],
+      [
+       "Belgique",
+       "Belgique."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Pourquoi ensemble ?",
+   "texte": "[cheerfully] Ces pays ont décidé de coopérer pour vivre en paix et commercer plus facilement.",
+   "image": "lecon-316-cooperation",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "coopérer",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "paix",
+     "texte": "Vivre en paix",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "commercer",
+     "texte": "Commercer facilement",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le drapeau",
+   "texte": "Son drapeau est bleu avec 12 étoiles dorées en cercle. Il garde toujours 12 étoiles, quel que soit le nombre de pays !",
+   "image": "lecon-316-drapeau-europe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "toujours",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bleu",
+     "texte": "Drapeau bleu",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "12",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 12,
+     "legende": "étoiles dorées",
+     "fin": "Il"
+    },
+    {
+     "type": "badge",
+     "au": "toujours",
+     "texte": "Toujours 12 étoiles",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "L'euro et les frontières",
+   "texte": "Beaucoup de ces pays utilisent la même monnaie : l'euro. Et dans une grande partie de l'Union, on peut passer d'un pays à l'autre sans contrôle à la frontière.",
+   "image": "lecon-316-euro",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'euro.",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'euro.",
+     "texte": "La monnaie : l'euro",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "contrôle",
+     "texte": "Sans contrôle",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-316-frontiere",
+    "au": "grande"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le Parlement européen",
+   "texte": "Les habitants élisent des députés au Parlement européen, qui siège à Strasbourg, en France.",
+   "image": "lecon-316-parlement",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Strasbourg",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "habitants",
+     "texte": "Les habitants votent",
+     "icone": "vote",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Parlement",
+     "texte": "Parlement européen",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "lieu",
+     "au": "Strasbourg",
+     "texte": "Strasbourg · France",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pas tous !",
+   "texte": "[curious] Attention : d'autres pays d'Europe, comme la Suisse ou la Norvège, n'en font pas partie.",
+   "image": "assets/images/geographie/cours-316.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pas",
+     "texte": "Pas dans l'Union",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "Suisse",
+     "y": 0.78,
+     "liste": [
+      [
+       "Suisse",
+       "Suisse"
+      ],
+      [
+       "Norvège",
+       "Norvège,"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : 27 pays qui travaillent ensemble, un drapeau à 12 étoiles, l'euro et le Parlement à Strasbourg. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-316-carte-europe",
+       "texte": "27 pays",
+       "detail": "ensemble",
+       "au": "27"
+      },
+      {
+       "image": "lecon-316-drapeau-europe",
+       "texte": "Le drapeau",
+       "detail": "12 étoiles",
+       "au": "drapeau"
+      },
+      {
+       "image": "lecon-316-euro",
+       "texte": "L'euro",
+       "detail": "la monnaie",
+       "au": "l'euro"
+      },
+      {
+       "image": "lecon-316-parlement",
+       "texte": "Le Parlement",
+       "detail": "Strasbourg",
+       "au": "Parlement"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

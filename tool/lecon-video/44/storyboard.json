@@ -1,0 +1,317 @@
+{
+ "num": 44,
+ "titre": "Hier, aujourd'hui, demain",
+ "matiere": "Le temps",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 44",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va parler d'hier, d'aujourd'hui et de demain. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-44.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Hier, aujourd'hui, demain"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le temps avance",
+   "texte": "[curious] Le temps avance toujours dans le même sens. On ne peut pas revenir en arrière !",
+   "image": "lecon-44-temps-avance",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "arrière",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "avance",
+     "texte": "Toujours en avant",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "revenir",
+     "texte": "Pas de retour en arrière",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Passé, présent, futur",
+   "texte": "[warmly] Hier et avant-hier sont dans le passé. Aujourd'hui, c'est le présent. Demain et après-demain sont dans le futur.",
+   "image": "lecon-44-passe-present-futur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Hier",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Hier",
+     "texte": "Hier, avant-hier",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Demain",
+     "texte": "Demain, après-demain",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "passé.",
+     "y": 0.78,
+     "liste": [
+      [
+       "Le passé",
+       "passé."
+      ],
+      [
+       "Le présent",
+       "présent."
+      ],
+      [
+       "Le futur",
+       "futur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La frise",
+   "texte": "Pour ranger des moments dans l'ordre, on dessine une frise. C'est une ligne où l'on place les évènements, du plus ancien au plus récent.",
+   "image": "lecon-44-frise",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "frise.",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "frise.",
+     "texte": "Une frise",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "ancien",
+     "texte": "Plus ancien",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "récent.",
+     "texte": "Plus récent",
+     "x": 0.6,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Ta frise de vie",
+   "texte": "[cheerfully] Avec des photos de famille, ta frise de vie devient encore plus belle !",
+   "image": "lecon-44-photos-frise",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "belle",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "photos",
+     "texte": "Photos de famille",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "frise",
+     "texte": "Ma frise de vie",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "L'arbre généalogique",
+   "texte": "Un arbre généalogique montre les générations d'une famille : les grands-parents, les parents et les enfants.",
+   "image": "lecon-44-arbre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "générations",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "arbre",
+     "texte": "Arbre généalogique",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "grands-parents,",
+     "y": 0.78,
+     "liste": [
+      [
+       "grands-parents",
+       "grands-parents,"
+      ],
+      [
+       "parents",
+       "parents"
+      ],
+      [
+       "enfants",
+       "enfants."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? Tes grands-parents étaient des enfants, eux aussi ! Demande-leur à quoi ils jouaient.",
+   "image": "lecon-44-grands-parents-enfants",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "enfants",
+     "geste": "Surpris"
+    },
+    {
+     "au": "Demande-leur",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "enfants",
+     "texte": "Eux aussi, enfants !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "jouaient",
+     "texte": "À quoi jouaient-ils ?",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le temps avance toujours. Il y a le passé, le présent et le futur. La frise range les moments, et l'arbre montre les générations. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-44-temps-avance",
+       "texte": "Le temps avance",
+       "detail": "jamais en arrière",
+       "au": "temps"
+      },
+      {
+       "image": "lecon-44-passe-present-futur",
+       "texte": "Passé, présent, futur",
+       "detail": "hier, aujourd'hui, demain",
+       "au": "passé"
+      },
+      {
+       "image": "lecon-44-frise",
+       "texte": "La frise",
+       "detail": "du plus ancien au plus récent",
+       "au": "frise"
+      },
+      {
+       "image": "lecon-44-arbre",
+       "texte": "L'arbre",
+       "detail": "les générations",
+       "au": "l'arbre"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "num": 25,
+ "titre": "Vrai ou truqué ?",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 25",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on joue aux détectives des images : vrai ou truqué ? Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-25.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Vrai ou truqué ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une IA fabrique",
+   "texte": "[curious] Aujourd'hui, une IA peut fabriquer des images et des vidéos qui ont l'air vraies. Mais elles ne le sont pas !",
+   "image": "lecon-25-ia-fabrique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Mais",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "IA",
+     "texte": "Fabriqué par une IA",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "vraies",
+     "texte": "Ça a l'air vrai",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "Mais",
+     "texte": "Mais c'est faux !",
+     "x": 0.55,
+     "y": 0.22,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Ces fausses images et vidéos très réalistes s'appellent parfois des « hypertrucages ».",
+   "image": "assets/images/ia/cours-25.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "hypertrucages",
+     "texte": "Hypertrucages",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Les indices",
+   "texte": "[cheerfully] Quelques indices peuvent t'aider : des mains bizarres, des lettres mélangées, des ombres étranges.",
+   "image": "lecon-25-indices",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "indices",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "indices",
+     "texte": "Les indices",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "mains",
+     "y": 0.78,
+     "liste": [
+      [
+       "mains bizarres",
+       "mains"
+      ],
+      [
+       "lettres mélangées",
+       "lettres"
+      ],
+      [
+       "ombres étranges",
+       "ombres"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Parfois, rien",
+   "texte": "[softly] Mais attention, parfois, on ne voit rien du tout !",
+   "image": "lecon-25-mystere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parfois",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rien",
+     "texte": "On ne voit rien !",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · La bonne question",
+   "texte": "Alors pose la bonne question : qui a publié cette image ? Et est-ce qu'une source sérieuse en parle ?",
+   "image": "lecon-25-source",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "question",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "publié",
+     "texte": "Qui a publié ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "source",
+     "texte": "Une source sérieuse ?",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Pour retenir",
+   "texte": "[warmly] Une image te fait peur ou te choque ? Ne la partage pas, et parles-en tout de suite à un adulte.",
+   "image": "lecon-25-adulte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "partage",
+     "geste": "Chut"
+    },
+    {
+     "au": "adulte",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "partage",
+     "texte": "Ne partage pas !",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "adulte",
+     "texte": "Parle à un adulte",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une IA peut fabriquer de fausses images. Cherche les indices, demande-toi qui l'a publiée, et parle à un adulte si tu as peur. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-25-ia-fabrique",
+       "texte": "Une IA fabrique",
+       "detail": "de fausses images",
+       "au": "IA"
+      },
+      {
+       "image": "lecon-25-indices",
+       "texte": "Les indices",
+       "detail": "mains, lettres, ombres",
+       "au": "indices"
+      },
+      {
+       "image": "lecon-25-source",
+       "texte": "Qui a publié ?",
+       "detail": "une source sérieuse",
+       "au": "publiée"
+      },
+      {
+       "image": "lecon-25-adulte",
+       "texte": "Un adulte",
+       "detail": "si tu as peur",
+       "au": "adulte"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

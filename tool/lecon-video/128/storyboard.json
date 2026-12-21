@@ -1,0 +1,321 @@
+{
+ "num": 128,
+ "titre": "Dizaines et unités",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 128",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les dizaines et les unités. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-128.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Dizaines et unités"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le nombre 47",
+   "texte": "[curious] Regarde le nombre 47. Il a deux chiffres : le 4 et le 7. Chacun a son travail !",
+   "image": "assets/images/maths/cours-128.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Regarde",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "47",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 47,
+     "legende": "le nombre"
+    },
+    {
+     "type": "badge",
+     "au": "4",
+     "texte": "Le chiffre 4",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "7",
+     "texte": "Le chiffre 7",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les dizaines",
+   "texte": "Le chiffre 4 compte les dizaines : ce sont 4 paquets de dix.",
+   "image": "lecon-128-dizaines",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "paquets",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dizaines",
+     "texte": "4 dizaines",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "paquets",
+     "texte": "4 paquets de dix",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les unités",
+   "texte": "Le chiffre 7 compte les unités : ce sont 7 objets tout seuls. Donc 47, c'est 40 + 7 !",
+   "image": "lecon-128-unites",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Donc",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "unités",
+     "texte": "7 unités",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "equation",
+     "au": "Donc",
+     "y": 0.62,
+     "gauche": "40",
+     "droite": "7",
+     "resultat": "47"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "L'échange",
+   "texte": "[cheerfully] Quand on a dix unités, on les échange contre une dizaine. Avec des élastiques et des bâtonnets de glace, tu peux faire tes paquets de dix !",
+   "image": "lecon-128-echange",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "élastiques",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "unités",
+     "texte": "10 unités",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "dizaine",
+     "texte": "1 dizaine",
+     "icone": "fleche",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "élastiques",
+     "y": 0.78,
+     "liste": [
+      [
+       "élastiques",
+       "élastiques"
+      ],
+      [
+       "bâtonnets de glace",
+       "bâtonnets"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Comparer",
+   "texte": "[curious] Pour comparer deux nombres, on regarde d'abord les dizaines. 52 est plus grand que 48, car 5 dizaines, c'est plus que 4 dizaines. On écrit ça avec le signe plus grand que.",
+   "image": "lecon-128-comparer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "comparer",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "signe",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "d'abord",
+     "texte": "D'abord les dizaines",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "car",
+     "texte": "5 dizaines",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "4",
+     "texte": "4 dizaines",
+     "x": 0.6,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "signe",
+     "texte": "52 > 48",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[warmly] Le savais-tu ? Les dix chiffres viennent de l'Inde. Ils ont voyagé jusqu'en Europe il y a plus de mille ans !",
+   "image": "lecon-128-voyage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mille",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "l'Inde",
+     "texte": "Inde",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "Europe",
+     "texte": "Europe",
+     "x": 0.6,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "mille",
+     "texte": "Plus de mille ans",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : dans 47, il y a 4 dizaines et 7 unités. Dix unités font une dizaine. Pour comparer, on regarde d'abord les dizaines. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-128-dizaines",
+       "texte": "Les dizaines",
+       "detail": "paquets de dix",
+       "au": "dizaines"
+      },
+      {
+       "image": "lecon-128-unites",
+       "texte": "Les unités",
+       "detail": "objets tout seuls",
+       "au": "unités"
+      },
+      {
+       "image": "lecon-128-echange",
+       "texte": "L'échange",
+       "detail": "10 unités = 1 dizaine",
+       "au": "Dix"
+      },
+      {
+       "image": "lecon-128-comparer",
+       "texte": "Comparer",
+       "detail": "d'abord les dizaines",
+       "au": "comparer"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

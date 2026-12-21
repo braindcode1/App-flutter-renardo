@@ -1,0 +1,296 @@
+{
+ "num": 105,
+ "titre": "J'écris ma première phrase",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 105",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas écrire ta première phrase. Tu es prêt ? C'est parti !",
+   "image": "assets/images/francais/cours-105.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "J'écris ma première phrase"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un modèle",
+   "texte": "[warmly] Pour écrire une phrase, on peut partir d'un modèle. Par exemple : J'ai un chat.",
+   "image": "lecon-105-modele-chat",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "modèle",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "modèle",
+     "texte": "Le modèle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "chat",
+     "texte": "J'ai un chat.",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "On change un mot",
+   "texte": "[curious] On garde le début, et on change un mot : J'ai un vélo. J'ai un ballon.",
+   "image": "lecon-105-velo-ballon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "change",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "garde",
+     "texte": "On garde : J'ai un",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "change",
+     "texte": "On change un mot",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.25,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "vélo",
+     "y": 0.78,
+     "liste": [
+      [
+       "J'ai un vélo.",
+       "vélo"
+      ],
+      [
+       "J'ai un ballon.",
+       "ballon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les règles",
+   "texte": "Attention ! On commence par une majuscule. On laisse un espace entre les mots. Et on finit par un point.",
+   "image": "lecon-105-cahier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "majuscule",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Attention",
+     "texte": "Une belle phrase",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "majuscule",
+     "y": 0.78,
+     "liste": [
+      [
+       "une majuscule",
+       "majuscule"
+      ],
+      [
+       "des espaces",
+       "espace"
+      ],
+      [
+       "un point",
+       "point"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Je dis tout bas",
+   "texte": "[softly] Pendant que tu écris, dis doucement ce que tu écris. Cela t'aide à ne pas oublier de son.",
+   "image": "lecon-105-ecrire-doucement",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "doucement",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "doucement",
+     "texte": "Je dis tout bas",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "oublier",
+     "texte": "Aucun son oublié",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Je relis",
+   "texte": "[cheerfully] Ensuite, relis ta phrase avec un adulte pour vérifier.",
+   "image": "lecon-105-relire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "relis",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "relis",
+     "texte": "Je relis",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "adulte",
+     "texte": "Avec un adulte",
+     "x": 0.38,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? On n'écrit pas toujours comme on parle. À l'oral, on dit souvent « j'ai pas », mais à l'écrit, on écrit « je n'ai pas ».",
+   "image": "lecon-105-oral-ecrit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "l'écrit",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'oral",
+     "texte": "À l'oral : j'ai pas",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "l'écrit",
+     "texte": "À l'écrit : je n'ai pas",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on part d'un modèle, on change un mot, et on met une majuscule et un point. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-105-modele-chat",
+       "texte": "Un modèle",
+       "detail": "J'ai un chat.",
+       "au": "modèle"
+      },
+      {
+       "image": "lecon-105-velo-ballon",
+       "texte": "On change un mot",
+       "detail": "J'ai un vélo.",
+       "au": "change"
+      },
+      {
+       "image": "lecon-105-cahier",
+       "texte": "Majuscule et point",
+       "detail": "et des espaces",
+       "au": "majuscule"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

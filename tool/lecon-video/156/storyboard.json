@@ -1,0 +1,337 @@
+{
+ "num": 156,
+ "titre": "Litres et durées",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 156",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va mesurer des liquides en litres et calculer des durées. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-156.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Litres et durées"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La contenance",
+   "texte": "[curious] La contenance, c'est la quantité de liquide qu'un récipient peut contenir. On la mesure en litres.",
+   "image": "assets/images/maths/cours-156.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "contenance",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "contenance",
+     "texte": "La contenance",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "litres",
+     "texte": "En litres (L)",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les litres",
+   "texte": "Une grande bouteille d'eau contient 1 litre ou 1,5 litre.",
+   "image": "lecon-156-bouteille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bouteille",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bouteille",
+     "texte": "Une grande bouteille",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "1",
+     "y": 0.78,
+     "liste": [
+      [
+       "1 L",
+       "1"
+      ],
+      [
+       "1,5 L",
+       "1,5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les centilitres",
+   "texte": "Les petites contenances s'expriment en centilitres. 1 litre, c'est 100 centilitres ! Et un verre contient environ 20 centilitres.",
+   "image": "lecon-156-verre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "100",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "centilitres",
+     "texte": "Centilitres (cL)",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "100",
+     "texte": "1 L = 100 cL",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "verre",
+     "texte": "Un verre : 20 cL",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Une baignoire pleine contient environ 150 litres d'eau !",
+   "image": "lecon-156-baignoire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "150",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "150",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 150,
+     "legende": "litres"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Les durées",
+   "texte": "Passons aux durées. 1 heure, c'est 60 minutes, et 1 minute, c'est 60 secondes.",
+   "image": "lecon-156-horloge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "60",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "heure",
+     "texte": "1 h = 60 min",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "secondes",
+     "texte": "1 min = 60 s",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "durées",
+     "texte": "Les durées",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Calculer une durée",
+   "texte": "[curious] Un film commence à 14 h 15 et dure 1 h 30. À quelle heure finit-il ? À 15 h 45 !",
+   "image": "lecon-156-cinema",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "quelle",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "45",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "commence",
+     "texte": "Début : 14 h 15",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "dure",
+     "texte": "1 h 30",
+     "x": 0.8,
+     "y": 0.08
+    },
+    {
+     "type": "equation",
+     "au": "45",
+     "y": 0.62,
+     "gauche": "14 h 15",
+     "droite": "1 h 30",
+     "resultat": "15 h 45"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le labo de mesures",
+   "texte": "[cheerfully] Pour t'entraîner, transvase de l'eau avec des verres et des bouteilles : c'est un vrai labo de mesures !",
+   "image": "lecon-156-labo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "labo",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "labo",
+     "texte": "Un vrai labo !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "verres",
+     "y": 0.78,
+     "liste": [
+      [
+       "des verres",
+       "verres"
+      ],
+      [
+       "des bouteilles",
+       "bouteilles"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on mesure les liquides en litres et en centilitres. Et 1 heure, c'est 60 minutes. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-156-bouteille",
+       "texte": "Les litres",
+       "detail": "1 L = 100 cL",
+       "au": "litres"
+      },
+      {
+       "image": "lecon-156-verre",
+       "texte": "Les centilitres",
+       "detail": "un verre : 20 cL",
+       "au": "centilitres"
+      },
+      {
+       "image": "lecon-156-horloge",
+       "texte": "Les durées",
+       "detail": "1 h = 60 min",
+       "au": "heure"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

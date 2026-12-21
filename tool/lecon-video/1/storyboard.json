@@ -1,0 +1,268 @@
+{
+ "num": 1,
+ "titre": "Une IA, c'est quoi ?",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 1",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre ensemble ce qu'est une IA. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-1.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Une IA, c'est quoi ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le mot IA",
+   "texte": "[warmly] IA, ça veut dire intelligence artificielle. Artificiel, ça veut dire fabriqué par les humains. Une fleur en plastique est une fleur artificielle !",
+   "image": "lecon-1-fleur-plastique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fleur",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "intelligence",
+     "texte": "Intelligence artificielle",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "fabriqué",
+     "texte": "Fabriqué par les humains",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un programme",
+   "texte": "[curious] Une IA, c'est un programme d'ordinateur. Il a regardé des milliers et des milliers d'exemples : des textes, des images, des sons.",
+   "image": "lecon-1-exemples",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "textes",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "programme",
+     "texte": "Programme d'ordinateur",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "textes",
+     "y": 0.78,
+     "liste": [
+      [
+       "des textes",
+       "textes"
+      ],
+      [
+       "des images",
+       "images"
+      ],
+      [
+       "des sons",
+       "sons."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Elle apprend",
+   "texte": "Grâce à ces exemples, elle apprend à faire une tâche : répondre à une question, reconnaître un dessin, traduire un mot.",
+   "image": "lecon-1-taches",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tâche",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "apprend",
+     "texte": "Elle apprend une tâche",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "répondre",
+     "y": 0.78,
+     "liste": [
+      [
+       "Répondre",
+       "répondre"
+      ],
+      [
+       "Reconnaître un dessin",
+       "reconnaître"
+      ],
+      [
+       "Traduire un mot",
+       "traduire"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Elle ne pense pas",
+   "texte": "[softly] Mais attention, une IA ne pense pas comme toi. Elle n'a pas de sentiments, et pas de souvenirs de vacances.",
+   "image": "lecon-1-souvenirs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "attention",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "sentiments",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pense",
+     "texte": "Pas comme toi",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "sentiments",
+     "y": 0.78,
+     "liste": [
+      [
+       "Pas de sentiments",
+       "sentiments"
+      ],
+      [
+       "Pas de souvenirs",
+       "souvenirs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On demande !",
+   "texte": "Et elle ne sait pas vraiment ce qui est vrai. Alors, quand on ne sait pas, on demande ! Même les grands posent des questions sur l'IA.",
+   "image": "lecon-1-questions",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demande",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vraiment",
+     "texte": "Vrai ou pas vrai ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "demande",
+     "texte": "On demande !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une IA est un programme fabriqué par les humains. Elle apprend avec des exemples. Mais elle ne pense pas comme toi. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-1-fleur-plastique",
+       "texte": "Un programme",
+       "detail": "fabriqué par les humains",
+       "au": "programme"
+      },
+      {
+       "image": "lecon-1-exemples",
+       "texte": "Elle apprend",
+       "detail": "avec des exemples",
+       "au": "apprend"
+      },
+      {
+       "image": "lecon-1-souvenirs",
+       "texte": "Elle ne pense pas",
+       "detail": "comme toi",
+       "au": "pense"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

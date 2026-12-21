@@ -1,0 +1,331 @@
+{
+ "num": 79,
+ "titre": "One, two, three ! Les nombres et les couleurs",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 79",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à compter et à dire les couleurs en anglais. Tu es prêt ? C'est parti !",
+   "image": "assets/images/anglais/cours-79.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "One, two, three ! Les nombres et les couleurs"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Les nombres",
+   "texte": "[cheerfully] Pour compter en anglais, on dit : one, two, three, four, five. Un, deux, trois, quatre, cinq !",
+   "image": "lecon-79-nombres",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "one",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "one",
+     "y": 0.78,
+     "liste": [
+      [
+       "one · 1",
+       "one"
+      ],
+      [
+       "two · 2",
+       "two"
+      ],
+      [
+       "three · 3",
+       "three"
+      ],
+      [
+       "four · 4",
+       "four"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "five",
+     "texte": "five · 5",
+     "x": 0.65,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La comptine",
+   "texte": "[warmly] Une vieille comptine anglaise dit : One, two, buckle my shoe. Un, deux, j'attache ma chaussure ! Three, four, shut the door. Trois, quatre, je ferme la porte !",
+   "image": "lecon-79-comptine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "comptine",
+     "geste": "Lire"
+    },
+    {
+     "au": "shut",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "buckle",
+     "texte": "buckle my shoe",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "shut",
+     "texte": "shut the door",
+     "icone": "maison",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-79-porte",
+    "au": "Three"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les couleurs",
+   "texte": "[cheerfully] Maintenant, les couleurs ! Red, c'est rouge. Blue, c'est bleu. Green, c'est vert.",
+   "image": "lecon-79-couleurs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Maintenant",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Red",
+     "y": 0.78,
+     "liste": [
+      [
+       "red · rouge",
+       "Red"
+      ],
+      [
+       "blue · bleu",
+       "Blue"
+      ],
+      [
+       "green · vert",
+       "Green"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Les couleurs",
+   "texte": "White, c'est blanc. Et brown, c'est marron.",
+   "image": "lecon-79-couleurs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "brown",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "White",
+     "y": 0.78,
+     "liste": [
+      [
+       "white · blanc",
+       "White"
+      ],
+      [
+       "brown · marron",
+       "brown"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Ma couleur préférée",
+   "texte": "[warmly] Pour dire ta couleur préférée, tu dis : My favourite colour is green. Ma couleur préférée, c'est le vert !",
+   "image": "lecon-79-couleur-preferee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "favourite",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "favourite",
+     "texte": "My favourite colour is green",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "Ma",
+     "texte": "Ma couleur préférée",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Le son de green",
+   "texte": "[curious] Attention ! Dans green, on fait durer le son « i » très longtemps : greeeen !",
+   "image": "lecon-79-couleur-preferee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "greeeen",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "durer",
+     "texte": "Un « i » très long",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "greeeen",
+     "texte": "greeeen !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? En anglais, la couleur se place avant le mot. On dit a red apple, mot à mot « une rouge pomme » !",
+   "image": "lecon-79-pomme",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    },
+    {
+     "au": "rouge",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "avant",
+     "texte": "La couleur d'abord",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "equation",
+     "au": "red",
+     "y": 0.62,
+     "gauche": "red",
+     "droite": "apple",
+     "resultat": "a red apple"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : one, two, three, four, five pour compter. Red, blue, green, white, brown pour les couleurs. Et my favourite colour pour ta couleur préférée. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "one",
+     "cartes": [
+      {
+       "image": "lecon-79-nombres",
+       "texte": "one … five",
+       "detail": "pour compter",
+       "au": "one"
+      },
+      {
+       "image": "lecon-79-couleurs",
+       "texte": "red, blue, green…",
+       "detail": "les couleurs",
+       "au": "Red"
+      },
+      {
+       "image": "lecon-79-couleur-preferee",
+       "texte": "My favourite colour",
+       "detail": "ta couleur préférée",
+       "au": "favourite"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

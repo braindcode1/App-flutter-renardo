@@ -1,0 +1,322 @@
+{
+ "num": 50,
+ "titre": "Vivre à Rome",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 50",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part vivre à Rome, il y a environ 2 000 ans. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-50.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Vivre à Rome"
+    },
+    {
+     "type": "duree",
+     "au": "environ",
+     "texte": "Il y a 2 000 ans",
+     "x": 0.6,
+     "y": 0.78
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un grand empire",
+   "texte": "[warmly] Rome est la capitale d'un très grand empire, autour de la mer Méditerranée. Le premier empereur s'appelle Auguste. Il règne de 27 avant Jésus-Christ à 14 après Jésus-Christ.",
+   "image": "lecon-50-rome",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Auguste",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "capitale",
+     "texte": "Capitale d'un empire",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "Méditerranée",
+     "texte": "Mer Méditerranée",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "badge",
+     "au": "Auguste",
+     "texte": "1er empereur : Auguste",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le forum",
+   "texte": "[curious] Au forum, on fait du commerce et on discute des affaires de la ville.",
+   "image": "lecon-50-forum",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "forum",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "forum",
+     "texte": "Le forum",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "puces",
+     "au": "commerce",
+     "y": 0.78,
+     "liste": [
+      [
+       "commerce",
+       "commerce"
+      ],
+      [
+       "affaires de la ville",
+       "affaires"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Thermes et aqueducs",
+   "texte": "Aux thermes, on se lave et on se retrouve. Et l'eau ? Ce sont les aqueducs qui l'amènent !",
+   "image": "lecon-50-thermes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aqueducs",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lave",
+     "texte": "Se laver",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "retrouve",
+     "texte": "Se retrouver",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "aqueducs",
+     "texte": "Les aqueducs amènent l'eau",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-50-aqueduc",
+    "au": "aqueducs"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · L'amphithéâtre",
+   "texte": "[excited] On assiste aux spectacles dans l'amphithéâtre. Le Colisée de Rome pouvait accueillir environ 50 000 spectateurs !",
+   "image": "lecon-50-colisee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "50",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "l'amphithéâtre",
+     "texte": "L'amphithéâtre",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "compteur",
+     "au": "50",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 50000,
+     "legende": "spectateurs"
+    },
+    {
+     "type": "lieu",
+     "au": "Colisée",
+     "texte": "Le Colisée",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Une société inégale",
+   "texte": "[softly] Mais la société est très inégale. Il y a des citoyens riches, des pauvres, et de nombreux esclaves, privés de liberté.",
+   "image": "assets/images/histoire/cours-50.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "inégale",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "inégale",
+     "texte": "Très inégale",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "riches",
+     "y": 0.78,
+     "liste": [
+      [
+       "citoyens riches",
+       "riches"
+      ],
+      [
+       "pauvres",
+       "pauvres"
+      ],
+      [
+       "esclaves",
+       "esclaves"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le latin",
+   "texte": "[cheerfully] Les Romains parlent le latin. Beaucoup de mots français viennent du latin : c'est un jeu amusant de les chercher !",
+   "image": "assets/images/histoire/cours-50.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jeu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "latin",
+     "texte": "Le latin",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "français",
+     "texte": "Des mots français",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le forum pour le commerce, les thermes pour se laver, l'amphithéâtre pour les spectacles, et les aqueducs pour l'eau. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "forum",
+     "cartes": [
+      {
+       "image": "lecon-50-forum",
+       "texte": "Le forum",
+       "detail": "le commerce",
+       "au": "forum"
+      },
+      {
+       "image": "lecon-50-thermes",
+       "texte": "Les thermes",
+       "detail": "se laver",
+       "au": "thermes"
+      },
+      {
+       "image": "lecon-50-colisee",
+       "texte": "L'amphithéâtre",
+       "detail": "les spectacles",
+       "au": "l'amphithéâtre"
+      },
+      {
+       "image": "lecon-50-aqueduc",
+       "texte": "Les aqueducs",
+       "detail": "l'eau",
+       "au": "aqueducs"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

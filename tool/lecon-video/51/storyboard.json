@@ -1,0 +1,359 @@
+{
+ "num": 51,
+ "titre": "La Gaule romaine",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 51",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais te raconter l'histoire de la Gaule romaine. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-51.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La Gaule romaine"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La Gaule",
+   "texte": "[warmly] La Gaule correspond à peu près à la France d'aujourd'hui.",
+   "image": "assets/images/histoire/cours-51.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "France",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Gaule",
+     "texte": "La Gaule",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "France",
+     "texte": "≈ la France d'aujourd'hui",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Alésia",
+   "texte": "[curious] En 52 avant Jésus-Christ, le chef gaulois Vercingétorix est battu par le général romain Jules César, au siège d'Alésia.",
+   "image": "lecon-51-alesia",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "52",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "52",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 52,
+     "legende": "avant Jésus-Christ",
+     "fin": "Vercingétorix"
+    },
+    {
+     "type": "badge",
+     "au": "Vercingétorix",
+     "texte": "Vercingétorix, chef gaulois",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "César",
+     "texte": "Jules César, général romain",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "lieu",
+     "au": "siège",
+     "texte": "Siège d'Alésia",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · L'empire romain",
+   "texte": "Alors, la Gaule entre dans l'empire romain. Peu à peu, les Gaulois adoptent le mode de vie romain.",
+   "image": "lecon-51-ville-romaine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Peu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'empire",
+     "texte": "Dans l'empire romain",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "mode",
+     "texte": "Mode de vie romain",
+     "icone": "maison",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Les villes",
+   "texte": "On construit des villes avec un forum, des thermes et des théâtres. On construit aussi des routes et des aqueducs.",
+   "image": "lecon-51-ville-romaine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "forum",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "villes",
+     "texte": "Des villes romaines",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "forum",
+     "y": 0.78,
+     "liste": [
+      [
+       "forum",
+       "forum"
+      ],
+      [
+       "thermes",
+       "thermes"
+      ],
+      [
+       "théâtres",
+       "théâtres."
+      ],
+      [
+       "routes et aqueducs",
+       "routes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Gallo-romain",
+   "texte": "[cheerfully] On parle latin, mais on garde aussi des traditions gauloises. C'est le monde gallo-romain !",
+   "image": "lecon-51-marche-gallo-romain",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gallo-romain",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "latin",
+     "texte": "On parle latin",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "traditions",
+     "texte": "Traditions gauloises",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "equation",
+     "au": "gallo-romain",
+     "y": 0.62,
+     "gauche": "Gaulois",
+     "droite": "Romains",
+     "resultat": "Gallo-romains"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Le pont du Gard, près de Nîmes, est un aqueduc construit il y a environ 2 000 ans. Il est toujours debout !",
+   "image": "lecon-51-pont-du-gard",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "debout",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "pont",
+     "texte": "Pont du Gard · près de Nîmes",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "compteur",
+     "au": "2",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 2000,
+     "legende": "ans environ",
+     "fin": "Il"
+    },
+    {
+     "type": "badge",
+     "au": "debout",
+     "texte": "Toujours debout !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "À visiter",
+   "texte": "Arènes de Nîmes, théâtre d'Orange, pont du Gard : la France compte de nombreux monuments gallo-romains à visiter.",
+   "image": "lecon-51-arenes-nimes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "monuments",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "monuments",
+     "texte": "Monuments à visiter",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "Arènes",
+     "y": 0.78,
+     "liste": [
+      [
+       "Arènes de Nîmes",
+       "Arènes"
+      ],
+      [
+       "Théâtre d'Orange",
+       "théâtre"
+      ],
+      [
+       "Pont du Gard",
+       "pont"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : en 52 avant Jésus-Christ, César bat Vercingétorix à Alésia. La Gaule devient romaine. Gaulois et Romains forment le monde gallo-romain. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "52",
+     "cartes": [
+      {
+       "image": "lecon-51-alesia",
+       "texte": "Alésia",
+       "detail": "52 av. J.-C.",
+       "au": "52"
+      },
+      {
+       "image": "lecon-51-ville-romaine",
+       "texte": "La Gaule romaine",
+       "detail": "villes, routes, aqueducs",
+       "au": "romaine"
+      },
+      {
+       "image": "lecon-51-marche-gallo-romain",
+       "texte": "Gallo-romain",
+       "detail": "deux cultures mêlées",
+       "au": "gallo-romain"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

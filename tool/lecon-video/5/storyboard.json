@@ -1,0 +1,270 @@
+{
+ "num": 5,
+ "titre": "Comment l'IA reconnaît un chat",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 5",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais t'expliquer comment une IA reconnaît un chat. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-5.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Comment l'IA reconnaît un chat"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une image pour l'IA",
+   "texte": "[curious] Une IA ne voit pas un chat comme toi. Pour elle, une image est faite de petits points de couleur.",
+   "image": "lecon-5-pixels-chat",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "comme",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "voit",
+     "texte": "Elle ne voit pas comme toi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "points",
+     "texte": "Petits points de couleur",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Sur un écran, ces petits points s'appellent des pixels.",
+   "image": "lecon-5-pixels-zoom",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pixels",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pixels",
+     "texte": "Les pixels",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'IA apprend",
+   "texte": "L'IA regarde des milliers de photos de chats. Elle apprend quels indices reviennent souvent.",
+   "image": "lecon-5-photos-chats",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "regarde",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "milliers",
+     "texte": "Des milliers de photos",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "indices",
+     "texte": "Elle cherche des indices",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les indices",
+   "texte": "[warmly] Par exemple : la forme des oreilles, les moustaches, les yeux.",
+   "image": "lecon-5-indices-chat",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "oreilles",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "oreilles",
+     "y": 0.78,
+     "liste": [
+      [
+       "les oreilles",
+       "oreilles"
+      ],
+      [
+       "les moustaches",
+       "moustaches"
+      ],
+      [
+       "les yeux",
+       "yeux"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Attention !",
+   "texte": "[softly] Mais attention ! Si on lui montre un renard, elle peut se tromper. Les renards aussi ont des oreilles pointues !",
+   "image": "assets/images/ia/cours-5.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "renard",
+     "geste": "Surpris"
+    },
+    {
+     "au": "pointues",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tromper",
+     "texte": "Elle peut se tromper",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "pointues",
+     "texte": "Oreilles pointues",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "Retiens bien : plus les indices sont précis, moins on se trompe. C'est vrai pour toi comme pour l'IA !",
+   "image": "lecon-5-loupe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Retiens",
+     "geste": "Idee"
+    },
+    {
+     "au": "toi",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "précis",
+     "texte": "Indices précis",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "moins",
+     "texte": "Moins d'erreurs",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une image, ce sont des pixels. L'IA cherche des indices. Et des indices précis, c'est moins d'erreurs. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-5-pixels-chat",
+       "texte": "Des pixels",
+       "detail": "petits points de couleur",
+       "au": "pixels"
+      },
+      {
+       "image": "lecon-5-indices-chat",
+       "texte": "Des indices",
+       "detail": "oreilles, moustaches, yeux",
+       "au": "indices"
+      },
+      {
+       "image": "lecon-5-loupe",
+       "texte": "Indices précis",
+       "detail": "moins d'erreurs",
+       "au": "précis"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

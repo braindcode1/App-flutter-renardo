@@ -1,0 +1,343 @@
+{
+ "num": 192,
+ "titre": "Les pays où l'on parle espagnol",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 192",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part découvrir les pays où l'on parle espagnol. Tu es prêt ? C'est parti !",
+   "image": "assets/images/espagnol/cours-192.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les pays où l'on parle espagnol"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "El español",
+   "texte": "[warmly] Dans sa langue, l'espagnol se dit el español. C'est la langue officielle d'une vingtaine de pays !",
+   "image": "lecon-192-carte-monde",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vingtaine",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "español.",
+     "texte": "el español",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "vingtaine",
+     "texte": "Une vingtaine de pays",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · En Europe",
+   "texte": "[curious] En Europe, il y a España, l'Espagne. Sa capitale, c'est Madrid.",
+   "image": "lecon-192-madrid",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Madrid",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "España",
+     "texte": "España · l'Espagne",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "lieu",
+     "au": "Madrid",
+     "texte": "Capitale : Madrid",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · En Amérique",
+   "texte": "En Amérique, il y a México, le Mexique, mais aussi Cuba, la Colombie, le Pérou, le Chili ou l'Argentina, l'Argentine.",
+   "image": "lecon-192-amerique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Cuba",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "México",
+     "texte": "México · le Mexique",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "l'Argentina",
+     "texte": "Argentina · l'Argentine",
+     "x": 0.05,
+     "y": 0.26,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "Cuba",
+     "y": 0.78,
+     "liste": [
+      [
+       "Cuba",
+       "Cuba"
+      ],
+      [
+       "Colombie",
+       "Colombie"
+      ],
+      [
+       "Pérou",
+       "Pérou"
+      ],
+      [
+       "Chili",
+       "Chili"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La prononciation",
+   "texte": "[cheerfully] Écoute bien : le x de México et le g d'Argentina se disent en raclant le fond de la gorge, comme un kh.",
+   "image": "assets/images/espagnol/cours-192.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Écoute",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "raclant",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "x",
+     "texte": "México : x = kh",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "g",
+     "texte": "Argentina : g = kh",
+     "x": 0.06,
+     "y": 0.26,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "gorge",
+     "texte": "Au fond de la gorge",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · En Afrique",
+   "texte": "En Afrique, on parle aussi espagnol en Guinée équatoriale. Attention : au Brésil, on parle portugais !",
+   "image": "lecon-192-guinee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Guinée",
+     "texte": "Guinée équatoriale",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "portugais",
+     "texte": "Brésil : portugais !",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-192-bresil",
+    "au": "Attention"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Le Mexique est le pays qui compte le plus d'habitants parlant espagnol, bien plus que l'Espagne !",
+   "image": "lecon-192-mexique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    },
+    {
+     "au": "bien",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Mexique",
+     "texte": "Le Mexique",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "plus",
+     "texte": "Le plus d'habitants",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "D'où tu viens ?",
+   "texte": "[warmly] Pour dire d'où tu viens, dis : Soy de Francia. Ça veut dire je suis de France !",
+   "image": "assets/images/espagnol/cours-192.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Soy",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Soy",
+     "texte": "Soy de Francia",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "veut",
+     "texte": "Je suis de France",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'espagnol se parle dans une vingtaine de pays, comme l'Espagne et le Mexique. Et on dit : Soy de Francia ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-192-carte-monde",
+       "texte": "El español",
+       "detail": "une vingtaine de pays",
+       "au": "vingtaine"
+      },
+      {
+       "image": "lecon-192-madrid",
+       "texte": "España",
+       "detail": "capitale Madrid",
+       "au": "l'Espagne"
+      },
+      {
+       "image": "lecon-192-mexique",
+       "texte": "México",
+       "detail": "le plus d'habitants",
+       "au": "Mexique"
+      },
+      {
+       "image": "assets/images/espagnol/cours-192.webp",
+       "texte": "Soy de Francia",
+       "detail": "je suis de France",
+       "au": "Soy"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

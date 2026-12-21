@@ -1,0 +1,321 @@
+{
+ "num": 99,
+ "titre": "Je suis le traducteur !",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 99",
+   "texte": "[excited] Bonjour ! Aujourd'hui, c'est toi le traducteur ! Tu vas comprendre une invitation en anglais. Tu es prêt ? C'est parti !",
+   "image": "assets/images/anglais/cours-99.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Je suis le traducteur !"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le médiateur",
+   "texte": "[warmly] Être médiateur, c'est aider deux personnes à se comprendre.",
+   "image": "lecon-99-mediateur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aider",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "médiateur",
+     "texte": "Le médiateur",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "comprendre",
+     "texte": "Il aide à se comprendre",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'invitation",
+   "texte": "[curious] Voici une invitation : Dear friend, I will see you on Friday, 7th of May at 8 a.m., in Kensington Gardens, next to Peter Pan statue. See you soon!",
+   "image": "lecon-99-invitation",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Voici",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "invitation",
+     "texte": "Une invitation en anglais",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les informations",
+   "texte": "Pour la traduire, cherche les informations importantes : le jour, l'heure et le lieu.",
+   "image": "lecon-99-invitation",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cherche",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "jour",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "jour",
+     "y": 0.78,
+     "liste": [
+      [
+       "le jour",
+       "jour"
+      ],
+      [
+       "l'heure",
+       "l'heure"
+      ],
+      [
+       "le lieu",
+       "lieu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "1 · Le jour",
+   "texte": "Le jour : Friday, c'est vendredi. Et 7th of May, c'est le 7 mai.",
+   "image": "lecon-99-vendredi",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "7th",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vendredi",
+     "texte": "Friday = vendredi",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "mai",
+     "texte": "Vendredi 7 mai",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · L'heure",
+   "texte": "L'heure : 8 a.m., ça veut dire 8 heures du matin.",
+   "image": "lecon-99-matin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "matin",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "8",
+     "texte": "8 a.m.",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "heures",
+     "texte": "8 heures du matin",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Le lieu",
+   "texte": "[excited] Le lieu : Kensington Gardens, un grand parc de Londres. On se retrouve à côté de la statue de Peter Pan, le garçon qui ne voulait pas grandir !",
+   "image": "lecon-99-kensington",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parc",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "grandir",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Kensington",
+     "texte": "Kensington Gardens · Londres",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "statue",
+     "texte": "Statue de Peter Pan",
+     "icone": "maison",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "4 · Aider un ami",
+   "texte": "Tu peux aussi dire ce dont un ami a besoin. He's hungry : il a faim. She's cold : elle a froid. Can you help me? : peux-tu m'aider ?",
+   "image": "lecon-99-besoins",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "besoin",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "help",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "besoin",
+     "texte": "Ce dont il a besoin",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "He's",
+     "y": 0.78,
+     "liste": [
+      [
+       "He's hungry = il a faim",
+       "He's"
+      ],
+      [
+       "She's cold = elle a froid",
+       "She's"
+      ],
+      [
+       "Can you help me? = aide",
+       "Can"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le jour, l'heure, le lieu, et ce dont ton ami a besoin. Bravo, tu es un super traducteur ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-99-vendredi",
+       "texte": "Le jour",
+       "detail": "vendredi 7 mai",
+       "au": "jour"
+      },
+      {
+       "image": "lecon-99-matin",
+       "texte": "L'heure",
+       "detail": "8 heures du matin",
+       "au": "l'heure"
+      },
+      {
+       "image": "lecon-99-kensington",
+       "texte": "Le lieu",
+       "detail": "Kensington Gardens",
+       "au": "lieu"
+      },
+      {
+       "image": "lecon-99-besoins",
+       "texte": "Ses besoins",
+       "detail": "faim, froid, aide",
+       "au": "besoin"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

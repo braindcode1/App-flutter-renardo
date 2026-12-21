@@ -1,0 +1,272 @@
+{
+ "num": 259,
+ "titre": "Couleurs chaudes et froides",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 259",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va parler des couleurs chaudes et des couleurs froides. Tu es prêt ? C'est parti !",
+   "image": "assets/images/art/cours-259.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Couleurs chaudes et froides"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les couleurs chaudes",
+   "texte": "[warmly] Certaines couleurs nous font penser à la chaleur : ce sont les couleurs chaudes. Le rouge, l'orange et le jaune rappellent le feu, le soleil et les feuilles d'automne.",
+   "image": "lecon-259-chaudes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rouge",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chaudes",
+     "texte": "Couleurs chaudes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "rouge",
+     "y": 0.78,
+     "liste": [
+      [
+       "rouge",
+       "rouge"
+      ],
+      [
+       "orange",
+       "l'orange"
+      ],
+      [
+       "jaune",
+       "jaune"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les couleurs froides",
+   "texte": "[curious] D'autres couleurs nous font penser au froid ou à la fraîcheur : ce sont les couleurs froides. Le bleu, le vert et le violet rappellent l'eau, la glace, la forêt ou la nuit.",
+   "image": "lecon-259-froides",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bleu",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "froides",
+     "texte": "Couleurs froides",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "bleu",
+     "y": 0.78,
+     "liste": [
+      [
+       "bleu",
+       "bleu"
+      ],
+      [
+       "vert",
+       "vert"
+      ],
+      [
+       "violet",
+       "violet"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les artistes",
+   "texte": "Les artistes choisissent leurs couleurs pour donner une impression. Un dessin plein de rouge et d'orange semble joyeux et chaleureux. Un dessin tout en bleu semble calme ou froid.",
+   "image": "lecon-259-dessin-chaud",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "artistes",
+     "geste": "Idee"
+    },
+    {
+     "au": "dessin",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "joyeux",
+     "texte": "Joyeux et chaleureux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "calme",
+     "texte": "Calme ou froid",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-259-dessin-bleu",
+    "au": "tout"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Ce que l'on ressent",
+   "texte": "[softly] Mais attention : les couleurs ne changent pas la température. Elles changent ce que l'on ressent.",
+   "image": "lecon-259-ressenti",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "ressent",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "température",
+     "texte": "Pas la température",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "ressent",
+     "texte": "Ce que l'on ressent",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Dans le ciel, les étoiles bleues sont plus chaudes que les étoiles rouges. En vrai, le bleu peut être très chaud !",
+   "image": "lecon-259-etoiles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ciel",
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": "très",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "bleues",
+     "texte": "Étoiles bleues plus chaudes",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "[cheerfully] On récapitule : rouge, orange et jaune sont des couleurs chaudes. Bleu, vert et violet sont des couleurs froides. Et elles changent ce que l'on ressent. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-259-chaudes",
+       "texte": "Couleurs chaudes",
+       "detail": "rouge, orange, jaune",
+       "au": "chaudes"
+      },
+      {
+       "image": "lecon-259-froides",
+       "texte": "Couleurs froides",
+       "detail": "bleu, vert, violet",
+       "au": "froides"
+      },
+      {
+       "image": "lecon-259-ressenti",
+       "texte": "Ce qu'on ressent",
+       "detail": "pas la température",
+       "au": "ressent"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "num": 120,
+ "titre": "J'écris, je relis, j'améliore",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 120",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas découvrir comment bien écrire un texte : on écrit, on relit, on améliore. C'est parti !",
+   "image": "assets/images/francais/cours-120.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "J'écris, je relis, j'améliore"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le brouillon",
+   "texte": "[warmly] Écrire, c'est un travail en plusieurs étapes. D'abord, on prépare au brouillon : on note ses idées, en liste ou en schéma.",
+   "image": "lecon-120-brouillon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "étapes",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "brouillon",
+     "texte": "Le brouillon",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "liste",
+     "y": 0.78,
+     "liste": [
+      [
+       "en liste",
+       "liste"
+      ],
+      [
+       "en schéma",
+       "schéma"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · J'écris",
+   "texte": "Ensuite, on écrit son texte, pour raconter une histoire ou expliquer comment faire quelque chose.",
+   "image": "lecon-120-ecrire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "écrit",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "écrit",
+     "texte": "J'écris mon texte",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "raconter",
+     "y": 0.78,
+     "liste": [
+      [
+       "raconter une histoire",
+       "raconter"
+      ],
+      [
+       "expliquer comment faire",
+       "expliquer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Un texte cohérent",
+   "texte": "[curious] Attention, un texte cohérent suit un ordre logique. Il ne change pas de personnage sans prévenir, et il garde le même temps.",
+   "image": "assets/images/francais/cours-120.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cohérent",
+     "texte": "Un texte cohérent",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "ordre",
+     "y": 0.78,
+     "liste": [
+      [
+       "un ordre logique",
+       "ordre"
+      ],
+      [
+       "mêmes personnages",
+       "personnage"
+      ],
+      [
+       "le même temps",
+       "temps"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · J'améliore",
+   "texte": "Enfin, on améliore : on relit, on corrige les accords, on remplace les mots répétés, on ajoute un détail.",
+   "image": "lecon-120-ameliorer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "relit",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "améliore",
+     "texte": "J'améliore",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "relit",
+     "y": 0.78,
+     "liste": [
+      [
+       "relire",
+       "relit"
+      ],
+      [
+       "corriger les accords",
+       "accords"
+      ],
+      [
+       "remplacer les répétitions",
+       "répétés"
+      ],
+      [
+       "ajouter un détail",
+       "détail"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Un lecteur aide",
+   "texte": "Un lecteur, adulte ou camarade, peut aussi te donner des pistes. Il dit d'abord ce qui est réussi, puis propose une seule chose à améliorer.",
+   "image": "lecon-120-lecteur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "réussi",
+     "geste": "Coeur"
+    },
+    {
+     "au": "seule",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lecteur",
+     "texte": "Un lecteur aide",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "réussi",
+     "y": 0.78,
+     "liste": [
+      [
+       "ce qui est réussi",
+       "réussi"
+      ],
+      [
+       "une seule chose",
+       "seule"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Les manuscrits de beaucoup d'écrivains célèbres sont couverts de ratures. Même eux améliorent leur texte plusieurs fois !",
+   "image": "lecon-120-manuscrit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ratures",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "ratures",
+     "texte": "Plein de ratures",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[cheerfully] On récapitule : d'abord le brouillon, ensuite le texte, enfin on relit et on améliore. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-120-brouillon",
+       "texte": "Le brouillon",
+       "detail": "noter ses idées",
+       "au": "brouillon"
+      },
+      {
+       "image": "lecon-120-ecrire",
+       "texte": "Le texte",
+       "detail": "raconter, expliquer",
+       "au": "texte"
+      },
+      {
+       "image": "lecon-120-ameliorer",
+       "texte": "J'améliore",
+       "detail": "relire, corriger",
+       "au": "améliore"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}
