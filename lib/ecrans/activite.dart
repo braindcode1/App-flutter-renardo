@@ -73,7 +73,7 @@ class _EcranActiviteState extends State<EcranActivite> {
                 child: SizedBox(
                   width: 300,
                   child: Column(mainAxisSize: MainAxisSize.min, children: [
-                    Renardeau3D(animation: nb == 3 ? Animations3D.bravo : Animations3D.courage, pose2d: nb == 3 ? 'eleve-trophee' : 'applaudit', hauteur: 190),
+                    Renardeau3D(animation: nb == 3 ? Animations3D.leverLesBras : Animations3D.applaudir, pose2d: nb == 3 ? 'eleve-trophee' : 'applaudit', hauteur: 190),
                     Text(nb == 3 ? 'Bravo, champion !' : 'Bien joué !', style: Theme.of(context).textTheme.headlineMedium),
                     const SizedBox(height: 4),
                     Row(mainAxisSize: MainAxisSize.min, children: [
@@ -145,7 +145,8 @@ class _EcranActiviteState extends State<EcranActivite> {
           Padding(
             padding: const EdgeInsets.fromLTRB(18, 14, 18, 28),
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-              Entree(child: Center(child: Flotte(child: Renardeau(a.pose, hauteur: 170)))),
+              // Renardeau en 3D présente la leçon : il dit lui-même tout ce qui est lu sur cette page
+              Renardeau3D(key: const Key('presentateur'), animation: Animations3D.coucou, pose2d: a.pose, hauteur: 230, suitVoix: true, montre: Animations3D.montrerEnBas),
               if (a.image != null) ...[
                 const SizedBox(height: 8),
                 Entree(child: ClipRRect(borderRadius: BorderRadius.circular(22), child: AspectRatio(aspectRatio: 1.6, child: Image.asset(a.image!, key: const Key('image-lecon'), fit: BoxFit.cover)))),

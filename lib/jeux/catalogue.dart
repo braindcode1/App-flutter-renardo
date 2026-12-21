@@ -199,3 +199,36 @@ List<Map<String, Object>> questionsPortes(Contenu contenu, {int nombre = 8, Rand
   ]..shuffle(hasard ?? Random());
   return toutes.take(nombre).toList();
 }
+
+/// Les ambiances musicales des jeux (`assets/musique/<ambiance>.mp3`) ; un jeu absent d'ici a la musique calme de réflexion.
+const ambiances = {
+  'action': {
+    'course', 'saut', 'panier', 'fruits', 'kart', 'blocs', 'lucioles', 'train', 'facteur-quartier', 'fusee-tables', 'gym-renardeau',
+  },
+  'aventure': {
+    'globe', 'paysages', 'drapeaux', 'capitales', 'frise', 'grotte', 'voie', 'chateau', 'jardins', 'caravelle', 'doleances', 'machine', 'scribe',
+    'oppidum', 'republique', 'election', 'mosaique-romaine', 'colonnes-romaines', 'pyramide-pharaon', 'petit-paleontologue', 'alerte-volcan', 'voyage-planetes', 'grotte-peinte', 'musee-renardeau', 'devise-republique', 'drapeau-tricolore', 'ville-campagne',
+  },
+  'langues': {
+    'pont-anglais', 'montgolfiere-anglais', 'wagons-anglais', 'cuisine-anglais', 'hola-amigos', 'numeros-estrellas', 'colores-lampions', 'granja-espanol',
+    'casa-pieces', 'semana-train', 'tiempo-meteo', 'cuerpo-renardeau', 'mercado-comida', 'wolf-time', 'city-walk', 'ronde-des-mois',
+  },
+  'nature': {
+    'saisons', 'vivant-ou-pas', 'graine-plante', 'menu-animaux', 'cycle-poule', 'milieux-animaux', 'squelette-puzzle', 'assiette-equilibree', 'chaine-alimentaire', 'classer-animaux', 'jardinier-plante', 'metamorphose', 'voyage-pomme', 'tri-dechets', 'potager-aires', 'champ-assiette', 'station-meteo', 'cycle-eau', 'glacon-fond', 'thermometre',
+  },
+  'atelier': {
+    'tri', 'robot', 'circuit-ampoule', 'trois-etats', 'flotte-coule', 'filtre-eau', 'melange-sucre', 'objet-fonction', 'matieres-objets', 'conducteur-isolant', 'levier-balance', 'engrenages', 'poulie-puits', 'robot-chemin', 'capteurs-robot', 'rampe-inclinee', 'theatre-ombres', 'oeil-machine', 'grue-phrases', 'chantier-phrase', 'primaires-melange', 'atelier-formes', 'balance-kilos', 'horloge-village',
+  },
+};
+
+/// Les jeux où il faut écouter des sons : pas de musique.
+const jeuxSansMusique = {'rythme-tambour', 'aigu-grave', 'familles-instruments', 'orchestre-chef'};
+
+/// La boucle d'un jeu, ou null s'il se joue sans musique.
+String? musiqueDuJeu(String id) {
+  if (jeuxSansMusique.contains(id)) return null;
+  for (final e in ambiances.entries) {
+    if (e.value.contains(id)) return 'musique/${e.key}.mp3';
+  }
+  return 'musique/reflexion.mp3';
+}

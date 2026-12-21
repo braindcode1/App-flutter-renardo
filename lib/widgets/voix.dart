@@ -26,6 +26,9 @@ class Voix extends ChangeNotifier {
   final Map<String, String> _clipDe = {};
   final Map<String, String> _phraseDe = {};
 
+  /// nom du clip → piste labiale (tool/bouches.py) : 20 images par seconde, un caractère par image.
+  final Map<String, String> _boucheDe = {};
+
   static String _propre(String s) => s.replaceAll(RegExp(r'<[^>]+>'), '').replaceAll('IA', 'I.A.').replaceAll('\u00a0', ' ').trim();
 
   static bool _melange = false;
@@ -52,6 +55,8 @@ class Voix extends ChangeNotifier {
         _phraseDe[clip] = '$texte';
         _clipDe[_propre('$texte')] = clip;
       });
+      final bouches = jsonDecode(await rootBundle.loadString('assets/voix/bouches.json')) as Map<String, dynamic>;
+      bouches.forEach((clip, piste) => _boucheDe[clip] = '$piste');
       await melanger();
       _lecteur = AudioPlayer(playerId: 'voix');
       _lecteur!.onPlayerComplete.listen((_) => _fin());
@@ -75,6 +80,13 @@ class Voix extends ChangeNotifier {
 
   /// Vrai si la phrase en cours est un enregistrement (et non la voix du téléphone).
   bool _parClip = false;
+  String? _nomEnCours;
+
+  /// Vrai dès que le son de la phrase en cours est lancé (les abonnés sont prévenus à ce moment-là aussi).
+  bool sonne = false;
+
+  /// La piste labiale de l'enregistrement en cours, ou null (voix du téléphone, silence).
+  String? get bouche => _parClip && enCours != null ? _boucheDe[_nomEnCours] : null;
   String _langueEnCours = francais;
   String? _clipEnCours;
 
@@ -97,15 +109,18 @@ class Voix extends ChangeNotifier {
       }
       await _taire();
       enPause = false;
+      sonne = _parClip = false;
       enCours = texte;
       _clipEnCours = clip;
       _langueEnCours = langue;
       notifyListeners();
       final nom = clip != null && _phraseDe.containsKey(clip) ? clip : _clipDe[_propre(texte)];
+      _nomEnCours = nom;
       _parClip = nom != null && _lecteur != null;
       if (_parClip) {
         try {
           await _lecteur!.play(AssetSource('voix/$nom.mp3'));
+          _sonner(texte);
           return;
         } catch (_) {
           // enregistrement illisible : la voix du téléphone prend le relais
@@ -113,6 +128,7 @@ class Voix extends ChangeNotifier {
         }
       }
       await _parler(langue == francais ? _propre(texte) : texte.trim(), langue);
+      _sonner(texte);
     } catch (_) {
       _fin(); // pas de moteur vocal sur l'appareil : l'application reste utilisable
     }
@@ -124,6 +140,12 @@ class Voix extends ChangeNotifier {
     if (!disponible) return;
     await _preparer();
     await dire(_phraseDe[clip] ?? secours, clip: clip, langue: clip.startsWith('en-') ? anglais : francais);
+  }
+
+  void _sonner(String texte) {
+    if (enCours != texte || sonne) return;
+    sonne = true;
+    notifyListeners();
   }
 
   static const francais = 'fr-FR', anglais = 'en-GB';
@@ -168,6 +190,16 @@ class Voix extends ChangeNotifier {
     }
   }
 
+  /// Où en est l'enregistrement en cours (null pour la voix du téléphone).
+  Future<Duration?> position() async {
+    if (!_parClip || enCours == null) return null;
+    try {
+      return await _lecteur?.getCurrentPosition();
+    } catch (_) {
+      return null;
+    }
+  }
+
   /// Met la phrase en cours en pause (un enregistrement reprend où il s'était arrêté).
   Future<void> pause() async {
     if (enCours == null || enPause) return;
@@ -197,33 +229,66 @@ class Voix extends ChangeNotifier {
   }
 }
 
-/// La petite musique de fond : une boucle douce, incluse dans l'application.
-/// Elle se coupe dans l'espace Parents et quand l'application passe à l'arrière-plan.
+/// La musique de fond : des boucles incluses dans l'application, une douce pour l'accueil et les leçons, et une par
+/// ambiance de jeu ([changer]). Elle baisse quand Renardeau parle, et se coupe dans l'espace Parents et quand
+/// l'application passe à l'arrière-plan.
 class Musique {
   Musique._();
   static final instance = Musique._();
-  static const volume = .10;
+  static const accueil = 'voix/musique.mp3';
+
+  /// Volume de l'accueil, d'un jeu, et sous la voix.
+  static const volume = .10, volumeJeu = .16, volumeVoix = .05;
 
   AudioPlayer? _lecteur;
-  bool _joue = false;
+  bool _voulue = false;
+  String? _enCours;
+  Future<void> _file = Future.value();
 
-  Future<void> jouer() async {
-    if (!Voix.disponible || _joue) return;
-    try {
-      await Voix.melanger();
-      _lecteur ??= AudioPlayer(playerId: 'musique');
-      await _lecteur!.setReleaseMode(ReleaseMode.loop);
-      await _lecteur!.play(AssetSource('voix/musique.mp3'), volume: volume);
-      _joue = true;
-    } catch (_) {
-      // pas de son sur cet appareil : l'application reste utilisable
-    }
+  /// La boucle choisie (relative à `assets/`), ou null : silence.
+  String? get piste => _piste;
+  String? _piste = accueil;
+
+  Future<void> jouer() {
+    _voulue = true;
+    return _appliquer();
   }
 
-  Future<void> arreter() async {
-    _joue = false;
+  Future<void> arreter() {
+    _voulue = false;
+    return _appliquer();
+  }
+
+  /// Change de boucle ; null : silence (les jeux où il faut écouter). Sans effet sonore si la musique est coupée.
+  Future<void> changer(String? piste) {
+    _piste = piste;
+    return _appliquer();
+  }
+
+  /// Un changement à la fois : ouvrir puis fermer un jeu très vite ne laisse jamais la mauvaise boucle.
+  Future<void> _appliquer() => _file = _file.then((_) => _faire());
+
+  double get _niveau => Voix.instance.enCours != null && !Voix.instance.enPause ? volumeVoix : (_enCours == accueil ? volume : volumeJeu);
+
+  void _suivreLaVoix() {
+    if (_enCours != null) _lecteur?.setVolume(_niveau).ignore();
+  }
+
+  Future<void> _faire() async {
+    final cible = _voulue && Voix.disponible ? _piste : null;
+    if (cible == _enCours) return;
     try {
-      await _lecteur?.stop();
-    } catch (_) {}
+      if (_lecteur == null) {
+        await Voix.melanger();
+        _lecteur = AudioPlayer(playerId: 'musique');
+        await _lecteur!.setReleaseMode(ReleaseMode.loop);
+        Voix.instance.addListener(_suivreLaVoix);
+      }
+      await _lecteur!.stop();
+      _enCours = cible;
+      if (cible != null) await _lecteur!.play(AssetSource(cible), volume: _niveau);
+    } catch (_) {
+      _enCours = null; // pas de son sur cet appareil : l'application reste utilisable
+    }
   }
 }

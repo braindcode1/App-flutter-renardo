@@ -64,6 +64,15 @@ class Progres extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// La visite guidée des boutons est à faire : après la présentation, ou redemandée dans l'espace Parents.
+  bool get visite => _prefs.getBool('visite_v1') ?? false;
+  Future<void> demanderVisite() => _changerVisite(true);
+  Future<void> terminerVisite() => _changerVisite(false);
+  Future<void> _changerVisite(bool v) async {
+    await _prefs.setBool('visite_v1', v);
+    notifyListeners();
+  }
+
   /// La petite musique de fond.
   bool get musique => _prefs.getBool('musique_v1') ?? true;
   Future<void> changerMusique(bool v) async {

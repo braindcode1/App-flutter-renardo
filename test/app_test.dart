@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 import 'dart:math';
@@ -13,8 +14,10 @@ import 'package:renardeau/ecrans/jeux.dart';
 import 'package:renardeau/data/matieres.dart';
 import 'package:renardeau/ecrans/accueil.dart';
 import 'package:renardeau/ecrans/onboarding.dart';
+import 'package:renardeau/ecrans/parents.dart';
 import 'package:renardeau/ecrans/presentation.dart';
 import 'package:renardeau/ecrans/video_lecon.dart';
+import 'package:renardeau/ecrans/visite.dart';
 import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/jeux/serveur.dart';
 import 'package:renardeau/main.dart';
@@ -93,6 +96,39 @@ void main() {
       expect(cleAnglais('brown bear'), 'en-brown-bear');
     });
 
+    test('chaque enregistrement a sa piste labiale (python3 tool/bouches.py)', () {
+      final index = jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map<String, dynamic>;
+      final bouches = (jsonDecode(File('assets/voix/bouches.json').readAsStringSync()) as Map<String, dynamic>).cast<String, String>();
+      expect(bouches.keys.toSet(), index.keys.toSet());
+      for (final MapEntry(key: clip, value: piste) in bouches.entries) {
+        expect(piste, matches(r'^[A-Za-z0-9+/]{4,}$'), reason: clip);
+      }
+    });
+
+    test('la bouche mobile va avec le modèle officiel (python3 tool/bouche.py)', () {
+      final glb = File('assets/3d/renardeau.glb').readAsBytesSync();
+      final n = ByteData.sublistView(glb).getUint32(12, Endian.little);
+      final gltf = jsonDecode(utf8.decode(glb.sublist(20, 20 + n))) as Map<String, dynamic>;
+      final p = gltf['meshes'][0]['primitives'][0];
+      final bouche = jsonDecode(File('assets/3d/bouche.json').readAsStringSync()) as Map<String, dynamic>;
+      expect(bouche['source'], {'sommets': gltf['accessors'][p['attributes']['POSITION']]['count'], 'indices': gltf['accessors'][p['indices']]['count']});
+      List<String> formes(String piece) => [...(bouche[piece]['formes'] as Map).keys.cast<String>()];
+      expect(formes('visage'), ['ouvert', 'rond', 'etire', 'sourire', 'triste', 'moue', 'joues']);
+      expect(formes('langue'), contains('langue'));
+      expect(formes('front'), ['hausse', 'fronce', 'peine']);
+      expect(formes('paupieres'), ['hautG', 'hautD', 'basG', 'basD']);
+    });
+
+    test('chaque geste ajouté de Renardeau existe dans la scène, et inversement', () {
+      final source = File('jeux-src/gestes.js').readAsStringSync();
+      final table = source.substring(source.indexOf('export const GESTES'), source.indexOf('\n};\n'));
+      expect([for (final m in RegExp(r'^  (\w+): \{', multiLine: true).allMatches(table)) m[1]], Animations3D.gestes);
+      final scene = File('assets/jeux/scene-renardeau.bundle.js').readAsStringSync();
+      for (final g in Animations3D.gestes) {
+        expect(scene, contains(g));
+      }
+    });
+
     test('étoiles du vrai ou faux', () {
       expect(etoilesQuiz(5, 5), 3);
       expect(etoilesQuiz(4, 5), 2);
@@ -114,6 +150,8 @@ void main() {
     test('le serveur ne sert que les fichiers des jeux', () {
       expect(ServeurJeux.fichier('/'), 'assets/jeux/index.html');
       expect(ServeurJeux.fichier('/3d/renardeau.glb'), 'assets/3d/renardeau.glb');
+      expect(ServeurJeux.fichier('/3d/bouche.json'), 'assets/3d/bouche.json');
+      expect(ServeurJeux.fichier('/3d/autre.json'), isNull);
       expect(ServeurJeux.fichier('/3d/objets/etoile.glb'), 'assets/3d/objets/etoile.glb');
       expect(ServeurJeux.fichier('/3d/animaux/vache.glb'), 'assets/3d/animaux/vache.glb');
       expect(ServeurJeux.fichier('/3d/objets-anim/sac-a-dos.glb'), 'assets/3d/objets-anim/sac-a-dos.glb');
@@ -147,7 +185,7 @@ void main() {
       expect(c.journal, [
         'window.renardeau.jouer("Wave_One_Hand",{"boucle":false})',
         'window.renardeau.jouer("Idle_11",{})',
-        'window.renardeau.parler(3.46)',
+        startsWith('window.renardeau.parler(3.46,{'),
         'window.renardeau.reagir(true)',
         'window.renardeau.fond({"couleur":"#e8731a","image":"/fond/histoire/cours-42.webp"})',
       ]);
@@ -183,13 +221,30 @@ void main() {
       }
       for (final j in jeux) {
         if ((j.activite ?? 0) >= 127 && !index.containsKey('jeu-${j.id}')) continue; // jeux de maths : voix par lots
-        if (jeuxVoixAEnregistrer.contains(j.id) && !index.containsKey('jeu-${j.id}')) continue; // lot jeux-suite : voix à enregistrer
         expect(index.containsKey('jeu-${j.id}'), isTrue, reason: j.id);
       }
-      for (final p in [...pagesPresentation, ...pagesTutoriel, ...pagesCreerJeu]) {
+      for (final p in [...pagesPresentation, ...pagesCreerJeu]) {
         expect(index.containsValue(p.texte), isTrue, reason: p.titre);
       }
+      for (final e in etapesVisite) {
+        final clip = index.entries.where((v) => v.value == e.texte).map((v) => v.key);
+        expect(clip, isNotEmpty, reason: e.titre);
+        expect(File('assets/voix/${clip.first}.mp3').existsSync(), isTrue, reason: clip.first);
+      }
       expect(File('assets/voix/musique.mp3').existsSync(), isTrue);
+    });
+
+    test('chaque jeu a sa musique, sauf ceux où il faut écouter', () {
+      final ids = {for (final j in jeux) j.id};
+      final ranges = [for (final v in ambiances.values) ...v, ...jeuxSansMusique];
+      expect(ranges.toSet(), hasLength(ranges.length), reason: 'un jeu n\'a qu\'une ambiance');
+      expect(ids.containsAll(ranges), isTrue);
+      final pistes = {for (final id in ids) musiqueDuJeu(id)};
+      expect(pistes, hasLength(ambiances.length + 2), reason: 'les ambiances, la réflexion et le silence');
+      for (final p in pistes.nonNulls) {
+        expect(File('assets/$p').existsSync(), isTrue, reason: p);
+      }
+      expect(musiqueDuJeu('aigu-grave'), isNull);
     });
 
     test('tous les fichiers demandés par les jeux sont embarqués', () {
@@ -235,7 +290,7 @@ void main() {
   });
 
   group('écrans', () {
-    testWidgets('première ouverture : présentation, surnom, tutoriel, puis accueil', (t) async {
+    testWidgets('première ouverture : présentation, surnom, visite des vrais boutons, puis accueil', (t) async {
       telephone(t);
       final p = await progresAvec({});
       await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p));
@@ -249,13 +304,52 @@ void main() {
       await t.enterText(find.byKey(const Key('surnom')), 'Zorro');
       await t.tap(find.byKey(const Key('suivant')));
       await t.pumpAndSettle();
-      expect(find.text('Appuie sur le gros bouton'), findsOneWidget);
       expect(p.surnom, 'Zorro');
-      await t.tap(find.byKey(const Key('passer')));
-      await t.pumpAndSettle();
       expect(p.accueilVu, isTrue);
+      final bulle = find.byKey(const Key('visite'));
+      for (final (i, e) in etapesVisite.indexed) {
+        expect(find.descendant(of: bulle, matching: find.text(e.titre)), findsOneWidget);
+        if (e.cible != null) {
+          final bouton = t.getRect(find.byKey(Key(e.cible!)).first);
+          expect(const Rect.fromLTWH(0, 0, 412, 915).contains(bouton.center), isTrue, reason: '${e.titre} : bouton à l\'écran');
+          expect(t.getRect(bulle).overlaps(bouton), isFalse, reason: '${e.titre} : la bulle ne cache pas le bouton');
+          if (i == 0) {
+            // toucher le bouton éclairé passe à la suite, sans l'activer
+            await t.tapAt(bouton.center);
+            await t.pumpAndSettle();
+            continue;
+          }
+        }
+        expect(p.visite, isTrue, reason: 'une visite interrompue reprend à la prochaine ouverture');
+        await t.tap(find.byKey(const Key('visite-suivant')));
+        await t.pumpAndSettle();
+      }
+      expect(bulle, findsNothing);
+      expect(p.visite, isFalse);
       expect(find.text('Bonjour Zorro !'), findsOneWidget);
       expect(find.byKey(const Key('jouer')), findsOneWidget);
+    });
+
+    testWidgets('la visite se passe d\'un appui, et se revoit depuis l\'espace Parents', (t) async {
+      telephone(t);
+      final p = await progresAvec({'accueil_vu_v1': true});
+      await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p, ongletInitial: 4));
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('visite')), findsNothing, reason: 'pas de visite imposée à qui connaît déjà l\'application');
+      final revoir = find.byKey(const Key('revoir-tutoriel'));
+      await t.scrollUntilVisible(revoir, 300, scrollable: find.descendant(of: find.byType(Parents), matching: find.byType(Scrollable)).first);
+      await t.ensureVisible(revoir);
+      await t.pumpAndSettle();
+      await t.tap(revoir);
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('passer')));
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('visite')), findsOneWidget);
+      await t.tap(find.byKey(const Key('visite-passer')));
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('visite')), findsNothing);
+      expect(p.visite, isFalse);
+      expect(find.text('Bonjour !'), findsOneWidget, reason: 'retour à l\'accueil');
     });
 
     test('les matières couvrent tous les chapitres, sans chevauchement', () {
@@ -428,7 +522,7 @@ void main() {
       await t.pumpAndSettle();
       expect(EcranExplication.phrases(parole), hasLength(3));
       expect(c.journal.first, startsWith('window.renardeau.fond('));
-      expect(c.journal, contains('window.renardeau.parler(${jsonEncode(double.parse(Voix.estimation(parole).toStringAsFixed(2)))})'));
+      expect(c.journal, contains(startsWith('window.renardeau.parler(${jsonEncode(double.parse(Voix.estimation(parole).toStringAsFixed(2)))},')));
       expect(c.journal.where((j) => j.contains('Wave_One_Hand')), isEmpty);
       // sans moteur vocal, la durée estimée fait foi
       await t.pump(Duration(milliseconds: (Voix.estimation(parole) * 1000).round() + 1000));
@@ -487,6 +581,41 @@ void main() {
       expect(find.byType(EcranJeu), findsOneWidget);
     });
 
+    testWidgets('Renardeau présente chaque jeu ouvert, depuis l\'accueil aussi', (t) async {
+      telephone(t);
+      final p = await progresAvec({'accueil_vu_v1': true});
+      await p.noter(1, 3);
+      late BuildContext page;
+      await t.pumpWidget(MaterialApp(home: Builder(builder: (c) {
+        page = c;
+        return const Scaffold();
+      })));
+      final jeu = jeux.first;
+      unawaited(FicheJeu.ouvrir(page, jeu: jeu, contenu: contenu, progres: p, versActivites: () {}));
+      await t.pumpAndSettle();
+      final renard = t.widget<Renardeau3D>(find.byKey(const Key('presentateur')));
+      expect(renard.suitVoix, isTrue);
+      expect(find.text(jeu.regle), findsOneWidget);
+      await t.tap(find.byKey(const Key('jouer')));
+      await t.pumpAndSettle();
+      expect(t.widget<EcranJeu>(find.byType(EcranJeu)).regleDite, isFalse); // rien n'a été entendu : le jeu dira la règle
+    });
+
+    testWidgets('Renardeau dit ce que la voix lit, et se tait avec elle', (t) async {
+      final c = ControleurRenardeau();
+      final v = Voix.instance;
+      addTearDown(() => v.enCours = null);
+      v.enCours = 'Bonjour les enfants';
+      await c.suivre();
+      expect(c.journal.last, allOf(startsWith('window.renardeau.parler('), contains('"bouche":"D"'))); // la voix n'a pas commencé
+      v.sonne = true;
+      await c.suivre();
+      expect(c.journal.last, allOf(startsWith('window.renardeau.parler('), isNot(contains('bouche')))); // voix du téléphone
+      v.enCours = null;
+      await c.suivre();
+      expect(c.journal.last, 'window.renardeau.jouer("Idle_11",{})');
+    });
+
     testWidgets('un jeu fermé explique comment l\'ouvrir, un jeu ouvert enregistre la partie', (t) async {
       telephone(t);
       final p = await progresAvec({'accueil_vu_v1': true});
@@ -511,10 +640,3 @@ void main() {
   });
 }
 
-/// Jeux du lot « jeux-suite » rattachés à une leçon d'avant la 127 dont la règle n'est pas encore enregistrée
-/// (`assets/voix/jeu-<id>.mp3`, même voix ElevenLabs que les autres clips) : en attendant, la voix du téléphone lit.
-/// Retirer un jeu de cette liste dès que son clip est ajouté à assets/voix/index.json.
-const jeuxVoixAEnregistrer = {
-  'oeil-machine', 'trois-sources', 'coffre-secrets', 'ronde-des-mois', 'mosaique-romaine', 'colonnes-romaines',
-  'pyramide-pharaon', 'wolf-time', 'city-walk', 'chantier-phrase', 'pont-contraires', 'aimants-sujet', 'gare-des-temps',
-};

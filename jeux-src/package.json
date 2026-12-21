@@ -7,9 +7,15 @@
     "test:circuit": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON circuit-plan.test.mjs"
   },
   "devDependencies": {
+    "@met4citizen/talkinghead": "1.7.0",
     "esbuild": "^0.25.0",
     "three": "0.187.0",
     "topojson-client": "^3.1.0",
     "world-atlas": "^2.0.2"
+  },
+  "overrides": {
+    "@met4citizen/talkinghead": {
+      "three": "$three"
+    }
   }
 }

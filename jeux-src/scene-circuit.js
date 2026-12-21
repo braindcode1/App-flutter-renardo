@@ -11,7 +11,7 @@
 import * as THREE from 'three';
 import { clone as cloner } from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
-import { envoyer, charger, normaliser, animateur } from './commun.js';
+import { envoyer, charger, normaliser, animateur, vieRenardeau } from './commun.js';
 import { planifier, surChemin, animationDuStand, COTE } from './circuit-plan.js';
 import { FABRIQUES, SOLS, CHARTE, ruban, bordure, etiquette, etoilesGagnees, afficheRepli, texEclat, guirlande, nuage, cadenas, mat, toile } from './circuit-decor.js';
 import { sons, debloquer, regler } from './circuit-sons.js';
@@ -178,9 +178,11 @@ function toucher(x, y) {
 async function chargerRenard() {
   const gltf = await charger('/3d/renardeau.glb');
   const groupe = normaliser(gltf.scene, RENARD_H);
-  const { mixer, jouer, actions } = animateur(gltf.scene, gltf.animations, REPOS, 0.25);
+  const vie = vieRenardeau(gltf.scene);
+  const anim = animateur(gltf.scene, gltf.animations, REPOS, 0.25);
+  const { mixer, jouer, actions } = anim;
   if (!actions[REPOS]) throw new Error('animation Idle_11 absente');
-  renard = { groupe, mixer, jouer, noms: Object.keys(actions), etat: 'kart' };
+  renard = { groupe, mixer, jouer, noms: Object.keys(actions), etat: 'kart', maj(dt) { vie.avant(); mixer.update(dt); vie.apres(dt, anim.courante); } };
   scene.add(groupe);
 }
 
@@ -829,7 +831,7 @@ async function recevoirDonnees(d) {
 function boucle() {
   const dt = Math.min(horloge.getDelta(), 0.05);
   temps += dt;
-  renard?.mixer.update(dt);
+  renard?.maj(dt);
   for (const m of anims) m.update(dt);
   for (const f of animes) f(temps, dt);
   if (carte) {

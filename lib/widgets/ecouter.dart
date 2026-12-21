@@ -6,8 +6,11 @@ import 'voix.dart';
 /// Gros bouton haut-parleur : Renardeau lit le texte à voix haute.
 /// Un second appui arrête la lecture.
 class BoutonEcouter extends StatelessWidget {
-  const BoutonEcouter(this.texte, {super.key, this.couleur = Couleurs.orange, this.taille = 52});
+  const BoutonEcouter(this.texte, {super.key, this.couleur = Couleurs.orange, this.taille = 52, this.clip});
   final String texte;
+
+  /// L'enregistrement à jouer (sinon il est retrouvé par le texte).
+  final String? clip;
   final Color couleur;
   final double taille;
   @override
@@ -24,7 +27,7 @@ class BoutonEcouter extends StatelessWidget {
               elevation: 3,
               child: InkWell(
                 customBorder: const CircleBorder(),
-                onTap: () => Voix.instance.dire(texte),
+                onTap: () => Voix.instance.dire(texte, clip: clip),
                 child: SizedBox(width: taille, height: taille, child: Icon(lit ? Icons.stop_rounded : Icons.volume_up_rounded, color: Colors.white, size: taille * .58)),
               ),
             ),
@@ -35,7 +38,8 @@ class BoutonEcouter extends StatelessWidget {
 
 /// Bulle de parole de Renardeau, avec son bouton « écouter ».
 class Bulle extends StatelessWidget {
-  const Bulle(this.texte, {super.key, this.couleur = Couleurs.orange, this.taille = 19});
+  const Bulle(this.texte, {super.key, this.couleur = Couleurs.orange, this.taille = 19, this.clip});
+  final String? clip;
   final String texte;
   final Color couleur;
   final double taille;
@@ -51,7 +55,7 @@ class Bulle extends StatelessWidget {
         child: Row(children: [
           Expanded(child: Text(texte, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w700, fontSize: taille, height: 1.25, color: Couleurs.encre))),
           const SizedBox(width: 8),
-          BoutonEcouter(texte, couleur: couleur),
+          BoutonEcouter(texte, couleur: couleur, clip: clip),
         ]),
       );
 }
