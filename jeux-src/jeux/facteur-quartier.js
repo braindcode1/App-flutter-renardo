@@ -92,7 +92,7 @@ export default {
       const toit = new THREE.Mesh(new THREE.ConeGeometry(0.82, 0.55, 4), mat(l.toit));
       toit.position.y = 1.075; toit.rotation.y = Math.PI / 4; toit.castShadow = true;
       const porte = boite(0.3, 0.45, 0.04, '#23324A');
-      porte.position.set(0, 0.225, 0.52 * sz * -1 === 0 ? 0.52 : -0.52 * sz);
+      porte.position.set(0, 0.225, -0.52 * (sz || -1)); // maison au centre (sz = 0) : porte devant
       g.add(corps, toit, porte);
       const e = etiquette(l.mot, l.mur);
       e.position.y = 1.85;
