@@ -7,6 +7,7 @@ import '../data/progres.dart';
 import '../widgets/carte_ecole.dart';
 import '../widgets/communs.dart';
 import '../widgets/scene_renardeau.dart';
+import '../widgets/scene_web.dart';
 import 'livre.dart';
 
 /// « Mon école » : la carte 3D du village scolaire, une salle de classe par matière, avec les résultats de
@@ -65,7 +66,7 @@ class _MonEcoleState extends State<MonEcole> {
   Widget build(BuildContext context) {
     final grille = GrilleSalles(contenu: widget.contenu, progres: widget.progres, ouvrir: _ouvrir);
     return Stack(fit: StackFit.expand, children: [
-      SceneWeb(controleur: carte, adresse: (s) => s.adresseCarte(), repli: grille, surMessage: _message),
+      SceneWeb(controleur: carte, adresse: (s) => s.adresseCarte(), repli: grille, onMessage: _message),
       if (liste) grille,
       Positioned(
         top: 10,

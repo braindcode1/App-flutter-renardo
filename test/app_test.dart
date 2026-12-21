@@ -23,6 +23,7 @@ import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/ecouter.dart';
 import 'package:renardeau/widgets/renardeau3d.dart';
 import 'package:renardeau/widgets/scene_renardeau.dart';
+import 'package:renardeau/widgets/scene_web.dart';
 import 'package:renardeau/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 

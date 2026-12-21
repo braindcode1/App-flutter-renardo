@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
@@ -8,217 +9,414 @@ import '../app/theme.dart';
 import '../data/contenu.dart';
 import '../data/progres.dart';
 import '../jeux/catalogue.dart';
+import '../jeux/circuit.dart';
 import '../jeux/serveur.dart';
 import '../widgets/anim.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/renardeau3d.dart';
+import '../widgets/scene_web.dart';
 import '../widgets/voix.dart';
+import 'activite.dart';
 import 'atelier.dart';
 import 'onboarding.dart';
 
-/// La salle de jeux : les jeux 3D, qui s'ouvrent en terminant des activités.
-class SalleDeJeux extends StatelessWidget {
+/// Pilote du circuit des jeux (jeux-src/scene-circuit.js) ; commandes gardées tant que la scène n'est pas prête.
+class ControleurCircuit extends ControleurScene {
+  ControleurCircuit() : super('circuit');
+  void donnees(Map<String, Object?> d) => envoyer('donnees', [d]);
+  void choisir(String id) => envoyer('choisir', [id]);
+  void passer() => envoyer('passer', []);
+  void fermer() => envoyer('fermer', []);
+  void son(bool actif) => envoyer('son', [actif]);
+}
+
+/// La page « Jeux » : le circuit des jeux en 3D, en plein écran. Renardeau conduit son kart jusqu'au stand choisi,
+/// une courte séquence présente le jeu, puis sa fiche s'ouvre. Si la 3D n'est pas disponible (ou dans les tests),
+/// une grille des affiches rangées par île la remplace : on peut toujours ouvrir un jeu.
+class SalleDeJeux extends StatefulWidget {
   const SalleDeJeux({super.key, required this.contenu, required this.progres, required this.versActivites});
   final Contenu contenu;
   final Progres progres;
   final VoidCallback versActivites;
 
-  static const _intro = 'Voici mes jeux en 3D ! Fais tes activités pour les ouvrir.';
-
-  void _ferme(BuildContext context, Jeu jeu) {
-    final reste = jeu.seuil - progres.terminees;
-    final liee = jeu.activite == null ? null : contenu.activites.where((a) => a.num == jeu.activite).firstOrNull;
-    final phrase = liee != null
-        ? 'Ce jeu est encore fermé. Fais l\'activité « ${liee.titre} », dans le chapitre « ${contenu.chapitre(liee.chap).titre.replaceAll('IA', 'I.A.')} », pour l\'ouvrir !'
-        : 'Ce jeu est encore fermé. Termine encore $reste activité${reste > 1 ? 's' : ''} pour l\'ouvrir !';
-    if (progres.lectureAuto) Voix.instance.direClip('jeu-ferme', secours: phrase);
-    showModalBottomSheet<void>(
-      context: context,
-      backgroundColor: Couleurs.creme,
-      shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(30))),
-      builder: (context) => Padding(
-        padding: const EdgeInsets.fromLTRB(20, 18, 20, 24),
-        child: Column(mainAxisSize: MainAxisSize.min, children: [
-          const Flotte(child: Renardeau('reflechit', hauteur: 130)),
-          const SizedBox(height: 8),
-          Bulle(phrase, couleur: jeu.couleur),
-          const SizedBox(height: 14),
-          SizedBox(
-            width: double.infinity,
-            child: GrosBouton(
-              key: const Key('vers-activites'),
-              texte: 'Faire une activité',
-              icone: Icons.auto_stories_rounded,
-              couleur: jeu.couleur,
-              onTap: () {
-                Navigator.of(context).pop();
-                versActivites();
-              },
-            ),
-          ),
-        ]),
-      ),
-    ).whenComplete(Voix.instance.arreter);
-  }
-
   @override
-  Widget build(BuildContext context) {
-    final t = Theme.of(context).textTheme;
-    return ListenableBuilder(
-      listenable: progres,
-      builder: (context, _) => ListView(
-        padding: const EdgeInsets.fromLTRB(18, 14, 18, 24),
-        children: [
-          Row(children: [
-            Expanded(child: Text('Mes jeux 3D', style: t.headlineLarge)),
-            const BoutonEcouter(_intro),
-          ]),
-          const Text('Apprends, puis joue avec Renardeau', style: TextStyle(fontWeight: FontWeight.w700, color: Couleurs.orange)),
-          const SizedBox(height: 14),
-          _CarteAtelier(onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => Atelier(progres: progres)))),
-          const SizedBox(height: 14),
-          GrosBouton(
-            key: const Key('fabriquer-un-jeu'),
-            texte: 'Comment on fabrique un jeu ?',
-            icone: Icons.lightbulb_rounded,
-            couleur: Couleurs.sapin,
-            onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
-              builder: (context) => Parcours(pages: pagesCreerJeu, progres: progres, etiquette: 'Fabriquer un jeu', onFini: () => Navigator.of(context).pop()),
-            )),
-          ),
-          const SizedBox(height: 14),
-          for (final (i, jeu) in jeux.indexed) ...[
-            Entree(
-              ordre: i * 2,
-              child: _CarteJeu(
-                key: Key('jeu-${jeu.id}'),
-                jeu: jeu,
-                ouvert: progres.jeuOuvert(jeu.seuil, activite: jeu.activite),
-                etoiles: progres.etoilesJeu(jeu.id),
-                record: progres.recordJeu(jeu.id),
-                reste: jeu.activite != null ? 1 : jeu.seuil - progres.terminees,
-                onTap: () => progres.jeuOuvert(jeu.seuil, activite: jeu.activite)
-                    ? Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranJeu(jeu: jeu, contenu: contenu, progres: progres)))
-                    : _ferme(context, jeu),
-              ),
-            ),
-            const SizedBox(height: 14),
-          ],
-          const Text(
-            'Les étoiles des jeux sont pour le plaisir : elles ne comptent pas dans le diplôme.',
-            textAlign: TextAlign.center,
-            style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700),
-          ),
-        ],
-      ),
-    );
-  }
+  State<SalleDeJeux> createState() => _SalleDeJeuxState();
 }
 
-/// L'entrée de « Mon atelier de jeux » : toujours ouverte, l'enfant y fabrique ses propres jeux.
-class _CarteAtelier extends StatelessWidget {
-  const _CarteAtelier({required this.onTap});
-  final VoidCallback onTap;
+class _SalleDeJeuxState extends State<SalleDeJeux> {
+  final circuit = ControleurCircuit();
+  Set<String> modeles = {}, affiches = {};
+  String? dernier, _envoye;
+  bool _ficheOuverte = false;
+
   @override
-  Widget build(BuildContext context) {
-    const couleur = Couleurs.violet;
-    final sombre = HSLColor.fromColor(couleur).withLightness(.3).toColor();
-    return Semantics(
-      button: true,
-      label: 'Mon atelier de jeux',
-      child: Material(
-        key: const Key('atelier'),
-        color: couleur,
-        elevation: 6,
-        shadowColor: sombre,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(28)),
-        child: InkWell(
-          customBorder: RoundedRectangleBorder(borderRadius: BorderRadius.circular(28)),
-          onTap: onTap,
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(12, 12, 14, 12),
-            child: Row(children: [
-              Stack(alignment: Alignment.center, children: [
-                Container(width: 96, height: 96, decoration: const BoxDecoration(color: Colors.white24, shape: BoxShape.circle)),
-                const Flotte(amplitude: 4, child: Renardeau('eleve-tablette', hauteur: 92)),
-              ]),
-              const SizedBox(width: 12),
-              const Expanded(
-                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text('Mon atelier de jeux', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 22, height: 1.05, color: Colors.white)),
-                  SizedBox(height: 2),
-                  Text('Fabrique un jeu pour quelqu\'un !', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 14.5, color: Colors.white)),
-                ]),
-              ),
-              const Icon(Icons.construction_rounded, color: Colors.white, size: 44),
-            ]),
-          ),
-        ),
+  void initState() {
+    super.initState();
+    widget.progres.addListener(_maj);
+    unawaited(_chercherFichiers());
+  }
+
+  /// Modèles 3D et affiches réellement embarqués : la scène ne demande que ceux-là (aucun fichier manquant).
+  Future<void> _chercherFichiers() async {
+    try {
+      final m = await ServeurJeux.fichiers('assets/3d/circuit/', '.glb');
+      final a = await ServeurJeux.fichiers('assets/jeux/affiches/', '.webp');
+      if (!mounted) return;
+      setState(() {
+        modeles = m;
+        affiches = {for (final x in a) x.replaceFirst('affiche-', '')};
+      });
+    } catch (_) {
+      // pas de manifeste (tests) : affiches et modèles de repli
+    }
+    _maj();
+  }
+
+  void _maj() {
+    final d = donneesCircuit(widget.contenu, widget.progres, modeles: modeles, affiches: affiches, dernier: dernier);
+    final texte = jsonEncode({...d, 'dernier': null});
+    if (texte == _envoye) return;
+    _envoye = texte;
+    circuit.donnees(d);
+  }
+
+  @override
+  void dispose() {
+    widget.progres.removeListener(_maj);
+    super.dispose();
+  }
+
+  void _message(Map<String, dynamic> m) {
+    final jeu = jeux.where((j) => j.id == m['id']).firstOrNull;
+    if (jeu == null) return;
+    switch (m['type']) {
+      case 'stand':
+        dernier = jeu.id;
+        HapticFeedback.selectionClick();
+      case 'fiche':
+        unawaited(ouvrirFiche(jeu));
+    }
+  }
+
+  Future<void> _changerSon() async {
+    final v = !widget.progres.sonsCircuit;
+    await widget.progres.changerSonsCircuit(v);
+    circuit.son(v);
+  }
+
+  /// La fiche du jeu, en feuille du bas ; à sa fermeture, la scène range l'affiche.
+  Future<void> ouvrirFiche(Jeu jeu) async {
+    if (_ficheOuverte) return;
+    _ficheOuverte = true;
+    await showModalBottomSheet<void>(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: Couleurs.creme,
+      shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(30))),
+      builder: (context) => FicheJeu(
+        jeu: jeu,
+        contenu: widget.contenu,
+        progres: widget.progres,
+        onJouer: () {
+          Navigator.of(context).pop();
+          Navigator.of(this.context).push(MaterialPageRoute<void>(builder: (_) => EcranJeu(jeu: jeu, contenu: widget.contenu, progres: widget.progres)));
+        },
+        onActivites: () {
+          Navigator.of(context).pop();
+          widget.versActivites();
+        },
       ),
     );
+    _ficheOuverte = false;
+    await Voix.instance.arreter();
+    circuit.fermer();
   }
+
+  @override
+  Widget build(BuildContext context) => Stack(children: [
+        Positioned.fill(
+          child: SceneWeb(
+            controleur: circuit,
+            adresse: (s) => s.adresseCircuit(),
+            onMessage: _message,
+            chargement: const _Chargement(),
+            repli: ListenableBuilder(listenable: widget.progres, builder: (context, _) => GrilleJeux(contenu: widget.contenu, progres: widget.progres, onJeu: (j) => unawaited(ouvrirFiche(j)))),
+          ),
+        ),
+        Positioned(
+          top: 10,
+          left: 12,
+          right: 12,
+          child: Row(children: [
+            Expanded(
+              child: Align(
+                alignment: Alignment.centerLeft,
+                child: Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+                  decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(24), boxShadow: const [BoxShadow(color: Color(0x3323324A), offset: Offset(0, 4))]),
+                  child: const Text('Le circuit des jeux', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 22, color: Couleurs.encre)),
+                ),
+              ),
+            ),
+            _BoutonRond(
+              key: const Key('atelier'),
+              icone: Icons.construction_rounded,
+              couleur: Couleurs.violet,
+              aide: 'Mon atelier de jeux : fabrique un jeu pour quelqu\'un',
+              onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => Atelier(progres: widget.progres))),
+            ),
+            const SizedBox(width: 8),
+            _BoutonRond(
+              key: const Key('fabriquer-un-jeu'),
+              icone: Icons.lightbulb_rounded,
+              couleur: Couleurs.sapin,
+              aide: 'Comment on fabrique un jeu ?',
+              onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                builder: (context) => Parcours(pages: pagesCreerJeu, progres: widget.progres, etiquette: 'Fabriquer un jeu', onFini: () => Navigator.of(context).pop()),
+              )),
+            ),
+            const SizedBox(width: 8),
+            ListenableBuilder(
+              listenable: widget.progres,
+              builder: (context, _) => _BoutonRond(
+                key: const Key('son-circuit'),
+                icone: widget.progres.sonsCircuit ? Icons.volume_up_rounded : Icons.volume_off_rounded,
+                couleur: widget.progres.sonsCircuit ? Couleurs.orange : Couleurs.encre,
+                aide: widget.progres.sonsCircuit ? 'Couper les bruitages' : 'Remettre les bruitages',
+                onTap: _changerSon,
+              ),
+            ),
+          ]),
+        ),
+      ]);
+}
+
+class _BoutonRond extends StatelessWidget {
+  const _BoutonRond({super.key, required this.icone, required this.couleur, required this.aide, required this.onTap});
+  final IconData icone;
+  final Color couleur;
+  final String aide;
+  final VoidCallback onTap;
+  @override
+  Widget build(BuildContext context) => Material(
+        color: couleur,
+        shape: const CircleBorder(),
+        elevation: 4,
+        child: IconButton(tooltip: aide, iconSize: 28, icon: Icon(icone, color: Colors.white), onPressed: onTap),
+      );
+}
+
+class _Chargement extends StatelessWidget {
+  const _Chargement();
+  @override
+  Widget build(BuildContext context) => const ColoredBox(
+        color: Color(0xFF69C3EE),
+        child: Center(
+          child: Column(mainAxisSize: MainAxisSize.min, children: [
+            Flotte(child: Renardeau('eleve-trophee', hauteur: 200)),
+            SizedBox(height: 12),
+            Text('Renardeau prépare la piste…', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 22, color: Colors.white)),
+          ]),
+        ),
+      );
+}
+
+/// Phrase qui explique comment ouvrir un jeu fermé, et l'activité à faire s'il y en a une précise.
+(String, Activite?) commentOuvrir(Jeu jeu, Contenu contenu, Progres progres) {
+  final liee = jeu.activite == null ? null : contenu.activites.where((a) => a.num == jeu.activite).firstOrNull;
+  if (liee != null) {
+    return ('Ce jeu est encore fermé. Fais l\'activité « ${liee.titre} », dans le chapitre « ${contenu.chapitre(liee.chap).titre.replaceAll('IA', 'I.A.')} », pour l\'ouvrir !', liee);
+  }
+  final reste = jeu.seuil - progres.terminees;
+  return ('Ce jeu est encore fermé. Termine encore $reste activité${reste > 1 ? 's' : ''} pour l\'ouvrir !', null);
+}
+
+/// L'affiche d'un jeu (`assets/jeux/affiches/affiche-<id>.webp`) ; si elle manque : dégradé de la couleur du jeu, son
+/// icône et Renardeau 2D officiel. [renardeau] : Renardeau (image officielle de la pose du jeu) se pose en bas à gauche,
+/// là où l'affiche laisse la place, avec un petit flottement.
+class AfficheJeu extends StatelessWidget {
+  const AfficheJeu({super.key, required this.jeu, this.ouvert = true, this.renardeau = false, this.rayon = 24});
+  final Jeu jeu;
+  final bool ouvert, renardeau;
+  final double rayon;
+
+  @override
+  Widget build(BuildContext context) => AspectRatio(
+        aspectRatio: 1,
+        child: LayoutBuilder(builder: (context, c) {
+          final cote = c.maxWidth;
+          Widget image = Image.asset(jeu.affiche, fit: BoxFit.cover, errorBuilder: (context, _, _) => _AfficheRepli(jeu: jeu, renardeau: !renardeau, cote: cote));
+          if (!ouvert) image = ColorFiltered(colorFilter: const ColorFilter.matrix([.33, .33, .33, 0, 20, .33, .33, .33, 0, 20, .33, .33, .33, 0, 20, 0, 0, 0, 1, 0]), child: image);
+          return ClipRRect(
+            borderRadius: BorderRadius.circular(rayon),
+            child: Stack(fit: StackFit.expand, children: [
+              image,
+              if (renardeau) Positioned(left: cote * .02, bottom: 0, child: Flotte(amplitude: 5, child: Renardeau(jeu.pose, hauteur: cote * .5))),
+              if (!ouvert) Center(child: Icon(Icons.lock_rounded, color: Colors.white, size: cote * .3, shadows: const [Shadow(blurRadius: 12, color: Colors.black38)])),
+            ]),
+          );
+        }),
+      );
+}
+
+class _AfficheRepli extends StatelessWidget {
+  const _AfficheRepli({required this.jeu, required this.renardeau, required this.cote});
+  final Jeu jeu;
+  final bool renardeau;
+  final double cote;
+  @override
+  Widget build(BuildContext context) => DecoratedBox(
+        key: Key('affiche-repli-${jeu.id}'),
+        decoration: BoxDecoration(gradient: LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [Color.lerp(jeu.couleur, Colors.white, .45)!, jeu.couleur])),
+        child: Stack(children: [
+          Positioned(right: cote * .06, top: cote * .06, child: Icon(jeu.icone, color: Colors.white, size: cote * .36)),
+          if (renardeau) Positioned(left: cote * .03, bottom: 0, child: Renardeau(jeu.pose, hauteur: cote * .55)),
+        ]),
+      );
+}
+
+/// Repli de la carte 3D : les affiches des jeux, île par île.
+class GrilleJeux extends StatelessWidget {
+  const GrilleJeux({super.key, required this.contenu, required this.progres, required this.onJeu});
+  final Contenu contenu;
+  final Progres progres;
+  final void Function(Jeu jeu) onJeu;
+
+  @override
+  Widget build(BuildContext context) => ListView(
+        padding: const EdgeInsets.fromLTRB(16, 72, 16, 24),
+        children: [
+          for (final (ile, liste) in jeuxParIle(contenu)) ...[
+            Padding(
+              padding: const EdgeInsets.only(top: 6, bottom: 8),
+              child: Row(children: [
+                CircleAvatar(backgroundColor: ile.couleur, child: Icon(ile.icone, color: Colors.white)),
+                const SizedBox(width: 10),
+                Expanded(child: Text(ile.nom, style: Theme.of(context).textTheme.headlineSmall)),
+              ]),
+            ),
+            GridView.count(
+              crossAxisCount: 2,
+              shrinkWrap: true,
+              physics: const NeverScrollableScrollPhysics(),
+              mainAxisSpacing: 12,
+              crossAxisSpacing: 12,
+              childAspectRatio: .7,
+              children: [for (final j in liste) _CarteJeu(key: Key('jeu-${j.id}'), jeu: j, progres: progres, onTap: () => onJeu(j))],
+            ),
+            const SizedBox(height: 10),
+          ],
+          const Text('Les étoiles des jeux sont pour le plaisir : elles ne comptent pas dans le diplôme.', textAlign: TextAlign.center, style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700)),
+        ],
+      );
 }
 
 class _CarteJeu extends StatelessWidget {
-  const _CarteJeu({super.key, required this.jeu, required this.ouvert, required this.etoiles, required this.record, required this.reste, required this.onTap});
+  const _CarteJeu({super.key, required this.jeu, required this.progres, required this.onTap});
   final Jeu jeu;
-  final bool ouvert;
-  final int etoiles, record, reste;
+  final Progres progres;
   final VoidCallback onTap;
   @override
   Widget build(BuildContext context) {
-    final couleur = ouvert ? jeu.couleur : const Color(0xFF8E97A6);
-    final sombre = HSLColor.fromColor(couleur).withLightness(.3).toColor();
+    final ouvert = progres.jeuOuvert(jeu.seuil, activite: jeu.activite);
     return Semantics(
       button: true,
       label: '${jeu.titre}${ouvert ? '' : ', fermé'}',
       child: Material(
-        color: couleur,
-        elevation: 6,
-        shadowColor: sombre,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(28)),
+        color: Colors.white,
+        elevation: 4,
+        shadowColor: jeu.couleur.withValues(alpha: .4),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
         child: InkWell(
-          customBorder: RoundedRectangleBorder(borderRadius: BorderRadius.circular(28)),
+          customBorder: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
           onTap: onTap,
           child: Padding(
-            padding: const EdgeInsets.fromLTRB(12, 12, 14, 12),
-            child: Row(children: [
-              Stack(alignment: Alignment.center, children: [
-                Container(width: 112, height: 112, decoration: const BoxDecoration(color: Colors.white24, shape: BoxShape.circle)),
-                Opacity(opacity: ouvert ? 1 : .45, child: ouvert ? Flotte(amplitude: 4, child: Renardeau(jeu.pose, hauteur: 108)) : Renardeau(jeu.pose, hauteur: 108)),
-                if (!ouvert) const Icon(Icons.lock_rounded, color: Colors.white, size: 54),
-              ]),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(jeu.titre, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 22, height: 1.05, color: Colors.white)),
-                  const SizedBox(height: 2),
-                  Text(ouvert ? jeu.accroche : 'Encore $reste activité${reste > 1 ? 's' : ''} à terminer', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 14.5, color: Colors.white)),
-                  const SizedBox(height: 8),
-                  if (ouvert)
-                    Row(children: [
-                      Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                        decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(14)),
-                        child: Etoiles(etoiles, taille: 24),
-                      ),
-                      if (record > 0) ...[
-                        const SizedBox(width: 8),
-                        Text('Record : $record', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 15, color: Colors.white)),
-                      ],
-                    ])
-                  else
-                    ClipRRect(
-                      borderRadius: BorderRadius.circular(8),
-                      child: LinearProgressIndicator(value: ((jeu.seuil - reste) / jeu.seuil).clamp(0, 1), minHeight: 12, backgroundColor: Colors.white30, color: Colors.white),
-                    ),
-                ]),
-              ),
-              Icon(ouvert ? Icons.play_circle_fill_rounded : Icons.chevron_right_rounded, color: Colors.white, size: 52),
+            padding: const EdgeInsets.all(8),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              AfficheJeu(jeu: jeu, ouvert: ouvert, rayon: 18),
+              const SizedBox(height: 4),
+              Text(jeu.titre, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 15.5, height: 1.05, color: Couleurs.encre)),
+              const Spacer(),
+              if (ouvert) Etoiles(progres.etoilesJeu(jeu.id), taille: 20) else const Text('Fermé', style: TextStyle(fontWeight: FontWeight.w800, color: Color(0xFF8E97A6))),
             ]),
           ),
         ),
+      ),
+    );
+  }
+}
+
+/// Fiche d'un jeu : grande affiche avec Renardeau, titre, accroche, règle à écouter, score et étoiles, et soit
+/// « Jouer », soit comment l'ouvrir (avec un bouton vers l'activité à faire).
+class FicheJeu extends StatefulWidget {
+  const FicheJeu({super.key, required this.jeu, required this.contenu, required this.progres, required this.onJouer, required this.onActivites});
+  final Jeu jeu;
+  final Contenu contenu;
+  final Progres progres;
+  final VoidCallback onJouer, onActivites;
+  @override
+  State<FicheJeu> createState() => _FicheJeuState();
+}
+
+class _FicheJeuState extends State<FicheJeu> {
+  late final ouvert = widget.progres.jeuOuvert(widget.jeu.seuil, activite: widget.jeu.activite);
+  late final (String, Activite?) ouvrir = commentOuvrir(widget.jeu, widget.contenu, widget.progres);
+
+  @override
+  void initState() {
+    super.initState();
+    if (!ouvert && widget.progres.lectureAuto) unawaited(Voix.instance.direClip('jeu-ferme', secours: ouvrir.$1));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final jeu = widget.jeu, p = widget.progres;
+    final (phrase, activite) = ouvrir;
+    return ConstrainedBox(
+      constraints: BoxConstraints(maxHeight: MediaQuery.of(context).size.height * .9),
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
+        child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          Center(child: SizedBox(width: 300, child: AfficheJeu(key: const Key('fiche-affiche'), jeu: jeu, ouvert: ouvert, renardeau: true))),
+          const SizedBox(height: 12),
+          Text(jeu.titre, textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineMedium),
+          Text(jeu.accroche, textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16, color: jeu.couleur)),
+          const SizedBox(height: 10),
+          Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Expanded(child: Text(jeu.regle, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15.5))),
+            const SizedBox(width: 8),
+            BoutonEcouter(jeu.regle, couleur: jeu.couleur, taille: 46),
+          ]),
+          const SizedBox(height: 12),
+          if (ouvert) ...[
+            Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+              Etoiles(p.etoilesJeu(jeu.id), taille: 30),
+              if (p.recordJeu(jeu.id) > 0) ...[const SizedBox(width: 12), Pastille('Record : ${p.recordJeu(jeu.id)}', couleur: jeu.couleur, plein: true)],
+            ]),
+            const SizedBox(height: 12),
+            GrosBouton(key: const Key('jouer'), texte: 'Jouer', icone: Icons.play_arrow_rounded, couleur: jeu.couleur, onTap: widget.onJouer),
+          ] else ...[
+            Bulle(phrase, couleur: jeu.couleur),
+            const SizedBox(height: 12),
+            if (activite != null)
+              GrosBouton(
+                key: const Key('vers-activite'),
+                texte: "Faire l'activité",
+                sousTexte: activite.titre,
+                icone: Icons.auto_stories_rounded,
+                couleur: jeu.couleur,
+                onTap: () {
+                  Navigator.of(context).pop();
+                  unawaited(Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranActivite(contenu: widget.contenu, progres: p, activite: activite))));
+                },
+              )
+            else
+              GrosBouton(key: const Key('vers-activites'), texte: 'Faire une activité', icone: Icons.auto_stories_rounded, couleur: jeu.couleur, onTap: widget.onActivites),
+          ],
+          const SizedBox(height: 8),
+          const Text('Les étoiles des jeux sont pour le plaisir : elles ne comptent pas dans le diplôme.', textAlign: TextAlign.center, style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700)),
+        ]),
       ),
     );
   }

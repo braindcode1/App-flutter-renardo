@@ -21,9 +21,13 @@ class ServeurJeux {
     if (chemin == '/' || chemin == '/index.html') return 'assets/jeux/index.html';
     if (chemin == '/scene') return 'assets/jeux/scene.html';
     if (chemin == '/carte') return 'assets/jeux/carte.html';
-    if (const ['/jeu.bundle.js', '/scene-renardeau.bundle.js', '/scene-carte.bundle.js'].contains(chemin)) return 'assets/jeux$chemin';
+    if (const ['/jeu.bundle.js', '/scene-renardeau.bundle.js', '/scene-carte.bundle.js', '/scene-circuit.bundle.js'].contains(chemin)) return 'assets/jeux$chemin';
+    // circuit des jeux : page, modèles assets/3d/circuit/, affiches des jeux, Renardeau 2D officiel des affiches de repli
+    if (chemin == '/circuit') return 'assets/jeux/circuit.html';
+    if (RegExp(r'^/affiches/affiche-[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
+    if (RegExp(r'^/renardeau/renardeau-[a-z-]+\.webp$').hasMatch(chemin)) return 'assets$chemin';
     if (chemin == '/polices/Baloo2-ExtraBold.ttf') return 'assets/fonts/Baloo2-800.ttf';
-    if (RegExp(r'^/3d/(objets/|animaux/|objets-anim/|carte/)?[a-z0-9-]+\.glb$').hasMatch(chemin)) return 'assets$chemin';
+    if (RegExp(r'^/3d/(objets/|animaux/|objets-anim/|carte/|circuit/)?[a-z0-9-]+\.glb$').hasMatch(chemin)) return 'assets$chemin';
     if (RegExp(r'^/images/[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
     // fond de la scène de Renardeau : l'illustration de la leçon
     final fond = RegExp(r'^/fond/((histoire|anglais|francais|maths|ia|espagnol|biologie|chimie|emc|art|techno)/[a-z0-9-]+\.webp)$').firstMatch(chemin);
@@ -59,6 +63,18 @@ class ServeurJeux {
     final manifeste = await AssetManifest.loadFromAssetBundle(bundle ?? rootBundle);
     final re = RegExp(r'^assets/3d/carte/([a-z0-9-]+)\.glb$');
     return [for (final a in manifeste.listAssets()) ?re.firstMatch(a)?.group(1)]..sort();
+  }
+
+  /// Adresse du circuit des jeux.
+  Uri adresseCircuit() => Uri.parse('http://127.0.0.1:${_serveur.port}/circuit');
+
+  /// Noms (sans extension) des fichiers embarqués d'un dossier, ex. `assets/3d/circuit/` → {kart-renardeau, …}.
+  static Future<Set<String>> fichiers(String dossier, String extension, [AssetBundle? bundle]) async {
+    final manifeste = await AssetManifest.loadFromAssetBundle(bundle ?? rootBundle);
+    return {
+      for (final a in manifeste.listAssets())
+        if (a.startsWith(dossier) && a.endsWith(extension) && !a.substring(dossier.length).contains('/')) a.substring(dossier.length, a.length - extension.length),
+    };
   }
 
   /// Adresse locale d'une illustration de leçon (assets/images/…) pour le fond de la scène, ou null.
