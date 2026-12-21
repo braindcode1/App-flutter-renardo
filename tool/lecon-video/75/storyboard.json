@@ -5,7 +5,7 @@
  "couleur": "#9A3412",
  "musique": "assets/musique/aventure.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -70,7 +70,7 @@
   {
    "clip": "scene-3",
    "chapitre": "2 · Une culture commune",
-   "texte": "[warmly] Mais les Grecs partagent une culture commune : la même langue, les mêmes dieux, les mêmes mythes. Attention : ces sociétés sont esclavagistes.",
+   "texte": "[warmly] Mais les Grecs partagent une culture commune : la même langue, les mêmes dieux, les mêmes mythes. Attention : ces sociétés ont des esclaves.",
    "image": "assets/images/histoire/cours-75.webp",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -109,7 +109,7 @@
     },
     {
      "type": "badge",
-     "au": "esclavagistes",
+     "au": "esclaves",
      "texte": "Sociétés esclavagistes",
      "x": 0.5,
      "y": 0.22,
@@ -120,7 +120,7 @@
   {
    "clip": "scene-4",
    "chapitre": "3 · Homère",
-   "texte": "Au VIIIe siècle avant Jésus-Christ, on met par écrit les poèmes d'Homère : l'Iliade et l'Odyssée.",
+   "texte": "Au huitième siècle avant Jésus-Christ, on met par écrit les poèmes d'Homère : l'Iliade et l'Odyssée.",
    "image": "lecon-75-homere",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -132,7 +132,7 @@
    "elements": [
     {
      "type": "duree",
-     "au": "VIIIe",
+     "au": "huitième",
      "texte": "VIIIe s. av. J.-C.",
      "x": 0.05,
      "y": 0.08

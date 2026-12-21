@@ -5,7 +5,7 @@
  "couleur": "#9A3412",
  "musique": "assets/musique/aventure.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -110,7 +110,7 @@
   {
    "clip": "scene-4",
    "chapitre": "Le pharaon",
-   "texte": "[warmly] Le pharaon est un roi, lien entre les dieux et les humains. Il commande l'armée et fait construire temples et tombeaux. Des scribes l'aident à gouverner.",
+   "texte": "[warmly] Le pharaon est un roi, vu comme le lien entre les dieux et les humains. Il commande l'armée et fait construire temples et tombeaux. Des scribes l'aident à gouverner.",
    "image": "lecon-73-pharaon",
    "presenter": "PresenterADroite",
    "gestes": [
