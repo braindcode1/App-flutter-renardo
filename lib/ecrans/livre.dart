@@ -2,15 +2,19 @@ import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
 import '../data/contenu.dart';
+import '../data/matieres.dart';
 import '../data/progres.dart';
 import '../widgets/communs.dart';
 import 'activite.dart';
 
 /// « L'IA pour les enfants » : les 30 activités, chapitre par chapitre.
 class Livre extends StatelessWidget {
-  const Livre({super.key, required this.contenu, required this.progres});
+  const Livre({super.key, required this.contenu, required this.progres, this.matiere});
   final Contenu contenu;
   final Progres progres;
+
+  /// Seulement les chapitres de cette matière (page ouverte depuis l'accueil).
+  final Matiere? matiere;
 
   @override
   Widget build(BuildContext context) {
@@ -20,20 +24,20 @@ class Livre extends StatelessWidget {
       builder: (context, _) => ListView(
         padding: const EdgeInsets.fromLTRB(18, 14, 18, 24),
         children: [
-          Text("L'IA pour les enfants", style: t.headlineLarge),
+          Text(matiere?.titre ?? "L'IA pour les enfants", style: t.headlineLarge),
           Text(
-            '${contenu.activites.length} activités à faire avec un adulte',
+            '${matiere?.activites(contenu).length ?? contenu.activites.length} activités à faire avec un adulte',
             style: TextStyle(
               fontWeight: FontWeight.w700,
               color: Couleurs.orange,
             ),
           ),
           const SizedBox(height: 14),
-          if (progres.diplome) ...[
+          if (progres.diplome && matiere == null) ...[
             _Diplome(surnom: progres.surnom),
             const SizedBox(height: 14),
           ],
-          for (final c in contenu.chapitres) ...[
+          for (final c in matiere?.chapitres(contenu) ?? contenu.chapitres) ...[
             _Chapitre(chapitre: c, contenu: contenu, progres: progres),
             const SizedBox(height: 14),
           ],
@@ -192,4 +196,18 @@ class _Diplome extends StatelessWidget {
       ],
     ),
   );
+}
+
+/// Les leçons d'une matière, ouvertes depuis l'accueil.
+class EcranMatiere extends StatelessWidget {
+  const EcranMatiere({super.key, required this.contenu, required this.progres, required this.matiere});
+  final Contenu contenu;
+  final Progres progres;
+  final Matiere matiere;
+  @override
+  Widget build(BuildContext context) => Scaffold(
+        backgroundColor: Couleurs.creme,
+        appBar: AppBar(backgroundColor: matiere.clair, title: Text(matiere.accroche)),
+        body: SafeArea(top: false, child: Livre(contenu: contenu, progres: progres, matiere: matiere)),
+      );
 }

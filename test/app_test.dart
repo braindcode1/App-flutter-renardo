@@ -1,21 +1,28 @@
 import 'dart:convert';
 import 'dart:io';
 import 'dart:math';
+import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/ecrans/activite.dart';
+import 'package:renardeau/ecrans/explication.dart';
 import 'package:renardeau/ecrans/jeux.dart';
+import 'package:renardeau/data/matieres.dart';
+import 'package:renardeau/ecrans/accueil.dart';
 import 'package:renardeau/ecrans/onboarding.dart';
+import 'package:renardeau/ecrans/presentation.dart';
 import 'package:renardeau/ecrans/video_lecon.dart';
 import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/jeux/serveur.dart';
 import 'package:renardeau/main.dart';
 import 'package:renardeau/widgets/anglais.dart';
 import 'package:renardeau/widgets/anim.dart';
+import 'package:renardeau/widgets/ecouter.dart';
 import 'package:renardeau/widgets/renardeau3d.dart';
+import 'package:renardeau/widgets/scene_renardeau.dart';
 import 'package:renardeau/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -107,8 +114,57 @@ void main() {
       expect(ServeurJeux.fichier('/3d/renardeau.glb'), 'assets/3d/renardeau.glb');
       expect(ServeurJeux.fichier('/3d/objets/etoile.glb'), 'assets/3d/objets/etoile.glb');
       expect(ServeurJeux.fichier('/3d/animaux/vache.glb'), 'assets/3d/animaux/vache.glb');
+      expect(ServeurJeux.fichier('/3d/objets-anim/sac-a-dos.glb'), 'assets/3d/objets-anim/sac-a-dos.glb');
+      expect(ServeurJeux.fichier('/3d/objets-anim/../../data/ia-enfants.json'), isNull);
       expect(ServeurJeux.fichier('/3d/../data/ia-enfants.json'), isNull);
       expect(ServeurJeux.fichier('/autre.html'), isNull);
+      // scène de Renardeau et fond de leçon
+      expect(ServeurJeux.fichier('/scene'), 'assets/jeux/scene.html');
+      expect(ServeurJeux.fichier('/scene-renardeau.bundle.js'), 'assets/jeux/scene-renardeau.bundle.js');
+      expect(ServeurJeux.fichier('/fond/histoire/cours-42.webp'), 'assets/images/histoire/cours-42.webp');
+      expect(ServeurJeux.fichier('/fond/../data/x.webp'), isNull);
+      expect(ServeurJeux.fichier('/fond/autre/x.webp'), isNull);
+      expect(ServeurJeux.adresseFond('assets/images/histoire/cours-42.webp'), '/fond/histoire/cours-42.webp');
+      expect(ServeurJeux.adresseFond('assets/renardeau/renardeau-tete.webp'), isNull);
+      expect(ServeurJeux.adresseFond(null), isNull);
+      for (final f in ['assets/jeux/scene.html', 'assets/jeux/scene-renardeau.bundle.js', 'assets/3d/renardeau.glb']) {
+        expect(File(f).existsSync(), isTrue, reason: f);
+      }
+      for (final a in contenu.activites.where((a) => a.image != null)) {
+        expect(ServeurJeux.adresseFond(a.image), isNotNull, reason: a.image);
+      }
+    });
+
+    test('le contrôleur de Renardeau garde les commandes jusqu\'à ce que la scène soit prête', () {
+      final c = ControleurRenardeau()
+        ..jouer(Animations3D.coucou, boucle: false)
+        ..jouer(Animations3D.repos)
+        ..parler(3.456)
+        ..reagir(true)
+        ..fond(couleur: const Color(0xFFE8731A), image: 'assets/images/histoire/cours-42.webp');
+      expect(c.journal, [
+        'window.renardeau.jouer("Wave_One_Hand",{"boucle":false})',
+        'window.renardeau.jouer("Idle_11",{})',
+        'window.renardeau.parler(3.46)',
+        'window.renardeau.reagir(true)',
+        'window.renardeau.fond({"couleur":"#e8731a","image":"/fond/histoire/cours-42.webp"})',
+      ]);
+    });
+
+    test('les 36 objets animés du propriétaire sont là, chacun avec ses 10 animations', () {
+      final source = File('jeux-src/animaux.js').readAsStringSync();
+      final liste = RegExp(r'OBJETS_ANIMES = \[([^\]]*)\]').firstMatch(source)!.group(1)!;
+      final noms = RegExp(r"'([a-z-]+)'").allMatches(liste).map((m) => m.group(1)!).toList();
+      expect(noms.length, 36);
+      for (final nom in noms) {
+        final glb = File('assets/3d/objets-anim/$nom.glb').readAsBytesSync();
+        expect(ascii.decode(glb.sublist(0, 4)), 'glTF', reason: nom);
+        final taille = ByteData.sublistView(glb, 12, 16).getUint32(0, Endian.little);
+        final json = jsonDecode(utf8.decode(glb.sublist(20, 20 + taille))) as Map<String, dynamic>;
+        final animations = (json['animations'] as List).map((a) => (a as Map)['name']).toSet();
+        expect(animations, {'Coucou', 'Saut', 'Danse', 'Bravo', 'Oups', 'Roulade', 'Gigote', 'Repos', 'ClinOeil', 'FouRire'}, reason: nom);
+        expect(ServeurJeux.fichier('/3d/objets-anim/$nom.glb'), 'assets/3d/objets-anim/$nom.glb');
+      }
     });
 
     test('chaque cours et chaque jeu a sa voix enregistrée, et la musique est là', () {
@@ -181,6 +237,8 @@ void main() {
       final p = await progresAvec({});
       await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p));
       expect(find.textContaining('Coucou'), findsOneWidget);
+      expect(find.byType(SousTitre), findsOneWidget, reason: 'le texte est un sous-titre sous Renardeau en grand');
+      expect(find.text(pagesPresentation.first.texte), findsOneWidget);
       for (var i = 0; i < 4; i++) {
         await t.tap(find.byKey(const Key('suivant')));
         await t.pumpAndSettle();
@@ -195,6 +253,71 @@ void main() {
       expect(p.accueilVu, isTrue);
       expect(find.text('Bonjour Zorro !'), findsOneWidget);
       expect(find.byKey(const Key('jouer')), findsOneWidget);
+    });
+
+    test('les matières couvrent tous les chapitres, sans chevauchement', () {
+      for (final c in contenu.chapitres) {
+        expect(matieres.where((m) => m.contient(c)), hasLength(1), reason: 'chapitre ${c.n}');
+      }
+      final total = matieres.fold<int>(0, (s, m) => s + m.activites(contenu).length);
+      expect(total, contenu.activites.length);
+    });
+
+    testWidgets('accueil : Renardeau au centre, les matières et les jeux, puis sa visite en 3D', (t) async {
+      telephone(t);
+      final p = await progresAvec({});
+      var onglet = -1;
+      await t.pumpWidget(MaterialApp(home: Scaffold(body: Accueil(contenu: contenu, progres: p, allerA: (i) => onglet = i))));
+      await t.pumpAndSettle();
+      for (final m in matieres) {
+        expect(find.byKey(Key('bulle-${m.id}')), findsOneWidget, reason: m.id);
+      }
+      expect(find.byKey(const Key('jouer')), findsOneWidget);
+      // une matière ouvre ses seules leçons
+      await t.scrollUntilVisible(find.byKey(const Key('matiere-maths')), 300);
+      await t.ensureVisible(find.byKey(const Key('matiere-maths')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('matiere-maths')));
+      await t.pumpAndSettle();
+      expect(find.text('Les mathématiques'), findsOneWidget);
+      expect(find.text('${matieres.last.activites(contenu).length} activités à faire avec un adulte'), findsOneWidget);
+      await t.pageBack();
+      await t.pumpAndSettle();
+      // un jeu fermé mène à la salle de jeux
+      await t.scrollUntilVisible(find.byKey(Key('accueil-jeu-${jeux.first.id}')), 300, scrollable: find.byType(Scrollable).first);
+      await t.ensureVisible(find.byKey(Key('accueil-jeu-${jeux.first.id}')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(Key('accueil-jeu-${jeux.first.id}')));
+      await t.pumpAndSettle();
+      expect(onglet, 2);
+      // la visite guidée en 3D
+      await t.scrollUntilVisible(find.byKey(const Key('presentation')), -300, scrollable: find.byType(Scrollable).first);
+      await t.ensureVisible(find.byKey(const Key('presentation')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('presentation')));
+      await t.pumpAndSettle();
+      expect(find.byType(EcranPresentation), findsOneWidget);
+      expect(find.text('Bienvenue dans ma forêt !'), findsOneWidget);
+      await t.tap(find.byKey(const Key('suivant-presentation')));
+      await t.pumpAndSettle();
+      expect(find.text(matieres.first.titre), findsWidgets);
+      expect(find.byKey(const Key('ouvrir-etape')), findsOneWidget);
+      await t.tap(find.byKey(const Key('pause-presentation')));
+      await t.pumpAndSettle();
+      expect(find.text('Reprendre'), findsOneWidget);
+      await t.tap(find.byKey(const Key('precedent')));
+      await t.pumpAndSettle();
+      expect(find.text('Bienvenue dans ma forêt !'), findsOneWidget);
+      await t.tap(find.byKey(const Key('fermer-presentation')));
+      await t.pumpAndSettle();
+      expect(find.byType(EcranPresentation), findsNothing);
+    });
+
+    test('la visite présente toutes les matières puis les jeux', () {
+      final etapes = EcranPresentation.etapes(contenu, 'Zorro');
+      expect(etapes.first.texte, contains('Zorro'));
+      expect(etapes.where((e) => e.matiere != null), hasLength(matieres.length));
+      expect(etapes.where((e) => e.jeux), hasLength(1));
     });
 
     test('les cours de maths du CP au CM2 : 50 leçons, 5 questions chacune, une voix enregistrée par leçon présente', () {
@@ -243,6 +366,75 @@ void main() {
       await t.pumpAndSettle();
       expect(p.etoiles(a.num), 3);
       expect(find.text('Bravo, champion !'), findsOneWidget);
+    });
+
+    testWidgets('Renardeau 3D : changer d\'animation la rejoue dans la même scène', (t) async {
+      final c = ControleurRenardeau();
+      Widget ecran(String anim) => MaterialApp(home: Scaffold(body: Renardeau3D(controleur: c, animation: anim, pose2d: 'tableau', hauteur: 200)));
+      await t.pumpWidget(ecran(Animations3D.coucou));
+      final scene = t.state(find.byType(SceneRenardeau));
+      await t.pumpWidget(ecran(Animations3D.bravo));
+      expect(t.state(find.byType(SceneRenardeau)), same(scene), reason: 'la scène n\'est pas recréée');
+      expect(c.journal, ['window.renardeau.jouer("Wave_One_Hand",{})', 'window.renardeau.jouer("Victory_Cheer",{})']);
+      expect(find.byType(Image), findsOneWidget, reason: 'image 2D officielle sans WebView');
+    });
+
+    testWidgets('Renardeau t\'explique : plein écran, voix, pause, sous-titres, rejouer, fermer', (t) async {
+      telephone(t);
+      final p = await progresAvec({'accueil_vu_v1': true});
+      final a = contenu.activites.firstWhere((a) => a.image != null);
+      await t.pumpWidget(MaterialApp(home: EcranActivite(contenu: contenu, progres: p, activite: a)));
+      await t.ensureVisible(find.byKey(const Key('tout-ecouter')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('tout-ecouter')));
+      await t.pumpAndSettle();
+      expect(find.byType(EcranExplication), findsOneWidget);
+      expect(find.byKey(const Key('fond-explication')), findsOneWidget, reason: 'illustration de la leçon en fond');
+      // pas de gros texte : les sous-titres sont coupés par défaut
+      final phrases = EcranExplication.phrases(a.parole);
+      expect(phrases, isNotEmpty);
+      expect(find.text(phrases.first), findsNothing);
+      await t.tap(find.byKey(const Key('sous-titres')));
+      await t.pump();
+      expect(find.text(phrases.first), findsOneWidget);
+      // pause puis reprise
+      await t.tap(find.byKey(const Key('pause-explication')));
+      await t.pump();
+      expect(find.text('Reprendre'), findsOneWidget);
+      await t.tap(find.byKey(const Key('pause-explication')));
+      await t.pump();
+      expect(find.text('Pause'), findsOneWidget);
+      await t.tap(find.byKey(const Key('rejouer-explication')));
+      await t.pump();
+      await t.tap(find.byKey(const Key('fermer-explication')));
+      await t.pumpAndSettle();
+      expect(find.byType(EcranExplication), findsNothing);
+      expect(find.byKey(const Key('tout-ecouter')), findsOneWidget);
+    });
+
+    testWidgets('Renardeau t\'explique : il parle pendant la lecture, fait coucou à la fin, puis revient', (t) async {
+      telephone(t);
+      final c = ControleurRenardeau();
+      const parole = 'Bonjour ! Aujourd\'hui, on apprend une chose. Une I.A. peut se tromper.';
+      await t.pumpWidget(MaterialApp(
+        home: Builder(
+          builder: (context) => TextButton(onPressed: () => Navigator.of(context).push(EcranExplication.route(EcranExplication(parole: parole, controleur: c))), child: const Text('ouvrir')),
+        ),
+      ));
+      await t.tap(find.text('ouvrir'));
+      await t.pumpAndSettle();
+      expect(EcranExplication.phrases(parole), hasLength(3));
+      expect(c.journal.first, startsWith('window.renardeau.fond('));
+      expect(c.journal, contains('window.renardeau.parler(${jsonEncode(double.parse(Voix.estimation(parole).toStringAsFixed(2)))})'));
+      expect(c.journal.where((j) => j.contains('Wave_One_Hand')), isEmpty);
+      // sans moteur vocal, la durée estimée fait foi
+      await t.pump(Duration(milliseconds: (Voix.estimation(parole) * 1000).round() + 1000));
+      expect(c.journal.last, 'window.renardeau.jouer("Wave_One_Hand",{"boucle":false})');
+      expect(find.byType(EcranExplication), findsOneWidget);
+      await t.pump(const Duration(seconds: 3));
+      await t.pumpAndSettle();
+      expect(find.byType(EcranExplication), findsNothing);
+      expect(find.text('ouvrir'), findsOneWidget);
     });
 
     testWidgets('une activité d\'anglais montre ses mots : une carte touchée fait entendre son enregistrement', (t) async {

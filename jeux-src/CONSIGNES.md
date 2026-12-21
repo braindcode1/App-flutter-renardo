@@ -8,7 +8,8 @@ scènes three.js embarquées dans l'application Flutter (WebView, aucun accès �
   `creer` prépare la scène ; la fonction renvoyée est appelée à chaque image (`dt` en secondes de jeu).
 - `jeux/<id>.test.js` : `module.exports = async (page) => { … }` — les gestes Playwright d'une partie complète
   (le jeu tourne en accéléré ×4 pendant le test). Le test attend ensuite le message « fin ».
-- Rien d'autre : ne modifie ni `moteur.js`, ni `jeux/index.js`, ni `index.html`, ni les autres jeux, ni le code Flutter.
+- Rien d'autre : ne modifie ni `moteur.js`, ni `commun.js`, ni `scene-renardeau.js` (la scène plein écran de Renardeau,
+  pilotée par l'application), ni `jeux/index.js`, ni `index.html`, ni les autres jeux, ni le code Flutter.
   Ne lance ni `npm run build`, ni `flutter`, ni `git`.
 
 ## Le moteur (`moteur.js`, à lire en entier : tout est commenté dans l'objet `api`)
@@ -31,6 +32,15 @@ Exemples à lire : `jeux/course.js` (course à 3 couloirs), `jeux/tri.js` (bouto
   Roulade, Gigote, ClinOeil, FouRire (une fois chacune). `toucher: true` : l'enfant le touche pour revoir Coucou, Danse,
   ClinOeil ou FouRire. Renvoie `null` si le modèle ne charge pas : écris toujours `ami?.` (le jeu continue sans lui).
   Ce sont des compagnons : Renardeau reste le personnage principal. Jamais de récompense qui tourne en boucle.
+- Objets animés officiels (les 36 objets 3D du propriétaire, `assets/3d/objets-anim/`, produits par
+  `outils/objets-3d.mjs`) : pain, banane, orange, citron, fraise, melon, chocolat, lit, tasse, table, cle, sac-a-dos,
+  cartable, ciseaux, lampe, regle, coffre, nuage, fleur, arbre, feuille, plume, nid, train, avion, fusee, robot, poupee,
+  tambour, panier, parapluie, montre, chapeau, chaussure, pantalon, bonnet.
+  `const ami = await api.objet('fraise', { taille: 0.7, position: [x, 0, z], tourne: 0, toucher: false })` : même API
+  et même comportement que `api.animal` (Repos en boucle, `ami?.reagir(juste)`, `ami?.jouer(nom)` avec les mêmes 10
+  animations, `toucher`, `null` si le modèle ne charge pas). Ce sont des compagnons ou des éléments de décor animés :
+  ils ne bloquent jamais le jeu et ne comptent jamais comme réponse (pour les objets à trier, toucher, ramasser,
+  utilise les objets officiels `api.chargerObjets`).
 - Interface : `api.hud.score/vies/temps/consigne/question/jauge/bandeau`, `api.boutons([...])`,
   `api.touchable(objet, fn)` (toucher un objet 3D), `api.glisser(fn)`.
 - Animation : `api.tween(cible, vers, durée, ease)` (eases : lineaire, sortie, entreeSortie, rebond, elastique),
@@ -40,7 +50,7 @@ Exemples à lire : `jeux/course.js` (course à 3 couloirs), `jeux/tri.js` (bouto
   `anglais.js` (panneaux, images `en-*`, déroulé des manches) : ne recopie pas ce code dans un jeu. Fin : `api.terminer(étoiles 1..3, 'phrase courte')`, une seule fois.
 
 ## Règles (non négociables)
-- Modèles 3D : UNIQUEMENT Renardeau, les objets officiels et les 10 animaux officiels ci-dessus (fichiers du projet ;
+- Modèles 3D : UNIQUEMENT Renardeau, les objets officiels, les 10 animaux et les 36 objets animés officiels ci-dessus (fichiers du projet ;
   ne jamais générer, redessiner ni modifier Renardeau). Tout le reste (sol, paniers, cases, portes,
   socles) est dessiné en code avec des formes simples three.js. Ne dessine jamais un personnage ou un animal en code,
   ne télécharge rien, aucune requête réseau, aucune image externe.

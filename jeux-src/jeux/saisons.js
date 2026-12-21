@@ -44,6 +44,8 @@ export default {
     renard.groupe.position.set(0, 0, 2);
     renard.groupe.scale.setScalar(1.05);
     api.jouer('Wave_One_Hand');
+    // l'arbre, compagnon de Renardeau, vit toutes les saisons avec lui (on peut le toucher)
+    const ami = await api.objet('arbre', { taille: 0.8, position: [1.3, 0, 2.3], tourne: -0.3, toucher: true });
 
     // un panneau : image carrée, bord crème, large bande en bas pour le nom de la saison
     const LI = 2.5, HI = 2.5, BORD = 0.11, BAS = 0.5, EP = 0.14;
@@ -223,11 +225,13 @@ export default {
         hud.question(nb(q.oui));
         dire(q.oui);
         api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
+        ami?.reagir(true);
         api.apres(3.2, questionJN);
       } else {
         hud.question(nb(q.non));
         dire(q.non);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
+        ami?.reagir(false);
         api.apres(4, questionJN);
       }
     };
@@ -285,6 +289,7 @@ export default {
         hud.question(nb(t));
         dire(t);
         api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
+        ami?.reagir(true);
         api.apres(2.8, nouvelle);
       } else {
         // l'erreur est expliquée : on montre la bonne saison
@@ -293,6 +298,7 @@ export default {
         hud.question(nb(t));
         dire(t);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
+        ami?.reagir(false);
         api.apres(4, nouvelle);
       }
     };

@@ -1,44 +1,47 @@
 import 'package:flutter/material.dart';
-import 'package:model_viewer_plus/model_viewer_plus.dart';
 
-import 'anim.dart';
-import 'communs.dart';
+import 'scene_renardeau.dart';
 
-/// Renardeau en 3D : le modèle officiel du projet (public/renardeau/3d/renardeau.glb,
-/// jamais redessiné) et ses animations d'origine. Tant que la 3D charge, ou si
-/// elle n'est pas disponible, l'image officielle 2D prend sa place.
-class Renardeau3D extends StatelessWidget {
-  const Renardeau3D({super.key, this.animation = Animations3D.repos, this.hauteur = 260, this.pose2d = 'eleve-marche'});
+/// Renardeau en 3D : le modèle officiel du projet (assets/3d/renardeau.glb, jamais redessiné) et ses animations
+/// d'origine, dans la scène three.js de l'application ([SceneRenardeau]). La WebView est créée une fois : changer
+/// [animation] enchaîne la nouvelle animation en fondu, sans recharger le modèle. Tant que la 3D charge, ou si elle
+/// n'est pas disponible, l'image officielle 2D ([pose2d]) prend sa place.
+class Renardeau3D extends StatefulWidget {
+  const Renardeau3D({super.key, this.animation = Animations3D.repos, this.hauteur = 260, this.pose2d = 'eleve-marche', this.controleur});
   final String animation, pose2d;
   final double hauteur;
 
+  /// Pour piloter Renardeau de l'extérieur (parler, réagir) ; sinon un contrôleur interne est utilisé.
+  final ControleurRenardeau? controleur;
+
   /// Coupé dans les tests (pas de WebView).
-  static bool actif = true;
+  static bool get actif => SceneRenardeau.actif;
+  static set actif(bool v) => SceneRenardeau.actif = v;
 
   @override
-  Widget build(BuildContext context) {
-    final image = Flotte(child: Renardeau(pose2d, hauteur: hauteur));
-    if (!actif) return SizedBox(height: hauteur, child: Center(child: image));
-    return SizedBox(
-      height: hauteur,
-      child: ModelViewer(
-        key: ValueKey(animation),
-        src: 'assets/3d/renardeau.glb',
-        alt: 'Renardeau en 3D',
-        animationName: animation,
-        autoPlay: true,
-        animationCrossfadeDuration: 300,
-        cameraControls: true,
-        disableZoom: true,
-        disablePan: true,
-        interactionPrompt: InteractionPrompt.none,
-        cameraOrbit: '0deg 80deg auto',
-        shadowIntensity: .8,
-        backgroundColor: Colors.transparent,
-        loading: Loading.eager,
-      ),
-    );
+  State<Renardeau3D> createState() => _Renardeau3DState();
+}
+
+class _Renardeau3DState extends State<Renardeau3D> {
+  late final controleur = widget.controleur ?? ControleurRenardeau();
+
+  @override
+  void initState() {
+    super.initState();
+    controleur.jouer(widget.animation);
   }
+
+  @override
+  void didUpdateWidget(Renardeau3D ancien) {
+    super.didUpdateWidget(ancien);
+    if (ancien.animation != widget.animation) controleur.jouer(widget.animation);
+  }
+
+  @override
+  Widget build(BuildContext context) => SizedBox(
+        height: widget.hauteur,
+        child: SceneRenardeau(controleur: controleur, pose2d: widget.pose2d, hauteur2d: widget.hauteur),
+      );
 }
 
 /// Noms des animations contenues dans le modèle officiel.

@@ -10,6 +10,7 @@ import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/voix.dart';
+import 'explication.dart';
 import 'video_lecon.dart';
 
 /// Étoiles d'un « vrai ou faux » : 3 sans erreur, 2 avec une erreur, 1 sinon.
@@ -96,11 +97,16 @@ class _EcranActiviteState extends State<EcranActivite> {
   /// Tout ce que Renardeau lit à voix haute pour cette activité.
   late final lecture = '${a.titre}. ${a.bulle} ${a.explication} À toi de jouer ! ${[for (var i = 0; i < a.etapes.length; i++) 'Étape ${i + 1}. ${a.etapes[i]}'].join(' ')}';
 
+  late final clipCours = 'cours-${a.num.toString().padLeft(2, '0')}';
+
   @override
   void initState() {
     super.initState();
-    if (widget.progres.lectureAuto) WidgetsBinding.instance.addPostFrameCallback((_) => Voix.instance.dire(a.parole, clip: 'cours-${a.num.toString().padLeft(2, '0')}'));
+    if (widget.progres.lectureAuto) WidgetsBinding.instance.addPostFrameCallback((_) => Voix.instance.dire(a.parole, clip: clipCours));
   }
+
+  /// « Renardeau t'explique » en plein écran : Renardeau en 3D lit le cours devant l'illustration de la leçon.
+  void _expliquer() => Navigator.of(context).push(EcranExplication.route(EcranExplication(parole: a.parole, clip: clipCours, image: a.image, couleur: couleur, pose2d: a.pose)));
 
   @override
   void dispose() {
@@ -147,7 +153,7 @@ class _EcranActiviteState extends State<EcranActivite> {
               const SizedBox(height: 6),
               Entree(ordre: 1, child: Bulle(a.bulle, couleur: couleur, taille: 17.5)),
               const SizedBox(height: 10),
-              Entree(ordre: 2, child: GrosBouton(key: const Key('tout-ecouter'), texte: 'Écouter Renardeau', sousTexte: 'Il t\'explique l\'activité', icone: Icons.volume_up_rounded, couleur: Couleurs.encre, hauteur: 60, onTap: () => Voix.instance.dire(a.parole, clip: 'cours-${a.num.toString().padLeft(2, '0')}'))),
+              Entree(ordre: 2, child: GrosBouton(key: const Key('tout-ecouter'), texte: 'Écouter Renardeau', sousTexte: 'Il t\'explique l\'activité', icone: Icons.volume_up_rounded, couleur: Couleurs.encre, hauteur: 60, onTap: _expliquer)),
               const SizedBox(height: 10),
               Entree(
                 ordre: 3,

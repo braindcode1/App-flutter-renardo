@@ -19,6 +19,8 @@ export default {
     renard.groupe.position.set(-1.22, 0, 3.4);
     renard.groupe.rotation.y = 0.35;
     api.jouer('Idle_11');
+    // la fraise, compagne de Renardeau, posée au sol (pas touchable, pour ne pas gêner les coupes)
+    const ami = await api.objet('fraise', { taille: 0.55, position: [-0.5, 0, 3.75], tourne: -0.2 });
 
     // ---------- deux paniers en osier dessinés en code : les fruits en sautent
     const PANIERS = [0.3, 1.45];
@@ -265,6 +267,7 @@ export default {
         if (serie % 5 === 0) {
           hud.bandeau(serie >= 10 ? 'Quel coup d\'œil !' : 'Bien coupé !', '#2E8B57', 800);
           api.jouer('Hop_with_Arms_Raised', { boucle: false, puis: 'Idle_11' });
+          ami?.reagir(true);
         } else api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
       } else {
         serie = 0;
@@ -279,6 +282,7 @@ export default {
         if (!dits.has(v.nom)) { dits.add(v.nom); api.dire(`${phrase} On ${INTRUS[v.nom][1]} laisse passer. Ce n'est pas grave !`); }
         api.etinceler(v.o.position, '#C0392B');
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
+        ami?.reagir(false);
         if (vies <= 0) finir();
       }
     };
