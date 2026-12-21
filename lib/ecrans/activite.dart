@@ -138,6 +138,10 @@ class _EcranActiviteState extends State<EcranActivite> {
             padding: const EdgeInsets.fromLTRB(18, 14, 18, 28),
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
               Entree(child: Center(child: Flotte(child: Renardeau(a.pose, hauteur: 170)))),
+              if (a.image != null) ...[
+                const SizedBox(height: 8),
+                Entree(child: ClipRRect(borderRadius: BorderRadius.circular(22), child: AspectRatio(aspectRatio: 1.6, child: Image.asset(a.image!, key: const Key('image-lecon'), fit: BoxFit.cover)))),
+              ],
               const SizedBox(height: 6),
               Entree(ordre: 1, child: Bulle(a.bulle, couleur: couleur, taille: 17.5)),
               const SizedBox(height: 10),
