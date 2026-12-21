@@ -21,5 +21,15 @@ import robot from './robot.js';
 import saut from './saut.js';
 import suite from './suite.js';
 import tri from './tri.js';
+import saisons from './saisons.js';
+import frise from './frise.js';
+import grotte from './grotte.js';
+import voie from './voie.js';
+import chateau from './chateau.js';
+import jardins from './jardins.js';
+import caravelle from './caravelle.js';
+import doleances from './doleances.js';
+import train from './train.js';
+import machine from './machine.js';
 
-export default [course, tri, intrus, memoire, portes, lucioles, devinette, paires, saut, suite, gobelet, panier, robot, blocs, fruits, kart, republique, election, globe, paysages, drapeaux, capitales];
+export default [course, tri, intrus, memoire, portes, lucioles, devinette, paires, saut, suite, gobelet, panier, robot, blocs, fruits, kart, republique, election, globe, paysages, drapeaux, capitales, saisons, frise, grotte, voie, chateau, jardins, caravelle, doleances, train, machine];

@@ -27,6 +27,7 @@ class Activite {
         duree = j['duree'] as String,
         bulle = j['bulle'] as String,
         voix = j['voix'] as String? ?? '',
+        image = j['image'] as String?,
         apprendre = j['apprendre'] as String,
         explication = j['explication'] as String,
         savais = j['savais'] as String,
@@ -41,6 +42,9 @@ class Activite {
   String get parole => voix.isEmpty ? bulle : '$bulle $voix';
 
   final String titre, pose, age, duree, bulle, voix, apprendre, explication, savais, magique, type, conseil;
+
+  /// Illustration de la leçon (assets/images/…), s'il y en a une.
+  final String? image;
   final List<String> etapes, items;
   final List<bool> reponses;
 

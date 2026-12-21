@@ -103,6 +103,73 @@
     "Les paysages où vivent les humains",
     "Les pays, les drapeaux, les capitales et les frontières"
    ]
+  },
+  {
+   "n": 9,
+   "titre": "Le temps qui passe",
+   "couleur": "#0F766E",
+   "clair": "#D5F2EE",
+   "pose": "reflechit",
+   "accroche": "Le jour, la nuit, les saisons, le calendrier et ta propre histoire : apprends à te repérer dans le temps !",
+   "contenu": [
+    "Le jour, la nuit et les saisons",
+    "Le calendrier et les outils pour mesurer le temps",
+    "Hier, aujourd'hui, demain : la frise de ma vie"
+   ]
+  },
+  {
+   "n": 10,
+   "titre": "Je remonte le temps",
+   "couleur": "#9A3412",
+   "clair": "#FDE8DA",
+   "pose": "lecture",
+   "accroche": "Années, siècles, millénaires : découvre les grandes périodes de l'histoire et les traces que le passé nous laisse.",
+   "contenu": [
+    "Le passé proche et le passé lointain",
+    "Les cinq grandes périodes de l'histoire",
+    "Les traces du passé"
+   ]
+  },
+  {
+   "n": 11,
+   "titre": "Des premiers humains aux premiers rois",
+   "couleur": "#7C5A12",
+   "clair": "#F5ECD5",
+   "pose": "tableau",
+   "accroche": "De la Préhistoire au royaume de France, en passant par Rome et la Gaule romaine : voyage au temps des premiers humains.",
+   "contenu": [
+    "La Préhistoire : chasseurs-cueilleurs et premiers agriculteurs",
+    "Vivre à Rome et en Gaule romaine",
+    "La construction du royaume de France"
+   ]
+  },
+  {
+   "n": 12,
+   "titre": "Du château à la Révolution",
+   "couleur": "#1E3A8A",
+   "clair": "#DEE6FA",
+   "pose": "eleve-livre",
+   "accroche": "Les seigneurs et les paysans, les rois de France, les grands voyages, puis 1789, l'année qui change tout.",
+   "contenu": [
+    "La vie quotidienne au Moyen Âge",
+    "La monarchie en France",
+    "Explorations et conquêtes",
+    "1789, une année révolutionnaire"
+   ]
+  },
+  {
+   "n": 13,
+   "titre": "De l'Empire à aujourd'hui",
+   "couleur": "#831843",
+   "clair": "#FBE2EE",
+   "pose": "eleve-trophee",
+   "accroche": "La République, l'Empire, les trains et les usines, deux guerres mondiales, puis 80 ans de paix en Europe.",
+   "contenu": [
+    "La République et l'Empire",
+    "Une France républicaine et industrielle",
+    "Les deux guerres mondiales",
+    "La France depuis 1945"
+   ]
   }
  ],
  "activites": [
@@ -1306,6 +1373,844 @@
     false
    ],
    "voix": "Une frontière, c'est la limite entre deux pays. Parfois c'est une montagne ou un fleuve. Parfois, des humains l'ont décidée."
+  },
+  {
+   "chap": 9,
+   "titre": "Le jour, la nuit et les saisons",
+   "pose": "reflechit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "La Terre tourne sur elle-même : c'est pour ça qu'il y a le jour et la nuit !",
+   "apprendre": "Comprendre pourquoi le jour et la nuit alternent, et connaître les quatre saisons.",
+   "explication": "La Terre est une grosse boule qui <b>tourne sur elle-même</b>. Quand ton pays est tourné vers le Soleil, c'est le <b>jour</b>. Quand il est tourné de l'autre côté, c'est la <b>nuit</b>. Un tour complet dure une journée. Pendant l'année, il y a aussi quatre <b>saisons</b> : le <b>printemps</b> (les fleurs poussent), l'<b>été</b> (il fait chaud), l'<b>automne</b> (les feuilles tombent) et l'<b>hiver</b> (il fait froid).",
+   "savais": "Quand c'est la nuit en France, c'est le jour de l'autre côté de la Terre, par exemple en Australie !",
+   "etapes": [
+    "Avec un adulte, éclaire un ballon avec une lampe dans une pièce sombre.",
+    "Fais tourner le ballon : quel côté est dans le jour, lequel dans la nuit ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de 6 ans pourquoi il y a le jour et la nuit, en 4 phrases très simples.",
+   "type": "vraifaux",
+   "conseil": "Une lampe de poche et une orange suffisent pour faire l'expérience à la maison.",
+   "num": 42,
+   "image": "assets/images/histoire/cours-42.webp",
+   "items": [
+    "La Terre tourne sur elle-même.",
+    "Il fait nuit quand le Soleil s'éteint.",
+    "Il y a quatre saisons dans l'année.",
+    "En automne, les feuilles des arbres tombent.",
+    "L'hiver est la saison la plus chaude."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "La Terre tourne sur elle-même. Le côté tourné vers le Soleil a le jour. L'autre côté a la nuit."
+  },
+  {
+   "chap": 9,
+   "titre": "Le calendrier",
+   "pose": "tableau",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Une année, c'est 12 mois. Une semaine, c'est 7 jours. Une journée, c'est 24 heures !",
+   "apprendre": "Savoir comment l'année est découpée et connaître des outils qui mesurent le temps.",
+   "explication": "Pour se repérer dans le temps, les humains ont inventé le <b>calendrier</b>. Une <b>année</b> a <b>12 mois</b>, de janvier à décembre. Un mois est fait de semaines. Une <b>semaine</b> a <b>7 jours</b> : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Une <b>journée</b> dure <b>24 heures</b>. Pour mesurer le temps, on utilise une <b>montre</b>, un <b>réveil</b>, une <b>pendule</b> ou un <b>sablier</b>.",
+   "savais": "Un sablier mesure le temps avec du sable qui coule tout doucement d'un côté à l'autre.",
+   "etapes": [
+    "Récite les jours de la semaine avec un adulte.",
+    "Récite les douze mois de l'année.",
+    "Coche les objets qui servent à mesurer le temps."
+   ],
+   "magique": "Invente une petite comptine pour retenir les sept jours de la semaine, pour un enfant de 6 ans.",
+   "type": "cocher",
+   "conseil": "Le calendrier de la cuisine est parfait pour repérer les anniversaires de la famille.",
+   "num": 43,
+   "image": "assets/images/histoire/cours-43.webp",
+   "items": [
+    "Un sablier",
+    "Une cuillère",
+    "Une montre",
+    "Un réveil",
+    "Un ballon",
+    "Une pendule"
+   ],
+   "voix": "Une année a douze mois. Une semaine a sept jours. Une journée dure vingt-quatre heures."
+  },
+  {
+   "chap": 9,
+   "titre": "Hier, aujourd'hui, demain",
+   "pose": "famille",
+   "age": "dès 6 ans",
+   "duree": "15 min",
+   "bulle": "Hier, c'est passé. Aujourd'hui, c'est maintenant. Demain, c'est l'avenir !",
+   "apprendre": "Ranger des moments dans l'ordre et se repérer entre les générations.",
+   "explication": "Le temps avance toujours dans le même sens : on ne peut pas revenir en arrière. <b>Hier</b> et <b>avant-hier</b> sont dans le <b>passé</b>. <b>Aujourd'hui</b>, c'est le <b>présent</b>. <b>Demain</b> et <b>après-demain</b> sont dans le <b>futur</b>. Pour ranger des moments dans l'ordre, on dessine une <b>frise</b> : une ligne où l'on place les évènements du plus ancien au plus récent. Un <b>arbre généalogique</b> montre les générations d'une famille : grands-parents, parents, enfants.",
+   "savais": "Tes grands-parents étaient des enfants, eux aussi ! Demande-leur à quoi ils jouaient.",
+   "etapes": [
+    "Dessine une ligne sur une feuille.",
+    "Place dessus ta naissance, ta première rentrée à l'école et ton dernier anniversaire.",
+    "Avec un adulte, dessine ton arbre : toi, tes parents, tes grands-parents."
+   ],
+   "magique": "Pose-moi 5 questions simples que je peux poser à mes grands-parents sur leur enfance.",
+   "type": "dessin",
+   "conseil": "Des photos de famille rendent la frise de vie encore plus belle.",
+   "num": 44,
+   "image": "assets/images/histoire/cours-44.webp",
+   "voix": "Hier, c'est le passé. Aujourd'hui, c'est le présent. Demain, c'est le futur. Une frise range les moments dans l'ordre."
+  },
+  {
+   "chap": 10,
+   "titre": "Le passé proche et le passé lointain",
+   "pose": "reflechit",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Dix ans, c'est une décennie. Cent ans, un siècle. Mille ans, un millénaire !",
+   "apprendre": "Différencier le passé proche du passé lointain et connaître les mots pour compter le temps long.",
+   "explication": "Le passé peut être <b>proche</b> (la semaine dernière, l'année dernière) ou <b>lointain</b> (il y a très longtemps). Pour compter le temps long, on utilise des mots : une <b>décennie</b>, c'est <b>10 ans</b> ; un <b>siècle</b>, c'est <b>100 ans</b> ; un <b>millénaire</b>, c'est <b>1 000 ans</b>. Autrefois, il n'y avait ni téléphone portable, ni ordinateur, et l'on s'éclairait avec des bougies et des lampes à huile.",
+   "savais": "Les premiers téléphones avaient un cadran rond qu'on faisait tourner avec le doigt pour composer le numéro !",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Cherche à la maison un objet qui a plus de dix ans."
+   ],
+   "magique": "Raconte-moi, pour un enfant de 7 ans, comment on vivait il y a cent ans, sans téléphone ni télévision, en 5 phrases.",
+   "type": "vraifaux",
+   "conseil": "Un vieil album photo de famille est une vraie machine à remonter le temps.",
+   "num": 45,
+   "image": "assets/images/histoire/cours-45.webp",
+   "items": [
+    "Un siècle dure cent ans.",
+    "Une décennie dure mille ans.",
+    "L'année dernière, c'est du passé proche.",
+    "Il y a cent ans, tout le monde avait un téléphone portable.",
+    "Un millénaire dure mille ans."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Une décennie, c'est dix ans. Un siècle, c'est cent ans. Un millénaire, c'est mille ans."
+  },
+  {
+   "chap": 10,
+   "titre": "Les grandes périodes de l'histoire",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "L'histoire se range en cinq grandes périodes, de la Préhistoire à aujourd'hui !",
+   "apprendre": "Connaître et ranger dans l'ordre les cinq grandes périodes de l'histoire.",
+   "explication": "Pour s'y retrouver, les historiens ont découpé l'histoire en <b>grandes périodes</b>. La <b>Préhistoire</b> commence avec les premiers humains, il y a environ 3 millions d'années. L'<b>Antiquité</b> commence avec l'invention de l'<b>écriture</b>, vers 3000 avant Jésus-Christ. Le <b>Moyen Âge</b> va de 476 à 1492. Les <b>Temps modernes</b> vont de 1492 à 1789. L'<b>époque contemporaine</b> commence en 1789 et continue aujourd'hui.",
+   "savais": "Ce découpage est une convention utilisée en Europe : d'autres régions du monde découpent leur histoire autrement.",
+   "etapes": [
+    "Lis les cinq périodes avec un adulte.",
+    "Relie chaque période à son objet : outil de pierre, amphore, château fort, caravelle, locomotive.",
+    "Récite les périodes dans l'ordre."
+   ],
+   "magique": "Aide-moi à retenir l'ordre des cinq grandes périodes de l'histoire avec une phrase amusante, pour un enfant de 7 ans.",
+   "type": "lignes",
+   "conseil": "Une frise accrochée dans la chambre aide à retenir l'ordre des périodes.",
+   "num": 46,
+   "image": "assets/images/histoire/cours-46.webp",
+   "items": [
+    "Préhistoire",
+    "Antiquité",
+    "Moyen Âge",
+    "Temps modernes",
+    "Époque contemporaine"
+   ],
+   "voix": "Préhistoire, Antiquité, Moyen Âge, Temps modernes, époque contemporaine. Ce sont les cinq grandes périodes."
+  },
+  {
+   "chap": 10,
+   "titre": "Les traces du passé",
+   "pose": "eleve-livre",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Comment sait-on ce qui s'est passé avant nous ? Grâce aux traces du passé !",
+   "apprendre": "Comprendre que le passé laisse des traces et connaître les métiers qui les étudient.",
+   "explication": "Le passé laisse des <b>traces</b> : des <b>fossiles</b>, des <b>ossements</b>, des <b>grottes</b> peintes, des <b>ruines</b>, des <b>monuments</b>, des <b>objets</b>, des <b>écrits</b>, des <b>images</b>, des <b>œuvres d'art</b> et les <b>témoignages</b> des personnes âgées. L'<b>archéologue</b> fouille la terre pour retrouver des objets anciens. L'<b>historien</b> ou l'<b>historienne</b> étudie les traces pour raconter le passé. L'<b>archiviste</b> garde et range les vieux documents.",
+   "savais": "Un archéologue fouille très doucement, avec un petit pinceau, pour ne rien abîmer.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Coche les traces du passé dans la liste.",
+    "Près de chez toi, cherchez ensemble un monument ancien."
+   ],
+   "magique": "Raconte-moi une journée d'archéologue, en 5 phrases simples, pour un enfant de 7 ans.",
+   "type": "cocher",
+   "conseil": "Les journées européennes du patrimoine, en septembre, ouvrent beaucoup de monuments au public.",
+   "num": 47,
+   "image": "assets/images/histoire/cours-47.webp",
+   "items": [
+    "Un vieux château",
+    "Une poterie ancienne",
+    "Un jeu vidéo sorti hier",
+    "Une lettre de ton arrière-grand-mère",
+    "Un os de dinosaure"
+   ],
+   "voix": "Le passé laisse des traces : des objets, des monuments, des écrits. L'archéologue les cherche. L'historien les étudie."
+  },
+  {
+   "chap": 11,
+   "titre": "Les chasseurs-cueilleurs",
+   "pose": "reflechit",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Au Paléolithique, les humains se déplaçaient sans cesse pour trouver à manger !",
+   "apprendre": "Décrire la vie des chasseurs-cueilleurs du Paléolithique et leurs peintures dans les grottes.",
+   "explication": "Au <b>Paléolithique</b>, les humains sont <b>nomades</b> : ils se déplacent pour suivre les animaux et trouver de la nourriture. Ils <b>chassent</b>, <b>pêchent</b> et <b>cueillent</b> des fruits et des plantes. Ils taillent des outils en pierre, maîtrisent le <b>feu</b> et s'habillent de peaux. Sur les parois de certaines grottes, ils ont peint des chevaux, des aurochs et des cerfs : c'est l'<b>art pariétal</b>. En France, la grotte de <b>Lascaux</b>, en Dordogne, est célèbre pour ses peintures.",
+   "savais": "Pour protéger les peintures, la vraie grotte de Lascaux est fermée au public : on visite une copie fidèle.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Dessine un animal comme sur la paroi d'une grotte."
+   ],
+   "magique": "Raconte-moi la journée d'une famille de chasseurs-cueilleurs, en 6 phrases simples, pour un enfant de 8 ans.",
+   "type": "vraifaux",
+   "conseil": "Des pastels ocre, marron et noir sur du papier kraft froissé donnent un vrai effet de paroi.",
+   "num": 48,
+   "image": "assets/images/histoire/cours-48.webp",
+   "items": [
+    "Au Paléolithique, les humains vivaient dans des villes.",
+    "Les chasseurs-cueilleurs se déplaçaient pour trouver à manger.",
+    "Ils peignaient des animaux sur les parois des grottes.",
+    "Ils avaient des outils en métal.",
+    "La grotte de Lascaux est en France."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Au Paléolithique, les humains sont nomades. Ils chassent, pêchent et cueillent. Ils peignent des animaux dans les grottes."
+  },
+  {
+   "chap": 11,
+   "titre": "Les premiers agriculteurs",
+   "pose": "cartable",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Au Néolithique, les humains plantent, élèvent des animaux et construisent des villages !",
+   "apprendre": "Comprendre le passage à la vie sédentaire au Néolithique.",
+   "explication": "Vers <b>10 000 avant Jésus-Christ</b>, des humains commencent à cultiver des plantes et à élever des animaux : c'est la naissance de l'<b>agriculture</b>. On appelle cette période le <b>Néolithique</b>. Les humains deviennent <b>sédentaires</b> : ils restent au même endroit et construisent des <b>villages</b>. Ils fabriquent des poteries, puis utilisent les premiers <b>métaux</b>. Vers <b>3000 avant Jésus-Christ</b>, l'<b>écriture</b> apparaît : c'est la fin de la Préhistoire.",
+   "savais": "Ötzi est un homme qui a vécu il y a plus de 5 000 ans, vers 3200 avant Jésus-Christ. On a retrouvé son corps dans la glace des Alpes, avec ses vêtements et ses outils.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Relie chaque mot à sa période : nomade, village, chasse, agriculture.",
+    "Compare avec un adulte la vie au Paléolithique et au Néolithique."
+   ],
+   "magique": "Explique la différence entre un nomade et un sédentaire avec un exemple simple, pour un enfant de 8 ans.",
+   "type": "lignes",
+   "conseil": "Planter quelques graines de blé ou de lentilles dans un pot fait comprendre la naissance de l'agriculture.",
+   "num": 49,
+   "image": "assets/images/histoire/cours-49.webp",
+   "items": [
+    "Nomade",
+    "Village",
+    "Chasse",
+    "Agriculture"
+   ],
+   "voix": "Au Néolithique, les humains cultivent et élèvent des animaux. Ils restent au même endroit et construisent des villages."
+  },
+  {
+   "chap": 11,
+   "titre": "Vivre à Rome",
+   "pose": "lecture",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Il y a 2 000 ans, Rome était la capitale d'un immense empire !",
+   "apprendre": "Découvrir la vie quotidienne à Rome et les monuments de la ville.",
+   "explication": "Il y a environ 2 000 ans, <b>Rome</b> est la capitale d'un très grand <b>empire</b> autour de la mer Méditerranée. Le premier empereur s'appelle <b>Auguste</b> (de 27 avant Jésus-Christ à 14 après Jésus-Christ). Au <b>forum</b>, on fait du commerce et on discute des affaires de la ville. On se lave et on se retrouve aux <b>thermes</b>. On assiste aux spectacles dans l'<b>amphithéâtre</b>. Les <b>aqueducs</b> amènent l'eau. La société est très inégale : il y a des citoyens riches, des pauvres et de nombreux <b>esclaves</b>, privés de liberté.",
+   "savais": "Le Colisée de Rome pouvait accueillir environ 50 000 spectateurs !",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Cherche une photo du Colisée avec un adulte."
+   ],
+   "magique": "Décris une journée d'un enfant dans la Rome antique, en 6 phrases simples, pour un enfant de 8 ans.",
+   "type": "vraifaux",
+   "conseil": "Beaucoup de mots français viennent du latin, la langue des Romains : c'est un jeu amusant de les chercher.",
+   "num": 50,
+   "image": "assets/images/histoire/cours-50.webp",
+   "items": [
+    "Rome était la capitale d'un grand empire.",
+    "Les thermes servaient à se laver et à se retrouver.",
+    "Tous les habitants de Rome étaient libres.",
+    "Les aqueducs amenaient l'eau.",
+    "Auguste a été le premier empereur romain."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Il y a deux mille ans, Rome était la capitale d'un grand empire. On allait au forum, aux thermes et à l'amphithéâtre."
+  },
+  {
+   "chap": 11,
+   "titre": "La Gaule romaine",
+   "pose": "eleve-marche",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Après la victoire de César à Alésia, la Gaule devient romaine !",
+   "apprendre": "Comprendre que la Gaule romaine mêle les cultures gauloise et romaine.",
+   "explication": "La <b>Gaule</b> correspond à peu près à la France d'aujourd'hui. En <b>52 avant Jésus-Christ</b>, le chef gaulois <b>Vercingétorix</b> est battu par le général romain Jules César au siège d'<b>Alésia</b>. La Gaule entre dans l'empire romain. Les Gaulois adoptent peu à peu le mode de vie romain : on construit des villes avec un forum, des thermes, des théâtres, des routes et des aqueducs. On parle latin, mais on garde aussi des traditions gauloises : c'est le monde <b>gallo-romain</b>.",
+   "savais": "Le pont du Gard, près de Nîmes, est un aqueduc gallo-romain construit il y a environ 2 000 ans. Il est toujours debout !",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Coche ce que les Romains ont construit en Gaule.",
+    "Cherchez ensemble un monument gallo-romain près de chez vous ou sur une carte."
+   ],
+   "magique": "Raconte-moi comment une ville gauloise devient une ville gallo-romaine, en 5 phrases, pour un enfant de 8 ans.",
+   "type": "cocher",
+   "conseil": "Arènes de Nîmes, théâtre d'Orange, pont du Gard : la France compte de nombreux monuments gallo-romains à visiter.",
+   "num": 51,
+   "image": "assets/images/histoire/cours-51.webp",
+   "items": [
+    "Des routes",
+    "Des aqueducs",
+    "Des châteaux forts",
+    "Des thermes",
+    "Des usines",
+    "Des théâtres"
+   ],
+   "voix": "En cinquante-deux avant Jésus-Christ, Vercingétorix perd à Alésia. La Gaule devient romaine. On l'appelle gallo-romaine."
+  },
+  {
+   "chap": 11,
+   "titre": "Les premiers rois de France",
+   "pose": "tableau",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "En 987, Hugues Capet devient roi. C'est le début des Capétiens !",
+   "apprendre": "Connaître le début de la dynastie des Capétiens et la cérémonie du sacre.",
+   "explication": "En <b>987</b>, les grands seigneurs <b>élisent</b> Hugues Capet roi des Francs. Son royaume est encore tout petit autour de Paris. Ses descendants, les <b>Capétiens</b>, forment une <b>dynastie</b> : une famille où le pouvoir passe de père en fils. Pour montrer que son pouvoir vient de Dieu, le roi est <b>sacré</b> dans la cathédrale de <b>Reims</b> : on lui donne la couronne, le sceptre et l'épée. Peu à peu, les rois agrandissent le royaume, lèvent des impôts et frappent leur propre monnaie.",
+   "savais": "Le sacre utilisait une petite fiole d'huile sainte, la Sainte Ampoule, conservée à Reims.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Cherche avec un adulte où se trouve Reims sur une carte de France."
+   ],
+   "magique": "Décris la cérémonie du sacre d'un roi de France au Moyen Âge, en 5 phrases simples, pour un enfant de 8 ans.",
+   "type": "vraifaux",
+   "conseil": "La cathédrale de Reims se visite : on y voit les vitraux et le lieu des sacres.",
+   "num": 52,
+   "image": "assets/images/histoire/cours-52.webp",
+   "items": [
+    "Hugues Capet est devenu roi en 987.",
+    "Le royaume de France était très grand dès le début.",
+    "Les rois étaient sacrés à Reims.",
+    "Une dynastie est une famille qui garde le pouvoir.",
+    "Le roi n'avait pas le droit de faire de monnaie."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "En neuf cent quatre-vingt-sept, Hugues Capet devient roi. Le roi est sacré à Reims. Ses descendants s'appellent les Capétiens."
+  },
+  {
+   "chap": 11,
+   "titre": "Capétiens et Valois",
+   "pose": "eleve-livre",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Rois et reines ont construit le royaume de France, pendant des siècles !",
+   "apprendre": "Connaître quelques rois et reines et la guerre de Cent Ans.",
+   "explication": "Les rois agrandissent le royaume en se battant, en se mariant ou en achetant des terres. <b>Philippe Auguste</b> agrandit beaucoup le royaume. Des femmes jouent un grand rôle : <b>Aliénor d'Aquitaine</b>, très puissante, est reine de France puis d'Angleterre ; <b>Blanche de Castille</b> gouverne le royaume pendant l'enfance de son fils, Saint Louis. Au XIVe siècle, une nouvelle famille, les <b>Valois</b>, monte sur le trône. Aux XIVe et XVe siècles, la <b>guerre de Cent Ans</b> oppose la France et l'Angleterre. <b>Jeanne d'Arc</b> aide le roi Charles VII. À la fin, le royaume de France est plus grand et plus fort.",
+   "savais": "La guerre de Cent Ans a en réalité duré plus de cent ans, avec de longues périodes de paix entre les batailles.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Relie chaque personnage à ce qu'il a fait.",
+    "Place sur une frise : 987, la guerre de Cent Ans."
+   ],
+   "magique": "Raconte-moi la vie d'Aliénor d'Aquitaine comme une histoire, en 6 phrases simples, pour un enfant de 8 ans.",
+   "type": "lignes",
+   "conseil": "Les châteaux de la Loire et la cité de Carcassonne font revivre cette époque.",
+   "num": 53,
+   "image": "assets/images/histoire/cours-53.webp",
+   "items": [
+    "Philippe Auguste",
+    "Aliénor d'Aquitaine",
+    "Blanche de Castille",
+    "Jeanne d'Arc"
+   ],
+   "voix": "Les rois capétiens, puis les Valois, ont agrandi le royaume. La guerre de Cent Ans a opposé la France et l'Angleterre."
+  },
+  {
+   "chap": 12,
+   "titre": "Le château et la seigneurie",
+   "pose": "tableau",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Au Moyen Âge, le seigneur vit dans son château et domine les paysans de sa seigneurie.",
+   "apprendre": "Décrire le rôle d'un château et le fonctionnement d'une seigneurie.",
+   "explication": "Le <b>Moyen Âge</b> va de 476 à 1492. Aux XIe, XIIe et XIIIe siècles, les campagnes sont organisées en <b>seigneuries</b> : un <b>seigneur</b> domine un territoire et les gens qui y vivent. Son <b>château fort</b> est à la fois un lieu de <b>protection</b>, un lieu de <b>vie</b> et le <b>symbole</b> de sa puissance. Les paysans cultivent la terre. Ils doivent au seigneur des <b>redevances</b> (une part des récoltes ou de l'argent) et des <b>corvées</b> : des journées de travail gratuit. En échange, le seigneur doit les protéger.",
+   "savais": "Le donjon est la plus haute tour du château : c'était le dernier refuge en cas d'attaque.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Dessine un château fort avec son donjon, ses tours et ses remparts."
+   ],
+   "magique": "Décris un château fort du XIIe siècle pièce par pièce, pour un enfant de 9 ans, en 6 phrases.",
+   "type": "vraifaux",
+   "conseil": "Beaucoup de châteaux forts proposent des visites et des fêtes médiévales en été.",
+   "num": 54,
+   "image": "assets/images/histoire/cours-54.webp",
+   "items": [
+    "Le Moyen Âge va de 476 à 1492.",
+    "Le château fort protège et montre la puissance du seigneur.",
+    "Les corvées sont des jours de vacances.",
+    "Les paysans donnaient une part de leurs récoltes au seigneur.",
+    "Le donjon est la plus haute tour du château."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Le seigneur domine sa seigneurie depuis son château. Les paysans lui doivent une part des récoltes et des corvées."
+  },
+  {
+   "chap": 12,
+   "titre": "Paysans, villes et Église",
+   "pose": "lecture",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Au Moyen Âge, l'Église accompagne la vie de chacun, de la naissance à la mort.",
+   "apprendre": "Connaître la vie des paysans et des habitants des villes, et le rôle de l'Église.",
+   "explication": "La plupart des gens sont <b>paysans</b> : leur vie suit le calendrier des travaux des champs (labours, semailles, moissons, vendanges). Dans les <b>villes</b>, on trouve des <b>marchés</b>, des <b>foires</b> et des <b>artisans</b> : forgerons, cordonniers, tisserands. L'<b>Église</b> encadre toute la vie, dans la <b>paroisse</b>, du baptême à l'enterrement. Elle aide les pauvres, soigne les malades et enseigne. Les moines vivent dans des <b>abbayes</b>, comme celle de <b>Cluny</b>. On construit d'abord des églises <b>romanes</b> (murs épais, petites fenêtres), puis des cathédrales <b>gothiques</b>, très hautes et lumineuses, comme <b>Notre-Dame de Paris</b>.",
+   "savais": "La dîme était une part des récoltes, environ un dixième, que les paysans donnaient à l'Église.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Coche ce qu'on trouvait dans une ville du Moyen Âge.",
+    "Cherchez une église près de chez vous : est-elle romane ou gothique ?"
+   ],
+   "magique": "Explique la différence entre une église romane et une cathédrale gothique, en 4 phrases, pour un enfant de 9 ans.",
+   "type": "cocher",
+   "conseil": "Un détail aide à reconnaître le gothique : les arcs en pointe au-dessus des fenêtres.",
+   "num": 55,
+   "image": "assets/images/histoire/cours-55.webp",
+   "items": [
+    "Un marché",
+    "Des artisans",
+    "Un supermarché",
+    "Une cathédrale",
+    "Une gare",
+    "Une foire"
+   ],
+   "voix": "Les paysans travaillent la terre. En ville, il y a des marchés et des artisans. L'Église aide les pauvres et enseigne."
+  },
+  {
+   "chap": 12,
+   "titre": "François Ier et la Renaissance",
+   "pose": "eleve-livre",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "François Ier invite le grand artiste Léonard de Vinci en France !",
+   "apprendre": "Comprendre le rôle d'un roi mécène dans la diffusion de la Renaissance.",
+   "explication": "<b>François Ier</b> est roi de France de <b>1515 à 1547</b>. Il admire les artistes italiens de la <b>Renaissance</b>, une période où les arts et les sciences connaissent un grand renouveau. C'est un <b>mécène</b> : il protège et paye des artistes. En <b>1515</b>, il invite <b>Léonard de Vinci</b>, peintre, ingénieur et inventeur. Léonard vit en France, près d'Amboise, jusqu'à sa mort en <b>1519</b>. François Ier fait aussi construire de magnifiques châteaux, comme <b>Chambord</b>.",
+   "savais": "Léonard de Vinci a apporté en France plusieurs de ses tableaux, dont la célèbre Joconde, aujourd'hui au musée du Louvre.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Regarde avec un adulte des dessins d'inventions de Léonard de Vinci."
+   ],
+   "magique": "Présente Léonard de Vinci à un enfant de 9 ans, en 5 phrases simples.",
+   "type": "vraifaux",
+   "conseil": "Le château du Clos Lucé, à Amboise, présente des maquettes des inventions de Léonard de Vinci.",
+   "num": 56,
+   "image": "assets/images/histoire/cours-56.webp",
+   "items": [
+    "François Ier a été roi de 1515 à 1547.",
+    "Un mécène protège et aide les artistes.",
+    "Léonard de Vinci était seulement cuisinier.",
+    "Léonard de Vinci est mort en France en 1519.",
+    "Le château de Chambord a été construit sous François Ier."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "François Ier est un roi mécène. Il invite Léonard de Vinci en France. C'est la Renaissance."
+  },
+  {
+   "chap": 12,
+   "titre": "Henri IV et Louis XIV",
+   "pose": "tableau",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Henri IV ramène la paix. Louis XIV, le Roi-Soleil, gouverne seul depuis Versailles !",
+   "apprendre": "Connaître Henri IV et l'édit de Nantes, Louis XIV et la société d'ordres.",
+   "explication": "Au XVIe siècle, catholiques et protestants s'affrontent : ce sont les <b>guerres de religion</b>. Le roi <b>Henri IV</b> (1589-1610) ramène la paix avec l'<b>édit de Nantes</b>, en <b>1598</b> : les protestants peuvent pratiquer leur religion. <b>Louis XIV</b> règne de <b>1643 à 1715</b>. Il a tous les pouvoirs : c'est la <b>monarchie absolue</b>. Il fait construire le château de <b>Versailles</b> pour montrer sa puissance ; la noblesse vit à la Cour, où les femmes jouent un rôle important. La société est divisée en <b>trois ordres</b> : le <b>clergé</b>, la <b>noblesse</b> et le <b>tiers état</b>, composé surtout de paysans.",
+   "savais": "Louis XIV a choisi le Soleil comme emblème : on l'appelle le Roi-Soleil.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Relie chaque roi à ce qu'il a fait.",
+    "Place sur une frise : 1515, 1598, 1643-1715."
+   ],
+   "magique": "Raconte une journée de Louis XIV à Versailles, en 6 phrases simples, pour un enfant de 9 ans.",
+   "type": "lignes",
+   "conseil": "Les jardins de Versailles sont gratuits une grande partie de l'année.",
+   "num": 57,
+   "image": "assets/images/histoire/cours-57.webp",
+   "items": [
+    "Henri IV",
+    "Louis XIV",
+    "Le clergé",
+    "Le tiers état"
+   ],
+   "voix": "Henri IV signe l'édit de Nantes en quinze cent quatre-vingt-dix-huit. Louis XIV, le Roi-Soleil, a tous les pouvoirs à Versailles."
+  },
+  {
+   "chap": 12,
+   "titre": "Les grands voyages",
+   "pose": "eleve-marche",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Avec la caravelle et la boussole, les Européens partent explorer le monde !",
+   "apprendre": "Connaître les inventions qui permettent la navigation au grand large et les grands voyages.",
+   "explication": "Au XVe siècle, les Européens cherchent de nouvelles routes vers l'Asie pour acheter des épices. Des inventions leur permettent d'aller au <b>grand large</b> : la <b>caravelle</b>, un bateau rapide, la <b>boussole</b>, qui indique le nord, l'<b>astrolabe</b>, qui aide à se repérer avec les étoiles, et de meilleures <b>cartes</b>. En <b>1492</b>, <b>Christophe Colomb</b> débarque en Amérique, alors qu'il pensait arriver en Asie. De <b>1519 à 1522</b>, l'expédition de <b>Magellan</b> fait pour la première fois le tour du monde.",
+   "savais": "Magellan est mort pendant le voyage : seuls 18 marins environ, sur près de 240 au départ, sont revenus en Espagne.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Sur un globe, suis avec ton doigt le voyage de Magellan autour du monde."
+   ],
+   "magique": "Explique comment fonctionne une boussole, en 4 phrases simples, pour un enfant de 9 ans.",
+   "type": "vraifaux",
+   "conseil": "Une boussole et une carte de randonnée suffisent pour s'amuser à s'orienter en promenade.",
+   "num": 58,
+   "image": "assets/images/histoire/cours-58.webp",
+   "items": [
+    "La boussole indique le nord.",
+    "Christophe Colomb est arrivé en Amérique en 1492.",
+    "Colomb savait qu'il arrivait en Amérique.",
+    "L'expédition de Magellan a fait le tour du monde.",
+    "La caravelle est un bateau."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Avec la caravelle et la boussole, les Européens explorent le monde. En quatorze cent quatre-vingt-douze, Colomb arrive en Amérique."
+  },
+  {
+   "chap": 12,
+   "titre": "Conquêtes, colonies et esclavage",
+   "pose": "reflechit",
+   "age": "dès 9 ans",
+   "duree": "20 min",
+   "bulle": "La conquête de l'Amérique a eu des conséquences terribles pour les Amérindiens et pour les Africains réduits en esclavage.",
+   "apprendre": "Comprendre les conséquences des conquêtes, la traite des esclaves et les échanges avec les colonies.",
+   "explication": "Après les voyages de découverte, l'Espagne, le Portugal, puis la France et l'Angleterre conquièrent des territoires en Amérique : ce sont les premiers <b>empires coloniaux</b>. Beaucoup d'<b>Amérindiens</b> meurent à cause des guerres, du travail forcé et des maladies venues d'Europe. Les Européens organisent la <b>traite</b> : des millions d'Africains sont capturés, transportés de force sur des bateaux et vendus comme <b>esclaves</b>. Ils travaillent sans salaire et sans liberté dans les <b>plantations</b> de canne à sucre, de café ou de coton. En <b>1685</b>, un texte de Louis XIV, le <b>« Code noir »</b>, fixe les règles de l'esclavage dans les colonies françaises. De nouveaux produits arrivent en Europe : la <b>tomate</b>, le <b>chocolat</b>, le <b>haricot</b>, la <b>pomme de terre</b>, le <b>sucre de canne</b>.",
+   "savais": "Chaque 10 mai, la France rend hommage aux victimes de la traite et de l'esclavage et à leur abolition.",
+   "etapes": [
+    "Lis ce texte avec un adulte et parlez-en ensemble.",
+    "Coche les produits venus d'Amérique.",
+    "Demande à l'adulte ce que veut dire le mot « liberté » pour lui."
+   ],
+   "magique": "Explique à un enfant de 9 ans, avec douceur et sans détails choquants, ce qu'était l'esclavage et pourquoi il a été aboli.",
+   "type": "cocher",
+   "conseil": "Ce sujet est grave : prenez le temps d'en parler et de répondre aux questions de l'enfant.",
+   "num": 59,
+   "image": "assets/images/histoire/cours-59.webp",
+   "items": [
+    "La tomate",
+    "Le chocolat",
+    "Le pain",
+    "La pomme de terre",
+    "Le haricot",
+    "Le fromage"
+   ],
+   "voix": "La conquête de l'Amérique a fait beaucoup de victimes. Des millions d'Africains ont été réduits en esclavage. C'était une grande injustice."
+  },
+  {
+   "chap": 12,
+   "titre": "1789 : les Lumières et les cahiers de doléances",
+   "pose": "dictee",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Au printemps 1789, les Français écrivent leurs plaintes dans des cahiers de doléances !",
+   "apprendre": "Connaître le contexte de 1789, les idées des Lumières et les débuts de la Révolution.",
+   "explication": "En 1789, le royaume a des problèmes d'argent, le pain est cher et le tiers état paye presque tous les impôts. Des penseurs, les philosophes des <b>Lumières</b>, comme <b>Voltaire</b> ou <b>Montesquieu</b>, défendent la <b>liberté</b>, l'<b>égalité</b> et l'usage de la raison. Au <b>printemps 1789</b>, le roi <b>Louis XVI</b> réunit les <b>États généraux</b> : des représentants des trois ordres. Partout, les Français rédigent des <b>cahiers de doléances</b> pour dire ce qui ne va pas. Le <b>14 juillet 1789</b>, le peuple de Paris prend la <b>Bastille</b>, une prison qui symbolise le pouvoir du roi.",
+   "savais": "Le 14 juillet est devenu la fête nationale française en 1880.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Écris ta propre doléance : une chose que tu voudrais améliorer à l'école ou dans ta ville."
+   ],
+   "magique": "Aide-moi à écrire, comme un enfant de 1789, trois phrases de cahier de doléances, puis explique-les simplement.",
+   "type": "vraifaux",
+   "conseil": "Écrire une « doléance » pour l'école est une belle façon de comprendre ce qu'étaient les cahiers.",
+   "num": 60,
+   "image": "assets/images/histoire/cours-60.webp",
+   "items": [
+    "Les philosophes des Lumières défendaient la liberté.",
+    "Les cahiers de doléances contenaient les plaintes des Français.",
+    "La Bastille a été prise le 14 juillet 1789.",
+    "En 1789, tout le monde payait les mêmes impôts.",
+    "Louis XVI a réuni les États généraux en 1789."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "En mille sept cent quatre-vingt-neuf, les Français écrivent des cahiers de doléances. Le quatorze juillet, le peuple prend la Bastille."
+  },
+  {
+   "chap": 12,
+   "titre": "1789 : les droits de l'Homme",
+   "pose": "eleve-trophee",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "En août 1789, les privilèges sont abolis et les droits de l'Homme sont écrits !",
+   "apprendre": "Connaître les grands évènements de 1789 et les principaux droits de la Déclaration.",
+   "explication": "Dans la <b>nuit du 4 août 1789</b>, les députés <b>abolissent les privilèges</b> : la noblesse et le clergé perdent leurs avantages. Le <b>26 août 1789</b>, ils adoptent la <b>Déclaration des droits de l'Homme et du Citoyen</b>. Elle dit que les hommes naissent et demeurent <b>libres et égaux en droits</b>, que la loi est la même pour tous et que le pouvoir appartient à la nation. Les <b>5 et 6 octobre 1789</b>, des femmes de Paris marchent jusqu'à <b>Versailles</b> pour réclamer du pain et ramènent le roi à Paris. La <b>monarchie absolue</b> et l'Ancien Régime sont terminés.",
+   "savais": "La Déclaration de 1789 est toujours inscrite dans notre Constitution d'aujourd'hui.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Relie chaque date à son évènement.",
+    "Complète une frise de l'année 1789."
+   ],
+   "magique": "Explique à un enfant de 9 ans, avec des mots simples, la phrase « Les hommes naissent et demeurent libres et égaux en droits ».",
+   "type": "lignes",
+   "conseil": "Lire ensemble le premier article de la Déclaration ouvre souvent une belle discussion.",
+   "num": 61,
+   "image": "assets/images/histoire/cours-61.webp",
+   "items": [
+    "Nuit du 4 août",
+    "26 août",
+    "5 et 6 octobre",
+    "14 juillet"
+   ],
+   "voix": "Le quatre août, les privilèges sont abolis. Le vingt-six août, la Déclaration des droits de l'Homme dit : libres et égaux en droits."
+  },
+  {
+   "chap": 13,
+   "titre": "La République et l'Empire",
+   "pose": "tableau",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "En 1792, la France devient une République. En 1804, Napoléon devient empereur !",
+   "apprendre": "Raconter la naissance de la République, le combat contre l'esclavage et l'Empire de Napoléon.",
+   "explication": "En <b>1792</b>, la France est en guerre. En avril, on compose <b>La Marseillaise</b>. En <b>septembre 1792</b>, le roi est renversé et la <b>République</b> naît. Des femmes participent aussi à la vie politique, comme <b>Pauline Léon</b>. En <b>1794</b>, la République <b>abolit l'esclavage</b> pour la première fois. Le général <b>Napoléon Bonaparte</b> prend le pouvoir et se fait sacrer <b>empereur</b> le <b>2 décembre 1804</b>. Il crée le <b>Code civil</b>, les <b>lycées</b> et les <b>préfets</b>, mais il <b>rétablit l'esclavage</b> en <b>1802</b> et supprime la liberté de la presse.",
+   "savais": "Le Code civil de Napoléon, écrit en 1804, est encore en partie utilisé aujourd'hui.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Place sur une frise : 1792, 1794, 1802, 1804."
+   ],
+   "magique": "Raconte à un enfant de 10 ans comment Bonaparte est devenu empereur, en 6 phrases simples.",
+   "type": "vraifaux",
+   "conseil": "Écouter La Marseillaise et chercher le sens de ses mots est une bonne activité à deux.",
+   "num": 62,
+   "image": "assets/images/histoire/cours-62.webp",
+   "items": [
+    "La République est née en septembre 1792.",
+    "L'esclavage a été aboli pour la première fois en 1794.",
+    "Napoléon a créé les lycées.",
+    "Napoléon a toujours défendu la liberté de la presse.",
+    "La Marseillaise a été composée en 1792."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "En mille sept cent quatre-vingt-douze, la République naît. En mille huit cent quatre, Napoléon devient empereur."
+  },
+  {
+   "chap": 13,
+   "titre": "La France devient républicaine",
+   "pose": "eleve-livre",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Vote, école gratuite, laïcité : la République installe de grandes lois !",
+   "apprendre": "Connaître les grandes lois de la République et ses symboles.",
+   "explication": "En <b>1848</b>, la IIe République crée le <b>suffrage universel masculin</b> : tous les hommes peuvent voter. Elle <b>abolit définitivement l'esclavage</b>. À partir de 1870, la IIIe République vote de grandes lois : la liberté de la presse, puis les <b>lois Ferry</b> (<b>1882</b>) qui rendent l'école <b>gratuite</b>, <b>obligatoire</b> et <b>laïque</b>. Le <b>9 décembre 1905</b>, la loi sépare les Églises et l'État : c'est la <b>laïcité</b>. La République a ses <b>symboles</b> : le drapeau tricolore, le 14 juillet, Marianne, La Marseillaise et la devise « Liberté, Égalité, Fraternité ». À la même époque, la France se constitue aussi un vaste <b>empire colonial</b> en Afrique et en Asie.",
+   "savais": "Les femmes ont dû attendre 1944 pour obtenir le droit de vote en France.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Coche les symboles de la République.",
+    "Cherche la devise de la République sur la façade de ta mairie ou de ton école."
+   ],
+   "magique": "Explique la laïcité à un enfant de 10 ans, avec un exemple de la vie à l'école, en 4 phrases.",
+   "type": "cocher",
+   "conseil": "Les frontons des mairies et des écoles portent souvent la devise : un bon jeu de piste en promenade.",
+   "num": 63,
+   "image": "assets/images/histoire/cours-63.webp",
+   "items": [
+    "Le drapeau tricolore",
+    "Marianne",
+    "La couronne",
+    "La Marseillaise",
+    "Le 14 juillet",
+    "Le sceptre"
+   ],
+   "voix": "En mille huit cent quarante-huit, les hommes votent et l'esclavage est aboli. Avec les lois Ferry, l'école devient gratuite et obligatoire."
+  },
+  {
+   "chap": 13,
+   "titre": "Le temps des trains et des usines",
+   "pose": "eleve-marche",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Au XIXe siècle, la machine à vapeur transforme la vie : trains, usines, mines !",
+   "apprendre": "Comprendre les transformations de la vie quotidienne à l'âge industriel.",
+   "explication": "Au <b>XIXe siècle</b>, la <b>machine à vapeur</b>, qui fonctionne au charbon, change tout. Au début du siècle, <b>Stephenson</b> invente la <b>locomotive</b> : le <b>chemin de fer</b> relie les villes. On construit de grandes <b>usines</b>. Les <b>ouvriers</b> et les <b>ouvrières</b>, et même des enfants, travaillent très dur et très longtemps dans les usines et les <b>mines</b>. Ils se battent pour de meilleures conditions : la <b>grève</b> est autorisée, puis les <b>syndicats</b>. Les <b>bourgeois</b>, plus riches, possèdent souvent les usines. La médecine progresse : à la fin du siècle, <b>Pasteur</b> invente le <b>vaccin contre la rage</b>. La France reste pourtant surtout rurale.",
+   "savais": "En 1885, Pasteur a sauvé un petit garçon, Joseph Meister, mordu par un chien enragé, grâce à son vaccin.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Cherche une ancienne gare ou une ancienne usine près de chez toi."
+   ],
+   "magique": "Raconte la journée d'un enfant qui travaille dans une mine au XIXe siècle, avec des mots simples, pour un enfant de 10 ans.",
+   "type": "vraifaux",
+   "conseil": "Plusieurs anciennes mines, dans le Nord ou en Lorraine, se visitent aujourd'hui.",
+   "num": 64,
+   "image": "assets/images/histoire/cours-64.webp",
+   "items": [
+    "La locomotive fonctionnait à la vapeur.",
+    "Des enfants travaillaient dans les usines et les mines.",
+    "Pasteur a inventé le vaccin contre la rage.",
+    "Au XIXe siècle, les ouvriers travaillaient peu.",
+    "La grève est une façon de défendre ses droits."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Au dix-neuvième siècle, la machine à vapeur fait rouler les trains et tourner les usines. Pasteur invente le vaccin contre la rage."
+  },
+  {
+   "chap": 13,
+   "titre": "La Première Guerre mondiale",
+   "pose": "reflechit",
+   "age": "dès 9 ans",
+   "duree": "20 min",
+   "bulle": "De 1914 à 1918, une guerre terrible bouleverse la France. On s'en souvient chaque 11 novembre.",
+   "apprendre": "Situer la Première Guerre mondiale, comprendre la vie des soldats et le bilan humain.",
+   "explication": "La <b>Première Guerre mondiale</b> dure de <b>1914 à 1918</b>. En France, les combats ont lieu surtout dans le <b>nord</b> et l'<b>est</b> du pays. Les soldats français, appelés les <b>poilus</b>, vivent pendant des mois dans des <b>tranchées</b>, dans la boue, le froid et le danger. Une grande bataille a lieu à <b>Verdun</b>, en 1916. Toute la population participe : les <b>femmes</b> remplacent les hommes dans les champs et les usines, et des soldats viennent des <b>colonies</b>. L'<b>armistice</b>, qui arrête les combats, est signé le <b>11 novembre 1918</b>. La guerre a fait environ <b>10 millions de morts</b> au combat, dont <b>1,4 million de Français</b>.",
+   "savais": "Le bleuet est la fleur du souvenir en France : il rappelle la couleur de l'uniforme des jeunes soldats de 1915.",
+   "etapes": [
+    "Lis ce texte avec un adulte et parlez-en ensemble.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Près de chez toi, regarde le monument aux morts avec un adulte."
+   ],
+   "magique": "Explique à un enfant de 10 ans, avec douceur, pourquoi on se souvient de la Première Guerre mondiale le 11 novembre.",
+   "type": "vraifaux",
+   "conseil": "Chaque village a son monument aux morts : y lire quelques noms aide à comprendre que la guerre a touché toutes les familles.",
+   "num": 65,
+   "image": "assets/images/histoire/cours-65.webp",
+   "items": [
+    "La Première Guerre mondiale a duré de 1914 à 1918.",
+    "Les soldats français étaient appelés les poilus.",
+    "Les femmes n'ont joué aucun rôle pendant la guerre.",
+    "L'armistice a été signé le 11 novembre 1918.",
+    "La bataille de Verdun a eu lieu en France."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "La Première Guerre mondiale a duré de mille neuf cent quatorze à mille neuf cent dix-huit. On s'en souvient chaque onze novembre."
+  },
+  {
+   "chap": 13,
+   "titre": "La Seconde Guerre mondiale",
+   "pose": "reflechit",
+   "age": "dès 9 ans",
+   "duree": "20 min",
+   "bulle": "De 1939 à 1945, la France est vaincue, occupée, puis libérée. Des Français ont résisté.",
+   "apprendre": "Connaître les grandes étapes de la Seconde Guerre mondiale en France, la Résistance et la persécution des Juifs.",
+   "explication": "La <b>Seconde Guerre mondiale</b> dure de <b>1939 à 1945</b>. En <b>juin 1940</b>, la France est battue par l'Allemagne nazie et <b>occupée</b>. Le maréchal <b>Pétain</b> dirige le <b>régime de Vichy</b>, qui <b>collabore</b> avec les nazis. Le <b>18 juin 1940</b>, depuis Londres, le général <b>de Gaulle</b> appelle les Français à continuer le combat : c'est le début de la <b>Résistance</b>, avec des héros comme <b>Jean Moulin</b>. Les nazis veulent exterminer les <b>Juifs</b> d'Europe ; le régime de Vichy y participe, par exemple lors de la <b>rafle du Vel d'Hiv</b>, en <b>1942</b>. Des Français, les <b>« Justes parmi les Nations »</b>, cachent et sauvent des Juifs. Le <b>6 juin 1944</b>, les Alliés débarquent en <b>Normandie</b>. Le <b>8 mai 1945</b>, l'Allemagne nazie capitule. La guerre a fait entre 60 et 70 millions de morts dans le monde, dont <b>6 millions de Juifs</b>.",
+   "savais": "Beaucoup de lieux en France portent le nom de Justes, de résistants ou de victimes, pour qu'on ne les oublie pas.",
+   "etapes": [
+    "Lis ce texte avec un adulte et parlez-en ensemble.",
+    "Relie chaque date à son évènement.",
+    "Demande à l'adulte s'il connaît une histoire de cette époque dans sa famille ou sa ville."
+   ],
+   "magique": "Explique à un enfant de 10 ans, avec douceur et sans détails choquants, ce que veut dire « résister » pendant la Seconde Guerre mondiale.",
+   "type": "lignes",
+   "conseil": "Ce chapitre est grave : lisez-le ensemble, prenez le temps des questions, et rassurez l'enfant.",
+   "num": 66,
+   "image": "assets/images/histoire/cours-66.webp",
+   "items": [
+    "18 juin 1940",
+    "1942",
+    "6 juin 1944",
+    "8 mai 1945"
+   ],
+   "voix": "La Seconde Guerre mondiale dure de mille neuf cent trente-neuf à mille neuf cent quarante-cinq. Des Français ont résisté. La France a été libérée."
+  },
+  {
+   "chap": 13,
+   "titre": "La France depuis 1945",
+   "pose": "eleve-trophee",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Depuis 1945, la France vit en paix, change beaucoup et construit l'Europe avec ses voisins !",
+   "apprendre": "Connaître quelques droits nouveaux, la Ve République et les étapes de la construction européenne.",
+   "explication": "Après la guerre, la France reconstruit et crée la <b>Sécurité sociale</b>, qui aide à se soigner. En <b>1944</b>, les femmes obtiennent le <b>droit de vote</b>. En <b>1958</b>, le général de Gaulle fonde la <b>Ve République</b>, celle d'aujourd'hui. En <b>1965</b>, les femmes peuvent travailler et ouvrir un compte en banque <b>sans l'autorisation de leur mari</b>. La vie change : voitures, télévision, vacances, puis ordinateurs et téléphones. Pour vivre en paix, la France construit l'<b>Europe</b> avec ses voisins : en <b>1957</b>, le <b>traité de Rome</b> crée la Communauté économique européenne. En <b>2000</b>, l'<b>euro</b> remplace le franc (les pièces et les billets arrivent en 2002).",
+   "savais": "Le drapeau européen a douze étoiles : ce nombre est un symbole de perfection et d'unité, il ne change pas avec le nombre de pays.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Demande à un grand-parent ce qui a le plus changé depuis son enfance."
+   ],
+   "magique": "Raconte à un enfant de 10 ans comment la vie quotidienne a changé en France depuis 1945, en 6 phrases.",
+   "type": "vraifaux",
+   "conseil": "Une pièce de monnaie ou un billet d'euro permet de parler de l'Europe à table.",
+   "num": 67,
+   "image": "assets/images/histoire/cours-67.webp",
+   "items": [
+    "Les femmes ont obtenu le droit de vote en 1944.",
+    "La Ve République a été fondée en 1958.",
+    "L'euro a remplacé le franc.",
+    "Depuis 1945, la France est en guerre avec ses voisins européens.",
+    "Le traité de Rome a été signé en 1957."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Depuis mille neuf cent quarante-cinq, la France vit en paix. Les femmes votent. La France construit l'Europe avec ses voisins."
   }
  ],
  "regles": [
@@ -1370,6 +2275,34 @@
   {
    "mot": "Information personnelle",
    "definition": "Ce qui permet de savoir qui tu es : nom, adresse, école, photo, mot de passe."
+  },
+  {
+   "mot": "Frise chronologique",
+   "definition": "Une ligne sur laquelle on range les évènements dans l'ordre, du plus ancien au plus récent."
+  },
+  {
+   "mot": "Siècle",
+   "definition": "Une période de cent ans. Le XXIe siècle a commencé en 2001."
+  },
+  {
+   "mot": "Préhistoire",
+   "definition": "La période qui va des premiers humains à l'invention de l'écriture, vers 3000 avant Jésus-Christ."
+  },
+  {
+   "mot": "Archéologue",
+   "definition": "Une personne qui fouille la terre pour retrouver et étudier les traces du passé."
+  },
+  {
+   "mot": "Dynastie",
+   "definition": "Une famille dont les membres se transmettent le pouvoir, de génération en génération."
+  },
+  {
+   "mot": "Révolution",
+   "definition": "Un grand changement rapide dans la façon de gouverner un pays, comme en 1789."
+  },
+  {
+   "mot": "République",
+   "definition": "Un pays où le pouvoir appartient au peuple, qui choisit ses représentants en votant."
   }
  ]
 }

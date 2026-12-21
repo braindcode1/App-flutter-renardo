@@ -40,12 +40,13 @@ void main() {
   }
 
   group('contenu', () {
-    test('41 activités, 8 chapitres, 3 étapes chacune', () {
-      expect(contenu.activites, hasLength(41));
-      expect(contenu.chapitres, hasLength(8));
+    test('67 activités, 13 chapitres, 3 étapes chacune', () {
+      expect(contenu.activites, hasLength(67));
+      expect(contenu.chapitres, hasLength(13));
       for (final a in contenu.activites) {
         expect(a.etapes, hasLength(3), reason: a.titre);
         if (a.quiz) expect(a.reponses, hasLength(a.items.length), reason: a.titre);
+        if (a.image != null) expect(File(a.image!).existsSync(), isTrue, reason: a.image);
       }
     });
 
