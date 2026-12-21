@@ -10,7 +10,10 @@ import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/explication.dart';
 import 'package:renardeau/ecrans/jeux.dart';
+import 'package:renardeau/data/matieres.dart';
+import 'package:renardeau/ecrans/accueil.dart';
 import 'package:renardeau/ecrans/onboarding.dart';
+import 'package:renardeau/ecrans/presentation.dart';
 import 'package:renardeau/ecrans/video_lecon.dart';
 import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/jeux/serveur.dart';
@@ -250,6 +253,71 @@ void main() {
       expect(p.accueilVu, isTrue);
       expect(find.text('Bonjour Zorro !'), findsOneWidget);
       expect(find.byKey(const Key('jouer')), findsOneWidget);
+    });
+
+    test('les matières couvrent tous les chapitres, sans chevauchement', () {
+      for (final c in contenu.chapitres) {
+        expect(matieres.where((m) => m.contient(c)), hasLength(1), reason: 'chapitre ${c.n}');
+      }
+      final total = matieres.fold<int>(0, (s, m) => s + m.activites(contenu).length);
+      expect(total, contenu.activites.length);
+    });
+
+    testWidgets('accueil : Renardeau au centre, les matières et les jeux, puis sa visite en 3D', (t) async {
+      telephone(t);
+      final p = await progresAvec({});
+      var onglet = -1;
+      await t.pumpWidget(MaterialApp(home: Scaffold(body: Accueil(contenu: contenu, progres: p, allerA: (i) => onglet = i))));
+      await t.pumpAndSettle();
+      for (final m in matieres) {
+        expect(find.byKey(Key('bulle-${m.id}')), findsOneWidget, reason: m.id);
+      }
+      expect(find.byKey(const Key('jouer')), findsOneWidget);
+      // une matière ouvre ses seules leçons
+      await t.scrollUntilVisible(find.byKey(const Key('matiere-maths')), 300);
+      await t.ensureVisible(find.byKey(const Key('matiere-maths')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('matiere-maths')));
+      await t.pumpAndSettle();
+      expect(find.text('Les mathématiques'), findsOneWidget);
+      expect(find.text('${matieres.last.activites(contenu).length} activités à faire avec un adulte'), findsOneWidget);
+      await t.pageBack();
+      await t.pumpAndSettle();
+      // un jeu fermé mène à la salle de jeux
+      await t.scrollUntilVisible(find.byKey(Key('accueil-jeu-${jeux.first.id}')), 300, scrollable: find.byType(Scrollable).first);
+      await t.ensureVisible(find.byKey(Key('accueil-jeu-${jeux.first.id}')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(Key('accueil-jeu-${jeux.first.id}')));
+      await t.pumpAndSettle();
+      expect(onglet, 2);
+      // la visite guidée en 3D
+      await t.scrollUntilVisible(find.byKey(const Key('presentation')), -300, scrollable: find.byType(Scrollable).first);
+      await t.ensureVisible(find.byKey(const Key('presentation')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('presentation')));
+      await t.pumpAndSettle();
+      expect(find.byType(EcranPresentation), findsOneWidget);
+      expect(find.text('Bienvenue dans ma forêt !'), findsOneWidget);
+      await t.tap(find.byKey(const Key('suivant-presentation')));
+      await t.pumpAndSettle();
+      expect(find.text(matieres.first.titre), findsWidgets);
+      expect(find.byKey(const Key('ouvrir-etape')), findsOneWidget);
+      await t.tap(find.byKey(const Key('pause-presentation')));
+      await t.pumpAndSettle();
+      expect(find.text('Reprendre'), findsOneWidget);
+      await t.tap(find.byKey(const Key('precedent')));
+      await t.pumpAndSettle();
+      expect(find.text('Bienvenue dans ma forêt !'), findsOneWidget);
+      await t.tap(find.byKey(const Key('fermer-presentation')));
+      await t.pumpAndSettle();
+      expect(find.byType(EcranPresentation), findsNothing);
+    });
+
+    test('la visite présente toutes les matières puis les jeux', () {
+      final etapes = EcranPresentation.etapes(contenu, 'Zorro');
+      expect(etapes.first.texte, contains('Zorro'));
+      expect(etapes.where((e) => e.matiere != null), hasLength(matieres.length));
+      expect(etapes.where((e) => e.jeux), hasLength(1));
     });
 
     test('les cours de maths du CP au CM2 : 50 leçons, 5 questions chacune, une voix enregistrée par leçon présente', () {
