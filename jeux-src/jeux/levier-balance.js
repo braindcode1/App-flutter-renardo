@@ -275,7 +275,7 @@ export default {
         gros.ami?.reagir(true);
         api.jouer('Victory_Cheer', { boucle: false, puis: 'Idle_11' });
         await api.attendre(4.5);
-        nouvelle();
+        void nouvelle();
       } else {
         const z0 = planche.rotation.z;
         await api.tween(planche.rotation, { z: z0 + sb * 0.06 }, 0.18, 'sortie');
@@ -308,7 +308,7 @@ export default {
 
     api.boutons([
       { html: '◀', classe: 'bleu', action: () => bouger(-1), touche: 'ArrowLeft' },
-      { html: 'Saute !', classe: 'vert texte', action: () => { sauter(); }, touche: 'Enter' },
+      { html: 'Saute !', classe: 'vert texte', action: () => { void sauter(); }, touche: 'Enter' },
       { html: '▶', classe: 'bleu', action: () => bouger(1), touche: 'ArrowRight' },
     ]);
     api.glisser((s) => { if (s === 'gauche') bouger(-1); else if (s === 'droite') bouger(1); });
@@ -320,7 +320,7 @@ export default {
     hud.question(IDEE);
     api.dire(`Le levier ! ${IDEE} Le chiffre sur chaque animal, c'est son poids dans le jeu.`);
     api.apres(1.2, () => api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' }));
-    api.apres(6.5, () => { nouvelle(); });
+    api.apres(6.5, () => { void nouvelle(); });
 
     return (dt) => {
       // le point d'appui glisse sous la planche, qui reste en place

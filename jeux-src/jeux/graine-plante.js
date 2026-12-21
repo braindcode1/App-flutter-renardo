@@ -263,8 +263,8 @@ export default {
         const autre = ordre[vers];
         ordre[vers] = s;
         ordre[de] = autre;
-        deplacer(g, X[vers]);
-        if (autre !== s) ecarter(items[autre], X[de]);
+        void deplacer(g, X[vers]);
+        if (autre !== s) void ecarter(items[autre], X[de]);
         panneaux[vers].dessiner(ETAPES[s].mot);
         api.etinceler(new THREE.Vector3(X[vers], TABLE + 0.8, 0.4));
         hud.temps((manche + (etape + 1) / 4) / MANCHES);

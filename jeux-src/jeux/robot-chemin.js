@@ -332,7 +332,7 @@ export default {
         hud.temps((manche + 1) / MANCHES);
         api.apres(3, nouvelle);
       } else {
-        echec(res);
+        void echec(res);
       }
     };
 
@@ -341,7 +341,7 @@ export default {
       { html: '⬆', classe: 'bleu', action: () => ajouter('haut'), touche: 'ArrowUp' },
       { html: '⬇', classe: 'bleu', action: () => ajouter('bas'), touche: 'ArrowDown' },
       { html: '➡', classe: 'bleu', action: () => ajouter('droite'), touche: 'ArrowRight' },
-      { html: '▶', classe: 'vert', action: () => { go(); }, touche: 'Enter' },
+      { html: '▶', classe: 'vert', action: () => { void go(); }, touche: 'Enter' },
       { html: '⌫', classe: 'rouge', action: effacer, touche: 'Backspace' },
     ]);
 

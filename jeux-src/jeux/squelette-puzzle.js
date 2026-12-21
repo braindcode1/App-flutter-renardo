@@ -227,7 +227,7 @@ export default {
       api.tween(piece.scale, { x: 1, y: 1, z: 1 }, 0.6, 'entreeSortie');
       return api.tween(piece.position, { x: s.x, y: s.y, z: s.z }, 0.6, 'entreeSortie').then(() => {
         api.etinceler(new THREE.Vector3(s.x, s.y, 0.6));
-        if (s.kind === 'bras') plier(piece, s.cote);
+        if (s.kind === 'bras') void plier(piece, s.cote);
         exposer();
       });
     };
@@ -240,7 +240,7 @@ export default {
       hud.temps(1);
       api.jouer(juste >= 4 ? 'Victory_Cheer' : 'Motivational_Cheer');
       api.dire('Le squelette est complet ! Il tient le corps debout et protège les organes. Les muscles tirent sur les os pour les faire bouger.');
-      for (const s of slots) if (s.kind === 'bras' && s.piece) plier(s.piece, s.cote);
+      for (const s of slots) if (s.kind === 'bras' && s.piece) void plier(s.piece, s.cote);
       const pl = juste > 1 ? 's' : '';
       api.apres(3.5, () => api.terminer(juste >= 6 ? 3 : juste >= 4 ? 2 : 1,
         `${juste} os bien placé${pl} sur ${MANCHES}. Les os tiennent le corps, les muscles le font bouger !`));

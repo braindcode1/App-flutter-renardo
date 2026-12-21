@@ -256,7 +256,7 @@ export default {
       exposer();
       hud.question('Écoute encore…');
       api.jouer('Listening_Gesture');
-      jouerMotif(motif, '#E8731A').then(ouvrir);
+      void jouerMotif(motif, '#E8731A').then(ouvrir);
     };
 
     els = api.boutons([
