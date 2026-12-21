@@ -1,16 +1,18 @@
-"""Génère avec l'API Claude les nouveaux cours (plan-cours.json) et les 50 jeux 3D (jeux-a-creer.json).
+"""Génère avec l'API Claude les nouveaux cours (plan-cours.json) et les jeux 3D (jeux-a-creer.json, 90 idées).
 
 Coût réduit : Message Batches (-50 %), consignes communes mises en cache, sorties JSON structurées.
-La clé n'est JAMAIS écrite dans le dépôt : elle est lue dans ANTHROPIC_API_KEY. Une clé « utilisateur » qui n'est
+La clé n'est JAMAIS écrite dans le dépôt : elle est lue dans RENARDEAU_API_KEY, sinon ANTHROPIC_API_KEY. Une clé « utilisateur » qui n'est
 liée à aucun espace de travail demande en plus --espace wrkspc_… (ou ANTHROPIC_WORKSPACE_ID).
 
-  python3 tool/claude/generer.py cours            # 24 chapitres (120 leçons) en un lot, attend la fin
+  python3 tool/claude/generer.py cours            # les chapitres absents de ia-enfants.json, en un lot, attend la fin
   python3 tool/claude/generer.py integrer-cours   # ajoute les leçons à assets/data/ia-enfants.json
-  python3 tool/claude/generer.py jeux             # 50 jeux en un lot, puis tester.js sur chacun
+  python3 tool/claude/generer.py jeux             # les jeux sans fichier jeux-src/jeux/<id>.js, en un lot, puis tester.js
   python3 tool/claude/generer.py corriger         # renvoie les jeux en échec avec leurs erreurs (2 tours max)
   python3 tool/claude/generer.py integrer-jeux   # inscrit les jeux réussis dans index.js et catalogue.dart
   python3 tool/claude/generer.py bilan            # état, jetons et coût estimé
-Options : --modele claude-opus-5-5 (défaut) | claude-sonnet-5-5, --effort high, --seulement id1,id2
+Options : --modele claude-opus-5-5 (défaut) | claude-sonnet-5-5, --effort high, --seulement id1,id2,
+          --simuler (cours, jeux : liste les demandes et estime le coût, sans appeler l'API ni lire de clé)
+Un lot déjà envoyé mais pas encore récupéré (etat.json) est repris au lieu d'être payé une seconde fois.
 """
 import argparse
 import json
@@ -21,16 +23,25 @@ import sys
 import time
 from pathlib import Path
 
-import anthropic
-from anthropic.types.message_create_params import MessageCreateParamsNonStreaming
-from anthropic.types.messages.batch_create_params import Request
 
 ICI = Path(__file__).resolve().parent
 RACINE = ICI.parent.parent
 JEUX_SRC = RACINE / "jeux-src"
 SORTIE = ICI / "sortie"
 ETAT = SORTIE / "etat.json"
-PRIX = {"claude-opus-5-5": (4.0, 20.0), "claude-sonnet-5-5": (2.0, 10.0)}  # $ / million de jetons (entrée, sortie)
+# $ / million de jetons (entrée, sortie, multiplicateur de la lecture du cache)
+# https://platform.claude.com/docs/en/about-claude/pricing (lu le 21/12/2026) : écriture du cache 1,25 × (5 min) ou 2 × (1 h),
+# lot (Message Batches) −50 %, cumulable avec le cache.
+PRIX = {"claude-opus-5-5": (4.0, 20.0, 0.05), "claude-sonnet-5-5": (2.0, 10.0, 0.05), "claude-fable-5-2": (8.0, 40.0, 0.025)}
+IA_ENFANTS = RACINE / "assets/data/ia-enfants.json"
+
+
+def Request(**kw):  # noqa: N802 - mêmes champs que anthropic.types.messages.batch_create_params.Request
+    return dict(kw)
+
+
+def MessageCreateParamsNonStreaming(**kw):  # noqa: N802
+    return dict(kw)
 
 
 def etat():
@@ -47,15 +58,21 @@ def compter(e, cle, usage, lot):
     j["entree"] += usage.input_tokens
     j["cache_lu"] += usage.cache_read_input_tokens or 0
     j["cache_ecrit"] += usage.cache_creation_input_tokens or 0
+    detail = getattr(usage, "cache_creation", None)  # écritures d'une heure (2 ×) et de 5 minutes (1,25 ×)
+    if detail is not None:
+        j["cache_ecrit_1h"] = j.get("cache_ecrit_1h", 0) + (getattr(detail, "ephemeral_1h_input_tokens", 0) or 0)
+        j["cache_ecrit_5m"] = j.get("cache_ecrit_5m", 0) + (getattr(detail, "ephemeral_5m_input_tokens", 0) or 0)
     j["sortie"] += usage.output_tokens
     j["lot" if lot else "direct"] += 1
 
 
 def client(args):
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        sys.exit("ANTHROPIC_API_KEY manquante (ne jamais la mettre dans le dépôt).")
+    cle = os.environ.get("RENARDEAU_API_KEY") or os.environ.get("ANTHROPIC_API_KEY")
+    if not cle:
+        sys.exit("RENARDEAU_API_KEY (ou ANTHROPIC_API_KEY) manquante : ne jamais la mettre dans le dépôt.")
+    import anthropic  # seulement quand l'API est appelée : --simuler fonctionne sans le SDK
     espace = args.espace or os.environ.get("ANTHROPIC_WORKSPACE_ID")
-    return anthropic.Anthropic(default_headers={"anthropic-workspace-id": espace} if espace else None, max_retries=4)
+    return anthropic.Anthropic(api_key=cle, default_headers={"anthropic-workspace-id": espace} if espace else None, max_retries=4)
 
 
 def texte(msg):
@@ -65,11 +82,25 @@ def texte(msg):
 
 
 def lancer_lot(c, e, nom, requetes):
+    """Envoie le lot, ou reprend celui du même nom déjà envoyé et pas encore récupéré (jamais payé deux fois)."""
+    ancien = e["lots"].get(nom)
+    if ancien and ancien not in e.setdefault("recuperes", []):
+        print(f"lot {nom} déjà envoyé ({ancien}) et pas encore récupéré : reprise, aucune nouvelle demande payée")
+        return ancien
     lot = c.messages.batches.create(requests=requetes)
     e["lots"][nom] = lot.id
     sauver(e)
     print(f"lot {nom} : {lot.id} ({len(requetes)} demandes)")
     return lot.id
+
+
+def recupere(e, id_lot):
+    e.setdefault("recuperes", []).append(id_lot)
+    sauver(e)
+
+
+def chapitres_publies():
+    return {c["n"] for c in json.loads(IA_ENFANTS.read_text())["chapitres"]}
 
 
 def attendre_lot(c, id_lot):
@@ -130,10 +161,11 @@ def cmd_cours(c, e, args):
     sysc = [{"type": "text", "text": systeme_cours(), "cache_control": {"type": "ephemeral"}}]
     schema = {"type": "object", "properties": {"lecons": {"type": "array", "items": schema_lecon()}}, "required": ["lecons"], "additionalProperties": False}
     requetes = []
+    publies = chapitres_publies()
     for ch in plan["chapitres"]:
         if args.seulement and str(ch["n"]) not in args.seulement:
             continue
-        if (SORTIE / "cours" / f"chap-{ch['n']}.json").exists():
+        if ch["n"] in publies or (SORTIE / "cours" / f"chap-{ch['n']}.json").exists():
             continue
         demande = (f"Matière : {plan['matieres'][ch['matiere']]}. Classe : {ch['classe']}. Chapitre {ch['n']} « {ch['titre']} » — {ch['accroche']}\n"
                    "Rédige ces 5 leçons, dans cet ordre, avec ces numéros et ces titres :\n" +
@@ -141,6 +173,8 @@ def cmd_cours(c, e, args):
         requetes.append(Request(custom_id=f"chap-{ch['n']}", params=MessageCreateParamsNonStreaming(
             model=args.modele, max_tokens=32000, system=sysc, messages=[{"role": "user", "content": demande}],
             output_config={"effort": args.effort, "format": {"type": "json_schema", "schema": schema}})))
+    if args.simuler:
+        return simuler("cours", requetes, args, sortie_par_demande=sortie_cours_estimee(), ttl="5m")
     if not requetes:
         return print("rien à générer")
     id_lot = lancer_lot(c, e, "cours", requetes)
@@ -156,12 +190,12 @@ def cmd_cours(c, e, args):
             (SORTIE / "cours" / f"{r.custom_id}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
         except Exception as x:  # noqa: BLE001 - on note et on continue
             print(r.custom_id, "illisible :", x)
-    sauver(e)
+    recupere(e, id_lot)
 
 
 def cmd_integrer_cours(c, e, args):
     plan = json.loads((ICI / "plan-cours.json").read_text())
-    f = RACINE / "assets/data/ia-enfants.json"
+    f = IA_ENFANTS
     d = json.loads(f.read_text())
     deja = {a["num"] for a in d["activites"]}
     prompts = {}
@@ -200,23 +234,56 @@ def systeme_jeux():
     return (
         lire("CONSIGNES.md") +
         "\n\n## Adaptation pour cette série (remplace « Ce que tu écris », « Vérifier » et « Ta réponse finale »)\n"
-        "Ces jeux illustrent une leçon d'une matière (espagnol, sciences, EMC, arts, technologie), pas une idée sur l'IA : "
+        "Ces jeux illustrent une leçon d'une matière (I.A., temps, histoire, anglais, français, maths, espagnol, biologie, "
+        "chimie, EMC, arts, technologie, géographie, Terre et espace, sport), pas forcément une idée sur l'IA : "
         "la phrase du début et celle de la fin rappellent la notion de la leçon, vraie et simple. Tu n'as pas d'outils : "
         "le jeu sera testé automatiquement avec tester.js. Expose l'état utile au test dans window.__<id> (comme solides.js) "
         "pour que le test Playwright clique aux bonnes coordonnées écran. Pour l'espagnol, api.dire lit en français : écris "
         "les mots espagnols au tableau et fais-les lire lettre à lettre seulement si c'est utile ; n'invente pas d'API.\n"
+        "Pour l'anglais : utilise anglais.js et api.ecouter(nom, texte), seulement avec un enregistrement présent dans "
+        "assets/voix/ (liste ci-dessous, sans « .mp3 ») ; sinon passe le texte anglais, la voix de secours du téléphone le lit.\n"
+        "Règles en plus :\n"
+        "- Toute réponse est calculée par le code quand c'est possible. Une seule bonne réponse parmi les choix, sans doublon, "
+        "sauf si le jeu accepte plusieurs solutions : accepte-les alors toutes.\n"
+        "- Les boutons avec un mot ont la classe `texte`. 4 boutons au maximum, 12 caractères par bouton si possible, rien "
+        "de coupé en 412 × 870 (tester.js signale tout bouton coupé).\n"
+        "- N'affecte jamais `position`, `rotation` ou `scale` d'un objet three.js (ni par `=`, ni par Object.assign) : "
+        "utilise `.set()` ou `.copy()`.\n"
+        "- Jamais de carte, de frontière ou de drapeau dessiné de mémoire.\n"
+        "Enregistrements anglais disponibles : " + ", ".join(sorted(p.stem for p in (RACINE / "assets/voix").glob("en-*.mp3"))) + "\n"
         "Réponds avec exactement trois blocs, rien d'autre :\n```js jeu\n// jeux/<id>.js\n```\n```js test\n// jeux/<id>.test.js\n```\n"
         "```json carte\n{\"id\", \"titre\" (≤ 30 car.), \"accroche\" (≤ 28 car.), \"regle\", \"idee\", \"pose\", \"icone\" (nom d'une icône Material, ex. \"science_rounded\")}\n```\n\n"
         "## moteur.js\n```js\n" + lire("moteur.js") + "\n```\n## commun.js\n```js\n" + lire("commun.js") + "\n```\n"
+        "## anglais.js\n```js\n" + lire("anglais.js") + "\n```\n"
         "## Exemple complet : jeux/solides.js\n```js\n" + lire("jeux/solides.js") + "\n```\n## jeux/solides.test.js\n```js\n" + lire("jeux/solides.test.js") + "\n```\n"
     )
 
 
-def demande_jeu(j):
+def lecon(num):
+    """La leçon publiée (ia-enfants.json, leçons 1 à 296) avec son contenu, sinon le titre prévu dans plan-cours.json."""
+    for a in json.loads(IA_ENFANTS.read_text())["activites"]:
+        if a["num"] == num:
+            return a["titre"], a.get("apprendre", ""), re.sub(r"<[^>]+>", "", a.get("explication", ""))
     plan = json.loads((ICI / "plan-cours.json").read_text())
-    lecon = next(l["titre"] for ch in plan["chapitres"] for l in ch["lecons"] if l["num"] == j["activite"])
-    return (f"Écris le jeu « {j['id']} » : {j['titre']}. Matière : {j['matiere']}. Il s'ouvre après la leçon {j['activite']} "
-            f"« {lecon} ». Déroulé : {j['mecanique']} 6 à 10 manches, une partie de 1 à 2 minutes.")
+    return next(l["titre"] for ch in plan["chapitres"] for l in ch["lecons"] if l["num"] == num), "", ""
+
+
+def demande_jeu(j):
+    titre, apprendre, explication = lecon(j["activite"])
+    d = (f"Écris le jeu « {j['id']} » : {j['titre']}. Matière : {j['matiere']}. Il s'ouvre après la leçon {j['activite']} "
+         f"« {titre} ». Déroulé : {j['mecanique']} 6 à 10 manches, une partie de 1 à 2 minutes.")
+    if apprendre:
+        d += f"\nObjectif de la leçon : {apprendre}"
+    if explication:
+        d += f"\nCe que la leçon explique (reste fidèle à ce contenu) : {explication}"
+    return d
+
+
+def jeux_a_faire(e, args):
+    """Les idées sans fichier jeux-src/jeux/<id>.js (un jeu déjà écrit n'est jamais regénéré, même sans etat.json)."""
+    jeux = json.loads((ICI / "jeux-a-creer.json").read_text())
+    return [j for j in jeux if (not args.seulement or j["id"] in args.seulement)
+            and not (JEUX_SRC / "jeux" / f"{j['id']}.js").exists() and e["jeux"].get(j["id"], {}).get("etat") != "ok"]
 
 
 BLOC = re.compile(r"```(?:js|json)\s+(jeu|test|carte)\s*\n(.*?)```", re.S)
@@ -250,12 +317,13 @@ def tester(e, jid):
 
 
 def cmd_jeux(c, e, args):
-    jeux = json.loads((ICI / "jeux-a-creer.json").read_text())
     sysj = [{"type": "text", "text": systeme_jeux(), "cache_control": {"type": "ephemeral", "ttl": "1h"}}]
-    a_faire = [j for j in jeux if (not args.seulement or j["id"] in args.seulement) and e["jeux"].get(j["id"], {}).get("etat") != "ok"]
+    a_faire = jeux_a_faire(e, args)
     requetes = [Request(custom_id=j["id"], params=MessageCreateParamsNonStreaming(
         model=args.modele, max_tokens=64000, system=sysj, messages=[{"role": "user", "content": demande_jeu(j)}],
         output_config={"effort": args.effort})) for j in a_faire]
+    if args.simuler:
+        return simuler("jeux", requetes, args, sortie_par_demande=sortie_jeu_estimee(), ttl="1h")
     if not requetes:
         return print("rien à générer")
     id_lot = lancer_lot(c, e, "jeux", requetes)
@@ -271,6 +339,7 @@ def cmd_jeux(c, e, args):
         except RuntimeError as x:
             e["jeux"][r.custom_id] = {"etat": str(x)}
         sauver(e)
+    recupere(e, id_lot)
 
 
 def cmd_corriger(c, e, args):
@@ -294,7 +363,9 @@ def cmd_corriger(c, e, args):
         sauver(e)
 
 
-COULEURS = {"espagnol": "Couleurs.rouge", "biologie": "Couleurs.vert", "chimie": "Couleurs.bleu", "emc": "Couleurs.violet", "art": "Couleurs.or", "techno": "Couleurs.sapin"}
+COULEURS = {"espagnol": "Couleurs.rouge", "biologie": "Couleurs.vert", "chimie": "Couleurs.bleu", "emc": "Couleurs.violet", "art": "Couleurs.or", "techno": "Couleurs.sapin",
+            "maths": "Couleurs.bleu", "geographie": "Couleurs.vert", "terre": "Couleurs.violet", "sport": "Couleurs.rouge", "ia": "Couleurs.orange",
+            "temps": "Couleurs.sapin", "histoire": "Couleurs.rouge", "anglais": "Couleurs.violet", "francais": "Couleurs.orange"}
 
 
 def cmd_integrer_jeux(c, e, args):
@@ -325,15 +396,67 @@ def cmd_integrer_jeux(c, e, args):
     print(ajouts, "jeux ajoutés au registre et au catalogue")
 
 
+# ——————————————————————————— simulation ———————————————————————————
+
+def jetons(texte_):
+    """Estimation sans appel : ~3 caractères par jeton (français et code, tokenizer récent)."""
+    return len(texte_) // 3
+
+
+def sortie_jeu_estimee():
+    """Taille moyenne d'un jeu écrit (jeu + test + carte) en jetons, d'après les jeux déjà présents de la série."""
+    ids = [j["id"] for j in json.loads((ICI / "jeux-a-creer.json").read_text())]
+    tailles = [len((JEUX_SRC / "jeux" / f"{i}.js").read_text()) + len((JEUX_SRC / "jeux" / f"{i}.test.js").read_text())
+               for i in ids if (JEUX_SRC / "jeux" / f"{i}.js").exists() and (JEUX_SRC / "jeux" / f"{i}.test.js").exists()]
+    return jetons("x" * (sum(tailles) // max(1, len(tailles)) + 600))
+
+
+def sortie_cours_estimee():
+    """Taille moyenne de 5 leçons publiées (avec le prompt d'image), en jetons."""
+    acts = json.loads(IA_ENFANTS.read_text())["activites"][-20:]
+    return jetons("x" * (5 * sum(len(json.dumps(a, ensure_ascii=False)) for a in acts) // len(acts) + 5 * 300))
+
+
+def simuler(nom, requetes, args, sortie_par_demande, ttl):
+    """Liste les demandes et donne une fourchette de coût, sans clé ni appel à l'API."""
+    print(f"SIMULATION « {nom} » : {len(requetes)} demandes, modèle {args.modele}, effort {args.effort}, lot (−50 %)")
+    for r in requetes:
+        msg = r["params"]["messages"][0]["content"]
+        print(f"  - {r['custom_id']:22} {msg.splitlines()[0][:110]}")
+    if not requetes:
+        return
+    pe, ps, lu = PRIX.get(args.modele, PRIX["claude-opus-5-5"])
+    sys_ = jetons(r["params"]["system"][0]["text"])
+    entree = sum(jetons(r["params"]["messages"][0]["content"]) for r in requetes)
+    n = len(requetes)
+    ecrit = {"1h": (sys_, 0), "5m": (0, sys_)}
+    # au mieux : le cache est écrit une fois puis lu ; au pire (lot traité en parallèle) : écrit à chaque demande
+    bas = cout(pe, ps, lu, entree, *[x for x in ecrit[ttl]], (n - 1) * sys_, n * sortie_par_demande, 0.5)
+    pire = cout(pe, ps, lu, entree, *[x * n for x in ecrit[ttl]], 0, n * sortie_par_demande, 0.5)
+    # la réflexion (effort high) est facturée comme de la sortie : on prévoit jusqu'à 2 fois la sortie visible en plus
+    haut = cout(pe, ps, lu, entree, *[x * n for x in ecrit[ttl]], 0, 3 * n * sortie_par_demande, 0.5)
+    print(f"  consignes communes ≈ {sys_} jetons (cache {ttl}), demandes ≈ {entree} jetons, sortie ≈ {sortie_par_demande} jetons visibles par demande")
+    print(f"  coût estimé : {bas:.2f} $ (cache bien partagé, sortie seule) à {pire:.2f} $ (cache réécrit à chaque demande) ;"
+          f" jusqu'à {haut:.2f} $ si la réflexion double la sortie")
+
+
+def cout(pe, ps, lu, entree, ecrit_1h, ecrit_5m, cache_lu, sortie, remise):
+    """Coût en $ : écriture du cache 2 × (1 h) ou 1,25 × (5 min), lecture `lu` × le prix d'entrée ; remise du lot comprise."""
+    return remise * (entree * pe + ecrit_1h * pe * 2 + ecrit_5m * pe * 1.25 + cache_lu * pe * lu + sortie * ps) / 1e6
+
+
 def cmd_bilan(c, e, args):
     total = 0.0
-    pe, ps = PRIX.get(args.modele, PRIX["claude-opus-5-5"])
+    pe, ps, lu = PRIX.get(args.modele, PRIX["claude-opus-5-5"])
     for cle, j in e["jetons"].items():
         n = j["lot"] + j["direct"]
         remise = 0.5 if j["lot"] and not j["direct"] else 1.0
-        cout = remise * (j["entree"] * pe + j["cache_ecrit"] * pe * 1.25 + j["cache_lu"] * pe * 0.1 + j["sortie"] * ps) / 1e6
-        total += cout
-        print(f"{cle:12} {n:3} demandes  entrée {j['entree']:>8}  cache {j['cache_lu']:>8}/{j['cache_ecrit']:>8}  sortie {j['sortie']:>8}  ≈ {cout:6.2f} $")
+        e1h, e5m = j.get("cache_ecrit_1h"), j.get("cache_ecrit_5m")
+        if e1h is None and e5m is None:  # ancien état sans détail : les jeux écrivent le cache pour une heure, les cours pour 5 min
+            e1h, e5m = (0, j["cache_ecrit"]) if cle == "cours" else (j["cache_ecrit"], 0)
+        cout_ = cout(pe, ps, lu, j["entree"], e1h or 0, e5m or 0, j["cache_lu"], j["sortie"], remise)
+        total += cout_
+        print(f"{cle:12} {n:3} demandes  entrée {j['entree']:>8}  cache {j['cache_lu']:>8}/{j['cache_ecrit']:>8}  sortie {j['sortie']:>8}  ≈ {cout_:6.2f} $")
     etats = {}
     for s in e["jeux"].values():
         etats[s["etat"]] = etats.get(s["etat"], 0) + 1
@@ -347,8 +470,10 @@ if __name__ == "__main__":
     p.add_argument("--effort", default="high")
     p.add_argument("--espace")
     p.add_argument("--seulement", type=lambda s: s.split(","))
+    p.add_argument("--simuler", action="store_true", help="cours, jeux : liste les demandes et estime le coût, sans appeler l'API")
     a = p.parse_args()
     e = etat()
-    besoin_api = a.commande in ("cours", "jeux", "corriger")
+    besoin_api = a.commande in ("cours", "jeux", "corriger") and not a.simuler
     globals()["cmd_" + a.commande.replace("-", "_")](client(a) if besoin_api else None, e, a)
-    sauver(e)
+    if not a.simuler:
+        sauver(e)

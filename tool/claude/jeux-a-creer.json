@@ -56,6 +56,13 @@
   "mecanique": "Renardeau montre une partie du corps (tête, bras, jambes, pieds) : l'enfant touche le mot espagnol."
  },
  {
+  "id": "mercado-comida",
+  "titre": "El mercado",
+  "matiere": "espagnol",
+  "activite": 190,
+  "mecanique": "Un animal demande un aliment en espagnol (el pan, la manzana, la naranja, el plátano, el limón, la fresa) : l'enfant met le bon dans le panier."
+ },
+ {
   "id": "vivant-ou-pas",
   "titre": "Vivant ou pas ?",
   "matiere": "biologie",
@@ -119,6 +126,27 @@
   "mecanique": "Trier les animaux officiels selon ce qu'ils ont : plumes, poils, carapace."
  },
  {
+  "id": "jardinier-plante",
+  "titre": "Le petit jardinier",
+  "matiere": "biologie",
+  "activite": 199,
+  "mecanique": "Une plante a besoin d'eau, de lumière et de sels minéraux : l'enfant observe l'indice et donne ce qui manque pour la faire grandir. Trop d'eau n'aide pas."
+ },
+ {
+  "id": "metamorphose",
+  "titre": "La métamorphose",
+  "matiere": "biologie",
+  "activite": 205,
+  "mecanique": "Remettre dans l'ordre œuf, chenille, chrysalide, papillon, puis œuf, têtard, grenouille : les étapes sont des cartes à symboles simples ; seul le papillon officiel est un modèle 3D."
+ },
+ {
+  "id": "voyage-pomme",
+  "titre": "Le voyage de la pomme",
+  "matiere": "biologie",
+  "activite": 208,
+  "mecanique": "L'enfant guide la pomme dans un tube digestif schématique : bouche, œsophage, estomac, intestin grêle, gros intestin, et associe chaque étape à son rôle."
+ },
+ {
   "id": "trois-etats",
   "titre": "Solide, liquide, gaz",
   "matiere": "chimie",
@@ -173,6 +201,13 @@
   "matiere": "chimie",
   "activite": 235,
   "mecanique": "Associer des pictogrammes (dessinés en code) à leur signification ; repérer les produits à ne pas toucher."
+ },
+ {
+  "id": "tri-dechets",
+  "titre": "Le centre de tri",
+  "matiere": "chimie",
+  "activite": 236,
+  "mecanique": "Des déchets arrivent sur le tapis : verre, emballages et papiers, biodéchets, le reste. Pas de couleur de bac présentée comme universelle : Renardeau rappelle que les consignes changent selon la commune."
  },
  {
   "id": "emotions-amis",
@@ -231,6 +266,13 @@
   "mecanique": "Choisir les bons réflexes avec les écrans : demander à un adulte, ne pas donner son adresse, faire des pauses."
  },
  {
+  "id": "appel-112",
+  "titre": "J'appelle le 112",
+  "matiere": "emc",
+  "activite": 254,
+  "mecanique": "Un adulte a un malaise, sans rien montrer de choquant : l'enfant choisit dans l'ordre les bons réflexes (se mettre en sécurité, prévenir un adulte ou appeler le 112, dire où l'on est et ce qui se passe, ne pas raccrocher le premier). Rappel : on n'appelle jamais pour jouer."
+ },
+ {
   "id": "primaires-melange",
   "titre": "Le mélange des couleurs",
   "matiere": "art",
@@ -283,8 +325,15 @@
   "id": "grotte-peinte",
   "titre": "La grotte peinte",
   "matiere": "art",
-  "activite": 273,
+  "activite": 272,
   "mecanique": "Éclairer une grotte avec une lampe pour découvrir des formes de peintures préhistoriques dessinées en code et répondre aux questions."
+ },
+ {
+  "id": "atelier-formes",
+  "titre": "L'atelier des formes",
+  "matiere": "art",
+  "activite": 260,
+  "mecanique": "Renardeau décrit un tableau abstrait (trois lignes courbes, un grand cercle…) : l'enfant choisit et pose les bonnes formes, puis regarde son tableau encadré."
  },
  {
   "id": "objet-fonction",
@@ -311,7 +360,7 @@
   "id": "conducteur-isolant",
   "titre": "Conducteur ou isolant ?",
   "matiere": "techno",
-  "activite": 284,
+  "activite": 285,
   "mecanique": "Placer un objet dans le circuit : l'ampoule s'allume-t-elle ? Classer clé, crayon en bois, bille, gomme."
  },
  {
@@ -346,7 +395,238 @@
   "id": "capteurs-robot",
   "titre": "Les capteurs du robot",
   "matiere": "techno",
-  "activite": 295,
+  "activite": 294,
   "mecanique": "Le robot doit éviter les obstacles : choisir le bon capteur (lumière, contact, distance) pour chaque situation."
+ },
+ {
+  "id": "rampe-inclinee",
+  "titre": "La rampe",
+  "matiere": "techno",
+  "activite": 291,
+  "mecanique": "Une caisse doit monter sur un quai : l'enfant choisit une rampe courte et raide ou longue et douce, puis compare l'effort sur une jauge. Plus la pente est douce, moins on force, mais plus le chemin est long."
+ },
+ {
+  "id": "paquets-de-dix",
+  "titre": "Les paquets de dix",
+  "matiere": "maths",
+  "activite": 128,
+  "mecanique": "Des pommes arrivent en vrac : l'enfant les met par paquets de 10 dans des paniers, puis choisit le nombre obtenu parmi 3 (dizaines et unités de 11 à 99)."
+ },
+ {
+  "id": "marche-monnaie",
+  "titre": "Le marché de Renardeau",
+  "matiere": "maths",
+  "activite": 135,
+  "mecanique": "Un animal achète un objet en euros entiers (1 à 20 €) : l'enfant pose des pièces et billets dessinés en code (1, 2, 5, 10 €) pour faire le prix juste ; dans les dernières manches, il rend la monnaie. Plusieurs combinaisons sont acceptées."
+ },
+ {
+  "id": "fusee-tables",
+  "titre": "La fusée des tables",
+  "matiere": "maths",
+  "activite": 139,
+  "mecanique": "Une multiplication s'affiche (tables de 2, 5 et 10, puis 3 et 4) : chaque bon résultat parmi 3 remplit le réservoir ; la fusée animée décolle à la fin. Une erreur est expliquée par l'addition répétée."
+ },
+ {
+  "id": "pizzeria-fractions",
+  "titre": "La pizzeria des fractions",
+  "matiere": "maths",
+  "activite": 141,
+  "mecanique": "Un animal commande 1/2, 1/4 ou 3/4 de pizza : l'enfant touche les parts égales pour servir la bonne fraction, puis valide."
+ },
+ {
+  "id": "balance-kilos",
+  "titre": "La balance du marché",
+  "matiere": "maths",
+  "activite": 145,
+  "mecanique": "Une balance à plateaux dessinée en code : l'enfant pose des masses de 100 g, 200 g, 500 g et 1 kg pour l'équilibrer. Rappel : 1 kg = 1 000 g."
+ },
+ {
+  "id": "horloge-village",
+  "titre": "L'horloge du village",
+  "matiere": "maths",
+  "activite": 146,
+  "mecanique": "Renardeau dit une heure : l'enfant règle la petite et la grande aiguille avec de gros boutons (heures justes, puis demi-heures et quarts). La petite aiguille avance aussi entre deux heures."
+ },
+ {
+  "id": "diagramme-foret",
+  "titre": "Le diagramme de la forêt",
+  "matiere": "maths",
+  "activite": 151,
+  "mecanique": "Des animaux votent pour leur goûter : l'enfant monte les barres du diagramme à la bonne hauteur, puis répond à une question de lecture (le plus, le moins, combien de plus)."
+ },
+ {
+  "id": "miroir-magique",
+  "titre": "Le miroir magique",
+  "matiere": "maths",
+  "activite": 155,
+  "mecanique": "La moitié d'un motif est dessinée sur un quadrillage de grandes cases : l'enfant touche les cases symétriques de l'autre côté de l'axe vertical, puis horizontal."
+ },
+ {
+  "id": "roue-hasard",
+  "titre": "La roue du hasard",
+  "matiere": "maths",
+  "activite": 161,
+  "mecanique": "Une roue à secteurs égaux de couleurs : avant de la lancer, l'enfant dit si une couleur est impossible, possible ou certaine, puis quelle couleur a le plus de chances. Jamais d'argent, de mise ni de gain au hasard : seules les bonnes réponses comptent."
+ },
+ {
+  "id": "potager-aires",
+  "titre": "Le potager de Renardeau",
+  "matiere": "maths",
+  "activite": 164,
+  "mecanique": "Sur un quadrillage, l'enfant agrandit un potager rectangulaire pour obtenir l'aire demandée en carreaux, puis compte la clôture (le périmètre). Tout rectangle qui convient est accepté."
+ },
+ {
+  "id": "facteur-quartier",
+  "titre": "Le facteur du quartier",
+  "matiere": "geographie",
+  "activite": 298,
+  "mecanique": "Un plan simple du quartier, vu de dessus : Renardeau livre une lettre en suivant des consignes (tout droit, à gauche, à droite) jusqu'à l'école, la mairie ou la boulangerie."
+ },
+ {
+  "id": "ville-campagne",
+  "titre": "Ville, village, campagne ?",
+  "matiere": "geographie",
+  "activite": 303,
+  "mecanique": "Des éléments de paysage arrivent (immeuble, champ, ferme, place du village) : l'enfant les pose dans le bon paysage parmi trois."
+ },
+ {
+  "id": "champ-assiette",
+  "titre": "Du champ à l'assiette",
+  "matiere": "geographie",
+  "activite": 312,
+  "mecanique": "Remettre dans l'ordre le voyage du pain, puis d'autres aliments : champ, moulin, boulangerie, magasin, assiette."
+ },
+ {
+  "id": "theatre-ombres",
+  "titre": "Le théâtre d'ombres",
+  "matiere": "terre",
+  "activite": 324,
+  "mecanique": "Une lampe, un objet et un écran : l'enfant approche ou éloigne la lampe pour que l'ombre ait la taille demandée. Plus la lampe est près de l'objet, plus l'ombre est grande."
+ },
+ {
+  "id": "station-meteo",
+  "titre": "La station météo",
+  "matiere": "terre",
+  "activite": 326,
+  "mecanique": "Un relevé simple (thermomètre, pluviomètre, girouette) dessiné en code : l'enfant choisit l'instrument utile, puis lit la bonne valeur."
+ },
+ {
+  "id": "voyage-planetes",
+  "titre": "Voyage dans l'espace",
+  "matiere": "terre",
+  "activite": 327,
+  "mecanique": "Ranger les huit planètes de la plus proche à la plus éloignée du Soleil : Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune. Renardeau précise que les tailles et les distances ne sont pas à l'échelle."
+ },
+ {
+  "id": "alerte-volcan",
+  "titre": "Alerte volcan",
+  "matiere": "terre",
+  "activite": 332,
+  "mecanique": "Un volcan dessiné en code fume : l'enfant choisit les bons gestes (écouter les consignes, s'éloigner avec un adulte, se protéger des cendres). Personne n'est blessé."
+ },
+ {
+  "id": "petit-paleontologue",
+  "titre": "Le petit paléontologue",
+  "matiere": "terre",
+  "activite": 334,
+  "mecanique": "L'enfant frotte le sable avec le doigt pour découvrir un fossile en formes simples (ammonite, feuille, empreinte de pas), puis choisit son nom."
+ },
+ {
+  "id": "gym-renardeau",
+  "titre": "La gym de Renardeau",
+  "matiere": "sport",
+  "activite": 340,
+  "mecanique": "Renardeau enchaîne des mouvements avec ses animations d'origine (Hop_with_Arms_Raised, Bubble_Dance, Clapping_Run, Wave_One_Hand) : l'enfant retient la suite et touche les cartes des mouvements dans l'ordre."
+ },
+ {
+  "id": "oeil-machine",
+  "titre": "L'œil de la machine",
+  "matiere": "ia",
+  "activite": 5,
+  "mecanique": "Une grille cache un objet officiel : les cases s'ouvrent une à une, comme des indices. L'enfant devine l'objet parmi 3 le plus tôt possible. Rappel : une IA reconnaît une image à partir d'exemples et peut se tromper."
+ },
+ {
+  "id": "trois-sources",
+  "titre": "Le détective des sources",
+  "matiere": "ia",
+  "activite": 9,
+  "mecanique": "Renardeau lit une affirmation simple et vérifiable. L'enfant interroge trois animaux, chacun avec une source (livre, adulte, site), puis choisit : confirmé, faux ou à vérifier."
+ },
+ {
+  "id": "coffre-secrets",
+  "titre": "Le coffre aux secrets",
+  "matiere": "ia",
+  "activite": 10,
+  "mecanique": "Des cartes arrivent (nom de famille, adresse, mot de passe, couleur préférée, animal préféré) : l'enfant met au coffre ce qu'on ne donne jamais à une IA et laisse le reste dehors."
+ },
+ {
+  "id": "ronde-des-mois",
+  "titre": "La ronde des mois",
+  "matiere": "temps",
+  "activite": 43,
+  "mecanique": "Douze stands en cercle : l'enfant replace les mois manquants dans l'ordre, puis trouve le mois d'avant et le mois d'après."
+ },
+ {
+  "id": "mosaique-romaine",
+  "titre": "La mosaïque romaine",
+  "matiere": "histoire",
+  "activite": 50,
+  "mecanique": "Un motif romain géométrique est incomplet : l'enfant pose les carreaux de la bonne couleur. Entre deux motifs, une question sur la vie à Rome tirée de la leçon."
+ },
+ {
+  "id": "colonnes-romaines",
+  "titre": "Les colonnes romaines",
+  "matiere": "histoire",
+  "activite": 69,
+  "mecanique": "Un siècle est demandé (de 1 à 21) : l'enfant construit son nombre romain avec des blocs I, V et X. Le code calcule l'écriture correcte (IV, IX, XIV, XIX) et l'explique."
+ },
+ {
+  "id": "pyramide-pharaon",
+  "titre": "La pyramide du pharaon",
+  "matiere": "histoire",
+  "activite": 73,
+  "mecanique": "Chaque bonne réponse sur l'Égypte des pharaons (questions tirées de la leçon) pose un bloc ; la pyramide se termine à la dernière manche."
+ },
+ {
+  "id": "wolf-time",
+  "titre": "What's the time, Mr Wolf?",
+  "matiere": "anglais",
+  "activite": 87,
+  "mecanique": "Le loup officiel dit une heure juste en anglais : l'enfant touche la bonne horloge parmi 3 et avance d'un pas. Le loup est drôle, jamais effrayant."
+ },
+ {
+  "id": "city-walk",
+  "titre": "Where is the museum?",
+  "matiere": "anglais",
+  "activite": 96,
+  "mecanique": "Une petite ville vue de haut : Renardeau entend turn left, turn right ou go straight on et l'enfant le guide jusqu'au musée."
+ },
+ {
+  "id": "chantier-phrase",
+  "titre": "Le chantier de la phrase",
+  "matiere": "francais",
+  "activite": 102,
+  "mecanique": "Des mots sur des briques sont mélangés : l'enfant les remet dans l'ordre. Le mot avec la majuscule va au début, le point à la fin. Accepte tous les ordres corrects."
+ },
+ {
+  "id": "pont-contraires",
+  "titre": "Le pont des contraires",
+  "matiere": "francais",
+  "activite": 104,
+  "mecanique": "Un mot est écrit sur une rive : l'enfant touche son contraire parmi 3 planches pour faire avancer le pont."
+ },
+ {
+  "id": "aimants-sujet",
+  "titre": "Les aimants du verbe",
+  "matiere": "francais",
+  "activite": 108,
+  "mecanique": "Une phrase courte s'affiche : l'enfant attrape le verbe, puis son sujet, avec l'aimant. Aide : « Qui est-ce qui… ? »"
+ },
+ {
+  "id": "gare-des-temps",
+  "titre": "La gare des temps",
+  "matiere": "francais",
+  "activite": 114,
+  "mecanique": "Une phrase arrive en train : l'enfant l'envoie sur le quai Hier (passé), Aujourd'hui (présent) ou Demain (futur)."
  }
 ]

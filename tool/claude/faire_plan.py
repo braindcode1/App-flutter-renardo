@@ -63,6 +63,32 @@ M = {
   ("CM1-CM2", "Programmer et inventer", "eleve-trophee", "Algorithmes, programmation, robots, capteurs, conception d'un objet.",
    ["Un algorithme, c'est une recette", "Programmer un déplacement", "Les robots et leurs capteurs", "Concevoir un objet : du croquis au prototype", "L'ordinateur et ses parties"]),
  ]),
+ "geographie": ("La géographie", "#0E7490", "#DBF1F6", [
+  ("CP", "Je me repère", "cartable", "Le plan de la classe, le chemin de l'école, le globe et le planisphère.",
+   ["Le plan de ma classe", "Le chemin de l'école", "Devant, derrière, à gauche, à droite", "Du globe au planisphère", "Nord, sud, est, ouest"]),
+  ("CE1", "Où vivent les êtres humains ?", "eleve-marche", "Les lieux peuplés, les lieux presque vides et les manières d'habiter.",
+   ["Où habite-t-on sur la Terre ?", "Ville, village ou campagne ?", "Vivre à la montagne ou au bord de la mer", "Vivre dans le froid ou dans le désert", "Décrire un paysage"]),
+  ("CE2", "Vivre en France", "famille", "Où vit la population, se loger et travailler en France.",
+   ["Où vivent les habitants de la France ?", "Se loger : maison ou immeuble ?", "Les quartiers d'une ville", "Travailler aux champs, à l'usine, au bureau", "Tourisme et loisirs en France"]),
+  ("CM1-CM2", "La France, l'Europe et le monde", "tableau", "Se nourrir, se déplacer, Internet, les régions, l'eau douce et l'Union européenne.",
+   ["Du champ à l'assiette", "Se déplacer en France et dans le monde", "Internet relie le monde", "Les régions et l'eau douce en France", "L'Union européenne"]),
+ ]),
+ "terre": ("La Terre et l'espace", "#4338CA", "#E4E3FB", [
+  ("CP-CE1", "Le ciel au-dessus de moi", "reflechit", "Observer le Soleil, la Lune, les étoiles et la météo sans danger.",
+   ["Le Soleil, notre étoile", "La Lune change de forme", "Les étoiles et les constellations", "Quel temps fait-il ?", "Nuages, pluie, neige et vent"]),
+  ("CE2-CM1", "Ombre et lumière", "eleve-tablette", "Sources de lumière, ombres, phases de la Lune et mesures de la météo.",
+   ["D'où vient la lumière ?", "Transparent, translucide ou opaque ?", "Comment se forme une ombre ?", "Les phases de la Lune", "La station météo"]),
+  ("CM1-CM2", "Le système solaire", "eleve-trophee", "Les planètes, la Terre qui tourne et l'exploration de l'espace.",
+   ["Les huit planètes", "La Terre tourne sur elle-même", "La Terre tourne autour du Soleil", "Les astronautes et les fusées", "Les satellites et les robots de l'espace"]),
+  ("CM2", "La Terre active", "lecture", "Volcans, séismes, fossiles, risques naturels, météo et climat.",
+   ["Les volcans", "Les séismes", "Les fossiles racontent le passé", "Tempêtes et inondations : se protéger", "Météo ou climat ?"]),
+ ]),
+ "sport": ("Le sport et le corps", "#BE185D", "#FBE1EC", [
+  ("CP-CE2", "Je bouge", "applaudit", "Courir, sauter, garder l'équilibre et jouer ensemble, avec un adulte.",
+   ["Je m'échauffe", "Courir, sauter, lancer", "L'équilibre et la gymnastique", "Danser et suivre un rythme", "Jouer en équipe et respecter les règles"]),
+  ("CE2-CM2", "Mon corps en action", "eleve-marche", "Le cœur, les cinq sens, le cerveau, la sécurité et le repos.",
+   ["Mon cœur bat plus vite", "Les cinq sens", "Le cerveau, chef d'orchestre", "Nager, rouler, marcher en sécurité", "Récupérer : boire, respirer, dormir"]),
+ ]),
 }
 
 plan = {"chapitres": []}
