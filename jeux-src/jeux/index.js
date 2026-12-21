@@ -31,5 +31,10 @@ import caravelle from './caravelle.js';
 import doleances from './doleances.js';
 import train from './train.js';
 import machine from './machine.js';
+import pecheSyllabes from './peche-syllabes.js';
+import caissesMots from './caisses-mots.js';
+import collierAccords from './collier-accords.js';
+import gruePhrases from './grue-phrases.js';
+import portsComplements from './ports-complements.js';
 
-export default [course, tri, intrus, memoire, portes, lucioles, devinette, paires, saut, suite, gobelet, panier, robot, blocs, fruits, kart, republique, election, globe, paysages, drapeaux, capitales, saisons, frise, grotte, voie, chateau, jardins, caravelle, doleances, train, machine];
+export default [course, tri, intrus, memoire, portes, lucioles, devinette, paires, saut, suite, gobelet, panier, robot, blocs, fruits, kart, republique, election, globe, paysages, drapeaux, capitales, saisons, frise, grotte, voie, chateau, jardins, caravelle, doleances, train, machine, pecheSyllabes, caissesMots, collierAccords, gruePhrases, portsComplements];
