@@ -412,7 +412,15 @@ void main() {
 
     test('la visite présente toutes les matières puis les jeux', () {
       final etapes = EcranPresentation.etapes(contenu, 'Zorro');
-      expect(etapes.first.texte, contains('Zorro'));
+      expect(etapes.first.titre, contains('Zorro'));
+      // tout est enregistré, mot pour mot, avec les lèvres : la voix du téléphone ne sert jamais ici
+      final index = jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map<String, dynamic>;
+      final bouches = jsonDecode(File('assets/voix/bouches.json').readAsStringSync()) as Map<String, dynamic>;
+      for (final e in etapes) {
+        expect(index[e.clip], e.texte, reason: e.titre);
+        expect(File('assets/voix/${e.clip}.mp3').existsSync(), isTrue, reason: e.clip);
+        expect(bouches, contains(e.clip));
+      }
       expect(etapes.where((e) => e.matiere != null), hasLength(matieres.length));
       expect(etapes.where((e) => e.jeux), hasLength(1));
     });

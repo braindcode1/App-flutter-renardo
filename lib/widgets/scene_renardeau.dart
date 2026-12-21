@@ -6,14 +6,8 @@ import 'communs.dart';
 import 'scene_web.dart';
 import 'voix.dart';
 
-/// Pilote de la scène 3D de Renardeau (jeux-src/scene-renardeau.js). Les commandes envoyées avant que la scène
-/// soit prête sont gardées puis rejouées dans l'ordre : on peut appeler [jouer] ou [parler] tout de suite.
-class ControleurRenardeau extends ControleurScene {
-  ControleurRenardeau() : super('renardeau');
-
-  /// Joue une animation d'origine du modèle ou un geste ajouté ; [boucle] null : la scène choisit (repos et parole en boucle).
-  void jouer(String animation, {bool? boucle}) => envoyer('jouer', [animation, {'boucle': ?boucle}]);
-
+/// Une scène où Renardeau parle : ses gestes et ses lèvres suivent la voix de l'application.
+mixin RenardeauQuiParle on ControleurScene {
   /// Renardeau parle pendant [secondes] (gestes de parole au hasard), puis revient au repos. Ses lèvres suivent la
   /// piste [bouche] d'un enregistrement (voir [Voix.bouche]) dont [depuis] secondes sont déjà passées ; sans
   /// piste (voix du téléphone), elles font des syllabes.
@@ -26,11 +20,11 @@ class ControleurRenardeau extends ControleurScene {
   static const _fermee = 'D';
 
   /// Lit [texte] avec la voix de l'application pendant que Renardeau parle. Renvoie la durée de la lecture en
-  /// secondes : celle de l'enregistrement si elle est connue, sinon une estimation.
-  Future<double> lire(String texte, {String? clip}) async {
+  /// secondes : celle de l'enregistrement si elle est connue, sinon une estimation. [telephone] : voir [Voix.dire].
+  Future<double> lire(String texte, {String? clip, bool telephone = true}) async {
     final duree = Voix.estimation(texte);
     parler(duree, bouche: _fermee); // les gestes partent tout de suite, les lèvres attendent la voix
-    await Voix.instance.dire(texte, clip: clip);
+    await Voix.instance.dire(texte, clip: clip, telephone: telephone);
     final reelle = await _suivreLaVoix();
     if (reelle == null) parler(duree);
     return reelle ?? duree;
@@ -39,21 +33,6 @@ class ControleurRenardeau extends ControleurScene {
   /// Après une pause : Renardeau reprend la parole où la voix en est ; [reste] secondes si elle ne le dit pas.
   Future<void> reprendre(double reste) async {
     if (await _suivreLaVoix() == null) parler(reste);
-  }
-
-  bool _raconte = false;
-
-  /// Renardeau dit tout ce que la voix de l'application lit, d'où que vienne la lecture (voir [Renardeau3D.suitVoix]).
-  Future<void> suivre() async {
-    final v = Voix.instance, texte = v.enCours;
-    if (texte == null || v.enPause) {
-      if (_raconte) jouer('Idle_11');
-      _raconte = false;
-      return;
-    }
-    _raconte = true;
-    if (!v.sonne) return parler(Voix.estimation(texte), bouche: _fermee);
-    if (await _suivreLaVoix() == null && v.enCours == texte) parler(Voix.estimation(texte));
   }
 
   /// Cale les gestes et les lèvres sur l'enregistrement en cours. Renvoie sa durée, ou null (voix du téléphone).
@@ -67,6 +46,30 @@ class ControleurRenardeau extends ControleurScene {
 
   /// Le geste par lequel il montre ce dont il parle, un geste de parole sur deux ; null : aucun.
   void presenter(String? geste) => envoyer('presenter', [geste]);
+}
+
+/// Pilote de la scène 3D de Renardeau (jeux-src/scene-renardeau.js). Les commandes envoyées avant que la scène
+/// soit prête sont gardées puis rejouées dans l'ordre : on peut appeler [jouer] ou [parler] tout de suite.
+class ControleurRenardeau extends ControleurScene with RenardeauQuiParle {
+  ControleurRenardeau() : super('renardeau');
+
+  /// Joue une animation d'origine du modèle ou un geste ajouté ; [boucle] null : la scène choisit (repos et parole en boucle).
+  void jouer(String animation, {bool? boucle}) => envoyer('jouer', [animation, {'boucle': ?boucle}]);
+
+  bool _raconte = false;
+
+  /// Renardeau dit tout ce que la voix de l'application lit, d'où que vienne la lecture (voir [Renardeau3D.suitVoix]).
+  Future<void> suivre() async {
+    final v = Voix.instance, texte = v.enCours;
+    if (texte == null || v.enPause) {
+      if (_raconte) jouer('Idle_11');
+      _raconte = false;
+      return;
+    }
+    _raconte = true;
+    if (!v.sonne) return parler(Voix.estimation(texte), bouche: RenardeauQuiParle._fermee);
+    if (await _suivreLaVoix() == null && v.enCours == texte) parler(Voix.estimation(texte));
+  }
 
   /// Bravo (réponse juste) ou encouragement, joué une seule fois.
   void reagir(bool juste) => envoyer('reagir', [juste]);

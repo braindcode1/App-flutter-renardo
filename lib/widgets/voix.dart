@@ -99,7 +99,8 @@ class Voix extends ChangeNotifier {
   /// Lit [texte]. Un second appui sur le même texte arrête la lecture.
   /// [clip] force un enregistrement précis (sinon il est retrouvé par le texte).
   /// [langue] : la langue de la voix du téléphone, quand aucun enregistrement n'existe.
-  Future<void> dire(String texte, {String? clip, String langue = francais}) async {
+  /// [telephone] faux : jamais la voix du téléphone, le silence s'il n'y a pas d'enregistrement (« Mon école »).
+  Future<void> dire(String texte, {String? clip, String langue = francais, bool telephone = true}) async {
     if (!disponible) return;
     try {
       await _preparer();
@@ -127,6 +128,7 @@ class Voix extends ChangeNotifier {
           _parClip = false;
         }
       }
+      if (!telephone) return _fin();
       await _parler(langue == francais ? _propre(texte) : texte.trim(), langue);
       _sonner(texte);
     } catch (_) {

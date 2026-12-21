@@ -213,6 +213,68 @@ void main() {
       expect(find.byType(EcranActivite), findsOneWidget);
     });
 
+    test('Renardeau présente l\'école et chaque classe avec sa voix enregistrée, jamais celle du téléphone', () {
+      final index = jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map<String, dynamic>;
+      final bouches = jsonDecode(File('assets/voix/bouches.json').readAsStringSync()) as Map<String, dynamic>;
+      final phrases = {...phrasesEcole, for (final s in contenu.salles) 'salle-${s.id}': s.matiere.presentation};
+      expect(phrases, hasLength(contenu.salles.length + 3));
+      for (final MapEntry(key: clip, value: texte) in phrases.entries) {
+        expect(index[clip], texte, reason: clip);
+        expect(File('assets/voix/$clip.mp3').existsSync(), isTrue, reason: clip);
+        expect(bouches, contains(clip));
+      }
+    });
+
+    testWidgets('la première fois Renardeau accueille, puis le drapeau lance la visite de toutes les classes', (t) async {
+      telephone(t);
+      final p = await progresAvec({});
+      Widget ecole(bool visible) => MaterialApp(home: Scaffold(body: MonEcole(contenu: contenu, progres: p, visible: visible)));
+      await t.pumpWidget(ecole(false));
+      expect(p.ecoleVue, isFalse, reason: 'il attend que la carte soit à l\'écran');
+      await t.pumpWidget(ecole(true));
+      await t.pump();
+      expect(p.ecoleVue, isTrue);
+      final salles = contenu.salles;
+      Finder dans(String texte) => find.descendant(of: find.byKey(const Key('bandeau-visite')), matching: find.text(texte));
+      await t.tap(find.byKey(const Key('visiter')));
+      await t.pump();
+      expect(dans('Suis-moi !'), findsOneWidget);
+      await t.tap(find.byKey(const Key('classe-suivante')));
+      await t.pump();
+      expect(dans(salles[0].matiere.titre), findsOneWidget);
+      expect(dans('1 / ${salles.length}'), findsOneWidget);
+      // la classe suivante vient toute seule
+      for (var i = 0; i < 40 && dans(salles[1].matiere.titre).evaluate().isEmpty; i++) {
+        await t.pump(const Duration(seconds: 1));
+      }
+      expect(dans(salles[1].matiere.presentation), findsOneWidget);
+      // et la visite finit après la dernière
+      for (var i = 0; i < 500 && find.byKey(const Key('bandeau-visite')).evaluate().isNotEmpty; i++) {
+        await t.pump(const Duration(seconds: 1));
+      }
+      expect(find.byKey(const Key('bandeau-visite')), findsNothing);
+      // entrer dans la classe présentée, ou tout arrêter
+      await t.tap(find.byKey(const Key('visiter')));
+      await t.pump();
+      await t.tap(find.byKey(const Key('classe-suivante')));
+      await t.pump();
+      await t.tap(find.byKey(const Key('entrer-visite')));
+      await t.pumpAndSettle();
+      expect(find.byType(FeuilleSalle), findsOneWidget);
+      await t.tapAt(const Offset(200, 60));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('visiter')));
+      await t.pump();
+      await t.tap(find.byKey(const Key('arreter-visite')));
+      await t.pump();
+      expect(find.byKey(const Key('bandeau-visite')), findsNothing);
+      // quitter l'onglet arrête aussi la visite
+      await t.tap(find.byKey(const Key('visiter')));
+      await t.pump();
+      await t.pumpWidget(ecole(false));
+      expect(find.byKey(const Key('bandeau-visite')), findsNothing);
+    });
+
     testWidgets('une salle encore jamais ouverte est « à découvrir »', (t) async {
       telephone(t);
       final p = await progresAvec({});

@@ -1,9 +1,11 @@
 // Carte « Mon école » : un village scolaire en 2.5D (vue isométrique, caméra orthographique à 35°), piloté par
 // l'application Flutter. Une salle de classe par matière, placée automatiquement le long d'un chemin en serpentin :
-// la carte s'agrandit toute seule quand on ajoute des matières (aucune salle n'est écrite en dur ici).
+// la carte s'agrandit toute seule quand on ajoute des matières (aucune salle n'est écrite en dur ici). La vue
+// d'ensemble montre toujours toutes les classes à la fois ; la caméra s'approche quand Renardeau en présente une.
 //
 // Commandes (Flutter → page) : window.carte.maj(salles) (données des salles, à chaque changement de progression),
-// .choisir(id) (Renardeau marche jusqu'à la salle et la présente), .parler(secondes) (il parle en la présentant).
+// .choisir(id) (Renardeau marche jusqu'à la salle et la présente), .parler(secondes, { bouche, debut }) (il parle, ses
+// lèvres suivent la piste de l'enregistrement), .gros() (gros plan sur lui), .ensemble() (toutes les classes).
 // Messages (page → Flutter, canal « Renardeau ») : pret { modeles, replis }, salle { id } (l'enfant a touché une
 // salle), arrivee { id } (Renardeau est devant la salle), animation { nom }, erreur { message }.
 //
@@ -14,23 +16,24 @@
 import * as THREE from 'three';
 import { clone as cloner } from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { envoyer, charger, normaliser, creerRendu, ombreDouce, piloteRenardeau, boucleImages } from './commun.js';
+import { animerBouche, poserBouche } from './bouche.js';
 import { creerCompagnons } from './animaux.js';
 import { DECOR, batiment, dessinerPanneau, confettis, textureCanvas, mat } from './carte-decor.js';
 
-// ---------- plan : cases de 2 m ; deux salles par rangée ; les rangées s'éloignent de la caméra
+// ---------- plan : cases de 2 m ; trois salles par rangée (six en paysage) ; les rangées s'éloignent de la caméra
 const C = 2;
-const COLONNES = [-3, 3];
-const BORD = 5; // le chemin d'une rangée va de x = -BORD à +BORD (en cases)
-const ECART = 6; // écart entre deux rangées (en cases)
-const LACET = THREE.MathUtils.degToRad(18);
-const HAUSSE = THREE.MathUtils.degToRad(35);
-const HAUTEUR_RENARD = 1.7;
+const PAS = 4; // écart entre deux salles d'une rangée (en cases)
+const ECART = 5; // écart entre deux rangées (en cases)
+const parRangee = () => (innerWidth > innerHeight * 1.1 ? 6 : 3);
+const LACET = THREE.MathUtils.degToRad(4);
+const HAUSSE = THREE.MathUtils.degToRad(46);
+const HAUTEUR_RENARD = 2.3;
 const TUILES = ['tuile-herbe', 'tuile-chemin', 'tuile-chemin-virage', 'tuile-chemin-croisement', 'tuile-eau'];
 // Échelle des modèles de assets/3d/carte/ (faits pour des tuiles de 2 unités) : le décor est agrandi, les salles
 // davantage (leurs portes de 0,6 deviennent 1,8 m, à la taille de Renardeau et des élèves).
 const ECHELLE_DECOR = 1.7;
 const ECHELLES = { banc: 1.15, cloture: 1.05, pont: 1.4, nuage: 2.5, 'etoile-geante': 2, 'bac-a-sable': 1.2, toboggan: 1.5 };
-const ECHELLE_SALLE = 3;
+const ECHELLE_SALLE = 2.5;
 const ECHELLE_ELEVE = 1.15; // le banc a la même échelle : l'animation « Assis » est calée sur lui
 const ELEVES = ['eleve-1', 'eleve-2', 'eleve-3', 'eleve-4', 'eleve-5', 'eleve-6'];
 /** Repli des élèves : animaux et objets animés officiels du propriétaire, jamais un personnage dessiné en code. */
@@ -115,20 +118,22 @@ function poser(nom, x, z, { tourne = 0, echelle = 1, y = 0, parent = monde } = {
 
 // ---------- plan de l'école, calculé à partir du nombre de salles
 function calculerPlan(n) {
-  const rangs = Math.max(1, Math.ceil(n / COLONNES.length));
+  const par = parRangee();
+  const rangs = Math.max(1, Math.ceil(n / par));
+  const colonnes = Array.from({ length: par }, (_, k) => (k - (par - 1) / 2) * PAS);
+  const BORD = colonnes[par - 1] + 2; // le chemin d'une rangée va de x = -BORD à +BORD (en cases)
   const pts = [[-BORD, 4], [-BORD, 0]];
-  const places = [];
+  const places = [], vides = [];
   for (let r = 0; r < rangs; r++) {
     const z = -r * ECART;
     const fin = r % 2 ? -BORD : BORD;
     pts.push([fin, z]);
-    pts.push([fin, r < rangs - 1 ? z - ECART : z - 4]);
-    const cols = r % 2 ? [...COLONNES].reverse() : COLONNES;
-    for (let k = 0; k < COLONNES.length && places.length < n; k++) places.push({ x: cols[k], z, rang: r });
+    pts.push([fin, r < rangs - 1 ? z - ECART : z - 2]);
+    const cols = r % 2 ? [...colonnes].reverse() : colonnes;
+    for (let k = 0; k < par; k++) (places.length < n ? places : vides).push({ x: cols[k], z, rang: r });
   }
   const zDernier = -(rangs - 1) * ECART;
-  const riviere = rangs >= 2 ? -ECART + 1 : 2;
-  return { rangs, pts, places, riviere, xMin: -8, xMax: 8, zMax: 6, zMin: zDernier - 7, arrivee: pts[pts.length - 1] };
+  return { par, colonnes, BORD, rangs, pts, places, vides, riviere: 2, xMin: -BORD - 3, xMax: BORD + 3, zMax: 5, zMin: zDernier - 7, arrivee: pts[pts.length - 1] };
 }
 
 /** Chemin principal en mètres, avec ses longueurs cumulées (pour marcher dessus). */
@@ -211,17 +216,17 @@ function construire() {
   plan.salles = salles.map((s, i) => {
     const place = plan.places[i];
     for (let dx = -1; dx <= 1; dx++) for (let dz = 1; dz <= 4; dz++) prendre(place.x + dx, place.z - dz);
-    const centre = new THREE.Vector3(place.x * C, 0, place.z * C - 5.0);
+    const centre = new THREE.Vector3(place.x * C, 0, place.z * C - 4.6);
     const porte = new THREE.Vector3(place.x * C, 0, place.z * C - 2.0);
     return { ...place, id: s.id, centre, porte, s: plan.chemin.abscisse(new THREE.Vector3(place.x * C, 0, place.z * C)) };
   });
   plan.salles.forEach((p, i) => creerSalle(p, salles[i]));
 
   // entrée : panneau, estrade, clôture le long du bord avant
-  poser('panneau-indicateur', -12.6, 6.6, { tourne: 0.3 });
-  poser('estrade', -6.0, 6.4, { tourne: -0.2 });
-  for (let x = plan.xMin; x <= plan.xMax; x++) if (Math.abs(x + BORD) > 1) poser('cloture', x * C, plan.zMax * C + 0.6);
-  for (let x = -7; x <= -3; x++) prendre(x, 3);
+  poser('panneau-indicateur', -plan.BORD * C + 2.2, 7.4, { tourne: 0.2 });
+  poser('estrade', 0, 7.6);
+  for (let x = plan.xMin; x <= plan.xMax; x++) if (Math.abs(x + plan.BORD) > 1) poser('cloture', x * C, plan.zMax * C + 0.6);
+  for (const x of [-plan.BORD + 1, -1, 0, 1]) prendre(x, 4);
 
   // arrivée : drapeau, podium, coffre et étoile géante
   const [ax, az] = plan.arrivee;
@@ -232,42 +237,33 @@ function construire() {
   poser('coffre-tresor', ax * C + cote * 2.4, az * C - 2.6, { tourne: -cote * 0.5 });
   for (let dz = 0; dz <= 3; dz++) for (let dx = -2; dx <= 2; dx++) prendre(ax + dx, az - dz);
 
-  // entre les deux salles de chaque rangée : fontaine, aire de jeux ou jardin, à tour de rôle
+  // places vides de la dernière rangée : fontaine, aire de jeux ou jardin, à tour de rôle
+  plan.vides.forEach(({ x, z }, i) => {
+    const px = x * C, pz = z * C;
+    [
+      () => { poser('fontaine', px, pz - 4.4); poser('fleurs', px - 2, pz - 3); poser('fleurs', px + 2, pz - 3); },
+      () => { poser('balancoire', px - 1.5, pz - 4.4, { tourne: 0.1 }); poser('toboggan', px + 1.6, pz - 5, { tourne: Math.PI / 2 }); },
+      () => { poser('arbre-rond', px, pz - 5.2); poser('bac-a-sable', px, pz - 2.8); },
+    ][i % 3]();
+    for (let dz = 1; dz <= 4; dz++) for (let dx = -1; dx <= 1; dx++) prendre(x + dx, z - dz);
+  });
   plan.bancs = [];
   for (let r = 0; r < plan.rangs; r++) {
     const z = -r * ECART * C;
-    const coin = [
-      () => poser('fontaine', 0, z - 5.2),
-      () => { poser('balancoire', -1.5, z - 4.4, { tourne: 0.1 }); poser('toboggan', 1.6, z - 6.0, { tourne: Math.PI / 2 }); poser('bac-a-sable', 1.4, z - 3.0); },
-      () => { poser('arbre-rond', 0, z - 6.2); poser('fleurs', -1.4, z - 3.4); poser('fleurs', 1.5, z - 3.2); poser('buisson', 0.2, z - 3.9); },
-    ][r % 3];
-    coin();
-    for (let dz = 1; dz <= 4; dz++) for (let dx = -1; dx <= 1; dx++) prendre(dx, -r * ECART - dz);
-    // place vide d'une dernière rangée incomplète : un petit jardin
-    if (r === plan.rangs - 1 && salles.length % 2) {
-      const vide = r % 2 ? COLONNES[0] : COLONNES[1];
-      poser('arbre-rond', vide * C - 1.2, z - 5.4);
-      poser('sapin', vide * C + 1.6, z - 6.4);
-      poser('fleurs', vide * C, z - 3.4);
-      poser('buisson', vide * C + 1.4, z - 3.6);
-      for (let dz = 1; dz <= 4; dz++) for (let dx = -1; dx <= 1; dx++) prendre(vide + dx, -r * ECART - dz);
-    }
-    // bancs face au chemin, côté caméra (sauf au bord de la rivière)
-    if (-r * ECART + 1 !== plan.riviere) {
-      for (const x of [-2, 2]) {
-        // le banc tourne le dos au chemin : les élèves assis regardent l'enfant
-        const banc = poser('banc', x * C, z + 1.8);
-        prendre(x, -r * ECART + 1);
-        plan.bancs.push({ pos: banc.position.clone().add(new THREE.Vector3(0, 0, 0.05)), s: plan.chemin.abscisse(new THREE.Vector3(x * C, 0, z)), pris: false });
-      }
+    // bancs face à l'enfant entre deux salles, de l'autre côté du chemin
+    for (let k = r % 2; k < plan.par - 1; k += 2) {
+      const x = ((plan.colonnes[k] + plan.colonnes[k + 1]) / 2) * C;
+      const banc = poser('banc', x, z + 1.7);
+      prendre(x / C, -r * ECART + 1);
+      plan.bancs.push({ pos: banc.position.clone().add(new THREE.Vector3(0, 0, 0.05)), s: plan.chemin.abscisse(new THREE.Vector3(x, 0, z)), pris: false });
     }
     // lampadaires aux virages
-    for (const x of [-BORD - 1, BORD + 1]) { poser('lampadaire', x * C - Math.sign(x) * 0.6, z + 1.2); prendre(x, -r * ECART + 1); }
+    for (const x of [-plan.BORD - 1, plan.BORD + 1]) { poser('lampadaire', x * C - Math.sign(x) * 0.6, z + 1.2); prendre(x, -r * ECART + 1); }
   }
   // fleurs et buissons de chaque côté des portes
   for (const p of plan.salles) {
-    poser('fleurs', p.x * C - 1.4, p.z * C - 2.6);
-    poser('buisson', p.x * C + 1.5, p.z * C - 2.7);
+    poser('fleurs', p.x * C - 2.6, p.z * C - 1.7);
+    poser('buisson', p.x * C + 2.6, p.z * C - 1.8);
   }
   // arbres tout autour de l'école, puis quelques fleurs, buissons et rochers dans les cases libres
   for (let z = plan.zMin; z <= plan.zMax; z++) {
@@ -294,7 +290,7 @@ function construire() {
       if (!m.isMesh) return;
       m.castShadow = false;
       m.material = m.material.clone();
-      Object.assign(m.material, { transparent: true, opacity: 0.6, depthWrite: false });
+      Object.assign(m.material, { transparent: true, opacity: 0.3, depthWrite: false });
     });
     n.userData.vitesse = 0.5 + hasard() * 0.5;
     plan.nuages.push(n);
@@ -478,6 +474,7 @@ async function creerSalle(place, s) {
   zone.position.y = t.y / 2;
 }
 
+let vueLoin = true; // vue d'ensemble : panneaux simplifiés, en gros caractères
 function panneau(s) {
   const c = document.createElement('canvas');
   c.width = 512;
@@ -487,7 +484,8 @@ function panneau(s) {
   const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, depthWrite: false, depthTest: false }));
   sp.center.set(0.5, 0);
   sp.renderOrder = 10;
-  sp.userData.dessiner = (d) => { dessinerPanneau(c.getContext('2d'), c.width, c.height, d); tex.needsUpdate = true; };
+  let donnees = s;
+  sp.userData.dessiner = (d = donnees) => { donnees = d; sp.userData.loin = vueLoin; dessinerPanneau(c.getContext('2d'), c.width, c.height, d, vueLoin); tex.needsUpdate = true; };
   sp.userData.dessiner(s);
   return sp;
 }
@@ -500,7 +498,7 @@ function hauteurSol(p) {
 
 // ---------- Renardeau sur la carte : il marche le long du chemin jusqu'à une salle et la présente
 const deplacement = { points: [], vitesse: 1.6, salle: null };
-let parleFin = 0; // fin de la parole demandée pendant la marche
+let parleFin = 0, levres = null; // fin de la parole demandée pendant la marche, et sa piste labiale
 let ici = { s: 0, salle: null };
 
 function allerA(id, { instantane = false } = {}) {
@@ -560,7 +558,7 @@ async function arrivee(id) {
   const fin = LACET + Math.round((depart - LACET) / (Math.PI * 2)) * Math.PI * 2;
   effets.push(((t) => (dt) => { t += dt; renard.rotation.y = THREE.MathUtils.lerp(depart, fin, Math.min(1, t / 0.4)); return t < 0.4; })(0));
   const gestes = ['Wave_One_Hand', ...(s?.finie ? ['Victory_Cheer'] : [])];
-  if (parleFin - temps > 0.3) pilote.parler(parleFin - temps, gestes);
+  if (parleFin - temps > 0.3) pilote.parler(parleFin - temps, gestes, false, levres);
   else pilote.enchainer(gestes);
   parleFin = 0;
   if (s?.finie) feter(id);
@@ -663,8 +661,10 @@ function choisirGeste(e) {
 // ---------- caméra isométrique : glisser pour se déplacer, pincer pour zoomer, toucher une salle
 const cible = new THREE.Vector3();
 const cibleVoulue = new THREE.Vector3();
-let zoom = 1.2, suivre = false;
-const ZOOM_MIN = 0.7, ZOOM_MAX = 2.6;
+let zoom = 1, suivre = false;
+let zoomEnsemble = 0.7, ensemble = true; // la vue où toutes les classes tiennent à l'écran, et si on y est
+const ZOOM_MAX = 2.6, HAUT_PRIS = 92; // pixels cachés en haut par l'en-tête de l'application
+const zoomPres = () => Math.max(1.8, zoomEnsemble * 1.5);
 const droite = new THREE.Vector3(Math.cos(LACET), 0, -Math.sin(LACET));
 const loin = new THREE.Vector3(-Math.sin(LACET), 0, -Math.cos(LACET)); // vers le haut de l'écran
 const visee = new THREE.Vector3(Math.sin(LACET) * Math.cos(HAUSSE), Math.sin(HAUSSE), Math.cos(LACET) * Math.cos(HAUSSE));
@@ -676,14 +676,45 @@ function cadrer() {
   const [lx, ly] = w < h ? [court, (court * h) / w] : [(court * w) / h, court];
   Object.assign(camera, { left: -lx, right: lx, top: ly, bottom: -ly });
   camera.updateProjectionMatrix();
+  if (plan) { calculerEnsemble(); if (ensemble) voirEnsemble(); }
 }
-const hauteurVue = () => (camera.top - camera.bottom) / camera.zoom;
+
+/** Le zoom et le centre qui montrent toutes les classes et leurs panneaux, sous l'en-tête. */
+const centreEnsemble = new THREE.Vector3();
+function calculerEnsemble() {
+  const versHaut = new THREE.Vector3(-Math.sin(LACET) * Math.sin(HAUSSE), Math.cos(HAUSSE), -Math.cos(LACET) * Math.sin(HAUSSE));
+  let g = Infinity, d = -Infinity, b = Infinity, h = -Infinity;
+  const voir = (x, y, z) => {
+    const p = new THREE.Vector3(x, y, z), u = p.dot(droite), v = p.dot(versHaut);
+    g = Math.min(g, u); d = Math.max(d, u); b = Math.min(b, v); h = Math.max(h, v);
+  };
+  for (const s of plan.salles) for (const c of [-4, 4]) { voir(s.centre.x + c, 5.4, s.centre.z); voir(s.centre.x + c, 0, s.centre.z + 6); }
+  const part = 1 - (HAUT_PRIS + 8) / Math.max(innerHeight, 200); // hauteur vraiment libre
+  zoomEnsemble = Math.min((camera.right - camera.left) / (d - g), ((camera.top - camera.bottom) * part) / (h - b));
+  // le milieu des classes, un peu sous le milieu de l'écran (l'en-tête est en haut), ramené au sol
+  const v = (b + h) / 2 + ((camera.top - camera.bottom) * (1 - part)) / 2 / zoomEnsemble;
+  centreEnsemble.copy(droite).multiplyScalar((g + d) / 2).addScaledVector(loin, v / Math.sin(HAUSSE));
+}
+
+/** Toutes les classes à l'écran. */
+function voirEnsemble() {
+  ensemble = true;
+  suivre = false;
+  zoom = zoomEnsemble;
+  cibleVoulue.copy(centreEnsemble);
+}
+/** La caméra s'approche. */
+function approcher(z = zoomPres()) {
+  ensemble = false;
+  zoom = z;
+}
+const hauteurVue = () => (camera.top - camera.bottom) / zoom;
 
 function borner(v) {
   if (!plan) return v;
   // on garde toujours l'école à l'écran (pas de grand vide autour de l'île)
-  v.x = THREE.MathUtils.clamp(v.x, plan.xMin * C + 3, plan.xMax * C - 3);
-  v.z = THREE.MathUtils.clamp(v.z, plan.zMin * C + 4, plan.zMax * C - 6);
+  v.x = THREE.MathUtils.clamp(v.x, -plan.BORD * C, plan.BORD * C);
+  v.z = THREE.MathUtils.clamp(v.z, plan.zMin * C + 4, plan.zMax * C);
   return v;
 }
 
@@ -703,9 +734,14 @@ function majCamera(dt) {
   soleil.position.copy(cible).add(new THREE.Vector3(10, 22, 14));
   soleil.target.position.copy(cible);
   // panneaux : taille presque constante à l'écran, lisibles à tous les zooms
-  const k = THREE.MathUtils.clamp(1.2 / camera.zoom, 0.75, 1.5);
+  const k = THREE.MathUtils.clamp(1.2 / camera.zoom, 0.75, 1.36);
+  vueLoin = camera.zoom < (zoomEnsemble + zoomPres()) / 2;
+  for (const b of batiments.values()) if (b.panneau.userData.loin !== vueLoin) b.panneau.userData.dessiner();
   for (const b of batiments.values()) b.panneau.scale.set(5.4 * k, 2.7 * k, 1);
 }
+
+/** Tout dézoomé : la vue d'ensemble se recentre, les classes ne sortent jamais de l'écran. */
+function retourEnsemble() { if (zoom < zoomEnsemble * 1.08) voirEnsemble(); }
 
 function gestes() {
   const doigts = new Map();
@@ -725,12 +761,13 @@ function gestes() {
     d.y = e.clientY;
     if (doigts.size === 2) {
       const [a, b] = [...doigts.values()];
-      zoom = THREE.MathUtils.clamp((zoomDepart * Math.hypot(a.x - b.x, a.y - b.y)) / Math.max(pince, 1), ZOOM_MIN, ZOOM_MAX);
+      zoom = THREE.MathUtils.clamp((zoomDepart * Math.hypot(a.x - b.x, a.y - b.y)) / Math.max(pince, 1), zoomEnsemble, ZOOM_MAX);
+      ensemble = false;
       return;
     }
     if (appui && Math.hypot(e.clientX - appui.x, e.clientY - appui.y) > 10) appui.bouge = true;
     if (appui?.bouge) {
-      suivre = false;
+      suivre = ensemble = false;
       const parPixel = hauteurVue() / Math.max(innerHeight, 1);
       cibleVoulue.addScaledVector(droite, -dx * parPixel).addScaledVector(loin, (dy * parPixel) / Math.sin(HAUSSE));
       borner(cibleVoulue);
@@ -741,10 +778,11 @@ function gestes() {
     doigts.delete(e.pointerId);
     if (appui && !appui.bouge && performance.now() - appui.t < 600 && e.type === 'pointerup') toucher(e.clientX, e.clientY);
     appui = null;
+    retourEnsemble();
   };
   canvas.addEventListener('pointerup', lacher);
   canvas.addEventListener('pointercancel', lacher);
-  canvas.addEventListener('wheel', (e) => { zoom = THREE.MathUtils.clamp(zoom * (e.deltaY < 0 ? 1.1 : 0.9), ZOOM_MIN, ZOOM_MAX); }, { passive: true });
+  canvas.addEventListener('wheel', (e) => { zoom = THREE.MathUtils.clamp(zoom * (e.deltaY < 0 ? 1.1 : 0.9), zoomEnsemble, ZOOM_MAX); ensemble = false; retourEnsemble(); }, { passive: true });
 }
 
 const rayon = new THREE.Raycaster();
@@ -761,8 +799,21 @@ function toucher(x, y) {
 function choisir(id) {
   const p = plan?.salles.find((x) => x.id === id);
   if (!p) return;
+  approcher();
   viser(p.centre, innerWidth < innerHeight ? 0.2 : 0.08); // la feuille de la salle s'ouvre en bas de l'écran
   allerA(id);
+}
+
+/** Reconstruit le village (nouvelle classe, écran tourné) ; Renardeau reste devant la même salle. */
+function refaire() {
+  batiments.clear();
+  construire();
+  placerEleves();
+  calculerEnsemble();
+  if (ensemble) voirEnsemble();
+  if (!renard || premiere) return;
+  if (plan.salles.some((s) => s.id === ici.salle)) allerA(ici.salle, { instantane: true });
+  else ici = { s: 0, salle: null };
 }
 
 // ---------- commandes de l'application
@@ -778,15 +829,16 @@ window.carte = {
     const memes = liste.length === salles.length && liste.every((s, i) => s.id === salles[i].id && s.modele === salles[i].modele);
     salles = liste;
     if (!memes) {
-      batiments.clear();
-      construire();
-      placerEleves();
+      refaire();
       if (premiere) {
         // à l'ouverture : la classe en cours, Renardeau devant sa porte qui fait coucou
         const enCours = salles.find((s) => !s.finie) || salles[salles.length - 1];
-        if (enCours) { allerA(enCours.id, { instantane: true }); viser(plan.salles.find((p) => p.id === enCours.id).centre, 0.05); cible.copy(cibleVoulue); }
+        if (enCours) allerA(enCours.id, { instantane: true });
+        voirEnsemble();
+        cible.copy(cibleVoulue);
+        camera.zoom = zoom;
         premiere = false;
-      } else if (ici.salle && !salles.some((s) => s.id === ici.salle)) ici = { s: 0, salle: null };
+      }
       return;
     }
     for (const s of salles) {
@@ -806,12 +858,20 @@ window.carte = {
   },
   /** Renardeau marche jusqu'à la salle et la présente. */
   choisir: differer((id) => choisir(id)),
-  /** Renardeau parle pendant `secondes` en présentant la salle (dès qu'il est arrivé), puis fait coucou. */
-  parler: differer((secondes) => {
+  /** Renardeau parle pendant `secondes` (dès qu'il est arrivé), puis fait coucou. Ses lèvres suivent `bouche`, la
+   *  piste labiale de l'enregistrement commencé à l'instant `debut` (Date.now()). */
+  parler: differer((secondes, { bouche = null, debut = null } = {}) => {
     const s = Math.max(0, Number(secondes) || 0);
+    levres = { piste: bouche, debut };
     if (deplacement.points.length) parleFin = temps + s;
-    else pilote.parler(s, ['Wave_One_Hand', ...(salles.find((x) => x.id === ici.salle)?.finie ? ['Victory_Cheer'] : [])], true);
+    else pilote.parler(s, ['Wave_One_Hand', ...(salles.find((x) => x.id === ici.salle)?.finie ? ['Victory_Cheer'] : [])], true, levres);
   }),
+  /** Le geste par lequel il montre ce dont il parle ; null : aucun. */
+  presenter: differer((geste) => pilote.presenter(geste)),
+  /** Gros plan sur Renardeau. */
+  gros: differer(() => { approcher(3.6); viser(renard.position.clone().setY(0), -0.12); }),
+  /** Toutes les classes à l'écran. */
+  ensemble: differer(() => voirEnsemble()),
 };
 
 // ---------- démarrage
@@ -837,7 +897,10 @@ function preparerScene() {
   Object.assign(soleil.shadow.camera, { left: -30, right: 30, top: 30, bottom: -30, near: 1, far: 80 });
   scene.add(soleil, soleil.target);
   cadrer();
-  addEventListener('resize', cadrer);
+  addEventListener('resize', () => {
+    cadrer();
+    if (plan && plan.par !== parRangee()) refaire(); // l'écran a tourné : le village se range autrement
+  });
   compagnons = creerCompagnons({ THREE, scene, charger, normaliser, touchable: () => {} });
 }
 
@@ -868,6 +931,8 @@ async function demarrer() {
     renard.add(ombreDouce(1.2, 0.9));
     scene.add(renard);
     pilote = piloteRenardeau(gltf);
+    const regler = await poserBouche(gltf.scene); // la bouche mobile ; sans elle, la carte marche comme avant
+    if (regler) pilote.levres = animerBouche(regler);
     pilote.lancer('Idle_11', true);
     await creerEleves();
     gestes();

@@ -8,7 +8,7 @@
    "modele": "salle-ia",
    "pose": "eleve-tablette",
    "embleme": "I.A.",
-   "presentation": "Bienvenue dans la classe de l'I.A. ! Une I.A., c'est quoi ? On mène l'enquête, et on apprend à bien s'en servir avec un adulte."
+   "presentation": "Bienvenue dans la classe de l'I.A. ! Une I.A., c'est quoi ? On mène l'enquête, et on apprend à bien s'en servir, toujours avec un adulte."
   },
   {
    "id": "citoyennete",
@@ -18,7 +18,7 @@
    "modele": "salle-citoyennete",
    "pose": "tableau",
    "embleme": "Vote",
-   "presentation": "Voici la classe de la citoyenneté. En France, ce sont les citoyens qui choisissent, par le vote, les personnes qui décident."
+   "presentation": "Ici, c'est la classe de la citoyenneté ! Qui décide ? Et comment on vote ? Viens, on découvre les élections ensemble."
   },
   {
    "id": "monde",
@@ -28,7 +28,7 @@
    "modele": "salle-monde",
    "pose": "cartable",
    "embleme": "Monde",
-   "presentation": "Voici la classe du monde : les continents, les océans, les pays, leurs drapeaux et leurs capitales. En route pour un tour du monde !"
+   "presentation": "En route pour un tour du monde ! Les continents, les océans, les pays, les drapeaux et les capitales… Ta valise est prête ?"
   },
   {
    "id": "temps",
@@ -38,7 +38,7 @@
    "modele": "salle-temps",
    "pose": "reflechit",
    "embleme": "Temps",
-   "presentation": "Voici la classe du temps : le jour, la nuit, les saisons et le calendrier. On apprend à se repérer dans le temps !"
+   "presentation": "Tic, tac, tic, tac ! Dans la classe du temps, on découvre le jour, la nuit, les saisons et le calendrier."
   },
   {
    "id": "histoire",
@@ -48,7 +48,7 @@
    "modele": "salle-histoire",
    "pose": "eleve-livre",
    "embleme": "Histoire",
-   "presentation": "Voici la classe d'histoire. On remonte le temps, des premiers humains jusqu'à aujourd'hui !"
+   "presentation": "Attention, on remonte le temps ! Les premiers humains, les rois, les châteaux, la Révolution… et on revient jusqu'à aujourd'hui."
   },
   {
    "id": "anglais",
@@ -58,7 +58,7 @@
    "modele": "salle-anglais",
    "pose": "applaudit",
    "embleme": "Hello",
-   "presentation": "Hello ! Voici la classe d'anglais : tes premiers mots, des comptines et des jeux pour parler anglais."
+   "presentation": "Hello, my friend ! Dans la classe d'anglais, tu apprends tes premiers mots, tu te présentes, et tu joues en anglais."
   },
   {
    "id": "francais",
@@ -68,7 +68,7 @@
    "modele": "salle-francais",
    "pose": "dictee",
    "embleme": "ABC",
-   "presentation": "Voici la classe de français : les sons, les lettres, les phrases et les histoires, pour apprendre à lire et à écrire."
+   "presentation": "Voici la classe de français ! Des sons, des lettres, des mots… et bientôt, tu lis et tu écris tes propres histoires."
   },
   {
    "id": "maths",
@@ -78,7 +78,7 @@
    "modele": "salle-maths",
    "pose": "tableau",
    "embleme": "1 2 3",
-   "presentation": "Voici la classe de maths : on y apprend les nombres et le calcul."
+   "presentation": "Un, deux, trois, on compte ! Dans la classe de maths, il y a des nombres, des calculs, des formes et des mesures. À toi de jouer !"
   },
   {
    "id": "geometrie",
@@ -98,7 +98,7 @@
    "modele": "salle-libre",
    "pose": "applaudit",
    "embleme": "¡Hola!",
-   "presentation": "Voici la classe d'espagnol : on y apprend des mots et des phrases en espagnol."
+   "presentation": "¡Hola! Ici, on parle espagnol ! Tu te présentes, tu racontes ta famille et tes journées, et tu découvres les pays où l'on parle espagnol."
   },
   {
    "id": "biologie",
@@ -108,7 +108,7 @@
    "modele": "salle-libre",
    "pose": "reflechit",
    "embleme": "Vivant",
-   "presentation": "Voici la classe du vivant : on y découvre les plantes, les animaux et le corps."
+   "presentation": "Chut… regarde, c'est vivant ! Les plantes, les animaux, et même ton corps : viens découvrir la classe du vivant."
   },
   {
    "id": "chimie",
@@ -118,7 +118,7 @@
    "modele": "salle-libre",
    "pose": "tableau",
    "embleme": "Matière",
-   "presentation": "Voici la classe de la matière : on y observe l'eau, l'air et les mélanges."
+   "presentation": "Solide, liquide ou gaz ? Dans la classe de la matière, on observe, on mélange, on sépare, et on apprend les bons gestes de sécurité."
   },
   {
    "id": "emc",
@@ -128,7 +128,7 @@
    "modele": "salle-libre",
    "pose": "famille",
    "embleme": "Ensemble",
-   "presentation": "Voici la classe du vivre ensemble : on y apprend le respect et les règles communes."
+   "presentation": "Ici, on apprend à vivre ensemble ! On parle de ses émotions, on respecte les autres, et on découvre la République et ses symboles."
   },
   {
    "id": "art",
@@ -138,7 +138,7 @@
    "modele": "salle-libre",
    "pose": "lecture",
    "embleme": "Art",
-   "presentation": "Voici la classe d'art : on y découvre les couleurs, les formes et les artistes."
+   "presentation": "À tes pinceaux ! Dans la classe d'art, on joue avec les couleurs et les formes, on rencontre des artistes, et on découvre la musique."
   },
   {
    "id": "techno",
@@ -148,7 +148,7 @@
    "modele": "salle-libre",
    "pose": "eleve-tablette",
    "embleme": "Techno",
-   "presentation": "Voici la classe de technologie : on y découvre les objets, les machines et comment ils marchent."
+   "presentation": "Mais… comment ça marche ? Dans la classe de technologie, on explore les objets, l'électricité et les machines. À toi d'inventer !"
   },
   {
    "id": "geographie",
@@ -158,7 +158,7 @@
    "modele": "salle-libre",
    "pose": "cartable",
    "embleme": "Géo",
-   "presentation": "Voici la classe de géographie : on y lit des plans et on découvre comment les êtres humains habitent la Terre."
+   "presentation": "Où sommes-nous ? Dans la classe de géographie, on lit des plans, on se repère, et on voyage de la France jusqu'au bout du monde."
   },
   {
    "id": "terre",
@@ -168,7 +168,7 @@
    "modele": "salle-libre",
    "pose": "reflechit",
    "embleme": "Espace",
-   "presentation": "Voici la classe de la Terre et de l'espace : le ciel, les ombres, les planètes et les volcans."
+   "presentation": "Lève les yeux ! Ici, on découvre le ciel, les ombres, les planètes… et même les volcans qui grondent !"
   },
   {
    "id": "sport",
@@ -178,7 +178,7 @@
    "modele": "salle-libre",
    "pose": "applaudit",
    "embleme": "Sport",
-   "presentation": "Voici la classe du sport et du corps : on bouge, on joue ensemble et on prend soin de son corps."
+   "presentation": "Allez, on bouge ! Dans la classe du sport, on court, on saute, et on découvre ce qui se passe dans ton corps quand tu bouges."
   }
  ],
  "chapitres": [
