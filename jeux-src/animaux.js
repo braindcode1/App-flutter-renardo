@@ -14,6 +14,12 @@ export const OBJETS_ANIMES = [
   'train', 'avion', 'fusee',
   'robot', 'poupee', 'tambour', 'panier', 'parapluie', 'montre',
   'chapeau', 'chaussure', 'pantalon', 'bonnet',
+  // V3 : échecs, sécurité, argent, cuisine, contes (Lovable, objets-3d-v3)
+  'pion', 'tour-echecs', 'fou-echecs', 'cavalier-echecs', 'dame-echecs', 'roi-echecs',
+  'velo', 'casque', 'feu-tricolore', 'telephone',
+  'tirelire', 'piece', 'porte-monnaie',
+  'casserole', 'toque', 'fouet', 'carotte', 'poireau', 'citrouille', 'fromage',
+  'livre', 'soulier', 'botte', 'couronne',
 ];
 const SURPRISES = ['Coucou', 'Danse', 'ClinOeil', 'FouRire'];
 /** Animations jouées en boucle (Repos pour tous ; Marche, Assis pour les élèves et salles de la carte de l'école). */

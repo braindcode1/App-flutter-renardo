@@ -191,11 +191,11 @@ void main() {
       ]);
     });
 
-    test('les 36 objets animés du propriétaire sont là, chacun avec ses 10 animations', () {
+    test('les 60 objets animés du propriétaire sont là, chacun avec ses 10 animations', () {
       final source = File('jeux-src/animaux.js').readAsStringSync();
       final liste = RegExp(r'OBJETS_ANIMES = \[([^\]]*)\]').firstMatch(source)!.group(1)!;
       final noms = RegExp(r"'([a-z-]+)'").allMatches(liste).map((m) => m.group(1)!).toList();
-      expect(noms.length, 36);
+      expect(noms.length, 60);
       for (final nom in noms) {
         final glb = File('assets/3d/objets-anim/$nom.glb').readAsBytesSync();
         expect(ascii.decode(glb.sublist(0, 4)), 'glTF', reason: nom);
