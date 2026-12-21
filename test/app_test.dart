@@ -183,6 +183,7 @@ void main() {
       }
       for (final j in jeux) {
         if ((j.activite ?? 0) >= 127 && !index.containsKey('jeu-${j.id}')) continue; // jeux de maths : voix par lots
+        if (jeuxVoixAEnregistrer.contains(j.id) && !index.containsKey('jeu-${j.id}')) continue; // lot jeux-suite : voix à enregistrer
         expect(index.containsKey('jeu-${j.id}'), isTrue, reason: j.id);
       }
       for (final p in [...pagesPresentation, ...pagesTutoriel, ...pagesCreerJeu]) {
@@ -509,3 +510,11 @@ void main() {
     });
   });
 }
+
+/// Jeux du lot « jeux-suite » rattachés à une leçon d'avant la 127 dont la règle n'est pas encore enregistrée
+/// (`assets/voix/jeu-<id>.mp3`, même voix ElevenLabs que les autres clips) : en attendant, la voix du téléphone lit.
+/// Retirer un jeu de cette liste dès que son clip est ajouté à assets/voix/index.json.
+const jeuxVoixAEnregistrer = {
+  'oeil-machine', 'trois-sources', 'coffre-secrets', 'ronde-des-mois', 'mosaique-romaine', 'colonnes-romaines',
+  'pyramide-pharaon', 'wolf-time', 'city-walk', 'chantier-phrase', 'pont-contraires', 'aimants-sujet', 'gare-des-temps',
+};
