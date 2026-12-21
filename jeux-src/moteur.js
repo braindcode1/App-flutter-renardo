@@ -4,7 +4,7 @@
 // Chaque jeu est un module de jeux/<id>.js : `export default { id, async creer(api) { …; return (dt) => {…}; } }`.
 import * as THREE from 'three';
 import { creerCompagnons } from './animaux.js';
-import { envoyer, charger, normaliser } from './commun.js';
+import { envoyer, charger, normaliser, vieRenardeau } from './commun.js';
 
 const $ = (s) => document.querySelector(s);
 const params = new URLSearchParams(location.search);
@@ -61,11 +61,12 @@ const touchables = new Map();
 const animaux = creerCompagnons({ THREE, scene, charger, normaliser, touchable: (o, f) => touchables.set(o, f) });
 
 // ---------- Renardeau et ses animations d'origine
-const renard = { groupe: null, mixer: null, actions: {}, courante: null };
+const renard = { groupe: null, mixer: null, vie: null, actions: {}, courante: null };
 async function chargerRenardeau() {
   const g = await charger('/3d/renardeau.glb');
   renard.groupe = normaliser(g.scene, 1.7);
   renard.mixer = new THREE.AnimationMixer(g.scene);
+  renard.vie = vieRenardeau(g.scene);
   for (const clip of g.animations) renard.actions[clip.name] = renard.mixer.clipAction(clip);
   scene.add(renard.groupe);
 }
@@ -373,7 +374,9 @@ export async function lancer(jeux) {
       const dt = Math.min(horloge.getDelta(), 0.05) * (params.has('vite') ? 4 : 1);
       if (etat.enPause) return;
       etat.temps += dt;
+      renard.vie.avant();
       renard.mixer.update(dt);
+      renard.vie.apres(dt, renard.courante?.getClip().name);
       animaux.maj(dt);
       majAnimations(dt);
       if (!etat.fini && maj) maj(dt);

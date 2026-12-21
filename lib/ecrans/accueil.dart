@@ -50,7 +50,7 @@ class Accueil extends StatelessWidget {
         // Au plus 4 bulles de chaque côté de Renardeau (sa hauteur) ; au-delà de 12 matières, les autres se rangent dessous.
         final autour = presentes.length > 12 ? presentes.take(8).toList() : presentes;
         final dessous = presentes.skip(autour.length).toList();
-        final serre = autour.length > 8;
+        final serre = presentes.length > 8;
         final gauche = autour.take((autour.length + 1) ~/ 2).toList();
         final droite = autour.skip(gauche.length).toList();
 

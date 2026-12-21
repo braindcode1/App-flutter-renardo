@@ -27,6 +27,10 @@ module.exports = async (page) => {
   await page.screenshot({ path: path.join(dossier, 'scene-bravo.png') });
   await page.evaluate(() => window.renardeau.reagir(false));
   await attendreAnim('Motivational_Cheer');
+  const avant = await animations();
+  // toucher au repos : il répond par un geste ; le regard suit le doigt ; aucune valeur invalide n'est gardée
+  await page.evaluate(() => { window.renardeau.jouer('Idle_11'); window.__messages.length = 0; window.renardeau.regarder(1, 0.5); window.renardeau.regarder('x', null); window.renardeau.toucher(); });
+  await page.waitForFunction(() => (window.__messages || []).some((m) => /"nom":"(Wave_One_Hand|Hop_with_Arms_Raised|Agree_Gesture|Confused_Scratch)"/.test(m)), null, { timeout: 20000 });
   // jouer en boucle, puis une animation inconnue (ignorée sans erreur)
   await page.evaluate(() => { window.renardeau.jouer('Bubble_Dance', { boucle: true }); window.renardeau.jouer('Inconnue'); });
   await attendreAnim('Bubble_Dance');
@@ -37,7 +41,7 @@ module.exports = async (page) => {
   await page.screenshot({ path: path.join(dossier, 'scene-paysage.png') });
   await page.setViewportSize({ width: 412, height: 870 });
   await page.evaluate(() => window.renardeau.fond({ couleur: null, image: null }));
-  const vues = await animations();
+  const vues = [...avant, ...await animations()];
   for (const n of ['Walking', 'Wave_One_Hand', 'Victory_Cheer', 'Motivational_Cheer', 'Bubble_Dance', 'Idle_11']) {
     if (!vues.includes(n)) throw new Error(`animation jamais jouée : ${n}`);
   }

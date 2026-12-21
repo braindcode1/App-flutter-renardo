@@ -34,6 +34,17 @@ class ControleurRenardeau extends ControleurScene {
   /// Bravo (réponse juste) ou encouragement, joué une seule fois.
   void reagir(bool juste) => envoyer('reagir', [juste]);
 
+  /// Renardeau tourne la tête vers le doigt : [x] et [y] de -1 à 1 depuis le centre (droite et haut positifs).
+  /// Sans effet tant que la scène n'est pas prête (un ancien geste n'est jamais rejoué).
+  void regarder(double x, double y) {
+    if (pret) envoyer('regarder', [double.parse(x.toStringAsFixed(2)), double.parse(y.toStringAsFixed(2))]);
+  }
+
+  /// L'enfant touche Renardeau : sa queue remue et, au repos, il répond par un geste.
+  void toucher() {
+    if (pret) envoyer('toucher', []);
+  }
+
   /// Fond de la scène : une couleur et/ou l'illustration d'une leçon (assets/images/…), floutée.
   void fond({Color? couleur, String? image}) => envoyer('fond', [
         {'couleur': couleur == null ? null : '#${(couleur.toARGB32() & 0xFFFFFF).toRadixString(16).padLeft(6, '0')}', 'image': ServeurJeux.adresseFond(image)},
@@ -62,11 +73,56 @@ class SceneRenardeau extends StatelessWidget {
   static set actif(bool v) => SceneWeb.actif = v;
 
   @override
-  Widget build(BuildContext context) => SceneWeb(
+  Widget build(BuildContext context) => _SuitLeDoigt(
         controleur: controleur,
-        adresse: (serveur) => serveur.adresseScene(cadre: plein ? 'plein' : 'boite', entree: entree),
-        repli: LayoutBuilder(
-          builder: (context, c) => Center(child: Flotte(child: Renardeau(pose2d, hauteur: hauteur2d ?? c.maxHeight * (plein ? .62 : .95)))),
+        child: SceneWeb(
+          controleur: controleur,
+          adresse: (serveur) => serveur.adresseScene(cadre: plein ? 'plein' : 'boite', entree: entree),
+          repli: LayoutBuilder(
+            builder: (context, c) => Center(child: Flotte(child: Renardeau(pose2d, hauteur: hauteur2d ?? c.maxHeight * (plein ? .62 : .95)))),
+          ),
         ),
+      );
+}
+
+/// Observe le doigt sans prendre le geste (les boutons et le défilement marchent comme avant) : Renardeau le suit
+/// du regard, et réagit à une touche brève et immobile.
+class _SuitLeDoigt extends StatefulWidget {
+  const _SuitLeDoigt({required this.controleur, required this.child});
+  final ControleurRenardeau controleur;
+  final Widget child;
+  @override
+  State<_SuitLeDoigt> createState() => _SuitLeDoigtState();
+}
+
+class _SuitLeDoigtState extends State<_SuitLeDoigt> {
+  Offset? _debut;
+  Duration _pose = Duration.zero, _dernier = Duration.zero;
+
+  void _regarder(PointerEvent e) {
+    final t = context.size;
+    if (t == null || t.isEmpty) return;
+    _dernier = e.timeStamp;
+    widget.controleur.regarder((e.localPosition.dx / t.width * 2 - 1).clamp(-1.0, 1.0), (1 - e.localPosition.dy / t.height * 2).clamp(-1.0, 1.0));
+  }
+
+  @override
+  Widget build(BuildContext context) => Listener(
+        onPointerDown: (e) {
+          _debut = e.position;
+          _pose = e.timeStamp;
+          _regarder(e);
+        },
+        // au plus une quinzaine de messages par seconde vers la scène
+        onPointerMove: (e) {
+          if (e.timeStamp - _dernier > const Duration(milliseconds: 65)) _regarder(e);
+        },
+        onPointerUp: (e) {
+          final d = _debut;
+          if (d != null && (e.position - d).distance < 18 && e.timeStamp - _pose < const Duration(milliseconds: 500)) widget.controleur.toucher();
+          _debut = null;
+        },
+        onPointerCancel: (_) => _debut = null,
+        child: widget.child,
       );
 }

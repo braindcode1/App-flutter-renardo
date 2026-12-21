@@ -3,7 +3,7 @@
 // d'origine en fondu sans jamais recharger le modèle.
 //
 // Commandes (Flutter → page, par runJavaScript) : window.renardeau.jouer(nom, { boucle }), .parler(secondes),
-// .reagir(juste), .fond({ couleur, image }).
+// .reagir(juste), .regarder(x, y), .toucher(), .fond({ couleur, image }).
 // Messages (page → Flutter, canal « Renardeau ») : pret, animation { nom }, erreur { message }.
 // Paramètres d'adresse : ?cadre=plein (écran entier, place pour les boutons) | boite (encadré) ; &entree (il arrive
 // en marchant puis fait coucou).
@@ -20,6 +20,7 @@ let renderer, scene, camera, groupe, pilote;
 let entreeFinie = !params.has('entree');
 const enAttente = []; // commandes reçues pendant le chargement ou l'entrée
 let temps = 0;
+let derniere = ''; // animation de l'image précédente
 const { animer, maj: majAnimations } = creerAnimateur();
 
 // ---------- commandes reçues de l'application
@@ -37,6 +38,10 @@ const commandes = {
   parler: differer((secondes) => pilote.parler(secondes)),
   /** Réaction à une réponse : bravo (Victory_Cheer) ou encouragement (Motivational_Cheer), une seule fois. */
   reagir: differer((juste) => pilote.reagir(juste)),
+  /** Il suit le doigt : (x, y) de -1 à 1 depuis le centre de la scène, droite et haut positifs. */
+  regarder(x, y) { if (pilote && entreeFinie) pilote.regarder(x, y); },
+  /** L'enfant touche Renardeau : sa queue remue et il répond par un geste. */
+  toucher() { if (pilote && entreeFinie) pilote.toucher(); },
   /** Fond : une couleur (#rrggbb) et/ou une image de la leçon (adresse locale /fond/…), floutée derrière Renardeau. */
   fond({ couleur = null, image = null } = {}) {
     document.body.style.background = couleur || 'transparent';
@@ -98,6 +103,49 @@ function preparerScene() {
   addEventListener('resize', cadrer);
 }
 
+// ---------- confettis du bravo (préparés une fois, cachés le reste du temps)
+const NB_CONFETTIS = 48;
+const confettis = { maillage: null, grains: [], age: Infinity };
+const repere = new THREE.Object3D();
+function preparerConfettis() {
+  const m = new THREE.InstancedMesh(new THREE.PlaneGeometry(0.045, 0.028), new THREE.MeshBasicMaterial({ side: THREE.DoubleSide, toneMapped: false }), NB_CONFETTIS);
+  const teintes = ['#e8731a', '#ffd23f', '#2f9e6e', '#2b6cd4', '#7a4fc9', '#e8486b'].map((c) => new THREE.Color(c));
+  for (let i = 0; i < NB_CONFETTIS; i++) m.setColorAt(i, teintes[i % teintes.length]);
+  m.frustumCulled = false;
+  m.visible = false;
+  scene.add(m);
+  confettis.maillage = m;
+}
+function lancerConfettis() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  confettis.age = 0;
+  confettis.maillage.visible = true;
+  confettis.grains = Array.from({ length: NB_CONFETTIS }, (_, i) => {
+    const cote = i % 2 ? 1 : -1;
+    return { x: cote * 0.42, y: 0.5, z: -0.25, vx: -cote * (Math.random() * 0.5 - 0.25), vy: 2.6 + Math.random() * 1.3, vz: Math.random() * 0.5 - 0.3, r: Math.random() * 6, vr: 4 + Math.random() * 7 };
+  });
+}
+function majConfettis(dt) {
+  const { maillage: m, grains } = confettis;
+  if (!m.visible) return;
+  confettis.age += dt;
+  const taille = Math.min(1, Math.max(0, (3.2 - confettis.age) / 0.6));
+  grains.forEach((g, i) => {
+    g.vy = Math.max(g.vy - 4.2 * dt, -0.75); // ils retombent en planant
+    g.x += (g.vx + Math.sin(g.r) * 0.12) * dt;
+    g.y = Math.max(0.01, g.y + g.vy * dt);
+    g.z += g.vz * dt;
+    if (g.y > 0.01) g.r += g.vr * dt;
+    repere.position.set(g.x, g.y, g.z);
+    repere.rotation.set(g.r, g.r * 0.7, g.r * 0.4);
+    repere.scale.setScalar(taille);
+    repere.updateMatrix();
+    m.setMatrixAt(i, repere.matrix);
+  });
+  m.instanceMatrix.needsUpdate = true;
+  if (!taille) m.visible = false;
+}
+
 /** Petite entrée : il arrive en marchant depuis le côté, se tourne vers l'enfant, fait coucou. */
 async function entrer() {
   const tanV = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
@@ -120,7 +168,12 @@ async function entrer() {
 function image(dt) {
   temps += dt;
   pilote.maj(dt);
+  if (pilote.courante !== derniere) {
+    derniere = pilote.courante;
+    if (derniere === 'Victory_Cheer') lancerConfettis();
+  }
   majAnimations(dt);
+  majConfettis(dt);
   respirer(temps);
   renderer.render(scene, camera);
 }
@@ -131,6 +184,7 @@ async function demarrer() {
     const gltf = await charger('/3d/renardeau.glb');
     groupe = normaliser(gltf.scene, HAUTEUR);
     scene.add(groupe);
+    preparerConfettis();
     pilote = piloteRenardeau(gltf);
     boucleImages(renderer, image);
     if (entreeFinie) {
