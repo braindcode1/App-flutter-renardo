@@ -72,6 +72,8 @@ const jeux = [
   Jeu(id: 'grue-phrases', titre: 'La grue des phrases', accroche: 'Déplace le bon morceau !', regle: "Touche le morceau de phrase qu'on peut déplacer ou enlever sans abîmer la phrase : la grue de Renardeau le soulève !", pose: 'tableau', couleur: Couleurs.rouge, icone: Icons.construction_rounded, seuil: 1, activite: 118),
   Jeu(id: 'ports-complements', titre: 'Les trois ports', accroche: 'Quand ? Où ? Pourquoi ?', regle: "Lis le complément surligné en or sur la voile, puis envoie le bateau au bon port : Quand ?, Où ? ou Pourquoi ?", pose: 'reflechit', couleur: Couleurs.bleu, icone: Icons.anchor_rounded, seuil: 1, activite: 124),
   Jeu(id: 'solides', titre: 'Les solides', accroche: 'Cube, boule ou cône ?', regle: "Écoute Renardeau, puis touche le bon solide. Regarde bien les faces plates, les pointes… et ce qui roule ! Touche Renardeau pour réentendre la question.", pose: 'reflechit', couleur: Couleurs.vert, icone: Icons.category_rounded, seuil: 1, activite: 132),
+  Jeu(id: 'vivant-ou-pas', titre: "Vivant ou pas ?", accroche: "Range le vivant et l'objet", regle: "Regarde ce qui arrive sur le tapis. Touche « Vivant » ou « Non vivant » pour le ranger dans le bon panier.", pose: 'reflechit', couleur: Couleurs.vert, icone: Icons.eco_rounded, seuil: 1, activite: 197),
+  Jeu(id: 'circuit-ampoule', titre: "Allume l'ampoule !", accroche: "Ferme le circuit !", regle: "L'ampoule est éteinte : trouve ce qui coupe le circuit et touche-le pour le réparer. Quand le circuit est fermé, l'ampoule s'allume !", pose: 'reflechit', couleur: Couleurs.sapin, icone: Icons.lightbulb_rounded, seuil: 1, activite: 282),
 ];
 
 /// Phrases en plus pour le jeu des portes, écrites à partir des cinq règles
