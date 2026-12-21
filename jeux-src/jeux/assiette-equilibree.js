@@ -316,7 +316,7 @@ export default {
       placer(bonne, m.place);
       rangee = [];
       api.apres(ok ? 0.3 : 1.2, () => autres.forEach(cacher));
-      api.apres(ok ? 4.5 : 6.5, () => { nouvelle(); });
+      api.apres(ok ? 4.5 : 6.5, () => { void nouvelle(); });
     };
 
     api.touchable(renard.groupe, () => {
@@ -329,7 +329,7 @@ export default {
     hud.score(0);
     exposer();
     api.dire(`L'assiette équilibrée ! ${IDEE}`);
-    api.apres(6, () => { nouvelle(); });
+    api.apres(6, () => { void nouvelle(); });
 
     return (dt) => {
       temps += dt;
