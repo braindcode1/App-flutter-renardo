@@ -265,7 +265,7 @@ export default {
       api.tween(bulle.scale, { x: 0.01, y: 0.01, z: 0.01 }, 0.25, 'sortie').then(() => { bulle.visible = false; });
       api.jouer('Idle_11');
       await partir(courant.q);
-      nouvelle();
+      void nouvelle();
     };
 
     const choisir = (i) => {
