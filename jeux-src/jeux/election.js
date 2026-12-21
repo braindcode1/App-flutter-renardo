@@ -1,6 +1,8 @@
 // Jeu — La grande élection de la forêt : les vraies règles de l'élection présidentielle française (deux tours),
 // avec quatre candidats imaginaires. Renardeau commente la soirée électorale ; l'enfant vote, dépouille, revote.
 // Aucune personne réelle, aucun parti : les teintes des affiches sont de simples pastels pour distinguer les candidats.
+import { POLICE, etiquette as etiquetteTexte } from '../textes.js';
+
 const CANDIDATS = [
   { id: 'chouette', civ: 'Madame', nom: 'Chouette', f: true, promesse: 'une bibliothèque dans chaque arbre', couleur: '#B9A6E0' },
   { id: 'castor', civ: 'Monsieur', nom: 'Castor', f: false, promesse: 'un pont sur chaque rivière', couleur: '#7CC6C0' },
@@ -64,44 +66,8 @@ export default {
     api.jouer('Idle_11');
     await Promise.race([document.fonts.load('800 40px Baloo2').catch(() => {}), new Promise((r) => setTimeout(r, 1500))]);
 
-    // ---------- textes écrits dans un canvas → texture
-    const POLICE = 'Baloo2, system-ui, sans-serif';
-    function etiquette(lignes, l, h, { fond = null, couleur = '#23324A' } = {}) {
-      const L = Math.min(1024, Math.round(l * 220)), H = Math.max(8, Math.round((L * h) / l));
-      const c = document.createElement('canvas');
-      c.width = L; c.height = H;
-      const x = c.getContext('2d');
-      const t = new THREE.CanvasTexture(c);
-      t.colorSpace = THREE.SRGBColorSpace;
-      t.anisotropy = 4;
-      const ecrire = (ls) => {
-        ls = [].concat(ls);
-        x.clearRect(0, 0, L, H);
-        if (fond) {
-          const r = Math.min(H, L) * 0.22;
-          x.fillStyle = fond;
-          x.beginPath();
-          x.moveTo(r, 0); x.arcTo(L, 0, L, H, r); x.arcTo(L, H, 0, H, r); x.arcTo(0, H, 0, 0, r); x.arcTo(0, 0, L, 0, r);
-          x.fill();
-        }
-        x.fillStyle = couleur;
-        x.textAlign = 'center';
-        x.textBaseline = 'middle';
-        const hl = H / ls.length;
-        ls.forEach((s, i) => {
-          let px = hl * 0.76;
-          x.font = `800 ${px}px ${POLICE}`;
-          const w = x.measureText(s).width;
-          if (w > L * 0.9) { px *= (L * 0.9) / w; x.font = `800 ${px}px ${POLICE}`; }
-          x.fillText(s, L / 2, hl * (i + 0.5) + px * 0.06);
-        });
-        t.needsUpdate = true;
-      };
-      ecrire(lignes);
-      const m = new THREE.Mesh(new THREE.PlaneGeometry(l, h), new THREE.MeshBasicMaterial({ map: t, transparent: true }));
-      m.userData.ecrire = ecrire;
-      return m;
-    }
+    // ---------- textes écrits dans un canvas → texture (textes.js)
+    const etiquette = (lignes, l, h, options) => etiquetteTexte(THREE, lignes, l, h, options);
 
     // ---------- portraits : image du serveur local ; en secours, la teinte du candidat et son initiale
     const chargeur = new THREE.TextureLoader();

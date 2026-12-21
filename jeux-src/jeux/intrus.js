@@ -22,6 +22,8 @@ export default {
     api.cadrer({ debout: [[0, 5.2, 10.5], [0, 2.1, 0.4]], couche: [[0, 3.6, 8.4], [0, 1.2, 0.6]] });
     renard.groupe.position.set(-1.0, 0, 0.2);
     api.jouer('Talk_with_Hands_Open');
+    // la souris, compagne de Renardeau : elle réagit aux réponses
+    const ami = await api.animal('souris', { taille: 0.9, position: [-2.45, 0, 0.9], tourne: 0.4 });
 
     // le tapis de rangement, dessiné en code (violet, bord or, quatre cases crème)
     const Z = 2.5, XS = [-1.77, -0.59, 0.59, 1.77];
@@ -117,6 +119,7 @@ export default {
       const fam = FAMILLES[manches[n][0]];
       const nomI = intrus.userData.nom;
       n++;
+      ami?.reagir(o === intrus);
       if (o === intrus) {
         hud.score(++juste);
         hud.bandeau('Bien vu !', '#2E8B57', 900);

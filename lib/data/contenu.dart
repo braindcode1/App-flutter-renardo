@@ -36,7 +36,8 @@ class Activite {
         type = j['type'] as String,
         conseil = j['conseil'] as String,
         items = List<String>.from((j['items'] as List?) ?? const []),
-        reponses = List<bool>.from((j['reponses'] as List?) ?? const []);
+        reponses = List<bool>.from((j['reponses'] as List?) ?? const []),
+        anglais = [for (final p in (j['anglais'] as List?) ?? const []) PaireAnglaise(p[0] as String, p[1] as String)];
   final int num, chap;
   /// Ce que Renardeau dit à voix haute : l'idée, en mots courts et simples.
   String get parole => voix.isEmpty ? bulle : '$bulle $voix';
@@ -48,8 +49,24 @@ class Activite {
   final List<String> etapes, items;
   final List<bool> reponses;
 
+  /// Activités d'anglais : les mots et phrases à écouter, avec leur traduction.
+  final List<PaireAnglaise> anglais;
+
   /// Les activités « vrai ou faux » se corrigent dans l'application.
   bool get quiz => type == 'vraifaux' && reponses.length == items.length;
+}
+
+/// Identifiant du clip d'une expression anglaise : « I'm happy. » → `en-im-happy`
+/// (les sept premiers mots, sans ponctuation ; même règle que le script qui a produit `assets/voix/en-*.mp3`).
+String cleAnglais(String texte) {
+  final mots = texte.toLowerCase().replaceAll('-', ' ').replaceAll(RegExp(r'[^a-z0-9 ]+'), '').split(' ').where((m) => m.isNotEmpty);
+  return 'en-${mots.take(7).join('-')}';
+}
+
+/// Un mot ou une petite phrase en anglais, sa traduction, et son enregistrement (`assets/voix/<clip>.mp3`).
+class PaireAnglaise {
+  PaireAnglaise(this.en, this.fr) : clip = cleAnglais(en);
+  final String en, fr, clip;
 }
 
 class Regle {

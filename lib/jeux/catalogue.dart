@@ -23,7 +23,8 @@ class Jeu {
 
 /// Les jeux, dans l'ordre où ils s'ouvrent. Les treize premiers illustrent une
 /// idée du livre et s'ouvrent au fil des activités ; les suivants s'ouvrent
-/// chacun avec une activité précise des chapitres 6, 7 et 8.
+/// chacun avec une activité précise (créer un jeu, citoyenneté, géographie,
+/// histoire, anglais).
 const jeux = [
   Jeu(id: 'course', titre: 'La course aux étoiles', accroche: 'Cours avec Renardeau !', regle: 'Ramasse les étoiles et évite les champignons. Appuie sur les grosses flèches pour changer de chemin.', pose: 'eleve-marche', couleur: Couleurs.orange, icone: Icons.directions_run_rounded, seuil: 1),
   Jeu(id: 'tri', titre: "J'entraîne ma machine", accroche: 'Animal ou objet ?', regle: 'Une I.A. apprend avec des exemples. Montre-lui douze exemples : animal, ou objet ?', pose: 'eleve-tablette', couleur: Couleurs.violet, icone: Icons.smart_toy_rounded, seuil: 2),
@@ -57,6 +58,15 @@ const jeux = [
   Jeu(id: 'doleances', titre: "L'année 1789", accroche: "Doléances et frise de 1789", regle: "Lis chaque feuille du cahier : est-ce une vraie plainte de 1789 ? Ensuite, remets les évènements de 1789 dans l'ordre.", pose: 'cartable', couleur: Couleurs.violet, icone: Icons.history_edu_rounded, seuil: 1, activite: 60),
   Jeu(id: 'train', titre: "Le grand chemin de fer", accroche: "Pose les rails, en voiture !", regle: "Pose les rails morceau par morceau jusqu'à la gare bleue, puis regarde la locomotive rouler. À chaque gare, réponds à une question sur le XIXe siècle.", pose: 'eleve-marche', couleur: Couleurs.rouge, icone: Icons.train_rounded, seuil: 1, activite: 64),
   Jeu(id: 'machine', titre: "La machine à remonter le temps", accroche: "Voyage dans les 5 périodes", regle: "Un évènement s'affiche : choisis sa période parmi les cinq gros boutons. Si c'est juste, la machine de Renardeau t'y emmène !", pose: 'reflechit', couleur: Couleurs.violet, icone: Icons.hourglass_top_rounded, seuil: 1, activite: 67),
+  Jeu(id: 'scribe', titre: "L'atelier des scribes", accroche: "Chaque écriture à sa place", regle: "Un objet arrive sur le tapis : touche la table de son pays, la Mésopotamie, l'Égypte ou la Grèce. À la fin, remets trois évènements dans l'ordre.", pose: 'cartable', couleur: Couleurs.orange, icone: Icons.edit_note_rounded, seuil: 1, activite: 72),
+  Jeu(id: 'oppidum', titre: "Bâtis ta cité", accroche: "Athènes et l'oppidum celte", regle: "Touche un bâtiment, puis sa place dans la cité d'Athènes, et écoute à quoi il sert. Après l'activité sur les Celtes, tu bâtiras aussi un oppidum !", pose: 'reflechit', couleur: Couleurs.sapin, icone: Icons.foundation_rounded, seuil: 1, activite: 76),
+  // Anglais (chapitres 16 à 20) : on écoute et on touche, jamais de micro. La cuisine s'ouvre avec les pancakes
+  // (activité 85) ; la recette du shortbread s'y ajoute quand l'activité 93 est faite.
+  Jeu(id: 'pont-anglais', titre: 'Le pont des mots', accroche: "Écoute et trouve l'image !", regle: "Écoute le mot anglais, puis touche la pierre qui porte la bonne image : le pont avance. Parfois, c'est l'image qui s'allume : écoute les trois mots, puis choisis !", pose: 'eleve-marche', couleur: Couleurs.bleu, icone: Icons.hearing_rounded, seuil: 1, activite: 84),
+  Jeu(id: 'montgolfiere-anglais', titre: 'La montgolfière des phrases', accroche: 'Traduis la phrase !', regle: "Écoute la phrase anglaise, puis touche le ballon qui dit la même chose en français. Chaque bon ballon fait monter la montgolfière !", pose: 'reflechit', couleur: Couleurs.orange, icone: Icons.cloud_rounded, seuil: 1, activite: 83),
+  Jeu(id: 'wagons-anglais', titre: 'Le train des phrases', accroche: 'Range les mots anglais !', regle: "Lis la phrase en français, puis touche les wagons dans le bon ordre pour l'écrire en anglais. Quand c'est juste, le train part !", pose: 'tableau', couleur: Couleurs.vert, icone: Icons.tram_rounded, seuil: 1, activite: 92),
+  Jeu(id: 'cuisine-anglais', titre: 'La cuisine de Renardeau', accroche: 'Une recette en anglais', regle: "Écoute l'étape de la recette en anglais, puis touche le bon ingrédient. D'abord des crêpes, puis des biscuits écossais !", pose: 'famille', couleur: Couleurs.rouge, icone: Icons.restaurant_rounded, seuil: 1, activite: 85),
+  Jeu(id: 'solides', titre: 'Les solides', accroche: 'Cube, boule ou cône ?', regle: "Écoute Renardeau, puis touche le bon solide. Regarde bien les faces plates, les pointes… et ce qui roule ! Touche Renardeau pour réentendre la question.", pose: 'reflechit', couleur: Couleurs.vert, icone: Icons.category_rounded, seuil: 1, activite: 132),
 ];
 
 /// Phrases en plus pour le jeu des portes, écrites à partir des cinq règles

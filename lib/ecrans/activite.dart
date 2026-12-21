@@ -4,11 +4,13 @@ import 'package:flutter/services.dart';
 import '../app/theme.dart';
 import '../data/contenu.dart';
 import '../data/progres.dart';
+import '../widgets/anglais.dart';
 import '../widgets/anim.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/voix.dart';
+import 'video_lecon.dart';
 
 /// Étoiles d'un « vrai ou faux » : 3 sans erreur, 2 avec une erreur, 1 sinon.
 int etoilesQuiz(int justes, int total) => justes == total ? 3 : (justes == total - 1 ? 2 : 1);
@@ -146,6 +148,23 @@ class _EcranActiviteState extends State<EcranActivite> {
               Entree(ordre: 1, child: Bulle(a.bulle, couleur: couleur, taille: 17.5)),
               const SizedBox(height: 10),
               Entree(ordre: 2, child: GrosBouton(key: const Key('tout-ecouter'), texte: 'Écouter Renardeau', sousTexte: 'Il t\'explique l\'activité', icone: Icons.volume_up_rounded, couleur: Couleurs.encre, hauteur: 60, onTap: () => Voix.instance.dire(a.parole, clip: 'cours-${a.num.toString().padLeft(2, '0')}'))),
+              const SizedBox(height: 10),
+              Entree(
+                ordre: 3,
+                child: GrosBouton(
+                  key: const Key('voir-video'),
+                  texte: 'Regarder la leçon en vidéo',
+                  sousTexte: 'Renardeau te la raconte en dessin animé',
+                  icone: Icons.smart_display_rounded,
+                  couleur: couleur,
+                  hauteur: 60,
+                  onTap: () async {
+                    await Voix.instance.arreter();
+                    if (!context.mounted) return;
+                    await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranVideoLecon(activite: a, chapitre: chap)));
+                  },
+                ),
+              ),
               const SizedBox(height: 14),
               Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Pastille("J'apprends", couleur: couleur, plein: true),
@@ -163,6 +182,10 @@ class _EcranActiviteState extends State<EcranActivite> {
                   TexteRiche(a.explication),
                 ]),
               ),
+              if (a.anglais.isNotEmpty) ...[
+                const SizedBox(height: 12),
+                ListeAnglais(key: const Key('anglais'), paires: a.anglais, couleur: couleur),
+              ],
               const SizedBox(height: 12),
               Carte(
                 couleur: Couleurs.papier,

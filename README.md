@@ -1,13 +1,14 @@
 # Renardeau — l'IA des enfants (application Flutter)
 
-Application pour les 6-10 ans, à utiliser avec un adulte : 67 activités (l'intelligence artificielle, créer un jeu, les élections, la géographie, l'histoire du CP au CM2) pour découvrir l'intelligence
-artificielle, 32 jeux en 3D avec Renardeau, lecture à voix haute. Elle accompagne le livre « L'IA pour les
+Application pour les 6-11 ans, à utiliser avec un adulte : 126 activités (l'intelligence artificielle, créer un jeu, les élections, la géographie, l'histoire du CP à la 6e, l'anglais et le français du CP au CM2) pour découvrir l'intelligence
+artificielle, 38 jeux en 3D avec Renardeau, lecture à voix haute (et enregistrements en anglais). Elle accompagne le livre « L'IA pour les
 enfants » des Ateliers de Renardeau.
 
 ## Principes
 - **Aucune IA dans l'application**, aucun compte, aucune publicité, aucun traceur. Les étoiles et le surnom
   restent sur l'appareil (`shared_preferences`).
-- **Pas de micro** : Renardeau lit (synthèse vocale du téléphone, `flutter_tts`), il n'écoute jamais.
+- **Pas de micro** : Renardeau lit (synthèse vocale du téléphone, `flutter_tts`), il n'écoute jamais. En anglais,
+  l'enfant écoute les enregistrements `assets/voix/en-*.mp3` et répète s'il le veut : rien n'est enregistré.
 - **Porte parentale** (une multiplication) avant tout lien vers l'extérieur.
 - **Mascotte officielle uniquement** : images de `assets/renardeau/` et modèle 3D `assets/3d/renardeau.glb`
   (avec ses animations d'origine) repris du projet des Ateliers de Renardeau, jamais redessinés. Les objets

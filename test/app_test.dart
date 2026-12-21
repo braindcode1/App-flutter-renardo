@@ -9,9 +9,11 @@ import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/jeux.dart';
 import 'package:renardeau/ecrans/onboarding.dart';
+import 'package:renardeau/ecrans/video_lecon.dart';
 import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/jeux/serveur.dart';
 import 'package:renardeau/main.dart';
+import 'package:renardeau/widgets/anglais.dart';
 import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/renardeau3d.dart';
 import 'package:renardeau/widgets/voix.dart';
@@ -40,9 +42,9 @@ void main() {
   }
 
   group('contenu', () {
-    test('67 activités, 13 chapitres, 3 étapes chacune', () {
-      expect(contenu.activites, hasLength(67));
-      expect(contenu.chapitres, hasLength(13));
+    test('176 activités, 35 chapitres, 3 étapes chacune', () {
+      expect(contenu.activites, hasLength(176));
+      expect(contenu.chapitres, hasLength(35));
       for (final a in contenu.activites) {
         expect(a.etapes, hasLength(3), reason: a.titre);
         if (a.quiz) expect(a.reponses, hasLength(a.items.length), reason: a.titre);
@@ -58,6 +60,28 @@ void main() {
         expect(contenu.chapitres.any((c) => c.pose == j.pose) || File('assets/renardeau/renardeau-${j.pose}.webp').existsSync(), isTrue, reason: j.pose);
         if (j.activite != null) expect(contenu.activites.any((a) => a.num == j.activite), isTrue, reason: j.id);
       }
+    });
+
+    test('les activités d\'anglais ont leurs mots, et chaque mot a son enregistrement', () {
+      final index = (jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map<String, dynamic>).cast<String, String>();
+      final anglais = contenu.activites.where((a) => a.chap >= 16 && a.chap <= 20).toList();
+      expect(anglais, hasLength(22));
+      for (final a in anglais) {
+        expect(a.anglais.length, inInclusiveRange(4, 8), reason: 'activité ${a.num}');
+        for (final p in a.anglais) {
+          expect(index[p.clip], p.en, reason: '${a.num} : ${p.en} → ${p.clip}');
+          expect(File('assets/voix/${p.clip}.mp3').existsSync(), isTrue, reason: p.clip);
+          expect(p.fr, isNotEmpty);
+        }
+      }
+      expect(contenu.activites.where((a) => a.chap < 16).every((a) => a.anglais.isEmpty), isTrue);
+    });
+
+    test('identifiant d\'un clip anglais', () {
+      expect(cleAnglais("I'm happy."), 'en-im-happy');
+      expect(cleAnglais('I wake up at 7 a.m.'), 'en-i-wake-up-at-7-am');
+      expect(cleAnglais('Can you tell me the way to the museum?'), 'en-can-you-tell-me-the-way-to');
+      expect(cleAnglais('brown bear'), 'en-brown-bear');
     });
 
     test('étoiles du vrai ou faux', () {
@@ -82,6 +106,7 @@ void main() {
       expect(ServeurJeux.fichier('/'), 'assets/jeux/index.html');
       expect(ServeurJeux.fichier('/3d/renardeau.glb'), 'assets/3d/renardeau.glb');
       expect(ServeurJeux.fichier('/3d/objets/etoile.glb'), 'assets/3d/objets/etoile.glb');
+      expect(ServeurJeux.fichier('/3d/animaux/vache.glb'), 'assets/3d/animaux/vache.glb');
       expect(ServeurJeux.fichier('/3d/../data/ia-enfants.json'), isNull);
       expect(ServeurJeux.fichier('/autre.html'), isNull);
     });
@@ -94,9 +119,12 @@ void main() {
       for (final a in contenu.activites) {
         final clip = 'cours-${a.num.toString().padLeft(2, '0')}';
         expect(a.voix, isNotEmpty, reason: 'activité ${a.num}');
+        // les voix des cours de maths (127 et plus) arrivent par lots : sans enregistrement, la voix du téléphone lit
+        if (a.num >= 127 && !index.containsKey(clip)) continue;
         expect(index[clip], a.parole.replaceAll('IA', 'I.A.'), reason: clip);
       }
       for (final j in jeux) {
+        if ((j.activite ?? 0) >= 127 && !index.containsKey('jeu-${j.id}')) continue; // jeux de maths : voix par lots
         expect(index.containsKey('jeu-${j.id}'), isTrue, reason: j.id);
       }
       for (final p in [...pagesPresentation, ...pagesTutoriel, ...pagesCreerJeu]) {
@@ -169,6 +197,35 @@ void main() {
       expect(find.byKey(const Key('jouer')), findsOneWidget);
     });
 
+    test('les cours de maths du CP au CM2 : 50 leçons, 5 questions chacune, une voix enregistrée par leçon présente', () {
+      final maths = contenu.activites.where((a) => a.num >= 127).toList();
+      expect(maths, hasLength(50));
+      final voix = jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map<String, dynamic>;
+      for (final a in maths) {
+        expect(a.items, hasLength(5), reason: a.titre);
+        final clip = 'cours-${a.num}';
+        if (File('assets/voix/$clip.mp3').existsSync()) expect(voix[clip], a.parole, reason: clip);
+      }
+    });
+
+    testWidgets('la leçon en vidéo s\'ouvre depuis l\'activité et se déroule jusqu\'au bout', (t) async {
+      telephone(t);
+      final p = await progresAvec({'accueil_vu_v1': true});
+      final a = contenu.activites.firstWhere((a) => a.num == 132);
+      await t.pumpWidget(MaterialApp(home: EcranActivite(contenu: contenu, progres: p, activite: a)));
+      await t.ensureVisible(find.byKey(const Key('voir-video')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('voir-video')));
+      await t.pumpAndSettle();
+      expect(find.byType(EcranVideoLecon), findsOneWidget);
+      expect(find.byKey(const Key('video-scene')), findsOneWidget);
+      expect(EcranVideoLecon.motsCles(a.explication), isNotEmpty);
+      expect(EcranVideoLecon.phrases(a.parole).length, greaterThan(1));
+      await t.tap(find.byKey(const Key('video-fermer')));
+      await t.pumpAndSettle();
+      expect(find.byType(EcranVideoLecon), findsNothing);
+    });
+
     testWidgets('une activité : trois étapes cochées donnent trois étoiles', (t) async {
       telephone(t);
       final p = await progresAvec({'accueil_vu_v1': true});
@@ -186,6 +243,53 @@ void main() {
       await t.pumpAndSettle();
       expect(p.etoiles(a.num), 3);
       expect(find.text('Bravo, champion !'), findsOneWidget);
+    });
+
+    testWidgets('une activité d\'anglais montre ses mots : une carte touchée fait entendre son enregistrement', (t) async {
+      telephone(t);
+      final p = await progresAvec({'accueil_vu_v1': true});
+      final a = contenu.activites.firstWhere((a) => a.num == 84);
+      await t.pumpWidget(MaterialApp(home: EcranActivite(contenu: contenu, progres: p, activite: a)));
+      await t.ensureVisible(find.byKey(const Key('anglais-0')));
+      await t.pumpAndSettle();
+      expect(find.text("J'écoute et je répète"), findsOneWidget);
+      expect(find.text('brown bear'), findsOneWidget);
+      expect(find.text('ours brun'), findsOneWidget);
+      for (var i = 0; i < a.anglais.length; i++) {
+        expect(find.byKey(Key('anglais-$i')), findsOneWidget);
+      }
+      await t.tap(find.byKey(const Key('anglais-0'))); // sans moteur vocal dans les tests : rien ne casse
+      await t.pump();
+
+      // la carte joue le bon clip
+      final entendus = <String>[];
+      await t.pumpWidget(MaterialApp(home: Scaffold(body: ListView(children: [ListeAnglais(paires: a.anglais, couleur: Colors.blue, ecouter: (p) => entendus.add(p.clip))]))));
+      await t.tap(find.byKey(const Key('anglais-4')));
+      await t.tap(find.text('cat'));
+      expect(entendus, ['en-cow', 'en-cat']);
+
+      // une activité qui n'est pas d'anglais n'a pas de cartes
+      await t.pumpWidget(MaterialApp(home: EcranActivite(contenu: contenu, progres: p, activite: contenu.activites.first)));
+      expect(find.byKey(const Key('anglais')), findsNothing);
+    });
+
+    testWidgets('les jeux d\'anglais s\'ouvrent avec leur activité et acceptent les clips', (t) async {
+      for (final (id, act) in [('pont-anglais', 84), ('montgolfiere-anglais', 83), ('wagons-anglais', 92), ('cuisine-anglais', 85)]) {
+        final j = jeux.firstWhere((j) => j.id == id);
+        expect(j.activite, act, reason: id);
+        expect(contenu.activites.firstWhere((a) => a.num == act).anglais, isNotEmpty, reason: id);
+      }
+      final p = await progresAvec({'accueil_vu_v1': true});
+      await p.noter(84, 2);
+      expect(p.faites, [84]);
+      await t.pumpWidget(MaterialApp(home: EcranJeu(jeu: jeux.firstWhere((j) => j.id == 'pont-anglais'), contenu: contenu, progres: p)));
+      final etat = t.state(find.byType(EcranJeu)) as dynamic;
+      // ignore: avoid_dynamic_calls
+      await etat.recevoir('{"type":"clip","nom":"en-cat","texte":"cat"}');
+      // ignore: avoid_dynamic_calls
+      await etat.recevoir('{"type":"clip","nom":"../autre","texte":"x"}');
+      await t.pump();
+      expect(find.byType(EcranJeu), findsOneWidget);
     });
 
     testWidgets('un jeu fermé explique comment l\'ouvrir, un jeu ouvert enregistre la partie', (t) async {

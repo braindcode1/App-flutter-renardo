@@ -28,6 +28,9 @@ class Progres extends ChangeNotifier {
   int get terminees => _carte.values.where((v) => v > 0).length;
   bool faite(int activite) => etoiles(activite) > 0;
 
+  /// Numéros des activités terminées (les jeux d'anglais préfèrent les mots déjà vus).
+  List<int> get faites => [for (final e in _carte.entries) if (e.value > 0) e.key]..sort();
+
   /// Le diplôme récompense les 30 activités du livre ; le chapitre « Je crée
   /// mon jeu » est un bonus qui ne le retarde pas.
   bool get diplome {
