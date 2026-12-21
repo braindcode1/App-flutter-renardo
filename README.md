@@ -46,6 +46,16 @@ node tester.js <id>        # joue un jeu dans Chromium sans écran (captures-tes
 node tester.js carte       # la carte « Mon école » (CARTE_VIDE=1 : sans aucun modèle, décor dessiné en code)
 ```
 
+## La bouche de Renardeau
+Le modèle officiel (`assets/3d/renardeau.glb`) a la bouche fermée et n'est jamais modifié. `jeux-src/bouche.js` pose
+dessus une bouche mobile, réutilisable dans toute scène : `poserBouche(modele)` puis `animerBouche(regler)`.
+```bash
+python3 tool/bouche.py     # la pièce 3D et ses quatre formes (ouvert, rond, étiré, sourire) → assets/3d/bouche.json
+python3 tool/bouches.py    # les pistes labiales → assets/voix/bouches.json : à relancer après tout nouvel enregistrement
+```
+Pendant un enregistrement, les lèvres suivent sa piste ; avec la voix du téléphone, elles font des syllabes ; le reste
+du temps, l'expression va avec l'animation (grand sourire pour un bravo, petit « o » quand il cherche).
+
 ## Mon école : ajouter une matière (ou des chapitres)
 La carte est calculée à partir de `assets/data/ia-enfants.json`, rien n'est écrit en dur :
 - chaque chapitre porte `"matiere": "<id>"` ; une matière décrite dans la section `matieres` (id, titre, couleur,

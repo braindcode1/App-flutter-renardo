@@ -14,20 +14,39 @@ class ControleurRenardeau extends ControleurScene {
   /// Joue une animation d'origine du modèle ; [boucle] null : la scène choisit (repos et parole en boucle).
   void jouer(String animation, {bool? boucle}) => envoyer('jouer', [animation, {'boucle': ?boucle}]);
 
-  /// Renardeau parle pendant [secondes] (gestes de parole au hasard), puis revient au repos.
-  void parler(double secondes) => envoyer('parler', [double.parse(secondes.toStringAsFixed(2))]);
+  /// Renardeau parle pendant [secondes] (gestes de parole au hasard), puis revient au repos. Ses lèvres suivent la
+  /// piste [bouche] d'un enregistrement (voir [Voix.bouche]) dont [depuis] secondes sont déjà passées ; sans
+  /// piste (voix du téléphone), elles font des syllabes.
+  void parler(double secondes, {String? bouche, double depuis = 0}) => envoyer('parler', [
+        double.parse(secondes.toStringAsFixed(2)),
+        {'bouche': ?bouche, 'debut': DateTime.now().millisecondsSinceEpoch - (depuis * 1000).round()},
+      ]);
+
+  /// Piste d'une seule image, bouche fermée.
+  static const _fermee = 'D';
 
   /// Lit [texte] avec la voix de l'application pendant que Renardeau parle. Renvoie la durée de la lecture en
   /// secondes : celle de l'enregistrement si elle est connue, sinon une estimation.
   Future<double> lire(String texte, {String? clip}) async {
-    var duree = Voix.estimation(texte);
-    parler(duree);
+    final duree = Voix.estimation(texte);
+    parler(duree, bouche: _fermee); // les gestes partent tout de suite, les lèvres attendent la voix
     await Voix.instance.dire(texte, clip: clip);
-    final reelle = await Voix.instance.duree();
-    if (reelle != null && reelle > Duration.zero) {
-      duree = reelle.inMilliseconds / 1000;
-      parler(duree);
-    }
+    final reelle = await _suivreLaVoix();
+    if (reelle == null) parler(duree);
+    return reelle ?? duree;
+  }
+
+  /// Après une pause : Renardeau reprend la parole où la voix en est ; [reste] secondes si elle ne le dit pas.
+  Future<void> reprendre(double reste) async {
+    if (await _suivreLaVoix() == null) parler(reste);
+  }
+
+  /// Cale les gestes et les lèvres sur l'enregistrement en cours. Renvoie sa durée, ou null (voix du téléphone).
+  Future<double?> _suivreLaVoix() async {
+    final d = await Voix.instance.duree();
+    if (d == null || d <= Duration.zero) return null;
+    final depuis = (await Voix.instance.position() ?? Duration.zero).inMilliseconds / 1000, duree = d.inMilliseconds / 1000;
+    parler(duree - depuis, bouche: Voix.instance.bouche, depuis: depuis);
     return duree;
   }
 

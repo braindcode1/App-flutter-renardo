@@ -26,6 +26,9 @@ class Voix extends ChangeNotifier {
   final Map<String, String> _clipDe = {};
   final Map<String, String> _phraseDe = {};
 
+  /// nom du clip → piste labiale (tool/bouches.py) : 20 images par seconde, un caractère par image.
+  final Map<String, String> _boucheDe = {};
+
   static String _propre(String s) => s.replaceAll(RegExp(r'<[^>]+>'), '').replaceAll('IA', 'I.A.').replaceAll('\u00a0', ' ').trim();
 
   static bool _melange = false;
@@ -52,6 +55,8 @@ class Voix extends ChangeNotifier {
         _phraseDe[clip] = '$texte';
         _clipDe[_propre('$texte')] = clip;
       });
+      final bouches = jsonDecode(await rootBundle.loadString('assets/voix/bouches.json')) as Map<String, dynamic>;
+      bouches.forEach((clip, piste) => _boucheDe[clip] = '$piste');
       await melanger();
       _lecteur = AudioPlayer(playerId: 'voix');
       _lecteur!.onPlayerComplete.listen((_) => _fin());
@@ -75,6 +80,10 @@ class Voix extends ChangeNotifier {
 
   /// Vrai si la phrase en cours est un enregistrement (et non la voix du téléphone).
   bool _parClip = false;
+  String? _nomEnCours;
+
+  /// La piste labiale de l'enregistrement en cours, ou null (voix du téléphone, silence).
+  String? get bouche => _parClip && enCours != null ? _boucheDe[_nomEnCours] : null;
   String _langueEnCours = francais;
   String? _clipEnCours;
 
@@ -102,6 +111,7 @@ class Voix extends ChangeNotifier {
       _langueEnCours = langue;
       notifyListeners();
       final nom = clip != null && _phraseDe.containsKey(clip) ? clip : _clipDe[_propre(texte)];
+      _nomEnCours = nom;
       _parClip = nom != null && _lecteur != null;
       if (_parClip) {
         try {
@@ -163,6 +173,16 @@ class Voix extends ChangeNotifier {
     if (!_parClip || enCours == null) return null;
     try {
       return await _lecteur?.getDuration();
+    } catch (_) {
+      return null;
+    }
+  }
+
+  /// Où en est l'enregistrement en cours (null pour la voix du téléphone).
+  Future<Duration?> position() async {
+    if (!_parClip || enCours == null) return null;
+    try {
+      return await _lecteur?.getCurrentPosition();
     } catch (_) {
       return null;
     }

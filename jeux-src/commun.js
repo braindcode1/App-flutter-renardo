@@ -109,6 +109,8 @@ export function vieRenardeau(racine) {
   let t = 0, phase = 0, gaiete = 0, elan = 0, bouche = 0, regardFin = 0, prochaine = 2, oreille = 'Left', secousse = 1;
   const but = new THREE.Vector2(), regard = new THREE.Vector2();
   return {
+    /** La bouche mobile (animerBouche de bouche.js), si la scène l'a posée : elle remplace le jeu de la mâchoire. */
+    levres: null,
     /** Regarde vers (x, y), de -1 à 1 (droite et haut positifs), pendant `duree` secondes. */
     regarder(x, y, duree = 2.5) {
       but.set(THREE.MathUtils.clamp(Number(x) || 0, -1, 1), THREE.MathUtils.clamp(Number(y) || 0, -1, 1));
@@ -117,7 +119,7 @@ export function vieRenardeau(racine) {
     /** Un élan de joie : la queue remue fort et les oreilles se dressent, puis tout se calme. */
     egayer() { elan = 1; },
     avant() { for (const b of Object.values(os)) b.o.quaternion.copy(b.pose); },
-    apres(dt, nom = '') {
+    apres(dt, nom = '', parole = false) {
       const parle = PAROLES.includes(nom), joie = FETES.has(nom);
       t += dt;
       // la tête est animée par le modèle : on garde sa pose d'origine pour la rendre avant l'image suivante
@@ -141,10 +143,11 @@ export function vieRenardeau(racine) {
         tourner(`${cote}Ear1`, 'z', sens * angle);
         tourner(`${cote}Ear2`, 'z', sens * angle * 0.8);
       }
-      // bouche : le modèle a la bouche sculptée fermée ; le menton et le sourire bougent au rythme de syllabes
+      // bouche : sans la pièce mobile, elle est sculptée fermée ; seul le menton bouge au rythme de syllabes
+      this.levres?.maj(dt, { parle: parole, nom, gaiete });
       const syllabe = Math.abs(Math.sin(t * 11.5)) * (0.55 + 0.45 * Math.sin(t * 5.3 + 1)) * (Math.sin(t * 1.7) > -0.85 ? 1 : 0.1);
       bouche += ((parle ? syllabe : gaiete * 0.35) - bouche) * Math.min(1, dt * 22);
-      tourner('Jaw', 'x', bouche * 0.16);
+      if (!this.levres) tourner('Jaw', 'x', bouche * 0.16);
       // regard : la tête accompagne le doigt, puis revient
       if (t > regardFin) but.set(0, 0);
       regard.lerp(but, Math.min(1, dt * 5));
@@ -197,10 +200,11 @@ export function piloteRenardeau(gltf, { fondu = 0.35 } = {}) {
     actions,
     lancer,
     /** Joue une animation ; `boucle` par défaut : vrai pour le repos, la marche, l'écoute et la parole. */
-    jouer(nom, { boucle } = {}) { parleJusqua = 0; file.length = 0; lancer(nom, boucle ?? BOUCLES.has(nom)); },
+    jouer(nom, { boucle } = {}) { parleJusqua = 0; vie.levres?.taire(); file.length = 0; lancer(nom, boucle ?? BOUCLES.has(nom)); },
     /** Parle pendant `secondes`, puis joue les gestes de `puis` (une fois chacun) et revient au repos. Un geste en
-     *  cours finit d'abord, sauf avec `maintenant`. */
-    parler(secondes, puis = [], maintenant = false) {
+     *  cours finit d'abord, sauf avec `maintenant`. `levres` : { piste, debut } de l'enregistrement lu. */
+    parler(secondes, puis = [], maintenant = false, { piste, debut } = {}) {
+      vie.levres?.parler(piste, debut);
       parleJusqua = temps + Math.max(0, Number(secondes) || 0);
       file.length = 0;
       file.push(...puis);
@@ -208,6 +212,8 @@ export function piloteRenardeau(gltf, { fondu = 0.35 } = {}) {
     },
     /** Gestes joués une fois chacun, dans l'ordre, puis retour au repos. */
     enchainer(noms) { parleJusqua = 0; file.length = 0; file.push(...noms); apresParole(); },
+    /** Pose la bouche mobile (animerBouche). */
+    set levres(l) { vie.levres = l; },
     /** Réaction : bravo (Victory_Cheer) ou encouragement (Motivational_Cheer), une seule fois. */
     reagir(juste) { lancer(juste ? 'Victory_Cheer' : 'Motivational_Cheer', false); },
     /** Il regarde vers (x, y), de -1 à 1, puis revient de face. */
@@ -225,7 +231,7 @@ export function piloteRenardeau(gltf, { fondu = 0.35 } = {}) {
       temps += dt;
       vie.avant();
       mixer.update(dt);
-      vie.apres(dt, courante?.getClip().name);
+      vie.apres(dt, courante?.getClip().name, temps < parleJusqua);
       // fin du temps de parole : la suite en fondu, sans attendre la fin du geste
       if (parleJusqua && temps >= parleJusqua && PAROLES.includes(courante?.getClip().name)) {
         parleJusqua = 0;

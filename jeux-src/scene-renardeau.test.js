@@ -13,7 +13,8 @@ module.exports = async (page) => {
   await attendreAnim('Wave_One_Hand');
   await page.evaluate(() => window.renardeau.fond({ couleur: '#FFF8EC', image: '/fond/histoire/cours-42.webp' }));
   // parler : l'un des trois gestes de parole commence après le coucou
-  await page.evaluate(() => window.renardeau.parler(6));
+  await page.waitForFunction(() => (window.__messages || []).some((m) => m.includes('"bouche":true')), null, { timeout: 20000 });
+  await page.evaluate(() => window.renardeau.parler(6, { bouche: 'D7/w4x'.repeat(20), debut: Date.now() - 500 }));
   await page.waitForFunction(() => (window.__messages || []).some((m) => /"nom":"Talk_with_/.test(m)), null, { timeout: 20000 });
   await page.waitForTimeout(800);
   await page.screenshot({ path: path.join(dossier, 'scene-parle.png') });

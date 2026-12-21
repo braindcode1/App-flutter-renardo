@@ -95,6 +95,25 @@ void main() {
       expect(cleAnglais('brown bear'), 'en-brown-bear');
     });
 
+    test('chaque enregistrement a sa piste labiale (python3 tool/bouches.py)', () {
+      final index = jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map<String, dynamic>;
+      final bouches = (jsonDecode(File('assets/voix/bouches.json').readAsStringSync()) as Map<String, dynamic>).cast<String, String>();
+      expect(bouches.keys.toSet(), index.keys.toSet());
+      for (final MapEntry(key: clip, value: piste) in bouches.entries) {
+        expect(piste, matches(r'^[A-Za-z0-9+/]{4,}$'), reason: clip);
+      }
+    });
+
+    test('la bouche mobile va avec le modèle officiel (python3 tool/bouche.py)', () {
+      final glb = File('assets/3d/renardeau.glb').readAsBytesSync();
+      final n = ByteData.sublistView(glb).getUint32(12, Endian.little);
+      final gltf = jsonDecode(utf8.decode(glb.sublist(20, 20 + n))) as Map<String, dynamic>;
+      final p = gltf['meshes'][0]['primitives'][0];
+      final bouche = jsonDecode(File('assets/3d/bouche.json').readAsStringSync()) as Map<String, dynamic>;
+      expect(bouche['source'], {'sommets': gltf['accessors'][p['attributes']['POSITION']]['count'], 'indices': gltf['accessors'][p['indices']]['count']});
+      expect(bouche['noms'], ['ouvert', 'rond', 'etire', 'sourire']);
+    });
+
     test('étoiles du vrai ou faux', () {
       expect(etoilesQuiz(5, 5), 3);
       expect(etoilesQuiz(4, 5), 2);
@@ -116,6 +135,8 @@ void main() {
     test('le serveur ne sert que les fichiers des jeux', () {
       expect(ServeurJeux.fichier('/'), 'assets/jeux/index.html');
       expect(ServeurJeux.fichier('/3d/renardeau.glb'), 'assets/3d/renardeau.glb');
+      expect(ServeurJeux.fichier('/3d/bouche.json'), 'assets/3d/bouche.json');
+      expect(ServeurJeux.fichier('/3d/autre.json'), isNull);
       expect(ServeurJeux.fichier('/3d/objets/etoile.glb'), 'assets/3d/objets/etoile.glb');
       expect(ServeurJeux.fichier('/3d/animaux/vache.glb'), 'assets/3d/animaux/vache.glb');
       expect(ServeurJeux.fichier('/3d/objets-anim/sac-a-dos.glb'), 'assets/3d/objets-anim/sac-a-dos.glb');
@@ -149,7 +170,7 @@ void main() {
       expect(c.journal, [
         'window.renardeau.jouer("Wave_One_Hand",{"boucle":false})',
         'window.renardeau.jouer("Idle_11",{})',
-        'window.renardeau.parler(3.46)',
+        startsWith('window.renardeau.parler(3.46,{'),
         'window.renardeau.reagir(true)',
         'window.renardeau.fond({"couleur":"#e8731a","image":"/fond/histoire/cours-42.webp"})',
       ]);
@@ -486,7 +507,7 @@ void main() {
       await t.pumpAndSettle();
       expect(EcranExplication.phrases(parole), hasLength(3));
       expect(c.journal.first, startsWith('window.renardeau.fond('));
-      expect(c.journal, contains('window.renardeau.parler(${jsonEncode(double.parse(Voix.estimation(parole).toStringAsFixed(2)))})'));
+      expect(c.journal, contains(startsWith('window.renardeau.parler(${jsonEncode(double.parse(Voix.estimation(parole).toStringAsFixed(2)))},')));
       expect(c.journal.where((j) => j.contains('Wave_One_Hand')), isEmpty);
       // sans moteur vocal, la durée estimée fait foi
       await t.pump(Duration(milliseconds: (Voix.estimation(parole) * 1000).round() + 1000));

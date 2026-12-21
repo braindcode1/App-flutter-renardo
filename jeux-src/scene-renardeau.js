@@ -2,12 +2,13 @@
 // l'application Flutter. Ce n'est pas un jeu : une seule page, chargée une fois, qui enchaîne les animations
 // d'origine en fondu sans jamais recharger le modèle.
 //
-// Commandes (Flutter → page, par runJavaScript) : window.renardeau.jouer(nom, { boucle }), .parler(secondes),
+// Commandes (Flutter → page, par runJavaScript) : window.renardeau.jouer(nom, { boucle }), .parler(secondes, { bouche, debut }),
 // .reagir(juste), .regarder(x, y), .toucher(), .fond({ couleur, image }).
 // Messages (page → Flutter, canal « Renardeau ») : pret, animation { nom }, erreur { message }.
 // Paramètres d'adresse : ?cadre=plein (écran entier, place pour les boutons) | boite (encadré) ; &entree (il arrive
 // en marchant puis fait coucou).
 import * as THREE from 'three';
+import { animerBouche, poserBouche } from './bouche.js';
 import { envoyer, charger, normaliser, creerRendu, ombreDouce, creerAnimateur, piloteRenardeau, boucleImages, REPOS } from './commun.js';
 
 const HAUTEUR = 1.7;
@@ -31,11 +32,22 @@ function differer(fn) {
   };
 }
 
+// la voix n'attend pas la scène : si elle a commencé pendant le chargement, il reprend la phrase où elle en est
+let parole = null;
+const parlerQuandPret = differer(() => {
+  if (parole) pilote.parler((parole.fin - Date.now()) / 1000, [], false, { piste: parole.bouche, debut: parole.depart });
+});
+
 const commandes = {
   /** Joue une animation d'origine ; `boucle` par défaut : vrai pour le repos, la marche, l'écoute et la parole. */
   jouer: differer((nom, options) => pilote.jouer(nom, options)),
-  /** Parle pendant `secondes` (les trois gestes de parole au hasard), puis revient au repos. Un geste en cours finit d'abord. */
-  parler: differer((secondes) => pilote.parler(secondes)),
+  /** Parle pendant `secondes` (les trois gestes de parole au hasard), puis revient au repos. Un geste en cours finit d'abord.
+   *  `bouche` : la piste labiale de l'enregistrement (tool/bouches.py), commencé à l'instant `debut` (Date.now()). */
+  parler(secondes, { bouche = null, debut = null } = {}) {
+    const depart = debut ?? Date.now();
+    parole = { bouche, depart, fin: Date.now() + secondes * 1000 };
+    parlerQuandPret();
+  },
   /** Réaction à une réponse : bravo (Victory_Cheer) ou encouragement (Motivational_Cheer), une seule fois. */
   reagir: differer((juste) => pilote.reagir(juste)),
   /** Il suit le doigt : (x, y) de -1 à 1 depuis le centre de la scène, droite et haut positifs. */
@@ -185,7 +197,9 @@ async function demarrer() {
     groupe = normaliser(gltf.scene, HAUTEUR);
     scene.add(groupe);
     preparerConfettis();
+    const regler = await poserBouche(gltf.scene);
     pilote = piloteRenardeau(gltf);
+    if (regler) pilote.levres = animerBouche(regler);
     boucleImages(renderer, image);
     if (entreeFinie) {
       pilote.lancer(REPOS, true);
@@ -193,7 +207,7 @@ async function demarrer() {
     } else {
       void entrer();
     }
-    envoyer('pret', { animations: Object.keys(pilote.actions) });
+    envoyer('pret', { animations: Object.keys(pilote.actions), bouche: Boolean(regler) });
   } catch (e) {
     envoyer('erreur', { message: String((e && e.stack) || e) });
   }
