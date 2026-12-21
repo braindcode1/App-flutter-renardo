@@ -130,6 +130,47 @@ const jeux = [
   Jeu(id: 'poulie-puits', titre: "La poulie", accroche: "Remonte le seau !", regle: "Regarde le puits et réponds : dans quel sens tirer, et avec quelle poulie c'est plus facile ?", pose: 'reflechit', couleur: Couleurs.sapin, icone: Icons.vertical_align_top_rounded, seuil: 1, activite: 290),
   Jeu(id: 'robot-chemin', titre: "Programme le robot", accroche: "Écris son chemin !", regle: "Choisis les flèches pour amener le robot jusqu'à l'étoile, puis lance ton programme.", pose: 'eleve-tablette', couleur: Couleurs.sapin, icone: Icons.smart_toy_rounded, seuil: 1, activite: 293),
   Jeu(id: 'capteurs-robot', titre: "Les capteurs du robot", accroche: "Quel capteur choisir ?", regle: "Le robot rencontre une situation : choisis le capteur qui l'aide, de lumière, de contact ou de distance.", pose: 'eleve-tablette', couleur: Couleurs.sapin, icone: Icons.sensors_rounded, seuil: 1, activite: 294),
+  Jeu(id: 'puzzle-images', titre: "Le puzzle des images", accroche: "Refais l'image !", regle: "Touche deux carrés pour les échanger, jusqu'à refaire l'image du modèle. La dernière est faite de gros points de couleur, comme la voit un ordinateur.", pose: 'eleve-tablette', couleur: Couleurs.sapin, icone: Icons.extension_rounded, seuil: 1, activite: 296),
+  Jeu(id: 'mercado-comida', titre: "El mercado", accroche: "Me gusta… au marché !", regle: "Un animal te dit en espagnol l'aliment qu'il aime. Touche la bonne caisse pour le mettre dans son panier.", pose: 'tableau', couleur: Couleurs.rouge, icone: Icons.shopping_basket_rounded, seuil: 1, activite: 190),
+  Jeu(id: 'jardinier-plante', titre: "Le petit jardinier", accroche: "Fais pousser ta plante", regle: "Regarde bien ta plante et lis l'indice. Touche ce qui lui manque pour grandir : de l'eau, de la lumière, de la chaleur ou de l'engrais.", pose: 'reflechit', couleur: Couleurs.vert, icone: Icons.local_florist_rounded, seuil: 1, activite: 199),
+  Jeu(id: 'metamorphose', titre: "La métamorphose", accroche: "De l'œuf au papillon !", regle: "Touche les étapes de la vie du papillon, puis de la grenouille, dans le bon ordre. Attention à l'intrus !", pose: 'reflechit', couleur: Couleurs.vert, icone: Icons.bug_report_rounded, seuil: 1, activite: 205),
+  Jeu(id: 'voyage-pomme', titre: "Le voyage de la pomme", accroche: "De la bouche au sang !", regle: "Aide la pomme à voyager dans le tube digestif. Choisis où elle va, puis ce qui se passe dans chaque organe.", pose: 'eleve-livre', couleur: Couleurs.vert, icone: Icons.restaurant_rounded, seuil: 1, activite: 208),
+  Jeu(id: 'tri-dechets', titre: "Le centre de tri", accroche: "Chaque déchet dans son bac !", regle: "Des déchets arrivent sur le tapis. Choisis le bon bac : verre, emballages et papiers, compost ou le reste.", pose: 'reflechit', couleur: Couleurs.bleu, icone: Icons.recycling_rounded, seuil: 1, activite: 236),
+  Jeu(id: 'appel-112', titre: "J'appelle le 112", accroche: "Protéger, alerter, secourir", regle: "Imagine : au parc, Mamie ne se sent pas bien. Choisis le bon réflexe à chaque étape avec les gros boutons.", pose: 'reflechit', couleur: Couleurs.violet, icone: Icons.phone_in_talk_rounded, seuil: 1, activite: 254),
+  Jeu(id: 'atelier-formes', titre: "L'atelier des formes", accroche: "Peins avec lignes et formes", regle: "Écoute Renardeau décrire un tableau. Touche la bonne ligne ou la bonne forme pour la peindre sur la toile.", pose: 'tableau', couleur: Couleurs.or, icone: Icons.palette_rounded, seuil: 1, activite: 260),
+  Jeu(id: 'rampe-inclinee', titre: "La rampe", accroche: "Monte la caisse sur le quai", regle: "Une caisse doit monter sur le quai. Choisis la bonne rampe avec les boutons, puis regarde l'effort sur la jauge.", pose: 'reflechit', couleur: Couleurs.sapin, icone: Icons.construction_rounded, seuil: 1, activite: 291),
+  Jeu(id: 'paquets-de-dix', titre: "Les paquets de dix", accroche: "Range les pommes par dix", regle: "Range les pommes par paquets de dix dans les paniers. Puis choisis le nombre de pommes : les paniers sont les dizaines, les pommes seules sont les unités.", pose: 'reflechit', couleur: Couleurs.bleu, icone: Icons.calculate_rounded, seuil: 1, activite: 128),
+  Jeu(id: 'marche-monnaie', titre: "Le marché de Renardeau", accroche: "Paye le prix juste en euros", regle: "Touche les pièces et les billets pour payer le prix juste. À la fin, c'est toi qui rends la monnaie aux clients !", pose: 'reflechit', couleur: Couleurs.bleu, icone: Icons.euro_rounded, seuil: 1, activite: 135),
+  Jeu(id: 'fusee-tables', titre: "La fusée des tables", accroche: "Remplis le réservoir !", regle: "Lis la multiplication et touche le bon résultat parmi les trois. Chaque bonne réponse remplit le réservoir de la fusée !", pose: 'tableau', couleur: Couleurs.bleu, icone: Icons.rocket_launch_rounded, seuil: 1, activite: 139),
+  Jeu(id: 'pizzeria-fractions', titre: "La pizzeria des fractions", accroche: "Sers la bonne part !", regle: "Un animal commande une fraction de pizza. Touche les parts pour la servir, puis appuie sur Servir.", pose: 'reflechit', couleur: Couleurs.bleu, icone: Icons.local_pizza_rounded, seuil: 1, activite: 141),
+  Jeu(id: 'balance-kilos', titre: "La balance du marché", accroche: "Équilibre les plateaux !", regle: "Un produit du marché est posé sur un plateau. Touche les masses 100 g, 200 g, 500 g ou 1 kg pour que la balance soit en équilibre.", pose: 'reflechit', couleur: Couleurs.bleu, icone: Icons.scale_rounded, seuil: 1, activite: 145),
+  Jeu(id: 'horloge-village', titre: "L'horloge du village", accroche: "Règle les aiguilles !", regle: "Renardeau dit une heure. Tourne la petite aiguille avec les boutons bleus et la grande avec le bouton orange, puis valide !", pose: 'tableau', couleur: Couleurs.bleu, icone: Icons.schedule_rounded, seuil: 1, activite: 146),
+  Jeu(id: 'diagramme-foret', titre: "Le diagramme de la forêt", accroche: "Monte les barres des votes", regle: "Lis le tableau des votes et touche la bonne hauteur pour chaque barre. Ensuite, lis le diagramme pour répondre à la question.", pose: 'tableau', couleur: Couleurs.bleu, icone: Icons.bar_chart_rounded, seuil: 1, activite: 151),
+  Jeu(id: 'miroir-magique', titre: "Le miroir magique", accroche: "Complète l'autre moitié !", regle: "Une moitié du dessin est déjà coloriée. Touche les cases de l'autre côté de l'axe, à la même distance, pour compléter la figure.", pose: 'tableau', couleur: Couleurs.bleu, icone: Icons.flip_rounded, seuil: 1, activite: 155),
+  Jeu(id: 'roue-hasard', titre: "La roue du hasard", accroche: "Impossible, possible, certai", regle: "Avant que la roue tourne, dis si une couleur est impossible, possible ou certaine, ou laquelle a le plus de chances. Seules tes bonnes réponses comptent.", pose: 'reflechit', couleur: Couleurs.bleu, icone: Icons.pie_chart_rounded, seuil: 1, activite: 161),
+  Jeu(id: 'potager-aires', titre: "Le potager de Renardeau", accroche: "Aire et clôture du potager", regle: "Touche un carreau pour agrandir le potager jusqu'au bon nombre de carreaux, puis valide. Ensuite, compte les morceaux de clôture qui font le tour.", pose: 'reflechit', couleur: Couleurs.bleu, icone: Icons.grid_on_rounded, seuil: 1, activite: 164),
+  Jeu(id: 'ville-campagne', titre: "Ville, village, campagne ?", accroche: "Range chaque paysage !", regle: "Un élément arrive sur le socle : un immeuble, un champ, une ferme… Touche Ville, Village ou Campagne pour le ranger dans le bon paysage.", pose: 'eleve-marche', couleur: Couleurs.vert, icone: Icons.location_city_rounded, seuil: 1, activite: 303),
+  Jeu(id: 'champ-assiette', titre: "Du champ à l'assiette", accroche: "Le grand voyage du pain", regle: "Remets dans l'ordre le voyage de chaque aliment. Touche les étapes, de la première à la dernière.", pose: 'tableau', couleur: Couleurs.vert, icone: Icons.agriculture_rounded, seuil: 1, activite: 312),
+  Jeu(id: 'theatre-ombres', titre: "Le théâtre d'ombres", accroche: "Fais grandir les ombres !", regle: "Approche ou éloigne la lampe pour que l'ombre remplisse juste le cadre orange. Quand c'est bon, appuie sur Valider.", pose: 'reflechit', couleur: Couleurs.violet, icone: Icons.lightbulb_rounded, seuil: 1, activite: 324),
+  Jeu(id: 'station-meteo', titre: "La station météo", accroche: "Relève la météo du jour", regle: "Choisis le bon instrument : thermomètre, pluviomètre ou girouette. Puis lis bien la mesure !", pose: 'reflechit', couleur: Couleurs.violet, icone: Icons.thermostat_rounded, seuil: 1, activite: 326),
+  Jeu(id: 'voyage-planetes', titre: "Voyage dans l'espace", accroche: "Range les huit planètes", regle: "Range les huit planètes, de la plus proche à la plus éloignée du Soleil : touche le nom de la bonne planète. Attention, les tailles et les distances ne sont pas à l'échelle.", pose: 'reflechit', couleur: Couleurs.violet, icone: Icons.rocket_launch_rounded, seuil: 1, activite: 327),
+  Jeu(id: 'alerte-volcan', titre: "Alerte volcan", accroche: "Le volcan se réveille !", regle: "Le volcan fume ! Écoute Renardeau, puis touche la bonne réponse : ce qu'est une éruption, et les bons gestes pour rester à l'abri.", pose: 'reflechit', couleur: Couleurs.violet, icone: Icons.volcano_rounded, seuil: 1, activite: 332),
+  Jeu(id: 'petit-paleontologue', titre: "Le petit paléontologue", accroche: "Frotte le sable, trouve !", regle: "Frotte le sable avec ton doigt pour découvrir un fossile caché. Ensuite, touche son nom : ammonite, feuille, empreinte, coquillage, dent ou os.", pose: 'reflechit', couleur: Couleurs.violet, icone: Icons.terrain_rounded, seuil: 1, activite: 334),
+  Jeu(id: 'gym-renardeau', titre: "La gym de Renardeau", accroche: "Retiens sa danse !", regle: "Regarde bien l'enchaînement de Renardeau. Ensuite, touche les mouvements dans le même ordre.", pose: 'applaudit', couleur: Couleurs.rouge, icone: Icons.sports_gymnastics_rounded, seuil: 1, activite: 340),
+  Jeu(id: 'oeil-machine', titre: "L'œil de la machine", accroche: "Devine avec peu d'indices", regle: "Un objet est caché derrière des cases qui s'ouvrent une à une. Devine-le le plus tôt possible en touchant le bon bouton !", pose: 'reflechit', couleur: Couleurs.orange, icone: Icons.visibility_rounded, seuil: 1, activite: 5),
+  Jeu(id: 'trois-sources', titre: "Le détective des sources", accroche: "Vérifie avec 3 sources", regle: "Une IA te dit quelque chose. Touche le livre, la maîtresse et le site pour les interroger, puis choisis : confirmé, faux ou à vérifier.", pose: 'reflechit', couleur: Couleurs.orange, icone: Icons.fact_check_rounded, seuil: 1, activite: 9),
+  Jeu(id: 'coffre-secrets', titre: "Le coffre aux secrets", accroche: "Garde tes secrets au coffre", regle: "Une carte arrive : si c'est un secret, mets-la au coffre. Sinon, laisse-la dehors.", pose: 'eleve-tablette', couleur: Couleurs.orange, icone: Icons.lock_rounded, seuil: 1, activite: 10),
+  Jeu(id: 'ronde-des-mois', titre: "La ronde des mois", accroche: "Les 12 mois dans l'ordre", regle: "Remets les mois qui manquent à leur place, dans l'ordre. Ensuite, trouve le mois juste avant ou juste après.", pose: 'reflechit', couleur: Couleurs.sapin, icone: Icons.calendar_month_rounded, seuil: 1, activite: 43),
+  Jeu(id: 'mosaique-romaine', titre: "La mosaïque romaine", accroche: "Pose les bons carreaux", regle: "Complète les motifs : choisis la couleur du carreau qui manque, le motif est pareil des deux côtés. Entre deux motifs, réponds à une question sur la vie à Rome.", pose: 'tableau', couleur: Couleurs.rouge, icone: Icons.account_balance_rounded, seuil: 1, activite: 50),
+  Jeu(id: 'colonnes-romaines', titre: "Les colonnes romaines", accroche: "Écris les siècles en romain", regle: "Renardeau te donne un siècle. Pose les blocs I, V et X pour l'écrire en chiffres romains, puis touche Valider.", pose: 'tableau', couleur: Couleurs.rouge, icone: Icons.account_balance_rounded, seuil: 1, activite: 69),
+  Jeu(id: 'pyramide-pharaon', titre: "La pyramide du pharaon", accroche: "Bâtis-la bloc par bloc !", regle: "Écoute la question sur l'Égypte et touche la bonne réponse. Chaque bonne réponse pose un bloc de la pyramide.", pose: 'eleve-livre', couleur: Couleurs.rouge, icone: Icons.account_balance_rounded, seuil: 1, activite: 73),
+  Jeu(id: 'wolf-time', titre: "What's the time, Mr Wolf?", accroche: "Écoute l'heure du loup", regle: "Le loup dit une heure en anglais. Touche l'horloge qui montre cette heure, et Renardeau avance d'un pas !", pose: 'eleve-marche', couleur: Couleurs.violet, icone: Icons.schedule_rounded, seuil: 1, activite: 87),
+  Jeu(id: 'city-walk', titre: "Where is the museum?", accroche: "Guide Renardeau en ville", regle: "Écoute : turn left, turn right ou go straight ahead. Touche la bonne flèche pour guider Renardeau jusqu'au musée.", pose: 'eleve-marche', couleur: Couleurs.violet, icone: Icons.directions_walk_rounded, seuil: 1, activite: 96),
+  Jeu(id: 'chantier-phrase', titre: "Le chantier de la phrase", accroche: "Remets les mots en ordre", regle: "Touche les briques dans le bon ordre pour construire une phrase. Le mot avec la majuscule va au début, le point à la fin.", pose: 'tableau', couleur: Couleurs.orange, icone: Icons.construction_rounded, seuil: 1, activite: 102),
+  Jeu(id: 'pont-contraires', titre: "Le pont des contraires", accroche: "Trouve le mot inverse !", regle: "Un mot est écrit sur le panneau de la rive. Touche la planche qui porte son contraire pour construire le pont.", pose: 'lecture', couleur: Couleurs.orange, icone: Icons.swap_horiz_rounded, seuil: 1, activite: 104),
+  Jeu(id: 'aimants-sujet', titre: "Les aimants du verbe", accroche: "Attrape verbe et sujet !", regle: "Lis la phrase. Avec l'aimant, attrape d'abord le verbe, puis son sujet : demande-toi « Qui est-ce qui… ? ».", pose: 'tableau', couleur: Couleurs.orange, icone: Icons.spellcheck_rounded, seuil: 1, activite: 108),
+  Jeu(id: 'gare-des-temps', titre: "La gare des temps", accroche: "Passé, présent ou futur ?", regle: "Un train arrive avec une phrase. Regarde le verbe et envoie le train au bon quai : Hier, Aujourd'hui ou Demain.", pose: 'tableau', couleur: Couleurs.orange, icone: Icons.train_rounded, seuil: 1, activite: 114),
+  Jeu(id: 'facteur-quartier', titre: "Le facteur du quartier", accroche: "Livre les lettres !", regle: "Aide Renardeau à porter la lettre jusqu'au bon bâtiment. À chaque carrefour, choisis : à gauche, tout droit ou à droite.", pose: 'eleve-marche', couleur: Couleurs.vert, icone: Icons.local_post_office_rounded, seuil: 1, activite: 298),
 ];
 
 /// Phrases en plus pour le jeu des portes, écrites à partir des cinq règles
@@ -157,4 +198,37 @@ List<Map<String, Object>> questionsPortes(Contenu contenu, {int nombre = 8, Rand
     for (final (phrase, vrai) in phrasesEnPlus) {'phrase': phrase, 'vrai': vrai},
   ]..shuffle(hasard ?? Random());
   return toutes.take(nombre).toList();
+}
+
+/// Les ambiances musicales des jeux (`assets/musique/<ambiance>.mp3`) ; un jeu absent d'ici a la musique calme de réflexion.
+const ambiances = {
+  'action': {
+    'course', 'saut', 'panier', 'fruits', 'kart', 'blocs', 'lucioles', 'train', 'facteur-quartier', 'fusee-tables', 'gym-renardeau',
+  },
+  'aventure': {
+    'globe', 'paysages', 'drapeaux', 'capitales', 'frise', 'grotte', 'voie', 'chateau', 'jardins', 'caravelle', 'doleances', 'machine', 'scribe',
+    'oppidum', 'republique', 'election', 'mosaique-romaine', 'colonnes-romaines', 'pyramide-pharaon', 'petit-paleontologue', 'alerte-volcan', 'voyage-planetes', 'grotte-peinte', 'musee-renardeau', 'devise-republique', 'drapeau-tricolore', 'ville-campagne',
+  },
+  'langues': {
+    'pont-anglais', 'montgolfiere-anglais', 'wagons-anglais', 'cuisine-anglais', 'hola-amigos', 'numeros-estrellas', 'colores-lampions', 'granja-espanol',
+    'casa-pieces', 'semana-train', 'tiempo-meteo', 'cuerpo-renardeau', 'mercado-comida', 'wolf-time', 'city-walk', 'ronde-des-mois',
+  },
+  'nature': {
+    'saisons', 'vivant-ou-pas', 'graine-plante', 'menu-animaux', 'cycle-poule', 'milieux-animaux', 'squelette-puzzle', 'assiette-equilibree', 'chaine-alimentaire', 'classer-animaux', 'jardinier-plante', 'metamorphose', 'voyage-pomme', 'tri-dechets', 'potager-aires', 'champ-assiette', 'station-meteo', 'cycle-eau', 'glacon-fond', 'thermometre',
+  },
+  'atelier': {
+    'tri', 'robot', 'circuit-ampoule', 'trois-etats', 'flotte-coule', 'filtre-eau', 'melange-sucre', 'objet-fonction', 'matieres-objets', 'conducteur-isolant', 'levier-balance', 'engrenages', 'poulie-puits', 'robot-chemin', 'capteurs-robot', 'rampe-inclinee', 'theatre-ombres', 'oeil-machine', 'grue-phrases', 'chantier-phrase', 'primaires-melange', 'atelier-formes', 'balance-kilos', 'horloge-village',
+  },
+};
+
+/// Les jeux où il faut écouter des sons : pas de musique.
+const jeuxSansMusique = {'rythme-tambour', 'aigu-grave', 'familles-instruments', 'orchestre-chef'};
+
+/// La boucle d'un jeu, ou null s'il se joue sans musique.
+String? musiqueDuJeu(String id) {
+  if (jeuxSansMusique.contains(id)) return null;
+  for (final e in ambiances.entries) {
+    if (e.value.contains(id)) return 'musique/${e.key}.mp3';
+  }
+  return 'musique/reflexion.mp3';
 }

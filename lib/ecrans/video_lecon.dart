@@ -7,11 +7,13 @@ import '../app/theme.dart';
 import '../data/contenu.dart';
 import '../widgets/anim.dart';
 import '../widgets/communs.dart';
+import '../widgets/renardeau3d.dart';
+import '../widgets/scene_renardeau.dart';
 import '../widgets/voix.dart';
 
 /// La « vidéo » d'une leçon : un petit dessin animé joué en direct dans
 /// l'application, sans fichier vidéo (rien à télécharger, presque rien à
-/// stocker). Renardeau (images officielles) présente la leçon avec la voix
+/// stocker). Renardeau (en 3D) présente la leçon avec la voix
 /// enregistrée du cours, l'illustration de la leçon bouge doucement (effet
 /// « caméra »), les mots importants rebondissent, des feuilles tombent et des
 /// lucioles volent. À la fin : « Le savais-tu ? » puis « À toi de jouer ! ».
@@ -64,6 +66,11 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
   late final AnimationController boucle = AnimationController(vsync: this, duration: const Duration(seconds: 8));
   bool voixLancee = false, enPause = false;
 
+  /// Un seul Renardeau en 3D du début à la fin : il se déplace d'une scène à l'autre, et dit le cours.
+  final renard = ControleurRenardeau();
+  Scene? _geste;
+
+
   double get total => intro + recit + savais + fin;
   double get t => temps.value * total;
 
@@ -112,6 +119,12 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
       Voix.instance.dire(a.parole, clip: clip);
     }
     if (temps.isCompleted) setState(() {});
+    final s = scene;
+    if (s == _geste) return;
+    _geste = s;
+    // le récit : il suit la voix (suitVoix)
+    if (s == Scene.savais) renard.jouer(Animations3D.idee, boucle: false);
+    if (s == Scene.fin) renard.jouer(Animations3D.applaudir, boucle: false);
   }
 
   void _pause() {
@@ -205,6 +218,7 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
             _fond(s),
             Positioned.fill(child: IgnorePointer(child: CustomPaint(painter: _Foret(boucle.value, couleur: clair)))),
             if (s == Scene.titre) _titre(w, h),
+            _renardeau(s, w, h),
             if (s == Scene.recit) ..._recit(w, h),
             if (s == Scene.savais) _savais(w, h),
             if (s == Scene.fin) _fin(w, h),
@@ -231,7 +245,6 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
   }
 
   Widget _titre(double w, double h) {
-    final k = avance(0, intro);
     final rebond = Curves.elasticOut.transform(avance(0, 1.2));
     return Stack(children: [
       Positioned(
@@ -250,7 +263,6 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
           ]),
         ),
       ),
-      Positioned(left: 0, right: 0, bottom: -h * .25 * (1 - Curves.easeOutBack.transform(avance(.3, 1.2))) + 8, child: Center(child: _renardeau('applaudit', h * .42, parle: k > .5))),
     ]);
   }
 
@@ -265,11 +277,9 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
       if (k * totalL <= cumul) break;
     }
     final phrase = phrases[min(i, phrases.length - 1)];
-    final entree = Curves.easeOutBack.transform(avance(intro, .8));
     return [
       // Les mots importants arrivent un par un pendant la seconde moitié.
       for (var m = 0; m < mots.length; m++) _motCle(m, w, h, avance(intro + recit * (.35 + .55 * m / max(1, mots.length)), .7)),
-      Positioned(left: 8 - 160 * (1 - entree), bottom: 74, child: _renardeau(a.pose, h * .34, parle: k < .98)),
       Positioned(
         left: 12,
         right: 12,
@@ -327,7 +337,6 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
           ),
         ),
       ),
-      Positioned(right: 10, bottom: 8, child: _renardeau('reflechit', h * .36, parle: false)),
     ]);
   }
 
@@ -344,7 +353,6 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
           child: const Text('À toi de jouer !', textAlign: TextAlign.center, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, color: Colors.white, fontSize: 38)),
         ),
       ),
-      Positioned(left: 0, right: 0, bottom: 86, child: Center(child: _renardeau('eleve-trophee', h * .44, parle: false))),
       Positioned(
         left: 24,
         right: 24,
@@ -354,19 +362,25 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
     ]);
   }
 
-  /// Renardeau (image officielle) : il respire, et sautille quand il parle.
-  Widget _renardeau(String pose, double hauteur, {required bool parle}) {
-    final b = boucle.value * 2 * pi;
-    final saut = Anim.actives ? (parle ? (sin(b * 12).abs() * 7) : sin(b * 2) * 3) : 0.0;
-    final ecrase = Anim.actives && parle ? 1 + sin(b * 24) * .025 : 1.0;
-    final penche = Anim.actives ? sin(b * 3) * (parle ? .05 : .025) : 0.0;
-    return Transform.translate(
-      offset: Offset(0, -saut),
-      child: Transform.rotate(
-        angle: penche,
-        alignment: Alignment.bottomCenter,
-        child: Transform.scale(scaleY: ecrase, scaleX: 2 - ecrase, alignment: Alignment.bottomCenter, child: Renardeau(pose, hauteur: hauteur)),
-      ),
+  /// Renardeau en 3D (l'image officielle s'il n'est pas disponible) : au centre pour le titre et la fin, à gauche
+  /// pendant le récit, à droite pour « Le savais-tu ? ». Il glisse d'une place à l'autre sans être rechargé.
+  Widget _renardeau(Scene s, double w, double h) {
+    final haut = h * .4, large = min(w * .62, haut * .8);
+    final (x, bas) = switch (s) {
+      Scene.titre => ((w - large) / 2, 8.0),
+      Scene.recit => (-large * .12, 78.0),
+      Scene.savais => (w - large * .95, 8.0),
+      Scene.fin => ((w - large) / 2, 86.0),
+    };
+    return AnimatedPositioned(
+      key: const Key('presentateur'),
+      duration: Anim.actives ? const Duration(milliseconds: 700) : Duration.zero,
+      curve: Curves.easeInOutCubic,
+      left: x,
+      bottom: bas,
+      width: large,
+      height: haut,
+      child: IgnorePointer(child: Renardeau3D(controleur: renard, animation: Animations3D.coucou, pose2d: a.pose, hauteur: haut, suitVoix: true, montre: Animations3D.presenterAGauche)),
     );
   }
 }

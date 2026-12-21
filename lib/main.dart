@@ -10,6 +10,7 @@ import 'ecrans/ecole.dart';
 import 'ecrans/jeux.dart';
 import 'ecrans/onboarding.dart';
 import 'ecrans/parents.dart';
+import 'ecrans/visite.dart';
 import 'widgets/voix.dart';
 
 Future<void> main() async {
@@ -47,7 +48,7 @@ class Demarrage extends StatefulWidget {
 }
 
 class _DemarrageState extends State<Demarrage> with WidgetsBindingObserver {
-  late int etape = widget.progres.accueilVu ? 2 : 0;
+  late bool presentation = !widget.progres.accueilVu;
 
   /// L'animation d'ouverture (coupée dans les tests, comme la voix).
   bool ouverture = Voix.disponible;
@@ -82,19 +83,20 @@ class _DemarrageState extends State<Demarrage> with WidgetsBindingObserver {
         duration: const Duration(milliseconds: 350),
         child: ouverture
             ? Ouverture(key: const ValueKey('ouverture'), onFini: () => setState(() => ouverture = false))
-            : switch (etape) {
-          0 => Parcours(key: const ValueKey('presentation'), pages: pagesPresentation, progres: widget.progres, demanderSurnom: true, onFini: () => setState(() => etape = 1)),
-          1 => Parcours(
-              key: const ValueKey('tutoriel'),
-              pages: pagesTutoriel,
-              progres: widget.progres,
-              onFini: () async {
-                await widget.progres.marquerAccueilVu();
-                if (mounted) setState(() => etape = 2);
-              },
-            ),
-          _ => Coquille(key: const ValueKey('app'), contenu: widget.contenu, progres: widget.progres, ongletInitial: widget.ongletInitial),
-        },
+            : presentation
+                ? Parcours(
+                    key: const ValueKey('presentation'),
+                    pages: pagesPresentation,
+                    progres: widget.progres,
+                    demanderSurnom: true,
+                    // la visite des boutons suit, sur la vraie application (et reprend si l'enfant quitte avant la fin)
+                    onFini: () async {
+                      await widget.progres.demanderVisite();
+                      await widget.progres.marquerAccueilVu();
+                      if (mounted) setState(() => presentation = false);
+                    },
+                  )
+                : Coquille(key: const ValueKey('app'), contenu: widget.contenu, progres: widget.progres, ongletInitial: widget.ongletInitial),
       );
 }
 
@@ -108,13 +110,40 @@ class Coquille extends StatefulWidget {
 }
 
 class _CoquilleState extends State<Coquille> {
-  late int onglet = widget.ongletInitial;
+  late int onglet = widget.progres.visite ? 0 : widget.ongletInitial;
+  late bool visite = widget.progres.visite;
 
   @override
-  Widget build(BuildContext context) {
+  void initState() {
+    super.initState();
+    widget.progres.addListener(_visiteDemandee);
+  }
+
+  @override
+  void dispose() {
+    widget.progres.removeListener(_visiteDemandee);
+    super.dispose();
+  }
+
+  /// « Revoir le tutoriel » (espace Parents) relance la visite, qui part de l'accueil.
+  void _visiteDemandee() {
+    if (widget.progres.visite == visite) return;
+    setState(() {
+      visite = widget.progres.visite;
+      if (visite) onglet = 0;
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) => Stack(children: [
+        Positioned.fill(child: ExcludeSemantics(excluding: visite, child: Builder(builder: _application))),
+        if (visite) Positioned.fill(child: VisiteGuidee(progres: widget.progres, racine: context, onFini: widget.progres.terminerVisite)),
+      ]);
+
+  Widget _application(BuildContext context) {
     final pages = [
       Accueil(contenu: widget.contenu, progres: widget.progres, allerA: (i) => setState(() => onglet = i)),
-      MonEcole(contenu: widget.contenu, progres: widget.progres),
+      MonEcole(contenu: widget.contenu, progres: widget.progres, visible: onglet == 1 && !visite),
       SalleDeJeux(contenu: widget.contenu, progres: widget.progres, versActivites: () => setState(() => onglet = 1)),
       const Classes(),
       Parents(contenu: widget.contenu, progres: widget.progres),
@@ -125,11 +154,11 @@ class _CoquilleState extends State<Coquille> {
         selectedIndex: onglet,
         onDestinationSelected: (i) => setState(() => onglet = i),
         destinations: const [
-          NavigationDestination(icon: Icon(Icons.home_outlined), selectedIcon: Icon(Icons.home_rounded, color: Couleurs.orange), label: 'Accueil'),
-          NavigationDestination(icon: Icon(Icons.map_outlined), selectedIcon: Icon(Icons.map_rounded, color: Couleurs.orange), label: 'Mon école'),
-          NavigationDestination(icon: Icon(Icons.sports_esports_outlined), selectedIcon: Icon(Icons.sports_esports_rounded, color: Couleurs.orange), label: 'Jeux'),
-          NavigationDestination(icon: Icon(Icons.school_outlined), selectedIcon: Icon(Icons.school_rounded, color: Couleurs.orange), label: 'Ma classe'),
-          NavigationDestination(icon: Icon(Icons.family_restroom_outlined), selectedIcon: Icon(Icons.family_restroom_rounded, color: Couleurs.orange), label: 'Parents'),
+          NavigationDestination(key: Key('onglet-0'), icon: Icon(Icons.home_outlined), selectedIcon: Icon(Icons.home_rounded, color: Couleurs.orange), label: 'Accueil'),
+          NavigationDestination(key: Key('onglet-1'), icon: Icon(Icons.map_outlined), selectedIcon: Icon(Icons.map_rounded, color: Couleurs.orange), label: 'Mon école'),
+          NavigationDestination(key: Key('onglet-2'), icon: Icon(Icons.sports_esports_outlined), selectedIcon: Icon(Icons.sports_esports_rounded, color: Couleurs.orange), label: 'Jeux'),
+          NavigationDestination(key: Key('onglet-3'), icon: Icon(Icons.school_outlined), selectedIcon: Icon(Icons.school_rounded, color: Couleurs.orange), label: 'Ma classe'),
+          NavigationDestination(key: Key('onglet-4'), icon: Icon(Icons.family_restroom_outlined), selectedIcon: Icon(Icons.family_restroom_rounded, color: Couleurs.orange), label: 'Parents'),
         ],
       ),
     );

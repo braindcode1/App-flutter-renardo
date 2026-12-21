@@ -8,7 +8,7 @@ class Matiere {
   const Matiere({required this.id, required this.court, required this.titre, required this.accroche, required this.presentation, required this.couleur, required this.clair, required this.pose, required this.icone, required this.premier, required this.dernier});
   final String id, court, titre, accroche, pose;
 
-  /// Ce que dit Renardeau quand il présente la matière (lu avec la voix du téléphone).
+  /// Ce que dit Renardeau quand il présente la matière (enregistré : `presente-<id>` dans assets/voix/).
   final String presentation;
   final Color couleur, clair;
   final IconData icone;
@@ -189,10 +189,10 @@ const matieres = <Matiere>[
   ),
   Matiere(
     id: 'geographie',
-    court: "Géographie",
-    titre: "La géographie",
-    accroche: "Cartes, paysages et France",
-    presentation: "En géographie, on apprend à se repérer, à lire un plan et une carte, et à découvrir comment on vit en France et dans le monde.",
+    court: 'Géo',
+    titre: 'La géographie',
+    accroche: 'Se repérer, habiter, voyager',
+    presentation: "En géographie, on lit un plan, on découvre où vivent les êtres humains, comment on habite et on travaille en France, et comment le monde est relié.",
     couleur: Color(0xFF0E7490),
     clair: Color(0xFFDBF1F6),
     pose: 'cartable',
@@ -202,10 +202,10 @@ const matieres = <Matiere>[
   ),
   Matiere(
     id: 'terre',
-    court: "Terre et espace",
+    court: 'Espace',
     titre: "La Terre et l'espace",
-    accroche: "Ciel, météo et planètes",
-    presentation: "On lève les yeux vers le ciel : le Soleil, la Lune, les planètes, la météo, et même les volcans de notre Terre.",
+    accroche: 'Ciel, ombres, planètes et volcans',
+    presentation: "On observe le Soleil, la Lune et les étoiles, on fabrique des ombres, on voyage parmi les planètes et on découvre les volcans et la météo.",
     couleur: Color(0xFF4338CA),
     clair: Color(0xFFE4E3FB),
     pose: 'reflechit',
@@ -215,10 +215,10 @@ const matieres = <Matiere>[
   ),
   Matiere(
     id: 'sport',
-    court: "Sport",
-    titre: "Le sport et le corps",
-    accroche: "Bouger, jouer, récupérer",
-    presentation: "Avec le sport, on bouge, on joue en équipe et on découvre comment fonctionne notre corps quand il fait des efforts.",
+    court: 'Sport',
+    titre: 'Le sport et le corps',
+    accroche: 'Bouger, jouer et prendre soin de soi',
+    presentation: "On bouge avec un adulte : courir, sauter, garder l'équilibre, jouer en équipe, et on découvre comment le cœur, les sens et le cerveau nous font avancer.",
     couleur: Color(0xFFBE185D),
     clair: Color(0xFFFBE1EC),
     pose: 'applaudit',
@@ -231,7 +231,7 @@ const matieres = <Matiere>[
     court: "Logique",
     titre: "Logique et échecs",
     accroche: "Règles, indices et échecs",
-    presentation: "En logique, on cherche des règles, on déduit avec des indices et on découvre le jeu d'échecs, en respectant l'autre joueur.",
+    presentation: "Voici la classe de logique : on y cherche des règles et on découvre les échecs.",
     couleur: Color(0xFF6D28D9),
     clair: Color(0xFFECE4FC),
     pose: 'reflechit',
@@ -244,7 +244,7 @@ const matieres = <Matiere>[
     court: "Apprendre",
     titre: "Apprendre à apprendre",
     accroche: "Se concentrer et s'organiser",
-    presentation: "Ici, on découvre comment ton cerveau apprend : se concentrer, retenir, réviser un peu chaque jour et bien s'organiser.",
+    presentation: "Voici la classe pour apprendre à apprendre : on y découvre comment le cerveau retient.",
     couleur: Color(0xFF0F766E),
     clair: Color(0xFFD9F2EE),
     pose: 'eleve-livre',
@@ -257,7 +257,7 @@ const matieres = <Matiere>[
     court: "Sécurité",
     titre: "La sécurité",
     accroche: "Dehors et à la maison",
-    presentation: "Avec la sécurité, on apprend les bons réflexes dehors et à la maison, toujours avec un adulte, et les numéros à connaître.",
+    presentation: "Voici la classe de la sécurité : on y apprend les bons réflexes, avec un adulte.",
     couleur: Color(0xFFC2410C),
     clair: Color(0xFFFCE5D8),
     pose: 'eleve-marche',
@@ -270,7 +270,7 @@ const matieres = <Matiere>[
     court: "Argent",
     titre: "L'argent",
     accroche: "Besoins, prix et épargne",
-    presentation: "On découvre à quoi sert l'argent : besoins et envies, comparer des prix, épargner pour un projet et repérer une publicité.",
+    presentation: "Voici la classe de l'argent : besoins, envies, prix et petites économies.",
     couleur: Color(0xFFA16207),
     clair: Color(0xFFFAEFD0),
     pose: 'eleve-tablette',
@@ -283,7 +283,7 @@ const matieres = <Matiere>[
     court: "Cuisine",
     titre: "La cuisine et le goût",
     accroche: "Goûts, saisons et recettes",
-    presentation: "En cuisine, on goûte avec ses cinq sens, on connaît les saisons, on lit une recette avec un adulte et on évite le gaspillage.",
+    presentation: "Voici la classe de cuisine : on y découvre les goûts et les recettes, avec un adulte.",
     couleur: Color(0xFFB91C1C),
     clair: Color(0xFFFBE0DE),
     pose: 'applaudit',
@@ -296,7 +296,7 @@ const matieres = <Matiere>[
     court: "Contes",
     titre: "Contes, mythes et métiers",
     accroche: "Il était une fois…",
-    presentation: "Il était une fois… On découvre les contes, les fables, les mythes grecs et les métiers d'hier et d'aujourd'hui.",
+    presentation: "Voici la classe des contes : il était une fois des héros, des fables et des métiers.",
     couleur: Color(0xFF1D4ED8),
     clair: Color(0xFFDEE7FC),
     pose: 'lecture',

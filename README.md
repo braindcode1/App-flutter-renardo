@@ -22,7 +22,7 @@ enfants » des Ateliers de Renardeau.
 ## Où trouver quoi
 | Dossier | Contenu |
 | --- | --- |
-| `lib/ecrans/` | accueil, activités, activité, salle de jeux, classes, parents, présentation et tutoriel |
+| `lib/ecrans/` | accueil, activités, activité, salle de jeux, classes, parents, présentation et visite guidée des boutons |
 | `lib/widgets/` | animations (`anim.dart`), voix, bouton écouter, Renardeau 3D, porte parentale |
 | `lib/jeux/` | catalogue des jeux et petit serveur local (127.0.0.1) qui sert les jeux embarqués |
 | `jeux-src/` | sources des jeux 3D (three.js) : `moteur.js`, un fichier par jeu dans `jeux/`, `CONSIGNES.md` ; `planches.js` : déroulé commun des jeux « une image, trois ou quatre planches » des nouvelles matières (comme `anglais.js`) |
@@ -46,6 +46,27 @@ node tester.js <id>        # joue un jeu dans Chromium sans écran (captures-tes
 node tester.js carte       # la carte « Mon école » (CARTE_VIDE=1 : sans aucun modèle, décor dessiné en code)
 ```
 
+## Le visage et les gestes de Renardeau
+Le modèle officiel (`assets/3d/renardeau.glb`) a la bouche fermée et n'est jamais modifié. `jeux-src/bouche.js` pose
+dessus une bouche mobile, réutilisable dans toute scène : `poserBouche(modele)` puis `animerBouche(regler)`.
+```bash
+python3 tool/bouche.py     # la pièce 3D et ses formes (bouche, langue, sourcils, paupières) → assets/3d/bouche.json
+python3 tool/bouches.py    # les pistes labiales → assets/voix/bouches.json : à relancer après tout nouvel enregistrement
+```
+Les pistes suivent les mots : les formes de bouche viennent des règles de prononciation de
+[TalkingHead](https://github.com/met4citizen/TalkingHead) (licence MIT, outil de fabrication seulement), calées sur
+le son de chaque enregistrement. `Renardeau3D(suitVoix: true)` dit tout ce que la voix de l'application lit : il
+présente ainsi chaque leçon, chaque leçon en vidéo et chaque jeu.
+Pendant un enregistrement, les lèvres suivent sa piste ; avec la voix du téléphone, elles font des syllabes ; le reste
+du temps, l'expression va avec l'animation (grand sourire pour un bravo, petit « o » quand il cherche).
+
+`jeux-src/gestes.js` ajoute 33 gestes aux 15 animations d'origine : il lève les bras, applaudit, fait la grimace (deux
+façons), présente un écran (à gauche, à droite, au-dessus), compte sur ses doigts, lève le pouce, rit, dort… Chacun est
+décrit par la place des mains, de la tête et du corps dans le temps, avec son expression du visage, et calculé sur le
+squelette du modèle à sa première utilisation. Pour en ajouter un : une entrée dans `GESTES`, son nom dans
+`Animations3D` (un test vérifie que les deux listes sont égales), puis `npm run build`. Dans l'application :
+`renard.jouer(Animations3D.applaudir)`, ou `montre: Animations3D.presenterAGauche` pour qu'il montre ce qu'il raconte.
+
 ## Mon école : ajouter une matière (ou des chapitres)
 La carte est calculée à partir de `assets/data/ia-enfants.json`, rien n'est écrit en dur :
 - chaque chapitre porte `"matiere": "<id>"` ; une matière décrite dans la section `matieres` (id, titre, couleur,
@@ -57,8 +78,11 @@ La carte est calculée à partir de `assets/data/ia-enfants.json`, rien n'est é
   au titre du chapitre (les chapitres d'une même matière inconnue la partagent) ;
 - les résultats de chaque salle (leçons, étoiles, niveau, jeux ouverts via `activite` du catalogue, note sur 20
   calculée uniquement avec les étoiles des activités) sont dans `lib/data/ecole.dart` ;
-- la voix de présentation utilise le clip `salle-<id>` de `assets/voix/index.json` s'il existe.
-La carte s'agrandit toute seule (deux salles par rangée, chemin en serpentin) ; un modèle `salle-<id>.glb` absent est
+- la présentation de chaque salle est un enregistrement `salle-<id>` de `assets/voix/`, mot pour mot sa `presentation`
+  (un test le vérifie) : « Mon école » ne se sert jamais de la voix du téléphone.
+À la première ouverture, Renardeau présente son école ; le petit drapeau lance la visite, classe par classe.
+La carte s'agrandit toute seule (trois salles par rangée, six en paysage, chemin en serpentin) et la vue d'ensemble
+montre toujours toutes les classes ; elle s'approche quand Renardeau en présente une. Un modèle `salle-<id>.glb` absent est
 remplacé par un bâtiment dessiné en code.
 
 ## Publication

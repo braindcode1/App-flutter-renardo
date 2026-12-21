@@ -1,353 +1,346 @@
 // jeux/aimants-sujet.js
 // Jeu — Les aimants du verbe (français, après la leçon « Qui fait l'action ? Le sujet et le verbe »).
-// Une phrase courte est affichée en étiquettes sur un tableau. L'enfant touche d'abord le verbe : l'aimant
-// l'attrape et le pose dans la case VERBE. Ensuite, il touche le sujet (aide : « Qui est-ce qui… ? ») : l'aimant
-// le pose dans la case SUJET. On montre alors le radical et la terminaison (en orange), puis l'infinitif.
-// Le radical et la terminaison sont calculés par le code à partir de l'infinitif (verbes réguliers en -er).
-// Pas de chrono, pas de vies. Une erreur est toujours expliquée et l'enfant peut réessayer.
-// L'aimant, le tableau et les cases sont dessinés en code avec des formes simples.
+// Une phrase courte est posée en étiquettes sur un tableau. Avec l'aimant, l'enfant attrape d'abord le verbe
+// (on donne son infinitif), puis son sujet (« Qui est-ce qui … ? »). On montre ensuite le radical et la
+// terminaison du verbe, qui change avec le sujet. Pas de chrono, pas de vies ; une erreur est toujours expliquée
+// et l'enfant réessaie. Le tableau, les étiquettes et l'aimant sont dessinés en code (formes simples).
 
-// t : les groupes de mots, s : le sujet, v : le verbe, inf : l'infinitif, q : l'aide, qui : la réponse expliquée.
+// mots : la phrase en étiquettes ; '@' = le verbe (radical r + terminaison t), suivi de sa ponctuation.
+// s : l'étiquette du sujet ; inf : l'infinitif ; pr : le pronom qui remplace un sujet nom (il, elle, ils).
 const PHRASES = [
-  { t: ['Léo', 'parle', 'à Léa.'], s: 0, v: 1, inf: 'parler', q: 'Qui est-ce qui parle ?', qui: "C'est Léo qui parle, pas Léa." },
-  { t: ['Tu', 'chantes', 'une chanson.'], s: 0, v: 1, inf: 'chanter', q: 'Qui est-ce qui chante ?', qui: "« Tu » fait l'action : c'est toi qui chantes." },
-  { t: ['Nous', 'dessinons', 'un bateau.'], s: 0, v: 1, inf: 'dessiner', q: 'Qui est-ce qui dessine ?', qui: "« Nous » fait l'action : c'est nous qui dessinons." },
-  { t: ['Vous', 'jouez', 'au ballon.'], s: 0, v: 1, inf: 'jouer', q: 'Qui est-ce qui joue ?', qui: "« Vous » fait l'action : c'est vous qui jouez." },
-  { t: ['Les chats', 'regardent', 'la lune.'], s: 0, v: 1, inf: 'regarder', q: 'Qui est-ce qui regarde la lune ?', qui: 'Ce sont les chats qui regardent.' },
-  { t: ['Le lapin', 'saute', "dans l'herbe."], s: 0, v: 1, inf: 'sauter', q: 'Qui est-ce qui saute ?', qui: "C'est le lapin qui saute." },
-  { t: ['Je', 'danse', 'avec Zoé.'], s: 0, v: 1, inf: 'danser', q: 'Qui est-ce qui danse ?', qui: "« Je » fait l'action, pas Zoé." },
-  { t: ['Dans la cour,', 'les enfants', 'jouent.'], s: 1, v: 2, inf: 'jouer', q: 'Qui est-ce qui joue ?', qui: 'Ce sont les enfants qui jouent.' },
-  { t: ['Ma sœur', 'plie', 'une feuille.'], s: 0, v: 1, inf: 'plier', q: 'Qui est-ce qui plie la feuille ?', qui: "C'est ma sœur qui plie." },
-  { t: ['Elles', 'marchent', "vers l'école."], s: 0, v: 1, inf: 'marcher', q: 'Qui est-ce qui marche ?', qui: "« Elles » fait l'action : ce sont elles qui marchent." },
-  { t: ['Le matin,', 'mamie', 'arrose', 'les fleurs.'], s: 1, v: 2, inf: 'arroser', q: 'Qui est-ce qui arrose ?', qui: "C'est mamie qui arrose." },
-  { t: ['Les oiseaux', 'chantent', "dans l'arbre."], s: 0, v: 1, inf: 'chanter', q: 'Qui est-ce qui chante ?', qui: 'Ce sont les oiseaux qui chantent.' },
-  { t: ['Nous', 'aimons', 'les fraises.'], s: 0, v: 1, inf: 'aimer', q: 'Qui est-ce qui aime les fraises ?', qui: "« Nous » fait l'action : c'est nous qui aimons." },
-  { t: ['Vous', 'écoutez', 'la maîtresse.'], s: 0, v: 1, inf: 'écouter', q: 'Qui est-ce qui écoute ?', qui: "« Vous » fait l'action : c'est vous qui écoutez." },
+  { mots: ['Léo', '@', 'à Léa.'], s: 0, r: 'parl', t: 'e', inf: 'parler', pr: 'il' },
+  { mots: ['Tu', '@', 'fort.'], s: 0, r: 'parl', t: 'es', inf: 'parler' },
+  { mots: ['Nous', '@', 'au ballon.'], s: 0, r: 'jou', t: 'ons', inf: 'jouer' },
+  { mots: ['Vous', '@', 'bien.'], s: 0, r: 'dans', t: 'ez', inf: 'danser' },
+  { mots: ['Ce matin,', 'les oiseaux', '@.'], s: 1, r: 'chant', t: 'ent', inf: 'chanter', pr: 'ils' },
+  { mots: ['Le chat', '@', 'la souris.'], s: 0, r: 'mang', t: 'e', inf: 'manger', pr: 'il' },
+  { mots: ['Léa', '@', 'les étoiles.'], s: 0, r: 'regard', t: 'e', inf: 'regarder', pr: 'elle' },
+  { mots: ['Mes amis', '@', 'dehors.'], s: 0, r: 'jou', t: 'ent', inf: 'jouer', pr: 'ils' },
+  { mots: ["Dans l'eau,", 'les canards', '@.'], s: 1, r: 'nag', t: 'ent', inf: 'nager', pr: 'ils' },
+  { mots: ['Je', '@', 'mon dessin.'], s: 0, r: 'pli', t: 'e', inf: 'plier' },
+  { mots: ['Papa', '@', 'le repas.'], s: 0, r: 'prépar', t: 'e', inf: 'préparer', pr: 'il' },
+  { mots: ['Ils', '@', 'leurs jouets.'], s: 0, r: 'rang', t: 'ent', inf: 'ranger' },
+  { mots: ['Ce soir,', 'tu', '@', 'une histoire.'], s: 1, r: 'racont', t: 'es', inf: 'raconter' },
+  { mots: ['Vous', '@', 'la voiture.'], s: 0, r: 'lav', t: 'ez', inf: 'laver' },
+  { mots: ['La maîtresse', '@', 'Lina.'], s: 0, r: 'écout', t: 'e', inf: 'écouter', pr: 'elle' },
+  { mots: ['Nous', '@', 'nos mains.'], s: 0, r: 'lav', t: 'ons', inf: 'laver' },
 ];
-const MANCHES = 7;
-const IDEE = "Le verbe dit l'action. Le sujet, c'est qui fait l'action : on demande « qui est-ce qui… ? »";
-const CONSIGNE_V = "Attrape le verbe : le mot qui dit l'action.";
-const sans = (t) => t.replace(/[.,!?;:]+$/, '');
+const MANCHES = 8;
+const IDEE = 'Le verbe dit l\'action. Pour trouver son sujet, demande : qui est-ce qui… ? La fin du verbe change avec le sujet.';
+const ENCRE = '#23324A', VIOLET = '#7754BC', BLEU = '#2864B7', ORANGE = '#E8731A';
+const H_TUILE = 0.62;
+const POLICE = 'bold 64px system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif';
+const nb = (t) => t.replace(/ ([:!?;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
+const propre = (m) => m.replace(/[.,!?]+$/, '');
 
 export default {
   id: 'aimants-sujet',
   async creer(api) {
     const { THREE, scene, camera, renard, hud } = api;
     api.foret(false);
-    api.cadrer({ debout: [[0, 3.4, 10.5], [0, 2.8, 0]], couche: [[0, 3.0, 11.5], [0, 2.4, 0]] });
-    const lam = (c) => new THREE.MeshLambertMaterial({ color: c });
+    api.cadrer({ debout: [[0, 3.0, 10.5], [0, 2.3, 0]], couche: [[0, 2.8, 9.5], [0, 2.3, 0]] });
 
-    // ---------- tableau (dessiné en code)
-    const tableau = new THREE.Mesh(new THREE.BoxGeometry(6.0, 2.3, 0.15), lam('#1F5B45'));
-    tableau.position.set(0, 3.05, -0.85);
+    // ---------- textes dessinés dans un canvas
+    const mesure = document.createElement('canvas').getContext('2d');
+    /** parts : [{ t, c, souligne? }] ; renvoie la texture et la largeur en mètres pour une hauteur donnée. */
+    function dessin(parts, fond, hauteur) {
+      mesure.font = POLICE;
+      const larg = parts.map((p) => mesure.measureText(p.t).width);
+      const W = Math.ceil(larg.reduce((a, b) => a + b, 0) + 60);
+      const c = document.createElement('canvas');
+      c.width = W;
+      c.height = 128;
+      const g = c.getContext('2d');
+      g.fillStyle = fond;
+      g.fillRect(0, 0, W, 128);
+      g.font = POLICE;
+      g.textBaseline = 'middle';
+      let x = 30;
+      parts.forEach((p, k) => {
+        g.fillStyle = p.c;
+        g.fillText(p.t, x, 66);
+        if (p.souligne) g.fillRect(x, 102, larg[k], 7);
+        x += larg[k];
+      });
+      const tex = new THREE.CanvasTexture(c);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      tex.anisotropy = 4;
+      return { tex, l: (W / 128) * hauteur };
+    }
+
+    // ---------- le tableau (vert sapin, cadre en bois)
+    const bois = new THREE.MeshLambertMaterial({ color: '#8a5a33' });
+    const tableau = new THREE.Mesh(new THREE.BoxGeometry(5.7, 2.5, 0.12), new THREE.MeshLambertMaterial({ color: '#1F5B45' }));
+    tableau.position.set(0, 2.95, -0.35);
     tableau.receiveShadow = true;
-    const cadre = new THREE.Mesh(new THREE.BoxGeometry(6.2, 2.5, 0.1), lam('#8a5a33'));
-    cadre.position.set(0, 3.05, -0.95);
+    const cadre = new THREE.Mesh(new THREE.BoxGeometry(5.9, 2.7, 0.08), bois);
+    cadre.position.set(0, 2.95, -0.43);
     scene.add(tableau, cadre);
-    for (const x of [-2.6, 2.6]) {
-      const pied = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.1, 2.0, 10), lam('#8a5a33'));
-      pied.position.set(x, 1.0, -0.95);
+    for (const x of [-2.5, 2.5]) {
+      const pied = new THREE.Mesh(new THREE.BoxGeometry(0.14, 1.8, 0.14), bois);
+      pied.position.set(x, 0.9, -0.45);
+      pied.castShadow = true;
       scene.add(pied);
     }
 
-    // ---------- textes dans des canvas
-    const PXM = 220, H = 0.74, FPX = 70;
-    const police = (px) => `800 ${px}px Arial, "Helvetica Neue", sans-serif`;
-    const mesure = document.createElement('canvas').getContext('2d');
-    const largeur = (txt) => { mesure.font = police(FPX); return mesure.measureText(txt).width / PXM + 0.42; };
-
-    function plaque(texte, couleur, l, h) {
-      const c = document.createElement('canvas');
-      c.width = 512;
-      c.height = Math.round((512 * h) / l);
-      const x = c.getContext('2d');
-      x.fillStyle = couleur;
-      x.fillRect(0, 0, c.width, c.height);
-      x.fillStyle = '#FFFFFF';
-      x.font = police(Math.round(c.height * 0.6));
-      x.textAlign = 'center';
-      x.textBaseline = 'middle';
-      x.fillText(texte, c.width / 2, c.height / 2 + 4);
-      const tex = new THREE.CanvasTexture(c);
-      tex.colorSpace = THREE.SRGBColorSpace;
-      return new THREE.Mesh(new THREE.PlaneGeometry(l, h), new THREE.MeshBasicMaterial({ map: tex }));
-    }
-
-    /** Réécrit une étiquette : segments [texte, couleur, souligné?] (pour montrer la terminaison). */
-    function ecrire(t, segs) {
-      const c = t.c, x = c.getContext('2d');
-      x.fillStyle = '#FFF8EC';
-      x.fillRect(0, 0, c.width, c.height);
-      x.font = police(FPX);
-      x.textBaseline = 'middle';
-      const total = segs.reduce((a, [s]) => a + x.measureText(s).width, 0);
-      let px = (c.width - total) / 2;
-      for (const [s, col, souligne] of segs) {
-        const w = x.measureText(s).width;
-        x.fillStyle = col;
-        x.fillText(s, px, c.height / 2 + 3);
-        if (souligne) x.fillRect(px, c.height / 2 + 34, w, 8);
-        px += w;
-      }
-      t.tex.needsUpdate = true;
-    }
-
-    function tuile(txt) {
-      const w = largeur(txt);
-      const c = document.createElement('canvas');
-      c.width = Math.ceil(w * PXM);
-      c.height = Math.ceil(H * PXM);
-      const tex = new THREE.CanvasTexture(c);
-      tex.colorSpace = THREE.SRGBColorSpace;
-      const face = new THREE.Mesh(new THREE.PlaneGeometry(w, H), new THREE.MeshBasicMaterial({ map: tex }));
-      face.position.z = 0.076;
-      const bord = new THREE.Mesh(new THREE.BoxGeometry(w + 0.1, H + 0.1, 0.14), lam('#D9CDB8'));
-      bord.castShadow = true;
-      const g = new THREE.Group();
-      g.add(bord, face);
-      const t = { g, w, txt, face, bord, c, tex, actif: false };
-      ecrire(t, [[txt, '#23324A']]);
-      return t;
-    }
-
-    // ---------- les deux cases : SUJET à gauche, VERBE à droite (ordre de la phrase)
-    const CASES = {
-      sujet: { x: -1.6, y: 1.05, z: 0, couleur: '#2864B7', nom: 'SUJET' },
-      verbe: { x: 1.6, y: 1.05, z: 0, couleur: '#E8731A', nom: 'VERBE' },
-    };
-    for (const k of Object.keys(CASES)) {
-      const cs = CASES[k];
-      const fond = new THREE.Mesh(new THREE.BoxGeometry(2.25, 1.0, 0.12), lam(cs.couleur));
-      fond.position.set(cs.x, cs.y, cs.z);
-      fond.castShadow = fond.receiveShadow = true;
-      const creux = new THREE.Mesh(new THREE.PlaneGeometry(2.05, 0.8), new THREE.MeshBasicMaterial({ color: '#FFF8EC' }));
-      creux.position.set(cs.x, cs.y, cs.z + 0.065);
-      const etiq = plaque(cs.nom, cs.couleur, 1.4, 0.38);
-      etiq.position.set(cs.x, cs.y + 0.78, cs.z + 0.02);
-      scene.add(fond, creux, etiq);
-      for (const dx of [-0.8, 0.8]) {
-        const p = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.06, 0.55, 8), lam('#23324A'));
-        p.position.set(cs.x + dx, 0.275, cs.z);
-        scene.add(p);
-      }
-    }
-
-    // ---------- l'aimant en fer à cheval (formes simples)
+    // ---------- l'aimant en fer à cheval (dessiné en code)
     const aimant = new THREE.Group();
-    const corps = new THREE.Group();
-    aimant.add(corps);
-    const rouge = lam('#C0392B'), gris = lam('#C9D1DA');
-    const arc = new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.08, 12, 28, Math.PI), rouge);
+    const arc = new THREE.Mesh(new THREE.TorusGeometry(0.3, 0.1, 12, 28, Math.PI), new THREE.MeshLambertMaterial({ color: '#C0392B' }));
     arc.castShadow = true;
-    corps.add(arc);
-    for (const sx of [-0.2, 0.2]) {
-      const j = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 0.2, 16), rouge);
-      j.position.set(sx, -0.1, 0);
-      const b = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 0.1, 16), gris);
-      b.position.set(sx, -0.25, 0);
-      corps.add(j, b);
+    aimant.add(arc);
+    for (const x of [-0.3, 0.3]) {
+      const p = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.1, 0.22, 16), new THREE.MeshLambertMaterial({ color: '#C9CED6' }));
+      p.position.set(x, -0.11, 0);
+      aimant.add(p);
     }
-    const REPOS_A = { x: 0, y: 2.15, z: 2.0 };
-    aimant.position.set(REPOS_A.x, REPOS_A.y, REPOS_A.z);
+    const MAISON = new THREE.Vector3(1.25, 1.35, 1.4);
+    aimant.position.copy(MAISON);
+    aimant.userData.libre = true;
     scene.add(aimant);
+    const volerVers = async (t) => {
+      aimant.userData.libre = false;
+      await api.tween(aimant.position, { x: t.base.x, y: t.base.y + 0.62, z: 0.15 }, 0.35, 'sortie');
+    };
+    const rentrer = async () => {
+      await api.tween(aimant.position, { x: MAISON.x, y: MAISON.y, z: MAISON.z }, 0.45, 'entreeSortie');
+      aimant.userData.libre = true;
+    };
 
-    // ---------- Renardeau
-    renard.groupe.position.set(0, 0, 2.0);
-    renard.groupe.scale.setScalar(0.8);
-    api.jouer('Wave_One_Hand');
+    // ---------- Renardeau et un poussin compagnon
+    renard.groupe.position.set(0, 0, 1.0);
+    renard.groupe.scale.setScalar(0.85);
+    api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
+    const ami = await api.animal('poussin', { taille: 0.55, position: [-1.3, 0, 1.4], tourne: 0.3, toucher: true });
 
     // ---------- état
-    const tirage = [PHRASES[0], ...api.melanger(PHRASES.slice(1)).slice(0, MANCHES - 1)];
-    let manche = -1, juste = 0, etape = 'verbe', erreurs = 0, ouvert = false, fini = false, coup = 0, temps = 0;
-    let tuiles = [], ph = null;
+    const tirage = api.melanger(PHRASES).slice(0, MANCHES);
+    let manche = -1, etape = '', ouvert = false, fini = false, juste = 0, tour = 0;
+    let rateEtape = false, rateManche = false, courante = null, iVerbe = -1, tuiles = [], temps = 0;
 
-    const ecran = (o) => {
-      const v = o.position.clone().project(camera);
-      return [Math.round(((v.x + 1) / 2) * innerWidth), Math.round(((1 - v.y) / 2) * innerHeight)];
-    };
+    const ecran = (v) => { const p = v.clone().project(camera); return [Math.round(((p.x + 1) / 2) * innerWidth), Math.round(((1 - p.y) / 2) * innerHeight)]; };
     const exposer = () => {
-      window['__aimants-sujet'] = {
-        ouvert, fini, manche, etape, coup,
-        bon: ph ? (etape === 'verbe' ? ph.v : ph.s) : -1,
-        points: tuiles.map((t) => (t.actif ? ecran(t.g) : null)),
+      window.__aimants = {
+        ouvert, fini, etape, manche, tour, rate: rateEtape, verbe: iVerbe,
+        bon: etape === 'verbe' ? iVerbe : etape === 'sujet' ? courante.s : -1,
+        points: tuiles.map((t) => ecran(t.base)),
       };
     };
-    const ouvrir = () => { if (fini) return; ouvert = true; coup++; exposer(); };
+    const ouvrir = () => { if (fini) return; ouvert = true; tour++; exposer(); };
 
-    const phraseTexte = () => (ph ? ph.t.join(' ') : '');
-    const relire = () => {
-      if (!ph) { api.dire(IDEE); return; }
-      api.dire(etape === 'verbe' ? `${phraseTexte()} Attrape le verbe.` : `${phraseTexte()} ${ph.q}`);
-      api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' });
-    };
-    api.boutons([{ html: '🔊 Relire', classe: 'bleu texte', action: relire, touche: ' ' }]);
-    api.touchable(renard.groupe, () => { if (ouvert) relire(); });
+    const verbeDe = (p) => p.r + p.t;
+    const q3 = (p) => `${p.r}e`; // il / elle : « Qui est-ce qui mange ? »
+    const phraseDe = (p) => p.mots.map((m) => (m.startsWith('@') ? verbeDe(p) + m.slice(1) : m)).join(' ');
 
-    /** Range les étiquettes en une ou deux lignes (rétrécies si besoin) pour tenir sur le tableau. */
-    function ranger(ws) {
-      for (let k = 1; k > 0.5; k -= 0.05) {
-        const rows = [[]];
-        let lw = 0;
-        ws.forEach((w, i) => {
-          const ww = w * k;
-          const r = rows[rows.length - 1];
-          if (r.length && lw + 0.2 + ww > 5.6) { rows.push([i]); lw = ww; return; }
-          lw += (r.length ? 0.2 : 0) + ww;
-          r.push(i);
-        });
-        if (rows.length <= 2) return { rows, k };
-      }
-      return { rows: [ws.map((_, i) => i)], k: 0.5 };
+    // ---------- étiquettes
+    function creerTuile(texte, i) {
+      const d = dessin([{ t: texte, c: ENCRE }], '#FFF8EC', H_TUILE);
+      const cote = new THREE.MeshLambertMaterial({ color: '#E8DCC4' });
+      const face = new THREE.MeshBasicMaterial({ map: d.tex });
+      const mesh = new THREE.Mesh(new THREE.BoxGeometry(d.l, H_TUILE, 0.14), [cote, cote, cote, cote, face, cote]);
+      mesh.castShadow = true;
+      const t = { texte, l: d.l, mesh, cote, face, base: new THREE.Vector3(), tag: null };
+      api.touchable(mesh, () => toucher(i));
+      return t;
     }
-
-    function poserPhrase() {
-      for (const t of tuiles) {
-        api.intouchable(t.g);
-        const g = t.g;
-        api.tween(g.scale, { x: 0.01, y: 0.01, z: 0.01 }, 0.25).then(() => scene.remove(g));
-      }
-      tuiles = ph.t.map((txt) => tuile(txt));
-      const { rows, k } = ranger(tuiles.map((t) => t.w + 0.1));
-      const ys = rows.length === 1 ? [3.05] : [3.52, 2.58];
-      rows.forEach((r, ri) => {
-        const tot = r.reduce((a, i) => a + (tuiles[i].w + 0.1) * k, 0) + 0.2 * (r.length - 1);
-        let x = -tot / 2;
+    function placer() {
+      const GAP = 0.22, MAX = 5.3;
+      const rangs = [];
+      let rang = [], w = 0;
+      tuiles.forEach((t, i) => {
+        if (rang.length && w + GAP + t.l > MAX) { rangs.push(rang); rang = []; w = 0; }
+        w += (rang.length ? GAP : 0) + t.l;
+        rang.push(i);
+      });
+      rangs.push(rang);
+      const ys = rangs.length === 1 ? [2.85] : rangs.length === 2 ? [3.42, 2.4] : rangs.map((_, k) => 2.85 + ((rangs.length - 1) / 2 - k) * 1.0);
+      rangs.forEach((r, k) => {
+        const total = r.reduce((s, i) => s + tuiles[i].l, 0) + GAP * (r.length - 1);
+        let x = -total / 2;
         for (const i of r) {
           const t = tuiles[i];
-          const ww = (t.w + 0.1) * k;
-          t.g.position.set(x + ww / 2, ys[ri], -0.68);
-          x += ww + 0.2;
-          t.g.scale.setScalar(0.01);
-          scene.add(t.g);
-          api.tween(t.g.scale, { x: k, y: k, z: k }, 0.45, 'rebond');
-          t.actif = true;
-          api.touchable(t.g, () => toucher(tuiles.indexOf(t)));
+          t.base.set(x + t.l / 2, ys[k], 0);
+          t.mesh.position.copy(t.base);
+          x += t.l + GAP;
         }
       });
     }
-
-    /** L'aimant attrape l'étiquette et la pose dans sa case. */
-    async function attraper(t, cs) {
-      const p = t.g.position;
-      const haut = 0.42 * t.g.scale.y + 0.36;
-      await api.tween(aimant.position, { x: p.x, y: p.y + haut + 0.25, z: p.z }, 0.35, 'sortie');
-      await api.tween(aimant.position, { y: p.y + haut }, 0.12, 'sortie');
-      api.etinceler(new THREE.Vector3(p.x, p.y + 0.5, p.z + 0.3), cs.couleur);
-      const k = Math.min(1, 1.95 / (t.w + 0.1));
-      api.tween(t.g.scale, { x: k, y: k, z: k }, 0.6, 'entreeSortie');
-      api.tween(aimant.position, { x: cs.x, y: cs.y + 0.42 * k + 0.36, z: cs.z + 0.16 }, 0.6, 'entreeSortie');
-      await api.tween(t.g.position, { x: cs.x, y: cs.y, z: cs.z + 0.16 }, 0.6, 'entreeSortie');
-      t.bord.material.color.set(cs.couleur);
-      await api.tween(aimant.position, { ...REPOS_A }, 0.45, 'sortie');
+    function etiqueter(t, quoi, couleur) {
+      const d = dessin([{ t: quoi, c: '#FFFFFF' }], couleur, 0.3);
+      const tag = new THREE.Mesh(new THREE.PlaneGeometry(d.l, 0.3), new THREE.MeshBasicMaterial({ map: d.tex }));
+      tag.position.set(t.base.x, t.base.y + 0.5, 0.02);
+      tag.scale.setScalar(0.01);
+      scene.add(tag);
+      api.tween(tag.scale, { x: 1, y: 1, z: 1 }, 0.4, 'rebond');
+      t.tag = tag;
+    }
+    function repeindre(t, parts, fond) {
+      const ancienne = t.face.map;
+      t.face.map = dessin(parts, fond, H_TUILE).tex;
+      ancienne?.dispose();
+    }
+    function colorer(t, quoi) {
+      const couleur = quoi === 'verbe' ? VIOLET : BLEU;
+      t.cote.color.set(couleur);
+      repeindre(t, [{ t: t.texte, c: couleur }], quoi === 'verbe' ? '#EFE8FA' : '#E3ECF8');
+      etiqueter(t, quoi, couleur);
+    }
+    function vider() {
+      for (const t of tuiles) {
+        api.intouchable(t.mesh);
+        scene.remove(t.mesh);
+        if (t.tag) scene.remove(t.tag);
+      }
+      tuiles = [];
     }
 
+    // ---------- déroulé
     const finir = () => {
       fini = true;
       ouvert = false;
+      etape = '';
+      exposer();
       api.boutons([]);
       hud.question(null);
       hud.consigne('');
-      exposer();
-      api.jouer(juste >= 4 ? 'Victory_Cheer' : 'Motivational_Cheer');
-      api.terminer(juste >= 6 ? 3 : juste >= 4 ? 2 : 1,
-        `${juste} sur ${MANCHES} du premier coup ! Le sujet fait l'action, et la terminaison du verbe change avec lui.`);
+      api.jouer(juste >= 4 ? 'Victory_Cheer' : 'Motivational_Cheer', { boucle: false, puis: 'Idle_11' });
+      api.terminer(juste >= 6 ? 3 : juste >= 4 ? 2 : 1, `${juste} sur ${MANCHES} du premier coup ! Le sujet fait l'action, et la fin du verbe change avec lui.`);
     };
 
     const nouvelle = () => {
       manche++;
       if (manche >= MANCHES) return finir();
-      ph = tirage[manche];
+      vider();
+      courante = tirage[manche];
+      iVerbe = courante.mots.findIndex((m) => m.startsWith('@'));
+      courante.mots.forEach((m, i) => {
+        const texte = m.startsWith('@') ? verbeDe(courante) + m.slice(1) : m;
+        tuiles.push(creerTuile(texte, i));
+      });
+      placer();
+      tuiles.forEach((t, i) => {
+        t.mesh.scale.setScalar(0.01);
+        scene.add(t.mesh);
+        api.apres(i * 0.12, () => api.tween(t.mesh.scale, { x: 1, y: 1, z: 1 }, 0.45, 'rebond'));
+      });
       etape = 'verbe';
-      erreurs = 0;
-      poserPhrase();
-      hud.consigne(`Phrase ${manche + 1} / ${MANCHES} : le verbe`);
-      hud.question(CONSIGNE_V);
-      api.dire(`${phraseTexte()} Attrape le verbe.`);
+      rateEtape = false;
+      rateManche = false;
+      hud.consigne(`Phrase ${manche + 1} / ${MANCHES}`);
+      hud.question(nb('Attrape le verbe : le mot qui dit l\'action.'));
+      api.dire(`${phraseDe(courante)} Attrape le verbe.`);
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
-      exposer();
-      api.apres(0.7, ouvrir);
-    };
-
-    const reussir = () => {
-      const vt = tuiles[ph.v];
-      const verbe = sans(vt.txt);
-      const rad = ph.inf.slice(0, -2);
-      const ponct = vt.txt.slice(verbe.length);
-      const regulier = verbe.startsWith(rad) && verbe.length > rad.length;
-      const term = regulier ? verbe.slice(rad.length) : '';
-      if (regulier) ecrire(vt, [[rad, '#23324A'], [term, '#E8731A', true], [ponct, '#23324A']]);
-      if (erreurs === 0) hud.score(++juste);
-      hud.temps((manche + 1) / MANCHES);
-      hud.bandeau(erreurs === 0 ? 'Bravo !' : 'Bien joué !', '#2E8B57', 1000);
-      hud.question(regulier
-        ? `Radical « ${rad} », terminaison « ${term} » : c'est le verbe ${ph.inf}.`
-        : `C'est le verbe ${ph.inf}.`);
-      api.dire(`Bravo ! ${ph.qui} ${verbe}, c'est le verbe ${ph.inf}.`);
-      api.jouer('Victory_Cheer', { boucle: false, puis: 'Idle_11' });
-      api.etinceler(new THREE.Vector3(CASES.verbe.x, CASES.verbe.y + 0.5, 0.5), '#E8731A');
-      api.apres(4, nouvelle);
+      api.apres(0.8, ouvrir);
     };
 
     async function toucher(i) {
-      if (!ouvert || fini || i < 0 || !tuiles[i] || !tuiles[i].actif) return;
-      ouvert = false;
-      exposer();
+      if (!ouvert || fini) return;
+      const p = courante;
       const t = tuiles[i];
-      const bon = etape === 'verbe' ? ph.v : ph.s;
-      const mot = sans(t.txt);
-      if (i === bon) {
-        t.actif = false;
-        api.intouchable(t.g);
-        exposer();
-        await attraper(t, CASES[etape]);
-        if (fini) return;
-        if (etape === 'verbe') {
-          etape = 'sujet';
-          hud.consigne(`Phrase ${manche + 1} / ${MANCHES} : le sujet`);
-          hud.question(`${ph.q} Attrape le sujet.`);
-          api.dire(`Oui, le verbe, c'est ${mot}. ${ph.q}`);
-          api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
-          api.apres(0.4, ouvrir);
-        } else {
-          reussir();
-        }
+      if (etape === 'sujet' && i === iVerbe) {
+        // déjà trouvé : simple rappel, ce n'est pas une erreur
+        hud.bandeau('Ça, c\'est le verbe', VIOLET, 900);
+        hud.question(nb(`Qui est-ce qui ${q3(p)} ? Attrape le sujet.`));
         return;
       }
-      // erreur : expliquée, sans moquerie ; l'étiquette grisée un moment, puis on réessaie
-      erreurs++;
-      t.face.material.color.set('#B9C0CA');
-      t.bord.material.color.set('#9AA3AF');
-      api.tween(t.g.rotation, { z: 0.15 }, 0.08, 'sortie').then(() => api.tween(t.g.rotation, { z: 0 }, 0.5, 'elastique'));
-      const exp = etape === 'verbe'
-        ? (i === ph.s
-          ? `« ${mot} », c'est qui fait l'action. Le verbe dit ce que l'on fait.`
-          : `« ${mot} » ne dit pas l'action. Le verbe dit ce que l'on fait.`)
-        : `« ${mot} » ne fait pas l'action. ${ph.q} ${ph.qui}`;
-      hud.bandeau('Pas encore !', '#C0392B', 1300);
-      hud.question(exp);
-      api.dire(exp);
-      api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
+      ouvert = false;
       exposer();
-      await api.attendre(3.2);
-      if (fini) return;
-      t.face.material.color.set('#FFFFFF');
-      t.bord.material.color.set('#D9CDB8');
-      hud.question(etape === 'verbe' ? CONSIGNE_V : `${ph.q} Attrape le sujet.`);
-      ouvrir();
+      const bon = etape === 'verbe' ? iVerbe : p.s;
+      await volerVers(t);
+
+      if (i === bon) {
+        // la tuile saute vers l'aimant, se colore, puis retombe à sa place
+        await api.tween(t.mesh.position, { y: t.base.y + 0.16 }, 0.15, 'sortie');
+        api.etinceler(new THREE.Vector3(t.base.x, t.base.y + 0.3, 0.3));
+        colorer(t, etape);
+        await api.attendre(0.3);
+        api.tween(t.mesh.position, { y: t.base.y }, 0.4, 'rebond');
+        void rentrer();
+        if (etape === 'verbe') {
+          hud.bandeau('Le verbe !', '#2E8B57', 800);
+          hud.question(nb(`« ${verbeDe(p)} », c'est le verbe ${p.inf}. Qui est-ce qui ${q3(p)} ?`));
+          api.dire(`Oui ! ${verbeDe(p)}, c'est le verbe ${p.inf}. Maintenant, qui est-ce qui ${q3(p)} ? Attrape le sujet.`);
+          api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
+          etape = 'sujet';
+          rateEtape = false;
+          api.apres(1.0, ouvrir);
+          return;
+        }
+        // sujet trouvé : radical et terminaison du verbe
+        if (!rateManche) hud.score(++juste);
+        hud.temps((manche + 1) / MANCHES);
+        hud.bandeau(rateManche ? 'Bien joué !' : 'Bravo !', '#2E8B57', 900);
+        const tv = tuiles[iVerbe];
+        repeindre(tv, [{ t: p.r, c: VIOLET }, { t: p.t, c: ORANGE, souligne: true }, { t: p.mots[iVerbe].slice(1), c: ENCRE }], '#EFE8FA');
+        const suj = propre(p.mots[p.s]);
+        const lettres = p.t.split('').join(', ');
+        hud.question(nb(`Sujet : « ${suj} ». Radical « ${p.r} » + terminaison « ${p.t} ».`));
+        const debut = rateManche ? 'Bien joué !' : 'Bravo !';
+        api.dire(p.pr
+          ? `${debut} Le sujet, c'est ${suj}, comme ${p.pr}. Le verbe ${p.inf} finit par ${lettres}. Le radical ${p.r} ne bouge pas.`
+          : `${debut} Le sujet, c'est ${suj}. Avec ${suj}, le verbe ${p.inf} finit par ${lettres}. Le radical ${p.r} ne bouge pas.`);
+        api.jouer(rateManche ? 'Agree_Gesture' : 'Hop_with_Arms_Raised', { boucle: false, puis: 'Idle_11' });
+        ami?.reagir(true);
+        etape = 'fin';
+        exposer();
+        api.apres(6, nouvelle);
+        return;
+      }
+
+      // erreur : la tuile tremble, on explique, puis l'enfant réessaie
+      rateEtape = true;
+      rateManche = true;
+      api.tween(t.mesh.rotation, { z: 0.15 }, 0.1, 'sortie').then(() => api.tween(t.mesh.rotation, { z: 0 }, 0.5, 'elastique'));
+      void rentrer();
+      const mot = propre(p.mots[i]);
+      const bonMot = etape === 'verbe' ? verbeDe(p) : propre(p.mots[p.s]);
+      const expl = etape === 'verbe'
+        ? `« ${mot} » ne dit pas l'action. Le verbe, c'est « ${bonMot} » : il dit ce que l'on fait.`
+        : `Qui est-ce qui ${q3(p)} ? Ce n'est pas « ${mot} ». C'est « ${bonMot} » : c'est le sujet.`;
+      hud.bandeau(`C'était « ${bonMot} »`, '#C0392B', 1500);
+      hud.question(nb(expl));
+      api.dire(`${expl} Attrape-le avec l'aimant.`);
+      api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
+      ami?.reagir(false);
+      api.apres(2.2, ouvrir);
     }
 
-    hud.consigne('Attrape le verbe, puis le sujet.');
-    hud.question(IDEE);
+    // ---------- boutons : relire la phrase, aide « Qui est-ce qui… ? »
+    const lire = () => {
+      if (!courante) { api.dire(IDEE); return; }
+      api.dire(phraseDe(courante));
+      api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' });
+    };
+    const aide = () => {
+      if (!courante || etape === 'fin') { api.dire(IDEE); return; }
+      const t = etape === 'verbe'
+        ? 'Le verbe dit l\'action : que fait-on dans la phrase ?'
+        : `Demande-toi : qui est-ce qui ${q3(courante)} ?`;
+      hud.question(nb(t));
+      api.dire(t);
+      api.jouer('Talk_with_Left_Hand_Raised', { boucle: false, puis: 'Idle_11' });
+    };
+    api.boutons([
+      { html: '🔊 Phrase', classe: 'bleu texte', action: lire, touche: ' ' },
+      { html: '💡 Aide', classe: 'violet texte', action: aide, touche: 'a' },
+    ]);
+
+    hud.consigne('Les aimants du verbe');
+    hud.question(nb(IDEE));
     hud.temps(0);
     hud.score(0);
     api.dire(`Les aimants du verbe ! ${IDEE}`);
     exposer();
-    api.apres(6, nouvelle);
+    api.apres(6.5, nouvelle);
 
     return (dt) => {
       temps += dt;
-      corps.position.y = Math.sin(temps * 2.5) * 0.06;
-      corps.rotation.y = Math.sin(temps * 1.3) * 0.3;
+      // l'aimant flotte doucement quand il attend
+      if (aimant.userData.libre) {
+        aimant.position.y = MAISON.y + Math.sin(temps * 2.2) * 0.07;
+        aimant.rotation.z = Math.sin(temps * 1.3) * 0.08;
+      } else {
+        aimant.rotation.z = 0;
+      }
     };
   },
 };

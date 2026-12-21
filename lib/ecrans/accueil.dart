@@ -45,13 +45,14 @@ class Accueil extends StatelessWidget {
               transitionsBuilder: (_, a, _, child) => FadeTransition(opacity: a, child: ScaleTransition(scale: Tween(begin: .96, end: 1.0).animate(CurvedAnimation(parent: a, curve: Curves.easeOutCubic)), child: child)),
             ));
         void ouvrirJeu(Jeu j) => progres.jeuOuvert(j.seuil, activite: j.activite)
-            ? Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranJeu(jeu: j, contenu: contenu, progres: progres)))
+            ? unawaited(FicheJeu.ouvrir(context, jeu: j, contenu: contenu, progres: progres, versActivites: () => allerA(1)))
             : allerA(2);
         // Au plus 4 bulles de chaque côté de Renardeau (sa hauteur) ; au-delà de 12 matières, les autres se rangent dessous.
         final autour = presentes.length > 12 ? presentes.take(8).toList() : presentes;
+        final dessous = presentes.skip(autour.length).toList();
+        final serre = presentes.length > 8;
         final gauche = autour.take((autour.length + 1) ~/ 2).toList();
         final droite = autour.skip(gauche.length).toList();
-        final dessous = presentes.skip(autour.length).toList();
 
         return ListView(
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 24),
@@ -68,11 +69,11 @@ class Accueil extends StatelessWidget {
                   Row(children: [
                     const SizedBox(width: 4),
                     Expanded(child: Text(bonjour, style: t.headlineMedium!.copyWith(color: Colors.white, fontSize: 30))),
-                    BoutonEcouter(phrase, couleur: Couleurs.orange),
+                    BoutonEcouter(phrase, key: const Key('ecouter-accueil'), couleur: Couleurs.orange),
                   ]),
                   const SizedBox(height: 6),
-                  Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
-                    Column(children: [for (final (i, m) in gauche.indexed) _BulleMatiere(matiere: m, ordre: i, serre: presentes.length > 8, onTap: () => matiere(m))]),
+                  Row(key: const Key('matieres-autour'), crossAxisAlignment: CrossAxisAlignment.center, children: [
+                    Column(children: [for (final (i, m) in gauche.indexed) _BulleMatiere(matiere: m, ordre: i, serre: serre, onTap: () => matiere(m))]),
                     Expanded(
                       child: Semantics(
                         button: true,
@@ -84,7 +85,7 @@ class Accueil extends StatelessWidget {
                         ),
                       ),
                     ),
-                    Column(children: [for (final (i, m) in droite.indexed) _BulleMatiere(matiere: m, ordre: i + gauche.length, serre: presentes.length > 8, onTap: () => matiere(m))]),
+                    Column(children: [for (final (i, m) in droite.indexed) _BulleMatiere(matiere: m, ordre: i + gauche.length, serre: serre, onTap: () => matiere(m))]),
                   ]),
                   if (dessous.isNotEmpty)
                     // une rangée qui défile du bout du doigt
@@ -173,6 +174,7 @@ class _BulleMatiere extends StatelessWidget {
 
   /// Beaucoup de matières : bulles plus petites.
   final bool serre;
+
   final VoidCallback onTap;
   @override
   Widget build(BuildContext context) => Padding(
@@ -203,7 +205,7 @@ class _BulleMatiere extends StatelessWidget {
                       ),
                       child: Icon(matiere.icone, color: Colors.white, size: serre ? 22 : 28),
                     ),
-                    const SizedBox(height: 3),
+                    SizedBox(height: 3),
                     Text(matiere.court, textAlign: TextAlign.center, maxLines: 1, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: serre ? 12.5 : 14, height: 1, color: Colors.white)),
                   ]),
                 ),

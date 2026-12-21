@@ -8,7 +8,7 @@ import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/jeux.dart';
-import 'package:renardeau/ecrans/onboarding.dart';
+import 'package:renardeau/ecrans/video_lecon.dart';
 import 'package:renardeau/main.dart';
 import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/renardeau3d.dart';
@@ -91,8 +91,13 @@ void main() {
   });
   testWidgets('02-tutoriel', (t) async {
     final p = await progres(avance: false);
-    await capturer(t, '02-tutoriel', app(Parcours(pages: pagesTutoriel, progres: p, onFini: () {})), avant: () async {
-      await t.tap(find.byKey(const Key('suivant')));
+    await p.marquerAccueilVu();
+    await p.demanderVisite();
+    await capturer(t, '02-tutoriel', RenardeauApp(contenu: contenu, progres: p), avant: () async {
+      for (var i = 0; i < 3; i++) {
+        await t.tap(find.byKey(const Key('visite-suivant')));
+        await t.pumpAndSettle();
+      }
     });
   });
   for (final (nom, onglet, hauteur) in const [('03-accueil', 0, 3300.0), ('04-activites', 1, 2340.0), ('05-jeux', 2, 2340.0), ('08-ma-classe', 3, 2340.0), ('09-parents', 4, 2340.0)]) {
@@ -101,6 +106,14 @@ void main() {
       await capturer(t, nom, RenardeauApp(contenu: contenu, progres: p, ongletInitial: onglet), hauteur: hauteur);
     });
   }
+  testWidgets('10-jeu-presente', (t) async {
+    final p = await progres();
+    await capturer(t, '10-jeu-presente', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2), avant: () => t.tap(find.byKey(const Key('jeu-course'))));
+  });
+  testWidgets('11-lecon-video', (t) async {
+    final a = contenu.activites[6];
+    await capturer(t, '11-lecon-video', app(EcranVideoLecon(activite: a, chapitre: contenu.chapitre(a.chap))));
+  });
   testWidgets('06-activite', (t) async {
     final p = await progres();
     await capturer(t, '06-activite', app(EcranActivite(contenu: contenu, progres: p, activite: contenu.activites[6])), hauteur: 4600);

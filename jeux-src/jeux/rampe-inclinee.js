@@ -1,242 +1,278 @@
 // jeux/rampe-inclinee.js
-// Jeu — La rampe (technologie, leçon 291 « Le plan incliné »).
-// Une caisse doit monter sur un quai. Deux rampes y mènent : une courte et raide, une longue et douce.
-// Renardeau pose une question (le moins de force, le chemin le plus court…), l'enfant choisit une rampe
-// (bouton ou toucher). La caisse monte la rampe choisie et les deux jauges de force se remplissent pour comparer.
-// Tout est calculé par le code : force sans frottement = poids × hauteur ÷ longueur de la rampe.
-// Le haut de chaque jauge = la force pour soulever la caisse tout droit. Pas de chrono, pas de vies.
+// Jeu — La rampe (technologie, leçon « Le plan incliné »).
+// Une caisse doit monter sur un quai. Deux rampes sont posées contre le quai : une courte et raide (d'un côté),
+// une longue et douce (de l'autre). Parfois, on peut aussi soulever la caisse tout droit.
+// L'enfant choisit avec les boutons (ou en touchant la rampe). La caisse monte, et la jauge montre l'effort
+// (10 = soulever tout droit) et le chemin parcouru. Les réponses sont calculées par le code :
+// effort = hauteur / longueur de la rampe (sans frottement), chemin = longueur de la rampe.
+// Pas de chrono, pas de vies ; une erreur est toujours expliquée. Le quai, les rampes et la caisse sont des formes simples.
 const MANCHES = 8;
-const G = 2.2; // hauteur d'une jauge pleine (soulever tout droit), en mètres
-const IDEE = 'Avec une rampe, on force moins pour monter une caisse, mais le chemin est plus long.';
-const RAMPES = [
-  { nom: 'orange', mot: 'Orange', couleur: '#E8731A', classe: 'texte' },
-  { nom: 'violette', mot: 'Violette', couleur: '#7754BC', classe: 'violet texte' },
-];
-// douce : la bonne réponse est la rampe douce (sinon, la raide)
-const TYPES = {
-  moins: { q: 'La caisse est lourde. Quelle rampe demande le moins de force ?', douce: true },
-  plus: { q: 'Quelle rampe demande le plus de force ?', douce: false },
-  court: { q: 'Renardeau est pressé. Quelle rampe a le chemin le plus court ?', douce: false },
-  long: { q: 'Sur quelle rampe la caisse fait-elle le plus long chemin ?', douce: true },
-};
-const HAUTEURS = [0.8, 0.9, 1.0];
-const RAIDES = [0.6, 0.8, 1.0]; // longueur au sol ÷ hauteur
-const DOUCES = [2.4, 2.8, 3.2, 3.6];
-const fr = (x) => x.toFixed(1).replace('.', ',');
-const maj1 = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+const H = 1.0; // hauteur du quai (m)
+const C = 0.42; // côté de la caisse (m)
+const RAIDES = [0.6, 0.7, 0.8, 0.9]; // longueur au sol des rampes raides
+const DOUCES = [1.8, 1.9, 2.0, 2.2]; // longueur au sol des rampes douces
+const IDEE = "Un plan incliné, c'est une pente entre le bas et le haut. Avec une rampe, on force moins, mais le chemin est plus long.";
 
-function expliquer(type, juste, choisie, bonne) {
-  const b = `la rampe ${RAMPES[bonne].nom}`;
-  const c = `la rampe ${RAMPES[choisie].nom}`;
-  if (juste) {
-    return {
-      moins: `Bravo ! ${maj1(b)} a la pente la plus douce : on force moins, mais le chemin est plus long.`,
-      plus: `Bravo ! ${maj1(b)} est la plus raide : on force plus, mais le chemin est plus court.`,
-      court: `Bravo ! ${maj1(b)} est raide : son chemin est court, mais on force plus.`,
-      long: `Bravo ! ${maj1(b)} est douce : son chemin est plus long, mais on force moins.`,
-    }[type];
-  }
-  return {
-    moins: `Ici, ${c} est raide : on force plus. C'était ${b}, la plus douce.`,
-    plus: `Ici, ${c} est douce : on force moins. C'était ${b}, la plus raide.`,
-    court: `Ici, ${c} est douce : son chemin est plus long. C'était ${b}, la plus raide.`,
-    long: `Ici, ${c} est raide : son chemin est court. C'était ${b}, la plus douce.`,
-  }[type];
-}
+// critere : 'moins' = l'effort le plus petit, 'plus' = l'effort le plus grand, 'court' = le chemin le plus court
+const TYPES = {
+  moins: { q: 'Quelle rampe pour forcer le moins ?', critere: 'moins', droit: false },
+  court: { q: 'Quelle rampe a le chemin le plus court ?', critere: 'court', droit: false },
+  plus: { q: 'Sur quelle rampe force-t-on le plus ?', critere: 'plus', droit: false },
+  fauteuil: { q: 'Pour un fauteuil roulant, quelle rampe est la plus facile ?', critere: 'moins', droit: false },
+  moins3: { q: 'Rampe ou tout droit : où force-t-on le moins ?', critere: 'moins', droit: true },
+  court3: { q: 'Rampe ou tout droit : quel chemin est le plus court ?', critere: 'court', droit: true },
+  plus3: { q: 'Rampe ou tout droit : où force-t-on le plus ?', critere: 'plus', droit: true },
+  lacets: { q: 'Les routes de montagne font des lacets. Pourquoi ?', lacets: true },
+};
 
 export default {
   id: 'rampe-inclinee',
   async creer(api) {
-    const { THREE, scene, camera, renard, hud } = api;
+    const { THREE, scene, renard, hud } = api;
     api.foret(false);
-    api.cadrer({ debout: [[0, 3.2, 10.5], [0, 2.4, 0]], couche: [[0, 2.4, 8.5], [0, 1.1, 0]] });
-    await api.chargerObjets(['boite-fermee'], 0.5);
+    api.cadrer({ debout: [[0, 4.2, 10], [0, 2.8, 0]], couche: [[0, 3.2, 8.5], [0, 1.4, 0]] });
 
     const mat = (c) => new THREE.MeshLambertMaterial({ color: c });
-    const traits = (geo) => new THREE.LineSegments(new THREE.EdgesGeometry(geo), new THREE.LineBasicMaterial({ color: '#23324A' }));
+    const virgule = (n) => (Math.round(n * 10) / 10).toFixed(1).replace('.', ',');
+    const cap = (t) => t[0].toUpperCase() + t.slice(1);
+    const effort = (o) => Math.round((10 * H) / o.L);
 
-    const caisse = api.copie('boite-fermee');
-    renard.groupe.scale.setScalar(0.75);
+    // aire de chantier sablée
+    const sol = new THREE.Mesh(new THREE.PlaneGeometry(7, 4.4), mat('#EAD9B5'));
+    sol.rotation.x = -Math.PI / 2;
+    sol.position.set(0, 0.005, 0.1);
+    sol.receiveShadow = true;
+    scene.add(sol);
+
+    // la caisse (formes simples)
+    const caisse = new THREE.Group();
+    const bois = new THREE.Mesh(new THREE.BoxGeometry(C, C, C), mat('#C08A50'));
+    bois.castShadow = true;
+    caisse.add(bois);
+    caisse.add(new THREE.LineSegments(new THREE.EdgesGeometry(bois.geometry), new THREE.LineBasicMaterial({ color: '#23324A' })));
+    for (const y of [-0.1, 0.1]) {
+      const planche = new THREE.Mesh(new THREE.BoxGeometry(C + 0.012, 0.05, C + 0.012), mat('#8A5A33'));
+      planche.position.y = y;
+      caisse.add(planche);
+    }
+    scene.add(caisse);
+
+    // Renardeau attend sur le quai
+    renard.groupe.position.set(0, H, -1.0);
+    renard.groupe.scale.setScalar(0.85);
     api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
+    api.boutons([]);
 
-    let mont = null;
-    let manche = -1, juste = 0, ouvert = false, bon = -1;
-    const tirage = ['moins', ...api.melanger(['plus', 'court', 'long', 'moins', 'plus', 'court', 'long'])].slice(0, MANCHES);
+    const plan = ['moins', ...api.melanger(['court', 'plus', 'fauteuil', 'moins3', 'court3', 'plus3', 'lacets'])];
+    let manche = -1, juste = 0, ouvert = false, bon = -1, choix = [], suivi = null, fini = false, ch = null;
 
-    const ecran = (v) => { const p = v.clone().project(camera); return [Math.round(((p.x + 1) / 2) * innerWidth), Math.round(((1 - p.y) / 2) * innerHeight)]; };
-    const exposer = () => {
-      window['__rampe-inclinee'] = {
-        ouvert, manche, bon,
-        points: mont ? mont.rampes.map((r) => ecran(new THREE.Box3().setFromObject(r).getCenter(new THREE.Vector3()))) : [],
-      };
-    };
+    api.touchable(renard.groupe, () => {
+      if (ouvert && plan[manche]) { api.dire(TYPES[plan[manche]].q); api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' }); }
+    });
 
-    /** Construit un quai et ses deux rampes (une raide, une douce), calculés pour tenir dans l'écran. */
+    const exposer = () => { window.__rampe = { ouvert, fini, manche, bon, nb: choix.length }; };
+
+    /** Le quai et deux rampes (une raide, une douce, côtés au hasard), centrés à l'écran. */
     const construire = () => {
-      if (mont) { mont.rampes.forEach((r) => api.intouchable(r)); scene.remove(mont.groupe); }
-      let h, kr, kd;
-      do {
-        h = HAUTEURS[api.hasard(HAUTEURS.length)];
-        kr = RAIDES[api.hasard(RAIDES.length)];
-        kd = DOUCES[api.hasard(DOUCES.length)];
-      } while (1.2 + h * (kr + kd) > 4.8);
-      const raide = api.hasard(2);
-      const run = raide === 0 ? [h * kr, h * kd] : [h * kd, h * kr];
-      const L = run.map((r) => Math.hypot(h, r));
-      const pct = L.map((l) => Math.round((100 * h) / l));
+      if (ch) { for (const r of ch.rampes) api.intouchable(r); scene.remove(ch.groupe); }
+      const raideAGauche = api.hasard(2) === 0;
+      const dRaide = RAIDES[api.hasard(RAIDES.length)], dDouce = DOUCES[api.hasard(DOUCES.length)];
+      const dG = raideAGauche ? dRaide : dDouce, dD = raideAGauche ? dDouce : dRaide;
+      const x0 = (dG - dD) / 2;
+      const groupe = new THREE.Group();
 
-      const g = new THREE.Group();
-      g.position.set(-(run[1] - run[0]) / 2, 0, 0);
-      scene.add(g);
-
-      // le quai
-      const geoQuai = new THREE.BoxGeometry(1.2, h, 1.6);
-      const quai = new THREE.Mesh(geoQuai, mat('#D9CDB8'));
-      quai.position.set(0, h / 2, 0);
+      const quai = new THREE.Mesh(new THREE.BoxGeometry(1, H, 2.4), mat('#D9CDB8'));
+      quai.position.set(x0, H / 2, -0.4);
       quai.castShadow = quai.receiveShadow = true;
-      const tq = traits(geoQuai);
-      tq.position.set(0, h / 2, 0);
-      const bord = new THREE.Mesh(new THREE.BoxGeometry(1.24, 0.08, 1.64), mat('#F2B33D'));
-      bord.position.set(0, h - 0.04, 0);
-      g.add(quai, tq, bord);
+      const bord = new THREE.Mesh(new THREE.BoxGeometry(1.04, 0.06, 2.44), mat('#1F5B45'));
+      bord.position.set(x0, H - 0.03, -0.4);
+      groupe.add(quai, bord);
 
-      // les deux rampes (prismes triangulaires), et une jauge de force au pied de chacune
-      const rampes = [], remplis = [];
-      for (let i = 0; i < 2; i++) {
-        const forme = new THREE.Shape();
-        if (i === 0) { forme.moveTo(-run[i], 0); forme.lineTo(0, 0); forme.lineTo(0, h); }
-        else { forme.moveTo(0, 0); forme.lineTo(run[i], 0); forme.lineTo(0, h); }
-        forme.closePath();
-        const geo = new THREE.ExtrudeGeometry(forme, { depth: 1.0, bevelEnabled: false });
+      // dir = +1 : la rampe monte vers +x (rampe de gauche) ; -1 : vers -x (rampe de droite)
+      const rampe = (d, dir, couleur) => {
+        const s = new THREE.Shape();
+        s.moveTo(0, 0);
+        s.lineTo(-dir * d, 0);
+        s.lineTo(0, H);
+        s.lineTo(0, 0);
+        const geo = new THREE.ExtrudeGeometry(s, { depth: 1, bevelEnabled: false });
         geo.translate(0, 0, -0.5);
-        const r = new THREE.Group();
-        const m = new THREE.Mesh(geo, mat(RAMPES[i].couleur));
+        const m = new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ color: couleur, side: THREE.DoubleSide }));
         m.castShadow = m.receiveShadow = true;
-        r.add(m, traits(geo));
-        r.position.set(i === 0 ? -0.6 : 0.6, 0.01, 0);
-        g.add(r);
-        api.touchable(r, () => choisir(i));
-        rampes.push(r);
+        m.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo), new THREE.LineBasicMaterial({ color: '#23324A' })));
+        m.position.set(x0 - dir * 0.503, 0, 0);
+        m.scale.set(1, 0.01, 1);
+        api.tween(m.scale, { y: 1 }, 0.5, 'rebond');
+        groupe.add(m);
+        return m;
+      };
+      const rG = rampe(dG, 1, '#E8731A');
+      const rD = rampe(dD, -1, '#2E8B57');
+      scene.add(groupe);
 
-        const s = i === 0 ? -1 : 1;
-        const jx = s * (0.6 + run[i] - 0.22);
-        const socle = new THREE.Mesh(new THREE.BoxGeometry(0.44, 0.08, 0.24), mat('#23324A'));
-        socle.position.set(jx, 0.04, -0.72);
-        const geoCadre = new THREE.BoxGeometry(0.3, G, 0.1);
-        const cadre = new THREE.Mesh(geoCadre, mat('#FFF8EC'));
-        cadre.position.set(jx, 0.08 + G / 2, -0.72);
-        const tc = traits(geoCadre);
-        tc.position.copy(cadre.position);
-        const geoRempli = new THREE.BoxGeometry(0.22, G, 0.14);
-        geoRempli.translate(0, G / 2, 0);
-        const rempli = new THREE.Mesh(geoRempli, mat(RAMPES[i].couleur));
-        rempli.position.set(jx, 0.08, -0.72);
-        rempli.scale.set(1, 0.001, 1);
-        // le haut de la jauge (en or) : la force pour soulever la caisse tout droit
-        const sommet = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.07, 0.18), mat('#F2B33D'));
-        sommet.position.set(jx, 0.08 + G, -0.72);
-        g.add(socle, cadre, tc, rempli, sommet);
-        remplis.push(rempli);
-      }
+      const option = (d, dir, nom, bouton, classe) => ({
+        nom, bouton, classe, droit: false, d, dir, L: Math.hypot(d, H),
+        sorte: d === dRaide ? 'raide' : 'douce',
+        xf: dir > 0 ? x0 - 0.5 - d : x0 + 0.5 + d,
+        xq: dir > 0 ? x0 - 0.5 : x0 + 0.5,
+      });
+      ch = {
+        groupe, x0, rampes: [rG, rD],
+        gauche: option(dG, 1, 'la rampe orange', 'Rampe orange', 'texte'),
+        droite: option(dD, -1, 'la rampe verte', 'Rampe verte', 'vert texte'),
+      };
+      [rG, rD].forEach((r, i) => api.touchable(r, () => { if (!TYPES[plan[manche]]?.lacets) void choisir(i); }));
 
-      g.add(caisse);
-      caisse.position.set(0, 0, 1.25);
+      caisse.position.set(x0, C / 2, 1.5);
       caisse.rotation.set(0, 0, 0);
-      renard.groupe.position.set(g.position.x, h, -0.45);
-      mont = { groupe: g, rampes, remplis, run, h, L, pct, raide, douce: 1 - raide };
+      api.tween(renard.groupe.position, { x: x0 }, 0.5);
     };
 
-    /** La caisse va au pied de la rampe i, puis monte jusqu'au quai ; la jauge se remplit pendant la montée. */
-    const monterCaisse = async (i) => {
-      const { run, h } = mont;
-      const s = i === 0 ? -1 : 1;
-      const pied = s * (0.6 + run[i]);
-      const theta = Math.atan2(h, run[i]);
-      const duree = 0.5 + 0.45 * mont.L[i];
-      await api.tween(caisse.position, { x: pied, z: 0.25 }, 0.7, 'entreeSortie');
-      await api.tween(caisse.rotation, { z: -s * theta }, 0.25, 'sortie');
-      api.tween(mont.remplis[i].scale, { y: mont.pct[i] / 100 }, duree, 'sortie');
-      await api.tween(caisse.position, { x: s * 0.6, y: h }, duree, 'lineaire');
-      api.tween(caisse.rotation, { z: 0 }, 0.25, 'sortie');
-      await api.tween(caisse.position, { x: s * 0.36 }, 0.4, 'sortie');
+    /** La caisse monte par le chemin choisi ; la jauge montre l'effort et le chemin parcouru. */
+    const monter = async (o) => {
+      const p = { s: 0, r: 0 };
+      suivi = { p, e: effort(o) };
+      api.tween(p, { r: suivi.e / 10 }, 0.6);
+      const pos = caisse.position, rot = caisse.rotation, x0 = ch.x0;
+      const aller = (x, y, z, rz, t, ease = 'entreeSortie') => Promise.all([api.tween(pos, { x, y, z }, t, ease), api.tween(rot, { z: rz }, t, ease)]);
+      if (o.droit) {
+        const t = 0.7 * H + 0.4;
+        api.tween(p, { s: H }, t, 'lineaire');
+        await aller(x0, H + C / 2 + 0.08, 1.5, 0, t, 'lineaire');
+        await aller(x0, H + C / 2, 0.15, 0, 0.5);
+        return;
+      }
+      const { dir, xf, xq, d, L } = o;
+      const ux = (dir * d) / L, uy = H / L;
+      const nx = (-dir * H) / L, ny = d / L;
+      const th = dir * Math.atan2(H, d);
+      const sur = (s) => [xf + ux * s + (nx * C) / 2, uy * s + (ny * C) / 2];
+      await aller(xf - dir * 0.2, C / 2, 0, 0, 0.6);
+      let [a, b] = sur(C / 2);
+      await aller(a, b, 0, th, 0.3);
+      const t = 0.7 * L + 0.3;
+      api.tween(p, { s: L }, t, 'lineaire');
+      [a, b] = sur(L - C / 2);
+      await aller(a, b, 0, th, t, 'lineaire');
+      await aller(xq + dir * (C / 2 + 0.05), H + C / 2, 0, 0, 0.3);
+      await aller(x0, H + C / 2, 0.15, 0, 0.35);
+    };
+
+    const explication = (o, critere) => {
+      if (o.droit) {
+        return critere === 'court'
+          ? 'Tout droit, le chemin est le plus court, mais on soulève tout le poids.'
+          : "Tout droit, on soulève tout le poids : c'est là qu'on force le plus.";
+      }
+      if (o.sorte === 'douce') return 'Pente douce : on force moins, mais le chemin est plus long.';
+      return critere === 'court'
+        ? 'Pente raide : le chemin est plus court, mais on force plus.'
+        : 'Pente raide : on force plus, mais le chemin est plus court.';
     };
 
     const finir = () => {
+      fini = true;
       ouvert = false;
+      suivi = null;
       exposer();
       hud.question(null);
       hud.jauge(null);
       hud.consigne('');
       api.boutons([]);
-      api.jouer(juste >= 5 ? 'Victory_Cheer' : 'Motivational_Cheer');
-      api.dire(`${juste} bonnes réponses sur ${MANCHES}. Plus la pente est douce, moins on force, mais plus le chemin est long. C'est pour ça que les routes de montagne font des lacets !`);
-      api.terminer(juste >= 7 ? 3 : juste >= 5 ? 2 : 1, `${juste} sur ${MANCHES}. Pente douce : moins de force, chemin plus long !`);
+      api.jouer(juste >= MANCHES / 2 ? 'Victory_Cheer' : 'Motivational_Cheer');
+      api.terminer(juste >= 7 ? 3 : juste >= 4 ? 2 : 1, `${juste} sur ${MANCHES} ! Plus la pente est douce, moins on force, mais plus le chemin est long.`);
     };
 
     const nouvelle = () => {
       manche++;
       if (manche >= MANCHES) return finir();
+      const type = TYPES[plan[manche]];
       construire();
-      const t = TYPES[tirage[manche]];
-      bon = t.douce ? mont.douce : mont.raide;
+      suivi = null;
       hud.jauge(null);
-      hud.consigne(`Rampe ${manche + 1} / ${MANCHES} — choisis une rampe`);
-      hud.question(t.q);
-      api.dire(t.q);
+      if (type.lacets) {
+        choix = api.melanger([{ bouton: 'Forcer moins', juste: true }, { bouton: 'Chemin court', juste: false }]);
+        bon = choix.findIndex((c) => c.juste);
+        api.boutons(choix.map((c, i) => ({ html: c.bouton, classe: i ? 'violet texte' : 'bleu texte', action: () => choisir(i) })));
+      } else {
+        choix = [ch.gauche, ch.droite];
+        if (type.droit) choix.push({ nom: 'tout droit', bouton: 'Tout droit', classe: 'encre texte', droit: true, L: H });
+        // la bonne réponse est calculée : effort = hauteur / longueur, chemin = longueur
+        const val = (o) => (type.critere === 'court' ? o.L : type.critere === 'moins' ? H / o.L : -H / o.L);
+        bon = 0;
+        choix.forEach((o, i) => { if (val(o) < val(choix[bon])) bon = i; });
+        api.boutons(choix.map((o, i) => ({ html: o.bouton, classe: o.classe, action: () => choisir(i) })));
+      }
+      hud.consigne(`Manche ${manche + 1} / ${MANCHES}`);
+      hud.question(type.q);
+      api.dire(type.q);
       api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
-      api.apres(0.6, () => { ouvert = true; exposer(); });
+      exposer();
+      api.apres(0.6, () => { if (!fini) { ouvert = true; exposer(); } });
     };
 
-    async function choisir(i) {
-      if (!ouvert || !mont) return;
+    const choisir = async (i) => {
+      if (!ouvert || fini || i < 0 || i >= choix.length) return;
       ouvert = false;
       exposer();
-      const type = tirage[manche];
-      const ok = i === bon;
-      if (ok) hud.score(++juste);
+      const type = TYPES[plan[manche]];
       hud.temps((manche + 1) / MANCHES);
-      hud.question(`La caisse monte sur la rampe ${RAMPES[i].nom}…`);
+
+      if (type.lacets) {
+        const ok = i === bon;
+        const t = 'Les lacets font une pente douce : on force moins, mais la route est plus longue.';
+        if (ok) {
+          hud.score(++juste);
+          hud.bandeau('Bravo !', '#2E8B57', 1000);
+          hud.question(t);
+          api.dire(`Bravo ! ${t}`);
+          api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
+        } else {
+          hud.bandeau('Pour forcer moins', '#C0392B', 2000);
+          hud.question(`Les lacets rallongent la route ! ${t}`);
+          api.dire(`Pas tout à fait. Les lacets rallongent la route. ${t}`);
+          api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
+        }
+        api.apres(ok ? 5 : 6.5, nouvelle);
+        return;
+      }
+
+      const o = choix[i], b = choix[bon];
+      hud.question(`On monte : ${o.nom}…`);
       api.jouer('Listening_Gesture');
-      await monterCaisse(i);
-      if (api.etat.fini) return;
-      // comparer : la jauge de la rampe choisie, puis celle de l'autre rampe
-      hud.jauge(`${RAMPES[i].mot} : force ${mont.pct[i]} %, chemin ${fr(mont.L[i])} m`, mont.pct[i] / 100);
-      const autre = 1 - i;
-      api.tween(mont.remplis[autre].scale, { y: mont.pct[autre] / 100 }, 0.8, 'sortie');
-      const texte = expliquer(type, ok, i, bon);
-      hud.question(texte);
-      const pos = new THREE.Vector3(caisse.position.x + mont.groupe.position.x, mont.h + 0.6, 0.3);
-      if (ok) {
-        api.etinceler(pos);
+      await monter(o);
+      if (fini) return;
+      let ex = explication(b, type.critere);
+      if (plan[manche] === 'fauteuil') ex += ' Les rampes pour fauteuil ont une pente douce.';
+      const mesure = (x) => `effort ${effort(x)} sur 10, chemin ${virgule(x.L)} m`;
+      if (i === bon) {
+        hud.score(++juste);
+        api.etinceler(new THREE.Vector3(ch.x0, H + C + 0.2, 0.3));
         hud.bandeau('Bravo !', '#2E8B57', 1000);
-        api.dire(texte);
+        hud.question(`${cap(o.nom)} : ${mesure(o)}. ${ex}`);
+        api.dire(`Bravo ! ${ex}`);
         api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
         api.apres(5, nouvelle);
       } else {
-        hud.bandeau(`C'était la rampe ${RAMPES[bon].nom}`, '#C0392B', 2000);
-        api.dire(`Pas tout à fait. ${texte} Regarde les deux jauges.`);
+        hud.bandeau(`C'était ${b.nom}`, '#C0392B', 2200);
+        hud.question(`Il fallait ${b.nom} : ${mesure(b)}. ${ex}`);
+        api.dire(`Pas tout à fait. ${cap(o.nom)} : ${mesure(o)}. La bonne réponse, c'était ${b.nom}. ${ex}`);
         api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
-        api.apres(6.5, nouvelle);
+        api.apres(7, nouvelle);
       }
-    }
+    };
 
-    api.boutons(RAMPES.map((r, i) => ({ html: r.mot, classe: r.classe, action: () => choisir(i), touche: i === 0 ? 'ArrowLeft' : 'ArrowRight' })));
-
-    hud.consigne('La rampe');
+    hud.consigne('Le plan incliné');
     hud.question(IDEE);
     hud.temps(0);
     hud.score(0);
+    api.dire(`La rampe ! ${IDEE}`);
     construire();
     exposer();
-    api.dire(`La rampe ! ${IDEE} La jauge montre la force. Tout en haut, c'est la force pour soulever la caisse tout droit.`);
-    api.apres(3.4, () => hud.question('La jauge montre la force. Tout en haut : soulever la caisse tout droit.'));
-    api.apres(7, nouvelle);
+    api.apres(6, nouvelle);
 
-    let temps = 0;
-    return (dt) => {
-      temps += dt;
-      // la caisse qui attend au pied du quai respire doucement
-      if (ouvert && mont) caisse.position.setY(Math.abs(Math.sin(temps * 3)) * 0.05);
+    return () => {
+      if (suivi) hud.jauge(`Effort ${suivi.e}/10 · chemin ${virgule(suivi.p.s)} m`, suivi.p.r);
     };
   },
 };

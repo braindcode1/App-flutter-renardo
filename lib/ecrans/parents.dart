@@ -133,7 +133,7 @@ class Parents extends StatelessWidget {
                 key: const Key('musique'),
                 secondary: const Icon(Icons.music_note_rounded, color: Couleurs.violet),
                 title: const Text('Musique de fond', style: TextStyle(fontWeight: FontWeight.w800)),
-                subtitle: const Text('Une petite musique douce pendant les activités et les jeux.'),
+                subtitle: const Text('Douce pendant les activités, différente selon les jeux. Elle baisse quand Renardeau parle.'),
                 value: progres.musique,
                 activeThumbColor: Couleurs.orange,
                 onChanged: (v) async {
@@ -157,10 +157,17 @@ class Parents extends StatelessWidget {
               key: const Key('revoir-tutoriel'),
               leading: const Icon(Icons.school_rounded, color: Couleurs.vert),
               title: const Text('Revoir le tutoriel', style: TextStyle(fontWeight: FontWeight.w800)),
-              subtitle: const Text("Renardeau réexplique l'application"),
+              subtitle: const Text("Renardeau se présente, puis remontre chaque bouton"),
               trailing: const Icon(Icons.play_arrow_rounded),
               onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
-                builder: (context) => Parcours(pages: [...pagesPresentation, ...pagesTutoriel], progres: progres, onFini: () => Navigator.of(context).pop()),
+                builder: (context) => Parcours(
+                  pages: pagesPresentation,
+                  progres: progres,
+                  onFini: () {
+                    Navigator.of(context).pop();
+                    progres.demanderVisite();
+                  },
+                ),
               )),
             ),
             ListTile(

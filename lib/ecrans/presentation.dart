@@ -17,8 +17,11 @@ import 'livre.dart';
 
 /// Une étape de la visite guidée.
 class EtapePresentation {
-  const EtapePresentation({required this.titre, required this.texte, required this.couleur, this.image, this.icone = Icons.waving_hand_rounded, this.geste = Animations3D.parle, this.matiere, this.jeux = false});
+  const EtapePresentation({required this.titre, required this.texte, required this.clip, required this.couleur, this.image, this.icone = Icons.waving_hand_rounded, this.geste = Animations3D.parle, this.matiere, this.jeux = false});
   final String titre, texte, geste;
+
+  /// L'enregistrement de [texte] (assets/voix/).
+  final String clip;
   final Color couleur;
   final String? image;
   final IconData icone;
@@ -31,7 +34,7 @@ class EtapePresentation {
 }
 
 /// « Renardeau te présente l'appli » : Renardeau en 3D, en plein écran, fait la visite de toutes les matières
-/// puis des jeux. La voix est celle du téléphone (aucune génération payante). L'enfant peut avancer, reculer,
+/// puis des jeux. Chaque phrase est enregistrée (`presente-…` dans assets/voix/). L'enfant peut avancer, reculer,
 /// mettre en pause, ou ouvrir directement ce qui lui plaît.
 class EcranPresentation extends StatefulWidget {
   const EcranPresentation({super.key, required this.contenu, required this.progres, this.versJeux, this.controleur});
@@ -42,14 +45,14 @@ class EcranPresentation extends StatefulWidget {
   final VoidCallback? versJeux;
   final ControleurRenardeau? controleur;
 
-  /// Les étapes de la visite, construites à partir du contenu réel (nombres de leçons et de jeux).
+  /// Les étapes de la visite, construites à partir du contenu réel.
   static List<EtapePresentation> etapes(Contenu contenu, String surnom) {
-    final bonjour = surnom.isEmpty ? 'Coucou' : 'Coucou $surnom';
-    const gestes = [Animations3D.parle, Animations3D.parleGauche, Animations3D.parleDroite, Animations3D.daccord];
+    const gestes = [Animations3D.presenterEcran, Animations3D.idee, Animations3D.montrerEnHaut, Animations3D.leverLaMain, Animations3D.daccord, Animations3D.compter];
     return [
       EtapePresentation(
-        titre: 'Bienvenue dans ma forêt !',
-        texte: "$bonjour ! Je suis Renardeau. Dans mon appli, il y a ${contenu.activites.length} leçons et ${jeux.length} jeux en 3D. Je te fais la visite ?",
+        titre: surnom.isEmpty ? 'Bienvenue dans ma forêt !' : 'Bienvenue, $surnom !',
+        clip: 'presente-bonjour',
+        texte: "Coucou ! Je suis Renardeau. Dans mon appli, il y a plein de leçons, et des jeux en 3D. Je te fais la visite ?",
         couleur: Couleurs.orange,
         geste: Animations3D.coucou,
       ),
@@ -57,7 +60,8 @@ class EcranPresentation extends StatefulWidget {
         if (m.activites(contenu).isNotEmpty)
           EtapePresentation(
             titre: m.titre,
-            texte: '${m.presentation} Il y a ${m.activites(contenu).length} leçons.',
+            texte: m.presentation,
+            clip: 'presente-${m.id}',
             couleur: m.couleur,
             image: m.vitrine(contenu),
             icone: m.icone,
@@ -66,7 +70,8 @@ class EcranPresentation extends StatefulWidget {
           ),
       EtapePresentation(
         titre: 'Mes jeux en 3D',
-        texte: "Et quand tu as appris, on joue ! ${jeux.length} jeux en 3D t'attendent : la course aux étoiles, les solides, les lampions magiques… Chaque leçon terminée ouvre de nouveaux jeux.",
+        clip: 'presente-jeux',
+        texte: "Et quand tu as appris, on joue ! La course aux étoiles, les solides, les lampions magiques… Chaque leçon terminée ouvre de nouveaux jeux.",
         couleur: Couleurs.violet,
         icone: Icons.sports_esports_rounded,
         geste: Animations3D.danse,
@@ -74,6 +79,7 @@ class EcranPresentation extends StatefulWidget {
       ),
       const EtapePresentation(
         titre: "C'est parti !",
+        clip: 'presente-fin',
         texte: "Voilà, tu connais tout ! Choisis une matière sur l'accueil, et apprends en t'amusant avec moi. À tout de suite !",
         couleur: Couleurs.sapin,
         icone: Icons.celebration_rounded,
@@ -116,7 +122,7 @@ class _EcranPresentationState extends State<EcranPresentation> {
     await Voix.instance.arreter();
     controleur.fond(couleur: Color.lerp(e.couleur, Colors.white, .78), image: e.image);
     controleur.jouer(e.geste, boucle: false);
-    final duree = await controleur.lire(e.texte);
+    final duree = await controleur.lire(e.texte, clip: e.clip, telephone: false);
     if (!mounted || tour != _tour) return;
     // le geste de l'étape, puis la parole ; on passe à la suite à la fin de la phrase
     _suite = Timer(Duration(milliseconds: (duree * 1000).round() + 1200), () {

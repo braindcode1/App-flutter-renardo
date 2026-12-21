@@ -291,9 +291,40 @@ export function batiment({ couleur, modele, embleme }) {
   };
 }
 
-/** Panneau flottant au-dessus d'une salle : titre, barre des leçons, étoiles et note (texture canvas). */
-export function dessinerPanneau(g, l, h, s) {
+/** Le même panneau vu de loin (toutes les classes à l'écran) : le titre en gros et la barre des leçons, en bas de la texture. */
+function dessinerPetitPanneau(g, l, h, s) {
+  const police = (n) => { g.font = `800 ${n}px Baloo2, sans-serif`; };
+  g.textAlign = 'center'; g.textBaseline = 'middle';
+  // le titre, coupé en deux lignes s'il est long
+  police(74);
+  let lignes = [s.titre];
+  const mots = s.titre.split(' ');
+  if (g.measureText(s.titre).width > l - 60 && mots.length > 1) {
+    const large = (i) => Math.max(g.measureText(mots.slice(0, i).join(' ')).width, g.measureText(mots.slice(i).join(' ')).width);
+    const coupe = mots.slice(1).map((_, i) => i + 1).reduce((a, b) => (large(b) < large(a) ? b : a));
+    lignes = [mots.slice(0, coupe).join(' '), mots.slice(coupe).join(' ')];
+  }
+  let taille = lignes.length > 1 ? 62 : 78;
+  do { police(taille); taille -= 4; } while (Math.max(...lignes.map((x) => g.measureText(x).width)) > l - 52 && taille > 30);
+  taille += 4;
+  const titre = lignes.length * taille * 0.98 + 18, y = h - titre - 58;
+  g.fillStyle = s.finie ? '#F2B33D' : '#ffffff';
+  g.beginPath(); g.roundRect(4, y - 8, l - 8, titre + 62, 34); g.fill();
+  g.fillStyle = s.couleur;
+  g.beginPath(); g.roundRect(12, y, l - 24, titre, 27); g.fill();
+  g.fillStyle = '#ffffff';
+  lignes.forEach((x, i) => g.fillText(x, l / 2, y + 9 + taille * 0.98 * (i + 0.5) + 4));
+  // la barre des leçons faites
+  const yb = y + titre + 10, lb = l - 48, k = s.total ? s.faites / s.total : 0;
+  g.fillStyle = '#E6DCCB';
+  g.beginPath(); g.roundRect(24, yb, lb, 30, 15); g.fill();
+  if (k > 0) { g.fillStyle = '#2E8B57'; g.beginPath(); g.roundRect(24, yb, Math.max(30, lb * k), 30, 15); g.fill(); }
+}
+
+/** Panneau flottant au-dessus d'une salle : titre, barre des leçons, étoiles et note (texture canvas) ; `loin` : version simple. */
+export function dessinerPanneau(g, l, h, s, loin = false) {
   g.clearRect(0, 0, l, h);
+  if (loin) { dessinerPetitPanneau(g, l, h, s); return; }
   const bord = s.finie ? '#F2B33D' : s.couleur;
   g.save();
   g.shadowColor = 'rgba(35,50,74,0.28)';
