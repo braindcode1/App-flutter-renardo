@@ -14,6 +14,7 @@ import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/voix.dart';
+import 'atelier.dart';
 import 'onboarding.dart';
 
 /// La salle de jeux : les jeux 3D, qui s'ouvrent en terminant des activités.
@@ -75,6 +76,8 @@ class SalleDeJeux extends StatelessWidget {
           ]),
           const Text('Apprends, puis joue avec Renardeau', style: TextStyle(fontWeight: FontWeight.w700, color: Couleurs.orange)),
           const SizedBox(height: 14),
+          _CarteAtelier(onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => Atelier(progres: progres)))),
+          const SizedBox(height: 14),
           GrosBouton(
             key: const Key('fabriquer-un-jeu'),
             texte: 'Comment on fabrique un jeu ?',
@@ -108,6 +111,50 @@ class SalleDeJeux extends StatelessWidget {
             style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700),
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// L'entrée de « Mon atelier de jeux » : toujours ouverte, l'enfant y fabrique ses propres jeux.
+class _CarteAtelier extends StatelessWidget {
+  const _CarteAtelier({required this.onTap});
+  final VoidCallback onTap;
+  @override
+  Widget build(BuildContext context) {
+    const couleur = Couleurs.violet;
+    final sombre = HSLColor.fromColor(couleur).withLightness(.3).toColor();
+    return Semantics(
+      button: true,
+      label: 'Mon atelier de jeux',
+      child: Material(
+        key: const Key('atelier'),
+        color: couleur,
+        elevation: 6,
+        shadowColor: sombre,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(28)),
+        child: InkWell(
+          customBorder: RoundedRectangleBorder(borderRadius: BorderRadius.circular(28)),
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(12, 12, 14, 12),
+            child: Row(children: [
+              Stack(alignment: Alignment.center, children: [
+                Container(width: 96, height: 96, decoration: const BoxDecoration(color: Colors.white24, shape: BoxShape.circle)),
+                const Flotte(amplitude: 4, child: Renardeau('eleve-tablette', hauteur: 92)),
+              ]),
+              const SizedBox(width: 12),
+              const Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text('Mon atelier de jeux', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 22, height: 1.05, color: Colors.white)),
+                  SizedBox(height: 2),
+                  Text('Fabrique un jeu pour quelqu\'un !', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 14.5, color: Colors.white)),
+                ]),
+              ),
+              const Icon(Icons.construction_rounded, color: Colors.white, size: 44),
+            ]),
+          ),
+        ),
       ),
     );
   }
