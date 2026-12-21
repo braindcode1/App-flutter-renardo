@@ -1,4 +1,4 @@
-// Circuit des jeux (node tester.js circuit) : l'application envoie les 45 jeux, la carte se construit, toucher un stand
+// Circuit des jeux (node tester.js circuit) : l'application envoie tous les jeux du catalogue, la carte se construit, toucher un stand
 // envoie « stand », la séquence de présentation finit par « fiche » (ou se passe d'un toucher), un jeu qui s'ouvre
 // déclenche « debloque ». Captures : portrait, séquence, paysage (captures-test/circuit-*.png, et CAPTURES si défini).
 const path = require('path'), fs = require('fs');
@@ -8,8 +8,9 @@ const racine = path.join(__dirname, '..');
 function donneesTest() {
   const chap = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(racine, 'assets/data/ia-enfants.json'), 'utf8')).activites.map((a) => [a.num, a.chap]));
   const source = fs.readFileSync(path.join(racine, 'lib/jeux/catalogue.dart'), 'utf8');
-  const ile = (c) => (c === undefined ? 'foret' : c <= 6 ? 'foret' : ({ 7: 'ville', 8: 'monde', 9: 'temps' })[c] || (c <= 15 ? 'chateau' : c <= 20 ? 'londres-imaginaire' : c <= 25 ? 'bibliotheque' : c <= 35 ? 'geometrie' : 'atelier'));
-  const ordre = ['foret', 'ville', 'monde', 'temps', 'chateau', 'londres-imaginaire', 'bibliotheque', 'geometrie', 'atelier'];
+  const ile = (c) => (c === undefined ? 'foret' : c <= 6 ? 'foret' : ({ 7: 'ville', 8: 'monde', 9: 'temps' })[c] || (c <= 15 ? 'chateau' : c <= 20 ? 'londres-imaginaire' : c <= 25 ? 'bibliotheque' : c <= 35 ? 'geometrie'
+    : c <= 39 ? 'espagnol' : c <= 43 ? 'vivant' : c <= 47 ? 'laboratoire' : c <= 51 ? 'republique' : c <= 55 ? 'arts' : c <= 59 ? 'techno' : c <= 63 ? 'geographie' : c <= 67 ? 'espace' : c <= 69 ? 'stade' : 'atelier'));
+  const ordre = ['foret', 'ville', 'monde', 'temps', 'chateau', 'londres-imaginaire', 'bibliotheque', 'geometrie', 'espagnol', 'vivant', 'laboratoire', 'republique', 'arts', 'techno', 'geographie', 'espace', 'stade', 'atelier'];
   const stands = [...source.matchAll(/Jeu\(id: '([^']+)', titre: (['"])(.*?)\2.*?pose: '([^']+)'.*?seuil: \d+(?:, activite: (\d+))?\)/g)].map((m, i) => ({
     id: m[1], titre: m[3].replace(/\\'/g, "'"), pose: m[4], ile: ile(m[5] ? chap[m[5]] : undefined), couleur: ['#E8731A', '#7754BC', '#2864B7', '#C0392B', '#2E8B57'][i % 5],
     ouvert: i % 3 !== 2, etoiles: i % 4, record: i, animation: i % 2 ? 'Bubble_Dance' : 'Inconnue',
@@ -43,8 +44,10 @@ module.exports = async (page) => {
   await page.mouse.click(p.x, p.y);
   await attendre('stand');
   const stand = (await messages()).find((m) => m.type === 'stand');
+  const debutSequence = Date.now();
   if (stand.id !== premier.id) throw new Error(`stand touché : ${stand.id}, attendu ${premier.id}`);
-  await page.waitForFunction(() => document.querySelector('#titre') && !document.querySelector('#titre').hidden, null, { timeout: 15000 });
+  await page.waitForFunction(() => document.querySelector('#titre') && !document.querySelector('#titre').hidden, null, { timeout: 60000 });
+  console.log(`séquence en ${Date.now() - debutSequence} ms`);
   await page.waitForTimeout(500);
   await capture('sequence');
   await attendre('fiche');

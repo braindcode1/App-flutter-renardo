@@ -26,6 +26,15 @@ const iles = <Ile>[
   Ile('londres-imaginaire', 'anglais', "L'île de l'anglais", Couleurs.violet, Icons.hearing_rounded),
   Ile('bibliotheque', 'francais', "L'île du français", Color(0xFFC2410C), Icons.menu_book_rounded),
   Ile('geometrie', 'maths', "L'île des maths", Couleurs.bleu, Icons.category_rounded),
+  Ile('espagnol', 'espagnol', "L'île de l'espagnol", Couleurs.orange, Icons.translate_rounded),
+  Ile('vivant', 'biologie', "L'île du vivant", Couleurs.vert, Icons.eco_rounded),
+  Ile('laboratoire', 'chimie', "L'île du laboratoire", Couleurs.bleu, Icons.science_rounded),
+  Ile('republique', 'emc', "L'île du vivre-ensemble", Couleurs.rouge, Icons.diversity_3_rounded),
+  Ile('arts', 'art', "L'île des arts", Couleurs.violet, Icons.palette_rounded),
+  Ile('techno', 'techno', "L'île de la technologie", Couleurs.sapin, Icons.settings_rounded),
+  Ile('geographie', 'geographie', "L'île de la géographie", Color(0xFF0E7490), Icons.map_rounded),
+  Ile('espace', 'terre', "L'île de la Terre et de l'espace", Color(0xFF4338CA), Icons.rocket_launch_rounded),
+  Ile('stade', 'sport', "L'île du sport", Color(0xFFBE185D), Icons.sports_soccer_rounded),
   Ile('atelier', 'libre', "L'atelier", Couleurs.encre, Icons.construction_rounded),
 ];
 
@@ -40,6 +49,15 @@ String matiereDuChapitre(int? chapitre) => switch (chapitre) {
       >= 16 && <= 20 => 'anglais',
       >= 21 && <= 25 => 'francais',
       >= 26 && <= 35 => 'maths',
+      >= 36 && <= 39 => 'espagnol',
+      >= 40 && <= 43 => 'biologie',
+      >= 44 && <= 47 => 'chimie',
+      >= 48 && <= 51 => 'emc',
+      >= 52 && <= 55 => 'art',
+      >= 56 && <= 59 => 'techno',
+      >= 60 && <= 63 => 'geographie',
+      >= 64 && <= 67 => 'terre',
+      >= 68 && <= 69 => 'sport',
       _ => 'libre',
     };
 

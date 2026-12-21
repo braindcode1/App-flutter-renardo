@@ -1,7 +1,7 @@
 # Renardeau — l'IA des enfants (application Flutter)
 
-Application pour les 6-11 ans, à utiliser avec un adulte : 176 activités (l'intelligence artificielle, créer un jeu, les élections, la géographie, l'histoire du CP à la 6e, l'anglais, le français et les maths du CP au CM2) pour découvrir l'intelligence
-artificielle, 44 jeux en 3D avec Renardeau, lecture à voix haute (et enregistrements en anglais). Elle accompagne le livre « L'IA pour les
+Application pour les 6-11 ans, à utiliser avec un adulte : 296 activités (l'intelligence artificielle, créer un jeu, les élections, la géographie, l'histoire du CP à la 6e, l'anglais, le français, les maths, l'espagnol, les sciences, l'EMC, les arts et la technologie du CP au CM2) pour découvrir l'intelligence
+artificielle, 94 jeux en 3D avec Renardeau, lecture à voix haute (et enregistrements en anglais). Elle accompagne le livre « L'IA pour les
 enfants » des Ateliers de Renardeau.
 
 ## Principes
@@ -25,7 +25,7 @@ enfants » des Ateliers de Renardeau.
 | `lib/ecrans/` | accueil, activités, activité, salle de jeux, classes, parents, présentation et tutoriel |
 | `lib/widgets/` | animations (`anim.dart`), voix, bouton écouter, Renardeau 3D, porte parentale |
 | `lib/jeux/` | catalogue des jeux et petit serveur local (127.0.0.1) qui sert les jeux embarqués |
-| `jeux-src/` | sources des jeux 3D (three.js) : `moteur.js`, un fichier par jeu dans `jeux/`, `CONSIGNES.md` |
+| `jeux-src/` | sources des jeux 3D (three.js) : `moteur.js`, un fichier par jeu dans `jeux/`, `CONSIGNES.md` ; `planches.js` : déroulé commun des jeux « une image, trois ou quatre planches » des nouvelles matières (comme `anglais.js`) |
 | `assets/jeux/` | page et bundle des jeux, construits par `npm run build` dans `jeux-src/` |
 | `lib/ecrans/ecole.dart` | « Mon école » : carte 3D des salles de classe (une par matière) et sa version 2D de repli |
 | `jeux-src/scene-carte.js` | la carte 3D (décor dessiné en code : `carte-decor.js` ; modèles : `assets/3d/carte/`, générés par `outils/carte-3d.mjs`) |
