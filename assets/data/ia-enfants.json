@@ -170,6 +170,34 @@
     "Les deux guerres mondiales",
     "La France depuis 1945"
    ]
+  },
+  {
+   "n": 14,
+   "titre": "Mesurer le temps, premiers humains",
+   "couleur": "#4D7C0F",
+   "clair": "#E8F5D3",
+   "pose": "reflechit",
+   "accroche": "Horloges, siècles en chiffres romains, premiers humains et premiers villages : remonte aux origines de l'humanité !",
+   "contenu": [
+    "Mesurer et découper le temps",
+    "Les siècles et les grandes périodes",
+    "Une humanité plurielle",
+    "La révolution du Néolithique"
+   ]
+  },
+  {
+   "n": 15,
+   "titre": "Premiers États, Grecs et Celtes",
+   "couleur": "#0E7490",
+   "clair": "#D4F1F7",
+   "pose": "tableau",
+   "accroche": "Les premières cités, l'écriture, les pharaons, le dieu unique des Judéens, la démocratie d'Athènes et les mondes celtes.",
+   "contenu": [
+    "La Mésopotamie et l'Égypte des pharaons",
+    "La naissance du judaïsme",
+    "Le monde grec et Athènes",
+    "Les mondes celtes"
+   ]
   }
  ],
  "activites": [
@@ -2211,6 +2239,323 @@
     true
    ],
    "voix": "Depuis mille neuf cent quarante-cinq, la France vit en paix. Les femmes votent. La France construit l'Europe avec ses voisins."
+  },
+  {
+   "chap": 14,
+   "titre": "Mesurer et découper le temps",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Du cadran solaire à l'horloge atomique, les humains ont toujours cherché à mesurer le temps !",
+   "apprendre": "Connaître les unités du temps, les instruments qui le mesurent, et comprendre que le découpage de l'histoire est une convention.",
+   "explication": "Pour se repérer, on découpe le temps en unités : la <b>seconde</b>, la <b>minute</b>, l'<b>heure</b>, le <b>jour</b>, la <b>semaine</b>, le <b>mois</b>, l'<b>année</b>, le <b>siècle</b> (100 ans) et le <b>millénaire</b> (1 000 ans). Au fil de l'histoire, les humains ont inventé des instruments de plus en plus précis : l'<b>horloge solaire</b> (l'ombre d'un bâton tourne avec le Soleil), la <b>clepsydre</b> (de l'eau qui s'écoule), le <b>sablier</b>, l'<b>horloge mécanique</b>, l'<b>horloge à quartz</b> et l'<b>horloge atomique</b>. Les historiens découpent aussi le passé en grandes périodes. Mais ce découpage est une <b>convention</b> : il a été choisi par des humains, et il est parfois <b>débattu</b>.",
+   "savais": "La clepsydre est une « horloge à eau » : on mesure le temps qui passe en regardant le niveau de l'eau monter ou descendre.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Coche les instruments qui servent à mesurer le temps.",
+    "Range-les du plus ancien au plus précis : horloge solaire, sablier, horloge atomique."
+   ],
+   "magique": "Explique à un enfant de 11 ans comment fonctionnent une horloge solaire et une clepsydre, en 5 phrases simples.",
+   "type": "cocher",
+   "conseil": "Un bâton planté dans le jardin, au soleil, suffit pour observer l'ombre tourner au cours de la journée.",
+   "num": 68,
+   "image": "assets/images/histoire/cours-68.webp",
+   "items": [
+    "Une horloge solaire",
+    "Une clepsydre",
+    "Une boussole",
+    "Un sablier",
+    "Une horloge atomique",
+    "Un thermomètre"
+   ],
+   "voix": "On mesure le temps avec l'horloge solaire, la clepsydre, le sablier, puis les horloges mécaniques, à quartz et atomiques."
+  },
+  {
+   "chap": 14,
+   "titre": "Les siècles en chiffres romains",
+   "pose": "tableau",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "XXI, c'est 21 ! Les siècles s'écrivent en chiffres romains.",
+   "apprendre": "Écrire les siècles en chiffres romains et situer les grandes périodes de l'histoire sur une frise.",
+   "explication": "Les siècles s'écrivent en <b>chiffres romains</b> : <b>I</b> = 1, <b>V</b> = 5, <b>X</b> = 10, <b>L</b> = 50, <b>C</b> = 100, <b>M</b> = 1 000. Un petit chiffre placé avant un grand se retire : IV = 4, IX = 9, XIV = 14. Nous vivons au <b>XXIe siècle</b>, qui a commencé en 2001. L'<b>Antiquité</b> commence au <b>IVe millénaire avant notre ère</b>, avec la <b>naissance de l'écriture</b>. Elle se termine en <b>395 ou 476</b> après Jésus-Christ. Le <b>Moyen Âge</b> se termine en <b>1453 ou 1492</b>, au début des <b>Temps modernes</b>. L'<b>époque contemporaine</b> commence en <b>1789 ou 1815</b> et dure jusqu'à aujourd'hui. Il y a deux dates possibles à chaque fois, car les historiens en débattent !",
+   "savais": "Avant Jésus-Christ, on compte les années à l'envers : l'an 3000 avant Jésus-Christ est plus ancien que l'an 1000 avant Jésus-Christ.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Écris en chiffres romains le siècle de ta naissance et celui de 1789."
+   ],
+   "magique": "Donne-moi 6 petits défis pour écrire des siècles en chiffres romains, avec les réponses, pour un enfant de 11 ans.",
+   "type": "vraifaux",
+   "conseil": "Les cadrans d'horloge, les monuments et les génériques de films cachent souvent des chiffres romains : un bon jeu de piste.",
+   "num": 69,
+   "image": "assets/images/histoire/cours-69.webp",
+   "items": [
+    "XV veut dire 15.",
+    "Le XXIe siècle a commencé en 2001.",
+    "L'Antiquité commence avec la naissance de l'écriture.",
+    "IX veut dire 11.",
+    "Le découpage des périodes ne fait jamais débat."
+   ],
+   "reponses": [
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "voix": "Les siècles s'écrivent en chiffres romains. Le I vaut un, le V vaut cinq, le X vaut dix. Nous vivons au vingt-et-unième siècle."
+  },
+  {
+   "chap": 14,
+   "titre": "Une humanité plurielle",
+   "pose": "lecture",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Les premiers humains sont apparus en Afrique, puis ils sont partis peupler la Terre !",
+   "apprendre": "Connaître l'apparition des premiers humains en Afrique, leurs migrations, Néandertal et Homo sapiens, et la vie au Paléolithique.",
+   "explication": "Les <b>premiers humains</b> apparaissent en <b>Afrique</b>. Peu à peu, par des <b>migrations</b>, ils se répandent sur d'autres continents. Il a existé plusieurs espèces humaines : c'est une humanité <b>plurielle</b>. En Europe vivait l'homme de <b>Néandertal</b>. Les plus anciennes traces d'<b>Homo sapiens</b>, notre espèce, datent d'environ <b>300 000 avant Jésus-Christ</b>, dans l'actuel <b>Maroc</b>. Vers <b>400 000 avant Jésus-Christ</b>, les humains <b>domestiquent le feu</b> : ils savent l'entretenir pour se chauffer, cuire et s'éclairer. Au <b>Paléolithique</b>, hommes et femmes sont des <b>chasseurs-cueilleurs</b>. Dans les grottes de <b>Lascaux</b> et de <b>Chauvet</b>, ils ont peint des animaux.",
+   "savais": "Néandertal et Homo sapiens ont vécu à la même époque : ils se sont rencontrés en Europe et au Proche-Orient.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Sur une frise, place : vers 400 000 et vers 300 000 avant Jésus-Christ."
+   ],
+   "magique": "Raconte à un enfant de 11 ans comment la maîtrise du feu a changé la vie des premiers humains, en 6 phrases.",
+   "type": "vraifaux",
+   "conseil": "Sur une mappemonde, suivre du doigt le chemin de l'Afrique vers l'Europe et l'Asie rend les migrations très concrètes.",
+   "num": 70,
+   "image": "assets/images/histoire/cours-70.webp",
+   "items": [
+    "Les premiers humains sont apparus en Afrique.",
+    "Les plus anciennes traces d'Homo sapiens ont été trouvées en Australie.",
+    "Le feu a été domestiqué vers 400 000 avant Jésus-Christ.",
+    "Au Paléolithique, les humains étaient des chasseurs-cueilleurs.",
+    "Il n'a jamais existé qu'une seule espèce humaine."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Les premiers humains sont nés en Afrique. Le feu est domestiqué vers quatre cent mille avant Jésus-Christ. Homo sapiens est notre espèce."
+  },
+  {
+   "chap": 14,
+   "titre": "La révolution du Néolithique",
+   "pose": "cartable",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Au Néolithique, les humains deviennent agriculteurs et éleveurs : ils construisent les premiers villages !",
+   "apprendre": "Expliquer comment l'agriculture favorise l'apparition des villages et la croissance de la population.",
+   "explication": "Le <b>Néolithique</b> commence vers <b>10 000 / 9 000 avant Jésus-Christ</b> au <b>Proche-Orient</b>, l'un des premiers foyers de l'agriculture. Les humains <b>domestiquent</b> des plantes (ils sèment et récoltent des céréales) et des animaux (ils les élèvent). Ils deviennent <b>sédentaires</b> et bâtissent les premiers <b>villages</b>. Comme il y a plus de nourriture, la population augmente : c'est la <b>croissance démographique</b>. L'agriculture se diffuse ensuite peu à peu jusqu'en Europe. Les humains construisent aussi des <b>sanctuaires</b>, des lieux sacrés, et des <b>nécropoles</b>, de grands cimetières. Vers <b>4 000 avant Jésus-Christ</b>, la <b>roue</b> est inventée.",
+   "savais": "Les archéologues étudient les graines, les os d'animaux et les restes de maisons pour comprendre la vie au Néolithique.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Coche ce qui apparaît au Néolithique.",
+    "Explique à l'adulte pourquoi l'agriculture fait grandir la population."
+   ],
+   "magique": "Compare pour un enfant de 11 ans la journée d'un chasseur-cueilleur et celle d'un agriculteur du Néolithique, en 6 phrases.",
+   "type": "cocher",
+   "conseil": "Faire germer des lentilles sur du coton aide à comprendre ce que veut dire « domestiquer une plante ».",
+   "num": 71,
+   "image": "assets/images/histoire/cours-71.webp",
+   "items": [
+    "Des villages",
+    "Des animaux domestiqués",
+    "Des champs cultivés",
+    "Des ordinateurs",
+    "Des nécropoles",
+    "Des avions"
+   ],
+   "voix": "Au Néolithique, les humains cultivent et élèvent des animaux. Ils construisent des villages. La population augmente."
+  },
+  {
+   "chap": 15,
+   "titre": "La Mésopotamie, pays des premières cités",
+   "pose": "dictee",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Vers 3000 avant Jésus-Christ, en Mésopotamie, on invente l'écriture cunéiforme !",
+   "apprendre": "Localiser la Mésopotamie et connaître les caractéristiques d'une cité-État comme Ur ou Uruk, et le rôle de l'écriture.",
+   "explication": "La <b>Mésopotamie</b> est une région du <b>Proche-Orient</b> située entre deux fleuves, le <b>Tigre</b> et l'<b>Euphrate</b>, dans le <b>Croissant fertile</b>. Vers <b>3000 avant Jésus-Christ</b>, les premières <b>cités-États</b> y apparaissent, comme <b>Ur</b> ou <b>Uruk</b> : une ville et les terres qui l'entourent, gouvernées par un roi. Au centre de la cité se dresse le <b>temple</b>, la maison du dieu protecteur. À la même époque naît l'<b>écriture cunéiforme</b> : des signes en forme de clous, tracés dans l'argile fraîche. Le <b>scribe</b> sait écrire : il compte les récoltes, note les lois et les impôts.",
+   "savais": "L'épopée de Gilgamesh, un roi d'Uruk, est l'un des plus anciens récits écrits de l'humanité.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Avec un bâtonnet, trace des petits clous dans de la pâte à modeler, comme un scribe."
+   ],
+   "magique": "Explique à un enfant de 11 ans à quoi servait l'écriture pour un scribe d'Uruk, en 5 phrases simples.",
+   "type": "vraifaux",
+   "conseil": "Une pique à brochette et un peu de pâte à sel suffisent pour fabriquer une tablette d'argile.",
+   "num": 72,
+   "image": "assets/images/histoire/cours-72.webp",
+   "items": [
+    "La Mésopotamie est entre le Tigre et l'Euphrate.",
+    "Ur et Uruk sont des cités-États.",
+    "L'écriture cunéiforme était tracée sur du papier.",
+    "Le scribe est une personne qui sait écrire.",
+    "Le temple est la maison du dieu de la cité."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Vers trois mille avant Jésus-Christ, en Mésopotamie, naissent les cités-États et l'écriture cunéiforme. Le scribe écrit sur l'argile."
+  },
+  {
+   "chap": 15,
+   "titre": "L'Égypte des pharaons",
+   "pose": "eleve-livre",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Le long du Nil, le pharaon gouverne un grand royaume unifié !",
+   "apprendre": "Localiser l'Égypte et ses grands sites, et décrire les pouvoirs d'un pharaon comme Ramsès II.",
+   "explication": "L'<b>Égypte</b> s'étend le long du <b>Nil</b>. Chaque année, la crue du fleuve dépose une terre fertile qui permet de cultiver. Vers <b>3000 avant Jésus-Christ</b> naît le <b>premier royaume unifié d'Égypte</b>. Il est dirigé par le <b>pharaon</b>, un roi considéré comme le lien entre les dieux et les humains. Il commande l'armée, fait construire des <b>temples</b> et des tombeaux, et des <b>scribes</b> l'aident à gouverner. Les Égyptiens sont <b>polythéistes</b> : ils prient de nombreux dieux. Ils écrivent avec des <b>hiéroglyphes</b>. <b>Ramsès II</b> est un pharaon bâtisseur : il fait creuser le temple d'<b>Abou Simbel</b>. Les grandes villes sont <b>Memphis</b> et <b>Thèbes</b>.",
+   "savais": "Le tombeau de Ramsès II a été creusé dans la roche, dans la vallée des Rois, près de Thèbes.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Relie chaque lieu à sa description.",
+    "Sur une carte de l'Égypte, suis le Nil et trouve Memphis, Thèbes et Abou Simbel."
+   ],
+   "magique": "Décris le temple d'Abou Simbel à un enfant de 11 ans, en 5 phrases simples.",
+   "type": "lignes",
+   "conseil": "Le musée du Louvre, à Paris, possède de très belles collections égyptiennes, visibles aussi en ligne.",
+   "num": 73,
+   "image": "assets/images/histoire/cours-73.webp",
+   "items": [
+    "Le Nil",
+    "Memphis",
+    "Thèbes",
+    "Abou Simbel"
+   ],
+   "voix": "En Égypte, le long du Nil, le pharaon gouverne. Ramsès II fait construire le temple d'Abou Simbel. On écrit en hiéroglyphes."
+  },
+  {
+   "chap": 15,
+   "titre": "La naissance du judaïsme",
+   "pose": "lecture",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Dans un monde où l'on prie de nombreux dieux, les Judéens choisissent un dieu unique.",
+   "apprendre": "Comprendre la naissance du judaïsme, un des premiers monothéismes, dans un monde polythéiste.",
+   "explication": "Au Proche-Orient, presque tous les peuples sont <b>polythéistes</b> : ils croient en plusieurs dieux. Au Ier millénaire avant Jésus-Christ existent deux petits royaumes, <b>Israël</b> et <b>Juda</b>. Les Hébreux, puis les Judéens, font peu à peu le choix d'un <b>dieu unique</b>, <b>Yahvé</b> : c'est le <b>monothéisme</b>. À partir du <b>IXe siècle avant Jésus-Christ</b> commence la rédaction de la <b>Bible hébraïque</b>. Ses premiers livres forment la <b>Torah</b>. Après la conquête de leur royaume par les Babyloniens, une partie des Judéens part en <b>exil</b> à Babylone. Le judaïsme est encore pratiqué aujourd'hui dans le monde entier.",
+   "savais": "Selon la Bible, Moïse reçoit de Dieu les Tables de la Loi, où sont écrits les Dix Commandements.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Relie chaque mot à sa définition.",
+    "Place sur une frise le IXe siècle avant Jésus-Christ."
+   ],
+   "magique": "Raconte à un enfant de 11 ans, de façon neutre et respectueuse, le récit biblique de Moïse et des Tables de la Loi, en 6 phrases.",
+   "type": "lignes",
+   "conseil": "Monothéisme vient du grec : « mono », un seul, et « théos », dieu. Polythéisme : « poly », plusieurs.",
+   "num": 74,
+   "image": "assets/images/histoire/cours-74.webp",
+   "items": [
+    "Monothéisme",
+    "Polythéisme",
+    "Torah",
+    "Exil"
+   ],
+   "voix": "Les Judéens choisissent un dieu unique : c'est le monothéisme. La rédaction de la Bible hébraïque commence au neuvième siècle avant Jésus-Christ."
+  },
+  {
+   "chap": 15,
+   "titre": "Le monde grec",
+   "pose": "eleve-marche",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Les Grecs vivent dans des cités différentes, mais partagent la même langue, les mêmes dieux et les mêmes récits !",
+   "apprendre": "Connaître l'unité et la diversité du monde grec, et situer les conquêtes d'Alexandre le Grand.",
+   "explication": "Le monde grec est fait de nombreuses <b>cités-États</b> indépendantes, autour de la <b>mer Égée</b> et de la <b>Méditerranée</b>. Elles se font souvent la guerre, mais partagent une <b>culture commune</b> : la même langue, les mêmes dieux, les mêmes <b>mythes</b>. Au <b>VIIIe siècle avant Jésus-Christ</b>, on met par écrit les poèmes d'Homère, l'<b>Iliade</b> et l'<b>Odyssée</b>. Tous les Grecs se retrouvent dans des <b>sanctuaires</b> communs, comme <b>Olympie</b>, où ont lieu les <b>Jeux olympiques</b>, une fête en l'honneur de Zeus. Ces sociétés sont <b>esclavagistes</b>. De <b>336 à 323 avant Jésus-Christ</b>, <b>Alexandre le Grand</b> règne et conquiert un immense empire jusqu'en Asie, où la culture grecque se diffuse.",
+   "savais": "Les Grecs fondent aussi des colonies tout autour de la Méditerranée, comme Massalia, l'actuelle Marseille.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?",
+    "Sur une carte, trouve la mer Égée, Athènes et Olympie."
+   ],
+   "magique": "Raconte à un enfant de 11 ans un épisode de l'Odyssée d'Homère, en 6 phrases simples.",
+   "type": "vraifaux",
+   "conseil": "Beaucoup de mots français viennent du grec : géographie, théâtre, olympique… Cherchez-en d'autres ensemble.",
+   "num": 75,
+   "image": "assets/images/histoire/cours-75.webp",
+   "items": [
+    "Les cités grecques partageaient la même langue et les mêmes dieux.",
+    "Le monde grec formait un seul pays avec une seule capitale.",
+    "Les Jeux olympiques avaient lieu à Olympie.",
+    "L'Iliade et l'Odyssée sont des poèmes d'Homère.",
+    "Il n'y avait pas d'esclaves en Grèce."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Les Grecs vivent dans des cités-États, mais partagent la même langue et les mêmes dieux. Ils se retrouvent à Olympie pour les Jeux."
+  },
+  {
+   "chap": 15,
+   "titre": "Athènes et la démocratie",
+   "pose": "applaudit",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "À Athènes, les citoyens votent eux-mêmes les lois : c'est la démocratie !",
+   "apprendre": "Identifier les droits et devoirs du citoyen athénien, les lieux de la démocratie et ses limites.",
+   "explication": "Au <b>Ve siècle avant Jésus-Christ</b>, <b>Athènes</b> est très puissante, sous <b>Périclès</b>, et domine d'autres cités. Elle est une <b>démocratie</b> : le pouvoir appartient au peuple des <b>citoyens</b>. Le citoyen a des <b>droits</b> : se réunir à l'<b>Assemblée</b>, sur la colline de la Pnyx, pour voter les lois et décider de la paix ou de la guerre ; être tiré au sort pour juger ou gouverner. Il a aussi des <b>devoirs</b> : défendre la cité et participer aux fêtes religieuses. Sur l'<b>agora</b>, on se rencontre et on discute. Mais seuls les hommes libres, nés de parents athéniens, sont citoyens : les <b>femmes</b>, les <b>esclaves</b> et les <b>étrangers</b> sont exclus.",
+   "savais": "Sur l'Acropole d'Athènes se dresse le Parthénon, un temple dédié à la déesse Athéna, protectrice de la cité.",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Coche les personnes qui pouvaient voter à l'Assemblée d'Athènes.",
+    "Compare avec un adulte : qui peut voter en France aujourd'hui ?"
+   ],
+   "magique": "Explique à un enfant de 11 ans pourquoi la démocratie athénienne avait des limites, en 5 phrases simples.",
+   "type": "cocher",
+   "conseil": "Le mot démocratie vient du grec : « dêmos », le peuple, et « kratos », le pouvoir.",
+   "num": 76,
+   "image": "assets/images/histoire/cours-76.webp",
+   "items": [
+    "Un homme libre né de parents athéniens",
+    "Une femme athénienne",
+    "Un esclave",
+    "Un marchand étranger",
+    "Un citoyen paysan de l'Attique"
+   ],
+   "voix": "À Athènes, les citoyens votent les lois à l'Assemblée. Mais les femmes, les esclaves et les étrangers ne sont pas citoyens."
+  },
+  {
+   "chap": 15,
+   "titre": "Les mondes celtes",
+   "pose": "eleve-tablette",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Paris, Reims, Amiens : ces villes portent encore le nom de peuples celtes !",
+   "apprendre": "Décrire quelques caractéristiques des mondes celtes et leurs relations avec le monde méditerranéen.",
+   "explication": "À l'<b>âge du fer</b>, l'Europe tempérée est peuplée par une mosaïque de <b>peuples celtes</b> indépendants. Les Romains appellent <b>Gaulois</b> les Celtes des Gaules. Les Celtes vivent dans des <b>fermes</b> et dans des <b>oppidums</b>, des villes fortifiées, comme <b>Bibracte</b>. Ce sont d'habiles agriculteurs et <b>artisans</b> : ils travaillent le fer, le bronze et l'or. Leurs prêtres sont les <b>druides</b>. Les Celtes commercent avec les Grecs : vers <b>600 avant Jésus-Christ</b>, des colons grecs fondent <b>Massalia</b> (Marseille). Les tombes princières de <b>Vix</b> contiennent des objets venus de Méditerranée. En <b>52 avant Jésus-Christ</b>, Jules César est vainqueur de Vercingétorix : les Gaules entrent peu à peu dans le monde romain.",
+   "savais": "Paris vient des Parisii, Reims des Rèmes, Amiens des Ambiens et l'Auvergne des Arvernes !",
+   "etapes": [
+    "Lis le texte avec un adulte.",
+    "Relie chaque peuple celte au nom qu'il a laissé.",
+    "Cherchez ensemble d'où vient le nom de votre ville ou de votre région."
+   ],
+   "magique": "Décris un oppidum celte comme Bibracte à un enfant de 11 ans, en 6 phrases simples.",
+   "type": "lignes",
+   "conseil": "L'archéologie a beaucoup appris sur les Celtes : le site de Bibracte, en Bourgogne, se visite avec son musée.",
+   "num": 77,
+   "image": "assets/images/histoire/cours-77.webp",
+   "items": [
+    "Les Parisii",
+    "Les Rèmes",
+    "Les Ambiens",
+    "Les Arvernes"
+   ],
+   "voix": "Les Celtes vivent dans des fermes et des oppidums. Ils commercent avec les Grecs. En cinquante-deux avant Jésus-Christ, César bat Vercingétorix."
   }
  ],
  "regles": [
@@ -2303,6 +2648,26 @@
   {
    "mot": "République",
    "definition": "Un pays où le pouvoir appartient au peuple, qui choisit ses représentants en votant."
+  },
+  {
+   "mot": "Cité-État",
+   "definition": "Une ville indépendante et les terres qui l'entourent, avec son propre gouvernement, comme Ur ou Athènes."
+  },
+  {
+   "mot": "Monothéisme",
+   "definition": "La croyance en un dieu unique. Le contraire est le polythéisme, la croyance en plusieurs dieux."
+  },
+  {
+   "mot": "Démocratie",
+   "definition": "Un régime où le pouvoir appartient au peuple des citoyens, qui votent les décisions."
+  },
+  {
+   "mot": "Oppidum",
+   "definition": "Une ville fortifiée des Celtes, souvent installée sur une hauteur, comme Bibracte."
+  },
+  {
+   "mot": "Domestication",
+   "definition": "Le fait d'apprivoiser et d'élever des animaux, ou de cultiver des plantes sauvages, pour les utiliser."
   }
  ]
 }
