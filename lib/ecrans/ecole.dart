@@ -6,7 +6,6 @@ import '../data/ecole.dart';
 import '../data/progres.dart';
 import '../widgets/carte_ecole.dart';
 import '../widgets/communs.dart';
-import '../widgets/scene_renardeau.dart';
 import '../widgets/scene_web.dart';
 import 'livre.dart';
 
