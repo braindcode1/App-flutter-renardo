@@ -24,9 +24,9 @@ class Chapitre {
 
 /// Une matière de l'école (section `matieres` du JSON) : une salle de classe sur la carte « Mon école ».
 /// Une matière sans aucun chapitre n'apparaît pas sur la carte : on peut la prévoir à l'avance.
-class Matiere {
-  const Matiere({required this.id, required this.titre, required this.couleur, required this.clair, required this.modele, required this.pose, required this.presentation, this.embleme = ''});
-  Matiere.fromJson(Map<String, dynamic> j)
+class MatiereEcole {
+  const MatiereEcole({required this.id, required this.titre, required this.couleur, required this.clair, required this.modele, required this.pose, required this.presentation, this.embleme = ''});
+  MatiereEcole.fromJson(Map<String, dynamic> j)
       : id = j['id'] as String,
         titre = j['titre'] as String,
         couleur = j['couleur'] as String,
@@ -109,7 +109,7 @@ class Contenu {
   final List<Chapitre> chapitres;
 
   /// Les matières prévues, dans l'ordre des salles sur la carte (même celles qui n'ont pas encore de chapitre).
-  final List<Matiere> matieres;
+  final List<MatiereEcole> matieres;
   final List<Activite> activites;
   final List<Regle> regles;
   final List<(String, String)> lexique;
@@ -146,7 +146,7 @@ class Contenu {
       [for (final a in j['activites'] as List) Activite.fromJson(a as Map<String, dynamic>)],
       [for (final r in j['regles'] as List) Regle(r['titre'] as String, r['texte'] as String)],
       [for (final l in j['lexique'] as List) (l['mot'] as String, l['definition'] as String)],
-      [for (final m in (j['matieres'] as List?) ?? const []) Matiere.fromJson(m as Map<String, dynamic>)],
+      [for (final m in (j['matieres'] as List?) ?? const []) MatiereEcole.fromJson(m as Map<String, dynamic>)],
     );
   }
 
@@ -157,14 +157,14 @@ class Contenu {
 /// Une salle de classe de la carte « Mon école » : une matière et ses chapitres, dans l'ordre du livre.
 class Salle {
   Salle(this.matiere, this.chapitres, this.activites);
-  final Matiere matiere;
+  final MatiereEcole matiere;
   final List<Chapitre> chapitres;
   final List<Activite> activites;
 
   String get id => matiere.id;
 
   /// Matière générique pour un chapitre sans matière connue : couleur, titre, pose et accroche du chapitre.
-  static Matiere libre(String id, Chapitre c) => Matiere(
+  static MatiereEcole libre(String id, Chapitre c) => MatiereEcole(
         id: id,
         titre: c.titre,
         couleur: c.couleur,

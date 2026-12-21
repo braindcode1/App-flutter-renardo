@@ -67,8 +67,8 @@ void main() {
 
   group('salles de classe', () {
     test('une salle par matière qui a des chapitres, dans l\'ordre des matières', () {
-      expect([for (final s in contenu.salles) s.id], ['ia', 'citoyennete', 'monde', 'temps', 'histoire', 'anglais', 'francais']);
-      expect(contenu.matieres.map((m) => m.id), containsAll(['maths', 'geometrie']), reason: 'prévues, sans chapitre : pas de salle');
+      expect([for (final s in contenu.salles) s.id], ['ia', 'citoyennete', 'monde', 'temps', 'histoire', 'anglais', 'francais', 'maths', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'techno']);
+      expect(contenu.matieres.map((m) => m.id), contains('geometrie'), reason: 'prévue, sans chapitre : pas de salle');
       final ia = contenu.salles.first;
       expect(ia.chapitres.map((c) => c.n), [1, 2, 3, 4, 5, 6]);
       expect(ia.activites, hasLength(contenu.activites.where((a) => a.chap <= 6).length));
@@ -78,24 +78,25 @@ void main() {
       for (final m in contenu.matieres) {
         expect(m.presentation, isNotEmpty, reason: m.id);
         expect(File('assets/renardeau/renardeau-${m.pose}.webp').existsSync(), isTrue, reason: m.pose);
-        expect(m.modele, 'salle-${m.id}');
+        expect(m.modele, anyOf('salle-${m.id}', 'salle-libre'), reason: m.id);
+        expect(File('assets/3d/carte/${m.modele}.glb').existsSync(), isTrue, reason: m.modele);
       }
     });
 
     test('repli : un chapitre sans matière connue a sa salle générique ; une matière ajoutée apparaît', () {
-      final c = avecChapitres([chapitre(26, 'maths'), chapitre(27, 'maths'), chapitre(28, null), chapitre(29, 'sciences'), chapitre(30, 'sciences')], matieres: {9: null});
+      final c = avecChapitres([chapitre(90, 'geometrie'), chapitre(91, 'geometrie'), chapitre(92, null), chapitre(93, 'sciences'), chapitre(94, 'sciences')], matieres: {9: null});
       final ids = [for (final s in c.salles) s.id];
-      expect(ids.take(8), ['ia', 'citoyennete', 'monde', 'histoire', 'anglais', 'francais', 'maths', 'chapitre-9']);
-      final maths = c.salles.firstWhere((s) => s.id == 'maths');
-      expect(maths.matiere.titre, 'Les maths');
-      expect(maths.chapitres.map((x) => x.n), [26, 27]);
+      expect(ids, ['ia', 'citoyennete', 'monde', 'histoire', 'anglais', 'francais', 'maths', 'geometrie', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'techno', 'chapitre-9', 'chapitre-92', 'chapitre-sciences']);
+      final geo = c.salles.firstWhere((s) => s.id == 'geometrie');
+      expect(geo.matiere.titre, 'La géométrie');
+      expect(geo.chapitres.map((x) => x.n), [90, 91]);
       final libre = c.salles.firstWhere((s) => s.id == 'chapitre-9');
       expect(libre.matiere.modele, 'salle-libre');
       expect(libre.matiere.titre, contenu.chapitre(9).titre);
       expect(libre.matiere.couleur, contenu.chapitre(9).couleur);
-      expect(c.salles.firstWhere((s) => s.id == 'chapitre-28').matiere.titre, 'Chapitre 28');
+      expect(c.salles.firstWhere((s) => s.id == 'chapitre-92').matiere.titre, 'Chapitre 92');
       // deux chapitres de la même matière inconnue partagent une salle
-      expect(c.salles.firstWhere((s) => s.id == 'chapitre-sciences').chapitres.map((x) => x.n), [29, 30]);
+      expect(c.salles.firstWhere((s) => s.id == 'chapitre-sciences').chapitres.map((x) => x.n), [93, 94]);
     });
   });
 
