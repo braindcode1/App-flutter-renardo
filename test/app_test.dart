@@ -281,7 +281,7 @@ void main() {
       await t.tap(find.byKey(const Key('matiere-maths')));
       await t.pumpAndSettle();
       expect(find.text('Les mathématiques'), findsOneWidget);
-      expect(find.text('${matieres.last.activites(contenu).length} activités à faire avec un adulte'), findsOneWidget);
+      expect(find.text('${matieres.firstWhere((m) => m.id == 'maths').activites(contenu).length} activités à faire avec un adulte'), findsOneWidget);
       await t.pageBack();
       await t.pumpAndSettle();
       // un jeu fermé mène à la salle de jeux
