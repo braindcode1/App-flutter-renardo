@@ -1,7 +1,160 @@
 {
+ "matieres": [
+  {
+   "id": "ia",
+   "titre": "L'I.A.",
+   "couleur": "#E8731A",
+   "clair": "#FFE7D1",
+   "modele": "salle-ia",
+   "pose": "eleve-tablette",
+   "embleme": "I.A.",
+   "presentation": "Bienvenue dans la classe de l'I.A. ! Une I.A., c'est quoi ? On mène l'enquête, et on apprend à bien s'en servir avec un adulte."
+  },
+  {
+   "id": "citoyennete",
+   "titre": "Citoyenneté",
+   "couleur": "#1F4E9C",
+   "clair": "#DCE6F7",
+   "modele": "salle-citoyennete",
+   "pose": "tableau",
+   "embleme": "Vote",
+   "presentation": "Voici la classe de la citoyenneté. En France, ce sont les citoyens qui choisissent, par le vote, les personnes qui décident."
+  },
+  {
+   "id": "monde",
+   "titre": "Le monde",
+   "couleur": "#B7791F",
+   "clair": "#F8ECD2",
+   "modele": "salle-monde",
+   "pose": "cartable",
+   "embleme": "Monde",
+   "presentation": "Voici la classe du monde : les continents, les océans, les pays, leurs drapeaux et leurs capitales. En route pour un tour du monde !"
+  },
+  {
+   "id": "temps",
+   "titre": "Le temps",
+   "couleur": "#0F766E",
+   "clair": "#D5F2EE",
+   "modele": "salle-temps",
+   "pose": "reflechit",
+   "embleme": "Temps",
+   "presentation": "Voici la classe du temps : le jour, la nuit, les saisons et le calendrier. On apprend à se repérer dans le temps !"
+  },
+  {
+   "id": "histoire",
+   "titre": "L'histoire",
+   "couleur": "#9A3412",
+   "clair": "#FDE8DA",
+   "modele": "salle-histoire",
+   "pose": "eleve-livre",
+   "embleme": "Histoire",
+   "presentation": "Voici la classe d'histoire. On remonte le temps, des premiers humains jusqu'à aujourd'hui !"
+  },
+  {
+   "id": "anglais",
+   "titre": "L'anglais",
+   "couleur": "#0891B2",
+   "clair": "#D7F3F9",
+   "modele": "salle-anglais",
+   "pose": "applaudit",
+   "embleme": "Hello",
+   "presentation": "Hello ! Voici la classe d'anglais : tes premiers mots, des comptines et des jeux pour parler anglais."
+  },
+  {
+   "id": "francais",
+   "titre": "Le français",
+   "couleur": "#A21CAF",
+   "clair": "#F7E1F8",
+   "modele": "salle-francais",
+   "pose": "dictee",
+   "embleme": "ABC",
+   "presentation": "Voici la classe de français : les sons, les lettres, les phrases et les histoires, pour apprendre à lire et à écrire."
+  },
+  {
+   "id": "maths",
+   "titre": "Les maths",
+   "couleur": "#7754BC",
+   "clair": "#EDE4FA",
+   "modele": "salle-maths",
+   "pose": "tableau",
+   "embleme": "1 2 3",
+   "presentation": "Voici la classe de maths : on y apprend les nombres et le calcul."
+  },
+  {
+   "id": "geometrie",
+   "titre": "La géométrie",
+   "couleur": "#DB2777",
+   "clair": "#FCE4F0",
+   "modele": "salle-geometrie",
+   "pose": "reflechit",
+   "embleme": "Formes",
+   "presentation": "Voici la classe de géométrie : on y apprend les formes, les lignes et les mesures."
+  },
+  {
+   "id": "espagnol",
+   "titre": "L'espagnol",
+   "couleur": "#D9472B",
+   "clair": "#F7DEDA",
+   "modele": "salle-libre",
+   "pose": "applaudit",
+   "embleme": "¡Hola!",
+   "presentation": "Voici la classe d'espagnol : on y apprend des mots et des phrases en espagnol."
+  },
+  {
+   "id": "biologie",
+   "titre": "Le vivant",
+   "couleur": "#3FA34D",
+   "clair": "#E2F4E9",
+   "modele": "salle-libre",
+   "pose": "reflechit",
+   "embleme": "Vivant",
+   "presentation": "Voici la classe du vivant : on y découvre les plantes, les animaux et le corps."
+  },
+  {
+   "id": "chimie",
+   "titre": "La matière",
+   "couleur": "#2F6FBF",
+   "clair": "#DDE8F7",
+   "modele": "salle-libre",
+   "pose": "tableau",
+   "embleme": "Matière",
+   "presentation": "Voici la classe de la matière : on y observe l'eau, l'air et les mélanges."
+  },
+  {
+   "id": "emc",
+   "titre": "Vivre ensemble",
+   "couleur": "#7754BC",
+   "clair": "#EDE4FA",
+   "modele": "salle-libre",
+   "pose": "famille",
+   "embleme": "Ensemble",
+   "presentation": "Voici la classe du vivre ensemble : on y apprend le respect et les règles communes."
+  },
+  {
+   "id": "art",
+   "titre": "L'art",
+   "couleur": "#B27800",
+   "clair": "#FFF0C2",
+   "modele": "salle-libre",
+   "pose": "lecture",
+   "embleme": "Art",
+   "presentation": "Voici la classe d'art : on y découvre les couleurs, les formes et les artistes."
+  },
+  {
+   "id": "techno",
+   "titre": "La technologie",
+   "couleur": "#1F7A5A",
+   "clair": "#DDF3E6",
+   "modele": "salle-libre",
+   "pose": "eleve-tablette",
+   "embleme": "Techno",
+   "presentation": "Voici la classe de technologie : on y découvre les objets, les machines et comment ils marchent."
+  }
+ ],
  "chapitres": [
   {
    "n": 1,
+   "matiere": "ia",
    "titre": "Découvrir l'IA",
    "couleur": "#E8731A",
    "clair": "#FFE7D1",
@@ -15,6 +168,7 @@
   },
   {
    "n": 2,
+   "matiere": "ia",
    "titre": "Parler avec une IA",
    "couleur": "#2864B7",
    "clair": "#DCEEFF",
@@ -28,6 +182,7 @@
   },
   {
    "n": 3,
+   "matiere": "ia",
    "titre": "Apprendre avec l'IA",
    "couleur": "#2E8B57",
    "clair": "#DDF3E6",
@@ -41,6 +196,7 @@
   },
   {
    "n": 4,
+   "matiere": "ia",
    "titre": "Créer avec l'IA",
    "couleur": "#7754BC",
    "clair": "#EDE4FA",
@@ -54,6 +210,7 @@
   },
   {
    "n": 5,
+   "matiere": "ia",
    "titre": "Champion de l'IA responsable",
    "couleur": "#C0392B",
    "clair": "#FBE1DE",
@@ -67,6 +224,7 @@
   },
   {
    "n": 6,
+   "matiere": "ia",
    "titre": "Je crée mon jeu avec l'IA",
    "couleur": "#0E7C86",
    "clair": "#D6F1F3",
@@ -80,6 +238,7 @@
   },
   {
    "n": 7,
+   "matiere": "citoyennete",
    "titre": "Je découvre les élections",
    "couleur": "#1F4E9C",
    "clair": "#DCE6F7",
@@ -93,6 +252,7 @@
   },
   {
    "n": 8,
+   "matiere": "monde",
    "titre": "Je découvre le monde",
    "couleur": "#B7791F",
    "clair": "#F8ECD2",
@@ -106,6 +266,7 @@
   },
   {
    "n": 9,
+   "matiere": "temps",
    "titre": "Le temps qui passe",
    "couleur": "#0F766E",
    "clair": "#D5F2EE",
@@ -119,6 +280,7 @@
   },
   {
    "n": 10,
+   "matiere": "histoire",
    "titre": "Je remonte le temps",
    "couleur": "#9A3412",
    "clair": "#FDE8DA",
@@ -132,6 +294,7 @@
   },
   {
    "n": 11,
+   "matiere": "histoire",
    "titre": "Des premiers humains aux premiers rois",
    "couleur": "#7C5A12",
    "clair": "#F5ECD5",
@@ -145,6 +308,7 @@
   },
   {
    "n": 12,
+   "matiere": "histoire",
    "titre": "Du château à la Révolution",
    "couleur": "#1E3A8A",
    "clair": "#DEE6FA",
@@ -159,6 +323,7 @@
   },
   {
    "n": 13,
+   "matiere": "histoire",
    "titre": "De l'Empire à aujourd'hui",
    "couleur": "#831843",
    "clair": "#FBE2EE",
@@ -173,6 +338,7 @@
   },
   {
    "n": 14,
+   "matiere": "histoire",
    "titre": "Mesurer le temps, premiers humains",
    "couleur": "#4D7C0F",
    "clair": "#E8F5D3",
@@ -187,6 +353,7 @@
   },
   {
    "n": 15,
+   "matiere": "histoire",
    "titre": "Premiers États, Grecs et Celtes",
    "couleur": "#0E7490",
    "clair": "#D4F1F7",
@@ -201,6 +368,7 @@
   },
   {
    "n": 16,
+   "matiere": "anglais",
    "titre": "Mes premiers mots d'anglais",
    "couleur": "#0891B2",
    "clair": "#D7F3F9",
@@ -215,6 +383,7 @@
   },
   {
    "n": 17,
+   "matiere": "anglais",
    "titre": "Je me présente en anglais",
    "couleur": "#65A30D",
    "clair": "#ECF7D9",
@@ -229,6 +398,7 @@
   },
   {
    "n": 18,
+   "matiere": "anglais",
    "titre": "Je lis mes premiers mots anglais",
    "couleur": "#DB2777",
    "clair": "#FCE4F0",
@@ -244,6 +414,7 @@
   },
   {
    "n": 19,
+   "matiere": "anglais",
    "titre": "Je parle de ma vie en anglais",
    "couleur": "#4F46E5",
    "clair": "#E4E3FB",
@@ -258,6 +429,7 @@
   },
   {
    "n": 20,
+   "matiere": "anglais",
    "titre": "Je découvre le monde en anglais",
    "couleur": "#9333EA",
    "clair": "#F1E4FD",
@@ -273,6 +445,7 @@
   },
   {
    "n": 21,
+   "matiere": "francais",
    "titre": "J'apprends à lire et à écrire",
    "couleur": "#C2410C",
    "clair": "#FDE7DA",
@@ -289,6 +462,7 @@
   },
   {
    "n": 22,
+   "matiere": "francais",
    "titre": "Je lis et j'écris des phrases",
    "couleur": "#15803D",
    "clair": "#DCF3E3",
@@ -304,6 +478,7 @@
   },
   {
    "n": 23,
+   "matiere": "francais",
    "titre": "Je lis seul et j'accorde",
    "couleur": "#0369A1",
    "clair": "#DAEEF8",
@@ -319,6 +494,7 @@
   },
   {
    "n": 24,
+   "matiere": "francais",
    "titre": "Je comprends et je transforme les phrases",
    "couleur": "#A21CAF",
    "clair": "#F7E1F8",
@@ -334,6 +510,7 @@
   },
   {
    "n": 25,
+   "matiere": "francais",
    "titre": "Je deviens lecteur et auteur",
    "couleur": "#B91C1C",
    "clair": "#FBE0E0",

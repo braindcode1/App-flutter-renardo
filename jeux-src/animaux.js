@@ -16,6 +16,8 @@ export const OBJETS_ANIMES = [
   'chapeau', 'chaussure', 'pantalon', 'bonnet',
 ];
 const SURPRISES = ['Coucou', 'Danse', 'ClinOeil', 'FouRire'];
+/** Animations jouées en boucle (Repos pour tous ; Marche, Assis pour les élèves et salles de la carte de l'école). */
+const EN_BOUCLE = new Set(['Repos', 'Marche', 'Assis']);
 
 /**
  * Prépare le chargement des compagnons pour le moteur. `charger(url)` → gltf, `normaliser(objet, hauteur)` → groupe
@@ -43,12 +45,14 @@ export function creerCompagnons({ scene, charger, normaliser, touchable }) {
     groupe.position.set(...position);
     groupe.rotation.y = tourne;
     scene.add(groupe);
-    const { mixer, jouer } = animateur(gltf.scene, gltf.animations);
+    const { mixer, actions, jouer } = animateur(gltf.scene, gltf.animations);
     let surprise = 0;
     const ami = {
       nom, groupe,
+      /** Noms des animations du modèle. */
+      anims: Object.keys(actions),
       /** Joue une animation ; tout sauf Repos est joué une fois, puis le compagnon revient à Repos. */
-      jouer: (anim) => { jouer(anim); },
+      jouer: (anim) => { jouer(anim, EN_BOUCLE.has(anim)); },
       /** Réaction à une réponse : Bravo après une réussite, Oups pour encourager à réessayer. */
       reagir(juste) { ami.jouer(juste ? 'Bravo' : 'Oups'); },
     };
@@ -62,6 +66,8 @@ export function creerCompagnons({ scene, charger, normaliser, touchable }) {
     animal: (nom, options = {}) => compagnon('animaux', nom, { taille: 0.9, ...options }),
     /** Objet animé compagnon (0,7 m de haut par défaut), même comportement que les animaux. */
     objet: (nom, options = {}) => compagnon('objets-anim', nom, { taille: 0.7, ...options }),
+    /** Modèle animé de la carte de l'école (assets/3d/carte/<nom>.glb : élèves, salles), même comportement. */
+    modele: (nom, options = {}) => compagnon('carte', nom, { taille: 1.1, ...options }),
     maj: (dt) => { for (const m of melangeurs) m.update(dt); },
   };
 }

@@ -34,11 +34,11 @@ class Livre extends StatelessWidget {
           ),
           const SizedBox(height: 14),
           if (progres.diplome && matiere == null) ...[
-            _Diplome(surnom: progres.surnom),
+            Diplome(surnom: progres.surnom),
             const SizedBox(height: 14),
           ],
           for (final c in matiere?.chapitres(contenu) ?? contenu.chapitres) ...[
-            _Chapitre(chapitre: c, contenu: contenu, progres: progres),
+            CarteChapitre(chapitre: c, contenu: contenu, progres: progres),
             const SizedBox(height: 14),
           ],
         ],
@@ -47,8 +47,10 @@ class Livre extends StatelessWidget {
   }
 }
 
-class _Chapitre extends StatelessWidget {
-  const _Chapitre({
+/// Un chapitre et ses activités (titre, accroche, Renardeau, étoiles de chaque activité).
+class CarteChapitre extends StatelessWidget {
+  const CarteChapitre({
+    super.key,
     required this.chapitre,
     required this.contenu,
     required this.progres,
@@ -145,6 +147,7 @@ class _Chapitre extends StatelessWidget {
                   ),
                 ),
                 trailing: Etoiles(progres.etoiles(a.num)),
+                key: Key('activite-${a.num}'),
                 onTap: () => Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (_) => EcranActivite(
@@ -163,8 +166,9 @@ class _Chapitre extends StatelessWidget {
   }
 }
 
-class _Diplome extends StatelessWidget {
-  const _Diplome({required this.surnom});
+/// Le diplôme de Champion de l'IA (les 30 activités du livre sur l'IA terminées).
+class Diplome extends StatelessWidget {
+  const Diplome({super.key, required this.surnom});
   final String surnom;
   @override
   Widget build(BuildContext context) => Carte(
@@ -209,5 +213,37 @@ class EcranMatiere extends StatelessWidget {
         backgroundColor: Couleurs.creme,
         appBar: AppBar(backgroundColor: matiere.clair, title: Text(matiere.accroche)),
         body: SafeArea(top: false, child: Livre(contenu: contenu, progres: progres, matiere: matiere)),
+      );
+}
+
+/// Une salle de classe de « Mon école » : ses chapitres et leurs activités, dans l'ordre du livre.
+/// Toutes les leçons restent toujours accessibles.
+class EcranClasse extends StatelessWidget {
+  const EcranClasse({super.key, required this.salle, required this.contenu, required this.progres});
+  final Salle salle;
+  final Contenu contenu;
+  final Progres progres;
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+        backgroundColor: Couleurs.creme,
+        appBar: AppBar(backgroundColor: couleurHex(salle.matiere.clair), title: Text('La classe : ${salle.matiere.titre}')),
+        body: SafeArea(
+          top: false,
+          child: ListenableBuilder(
+            listenable: progres,
+            builder: (context, _) => ListView(
+              padding: const EdgeInsets.fromLTRB(18, 14, 18, 24),
+              children: [
+                Text('${salle.activites.length} activités à faire avec un adulte', style: TextStyle(fontWeight: FontWeight.w700, color: couleurHex(salle.matiere.couleur))),
+                const SizedBox(height: 14),
+                for (final c in salle.chapitres) ...[
+                  CarteChapitre(chapitre: c, contenu: contenu, progres: progres),
+                  const SizedBox(height: 14),
+                ],
+              ],
+            ),
+          ),
+        ),
       );
 }

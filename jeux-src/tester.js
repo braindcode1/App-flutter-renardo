@@ -2,6 +2,7 @@
 //   node tester.js <id>            → capture dans captures-test/<id>.png, messages et erreurs affichés
 //   node tester.js scene           → la scène de Renardeau (scene-renardeau.js) ; scénario : scene-renardeau.test.js
 //   node tester.js circuit         → le circuit des jeux (scene-circuit.js) ; scénario : scene-circuit.test.js
+//   node tester.js carte           → la carte « Mon école » (scene-carte.js) ; scénario : scene-carte.test.js
 // Si jeux/<id>.test.js existe, il exporte `async (page) => {…}` : les gestes d'une partie (clics, attentes).
 // Le jeu tourne en accéléré (×4, paramètre ?vite) ; le test attend ensuite le message « fin ».
 const { chromium } = require('playwright');
@@ -15,6 +16,7 @@ const tmp = fs.mkdtempSync(path.join(os.tmpdir(), `jeu-${id}-`));
 const PAGES = {
   scene: { source: 'scene-renardeau.js', html: 'scene.html', adresse: '/?cadre=plein&entree', scenario: 'scene-renardeau.test.js' },
   circuit: { source: 'scene-circuit.js', html: 'circuit.html', adresse: '/', scenario: 'scene-circuit.test.js' },
+  carte: { source: 'scene-carte.js', html: 'carte.html', adresse: '/?vite', scenario: 'scene-carte.test.js' },
 };
 const pageApp = PAGES[id];
 const scene = !!pageApp;
@@ -23,7 +25,12 @@ esbuild.buildSync({ entryPoints: [path.join(tmp, 'entree.js')], bundle: true, fo
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.glb': 'model/gltf-binary', '.json': 'application/json', '.ttf': 'font/ttf', '.webp': 'image/webp' };
 const srv = http.createServer((q, r) => {
   const p = decodeURIComponent(q.url.split('?')[0]);
-  const f = p === '/' ? path.join(racine, 'jeux', scene ? pageApp.html : 'index.html') : /^\/(jeu|scene-renardeau|scene-circuit)\.bundle\.js$/.test(p) ? path.join(tmp, 'jeu.bundle.js') : p === '/config.json' ? path.join(__dirname, 'config-test.json')
+  if (p === '/3d/carte/liste.json') { // comme le serveur de l'application : les modèles de la carte présents
+    r.writeHead(200, { 'content-type': 'application/json' });
+    // CARTE_VIDE=1 : aucun modèle, pour vérifier les replis dessinés en code
+    return r.end(process.env.CARTE_VIDE ? '[]' : JSON.stringify(fs.readdirSync(path.join(racine, '3d', 'carte')).filter((n) => n.endsWith('.glb')).map((n) => n.slice(0, -4))));
+  }
+  const f = p === '/' ? path.join(racine, 'jeux', scene ? pageApp.html : 'index.html') : /^\/(jeu|scene-renardeau|scene-circuit|scene-carte)\.bundle\.js$/.test(p) ? path.join(tmp, 'jeu.bundle.js') : p === '/config.json' ? path.join(__dirname, 'config-test.json')
     : p.startsWith('/polices/') ? path.join(racine, 'fonts', 'Baloo2-800.ttf') : p.startsWith('/3d/') ? path.join(racine, p) : /^\/images\/[a-z0-9-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : p.startsWith('/fond/') ? path.join(racine, 'images', p.slice(6))
     : /^\/affiches\/affiche-[a-z0-9-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : /^\/renardeau\/renardeau-[a-z-]+\.webp$/.test(p) ? path.join(racine, p) : null;
   if (!f || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
