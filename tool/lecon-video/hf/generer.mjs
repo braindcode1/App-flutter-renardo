@@ -80,7 +80,7 @@ const pos = (e) => `${e.x != null ? `left:${e.x * 100}%;` : ''}${e.y != null ? `
 const corps = (texte, max, largeur) => Math.round(Math.min(max, largeur / (0.5 * texte.length)));
 function rangeePuces(e) {
   const signes = e.liste.reduce((t, [x]) => t + x.length, 0), n = e.liste.length;
-  const f = Math.floor((656 - n * 40 - (n - 1) * 14) / (0.5 * signes));
+  const f = Math.floor((656 - n * 40 - (n - 1) * 14) / (0.56 * signes));
   if (f >= 24) return { f: Math.min(32, f), y: Math.min(e.y, 0.8) };
   return { f: 25, y: e.y > 0.64 ? 0.68 : e.y }; // trop long pour une ligne : deux rangées, remontées si elles sont en bas
 }
