@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Les jeux de Renardeau</title>
+<style>
+@font-face { font-family: Baloo2; font-weight: 800; src: url(/polices/Baloo2-ExtraBold.ttf); }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #bfe6ff; font-family: Baloo2, system-ui, sans-serif; font-weight: 800; color: #23324A; touch-action: none; }
+#scene { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+#haut { position: fixed; top: 10px; left: 12px; right: 12px; display: flex; gap: 10px; align-items: center; pointer-events: none; }
+.pastille { background: #fff; border-radius: 22px; padding: 4px 16px; font-size: 26px; box-shadow: 0 4px 0 rgba(35,50,74,.18); }
+#vies { font-size: 22px; }
+#barre { flex: 1; height: 16px; background: rgba(255,255,255,.7); border-radius: 10px; overflow: hidden; }
+#temps { height: 100%; width: 100%; background: #E8731A; border-radius: 10px; }
+#consigne { position: fixed; top: 62px; left: 12px; right: 12px; text-align: center; font-size: 19px; color: #1F5B45; text-shadow: 0 2px 0 #fff, 0 -2px 0 #fff, 2px 0 0 #fff, -2px 0 0 #fff; pointer-events: none; }
+#question { position: fixed; top: 96px; left: 14px; right: 14px; background: #fff; border: 4px solid #E8731A; border-radius: 24px; padding: 12px 16px; font-size: 22px; line-height: 1.2; text-align: center; box-shadow: 0 6px 0 rgba(232,115,26,.3); }
+#jauge { position: fixed; top: 96px; left: 14px; right: 14px; background: #fff; border-radius: 20px; padding: 8px 12px; font-size: 16px; text-align: center; }
+#jauge div { height: 14px; background: #FFE7D1; border-radius: 8px; overflow: hidden; margin-top: 4px; }
+#jauge i { display: block; height: 100%; width: 0; background: #7754BC; border-radius: 8px; transition: width .4s cubic-bezier(.34,1.56,.64,1); }
+#bas { position: fixed; bottom: max(18px, env(safe-area-inset-bottom)); left: 14px; right: 14px; display: flex; gap: 14px; }
+.gros { flex: 1; height: 96px; border: 0; border-radius: 28px; background: #E8731A; color: #fff; font: inherit; font-size: 54px; box-shadow: 0 8px 0 #a94f0c; transition: transform .14s cubic-bezier(.34,1.56,.64,1), box-shadow .14s; }
+.gros.texte { font-size: 34px; }
+.gros.vert { background: #2E8B57; box-shadow: 0 8px 0 #1c5a37; }
+.gros.rouge { background: #C0392B; box-shadow: 0 8px 0 #7f241b; }
+.gros.bleu { background: #2864B7; box-shadow: 0 8px 0 #183f77; }
+.gros.violet { background: #7754BC; box-shadow: 0 8px 0 #4b3380; }
+.gros.encre { background: #23324A; box-shadow: 0 8px 0 #0f1826; }
+#bas.serre { gap: 8px; }
+#bas.serre .gros { height: 78px; font-size: 38px; border-radius: 22px; }
+#bas.serre .gros.texte { font-size: 22px; }
+.gros.appuye { transform: translateY(6px) scale(.97); box-shadow: 0 2px 0 rgba(0,0,0,.35); }
+#bandeau { position: fixed; top: 42%; left: 50%; transform: translate(-50%,-50%) scale(0); color: #fff; padding: 10px 26px; border-radius: 30px; font-size: 30px; white-space: nowrap; opacity: 0; pointer-events: none; }
+#bandeau.visible { animation: pop .5s cubic-bezier(.34,1.56,.64,1) forwards; }
+@keyframes pop { from { transform: translate(-50%,-50%) scale(0); opacity: 0; } to { transform: translate(-50%,-50%) scale(1); opacity: 1; } }
+#compte { position: fixed; inset: 0; display: grid; place-items: center; font-size: 110px; color: #fff; text-shadow: 0 8px 0 #E8731A; pointer-events: none; }
+#compte.pop { animation: compte .7s cubic-bezier(.34,1.56,.64,1); }
+@keyframes compte { from { transform: scale(.2); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+#chargement { position: fixed; inset: 0; display: grid; place-items: center; background: #FFF8EC; font-size: 26px; color: #E8731A; text-align: center; padding: 30px; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<canvas id="scene"></canvas>
+<div id="haut"><span class="pastille" id="score">⭐ 0</span><div id="barre"><div id="temps"></div></div><span class="pastille" id="vies" hidden></span></div>
+<div id="consigne"></div>
+<div id="question" hidden></div>
+<div id="jauge" hidden><span>La machine apprend : 0 / 12 exemples</span><div><i></i></div></div>
+<div id="bandeau"></div>
+<div id="compte"></div>
+<div id="bas"></div>
+<div id="chargement">Renardeau arrive…</div>
+<script src="/jeu.bundle.js"></script>
+</body>
+</html>

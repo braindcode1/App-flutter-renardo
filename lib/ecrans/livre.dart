@@ -1,0 +1,195 @@
+import 'package:flutter/material.dart';
+
+import '../app/theme.dart';
+import '../data/contenu.dart';
+import '../data/progres.dart';
+import '../widgets/communs.dart';
+import 'activite.dart';
+
+/// « L'IA pour les enfants » : les 30 activités, chapitre par chapitre.
+class Livre extends StatelessWidget {
+  const Livre({super.key, required this.contenu, required this.progres});
+  final Contenu contenu;
+  final Progres progres;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context).textTheme;
+    return ListenableBuilder(
+      listenable: progres,
+      builder: (context, _) => ListView(
+        padding: const EdgeInsets.fromLTRB(18, 14, 18, 24),
+        children: [
+          Text("L'IA pour les enfants", style: t.headlineLarge),
+          Text(
+            '${contenu.activites.length} activités à faire avec un adulte',
+            style: TextStyle(
+              fontWeight: FontWeight.w700,
+              color: Couleurs.orange,
+            ),
+          ),
+          const SizedBox(height: 14),
+          if (progres.diplome) ...[
+            _Diplome(surnom: progres.surnom),
+            const SizedBox(height: 14),
+          ],
+          for (final c in contenu.chapitres) ...[
+            _Chapitre(chapitre: c, contenu: contenu, progres: progres),
+            const SizedBox(height: 14),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+class _Chapitre extends StatelessWidget {
+  const _Chapitre({
+    required this.chapitre,
+    required this.contenu,
+    required this.progres,
+  });
+  final Chapitre chapitre;
+  final Contenu contenu;
+  final Progres progres;
+  @override
+  Widget build(BuildContext context) {
+    final couleur = couleurHex(chapitre.couleur);
+    return Container(
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(24),
+        border: Border.all(color: couleur, width: 2.5),
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: Column(
+        children: [
+          Container(
+            color: couleur,
+            padding: const EdgeInsets.fromLTRB(16, 10, 8, 0),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.end,
+              children: [
+                Expanded(
+                  child: Padding(
+                    padding: const EdgeInsets.only(bottom: 12),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          'CHAPITRE ${chapitre.n}',
+                          style: const TextStyle(
+                            fontFamily: 'Baloo2',
+                            fontWeight: FontWeight.w700,
+                            fontSize: 13,
+                            letterSpacing: 1,
+                            color: Colors.white,
+                          ),
+                        ),
+                        Text(
+                          chapitre.titre,
+                          style: Theme.of(context).textTheme.headlineSmall!
+                              .copyWith(color: Colors.white),
+                        ),
+                        const SizedBox(height: 4),
+                        Text(
+                          chapitre.accroche,
+                          style: const TextStyle(
+                            color: Colors.white,
+                            fontSize: 13.5,
+                            fontWeight: FontWeight.w700,
+                            height: 1.3,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+                Renardeau(chapitre.pose, hauteur: 104),
+              ],
+            ),
+          ),
+          for (final a in contenu.duChapitre(chapitre.n))
+            Material(
+              type: MaterialType.transparency,
+              child: ListTile(
+                contentPadding: const EdgeInsets.symmetric(horizontal: 14),
+                leading: CircleAvatar(
+                  backgroundColor: couleurHex(chapitre.clair),
+                  child: Text(
+                    '${a.num}',
+                    style: TextStyle(
+                      fontFamily: 'Baloo2',
+                      fontWeight: FontWeight.w800,
+                      color: couleur,
+                    ),
+                  ),
+                ),
+                title: Text(
+                  a.titre,
+                  style: const TextStyle(
+                    fontFamily: 'Baloo2',
+                    fontWeight: FontWeight.w700,
+                    fontSize: 16.5,
+                  ),
+                ),
+                subtitle: Text(
+                  '${a.duree} · ${a.age}',
+                  style: const TextStyle(
+                    fontSize: 12.5,
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
+                trailing: Etoiles(progres.etoiles(a.num)),
+                onTap: () => Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => EcranActivite(
+                      contenu: contenu,
+                      progres: progres,
+                      activite: a,
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          const SizedBox(height: 6),
+        ],
+      ),
+    );
+  }
+}
+
+class _Diplome extends StatelessWidget {
+  const _Diplome({required this.surnom});
+  final String surnom;
+  @override
+  Widget build(BuildContext context) => Carte(
+    couleur: Couleurs.papier,
+    bord: Couleurs.or,
+    child: Row(
+      children: [
+        const Renardeau('eleve-trophee', hauteur: 110),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                "Diplôme de Champion de l'IA",
+                style: Theme.of(
+                  context,
+                ).textTheme.titleLarge!.copyWith(color: Couleurs.sapin),
+              ),
+              Text(
+                surnom.isEmpty
+                    ? 'Bravo, tu as terminé les 30 activités du livre !'
+                    : 'Bravo $surnom, tu as terminé les 30 activités du livre !',
+                style: const TextStyle(fontWeight: FontWeight.w700),
+              ),
+            ],
+          ),
+        ),
+      ],
+    ),
+  );
+}

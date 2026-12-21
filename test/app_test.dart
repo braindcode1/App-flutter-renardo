@@ -1,0 +1,212 @@
+import 'dart:convert';
+import 'dart:io';
+import 'dart:math';
+
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:renardeau/data/contenu.dart';
+import 'package:renardeau/data/progres.dart';
+import 'package:renardeau/ecrans/activite.dart';
+import 'package:renardeau/ecrans/jeux.dart';
+import 'package:renardeau/ecrans/onboarding.dart';
+import 'package:renardeau/jeux/catalogue.dart';
+import 'package:renardeau/jeux/serveur.dart';
+import 'package:renardeau/main.dart';
+import 'package:renardeau/widgets/anim.dart';
+import 'package:renardeau/widgets/renardeau3d.dart';
+import 'package:renardeau/widgets/voix.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+late Contenu contenu;
+
+Future<Progres> progresAvec(Map<String, Object> valeurs) async {
+  SharedPreferences.setMockInitialValues(valeurs);
+  return Progres.charger();
+}
+
+void main() {
+  setUpAll(() {
+    Anim.actives = false;
+    Voix.disponible = false;
+    Renardeau3D.actif = false;
+    EcranJeu.actif = false;
+    contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync());
+  });
+
+  void telephone(WidgetTester t) {
+    t.view.physicalSize = const Size(412, 915);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+  }
+
+  group('contenu', () {
+    test('41 activités, 8 chapitres, 3 étapes chacune', () {
+      expect(contenu.activites, hasLength(41));
+      expect(contenu.chapitres, hasLength(8));
+      for (final a in contenu.activites) {
+        expect(a.etapes, hasLength(3), reason: a.titre);
+        if (a.quiz) expect(a.reponses, hasLength(a.items.length), reason: a.titre);
+      }
+    });
+
+    test('chaque jeu a un identifiant unique, une source et une ouverture valable', () {
+      expect({for (final j in jeux) j.id}, hasLength(jeux.length));
+      for (final j in jeux) {
+        expect(File('jeux-src/jeux/${j.id}.js').existsSync(), isTrue, reason: j.id);
+        expect(File('jeux-src/jeux/index.js').readAsStringSync(), contains("'./${j.id}.js'"), reason: j.id);
+        expect(contenu.chapitres.any((c) => c.pose == j.pose) || File('assets/renardeau/renardeau-${j.pose}.webp').existsSync(), isTrue, reason: j.pose);
+        if (j.activite != null) expect(contenu.activites.any((a) => a.num == j.activite), isTrue, reason: j.id);
+      }
+    });
+
+    test('étoiles du vrai ou faux', () {
+      expect(etoilesQuiz(5, 5), 3);
+      expect(etoilesQuiz(4, 5), 2);
+      expect(etoilesQuiz(1, 5), 1);
+    });
+  });
+
+  group('jeux', () {
+    test('les questions des portes viennent du livre', () {
+      final q = questionsPortes(contenu, hasard: Random(1));
+      expect(q, hasLength(8));
+      final phrases = {for (final a in contenu.activites) if (a.quiz) ...a.items, for (final (p, _) in phrasesEnPlus) p};
+      for (final x in q) {
+        expect(phrases, contains(x['phrase']));
+        expect(x['vrai'], isA<bool>());
+      }
+    });
+
+    test('le serveur ne sert que les fichiers des jeux', () {
+      expect(ServeurJeux.fichier('/'), 'assets/jeux/index.html');
+      expect(ServeurJeux.fichier('/3d/renardeau.glb'), 'assets/3d/renardeau.glb');
+      expect(ServeurJeux.fichier('/3d/objets/etoile.glb'), 'assets/3d/objets/etoile.glb');
+      expect(ServeurJeux.fichier('/3d/../data/ia-enfants.json'), isNull);
+      expect(ServeurJeux.fichier('/autre.html'), isNull);
+    });
+
+    test('chaque cours et chaque jeu a sa voix enregistrée, et la musique est là', () {
+      final index = (jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map<String, dynamic>).cast<String, String>();
+      for (final clip in index.keys) {
+        expect(File('assets/voix/$clip.mp3').existsSync(), isTrue, reason: clip);
+      }
+      for (final a in contenu.activites) {
+        final clip = 'cours-${a.num.toString().padLeft(2, '0')}';
+        expect(a.voix, isNotEmpty, reason: 'activité ${a.num}');
+        expect(index[clip], a.parole.replaceAll('IA', 'I.A.'), reason: clip);
+      }
+      for (final j in jeux) {
+        expect(index.containsKey('jeu-${j.id}'), isTrue, reason: j.id);
+      }
+      for (final p in [...pagesPresentation, ...pagesTutoriel, ...pagesCreerJeu]) {
+        expect(index.containsValue(p.texte), isTrue, reason: p.titre);
+      }
+      expect(File('assets/voix/musique.mp3').existsSync(), isTrue);
+    });
+
+    test('tous les fichiers demandés par les jeux sont embarqués', () {
+      final sources = Directory('jeux-src/jeux').listSync().whereType<File>().where((f) => f.path.endsWith('.js') && !f.path.endsWith('.test.js'));
+      var images = 0;
+      for (final f in sources) {
+        for (final m in RegExp(r'images/([a-z0-9-]+)\.webp').allMatches(f.readAsStringSync())) {
+          images++;
+          expect(File('assets/jeux/images/${m.group(1)}.webp').existsSync(), isTrue, reason: '${f.path} : ${m.group(1)}');
+          expect(ServeurJeux.fichier('/images/${m.group(1)}.webp'), isNotNull);
+        }
+      }
+      expect(images, isNonNegative);
+      expect(File('assets/jeux/jeu.bundle.js').existsSync(), isTrue);
+    });
+
+    test('un jeu lié à une activité s\'ouvre avec elle, et le diplôme reste celui des 30 activités du livre', () async {
+      final p = await progresAvec({});
+      final lie = jeux.firstWhere((j) => j.activite != null);
+      expect(p.jeuOuvert(lie.seuil, activite: lie.activite), isFalse);
+      await p.noter(lie.activite!, 1);
+      expect(p.jeuOuvert(lie.seuil, activite: lie.activite), isTrue);
+      for (var n = 1; n <= 29; n++) {
+        await p.noter(n, 1);
+      }
+      expect(p.diplome, isFalse);
+      await p.noter(30, 1);
+      expect(p.diplome, isTrue);
+    });
+
+    test('un jeu s\'ouvre avec les activités terminées et garde le meilleur score', () async {
+      final p = await progresAvec({});
+      expect(p.jeuOuvert(jeux.first.seuil), isFalse);
+      await p.noter(1, 2);
+      expect(p.jeuOuvert(jeux.first.seuil), isTrue);
+      expect(p.jeuOuvert(jeux.lastWhere((j) => j.activite == null).seuil), isFalse);
+      expect(await p.noterJeu('course', etoiles: 2, score: 14), isTrue);
+      expect(await p.noterJeu('course', etoiles: 1, score: 9), isFalse);
+      expect(p.etoilesJeu('course'), 2);
+      expect(p.recordJeu('course'), 14);
+      expect(p.total, 2, reason: 'les étoiles des jeux ne comptent pas dans le diplôme');
+    });
+  });
+
+  group('écrans', () {
+    testWidgets('première ouverture : présentation, surnom, tutoriel, puis accueil', (t) async {
+      telephone(t);
+      final p = await progresAvec({});
+      await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p));
+      expect(find.textContaining('Coucou'), findsOneWidget);
+      for (var i = 0; i < 4; i++) {
+        await t.tap(find.byKey(const Key('suivant')));
+        await t.pumpAndSettle();
+      }
+      await t.enterText(find.byKey(const Key('surnom')), 'Zorro');
+      await t.tap(find.byKey(const Key('suivant')));
+      await t.pumpAndSettle();
+      expect(find.text('Appuie sur le gros bouton'), findsOneWidget);
+      expect(p.surnom, 'Zorro');
+      await t.tap(find.byKey(const Key('passer')));
+      await t.pumpAndSettle();
+      expect(p.accueilVu, isTrue);
+      expect(find.text('Bonjour Zorro !'), findsOneWidget);
+      expect(find.byKey(const Key('jouer')), findsOneWidget);
+    });
+
+    testWidgets('une activité : trois étapes cochées donnent trois étoiles', (t) async {
+      telephone(t);
+      final p = await progresAvec({'accueil_vu_v1': true});
+      final a = contenu.activites.firstWhere((a) => !a.quiz);
+      await t.pumpWidget(MaterialApp(home: EcranActivite(contenu: contenu, progres: p, activite: a)));
+      for (var i = 0; i < 3; i++) {
+        await t.ensureVisible(find.byKey(Key('etape-$i')));
+        await t.pumpAndSettle();
+        await t.tap(find.byKey(Key('etape-$i')));
+        await t.pump();
+      }
+      await t.ensureVisible(find.byKey(const Key('terminer')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('terminer')));
+      await t.pumpAndSettle();
+      expect(p.etoiles(a.num), 3);
+      expect(find.text('Bravo, champion !'), findsOneWidget);
+    });
+
+    testWidgets('un jeu fermé explique comment l\'ouvrir, un jeu ouvert enregistre la partie', (t) async {
+      telephone(t);
+      final p = await progresAvec({'accueil_vu_v1': true});
+      await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('jeu-course')));
+      await t.pumpAndSettle();
+      expect(find.textContaining('encore fermé'), findsOneWidget);
+      await t.tap(find.byKey(const Key('vers-activites')));
+      await t.pumpAndSettle();
+
+      await p.noter(1, 3);
+      await t.pumpWidget(MaterialApp(home: EcranJeu(jeu: jeux.first, contenu: contenu, progres: p)));
+      final etat = t.state(find.byType(EcranJeu)) as dynamic;
+      // ignore: avoid_dynamic_calls
+      etat.recevoir('{"type":"fin","jeu":"course","score":27,"etoiles":3,"phrase":"Tu as ramassé 27 étoiles !"}');
+      await t.pumpAndSettle();
+      expect(find.text('Nouveau record !'), findsOneWidget);
+      expect(p.recordJeu('course'), 27);
+      expect(p.etoilesJeu('course'), 3);
+    });
+  });
+}

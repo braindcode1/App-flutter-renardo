@@ -1,0 +1,72 @@
+// Jeu 2 — J'entraîne ma machine : une IA apprend avec des exemples (animal ou objet ?).
+export default {
+  id: 'tri',
+  async creer(api) {
+    const { THREE, scene, renard, hud } = api;
+    const animaux = ['coccinelle', 'papillon', 'poisson', 'luciole'];
+    const objets = ['voiture', 'crayon', 'bille', 'gobelet', 'lampion', 'domino'];
+    await api.chargerObjets([...animaux, ...objets], 1.25);
+    api.foret(false);
+    api.cadrer({ debout: [[0, 4.4, 10.5], [0, 1.2, 0]], couche: [[0, 3.2, 8], [0, 1.5, 0]] });
+    renard.groupe.position.set(0, 0, -2.2);
+    api.jouer('Idle_11');
+    // deux grands paniers dessinés en code, aux couleurs de la charte
+    for (const [x, couleur] of [[-1.5, '#2E8B57'], [1.5, '#2864B7']]) {
+      const p = new THREE.Mesh(new THREE.CylinderGeometry(0.95, 0.7, 0.8, 20, 1, true), new THREE.MeshLambertMaterial({ color: couleur, side: THREE.DoubleSide }));
+      p.position.set(x, 0.4, 2);
+      p.castShadow = true;
+      scene.add(p);
+    }
+    const TOTAL = 12;
+    hud.jauge(`La machine apprend : 0 / ${TOTAL} exemples`, 0);
+    hud.consigne('Montre à la machine : animal ou objet ?');
+    api.dire('Une I.A. apprend avec des exemples. Montre-lui : est-ce un animal, ou un objet ?');
+    let fait = 0, juste = 0, courant = null, vol = null;
+    const suite = api.melanger(Array.from({ length: TOTAL }, (_, i) => (i % 2 ? animaux[(i * 3) % animaux.length] : objets[(i * 5) % objets.length])));
+    const suivant = () => {
+      if (fait >= TOTAL) {
+        api.jouer('Victory_Cheer');
+        return api.terminer(juste >= 11 ? 3 : juste >= 8 ? 2 : 1, `Ta machine a appris avec ${TOTAL} exemples : ${juste} étaient justes. Une I.A. apprend comme ça !`);
+      }
+      const nom = suite[fait];
+      const o = api.copie(nom);
+      o.position.set(0, 6, 0.6);
+      scene.add(o);
+      courant = { o, animal: animaux.includes(nom), t: 0 };
+    };
+    const choisir = (animal) => {
+      if (!courant || vol) return;
+      const ok = courant.animal === animal;
+      fait++;
+      if (ok) { hud.score(++juste); api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' }); hud.bandeau('Bien vu !', '#2E8B57', 800); }
+      else { api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' }); hud.bandeau(courant.animal ? "C'était un animal" : "C'était un objet", '#C0392B', 1200); }
+      hud.jauge(`La machine apprend : ${fait} / ${TOTAL} exemples`, fait / TOTAL);
+      vol = { o: courant.o, de: courant.o.position.clone(), vers: new THREE.Vector3(courant.animal ? -1.5 : 1.5, 0.5, 2), t: 0, ok };
+      courant = null;
+    };
+    api.boutons([
+      { html: '<b>Animal</b>', classe: 'texte vert', action: () => choisir(true), touche: 'ArrowLeft' },
+      { html: '<b>Objet</b>', classe: 'texte bleu', action: () => choisir(false), touche: 'ArrowRight' },
+    ]);
+    suivant();
+    return (dt) => {
+      if (courant) {
+        courant.o.position.y += (2.75 - courant.o.position.y) * Math.min(1, dt * 7);
+        courant.o.rotation.y += dt * 1.4;
+      }
+      if (vol) {
+        vol.t += dt * 2.2;
+        const k = Math.min(1, vol.t);
+        vol.o.position.lerpVectors(vol.de, vol.vers, k);
+        vol.o.position.y += Math.sin(k * Math.PI) * 1.6;
+        vol.o.scale.setScalar(1 - k * 0.45);
+        if (k >= 1) {
+          api.etinceler(vol.vers.clone().setY(1), vol.ok ? '#F2B33D' : '#C0392B');
+          scene.remove(vol.o);
+          vol = null;
+          suivant();
+        }
+      }
+    };
+  },
+};

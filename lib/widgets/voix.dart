@@ -1,0 +1,155 @@
+import 'dart:convert';
+
+import 'package:audioplayers/audioplayers.dart';
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter_tts/flutter_tts.dart';
+
+/// La voix de l'application. Les phrases prévues (accueil, tutoriel, cours,
+/// consigne des jeux) sont des enregistrements rangés dans `assets/voix/` :
+/// ils sont dans l'application, rien n'est téléchargé. Toute autre phrase est
+/// lue par la synthèse vocale DU TÉLÉPHONE. L'application n'écoute jamais
+/// l'enfant : pas de micro (règle du projet Renardeau).
+class Voix extends ChangeNotifier {
+  Voix._();
+  static final instance = Voix._();
+
+  /// Coupé dans les tests (pas de moteur vocal).
+  static bool disponible = true;
+
+  FlutterTts? _tts;
+  AudioPlayer? _lecteur;
+  bool _pret = false;
+  String? enCours;
+
+  /// phrase (nettoyée) → nom du clip, et nom du clip → phrase.
+  final Map<String, String> _clipDe = {};
+  final Map<String, String> _phraseDe = {};
+
+  static String _propre(String s) => s.replaceAll(RegExp(r'<[^>]+>'), '').replaceAll('IA', 'I.A.').replaceAll('\u00a0', ' ').trim();
+
+  static bool _melange = false;
+
+  /// La voix et la musique se mélangent, sans se couper l'une l'autre.
+  static Future<void> melanger() async {
+    if (_melange) return;
+    _melange = true;
+    await AudioPlayer.global.setAudioContext(AudioContextConfig(focus: AudioContextConfigFocus.mixWithOthers).build());
+  }
+
+  /// Le texte d'un clip enregistré (pour l'afficher), ou null s'il n'existe pas.
+  String? phrase(String clip) => _phraseDe[clip];
+
+  Future<void> _preparer() async {
+    if (_pret) return;
+    _pret = true;
+    try {
+      final index = jsonDecode(await rootBundle.loadString('assets/voix/index.json')) as Map<String, dynamic>;
+      index.forEach((clip, texte) {
+        _phraseDe[clip] = '$texte';
+        _clipDe[_propre('$texte')] = clip;
+      });
+      await melanger();
+      _lecteur = AudioPlayer(playerId: 'voix');
+      _lecteur!.onPlayerComplete.listen((_) => _fin());
+    } catch (_) {
+      // pas d'enregistrements : la voix du téléphone lit tout
+    }
+    try {
+      _tts = FlutterTts();
+      await _tts!.setLanguage('fr-FR');
+      await _tts!.setSpeechRate(.45);
+      await _tts!.setPitch(1.15);
+      _tts!.setCompletionHandler(() => _fin());
+      _tts!.setCancelHandler(() => _fin());
+    } catch (_) {
+      _tts = null;
+    }
+  }
+
+  void _fin() {
+    enCours = null;
+    notifyListeners();
+  }
+
+  /// Lit [texte]. Un second appui sur le même texte arrête la lecture.
+  /// [clip] force un enregistrement précis (sinon il est retrouvé par le texte).
+  Future<void> dire(String texte, {String? clip}) async {
+    if (!disponible) return;
+    try {
+      await _preparer();
+      if (enCours == texte) {
+        await arreter();
+        return;
+      }
+      await _taire();
+      enCours = texte;
+      notifyListeners();
+      final nom = clip != null && _phraseDe.containsKey(clip) ? clip : _clipDe[_propre(texte)];
+      if (nom != null && _lecteur != null) {
+        try {
+          await _lecteur!.play(AssetSource('voix/$nom.mp3'));
+          return;
+        } catch (_) {
+          // enregistrement illisible : la voix du téléphone prend le relais
+        }
+      }
+      await _tts?.speak(_propre(texte));
+      if (_tts == null) _fin();
+    } catch (_) {
+      _fin(); // pas de moteur vocal sur l'appareil : l'application reste utilisable
+    }
+  }
+
+  /// Joue un enregistrement par son nom ; [secours] est lu par le téléphone s'il manque.
+  Future<void> direClip(String clip, {required String secours}) async {
+    if (!disponible) return;
+    await _preparer();
+    await dire(_phraseDe[clip] ?? secours, clip: clip);
+  }
+
+  Future<void> _taire() async {
+    try {
+      await _lecteur?.stop();
+    } catch (_) {}
+    try {
+      await _tts?.stop();
+    } catch (_) {}
+  }
+
+  Future<void> arreter() async {
+    await _taire();
+    _fin();
+  }
+}
+
+/// La petite musique de fond : une boucle douce, incluse dans l'application.
+/// Elle se coupe dans l'espace Parents et quand l'application passe à l'arrière-plan.
+class Musique {
+  Musique._();
+  static final instance = Musique._();
+  static const volume = .10;
+
+  AudioPlayer? _lecteur;
+  bool _joue = false;
+
+  Future<void> jouer() async {
+    if (!Voix.disponible || _joue) return;
+    try {
+      await Voix.melanger();
+      _lecteur ??= AudioPlayer(playerId: 'musique');
+      await _lecteur!.setReleaseMode(ReleaseMode.loop);
+      await _lecteur!.play(AssetSource('voix/musique.mp3'), volume: volume);
+      _joue = true;
+    } catch (_) {
+      // pas de son sur cet appareil : l'application reste utilisable
+    }
+  }
+
+  Future<void> arreter() async {
+    _joue = false;
+    try {
+      await _lecteur?.stop();
+    } catch (_) {}
+  }
+}
