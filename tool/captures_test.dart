@@ -8,6 +8,7 @@ import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/jeux.dart';
+import 'package:renardeau/ecrans/video_lecon.dart';
 import 'package:renardeau/main.dart';
 import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/renardeau3d.dart';
@@ -105,6 +106,14 @@ void main() {
       await capturer(t, nom, RenardeauApp(contenu: contenu, progres: p, ongletInitial: onglet), hauteur: hauteur);
     });
   }
+  testWidgets('10-jeu-presente', (t) async {
+    final p = await progres();
+    await capturer(t, '10-jeu-presente', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2), avant: () => t.tap(find.byKey(const Key('jeu-course'))));
+  });
+  testWidgets('11-lecon-video', (t) async {
+    final a = contenu.activites[6];
+    await capturer(t, '11-lecon-video', app(EcranVideoLecon(activite: a, chapitre: contenu.chapitre(a.chap))));
+  });
   testWidgets('06-activite', (t) async {
     final p = await progres();
     await capturer(t, '06-activite', app(EcranActivite(contenu: contenu, progres: p, activite: contenu.activites[6])), hauteur: 4600);

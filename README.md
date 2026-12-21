@@ -53,6 +53,10 @@ dessus une bouche mobile, réutilisable dans toute scène : `poserBouche(modele)
 python3 tool/bouche.py     # la pièce 3D et ses quatre formes (ouvert, rond, étiré, sourire) → assets/3d/bouche.json
 python3 tool/bouches.py    # les pistes labiales → assets/voix/bouches.json : à relancer après tout nouvel enregistrement
 ```
+Les pistes suivent les mots : les formes de bouche viennent des règles de prononciation de
+[TalkingHead](https://github.com/met4citizen/TalkingHead) (licence MIT, outil de fabrication seulement), calées sur
+le son de chaque enregistrement. `Renardeau3D(suitVoix: true)` dit tout ce que la voix de l'application lit : il
+présente ainsi chaque leçon, chaque leçon en vidéo et chaque jeu.
 Pendant un enregistrement, les lèvres suivent sa piste ; avec la voix du téléphone, elles font des syllabes ; le reste
 du temps, l'expression va avec l'animation (grand sourire pour un bravo, petit « o » quand il cherche).
 

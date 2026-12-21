@@ -41,6 +41,21 @@ class ControleurRenardeau extends ControleurScene {
     if (await _suivreLaVoix() == null) parler(reste);
   }
 
+  bool _raconte = false;
+
+  /// Renardeau dit tout ce que la voix de l'application lit, d'où que vienne la lecture (voir [Renardeau3D.suitVoix]).
+  Future<void> suivre() async {
+    final v = Voix.instance, texte = v.enCours;
+    if (texte == null || v.enPause) {
+      if (_raconte) jouer('Idle_11');
+      _raconte = false;
+      return;
+    }
+    _raconte = true;
+    if (!v.sonne) return parler(Voix.estimation(texte), bouche: _fermee);
+    if (await _suivreLaVoix() == null && v.enCours == texte) parler(Voix.estimation(texte));
+  }
+
   /// Cale les gestes et les lèvres sur l'enregistrement en cours. Renvoie sa durée, ou null (voix du téléphone).
   Future<double?> _suivreLaVoix() async {
     final d = await Voix.instance.duree();

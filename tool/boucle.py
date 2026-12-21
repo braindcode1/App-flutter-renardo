@@ -5,6 +5,7 @@ les deux et raccorde en fondu de 60 ms. Volume égalisé à -18 LUFS. Demande nu
 """
 import subprocess
 import sys
+from pathlib import Path
 
 import numpy as np
 
@@ -12,7 +13,7 @@ SR, PAS = 44100, 441
 
 
 def lire(p):
-    b = subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
+    b = subprocess.run(['ffmpeg', '-v', 'error', '-i', '-', '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], input=Path(p).read_bytes(), capture_output=True, check=True).stdout
     return np.frombuffer(b, '<f4').reshape(-1, 2).copy()
 
 
@@ -66,7 +67,8 @@ def main(entree, sortie):
     brut = ['-f', 'f32le', '-ac', '2', '-ar', str(SR), '-i', '-']
     m = subprocess.run(['ffmpeg', '-hide_banner', *brut, '-af', 'ebur128', '-f', 'null', '-'], input=y.astype('<f4').tobytes(), capture_output=True).stderr.decode()
     lufs = float(m.rsplit('I:', 1)[1].split('LUFS')[0])
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', *brut, '-af', f'volume={-18 - lufs:.2f}dB,alimiter=limit=0.9:level=false', '-map_metadata', '-1', '-c:a', 'libmp3lame', '-b:a', '112k', sortie], input=y.astype('<f4').tobytes(), check=True)
+    mp3 = subprocess.run(['ffmpeg', '-v', 'error', *brut, '-af', f'volume={-18 - lufs:.2f}dB,alimiter=limit=0.9:level=false', '-map_metadata', '-1', '-c:a', 'libmp3lame', '-b:a', '112k', '-f', 'mp3', '-'], input=y.astype('<f4').tobytes(), capture_output=True, check=True).stdout
+    Path(sortie).write_bytes(mp3)
     print(f'{sortie} : {len(y) / SR:.1f} s (de {s:.2f} à {z:.2f}), ressemblance {c:.2f}, {lufs:.1f} LUFS à l\'origine')
 
 

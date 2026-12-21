@@ -82,6 +82,9 @@ class Voix extends ChangeNotifier {
   bool _parClip = false;
   String? _nomEnCours;
 
+  /// Vrai dès que le son de la phrase en cours est lancé (les abonnés sont prévenus à ce moment-là aussi).
+  bool sonne = false;
+
   /// La piste labiale de l'enregistrement en cours, ou null (voix du téléphone, silence).
   String? get bouche => _parClip && enCours != null ? _boucheDe[_nomEnCours] : null;
   String _langueEnCours = francais;
@@ -106,6 +109,7 @@ class Voix extends ChangeNotifier {
       }
       await _taire();
       enPause = false;
+      sonne = _parClip = false;
       enCours = texte;
       _clipEnCours = clip;
       _langueEnCours = langue;
@@ -116,6 +120,7 @@ class Voix extends ChangeNotifier {
       if (_parClip) {
         try {
           await _lecteur!.play(AssetSource('voix/$nom.mp3'));
+          _sonner(texte);
           return;
         } catch (_) {
           // enregistrement illisible : la voix du téléphone prend le relais
@@ -123,6 +128,7 @@ class Voix extends ChangeNotifier {
         }
       }
       await _parler(langue == francais ? _propre(texte) : texte.trim(), langue);
+      _sonner(texte);
     } catch (_) {
       _fin(); // pas de moteur vocal sur l'appareil : l'application reste utilisable
     }
@@ -134,6 +140,12 @@ class Voix extends ChangeNotifier {
     if (!disponible) return;
     await _preparer();
     await dire(_phraseDe[clip] ?? secours, clip: clip, langue: clip.startsWith('en-') ? anglais : francais);
+  }
+
+  void _sonner(String texte) {
+    if (enCours != texte || sonne) return;
+    sonne = true;
+    notifyListeners();
   }
 
   static const francais = 'fr-FR', anglais = 'en-GB';

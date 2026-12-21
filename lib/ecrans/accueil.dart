@@ -45,7 +45,7 @@ class Accueil extends StatelessWidget {
               transitionsBuilder: (_, a, _, child) => FadeTransition(opacity: a, child: ScaleTransition(scale: Tween(begin: .96, end: 1.0).animate(CurvedAnimation(parent: a, curve: Curves.easeOutCubic)), child: child)),
             ));
         void ouvrirJeu(Jeu j) => progres.jeuOuvert(j.seuil, activite: j.activite)
-            ? Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranJeu(jeu: j, contenu: contenu, progres: progres)))
+            ? unawaited(FicheJeu.ouvrir(context, jeu: j, contenu: contenu, progres: progres, versActivites: () => allerA(1)))
             : allerA(2);
         // Au plus 4 bulles de chaque côté de Renardeau (sa hauteur) ; au-delà de 12 matières, les autres se rangent dessous.
         final autour = presentes.length > 12 ? presentes.take(8).toList() : presentes;

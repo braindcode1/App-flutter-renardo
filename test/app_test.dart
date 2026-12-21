@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 import 'dart:math';
@@ -564,6 +565,41 @@ void main() {
       await etat.recevoir('{"type":"clip","nom":"../autre","texte":"x"}');
       await t.pump();
       expect(find.byType(EcranJeu), findsOneWidget);
+    });
+
+    testWidgets('Renardeau présente chaque jeu ouvert, depuis l\'accueil aussi', (t) async {
+      telephone(t);
+      final p = await progresAvec({'accueil_vu_v1': true});
+      await p.noter(1, 3);
+      late BuildContext page;
+      await t.pumpWidget(MaterialApp(home: Builder(builder: (c) {
+        page = c;
+        return const Scaffold();
+      })));
+      final jeu = jeux.first;
+      unawaited(FicheJeu.ouvrir(page, jeu: jeu, contenu: contenu, progres: p, versActivites: () {}));
+      await t.pumpAndSettle();
+      final renard = t.widget<Renardeau3D>(find.byKey(const Key('presentateur')));
+      expect(renard.suitVoix, isTrue);
+      expect(find.text(jeu.regle), findsOneWidget);
+      await t.tap(find.byKey(const Key('jouer')));
+      await t.pumpAndSettle();
+      expect(t.widget<EcranJeu>(find.byType(EcranJeu)).regleDite, isFalse); // rien n'a été entendu : le jeu dira la règle
+    });
+
+    testWidgets('Renardeau dit ce que la voix lit, et se tait avec elle', (t) async {
+      final c = ControleurRenardeau();
+      final v = Voix.instance;
+      addTearDown(() => v.enCours = null);
+      v.enCours = 'Bonjour les enfants';
+      await c.suivre();
+      expect(c.journal.last, allOf(startsWith('window.renardeau.parler('), contains('"bouche":"D"'))); // la voix n'a pas commencé
+      v.sonne = true;
+      await c.suivre();
+      expect(c.journal.last, allOf(startsWith('window.renardeau.parler('), isNot(contains('bouche')))); // voix du téléphone
+      v.enCours = null;
+      await c.suivre();
+      expect(c.journal.last, 'window.renardeau.jouer("Idle_11",{})');
     });
 
     testWidgets('un jeu fermé explique comment l\'ouvrir, un jeu ouvert enregistre la partie', (t) async {
