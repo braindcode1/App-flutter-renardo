@@ -19,7 +19,14 @@ class Jeu {
   /// Numéro de l'activité qui ouvre ce jeu, pour les jeux du chapitre
   /// « Je crée mon jeu avec l'IA » (sinon le jeu s'ouvre au [seuil]).
   final int? activite;
+
+  /// Affiche du jeu (image carrée, tiers inférieur gauche laissé libre pour Renardeau), déduite de l'id. Si elle
+  /// manque, l'application et le circuit dessinent une affiche de repli (couleur du jeu, icône, Renardeau 2D).
+  String get affiche => cheminAffiche(id);
 }
+
+/// `assets/jeux/affiches/affiche-<id>.webp`
+String cheminAffiche(String id) => 'assets/jeux/affiches/affiche-$id.webp';
 
 /// Les jeux, dans l'ordre où ils s'ouvrent. Les treize premiers illustrent une
 /// idée du livre et s'ouvrent au fil des activités ; les suivants s'ouvrent
