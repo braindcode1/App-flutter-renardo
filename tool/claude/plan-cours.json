@@ -935,6 +935,396 @@
      "titre": "L'ordinateur et ses parties"
     }
    ]
+  },
+  {
+   "n": 60,
+   "matiere": "geographie",
+   "titre": "Je me repère",
+   "classe": "CP",
+   "couleur": "#0E7490",
+   "clair": "#DBF1F6",
+   "pose": "cartable",
+   "accroche": "Le plan de la classe, le chemin de l'école, le globe et le planisphère.",
+   "contenu": [
+    "Le plan de ma classe",
+    "Le chemin de l'école",
+    "Devant, derrière, à gauche, à droite",
+    "Du globe au planisphère",
+    "Nord, sud, est, ouest"
+   ],
+   "lecons": [
+    {
+     "num": 297,
+     "titre": "Le plan de ma classe"
+    },
+    {
+     "num": 298,
+     "titre": "Le chemin de l'école"
+    },
+    {
+     "num": 299,
+     "titre": "Devant, derrière, à gauche, à droite"
+    },
+    {
+     "num": 300,
+     "titre": "Du globe au planisphère"
+    },
+    {
+     "num": 301,
+     "titre": "Nord, sud, est, ouest"
+    }
+   ]
+  },
+  {
+   "n": 61,
+   "matiere": "geographie",
+   "titre": "Où vivent les êtres humains ?",
+   "classe": "CE1",
+   "couleur": "#0E7490",
+   "clair": "#DBF1F6",
+   "pose": "eleve-marche",
+   "accroche": "Les lieux peuplés, les lieux presque vides et les manières d'habiter.",
+   "contenu": [
+    "Où habite-t-on sur la Terre ?",
+    "Ville, village ou campagne ?",
+    "Vivre à la montagne ou au bord de la mer",
+    "Vivre dans le froid ou dans le désert",
+    "Décrire un paysage"
+   ],
+   "lecons": [
+    {
+     "num": 302,
+     "titre": "Où habite-t-on sur la Terre ?"
+    },
+    {
+     "num": 303,
+     "titre": "Ville, village ou campagne ?"
+    },
+    {
+     "num": 304,
+     "titre": "Vivre à la montagne ou au bord de la mer"
+    },
+    {
+     "num": 305,
+     "titre": "Vivre dans le froid ou dans le désert"
+    },
+    {
+     "num": 306,
+     "titre": "Décrire un paysage"
+    }
+   ]
+  },
+  {
+   "n": 62,
+   "matiere": "geographie",
+   "titre": "Vivre en France",
+   "classe": "CE2",
+   "couleur": "#0E7490",
+   "clair": "#DBF1F6",
+   "pose": "famille",
+   "accroche": "Où vit la population, se loger et travailler en France.",
+   "contenu": [
+    "Où vivent les habitants de la France ?",
+    "Se loger : maison ou immeuble ?",
+    "Les quartiers d'une ville",
+    "Travailler aux champs, à l'usine, au bureau",
+    "Tourisme et loisirs en France"
+   ],
+   "lecons": [
+    {
+     "num": 307,
+     "titre": "Où vivent les habitants de la France ?"
+    },
+    {
+     "num": 308,
+     "titre": "Se loger : maison ou immeuble ?"
+    },
+    {
+     "num": 309,
+     "titre": "Les quartiers d'une ville"
+    },
+    {
+     "num": 310,
+     "titre": "Travailler aux champs, à l'usine, au bureau"
+    },
+    {
+     "num": 311,
+     "titre": "Tourisme et loisirs en France"
+    }
+   ]
+  },
+  {
+   "n": 63,
+   "matiere": "geographie",
+   "titre": "La France, l'Europe et le monde",
+   "classe": "CM1-CM2",
+   "couleur": "#0E7490",
+   "clair": "#DBF1F6",
+   "pose": "tableau",
+   "accroche": "Se nourrir, se déplacer, Internet, les régions, l'eau douce et l'Union européenne.",
+   "contenu": [
+    "Du champ à l'assiette",
+    "Se déplacer en France et dans le monde",
+    "Internet relie le monde",
+    "Les régions et l'eau douce en France",
+    "L'Union européenne"
+   ],
+   "lecons": [
+    {
+     "num": 312,
+     "titre": "Du champ à l'assiette"
+    },
+    {
+     "num": 313,
+     "titre": "Se déplacer en France et dans le monde"
+    },
+    {
+     "num": 314,
+     "titre": "Internet relie le monde"
+    },
+    {
+     "num": 315,
+     "titre": "Les régions et l'eau douce en France"
+    },
+    {
+     "num": 316,
+     "titre": "L'Union européenne"
+    }
+   ]
+  },
+  {
+   "n": 64,
+   "matiere": "terre",
+   "titre": "Le ciel au-dessus de moi",
+   "classe": "CP-CE1",
+   "couleur": "#4338CA",
+   "clair": "#E4E3FB",
+   "pose": "reflechit",
+   "accroche": "Observer le Soleil, la Lune, les étoiles et la météo sans danger.",
+   "contenu": [
+    "Le Soleil, notre étoile",
+    "La Lune change de forme",
+    "Les étoiles et les constellations",
+    "Quel temps fait-il ?",
+    "Nuages, pluie, neige et vent"
+   ],
+   "lecons": [
+    {
+     "num": 317,
+     "titre": "Le Soleil, notre étoile"
+    },
+    {
+     "num": 318,
+     "titre": "La Lune change de forme"
+    },
+    {
+     "num": 319,
+     "titre": "Les étoiles et les constellations"
+    },
+    {
+     "num": 320,
+     "titre": "Quel temps fait-il ?"
+    },
+    {
+     "num": 321,
+     "titre": "Nuages, pluie, neige et vent"
+    }
+   ]
+  },
+  {
+   "n": 65,
+   "matiere": "terre",
+   "titre": "Ombre et lumière",
+   "classe": "CE2-CM1",
+   "couleur": "#4338CA",
+   "clair": "#E4E3FB",
+   "pose": "eleve-tablette",
+   "accroche": "Sources de lumière, ombres, phases de la Lune et mesures de la météo.",
+   "contenu": [
+    "D'où vient la lumière ?",
+    "Transparent, translucide ou opaque ?",
+    "Comment se forme une ombre ?",
+    "Les phases de la Lune",
+    "La station météo"
+   ],
+   "lecons": [
+    {
+     "num": 322,
+     "titre": "D'où vient la lumière ?"
+    },
+    {
+     "num": 323,
+     "titre": "Transparent, translucide ou opaque ?"
+    },
+    {
+     "num": 324,
+     "titre": "Comment se forme une ombre ?"
+    },
+    {
+     "num": 325,
+     "titre": "Les phases de la Lune"
+    },
+    {
+     "num": 326,
+     "titre": "La station météo"
+    }
+   ]
+  },
+  {
+   "n": 66,
+   "matiere": "terre",
+   "titre": "Le système solaire",
+   "classe": "CM1-CM2",
+   "couleur": "#4338CA",
+   "clair": "#E4E3FB",
+   "pose": "eleve-trophee",
+   "accroche": "Les planètes, la Terre qui tourne et l'exploration de l'espace.",
+   "contenu": [
+    "Les huit planètes",
+    "La Terre tourne sur elle-même",
+    "La Terre tourne autour du Soleil",
+    "Les astronautes et les fusées",
+    "Les satellites et les robots de l'espace"
+   ],
+   "lecons": [
+    {
+     "num": 327,
+     "titre": "Les huit planètes"
+    },
+    {
+     "num": 328,
+     "titre": "La Terre tourne sur elle-même"
+    },
+    {
+     "num": 329,
+     "titre": "La Terre tourne autour du Soleil"
+    },
+    {
+     "num": 330,
+     "titre": "Les astronautes et les fusées"
+    },
+    {
+     "num": 331,
+     "titre": "Les satellites et les robots de l'espace"
+    }
+   ]
+  },
+  {
+   "n": 67,
+   "matiere": "terre",
+   "titre": "La Terre active",
+   "classe": "CM2",
+   "couleur": "#4338CA",
+   "clair": "#E4E3FB",
+   "pose": "lecture",
+   "accroche": "Volcans, séismes, fossiles, risques naturels, météo et climat.",
+   "contenu": [
+    "Les volcans",
+    "Les séismes",
+    "Les fossiles racontent le passé",
+    "Tempêtes et inondations : se protéger",
+    "Météo ou climat ?"
+   ],
+   "lecons": [
+    {
+     "num": 332,
+     "titre": "Les volcans"
+    },
+    {
+     "num": 333,
+     "titre": "Les séismes"
+    },
+    {
+     "num": 334,
+     "titre": "Les fossiles racontent le passé"
+    },
+    {
+     "num": 335,
+     "titre": "Tempêtes et inondations : se protéger"
+    },
+    {
+     "num": 336,
+     "titre": "Météo ou climat ?"
+    }
+   ]
+  },
+  {
+   "n": 68,
+   "matiere": "sport",
+   "titre": "Je bouge",
+   "classe": "CP-CE2",
+   "couleur": "#BE185D",
+   "clair": "#FBE1EC",
+   "pose": "applaudit",
+   "accroche": "Courir, sauter, garder l'équilibre et jouer ensemble, avec un adulte.",
+   "contenu": [
+    "Je m'échauffe",
+    "Courir, sauter, lancer",
+    "L'équilibre et la gymnastique",
+    "Danser et suivre un rythme",
+    "Jouer en équipe et respecter les règles"
+   ],
+   "lecons": [
+    {
+     "num": 337,
+     "titre": "Je m'échauffe"
+    },
+    {
+     "num": 338,
+     "titre": "Courir, sauter, lancer"
+    },
+    {
+     "num": 339,
+     "titre": "L'équilibre et la gymnastique"
+    },
+    {
+     "num": 340,
+     "titre": "Danser et suivre un rythme"
+    },
+    {
+     "num": 341,
+     "titre": "Jouer en équipe et respecter les règles"
+    }
+   ]
+  },
+  {
+   "n": 69,
+   "matiere": "sport",
+   "titre": "Mon corps en action",
+   "classe": "CE2-CM2",
+   "couleur": "#BE185D",
+   "clair": "#FBE1EC",
+   "pose": "eleve-marche",
+   "accroche": "Le cœur, les cinq sens, le cerveau, la sécurité et le repos.",
+   "contenu": [
+    "Mon cœur bat plus vite",
+    "Les cinq sens",
+    "Le cerveau, chef d'orchestre",
+    "Nager, rouler, marcher en sécurité",
+    "Récupérer : boire, respirer, dormir"
+   ],
+   "lecons": [
+    {
+     "num": 342,
+     "titre": "Mon cœur bat plus vite"
+    },
+    {
+     "num": 343,
+     "titre": "Les cinq sens"
+    },
+    {
+     "num": 344,
+     "titre": "Le cerveau, chef d'orchestre"
+    },
+    {
+     "num": 345,
+     "titre": "Nager, rouler, marcher en sécurité"
+    },
+    {
+     "num": 346,
+     "titre": "Récupérer : boire, respirer, dormir"
+    }
+   ]
   }
  ],
  "matieres": {
@@ -943,6 +1333,9 @@
   "chimie": "La matière (chimie)",
   "emc": "Vivre ensemble (EMC)",
   "art": "L'art",
-  "techno": "La technologie"
+  "techno": "La technologie",
+  "geographie": "La géographie",
+  "terre": "La Terre et l'espace",
+  "sport": "Le sport et le corps"
  }
 }

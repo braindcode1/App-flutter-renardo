@@ -44,6 +44,20 @@ const srv = http.createServer((q, r) => {
   page.on('pageerror', (e) => erreurs.push(String(e)));
   page.on('console', (m) => m.type() === 'error' && erreurs.push(m.text()));
   page.on('request', (q) => { if (!q.url().startsWith(base) && !q.url().startsWith('blob:') && !q.url().startsWith('data:')) dehors.push(q.url()); });
+  // contrôle des boutons du bas : un texte coupé est signalé (412 × 870)
+  await page.addInitScript(() => {
+    window.__debordements = [];
+    const voir = () => requestAnimationFrame(() => requestAnimationFrame(() => {
+      for (const b of document.querySelectorAll('#bas button')) {
+        const r = b.getBoundingClientRect();
+        if (b.scrollWidth > b.clientWidth + 1 || b.scrollHeight > b.clientHeight + 1 || r.right > innerWidth + 1 || r.left < -1) {
+          const t = b.textContent.trim();
+          if (!window.__debordements.includes(t)) window.__debordements.push(t);
+        }
+      }
+    }));
+    addEventListener('DOMContentLoaded', () => { const bas = document.querySelector('#bas'); if (bas) new MutationObserver(voir).observe(bas, { childList: true }); });
+  });
   await page.goto(scene ? `${base}${pageApp.adresse}` : `${base}/?jeu=${id}&vite`);
   const messages = () => page.evaluate(() => (window.__messages || []).map((m) => JSON.parse(m)));
   await page.waitForFunction(() => (window.__messages || []).some((m) => /"type":"(pret|erreur)"/.test(m)), null, { timeout: 60000 }).catch(() => erreurs.push('le jeu ne démarre pas'));
@@ -61,6 +75,8 @@ const srv = http.createServer((q, r) => {
     }
   }
   const ms = await messages();
+  const debordements = scene ? [] : await page.evaluate(() => window.__debordements || []);
+  for (const t of debordements) erreurs.push(`bouton coupé : ${t}`);
   for (const m of ms) if (m.type === 'erreur') erreurs.push(m.message);
   console.log(JSON.stringify({ jeu: id, pret: ms.some((m) => m.type === 'pret'), fin, phrasesLues: ms.filter((m) => m.type === 'dire').length, animations: ms.filter((m) => m.type === 'animation').map((m) => m.nom), erreurs, requetesExternes: dehors }, null, 1));
   await nav.close(); srv.close();

@@ -53,21 +53,95 @@ J = {
   ("familles-instruments", "Les familles d'instruments", 267, "Classer des instruments dessinés en code : cordes, vents, percussions."),
   ("aigu-grave", "Aigu ou grave ?", 268, "Écouter un son généré (WebAudio, pas de fichier) : aigu ou grave ? fort ou doux ?"),
   ("orchestre-chef", "Chef d'orchestre", 270, "Renardeau dirige : l'enfant fait jouer les animaux dans l'ordre d'une partition simple."),
-  ("grotte-peinte", "La grotte peinte", 273, "Éclairer une grotte avec une lampe pour découvrir des formes de peintures préhistoriques dessinées en code et répondre aux questions."),
+  ("grotte-peinte", "La grotte peinte", 272, "Éclairer une grotte avec une lampe pour découvrir des formes de peintures préhistoriques dessinées en code et répondre aux questions."),
  ],
  "techno": [
   ("objet-fonction", "À quoi ça sert ?", 277, "Associer chaque objet animé (parapluie, montre, ciseaux, lampe) à sa fonction."),
   ("matieres-objets", "De quoi c'est fait ?", 278, "Classer des objets par matériau : bois, métal, plastique, tissu."),
   ("circuit-ampoule", "Allume l'ampoule !", 282, "Relier pile, fils et ampoule dessinés en code pour fermer le circuit ; l'ampoule s'allume."),
-  ("conducteur-isolant", "Conducteur ou isolant ?", 284, "Placer un objet dans le circuit : l'ampoule s'allume-t-elle ? Classer clé, crayon en bois, bille, gomme."),
+  ("conducteur-isolant", "Conducteur ou isolant ?", 285, "Placer un objet dans le circuit : l'ampoule s'allume-t-elle ? Classer clé, crayon en bois, bille, gomme."),
   ("levier-balance", "Le levier", 287, "Déplacer le point d'appui d'une balançoire pour soulever un gros animal avec un petit."),
   ("engrenages", "Les engrenages", 289, "Placer des roues dentées pour faire tourner la dernière dans le sens demandé."),
   ("poulie-puits", "La poulie", 290, "Monter un seau avec ou sans poulie : comparer l'effort (jauge)."),
   ("robot-chemin", "Programme le robot", 293, "Le robot animé avance sur un quadrillage : l'enfant compose une suite de flèches (algorithme) pour atteindre l'étoile."),
-  ("capteurs-robot", "Les capteurs du robot", 295, "Le robot doit éviter les obstacles : choisir le bon capteur (lumière, contact, distance) pour chaque situation."),
+  ("capteurs-robot", "Les capteurs du robot", 294, "Le robot doit éviter les obstacles : choisir le bon capteur (lumière, contact, distance) pour chaque situation."),
  ],
 }
+NOUVEAUX = {
+ "maths": [
+  ("paquets-de-dix", "Les paquets de dix", 128, "Des pommes arrivent en vrac : l'enfant les met par paquets de 10 dans des paniers, puis choisit le nombre obtenu parmi 3 (dizaines et unités de 11 à 99)."),
+  ("marche-monnaie", "Le marché de Renardeau", 135, "Un animal achète un objet en euros entiers (1 à 20 €) : l'enfant pose des pièces et billets dessinés en code (1, 2, 5, 10 €) pour faire le prix juste ; dans les dernières manches, il rend la monnaie. Plusieurs combinaisons sont acceptées."),
+  ("fusee-tables", "La fusée des tables", 139, "Une multiplication s'affiche (tables de 2, 5 et 10, puis 3 et 4) : chaque bon résultat parmi 3 remplit le réservoir ; la fusée animée décolle à la fin. Une erreur est expliquée par l'addition répétée."),
+  ("pizzeria-fractions", "La pizzeria des fractions", 141, "Un animal commande 1/2, 1/4 ou 3/4 de pizza : l'enfant touche les parts égales pour servir la bonne fraction, puis valide."),
+  ("balance-kilos", "La balance du marché", 145, "Une balance à plateaux dessinée en code : l'enfant pose des masses de 100 g, 200 g, 500 g et 1 kg pour l'équilibrer. Rappel : 1 kg = 1 000 g."),
+  ("horloge-village", "L'horloge du village", 146, "Renardeau dit une heure : l'enfant règle la petite et la grande aiguille avec de gros boutons (heures justes, puis demi-heures et quarts). La petite aiguille avance aussi entre deux heures."),
+  ("diagramme-foret", "Le diagramme de la forêt", 151, "Des animaux votent pour leur goûter : l'enfant monte les barres du diagramme à la bonne hauteur, puis répond à une question de lecture (le plus, le moins, combien de plus)."),
+  ("miroir-magique", "Le miroir magique", 155, "La moitié d'un motif est dessinée sur un quadrillage de grandes cases : l'enfant touche les cases symétriques de l'autre côté de l'axe vertical, puis horizontal."),
+  ("roue-hasard", "La roue du hasard", 161, "Une roue à secteurs égaux de couleurs : avant de la lancer, l'enfant dit si une couleur est impossible, possible ou certaine, puis quelle couleur a le plus de chances. Jamais d'argent, de mise ni de gain au hasard : seules les bonnes réponses comptent."),
+  ("potager-aires", "Le potager de Renardeau", 164, "Sur un quadrillage, l'enfant agrandit un potager rectangulaire pour obtenir l'aire demandée en carreaux, puis compte la clôture (le périmètre). Tout rectangle qui convient est accepté."),
+ ],
+ "geographie": [
+  ("facteur-quartier", "Le facteur du quartier", 298, "Un plan simple du quartier, vu de dessus : Renardeau livre une lettre en suivant des consignes (tout droit, à gauche, à droite) jusqu'à l'école, la mairie ou la boulangerie."),
+  ("ville-campagne", "Ville, village, campagne ?", 303, "Des éléments de paysage arrivent (immeuble, champ, ferme, place du village) : l'enfant les pose dans le bon paysage parmi trois."),
+  ("champ-assiette", "Du champ à l'assiette", 312, "Remettre dans l'ordre le voyage du pain, puis d'autres aliments : champ, moulin, boulangerie, magasin, assiette."),
+ ],
+ "terre": [
+  ("theatre-ombres", "Le théâtre d'ombres", 324, "Une lampe, un objet et un écran : l'enfant approche ou éloigne la lampe pour que l'ombre ait la taille demandée. Plus la lampe est près de l'objet, plus l'ombre est grande."),
+  ("station-meteo", "La station météo", 326, "Un relevé simple (thermomètre, pluviomètre, girouette) dessiné en code : l'enfant choisit l'instrument utile, puis lit la bonne valeur."),
+  ("voyage-planetes", "Voyage dans l'espace", 327, "Ranger les huit planètes de la plus proche à la plus éloignée du Soleil : Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune. Renardeau précise que les tailles et les distances ne sont pas à l'échelle."),
+  ("alerte-volcan", "Alerte volcan", 332, "Un volcan dessiné en code fume : l'enfant choisit les bons gestes (écouter les consignes, s'éloigner avec un adulte, se protéger des cendres). Personne n'est blessé."),
+  ("petit-paleontologue", "Le petit paléontologue", 334, "L'enfant frotte le sable avec le doigt pour découvrir un fossile en formes simples (ammonite, feuille, empreinte de pas), puis choisit son nom."),
+ ],
+ "sport": [
+  ("gym-renardeau", "La gym de Renardeau", 340, "Renardeau enchaîne des mouvements avec ses animations d'origine (Hop_with_Arms_Raised, Bubble_Dance, Clapping_Run, Wave_One_Hand) : l'enfant retient la suite et touche les cartes des mouvements dans l'ordre."),
+ ],
+ "ia": [
+  ("oeil-machine", "L'œil de la machine", 5, "Une grille cache un objet officiel : les cases s'ouvrent une à une, comme des indices. L'enfant devine l'objet parmi 3 le plus tôt possible. Rappel : une IA reconnaît une image à partir d'exemples et peut se tromper."),
+  ("trois-sources", "Le détective des sources", 9, "Renardeau lit une affirmation simple et vérifiable. L'enfant interroge trois animaux, chacun avec une source (livre, adulte, site), puis choisit : confirmé, faux ou à vérifier."),
+  ("coffre-secrets", "Le coffre aux secrets", 10, "Des cartes arrivent (nom de famille, adresse, mot de passe, couleur préférée, animal préféré) : l'enfant met au coffre ce qu'on ne donne jamais à une IA et laisse le reste dehors."),
+ ],
+ "temps": [
+  ("ronde-des-mois", "La ronde des mois", 43, "Douze stands en cercle : l'enfant replace les mois manquants dans l'ordre, puis trouve le mois d'avant et le mois d'après."),
+ ],
+ "histoire": [
+  ("mosaique-romaine", "La mosaïque romaine", 50, "Un motif romain géométrique est incomplet : l'enfant pose les carreaux de la bonne couleur. Entre deux motifs, une question sur la vie à Rome tirée de la leçon."),
+  ("colonnes-romaines", "Les colonnes romaines", 69, "Un siècle est demandé (de 1 à 21) : l'enfant construit son nombre romain avec des blocs I, V et X. Le code calcule l'écriture correcte (IV, IX, XIV, XIX) et l'explique."),
+  ("pyramide-pharaon", "La pyramide du pharaon", 73, "Chaque bonne réponse sur l'Égypte des pharaons (questions tirées de la leçon) pose un bloc ; la pyramide se termine à la dernière manche."),
+ ],
+ "anglais": [
+  ("wolf-time", "What's the time, Mr Wolf?", 87, "Le loup officiel dit une heure juste en anglais : l'enfant touche la bonne horloge parmi 3 et avance d'un pas. Le loup est drôle, jamais effrayant."),
+  ("city-walk", "Where is the museum?", 96, "Une petite ville vue de haut : Renardeau entend turn left, turn right ou go straight on et l'enfant le guide jusqu'au musée."),
+ ],
+ "francais": [
+  ("chantier-phrase", "Le chantier de la phrase", 102, "Des mots sur des briques sont mélangés : l'enfant les remet dans l'ordre. Le mot avec la majuscule va au début, le point à la fin. Accepte tous les ordres corrects."),
+  ("pont-contraires", "Le pont des contraires", 104, "Un mot est écrit sur une rive : l'enfant touche son contraire parmi 3 planches pour faire avancer le pont."),
+  ("aimants-sujet", "Les aimants du verbe", 108, "Une phrase courte s'affiche : l'enfant attrape le verbe, puis son sujet, avec l'aimant. Aide : « Qui est-ce qui… ? »"),
+  ("gare-des-temps", "La gare des temps", 114, "Une phrase arrive en train : l'enfant l'envoie sur le quai Hier (passé), Aujourd'hui (présent) ou Demain (futur)."),
+ ],
+ "espagnol": [
+  ("mercado-comida", "El mercado", 190, "Un animal demande un aliment en espagnol (el pan, la manzana, la naranja, el plátano, el limón, la fresa) : l'enfant met le bon dans le panier."),
+ ],
+ "biologie": [
+  ("jardinier-plante", "Le petit jardinier", 199, "Une plante a besoin d'eau, de lumière et de sels minéraux : l'enfant observe l'indice et donne ce qui manque pour la faire grandir. Trop d'eau n'aide pas."),
+  ("metamorphose", "La métamorphose", 205, "Remettre dans l'ordre œuf, chenille, chrysalide, papillon, puis œuf, têtard, grenouille : les étapes sont des cartes à symboles simples ; seul le papillon officiel est un modèle 3D."),
+  ("voyage-pomme", "Le voyage de la pomme", 208, "L'enfant guide la pomme dans un tube digestif schématique : bouche, œsophage, estomac, intestin grêle, gros intestin, et associe chaque étape à son rôle."),
+ ],
+ "chimie": [
+  ("tri-dechets", "Le centre de tri", 236, "Des déchets arrivent sur le tapis : verre, emballages et papiers, biodéchets, le reste. Pas de couleur de bac présentée comme universelle : Renardeau rappelle que les consignes changent selon la commune."),
+ ],
+ "emc": [
+  ("appel-112", "J'appelle le 112", 254, "Un adulte a un malaise, sans rien montrer de choquant : l'enfant choisit dans l'ordre les bons réflexes (se mettre en sécurité, prévenir un adulte ou appeler le 112, dire où l'on est et ce qui se passe, ne pas raccrocher le premier). Rappel : on n'appelle jamais pour jouer."),
+ ],
+ "art": [
+  ("atelier-formes", "L'atelier des formes", 260, "Renardeau décrit un tableau abstrait (trois lignes courbes, un grand cercle…) : l'enfant choisit et pose les bonnes formes, puis regarde son tableau encadré."),
+ ],
+ "techno": [
+  ("rampe-inclinee", "La rampe", 291, "Une caisse doit monter sur un quai : l'enfant choisit une rampe courte et raide ou longue et douce, puis compare l'effort sur une jauge. Plus la pente est douce, moins on force, mais plus le chemin est long."),
+ ],
+}
+for m, jj in NOUVEAUX.items():
+    J.setdefault(m, []).extend(jj)
 liste = [{"id": i, "titre": t, "matiere": m, "activite": a, "mecanique": mec} for m, jj in J.items() for i, t, a, mec in jj]
-assert len(liste) == 50 and len({j["id"] for j in liste}) == 50
+assert len(liste) == 90 and len({j["id"] for j in liste}) == 90
 json.dump(liste, open("jeux-a-creer.json", "w"), ensure_ascii=False, indent=1)
 print(len(liste), "jeux")
