@@ -13,8 +13,10 @@ import 'package:renardeau/ecrans/jeux.dart';
 import 'package:renardeau/data/matieres.dart';
 import 'package:renardeau/ecrans/accueil.dart';
 import 'package:renardeau/ecrans/onboarding.dart';
+import 'package:renardeau/ecrans/parents.dart';
 import 'package:renardeau/ecrans/presentation.dart';
 import 'package:renardeau/ecrans/video_lecon.dart';
+import 'package:renardeau/ecrans/visite.dart';
 import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/jeux/serveur.dart';
 import 'package:renardeau/main.dart';
@@ -185,10 +187,28 @@ void main() {
         if ((j.activite ?? 0) >= 127 && !index.containsKey('jeu-${j.id}')) continue; // jeux de maths : voix par lots
         expect(index.containsKey('jeu-${j.id}'), isTrue, reason: j.id);
       }
-      for (final p in [...pagesPresentation, ...pagesTutoriel, ...pagesCreerJeu]) {
+      for (final p in [...pagesPresentation, ...pagesCreerJeu]) {
         expect(index.containsValue(p.texte), isTrue, reason: p.titre);
       }
+      for (final e in etapesVisite) {
+        final clip = index.entries.where((v) => v.value == e.texte).map((v) => v.key);
+        expect(clip, isNotEmpty, reason: e.titre);
+        expect(File('assets/voix/${clip.first}.mp3').existsSync(), isTrue, reason: clip.first);
+      }
       expect(File('assets/voix/musique.mp3').existsSync(), isTrue);
+    });
+
+    test('chaque jeu a sa musique, sauf ceux où il faut écouter', () {
+      final ids = {for (final j in jeux) j.id};
+      final ranges = [for (final v in ambiances.values) ...v, ...jeuxSansMusique];
+      expect(ranges.toSet(), hasLength(ranges.length), reason: 'un jeu n\'a qu\'une ambiance');
+      expect(ids.containsAll(ranges), isTrue);
+      final pistes = {for (final id in ids) musiqueDuJeu(id)};
+      expect(pistes, hasLength(ambiances.length + 2), reason: 'les ambiances, la réflexion et le silence');
+      for (final p in pistes.nonNulls) {
+        expect(File('assets/$p').existsSync(), isTrue, reason: p);
+      }
+      expect(musiqueDuJeu('aigu-grave'), isNull);
     });
 
     test('tous les fichiers demandés par les jeux sont embarqués', () {
@@ -234,7 +254,7 @@ void main() {
   });
 
   group('écrans', () {
-    testWidgets('première ouverture : présentation, surnom, tutoriel, puis accueil', (t) async {
+    testWidgets('première ouverture : présentation, surnom, visite des vrais boutons, puis accueil', (t) async {
       telephone(t);
       final p = await progresAvec({});
       await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p));
@@ -248,13 +268,52 @@ void main() {
       await t.enterText(find.byKey(const Key('surnom')), 'Zorro');
       await t.tap(find.byKey(const Key('suivant')));
       await t.pumpAndSettle();
-      expect(find.text('Appuie sur le gros bouton'), findsOneWidget);
       expect(p.surnom, 'Zorro');
-      await t.tap(find.byKey(const Key('passer')));
-      await t.pumpAndSettle();
       expect(p.accueilVu, isTrue);
+      final bulle = find.byKey(const Key('visite'));
+      for (final (i, e) in etapesVisite.indexed) {
+        expect(find.descendant(of: bulle, matching: find.text(e.titre)), findsOneWidget);
+        if (e.cible != null) {
+          final bouton = t.getRect(find.byKey(Key(e.cible!)).first);
+          expect(const Rect.fromLTWH(0, 0, 412, 915).contains(bouton.center), isTrue, reason: '${e.titre} : bouton à l\'écran');
+          expect(t.getRect(bulle).overlaps(bouton), isFalse, reason: '${e.titre} : la bulle ne cache pas le bouton');
+          if (i == 0) {
+            // toucher le bouton éclairé passe à la suite, sans l'activer
+            await t.tapAt(bouton.center);
+            await t.pumpAndSettle();
+            continue;
+          }
+        }
+        expect(p.visite, isTrue, reason: 'une visite interrompue reprend à la prochaine ouverture');
+        await t.tap(find.byKey(const Key('visite-suivant')));
+        await t.pumpAndSettle();
+      }
+      expect(bulle, findsNothing);
+      expect(p.visite, isFalse);
       expect(find.text('Bonjour Zorro !'), findsOneWidget);
       expect(find.byKey(const Key('jouer')), findsOneWidget);
+    });
+
+    testWidgets('la visite se passe d\'un appui, et se revoit depuis l\'espace Parents', (t) async {
+      telephone(t);
+      final p = await progresAvec({'accueil_vu_v1': true});
+      await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p, ongletInitial: 4));
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('visite')), findsNothing, reason: 'pas de visite imposée à qui connaît déjà l\'application');
+      final revoir = find.byKey(const Key('revoir-tutoriel'));
+      await t.scrollUntilVisible(revoir, 300, scrollable: find.descendant(of: find.byType(Parents), matching: find.byType(Scrollable)).first);
+      await t.ensureVisible(revoir);
+      await t.pumpAndSettle();
+      await t.tap(revoir);
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('passer')));
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('visite')), findsOneWidget);
+      await t.tap(find.byKey(const Key('visite-passer')));
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('visite')), findsNothing);
+      expect(p.visite, isFalse);
+      expect(find.text('Bonjour !'), findsOneWidget, reason: 'retour à l\'accueil');
     });
 
     test('les matières couvrent tous les chapitres, sans chevauchement', () {

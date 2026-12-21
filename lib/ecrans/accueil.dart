@@ -69,10 +69,10 @@ class Accueil extends StatelessWidget {
                   Row(children: [
                     const SizedBox(width: 4),
                     Expanded(child: Text(bonjour, style: t.headlineMedium!.copyWith(color: Colors.white, fontSize: 30))),
-                    BoutonEcouter(phrase, couleur: Couleurs.orange),
+                    BoutonEcouter(phrase, key: const Key('ecouter-accueil'), couleur: Couleurs.orange),
                   ]),
                   const SizedBox(height: 6),
-                  Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
+                  Row(key: const Key('matieres-autour'), crossAxisAlignment: CrossAxisAlignment.center, children: [
                     Column(children: [for (final (i, m) in gauche.indexed) _BulleMatiere(matiere: m, ordre: i, serre: serre, onTap: () => matiere(m))]),
                     Expanded(
                       child: Semantics(

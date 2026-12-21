@@ -8,7 +8,6 @@ import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/jeux.dart';
-import 'package:renardeau/ecrans/onboarding.dart';
 import 'package:renardeau/main.dart';
 import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/renardeau3d.dart';
@@ -91,8 +90,13 @@ void main() {
   });
   testWidgets('02-tutoriel', (t) async {
     final p = await progres(avance: false);
-    await capturer(t, '02-tutoriel', app(Parcours(pages: pagesTutoriel, progres: p, onFini: () {})), avant: () async {
-      await t.tap(find.byKey(const Key('suivant')));
+    await p.marquerAccueilVu();
+    await p.demanderVisite();
+    await capturer(t, '02-tutoriel', RenardeauApp(contenu: contenu, progres: p), avant: () async {
+      for (var i = 0; i < 3; i++) {
+        await t.tap(find.byKey(const Key('visite-suivant')));
+        await t.pumpAndSettle();
+      }
     });
   });
   for (final (nom, onglet, hauteur) in const [('03-accueil', 0, 3300.0), ('04-activites', 1, 2340.0), ('05-jeux', 2, 2340.0), ('08-ma-classe', 3, 2340.0), ('09-parents', 4, 2340.0)]) {

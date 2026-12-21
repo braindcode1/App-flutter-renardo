@@ -444,6 +444,7 @@ class _EcranJeuState extends State<EcranJeu> {
   @override
   void initState() {
     super.initState();
+    Musique.instance.changer(musiqueDuJeu(widget.jeu.id));
     if (EcranJeu.actif) _lancer();
   }
 
@@ -554,6 +555,7 @@ class _EcranJeuState extends State<EcranJeu> {
   @override
   void dispose() {
     serveur?.arreter();
+    Musique.instance.changer(Musique.accueil);
     Voix.instance.arreter();
     super.dispose();
   }

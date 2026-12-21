@@ -22,7 +22,7 @@ enfants » des Ateliers de Renardeau.
 ## Où trouver quoi
 | Dossier | Contenu |
 | --- | --- |
-| `lib/ecrans/` | accueil, activités, activité, salle de jeux, classes, parents, présentation et tutoriel |
+| `lib/ecrans/` | accueil, activités, activité, salle de jeux, classes, parents, présentation et visite guidée des boutons |
 | `lib/widgets/` | animations (`anim.dart`), voix, bouton écouter, Renardeau 3D, porte parentale |
 | `lib/jeux/` | catalogue des jeux et petit serveur local (127.0.0.1) qui sert les jeux embarqués |
 | `jeux-src/` | sources des jeux 3D (three.js) : `moteur.js`, un fichier par jeu dans `jeux/`, `CONSIGNES.md` ; `planches.js` : déroulé commun des jeux « une image, trois ou quatre planches » des nouvelles matières (comme `anglais.js`) |

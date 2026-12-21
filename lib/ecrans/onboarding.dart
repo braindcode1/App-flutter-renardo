@@ -8,7 +8,7 @@ import '../widgets/renardeau3d.dart';
 import '../widgets/scene_renardeau.dart';
 import '../widgets/voix.dart';
 
-/// Une page racontée par Renardeau (présentation ou tutoriel).
+/// Une page racontée par Renardeau.
 class PageRenardeau {
   const PageRenardeau({required this.titre, required this.texte, required this.animation, required this.pose, required this.couleur, this.icone});
   final String titre, texte, animation, pose;
@@ -23,14 +23,6 @@ const pagesPresentation = [
   PageRenardeau(titre: 'Gagne des étoiles !', texte: 'Plein d\'activités t\'attendent. Tu gagnes des étoiles, tu ouvres mes jeux en 3D, et à la fin tu reçois ton diplôme.', animation: Animations3D.bravo, pose: 'eleve-trophee', couleur: Couleurs.violet),
 ];
 
-const pagesTutoriel = [
-  PageRenardeau(titre: 'Appuie sur le gros bouton', texte: 'Sur l\'accueil, le gros bouton orange lance ta prochaine activité. Un seul appui, et c\'est parti !', animation: Animations3D.parleDroite, pose: 'tableau', couleur: Couleurs.orange, icone: Icons.play_circle_fill_rounded),
-  PageRenardeau(titre: 'Je te lis tout', texte: 'Tu vois le haut-parleur ? Appuie dessus et je lis le texte à voix haute. Appuie encore pour m\'arrêter.', animation: Animations3D.ecoute, pose: 'lecture', couleur: Couleurs.bleu, icone: Icons.volume_up_rounded),
-  PageRenardeau(titre: 'Coche ce que tu as fait', texte: 'Dans chaque activité, il y a trois étapes. Coche-les une par une, puis appuie sur « J\'ai terminé ».', animation: Animations3D.parleGauche, pose: 'eleve-tablette', couleur: Couleurs.vert, icone: Icons.check_circle_rounded),
-  PageRenardeau(titre: 'Ouvre mes jeux 3D', texte: 'Chaque activité terminée te rapproche d\'un jeu. Dans l\'onglet Jeux, cours, trie et choisis la bonne porte avec moi !', animation: Animations3D.saute, pose: 'eleve-trophee', couleur: Couleurs.rouge, icone: Icons.sports_esports_rounded),
-  PageRenardeau(titre: 'À toi de jouer !', texte: 'Tu peux revoir ce tutoriel quand tu veux, dans l\'espace Parents. Allez, on y va !', animation: Animations3D.danse, pose: 'applaudit', couleur: Couleurs.violet, icone: Icons.star_rounded),
-];
-
 /// « Comment on fabrique un jeu avec l'I.A. ? », raconté par Renardeau dans la
 /// salle de jeux. Les activités 31 à 33 font faire chaque étape à l'enfant.
 const pagesCreerJeu = [
@@ -43,7 +35,7 @@ const pagesCreerJeu = [
   PageRenardeau(titre: 'À toi de créer !', texte: 'Dans le chapitre « Je crée mon jeu avec l\'I.A. », trois activités t\'apprennent tout ça. Chacune ouvre un de mes nouveaux jeux : les briques, les fruits et les karts !', animation: Animations3D.danse, pose: 'eleve-trophee', couleur: Couleurs.sapin, icone: Icons.star_rounded),
 ];
 
-/// Présentation (avec choix du surnom) puis tutoriel, racontés par Renardeau.
+/// Des pages racontées par Renardeau, avec le choix du surnom à la première ouverture.
 class Parcours extends StatefulWidget {
   const Parcours({super.key, required this.pages, required this.progres, required this.onFini, this.demanderSurnom = false, this.etiquette = 'Bienvenue'});
   final List<PageRenardeau> pages;

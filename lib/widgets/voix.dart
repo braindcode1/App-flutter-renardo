@@ -197,33 +197,66 @@ class Voix extends ChangeNotifier {
   }
 }
 
-/// La petite musique de fond : une boucle douce, incluse dans l'application.
-/// Elle se coupe dans l'espace Parents et quand l'application passe à l'arrière-plan.
+/// La musique de fond : des boucles incluses dans l'application, une douce pour l'accueil et les leçons, et une par
+/// ambiance de jeu ([changer]). Elle baisse quand Renardeau parle, et se coupe dans l'espace Parents et quand
+/// l'application passe à l'arrière-plan.
 class Musique {
   Musique._();
   static final instance = Musique._();
-  static const volume = .10;
+  static const accueil = 'voix/musique.mp3';
+
+  /// Volume de l'accueil, d'un jeu, et sous la voix.
+  static const volume = .10, volumeJeu = .16, volumeVoix = .05;
 
   AudioPlayer? _lecteur;
-  bool _joue = false;
+  bool _voulue = false;
+  String? _enCours;
+  Future<void> _file = Future.value();
 
-  Future<void> jouer() async {
-    if (!Voix.disponible || _joue) return;
-    try {
-      await Voix.melanger();
-      _lecteur ??= AudioPlayer(playerId: 'musique');
-      await _lecteur!.setReleaseMode(ReleaseMode.loop);
-      await _lecteur!.play(AssetSource('voix/musique.mp3'), volume: volume);
-      _joue = true;
-    } catch (_) {
-      // pas de son sur cet appareil : l'application reste utilisable
-    }
+  /// La boucle choisie (relative à `assets/`), ou null : silence.
+  String? get piste => _piste;
+  String? _piste = accueil;
+
+  Future<void> jouer() {
+    _voulue = true;
+    return _appliquer();
   }
 
-  Future<void> arreter() async {
-    _joue = false;
+  Future<void> arreter() {
+    _voulue = false;
+    return _appliquer();
+  }
+
+  /// Change de boucle ; null : silence (les jeux où il faut écouter). Sans effet sonore si la musique est coupée.
+  Future<void> changer(String? piste) {
+    _piste = piste;
+    return _appliquer();
+  }
+
+  /// Un changement à la fois : ouvrir puis fermer un jeu très vite ne laisse jamais la mauvaise boucle.
+  Future<void> _appliquer() => _file = _file.then((_) => _faire());
+
+  double get _niveau => Voix.instance.enCours != null && !Voix.instance.enPause ? volumeVoix : (_enCours == accueil ? volume : volumeJeu);
+
+  void _suivreLaVoix() {
+    if (_enCours != null) _lecteur?.setVolume(_niveau).ignore();
+  }
+
+  Future<void> _faire() async {
+    final cible = _voulue && Voix.disponible ? _piste : null;
+    if (cible == _enCours) return;
     try {
-      await _lecteur?.stop();
-    } catch (_) {}
+      if (_lecteur == null) {
+        await Voix.melanger();
+        _lecteur = AudioPlayer(playerId: 'musique');
+        await _lecteur!.setReleaseMode(ReleaseMode.loop);
+        Voix.instance.addListener(_suivreLaVoix);
+      }
+      await _lecteur!.stop();
+      _enCours = cible;
+      if (cible != null) await _lecteur!.play(AssetSource(cible), volume: _niveau);
+    } catch (_) {
+      _enCours = null; // pas de son sur cet appareil : l'application reste utilisable
+    }
   }
 }
