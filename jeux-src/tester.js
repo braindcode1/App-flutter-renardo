@@ -22,7 +22,7 @@ const srv = http.createServer((q, r) => {
 }).listen(0, async () => {
   const base = `http://127.0.0.1:${srv.address().port}`;
   const nav = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
-  const page = await nav.newPage({ viewport: { width: 412, height: 870 }, deviceScaleFactor: 1 });
+  const page = await nav.newPage({ viewport: { width: 412, height: Number(process.env.HAUTEUR || 870) }, deviceScaleFactor: Number(process.env.ECHELLE || 1) });
   const erreurs = [], dehors = [];
   page.on('pageerror', (e) => erreurs.push(String(e)));
   page.on('console', (m) => m.type() === 'error' && erreurs.push(m.text()));

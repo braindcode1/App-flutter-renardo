@@ -65,7 +65,7 @@ class Accueil extends StatelessWidget {
               Expanded(child: Entree(ordre: 5, dx: 30, dy: 0, child: _Tuile(pose: 'eleve-trophee', titre: 'Mes jeux 3D', couleur: Couleurs.violet, onTap: () => allerA(2)))),
             ]),
             const SizedBox(height: 18),
-            Entree(ordre: 6, child: Text('Mes 5 chapitres', style: t.headlineSmall)),
+            Entree(ordre: 6, child: Text('Mes ${contenu.chapitres.length} chapitres', style: t.headlineSmall)),
             const SizedBox(height: 8),
             for (final c in contenu.chapitres) ...[
               Entree(ordre: 6 + c.n, child: _LigneChapitre(chapitre: c, activites: contenu.duChapitre(c.n), progres: progres, onTap: () => allerA(1))),

@@ -3,9 +3,18 @@
 À coller dans Muse (agent qui pilote le navigateur). Muse fait les clics ; **l'humain reste devant l'écran** et
 tape lui-même tout ce qui est secret (mots de passe, codes 2FA, clé JSON). Aucun secret n'est écrit dans ce prompt.
 
-Avant de lancer Muse, sur ton ordinateur :
-1. `./tool/creer-cle.sh` (crée la clé d'envoi et pose les 4 secrets GitHub avec `gh`, sans rien afficher).
-2. Fusionne la PR sur `main` : la CI publie `renardeau.aab` et les visuels dans la pré-version `app-latest`.
+Avant de lancer Muse :
+1. Publie le site Lovable « Ateliers de Renardeau » (bouton Publier de l'éditeur) pour que la page
+   https://renardeau-atelier-reservations.lovable.app/confidentialite-application soit en ligne.
+2. Sur ton ordinateur : `./tool/creer-cle.sh` (crée la clé d'envoi et pose les 4 secrets GitHub avec `gh`, sans
+   rien afficher). Sans `gh`, Muse t'ouvrira la page des secrets à l'étape 1 et tu colleras les valeurs toi-même.
+3. Fusionne la PR sur `main` : la CI publie `renardeau.aab` dans la pré-version `app-latest`.
+4. Donne à Muse le fichier `kit-muse-renardeau.zip` (textes, icône, image de présentation, 8 captures,
+   `FICHE-A-REMPLIR.md`). Il ne contient aucun secret.
+
+Compte de test : il n'y en a pas, et il n'en faut pas. L'application n'a ni connexion ni compte ; la réponse
+à donner à Google est « Toutes les fonctionnalités sont disponibles sans accès spécial ». N'écris jamais
+d'e-mail ni de mot de passe dans un prompt : les adresses des testeurs, tu les tapes toi-même.
 
 ---
 
@@ -28,10 +37,12 @@ RÈGLES
 ÉTAPE 1 — Vérifier les secrets GitHub (lecture seule)
 Ouvre https://github.com/braindcode1/App-flutter-renardo/settings/secrets/actions et vérifie que ces quatre
 noms existent : ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_PASSWORD, ANDROID_KEY_ALIAS.
-S'il en manque un, arrête-toi et dis-moi de lancer ./tool/creer-cle.sh : ne crée pas de secret toi-même.
+S'il en manque un, arrête-toi et dis-moi de lancer ./tool/creer-cle.sh. Si je te réponds que je préfère les
+coller à la main, clique sur « New repository secret », écris seulement le NOM du secret, puis laisse-moi
+coller la valeur et cliquer sur « Add secret » : tu ne lis, ne saisis et ne copies jamais une valeur.
 Ouvre ensuite https://github.com/braindcode1/App-flutter-renardo/releases/tag/app-latest et vérifie que le
-fichier renardeau.aab est présent. Télécharge renardeau.aab, play-icon.png, play-feature-graphic.png et les
-fichiers play-phone-*.png dans le dossier Téléchargements.
+fichier renardeau.aab est présent. Télécharge renardeau.aab dans le dossier Téléchargements. Les textes et les
+images sont dans le dossier kit-muse-renardeau que je t'ai fourni (dézippé) : suis FICHE-A-REMPLIR.md.
 
 ÉTAPE 2 — Créer l'application
 Ouvre https://play.google.com/console et choisis le compte développeur BraindCode. « Créer une application » :
@@ -43,8 +54,9 @@ Ouvre https://play.google.com/console et choisis le compte développeur BraindCo
 Montre-moi le récapitulatif avant de cliquer sur « Créer l'application ».
 
 ÉTAPE 3 — Contenu de l'application (menu « Règles > Contenu de l'application »)
-- Politique de confidentialité : https://renardeau-atelier-reservations.lovable.app/confidentialite
-  (demande-moi de confirmer que cette page mentionne bien l'application avant d'enregistrer).
+- Politique de confidentialité : https://renardeau-atelier-reservations.lovable.app/confidentialite-application
+  (ouvre d'abord cette adresse dans un onglet : si la page ne s'affiche pas, arrête-toi et dis-moi de
+  publier le site).
 - Accès aux applications : « Toutes les fonctionnalités sont disponibles sans accès spécial ».
 - Annonces : « Non, mon application ne contient pas d'annonces ».
 - Classification du contenu : catégorie « Éducation / Référence » ; réponds « Non » à toutes les questions
@@ -58,11 +70,10 @@ Montre-moi le récapitulatif avant de cliquer sur « Créer l'application ».
 - Identifiant publicitaire : l'application n'utilise pas d'identifiant publicitaire.
 
 ÉTAPE 4 — Fiche Play Store (menu « Développer > Fiche Play Store principale »)
-- Nom, description courte et description complète : copie-les depuis les fichiers du dépôt
-  play/fr-FR/title.txt, play/fr-FR/short-description.txt, play/fr-FR/full-description.txt
-  (ouvre-les sur GitHub, branche main).
-- Icône : play-icon.png. Image de présentation : play-feature-graphic.png.
-  Captures téléphone : tous les play-phone-*.png, dans l'ordre.
+- Nom, description courte et description complète : copie-les depuis les fichiers du kit
+  textes/titre.txt, textes/description-courte.txt, textes/description-complete.txt, sans rien changer.
+- Icône : images/icone-512.png. Image de présentation : images/image-de-presentation-1024x500.png.
+  Captures téléphone : les 8 fichiers de images/captures-telephone/, dans l'ordre des numéros.
 - Catégorie : Éducation. Coordonnées : demande-moi l'e-mail de contact à afficher et le site
   (https://renardeau-atelier-reservations.lovable.app).
 Enregistre comme brouillon. Ne l'envoie pas en examen.
@@ -72,7 +83,7 @@ Menu « Tester > Tests internes » > « Créer une release ».
 - Signature d'application Play : accepte la clé gérée par Google (choix par défaut).
 - Importe renardeau.aab.
 - Nom de la release : laisse le numéro proposé. Notes de version (fr-FR) :
-  « Première version : 30 activités, 13 jeux 3D avec Renardeau, lecture à voix haute, espace parents. »
+  « Première version : 41 activités, 22 jeux 3D avec Renardeau, voix et musique, espace parents. »
 - Testeurs : demande-moi la liste d'e-mails (ou le groupe Google) à ajouter.
 Montre-moi les avertissements de la console. Arrête-toi avant « Lancer le déploiement en test interne » et
 attends mon « oui ».
@@ -87,7 +98,7 @@ Menu « Utilisateurs et autorisations » > « Inviter de nouveaux utilisateurs �
 Montre-moi le récapitulatif avant « Inviter l'utilisateur ».
 
 FIN
-Donne-moi : l'identifiant du package (attendu : com.braindcode.renardeau), l'état de la release interne,
+Ne publie rien en production. Donne-moi : l'identifiant du package (attendu : com.braindcode.renardeau), l'état de la release interne,
 la liste des sections de « Contenu de l'application » encore incomplètes, et tout avertissement affiché.
 ```
 
