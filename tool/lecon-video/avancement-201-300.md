@@ -155,3 +155,9 @@
 - lecon-287-bascule ; le gros blaireau est assis tout au bout de la bascule, pas près du milieu, et le hérisson est à côté du bout, pas assis dessus : physiquement faux ; refaire avec le hérisson assis au bout d'un côté (en bas) et le blaireau assis tout près du pivot de l'autre côté (en haut).
 - lecon-298-traverser ; les voitures ont des logos de marque sur la calandre (style Toyota et Subaru) ; refaire avec des voitures sans aucun logo ni plaque lisible, et un feu piéton vert sans silhouette humaine.
 - lecon-299-face-a-face ; le lapin lève bien sa patte droite mais le blaireau lève sa patte GAUCHE (patte du côté droit de l'image alors qu'il est tourné vers nous) ; refaire avec le lapin et le blaireau face à face, chacun levant sa vraie patte droite (s'ils sont de trois quarts vers nous, les deux pattes levées sont du côté gauche de l'image).
+
+## Mise à jour 22/12 vers 17 h
+- ElevenLabs : le connecteur ouvre maintenant un autre espace (compteur 5 668 / 40 000) ; l'ancien flow yS25uljTam9A0JLYUmYc n'est plus accessible. Nouveau flow 87v7UTGU3bQqm3uXv6iA.
+- Voix 225, 227, 228, 229 accordées par l'utilisateur (environ 2 150 crédits). 225 scènes 1 à 7 lancées (une fois chacune, en attente dans la file ElevenLabs), scène 8 refusée par ElevenLabs (429, non lancée, non facturée). 227 à 229 pas encore lancées. Identifiants dans voix-ids.txt (espace temporaire).
+- Reprise Lovable umsg_01maf863e6etna0nf3agky9cs2 : 5,8 crédits. 12 acceptées et rangées (225-depot, 231-robinet-dents, 277, 279, 282-ampoule, 282-filament, 284-circuit, 284-interrupteur-ferme, 285, 287, 298, 299). 6 refusées et redemandées (umsg_01maf9adx1e7hvd8vf6e7aggr6, 3 crédits au plus) : 213-papillon-fourmi-v4, 244-defile-v4, 231-eaux-usees-v3, 246-monde-v3, 275-lumiere-v3, 282-ampoule-allumee-v3. Lovable total : environ 24 crédits sur 40, plus cette reprise.
+- Vidéos livrées en plus : 207, 209, 211.
