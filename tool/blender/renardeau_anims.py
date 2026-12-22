@@ -129,7 +129,7 @@ def vie(action, style):
         for k, part in (('1', 1.0), ('2', 0.6)):
             quats = [rot((1, 0, 0), style.get('oreilles', 0) * part + oa * part * onde(t, duree, ohz, ph)) for t in ts]
             ecrire_quat(cb, f'{cote}Ear{k}', images, quats)
-    ecrire_quat(cb, 'Jaw', images, [rot((1, 0, 0), bouche(style['bouche'], t, duree)) for t in ts])
+    # la mâchoire n'est pas animée ici : l'appli a sa propre bouche synchronisée sur la voix (bouche.json)
     for d in DOIGTS:
         ecrire_quat(cb, d, [f0, f1], [rot((1, 0, 0), style['doigts'])] * 2)
     for p in POUCES:
