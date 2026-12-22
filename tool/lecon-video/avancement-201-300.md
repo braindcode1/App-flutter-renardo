@@ -7,7 +7,7 @@
 - Rendus livrés dans la conversation (pas de pré-release « lecons-video » sur GitHub) : 201, 202, 203, 204, 205, 206, 208, 210, 212, 215. En file : 207, 209, 211, 214, 216 (refait), 217 à 224, 226. Bloquées par une image : 213 (papillon-fourmi), 225 (depot).
 
 ## Crédits
-- ElevenLabs : environ 13 500 crédits utilisés par cette tranche (25 leçons, environ 540 par leçon). Flow « Renardeau, voix 201 à 300 » : yS25uljTam9A0JLYUmYc.
+- ElevenLabs : environ 13 100 crédits utilisés par cette tranche (25 leçons, de 421 à 597 par leçon, environ 525 en moyenne). Flow « Renardeau, voix 201 à 300 » : yS25uljTam9A0JLYUmYc.
 - Lovable : lot 5 demandé le 22/12/2026 vers 08 h 55 (message umsg_01maefdfyrfzzsck7jqf784v54, budget 20 crédits au plus). Lot 6 + 12 reprises (-v2) + 11 images oubliées : demandés le 22/12/2026 vers 13 h 15 (message umsg_01maey7b1veekvm5xzx376ft6t, budget 20 crédits au plus).
 
 ## Images
