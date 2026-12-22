@@ -136,15 +136,11 @@
    ],
    "elements": [
     {
-     "type": "drapeau",
-     "au": "France"
-    },
-    {
      "type": "badge",
      "au": "verticales",
      "texte": "Bandes verticales",
      "x": 0.05,
-     "y": 0.08,
+     "y": 0.44,
      "couleur": "#2B6CD4"
     },
     {
@@ -153,14 +149,14 @@
      "texte": "Bleu côté mât",
      "icone": "fleche",
      "x": 0.05,
-     "y": 0.27,
+     "y": 0.61,
      "couleur": "#2B6CD4"
     },
     {
      "type": "lieu",
      "au": "l'Italie",
      "texte": "Italie : vert, blanc, rouge",
-     "x": 0.3,
+     "x": 0.35,
      "y": 0.78
     }
    ]
@@ -197,8 +193,8 @@
      "type": "lieu",
      "au": "Japon",
      "texte": "Japon",
-     "x": 0.65,
-     "y": 0.08
+     "x": 0.7,
+     "y": 0.5
     },
     {
      "type": "badge",
@@ -228,22 +224,22 @@
      "au": "ressemblent",
      "texte": "Ils se ressemblent !",
      "x": 0.05,
-     "y": 0.08,
+     "y": 0.61,
      "couleur": "#E0393E"
     },
     {
      "type": "lieu",
      "au": "Pays-Bas",
      "texte": "Pays-Bas",
-     "x": 0.65,
-     "y": 0.08
+     "x": 0.68,
+     "y": 0.55
     },
     {
      "type": "badge",
      "au": "mêmes",
      "texte": "Mêmes couleurs",
      "x": 0.05,
-     "y": 0.27,
+     "y": 0.78,
      "couleur": "#2B6CD4"
     },
     {
@@ -251,7 +247,7 @@
      "au": "horizontales",
      "texte": "Bandes horizontales",
      "icone": "fleche",
-     "x": 0.35,
+     "x": 0.45,
      "y": 0.78,
      "couleur": "#7A4FC9"
     }
