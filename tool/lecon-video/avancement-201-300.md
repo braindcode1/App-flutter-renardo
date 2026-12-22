@@ -2,12 +2,12 @@
 
 ## Où reprendre
 - Relecture : leçons 201 à 300 toutes relues.
-- Voix : ElevenLabs revenu le 22/12/2026. Leçons 201 à 221 faites. Reprendre à la leçon 222.
+- Voix : leçons 201 à 224 et 226 faites (25 leçons). ARRÊTÉES volontairement le 22/12 vers 15 h 05 pour laisser le reste du solde partagé (environ 3 400 crédits) aux autres sessions. Reprendre à la 225, puis 227 (le solde revient le 27/01/2027).
 - Solde ElevenLabs : 40 000 crédits par mois (formule Starter). Coût réel mesuré sur la leçon 201 : 528 crédits pour 1 056 caractères (0,5 par caractère, remise comprise). Les 100 leçons demandent environ 51 700 crédits : le solde ne suffit pas pour tout. ATTENTION : le compte est partagé avec les sessions 67-100 et 301-400, qui font leurs voix en même temps (16 741 crédits utilisés au total à 13 h 35, dont environ 3 700 pour 201-207). Il manquera donc bien plus de 20 leçons. Recharge le 27/01/2027.
-- Rendus : livrés à l'utilisateur dans la conversation (la pré-release « lecons-video » n'existe pas) : 201, 202, 204, 206, 208, 210, 215. Les autres leçons avec voix sont dans la file ou attendent des images.
+- Rendus livrés dans la conversation (pas de pré-release « lecons-video » sur GitHub) : 201, 202, 203, 204, 205, 206, 208, 210, 212, 215. En file : 207, 209, 211, 214, 216 (refait), 217 à 224, 226. Bloquées par une image : 213 (papillon-fourmi), 225 (depot).
 
 ## Crédits
-- ElevenLabs : 528 crédits utilisés (leçon 201). Flow « Renardeau, voix 201 à 300 » : yS25uljTam9A0JLYUmYc.
+- ElevenLabs : environ 13 500 crédits utilisés par cette tranche (25 leçons, environ 540 par leçon). Flow « Renardeau, voix 201 à 300 » : yS25uljTam9A0JLYUmYc.
 - Lovable : lot 5 demandé le 22/12/2026 vers 08 h 55 (message umsg_01maefdfyrfzzsck7jqf784v54, budget 20 crédits au plus). Lot 6 + 12 reprises (-v2) + 11 images oubliées : demandés le 22/12/2026 vers 13 h 15 (message umsg_01maey7b1veekvm5xzx376ft6t, budget 20 crédits au plus).
 
 ## Images
