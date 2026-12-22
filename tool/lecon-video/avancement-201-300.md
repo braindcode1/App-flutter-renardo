@@ -161,3 +161,6 @@
 - Voix 225, 227, 228, 229 accordées par l'utilisateur (environ 2 150 crédits). 225 scènes 1 à 7 lancées (une fois chacune, en attente dans la file ElevenLabs), scène 8 refusée par ElevenLabs (429, non lancée, non facturée). 227 à 229 pas encore lancées. Identifiants dans voix-ids.txt (espace temporaire).
 - Reprise Lovable umsg_01maf863e6etna0nf3agky9cs2 : 5,8 crédits. 12 acceptées et rangées (225-depot, 231-robinet-dents, 277, 279, 282-ampoule, 282-filament, 284-circuit, 284-interrupteur-ferme, 285, 287, 298, 299). 6 refusées et redemandées (umsg_01maf9adx1e7hvd8vf6e7aggr6, 3 crédits au plus) : 213-papillon-fourmi-v4, 244-defile-v4, 231-eaux-usees-v3, 246-monde-v3, 275-lumiere-v3, 282-ampoule-allumee-v3. Lovable total : environ 24 crédits sur 40, plus cette reprise.
 - Vidéos livrées en plus : 207, 209, 211.
+- 16 h 51 : reprise Lovable umsg_01maf9adx1e7hvd8vf6e7aggr6 finie, 3,9 crédits (dépasse de 0,9 la limite donnée). Lovable total environ 28 crédits sur 40. Encore fausses selon Lovable : 213-papillon-fourmi-v4 (pattes pâles en trop), 246-monde-v3 (hérisson à 3 pattes avant). 244-defile-v4, 231-eaux-usees-v3, 275-lumiere-v3, 282-ampoule-allumee-v3 en vérification.
+- Voix 225 toujours en attente chez ElevenLabs depuis 16 h 18 (compteur inchangé). Accord utilisateur pour les voix 230 à 290 (environ 32 000 crédits).
+- Vidéos livrées en plus : 214, 216.
