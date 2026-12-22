@@ -1,4 +1,4 @@
-package com.braindcode.renardeau
+package com.braindcode.renardeau.payant
 
 import io.flutter.embedding.android.FlutterActivity
 

@@ -12,7 +12,7 @@ val cleFichier = rootProject.file("key.properties")
 if (cleFichier.exists()) cleFichier.inputStream().use { cleProps.load(it) }
 
 android {
-    namespace = "com.braindcode.renardeau"
+    namespace = "com.braindcode.renardeau.payant"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -22,7 +22,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.braindcode.renardeau"
+        applicationId = "com.braindcode.renardeau.payant"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
