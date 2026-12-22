@@ -2,15 +2,20 @@
 
 ## Où reprendre
 - Relecture : leçons 201 à 300 toutes relues.
-- Voix : ElevenLabs revenu le 22/12/2026. Leçons 201 à 205 faites. Reprendre à la leçon 206.
+- Voix : ElevenLabs revenu le 22/12/2026. Leçons 201 à 221 faites. Reprendre à la leçon 222.
 - Solde ElevenLabs : 40 000 crédits par mois (formule Starter). Coût réel mesuré sur la leçon 201 : 528 crédits pour 1 056 caractères (0,5 par caractère, remise comprise). Les 100 leçons demandent environ 51 700 crédits : le solde ne suffit pas pour tout. ATTENTION : le compte est partagé avec les sessions 67-100 et 301-400, qui font leurs voix en même temps (16 741 crédits utilisés au total à 13 h 35, dont environ 3 700 pour 201-207). Il manquera donc bien plus de 20 leçons. Recharge le 27/01/2027.
-- Rendus : aucun (il faut les voix d'abord).
+- Rendus : livrés à l'utilisateur dans la conversation (la pré-release « lecons-video » n'existe pas) : 201, 202, 204, 206, 208, 210, 215. Les autres leçons avec voix sont dans la file ou attendent des images.
 
 ## Crédits
 - ElevenLabs : 528 crédits utilisés (leçon 201). Flow « Renardeau, voix 201 à 300 » : yS25uljTam9A0JLYUmYc.
 - Lovable : lot 5 demandé le 22/12/2026 vers 08 h 55 (message umsg_01maefdfyrfzzsck7jqf784v54, budget 20 crédits au plus). Lot 6 + 12 reprises (-v2) + 11 images oubliées : demandés le 22/12/2026 vers 13 h 15 (message umsg_01maey7b1veekvm5xzx376ft6t, budget 20 crédits au plus).
 
 ## Images
+- Lot 6 et reprises reçus le 22/12 (message umsg_01maey7b1veekvm5xzx376ft6t, environ 9,9 crédits). Puis 244-bastille-v2 et 245-ecole-cantine-v2 demandés (umsg_01maf1qt3xf8jbzvq38d63gtx4, 2 crédits au plus). Lovable utilisé au total : environ 17 crédits sur 40.
+- Reprises du lot 5 acceptées : 203-nager, 205-tetard, 207-bras, 209-cotes, 211-rituel-soir, 214-parc-national, 219-verre-eau, 241-ecole, 241-ensemble ; nouvelles acceptées : 203-faucon, 231-usine-traitement, 231-chateau-eau, 231-station-epuration, 246-soins, 246-ecole-jeu, 246-protection, 246-confiance.
+- ENCORE REFUSÉES (à redemander en -v3 ou -v2) : 213-papillon-fourmi (fourmi à 7 ou 8 pattes), 225-depot (grains qui tombent encore au milieu de l'eau), 244-defile (animaux orangés flous dans la foule), 231-eaux-usees (eau marron qui sort de la douche et du robinet, eau qui sort de la cuvette par devant), 231-robinet-dents (robinet ouvert pendant le brossage), 246-monde (blaireau à queue de castor, ours au visage déformé).
+- Lot 6 refusées : 275-lumiere (foule humaine dans le film projeté), 277-cuilleres-anciennes (main humaine peinte), 279-frise (ordre des objets faux), 282-ampoule (grosse ampoule de maison), 282-filament (animaux dans l'ampoule, filament épais), 282-ampoule-allumee (circuit impossible), 284-circuit et 284-interrupteur-ferme (deux fils sur la même borne), 285-ampoule-allumee (pas de fil de retour), 287-bascule (blaireau au bout, hérisson pas sur la planche), 298-traverser (logos de voitures), 299-face-a-face (blaireau lève la patte gauche). Détail et texte à demander : refus-251-275.txt et refus-276-300.txt (espace temporaire, recopié ci-dessous si la session s'arrête).
+- 273-liberte acceptée (exception prévue pour la statue de la Liberté).
 - Manquantes dans images-a-creer.json, à demander à Lovable avec les reprises (les scènes y renvoient, sinon la couverture s'affiche) :
   lecon-203-faucon ; lecon-231-usine-traitement, -chateau-eau, -eaux-usees, -station-epuration, -robinet-dents ;
   lecon-246-soins, -ecole-jeu, -protection, -monde, -confiance.
