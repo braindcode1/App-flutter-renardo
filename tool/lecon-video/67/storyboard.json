@@ -5,7 +5,7 @@
  "couleur": "#9A3412",
  "musique": "assets/musique/aventure.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -277,7 +277,7 @@
   {
    "clip": "scene-8",
    "chapitre": "6 · L'euro",
-   "texte": "En 2000, l'euro remplace le franc. Les pièces et les billets arrivent en 2002. À table, une pièce d'euro permet de parler de l'Europe !",
+   "texte": "L'euro remplace le franc. Les pièces et les billets arrivent en 2002.",
    "image": "lecon-67-euro",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -297,27 +297,12 @@
      "couleur": "#2B6CD4"
     },
     {
-     "type": "duree",
-     "au": "2000",
-     "texte": "2000",
-     "x": 0.8,
-     "y": 0.27
-    },
-    {
      "type": "badge",
      "au": "2002",
      "texte": "Pièces et billets : 2002",
      "x": 0.05,
      "y": 0.27,
      "couleur": "#2F9E6E"
-    },
-    {
-     "type": "badge",
-     "au": "table",
-     "texte": "On en parle à table",
-     "x": 0.3,
-     "y": 0.78,
-     "couleur": "#E8731A"
     }
    ]
   },

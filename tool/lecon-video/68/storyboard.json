@@ -5,7 +5,7 @@
  "couleur": "#9A3412",
  "musique": "assets/musique/aventure.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -82,7 +82,7 @@
      "geste": "Compter"
     },
     {
-     "au": "1",
+     "au": "1@2",
      "geste": "Surpris"
     }
    ],
@@ -98,7 +98,7 @@
     },
     {
      "type": "compteur",
-     "au": "1",
+     "au": "1@2",
      "x": 0.5,
      "y": 0.42,
      "valeur": 1000,

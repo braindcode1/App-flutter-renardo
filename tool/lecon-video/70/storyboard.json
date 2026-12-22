@@ -5,7 +5,7 @@
  "couleur": "#9A3412",
  "musique": "assets/musique/aventure.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -294,7 +294,7 @@
   {
    "clip": "scene-9",
    "chapitre": "On récapitule !",
-   "texte": "[excited] On récapitule : les premiers humains viennent d'Afrique. Il a existé plusieurs espèces humaines. Ils ont domestiqué le feu et peint des animaux dans les grottes. Bravo ! À toi de jouer !",
+   "texte": "[excited] On récapitule : les premiers humains viennent d'Afrique. Il a existé plusieurs espèces humaines. Les humains ont domestiqué le feu et peint des animaux dans les grottes. Bravo ! À toi de jouer !",
    "image": null,
    "presenter": "PresenterADroite",
    "gestes": [
@@ -308,6 +308,36 @@
     }
    ],
    "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-70-migrations",
+       "texte": "L'Afrique",
+       "detail": "les premiers humains",
+       "au": "premiers"
+      },
+      {
+       "image": "assets/images/histoire/cours-70.webp",
+       "texte": "Plusieurs espèces",
+       "detail": "une humanité plurielle",
+       "au": "plusieurs"
+      },
+      {
+       "image": "lecon-70-feu",
+       "texte": "Le feu",
+       "detail": "domestiqué",
+       "au": "feu"
+      },
+      {
+       "image": "lecon-70-grotte",
+       "texte": "Les grottes",
+       "detail": "des animaux peints",
+       "au": "peint"
+      }
+     ]
+    },
     {
      "type": "confettis",
      "au": "Bravo"

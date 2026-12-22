@@ -5,7 +5,7 @@
  "couleur": "#9A3412",
  "musique": "assets/musique/aventure.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -85,7 +85,7 @@
   {
    "clip": "scene-3",
    "chapitre": "Petit avant grand",
-   "texte": "[curious] Attention ! Un petit chiffre placé avant un grand se retire. IV, c'est 4. IX, c'est 9. Et XIV, c'est 14.",
+   "texte": "[curious] Attention ! Un petit chiffre placé avant un grand se retire. I V, c'est 4. I X, c'est 9. Et X I V, c'est 14.",
    "image": "assets/images/histoire/cours-69.webp",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -94,7 +94,7 @@
      "geste": "Reflechir"
     },
     {
-     "au": "XIV,",
+     "au": "14",
      "geste": "Idee"
     }
    ],
@@ -110,20 +110,20 @@
     },
     {
      "type": "puces",
-     "au": "IV,",
+     "au": "4",
      "y": 0.78,
      "liste": [
       [
        "IV = 4",
-       "IV,"
+       "4"
       ],
       [
        "IX = 9",
-       "IX,"
+       "9"
       ],
       [
        "XIV = 14",
-       "XIV,"
+       "14"
       ]
      ]
     }
@@ -132,7 +132,7 @@
   {
    "clip": "scene-4",
    "chapitre": "Notre siècle",
-   "texte": "[warmly] Nous vivons au XXIe siècle. Il a commencé en 2001.",
+   "texte": "[warmly] Nous vivons au vingt et unième siècle. Il a commencé en 2001.",
    "image": "lecon-69-aujourdhui",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -144,7 +144,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": "XXIe",
+     "au": "vingt",
      "texte": "XXIe siècle",
      "x": 0.06,
      "y": 0.08,
@@ -163,7 +163,7 @@
   {
    "clip": "scene-5",
    "chapitre": "1 · L'Antiquité",
-   "texte": "L'Antiquité commence au IVe millénaire avant notre ère, avec la naissance de l'écriture. Elle se termine en 395 ou 476 après Jésus-Christ.",
+   "texte": "L'Antiquité commence au quatrième millénaire avant notre ère, avec la naissance de l'écriture. Elle se termine en 395 ou 476 après Jésus-Christ.",
    "image": "lecon-69-antiquite",
    "presenter": "PresenterADroite",
    "gestes": [

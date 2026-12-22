@@ -5,12 +5,12 @@
  "couleur": "#9A3412",
  "musique": "assets/musique/aventure.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
    "chapitre": "Leçon 64",
-   "texte": "[excited] Bonjour ! Aujourd'hui, on part au XIXe siècle, le temps des trains et des usines. Tu es prêt ? C'est parti !",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part au dix-neuvième siècle, le temps des trains et des usines. Tu es prêt ? C'est parti !",
    "image": "assets/images/histoire/cours-64.webp",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -31,7 +31,7 @@
   {
    "clip": "scene-2",
    "chapitre": "La machine à vapeur",
-   "texte": "Au XIXe siècle, la machine à vapeur, qui fonctionne au charbon, change tout !",
+   "texte": "Au dix-neuvième siècle, la machine à vapeur, qui fonctionne au charbon, change tout !",
    "image": "lecon-64-vapeur",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -43,7 +43,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": "XIXe",
+     "au": "dix-neuvième",
      "texte": "XIXe siècle",
      "x": 0.05,
      "y": 0.08,

@@ -3,9 +3,9 @@
  "titre": "La Première Guerre mondiale",
  "matiere": "L'histoire",
  "couleur": "#9A3412",
- "musique": "assets/musique/aventure.mp3",
+ "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -111,7 +111,7 @@
   {
    "clip": "scene-4",
    "chapitre": "Verdun",
-   "texte": "[curious] Une grande bataille a lieu à Verdun, en 1916.",
+   "texte": "[softly] Une grande bataille a lieu à Verdun, en 1916.",
    "image": "lecon-65-verdun",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -219,7 +219,7 @@
    "gestes": [
     {
      "au": "10",
-     "geste": "Surpris"
+     "geste": "Reflechir"
     }
    ],
    "elements": [
@@ -245,7 +245,7 @@
   {
    "clip": "scene-8",
    "chapitre": "Le souvenir",
-   "texte": "[warmly] Le bleuet est la fleur du souvenir. Il rappelle la couleur de l'uniforme des jeunes soldats de 1915. Et chaque village a son monument aux morts.",
+   "texte": "[warmly] Le bleuet est la fleur du souvenir. Il rappelle la couleur de l'uniforme des jeunes soldats de 1915. Et presque chaque village a son monument aux morts.",
    "image": "lecon-65-bleuet",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -323,10 +323,6 @@
        "au": "l'armistice"
       }
      ]
-    },
-    {
-     "type": "confettis",
-     "au": "Bravo"
     }
    ]
   }

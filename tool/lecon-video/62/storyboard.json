@@ -5,7 +5,7 @@
  "couleur": "#9A3412",
  "musique": "assets/musique/aventure.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -138,12 +138,12 @@
   {
    "clip": "scene-5",
    "chapitre": "1794 · L'esclavage",
-   "texte": "[warmly] En 1794, la République abolit l'esclavage pour la première fois. C'est un grand combat pour la liberté.",
+   "texte": "[warmly] En 1794, la République abolit l'esclavage pour la première fois.",
    "image": "lecon-62-abolition",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "liberté",
+     "au": "abolit",
      "geste": "Coeur"
     }
    ],
@@ -292,7 +292,7 @@
     {
      "type": "badge",
      "au": "presse",
-     "texte": "Presse plus libre",
+     "texte": "Fin de la liberté de la presse",
      "x": 0.3,
      "y": 0.78,
      "couleur": "#E0393E"

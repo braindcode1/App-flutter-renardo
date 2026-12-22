@@ -3,14 +3,14 @@
  "titre": "La Seconde Guerre mondiale",
  "matiere": "L'histoire",
  "couleur": "#9A3412",
- "musique": "assets/musique/aventure.mp3",
+ "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
    "chapitre": "Leçon 66",
-   "texte": "[softly] Bonjour ! Aujourd'hui, je vais te parler de la Seconde Guerre mondiale. C'est un sujet grave. C'est parti !",
+   "texte": "[softly] Bonjour ! Aujourd'hui, je vais te parler de la Seconde Guerre mondiale. C'est un sujet grave. Écoute bien.",
    "image": "assets/images/histoire/cours-66.webp",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -262,7 +262,7 @@
    "gestes": [
     {
      "au": "Juifs",
-     "geste": "Coeur"
+     "geste": "Reflechir"
     }
    ],
    "elements": [
@@ -276,11 +276,11 @@
     },
     {
      "type": "compteur",
-     "au": "6",
+     "au": "6@2",
      "x": 0.5,
      "y": 0.42,
      "valeur": 6,
-     "legende": "millions de Juifs"
+     "legende": "millions de Juifs tués"
     }
    ]
   },
@@ -330,10 +330,6 @@
        "au": "fin"
       }
      ]
-    },
-    {
-     "type": "confettis",
-     "au": "Bravo"
     }
    ]
   }
