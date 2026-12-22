@@ -224,7 +224,7 @@ phrases.forEach((mots, i) => {
   mots.forEach((m, j) => {
     const d = Math.max(0.12, m.fin - m.debut);
     tw(`tl.set("#ph${i}m${j}", {color:"#E8731A"}, ${r3(m.debut)});`);
-    tw(`tl.fromTo("#ph${i}m${j}", {scale:1}, {scale:1.07,duration:${r3(d / 2)},ease:"sine.out",yoyo:true,repeat:1}, ${r3(m.debut)});`);
+    tw(`tl.fromTo("#ph${i}m${j}", {scale:1}, {scale:1.04,duration:${r3(d / 2)},ease:"sine.out",yoyo:true,repeat:1}, ${r3(m.debut)});`);
     tw(`tl.set("#ph${i}m${j}", {color:"#23324A"}, ${r3(m.fin + 0.08)});`);
   });
 });

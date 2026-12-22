@@ -8,7 +8,7 @@
 
 | Leçon | Statut | Durée | Crédits |
 |---|---|---|---|
-| 1 | rendu à venir | 59 s | ≈ 463 |
+| 1 | faite | 59 s | ≈ 462 |
 | 2 | rendu à venir | 62 s | ≈ 473 |
 | 3 | rendu à venir | 59 s | ≈ 458 |
 | 4 | rendu à venir | 57 s | ≈ 443 |
