@@ -53,27 +53,27 @@
 | 43 | faite | 59 s | ≈ 426 |
 | 44 | rendu à venir | 59 s | ≈ 467 |
 | 45 | faite | 60 s | ≈ 467 |
-| 46 | rendu à venir | 64 s | ≈ 472 |
+| 46 | faite | 64 s | ≈ 472 |
 | 47 | rendu à venir | 60 s | ≈ 472 |
 | 48 | rendu à venir | 60 s | ≈ 484 |
 | 49 | rendu à venir | 61 s | ≈ 499 |
 | 50 | rendu à venir | 65 s | ≈ 511 |
-| 51 | relue, voix faites, en attente d'images | 69 s | ≈ 536 |
-| 52 | relue, voix faites, en attente d'images | 60 s | ≈ 454 |
-| 53 | relue, voix faites, en attente d'images | 71 s | ≈ 562 |
-| 54 | relue, voix faites, en attente d'images | 71 s | ≈ 538 |
-| 55 | relue, voix faites, en attente d'images | 70 s | ≈ 562 |
-| 56 | relue, voix faites, en attente d'images | 69 s | ≈ 522 |
-| 57 | relue, voix faites, en attente d'images | 67 s | ≈ 470 |
-| 58 | relue, voix faites, en attente d'images | 66 s | ≈ 484 |
-| 59 | relue, voix faites, en attente d'images | 74 s | ≈ 582 |
-| 60 | relue, voix faites, en attente d'images | 69 s | ≈ 507 |
-| 61 | relue, voix faites, en attente d'images | 66 s | ≈ 481 |
-| 62 | relue, voix faites, en attente d'images | 69 s | ≈ 472 |
-| 63 | relue, voix faites, en attente d'images | 71 s | ≈ 503 |
-| 64 | relue, voix faites, en attente d'images | 68 s | ≈ 518 |
-| 65 | relue, voix faites, en attente d'images | 72 s | ≈ 531 |
-| 66 | relue, voix faites, en attente d'images | 77 s | ≈ 531 |
+| 51 | rendu à venir | 69 s | ≈ 536 |
+| 52 | rendu à venir | 60 s | ≈ 454 |
+| 53 | rendu à venir | 71 s | ≈ 562 |
+| 54 | rendu à venir | 71 s | ≈ 538 |
+| 55 | rendu à venir | 70 s | ≈ 562 |
+| 56 | rendu à venir | 69 s | ≈ 522 |
+| 57 | rendu à venir | 67 s | ≈ 470 |
+| 58 | rendu à venir | 66 s | ≈ 484 |
+| 59 | rendu à venir | 74 s | ≈ 582 |
+| 60 | rendu à venir | 69 s | ≈ 507 |
+| 61 | rendu à venir | 66 s | ≈ 481 |
+| 62 | rendu à venir | 69 s | ≈ 472 |
+| 63 | rendu à venir | 71 s | ≈ 503 |
+| 64 | rendu à venir | 68 s | ≈ 518 |
+| 65 | rendu à venir | 72 s | ≈ 531 |
+| 66 | rendu à venir | 77 s | ≈ 531 |
 | 67 | relue, en attente de voix et d'images |  |  |
 | 68 | relue, en attente de voix et d'images |  |  |
 | 69 | relue, en attente de voix et d'images |  |  |

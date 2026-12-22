@@ -98,6 +98,13 @@ Tout tient dans ce dépôt : le générateur HyperFrames est dans `tool/lecon-vi
 - Image absente : `generer.mjs` met la couverture de la leçon. La vidéo sort ; une session de reprise la re-rendra.
 - Coût : ~0,23 crédit Lovable par image, ~450 crédits pour les 1 933.
 
+### Outils ajoutés pendant la production
+
+- `file-rendus.sh` : file unique des rendus (leçons marquées `pret`), avec contrôle et planche de 9 images.
+- `controle.py [--reparer] <mp4>` : trouve et répare les images où Renardeau manque.
+- `avancement.py <DEBUT> <FIN>` : met à jour le tableau d'avancement.
+- `prompt-201-300.md` : message de départ complet et à jour, à adapter pour une autre tranche.
+
 ### Temps
 
 - Rendu sur un conteneur 4 cœurs (3D logicielle) : ~7 min par leçon. **100 leçons ≈ 12 h** : une session de nuit en
