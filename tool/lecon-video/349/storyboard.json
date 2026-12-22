@@ -1,0 +1,252 @@
+{
+ "num": 349,
+ "titre": "Déduire avec des indices",
+ "matiere": "Logique et échecs",
+ "couleur": "#6D28D9",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 349",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va déduire avec des indices, comme un vrai détective. C'est parti !",
+   "image": "assets/images/logique/cours-349.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Déduire avec des indices"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le goûter",
+   "texte": "[warmly] Trois amis goûtent : le lapin, le hérisson et l'écureuil. Il y a une carotte, une pomme et une noisette, une pour chacun.",
+   "image": "lecon-349-gouter",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Trois",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "carotte",
+     "y": 0.78,
+     "liste": [
+      [
+       "carotte",
+       "carotte"
+      ],
+      [
+       "pomme",
+       "pomme"
+      ],
+      [
+       "noisette",
+       "noisette"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "chacun",
+     "texte": "Une pour chacun",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les indices",
+   "texte": "[curious] Indice 1 : le lapin mange la carotte. Indice 2 : l'écureuil ne mange pas la pomme.",
+   "image": "lecon-349-indices",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Indice",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Indice",
+     "texte": "Lapin : carotte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Indice@2",
+     "texte": "Écureuil : pas la pomme",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Le tableau",
+   "texte": "On fait un tableau et on barre les cases impossibles. La carotte est au lapin. Il reste la pomme et la noisette.",
+   "image": "lecon-349-tableau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "barre",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "barre",
+     "texte": "On barre l'impossible",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · On déduit",
+   "texte": "L'écureuil ne mange pas la pomme : il mange donc la noisette. Il ne reste que la pomme : le hérisson mange la pomme !",
+   "image": "lecon-349-herisson-pomme",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "donc",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "noisette",
+     "texte": "Écureuil : noisette",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "hérisson",
+     "texte": "Hérisson : pomme",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Sans deviner",
+   "texte": "[softly] On a déduit la réponse sans deviner. Quand il ne reste qu'une seule possibilité, c'est forcément la bonne.",
+   "image": "lecon-349-tableau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "forcément",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "seule",
+     "texte": "Une seule possibilité",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · On vérifie",
+   "texte": "Pour finir, on vérifie que chaque indice est respecté.",
+   "image": "lecon-349-loupe-indices",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vérifie",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vérifie",
+     "texte": "On vérifie",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on lit les indices, on barre les cases impossibles dans un tableau, et on vérifie à la fin. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-349-indices",
+       "texte": "Les indices",
+       "detail": "on les lit bien",
+       "au": "indices"
+      },
+      {
+       "image": "lecon-349-tableau",
+       "texte": "Le tableau",
+       "detail": "on barre l'impossible",
+       "au": "barre"
+      },
+      {
+       "image": "lecon-349-loupe-indices",
+       "texte": "On vérifie",
+       "detail": "chaque indice",
+       "au": "vérifie"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

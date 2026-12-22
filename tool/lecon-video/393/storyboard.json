@@ -1,0 +1,273 @@
+{
+ "num": 393,
+ "titre": "Mesurer les ingrédients",
+ "matiere": "La cuisine et le goût",
+ "couleur": "#B91C1C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 393",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à mesurer les ingrédients pour réussir une recette. C'est parti !",
+   "image": "assets/images/cuisine/cours-393.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mesurer les ingrédients"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Les solides",
+   "texte": "[warmly] Les solides, comme la farine ou le sucre, se pèsent avec une balance, en grammes ou en kilogrammes.",
+   "image": "lecon-393-balance",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "balance",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "balance",
+     "texte": "Solides : la balance",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "grammes",
+     "texte": "g et kg",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 kg = 1 000 g",
+   "texte": "Retiens bien : 1 kilogramme, c'est 1 000 grammes.",
+   "image": "lecon-393-balance",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Retiens",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Retiens",
+     "texte": "1 kg = 1 000 g",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "1",
+     "valeur": 1000,
+     "legende": "grammes dans 1 kg",
+     "x": 0.5,
+     "y": 0.42
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les liquides",
+   "texte": "Les liquides, comme le lait, se mesurent avec un verre doseur, en litres, en centilitres ou en millilitres.",
+   "image": "lecon-393-verre-doseur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "liquides",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "verre",
+     "texte": "Liquides : le verre doseur",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "litres",
+     "texte": "L, cL et mL",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Litres et centilitres",
+   "texte": "[curious] 1 litre, c'est 100 centilitres, ou 1 000 millilitres. Ainsi, 50 centilitres de lait, c'est un demi-litre.",
+   "image": "lecon-393-demi-litre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demi",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "100",
+     "texte": "1 L = 100 cL",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "millilitres",
+     "texte": "1 L = 1 000 mL",
+     "x": 0.06,
+     "y": 0.2,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "50",
+     "texte": "50 cL = un demi-litre",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Bien lire le trait",
+   "texte": "Pour bien lire le verre doseur, pose-le à plat et regarde le trait à hauteur des yeux.",
+   "image": "lecon-393-lire-trait",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "regarde",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plat",
+     "texte": "Posé à plat",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "yeux",
+     "texte": "Le trait à hauteur des yeux",
+     "x": 0.15,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Le double",
+   "texte": "[cheerfully] Pour deux fois plus de personnes, on prend le double de chaque ingrédient : 250 grammes de farine deviennent 500 grammes.",
+   "image": "lecon-393-double",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "double",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "double",
+     "texte": "Le double",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "equation",
+     "au": "deviennent",
+     "gauche": "250 g",
+     "droite": "250 g",
+     "resultat": "500 g",
+     "y": 0.62
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les solides se pèsent en grammes avec la balance, les liquides se mesurent en litres avec le verre doseur, et pour deux fois plus de personnes, on double tout. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-393-balance",
+       "texte": "La balance",
+       "detail": "1 kg = 1 000 g",
+       "au": "balance"
+      },
+      {
+       "image": "lecon-393-verre-doseur",
+       "texte": "Le verre doseur",
+       "detail": "1 L = 100 cL",
+       "au": "verre"
+      },
+      {
+       "image": "lecon-393-double",
+       "texte": "Le double",
+       "detail": "250 g → 500 g",
+       "au": "double"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

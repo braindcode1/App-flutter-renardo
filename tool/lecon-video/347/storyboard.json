@@ -1,0 +1,291 @@
+{
+ "num": 347,
+ "titre": "Trouver la règle d'une suite",
+ "matiere": "Logique et échecs",
+ "couleur": "#6D28D9",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 347",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à trouver la règle d'une suite. Tu es prêt ? C'est parti !",
+   "image": "assets/images/logique/cours-347.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Trouver la règle d'une suite"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une suite",
+   "texte": "[warmly] Une suite, c'est une file d'objets ou de nombres qui suit une règle. Pour la trouver, on observe ce qui se répète ou ce qui change.",
+   "image": "assets/images/logique/cours-347.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "observe",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "règle",
+     "texte": "Une suite a une règle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "répète",
+     "y": 0.78,
+     "liste": [
+      [
+       "Ce qui se répète",
+       "répète"
+      ],
+      [
+       "Ce qui change",
+       "change"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Un motif",
+   "texte": "[curious] Gland, feuille, gland, feuille… Le motif gland-feuille se répète. Après une feuille vient donc un gland !",
+   "image": "lecon-347-gland-feuille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Après",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "motif",
+     "texte": "Un motif qui se répète",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "Après",
+     "texte": "Ensuite : un gland",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Ajouter",
+   "texte": "Avec 2, 4, 6, 8, on ajoute 2 à chaque fois. Le suivant, c'est 10 !",
+   "image": "lecon-347-marches",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ajoute",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ajoute",
+     "texte": "On ajoute 2",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "equation",
+     "au": "suivant",
+     "gauche": "8",
+     "droite": "2",
+     "resultat": "10",
+     "y": 0.62
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Enlever",
+   "texte": "Avec 20, 15, 10, on enlève 5 à chaque fois. Le suivant, c'est 5.",
+   "image": "lecon-347-pommes-de-pin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "enlève",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "enlève",
+     "texte": "On enlève 5",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "suivant",
+     "texte": "Le suivant : 5",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Vérifier",
+   "texte": "[softly] Ensuite, on vérifie la règle sur tous les éléments, pas seulement sur les 2 premiers.",
+   "image": "lecon-347-loupe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vérifie",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vérifie",
+     "texte": "On vérifie tout",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Un exemple",
+   "texte": "Avec 3, 6, 9 : de 3 à 6, on ajoute 3. De 6 à 9, on ajoute 3 aussi. La règle, c'est ajouter 3, et le suivant est 12 !",
+   "image": "lecon-347-marches",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "règle",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "règle",
+     "texte": "Ajouter 3",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "equation",
+     "au": "suivant",
+     "gauche": "9",
+     "droite": "3",
+     "resultat": "12",
+     "y": 0.62
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Dans la nature",
+   "texte": "[cheerfully] Le savais-tu ? Les abeilles construisent des alvéoles à 6 côtés, toutes semblables. C'est un motif qui se répète dans la nature !",
+   "image": "lecon-347-alveoles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "abeilles",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "alvéoles",
+     "texte": "Alvéoles à 6 côtés",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on observe ce qui se répète ou ce qui change, on trouve la règle, et on la vérifie sur tous les éléments. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-347-gland-feuille",
+       "texte": "On observe",
+       "detail": "ce qui se répète ou change",
+       "au": "observe"
+      },
+      {
+       "image": "lecon-347-marches",
+       "texte": "La règle",
+       "detail": "ajouter ou enlever",
+       "au": "règle"
+      },
+      {
+       "image": "lecon-347-loupe",
+       "texte": "On vérifie",
+       "detail": "sur tous les éléments",
+       "au": "vérifie"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

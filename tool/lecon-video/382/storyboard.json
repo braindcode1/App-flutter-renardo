@@ -1,0 +1,317 @@
+{
+ "num": 382,
+ "titre": "Repérer une publicité",
+ "matiere": "L'argent",
+ "couleur": "#A16207",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 382",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à repérer une publicité. Tu es prêt ? C'est parti !",
+   "image": "assets/images/argent/cours-382.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Repérer une publicité"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La publicité",
+   "texte": "[warmly] Une publicité sert à te donner envie d'acheter un produit. On en voit à la télévision, sur les affiches, dans les magazines, dans les vidéos et dans les jeux.",
+   "image": "lecon-382-ecrans",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "envie",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "envie",
+     "texte": "Donner envie d'acheter",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "télévision",
+     "y": 0.78,
+     "liste": [
+      [
+       "Télévision",
+       "télévision"
+      ],
+      [
+       "Affiches",
+       "affiches"
+      ],
+      [
+       "Magazines",
+       "magazines"
+      ],
+      [
+       "Vidéos et jeux",
+       "vidéos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les astuces",
+   "texte": "[curious] Elle utilise des astuces : une musique joyeuse, des couleurs vives, des enfants qui rient, des mots comme « nouveau » ou « offert ».",
+   "image": "lecon-382-astuces",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "astuces",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "astuces",
+     "texte": "Des astuces",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "musique",
+     "y": 0.78,
+     "liste": [
+      [
+       "Musique joyeuse",
+       "musique"
+      ],
+      [
+       "Couleurs vives",
+       "couleurs"
+      ],
+      [
+       "Enfants qui rient",
+       "enfants"
+      ],
+      [
+       "« Nouveau », « offert »",
+       "nouveau"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Que les qualités",
+   "texte": "Elle montre les qualités du produit, jamais ses défauts.",
+   "image": "assets/images/argent/cours-382.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "qualités",
+     "texte": "Les qualités",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "défauts",
+     "texte": "Jamais les défauts",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · La publicité cachée",
+   "texte": "[softly] Parfois, elle est cachée : une personne qui présente un jouet dans une vidéo peut être payée par l'entreprise. Elle doit alors l'indiquer, par exemple avec le mot « publicité ».",
+   "image": "lecon-382-video-jouet",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cachée",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cachée",
+     "texte": "Publicité cachée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "publicité",
+     "texte": "Le mot « publicité »",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Trois questions",
+   "texte": "Pour être un consommateur malin, pose-toi 3 questions : qui veut me vendre quelque chose ? Qu'est-ce qu'on ne me montre pas ? En ai-je vraiment besoin ?",
+   "image": "lecon-382-questions",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    },
+    {
+     "au": "besoin",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "3",
+     "valeur": 3,
+     "legende": "questions",
+     "x": 0.5,
+     "y": 0.42,
+     "fin": "qui"
+    },
+    {
+     "type": "puces",
+     "au": "vendre",
+     "y": 0.78,
+     "liste": [
+      [
+       "Qui veut vendre ?",
+       "vendre"
+      ],
+      [
+       "Ce qu'on ne montre pas ?",
+       "montre"
+      ],
+      [
+       "Vraiment besoin ?",
+       "besoin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Depuis 2018, en France, les chaînes de télévision publiques ne diffusent plus de publicité pendant les programmes pour les enfants de moins de 12 ans.",
+   "image": "lecon-382-television",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "2018",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "2018",
+     "texte": "Depuis 2018",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "12",
+     "texte": "Moins de 12 ans",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la publicité veut te donner envie, elle utilise des astuces, elle peut être cachée, et tu te poses 3 questions. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-382-ecrans",
+       "texte": "La publicité",
+       "detail": "donne envie d'acheter",
+       "au": "envie"
+      },
+      {
+       "image": "lecon-382-astuces",
+       "texte": "Des astuces",
+       "detail": "musique, couleurs, mots",
+       "au": "astuces"
+      },
+      {
+       "image": "lecon-382-video-jouet",
+       "texte": "Cachée",
+       "detail": "le mot « publicité »",
+       "au": "cachée"
+      },
+      {
+       "image": "lecon-382-questions",
+       "texte": "3 questions",
+       "detail": "en ai-je besoin ?",
+       "au": "questions"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

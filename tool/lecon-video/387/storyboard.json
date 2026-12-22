@@ -1,0 +1,279 @@
+{
+ "num": 387,
+ "titre": "Sucré, salé, acide, amer",
+ "matiere": "La cuisine et le goût",
+ "couleur": "#B91C1C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 387",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les saveurs : sucré, salé, acide et amer. Tu es prêt ? C'est parti !",
+   "image": "assets/images/cuisine/cours-387.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Sucré, salé, acide, amer"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les papilles",
+   "texte": "[curious] Sur ta langue, tu as des papilles : de petits capteurs qui reconnaissent les saveurs. 4 saveurs sont faciles à repérer.",
+   "image": "assets/images/cuisine/cours-387.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "4",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "papilles",
+     "texte": "Les papilles",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "compteur",
+     "au": "4",
+     "valeur": 4,
+     "legende": "saveurs",
+     "x": 0.5,
+     "y": 0.42
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Sucré et salé",
+   "texte": "Le sucré : le miel, une fraise bien mûre. Le salé : une pincée de sel, le fromage, les olives.",
+   "image": "lecon-387-sucre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sucré",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sucré",
+     "texte": "Le sucré",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "salé",
+     "texte": "Le salé",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-387-sale",
+    "au": "salé"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Acide et amer",
+   "texte": "L'acide : le citron ou le yaourt nature, qui font un peu grimacer. L'amer : le chocolat très noir, l'endive, le pamplemousse.",
+   "image": "lecon-387-acide",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grimacer",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "L'acide",
+     "texte": "L'acide",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "L'amer",
+     "texte": "L'amer",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-387-amer",
+    "au": "L'amer"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Des mélanges",
+   "texte": "Certains aliments mélangent plusieurs saveurs : une orange est à la fois sucrée et un peu acide.",
+   "image": "lecon-387-orange",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "orange",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sucrée",
+     "texte": "Sucrée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "acide",
+     "texte": "Un peu acide",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · L'umami",
+   "texte": "Les scientifiques parlent aussi d'une cinquième saveur, l'umami, par exemple dans la tomate bien mûre ou le bouillon.",
+   "image": "lecon-387-umami",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cinquième",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cinquième",
+     "texte": "5e saveur : l'umami",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "tomate",
+     "texte": "Tomate, bouillon",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Chacun ses goûts",
+   "texte": "[warmly] On n'aime pas tous les mêmes goûts, et c'est normal. On apprend à aimer un aliment en le goûtant plusieurs fois.",
+   "image": "assets/images/cuisine/cours-387.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "normal",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "normal",
+     "texte": "C'est normal",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "plusieurs",
+     "texte": "Goûter plusieurs fois",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : 4 saveurs faciles à repérer, le sucré, le salé, l'acide et l'amer, et une cinquième, l'umami. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-387-sucre",
+       "texte": "Le sucré",
+       "detail": "miel, fraise",
+       "au": "sucré"
+      },
+      {
+       "image": "lecon-387-sale",
+       "texte": "Le salé",
+       "detail": "sel, fromage",
+       "au": "salé"
+      },
+      {
+       "image": "lecon-387-acide",
+       "texte": "L'acide",
+       "detail": "citron, yaourt",
+       "au": "l'acide"
+      },
+      {
+       "image": "lecon-387-amer",
+       "texte": "L'amer",
+       "detail": "chocolat noir, endive",
+       "au": "l'amer"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

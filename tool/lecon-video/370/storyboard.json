@@ -1,0 +1,258 @@
+{
+ "num": 370,
+ "titre": "Au bord de l'eau",
+ "matiere": "La sécurité",
+ "couleur": "#C2410C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 370",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à jouer et à se baigner en sécurité au bord de l'eau. C'est parti !",
+   "image": "assets/images/securite/cours-370.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Au bord de l'eau"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Un adulte surveille",
+   "texte": "[warmly] À la mer, à la piscine, au lac ou à la rivière, un adulte me surveille toujours, sans me quitter des yeux.",
+   "image": "lecon-370-adulte-surveille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "yeux",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "mer",
+     "y": 0.78,
+     "liste": [
+      [
+       "La mer",
+       "mer"
+      ],
+      [
+       "La piscine",
+       "piscine"
+      ],
+      [
+       "Le lac",
+       "lac"
+      ],
+      [
+       "La rivière",
+       "rivière"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "surveille",
+     "texte": "Un adulte me surveille",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Jamais seul",
+   "texte": "[softly] Je ne vais jamais seul près de l'eau, même pour jouer au ballon.",
+   "image": "lecon-370-ballon-plage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Jamais seul",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les endroits surveillés",
+   "texte": "[warmly] Je me baigne dans les endroits surveillés, où travaillent des maîtres-nageuses et des maîtres-nageurs.",
+   "image": "lecon-370-drapeau-vert",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "surveillés",
+     "texte": "Baignade surveillée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "maîtres-nageuses",
+     "texte": "Les maîtres-nageurs",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les drapeaux",
+   "texte": "[curious] Je regarde les drapeaux. Le drapeau vert veut dire : baignade surveillée. Le drapeau rouge veut dire : baignade interdite.",
+   "image": "lecon-370-drapeau-vert",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "regarde",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vert",
+     "texte": "Vert : surveillée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "rouge",
+     "texte": "Rouge : interdite",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-370-drapeau-rouge",
+    "au": "rouge"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Doucement",
+   "texte": "[softly] J'entre dans l'eau doucement, petit à petit, surtout si j'ai eu chaud au soleil.",
+   "image": "lecon-370-entrer-doucement",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "petit",
+     "texte": "Petit à petit",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les brassards",
+   "texte": "[warmly] Les brassards m'aident à flotter, mais ils ne remplacent pas l'adulte. Si je suis fatigué ou si j'ai froid, je sors de l'eau.",
+   "image": "lecon-370-brassards",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sors",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "remplacent",
+     "texte": "Ils ne remplacent pas l'adulte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "sors",
+     "texte": "Fatigué ou froid : je sors",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un adulte me surveille toujours, je me baigne où c'est surveillé, et je regarde les drapeaux. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-370-adulte-surveille",
+       "texte": "Un adulte",
+       "detail": "me surveille toujours",
+       "au": "adulte"
+      },
+      {
+       "image": "lecon-370-entrer-doucement",
+       "texte": "Lieu surveillé",
+       "detail": "avec des maîtres-nageurs",
+       "au": "surveillé"
+      },
+      {
+       "image": "lecon-370-drapeau-rouge",
+       "texte": "Les drapeaux",
+       "detail": "rouge : interdit",
+       "au": "drapeaux"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

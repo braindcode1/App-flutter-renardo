@@ -1,0 +1,264 @@
+{
+ "num": 376,
+ "titre": "Les numéros d'urgence",
+ "matiere": "La sécurité",
+ "couleur": "#C2410C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 376",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend les numéros d'urgence, et comment donner l'alerte calmement. C'est parti !",
+   "image": "assets/images/securite/cours-376.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les numéros d'urgence"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des numéros gratuits",
+   "texte": "[warmly] En cas d'urgence, on appelle des numéros gratuits.",
+   "image": "lecon-376-telephone",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gratuits",
+     "texte": "Des numéros gratuits",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le SAMU",
+   "texte": "[softly] Le quinze, c'est le SAMU : pour un malaise ou une blessure grave.",
+   "image": "lecon-376-samu",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "quinze",
+     "texte": "15 : le SAMU",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "malaise",
+     "texte": "Malaise, blessure grave",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La police",
+   "texte": "[warmly] Le dix-sept, c'est la police ou la gendarmerie.",
+   "image": "lecon-376-police",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dix-sept",
+     "texte": "17 : police, gendarmerie",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les pompiers et le 112",
+   "texte": "[warmly] Le dix-huit, ce sont les pompiers : pour un feu ou un accident. Et le cent douze, c'est le numéro d'urgence européen.",
+   "image": "lecon-376-pompiers-camion",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dix-huit",
+     "texte": "18 : les pompiers",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "cent",
+     "texte": "112 : urgence européenne",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le 114",
+   "texte": "[warmly] Le cent quatorze sert aux personnes sourdes ou malentendantes, par SMS.",
+   "image": "lecon-376-sms",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cent",
+     "texte": "114 : par SMS",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Au téléphone",
+   "texte": "[softly] Au téléphone, reste calme. Dis qui tu es, où tu es, ton adresse, et ce qui se passe. Réponds aux questions, et ne raccroche pas avant qu'on te le dise.",
+   "image": "lecon-376-appel-calme",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Dis",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "calme",
+     "texte": "Je reste calme",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "qui",
+     "y": 0.78,
+     "liste": [
+      [
+       "Qui je suis",
+       "qui"
+      ],
+      [
+       "Où je suis",
+       "où"
+      ],
+      [
+       "Ce qui se passe",
+       "passe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Jamais pour jouer",
+   "texte": "[softly] On n'appelle jamais pour s'amuser : la ligne doit rester libre pour les personnes qui ont besoin d'aide.",
+   "image": "lecon-376-telephone",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Jamais pour s'amuser",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "libre",
+     "texte": "La ligne reste libre",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le quinze pour le SAMU, le dix-sept pour la police, le dix-huit pour les pompiers, et le cent douze, le numéro européen. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-376-samu",
+       "texte": "15",
+       "detail": "le SAMU",
+       "au": "quinze"
+      },
+      {
+       "image": "lecon-376-police",
+       "texte": "17",
+       "detail": "la police",
+       "au": "dix-sept"
+      },
+      {
+       "image": "lecon-376-pompiers-camion",
+       "texte": "18",
+       "detail": "les pompiers",
+       "au": "dix-huit"
+      },
+      {
+       "image": "lecon-376-telephone",
+       "texte": "112",
+       "detail": "le numéro européen",
+       "au": "cent"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

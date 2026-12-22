@@ -1,0 +1,268 @@
+{
+ "num": 379,
+ "titre": "Comparer des prix",
+ "matiere": "L'argent",
+ "couleur": "#A16207",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 379",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à lire un prix, et à trouver le moins cher. C'est parti !",
+   "image": "assets/images/argent/cours-379.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Comparer des prix"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Euros et centimes",
+   "texte": "[warmly] Un prix se dit en euros et en centimes. 1 euro, c'est 100 centimes.",
+   "image": "lecon-379-pieces",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "100",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "100",
+     "texte": "1 euro = 100 centimes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Lire un prix",
+   "texte": "[cheerfully] Sur une étiquette, 2 euros 50 se lit tout simplement : deux euros cinquante.",
+   "image": "lecon-379-etiquette",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lit",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "2",
+     "texte": "2 euros 50",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "cinquante",
+     "texte": "Deux euros cinquante",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · D'abord les euros",
+   "texte": "[curious] Pour comparer, on regarde d'abord les euros. 3 euros 20, c'est plus cher que 2 euros 90, car 3 euros, c'est plus que 2 euros.",
+   "image": "lecon-379-marche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "d'abord",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "3",
+     "texte": "3 euros 20",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "2",
+     "texte": "2 euros 90",
+     "x": 0.45,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "plus",
+     "texte": "Plus cher !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Puis les centimes",
+   "texte": "[warmly] Si les euros sont pareils, on compare les centimes : 1 euro 75, c'est moins cher que 1 euro 80.",
+   "image": "lecon-379-marche",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "1",
+     "texte": "1 euro 75",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "1@2",
+     "texte": "1 euro 80",
+     "x": 0.45,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "moins",
+     "texte": "Moins cher !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · La quantité",
+   "texte": "[curious] Attention à la quantité ! Le hérisson vend un sachet de 2 pommes pour 1 euro. Le blaireau vend un sachet de 4 pommes pour 3 euros.",
+   "image": "lecon-379-herisson-blaireau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "quantité",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "hérisson",
+     "texte": "2 pommes : 1 euro",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "blaireau",
+     "texte": "4 pommes : 3 euros",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le moins cher",
+   "texte": "[cheerfully] Avec deux sachets du hérisson, j'ai 4 pommes pour 2 euros. C'est moins cher que chez le blaireau !",
+   "image": "lecon-379-deux-sachets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "moins",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "sachets",
+     "gauche": "2 pommes",
+     "droite": "2 pommes",
+     "resultat": "4 pommes",
+     "y": 0.62
+    },
+    {
+     "type": "badge",
+     "au": "2",
+     "texte": "Pour 2 euros",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : 1 euro, c'est 100 centimes. On compare d'abord les euros, puis les centimes, et on fait attention à la quantité. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-379-pieces",
+       "texte": "1 euro",
+       "detail": "c'est 100 centimes",
+       "au": "100"
+      },
+      {
+       "image": "lecon-379-marche",
+       "texte": "D'abord les euros",
+       "detail": "puis les centimes",
+       "au": "compare"
+      },
+      {
+       "image": "lecon-379-herisson-blaireau",
+       "texte": "La quantité",
+       "detail": "combien de pommes ?",
+       "au": "quantité"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

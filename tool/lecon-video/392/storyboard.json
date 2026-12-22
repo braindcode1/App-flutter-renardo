@@ -1,0 +1,310 @@
+{
+ "num": 392,
+ "titre": "Lire une recette",
+ "matiere": "La cuisine et le goût",
+ "couleur": "#B91C1C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 392",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à lire une recette, comme un vrai cuisinier. C'est parti !",
+   "image": "assets/images/cuisine/cours-392.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Lire une recette"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le titre et les parts",
+   "texte": "[warmly] Une recette est un texte qui explique comment préparer un plat. On y trouve le titre et le nombre de parts, ou de personnes.",
+   "image": "lecon-392-livre-recette",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "explique",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "titre",
+     "texte": "Le titre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "parts",
+     "texte": "Nombre de parts",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Les ingrédients",
+   "texte": "Il y a aussi la liste des ingrédients, avec leurs quantités, et les ustensiles.",
+   "image": "lecon-392-ingredients",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "liste",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ingrédients",
+     "texte": "Les ingrédients",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "ustensiles",
+     "texte": "Les ustensiles",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Les étapes",
+   "texte": "[curious] Les étapes sont numérotées dans l'ordre. Les verbes sont souvent à l'infinitif, comme « mélanger », ou à l'impératif, comme « verse le lait ».",
+   "image": "lecon-392-etapes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "numérotées",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "étapes",
+     "texte": "Les étapes, dans l'ordre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "mélanger",
+     "texte": "mélanger / verse",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Tout lire d'abord",
+   "texte": "[softly] On lit toujours la recette en entier avant de commencer, pour vérifier qu'on a tout.",
+   "image": "lecon-392-lire-recette",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lit",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "entier",
+     "texte": "Tout lire d'abord",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Un exemple",
+   "texte": "Exemple : une salade de fruits pour 4 personnes demande 2 pommes, 2 bananes, 1 orange et le jus d'un citron.",
+   "image": "lecon-392-salade-fruits",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "4",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "4",
+     "valeur": 4,
+     "legende": "personnes",
+     "x": 0.5,
+     "y": 0.42,
+     "fin": "demande"
+    },
+    {
+     "type": "puces",
+     "au": "pommes",
+     "y": 0.78,
+     "liste": [
+      [
+       "2 pommes",
+       "pommes"
+      ],
+      [
+       "2 bananes",
+       "bananes"
+      ],
+      [
+       "1 orange",
+       "orange"
+      ],
+      [
+       "1 citron",
+       "citron"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le temps",
+   "texte": "On regarde aussi le temps de préparation et, s'il y en a un, le temps de cuisson.",
+   "image": "assets/images/cuisine/cours-392.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "regarde",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "préparation",
+     "texte": "Temps de préparation",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "cuisson",
+     "texte": "Temps de cuisson",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Les plus anciennes recettes connues ont été écrites il y a environ 3 700 ans, sur des tablettes d'argile, en Mésopotamie.",
+   "image": "lecon-392-tablette",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "anciennes",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "3",
+     "texte": "Il y a 3 700 ans",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "lieu",
+     "au": "Mésopotamie",
+     "texte": "Mésopotamie",
+     "x": 0.4,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une recette a un titre, des parts, des ingrédients, des ustensiles et des étapes. Et on la lit en entier avant de commencer. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-392-livre-recette",
+       "texte": "Titre et parts",
+       "detail": "pour combien ?",
+       "au": "titre"
+      },
+      {
+       "image": "lecon-392-ingredients",
+       "texte": "Ingrédients",
+       "detail": "et ustensiles",
+       "au": "ingrédients"
+      },
+      {
+       "image": "lecon-392-etapes",
+       "texte": "Les étapes",
+       "detail": "dans l'ordre",
+       "au": "étapes"
+      },
+      {
+       "image": "lecon-392-lire-recette",
+       "texte": "Tout lire",
+       "detail": "avant de commencer",
+       "au": "lit"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

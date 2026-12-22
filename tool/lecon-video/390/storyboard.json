@@ -1,0 +1,342 @@
+{
+ "num": 390,
+ "titre": "Je me lave les mains",
+ "matiere": "La cuisine et le goût",
+ "couleur": "#B91C1C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 390",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à bien se laver les mains. Tu es prêt ? C'est parti !",
+   "image": "assets/images/cuisine/cours-390.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Je me lave les mains"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Les microbes",
+   "texte": "[curious] Sur nos mains vivent des microbes, si petits qu'il faut un microscope pour les voir ! La plupart sont sans danger, mais certains peuvent nous rendre malades.",
+   "image": "lecon-390-microscope",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "petits",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "microbes",
+     "texte": "Des microbes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "malades",
+     "texte": "Certains rendent malades",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Avant",
+   "texte": "[warmly] On se lave les mains avant de manger et de cuisiner.",
+   "image": "assets/images/cuisine/cours-390.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "avant",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "avant",
+     "texte": "Avant",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "manger",
+     "y": 0.78,
+     "liste": [
+      [
+       "Manger",
+       "manger"
+      ],
+      [
+       "Cuisiner",
+       "cuisiner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Après",
+   "texte": "Et après être allé aux toilettes, avoir joué dehors, s'être mouché ou avoir caressé un animal.",
+   "image": "assets/images/cuisine/cours-390.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "après",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "après",
+     "texte": "Après",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "toilettes",
+     "y": 0.78,
+     "liste": [
+      [
+       "Toilettes",
+       "toilettes"
+      ],
+      [
+       "Jouer dehors",
+       "joué"
+      ],
+      [
+       "Se moucher",
+       "mouché"
+      ],
+      [
+       "Caresser un animal",
+       "caressé"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Mouiller et savonner",
+   "texte": "Voici comment faire : mouille tes mains, puis prends du savon.",
+   "image": "lecon-390-mouiller",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savon",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mouille",
+     "texte": "1 · Mouiller",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "savon",
+     "texte": "2 · Le savon",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Frotter",
+   "texte": "Frotte pendant environ 30 secondes : les paumes, le dessus des mains, entre les doigts, les ongles et les poignets.",
+   "image": "lecon-390-frotter",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "30",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "30",
+     "texte": "30 s",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "puces",
+     "au": "paumes",
+     "y": 0.78,
+     "liste": [
+      [
+       "Paumes",
+       "paumes"
+      ],
+      [
+       "Dessus des mains",
+       "dessus"
+      ],
+      [
+       "Entre les doigts",
+       "doigts"
+      ],
+      [
+       "Ongles et poignets",
+       "ongles"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Rincer et sécher",
+   "texte": "Rince bien sous l'eau, puis sèche tes mains avec une serviette propre.",
+   "image": "lecon-390-rincer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sèche",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Rince",
+     "texte": "Rincer",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "sèche",
+     "texte": "Sécher",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-390-secher",
+    "au": "sèche"
+   }
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "4 · Le savon",
+   "texte": "[softly] L'eau seule ne suffit pas : c'est le savon qui aide à décoller la saleté et les microbes.",
+   "image": "lecon-390-frotter",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savon",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "seule",
+     "texte": "L'eau seule ne suffit pas",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "savon",
+     "texte": "Le savon décolle",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on se lave les mains avant de manger, on frotte environ 30 secondes avec du savon, puis on rince et on sèche. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/cuisine/cours-390.webp",
+       "texte": "Quand ?",
+       "detail": "avant de manger",
+       "au": "avant"
+      },
+      {
+       "image": "lecon-390-mouiller",
+       "texte": "Le savon",
+       "detail": "l'eau seule ne suffit pas",
+       "au": "savon"
+      },
+      {
+       "image": "lecon-390-frotter",
+       "texte": "Frotter",
+       "detail": "environ 30 secondes",
+       "au": "frotte"
+      },
+      {
+       "image": "lecon-390-secher",
+       "texte": "Rincer, sécher",
+       "detail": "serviette propre",
+       "au": "sèche"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

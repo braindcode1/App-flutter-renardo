@@ -1,0 +1,275 @@
+{
+ "num": 363,
+ "titre": "J'organise ma semaine",
+ "matiere": "Apprendre à apprendre",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 363",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas apprendre à organiser ta semaine. C'est parti !",
+   "image": "assets/images/apprendre/cours-363.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "J'organise ma semaine"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le planning",
+   "texte": "[warmly] Une semaine compte 7 jours. Un planning est un tableau avec ces jours. Tu y notes tes devoirs, tes activités et les dates importantes.",
+   "image": "lecon-363-planning",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "7",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "7",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 7,
+     "legende": "jours",
+     "fin": "planning"
+    },
+    {
+     "type": "badge",
+     "au": "planning",
+     "texte": "Le planning",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "devoirs",
+     "y": 0.78,
+     "liste": [
+      [
+       "Devoirs",
+       "devoirs"
+      ],
+      [
+       "Activités",
+       "activités"
+      ],
+      [
+       "Dates importantes",
+       "dates"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Découper le travail",
+   "texte": "[curious] Tu dois apprendre une poésie pour vendredi ? Tu ne fais pas tout jeudi soir : tu découpes le travail !",
+   "image": "lecon-363-poesie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "poésie",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vendredi",
+     "texte": "Pour vendredi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "découpes",
+     "texte": "Découper le travail",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Jour après jour",
+   "texte": "Lundi, tu lis la poésie. Mardi, tu apprends la première strophe. Mercredi, la deuxième. Jeudi, tu récites tout.",
+   "image": "lecon-363-poesie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Lundi",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Lundi",
+     "y": 0.78,
+     "liste": [
+      [
+       "Lundi : je lis",
+       "Lundi"
+      ],
+      [
+       "Mardi : strophe 1",
+       "Mardi"
+      ],
+      [
+       "Mercredi : strophe 2",
+       "Mercredi"
+      ],
+      [
+       "Jeudi : je récite",
+       "Jeudi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Anticiper",
+   "texte": "[cheerfully] On appelle ça anticiper : prévoir à l'avance.",
+   "image": "assets/images/apprendre/cours-363.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "anticiper",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "anticiper",
+     "texte": "Anticiper",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "prévoir",
+     "texte": "Prévoir à l'avance",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Jouer aussi",
+   "texte": "Dans ton planning, tu gardes aussi du temps pour jouer et te reposer.",
+   "image": "lecon-363-jouer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jouer",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jouer",
+     "texte": "Jouer et se reposer",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Je coche",
+   "texte": "[cheerfully] Chaque jour, tu coches ce qui est fait. C'est motivant de voir la liste avancer !",
+   "image": "lecon-363-coches",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "motivant",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "coches",
+     "texte": "Je coche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : tu notes tout sur ton planning, tu découpes le travail pour anticiper, et tu coches ce qui est fait. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "lecon-363-planning",
+       "texte": "Le planning",
+       "detail": "les 7 jours",
+       "au": "planning"
+      },
+      {
+       "image": "lecon-363-poesie",
+       "texte": "Découper",
+       "detail": "pour anticiper",
+       "au": "découpes"
+      },
+      {
+       "image": "lecon-363-coches",
+       "texte": "Je coche",
+       "detail": "ce qui est fait",
+       "au": "coches"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

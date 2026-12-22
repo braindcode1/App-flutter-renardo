@@ -1,0 +1,254 @@
+{
+ "num": 400,
+ "titre": "Les héros et leurs épreuves",
+ "matiere": "Contes, mythes et métiers",
+ "couleur": "#1D4ED8",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 400",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les héros des contes et leurs épreuves. C'est parti !",
+   "image": "assets/images/contes/cours-400.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les héros et leurs épreuves"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La quête",
+   "texte": "[warmly] Le héros ou l'héroïne d'un conte doit souvent quitter sa maison pour réussir une mission : c'est la quête.",
+   "image": "lecon-400-quete",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mission",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "quête",
+     "texte": "La quête",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Les épreuves",
+   "texte": "[curious] Sur son chemin, il passe des épreuves : traverser une forêt sombre, répondre à une énigme, échapper à un ogre.",
+   "image": "lecon-400-foret-sombre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "énigme",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "épreuves",
+     "texte": "Les épreuves",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "forêt",
+     "y": 0.78,
+     "liste": [
+      [
+       "Une forêt sombre",
+       "forêt"
+      ],
+      [
+       "Une énigme",
+       "énigme"
+      ],
+      [
+       "Un ogre",
+       "ogre"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Par trois",
+   "texte": "Souvent, les épreuves vont par trois, et la dernière est la plus difficile.",
+   "image": "lecon-400-trois-epreuves",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trois",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "trois",
+     "valeur": 3,
+     "legende": "épreuves",
+     "x": 0.5,
+     "y": 0.42,
+     "fin": "dernière"
+    },
+    {
+     "type": "badge",
+     "au": "difficile",
+     "texte": "La dernière : la plus dure",
+     "x": 0.15,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les alliés",
+   "texte": "Le héros rencontre des alliés qui l'aident, comme une fée ou un animal reconnaissant.",
+   "image": "lecon-400-allies",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'aident",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "alliés",
+     "texte": "Les alliés",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Les ennemis",
+   "texte": "Il y a aussi des ennemis qui veulent l'arrêter, comme un loup ou une sorcière. Parfois, le héros reçoit un objet magique.",
+   "image": "lecon-400-objet-magique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "magique",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ennemis",
+     "texte": "Les ennemis",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "magique",
+     "texte": "Un objet magique",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La ruse",
+   "texte": "[cheerfully] Le Petit Poucet, lui, réussit grâce à sa ruse : il sème des cailloux blancs pour retrouver son chemin.",
+   "image": "lecon-400-cailloux-blancs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ruse",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ruse",
+     "texte": "La ruse",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le héros part pour une quête, il passe des épreuves, souvent 3, et il rencontre des alliés et des ennemis. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-400-quete",
+       "texte": "La quête",
+       "detail": "quitter sa maison",
+       "au": "quête"
+      },
+      {
+       "image": "lecon-400-foret-sombre",
+       "texte": "Les épreuves",
+       "detail": "souvent par 3",
+       "au": "épreuves"
+      },
+      {
+       "image": "lecon-400-allies",
+       "texte": "Les alliés",
+       "detail": "ils aident le héros",
+       "au": "alliés"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "num": 368,
+ "titre": "Les feux et les panneaux",
+ "matiere": "La sécurité",
+ "couleur": "#C2410C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 368",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les feux et les panneaux de la rue. C'est parti !",
+   "image": "assets/images/securite/cours-368.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les feux et les panneaux"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le bonhomme lumineux",
+   "texte": "[warmly] Les feux et les panneaux disent à chacun ce qu'il doit faire. Pour les piétons, il y a un petit bonhomme lumineux.",
+   "image": "assets/images/securite/cours-368.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "feux",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bonhomme",
+     "texte": "Le bonhomme lumineux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Bonhomme rouge",
+   "texte": "[softly] Bonhomme rouge : tu attends sur le trottoir.",
+   "image": "lecon-368-feu-rouge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "attends",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rouge",
+     "texte": "Rouge : j'attends",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Bonhomme vert",
+   "texte": "[softly] Bonhomme vert : tu peux traverser, après avoir vérifié que les voitures sont bien arrêtées.",
+   "image": "lecon-368-feu-vert",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vérifié",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vert",
+     "texte": "Vert : je peux traverser",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "arrêtées",
+     "texte": "Voitures arrêtées ?",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le feu des voitures",
+   "texte": "Les voitures ont un feu à trois couleurs : vert, orange et rouge.",
+   "image": "lecon-368-feu-tricolore",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trois",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "trois",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 3,
+     "legende": "couleurs",
+     "fin": "vert"
+    },
+    {
+     "type": "puces",
+     "au": "vert",
+     "y": 0.78,
+     "liste": [
+      [
+       "Vert",
+       "vert"
+      ],
+      [
+       "Orange",
+       "orange"
+      ],
+      [
+       "Rouge",
+       "rouge"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Le triangle",
+   "texte": "[curious] Les panneaux se reconnaissent à leur forme et à leur couleur. Un triangle au bord rouge annonce un danger, par exemple : attention, enfants !",
+   "image": "lecon-368-panneau-danger",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "forme",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "forme",
+     "texte": "Forme et couleur",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "triangle",
+     "texte": "Triangle : danger",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Les ronds",
+   "texte": "Un rond au bord rouge interdit quelque chose. Un rond bleu oblige à faire quelque chose, comme un chemin réservé aux vélos.",
+   "image": "lecon-368-panneaux-ronds",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "interdit",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "interdit",
+     "texte": "Rond rouge : interdit",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "bleu",
+     "texte": "Rond bleu : obligation",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "6 · Le carré",
+   "texte": "Un carré bleu donne une indication, comme le panneau du passage pour piétons.",
+   "image": "lecon-368-panneau-carre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "indication",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "carré",
+     "texte": "Carré bleu : indication",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : bonhomme rouge, tu attends ; bonhomme vert, tu traverses après avoir vérifié. Et les panneaux se reconnaissent à leur forme et à leur couleur. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "lecon-368-feu-rouge",
+       "texte": "Bonhomme rouge",
+       "detail": "j'attends",
+       "au": "rouge"
+      },
+      {
+       "image": "lecon-368-feu-vert",
+       "texte": "Bonhomme vert",
+       "detail": "je vérifie, je traverse",
+       "au": "vert"
+      },
+      {
+       "image": "lecon-368-panneau-danger",
+       "texte": "Les panneaux",
+       "detail": "forme et couleur",
+       "au": "panneaux"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

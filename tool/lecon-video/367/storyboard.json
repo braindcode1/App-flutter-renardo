@@ -1,0 +1,302 @@
+{
+ "num": 367,
+ "titre": "Traverser la rue avec un adulte",
+ "matiere": "La sécurité",
+ "couleur": "#C2410C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 367",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas apprendre à marcher dans la rue et à traverser avec un adulte. C'est parti !",
+   "image": "assets/images/securite/cours-367.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Traverser la rue avec un adulte"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Sur le trottoir",
+   "texte": "[warmly] Dans la rue, tu donnes la main à l'adulte. Sur le trottoir, tu marches du côté des maisons, loin des voitures.",
+   "image": "lecon-367-trottoir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "main",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "main",
+     "texte": "La main de l'adulte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "maisons",
+     "texte": "Côté maisons",
+     "icone": "maison",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le passage pour piétons",
+   "texte": "[softly] Pour traverser, cherche un passage pour piétons : ce sont les grandes bandes blanches.",
+   "image": "lecon-367-passage-pietons",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bandes",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "passage",
+     "texte": "Passage pour piétons",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "bandes",
+     "texte": "Les bandes blanches",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Je regarde",
+   "texte": "[softly] Arrête-toi au bord du trottoir. Regarde à gauche, à droite, puis encore à gauche.",
+   "image": "lecon-367-regarder",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Regarde",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Arrête",
+     "texte": "Je m'arrête au bord",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "gauche",
+     "y": 0.78,
+     "liste": [
+      [
+       "À gauche",
+       "gauche"
+      ],
+      [
+       "À droite",
+       "droite"
+      ],
+      [
+       "Encore à gauche",
+       "gauche@2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Je traverse",
+   "texte": "[softly] Avec l'adulte, tu traverses quand les voitures sont arrêtées, en marchant, sans courir.",
+   "image": "lecon-367-traverser",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "marchant",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "arrêtées",
+     "texte": "Voitures arrêtées",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "courir",
+     "texte": "En marchant, sans courir",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Jamais entre deux voitures",
+   "texte": "[softly] Ne passe jamais entre deux voitures garées : les conductrices et les conducteurs ne te verraient pas.",
+   "image": "assets/images/securite/cours-367.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Jamais entre 2 voitures",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Être vu",
+   "texte": "Le soir, des vêtements clairs et des bandes réfléchissantes t'aident à être vu de loin.",
+   "image": "lecon-367-reflechissant",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "loin",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vêtements",
+     "texte": "Vêtements clairs",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "réfléchissantes",
+     "texte": "Bandes réfléchissantes",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "6 · En voiture",
+   "texte": "[warmly] En voiture, attache-toi toujours, assis sur ton rehausseur, et descends du côté du trottoir.",
+   "image": "lecon-367-rehausseur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "attache",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "attache",
+     "y": 0.78,
+     "liste": [
+      [
+       "Je m'attache",
+       "attache"
+      ],
+      [
+       "Mon rehausseur",
+       "rehausseur"
+      ],
+      [
+       "Côté trottoir",
+       "trottoir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : tu donnes la main à l'adulte, tu traverses au passage pour piétons, et tu regardes à gauche, à droite, puis encore à gauche. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "lecon-367-trottoir",
+       "texte": "La main de l'adulte",
+       "detail": "côté maisons",
+       "au": "main"
+      },
+      {
+       "image": "lecon-367-passage-pietons",
+       "texte": "Le passage piétons",
+       "detail": "bandes blanches",
+       "au": "passage"
+      },
+      {
+       "image": "lecon-367-regarder",
+       "texte": "Je regarde",
+       "detail": "gauche, droite, gauche",
+       "au": "regardes"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

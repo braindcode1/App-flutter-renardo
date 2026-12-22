@@ -1,0 +1,286 @@
+{
+ "num": 385,
+ "titre": "Partager et aider",
+ "matiere": "L'argent",
+ "couleur": "#A16207",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 385",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à partager et à aider. Tu es prêt ? C'est parti !",
+   "image": "assets/images/argent/cours-385.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Partager et aider"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Être solidaire",
+   "texte": "[warmly] Être solidaire, c'est aider ceux qui en ont besoin. Il y a mille façons d'aider, et l'argent n'est pas la seule.",
+   "image": "assets/images/argent/cours-385.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "solidaire",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "solidaire",
+     "texte": "Être solidaire",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "mille",
+     "texte": "Mille façons d'aider",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Donner son temps",
+   "texte": "On peut donner son temps : expliquer un exercice à un camarade, ou aider un voisin à porter ses courses, avec un adulte.",
+   "image": "lecon-385-temps",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "temps",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "temps",
+     "texte": "Donner son temps",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "adulte",
+     "texte": "Avec un adulte",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Donner des objets",
+   "texte": "On peut donner des objets : des vêtements, des livres, des jouets en bon état.",
+   "image": "lecon-385-objets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "objets",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "objets",
+     "texte": "Donner des objets",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "vêtements",
+     "y": 0.78,
+     "liste": [
+      [
+       "Vêtements",
+       "vêtements"
+      ],
+      [
+       "Livres",
+       "livres"
+      ],
+      [
+       "Jouets en bon état",
+       "jouets"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Une collecte",
+   "texte": "[cheerfully] On peut participer à une collecte. Si la classe remplit 3 cartons de 12 boîtes de conserve, elle donne 36 boîtes !",
+   "image": "lecon-385-collecte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    },
+    {
+     "au": "36",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "3",
+     "texte": "3 cartons de 12",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "equation",
+     "au": "36",
+     "gauche": "12 + 12",
+     "droite": "12",
+     "resultat": "36 boîtes",
+     "y": 0.62
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Les bénévoles",
+   "texte": "Un bénévole est une personne qui aide sans être payée, souvent dans une association. Ce mot vient du latin : il veut dire « qui veut du bien ».",
+   "image": "lecon-385-benevole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bénévole",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bénévole",
+     "texte": "Un bénévole",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "payée",
+     "texte": "Aide sans être payé",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Chacun comme il peut",
+   "texte": "[softly] Chacun aide comme il peut : il n'y a pas de petit geste. Et demander de l'aide n'est jamais une honte : tout le monde en a besoin un jour.",
+   "image": "assets/images/argent/cours-385.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "geste",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "geste",
+     "texte": "Pas de petit geste",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "demander",
+     "texte": "Demander de l'aide",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on peut aider en donnant son temps, des objets, ou en participant à une collecte. Il n'y a pas de petit geste ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-385-temps",
+       "texte": "Son temps",
+       "detail": "expliquer, porter",
+       "au": "temps"
+      },
+      {
+       "image": "lecon-385-objets",
+       "texte": "Des objets",
+       "detail": "en bon état",
+       "au": "objets"
+      },
+      {
+       "image": "lecon-385-collecte",
+       "texte": "Une collecte",
+       "detail": "36 boîtes",
+       "au": "collecte"
+      },
+      {
+       "image": "assets/images/argent/cours-385.webp",
+       "texte": "Chaque geste",
+       "detail": "compte",
+       "au": "geste"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

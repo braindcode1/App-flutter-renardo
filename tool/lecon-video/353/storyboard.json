@@ -1,0 +1,268 @@
+{
+ "num": 353,
+ "titre": "Le pion, la tour et le fou",
+ "matiere": "Logique et échecs",
+ "couleur": "#6D28D9",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 353",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à déplacer le pion, la tour et le fou. C'est parti !",
+   "image": "assets/images/logique/cours-353.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le pion, la tour et le fou"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le pion",
+   "texte": "[warmly] Le pion avance tout droit, d'une case à la fois. À son tout premier coup, il peut avancer de 2 cases. Il ne recule jamais.",
+   "image": "lecon-353-pion",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "avance",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "droit",
+     "texte": "Tout droit, 1 case",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "premier",
+     "texte": "1er coup : 2 cases",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Il prend en diagonale",
+   "texte": "[curious] Attention : le pion prend en diagonale, d'une case vers l'avant.",
+   "image": "lecon-353-pion-prend",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "diagonale",
+     "texte": "Il prend en diagonale",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · La promotion",
+   "texte": "S'il arrive au bout de l'échiquier, il se transforme : c'est la promotion ! Il devient une autre pièce de ton choix, sauf un roi, et souvent une dame.",
+   "image": "lecon-353-promotion",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "transforme",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "promotion",
+     "texte": "La promotion",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "dame",
+     "texte": "Souvent une dame",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · La tour",
+   "texte": "La tour glisse en ligne droite, sur les rangées et les colonnes, d'autant de cases qu'elle veut.",
+   "image": "lecon-353-tour",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "glisse",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ligne",
+     "texte": "En ligne droite",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Le fou",
+   "texte": "[cheerfully] Le fou glisse en diagonale, lui aussi aussi loin qu'il veut. Et un fou ne change jamais de couleur de case !",
+   "image": "lecon-353-fou",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "diagonale",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "diagonale",
+     "texte": "En diagonale",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Toujours sa couleur",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pas de saut",
+   "texte": "[softly] La tour et le fou ne sautent jamais par-dessus une autre pièce.",
+   "image": "assets/images/logique/cours-353.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sautent",
+     "texte": "Jamais de saut",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "4 · Prendre",
+   "texte": "Pour prendre une pièce adverse, tu poses ta pièce sur sa case, et tu la retires de l'échiquier.",
+   "image": "lecon-353-prise",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "retires",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "prendre",
+     "texte": "Prendre une pièce",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le pion avance et prend en diagonale, la tour va en ligne droite, le fou en diagonale. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-353-pion",
+       "texte": "Le pion",
+       "detail": "avance, prend en diagonale",
+       "au": "pion"
+      },
+      {
+       "image": "lecon-353-tour",
+       "texte": "La tour",
+       "detail": "en ligne droite",
+       "au": "tour"
+      },
+      {
+       "image": "lecon-353-fou",
+       "texte": "Le fou",
+       "detail": "en diagonale",
+       "au": "fou"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

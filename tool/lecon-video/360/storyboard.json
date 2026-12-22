@@ -1,0 +1,274 @@
+{
+ "num": 360,
+ "titre": "Se tromper aide à apprendre",
+ "matiere": "Apprendre à apprendre",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 360",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre que se tromper aide à apprendre. C'est parti !",
+   "image": "assets/images/apprendre/cours-360.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Se tromper aide à apprendre"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Tout le monde se trompe",
+   "texte": "[warmly] Tout le monde se trompe : les enfants, les adultes, les maîtresses et les maîtres aussi !",
+   "image": "assets/images/apprendre/cours-360.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aussi",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Tout",
+     "texte": "Tout le monde se trompe",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Une erreur",
+   "texte": "Une erreur n'est pas une bêtise : elle montre à ton cerveau ce qu'il doit encore travailler.",
+   "image": "assets/images/apprendre/cours-360.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cerveau",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bêtise",
+     "texte": "Pas une bêtise",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "travailler",
+     "texte": "Encore à travailler",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le vélo",
+   "texte": "[cheerfully] Quand tu apprends à faire du vélo, tu perds l'équilibre, tu recommences, et un jour tu roules !",
+   "image": "lecon-360-velo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "roules",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "perds",
+     "y": 0.78,
+     "liste": [
+      [
+       "Je perds l'équilibre",
+       "perds"
+      ],
+      [
+       "Je recommence",
+       "recommences"
+      ],
+      [
+       "Je roule !",
+       "roules"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Face à une erreur",
+   "texte": "[softly] Face à une erreur : d'abord, respire calmement. Ensuite, cherche où est l'erreur. Enfin, corrige et réessaie.",
+   "image": "lecon-360-respirer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "respire",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Face",
+     "texte": "Face à une erreur",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "respire",
+     "y": 0.78,
+     "liste": [
+      [
+       "1. Je respire",
+       "respire"
+      ],
+      [
+       "2. Je cherche",
+       "cherche"
+      ],
+      [
+       "3. Je corrige",
+       "corrige"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Un exemple",
+   "texte": "Par exemple, si tu écris 7 + 5 = 11, recompte sur tes doigts : tu trouves 12. Bravo, tu as compris quelque chose de nouveau !",
+   "image": "lecon-360-compter",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "recompte",
+     "geste": "Compter"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "11",
+     "texte": "7 + 5 = 11 ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "equation",
+     "au": "12",
+     "gauche": "7",
+     "droite": "5",
+     "resultat": "12",
+     "y": 0.62
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Pas encore",
+   "texte": "[warmly] Au lieu de dire « Je n'y arrive pas », dis « Je n'y arrive pas encore ». Ce petit mot change tout !",
+   "image": "lecon-360-encore",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "petit",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "encore",
+     "texte": "Pas encore !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "change",
+     "texte": "Un mot qui change tout",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : tout le monde se trompe, une erreur aide ton cerveau à apprendre, et on corrige calmement. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/apprendre/cours-360.webp",
+       "texte": "Tout le monde",
+       "detail": "se trompe",
+       "au": "tout"
+      },
+      {
+       "image": "lecon-360-velo",
+       "texte": "Une erreur",
+       "detail": "aide à apprendre",
+       "au": "erreur"
+      },
+      {
+       "image": "lecon-360-respirer",
+       "texte": "Je corrige",
+       "detail": "calmement",
+       "au": "corrige"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

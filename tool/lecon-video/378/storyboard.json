@@ -1,0 +1,266 @@
+{
+ "num": 378,
+ "titre": "D'où vient l'argent ?",
+ "matiere": "L'argent",
+ "couleur": "#A16207",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 378",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre d'où vient l'argent, et à quoi il sert. C'est parti !",
+   "image": "assets/images/argent/cours-378.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "D'où vient l'argent ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le troc",
+   "texte": "[curious] Autrefois, on faisait du troc : j'échange mes pommes contre tes œufs. Mais ce n'est pas pratique si tu n'as pas besoin de pommes !",
+   "image": "lecon-378-troc",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pratique",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "troc",
+     "texte": "Le troc",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "j'échange",
+     "texte": "Pommes contre œufs",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · La monnaie",
+   "texte": "[warmly] Alors on a inventé la monnaie. En France, elle s'appelle l'euro.",
+   "image": "lecon-378-pieces-billets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "inventé",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "monnaie",
+     "texte": "La monnaie",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "l'euro",
+     "texte": "L'euro",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Le travail",
+   "texte": "[cheerfully] Aujourd'hui, beaucoup d'adultes gagnent de l'argent grâce à leur travail.",
+   "image": "lecon-378-boulanger",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "travail",
+     "texte": "Grâce au travail",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Des métiers",
+   "texte": "[warmly] La boulangère ou le boulanger fait du pain, l'infirmière ou l'infirmier soigne, l'agricultrice ou l'agriculteur cultive les champs.",
+   "image": "lecon-378-boulanger",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "boulangère",
+     "y": 0.78,
+     "liste": [
+      [
+       "Boulanger",
+       "boulangère"
+      ],
+      [
+       "Infirmier",
+       "l'infirmière"
+      ],
+      [
+       "Agriculteur",
+       "l'agricultrice"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-378-agriculteur",
+    "au": "cultive"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le salaire",
+   "texte": "[warmly] En échange de leur travail, ils reçoivent un salaire. Cet argent sert ensuite à payer les besoins et les envies.",
+   "image": "assets/images/argent/cours-378.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "salaire",
+     "texte": "Un salaire",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "besoins",
+     "texte": "Besoins et envies",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Comment payer",
+   "texte": "[curious] On peut payer avec des pièces, des billets ou une carte bancaire. Attention : la carte n'est pas magique, elle utilise l'argent déjà rangé sur le compte en banque.",
+   "image": "lecon-378-carte-bancaire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "magique",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "pièces",
+     "y": 0.78,
+     "liste": [
+      [
+       "Des pièces",
+       "pièces"
+      ],
+      [
+       "Des billets",
+       "billets"
+      ],
+      [
+       "Une carte",
+       "carte"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "magique",
+     "texte": "Pas magique !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : avant, on faisait du troc, puis on a inventé la monnaie. Beaucoup d'adultes gagnent un salaire en travaillant, et la carte utilise l'argent du compte. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-378-troc",
+       "texte": "Le troc",
+       "detail": "pommes contre œufs",
+       "au": "troc"
+      },
+      {
+       "image": "lecon-378-pieces-billets",
+       "texte": "La monnaie",
+       "detail": "l'euro",
+       "au": "monnaie"
+      },
+      {
+       "image": "lecon-378-boulanger",
+       "texte": "Le salaire",
+       "detail": "grâce au travail",
+       "au": "salaire"
+      },
+      {
+       "image": "lecon-378-carte-bancaire",
+       "texte": "La carte",
+       "detail": "l'argent du compte",
+       "au": "carte"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

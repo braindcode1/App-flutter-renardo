@@ -1,0 +1,248 @@
+{
+ "num": 374,
+ "titre": "Que faire en cas de feu ?",
+ "matiere": "La sécurité",
+ "couleur": "#C2410C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 374",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend les bons réflexes si l'alarme incendie sonne. C'est parti !",
+   "image": "assets/images/securite/cours-374.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Que faire en cas de feu ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Pas des jouets",
+   "texte": "[softly] Les allumettes et les briquets ne sont pas des jouets : seul un adulte s'en sert.",
+   "image": "assets/images/securite/cours-374.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seul",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jouets",
+     "texte": "Pas des jouets",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "seul",
+     "texte": "Seul un adulte",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Le détecteur de fumée",
+   "texte": "[warmly] Dans la maison, un détecteur de fumée sonne très fort s'il sent de la fumée.",
+   "image": "lecon-374-detecteur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fort",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "détecteur",
+     "texte": "Le détecteur de fumée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · L'alarme sonne",
+   "texte": "[softly] Si l'alarme sonne, tu préviens les adultes et tu sors tout de suite, sans prendre tes jouets.",
+   "image": "lecon-374-sortir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "préviens",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "préviens",
+     "y": 0.78,
+     "liste": [
+      [
+       "Je préviens",
+       "préviens"
+      ],
+      [
+       "Je sors",
+       "sors"
+      ],
+      [
+       "Sans mes jouets",
+       "sans"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La porte",
+   "texte": "[warmly] Si tu peux, tu fermes la porte derrière toi, pour ralentir le feu.",
+   "image": "lecon-374-fermer-porte",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fermes",
+     "texte": "Je ferme la porte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · La fumée",
+   "texte": "[softly] S'il y a de la fumée, tu te baisses : l'air est plus respirable près du sol. On ne se cache jamais sous un lit ni dans un placard.",
+   "image": "lecon-374-se-baisser",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "baisses",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "baisses",
+     "texte": "Je me baisse",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "cache",
+     "texte": "Jamais caché",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Dehors",
+   "texte": "[warmly] Une fois dehors, on appelle le dix-huit, les pompiers, et on ne retourne jamais à l'intérieur. Les pompiers arrivent vite pour aider.",
+   "image": "lecon-374-pompiers",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dix-huit",
+     "texte": "18 : les pompiers",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "retourne",
+     "texte": "Je ne retourne pas",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : si l'alarme sonne, je sors tout de suite, je me baisse sous la fumée, et dehors, on appelle le dix-huit. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-374-detecteur",
+       "texte": "L'alarme",
+       "detail": "je préviens les adultes",
+       "au": "l'alarme"
+      },
+      {
+       "image": "lecon-374-sortir",
+       "texte": "Je sors",
+       "detail": "tout de suite",
+       "au": "sors"
+      },
+      {
+       "image": "lecon-374-se-baisser",
+       "texte": "La fumée",
+       "detail": "je me baisse",
+       "au": "baisse"
+      },
+      {
+       "image": "lecon-374-pompiers",
+       "texte": "Le 18",
+       "detail": "les pompiers",
+       "au": "dix-huit"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

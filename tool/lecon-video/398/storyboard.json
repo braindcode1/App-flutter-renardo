@@ -1,0 +1,279 @@
+{
+ "num": 398,
+ "titre": "Les contes de Perrault",
+ "matiere": "Contes, mythes et métiers",
+ "couleur": "#1D4ED8",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 398",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les contes de Charles Perrault. C'est parti !",
+   "image": "assets/images/contes/cours-398.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les contes de Perrault"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Charles Perrault",
+   "texte": "[warmly] Charles Perrault est un écrivain français. Il a vécu il y a plus de 300 ans. En 1697, il publie un livre de contes.",
+   "image": "lecon-398-livre-ancien",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1697",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "écrivain",
+     "texte": "Un écrivain français",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "1697",
+     "texte": "En 1697",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des histoires racontées",
+   "texte": "[curious] Ces histoires existaient déjà : on se les racontait à voix haute. Perrault les a écrites avec ses mots.",
+   "image": "lecon-398-veillee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "existaient",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "voix",
+     "texte": "Racontées à voix haute",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "écrites",
+     "texte": "Écrites par Perrault",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Chaperon et Cendrillon",
+   "texte": "Dans son livre, on trouve Le Petit Chaperon rouge, et Cendrillon avec sa pantoufle de verre.",
+   "image": "lecon-398-chaperon-panier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "livre",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Chaperon",
+     "texte": "Le Petit Chaperon rouge",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "Cendrillon",
+     "texte": "Cendrillon",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-398-pantoufle",
+    "au": "pantoufle"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Poucet et le Chat",
+   "texte": "Il y a aussi Le Petit Poucet, le plus petit de 7 frères, et Le Chat botté, un chat très malin qui aide son maître grâce à ses ruses.",
+   "image": "lecon-398-cailloux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "malin",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Poucet",
+     "texte": "Le Petit Poucet",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "botté",
+     "texte": "Le Chat botté",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-398-chat-botte",
+    "au": "Chat"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La moralité",
+   "texte": "[softly] À la fin de chaque conte, Perrault ajoute une moralité : une petite leçon, écrite en vers, pour faire réfléchir le lecteur.",
+   "image": "lecon-398-livre-ancien",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "réfléchir",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "moralité",
+     "texte": "La moralité",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "vers",
+     "texte": "Une leçon en vers",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Son livre s'appelait « Histoires ou contes du temps passé ». On l'appelle aussi « Contes de ma mère l'Oye ».",
+   "image": "assets/images/contes/cours-398.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Histoires",
+     "texte": "Contes du temps passé",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Contes@2",
+     "texte": "Contes de ma mère l'Oye",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : en 1697, Perrault publie des contes qu'on racontait déjà, comme Cendrillon ou Le Chat botté, et chaque conte finit par une moralité. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-398-livre-ancien",
+       "texte": "Perrault",
+       "detail": "un livre en 1697",
+       "au": "1697"
+      },
+      {
+       "image": "lecon-398-pantoufle",
+       "texte": "Cendrillon",
+       "detail": "la pantoufle de verre",
+       "au": "Cendrillon"
+      },
+      {
+       "image": "lecon-398-chat-botte",
+       "texte": "Le Chat botté",
+       "detail": "un chat malin",
+       "au": "Chat"
+      },
+      {
+       "image": "assets/images/contes/cours-398.webp",
+       "texte": "La moralité",
+       "detail": "une petite leçon",
+       "au": "moralité"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}
