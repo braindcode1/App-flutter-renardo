@@ -105,7 +105,7 @@ Tout tient dans ce dépôt : le générateur HyperFrames est dans `tool/lecon-vi
 
 ### Outils ajoutés pendant la production
 
-- `liste-site.py <lecons.json du site>` : après l'ajout de vidéos sur le site, met à jour la liste lue par l'application,
+- `liste-site.py < lecons.json` (`src/data/lecons.json` du site) : après l'ajout de vidéos sur le site, met à jour la liste lue par l'application,
   `assets/data/videos-cours.json` (chemin, taille, empreinte). Le champ `site` est l'adresse des vidéos. Une vidéo du site ne
   doit plus être supprimée tant qu'une version publiée de l'application la lit.
 - `file-rendus.sh` : file unique des rendus (leçons marquées `pret`), avec contrôle et planche de 9 images.
