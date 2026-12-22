@@ -55,7 +55,8 @@ Chaîne par leçon :
 Points à surveiller :
 - **Objets 3D Lovable** : `.glb` et `.zip` n'ont pas de lien de téléchargement. Relier le projet Lovable « Renardeau 3D Co-op » à GitHub pour les récupérer.
 - **Données de la page** : les données de la leçon vont dans `assets/lecon.js`, jamais en script en ligne, car HyperFrames change l'ordre des scripts.
-- **Application** : ne pas embarquer 300 MP4 dans l'APK (environ 7 Go). Diffuser en ligne, ou garder `LeconAnimee` hors ligne.
+- **Application** : les vidéos sont compressées (environ 3 Mo) dans un paquet Google Play à part, `android/videos_cours/`, et lues
+  sans connexion par `lib/widgets/video_cours.dart`. Une leçon sans vidéo garde `LeconAnimee`.
 
 ## 1 ter. Production de nuit des vidéos de cours
 
@@ -103,6 +104,9 @@ Tout tient dans ce dépôt : le générateur HyperFrames est dans `tool/lecon-vi
 
 ### Outils ajoutés pendant la production
 
+- `vers-app.sh <dossier build/lecon-video> [<NN>…]` : compresse les vidéos finies (28 Mo → 3 Mo) et les range dans l'application,
+  `android/videos_cours/`. **À lancer après chaque série, puis committer** : la vidéo survit ainsi à la session, et elle
+  apparaît dans la page de la leçon à la construction suivante. Regarder la planche avant.
 - `file-rendus.sh` : file unique des rendus (leçons marquées `pret`), avec contrôle et planche de 9 images.
 - `controle.py [--reparer] <mp4>` : trouve et répare les images où Renardeau manque.
 - `avancement.py <DEBUT> <FIN>` : met à jour le tableau d'avancement.
