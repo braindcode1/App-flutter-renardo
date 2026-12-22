@@ -1,0 +1,295 @@
+{
+ "num": 31,
+ "titre": "Les règles de mon jeu",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 31",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais te montrer comment marche un jeu vidéo. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-31.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les règles de mon jeu"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Pas de magie",
+   "texte": "[curious] Dans un jeu vidéo, rien n'arrive par magie. Quelqu'un a écrit des règles pour l'ordinateur.",
+   "image": "lecon-31-regles-jeu",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "magie",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "magie",
+     "texte": "Pas de magie",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "règles",
+     "texte": "Des règles écrites",
+     "icone": "loi",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des exemples",
+   "texte": "Par exemple : si la ligne est pleine, elle disparaît. Si je touche l'étoile, je gagne un point. À zéro vie, la partie s'arrête.",
+   "image": "lecon-31-etoile",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "exemple",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "ligne",
+     "y": 0.78,
+     "liste": [
+      [
+       "Ligne pleine : disparaît",
+       "ligne"
+      ],
+      [
+       "Étoile : un point",
+       "l'étoile"
+      ],
+      [
+       "Zéro vie : fin",
+       "zéro"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'ordinateur",
+   "texte": "[warmly] L'ordinateur lit ces règles très vite. Et il les suit toujours de la même façon.",
+   "image": "lecon-31-ordinateur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lit",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vite",
+     "texte": "Très vite",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "toujours",
+     "texte": "Toujours pareil",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Fabriquer un jeu",
+   "texte": "Fabriquer un jeu, c'est d'abord choisir de bonnes règles : un but, des gestes pour jouer, et ce qui fait gagner ou perdre.",
+   "image": "lecon-31-fabriquer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "but",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "choisir",
+     "texte": "Choisir les règles",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "but",
+     "y": 0.78,
+     "liste": [
+      [
+       "Un but",
+       "but"
+      ],
+      [
+       "Des gestes",
+       "gestes"
+      ],
+      [
+       "Gagner ou perdre",
+       "gagner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Une suite de règles à suivre dans l'ordre s'appelle un algorithme. Une recette de gâteau en est un aussi !",
+   "image": "lecon-31-recette",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    },
+    {
+     "au": "recette",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "algorithme",
+     "texte": "Un algorithme",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "recette",
+     "texte": "Une recette aussi !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "[softly] Un bon jeu a peu de règles. Si tu ne peux pas l'expliquer en 3 phrases, enlève une règle !",
+   "image": "assets/images/ia/cours-31.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "enlève",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "peu",
+     "texte": "Peu de règles",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "3",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 3,
+     "legende": "phrases"
+    },
+    {
+     "type": "badge",
+     "au": "enlève",
+     "texte": "Enlève une règle !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un jeu vidéo, ce sont des règles. L'ordinateur les suit toujours de la même façon. Et un bon jeu a peu de règles. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-31-regles-jeu",
+       "texte": "Des règles",
+       "detail": "pour l'ordinateur",
+       "au": "règles"
+      },
+      {
+       "image": "lecon-31-ordinateur",
+       "texte": "L'ordinateur",
+       "detail": "les suit toujours",
+       "au": "L'ordinateur"
+      },
+      {
+       "image": "assets/images/ia/cours-31.webp",
+       "texte": "Un bon jeu",
+       "detail": "peu de règles",
+       "au": "peu"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "num": 299,
+ "titre": "Devant, derrière, à gauche, à droite",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 299",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend les mots de position, et aussi la gauche et la droite. Tu es prêt ? C'est parti !",
+   "image": "assets/images/geographie/cours-299.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Devant, derrière, à gauche, à droite"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Devant, derrière",
+   "texte": "[warmly] Pour dire où se trouve un objet, on utilise des mots de position. Le lapin est devant l'arbre, l'écureuil est derrière.",
+   "image": "lecon-299-devant-derriere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "position",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "position",
+     "texte": "Les mots de position",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "devant",
+     "texte": "Devant",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "derrière",
+     "texte": "Derrière",
+     "x": 0.5,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Au-dessus, au-dessous",
+   "texte": "[curious] Le hibou est au-dessus du buisson, la souris est au-dessous. Le crayon est entre la gomme et la règle.",
+   "image": "lecon-299-dessus-dessous",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "au-dessus",
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": "au-dessous",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "au-dessus",
+     "texte": "Au-dessus",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "au-dessous",
+     "texte": "Au-dessous",
+     "x": 0.06,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "entre",
+     "texte": "Entre",
+     "x": 0.5,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-299-entre",
+    "au": "crayon"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Ta gauche, ta droite",
+   "texte": "Pour la gauche et la droite, on part de son propre corps. Lève ta main droite, puis ta main gauche !",
+   "image": "lecon-299-main-droite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Lève",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "corps",
+     "texte": "On part de son corps",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "droite@2",
+     "y": 0.78,
+     "liste": [
+      [
+       "Main droite",
+       "droite@2"
+      ],
+      [
+       "Main gauche",
+       "gauche@2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Une astuce",
+   "texte": "[cheerfully] Pour t'aider, tu peux mettre une gommette sur ta main droite.",
+   "image": "lecon-299-main-droite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gommette",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gommette",
+     "texte": "Une gommette",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "droite",
+     "texte": "Sur la main droite",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Attention !",
+   "texte": "[curious] Attention : si un ami est en face de toi, sa main droite est du côté de ta main gauche !",
+   "image": "lecon-299-face-a-face",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "face",
+     "texte": "En face de toi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "gauche",
+     "texte": "Sa droite, ta gauche !",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Côte à côte",
+   "texte": "[warmly] Pour être d'accord, mettez-vous côte à côte, tournés dans le même sens.",
+   "image": "lecon-299-cote-a-cote",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "d'accord",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "côte",
+     "texte": "Côte à côte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "même",
+     "texte": "Le même sens",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Environ 9 personnes sur 10 écrivent avec la main droite.",
+   "image": "assets/images/geographie/cours-299.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "9",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "9",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 9,
+     "legende": "personnes sur 10"
+    },
+    {
+     "type": "badge",
+     "au": "écrivent",
+     "texte": "Écrire de la main droite",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : devant, derrière, au-dessus, au-dessous, entre. Pour la droite, pars de ton corps, et mets-toi côte à côte avec ton ami. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-299-devant-derriere",
+       "texte": "Devant, derrière",
+       "detail": "où est l'objet",
+       "au": "devant"
+      },
+      {
+       "image": "lecon-299-dessus-dessous",
+       "texte": "Au-dessus, au-dessous",
+       "detail": "et entre",
+       "au": "au-dessus"
+      },
+      {
+       "image": "lecon-299-main-droite",
+       "texte": "Ta droite",
+       "detail": "pars de ton corps",
+       "au": "corps"
+      },
+      {
+       "image": "lecon-299-cote-a-cote",
+       "texte": "Côte à côte",
+       "detail": "même sens",
+       "au": "côte"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

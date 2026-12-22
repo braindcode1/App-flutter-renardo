@@ -1,0 +1,313 @@
+{
+ "num": 176,
+ "titre": "Programme de construction",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 176",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas apprendre à suivre et à écrire un programme de construction. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-176.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Programme de construction"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "C'est quoi ?",
+   "texte": "[warmly] Un programme de construction, c'est une liste d'instructions précises pour tracer une figure.",
+   "image": "lecon-176-instructions",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "liste",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "liste",
+     "texte": "Liste d'instructions",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "tracer",
+     "texte": "Pour tracer une figure",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un exemple",
+   "texte": "[curious] Voici un exemple. D'abord, trace un segment AB de 6 centimètres. Ensuite, trace le cercle de centre A et de rayon 3 centimètres.",
+   "image": "lecon-176-figure",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "D'abord",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "segment",
+     "texte": "Segment AB : 6 cm",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "cercle",
+     "texte": "Cercle : rayon 3 cm",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La dernière étape",
+   "texte": "Enfin, trace la droite perpendiculaire à AB passant par B. Tu obtiens ta figure !",
+   "image": "lecon-176-figure",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "figure",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "perpendiculaire",
+     "texte": "Droite perpendiculaire",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "passant",
+     "texte": "Elle passe par B",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les outils",
+   "texte": "On suit les étapes dans l'ordre, avec la règle, l'équerre et le compas.",
+   "image": "lecon-176-outils",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "étapes",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'ordre",
+     "texte": "Dans l'ordre",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "règle",
+     "y": 0.78,
+     "liste": [
+      [
+       "la règle",
+       "règle"
+      ],
+      [
+       "l'équerre",
+       "l'équerre"
+      ],
+      [
+       "le compas",
+       "compas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Comme un robot",
+   "texte": "[excited] C'est comme programmer un robot : chaque mot compte !",
+   "image": "lecon-176-robot",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "robot",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chaque",
+     "texte": "Chaque mot compte !",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "À toi d'écrire",
+   "texte": "[cheerfully] Tu peux aussi écrire toi-même un programme, pour qu'un camarade reproduise ta figure. En échangeant vos programmes, vous verrez vite quand une consigne n'est pas assez précise.",
+   "image": "lecon-176-camarades",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "camarade",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "écrire",
+     "texte": "Écris ton programme",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "consigne",
+     "texte": "Consigne précise ?",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Les architectes et les ingénieurs utilisent des programmes de construction pour dessiner des plans.",
+   "image": "lecon-176-plans",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "architectes",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "architectes",
+     "y": 0.78,
+     "liste": [
+      [
+       "architectes",
+       "architectes"
+      ],
+      [
+       "ingénieurs",
+       "ingénieurs"
+      ],
+      [
+       "des plans",
+       "plans"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un programme, ce sont des instructions précises. On les suit dans l'ordre, avec la règle, l'équerre et le compas. Et chaque mot compte ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-176-instructions",
+       "texte": "Des instructions",
+       "detail": "précises",
+       "au": "instructions"
+      },
+      {
+       "image": "lecon-176-outils",
+       "texte": "Dans l'ordre",
+       "detail": "règle, équerre, compas",
+       "au": "l'ordre"
+      },
+      {
+       "image": "lecon-176-robot",
+       "texte": "Chaque mot",
+       "detail": "compte !",
+       "au": "chaque"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

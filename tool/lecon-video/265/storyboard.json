@@ -1,0 +1,328 @@
+{
+ "num": 265,
+ "titre": "Van Gogh et les tournesols",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 265",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais te présenter un grand peintre, Vincent van Gogh, et ses célèbres tournesols. C'est parti !",
+   "image": "assets/images/art/cours-265.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Van Gogh et les tournesols"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le peintre",
+   "texte": "[warmly] Vincent van Gogh est un peintre. Il est né aux Pays-Bas, en 1853.",
+   "image": "lecon-265-pays-bas",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1853",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Vincent",
+     "texte": "Vincent van Gogh",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "Pays-Bas",
+     "texte": "Né aux Pays-Bas",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "duree",
+     "au": "1853",
+     "texte": "1853",
+     "x": 0.8,
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Arles",
+   "texte": "Il a vécu en France, notamment à Arles, en Provence. Là-bas, le soleil est très lumineux.",
+   "image": "lecon-265-arles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "soleil",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "France"
+    },
+    {
+     "type": "lieu",
+     "au": "Arles",
+     "texte": "Arles · Provence",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "badge",
+     "au": "soleil",
+     "texte": "Soleil très lumineux",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les tournesols",
+   "texte": "[curious] À Arles, il a peint plusieurs tableaux de tournesols dans un vase. Le jaune y domine : jaune citron, jaune d'or, orangé.",
+   "image": "lecon-265-tournesols-vase",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tournesols",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tournesols",
+     "texte": "Des tournesols dans un vase",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "citron",
+     "y": 0.78,
+     "liste": [
+      [
+       "jaune citron",
+       "citron"
+      ],
+      [
+       "jaune d'or",
+       "d'or"
+      ],
+      [
+       "orangé",
+       "orangé."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La touche",
+   "texte": "Van Gogh posait la peinture en épaisseur, avec des coups de pinceau bien visibles. On croirait presque toucher les pétales ! Avec un peu de farine dans ta gouache, tu peux l'imiter !",
+   "image": "lecon-265-touche-epaisse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "toucher",
+     "geste": "Surpris"
+    },
+    {
+     "au": "farine",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "épaisseur",
+     "texte": "Peinture épaisse",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "coups",
+     "texte": "Coups de pinceau visibles",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "equation",
+     "au": "farine",
+     "y": 0.62,
+     "gauche": "Gouache",
+     "droite": "Farine",
+     "resultat": "Peinture épaisse"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Ouvertes ou fanées",
+   "texte": "[softly] Regarde bien : certaines fleurs sont bien ouvertes, d'autres sont fanées.",
+   "image": "lecon-265-tournesols-vase",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Regarde",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "ouvertes",
+     "y": 0.78,
+     "liste": [
+      [
+       "fleurs ouvertes",
+       "ouvertes"
+      ],
+      [
+       "fleurs fanées",
+       "fanées."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Il a peint ses tournesols pour décorer la chambre de son ami peintre, Paul Gauguin, qui venait le rejoindre.",
+   "image": "lecon-265-chambre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ami",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "chambre",
+     "texte": "La chambre de Gauguin",
+     "icone": "maison",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "La Nuit étoilée",
+   "texte": "[curious] Van Gogh a aussi peint La Nuit étoilée, avec un ciel plein de tourbillons.",
+   "image": "lecon-265-nuit-etoilee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ciel",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Nuit",
+     "texte": "La Nuit étoilée",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "tourbillons",
+     "texte": "Un ciel en tourbillons",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : Van Gogh, un peintre né aux Pays-Bas. Ses tournesols, peints à Arles, tout en jaune. Et sa peinture bien épaisse ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-265-pays-bas",
+       "texte": "Van Gogh",
+       "detail": "né aux Pays-Bas",
+       "au": "Van"
+      },
+      {
+       "image": "lecon-265-tournesols-vase",
+       "texte": "Les tournesols",
+       "detail": "peints à Arles",
+       "au": "tournesols"
+      },
+      {
+       "image": "lecon-265-touche-epaisse",
+       "texte": "La touche",
+       "detail": "peinture épaisse",
+       "au": "peinture"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,357 @@
+{
+ "num": 321,
+ "titre": "Nuages, pluie, neige et vent",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 321",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle des nuages, de la pluie, de la neige et du vent. C'est parti !",
+   "image": "assets/images/terre/cours-321.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Nuages, pluie, neige et vent"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les nuages",
+   "texte": "[curious] De quoi est fait un nuage ? De milliards de minuscules gouttelettes d'eau, ou de petits cristaux de glace !",
+   "image": "lecon-321-nuage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "De",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "milliards",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gouttelettes",
+     "texte": "Gouttelettes d'eau",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "cristaux",
+     "texte": "Cristaux de glace",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La pluie",
+   "texte": "Quand ces gouttes se regroupent, elles deviennent trop lourdes et tombent : c'est la pluie ! Les gros nuages gris foncé l'annoncent souvent.",
+   "image": "lecon-321-pluie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tombent",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lourdes",
+     "texte": "Trop lourdes",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "pluie",
+     "texte": "La pluie",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "gris",
+     "texte": "Nuages gris foncé",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Neige et grêle",
+   "texte": "[cheerfully] S'il fait très froid, l'eau tombe en flocons : c'est la neige. Parfois, ce sont des billes de glace : la grêle.",
+   "image": "lecon-321-neige",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "froid",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "neige",
+     "texte": "La neige",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "billes",
+     "texte": "Billes de glace",
+     "x": 0.06,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "grêle",
+     "texte": "La grêle",
+     "x": 0.6,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-321-grele",
+    "au": "Parfois"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Les cristaux de neige ont presque toujours 6 branches ou 6 côtés !",
+   "image": "lecon-321-neige",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    },
+    {
+     "au": "6",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "6",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 6,
+     "legende": "branches ou côtés"
+    },
+    {
+     "type": "badge",
+     "au": "cristaux",
+     "texte": "Cristaux de neige",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le vent",
+   "texte": "Le vent, c'est de l'air qui se déplace. On ne le voit pas, mais on voit ce qu'il fait : les feuilles bougent, les nuages avancent, le linge sèche plus vite.",
+   "image": "lecon-321-vent",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "voit",
+     "geste": "Chut"
+    },
+    {
+     "au": "feuilles",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'air",
+     "texte": "De l'air qui bouge",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "feuilles",
+     "y": 0.78,
+     "liste": [
+      [
+       "Les feuilles bougent",
+       "feuilles"
+      ],
+      [
+       "Les nuages avancent",
+       "nuages"
+      ],
+      [
+       "Le linge sèche",
+       "linge"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La girouette",
+   "texte": "Et la girouette montre d'où vient le vent.",
+   "image": "lecon-321-vent",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "montre",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "girouette",
+     "texte": "La girouette",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "vient",
+     "texte": "D'où vient le vent",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "L'orage",
+   "texte": "[softly] Pendant un orage, on s'abrite dans une maison ou une voiture, jamais sous un arbre !",
+   "image": "lecon-321-orage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "maison",
+     "texte": "Dans une maison",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "voiture",
+     "texte": "Ou une voiture",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Jamais sous un arbre",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les nuages sont faits de gouttelettes. Ils donnent la pluie, la neige ou la grêle. Le vent, c'est de l'air qui se déplace. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-321-nuage",
+       "texte": "Les nuages",
+       "detail": "des gouttelettes",
+       "au": "nuages"
+      },
+      {
+       "image": "lecon-321-pluie",
+       "texte": "La pluie",
+       "detail": "gouttes trop lourdes",
+       "au": "pluie"
+      },
+      {
+       "image": "lecon-321-neige",
+       "texte": "Neige et grêle",
+       "detail": "quand il fait froid",
+       "au": "neige"
+      },
+      {
+       "image": "lecon-321-vent",
+       "texte": "Le vent",
+       "detail": "de l'air qui bouge",
+       "au": "vent"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,358 @@
+{
+ "num": 308,
+ "titre": "Se loger : maison ou immeuble ?",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 308",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va parler des logements : maison ou immeuble ? C'est parti !",
+   "image": "assets/images/geographie/cours-308.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Maison ou immeuble ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Se loger",
+   "texte": "[warmly] Pour vivre, chacun a besoin d'un logement. En France, il y a 2 grands types de logements.",
+   "image": "assets/images/geographie/cours-308.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "2",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "logement",
+     "texte": "Un logement",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "2",
+     "texte": "2 grands types",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La maison",
+   "texte": "La maison individuelle accueille une seule famille. Elle a souvent un jardin. On en trouve beaucoup à la campagne et autour des villes, dans les lotissements.",
+   "image": "lecon-308-maison",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seule",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "seule",
+     "texte": "Une seule famille",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "jardin",
+     "texte": "Souvent un jardin",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "campagne",
+     "y": 0.78,
+     "liste": [
+      [
+       "campagne",
+       "campagne"
+      ],
+      [
+       "autour des villes",
+       "autour"
+      ],
+      [
+       "lotissements",
+       "lotissements"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · L'immeuble",
+   "texte": "[curious] L'immeuble est un grand bâtiment avec plusieurs étages. Il contient des appartements où vivent plusieurs familles.",
+   "image": "lecon-308-immeuble",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "étages",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "étages",
+     "texte": "Plusieurs étages",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "appartements",
+     "texte": "Des appartements",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "familles",
+     "texte": "Plusieurs familles",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · On partage",
+   "texte": "Ces familles partagent l'entrée, l'escalier et parfois un ascenseur.",
+   "image": "lecon-308-escalier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'entrée",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "partagent",
+     "texte": "On partage",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "l'entrée",
+     "y": 0.78,
+     "liste": [
+      [
+       "l'entrée",
+       "l'entrée"
+      ],
+      [
+       "l'escalier",
+       "l'escalier"
+      ],
+      [
+       "un ascenseur",
+       "ascenseur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · En ville",
+   "texte": "On trouve surtout des immeubles en ville, car la place manque : on construit en hauteur.",
+   "image": "lecon-308-ville",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "car",
+     "geste": "Idee"
+    },
+    {
+     "au": "hauteur",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "ville",
+     "texte": "En ville",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "place",
+     "texte": "La place manque",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "hauteur",
+     "texte": "On construit en hauteur",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Le chalet",
+   "texte": "[cheerfully] Le logement s'adapte aussi au climat. À la montagne, les chalets ont des toits solides pour supporter le poids de la neige.",
+   "image": "lecon-308-chalet",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "climat",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "montagne",
+     "texte": "À la montagne",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "toits",
+     "texte": "Des toits solides",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "neige",
+     "texte": "Le poids de la neige",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? En France, un peu plus de la moitié des familles vivent dans une maison. Les autres vivent surtout en appartement.",
+   "image": "assets/images/geographie/cours-308.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "moitié",
+     "texte": "Un peu plus de la moitié",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "appartement",
+     "texte": "Les autres : appartement",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la maison, pour une seule famille. L'immeuble, pour plusieurs familles, surtout en ville. Et le chalet, contre la neige. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-308-maison",
+       "texte": "La maison",
+       "detail": "une seule famille",
+       "au": "maison"
+      },
+      {
+       "image": "lecon-308-immeuble",
+       "texte": "L'immeuble",
+       "detail": "plusieurs familles",
+       "au": "L'immeuble"
+      },
+      {
+       "image": "lecon-308-chalet",
+       "texte": "Le chalet",
+       "detail": "toit solide",
+       "au": "chalet"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

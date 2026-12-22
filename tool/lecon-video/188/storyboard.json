@@ -1,0 +1,299 @@
+{
+ "num": 188,
+ "titre": "Les mois et mon anniversaire",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 188",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend les mois de l'année en espagnol, et comment parler de ton anniversaire. C'est parti !",
+   "image": "assets/images/espagnol/cours-188.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les mois et mon anniversaire"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les 12 mois",
+   "texte": "[cheerfully] L'année compte 12 mois. Voici les premiers : enero, janvier ; febrero, février ; marzo, mars ; abril, avril.",
+   "image": "lecon-188-hiver-printemps",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "12",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "12",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 12,
+     "legende": "mois",
+     "fin": "Voici"
+    },
+    {
+     "type": "puces",
+     "au": "enero",
+     "y": 0.78,
+     "liste": [
+      [
+       "enero · janvier",
+       "enero"
+      ],
+      [
+       "febrero · février",
+       "febrero"
+      ],
+      [
+       "marzo · mars",
+       "marzo"
+      ],
+      [
+       "abril · avril",
+       "abril"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les mois de l'été",
+   "texte": "Ensuite : mayo, mai ; junio, juin ; julio, juillet ; agosto, août.",
+   "image": "lecon-188-ete",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Ensuite",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "mayo",
+     "y": 0.78,
+     "liste": [
+      [
+       "mayo · mai",
+       "mayo"
+      ],
+      [
+       "junio · juin",
+       "junio"
+      ],
+      [
+       "julio · juillet",
+       "julio"
+      ],
+      [
+       "agosto · août",
+       "agosto"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La fin de l'année",
+   "texte": "Et pour finir : septiembre, septembre ; octubre, octobre ; noviembre, novembre ; diciembre, décembre.",
+   "image": "lecon-188-automne-hiver",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "diciembre",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "septiembre",
+     "y": 0.78,
+     "liste": [
+      [
+       "septiembre · septembre",
+       "septiembre"
+      ],
+      [
+       "octubre · octobre",
+       "octubre"
+      ],
+      [
+       "noviembre · novembre",
+       "noviembre"
+      ],
+      [
+       "diciembre · décembre",
+       "diciembre"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La question",
+   "texte": "[curious] Pour demander la date d'un anniversaire, on dit : ¿Cuándo es tu cumpleaños? Ça veut dire : quand est ton anniversaire ?",
+   "image": "lecon-188-question",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demander",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "¿Cuándo",
+     "texte": "¿Cuándo es tu cumpleaños?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "quand",
+     "texte": "Quand est ton anniversaire ?",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La réponse",
+   "texte": "On répond : Mi cumpleaños es el cinco de mayo. Mon anniversaire est le cinq mai.",
+   "image": "lecon-188-cinq-mai",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "répond",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Mi",
+     "texte": "Mi cumpleaños es el cinco de mayo",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "Mon",
+     "texte": "Le 5 mai",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Joyeux anniversaire !",
+   "texte": "[warmly] Attention, le ñ se prononce gn, comme dans montagne. Et le jour de la fête, on chante : ¡Feliz cumpleaños! Joyeux anniversaire !",
+   "image": "lecon-188-fete",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Idee"
+    },
+    {
+     "au": "Joyeux",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ñ",
+     "texte": "ñ = gn",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "¡Feliz",
+     "texte": "¡Feliz cumpleaños!",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les 12 mois, de enero à diciembre. La question ¿Cuándo es tu cumpleaños? Et la chanson ¡Feliz cumpleaños! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-188-hiver-printemps",
+       "texte": "Les 12 mois",
+       "detail": "de enero à diciembre",
+       "au": "mois"
+      },
+      {
+       "image": "lecon-188-question",
+       "texte": "¿Cuándo es tu cumpleaños?",
+       "detail": "quand est ton anniversaire ?",
+       "au": "question"
+      },
+      {
+       "image": "lecon-188-fete",
+       "texte": "¡Feliz cumpleaños!",
+       "detail": "joyeux anniversaire !",
+       "au": "chanson"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "num": 235,
+ "titre": "Les pictogrammes de danger à la maison",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 235",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à reconnaître les pictogrammes de danger à la maison. Tu es prêt ? C'est parti !",
+   "image": "assets/images/chimie/cours-235.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les pictogrammes de danger"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des produits dangereux",
+   "texte": "[curious] Certains produits de la maison sont dangereux : les produits ménagers, le déboucheur, l'eau de Javel ou les colles.",
+   "image": "lecon-235-produits",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dangereux",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dangereux",
+     "texte": "Produits dangereux",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "ménagers",
+     "y": 0.78,
+     "liste": [
+      [
+       "produits ménagers",
+       "ménagers"
+      ],
+      [
+       "déboucheur",
+       "déboucheur"
+      ],
+      [
+       "eau de Javel",
+       "Javel"
+      ],
+      [
+       "colles",
+       "colles."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le losange rouge",
+   "texte": "Leur étiquette porte un pictogramme : un losange bordé de rouge avec un dessin noir. Il en existe 9, tous de la même forme !",
+   "image": "lecon-235-losange",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "9",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "losange",
+     "texte": "Losange bordé de rouge",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "dessin",
+     "texte": "Un dessin noir",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "9",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 9,
+     "legende": "pictogrammes"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Flamme et tête de mort",
+   "texte": "La flamme veut dire que le produit prend feu facilement. La tête de mort signale un produit toxique, qui peut tuer.",
+   "image": "lecon-235-flamme-toxique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "toxique",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "flamme",
+     "texte": "Flamme : prend feu",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "tête",
+     "texte": "Tête de mort : toxique",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Corrosif",
+   "texte": "[softly] Une main et une surface rongées par un liquide indiquent un produit corrosif. Il brûle la peau !",
+   "image": "lecon-235-corrosif",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "brûle",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "corrosif",
+     "texte": "Produit corrosif",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "brûle",
+     "texte": "Il brûle la peau",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Irritant et nature",
+   "texte": "Le point d'exclamation signale un produit qui peut irriter ou rendre malade. L'arbre et le poisson morts montrent un danger pour la nature.",
+   "image": "lecon-235-nature",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "point",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "point",
+     "texte": "Point d'exclamation : irritant",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "nature",
+     "texte": "Danger pour la nature",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les bons réflexes",
+   "texte": "[warmly] Les bons réflexes : ne jamais toucher ni respirer ces produits, ne jamais les verser dans une bouteille d'eau, et prévenir un adulte.",
+   "image": "lecon-235-reflexes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "réflexes",
+     "geste": "Idee"
+    },
+    {
+     "au": "prévenir",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "réflexes",
+     "texte": "Les bons réflexes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "toucher",
+     "y": 0.78,
+     "liste": [
+      [
+       "Ne pas toucher",
+       "toucher"
+      ],
+      [
+       "Ne pas respirer",
+       "respirer"
+      ],
+      [
+       "Pas dans une bouteille",
+       "bouteille"
+      ],
+      [
+       "Prévenir un adulte",
+       "prévenir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le losange rouge signale un danger. Flamme, tête de mort, corrosif : on ne touche pas, et on prévient un adulte. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "losange",
+     "cartes": [
+      {
+       "image": "lecon-235-losange",
+       "texte": "Losange rouge",
+       "detail": "signale un danger",
+       "au": "losange"
+      },
+      {
+       "image": "lecon-235-flamme-toxique",
+       "texte": "Flamme, tête de mort",
+       "detail": "feu, toxique",
+       "au": "Flamme"
+      },
+      {
+       "image": "lecon-235-corrosif",
+       "texte": "Corrosif",
+       "detail": "brûle la peau",
+       "au": "corrosif"
+      },
+      {
+       "image": "lecon-235-reflexes",
+       "texte": "Bons réflexes",
+       "detail": "prévenir un adulte",
+       "au": "prévient"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

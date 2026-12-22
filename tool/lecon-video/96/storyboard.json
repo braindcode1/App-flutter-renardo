@@ -1,0 +1,300 @@
+{
+ "num": 96,
+ "titre": "Excuse me, where is the museum ?",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 96",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas apprendre à demander ton chemin en anglais. Tu es prêt ? C'est parti !",
+   "image": "assets/images/anglais/cours-96.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Excuse me, where is the museum?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Poliment",
+   "texte": "[warmly] D'abord, on aborde quelqu'un poliment. On dit : Excuse me, please. Ça veut dire : excusez-moi, s'il vous plaît.",
+   "image": "lecon-96-politesse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Excuse",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Excuse",
+     "texte": "Excuse me, please.",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "excusez-moi",
+     "texte": "excusez-moi, s'il vous plaît",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Demander",
+   "texte": "Ensuite, on demande son chemin : Can you tell me the way to the museum? Pouvez-vous m'indiquer le chemin du musée ?",
+   "image": "lecon-96-chemin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demande",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Can",
+     "texte": "Can you tell me the way...?",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "museum",
+     "texte": "the museum · le musée",
+     "x": 0.06,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "Pouvez-vous",
+     "texte": "Le chemin du musée ?",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Les indications",
+   "texte": "[curious] Écoute bien les réponses. Go straight ahead, c'est allez tout droit. Turn left, tournez à gauche. Turn right, tournez à droite.",
+   "image": "lecon-96-carrefour",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Go",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "réponses",
+     "texte": "Les réponses",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "Go",
+     "y": 0.78,
+     "liste": [
+      [
+       "Go straight ahead · tout droit",
+       "Go"
+      ],
+      [
+       "Turn left · à gauche",
+       "Turn"
+      ],
+      [
+       "Turn right · à droite",
+       "Turn@2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Situer un lieu",
+   "texte": "Pour situer un lieu : It's next to the park, c'est à côté du parc. On the left, sur la gauche. On the right, sur la droite.",
+   "image": "lecon-96-a-cote-parc",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "left",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "It's",
+     "texte": "It's next to the park",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "côté",
+     "texte": "à côté du parc",
+     "x": 0.06,
+     "y": 0.25,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "On",
+     "y": 0.78,
+     "liste": [
+      [
+       "on the left · sur la gauche",
+       "On"
+      ],
+      [
+       "on the right · sur la droite",
+       "On@2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · Merci !",
+   "texte": "[cheerfully] Et on n'oublie pas de remercier : Thank you so much! On te répond : You're welcome. Ça veut dire : de rien.",
+   "image": "lecon-96-merci",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Thank",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Thank",
+     "texte": "Thank you so much!",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "You're",
+     "texte": "You're welcome · de rien",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? À Londres, l'entrée du British Museum est gratuite. On peut y voir des trésors venus du monde entier !",
+   "image": "lecon-96-british-museum",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gratuite",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "British",
+     "texte": "British Museum · Londres",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "badge",
+     "au": "gratuite",
+     "texte": "Entrée gratuite",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : Excuse me pour aborder, turn left et turn right pour se diriger, et Thank you pour remercier. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-96-politesse",
+       "texte": "Excuse me",
+       "detail": "pour aborder",
+       "au": "Excuse"
+      },
+      {
+       "image": "lecon-96-carrefour",
+       "texte": "Turn left / right",
+       "detail": "pour se diriger",
+       "au": "turn"
+      },
+      {
+       "image": "lecon-96-merci",
+       "texte": "Thank you",
+       "detail": "pour remercier",
+       "au": "Thank"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

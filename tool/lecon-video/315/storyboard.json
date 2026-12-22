@@ -1,0 +1,383 @@
+{
+ "num": 315,
+ "titre": "Les régions et l'eau douce en France",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 315",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part à la découverte des régions de France et de l'eau douce. C'est parti !",
+   "image": "assets/images/geographie/cours-315.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les régions et l'eau douce"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les 18 régions",
+   "texte": "[warmly] La France est découpée en 18 régions : 13 en France métropolitaine, comme la Bretagne ou l'Occitanie, et 5 en outre-mer.",
+   "image": "lecon-315-carte-regions",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "18",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "18",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 18,
+     "legende": "régions",
+     "fin": "13"
+    },
+    {
+     "type": "badge",
+     "au": "13",
+     "texte": "13 en métropole",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "Bretagne",
+     "texte": "Bretagne · Occitanie",
+     "x": 0.05,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "outre-mer",
+     "texte": "5 en outre-mer",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'outre-mer",
+   "texte": "[curious] Les 5 régions d'outre-mer sont la Guadeloupe, la Martinique, la Guyane, La Réunion et Mayotte.",
+   "image": "lecon-315-outre-mer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "5",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "5",
+     "texte": "5 régions d'outre-mer",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "Guadeloupe",
+     "y": 0.78,
+     "liste": [
+      [
+       "Guadeloupe · Martinique",
+       "Guadeloupe"
+      ],
+      [
+       "Guyane",
+       "Guyane"
+      ],
+      [
+       "La Réunion",
+       "Réunion"
+      ],
+      [
+       "Mayotte",
+       "Mayotte."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le rôle des régions",
+   "texte": "Chaque région s'occupe par exemple des lycées et des trains régionaux. Astuce : avec une carte des régions à la maison, cherche où sont tes lieux de vacances !",
+   "image": "assets/images/geographie/cours-315.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Astuce",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "lycées",
+     "y": 0.78,
+     "liste": [
+      [
+       "les lycées",
+       "lycées"
+      ],
+      [
+       "les trains régionaux",
+       "trains"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "carte",
+     "texte": "Une carte à la maison",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "L'eau douce",
+   "texte": "[warmly] L'eau douce vient de la pluie, des fleuves, des lacs et des nappes souterraines.",
+   "image": "lecon-315-eau-douce",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pluie",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "douce",
+     "texte": "D'où vient l'eau douce ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "pluie",
+     "y": 0.78,
+     "liste": [
+      [
+       "la pluie",
+       "pluie"
+      ],
+      [
+       "les fleuves",
+       "fleuves"
+      ],
+      [
+       "les lacs",
+       "lacs"
+      ],
+      [
+       "les nappes",
+       "nappes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les grands fleuves",
+   "texte": "[excited] Les grands fleuves français sont la Loire, la Seine, le Rhône et la Garonne. La Loire est le plus long : environ 1 000 kilomètres, sans jamais quitter le pays !",
+   "image": "lecon-315-loire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Loire",
+     "y": 0.78,
+     "liste": [
+      [
+       "la Loire",
+       "Loire"
+      ],
+      [
+       "la Seine",
+       "Seine"
+      ],
+      [
+       "le Rhône",
+       "Rhône"
+      ],
+      [
+       "la Garonne",
+       "Garonne."
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "long",
+     "texte": "Le plus long fleuve",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "1",
+     "texte": "Environ 1 000 km",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le trajet de l'eau",
+   "texte": "L'eau est pompée, puis rendue potable dans une usine de traitement. Après usage, les eaux sales sont nettoyées dans une station d'épuration, avant de retourner dans la nature.",
+   "image": "lecon-315-usine-eau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "station",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pompée",
+     "texte": "L'eau est pompée",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "usine",
+     "texte": "Usine de traitement",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "station",
+     "texte": "Station d'épuration",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Économiser l'eau",
+   "texte": "[softly] L'eau douce est précieuse : il faut l'économiser.",
+   "image": "lecon-315-robinet",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "précieuse",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "précieuse",
+     "texte": "Une eau précieuse",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "l'économiser",
+     "texte": "On l'économise",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : 18 régions en France, 4 grands fleuves, et une eau douce précieuse qu'il faut économiser. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "18",
+     "cartes": [
+      {
+       "image": "lecon-315-carte-regions",
+       "texte": "18 régions",
+       "detail": "13 en métropole, 5 en outre-mer",
+       "au": "18"
+      },
+      {
+       "image": "lecon-315-loire",
+       "texte": "4 grands fleuves",
+       "detail": "Loire, Seine, Rhône, Garonne",
+       "au": "fleuves"
+      },
+      {
+       "image": "lecon-315-robinet",
+       "texte": "L'eau douce",
+       "detail": "on l'économise",
+       "au": "eau"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

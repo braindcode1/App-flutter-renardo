@@ -1,0 +1,288 @@
+{
+ "num": 190,
+ "titre": "La comida : ce que j'aime manger",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 190",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle de nourriture en espagnol : tu vas apprendre à dire ce que tu aimes manger. Tu as faim ? C'est parti !",
+   "image": "assets/images/espagnol/cours-190.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La comida : ce que j'aime manger"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · J'aime",
+   "texte": "[warmly] Pour dire ce que tu aimes, on dit me gusta : j'aime. Par exemple : me gusta el pan, j'aime le pain.",
+   "image": "lecon-190-me-gusta",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aimes",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gusta",
+     "texte": "Me gusta = j'aime",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "pan",
+     "texte": "el pan = le pain",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Je n'aime pas",
+   "texte": "Pour ce que tu n'aimes pas, on dit no me gusta. Par exemple : no me gusta el pescado, je n'aime pas le poisson.",
+   "image": "lecon-190-no-me-gusta",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pescado",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "no",
+     "texte": "No me gusta",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "pescado",
+     "texte": "el pescado = le poisson",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Les aliments",
+   "texte": "[curious] Voici d'autres mots utiles : la manzana, la pomme. El queso, le fromage. La leche, le lait. Et el agua, l'eau.",
+   "image": "lecon-190-aliments",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "manzana",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "manzana",
+     "y": 0.78,
+     "liste": [
+      [
+       "la manzana : pomme",
+       "manzana"
+      ],
+      [
+       "el queso : fromage",
+       "queso"
+      ],
+      [
+       "la leche : lait",
+       "leche"
+      ],
+      [
+       "el agua : eau",
+       "agua"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Les repas",
+   "texte": "Les repas ont aussi un nom : el desayuno, le petit déjeuner. La comida, le déjeuner. Et la cena, le dîner.",
+   "image": "lecon-190-repas",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "repas",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "repas",
+     "texte": "Les repas",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "desayuno",
+     "y": 0.78,
+     "liste": [
+      [
+       "el desayuno : petit déjeuner",
+       "desayuno"
+      ],
+      [
+       "la comida : déjeuner",
+       "comida"
+      ],
+      [
+       "la cena : dîner",
+       "cena"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? En Espagne, on déjeune souvent vers 14 heures et on dîne vers 21 heures, plus tard qu'en France !",
+   "image": "lecon-190-espagne-soir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "21",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Espagne",
+     "texte": "Espagne",
+     "x": 0.35,
+     "y": 0.78
+    },
+    {
+     "type": "badge",
+     "au": "14",
+     "texte": "Déjeuner vers 14 h",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "21",
+     "texte": "Dîner vers 21 h",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · J'adore",
+   "texte": "[cheerfully] Et si tu adores, tu dis : ¡Me encanta! J'adore !",
+   "image": "lecon-190-me-encanta",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "adores",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "encanta",
+     "texte": "¡Me encanta! = j'adore",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : me gusta, j'aime. No me gusta, je n'aime pas. ¡Me encanta! : j'adore. Et les repas : desayuno, comida, cena. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-190-me-gusta",
+       "texte": "Me gusta",
+       "detail": "j'aime",
+       "au": "j'aime"
+      },
+      {
+       "image": "lecon-190-no-me-gusta",
+       "texte": "No me gusta",
+       "detail": "je n'aime pas",
+       "au": "No"
+      },
+      {
+       "image": "lecon-190-me-encanta",
+       "texte": "¡Me encanta!",
+       "detail": "j'adore",
+       "au": "encanta"
+      },
+      {
+       "image": "lecon-190-repas",
+       "texte": "Les repas",
+       "detail": "desayuno, comida, cena",
+       "au": "repas"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

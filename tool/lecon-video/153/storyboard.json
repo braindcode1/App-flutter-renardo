@@ -1,0 +1,268 @@
+{
+ "num": 153,
+ "titre": "Le patron du cube",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 153",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir le patron du cube. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-153.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le patron du cube"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Découper la boîte",
+   "texte": "[curious] Prends une boîte en forme de cube. Découpe-la le long de certaines arêtes, puis aplatis-la. Tu obtiens un patron !",
+   "image": "lecon-153-boite-cube",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "patron",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Découpe-la",
+     "texte": "On découpe les arêtes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "aplatis-la.",
+     "texte": "On aplatit",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "patron",
+     "texte": "Un patron !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-153-patron-croix",
+    "au": "aplatis-la."
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "6 carrés",
+   "texte": "[warmly] Le patron du cube est fait de 6 carrés identiques. Ils sont reliés par leurs côtés.",
+   "image": "lecon-153-patron-croix",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "6",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "6",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 6,
+     "legende": "carrés",
+     "fin": "Ils"
+    },
+    {
+     "type": "badge",
+     "au": "identiques",
+     "texte": "Carrés identiques",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "reliés",
+     "texte": "Reliés par les côtés",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "11 patrons",
+   "texte": "[excited] Il existe 11 patrons différents du cube ! Les mathématiciens les ont tous comptés.",
+   "image": "lecon-153-onze-patrons",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "11",
+     "geste": "Surpris"
+    },
+    {
+     "au": "mathématiciens",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "11",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 11,
+     "legende": "patrons différents"
+    },
+    {
+     "type": "badge",
+     "au": "comptés.",
+     "texte": "Tous comptés !",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Attention !",
+   "texte": "[softly] Mais attention : 6 carrés mis n'importe comment ne font pas toujours un patron. Si deux carrés se superposent quand on plie, ça ne marche pas.",
+   "image": "lecon-153-superposition",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "superposent",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "n'importe",
+     "texte": "Pas n'importe comment",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "superposent",
+     "texte": "Pas de superposition",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "L'astuce",
+   "texte": "[cheerfully] Une astuce pour le montage : prévois des languettes de collage sur ton patron. C'est beaucoup plus facile !",
+   "image": "lecon-153-languettes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "astuce",
+     "geste": "Idee"
+    },
+    {
+     "au": "facile",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "languettes",
+     "texte": "Languettes de collage",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "facile",
+     "texte": "Montage plus facile",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un patron de cube, c'est 6 carrés identiques. Il en existe 11. Et les carrés ne doivent pas se superposer. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-153-patron-croix",
+       "texte": "6 carrés",
+       "detail": "identiques",
+       "au": "6"
+      },
+      {
+       "image": "lecon-153-onze-patrons",
+       "texte": "11 patrons",
+       "detail": "tous différents",
+       "au": "11."
+      },
+      {
+       "image": "lecon-153-superposition",
+       "texte": "Attention",
+       "detail": "pas de superposition",
+       "au": "superposer."
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

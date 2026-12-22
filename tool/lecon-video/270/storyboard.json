@@ -1,0 +1,325 @@
+{
+ "num": 270,
+ "titre": "L'orchestre et le chef",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 270",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre l'orchestre et son chef. Tu es prêt ? C'est parti !",
+   "image": "assets/images/art/cours-270.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "L'orchestre et le chef"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'orchestre symphonique",
+   "texte": "[warmly] Un orchestre symphonique réunit souvent plus de 60 musiciens, parfois une centaine !",
+   "image": "lecon-270-orchestre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "centaine",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "symphonique",
+     "texte": "Orchestre symphonique",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "60",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 60,
+     "legende": "musiciens et plus",
+     "fin": "parfois"
+    },
+    {
+     "type": "badge",
+     "au": "centaine",
+     "texte": "Parfois une centaine",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les familles",
+   "texte": "[curious] Les musiciens sont placés en demi-cercle, selon leur famille. Devant, il y a les cordes. Au milieu, les bois.",
+   "image": "lecon-270-placement",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Devant",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "demi-cercle",
+     "texte": "En demi-cercle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "cordes",
+     "y": 0.78,
+     "liste": [
+      [
+       "Cordes devant",
+       "cordes"
+      ],
+      [
+       "Bois au milieu",
+       "bois"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Au fond",
+   "texte": "Au fond, on trouve les cuivres et les percussions, car ils sonnent plus fort.",
+   "image": "lecon-270-cuivres",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fort",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "cuivres",
+     "y": 0.78,
+     "liste": [
+      [
+       "Cuivres au fond",
+       "cuivres"
+      ],
+      [
+       "Percussions au fond",
+       "percussions"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "sonnent",
+     "texte": "Ils sonnent plus fort",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Le chef",
+   "texte": "Face aux musiciens se tient le chef d'orchestre. Il ne joue d'aucun instrument !",
+   "image": "lecon-270-chef",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chef",
+     "texte": "Le chef d'orchestre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · La baguette",
+   "texte": "Avec sa baguette et ses mains, il indique la vitesse de la musique, le moment où chacun commence, et les nuances.",
+   "image": "lecon-270-chef",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vitesse",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "baguette",
+     "texte": "Baguette et mains",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "vitesse",
+     "y": 0.78,
+     "liste": [
+      [
+       "la vitesse",
+       "vitesse"
+      ],
+      [
+       "qui commence",
+       "chacun"
+      ],
+      [
+       "les nuances",
+       "nuances"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · La partition",
+   "texte": "Les musiciens lisent la musique sur une partition. Le chef, lui, a une grande partition avec les parties de tous les instruments.",
+   "image": "lecon-270-partition",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lisent",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "partition",
+     "texte": "Une partition",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "grande",
+     "texte": "Tous les instruments",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Avant un concert, c'est souvent le hautbois qui joue la note la. Tous les musiciens règlent leur instrument sur elle, pour jouer juste ensemble.",
+   "image": "lecon-270-hautbois",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "hautbois",
+     "texte": "Le hautbois",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "note",
+     "texte": "La note la",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "juste",
+     "texte": "Jouer juste ensemble",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les familles en demi-cercle, le chef et sa baguette, et la grande partition. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-270-placement",
+       "texte": "Les familles",
+       "detail": "en demi-cercle",
+       "au": "familles"
+      },
+      {
+       "image": "lecon-270-chef",
+       "texte": "Le chef",
+       "detail": "et sa baguette",
+       "au": "chef"
+      },
+      {
+       "image": "lecon-270-partition",
+       "texte": "La partition",
+       "detail": "tous les instruments",
+       "au": "partition"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

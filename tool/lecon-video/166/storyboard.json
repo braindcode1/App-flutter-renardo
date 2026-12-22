@@ -1,0 +1,310 @@
+{
+ "num": 166,
+ "titre": "Les unités de mesure",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 166",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les unités de mesure : les longueurs, les masses et les contenances. C'est parti !",
+   "image": "assets/images/maths/cours-166.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les unités de mesure"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les préfixes",
+   "texte": "[curious] Les unités ont des préfixes qui disent combien elles valent. Kilo veut dire mille, centi un centième, milli un millième.",
+   "image": "assets/images/maths/cours-166.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Kilo",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "préfixes",
+     "texte": "Les préfixes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "Kilo",
+     "y": 0.78,
+     "liste": [
+      [
+       "kilo : mille",
+       "Kilo"
+      ],
+      [
+       "centi : un centième",
+       "centi"
+      ],
+      [
+       "milli : un millième",
+       "milli"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les longueurs",
+   "texte": "Pour les longueurs, 1 kilomètre, c'est 1 000 mètres. Et 1 mètre, c'est 100 centimètres, ou 1 000 millimètres.",
+   "image": "lecon-166-regle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "kilomètre",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "kilomètre",
+     "texte": "1 km = 1 000 m",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "centimètres",
+     "texte": "1 m = 100 cm",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "millimètres",
+     "texte": "1 m = 1 000 mm",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les masses",
+   "texte": "Pour les masses, 1 tonne, c'est 1 000 kilogrammes. 1 kilogramme, c'est 1 000 grammes, et 1 gramme, c'est 1 000 milligrammes.",
+   "image": "lecon-166-balance",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tonne",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tonne",
+     "texte": "1 t = 1 000 kg",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "grammes",
+     "texte": "1 kg = 1 000 g",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "milligrammes",
+     "texte": "1 g = 1 000 mg",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les contenances",
+   "texte": "Pour les contenances, 1 litre, c'est 100 centilitres, ou 1 000 millilitres. Et 1 hectolitre, c'est 100 litres.",
+   "image": "lecon-166-pichet",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "hectolitre",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "centilitres",
+     "texte": "1 L = 100 cL",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "millilitres",
+     "texte": "1 L = 1 000 mL",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "hectolitre",
+     "texte": "1 hL = 100 L",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La bonne unité",
+   "texte": "[cheerfully] On choisit l'unité adaptée. La masse d'une fourmi, en milligrammes. Celle d'un camion, en tonnes.",
+   "image": "lecon-166-fourmi-camion",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "adaptée",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fourmi",
+     "texte": "Fourmi : milligrammes",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "camion",
+     "texte": "Camion : tonnes",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? Le mot kilo vient du grec et veut dire mille. Et regarde les emballages de la cuisine : ils sont pleins de mesures !",
+   "image": "lecon-166-cuisine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "emballages",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "grec",
+     "texte": "Kilo : mille, en grec",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "emballages",
+     "texte": "Cherche sur les emballages",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les longueurs en mètres, les masses en grammes, les contenances en litres. Et kilo veut dire mille ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-166-regle",
+       "texte": "Longueurs",
+       "detail": "km, m, cm, mm",
+       "au": "longueurs"
+      },
+      {
+       "image": "lecon-166-balance",
+       "texte": "Masses",
+       "detail": "t, kg, g, mg",
+       "au": "masses"
+      },
+      {
+       "image": "lecon-166-pichet",
+       "texte": "Contenances",
+       "detail": "hL, L, cL, mL",
+       "au": "contenances"
+      },
+      {
+       "image": "assets/images/maths/cours-166.webp",
+       "texte": "Kilo",
+       "detail": "veut dire mille",
+       "au": "kilo"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

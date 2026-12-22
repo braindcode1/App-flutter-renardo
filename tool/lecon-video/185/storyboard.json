@@ -1,0 +1,334 @@
+{
+ "num": 185,
+ "titre": "En clase : les objets de l'école",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 185",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend les objets de l'école en espagnol. Tu es prêt ? C'est parti !",
+   "image": "assets/images/espagnol/cours-185.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "En clase : les objets de l'école"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La mochila",
+   "texte": "[cheerfully] Le cartable se dit la mochila. Dedans, il y a el libro, le livre, el cuaderno, le cahier, et el estuche, la trousse.",
+   "image": "lecon-185-mochila",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Dedans",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mochila",
+     "texte": "la mochila = le cartable",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "libro",
+     "y": 0.78,
+     "liste": [
+      [
+       "el libro : le livre",
+       "libro"
+      ],
+      [
+       "el cuaderno : le cahier",
+       "cuaderno"
+      ],
+      [
+       "el estuche : la trousse",
+       "estuche"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · La trousse",
+   "texte": "[curious] Ouvrons la trousse ! On trouve el lápiz, le crayon, et la goma, la gomme.",
+   "image": "lecon-185-trousse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Ouvrons",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "trousse",
+     "texte": "el estuche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "lápiz",
+     "y": 0.78,
+     "liste": [
+      [
+       "el lápiz : le crayon",
+       "lápiz"
+      ],
+      [
+       "la goma : la gomme",
+       "goma"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Encore la trousse",
+   "texte": "Il y a aussi la regla, la règle, et las tijeras, les ciseaux.",
+   "image": "lecon-185-trousse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aussi",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "regla",
+     "y": 0.78,
+     "liste": [
+      [
+       "la regla : la règle",
+       "regla"
+      ],
+      [
+       "las tijeras : les ciseaux",
+       "tijeras"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Bien prononcer",
+   "texte": "[warmly] Attention à la prononciation : en espagnol, le u se dit « ou », et le e se dit « é ». Comme dans estuche !",
+   "image": "assets/images/espagnol/cours-185.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "Comme",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "u",
+     "texte": "u se dit « ou »",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "é",
+     "texte": "e se dit « é »",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "estuche",
+     "texte": "estuche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Tengo",
+   "texte": "Pour dire ce que tu as : Tengo un lápiz. Ça veut dire : j'ai un crayon.",
+   "image": "lecon-185-tengo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Tengo",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Tengo",
+     "texte": "Tengo un lápiz",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "j'ai",
+     "texte": "J'ai un crayon",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Tienes",
+   "texte": "[curious] Pour demander : ¿Tienes una goma? Ça veut dire : as-tu une gomme ?",
+   "image": "lecon-185-tienes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demander",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "¿Tienes",
+     "texte": "¿Tienes una goma?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "as-tu",
+     "texte": "As-tu une gomme ?",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Le mot lápiz vient du latin lapis, qui veut dire pierre !",
+   "image": "lecon-185-pierre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pierre",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "latin",
+     "texte": "Latin : lapis",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "pierre",
+     "texte": "lapis = pierre",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la mochila, les objets de la trousse, Tengo pour dire j'ai, et Tienes pour demander. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-185-mochila",
+       "texte": "la mochila",
+       "detail": "le cartable",
+       "au": "mochila"
+      },
+      {
+       "image": "lecon-185-trousse",
+       "texte": "el estuche",
+       "detail": "la trousse",
+       "au": "trousse"
+      },
+      {
+       "image": "lecon-185-tengo",
+       "texte": "Tengo",
+       "detail": "j'ai",
+       "au": "Tengo"
+      },
+      {
+       "image": "lecon-185-tienes",
+       "texte": "¿Tienes?",
+       "detail": "as-tu ?",
+       "au": "Tienes"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

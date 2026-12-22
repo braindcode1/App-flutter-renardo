@@ -1,0 +1,340 @@
+{
+ "num": 332,
+ "titre": "Les volcans",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 332",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part à la découverte des volcans. Comment se forme une éruption ? C'est parti !",
+   "image": "assets/images/terre/cours-332.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les volcans"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le magma",
+   "texte": "[curious] Sous nos pieds, à plusieurs dizaines de kilomètres de profondeur, il fait si chaud que des roches fondent. C'est le magma !",
+   "image": "lecon-332-magma",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pieds",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dizaines",
+     "texte": "Des dizaines de km",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "fondent",
+     "texte": "Les roches fondent",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "magma",
+     "texte": "Le magma",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'éruption",
+   "texte": "Le magma remonte par la cheminée du volcan et sort par le cratère : c'est une éruption. En surface, le magma s'appelle la lave.",
+   "image": "lecon-332-coupe-volcan",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "remonte",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cheminée",
+     "texte": "La cheminée",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "cratère",
+     "texte": "Le cratère",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "lave",
+     "texte": "En surface : la lave",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · L'éruption effusive",
+   "texte": "[warmly] Il existe deux grands types d'éruptions. Dans une éruption effusive, la lave est fluide et coule comme une rivière de feu, comme au Piton de la Fournaise, à La Réunion.",
+   "image": "lecon-332-effusive",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "effusive",
+     "texte": "Éruption effusive",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "fluide",
+     "texte": "Lave fluide",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "lieu",
+     "au": "Piton",
+     "texte": "Piton de la Fournaise · La Réunion",
+     "x": 0.25,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · L'éruption explosive",
+   "texte": "Dans une éruption explosive, la lave est épaisse et bouche la cheminée. Les gaz la font exploser en cendres et en blocs.",
+   "image": "lecon-332-explosive",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "exploser",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "explosive",
+     "texte": "Éruption explosive",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "épaisse",
+     "texte": "Lave épaisse",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "cendres",
+     "y": 0.78,
+     "liste": [
+      [
+       "cendres",
+       "cendres"
+      ],
+      [
+       "blocs",
+       "blocs."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La montagne Pelée",
+   "texte": "[softly] En 1902, la montagne Pelée, en Martinique, a ainsi détruit la ville de Saint-Pierre.",
+   "image": "lecon-332-montagne-pelee",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "1902",
+     "texte": "1902",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "montagne",
+     "texte": "Montagne Pelée · Martinique",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "badge",
+     "au": "Saint-Pierre",
+     "texte": "Saint-Pierre détruite",
+     "icone": "maison",
+     "x": 0.45,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les volcanologues",
+   "texte": "Les volcanologues surveillent les volcans pour prévenir la population.",
+   "image": "lecon-332-volcanologues",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "surveillent",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "surveillent",
+     "texte": "Ils surveillent",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "prévenir",
+     "texte": "Prévenir la population",
+     "icone": "maison",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Le mot volcan vient de Vulcain, le dieu romain du feu et des forges.",
+   "image": "assets/images/terre/cours-332.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Vulcain",
+     "texte": "Vulcain",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "dieu",
+     "texte": "Dieu romain du feu",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : dans une éruption, le magma sort par le cratère. Effusive, la lave est fluide. Explosive, elle est épaisse. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "éruption",
+     "cartes": [
+      {
+       "image": "lecon-332-coupe-volcan",
+       "texte": "L'éruption",
+       "detail": "le magma sort",
+       "au": "éruption"
+      },
+      {
+       "image": "lecon-332-effusive",
+       "texte": "Effusive",
+       "detail": "lave fluide",
+       "au": "Effusive"
+      },
+      {
+       "image": "lecon-332-explosive",
+       "texte": "Explosive",
+       "detail": "lave épaisse",
+       "au": "Explosive"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

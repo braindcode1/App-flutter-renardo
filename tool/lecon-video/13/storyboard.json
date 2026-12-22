@@ -1,0 +1,285 @@
+{
+ "num": 13,
+ "titre": "Mes tables en s'amusant",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 13",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va réviser tes tables en s'amusant, avec l'IA comme maître du jeu. C'est parti !",
+   "image": "assets/images/ia/cours-13.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mes tables en s'amusant"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'IA pose des questions",
+   "texte": "[cheerfully] L'IA peut te poser des questions de calcul sans s'arrêter, une par une. Et elle te dit si ta réponse est juste.",
+   "image": "lecon-13-quiz",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "juste",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "questions",
+     "texte": "Questions sans arrêt",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "une",
+     "texte": "Une par une",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "réponse",
+     "texte": "Ta réponse est juste ?",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le secret",
+   "texte": "[curious] Le secret ? C'est toi qui calcules, dans ta tête ou sur ton cahier.",
+   "image": "lecon-13-cahier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "secret",
+     "geste": "Chut"
+    },
+    {
+     "au": "tête",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "calcules",
+     "texte": "C'est toi qui calcules",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "tête",
+     "y": 0.78,
+     "liste": [
+      [
+       "dans ta tête",
+       "tête"
+      ],
+      [
+       "sur ton cahier",
+       "cahier."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Une question à la fois",
+   "texte": "Demande-lui de poser une seule question à la fois et d'attendre ta réponse.",
+   "image": "lecon-13-une-question",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seule",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "seule",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1,
+     "legende": "question à la fois"
+    },
+    {
+     "type": "badge",
+     "au": "d'attendre",
+     "texte": "Elle attend ta réponse",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Ton entraîneur",
+   "texte": "[warmly] Comme ça, l'IA devient ton entraîneur, pas ta calculatrice !",
+   "image": "lecon-13-entraineur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "entraîneur",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "entraîneur",
+     "texte": "Ton entraîneur",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "calculatrice",
+     "texte": "Pas ta calculatrice",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Répéter un peu chaque jour aide mieux à retenir que réviser beaucoup une seule fois.",
+   "image": "lecon-13-chaque-jour",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "chaque",
+     "texte": "Un peu chaque jour",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "[softly] Attention : vérifie quand même avec ta table écrite. L'IA peut aussi se tromper en calcul !",
+   "image": "lecon-13-verifier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vérifie",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vérifie",
+     "texte": "Vérifie ta table écrite",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "tromper",
+     "texte": "L'IA peut se tromper",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : c'est toi qui calcules, une question à la fois, et tu vérifies avec ta table écrite. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-13-cahier",
+       "texte": "Tu calcules",
+       "detail": "tête ou cahier",
+       "au": "calcules"
+      },
+      {
+       "image": "lecon-13-une-question",
+       "texte": "Une question",
+       "detail": "à la fois",
+       "au": "question"
+      },
+      {
+       "image": "lecon-13-verifier",
+       "texte": "Tu vérifies",
+       "detail": "ta table écrite",
+       "au": "vérifies"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

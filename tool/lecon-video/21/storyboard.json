@@ -1,0 +1,259 @@
+{
+ "num": 21,
+ "titre": "Ma chanson de Noël",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 21",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va inventer ta chanson de Noël, avec des rimes et du rythme. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-21.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Ma chanson de Noël"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les rimes",
+   "texte": "[curious] Deux mots riment quand ils finissent par le même son. Écoute : sapin, matin. Neige, manège.",
+   "image": "lecon-21-rimes-sapin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Écoute",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "même",
+     "texte": "Le même son",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "sapin",
+     "y": 0.78,
+     "liste": [
+      [
+       "sapin · matin",
+       "sapin"
+      ],
+      [
+       "neige · manège",
+       "Neige"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-21-neige-manege",
+    "au": "Neige"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'IA t'aide",
+   "texte": "[warmly] Une IA peut t'aider à démarrer. Elle peut te proposer une liste de rimes, ou un couplet.",
+   "image": "lecon-21-ia-rimes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "IA",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "liste",
+     "texte": "Une liste de rimes",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "couplet",
+     "texte": "Un couplet",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "On chante !",
+   "texte": "[cheerfully] Ensuite, chante ton couplet sur un air que tu connais, comme « Vive le vent ». Change les mots pour qu'ils te ressemblent !",
+   "image": "lecon-21-chanter",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Change",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Vive",
+     "texte": "Vive le vent",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "Change",
+     "texte": "Des mots à toi",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Beaucoup de chansons se chantent sur le même air, avec des paroles différentes.",
+   "image": "lecon-21-meme-air",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Beaucoup",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "air",
+     "y": 0.78,
+     "liste": [
+      [
+       "le même air",
+       "air"
+      ],
+      [
+       "d'autres paroles",
+       "paroles"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Pour retenir",
+   "texte": "[softly] Tu veux enregistrer ta famille en train de chanter ? Garde la vidéo pour vous. Ne la publie pas sur internet.",
+   "image": "lecon-21-video-famille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Garde",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Garde",
+     "texte": "Garde-la pour vous",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "publie",
+     "texte": "Pas sur internet",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les rimes finissent par le même son. L'IA t'aide à démarrer. Tu chantes sur un air connu, et la vidéo reste en famille. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "rimes",
+     "cartes": [
+      {
+       "image": "lecon-21-rimes-sapin",
+       "texte": "Les rimes",
+       "detail": "le même son",
+       "au": "rimes"
+      },
+      {
+       "image": "lecon-21-ia-rimes",
+       "texte": "L'IA",
+       "detail": "pour démarrer",
+       "au": "L'IA"
+      },
+      {
+       "image": "lecon-21-chanter",
+       "texte": "Un air connu",
+       "detail": "Vive le vent",
+       "au": "air"
+      },
+      {
+       "image": "lecon-21-video-famille",
+       "texte": "La vidéo",
+       "detail": "en famille",
+       "au": "vidéo"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

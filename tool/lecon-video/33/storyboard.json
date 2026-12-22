@@ -1,0 +1,300 @@
+{
+ "num": 33,
+ "titre": "Je teste et je corrige",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 33",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va apprendre à tester un jeu fait avec une IA, et à dire ce qu'il faut corriger. C'est parti !",
+   "image": "assets/images/ia/cours-33.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Je teste et je corrige"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'IA se trompe",
+   "texte": "[curious] Une IA peut se tromper, même quand elle écrit un jeu ! Un kart qui traverse le mur, un score qui ne monte pas, un bouton trop petit.",
+   "image": "lecon-33-bugs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "traverse",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tromper",
+     "texte": "Une IA peut se tromper",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "kart",
+     "y": 0.78,
+     "liste": [
+      [
+       "Kart dans le mur",
+       "kart"
+      ],
+      [
+       "Score bloqué",
+       "score"
+      ],
+      [
+       "Bouton trop petit",
+       "bouton"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · On teste",
+   "texte": "Ces erreurs s'appellent des bugs. Alors on teste : on joue pour de vrai, plusieurs fois, et on note ce qui ne va pas.",
+   "image": "lecon-33-tester",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plusieurs",
+     "geste": "Compter"
+    },
+    {
+     "au": "note",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bugs",
+     "texte": "Les bugs",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "joue",
+     "y": 0.78,
+     "liste": [
+      [
+       "Jouer pour de vrai",
+       "joue"
+      ],
+      [
+       "Plusieurs fois",
+       "plusieurs"
+      ],
+      [
+       "Noter",
+       "note"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · On précise",
+   "texte": "[warmly] Ensuite, on le dit à l'IA avec précision. Par exemple : quand le kart touche l'herbe, il doit ralentir.",
+   "image": "lecon-33-herbe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "exemple",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "précision",
+     "texte": "Dire avec précision",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "ralentir",
+     "texte": "Dans l'herbe, il ralentit",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Une chose à la fois",
+   "texte": "On change une seule chose à la fois, puis on rejoue pour vérifier.",
+   "image": "lecon-33-tester",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seule",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "seule",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1,
+     "legende": "chose à la fois"
+    },
+    {
+     "type": "badge",
+     "au": "rejoue",
+     "texte": "On rejoue pour vérifier",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · C'est toi qui décides",
+   "texte": "C'est toi, avec l'adulte, qui décides si le jeu est réussi, pas la machine !",
+   "image": "lecon-33-decider",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "réussi",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "toi",
+     "texte": "Toi et l'adulte",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "machine",
+     "texte": "Pas la machine",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "[cheerfully] Une astuce : fais essayer ton jeu à quelqu'un d'autre, sans rien lui expliquer. S'il ne comprend pas, c'est le jeu qu'il faut corriger, pas le joueur.",
+   "image": "lecon-33-ami",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "astuce",
+     "geste": "Idee"
+    },
+    {
+     "au": "joueur",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "astuce",
+     "texte": "Astuce",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "expliquer",
+     "texte": "Sans rien expliquer",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "corriger",
+     "texte": "On corrige le jeu",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on teste en jouant, on dit précisément quoi corriger, et on change une chose à la fois. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-33-tester",
+       "texte": "On teste",
+       "detail": "en jouant",
+       "au": "teste"
+      },
+      {
+       "image": "lecon-33-herbe",
+       "texte": "On précise",
+       "detail": "quoi corriger",
+       "au": "précisément"
+      },
+      {
+       "image": "assets/images/ia/cours-33.webp",
+       "texte": "Une chose",
+       "detail": "à la fois",
+       "au": "change"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

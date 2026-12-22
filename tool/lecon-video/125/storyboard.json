@@ -1,0 +1,329 @@
+{
+ "num": 125,
+ "titre": "Elles sont parties : l'accord avec être",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 125",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à accorder le participe passé avec être. Tu es prêt ? C'est parti !",
+   "image": "assets/images/francais/cours-125.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Elles sont parties : l'accord avec être"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Deux parties",
+   "texte": "[warmly] Au passé composé et au plus-que-parfait, le verbe a deux parties : l'auxiliaire et le participe passé.",
+   "image": "lecon-125-deux-parties",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "passé",
+     "texte": "Passé composé",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "plus-que-parfait",
+     "texte": "Plus-que-parfait",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "equation",
+     "au": "l'auxiliaire",
+     "y": 0.62,
+     "gauche": "Auxiliaire",
+     "droite": "Participe passé",
+     "resultat": "Le verbe"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Avec être",
+   "texte": "[curious] Avec l'auxiliaire être, le participe passé s'accorde avec le sujet, comme un adjectif : il est parti, elle est partie, ils sont partis, elles sont parties.",
+   "image": "lecon-125-parties",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sujet",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "être",
+     "texte": "Avec être",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "sujet",
+     "texte": "Accord avec le sujet",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "il",
+     "y": 0.78,
+     "liste": [
+      [
+       "il est parti",
+       "il"
+      ],
+      [
+       "elle est partie",
+       "elle"
+      ],
+      [
+       "ils sont partis",
+       "ils"
+      ],
+      [
+       "elles sont parties",
+       "elles"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Avec avoir",
+   "texte": "Avec l'auxiliaire avoir, il ne s'accorde pas avec le sujet. On écrit : elles ont mangé.",
+   "image": "lecon-125-mange",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pas",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "avoir",
+     "texte": "Avec avoir",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "pas",
+     "texte": "Pas d'accord",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "mangé",
+     "texte": "elles ont mangé",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · L'attribut du sujet",
+   "texte": "Regarde : Les fleurs sont fanées. Fanées dit comment sont les fleurs. C'est un attribut du sujet, relié par le verbe être, et il s'accorde avec lui.",
+   "image": "lecon-125-fleurs-fanees",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Regarde",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fanées",
+     "texte": "Les fleurs sont fanées",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "attribut",
+     "texte": "Attribut du sujet",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "relié",
+     "texte": "Relié par être",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Le complément d'objet",
+   "texte": "[curious] Mais dans : Les fleurs attirent les abeilles, les abeilles est un complément d'objet. Ce ne sont pas les fleurs !",
+   "image": "lecon-125-abeilles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Ce",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "attirent",
+     "texte": "Les fleurs attirent les abeilles",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "complément",
+     "texte": "Complément d'objet",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Ce",
+     "texte": "Pas les fleurs",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "L'astuce",
+   "texte": "[cheerfully] Une astuce : remplace le participe par un adjectif. Elles sont parties, elles sont contentes. Tu entends et tu vérifies l'accord !",
+   "image": "lecon-125-contentes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "astuce",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "astuce",
+     "texte": "Astuce : un adjectif",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "parties",
+     "y": 0.78,
+     "liste": [
+      [
+       "elles sont parties",
+       "parties"
+      ],
+      [
+       "elles sont contentes",
+       "contentes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : avec être, on accorde avec le sujet. Avec avoir, non. Et l'attribut du sujet s'accorde aussi. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-125-parties",
+       "texte": "Avec être",
+       "detail": "accord avec le sujet",
+       "au": "être"
+      },
+      {
+       "image": "lecon-125-mange",
+       "texte": "Avec avoir",
+       "detail": "pas d'accord",
+       "au": "avoir"
+      },
+      {
+       "image": "lecon-125-fleurs-fanees",
+       "texte": "Attribut du sujet",
+       "detail": "il s'accorde",
+       "au": "l'attribut"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "num": 302,
+ "titre": "Où habite-t-on sur la Terre ?",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 302",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre où habitent les gens sur la Terre. C'est parti !",
+   "image": "assets/images/geographie/cours-302.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Où habite-t-on sur la Terre ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "8 milliards d'humains",
+   "texte": "[curious] Sur la Terre, il y a plus de 8 milliards d'êtres humains. Mais ils ne vivent pas partout de la même façon.",
+   "image": "assets/images/geographie/cours-302.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "milliards",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "8",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 8,
+     "legende": "milliards d'humains",
+     "fin": "Mais"
+    },
+    {
+     "type": "badge",
+     "au": "partout",
+     "texte": "Pas partout pareil",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les lieux très peuplés",
+   "texte": "Certains lieux sont très peuplés : il y a beaucoup d'habitants, comme dans les grandes villes ou dans les plaines près des fleuves.",
+   "image": "lecon-302-ville-fleuve",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "beaucoup",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "peuplés",
+     "texte": "Très peuplé",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "villes",
+     "y": 0.78,
+     "liste": [
+      [
+       "Grandes villes",
+       "villes"
+      ],
+      [
+       "Plaines",
+       "plaines"
+      ],
+      [
+       "Près des fleuves",
+       "fleuves."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les lieux presque vides",
+   "texte": "[softly] D'autres lieux sont presque vides : les grands déserts, les très hautes montagnes et les régions glacées. Il y fait trop chaud, trop froid ou trop sec.",
+   "image": "lecon-302-desert",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vides",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "déserts",
+     "y": 0.78,
+     "liste": [
+      [
+       "Déserts",
+       "déserts"
+      ],
+      [
+       "Hautes montagnes",
+       "montagnes"
+      ],
+      [
+       "Régions glacées",
+       "glacées."
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "chaud",
+     "texte": "Trop chaud",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "froid",
+     "texte": "Trop froid",
+     "x": 0.35,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "sec",
+     "texte": "Trop sec",
+     "x": 0.65,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-302-banquise",
+    "au": "glacées"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Où aime-t-on vivre ?",
+   "texte": "[warmly] Les êtres humains aiment vivre là où il y a de l'eau, un climat doux et des terres pour cultiver.",
+   "image": "lecon-302-campagne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aiment",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "l'eau",
+     "y": 0.78,
+     "liste": [
+      [
+       "De l'eau",
+       "l'eau"
+      ],
+      [
+       "Un climat doux",
+       "doux"
+      ],
+      [
+       "Des terres à cultiver",
+       "cultiver."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Au bord de la mer",
+   "texte": "Beaucoup habitent aussi au bord de la mer. Par exemple, il y a beaucoup d'habitants le long des côtes, mais très peu au milieu du Sahara.",
+   "image": "lecon-302-cote",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "exemple",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "côtes",
+     "texte": "Côtes très peuplées",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "lieu",
+     "au": "Sahara",
+     "texte": "Sahara : très peu",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ],
+   "image2": {
+    "nom": "lecon-302-desert",
+    "au": "Sahara"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? En Antarctique, au pôle Sud, personne n'habite toute sa vie. Seuls des scientifiques y séjournent quelques mois, dans des bases.",
+   "image": "lecon-302-base-antarctique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "personne",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Antarctique",
+     "texte": "Antarctique · pôle Sud",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "duree",
+     "au": "quelques",
+     "texte": "Quelques mois",
+     "x": 0.75,
+     "y": 0.25
+    },
+    {
+     "type": "badge",
+     "au": "scientifiques",
+     "texte": "Des scientifiques",
+     "icone": "maison",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : beaucoup d'habitants près de l'eau, dans les villes et sur les côtes. Presque personne dans les déserts et les régions glacées. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-302-ville-fleuve",
+       "texte": "Près de l'eau",
+       "detail": "beaucoup d'habitants",
+       "au": "l'eau"
+      },
+      {
+       "image": "lecon-302-cote",
+       "texte": "Les côtes",
+       "detail": "très peuplées",
+       "au": "côtes"
+      },
+      {
+       "image": "lecon-302-desert",
+       "texte": "Les déserts",
+       "detail": "presque vides",
+       "au": "déserts"
+      },
+      {
+       "image": "lecon-302-banquise",
+       "texte": "Régions glacées",
+       "detail": "presque vides",
+       "au": "glacées"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

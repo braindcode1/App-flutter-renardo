@@ -1,0 +1,299 @@
+{
+ "num": 138,
+ "titre": "La soustraction posée",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 138",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à poser une soustraction en colonnes. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-138.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La soustraction posée"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · On pose",
+   "texte": "[warmly] Pour calculer 72 moins 38, on pose les nombres en colonnes. Le plus grand nombre va en haut.",
+   "image": "lecon-138-colonnes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "colonnes",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "haut",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "72",
+     "texte": "72 - 38",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "grand",
+     "texte": "Le plus grand en haut",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Les unités",
+   "texte": "[curious] On commence par les unités : 2 moins 8, impossible !",
+   "image": "lecon-138-unites",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "impossible",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "unités",
+     "texte": "Les unités d'abord",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "impossible",
+     "texte": "2 - 8 : impossible !",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · On casse une dizaine",
+   "texte": "Alors, on casse une dizaine. Les 7 dizaines deviennent 6 dizaines, et les 2 unités deviennent 12 unités.",
+   "image": "lecon-138-dizaine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "casse",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "casse",
+     "texte": "On casse une dizaine",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "6",
+     "texte": "7 dizaines → 6",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "12",
+     "texte": "2 unités → 12",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · On calcule",
+   "texte": "Maintenant, 12 moins 8 égale 4. Puis, aux dizaines, 6 moins 3 égale 3. Résultat : 34 !",
+   "image": "lecon-138-colonnes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Puis",
+     "geste": "Compter"
+    },
+    {
+     "au": "34",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "12",
+     "texte": "12 - 8 = 4",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "6",
+     "texte": "6 - 3 = 3",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "34",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 34,
+     "legende": "résultat"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · On vérifie",
+   "texte": "[cheerfully] Pour vérifier, on fait l'addition : 34 plus 38 égale 72. L'addition et la soustraction sont des opérations inverses : l'une défait ce que fait l'autre.",
+   "image": "lecon-138-verifier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "72",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "inverses",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "34",
+     "y": 0.62,
+     "gauche": "34",
+     "droite": "38",
+     "resultat": "72"
+    },
+    {
+     "type": "badge",
+     "au": "inverses",
+     "texte": "Opérations inverses",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "6 · Ton école",
+   "texte": "[softly] Ton école choisit une seule façon de poser la soustraction, du CE1 au CM2.",
+   "image": "assets/images/maths/cours-138.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seule",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "seule",
+     "texte": "Une seule façon",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "CE1",
+     "texte": "Du CE1 au CM2",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on pose en colonnes, on casse une dizaine quand c'est impossible, et on vérifie avec l'addition. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-138-colonnes",
+       "texte": "Poser en colonnes",
+       "detail": "le plus grand en haut",
+       "au": "colonnes"
+      },
+      {
+       "image": "lecon-138-dizaine",
+       "texte": "Casser une dizaine",
+       "detail": "si c'est impossible",
+       "au": "casse"
+      },
+      {
+       "image": "lecon-138-verifier",
+       "texte": "Vérifier",
+       "detail": "avec l'addition",
+       "au": "vérifie"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "num": 124,
+ "titre": "Quand ? Où ? Pourquoi ? Les compléments circonstanciels",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 124",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les compléments circonstanciels. Quand ? Où ? Pourquoi ? C'est parti !",
+   "image": "assets/images/francais/cours-124.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Quand ? Où ? Pourquoi ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des précisions",
+   "texte": "[warmly] Les compléments circonstanciels donnent des précisions sur l'action. Aujourd'hui, on en voit trois : le temps, le lieu et la cause.",
+   "image": "assets/images/francais/cours-124.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trois",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "précisions",
+     "texte": "Précisions sur l'action",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "temps",
+     "y": 0.78,
+     "liste": [
+      [
+       "le temps",
+       "temps"
+      ],
+      [
+       "le lieu",
+       "lieu"
+      ],
+      [
+       "la cause",
+       "cause"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le temps",
+   "texte": "[curious] Le complément de temps répond à la question quand ? Par exemple : hier, chaque matin, en hiver.",
+   "image": "lecon-124-temps",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "quand",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "quand",
+     "texte": "Quand ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "hier",
+     "y": 0.78,
+     "liste": [
+      [
+       "hier",
+       "hier"
+      ],
+      [
+       "chaque matin",
+       "chaque"
+      ],
+      [
+       "en hiver",
+       "hiver"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le lieu",
+   "texte": "Le complément de lieu répond à la question où ? Par exemple : au parc, dans la forêt, sous la table.",
+   "image": "lecon-124-lieu",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "où",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "où",
+     "texte": "Où ?",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "parc",
+     "y": 0.78,
+     "liste": [
+      [
+       "au parc",
+       "parc"
+      ],
+      [
+       "dans la forêt",
+       "forêt"
+      ],
+      [
+       "sous la table",
+       "table"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · La cause",
+   "texte": "Le complément de cause répond à la question pourquoi ? Par exemple : à cause de la pluie, grâce à son courage, par peur.",
+   "image": "lecon-124-cause",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pourquoi",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pourquoi",
+     "texte": "Pourquoi ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "pluie",
+     "y": 0.78,
+     "liste": [
+      [
+       "à cause de la pluie",
+       "pluie"
+      ],
+      [
+       "grâce à son courage",
+       "courage"
+      ],
+      [
+       "par peur",
+       "peur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Un exemple",
+   "texte": "[excited] Regarde : Hier, les enfants sont restés dans la classe à cause de la pluie. Hier, c'est le temps. Dans la classe, le lieu. À cause de la pluie, la cause.",
+   "image": "lecon-124-classe-pluie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Regarde",
+     "geste": "Lire"
+    },
+    {
+     "au": "temps",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "temps",
+     "y": 0.78,
+     "liste": [
+      [
+       "Hier : temps",
+       "temps"
+      ],
+      [
+       "Dans la classe : lieu",
+       "lieu"
+      ],
+      [
+       "À cause de la pluie : cause",
+       "cause@3"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] On peut souvent les déplacer ou les supprimer. Un complément peut être un seul mot, comme hier, ou tout un groupe, comme au fond du jardin.",
+   "image": "lecon-124-jardin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seul",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "déplacer",
+     "texte": "On déplace ou on supprime",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "seul",
+     "texte": "Un seul mot",
+     "x": 0.06,
+     "y": 0.24,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "groupe",
+     "texte": "Un groupe de mots",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[cheerfully] On récapitule : Quand ? C'est le temps. Où ? C'est le lieu. Pourquoi ? C'est la cause. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "Quand",
+     "cartes": [
+      {
+       "image": "lecon-124-temps",
+       "texte": "Quand ?",
+       "detail": "le temps",
+       "au": "Quand"
+      },
+      {
+       "image": "lecon-124-lieu",
+       "texte": "Où ?",
+       "detail": "le lieu",
+       "au": "Où"
+      },
+      {
+       "image": "lecon-124-cause",
+       "texte": "Pourquoi ?",
+       "detail": "la cause",
+       "au": "Pourquoi"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

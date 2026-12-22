@@ -1,0 +1,260 @@
+{
+ "num": 178,
+ "titre": "Me llamo… : dire son prénom",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 178",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à dire son prénom en espagnol. Tu es prêt ? C'est parti !",
+   "image": "assets/images/espagnol/cours-178.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Me llamo… : dire son prénom"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Me llamo",
+   "texte": "[warmly] Pour dire ton prénom, tu dis : Me llamo. Ça veut dire : je m'appelle. Par exemple : Me llamo Renardeau !",
+   "image": "lecon-178-me-llamo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Renardeau",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Me",
+     "texte": "Me llamo = je m'appelle",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Renardeau",
+     "texte": "Me llamo Renardeau",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le son ll",
+   "texte": "[curious] Écoute bien : les deux l ensemble se prononcent comme un y. Pendant longtemps, le ll a même été une lettre à part de l'alphabet espagnol.",
+   "image": "assets/images/espagnol/cours-178.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "longtemps",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "ensemble",
+     "y": 0.62,
+     "gauche": "l",
+     "droite": "l",
+     "resultat": "y"
+    },
+    {
+     "type": "badge",
+     "au": "lettre",
+     "texte": "Une lettre à part",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Demander le prénom",
+   "texte": "Pour demander le prénom de quelqu'un, tu dis : ¿Cómo te llamas? Ça veut dire : comment t'appelles-tu ?",
+   "image": "lecon-178-question",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demander",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "¿Cómo",
+     "texte": "¿Cómo te llamas?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "comment",
+     "texte": "Comment t'appelles-tu ?",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le ¿ à l'envers",
+   "texte": "Attention : en espagnol, une question commence par un point d'interrogation à l'envers. Et elle finit par un point d'interrogation normal.",
+   "image": "lecon-178-question",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "commence",
+     "texte": "¿ au début",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "finit",
+     "texte": "? à la fin",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Mucho gusto",
+   "texte": "[cheerfully] Quand tu rencontres quelqu'un, tu peux ajouter : mucho gusto. Ça veut dire : enchanté !",
+   "image": "lecon-178-rencontre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "enchanté",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mucho",
+     "texte": "Mucho gusto = enchanté",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Un petit dialogue",
+   "texte": "Écoute ce petit dialogue. ¡Hola! ¿Cómo te llamas? Me llamo Lapinou. ¡Mucho gusto!",
+   "image": "lecon-178-dialogue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Lapinou",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "¡Hola!",
+     "y": 0.78,
+     "liste": [
+      [
+       "¡Hola! ¿Cómo te llamas?",
+       "¡Hola!"
+      ],
+      [
+       "Me llamo Lapinou.",
+       "Me"
+      ],
+      [
+       "¡Mucho gusto!",
+       "¡Mucho"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : pour dire ton prénom, Me llamo. Pour demander, ¿Cómo te llamas? Et pour dire enchanté, mucho gusto. Avec trois petites phrases, tu sais déjà te présenter ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-178-me-llamo",
+       "texte": "Me llamo",
+       "detail": "je m'appelle",
+       "au": "Me"
+      },
+      {
+       "image": "lecon-178-question",
+       "texte": "¿Cómo te llamas?",
+       "detail": "comment t'appelles-tu ?",
+       "au": "¿Cómo"
+      },
+      {
+       "image": "lecon-178-rencontre",
+       "texte": "Mucho gusto",
+       "detail": "enchanté",
+       "au": "mucho"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

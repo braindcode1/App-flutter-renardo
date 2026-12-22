@@ -1,0 +1,352 @@
+{
+ "num": 327,
+ "titre": "Les huit planètes",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 327",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part dans l'espace pour découvrir le Soleil et les 8 planètes. Tu es prêt ? C'est parti !",
+   "image": "assets/images/terre/cours-327.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les huit planètes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le Soleil",
+   "texte": "[warmly] Au centre du système solaire brille le Soleil. C'est une étoile : une énorme boule de gaz très chaude qui produit sa propre lumière.",
+   "image": "lecon-327-soleil",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "étoile",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Soleil",
+     "texte": "Le Soleil",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "étoile",
+     "texte": "Une étoile",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "boule",
+     "y": 0.78,
+     "liste": [
+      [
+       "boule de gaz",
+       "boule"
+      ],
+      [
+       "très chaude",
+       "chaude"
+      ],
+      [
+       "sa propre lumière",
+       "lumière"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les 8 planètes",
+   "texte": "Autour de lui tournent 8 planètes. Dans l'ordre : Mercure, Vénus, la Terre, Mars, Jupiter, Saturne, Uranus et Neptune.",
+   "image": "lecon-327-systeme-solaire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "8",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "8",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 8,
+     "legende": "planètes",
+     "fin": "Dans"
+    },
+    {
+     "type": "badge",
+     "au": "Mercure",
+     "texte": "Mercure · Vénus · Terre · Mars",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "Jupiter",
+     "texte": "Jupiter · Saturne · Uranus · Neptune",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les rocheuses",
+   "texte": "[curious] Les 4 premières sont des planètes rocheuses : elles ont un sol dur.",
+   "image": "lecon-327-rocheuses",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "4",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rocheuses",
+     "texte": "4 planètes rocheuses",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "sol",
+     "texte": "Un sol dur",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les géantes",
+   "texte": "Les 4 suivantes sont des planètes géantes, bien plus grosses et faites surtout de gaz.",
+   "image": "lecon-327-geantes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grosses",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "géantes",
+     "texte": "4 planètes géantes",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "grosses",
+     "y": 0.78,
+     "liste": [
+      [
+       "bien plus grosses",
+       "grosses"
+      ],
+      [
+       "surtout du gaz",
+       "gaz."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La lumière",
+   "texte": "[softly] Attention : une planète ne produit pas de lumière. Elle est éclairée par le Soleil.",
+   "image": "lecon-327-eclairee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lumière",
+     "texte": "Pas de lumière",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "éclairée",
+     "texte": "Éclairée par le Soleil",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Retenir l'ordre",
+   "texte": "[cheerfully] Pour retenir l'ordre, une phrase aide : Me Voici Toute Mouillée, J'ai Suivi Un Nuage !",
+   "image": "lecon-327-systeme-solaire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "phrase",
+     "geste": "Lire"
+    },
+    {
+     "au": "Nuage",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "retenir",
+     "texte": "Retenir l'ordre",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "Me",
+     "y": 0.78,
+     "liste": [
+      [
+       "Me Voici Toute Mouillée",
+       "Me"
+      ],
+      [
+       "J'ai Suivi Un Nuage",
+       "J'ai"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Et Pluton ?",
+   "texte": "Et Pluton ? Depuis 2006, elle n'est plus classée parmi les planètes : c'est une planète naine.",
+   "image": "lecon-327-pluton",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Pluton",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Pluton",
+     "texte": "Pluton",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "2006",
+     "texte": "Depuis 2006",
+     "x": 0.8,
+     "y": 0.12
+    },
+    {
+     "type": "badge",
+     "au": "naine",
+     "texte": "Une planète naine",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le Soleil est une étoile. Autour de lui, 4 planètes rocheuses, puis 4 planètes géantes. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-327-soleil",
+       "texte": "Le Soleil",
+       "detail": "une étoile",
+       "au": "Soleil"
+      },
+      {
+       "image": "lecon-327-rocheuses",
+       "texte": "4 rocheuses",
+       "detail": "un sol dur",
+       "au": "rocheuses"
+      },
+      {
+       "image": "lecon-327-geantes",
+       "texte": "4 géantes",
+       "detail": "surtout du gaz",
+       "au": "géantes"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

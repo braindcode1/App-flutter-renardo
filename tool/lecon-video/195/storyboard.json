@@ -1,0 +1,302 @@
+{
+ "num": 195,
+ "titre": "Me gusta… : mes loisirs",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 195",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à dire ce que tu aimes en espagnol. Tu es prêt ? C'est parti !",
+   "image": "assets/images/espagnol/cours-195.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Me gusta… : mes loisirs"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Me gusta",
+   "texte": "[warmly] Pour dire ce que tu aimes, on dit Me gusta. Ça veut dire « j'aime ». Pour dire ce que tu n'aimes pas, on dit No me gusta.",
+   "image": "assets/images/espagnol/cours-195.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aimes",
+     "geste": "PouceLeve"
+    },
+    {
+     "au": "n'aimes",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gusta",
+     "texte": "Me gusta = j'aime",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "No",
+     "texte": "No me gusta = je n'aime pas",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "J'aime",
+   "texte": "Écoute ! Me gusta nadar : j'aime nager. Me gusta dibujar : j'aime dessiner.",
+   "image": "lecon-195-nadar",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Écoute",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Me",
+     "texte": "Me gusta",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "nadar",
+     "y": 0.78,
+     "liste": [
+      [
+       "nadar · nager",
+       "nadar"
+      ],
+      [
+       "dibujar · dessiner",
+       "dibujar"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-195-dibujar",
+    "au": "dibujar"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Je n'aime pas",
+   "texte": "[curious] Et si tu n'aimes pas ? No me gusta bailar : je n'aime pas danser.",
+   "image": "lecon-195-bailar",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "n'aimes",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "No",
+     "texte": "No me gusta",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "bailar",
+     "texte": "bailar · danser",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "El fútbol",
+   "texte": "On dit aussi Me gusta el fútbol : j'aime le football.",
+   "image": "lecon-195-futbol",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "football",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fútbol",
+     "texte": "el fútbol · le football",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Plusieurs choses",
+   "texte": "[excited] Avec plusieurs choses, on ajoute un « n » : Me gustan los animales. J'aime les animaux !",
+   "image": "lecon-195-animales",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plusieurs",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "ajoute",
+     "y": 0.62,
+     "gauche": "gusta",
+     "droite": "n",
+     "resultat": "gustan"
+    },
+    {
+     "type": "badge",
+     "au": "animales",
+     "texte": "los animales",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La question",
+   "texte": "[curious] Pour poser la question, on dit ¿Te gusta cantar? : aimes-tu chanter ? On répond Sí ou No.",
+   "image": "lecon-195-cantar",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "question",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cantar",
+     "texte": "¿Te gusta cantar?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "Sí",
+     "y": 0.78,
+     "liste": [
+      [
+       "Sí",
+       "Sí"
+      ],
+      [
+       "No",
+       "No."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? En espagnol, une question commence par un point d'interrogation à l'envers !",
+   "image": "lecon-195-cantar",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'envers",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'envers",
+     "texte": "¿ à l'envers",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : Me gusta pour ce que tu aimes, No me gusta pour ce que tu n'aimes pas, et ¿Te gusta? pour poser la question. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-195-nadar",
+       "texte": "Me gusta",
+       "detail": "j'aime",
+       "au": "Me"
+      },
+      {
+       "image": "lecon-195-bailar",
+       "texte": "No me gusta",
+       "detail": "je n'aime pas",
+       "au": "No"
+      },
+      {
+       "image": "lecon-195-cantar",
+       "texte": "¿Te gusta?",
+       "detail": "la question",
+       "au": "poser"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

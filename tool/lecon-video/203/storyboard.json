@@ -1,0 +1,304 @@
+{
+ "num": 203,
+ "titre": "Comment se déplacent-ils ?",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 203",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir comment les animaux se déplacent. Tu es prêt ? C'est parti !",
+   "image": "assets/images/biologie/cours-203.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Comment se déplacent-ils ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Pourquoi bouger ?",
+   "texte": "[warmly] Les animaux se déplacent pour chercher leur nourriture, fuir un danger ou trouver un abri. Mais ils ne bougent pas tous de la même façon.",
+   "image": "assets/images/biologie/cours-203.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "même",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "nourriture",
+     "y": 0.78,
+     "liste": [
+      [
+       "nourriture",
+       "nourriture"
+      ],
+      [
+       "fuir un danger",
+       "fuir"
+      ],
+      [
+       "un abri",
+       "abri."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Marcher et sauter",
+   "texte": "[curious] Le cheval marche et court sur ses 4 pattes. Le lièvre et la grenouille sautent grâce à leurs longues pattes arrière.",
+   "image": "lecon-203-cheval",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "4",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "marche",
+     "texte": "Marcher, courir",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "4",
+     "texte": "4 pattes",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "sautent",
+     "texte": "Sauter",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "longues",
+     "texte": "Longues pattes arrière",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-203-sauter",
+    "au": "lièvre"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Ramper",
+   "texte": "Le serpent et l'escargot, eux, rampent : ils n'ont pas de pattes.",
+   "image": "lecon-203-ramper",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pas",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rampent",
+     "texte": "Ramper",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "pas",
+     "texte": "Pas de pattes",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Voler et nager",
+   "texte": "Les oiseaux, les chauves-souris et beaucoup d'insectes volent avec leurs ailes. Le poisson nage grâce à ses nageoires et à sa queue.",
+   "image": "lecon-203-voler",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "volent",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "volent",
+     "texte": "Voler avec des ailes",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "nage",
+     "texte": "Nager : nageoires et queue",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-203-nager",
+    "au": "poisson"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Grimper et tout faire",
+   "texte": "L'écureuil grimpe aux arbres avec ses griffes. Et certains animaux savent faire plusieurs choses : le canard marche, nage et vole !",
+   "image": "lecon-203-canard",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plusieurs",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "grimpe",
+     "texte": "Grimper avec ses griffes",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "marche",
+     "y": 0.78,
+     "liste": [
+      [
+       "marche",
+       "marche"
+      ],
+      [
+       "nage",
+       "nage"
+      ],
+      [
+       "vole",
+       "vole"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? En piqué, le faucon pèlerin peut dépasser 300 kilomètres à l'heure. C'est l'animal le plus rapide du monde !",
+   "image": "lecon-203-faucon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "300",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "300",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 300,
+     "legende": "km à l'heure"
+    },
+    {
+     "type": "badge",
+     "au": "rapide",
+     "texte": "Le plus rapide du monde",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[cheerfully] On récapitule : pour deviner comment un animal se déplace, regarde son corps. Des pattes pour marcher, sauter ou grimper, des ailes pour voler, des nageoires pour nager. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-203-sauter",
+       "texte": "Des pattes",
+       "detail": "marcher, sauter, grimper",
+       "au": "pattes"
+      },
+      {
+       "image": "lecon-203-voler",
+       "texte": "Des ailes",
+       "detail": "voler",
+       "au": "ailes"
+      },
+      {
+       "image": "lecon-203-nager",
+       "texte": "Des nageoires",
+       "detail": "nager",
+       "au": "nageoires"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

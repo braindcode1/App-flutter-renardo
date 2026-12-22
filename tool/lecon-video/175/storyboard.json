@@ -1,0 +1,309 @@
+{
+ "num": 175,
+ "titre": "La symétrie",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 175",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à construire le symétrique d'une figure. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-175.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La symétrie"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La symétrie axiale",
+   "texte": "[warmly] Dans une symétrie axiale, chaque point a son symétrique de l'autre côté de l'axe. Il est à la même distance de l'axe.",
+   "image": "lecon-175-point-symetrique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "point",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "symétrie",
+     "texte": "Symétrie axiale",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "l'autre",
+     "texte": "De l'autre côté",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "même",
+     "texte": "Même distance",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La perpendiculaire",
+   "texte": "[curious] Et ce n'est pas tout ! Les deux points sont sur une ligne perpendiculaire à l'axe.",
+   "image": "lecon-175-point-symetrique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ligne",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "perpendiculaire",
+     "texte": "Ligne perpendiculaire",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le quadrillage",
+   "texte": "Sur un quadrillage, avec un axe vertical ou horizontal, c'est facile : on compte les carreaux de chaque côté.",
+   "image": "lecon-175-quadrillage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compte",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "vertical",
+     "y": 0.78,
+     "liste": [
+      [
+       "Axe vertical",
+       "vertical"
+      ],
+      [
+       "Axe horizontal",
+       "horizontal"
+      ],
+      [
+       "On compte les carreaux",
+       "carreaux"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "L'axe oblique",
+   "texte": "[curious] Et si l'axe est oblique, en diagonale des carreaux ? Alors, on compte en suivant les diagonales.",
+   "image": "lecon-175-diagonale",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "oblique",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "oblique",
+     "texte": "Axe oblique",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "suivant",
+     "texte": "On suit les diagonales",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Comme un miroir",
+   "texte": "La figure symétrique a la même forme et la même taille. Mais elle est retournée, comme dans un miroir !",
+   "image": "lecon-175-reflet",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "miroir",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "forme",
+     "y": 0.78,
+     "liste": [
+      [
+       "Même forme",
+       "forme"
+      ],
+      [
+       "Même taille",
+       "taille."
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "retournée",
+     "texte": "Retournée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Beaucoup de monuments, comme les châteaux de la Loire, ont une façade symétrique.",
+   "image": "lecon-175-chateau-loire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "châteaux",
+     "texte": "Châteaux de la Loire",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "badge",
+     "au": "façade",
+     "texte": "Façade symétrique",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "L'astuce",
+   "texte": "[softly] Une astuce : pose un petit miroir sur l'axe. Tu vérifies tout seul ta construction !",
+   "image": "lecon-175-miroir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vérifies",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "miroir",
+     "texte": "Un petit miroir",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "vérifies",
+     "texte": "Tu vérifies seul",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : même distance de l'axe, on compte les carreaux ou les diagonales, et la figure est retournée comme dans un miroir. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-175-point-symetrique",
+       "texte": "Même distance",
+       "detail": "de chaque côté de l'axe",
+       "au": "distance"
+      },
+      {
+       "image": "lecon-175-quadrillage",
+       "texte": "On compte",
+       "detail": "carreaux ou diagonales",
+       "au": "compte"
+      },
+      {
+       "image": "lecon-175-reflet",
+       "texte": "Retournée",
+       "detail": "comme dans un miroir",
+       "au": "retournée"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

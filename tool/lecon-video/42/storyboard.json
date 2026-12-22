@@ -1,0 +1,318 @@
+{
+ "num": 42,
+ "titre": "Le jour, la nuit et les saisons",
+ "matiere": "Le temps",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 42",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre le jour, la nuit et les saisons. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-42.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le jour, la nuit et les saisons"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La Terre tourne",
+   "texte": "[curious] La Terre est une grosse boule qui tourne sur elle-même. Un tour complet dure une journée.",
+   "image": "lecon-42-terre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tourne",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "boule",
+     "texte": "Une grosse boule",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "tourne",
+     "texte": "Elle tourne",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "duree",
+     "au": "journée",
+     "texte": "1 journée",
+     "x": 0.4,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le jour",
+   "texte": "[warmly] Quand ton pays est tourné vers le Soleil, c'est le jour !",
+   "image": "lecon-42-jour",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Soleil",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Soleil",
+     "texte": "Vers le Soleil",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "jour",
+     "texte": "C'est le jour",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La nuit",
+   "texte": "[softly] Et quand ton pays est tourné de l'autre côté, c'est la nuit.",
+   "image": "lecon-42-nuit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nuit",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'autre",
+     "texte": "De l'autre côté",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "nuit",
+     "texte": "C'est la nuit",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Quand c'est la nuit en France, c'est le jour de l'autre côté de la Terre, par exemple en Australie !",
+   "image": "lecon-42-terre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Australie",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "France",
+     "texte": "France : la nuit",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "Australie",
+     "texte": "Australie : le jour",
+     "x": 0.4,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les saisons",
+   "texte": "[cheerfully] Pendant l'année, il y a aussi 4 saisons. Au printemps, les fleurs poussent. En été, il fait chaud.",
+   "image": "lecon-42-printemps-ete",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "4",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "4",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 4,
+     "legende": "saisons",
+     "fin": "Au@2"
+    },
+    {
+     "type": "puces",
+     "au": "printemps",
+     "y": 0.78,
+     "liste": [
+      [
+       "Printemps : les fleurs",
+       "printemps"
+      ],
+      [
+       "Été : il fait chaud",
+       "été"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les saisons",
+   "texte": "En automne, les feuilles tombent. Et en hiver, il fait froid, brr !",
+   "image": "lecon-42-automne-hiver",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "brr",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "automne",
+     "y": 0.78,
+     "liste": [
+      [
+       "Automne : les feuilles",
+       "automne"
+      ],
+      [
+       "Hiver : il fait froid",
+       "hiver"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "L'expérience",
+   "texte": "[curious] Tu veux essayer à la maison ? Une lampe de poche et une orange suffisent pour faire l'expérience !",
+   "image": "lecon-42-lampe-orange",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "essayer",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "maison",
+     "texte": "À la maison",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "equation",
+     "au": "orange",
+     "y": 0.62,
+     "gauche": "Lampe",
+     "droite": "Orange",
+     "resultat": "Expérience"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la Terre tourne sur elle-même. Tourné vers le Soleil, c'est le jour, de l'autre côté, c'est la nuit. Et il y a 4 saisons. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-42-terre",
+       "texte": "La Terre tourne",
+       "detail": "sur elle-même",
+       "au": "Terre"
+      },
+      {
+       "image": "lecon-42-jour",
+       "texte": "Le jour",
+       "detail": "vers le Soleil",
+       "au": "jour"
+      },
+      {
+       "image": "lecon-42-nuit",
+       "texte": "La nuit",
+       "detail": "de l'autre côté",
+       "au": "nuit"
+      },
+      {
+       "image": "lecon-42-printemps-ete",
+       "texte": "4 saisons",
+       "detail": "au fil de l'année",
+       "au": "saisons"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

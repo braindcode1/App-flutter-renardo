@@ -1,0 +1,300 @@
+{
+ "num": 246,
+ "titre": "Les droits de l'enfant",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 246",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle des droits de l'enfant. Tu es prêt ? C'est parti !",
+   "image": "assets/images/emc/cours-246.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les droits de l'enfant"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La Convention",
+   "texte": "[warmly] Les enfants ont des droits, écrits dans la Convention internationale des droits de l'enfant. L'ONU l'a adoptée le 20 novembre 1989, et la France s'est engagée à la respecter.",
+   "image": "lecon-246-onu",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1989",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Convention",
+     "texte": "Convention internationale",
+     "icone": "loi",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "1989",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1989,
+     "legende": "adoptée par l'ONU",
+     "fin": "France"
+    },
+    {
+     "type": "drapeau",
+     "au": "France"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Grandir",
+   "texte": "[cheerfully] Tout enfant a le droit d'avoir un nom et une nationalité, d'être soigné et de manger à sa faim.",
+   "image": "lecon-246-soins",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nom",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "nom",
+     "y": 0.78,
+     "liste": [
+      [
+       "un nom",
+       "nom"
+      ],
+      [
+       "être soigné",
+       "soigné"
+      ],
+      [
+       "manger",
+       "manger"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Apprendre et jouer",
+   "texte": "Il a aussi le droit d'aller à l'école, de jouer et de donner son avis.",
+   "image": "lecon-246-ecole-jeu",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "avis",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "l'école",
+     "y": 0.78,
+     "liste": [
+      [
+       "aller à l'école",
+       "l'école"
+      ],
+      [
+       "jouer",
+       "jouer"
+      ],
+      [
+       "donner son avis",
+       "avis."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Être protégé",
+   "texte": "[softly] Il a le droit d'être protégé contre la violence, et de ne pas être obligé de travailler.",
+   "image": "lecon-246-protection",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "protégé",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "protégé",
+     "texte": "Protégé de la violence",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "travailler",
+     "texte": "Pas obligé de travailler",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Partout dans le monde",
+   "texte": "[excited] Ces droits valent pour tous les enfants, partout dans le monde ! Le 20 novembre, c'est la Journée internationale des droits de l'enfant.",
+   "image": "lecon-246-monde",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "monde",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "partout",
+     "texte": "Partout dans le monde",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "novembre",
+     "texte": "Le 20 novembre",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les devoirs",
+   "texte": "[warmly] Ces droits vont avec des devoirs : respecter les autres et leurs droits.",
+   "image": "assets/images/emc/cours-246.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "respecter",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "devoirs",
+     "y": 0.62,
+     "gauche": "Droits",
+     "droite": "Devoirs",
+     "resultat": "Vivre ensemble"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Un adulte de confiance",
+   "texte": "[softly] Si un enfant est en danger, il peut en parler à un adulte de confiance. Le 119 est gratuit, jour et nuit.",
+   "image": "lecon-246-confiance",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parler",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "adulte",
+     "texte": "Un adulte de confiance",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "119",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 119,
+     "legende": "gratuit, jour et nuit"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les mêmes droits pour tous les enfants, des devoirs, et un adulte de confiance à qui parler. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-246-monde",
+       "texte": "Les mêmes droits",
+       "detail": "pour tous les enfants",
+       "au": "droits"
+      },
+      {
+       "image": "assets/images/emc/cours-246.webp",
+       "texte": "Des devoirs",
+       "detail": "respecter les autres",
+       "au": "devoirs"
+      },
+      {
+       "image": "lecon-246-confiance",
+       "texte": "Un adulte de confiance",
+       "detail": "pour en parler",
+       "au": "adulte"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

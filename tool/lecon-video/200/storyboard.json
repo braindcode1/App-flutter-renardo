@@ -1,0 +1,341 @@
+{
+ "num": 200,
+ "titre": "De la graine à la plante",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 200",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre la vie d'une plante, de la graine à la plante. C'est parti !",
+   "image": "assets/images/biologie/cours-200.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "De la graine à la plante"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La graine",
+   "texte": "[warmly] Une plante naît d'une graine. Avec de l'eau et de la chaleur, la graine germe.",
+   "image": "lecon-200-graine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "germe",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "graine",
+     "texte": "La graine",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "l'eau",
+     "y": 0.78,
+     "liste": [
+      [
+       "de l'eau",
+       "l'eau"
+      ],
+      [
+       "de la chaleur",
+       "chaleur"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "germe",
+     "texte": "Elle germe",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · La germination",
+   "texte": "[curious] Une petite racine sort et descend dans la terre. Puis une tige monte avec ses premières feuilles.",
+   "image": "lecon-200-germination",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "descend",
+     "geste": "MontrerEnBas"
+    },
+    {
+     "au": "monte",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "racine",
+     "texte": "La racine descend",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "tige",
+     "texte": "La tige monte",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "feuilles",
+     "texte": "Premières feuilles",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Les fleurs",
+   "texte": "[cheerfully] La plante grandit. Un jour, elle fait des fleurs.",
+   "image": "lecon-200-fleurs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fleurs",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "grandit",
+     "texte": "Elle grandit",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "fleurs",
+     "texte": "Des fleurs",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Les fruits",
+   "texte": "[excited] Les abeilles et les autres insectes transportent le pollen. Grâce à eux, beaucoup de fleurs deviennent des fruits. Dans les fruits, il y a de nouvelles graines : c'est ainsi que la plante se reproduit.",
+   "image": "lecon-200-pollen",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "reproduit",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pollen",
+     "texte": "Le pollen voyage",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "equation",
+     "au": "deviennent",
+     "y": 0.62,
+     "gauche": "Fleur",
+     "droite": "Pollen",
+     "resultat": "Fruit"
+    },
+    {
+     "type": "badge",
+     "au": "nouvelles",
+     "texte": "Nouvelles graines",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-200-fruits",
+    "au": "fruits"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · Le haricot",
+   "texte": "Par exemple, le haricot donne un plant de haricot. Il fait des fleurs, puis des gousses remplies de haricots.",
+   "image": "lecon-200-haricot",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plant",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "haricot",
+     "texte": "Le haricot",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "plant",
+     "y": 0.78,
+     "liste": [
+      [
+       "un plant",
+       "plant"
+      ],
+      [
+       "des fleurs",
+       "fleurs"
+      ],
+      [
+       "des gousses",
+       "gousses"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "6 · Le cycle de vie",
+   "texte": "[softly] Ensuite, la plante vieillit et meurt : c'est son cycle de vie.",
+   "image": "assets/images/biologie/cours-200.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cycle",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cycle",
+     "texte": "Le cycle de vie",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Une graine peut attendre longtemps avant de germer. Certaines restent vivantes pendant des années dans la terre !",
+   "image": "lecon-200-graine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "années",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "années",
+     "texte": "des années",
+     "x": 0.7,
+     "y": 0.12
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la graine germe avec de l'eau et de la chaleur. La plante grandit et fait des fleurs. Puis les fleurs deviennent des fruits, avec de nouvelles graines. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-200-graine",
+       "texte": "La graine",
+       "detail": "elle germe",
+       "au": "graine"
+      },
+      {
+       "image": "lecon-200-fleurs",
+       "texte": "La fleur",
+       "detail": "la plante grandit",
+       "au": "fleurs"
+      },
+      {
+       "image": "lecon-200-fruits",
+       "texte": "Le fruit",
+       "detail": "de nouvelles graines",
+       "au": "fruits"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

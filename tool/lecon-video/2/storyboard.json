@@ -1,0 +1,297 @@
+{
+ "num": 2,
+ "titre": "Robot ou IA ?",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 2",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va apprendre la différence entre un robot et une IA. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-2.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Robot ou IA ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le robot",
+   "texte": "[warmly] Un robot est une machine qui bouge. Par exemple, un bras qui fabrique des voitures.",
+   "image": "lecon-2-bras-robot",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bouge",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "machine",
+     "texte": "Une machine qui bouge",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "bras",
+     "texte": "Un bras robot",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · L'aspirateur",
+   "texte": "Il y a aussi l'aspirateur qui roule tout seul. Lui aussi, c'est un robot !",
+   "image": "lecon-2-aspirateur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "robot",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "roule",
+     "texte": "Il roule tout seul",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "robot",
+     "texte": "C'est un robot !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · L'IA",
+   "texte": "[curious] Et une IA, alors ? Une IA est un programme. Elle peut vivre dans un téléphone, un ordinateur ou une enceinte, sans bras ni jambes !",
+   "image": "lecon-2-ia-appareils",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "programme",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "programme",
+     "texte": "Un programme",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "sans",
+     "texte": "Sans bras ni jambes",
+     "x": 0.5,
+     "y": 0.2,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "téléphone",
+     "y": 0.78,
+     "liste": [
+      [
+       "téléphone",
+       "téléphone"
+      ],
+      [
+       "ordinateur",
+       "ordinateur"
+      ],
+      [
+       "enceinte",
+       "enceinte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Robot avec IA",
+   "texte": "Certains robots utilisent une IA, pour voir les obstacles ou comprendre une phrase. Mais beaucoup de robots n'en ont pas du tout !",
+   "image": "lecon-2-robot-obstacle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "beaucoup",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "utilisent",
+     "y": 0.62,
+     "gauche": "Robot",
+     "droite": "IA",
+     "resultat": "Robot qui voit"
+    },
+    {
+     "type": "badge",
+     "au": "beaucoup",
+     "texte": "Beaucoup sans IA !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Le mot robot vient d'une pièce de théâtre tchèque de 1920. Il vient d'un mot qui veut dire travail.",
+   "image": "lecon-2-theatre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "travail",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "théâtre",
+     "texte": "Théâtre tchèque",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "duree",
+     "au": "1920",
+     "texte": "1920",
+     "x": 0.8,
+     "y": 0.12
+    },
+    {
+     "type": "badge",
+     "au": "travail",
+     "texte": "Un mot : « travail »",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "[warmly] Parfois, il n'y a pas une seule bonne réponse. L'important, c'est d'expliquer pourquoi tu as choisi.",
+   "image": "assets/images/ia/cours-2.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pourquoi",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "seule",
+     "texte": "Pas une seule réponse",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "pourquoi",
+     "texte": "Explique pourquoi",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un robot est une machine qui bouge. Une IA est un programme. Et certains robots ont une IA. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-2-bras-robot",
+       "texte": "Le robot",
+       "detail": "une machine qui bouge",
+       "au": "robot"
+      },
+      {
+       "image": "lecon-2-ia-appareils",
+       "texte": "L'IA",
+       "detail": "un programme",
+       "au": "IA"
+      },
+      {
+       "image": "lecon-2-robot-obstacle",
+       "texte": "Robot avec IA",
+       "detail": "pas toujours !",
+       "au": "certains"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

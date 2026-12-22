@@ -1,0 +1,371 @@
+{
+ "num": 179,
+ "titre": "Les nombres de 1 à 10",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 179",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à compter de 1 à 10 en espagnol. Tu es prêt ? C'est parti !",
+   "image": "assets/images/espagnol/cours-179.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les nombres de 1 à 10"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "De 1 à 5",
+   "texte": "[cheerfully] On commence : uno, 1. Dos, 2. Tres, 3. Cuatro, 4. Et cinco, 5 !",
+   "image": "lecon-179-un-a-cinq",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "uno",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "uno",
+     "y": 0.78,
+     "liste": [
+      [
+       "uno · 1",
+       "uno"
+      ],
+      [
+       "dos · 2",
+       "Dos"
+      ],
+      [
+       "tres · 3",
+       "Tres"
+      ],
+      [
+       "cuatro · 4",
+       "Cuatro"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "cinco",
+     "texte": "cinco · 5",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "De 6 à 10",
+   "texte": "Continuons : seis, 6. Siete, 7. Ocho, 8. Nueve, 9. Et diez, 10 ! Le v de nueve se prononce presque comme un b.",
+   "image": "lecon-179-six-a-dix",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seis",
+     "geste": "Compter"
+    },
+    {
+     "au": "prononce",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "seis",
+     "y": 0.78,
+     "liste": [
+      [
+       "seis · 6",
+       "seis"
+      ],
+      [
+       "siete · 7",
+       "Siete"
+      ],
+      [
+       "ocho · 8",
+       "Ocho"
+      ],
+      [
+       "nueve · 9",
+       "Nueve"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "diez",
+     "texte": "diez · 10",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "prononce",
+     "texte": "v presque comme b",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Ça ressemble !",
+   "texte": "[curious] Certains nombres ressemblent au français : dos ressemble à deux, tres à trois, et cinco à cinq.",
+   "image": "lecon-179-jumeaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ressemblent",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "dos",
+     "y": 0.78,
+     "liste": [
+      [
+       "dos · deux",
+       "dos"
+      ],
+      [
+       "tres · trois",
+       "tres"
+      ],
+      [
+       "cinco · cinq",
+       "cinco"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Cinco et cinq viennent tous les deux du même mot latin : quinque.",
+   "image": "lecon-179-rome",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Cinco",
+     "texte": "Cinco et cinq",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "quinque",
+     "texte": "Latin : quinque",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Attention au piège",
+   "texte": "[softly] Attention au piège ! Seis veut dire 6, et siete veut dire 7. Ne les mélange pas !",
+   "image": "lecon-179-six-a-dix",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Surpris"
+    },
+    {
+     "au": "mélange",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Seis",
+     "texte": "seis = 6",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "siete",
+     "texte": "siete = 7",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Bien compter",
+   "texte": "Pour bien compter, touche chaque objet en disant son nombre : uno, dos, tres. Devant 3 champignons, tu dis tres !",
+   "image": "lecon-179-champignons",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "touche",
+     "geste": "MontrerEnBas"
+    },
+    {
+     "au": "champignons",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "touche",
+     "texte": "Touche chaque objet",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "compteur",
+     "au": "3",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 3,
+     "legende": "champignons"
+    },
+    {
+     "type": "badge",
+     "au": "tres@2",
+     "texte": "tres !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pour retenir",
+   "texte": "[cheerfully] Tu peux aussi compter les marches d'un escalier ou tes jouets rangés. Le geste aide à retenir !",
+   "image": "lecon-179-escalier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "geste",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "marches",
+     "y": 0.78,
+     "liste": [
+      [
+       "les marches",
+       "marches"
+      ],
+      [
+       "les jouets",
+       "jouets"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "geste",
+     "texte": "Le geste aide",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : uno, dos, tres, cuatro, cinco. Puis seis, siete, ocho, nueve, diez. Attention, seis c'est 6 et siete c'est 7. Et on touche chaque objet ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "uno",
+     "cartes": [
+      {
+       "image": "lecon-179-un-a-cinq",
+       "texte": "De 1 à 5",
+       "detail": "uno à cinco",
+       "au": "uno"
+      },
+      {
+       "image": "lecon-179-six-a-dix",
+       "texte": "De 6 à 10",
+       "detail": "seis à diez",
+       "au": "seis"
+      },
+      {
+       "image": "assets/images/espagnol/cours-179.webp",
+       "texte": "Le piège",
+       "detail": "seis 6, siete 7",
+       "au": "Attention"
+      },
+      {
+       "image": "lecon-179-champignons",
+       "texte": "Touche et compte",
+       "detail": "chaque objet",
+       "au": "touche"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

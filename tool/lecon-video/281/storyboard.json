@@ -1,0 +1,350 @@
+{
+ "num": 281,
+ "titre": "Utiliser les objets sans danger",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 281",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va apprendre à utiliser les objets sans danger. Tu es prêt ? C'est parti !",
+   "image": "assets/images/techno/cours-281.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Utiliser les objets sans danger"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Attention !",
+   "texte": "[warmly] Certains objets de la maison peuvent être dangereux. Il faut connaître les risques.",
+   "image": "assets/images/techno/cours-281.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "connaître",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dangereux",
+     "texte": "Objets dangereux",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "risques",
+     "texte": "Connaître les risques",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Ça coupe",
+   "texte": "Les objets coupants ou pointus, comme les couteaux ou les ciseaux, peuvent blesser. On porte les ciseaux fermés, pointes vers le bas.",
+   "image": "lecon-281-ciseaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bas",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "coupants",
+     "texte": "Coupant ou pointu",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "fermés",
+     "texte": "Ciseaux fermés",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "pointes",
+     "texte": "Pointes vers le bas",
+     "icone": "fleche",
+     "x": 0.38,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Ça brûle",
+   "texte": "[curious] Les objets chauds peuvent brûler : une casserole sur le feu, un four, un fer à repasser.",
+   "image": "lecon-281-cuisine-chaude",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "brûler",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "brûler",
+     "texte": "Ça peut brûler",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "casserole",
+     "y": 0.78,
+     "liste": [
+      [
+       "casserole",
+       "casserole"
+      ],
+      [
+       "four",
+       "four"
+      ],
+      [
+       "fer à repasser",
+       "fer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · L'électricité",
+   "texte": "L'électricité est dangereuse. On ne met jamais rien dans une prise, et on ne touche pas un appareil électrique avec les mains mouillées.",
+   "image": "lecon-281-prise",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "L'électricité",
+     "texte": "Électricité : danger",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "prise",
+     "y": 0.78,
+     "liste": [
+      [
+       "Rien dans une prise",
+       "prise"
+      ],
+      [
+       "Pas les mains mouillées",
+       "mouillées"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Les produits",
+   "texte": "Les produits ménagers ne se goûtent jamais, même s'ils sentent bon. Un petit dessin sur l'étiquette prévient du danger.",
+   "image": "lecon-281-produits",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "goûtent",
+     "texte": "On ne goûte jamais",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "dessin",
+     "texte": "Le dessin prévient",
+     "icone": "fleche",
+     "x": 0.38,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La règle d'or",
+   "texte": "[warmly] En cas de doute, voici la règle d'or : je demande à un adulte !",
+   "image": "lecon-281-adulte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "doute",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "adulte",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "règle",
+     "texte": "La règle d'or",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "demande",
+     "texte": "Je demande à un adulte",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? En France, on appelle les pompiers au 18. Et le 112 est un numéro d'urgence qui marche dans toute l'Europe.",
+   "image": "lecon-281-pompiers",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "18",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "France",
+     "texte": "France",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "compteur",
+     "au": "18",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 18,
+     "legende": "pompiers",
+     "fin": "Et"
+    },
+    {
+     "type": "compteur",
+     "au": "112",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 112,
+     "legende": "urgence"
+    },
+    {
+     "type": "lieu",
+     "au": "l'Europe",
+     "texte": "Toute l'Europe",
+     "x": 0.35,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : attention aux objets coupants, aux objets chauds, à l'électricité et aux produits ménagers. En cas de doute, je demande à un adulte. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-281-ciseaux",
+       "texte": "Coupant",
+       "detail": "ciseaux fermés",
+       "au": "coupants"
+      },
+      {
+       "image": "lecon-281-cuisine-chaude",
+       "texte": "Chaud",
+       "detail": "ça brûle",
+       "au": "chauds"
+      },
+      {
+       "image": "lecon-281-prise",
+       "texte": "Électricité",
+       "detail": "rien dans la prise",
+       "au": "l'électricité"
+      },
+      {
+       "image": "lecon-281-adulte",
+       "texte": "Un doute ?",
+       "detail": "je demande",
+       "au": "adulte"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

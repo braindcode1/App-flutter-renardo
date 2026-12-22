@@ -1,0 +1,387 @@
+{
+ "num": 59,
+ "titre": "Conquêtes, colonies et esclavage",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 59",
+   "texte": "[warmly] Bonjour ! Aujourd'hui, on parle des conquêtes, des colonies et de l'esclavage. C'est un sujet grave.",
+   "image": "assets/images/histoire/cours-59.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bonjour",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "grave",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Conquêtes, colonies et esclavage"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Les empires",
+   "texte": "Après les voyages de découverte, l'Espagne, le Portugal, puis la France et l'Angleterre conquièrent des territoires en Amérique. Ce sont les premiers empires coloniaux.",
+   "image": "lecon-59-empires",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Amérique",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'Espagne",
+     "texte": "Espagne, Portugal",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "France",
+     "texte": "France, Angleterre",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "Amérique",
+     "texte": "Amérique",
+     "x": 0.7,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "empires",
+     "texte": "Premiers empires coloniaux",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Les Amérindiens",
+   "texte": "[softly] Beaucoup d'Amérindiens meurent, à cause des guerres, du travail forcé et des maladies venues d'Europe.",
+   "image": "assets/images/histoire/cours-59.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Beaucoup",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "d'Amérindiens",
+     "texte": "Les Amérindiens",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "guerres",
+     "y": 0.78,
+     "liste": [
+      [
+       "guerres",
+       "guerres"
+      ],
+      [
+       "travail forcé",
+       "travail"
+      ],
+      [
+       "maladies",
+       "maladies"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · La traite",
+   "texte": "[softly] Les Européens organisent la traite. Des millions d'Africains sont capturés, transportés de force sur des bateaux et vendus comme esclaves.",
+   "image": "lecon-59-bateau-traite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "millions",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "traite",
+     "texte": "La traite",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "millions",
+     "texte": "Des millions d'Africains",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "capturés",
+     "y": 0.78,
+     "liste": [
+      [
+       "capturés",
+       "capturés"
+      ],
+      [
+       "transportés de force",
+       "transportés"
+      ],
+      [
+       "vendus",
+       "vendus"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les plantations",
+   "texte": "Les esclaves travaillent sans salaire et sans liberté, dans les plantations de canne à sucre, de café ou de coton.",
+   "image": "lecon-59-plantation",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plantations",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "salaire",
+     "texte": "Sans salaire, sans liberté",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "canne",
+     "y": 0.78,
+     "liste": [
+      [
+       "canne à sucre",
+       "canne"
+      ],
+      [
+       "café",
+       "café"
+      ],
+      [
+       "coton",
+       "coton."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Le Code noir",
+   "texte": "En 1685, un texte de Louis XIV, le Code noir, fixe les règles de l'esclavage dans les colonies françaises.",
+   "image": "lecon-59-code-noir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "texte",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "1685",
+     "texte": "1685",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "Louis",
+     "texte": "Louis XIV",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Code",
+     "texte": "Le Code noir",
+     "icone": "loi",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Nouveaux produits",
+   "texte": "[curious] De nouveaux produits arrivent en Europe : la tomate, le chocolat, le haricot, la pomme de terre et le sucre de canne.",
+   "image": "lecon-59-produits",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tomate",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Europe",
+     "texte": "Vers l'Europe",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "tomate",
+     "y": 0.78,
+     "liste": [
+      [
+       "tomate",
+       "tomate"
+      ],
+      [
+       "chocolat",
+       "chocolat"
+      ],
+      [
+       "pomme de terre",
+       "pomme"
+      ],
+      [
+       "sucre de canne",
+       "sucre"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[warmly] Le savais-tu ? Chaque 10 mai, la France rend hommage aux victimes de la traite et de l'esclavage, et à leur abolition.",
+   "image": "lecon-59-hommage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    },
+    {
+     "au": "hommage",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "10",
+     "texte": "10 mai",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "hommage",
+     "texte": "Hommage aux victimes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "abolition",
+     "texte": "L'abolition",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[warmly] On récapitule : les conquêtes en Amérique, la traite des Africains, et les nouveaux produits en Europe. Bravo, tu as bien écouté ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "PouceLeve"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-59-empires",
+       "texte": "Les conquêtes",
+       "detail": "en Amérique",
+       "au": "conquêtes"
+      },
+      {
+       "image": "lecon-59-bateau-traite",
+       "texte": "La traite",
+       "detail": "des millions d'Africains",
+       "au": "traite"
+      },
+      {
+       "image": "lecon-59-produits",
+       "texte": "Nouveaux produits",
+       "detail": "en Europe",
+       "au": "produits"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

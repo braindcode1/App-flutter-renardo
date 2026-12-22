@@ -1,0 +1,311 @@
+{
+ "num": 322,
+ "titre": "D'où vient la lumière ?",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 322",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on se demande : d'où vient la lumière ? Tu es prêt ? C'est parti !",
+   "image": "assets/images/terre/cours-322.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "D'où vient la lumière ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les sources de lumière",
+   "texte": "[warmly] Une source de lumière produit sa propre lumière. Par exemple le Soleil, la flamme d'une bougie, une lampe allumée ou une luciole ! On l'appelle aussi source primaire.",
+   "image": "lecon-322-sources",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Soleil",
+     "geste": "Compter"
+    },
+    {
+     "au": "primaire",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "produit",
+     "texte": "Elle produit sa lumière",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "Soleil",
+     "y": 0.78,
+     "liste": [
+      [
+       "Soleil",
+       "Soleil"
+      ],
+      [
+       "bougie",
+       "bougie"
+      ],
+      [
+       "lampe",
+       "lampe"
+      ],
+      [
+       "luciole",
+       "luciole"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "primaire",
+     "texte": "Source primaire",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les objets éclairés",
+   "texte": "[curious] D'autres objets ne produisent pas de lumière : ils renvoient celle qu'ils reçoivent. Ce sont des objets éclairés, comme la Lune, un miroir ou une feuille blanche.",
+   "image": "lecon-322-objets-eclaires",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "renvoient",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "renvoient",
+     "texte": "Ils renvoient la lumière",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "éclairés",
+     "texte": "Objets éclairés",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "Lune",
+     "y": 0.78,
+     "liste": [
+      [
+       "Lune",
+       "Lune"
+      ],
+      [
+       "miroir",
+       "miroir"
+      ],
+      [
+       "feuille blanche",
+       "feuille"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Voir un objet",
+   "texte": "[softly] Dans le noir complet, on ne voit rien du tout ! Pour voir un objet, il faut que de la lumière aille de cet objet jusqu'à nos yeux.",
+   "image": "lecon-322-noir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Pour",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "noir",
+     "texte": "Noir complet",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "yeux",
+     "texte": "De l'objet aux yeux",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "En ligne droite",
+   "texte": "La lumière se déplace en ligne droite. Regarde bien ces rayons !",
+   "image": "lecon-322-ligne-droite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ligne",
+     "geste": "Idee"
+    },
+    {
+     "au": "Regarde",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ligne",
+     "texte": "En ligne droite",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? La lumière du Soleil met environ 8 minutes pour arriver jusqu'à la Terre !",
+   "image": "lecon-322-soleil-terre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "8",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Soleil",
+     "texte": "Du Soleil à la Terre",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "compteur",
+     "au": "8",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 8,
+     "legende": "minutes environ"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Attention !",
+   "texte": "[warmly] Attention : ne regarde jamais le Soleil directement, sa lumière abîme les yeux. Même avec des lunettes de soleil !",
+   "image": "lecon-322-securite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Jamais le Soleil en face",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "Même",
+     "texte": "Même avec des lunettes",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une source produit sa lumière. Un objet éclairé la renvoie. Et on ne regarde jamais le Soleil ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-322-sources",
+       "texte": "Source de lumière",
+       "detail": "produit sa lumière",
+       "au": "source"
+      },
+      {
+       "image": "lecon-322-objets-eclaires",
+       "texte": "Objet éclairé",
+       "detail": "renvoie la lumière",
+       "au": "éclairé"
+      },
+      {
+       "image": "lecon-322-securite",
+       "texte": "Sécurité",
+       "detail": "jamais le Soleil",
+       "au": "jamais"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

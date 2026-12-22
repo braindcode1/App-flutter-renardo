@@ -1,0 +1,343 @@
+{
+ "num": 127,
+ "titre": "Je compte jusqu'à 100",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 127",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va apprendre à compter jusqu'à 100. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-127.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Je compte jusqu'à 100"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des paquets de 10",
+   "texte": "[warmly] Pour compter beaucoup d'objets, on fait des paquets de 10. Et 10 paquets de 10, ça fait 100 !",
+   "image": "lecon-127-paquets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "paquets@2",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "paquets",
+     "texte": "Paquets de 10",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "100",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 100,
+     "legende": "cent"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les 10 chiffres",
+   "texte": "Pour écrire un nombre, on utilise seulement 10 chiffres : 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.",
+   "image": "assets/images/maths/cours-127.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seulement",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "10",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 10,
+     "legende": "chiffres"
+    },
+    {
+     "type": "badge",
+     "au": "0",
+     "texte": "0 1 2 3 4 5 6 7 8 9",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "De 1 en 1",
+   "texte": "[curious] On peut compter de un en un, comme ça : 37, 38, 39, 40.",
+   "image": "lecon-127-marches",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "37",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "un",
+     "texte": "De 1 en 1",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "37",
+     "y": 0.78,
+     "liste": [
+      [
+       "37",
+       "37"
+      ],
+      [
+       "38",
+       "38"
+      ],
+      [
+       "39",
+       "39"
+      ],
+      [
+       "40",
+       "40"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "De 10 en 10",
+   "texte": "Ou bien de dix en dix : 10, 20, 30, 40, et on continue !",
+   "image": "lecon-127-sauts",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "10",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dix",
+     "texte": "De 10 en 10",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "10",
+     "y": 0.78,
+     "liste": [
+      [
+       "10",
+       "10"
+      ],
+      [
+       "20",
+       "20"
+      ],
+      [
+       "30",
+       "30"
+      ],
+      [
+       "40…",
+       "40"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Attention !",
+   "texte": "[curious] Attention ! 23 et 32 n'ont pas les mêmes chiffres à la même place. Ce ne sont pas les mêmes nombres !",
+   "image": "lecon-127-deux-tas",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "23",
+     "texte": "23",
+     "x": 0.1,
+     "y": 0.1,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "32",
+     "texte": "32",
+     "x": 0.7,
+     "y": 0.1,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Ce",
+     "texte": "Pas le même nombre !",
+     "x": 0.25,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Les Romains écrivaient cent avec la lettre C, comme le début du mot latin centum.",
+   "image": "lecon-127-rome",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Romains",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "C",
+     "texte": "C = cent",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Un jeu de récré",
+   "texte": "[cheerfully] Un excellent jeu de récréation : compte de 10 en 10, en sautant à chaque nombre !",
+   "image": "lecon-127-recre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sautant",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "récréation",
+     "texte": "Jeu de récré",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "sautant",
+     "texte": "Un saut par nombre",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : des paquets de 10, seulement 10 chiffres, et on compte de un en un ou de dix en dix. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-127-paquets",
+       "texte": "Paquets de 10",
+       "detail": "10 paquets = 100",
+       "au": "paquets"
+      },
+      {
+       "image": "assets/images/maths/cours-127.webp",
+       "texte": "10 chiffres",
+       "detail": "de 0 à 9",
+       "au": "chiffres"
+      },
+      {
+       "image": "lecon-127-marches",
+       "texte": "De 1 en 1",
+       "detail": "37, 38, 39, 40",
+       "au": "un"
+      },
+      {
+       "image": "lecon-127-sauts",
+       "texte": "De 10 en 10",
+       "detail": "10, 20, 30, 40…",
+       "au": "dix"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

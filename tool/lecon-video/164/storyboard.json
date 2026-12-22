@@ -1,0 +1,273 @@
+{
+ "num": 164,
+ "titre": "Les aires",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 164",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir les aires. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-164.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les aires"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'aire",
+   "texte": "[warmly] L'aire mesure la surface d'une figure. C'est la place qu'elle occupe à plat.",
+   "image": "lecon-164-surface",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "surface",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "surface",
+     "texte": "La surface",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "plat",
+     "texte": "La place à plat",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Mesurer en carreaux",
+   "texte": "[curious] Pour la mesurer, on compte combien de carreaux identiques il faut pour la recouvrir.",
+   "image": "lecon-164-carreaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compte",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "compte",
+     "texte": "On compte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "carreaux",
+     "texte": "Carreaux identiques",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le centimètre carré",
+   "texte": "Un carré de 1 cm de côté a une aire de 1 centimètre carré. On l'écrit 1 cm².",
+   "image": "lecon-164-centimetre-carre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'écrit",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "côté",
+     "texte": "1 cm de côté",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "centimètre",
+     "texte": "1 cm²",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Formes et aires",
+   "texte": "[excited] Deux figures peuvent avoir la même aire, mais des formes différentes ! Et un même périmètre, mais des aires différentes !",
+   "image": "lecon-164-memes-aires",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "formes",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "formes",
+     "texte": "Même aire, formes différentes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "périmètre",
+     "texte": "Même périmètre, aires différentes",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Aire ou périmètre ?",
+   "texte": "[softly] Attention : ne confonds pas l'aire et le périmètre. L'aire, c'est la surface. Le périmètre, c'est le tour.",
+   "image": "lecon-164-aire-perimetre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "surface",
+     "texte": "Aire : la surface",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "tour",
+     "texte": "Périmètre : le tour",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Les sols des maisons romaines étaient couverts de mosaïques : des milliers de petits carreaux !",
+   "image": "lecon-164-mosaique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "milliers",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "maisons",
+     "texte": "Maisons romaines",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "milliers",
+     "texte": "Des milliers de carreaux",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'aire, c'est la surface. On la mesure en carreaux ou en centimètres carrés. Et l'aire n'est pas le périmètre ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "surface",
+     "cartes": [
+      {
+       "image": "lecon-164-surface",
+       "texte": "L'aire",
+       "detail": "la surface",
+       "au": "surface"
+      },
+      {
+       "image": "lecon-164-carreaux",
+       "texte": "En carreaux",
+       "detail": "on compte",
+       "au": "carreaux"
+      },
+      {
+       "image": "lecon-164-centimetre-carre",
+       "texte": "En cm²",
+       "detail": "1 cm de côté",
+       "au": "centimètres"
+      },
+      {
+       "image": "lecon-164-aire-perimetre",
+       "texte": "Pas le périmètre",
+       "detail": "le tour",
+       "au": "périmètre"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

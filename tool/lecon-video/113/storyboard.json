@@ -1,0 +1,339 @@
+{
+ "num": 113,
+ "titre": "Les accords dans le groupe nominal",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 113",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à accorder les mots dans le groupe nominal. Tu es prêt ? C'est parti !",
+   "image": "assets/images/francais/cours-113.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les accords dans le groupe nominal"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le groupe nominal",
+   "texte": "[warmly] Le groupe nominal, c'est le nom avec les mots qui l'accompagnent. Par exemple : les petites filles.",
+   "image": "lecon-113-groupe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "exemple",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "groupe",
+     "texte": "Groupe nominal",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "petites",
+     "texte": "les petites filles",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La chaîne d'accords",
+   "texte": "Le déterminant, le nom et l'adjectif s'accordent ensemble. C'est la chaîne d'accords ! Au pluriel, on ajoute souvent un s. Au féminin, un e.",
+   "image": "lecon-113-train",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chaîne",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "déterminant",
+     "y": 0.78,
+     "liste": [
+      [
+       "déterminant",
+       "déterminant"
+      ],
+      [
+       "nom",
+       "nom"
+      ],
+      [
+       "adjectif",
+       "l'adjectif"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "chaîne",
+     "texte": "Chaîne d'accords",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "pluriel",
+     "texte": "Pluriel : + s",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "féminin",
+     "texte": "Féminin : + e",
+     "x": 0.5,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Cas particuliers",
+   "texte": "[curious] Mais il y a des cas particuliers ! Un jeu, des jeux. Un oiseau, des oiseaux. Un cheval, des chevaux.",
+   "image": "lecon-113-chevaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cas",
+     "geste": "Surpris"
+    },
+    {
+     "au": "Un",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cas",
+     "texte": "Cas particuliers",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "jeux",
+     "y": 0.78,
+     "liste": [
+      [
+       "jeu → jeux",
+       "jeux"
+      ],
+      [
+       "oiseau → oiseaux",
+       "oiseaux"
+      ],
+      [
+       "cheval → chevaux",
+       "chevaux"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le féminin s'entend",
+   "texte": "Parfois, le féminin s'entend : un lecteur, une lectrice. Joyeux, joyeuse.",
+   "image": "lecon-113-lectrice",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lectrice",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lectrice",
+     "texte": "lecteur → lectrice",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "joyeuse",
+     "texte": "joyeux → joyeuse",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Un bocal, des bocaux. Un journal, des journaux. Beaucoup de mots en -al font leur pluriel en -aux. Mais on dit des festivals !",
+   "image": "lecon-113-bocaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "festivals",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "bocaux",
+     "y": 0.78,
+     "liste": [
+      [
+       "bocal → bocaux",
+       "bocaux"
+      ],
+      [
+       "journal → journaux",
+       "journaux"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "-aux",
+     "texte": "-al → -aux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "festivals",
+     "texte": "Mais : des festivals",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "L'astuce",
+   "texte": "[cheerfully] Une astuce : fais voyager le pluriel avec ton doigt, du déterminant au nom, puis à l'adjectif. Comme ça, tu n'oublies rien !",
+   "image": "lecon-113-train",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "astuce",
+     "geste": "Idee"
+    },
+    {
+     "au": "Comme",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "voyager",
+     "texte": "Fais voyager le pluriel",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "déterminant",
+     "y": 0.78,
+     "liste": [
+      [
+       "déterminant",
+       "déterminant"
+      ],
+      [
+       "nom",
+       "nom"
+      ],
+      [
+       "adjectif",
+       "l'adjectif"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le déterminant, le nom et l'adjectif s'accordent ensemble. Attention aux cas particuliers, comme des chevaux. Et fais voyager le pluriel avec ton doigt ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-113-groupe",
+       "texte": "La chaîne d'accords",
+       "detail": "déterminant, nom, adjectif",
+       "au": "déterminant"
+      },
+      {
+       "image": "lecon-113-chevaux",
+       "texte": "Cas particuliers",
+       "detail": "des chevaux",
+       "au": "particuliers"
+      },
+      {
+       "image": "lecon-113-train",
+       "texte": "L'astuce",
+       "detail": "le doigt qui voyage",
+       "au": "voyager"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

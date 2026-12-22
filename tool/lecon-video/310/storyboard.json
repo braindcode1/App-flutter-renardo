@@ -1,0 +1,333 @@
+{
+ "num": 310,
+ "titre": "Travailler aux champs, à l'usine, au bureau",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 310",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les métiers des gens en France. Ils sont très variés ! Tu es prêt ? C'est parti !",
+   "image": "assets/images/geographie/cours-310.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Travailler aux champs, à l'usine, au bureau"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Trois groupes",
+   "texte": "[warmly] Pour s'y retrouver, on classe les métiers en 3 grands groupes : l'agriculture, l'industrie et les services.",
+   "image": "assets/images/geographie/cours-310.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "3",
+     "texte": "3 grands groupes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "l'agriculture",
+     "y": 0.78,
+     "liste": [
+      [
+       "l'agriculture",
+       "l'agriculture"
+      ],
+      [
+       "l'industrie",
+       "l'industrie"
+      ],
+      [
+       "les services",
+       "services"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · L'agriculture",
+   "texte": "[curious] Certains travaillent aux champs : ce sont les agriculteurs et les éleveurs. Ils produisent notre nourriture.",
+   "image": "lecon-310-champs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nourriture",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "champs",
+     "texte": "Aux champs",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "agriculteurs",
+     "y": 0.78,
+     "liste": [
+      [
+       "agriculteurs",
+       "agriculteurs"
+      ],
+      [
+       "éleveurs",
+       "éleveurs"
+      ],
+      [
+       "notre nourriture",
+       "nourriture"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Peu nombreux",
+   "texte": "Ils sont aujourd'hui peu nombreux, car les machines les aident beaucoup. Il y a environ 100 ans, à peu près 4 travailleurs sur 10 étaient agriculteurs. Aujourd'hui, c'est moins de 3 sur 100 !",
+   "image": "lecon-310-tracteur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "machines",
+     "geste": "Idee"
+    },
+    {
+     "au": "moins",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "machines",
+     "texte": "Les machines aident",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "duree",
+     "au": "100",
+     "texte": "il y a 100 ans",
+     "x": 0.7,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "4",
+     "texte": "4 sur 10",
+     "x": 0.06,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "moins",
+     "texte": "Moins de 3 sur 100",
+     "icone": "fleche",
+     "x": 0.45,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · L'industrie",
+   "texte": "D'autres travaillent à l'usine : c'est l'industrie. On y fabrique des objets, comme des voitures, des avions ou des médicaments.",
+   "image": "lecon-310-usine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fabrique",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'industrie",
+     "texte": "L'industrie",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "voitures",
+     "y": 0.78,
+     "liste": [
+      [
+       "voitures",
+       "voitures"
+      ],
+      [
+       "avions",
+       "avions"
+      ],
+      [
+       "médicaments",
+       "médicaments"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Les services",
+   "texte": "[cheerfully] Enfin, beaucoup de personnes travaillent dans les services : elles rendent service aux autres. Ce sont les enseignants, les médecins, les vendeurs, les chauffeurs de bus ou les employés de bureau.",
+   "image": "lecon-310-services",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rendent",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rendent",
+     "texte": "Rendre service",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "enseignants",
+     "y": 0.78,
+     "liste": [
+      [
+       "enseignants",
+       "enseignants"
+      ],
+      [
+       "médecins",
+       "médecins"
+      ],
+      [
+       "vendeurs",
+       "vendeurs"
+      ],
+      [
+       "chauffeurs de bus",
+       "chauffeurs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · La plupart",
+   "texte": "[excited] C'est la plupart des gens ! Aujourd'hui, environ 3 travailleurs sur 4 travaillent dans les services, surtout en ville.",
+   "image": "lecon-310-ville",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "3",
+     "texte": "Environ 3 sur 4",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "ville",
+     "texte": "Surtout en ville",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'agriculture, aux champs. L'industrie, à l'usine. Les services, pour aider les autres. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-310-champs",
+       "texte": "L'agriculture",
+       "detail": "aux champs",
+       "au": "l'agriculture"
+      },
+      {
+       "image": "lecon-310-usine",
+       "texte": "L'industrie",
+       "detail": "à l'usine",
+       "au": "L'industrie"
+      },
+      {
+       "image": "lecon-310-services",
+       "texte": "Les services",
+       "detail": "aider les autres",
+       "au": "services"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

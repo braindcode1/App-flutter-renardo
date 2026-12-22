@@ -1,0 +1,289 @@
+{
+ "num": 26,
+ "titre": "Mon image, mon choix",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 26",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle de ton image : ta photo, ton visage. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-26.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mon image, mon choix"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Ma photo",
+   "texte": "[warmly] Une photo de ton visage est une information personnelle. Elle parle de toi !",
+   "image": "lecon-26-photo-perso",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "toi",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "information",
+     "texte": "Information personnelle",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Où va ma photo ?",
+   "texte": "[curious] Une fois envoyée sur internet ou à une IA, où va ta photo ? On ne sait pas toujours où elle va.",
+   "image": "lecon-26-photo-envolee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "On",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "internet",
+     "texte": "Sur internet",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "IA",
+     "texte": "À une IA",
+     "icone": "fleche",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "sait",
+     "texte": "Où va-t-elle ?",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'accord d'un adulte",
+   "texte": "Alors, on ne met jamais sa photo dans une application d'IA sans l'accord d'un adulte. Ni la photo d'un copain !",
+   "image": "lecon-26-accord-adulte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'accord",
+     "texte": "L'accord d'un adulte",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "sa",
+     "y": 0.78,
+     "liste": [
+      [
+       "Ta photo",
+       "sa"
+      ],
+      [
+       "Celle d'un copain",
+       "copain"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Pas de moquerie",
+   "texte": "[softly] Et on ne transforme jamais la photo de quelqu'un pour se moquer. Ça peut faire très mal.",
+   "image": "lecon-26-moquerie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mal",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "moquer",
+     "texte": "On ne se moque pas",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "mal",
+     "texte": "Ça fait mal",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? En France, chacun a un droit sur son image. On doit demander la permission avant de publier la photo de quelqu'un.",
+   "image": "lecon-26-permission",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "France"
+    },
+    {
+     "type": "badge",
+     "au": "droit",
+     "texte": "Droit à l'image",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "permission",
+     "texte": "Demander la permission",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "[warmly] Si quelqu'un utilise ton image sans ton accord, ce n'est pas ta faute. Parles-en à un adulte de confiance.",
+   "image": "lecon-26-adulte-confiance",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "faute",
+     "geste": "Coeur"
+    },
+    {
+     "au": "Parles-en",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "faute",
+     "texte": "Pas ta faute",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "adulte",
+     "texte": "Un adulte de confiance",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : ta photo est une information personnelle. On demande l'accord d'un adulte. On ne se moque jamais. Et en cas de souci, on en parle. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-26-photo-perso",
+       "texte": "Ma photo",
+       "detail": "information personnelle",
+       "au": "personnelle"
+      },
+      {
+       "image": "lecon-26-accord-adulte",
+       "texte": "L'accord",
+       "detail": "d'un adulte",
+       "au": "l'accord"
+      },
+      {
+       "image": "lecon-26-moquerie",
+       "texte": "Pas de moquerie",
+       "detail": "ça fait mal",
+       "au": "moque"
+      },
+      {
+       "image": "lecon-26-adulte-confiance",
+       "texte": "J'en parle",
+       "detail": "adulte de confiance",
+       "au": "parle"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

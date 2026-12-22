@@ -1,0 +1,337 @@
+{
+ "num": 137,
+ "titre": "Les centaines",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 137",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les centaines et les nombres jusqu'à 1 000. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-137.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les centaines"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La centaine",
+   "texte": "[warmly] Dix dizaines font une centaine. Et dix centaines font mille !",
+   "image": "lecon-137-paquets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mille",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dizaines",
+     "texte": "10 dizaines = 1 centaine",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "mille",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1000,
+     "legende": "mille"
+    },
+    {
+     "type": "badge",
+     "au": "centaines",
+     "texte": "10 centaines = 1 000",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Chaque chiffre",
+   "texte": "[curious] Regarde le nombre 345. Le 3 compte les centaines, le 4 les dizaines, et le 5 les unités.",
+   "image": "lecon-137-tableau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "345",
+     "texte": "345",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "3",
+     "y": 0.78,
+     "liste": [
+      [
+       "3 centaines",
+       "3"
+      ],
+      [
+       "4 dizaines",
+       "4"
+      ],
+      [
+       "5 unités",
+       "5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Décomposer",
+   "texte": "Donc 345, c'est 300 plus 40 plus 5.",
+   "image": "lecon-137-tableau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Donc",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "300",
+     "y": 0.62,
+     "gauche": "300 + 40",
+     "droite": "5",
+     "resultat": "345"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "L'astuce",
+   "texte": "[cheerfully] Une astuce : range les chiffres dans un tableau à 3 colonnes, centaines, dizaines et unités. Il évite bien des erreurs !",
+   "image": "lecon-137-tableau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "astuce",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tableau",
+     "texte": "Tableau à 3 colonnes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "centaines",
+     "y": 0.78,
+     "liste": [
+      [
+       "centaines",
+       "centaines"
+      ],
+      [
+       "dizaines",
+       "dizaines"
+      ],
+      [
+       "unités",
+       "unités."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Comparer",
+   "texte": "Pour comparer deux nombres, on regarde d'abord les centaines, puis les dizaines, puis les unités. Ainsi, 412 est plus grand que 398.",
+   "image": "lecon-137-comparer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "d'abord",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "d'abord",
+     "y": 0.78,
+     "liste": [
+      [
+       "1. centaines",
+       "centaines"
+      ],
+      [
+       "2. dizaines",
+       "dizaines"
+      ],
+      [
+       "3. unités",
+       "unités."
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "412",
+     "texte": "412 > 398",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · La droite graduée",
+   "texte": "[curious] Sur une droite graduée, chaque nombre a sa place. Plus il est grand, plus il est loin à droite !",
+   "image": "lecon-137-droite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "droite",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "graduée",
+     "texte": "Droite graduée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "grand",
+     "texte": "Plus grand, plus à droite",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Le mot mille vient du latin mille. Il a aussi donné millionnaire et millimètre.",
+   "image": "lecon-137-parchemin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "latin",
+     "texte": "Du latin : mille",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "millionnaire",
+     "y": 0.78,
+     "liste": [
+      [
+       "millionnaire",
+       "millionnaire"
+      ],
+      [
+       "millimètre",
+       "millimètre."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : dix centaines font mille, 345, c'est 300 plus 40 plus 5, et pour comparer, on commence par les centaines. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-137-paquets",
+       "texte": "10 centaines",
+       "detail": "font 1 000",
+       "au": "mille"
+      },
+      {
+       "image": "lecon-137-tableau",
+       "texte": "345",
+       "detail": "300 + 40 + 5",
+       "au": "300"
+      },
+      {
+       "image": "lecon-137-comparer",
+       "texte": "Comparer",
+       "detail": "d'abord les centaines",
+       "au": "centaines@2"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

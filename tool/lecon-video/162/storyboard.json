@@ -1,0 +1,293 @@
+{
+ "num": 162,
+ "titre": "Perpendiculaires et parallèles",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 162",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les droites perpendiculaires et les droites parallèles. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-162.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Perpendiculaires et parallèles"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Perpendiculaires",
+   "texte": "[curious] Deux droites qui se coupent en formant un angle droit sont perpendiculaires. Pour le vérifier, on utilise l'équerre.",
+   "image": "lecon-162-perpendiculaires",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'équerre",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "angle",
+     "texte": "Un angle droit",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "perpendiculaires",
+     "texte": "Perpendiculaires",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "l'équerre",
+     "texte": "On vérifie à l'équerre",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Parallèles",
+   "texte": "[warmly] Deux droites qui ne se coupent jamais, même si on les prolonge, sont parallèles. Comme les rails d'un train !",
+   "image": "lecon-162-rails",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Elles ne se coupent jamais",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "parallèles",
+     "texte": "Parallèles",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "rails",
+     "texte": "Les rails d'un train",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Tracer une parallèle",
+   "texte": "Pour tracer une parallèle, on peut tracer deux perpendiculaires à une même droite.",
+   "image": "lecon-162-tracer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tracer",
+     "texte": "Tracer une parallèle",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "deux",
+     "texte": "2 perpendiculaires",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "même",
+     "texte": "À la même droite",
+     "x": 0.5,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Les notations",
+   "texte": "Attention aux notations ! On écrit AB entre parenthèses pour la droite qui passe par A et B. Et AB entre crochets pour le segment qui va de A à B.",
+   "image": "assets/images/maths/cours-162.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "segment",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "parenthèses",
+     "texte": "(AB) : la droite",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "crochets",
+     "texte": "[AB] : le segment",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Les lignes de ton cahier sont parallèles, et la marge leur est perpendiculaire.",
+   "image": "lecon-162-cahier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "parallèles",
+     "texte": "Lignes parallèles",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "marge",
+     "texte": "Marge perpendiculaire",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Autour de toi",
+   "texte": "Regarde aussi un carrelage : ses lignes sont parallèles et perpendiculaires.",
+   "image": "lecon-162-carrelage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Regarde",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "carrelage",
+     "y": 0.78,
+     "liste": [
+      [
+       "parallèles",
+       "parallèles"
+      ],
+      [
+       "perpendiculaires",
+       "perpendiculaires."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : perpendiculaires, elles se coupent en angle droit. Parallèles, elles ne se coupent jamais. Et l'équerre t'aide à vérifier ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-162-perpendiculaires",
+       "texte": "Perpendiculaires",
+       "detail": "angle droit",
+       "au": "perpendiculaires"
+      },
+      {
+       "image": "lecon-162-rails",
+       "texte": "Parallèles",
+       "detail": "jamais de croisement",
+       "au": "Parallèles"
+      },
+      {
+       "image": "lecon-162-tracer",
+       "texte": "L'équerre",
+       "detail": "pour vérifier",
+       "au": "l'équerre"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

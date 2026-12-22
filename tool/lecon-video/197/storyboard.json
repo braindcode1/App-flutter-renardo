@@ -1,0 +1,350 @@
+{
+ "num": 197,
+ "titre": "Qu'est-ce qu'un être vivant ?",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 197",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir ce qu'est un être vivant. Tu es prêt ? C'est parti !",
+   "image": "assets/images/biologie/cours-197.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Qu'est-ce qu'un être vivant ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le cycle de vie",
+   "texte": "[warmly] Un être vivant a un cycle de vie. Il naît, il se nourrit, il grandit, il se reproduit, et un jour, il meurt. Se reproduire, c'est avoir des petits ou faire des graines.",
+   "image": "lecon-197-cycle-vie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "naît",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cycle",
+     "texte": "Le cycle de vie",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "naît",
+     "y": 0.78,
+     "liste": [
+      [
+       "Il naît",
+       "naît"
+      ],
+      [
+       "Il se nourrit",
+       "nourrit"
+      ],
+      [
+       "Il grandit",
+       "grandit"
+      ],
+      [
+       "Il se reproduit",
+       "reproduit"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "meurt",
+     "texte": "Un jour, il meurt",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "petits",
+     "texte": "Des petits ou des graines",
+     "x": 0.45,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le lapin",
+   "texte": "[cheerfully] Le lapin est vivant : il naît, il mange de l'herbe et il grandit.",
+   "image": "lecon-197-lapin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vivant",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vivant",
+     "texte": "Le lapin est vivant",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "naît",
+     "y": 0.78,
+     "liste": [
+      [
+       "Il naît",
+       "naît"
+      ],
+      [
+       "Il mange de l'herbe",
+       "mange"
+      ],
+      [
+       "Il grandit",
+       "grandit."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le chêne",
+   "texte": "Le chêne aussi est vivant ! Il pousse à partir d'un gland, et il fabrique à son tour des glands.",
+   "image": "lecon-197-chene",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fabrique",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vivant",
+     "texte": "Le chêne est vivant",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "equation",
+     "au": "fabrique",
+     "y": 0.62,
+     "gauche": "Un gland",
+     "droite": "du temps",
+     "resultat": "Un chêne"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le caillou",
+   "texte": "[curious] Et un caillou ? Lui, il n'est pas vivant : il ne mange pas, il ne grandit pas, il n'a pas de petits.",
+   "image": "lecon-197-caillou",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "caillou",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vivant",
+     "texte": "Pas vivant",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "mange",
+     "y": 0.78,
+     "liste": [
+      [
+       "Il ne mange pas",
+       "mange"
+      ],
+      [
+       "Il ne grandit pas",
+       "grandit"
+      ],
+      [
+       "Pas de petits",
+       "petits."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Attention !",
+   "texte": "[excited] Attention : bouger ne suffit pas ! Le vent et une voiture bougent, mais ils ne sont pas vivants.",
+   "image": "lecon-197-bouger",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "vent",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bouger",
+     "texte": "Bouger ne suffit pas !",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "vent",
+     "y": 0.78,
+     "liste": [
+      [
+       "Le vent",
+       "vent"
+      ],
+      [
+       "Une voiture",
+       "voiture"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "pas",
+     "texte": "Pas vivants",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "L'arbre",
+   "texte": "Et l'arbre ne se déplace pas, pourtant il est vivant. Certains vivent très longtemps : en Amérique du Nord, des pins ont plus de 4 000 ans !",
+   "image": "lecon-197-chene",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "4",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vivant",
+     "texte": "Immobile mais vivant",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E",
+     "fin": "Certains"
+    },
+    {
+     "type": "lieu",
+     "au": "Amérique",
+     "texte": "Amérique du Nord",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "compteur",
+     "au": "4",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 4000,
+     "legende": "ans"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-197-pins",
+    "au": "Certains"
+   }
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un être vivant naît, se nourrit, grandit, se reproduit et meurt. Le caillou n'est pas vivant. Et bouger ne suffit pas ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "naît",
+     "cartes": [
+      {
+       "image": "lecon-197-cycle-vie",
+       "texte": "Un être vivant",
+       "detail": "naît, grandit, meurt",
+       "au": "naît"
+      },
+      {
+       "image": "lecon-197-caillou",
+       "texte": "Le caillou",
+       "detail": "pas vivant",
+       "au": "caillou"
+      },
+      {
+       "image": "lecon-197-bouger",
+       "texte": "Bouger",
+       "detail": "ne suffit pas",
+       "au": "bouger"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

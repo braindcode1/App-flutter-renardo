@@ -1,0 +1,335 @@
+{
+ "num": 306,
+ "titre": "Décrire un paysage",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 306",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va apprendre à décrire un paysage. Tu es prêt ? C'est parti !",
+   "image": "assets/images/geographie/cours-306.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Décrire un paysage"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un paysage",
+   "texte": "[warmly] Un paysage, c'est tout ce que l'on voit quand on regarde autour de soi, ou sur une photo. Pour le décrire, on le découpe en plans.",
+   "image": "lecon-306-paysage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "regarde",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "voit",
+     "texte": "Tout ce que l'on voit",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "découpe",
+     "texte": "On découpe en plans",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le premier plan",
+   "texte": "[curious] Au premier plan, il y a ce qui est le plus près : un chemin, une barrière.",
+   "image": "lecon-306-plans",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "près",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "premier",
+     "texte": "Premier plan",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "chemin",
+     "y": 0.78,
+     "liste": [
+      [
+       "un chemin",
+       "chemin"
+      ],
+      [
+       "une barrière",
+       "barrière"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Plus loin",
+   "texte": "Au second plan, un peu plus loin : un village, des champs. À l'arrière-plan, tout au fond : des collines, le ciel.",
+   "image": "lecon-306-plans",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fond",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "second",
+     "texte": "Second plan",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "l'arrière",
+     "texte": "Arrière-plan",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "village",
+     "y": 0.78,
+     "liste": [
+      [
+       "village",
+       "village"
+      ],
+      [
+       "champs",
+       "champs"
+      ],
+      [
+       "collines",
+       "collines"
+      ],
+      [
+       "ciel",
+       "ciel"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · La nature",
+   "texte": "[excited] On cherche ensuite les éléments naturels, comme une rivière, une montagne ou la mer.",
+   "image": "lecon-306-naturel",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cherche",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "naturels",
+     "texte": "Éléments naturels",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "rivière",
+     "y": 0.78,
+     "liste": [
+      [
+       "rivière",
+       "rivière"
+      ],
+      [
+       "montagne",
+       "montagne"
+      ],
+      [
+       "mer",
+       "mer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Les constructions",
+   "texte": "Et puis, il y a les éléments construits par les humains, comme les maisons, les routes ou les ponts.",
+   "image": "lecon-306-construit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "construits",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "construits",
+     "texte": "Éléments construits",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "maisons",
+     "y": 0.78,
+     "liste": [
+      [
+       "maisons",
+       "maisons"
+      ],
+      [
+       "routes",
+       "routes"
+      ],
+      [
+       "ponts",
+       "ponts"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Situer",
+   "texte": "[curious] Pour situer les choses, on utilise des mots : à gauche, à droite, au centre, au fond. Et le savais-tu ? Le mot paysage vient du mot pays.",
+   "image": "assets/images/geographie/cours-306.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "gauche",
+     "y": 0.78,
+     "liste": [
+      [
+       "à gauche",
+       "gauche"
+      ],
+      [
+       "à droite",
+       "droite"
+      ],
+      [
+       "au centre",
+       "centre"
+      ],
+      [
+       "au fond",
+       "fond"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "vient",
+     "texte": "Paysage vient de pays",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on découpe le paysage en plans, du plus près au plus loin, puis de gauche à droite. On cherche les éléments naturels et les éléments construits. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-306-plans",
+       "texte": "Les plans",
+       "detail": "du plus près au plus loin",
+       "au": "plans"
+      },
+      {
+       "image": "lecon-306-naturel",
+       "texte": "Éléments naturels",
+       "detail": "rivière, montagne, mer",
+       "au": "naturels"
+      },
+      {
+       "image": "lecon-306-construit",
+       "texte": "Éléments construits",
+       "detail": "maisons, routes, ponts",
+       "au": "construits"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

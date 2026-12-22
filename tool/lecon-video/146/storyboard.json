@@ -1,0 +1,333 @@
+{
+ "num": 146,
+ "titre": "Lire l'heure",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 146",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à lire l'heure sur une horloge à aiguilles. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-146.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Lire l'heure"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les aiguilles",
+   "texte": "[curious] Sur une horloge, la petite aiguille montre l'heure. La grande aiguille, elle, montre les minutes.",
+   "image": "lecon-146-aiguilles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "petite",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "petite",
+     "texte": "Petite aiguille : l'heure",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "grande",
+     "texte": "Grande aiguille : les minutes",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'heure pile",
+   "texte": "Quand la grande aiguille est sur le 12, c'est l'heure pile. Par exemple : 3 heures.",
+   "image": "lecon-146-heure-pile",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "12",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "12",
+     "texte": "Sur le 12",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "pile",
+     "texte": "L'heure pile",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "duree",
+     "au": "3",
+     "texte": "3 heures",
+     "x": 0.4,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Et demie",
+   "texte": "[cheerfully] Quand la grande aiguille est sur le 6, c'est et demie. Par exemple : 3 h 30.",
+   "image": "lecon-146-et-demie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "6",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "6",
+     "texte": "Sur le 6",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "demie",
+     "texte": "Et demie",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "duree",
+     "au": "3",
+     "texte": "3 h 30",
+     "x": 0.4,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Minutes et heures",
+   "texte": "[excited] Retiens bien : 1 heure, c'est 60 minutes. Et 1 jour, c'est 24 heures !",
+   "image": "assets/images/maths/cours-146.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "60",
+     "geste": "Compter"
+    },
+    {
+     "au": "24",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "60",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 60,
+     "legende": "minutes dans 1 heure",
+     "fin": "Et"
+    },
+    {
+     "type": "compteur",
+     "au": "24",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 24,
+     "legende": "heures dans 1 jour"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le goûter",
+   "texte": "[warmly] Si le goûter commence à 4 h et dure 30 minutes, il finit à 4 h 30.",
+   "image": "lecon-146-gouter",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "finit",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "goûter",
+     "texte": "Le goûter",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "duree",
+     "au": "dure",
+     "texte": "30 minutes",
+     "x": 0.75,
+     "y": 0.08
+    },
+    {
+     "type": "equation",
+     "au": "finit",
+     "y": 0.62,
+     "gauche": "4 h",
+     "droite": "30 min",
+     "resultat": "4 h 30"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Les horloges tournent dans le sens des aiguilles d'une montre, parce que l'ombre des cadrans solaires tournait comme ça !",
+   "image": "lecon-146-cadran-solaire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "cadrans",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "cadrans",
+     "texte": "Le cadran solaire",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Une astuce",
+   "texte": "[softly] Pour t'entraîner, une vieille horloge ou une montre-jouet à manipuler, ça aide énormément.",
+   "image": "lecon-146-montre-jouet",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "énormément",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "vieille",
+     "y": 0.78,
+     "liste": [
+      [
+       "une vieille horloge",
+       "vieille"
+      ],
+      [
+       "une montre-jouet",
+       "montre-jouet"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la petite aiguille montre l'heure, la grande les minutes. Sur le 12, c'est l'heure pile. Sur le 6, c'est et demie. Et 1 heure, c'est 60 minutes. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-146-aiguilles",
+       "texte": "Les aiguilles",
+       "detail": "heure et minutes",
+       "au": "petite"
+      },
+      {
+       "image": "lecon-146-heure-pile",
+       "texte": "Sur le 12",
+       "detail": "l'heure pile",
+       "au": "12"
+      },
+      {
+       "image": "lecon-146-et-demie",
+       "texte": "Sur le 6",
+       "detail": "et demie",
+       "au": "6"
+      },
+      {
+       "image": "lecon-146-gouter",
+       "texte": "1 heure",
+       "detail": "60 minutes",
+       "au": "60"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

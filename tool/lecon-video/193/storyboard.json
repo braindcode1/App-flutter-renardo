@@ -1,0 +1,328 @@
+{
+ "num": 193,
+ "titre": "Les fêtes : los Reyes, el Día de Muertos",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 193",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre deux grandes fêtes du monde hispanique : los Reyes Magos et el Día de Muertos. C'est parti !",
+   "image": "assets/images/espagnol/cours-193.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Los Reyes, el Día de Muertos"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Los Reyes Magos",
+   "texte": "[warmly] En Espagne, une grande fête des enfants, c'est los Reyes Magos, les Rois mages. Le 6 janvier, Melchor, Gaspar et Baltasar apportent des cadeaux.",
+   "image": "lecon-193-reyes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Melchor",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Espagne",
+     "texte": "Espagne",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "Rois",
+     "texte": "Les Rois mages",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "duree",
+     "au": "6",
+     "texte": "6 janvier",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "puces",
+     "au": "Melchor",
+     "y": 0.78,
+     "liste": [
+      [
+       "Melchor",
+       "Melchor"
+      ],
+      [
+       "Gaspar",
+       "Gaspar"
+      ],
+      [
+       "Baltasar",
+       "Baltasar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La cabalgata",
+   "texte": "La veille, un grand défilé, la cabalgata, traverse les villes.",
+   "image": "lecon-193-cabalgata",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "défilé",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cabalgata",
+     "texte": "La cabalgata",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "traverse",
+     "texte": "Un grand défilé",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · El roscón de Reyes",
+   "texte": "[cheerfully] On mange une couronne briochée, le roscón de Reyes. Ça te rappelle la galette des rois, fêtée à la même période en France !",
+   "image": "lecon-193-roscon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rappelle",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "roscón",
+     "texte": "El roscón de Reyes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "galette",
+     "texte": "Comme la galette des rois",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "drapeau",
+     "au": "France"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · El Día de Muertos",
+   "texte": "[curious] Au Mexique, el Día de Muertos, le jour des Morts, se fête le 1er et le 2 novembre. C'est une fête joyeuse : les familles se souviennent de leurs proches disparus.",
+   "image": "lecon-193-muertos",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "souviennent",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Mexique",
+     "texte": "Mexique",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "jour",
+     "texte": "Le jour des Morts",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "duree",
+     "au": "1er",
+     "texte": "1er et 2 novembre",
+     "x": 0.7,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "joyeuse",
+     "texte": "Une fête joyeuse",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · La ofrenda",
+   "texte": "Elles décorent un autel, la ofrenda, avec des bougies, des photos et des fleurs orange, les cempasúchil.",
+   "image": "lecon-193-ofrenda",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "décorent",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ofrenda",
+     "texte": "La ofrenda",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "cempasúchil",
+     "texte": "Los cempasúchil",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "bougies",
+     "y": 0.78,
+     "liste": [
+      [
+       "bougies",
+       "bougies"
+      ],
+      [
+       "photos",
+       "photos"
+      ],
+      [
+       "fleurs orange",
+       "fleurs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Le Día de Muertos est inscrit au patrimoine culturel immatériel de l'humanité de l'UNESCO.",
+   "image": "assets/images/espagnol/cours-193.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "patrimoine",
+     "texte": "Patrimoine de l'UNESCO",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : en Espagne, los Reyes Magos apportent des cadeaux le 6 janvier. Au Mexique, pour el Día de Muertos, on décore la ofrenda. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-193-reyes",
+       "texte": "Los Reyes Magos",
+       "detail": "Espagne, 6 janvier",
+       "au": "Reyes"
+      },
+      {
+       "image": "lecon-193-muertos",
+       "texte": "El Día de Muertos",
+       "detail": "Mexique",
+       "au": "Muertos"
+      },
+      {
+       "image": "lecon-193-ofrenda",
+       "texte": "La ofrenda",
+       "detail": "bougies, fleurs",
+       "au": "ofrenda"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

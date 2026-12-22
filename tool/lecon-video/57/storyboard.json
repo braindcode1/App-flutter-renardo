@@ -1,0 +1,323 @@
+{
+ "num": 57,
+ "titre": "Henri IV et Louis XIV",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 57",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre deux grands rois de France : Henri IV et Louis XIV. C'est parti !",
+   "image": "assets/images/histoire/cours-57.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Henri IV et Louis XIV"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les guerres de religion",
+   "texte": "[curious] Au seizième siècle, les catholiques et les protestants s'affrontent. Ce sont les guerres de religion.",
+   "image": "lecon-57-guerres-religion",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "s'affrontent",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "seizième",
+     "texte": "XVIe siècle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "guerres",
+     "texte": "Guerres de religion",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Henri IV",
+   "texte": "[warmly] Le roi Henri IV règne de 1589 à 1610. En 1598, il ramène la paix avec l'édit de Nantes : les protestants peuvent pratiquer leur religion.",
+   "image": "lecon-57-edit-nantes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "paix",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Henri",
+     "texte": "Henri IV",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "1589",
+     "texte": "1589-1610",
+     "x": 0.72,
+     "y": 0.1
+    },
+    {
+     "type": "compteur",
+     "au": "1598",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1598,
+     "legende": "édit de Nantes",
+     "fin": "les"
+    },
+    {
+     "type": "badge",
+     "au": "protestants",
+     "texte": "Liberté de religion",
+     "icone": "loi",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Louis XIV",
+   "texte": "Louis XIV règne de 1643 à 1715. Il a tous les pouvoirs : c'est la monarchie absolue.",
+   "image": "assets/images/histoire/cours-57.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tous",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Louis",
+     "texte": "Louis XIV",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "1643",
+     "texte": "1643-1715",
+     "x": 0.72,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "monarchie",
+     "texte": "Monarchie absolue",
+     "icone": "loi",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Versailles",
+   "texte": "Il fait construire le château de Versailles pour montrer sa puissance. La noblesse vit à la Cour, où les femmes jouent un rôle important.",
+   "image": "lecon-57-versailles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "puissance",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Versailles",
+     "texte": "Château de Versailles",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "Cour",
+     "texte": "La noblesse à la Cour",
+     "icone": "maison",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-57-cour",
+    "au": "noblesse"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Louis XIV a choisi le Soleil comme emblème. On l'appelle le Roi-Soleil !",
+   "image": "lecon-57-roi-soleil",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    },
+    {
+     "au": "Roi-Soleil",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "emblème",
+     "texte": "Emblème : le Soleil",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Roi-Soleil",
+     "texte": "Le Roi-Soleil",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Les trois ordres",
+   "texte": "La société est divisée en trois ordres : le clergé, la noblesse et le tiers état, composé surtout de paysans.",
+   "image": "lecon-57-trois-ordres",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trois",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "trois",
+     "texte": "Trois ordres",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "clergé",
+     "y": 0.78,
+     "liste": [
+      [
+       "le clergé",
+       "clergé"
+      ],
+      [
+       "la noblesse",
+       "noblesse"
+      ],
+      [
+       "le tiers état",
+       "tiers"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "paysans",
+     "texte": "Surtout des paysans",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : Henri IV et l'édit de Nantes, Louis XIV, le Roi-Soleil, et les trois ordres. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-57-edit-nantes",
+       "texte": "Henri IV",
+       "detail": "l'édit de Nantes",
+       "au": "Henri"
+      },
+      {
+       "image": "lecon-57-versailles",
+       "texte": "Louis XIV",
+       "detail": "monarchie absolue",
+       "au": "Louis"
+      },
+      {
+       "image": "lecon-57-roi-soleil",
+       "texte": "Le Roi-Soleil",
+       "detail": "emblème : le Soleil",
+       "au": "Roi-Soleil"
+      },
+      {
+       "image": "lecon-57-trois-ordres",
+       "texte": "Trois ordres",
+       "detail": "clergé, noblesse, tiers état",
+       "au": "ordres"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

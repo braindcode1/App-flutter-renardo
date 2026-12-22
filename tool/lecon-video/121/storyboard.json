@@ -1,0 +1,351 @@
+{
+ "num": 121,
+ "titre": "Lire et rapprocher deux documents",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 121",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à lire et rapprocher deux documents. Tu es prêt ? C'est parti !",
+   "image": "assets/images/francais/cours-121.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Lire et rapprocher deux documents"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le document composite",
+   "texte": "[warmly] Un document composite mêle plusieurs éléments : un titre, un texte, une image avec sa légende, un schéma, un tableau.",
+   "image": "lecon-121-composite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plusieurs",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "composite",
+     "texte": "Document composite",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "titre",
+     "y": 0.78,
+     "liste": [
+      [
+       "titre et texte",
+       "titre"
+      ],
+      [
+       "image et légende",
+       "image"
+      ],
+      [
+       "schéma",
+       "schéma"
+      ],
+      [
+       "tableau",
+       "tableau."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La légende",
+   "texte": "[cheerfully] Une légende, ce n'est pas une histoire de chevaliers ! C'est le petit texte qui explique l'image.",
+   "image": "lecon-121-legende",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chevaliers",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "petit",
+     "texte": "Le texte sous l'image",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Nature et source",
+   "texte": "[curious] Pour bien le lire, demande-toi d'abord quelle est sa nature : article, carte, photo… Puis sa source : d'où il vient.",
+   "image": "assets/images/francais/cours-121.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demande-toi",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nature",
+     "texte": "Sa nature",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "article",
+     "y": 0.78,
+     "liste": [
+      [
+       "article",
+       "article"
+      ],
+      [
+       "carte",
+       "carte"
+      ],
+      [
+       "photo",
+       "photo"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "source",
+     "texte": "Sa source",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.24,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Deux documents",
+   "texte": "On peut rapprocher deux documents de genres différents. Par exemple, un article sur les abeilles et un schéma de la ruche.",
+   "image": "lecon-121-abeilles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rapprocher",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "article",
+     "texte": "Un article",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "schéma",
+     "texte": "Un schéma",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Une info complète",
+   "texte": "Le texte explique que les ouvrières fabriquent le miel. Le schéma montre où il est stocké : dans les alvéoles. Ensemble, ils donnent une information plus complète.",
+   "image": "lecon-121-alveoles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Ensemble",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ouvrières",
+     "texte": "Les ouvrières font le miel",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "alvéoles",
+     "texte": "Dans les alvéoles",
+     "x": 0.05,
+     "y": 0.24
+    },
+    {
+     "type": "equation",
+     "au": "Ensemble",
+     "y": 0.62,
+     "gauche": "Texte",
+     "droite": "Schéma",
+     "resultat": "Info complète"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "L'inférence",
+   "texte": "[curious] Parfois, il faut faire une inférence : relier deux indices pour trouver ce qui n'est écrit nulle part.",
+   "image": "lecon-121-inference",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "inférence",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "trouver",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "inférence",
+     "texte": "Une inférence",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "relier",
+     "texte": "Relier deux indices",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pour t'entraîner",
+   "texte": "[warmly] Pour t'entraîner, lis un magazine documentaire pour enfants : texte, photos, légendes et schémas !",
+   "image": "lecon-121-magazine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lis",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "magazine",
+     "texte": "Magazine documentaire",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "texte",
+     "y": 0.78,
+     "liste": [
+      [
+       "texte",
+       "texte"
+      ],
+      [
+       "photos",
+       "photos"
+      ],
+      [
+       "légendes",
+       "légendes"
+      ],
+      [
+       "schémas",
+       "schémas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : cherche la nature et la source. Rapproche deux documents. Et relie les indices ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-121.webp",
+       "texte": "Nature et source",
+       "detail": "d'abord",
+       "au": "nature"
+      },
+      {
+       "image": "lecon-121-alveoles",
+       "texte": "Deux documents",
+       "detail": "info plus complète",
+       "au": "Rapproche"
+      },
+      {
+       "image": "lecon-121-inference",
+       "texte": "L'inférence",
+       "detail": "relier les indices",
+       "au": "relie"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

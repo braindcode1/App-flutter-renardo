@@ -1,0 +1,321 @@
+{
+ "num": 303,
+ "titre": "Ville, village ou campagne ?",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 303",
+   "texte": "[excited] Bonjour ! On peut habiter en ville, dans un village ou à la campagne. Apprenons à les reconnaître ! C'est parti !",
+   "image": "assets/images/geographie/cours-303.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "habiter",
+     "texte": "Ville, village ou campagne ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La ville",
+   "texte": "[cheerfully] En ville, il y a beaucoup d'habitants, des immeubles, des magasins et des rues animées. On s'y déplace en bus, en tramway ou en métro.",
+   "image": "lecon-303-ville",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bus",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "beaucoup",
+     "texte": "Beaucoup d'habitants",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "immeubles",
+     "texte": "Immeubles et magasins",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "bus",
+     "y": 0.78,
+     "liste": [
+      [
+       "bus",
+       "bus"
+      ],
+      [
+       "tramway",
+       "tramway"
+      ],
+      [
+       "métro",
+       "métro."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Le village",
+   "texte": "[curious] Un village est plus petit : quelques rues, des maisons, et souvent une mairie, une école et une place.",
+   "image": "lecon-303-village",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "petit",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "petit",
+     "texte": "Plus petit",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "mairie",
+     "y": 0.78,
+     "liste": [
+      [
+       "mairie",
+       "mairie"
+      ],
+      [
+       "école",
+       "école"
+      ],
+      [
+       "place",
+       "place."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · La campagne",
+   "texte": "Autour du village, c'est la campagne : des champs, des prés, des fermes et des forêts. Les agriculteurs y cultivent du blé ou élèvent des vaches.",
+   "image": "lecon-303-campagne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "agriculteurs",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Autour",
+     "texte": "Autour du village",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "champs",
+     "y": 0.78,
+     "liste": [
+      [
+       "champs",
+       "champs"
+      ],
+      [
+       "prés",
+       "prés"
+      ],
+      [
+       "fermes",
+       "fermes"
+      ],
+      [
+       "forêts",
+       "forêts."
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "blé",
+     "texte": "Blé et vaches",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-303-ferme",
+    "au": "agriculteurs"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Ville ou campagne ?",
+   "texte": "[softly] En ville, beaucoup de choses sont proches, mais il y a du bruit. À la campagne, c'est calme, mais il faut parfois prendre la voiture ou le car pour aller à l'école ou faire les courses.",
+   "image": "lecon-303-ville",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "calme",
+     "geste": "Chut"
+    },
+    {
+     "au": "voiture",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "proches",
+     "texte": "Ville : proche mais bruyant",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "calme",
+     "texte": "Campagne : calme",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "voiture",
+     "texte": "Voiture ou car",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-303-campagne",
+    "au": "campagne"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? En France, il y a environ 35 000 communes. La plupart sont des villages de moins de 1 000 habitants !",
+   "image": "lecon-303-villages-france",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "35",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "35",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 35000,
+     "legende": "communes",
+     "fin": "La"
+    },
+    {
+     "type": "badge",
+     "au": "villages",
+     "texte": "Surtout des villages",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "moins",
+     "texte": "Moins de 1 000 habitants",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la ville et ses immeubles, le village et sa mairie, la campagne et ses champs. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-303-ville",
+       "texte": "La ville",
+       "detail": "immeubles",
+       "au": "ville"
+      },
+      {
+       "image": "lecon-303-village",
+       "texte": "Le village",
+       "detail": "mairie",
+       "au": "village"
+      },
+      {
+       "image": "lecon-303-campagne",
+       "texte": "La campagne",
+       "detail": "champs",
+       "au": "campagne"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

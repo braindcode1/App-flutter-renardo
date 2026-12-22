@@ -1,0 +1,126 @@
+{
+  "num": 34,
+  "titre": "Qui décide dans mon pays ?",
+  "matiere": "Éducation civique",
+  "couleur": "#2B6CD4",
+  "musique": "assets/musique/reflexion.mp3",
+  "voix": "Simon (ElevenLabs, eleven_v4)",
+  "scenes": [
+    {
+      "clip": "scene-1",
+      "chapitre": "Leçon 34",
+      "image": "assets/images/ia/cours-34.webp",
+      "entree": "coucou",
+      "gestes": [{ "au": "C'est", "geste": "LeverLesBras" }],
+      "elements": [
+        { "type": "titre", "texte": "Qui décide dans mon pays ?", "au": "Aujourd'hui" }
+      ]
+    },
+    {
+      "clip": "scene-2",
+      "chapitre": "La République",
+      "image": "lecon-34-vote",
+      "objet": "urne",
+      "presenter": "PresenterADroite",
+      "elements": [
+        { "type": "drapeau", "au": "France" },
+        { "type": "badge", "texte": "République", "au": "République", "x": 0.06, "y": 0.08 },
+        { "type": "badge", "texte": "Les citoyens votent", "icone": "vote", "au": "citoyens", "x": 0.42, "y": 0.78, "couleur": "#E8731A" }
+      ]
+    },
+    {
+      "clip": "scene-3",
+      "chapitre": "1 · Ta commune",
+      "image": "lecon-34-conseil",
+      "objet": "mairie",
+      "presenter": "PresenterADroite",
+      "gestes": [{ "au": "six", "geste": "Compter" }],
+      "elements": [
+        { "type": "badge", "texte": "Les habitants votent", "icone": "vote", "au": "habitants", "x": 0.05, "y": 0.08 },
+        { "type": "badge", "texte": "Conseil municipal", "au": "conseil", "x": 0.05, "y": 0.27, "couleur": "#2F9E6E" },
+        { "type": "duree", "texte": "6 ans", "au": "six", "x": 0.8, "y": 0.12 },
+        { "type": "badge", "texte": "Il choisit le maire", "icone": "fleche", "au": "choisit", "x": 0.4, "y": 0.78, "couleur": "#E8731A" }
+      ]
+    },
+    {
+      "clip": "scene-4",
+      "chapitre": "1 · Le maire",
+      "image": "lecon-34-maire",
+      "presenter": "PresenterADroite",
+      "elements": [
+        { "type": "echarpe", "au": "écharpe" },
+        { "type": "badge", "texte": "La mairie", "icone": "maison", "au": "mairie", "x": 0.06, "y": 0.08 },
+        { "type": "puces", "au": "écoles", "liste": [["écoles", "écoles"], ["rues", "rues"], ["parcs", "parcs."]], "y": 0.78 }
+      ]
+    },
+    {
+      "clip": "scene-5",
+      "chapitre": "2 · Le président",
+      "image": "lecon-34-elysee",
+      "objet": "drapeau",
+      "presenter": "PresenterADroite",
+      "gestes": [{ "au": "président", "geste": "MontrerEnHaut" }],
+      "elements": [
+        { "type": "badge", "texte": "Président de la République", "au": "président", "x": 0.05, "y": 0.08, "couleur": "#2B6CD4" },
+        { "type": "duree", "texte": "5 ans", "au": "cinq", "x": 0.8, "y": 0.27 },
+        { "type": "lieu", "texte": "Palais de l'Élysée · Paris", "au": "palais", "x": 0.3, "y": 0.78 }
+      ]
+    },
+    {
+      "clip": "scene-6",
+      "chapitre": "3 · Les députés",
+      "image": "lecon-34-assemblee",
+      "image2": { "nom": "lecon-34-hemicycle", "au": "Les" },
+      "objet": "hemicycle",
+      "presenter": "PresenterADroite",
+      "gestes": [{ "au": "577", "geste": "Surpris" }],
+      "elements": [
+        { "type": "compteur", "valeur": 577, "legende": "députés", "au": "577", "x": 0.5, "y": 0.42 },
+        { "type": "duree", "texte": "5 ans", "au": "cinq", "x": 0.8, "y": 0.1 },
+        { "type": "lieu", "texte": "Assemblée nationale", "au": "l'Assemblée", "x": 0.3, "y": 0.78 }
+      ]
+    },
+    {
+      "clip": "scene-7",
+      "chapitre": "4 · Les sénateurs",
+      "image": "lecon-34-senat",
+      "objet": "palais",
+      "presenter": "PresenterADroite",
+      "gestes": [{ "au": "d'autres", "geste": "Idee" }],
+      "elements": [
+        { "type": "compteur", "valeur": 348, "legende": "sénateurs", "au": "348", "x": 0.5, "y": 0.42, "fin": "Ce" },
+        { "type": "lieu", "texte": "Sénat", "au": "Sénat", "x": 0.06, "y": 0.08 },
+        { "type": "badge", "texte": "Choisis par d'autres élus", "icone": "vote", "au": "élus", "x": 0.3, "y": 0.78, "couleur": "#7A4FC9" },
+        { "type": "duree", "texte": "6 ans", "au": "six", "x": 0.8, "y": 0.1 }
+      ]
+    },
+    {
+      "clip": "scene-8",
+      "chapitre": "Le Parlement",
+      "image": "lecon-34-loi",
+      "objet": "loi",
+      "presenter": "PresenterADroite",
+      "gestes": [{ "au": "Ensemble", "geste": "Applaudir" }],
+      "elements": [
+        { "type": "badge", "texte": "Ils votent les lois", "icone": "loi", "au": "votent", "x": 0.06, "y": 0.08, "couleur": "#E8731A" },
+        { "type": "equation", "au": "Ensemble", "gauche": "Députés", "droite": "Sénateurs", "resultat": "Parlement", "y": 0.62 }
+      ]
+    },
+    {
+      "clip": "scene-9",
+      "chapitre": "On récapitule !",
+      "image": null,
+      "presenter": "PresenterADroite",
+      "gestes": [{ "au": "Bravo", "geste": "Hourra" }, { "au": "jouer", "geste": "DeuxPouces" }],
+      "elements": [
+        { "type": "recap", "cartes": [
+          { "image": "lecon-34-maire", "texte": "Le maire", "detail": "ta commune", "au": "maire" },
+          { "image": "lecon-34-elysee", "texte": "Le président", "detail": "tout le pays", "au": "président" },
+          { "image": "lecon-34-hemicycle", "texte": "Les députés", "detail": "tout le pays", "au": "députés" },
+          { "image": "lecon-34-senat", "texte": "Les sénateurs", "detail": "tout le pays", "au": "sénateurs" }
+        ] },
+        { "type": "confettis", "au": "Bravo" }
+      ]
+    }
+  ]
+}

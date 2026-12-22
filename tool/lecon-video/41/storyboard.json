@@ -1,0 +1,310 @@
+{
+ "num": 41,
+ "titre": "Comment les pays se sont formés ?",
+ "matiere": "Le monde",
+ "couleur": "#B7791F",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 41",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir comment les pays se sont formés. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-41.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Comment les pays se sont formés ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une frontière",
+   "texte": "[curious] Une frontière, c'est la limite entre deux pays. Sur les cartes, c'est un trait. Mais dans la vraie vie, on ne voit souvent rien du tout, parfois un simple panneau !",
+   "image": "lecon-41-panneau-frontiere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rien",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "limite",
+     "texte": "La limite entre deux pays",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "panneau",
+     "texte": "Un simple panneau",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La nature",
+   "texte": "Certaines frontières suivent la nature. Les montagnes des Pyrénées séparent la France et l'Espagne. Le fleuve Rhin sépare une partie de la France et de l'Allemagne.",
+   "image": "lecon-41-pyrenees",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "montagnes",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Pyrénées",
+     "texte": "Les Pyrénées",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "l'Espagne",
+     "texte": "France · Espagne",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "lieu",
+     "au": "Rhin",
+     "texte": "Le Rhin",
+     "x": 0.55,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "l'Allemagne",
+     "texte": "France · Allemagne",
+     "x": 0.5,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-41-rhin",
+    "au": "fleuve"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les traités",
+   "texte": "[softly] D'autres frontières ont été décidées par des humains, souvent après des guerres. Puis elles ont été écrites dans des accords appelés traités.",
+   "image": "lecon-41-traite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "écrites",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "guerres",
+     "texte": "Après des guerres",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "traités",
+     "texte": "Un traité",
+     "icone": "loi",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Peu à peu",
+   "texte": "Les pays se sont formés peu à peu, pendant des siècles. La France n'a pas toujours eu la forme qu'elle a aujourd'hui !",
+   "image": "lecon-41-carte-ancienne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "forme@2",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "siècles",
+     "texte": "Des siècles",
+     "x": 0.75,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "forme@2",
+     "texte": "La France a changé",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Ça continue",
+   "texte": "[excited] Et cela continue ! Des pays se réunissent, comme l'Allemagne en 1990. D'autres naissent, comme le Soudan du Sud en 2011.",
+   "image": "assets/images/ia/cours-41.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "naissent",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "continue",
+     "texte": "Ça continue !",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "1990",
+     "y": 0.78,
+     "liste": [
+      [
+       "Allemagne réunie · 1990",
+       "1990"
+      ],
+      [
+       "Soudan du Sud · 2011",
+       "2011"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · L'ONU",
+   "texte": "Aujourd'hui, 193 pays sont membres de l'ONU. Ils y discutent pour régler leurs désaccords sans se battre.",
+   "image": "lecon-41-onu",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "193",
+     "geste": "Compter"
+    },
+    {
+     "au": "sans",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "193",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 193,
+     "legende": "pays",
+     "fin": "Ils"
+    },
+    {
+     "type": "badge",
+     "au": "l'ONU",
+     "texte": "Nations unies",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "discutent",
+     "texte": "Discuter sans se battre",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une frontière sépare deux pays. Elle suit la nature, ou un traité. Et les pays changent avec l'histoire. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-41-panneau-frontiere",
+       "texte": "Une frontière",
+       "detail": "entre deux pays",
+       "au": "frontière"
+      },
+      {
+       "image": "lecon-41-pyrenees",
+       "texte": "La nature",
+       "detail": "montagnes, fleuves",
+       "au": "nature"
+      },
+      {
+       "image": "lecon-41-traite",
+       "texte": "Un traité",
+       "detail": "décidé par des humains",
+       "au": "traité"
+      },
+      {
+       "image": "lecon-41-carte-ancienne",
+       "texte": "Les pays changent",
+       "detail": "avec l'histoire",
+       "au": "changent"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

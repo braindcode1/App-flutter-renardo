@@ -1,0 +1,389 @@
+{
+ "num": 267,
+ "titre": "Les familles d'instruments",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 267",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les familles d'instruments de musique. Tu es prêt ? C'est parti !",
+   "image": "assets/images/art/cours-267.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les familles d'instruments"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les familles",
+   "texte": "[warmly] La musique se joue avec des instruments, rangés en familles : les cordes, les vents et les percussions.",
+   "image": "assets/images/art/cours-267.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "familles",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "familles",
+     "texte": "3 familles",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "cordes",
+     "y": 0.78,
+     "liste": [
+      [
+       "Les cordes",
+       "cordes"
+      ],
+      [
+       "Les vents",
+       "vents"
+      ],
+      [
+       "Les percussions",
+       "percussions."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les cordes",
+   "texte": "Les cordes vibrent quand on les frotte, les pince ou les frappe. Ce sont le violon, le violoncelle, la contrebasse, la harpe et la guitare.",
+   "image": "lecon-267-cordes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "frotte",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cordes",
+     "texte": "Les cordes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "frotte",
+     "y": 0.78,
+     "liste": [
+      [
+       "frotter",
+       "frotte"
+      ],
+      [
+       "pincer",
+       "pince"
+      ],
+      [
+       "frapper",
+       "frappe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les bois",
+   "texte": "[curious] Les vents sonnent quand on souffle dedans. Il y a d'abord les bois : la flûte, la clarinette, le hautbois et le basson.",
+   "image": "lecon-267-bois",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "souffle",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vents",
+     "texte": "Les vents : on souffle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "bois",
+     "texte": "Les bois",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "flûte",
+     "y": 0.78,
+     "liste": [
+      [
+       "flûte",
+       "flûte"
+      ],
+      [
+       "clarinette",
+       "clarinette"
+      ],
+      [
+       "hautbois",
+       "hautbois"
+      ],
+      [
+       "basson",
+       "basson."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Les cuivres",
+   "texte": "Puis les cuivres : la trompette, le trombone, le cor et le tuba. Là, ce sont les lèvres qui vibrent contre l'embouchure.",
+   "image": "lecon-267-cuivres",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lèvres",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cuivres",
+     "texte": "Les cuivres",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "lèvres",
+     "texte": "Les lèvres vibrent",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "trompette",
+     "y": 0.78,
+     "liste": [
+      [
+       "trompette",
+       "trompette"
+      ],
+      [
+       "trombone",
+       "trombone"
+      ],
+      [
+       "cor",
+       "cor"
+      ],
+      [
+       "tuba",
+       "tuba."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? La flûte traversière est presque toujours en métal, mais elle fait partie des bois. Autrefois, elle était fabriquée en bois !",
+   "image": "lecon-267-flute",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    },
+    {
+     "au": "Autrefois",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "flûte",
+     "texte": "La flûte traversière",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "métal",
+     "texte": "En métal",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Autrefois",
+     "texte": "Autrefois en bois",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Les percussions",
+   "texte": "Les percussions se frappent, se secouent ou se grattent : le tambour, les timbales, le xylophone, le triangle et les maracas.",
+   "image": "lecon-267-percussions",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "frappent",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "percussions",
+     "texte": "Les percussions",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "frappent",
+     "y": 0.78,
+     "liste": [
+      [
+       "frapper",
+       "frappent"
+      ],
+      [
+       "secouer",
+       "secouent"
+      ],
+      [
+       "gratter",
+       "grattent"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le piano",
+   "texte": "[curious] Et le piano ? Il a des cordes frappées par de petits marteaux. On le range souvent à part, parmi les claviers.",
+   "image": "lecon-267-piano",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "piano",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "marteaux",
+     "texte": "Cordes et marteaux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "claviers",
+     "texte": "Les claviers",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les cordes, les vents et les percussions. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-267-cordes",
+       "texte": "Les cordes",
+       "detail": "frotter, pincer",
+       "au": "cordes"
+      },
+      {
+       "image": "lecon-267-cuivres",
+       "texte": "Les vents",
+       "detail": "souffler",
+       "au": "vents"
+      },
+      {
+       "image": "lecon-267-percussions",
+       "texte": "Les percussions",
+       "detail": "taper, secouer",
+       "au": "percussions."
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

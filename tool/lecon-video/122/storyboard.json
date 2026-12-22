@@ -1,0 +1,347 @@
+{
+ "num": 122,
+ "titre": "Un mot inconnu ? J'enquête !",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 122",
+   "texte": "[excited] Bonjour ! Devant un mot inconnu, mène l'enquête en trois temps, comme un détective. C'est parti !",
+   "image": "assets/images/francais/cours-122.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Devant",
+     "texte": "Un mot inconnu ? J'enquête !"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le contexte",
+   "texte": "[curious] D'abord, le contexte : relis la phrase, et celles d'avant et d'après.",
+   "image": "lecon-122-contexte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "relis",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "contexte",
+     "texte": "1 · Le contexte",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "phrase",
+     "y": 0.78,
+     "liste": [
+      [
+       "la phrase",
+       "phrase"
+      ],
+      [
+       "celle d'avant",
+       "d'avant"
+      ],
+      [
+       "celle d'après",
+       "d'après."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · La construction",
+   "texte": "Ensuite, la construction du mot : cherche son radical, son préfixe, son suffixe.",
+   "image": "lecon-122-construction",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "construction",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "construction",
+     "texte": "2 · La construction",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "radical",
+     "y": 0.78,
+     "liste": [
+      [
+       "le radical",
+       "radical"
+      ],
+      [
+       "le préfixe",
+       "préfixe"
+      ],
+      [
+       "le suffixe",
+       "suffixe."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Des exemples",
+   "texte": "[cheerfully] Dans immobile, le préfixe im veut dire « pas » : c'est ce qui ne bouge pas. Dans malhabile, mal indique le contraire d'habile.",
+   "image": "lecon-122-immobile",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "malhabile",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "immobile",
+     "y": 0.62,
+     "gauche": "im",
+     "droite": "mobile",
+     "resultat": "ne bouge pas"
+    },
+    {
+     "type": "badge",
+     "au": "veut",
+     "texte": "im = pas",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "contraire",
+     "texte": "mal = le contraire",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le dictionnaire",
+   "texte": "Enfin, le dictionnaire : cherche le mot dans l'ordre alphabétique. Puis choisis le sens qui correspond à la phrase, car un mot peut avoir plusieurs sens.",
+   "image": "lecon-122-dictionnaire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dictionnaire",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dictionnaire",
+     "texte": "3 · Le dictionnaire",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "alphabétique",
+     "texte": "Ordre alphabétique",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "plusieurs",
+     "texte": "Plusieurs sens",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? En haut des pages, les mots-repères indiquent le premier et le dernier mot de la page. Ils font gagner beaucoup de temps !",
+   "image": "lecon-122-dictionnaire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    },
+    {
+     "au": "haut",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mots-repères",
+     "texte": "Les mots-repères",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "premier",
+     "y": 0.78,
+     "liste": [
+      [
+       "premier mot",
+       "premier"
+      ],
+      [
+       "dernier mot",
+       "dernier"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "gagner",
+     "texte": "Du temps gagné",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Des mots précis",
+   "texte": "[warmly] Chaque domaine a ses mots précis : en sciences, en histoire, en sport. Et pour t'entraîner, joue au faux dictionnaire : chacun invente une définition d'un mot rare, et on vote pour la vraie.",
+   "image": "lecon-122-domaines",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "faux",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "sciences",
+     "y": 0.78,
+     "liste": [
+      [
+       "sciences",
+       "sciences"
+      ],
+      [
+       "histoire",
+       "histoire"
+      ],
+      [
+       "sport",
+       "sport."
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "faux",
+     "texte": "Le faux dictionnaire",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "vote",
+     "texte": "On vote !",
+     "icone": "vote",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-122-faux-dico",
+    "au": "joue"
+   }
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le contexte, la construction du mot, et le dictionnaire. Bravo, tu es un vrai détective ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-122-contexte",
+       "texte": "Le contexte",
+       "detail": "relis les phrases",
+       "au": "contexte"
+      },
+      {
+       "image": "lecon-122-construction",
+       "texte": "La construction",
+       "detail": "préfixe, radical, suffixe",
+       "au": "construction"
+      },
+      {
+       "image": "lecon-122-dictionnaire",
+       "texte": "Le dictionnaire",
+       "detail": "choisis le bon sens",
+       "au": "dictionnaire."
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

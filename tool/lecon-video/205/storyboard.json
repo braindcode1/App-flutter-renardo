@@ -1,0 +1,318 @@
+{
+ "num": 205,
+ "titre": "La métamorphose du papillon et de la grenouille",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 205",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre la métamorphose du papillon et de la grenouille. Tu es prêt ? C'est parti !",
+   "image": "assets/images/biologie/cours-205.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La métamorphose du papillon et de la grenouille"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La métamorphose",
+   "texte": "[curious] Certains animaux changent complètement de forme en grandissant. C'est la métamorphose !",
+   "image": "assets/images/biologie/cours-205.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "métamorphose",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "changent",
+     "texte": "Changer de forme",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "métamorphose",
+     "texte": "La métamorphose",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La chenille",
+   "texte": "Le papillon pond des œufs sur une feuille. De chaque œuf sort une chenille, qui mange beaucoup et grandit.",
+   "image": "lecon-205-chenille",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "œufs",
+     "texte": "Des œufs sur une feuille",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "chenille",
+     "texte": "La chenille mange",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · La chrysalide",
+   "texte": "Puis la chenille s'immobilise et devient une chrysalide. À l'intérieur, son corps se transforme, et un papillon adulte en sort !",
+   "image": "lecon-205-chrysalide",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "papillon",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chrysalide",
+     "texte": "La chrysalide",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "transforme",
+     "texte": "Le corps se transforme",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-205-papillon",
+    "au": "papillon"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[warmly] Le savais-tu ? La chenille mange des feuilles, alors que la plupart des papillons adultes boivent le nectar des fleurs avec leur trompe.",
+   "image": "lecon-205-papillon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "feuilles",
+     "y": 0.78,
+     "liste": [
+      [
+       "Chenille : feuilles",
+       "feuilles"
+      ],
+      [
+       "Papillon : nectar",
+       "nectar"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "trompe",
+     "texte": "Une trompe",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Le têtard",
+   "texte": "[curious] La grenouille pond ses œufs dans l'eau d'une mare. De chaque œuf sort un têtard : il a une queue et respire dans l'eau avec des branchies.",
+   "image": "lecon-205-tetard",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "têtard",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "mare",
+     "texte": "La mare",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "têtard",
+     "texte": "Le têtard",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "branchies",
+     "texte": "Des branchies",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "2 · Les pattes",
+   "texte": "Ses pattes arrière poussent, puis ses pattes avant. Sa queue disparaît et il respire avec des poumons.",
+   "image": "lecon-205-pattes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "arrière",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "arrière",
+     "y": 0.78,
+     "liste": [
+      [
+       "Pattes arrière",
+       "arrière"
+      ],
+      [
+       "Pattes avant",
+       "avant."
+      ],
+      [
+       "Plus de queue",
+       "disparaît"
+      ],
+      [
+       "Des poumons",
+       "poumons."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "2 · La grenouille",
+   "texte": "[excited] Il est devenu une grenouille, qui vit dans l'eau et sur la terre !",
+   "image": "lecon-205-grenouille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grenouille",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'eau",
+     "texte": "Dans l'eau",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "terre",
+     "texte": "Sur la terre",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la métamorphose, c'est changer de forme. Le papillon : œuf, chenille, chrysalide, papillon. La grenouille : œuf, têtard, grenouille. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "métamorphose",
+     "cartes": [
+      {
+       "image": "assets/images/biologie/cours-205.webp",
+       "texte": "La métamorphose",
+       "detail": "changer de forme",
+       "au": "métamorphose"
+      },
+      {
+       "image": "lecon-205-chrysalide",
+       "texte": "Le papillon",
+       "detail": "œuf, chenille, chrysalide",
+       "au": "papillon"
+      },
+      {
+       "image": "lecon-205-grenouille",
+       "texte": "La grenouille",
+       "detail": "œuf, têtard, grenouille",
+       "au": "grenouille"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

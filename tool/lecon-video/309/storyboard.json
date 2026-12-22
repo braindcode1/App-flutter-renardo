@@ -1,0 +1,391 @@
+{
+ "num": 309,
+ "titre": "Les quartiers d'une ville",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 309",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part découvrir les quartiers d'une ville. Tu es prêt ? C'est parti !",
+   "image": "assets/images/geographie/cours-309.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les quartiers d'une ville"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une ville, des quartiers",
+   "texte": "[warmly] Une ville est faite de plusieurs quartiers. Ils n'ont pas tous la même fonction : habiter, acheter, travailler.",
+   "image": "assets/images/geographie/cours-309.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "habiter",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plusieurs",
+     "texte": "Plusieurs quartiers",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "habiter",
+     "y": 0.78,
+     "liste": [
+      [
+       "habiter",
+       "habiter"
+      ],
+      [
+       "acheter",
+       "acheter"
+      ],
+      [
+       "travailler",
+       "travailler"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le centre-ville",
+   "texte": "[curious] Le centre-ville est souvent la partie la plus ancienne. On y trouve la mairie, des monuments, des rues étroites et beaucoup de commerces.",
+   "image": "lecon-309-centre-ville",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "centre-ville",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "centre-ville",
+     "texte": "Le centre-ville",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "ancienne",
+     "texte": "Le plus ancien",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "mairie",
+     "y": 0.78,
+     "liste": [
+      [
+       "la mairie",
+       "mairie"
+      ],
+      [
+       "des monuments",
+       "monuments"
+      ],
+      [
+       "des rues étroites",
+       "étroites"
+      ],
+      [
+       "des commerces",
+       "commerces"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les quartiers résidentiels",
+   "texte": "Les quartiers résidentiels servent surtout à habiter. On y voit des maisons, des immeubles, des écoles et des parcs.",
+   "image": "lecon-309-residentiel",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "habiter",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "habiter",
+     "texte": "Pour habiter",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "maisons",
+     "y": 0.78,
+     "liste": [
+      [
+       "maisons",
+       "maisons"
+      ],
+      [
+       "immeubles",
+       "immeubles"
+      ],
+      [
+       "écoles",
+       "écoles"
+      ],
+      [
+       "parcs",
+       "parcs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les zones commerciales",
+   "texte": "À la sortie de la ville, en périphérie, on trouve des zones commerciales, avec de grands magasins et des parkings.",
+   "image": "lecon-309-zone-commerciale",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "périphérie",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "périphérie",
+     "texte": "La périphérie",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "commerciales",
+     "texte": "Pour acheter",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "grands",
+     "y": 0.78,
+     "liste": [
+      [
+       "grands magasins",
+       "grands"
+      ],
+      [
+       "parkings",
+       "parkings"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Les zones d'activités",
+   "texte": "[curious] Il y a aussi des zones d'activités, avec des entrepôts et des usines. Ici, on vient travailler !",
+   "image": "lecon-309-zone-activites",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "travailler",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "d'activités",
+     "texte": "Zone d'activités",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "travailler",
+     "texte": "Pour travailler",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "entrepôts",
+     "y": 0.78,
+     "liste": [
+      [
+       "entrepôts",
+       "entrepôts"
+      ],
+      [
+       "usines",
+       "usines"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · La banlieue",
+   "texte": "[softly] Les communes autour d'une grande ville forment sa banlieue.",
+   "image": "assets/images/geographie/cours-309.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "banlieue",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "communes",
+     "texte": "Les communes autour",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "lieu",
+     "au": "banlieue",
+     "texte": "La banlieue",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Se déplacer",
+   "texte": "[cheerfully] Pour aller d'un quartier à l'autre, on prend le bus, le tramway, le vélo ou la voiture.",
+   "image": "lecon-309-transports",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vélo",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "quartier",
+     "texte": "D'un quartier à l'autre",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "bus",
+     "y": 0.78,
+     "liste": [
+      [
+       "bus",
+       "bus"
+      ],
+      [
+       "tramway",
+       "tramway"
+      ],
+      [
+       "vélo",
+       "vélo"
+      ],
+      [
+       "voiture",
+       "voiture"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le centre-ville, ancien, avec la mairie et les commerces. Les quartiers résidentiels, pour habiter. La périphérie, pour acheter et travailler. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "centre-ville",
+     "cartes": [
+      {
+       "image": "lecon-309-centre-ville",
+       "texte": "Le centre-ville",
+       "detail": "mairie et commerces",
+       "au": "centre-ville"
+      },
+      {
+       "image": "lecon-309-residentiel",
+       "texte": "Les quartiers résidentiels",
+       "detail": "pour habiter",
+       "au": "résidentiels"
+      },
+      {
+       "image": "lecon-309-zone-commerciale",
+       "texte": "La périphérie",
+       "detail": "acheter, travailler",
+       "au": "périphérie"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

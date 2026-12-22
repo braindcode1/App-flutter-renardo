@@ -1,0 +1,379 @@
+{
+ "num": 93,
+ "titre": "Une recette écossaise : le shortbread",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 93",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on lit une recette écossaise en anglais : le shortbread ! Tu es prêt ? C'est parti !",
+   "image": "assets/images/anglais/cours-93.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Une recette écossaise : le shortbread"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le shortbread",
+   "texte": "[warmly] Le shortbread est un biscuit traditionnel d'Écosse, avec beaucoup de beurre. En Écosse, on en mange souvent pour Noël et pour le Nouvel An.",
+   "image": "lecon-93-shortbread",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Noël",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "biscuit",
+     "texte": "Biscuit d'Écosse",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "beurre",
+     "texte": "Beaucoup de beurre",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Noël",
+     "texte": "Noël et Nouvel An",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les ingrédients",
+   "texte": "[curious] D'abord, les ingrédients. Flour, c'est la farine. Butter, c'est le beurre. Sugar, c'est le sucre.",
+   "image": "lecon-93-ingredients",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Flour",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ingrédients",
+     "texte": "Les ingrédients",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "Flour",
+     "y": 0.78,
+     "liste": [
+      [
+       "flour : farine",
+       "Flour"
+      ],
+      [
+       "butter : beurre",
+       "Butter"
+      ],
+      [
+       "sugar : sucre",
+       "Sugar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les ustensiles",
+   "texte": "Ensuite, les ustensiles. A bowl, c'est un saladier. A spoon, une cuillère. An oven, un four.",
+   "image": "lecon-93-ustensiles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ustensiles",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ustensiles",
+     "texte": "Les ustensiles",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "bowl",
+     "y": 0.78,
+     "liste": [
+      [
+       "a bowl : un saladier",
+       "bowl"
+      ],
+      [
+       "a spoon : une cuillère",
+       "spoon"
+      ],
+      [
+       "an oven : un four",
+       "oven"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les étapes",
+   "texte": "Une recette donne des ordres. Take a bowl : prends un saladier. Mix the butter and the sugar : mélange le beurre et le sucre.",
+   "image": "lecon-93-melanger",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Take",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ordres",
+     "texte": "Des ordres",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "Take",
+     "y": 0.78,
+     "liste": [
+      [
+       "Take a bowl.",
+       "Take"
+      ],
+      [
+       "Mix the butter and the sugar.",
+       "Mix"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · La cuisson",
+   "texte": "Add the flour : ajoute la farine. Puis Bake for 20 minutes : fais cuire 20 minutes.",
+   "image": "lecon-93-cuisson",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "20",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "20",
+     "texte": "20 minutes",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "puces",
+     "au": "Add",
+     "y": 0.78,
+     "liste": [
+      [
+       "Add the flour.",
+       "Add"
+      ],
+      [
+       "Bake for 20 minutes.",
+       "Bake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le verbe d'abord",
+   "texte": "[cheerfully] Tu as vu ? Le verbe est au début de la phrase, et on ne dit pas « tu ». Take, Mix, Add, Bake !",
+   "image": "assets/images/anglais/cours-93.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "verbe",
+     "geste": "Idee"
+    },
+    {
+     "au": "dit",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "verbe",
+     "texte": "Le verbe d'abord",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "dit",
+     "texte": "Pas de « tu »",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "Take",
+     "y": 0.78,
+     "liste": [
+      [
+       "Take",
+       "Take"
+      ],
+      [
+       "Mix",
+       "Mix"
+      ],
+      [
+       "Add",
+       "Add"
+      ],
+      [
+       "Bake",
+       "Bake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "En cuisine",
+   "texte": "[softly] Attention : le four reste l'affaire de l'adulte. Toi, tu peux peser, mélanger et lire les étapes à voix haute.",
+   "image": "lecon-93-securite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "four",
+     "texte": "Le four : l'adulte",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "peser",
+     "y": 0.78,
+     "liste": [
+      [
+       "peser",
+       "peser"
+      ],
+      [
+       "mélanger",
+       "mélanger"
+      ],
+      [
+       "lire les étapes",
+       "lire"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : flour, butter, sugar pour les ingrédients. A bowl, a spoon, an oven pour les ustensiles. Et des verbes au début des phrases. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-93-ingredients",
+       "texte": "Les ingrédients",
+       "detail": "flour, butter, sugar",
+       "au": "flour"
+      },
+      {
+       "image": "lecon-93-ustensiles",
+       "texte": "Les ustensiles",
+       "detail": "bowl, spoon, oven",
+       "au": "bowl"
+      },
+      {
+       "image": "lecon-93-melanger",
+       "texte": "Les ordres",
+       "detail": "le verbe au début",
+       "au": "verbes"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

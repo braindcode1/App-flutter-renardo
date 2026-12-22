@@ -1,0 +1,30 @@
+# Qui fait quoi : vidéos de cours
+
+**À lire avant de commencer.** Ce tableau évite que deux agents fassent (et paient) deux fois la même chose.
+Mis à jour le 22/12/2026.
+
+| Leçons | Relecture | Voix de Simon | Images Lovable | Vidéos | Branche | État |
+|---|---|---|---|---|---|---|
+| 1 à 66 | faite | **faites, ne pas refaire** | **faites, ne pas refaire** | en cours de rendu | `claude/lecons-video-1-100` | **réservé**, session en cours |
+| 67 à 100 | faite | à faire | **créées, ne pas redemander** ; à regarder et ranger | à faire | `claude/lecons-video-1-100` | **réservé**, attend des crédits ElevenLabs |
+| 101 à 200 | **faite, ne pas refaire** : elle est dans le fichier `lecons-video-101-200.bundle`, pas encore sur GitHub | à faire | à demander (lots 3 et 4), après l'arrivée du bundle | à faire | `claude/lecons-video-101-200` | attend le bundle : ne pas commencer |
+| 201 à 300 | à faire | à faire | à demander (lots 5 et 6) | à faire | `claude/lecons-video-201-300` | libre, message prêt : `prompt-201-300.md` |
+| 301 à 346 | à faire | à faire | à demander (lot 7) | à faire | `claude/lecons-video-301-346` | libre |
+
+La leçon 34 est faite depuis le 21/12.
+
+## Règles
+
+1. Avant de commencer, récupère `main` et lis ce tableau, puis regarde si la branche de ta tranche existe déjà :
+   `git ls-remote origin 'refs/heads/claude/lecons-video-*'`. Si elle existe, quelqu'un y travaille : reprends-la seulement
+   si le propriétaire te le demande.
+2. Réserve ta tranche : crée sa branche depuis `main` et pousse-la **avant** toute dépense.
+3. Avant de payer une voix, vérifie que `tool/lecon-video/<NN>/voix/mots.json` n'existe pas déjà, sur `main` et sur la
+   branche de la tranche. Avant de demander un lot d'images, vérifie sur Lovable que ses fichiers n'existent pas déjà.
+4. Pousse après chaque série de voix, et tiens à jour `avancement-<DEBUT>-<FIN>.md`.
+5. Ne modifie que les dossiers de tes leçons. Une correction d'outil se fait dans un commit séparé, signalé au propriétaire.
+
+## Application : écrans non fusionnés
+
+Les nouveaux écrans « leçon animée », « quiz sur sa page » et « réponse de l'I.A. » restent sur
+`claude/lecons-animees`. Ils attendent la relecture des 346 réponses (1 faite) : voir `agent.md`, section 2.

@@ -1,0 +1,325 @@
+{
+ "num": 296,
+ "titre": "L'ordinateur et ses parties",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 296",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre l'ordinateur et ses parties. Tu es prêt ? C'est parti !",
+   "image": "assets/images/techno/cours-296.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "L'ordinateur et ses parties"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Matériel et logiciels",
+   "texte": "[warmly] Un ordinateur est une machine qui traite des informations. Il a des parties qu'on peut toucher, le matériel, et des programmes, les logiciels.",
+   "image": "lecon-296-materiel",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "toucher",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "machine",
+     "texte": "Il traite les informations",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "matériel",
+     "texte": "Le matériel",
+     "x": 0.06,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "logiciels",
+     "texte": "Les logiciels",
+     "x": 0.55,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · L'entrée",
+   "texte": "[curious] D'abord, les périphériques d'entrée font entrer les informations : le clavier, la souris, le micro.",
+   "image": "lecon-296-entree",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "clavier",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "d'entrée",
+     "texte": "Périphériques d'entrée",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "clavier",
+     "y": 0.78,
+     "liste": [
+      [
+       "clavier",
+       "clavier"
+      ],
+      [
+       "souris",
+       "souris"
+      ],
+      [
+       "micro",
+       "micro."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le processeur",
+   "texte": "Le processeur, dans l'unité centrale, fait les calculs très vite. C'est un peu le cerveau !",
+   "image": "lecon-296-processeur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cerveau",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "processeur",
+     "texte": "Le processeur",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "l'unité",
+     "texte": "Dans l'unité centrale",
+     "x": 0.5,
+     "y": 0.2
+    },
+    {
+     "type": "badge",
+     "au": "cerveau",
+     "texte": "Un peu le cerveau",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · La mémoire",
+   "texte": "La mémoire garde les informations. Certaines s'effacent quand on éteint, d'autres sont stockées sur un disque pour plus tard.",
+   "image": "lecon-296-memoire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Certaines",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mémoire",
+     "texte": "La mémoire garde",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "s'effacent",
+     "y": 0.78,
+     "liste": [
+      [
+       "s'efface si on éteint",
+       "s'effacent"
+      ],
+      [
+       "stockée sur un disque",
+       "stockées"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · La sortie",
+   "texte": "Les périphériques de sortie font sortir le résultat : l'écran, l'imprimante, les haut-parleurs.",
+   "image": "lecon-296-sortie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'écran",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sortie",
+     "texte": "Périphériques de sortie",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "l'écran",
+     "y": 0.78,
+     "liste": [
+      [
+       "écran",
+       "l'écran"
+      ],
+      [
+       "imprimante",
+       "l'imprimante"
+      ],
+      [
+       "haut-parleurs",
+       "haut-parleurs."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Un exemple",
+   "texte": "[cheerfully] Par exemple, tu tapes un mot au clavier, c'est l'entrée. L'ordinateur le traite, puis il s'affiche à l'écran : c'est la sortie ! Et une tablette est aussi un ordinateur, en plus petit !",
+   "image": "assets/images/techno/cours-296.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sortie",
+     "geste": "PouceLeve"
+    },
+    {
+     "au": "petit",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "traite",
+     "y": 0.62,
+     "gauche": "Entrée",
+     "droite": "Traitement",
+     "resultat": "Sortie"
+    },
+    {
+     "type": "badge",
+     "au": "tablette",
+     "texte": "Aussi un ordinateur",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-296-tablette",
+    "au": "tablette"
+   }
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'entrée fait entrer les informations, le processeur les traite, la mémoire les garde, et la sortie montre le résultat. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-296-entree",
+       "texte": "L'entrée",
+       "detail": "clavier, souris, micro",
+       "au": "l'entrée"
+      },
+      {
+       "image": "lecon-296-processeur",
+       "texte": "Le processeur",
+       "detail": "il traite",
+       "au": "processeur"
+      },
+      {
+       "image": "lecon-296-memoire",
+       "texte": "La mémoire",
+       "detail": "elle garde",
+       "au": "mémoire"
+      },
+      {
+       "image": "lecon-296-sortie",
+       "texte": "La sortie",
+       "detail": "écran, imprimante",
+       "au": "sortie"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

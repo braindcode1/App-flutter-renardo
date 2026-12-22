@@ -1,0 +1,306 @@
+{
+ "num": 87,
+ "titre": "What's the time, Mr Wolf ?",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 87",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à dire l'heure en anglais, et à raconter sa journée. Tu es prêt ? C'est parti !",
+   "image": "assets/images/anglais/cours-87.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "What's the time, Mr Wolf ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Demander l'heure",
+   "texte": "[curious] Pour demander l'heure, on dit : What's the time? ou What time is it? Ça veut dire : quelle heure est-il ?",
+   "image": "lecon-87-demander-heure",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demander",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "What's",
+     "texte": "What's the time?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "time@2",
+     "texte": "What time is it?",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "quelle",
+     "texte": "Quelle heure est-il ?",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Répondre",
+   "texte": "[cheerfully] Pour répondre, on dit : It's eight o'clock. Il est 8 heures !",
+   "image": "lecon-87-horloge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "It's",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "It's",
+     "texte": "It's eight o'clock.",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "duree",
+     "au": "8",
+     "texte": "8 heures",
+     "x": 0.75,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "a.m. et p.m.",
+   "texte": "Le matin, on écrit a.m., et l'après-midi, p.m. Par exemple, 7 a.m., c'est 7 heures du matin.",
+   "image": "lecon-87-matin-apresmidi",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Par",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "a.m.",
+     "texte": "a.m. = le matin",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "p.m.",
+     "texte": "p.m. = l'après-midi",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Par",
+     "texte": "7 a.m. = 7 h du matin",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le matin",
+   "texte": "[warmly] Maintenant, racontons une journée. I wake up at 7 a.m. : je me réveille à 7 heures. I have breakfast : je prends mon petit-déjeuner.",
+   "image": "lecon-87-reveil",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "7",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "7",
+     "texte": "7 a.m.",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "puces",
+     "au": "wake",
+     "y": 0.78,
+     "liste": [
+      [
+       "I wake up",
+       "wake"
+      ],
+      [
+       "I have breakfast",
+       "breakfast"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "L'école",
+   "texte": "Ensuite, I go to school : je vais à l'école. Et I eat lunch at noon : je déjeune à midi.",
+   "image": "lecon-87-ecole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "midi",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "noon",
+     "texte": "noon = midi",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "go",
+     "y": 0.78,
+     "liste": [
+      [
+       "I go to school",
+       "go"
+      ],
+      [
+       "I eat lunch at noon",
+       "lunch"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le jeu du loup",
+   "texte": "[excited] Au jeu What's the time, Mr Wolf?, le loup répond une heure. Mais à Dinner time!, l'heure du dîner, il court attraper les enfants. Let's run!",
+   "image": "lecon-87-jeu-loup",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "court",
+     "geste": "Surpris"
+    },
+    {
+     "au": "Let's",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "What's",
+     "texte": "What's the time, Mr Wolf?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Dinner",
+     "texte": "Dinner time! = l'heure du dîner",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "Let's",
+     "texte": "Let's run!",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : What's the time? pour demander l'heure. It's eight o'clock pour répondre. a.m. le matin, p.m. l'après-midi. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "What's",
+     "cartes": [
+      {
+       "image": "lecon-87-demander-heure",
+       "texte": "What's the time?",
+       "detail": "demander l'heure",
+       "au": "What's"
+      },
+      {
+       "image": "lecon-87-horloge",
+       "texte": "It's eight o'clock",
+       "detail": "répondre",
+       "au": "It's"
+      },
+      {
+       "image": "lecon-87-matin-apresmidi",
+       "texte": "a.m. / p.m.",
+       "detail": "matin / après-midi",
+       "au": "a.m."
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

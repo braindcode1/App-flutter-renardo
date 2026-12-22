@@ -1,0 +1,337 @@
+{
+ "num": 181,
+ "titre": "Les couleurs : rojo, azul, verde…",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 181",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend 8 couleurs en espagnol. Tu es prêt ? C'est parti !",
+   "image": "assets/images/espagnol/cours-181.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les couleurs en espagnol"
+    },
+    {
+     "type": "compteur",
+     "au": "8",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 8,
+     "legende": "couleurs"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Rojo, azul, verde, amarillo",
+   "texte": "[cheerfully] Rojo, c'est rouge. Azul, c'est bleu. Verde, c'est vert. Et amarillo, c'est jaune.",
+   "image": "lecon-181-couleurs-vives",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Rojo",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Rojo",
+     "y": 0.78,
+     "liste": [
+      [
+       "rojo = rouge",
+       "Rojo"
+      ],
+      [
+       "azul = bleu",
+       "Azul"
+      ],
+      [
+       "verde = vert",
+       "Verde"
+      ],
+      [
+       "amarillo = jaune",
+       "amarillo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Blanco, negro, rosa, naranja",
+   "texte": "Blanco, c'est blanc. Negro, c'est noir. Rosa, c'est rose. Et naranja, c'est orange.",
+   "image": "lecon-181-couleurs-douces",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Blanco",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Blanco",
+     "y": 0.78,
+     "liste": [
+      [
+       "blanco = blanc",
+       "Blanco"
+      ],
+      [
+       "negro = noir",
+       "Negro"
+      ],
+      [
+       "rosa = rose",
+       "Rosa"
+      ],
+      [
+       "naranja = orange",
+       "naranja"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le j espagnol",
+   "texte": "[curious] Dans naranja, écoute le j. En espagnol, il se dit en soufflant fort au fond de la gorge !",
+   "image": "lecon-181-souffle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "soufflant",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "naranja",
+     "texte": "naranja",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "soufflant",
+     "texte": "Le j : on souffle fort",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Pareil ou différent ?",
+   "texte": "[warmly] Certaines couleurs ressemblent au français : verde, blanco, rosa. D'autres sont très différentes : azul veut dire bleu, et amarillo veut dire jaune.",
+   "image": "assets/images/espagnol/cours-181.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ressemblent",
+     "geste": "Idee"
+    },
+    {
+     "au": "différentes",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ressemblent",
+     "texte": "Comme en français",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "azul",
+     "texte": "azul = bleu",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "amarillo",
+     "texte": "amarillo = jaune",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On s'entraîne",
+   "texte": "Pour t'entraîner, regarde autour de toi ! Montre une feuille d'arbre et dis verde. Montre le ciel et dis azul !",
+   "image": "lecon-181-feuille-ciel",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "feuille",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "ciel",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "verde",
+     "texte": "Feuille : verde",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "azul",
+     "texte": "Ciel : azul",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Le drapeau de l'Espagne a deux couleurs principales : le rouge et le jaune, rojo y amarillo.",
+   "image": "lecon-181-drapeau-espagne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "l'Espagne",
+     "texte": "Espagne",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "rojo",
+     "texte": "rojo y amarillo",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Un petit jeu",
+   "texte": "Joue à « Je vois quelque chose de… » en espagnol ! Dis : Veo algo rojo. Ça veut dire : je vois quelque chose de rouge.",
+   "image": "lecon-181-jeu-veo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Joue",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "rouge",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Veo",
+     "texte": "Veo algo rojo",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "rouge",
+     "texte": "Je vois du rouge",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : rojo, azul, verde, amarillo, blanco, negro, rosa, naranja. Certaines ressemblent au français, d'autres non. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "rojo",
+     "cartes": [
+      {
+       "image": "lecon-181-couleurs-vives",
+       "texte": "rojo, azul…",
+       "detail": "verde, amarillo",
+       "au": "rojo"
+      },
+      {
+       "image": "lecon-181-couleurs-douces",
+       "texte": "blanco, negro…",
+       "detail": "rosa, naranja",
+       "au": "blanco"
+      },
+      {
+       "image": "assets/images/espagnol/cours-181.webp",
+       "texte": "Pareil ou différent",
+       "detail": "verde ou azul",
+       "au": "ressemblent"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

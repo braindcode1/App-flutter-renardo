@@ -1,0 +1,348 @@
+{
+ "num": 294,
+ "titre": "Les robots et leurs capteurs",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 294",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les robots et leurs capteurs. Tu es prêt ? C'est parti !",
+   "image": "assets/images/techno/cours-294.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les robots et leurs capteurs"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Trois temps",
+   "texte": "[warmly] Un robot est une machine qui fonctionne en 3 temps : il perçoit, il décide, il agit.",
+   "image": "assets/images/techno/cours-294.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "3",
+     "texte": "3 temps",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "perçoit",
+     "y": 0.78,
+     "liste": [
+      [
+       "Il perçoit",
+       "perçoit"
+      ],
+      [
+       "Il décide",
+       "décide"
+      ],
+      [
+       "Il agit",
+       "agit."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Percevoir",
+   "texte": "[curious] Pour percevoir, il utilise des capteurs, un peu comme nos sens : lumière, température, contact ou distance.",
+   "image": "lecon-294-capteurs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sens",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "capteurs",
+     "texte": "Les capteurs",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "lumière",
+     "y": 0.78,
+     "liste": [
+      [
+       "lumière",
+       "lumière"
+      ],
+      [
+       "température",
+       "température"
+      ],
+      [
+       "contact",
+       "contact"
+      ],
+      [
+       "distance",
+       "distance."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Décider",
+   "texte": "Pour décider, un programme traite les informations. Par exemple : si un obstacle est proche, alors tourne !",
+   "image": "lecon-294-programme",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "programme",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "programme",
+     "texte": "Le programme",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "si",
+     "texte": "Si obstacle proche",
+     "x": 0.06,
+     "y": 0.75,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "alors",
+     "texte": "alors tourne",
+     "icone": "fleche",
+     "x": 0.55,
+     "y": 0.75,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Agir",
+   "texte": "Pour agir, il utilise des actionneurs : des moteurs, des lampes, des haut-parleurs.",
+   "image": "lecon-294-actionneurs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "actionneurs",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "actionneurs",
+     "texte": "Les actionneurs",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "moteurs",
+     "y": 0.78,
+     "liste": [
+      [
+       "moteurs",
+       "moteurs"
+      ],
+      [
+       "lampes",
+       "lampes"
+      ],
+      [
+       "haut-parleurs",
+       "haut-parleurs."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le robot aspirateur",
+   "texte": "[cheerfully] Prends un robot aspirateur. Il sent le mur avec son capteur, son programme décide de tourner, et ses moteurs font tourner les roues.",
+   "image": "lecon-294-aspirateur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Prends",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "sent",
+     "y": 0.78,
+     "liste": [
+      [
+       "Capteur : le mur",
+       "capteur"
+      ],
+      [
+       "Programme : tourner",
+       "programme"
+      ],
+      [
+       "Moteurs : les roues",
+       "moteurs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Autour de toi",
+   "texte": "Une porte automatique détecte ta présence et s'ouvre. Et certains lampadaires ont un capteur de lumière : ils s'allument quand la nuit tombe.",
+   "image": "lecon-294-porte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nuit",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "détecte",
+     "texte": "Elle détecte ta présence",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "capteur",
+     "texte": "Capteur de lumière",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-294-lampadaire",
+    "au": "lampadaires"
+   }
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Le mot robot vient du tchèque robota, qui veut dire travail pénible. Il a été popularisé par une pièce de théâtre écrite en 1920.",
+   "image": "assets/images/techno/cours-294.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "robota",
+     "texte": "robota = travail pénible",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "duree",
+     "au": "1920",
+     "texte": "1920",
+     "x": 0.4,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule, comme ton corps : les capteurs sont tes yeux, le programme ton cerveau, et les actionneurs tes muscles. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "capteurs",
+     "cartes": [
+      {
+       "image": "lecon-294-capteurs",
+       "texte": "Capteurs",
+       "detail": "comme tes yeux",
+       "au": "capteurs"
+      },
+      {
+       "image": "lecon-294-programme",
+       "texte": "Programme",
+       "detail": "comme ton cerveau",
+       "au": "programme"
+      },
+      {
+       "image": "lecon-294-actionneurs",
+       "texte": "Actionneurs",
+       "detail": "comme tes muscles",
+       "au": "actionneurs"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

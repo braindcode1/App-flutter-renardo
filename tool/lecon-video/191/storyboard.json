@@ -1,0 +1,308 @@
+{
+ "num": 191,
+ "titre": "¿Qué hora es? Dire l'heure",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 191",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à dire l'heure en espagnol. Tu es prêt ? C'est parti !",
+   "image": "assets/images/espagnol/cours-191.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "¿Qué hora es? Dire l'heure"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Demander l'heure",
+   "texte": "[curious] Pour demander l'heure, on dit : ¿Qué hora es? Retiens bien cette question !",
+   "image": "lecon-191-horloge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demander",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "¿Qué",
+     "texte": "¿Qué hora es?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Retiens",
+     "texte": "Quelle heure est-il ?",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Une heure",
+   "texte": "[warmly] Pour une heure, on répond : es la una. Ça veut dire « il est une heure ».",
+   "image": "lecon-191-une-heure",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "una",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "es",
+     "texte": "es la una",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "veut",
+     "texte": "Il est 1 heure",
+     "icone": "fleche",
+     "x": 0.38,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les autres heures",
+   "texte": "Pour toutes les autres heures, on dit son las. Son las dos : il est deux heures. Son las cinco : il est cinq heures.",
+   "image": "lecon-191-cinq-heures",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dos",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "son",
+     "texte": "son las",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "dos",
+     "y": 0.78,
+     "liste": [
+      [
+       "son las dos = 2 h",
+       "dos"
+      ],
+      [
+       "son las cinco = 5 h",
+       "cinco"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les minutes",
+   "texte": "[cheerfully] Pour les minutes, on ajoute : y cuarto, et quart. Y media, et demie. Menos cuarto, moins le quart.",
+   "image": "lecon-191-minutes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cuarto",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "cuarto",
+     "y": 0.78,
+     "liste": [
+      [
+       "y cuarto = et quart",
+       "cuarto"
+      ],
+      [
+       "y media = et demie",
+       "media"
+      ],
+      [
+       "menos cuarto = moins le quart",
+       "Menos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Un exemple",
+   "texte": "Par exemple : son las tres y media. Il est trois heures et demie !",
+   "image": "lecon-191-trois-heures-demie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "exemple",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "tres",
+     "y": 0.62,
+     "gauche": "son las tres",
+     "droite": "y media",
+     "resultat": "3 h et demie"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · L'heure pile",
+   "texte": "Quand l'heure est pile, on dit en punto. Son las ocho en punto : il est huit heures pile.",
+   "image": "lecon-191-huit-heures",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "punto",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "punto",
+     "texte": "en punto = pile",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "ocho",
+     "texte": "Il est 8 h pile",
+     "icone": "fleche",
+     "x": 0.38,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? En Espagne, le soir du 31 décembre, on mange 12 grains de raisin, un à chaque coup de minuit, pour porter chance !",
+   "image": "lecon-191-raisins",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "12",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Espagne",
+     "texte": "Espagne",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "compteur",
+     "au": "12",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 12,
+     "legende": "grains de raisin",
+     "fin": "minuit"
+    },
+    {
+     "type": "badge",
+     "au": "minuit",
+     "texte": "Un par coup de minuit",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : es la una pour une heure, son las pour les autres heures, et y cuarto, y media, menos cuarto pour les minutes. Révise bien tes nombres de un à douze ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-191-une-heure",
+       "texte": "es la una",
+       "detail": "1 heure",
+       "au": "una"
+      },
+      {
+       "image": "lecon-191-cinq-heures",
+       "texte": "son las…",
+       "detail": "les autres heures",
+       "au": "las"
+      },
+      {
+       "image": "lecon-191-minutes",
+       "texte": "y cuarto, y media, menos cuarto",
+       "detail": "les minutes",
+       "au": "minutes"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

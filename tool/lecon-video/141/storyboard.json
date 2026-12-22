@@ -1,0 +1,282 @@
+{
+ "num": 141,
+ "titre": "Les fractions d'un tout",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 141",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les fractions d'un tout. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-141.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les fractions d'un tout"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des parts égales",
+   "texte": "[warmly] Quand on partage un tout en parts égales, chaque part est une fraction du tout.",
+   "image": "lecon-141-parts-egales",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "partage",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "parts",
+     "texte": "Parts égales",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "fraction",
+     "texte": "Une fraction du tout",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Demi, tiers, quart",
+   "texte": "Partagé en 2, chaque part est un demi. En 3, c'est un tiers. En 4, c'est un quart !",
+   "image": "lecon-141-galettes-partagees",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Partagé",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "demi.",
+     "y": 0.78,
+     "liste": [
+      [
+       "1/2 · un demi",
+       "demi."
+      ],
+      [
+       "1/3 · un tiers",
+       "tiers."
+      ],
+      [
+       "1/4 · un quart",
+       "quart"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La tarte",
+   "texte": "[curious] Une tarte est coupée en 8 parts égales. Si j'en mange 3, j'ai mangé trois huitièmes de la tarte.",
+   "image": "lecon-141-tarte-huit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mange",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "8",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 8,
+     "legende": "parts égales",
+     "fin": "Si"
+    },
+    {
+     "type": "badge",
+     "au": "huitièmes",
+     "texte": "3/8 de la tarte",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Attention !",
+   "texte": "[softly] Attention : plus on coupe de parts, plus chaque part est petite.",
+   "image": "lecon-141-parts-egales",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plus",
+     "texte": "Plus de parts",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "petite",
+     "texte": "Parts plus petites",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-141-galettes-partagees",
+    "au": "plus@2"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Quart ou demi ?",
+   "texte": "[excited] Alors, un quart est plus petit qu'un demi ! Regarde bien les deux parts.",
+   "image": "lecon-141-quart-demi",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "petit",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "quart",
+     "texte": "Un quart : 1/4",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "demi",
+     "texte": "Un demi : 1/2",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "Regarde",
+     "texte": "Le quart est plus petit",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Le mot fraction vient du latin frangere, qui veut dire casser.",
+   "image": "lecon-141-casser",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "latin",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "frangere,",
+     "texte": "Latin : frangere",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "casser.",
+     "texte": "Ça veut dire casser",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une fraction, c'est une part égale d'un tout. Un demi, un tiers, un quart. Et plus il y a de parts, plus elles sont petites. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-141-parts-egales",
+       "texte": "Une fraction",
+       "detail": "des parts égales",
+       "au": "fraction"
+      },
+      {
+       "image": "lecon-141-galettes-partagees",
+       "texte": "1/2 · 1/3 · 1/4",
+       "detail": "demi, tiers, quart",
+       "au": "demi"
+      },
+      {
+       "image": "lecon-141-quart-demi",
+       "texte": "Plus de parts",
+       "detail": "parts plus petites",
+       "au": "plus"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}
