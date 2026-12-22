@@ -95,6 +95,9 @@ class Activite {
 
   /// Les activités « vrai ou faux » se corrigent dans l'application.
   bool get quiz => type == 'vraifaux' && reponses.length == items.length;
+
+  /// L'âge conseillé, en nombre : « dès 8 ans » → 8.
+  int get ageMin => int.tryParse(RegExp(r'\d+').firstMatch(age)?.group(0) ?? '') ?? 0;
 }
 
 /// Identifiant du clip d'une expression anglaise : « I'm happy. » → `en-im-happy`
@@ -208,24 +211,28 @@ class Salle {
 
 /// Classes et liens du site des Ateliers de Renardeau (src/lib/univers.ts du site).
 class Classe {
-  const Classe(this.court, this.libelle, this.cycle, this.chemin, [this.titre]);
-  final String court, libelle, cycle, chemin;
+  const Classe(this.court, this.libelle, this.cycle, [this.titre, this.age]);
+  final String court, libelle, cycle;
   final String? titre;
+
+  /// Âge des leçons de la classe (« dès 6 ans » pour le CP) ; null tant qu'aucun cours n'est prévu.
+  final int? age;
+
+  /// Les leçons de la classe, dans l'ordre des numéros.
+  List<Activite> lecons(Contenu c) => age == null ? const [] : [for (final a in c.activites) if (a.ageMin == age) a];
 }
 
-const siteRenardeau = 'https://renardeau-atelier-reservations.lovable.app';
-
 const classes = <Classe>[
-  Classe('CP', 'CP', 'Primaire', '/ateliers/cp'),
-  Classe('CE1', 'CE1', 'Primaire', '/ateliers/ce1'),
-  Classe('CE2', 'CE2', 'Primaire', '/ateliers/ce2'),
-  Classe('CM1', 'CM1', 'Primaire', '/ateliers/cm1'),
-  Classe('CM2', 'CM2', 'Primaire', '/ateliers/cm2'),
-  Classe('6e', 'Sixième', 'Collège', '/college/6e', 'Réussir son entrée au collège'),
-  Classe('5e', 'Cinquième', 'Collège', '/college/5e', 'Consolider ses connaissances'),
-  Classe('4e', 'Quatrième', 'Collège', '/college/4e', 'Approfondir et progresser'),
-  Classe('3e', 'Troisième', 'Collège', '/college/3e', 'Objectif Brevet'),
-  Classe('2de', 'Seconde', 'Lycée', '/lycee/seconde', 'Réussir son entrée au lycée'),
-  Classe('1re', 'Première', 'Lycée', '/lycee/premiere', 'Objectif Bac anticipé de mathématiques'),
-  Classe('Tle', 'Terminale', 'Lycée', '/lycee/terminale', 'Objectif Bac spécialité Maths'),
+  Classe('CP', 'CP', 'Primaire', null, 6),
+  Classe('CE1', 'CE1', 'Primaire', null, 7),
+  Classe('CE2', 'CE2', 'Primaire', null, 8),
+  Classe('CM1', 'CM1', 'Primaire', null, 9),
+  Classe('CM2', 'CM2', 'Primaire', null, 10),
+  Classe('6e', 'Sixième', 'Collège', 'Réussir son entrée au collège', 11),
+  Classe('5e', 'Cinquième', 'Collège', 'Consolider ses connaissances'),
+  Classe('4e', 'Quatrième', 'Collège', 'Approfondir et progresser'),
+  Classe('3e', 'Troisième', 'Collège', 'Objectif Brevet'),
+  Classe('2de', 'Seconde', 'Lycée', 'Réussir son entrée au lycée'),
+  Classe('1re', 'Première', 'Lycée', 'Objectif Bac anticipé de mathématiques'),
+  Classe('Tle', 'Terminale', 'Lycée', 'Objectif Bac spécialité Maths'),
 ];

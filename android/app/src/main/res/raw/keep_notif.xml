@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ressources lues par leur nom depuis Dart (notification du défi) : à garder au rétrécissement. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/ic_stat_defi,@drawable/renardeau_notif,@drawable/defi_banniere" />
