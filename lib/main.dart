@@ -12,6 +12,7 @@ import 'ecrans/onboarding.dart';
 import 'ecrans/parents.dart';
 import 'ecrans/visite.dart';
 import 'widgets/voix.dart';
+import 'app/rappels.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -19,6 +20,7 @@ Future<void> main() async {
   await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
   final contenu = await Contenu.charger();
   final progres = await Progres.charger();
+  Rappels.suivre(contenu, progres); // rappel du défi à 17 h, s'il est activé
   runApp(RenardeauApp(contenu: contenu, progres: progres));
 }
 
@@ -145,7 +147,7 @@ class _CoquilleState extends State<Coquille> {
       Accueil(contenu: widget.contenu, progres: widget.progres, allerA: (i) => setState(() => onglet = i)),
       MonEcole(contenu: widget.contenu, progres: widget.progres, visible: onglet == 1 && !visite),
       SalleDeJeux(contenu: widget.contenu, progres: widget.progres, versActivites: () => setState(() => onglet = 1)),
-      const Classes(),
+      Classes(contenu: widget.contenu, progres: widget.progres),
       Parents(contenu: widget.contenu, progres: widget.progres),
     ];
     return Scaffold(
