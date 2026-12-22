@@ -21,5 +21,5 @@ Mis à jour le 22/12/2026 à 18 h (UTC), montage 301 à 325 terminé.
   - Leçon 329 : 5 images citées ne sont pas dans images-a-creer.json. Elles iront dans le lot 8.
   - ElevenLabs renvoie 429 au-delà d'environ 5 générations en parallèle. Un 429 ne coûte rien.
   - `voix.py importer` attend les ids séparés par des virgules.
-- **Leçons publiées** : aucune.
-- **Reprendre à** : publication 301 à 325 sur le site (fichiers prêts, le projet du site est occupé par une autre session) ; voix 326 à 350 quand ElevenLabs accepte de nouveau ; lot 8 à regarder ; images -v2.
+- **Leçons publiées** : 301 à 325, le 22/12/2026 vers 18 h 10 UTC (message Lovable umsg_01mafennp0fcks8011n0s9989r, 1,7 crédit, commit du site 71f0a3e). Vérifié : lecons.json +275 lignes, aucune retirée ; seuls de nouveaux pointeurs de médias ; les 25 MP4 publics répondent 200, video/mp4, même SHA-256 que les fichiers envoyés ; /videos affiche 123 vidéos et les filtres « La géographie » (16) et « La Terre et l'espace » (9). La publication a aussi mis en ligne les leçons 67 à 83 ajoutées juste avant par une autre session.
+- **Reprendre à** : voix 326 à 350 quand ElevenLabs accepte de nouveau ; lot 8 à regarder ; images -v2.
