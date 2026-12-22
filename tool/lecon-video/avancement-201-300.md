@@ -1,7 +1,7 @@
 # Vidéos de cours, leçons 201 à 300
 
 ## Où reprendre
-- Relecture : leçons 201 à 250 relues. 251 à 300 à relire.
+- Relecture : leçons 201 à 300 toutes relues.
 - Voix : aucune voix générée. Le connecteur ElevenLabs ne répond pas depuis le début de la session (erreur 404), le 22/12/2026. Reprendre à la leçon 201.
 - Rendus : aucun (il faut les voix d'abord).
 
@@ -19,7 +19,7 @@
 - Prononciation : siècles en chiffres romains écrits en toutes lettres (215, 271, 275, 292), « 1er » → « premier » (251), « 3018 » → « 30 18 » (255), « -5 degrés » (227), « 97 % » → « 97 pour cent » (230).
 - 207 : la taille de l'étrier n'est plus une étiquette de durée (icône horloge), mais une étiquette simple.
 - 226 : « Guérande, en Bretagne » → « au bord de l'océan Atlantique » (Guérande est en Loire-Atlantique).
-- À revoir à la relecture : 272 scène 4, deux étiquettes à la même hauteur.
+- Étiquettes déplacées pour ne rien cacher : 272 scène 4 (deux étiquettes l'une sur l'autre), 249 scène 7 et 266 scène 2 (étiquette de durée sous le drapeau).
 
 | Leçon | Statut | Durée | Caractères de voix |
 |---|---|---|---|
@@ -73,53 +73,53 @@
 | 248 | relue, en attente de voix |  |  |
 | 249 | relue, en attente de voix |  |  |
 | 250 | relue, en attente de voix |  |  |
-| 251 | à relire |  |  |
-| 252 | à relire |  |  |
-| 253 | à relire |  |  |
-| 254 | à relire |  |  |
-| 255 | à relire |  |  |
-| 256 | à relire |  |  |
-| 257 | à relire |  |  |
-| 258 | à relire |  |  |
-| 259 | à relire |  |  |
-| 260 | à relire |  |  |
-| 261 | à relire |  |  |
-| 262 | à relire |  |  |
-| 263 | à relire |  |  |
-| 264 | à relire |  |  |
-| 265 | à relire |  |  |
-| 266 | à relire |  |  |
-| 267 | à relire |  |  |
-| 268 | à relire |  |  |
-| 269 | à relire |  |  |
-| 270 | à relire |  |  |
-| 271 | à relire |  |  |
-| 272 | à relire |  |  |
-| 273 | à relire |  |  |
-| 274 | à relire |  |  |
-| 275 | à relire |  |  |
-| 276 | à relire |  |  |
-| 277 | à relire |  |  |
-| 278 | à relire |  |  |
-| 279 | à relire |  |  |
-| 280 | à relire |  |  |
-| 281 | à relire |  |  |
-| 282 | à relire |  |  |
-| 283 | à relire |  |  |
-| 284 | à relire |  |  |
-| 285 | à relire |  |  |
-| 286 | à relire |  |  |
-| 287 | à relire |  |  |
-| 288 | à relire |  |  |
-| 289 | à relire |  |  |
-| 290 | à relire |  |  |
-| 291 | à relire |  |  |
-| 292 | à relire |  |  |
-| 293 | à relire |  |  |
-| 294 | à relire |  |  |
-| 295 | à relire |  |  |
-| 296 | à relire |  |  |
-| 297 | à relire |  |  |
-| 298 | à relire |  |  |
-| 299 | à relire |  |  |
-| 300 | à relire |  |  |
+| 251 | relue, en attente de voix |  |  |
+| 252 | relue, en attente de voix |  |  |
+| 253 | relue, en attente de voix |  |  |
+| 254 | relue, en attente de voix |  |  |
+| 255 | relue, en attente de voix |  |  |
+| 256 | relue, en attente de voix |  |  |
+| 257 | relue, en attente de voix |  |  |
+| 258 | relue, en attente de voix |  |  |
+| 259 | relue, en attente de voix |  |  |
+| 260 | relue, en attente de voix |  |  |
+| 261 | relue, en attente de voix |  |  |
+| 262 | relue, en attente de voix |  |  |
+| 263 | relue, en attente de voix |  |  |
+| 264 | relue, en attente de voix |  |  |
+| 265 | relue, en attente de voix |  |  |
+| 266 | relue, en attente de voix |  |  |
+| 267 | relue, en attente de voix |  |  |
+| 268 | relue, en attente de voix |  |  |
+| 269 | relue, en attente de voix |  |  |
+| 270 | relue, en attente de voix |  |  |
+| 271 | relue, en attente de voix |  |  |
+| 272 | relue, en attente de voix |  |  |
+| 273 | relue, en attente de voix |  |  |
+| 274 | relue, en attente de voix |  |  |
+| 275 | relue, en attente de voix |  |  |
+| 276 | relue, en attente de voix |  |  |
+| 277 | relue, en attente de voix |  |  |
+| 278 | relue, en attente de voix |  |  |
+| 279 | relue, en attente de voix |  |  |
+| 280 | relue, en attente de voix |  |  |
+| 281 | relue, en attente de voix |  |  |
+| 282 | relue, en attente de voix |  |  |
+| 283 | relue, en attente de voix |  |  |
+| 284 | relue, en attente de voix |  |  |
+| 285 | relue, en attente de voix |  |  |
+| 286 | relue, en attente de voix |  |  |
+| 287 | relue, en attente de voix |  |  |
+| 288 | relue, en attente de voix |  |  |
+| 289 | relue, en attente de voix |  |  |
+| 290 | relue, en attente de voix |  |  |
+| 291 | relue, en attente de voix |  |  |
+| 292 | relue, en attente de voix |  |  |
+| 293 | relue, en attente de voix |  |  |
+| 294 | relue, en attente de voix |  |  |
+| 295 | relue, en attente de voix |  |  |
+| 296 | relue, en attente de voix |  |  |
+| 297 | relue, en attente de voix |  |  |
+| 298 | relue, en attente de voix |  |  |
+| 299 | relue, en attente de voix |  |  |
+| 300 | relue, en attente de voix |  |  |
