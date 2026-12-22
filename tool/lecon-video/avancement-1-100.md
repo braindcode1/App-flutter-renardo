@@ -51,7 +51,7 @@
 | 41 | faite | 69 s | 1104 |
 | 42 | faite | 60 s | 941 |
 | 43 | faite | 59 s | 852 |
-| 44 | rendu à venir | 59 s | 935 |
+| 44 | faite | 59 s | 935 |
 | 45 | faite | 60 s | 934 |
 | 46 | faite | 64 s | 945 |
 | 47 | rendu à venir | 60 s | 945 |
