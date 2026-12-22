@@ -7,7 +7,8 @@ Mis à jour le 22/12/2026.
 |---|---|---|---|---|---|---|
 | 1 à 66 | faite | **faites, ne pas refaire** | **faites, ne pas refaire** | en cours de rendu | `claude/lecons-video-1-100` | **réservé**, session en cours |
 | 67 à 100 | faite | en cours | **créées, ne pas redemander** ; à regarder et ranger | à faire | `claude/lecons-video-67-100` | **réservé**, session dédiée lancée le 22/12, message : `prompt-67-100.md` |
-| 101 à 200 | **faite, ne pas refaire** : elle est dans le fichier `lecons-video-101-200.bundle`, pas encore sur GitHub | à faire | à demander (lots 3 et 4), après l'arrivée du bundle | à faire | `claude/lecons-video-101-200` | attend le bundle : ne pas commencer |
+| 101 à 150 | **faite, ne pas refaire** (22/12, à la demande de Mika, sans attendre le bundle) | à faire | lot 3 **commandé le 22/12, ne pas redemander** (269 images ; 4 images inutilisées non commandées) | à faire | `claude/lecons-video-101-150` | **réservé**, session « Vidéos de cours Renardeau » |
+| 151 à 200 | faite dans `lecons-video-101-200.bundle`, pas encore sur GitHub | à faire | à demander (lot 4), après l'arrivée du bundle | à faire | `claude/lecons-video-101-200` | attend le bundle : ne pas commencer |
 | 201 à 300 | faite | à faire | lot 5 demandé, lot 6 à demander | à faire | `claude/lecons-video-201-300` | **réservé**, une autre session y travaille |
 | 301 à 400 | à relire (301 à 346), à écrire (347 à 400) | à faire | à demander (lot 7, puis lot 8 à décrire) | à faire | `claude/lecons-video-301-400` | **réservé**, message prêt : `prompt-301-400.md` |
 
