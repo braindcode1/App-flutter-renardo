@@ -31,6 +31,8 @@ html, body { width: 1280px; height: 720px; overflow: hidden; }
 .badge.duree { flex-direction: column; gap: 0; width: 112px; height: 112px; padding: 10px; border-radius: 50%; justify-content: center; font-size: 30px;
   background: #FFD23F; color: var(--encre); box-shadow: 0 6px 0 #D9A400, 0 12px 22px rgba(0,0,0,.2); }
 .badge.duree i { background: transparent; width: 34px; height: 34px; color: var(--encre); }
+/* durée longue : étiquette au lieu de pastille ronde */
+.badge.duree.longue { flex-direction: row; gap: 8px; width: auto; height: auto; padding: 9px 20px 7px 12px; border-radius: 999px; font-size: 27px; }
 .compteur { position: absolute; z-index: 6; display: flex; flex-direction: column; align-items: center; padding: 6px 44px 14px; border-radius: 34px; background: #fff; opacity: 0;
   box-shadow: 0 10px 0 var(--matiere), 0 20px 36px rgba(0,0,0,.25); }
 .compteur b { font: 800 132px/1 Baloo, sans-serif; color: var(--matiere); font-variant-numeric: tabular-nums; }

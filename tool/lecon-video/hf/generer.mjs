@@ -143,8 +143,10 @@ function element(e, s, i) {
   } else if (['badge', 'lieu', 'duree'].includes(e.type)) {
     const icone = e.type === 'lieu' ? 'lieu' : e.type === 'duree' ? 'horloge' : e.icone;
     const c = e.couleur || (e.type === 'lieu' ? '#E0393E' : e.type === 'duree' ? '#23324A' : '#2B6CD4');
-    html.push(`<div class="badge ${e.type}" id="${n}" style="${e.type === 'duree' ? pos({ ...e, y: Math.min(e.y, 0.73) }) : posBadge(e)}--c:${c}">${icone ? `<i>${ICONES[icone]}</i>` : ''}<span>${echap(e.texte)}</span></div>`);
-    if (e.type === 'duree') entreeSortie(`#${n}`, { opacity: 0, scale: 0, rotation: -40 }, { opacity: 1, scale: 1, rotation: 0 }, debut, fin);
+    // au-delà de six signes, une durée ne tient plus dans sa pastille ronde : elle devient une étiquette jaune
+    const ronde = e.type === 'duree' && e.texte.length <= 6;
+    html.push(`<div class="badge ${e.type}${e.type === 'duree' && !ronde ? ' longue' : ''}" id="${n}" style="${ronde ? pos({ ...e, y: Math.min(e.y, 0.73) }) : posBadge({ ...e, icone })}--c:${c}">${icone ? `<i>${ICONES[icone]}</i>` : ''}<span>${echap(e.texte)}</span></div>`);
+    if (ronde) entreeSortie(`#${n}`, { opacity: 0, scale: 0, rotation: -40 }, { opacity: 1, scale: 1, rotation: 0 }, debut, fin);
     else entreeSortie(`#${n}`, { opacity: 0, y: 30, scale: 0.6 }, { opacity: 1, y: 0, scale: 1 }, debut, fin);
   } else if (e.type === 'compteur') {
     const fin2 = e.fin ? fin : Math.min(fin, debut + 3.2);
