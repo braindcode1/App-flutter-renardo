@@ -44,20 +44,20 @@
 | 34 | déjà faite |  |  |
 | 35 | faite | 67 s | ≈ 536 |
 | 36 | faite | 71 s | ≈ 573 |
-| 37 | relue, voix faites, en attente d'images | 73 s | ≈ 558 |
-| 38 | relue, voix faites, en attente d'images | 70 s | ≈ 519 |
-| 39 | relue, voix faites, en attente d'images | 68 s | ≈ 541 |
+| 37 | rendu à venir | 73 s | ≈ 558 |
+| 38 | rendu à venir | 70 s | ≈ 519 |
+| 39 | rendu à venir | 68 s | ≈ 541 |
 | 40 | faite | 71 s | ≈ 548 |
-| 41 | rendu à venir | 69 s | ≈ 552 |
-| 42 | rendu à venir | 60 s | ≈ 470 |
+| 41 | faite | 69 s | ≈ 552 |
+| 42 | faite | 60 s | ≈ 470 |
 | 43 | faite | 59 s | ≈ 426 |
-| 44 | relue, voix faites, en attente d'images | 59 s | ≈ 467 |
+| 44 | rendu à venir | 59 s | ≈ 467 |
 | 45 | faite | 60 s | ≈ 467 |
 | 46 | rendu à venir | 64 s | ≈ 472 |
 | 47 | rendu à venir | 60 s | ≈ 472 |
 | 48 | rendu à venir | 60 s | ≈ 484 |
-| 49 | relue, voix faites, en attente d'images | 61 s | ≈ 499 |
-| 50 | relue, voix faites, en attente d'images | 65 s | ≈ 511 |
+| 49 | rendu à venir | 61 s | ≈ 499 |
+| 50 | rendu à venir | 65 s | ≈ 511 |
 | 51 | relue, voix faites, en attente d'images | 69 s | ≈ 536 |
 | 52 | relue, voix faites, en attente d'images | 60 s | ≈ 454 |
 | 53 | relue, voix faites, en attente d'images | 71 s | ≈ 562 |
