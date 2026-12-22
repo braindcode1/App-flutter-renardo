@@ -7,11 +7,12 @@ Cette session ne touche que tool/lecon-video/250 à 300 et ce fichier. Les leço
 - Rendus : file en marche (une leçon à la fois, environ 8 minutes chacune) ; livrées dans la conversation : 250, 251, 254. Les autres (252, 253, 255 à 271) attendent leur tour dans la file.
 
 ## Crédits
-- ElevenLabs (compte partagé) : environ 11 000 crédits utilisés par cette session pour 250 à 271 (environ 450 à 525 par leçon). Solde 1 309 / 40 000 à 22 h 49 UTC.
+- ElevenLabs (compte partagé) : environ 11 000 crédits utilisés par cette session pour 250 à 271 (environ 450 à 525 par leçon). Solde 910 / 40 000 vers 23 h 10 UTC (autres sessions). Remise à zéro du compte : 22 janvier 2027.
 - Flow ElevenLabs : 87v7UTGU3bQqm3uXv6iA (partagé).
 - Lovable : aucune génération demandée par cette session.
 
 ## Images
+- ATTENTION : la couverture de l'appli (image de secours) montre un écureuil roux pour 255, 262 et 270. Dans le dossier build (non versionné), j'ai mis à la place une image acceptée de la même leçon : 255 ecran-eteint → internet-usages ; 262 atelier-ancien → louvre ; 270 chef → orchestre. Couvertures 252, 253, 257, 260, 266 vérifiées : sans problème. Couvertures 272 et suivantes : pas encore vérifiées.
 - 274 images rangées (versions les plus récentes : -v3 pour 275-lumiere et 282-ampoule-allumee ; -v2 pour 277, 279, 282-ampoule, 282-filament, 284-circuit, 284-interrupteur-ferme, 285-ampoule-allumee, 287-bascule, 298-traverser, 299-face-a-face).
 - REFUSÉES (à redemander en -v2 ; en attendant, la vidéo montre la couverture de la leçon à leur place) :
   - lecon-252-ecole : carte de France déformée (pas de Bretagne).
