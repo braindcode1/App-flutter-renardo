@@ -1,7 +1,9 @@
 # Vidéos de cours, leçons 67 à 100
 
-- Voix : 67 à 88 et 91 à 100 dans le dépôt. **89 et 90 bloquées** : elles sont payées (1 039 crédits) mais restées sur l'ancien compte ElevenLabs (flow YZzHQUuEYELQ6txMupr5). Ne pas les relancer sans l'accord de Mika : il peut reconnecter l'ancien compte, ou accepter de les payer une deuxième fois.
-- Crédits ElevenLabs : environ 17 300 au total, soit 12 511 sur l'ancien compte (67 à 90) et 4 773 au compteur du nouveau (91 à 100). Plafond : 36 000. Flow du nouveau compte : qcafmrokofIwRghQSm9x.
+- Voix : 67 à 88 et 91 à 100 dans le dépôt. 89 et 90 : Mika a demandé de les refaire sur le nouveau compte (22/12). 14 scènes sur 18 lancées et payées (790 crédits), à ne pas relancer. Restent 4 scènes, refusées par la sécurité automatique avant tout paiement : 89 scène 2 ; 90 scènes 6, 8 et 9.
+  - Sessions 89 (scènes 1, 3 à 9) : d0wj2Xsbcb8WNtqowf90, CszKRqCXeho2XJvfVHJ0, 71MCky2KDKOymaBjEjkH, uy1bIESxhTOcwhBFPu7k, 6MvmjOED3sqwCFXvvnN4, jREhVbPJcrb3noJC1Muy, k9pRizbIrLgxv8TZxWDx, devDnL1PrKaOs5G5VtEv
+  - Sessions 90 (scènes 1 à 5, puis 7) : UlI5wKJ2qvHsuciX9qd6, 8uODMASs9hwa1R9OzJup, hGw8siNh0lCSocNdZ0C7, UWDKKnnLONhojJ1Wlikz, rZB7KqInnfEoztnIiTmL, qAzC9J9Id3EhDV8qnKam
+- Crédits ElevenLabs : environ 18 070 au total, soit 12 511 sur l'ancien compte (67 à 90) et environ 5 560 sur le nouveau (91 à 100, plus 14 scènes de 89 et 90). Plafond : 36 000. Flow du nouveau compte : qcafmrokofIwRghQSm9x.
 - Voix non écoutées : personne ne les a vérifiées à l'oreille.
 - Partage : cette session rend 67 à 83, la session principale rend 84 à 100.
 - Images refusées puis refaites (2,6 crédits Lovable sur 5) : 69-antiquite, 70-migrations, 72-tablette, 73-nil, 75-cites, 76-agora, 76-devoirs. À refaire par la session principale : 85-pancake-race (passants au fond), 87-demander-heure (patte en trop, montre à 4 aiguilles).
@@ -21,7 +23,7 @@
 | 75 | rendu à venir | 74 s | 1189 |
 | 76 | rendu à venir | 72 s | 1071 |
 | 77 | faite | 73 s | 1139 |
-| 78 | rendu à venir | 71 s | 1013 |
+| 78 | faite | 71 s | 1013 |
 | 79 | rendu à venir | 78 s | 1042 |
 | 80 | rendu à venir | 69 s | 993 |
 | 81 | rendu à venir | 65 s | 953 |
