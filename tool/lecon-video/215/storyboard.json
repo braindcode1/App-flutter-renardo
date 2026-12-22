@@ -5,7 +5,7 @@
  "couleur": "#3FA34D",
  "musique": "assets/musique/nature.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -225,7 +225,7 @@
   {
    "clip": "scene-7",
    "chapitre": "Le savais-tu ?",
-   "texte": "[curious] Le savais-tu ? Au XIXe siècle, le savant Louis Pasteur a montré que des micro-organismes sont responsables de la fermentation et de certaines maladies.",
+   "texte": "[curious] Le savais-tu ? Au dix-neuvième siècle, le savant Louis Pasteur a montré que des micro-organismes sont responsables de la fermentation et de certaines maladies.",
    "image": "lecon-215-laboratoire",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -245,7 +245,7 @@
     },
     {
      "type": "duree",
-     "au": "XIXe",
+     "au": "dix-neuvième",
      "texte": "XIXe siècle",
      "x": 0.8,
      "y": 0.1

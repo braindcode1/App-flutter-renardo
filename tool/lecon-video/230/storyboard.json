@@ -5,7 +5,7 @@
  "couleur": "#2F6FBF",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -31,7 +31,7 @@
   {
    "clip": "scene-2",
    "chapitre": "L'eau voyage",
-   "texte": "[warmly] L'eau de la Terre voyage sans cesse : c'est le cycle de l'eau. Environ 97 % de cette eau est salée, dans les mers et les océans.",
+   "texte": "[warmly] L'eau de la Terre voyage sans cesse : c'est le cycle de l'eau. Environ 97 pour cent de cette eau est salée, dans les mers et les océans.",
    "image": "lecon-230-ocean",
    "presenter": "PresenterADroite",
    "gestes": [
