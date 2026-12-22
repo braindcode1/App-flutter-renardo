@@ -3,7 +3,7 @@
 ## Où reprendre
 - Relecture : leçons 201 à 300 toutes relues.
 - Voix : ElevenLabs revenu le 22/12/2026. Leçons 201 à 205 faites. Reprendre à la leçon 206.
-- Solde ElevenLabs : 40 000 crédits par mois (formule Starter). Coût réel mesuré sur la leçon 201 : 528 crédits pour 1 056 caractères (0,5 par caractère, remise comprise). Les 100 leçons demandent environ 51 700 crédits : le solde ne suffit pas pour tout, il manquera environ 20 leçons. Recharge le 27/01/2027.
+- Solde ElevenLabs : 40 000 crédits par mois (formule Starter). Coût réel mesuré sur la leçon 201 : 528 crédits pour 1 056 caractères (0,5 par caractère, remise comprise). Les 100 leçons demandent environ 51 700 crédits : le solde ne suffit pas pour tout. ATTENTION : le compte est partagé avec les sessions 67-100 et 301-400, qui font leurs voix en même temps (16 741 crédits utilisés au total à 13 h 35, dont environ 3 700 pour 201-207). Il manquera donc bien plus de 20 leçons. Recharge le 27/01/2027.
 - Rendus : aucun (il faut les voix d'abord).
 
 ## Crédits
