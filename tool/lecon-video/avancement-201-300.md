@@ -169,3 +169,6 @@
 - Voix 225 toujours en attente chez ElevenLabs (rien de facturé).
 - 18 h 22 : à la demande de l'utilisateur, une autre session (session_0191gutC7Vs78D1Tj2mHvAPt) prend les leçons 250 à 300 (fichier tool/lecon-video/avancement-250-300.md). Cette session-ci garde 201 à 249. Livrées en plus : 203, 208, 212 (versions corrigées).
 - 22 h 10 : la file ElevenLabs s'est débloquée (les 7 anciennes voix de la 225 ont échoué « timeout », sans son). Voix 225 et 227 refaites et importées (flow 87v7UTGU3bQqm3uXv6iA, identifiants dans voix-ids.txt), leçons en file de rendu. Reprises programmées à 4 h et 8 h (heure de Paris) : trig_017irYMsrBkpAUMqnCXFhCeH, trig_01T9bsontDHN6V6UppxjuBge. Livrées en plus : 213, 217.
+- 22 h 55 : voix faites et importées pour 228 à 238 (flow 87v7UTGU3bQqm3uXv6iA, une génération par scène, identifiants dans voix-ids.txt). Toutes en file de rendu (pret). Rendus terminés : 201 à 221. Livrées en plus : 219, 220.
+- Crédits ElevenLabs : 39 090 / 40 000 utilisés à 22 h 55 (il en reste 910, sous la limite de 1 000). Voix arrêtées. Recharge du forfait le 22 janvier 2027. Il manque les voix de 239 à 249.
+- Pas de voix → 239 à 249 restent sans vidéo tant que les crédits ne reviennent pas. Ne rien acheter.
