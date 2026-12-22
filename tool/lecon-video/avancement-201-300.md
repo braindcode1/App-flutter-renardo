@@ -164,3 +164,6 @@
 - 16 h 51 : reprise Lovable umsg_01maf9adx1e7hvd8vf6e7aggr6 finie, 3,9 crédits (dépasse de 0,9 la limite donnée). Lovable total environ 28 crédits sur 40. Encore fausses selon Lovable : 213-papillon-fourmi-v4 (pattes pâles en trop), 246-monde-v3 (hérisson à 3 pattes avant). 244-defile-v4, 231-eaux-usees-v3, 275-lumiere-v3, 282-ampoule-allumee-v3 en vérification.
 - Voix 225 toujours en attente chez ElevenLabs depuis 16 h 18 (compteur inchangé). Accord utilisateur pour les voix 230 à 290 (environ 32 000 crédits).
 - Vidéos livrées en plus : 214, 216.
+- 17 h 10 : la machine a redémarré vers 17 h 06, file des rendus relancée. Couvertures de l'application avec écureuil roux remplacées par une image de la leçon : 203, 208, 212 (déjà livrées, à relivrer), 217, 219, 223, 224, 228. Couvertures 230-300 en vérification.
+- Lovable umsg_01mafasv32eeh9hzn0yae291n2 : retouches 213-papillon-fourmi-v5 et 246-monde-v4 (0,2 crédit d'images ; Lovable affiche 2,5 crédits pour le message car un autre travail, « lot 3 », tourne en même temps sur le même projet). Lovable total : environ 30 crédits sur 40.
+- Voix 225 toujours en attente chez ElevenLabs (rien de facturé).
