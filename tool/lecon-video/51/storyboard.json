@@ -5,7 +5,7 @@
  "couleur": "#9A3412",
  "musique": "assets/musique/aventure.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -253,7 +253,7 @@
      "y": 0.42,
      "valeur": 2000,
      "legende": "ans environ",
-     "fin": "Il"
+     "fin": "Il@2"
     },
     {
      "type": "badge",

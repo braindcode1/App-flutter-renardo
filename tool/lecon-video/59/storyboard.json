@@ -5,12 +5,12 @@
  "couleur": "#9A3412",
  "musique": "assets/musique/aventure.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
    "chapitre": "Leçon 59",
-   "texte": "[warmly] Bonjour ! Aujourd'hui, on parle des conquêtes, des colonies et de l'esclavage. C'est un sujet grave. C'est parti !",
+   "texte": "[warmly] Bonjour ! Aujourd'hui, on parle des conquêtes, des colonies et de l'esclavage. C'est un sujet grave.",
    "image": "assets/images/histoire/cours-59.webp",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -129,7 +129,7 @@
    "gestes": [
     {
      "au": "millions",
-     "geste": "Surpris"
+     "geste": "Reflechir"
     }
    ],
    "elements": [
@@ -380,10 +380,6 @@
        "au": "produits"
       }
      ]
-    },
-    {
-     "type": "confettis",
-     "au": "Bravo"
     }
    ]
   }

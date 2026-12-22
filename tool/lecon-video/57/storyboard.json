@@ -5,7 +5,7 @@
  "couleur": "#9A3412",
  "musique": "assets/musique/aventure.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -31,7 +31,7 @@
   {
    "clip": "scene-2",
    "chapitre": "Les guerres de religion",
-   "texte": "[curious] Au XVIe siècle, les catholiques et les protestants s'affrontent. Ce sont les guerres de religion.",
+   "texte": "[curious] Au seizième siècle, les catholiques et les protestants s'affrontent. Ce sont les guerres de religion.",
    "image": "lecon-57-guerres-religion",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -43,7 +43,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": "XVIe",
+     "au": "seizième",
      "texte": "XVIe siècle",
      "x": 0.06,
      "y": 0.08,

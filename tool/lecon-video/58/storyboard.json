@@ -5,7 +5,7 @@
  "couleur": "#9A3412",
  "musique": "assets/musique/aventure.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -31,7 +31,7 @@
   {
    "clip": "scene-2",
    "chapitre": "Les épices",
-   "texte": "[curious] Au XVe siècle, les Européens cherchent de nouvelles routes vers l'Asie. Pourquoi ? Pour acheter des épices !",
+   "texte": "[curious] Au quinzième siècle, les Européens cherchent de nouvelles routes vers l'Asie. Pourquoi ? Pour acheter des épices !",
    "image": "lecon-58-epices",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -43,7 +43,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": "XVe",
+     "au": "quinzième",
      "texte": "XVe siècle",
      "x": 0.06,
      "y": 0.08,
