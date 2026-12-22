@@ -1,0 +1,263 @@
+{
+ "num": 348,
+ "titre": "Vrai, faux ou on ne sait pas ?",
+ "matiere": "Logique et échecs",
+ "couleur": "#6D28D9",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 348",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on joue au détective : vrai, faux, ou on ne sait pas ? C'est parti !",
+   "image": "assets/images/logique/cours-348.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Vrai, faux ou on ne sait pas ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La règle d'or",
+   "texte": "[warmly] Pour répondre, on utilise seulement les informations qu'on a. On ne devine pas et on n'invente pas.",
+   "image": "assets/images/logique/cours-348.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seulement",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "n'invente",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "informations",
+     "texte": "Seulement les informations",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "devine",
+     "texte": "On ne devine pas",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Écoute bien",
+   "texte": "[curious] Écoute : tous les écureuils de la ronde portent un bonnet rouge. Noisette est un écureuil de la ronde.",
+   "image": "lecon-348-ronde",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Écoute",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "tous",
+     "y": 0.78,
+     "liste": [
+      [
+       "Tous : bonnet rouge",
+       "bonnet"
+      ],
+      [
+       "Noisette est dans la ronde",
+       "Noisette"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Vrai",
+   "texte": "Noisette porte un bonnet rouge ? Vrai, c'est sûr !",
+   "image": "lecon-348-bonnet-rouge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Vrai",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Vrai",
+     "texte": "Vrai",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Faux",
+   "texte": "Le bonnet de Noisette est vert ? Faux, car il est rouge.",
+   "image": "lecon-348-bonnet-rouge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Faux",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Faux",
+     "texte": "Faux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "rouge",
+     "texte": "Il est rouge",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · On ne sait pas",
+   "texte": "[softly] Noisette porte des bottes ? On ne sait pas : le texte ne parle pas de bottes.",
+   "image": "lecon-348-bottes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sait",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sait",
+     "texte": "On ne sait pas",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les petits mots",
+   "texte": "[cheerfully] Les petits mots tous, aucun et certains sont très importants. Certains oiseaux ne volent pas : c'est vrai ! L'autruche et le manchot ne volent pas.",
+   "image": "lecon-348-autruche-manchot",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "importants",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "tous",
+     "y": 0.78,
+     "liste": [
+      [
+       "tous",
+       "tous"
+      ],
+      [
+       "aucun",
+       "aucun"
+      ],
+      [
+       "certains",
+       "certains"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "L'autruche",
+     "texte": "Ils ne volent pas",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on utilise seulement le texte, on répond vrai, faux ou on ne sait pas, et on fait attention aux petits mots. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-348-ronde",
+       "texte": "Le texte",
+       "detail": "seulement lui",
+       "au": "texte"
+      },
+      {
+       "image": "lecon-348-bottes",
+       "texte": "3 réponses",
+       "detail": "vrai, faux, on ne sait pas",
+       "au": "vrai"
+      },
+      {
+       "image": "lecon-348-autruche-manchot",
+       "texte": "Les petits mots",
+       "detail": "tous, aucun, certains",
+       "au": "petits"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

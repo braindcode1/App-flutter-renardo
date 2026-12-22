@@ -5,7 +5,7 @@
  "couleur": "#4338CA",
  "musique": "assets/musique/nature.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -266,7 +266,7 @@
     {
      "type": "duree",
      "au": "dizaine",
-     "texte": "10 minutes",
+     "texte": "10 min",
      "x": 0.8,
      "y": 0.1
     }

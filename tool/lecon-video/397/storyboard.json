@@ -1,0 +1,265 @@
+{
+ "num": 397,
+ "titre": "Comment un conte est-il construit ?",
+ "matiere": "Contes, mythes et métiers",
+ "couleur": "#1D4ED8",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 397",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre comment un conte est construit. C'est parti !",
+   "image": "assets/images/contes/cours-397.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Comment un conte est construit"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le début",
+   "texte": "[warmly] Un conte suit souvent le même chemin. Au début, on présente le héros, le lieu et le moment : « Il était une fois une petite poule qui vivait près d'un moulin. »",
+   "image": "lecon-397-poule-moulin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Il",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "début",
+     "texte": "Le début",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "héros",
+     "y": 0.78,
+     "liste": [
+      [
+       "Le héros",
+       "héros"
+      ],
+      [
+       "Le lieu",
+       "lieu"
+      ],
+      [
+       "Le moment",
+       "moment"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Le problème",
+   "texte": "[curious] Puis arrive un problème : un jour, le moulin s'arrête !",
+   "image": "lecon-397-moulin-arrete",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "s'arrête",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "problème",
+     "texte": "Le problème",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Les aventures",
+   "texte": "Ensuite viennent les aventures : la poule cherche de l'aide. Elle demande au hérisson, puis au castor.",
+   "image": "lecon-397-aide",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demande",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "aventures",
+     "texte": "Les aventures",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · La solution",
+   "texte": "Après, le problème est résolu : le castor enlève les branches qui bouchaient la rivière.",
+   "image": "lecon-397-castor-branches",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "résolu",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "résolu",
+     "texte": "Le problème est résolu",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · La fin",
+   "texte": "[cheerfully] La fin montre que tout va mieux : « Et depuis, le moulin tourne chaque matin. »",
+   "image": "lecon-397-moulin-tourne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mieux",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fin",
+     "texte": "La fin",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les petits mots",
+   "texte": "Des petits mots aident à suivre l'ordre de l'histoire : un jour, alors, soudain, enfin.",
+   "image": "assets/images/contes/cours-397.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "petits",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "petits",
+     "texte": "Les petits mots",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "jour",
+     "y": 0.78,
+     "liste": [
+      [
+       "un jour",
+       "jour"
+      ],
+      [
+       "alors",
+       "alors"
+      ],
+      [
+       "soudain",
+       "soudain"
+      ],
+      [
+       "enfin",
+       "enfin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un conte a un début, un problème, des aventures et une fin où tout va mieux. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-397-poule-moulin",
+       "texte": "Le début",
+       "detail": "héros, lieu, moment",
+       "au": "début"
+      },
+      {
+       "image": "lecon-397-moulin-arrete",
+       "texte": "Le problème",
+       "detail": "le moulin s'arrête",
+       "au": "problème"
+      },
+      {
+       "image": "lecon-397-aide",
+       "texte": "Les aventures",
+       "detail": "on cherche de l'aide",
+       "au": "aventures"
+      },
+      {
+       "image": "lecon-397-moulin-tourne",
+       "texte": "La fin",
+       "detail": "tout va mieux",
+       "au": "fin"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

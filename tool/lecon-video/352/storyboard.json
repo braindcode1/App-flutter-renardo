@@ -1,0 +1,291 @@
+{
+ "num": 352,
+ "titre": "L'échiquier et ses cases",
+ "matiere": "Logique et échecs",
+ "couleur": "#6D28D9",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 352",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre l'échiquier et ses cases. Tu es prêt ? C'est parti !",
+   "image": "assets/images/logique/cours-352.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "L'échiquier et ses cases"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "64 cases",
+   "texte": "[warmly] L'échiquier est un grand carré de 64 cases : 8 rangées de 8 cases. Les cases sont tour à tour claires et foncées.",
+   "image": "lecon-352-echiquier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "64",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "64",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 64,
+     "legende": "cases",
+     "fin": "Les"
+    },
+    {
+     "type": "badge",
+     "au": "claires",
+     "texte": "Claires et foncées",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Bien le poser",
+   "texte": "[curious] Pour bien le poser, retiens ceci : la case du coin en bas à droite est toujours claire !",
+   "image": "lecon-352-coin-clair",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "retiens",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "droite",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "droite",
+     "texte": "En bas à droite : claire",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Rangées et colonnes",
+   "texte": "Les lignes de gauche à droite sont les rangées, numérotées de 1 à 8. Les lignes de bas en haut sont les colonnes, nommées de a à h.",
+   "image": "lecon-352-echiquier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rangées",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "colonnes",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rangées",
+     "texte": "Rangées : 1 à 8",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "colonnes",
+     "texte": "Colonnes : a à h",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Le nom des cases",
+   "texte": "Chaque case a donc un nom, comme a1 ou e4.",
+   "image": "lecon-352-echiquier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nom",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "a1",
+     "y": 0.78,
+     "liste": [
+      [
+       "a1",
+       "a1"
+      ],
+      [
+       "e4",
+       "e4"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Les pièces",
+   "texte": "[cheerfully] Chaque joueur reçoit 16 pièces : 8 pions, 2 tours, 2 cavaliers, 2 fous, 1 dame et 1 roi.",
+   "image": "lecon-352-pieces",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "16",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "16",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 16,
+     "legende": "pièces",
+     "fin": "pions"
+    },
+    {
+     "type": "puces",
+     "au": "pions",
+     "y": 0.78,
+     "liste": [
+      [
+       "8 pions",
+       "pions"
+      ],
+      [
+       "2 tours",
+       "tours"
+      ],
+      [
+       "2 cavaliers, 2 fous",
+       "cavaliers"
+      ],
+      [
+       "1 dame, 1 roi",
+       "dame"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Le départ",
+   "texte": "Au départ, la dame se place sur une case de sa couleur. Les Blancs jouent toujours en premier, puis chacun joue à son tour.",
+   "image": "lecon-352-dame",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Blancs",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "couleur",
+     "texte": "La dame sur sa couleur",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Blancs",
+     "texte": "Les Blancs d'abord",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : 64 cases, la case claire en bas à droite, des rangées et des colonnes, et 16 pièces par joueur. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-352-echiquier",
+       "texte": "64 cases",
+       "detail": "8 rangées de 8",
+       "au": "64"
+      },
+      {
+       "image": "lecon-352-coin-clair",
+       "texte": "En bas à droite",
+       "detail": "une case claire",
+       "au": "claire"
+      },
+      {
+       "image": "assets/images/logique/cours-352.webp",
+       "texte": "Rangées, colonnes",
+       "detail": "chaque case a un nom",
+       "au": "rangées"
+      },
+      {
+       "image": "lecon-352-pieces",
+       "texte": "16 pièces",
+       "detail": "pour chaque joueur",
+       "au": "16"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

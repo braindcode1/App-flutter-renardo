@@ -1,0 +1,278 @@
+{
+ "num": 359,
+ "titre": "Je révise un peu, plusieurs jours",
+ "matiere": "Apprendre à apprendre",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 359",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre comment réviser pour bien retenir : un peu, plusieurs jours. C'est parti !",
+   "image": "assets/images/apprendre/cours-359.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Je révise un peu, plusieurs jours"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "On oublie un peu",
+   "texte": "[warmly] Ton cerveau oublie un peu chaque jour : c'est normal ! Pour garder un souvenir, il faut le revoir plusieurs fois.",
+   "image": "assets/images/apprendre/cours-359.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "oublie",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "normal",
+     "texte": "Oublier, c'est normal",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "revoir",
+     "texte": "Revoir plusieurs fois",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · L'arbre arrosé",
+   "texte": "[curious] Imagine un écureuil qui arrose son jeune arbre. Un peu d'eau chaque jour vaut mieux qu'un grand seau une seule fois !",
+   "image": "lecon-359-arbre-arrose",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Imagine",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chaque",
+     "texte": "Un peu chaque jour",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "seau",
+     "texte": "Pas un grand seau",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Espacer les révisions",
+   "texte": "Pour une poésie, tu peux la réciter un peu le lundi, le mardi, puis le jeudi. On appelle cela espacer les révisions.",
+   "image": "lecon-359-poesie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lundi",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "espacer",
+     "texte": "Espacer les révisions",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "lundi",
+     "y": 0.78,
+     "liste": [
+      [
+       "Lundi",
+       "lundi"
+      ],
+      [
+       "Mardi",
+       "mardi"
+      ],
+      [
+       "Jeudi",
+       "jeudi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le calendrier",
+   "texte": "[cheerfully] À chaque fois, tu te souviens plus vite. Avec un calendrier, tu peux prévoir quand réviser : le premier jour, le lendemain, puis quelques jours plus tard.",
+   "image": "lecon-359-calendrier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "calendrier",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vite",
+     "texte": "Plus vite !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "premier",
+     "y": 0.78,
+     "liste": [
+      [
+       "1er jour",
+       "premier"
+      ],
+      [
+       "Le lendemain",
+       "lendemain"
+      ],
+      [
+       "Plus tard",
+       "tard"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · 10 minutes",
+   "texte": "Réviser 10 minutes par jour pendant 3 jours marche mieux que 30 minutes d'un coup la veille.",
+   "image": "lecon-359-sablier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mieux",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "10",
+     "texte": "10 min par jour",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "30",
+     "texte": "Pas 30 min la veille",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · En chemin",
+   "texte": "[warmly] Une idée : le trajet vers l'école est un bon moment pour réciter.",
+   "image": "lecon-359-chemin-ecole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "idée",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "réciter",
+     "texte": "Réciter en chemin",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on oublie un peu chaque jour, alors on révise un peu, plusieurs jours, en espaçant les révisions. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/apprendre/cours-359.webp",
+       "texte": "On oublie",
+       "detail": "c'est normal",
+       "au": "oublie"
+      },
+      {
+       "image": "lecon-359-arbre-arrose",
+       "texte": "Un peu",
+       "detail": "plusieurs jours",
+       "au": "révise"
+      },
+      {
+       "image": "lecon-359-calendrier",
+       "texte": "Espacer",
+       "detail": "les révisions",
+       "au": "espaçant"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

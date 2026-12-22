@@ -1,0 +1,241 @@
+{
+ "num": 356,
+ "titre": "Bien jouer et respecter l'autre",
+ "matiere": "Logique et échecs",
+ "couleur": "#6D28D9",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 356",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à bien jouer aux échecs et à respecter l'autre. C'est parti !",
+   "image": "assets/images/logique/cours-356.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Bien jouer et respecter l'autre"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Jouer avec l'autre",
+   "texte": "[warmly] Aux échecs, on joue avec l'autre, pas seulement contre lui. Au début et à la fin de la partie, on se serre la main et on se dit bonjour.",
+   "image": "lecon-356-poignee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "serre",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "avec",
+     "texte": "Jouer avec l'autre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "serre",
+     "texte": "On se serre la main",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le silence",
+   "texte": "[softly] Pendant la partie, on reste silencieux pour laisser l'autre réfléchir.",
+   "image": "lecon-356-silence",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "silencieux",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "silencieux",
+     "texte": "Chut, on réfléchit",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Pièce touchée",
+   "texte": "[curious] Une règle importante : pièce touchée, pièce jouée. Si tu touches exprès une de tes pièces, tu dois la jouer, si c'est possible.",
+   "image": "lecon-356-piece-touchee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "règle",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "touchée",
+     "texte": "Pièce touchée, pièce jouée",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · J'adoube",
+   "texte": "Pour seulement la remettre au milieu de sa case, dis d'abord : j'adoube.",
+   "image": "lecon-356-adoube",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "j'adoube",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "j'adoube",
+     "texte": "« J'adoube »",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Gagner, perdre",
+   "texte": "[cheerfully] Quand on gagne, on ne se moque pas. Quand on perd, on félicite l'autre : chaque partie apprend quelque chose.",
+   "image": "lecon-356-feliciter",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "félicite",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "moque",
+     "texte": "Pas de moquerie",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "félicite",
+     "texte": "On félicite l'autre",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Progresser",
+   "texte": "Après la partie, on peut regarder ensemble les coups, pour progresser tous les deux.",
+   "image": "lecon-356-ensemble",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ensemble",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "progresser",
+     "texte": "Progresser ensemble",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on se serre la main, on reste silencieux, pièce touchée pièce jouée, et on félicite l'autre. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-356-poignee",
+       "texte": "Se serrer la main",
+       "detail": "au début et à la fin",
+       "au": "serre"
+      },
+      {
+       "image": "lecon-356-silence",
+       "texte": "Le silence",
+       "detail": "pour réfléchir",
+       "au": "silencieux"
+      },
+      {
+       "image": "lecon-356-piece-touchee",
+       "texte": "Pièce touchée",
+       "detail": "pièce jouée",
+       "au": "touchée"
+      },
+      {
+       "image": "lecon-356-feliciter",
+       "texte": "Féliciter",
+       "detail": "gagner ou perdre",
+       "au": "félicite"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}
