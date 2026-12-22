@@ -89,6 +89,42 @@ M = {
   ("CE2-CM2", "Mon corps en action", "eleve-marche", "Le cœur, les cinq sens, le cerveau, la sécurité et le repos.",
    ["Mon cœur bat plus vite", "Les cinq sens", "Le cerveau, chef d'orchestre", "Nager, rouler, marcher en sécurité", "Récupérer : boire, respirer, dormir"]),
  ]),
+ "logique": ("Logique et échecs", "#6D28D9", "#ECE4FC", [
+  ("CP-CE2", "Je cherche la règle", "reflechit", "Observer, trouver une règle, déduire et choisir une stratégie.",
+   ["Trouver la règle d'une suite", "Vrai, faux ou on ne sait pas ?", "Déduire avec des indices", "Le sudoku des images", "Choisir une bonne stratégie"]),
+  ("CE1-CM2", "Je découvre les échecs", "tableau", "L'échiquier, le déplacement des pièces, l'échec, le mat et le respect de l'autre joueur.",
+   ["L'échiquier et ses cases", "Le pion, la tour et le fou", "La dame, le roi et le cavalier", "Échec et mat", "Bien jouer et respecter l'autre"]),
+ ]),
+ "apprendre": ("Apprendre à apprendre", "#0F766E", "#D9F2EE", [
+  ("CP-CE2", "Mon cerveau apprend", "eleve-livre", "Se concentrer, mémoriser, se tromper et recommencer.",
+   ["Je me concentre", "Je retiens en me posant des questions", "Je révise un peu, plusieurs jours", "Se tromper aide à apprendre", "Je fais une vraie pause"]),
+  ("CE2-CM2", "Je m'organise", "cartable", "Préparer son cartable, planifier, lire une consigne et demander de l'aide.",
+   ["Je prépare mon cartable", "J'organise ma semaine", "Je lis bien la consigne", "Je me prépare à une évaluation", "Je demande de l'aide"]),
+ ]),
+ "securite": ("La sécurité", "#C2410C", "#FCE5D8", [
+  ("CP-CE2", "En sécurité dehors", "eleve-marche", "À pied, à vélo, en voiture, au bord de l'eau, et quand on est perdu.",
+   ["Traverser la rue avec un adulte", "Les feux et les panneaux", "À vélo : casque et règles", "Au bord de l'eau", "Si je suis perdu"]),
+  ("CE1-CM2", "En sécurité à la maison", "famille", "Brûlures, produits dangereux, incendie, chutes et numéros d'urgence.",
+   ["Les dangers de la cuisine", "Les produits à ne pas toucher", "Que faire en cas de feu ?", "Éviter les chutes et les coupures", "Les numéros d'urgence"]),
+ ]),
+ "argent": ("L'argent", "#A16207", "#FAEFD0", [
+  ("CE1-CE2", "À quoi sert l'argent ?", "eleve-tablette", "Besoins et envies, travail, prix, choix et épargne.",
+   ["Besoin ou envie ?", "D'où vient l'argent ?", "Comparer des prix", "Choisir avec un petit budget", "Épargner pour un projet"]),
+  ("CM1-CM2", "Je deviens un consommateur malin", "reflechit", "Publicité, achats en ligne, réparation, partage et petit projet.",
+   ["Repérer une publicité", "Les achats dans les jeux et sur Internet", "Réparer, échanger, donner", "Partager et aider", "Organiser une kermesse"]),
+ ]),
+ "cuisine": ("La cuisine et le goût", "#B91C1C", "#FBE0DE", [
+  ("CP-CE2", "Je découvre les goûts", "applaudit", "Les saveurs, les saisons, l'origine des aliments et l'hygiène.",
+   ["Sucré, salé, acide, amer", "Les fruits et légumes de saison", "D'où viennent les aliments ?", "Je me lave les mains", "Goûter avec les cinq sens"]),
+  ("CE2-CM2", "Petit chef", "eleve-trophee", "Lire une recette, mesurer, cuisiner avec un adulte et ne pas gaspiller.",
+   ["Lire une recette", "Mesurer les ingrédients", "Cuisiner avec un adulte", "Moins gaspiller", "Les plats du monde"]),
+ ]),
+ "contes": ("Contes, mythes et métiers", "#1D4ED8", "#DEE7FC", [
+  ("CP-CE2", "Il était une fois", "lecture", "Les contes, les fables et l'art d'inventer une histoire.",
+   ["Comment un conte est-il construit ?", "Les contes de Perrault", "Les fables de La Fontaine", "Les héros et leurs épreuves", "J'invente mon conte"]),
+  ("CE2-CM2", "Mythes et métiers", "dictee", "Les mythes grecs et les métiers d'hier et d'aujourd'hui.",
+   ["Les dieux grecs", "Ulysse et le Minotaure", "Les métiers qui soignent et protègent", "Les métiers qui fabriquent et cultivent", "Les métiers d'hier et de demain"]),
+ ]),
 }
 
 plan = {"chapitres": []}

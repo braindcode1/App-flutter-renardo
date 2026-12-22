@@ -66,6 +66,10 @@ class SceneWeb extends StatefulWidget {
   /// Coupé dans les tests (pas de WebView) : le repli est affiché.
   static bool actif = true;
 
+  /// Captures de la fiche du store (tool/store_test.dart) : l'image de la scène, rendue dans un vrai navigateur, prend
+  /// la place de la WebView, absente des tests. Toujours null dans l'application.
+  static Widget Function(String scene)? rendu;
+
   @override
   State<SceneWeb> createState() => _SceneWebState();
 }
@@ -137,6 +141,6 @@ class _SceneWebState extends State<SceneWeb> {
   @override
   Widget build(BuildContext context) => Stack(fit: StackFit.expand, children: [
         if (web != null && !erreur) WebViewWidget(controller: web!),
-        if (erreur) widget.repli else if (!pret) widget.chargement ?? widget.repli,
+        if (erreur) SceneWeb.rendu?.call(widget.controleur.objet) ?? widget.repli else if (!pret) widget.chargement ?? widget.repli,
       ]);
 }

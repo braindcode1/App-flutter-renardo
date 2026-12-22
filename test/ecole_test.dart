@@ -6,11 +6,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/ecole.dart';
+import 'package:renardeau/data/matieres.dart' as app;
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/ecole.dart';
 import 'package:renardeau/ecrans/livre.dart';
 import 'package:renardeau/jeux/catalogue.dart';
+import 'package:renardeau/jeux/circuit.dart';
 import 'package:renardeau/jeux/serveur.dart';
 import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/scene_web.dart';
@@ -66,8 +68,21 @@ void main() {
       };
 
   group('salles de classe', () {
+    test('les 6 matières V3 : chapitres 70 à 81, une salle, une île du circuit', () {
+      const v3 = {'logique': 70, 'apprendre': 72, 'securite': 74, 'argent': 76, 'cuisine': 78, 'contes': 80};
+      for (final e in v3.entries) {
+        expect(contenu.matieres.map((m) => m.id), contains(e.key));
+        final m = app.matieres.firstWhere((m) => m.id == e.key);
+        expect([m.premier, m.dernier], [e.value, e.value + 1], reason: e.key);
+        expect(matiereDuChapitre(e.value), e.key);
+        expect(matiereDuChapitre(e.value + 1), e.key);
+        expect(iles.where((i) => i.matiere == e.key), hasLength(1), reason: e.key);
+      }
+      expect(matiereDuChapitre(82), 'libre');
+    });
+
     test('une salle par matière qui a des chapitres, dans l\'ordre des matières', () {
-      expect([for (final s in contenu.salles) s.id], ['ia', 'citoyennete', 'monde', 'temps', 'histoire', 'anglais', 'francais', 'maths', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'techno', 'geographie', 'terre', 'sport']);
+      expect([for (final s in contenu.salles) s.id], ['ia', 'citoyennete', 'monde', 'temps', 'histoire', 'anglais', 'francais', 'maths', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'techno', 'geographie', 'terre', 'sport', 'logique', 'apprendre', 'securite', 'argent', 'cuisine', 'contes']);
       expect(contenu.matieres.map((m) => m.id), contains('geometrie'), reason: 'prévue, sans chapitre : pas de salle');
       final ia = contenu.salles.first;
       expect(ia.chapitres.map((c) => c.n), [1, 2, 3, 4, 5, 6]);
@@ -86,7 +101,7 @@ void main() {
     test('repli : un chapitre sans matière connue a sa salle générique ; une matière ajoutée apparaît', () {
       final c = avecChapitres([chapitre(90, 'geometrie'), chapitre(91, 'geometrie'), chapitre(92, null), chapitre(93, 'sciences'), chapitre(94, 'sciences')], matieres: {9: null});
       final ids = [for (final s in c.salles) s.id];
-      expect(ids, ['ia', 'citoyennete', 'monde', 'histoire', 'anglais', 'francais', 'maths', 'geometrie', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'techno', 'geographie', 'terre', 'sport', 'chapitre-9', 'chapitre-92', 'chapitre-sciences']);
+      expect(ids, ['ia', 'citoyennete', 'monde', 'histoire', 'anglais', 'francais', 'maths', 'geometrie', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'techno', 'geographie', 'terre', 'sport', 'logique', 'apprendre', 'securite', 'argent', 'cuisine', 'contes', 'chapitre-9', 'chapitre-92', 'chapitre-sciences']);
       final geo = c.salles.firstWhere((s) => s.id == 'geometrie');
       expect(geo.matiere.titre, 'La géométrie');
       expect(geo.chapitres.map((x) => x.n), [90, 91]);

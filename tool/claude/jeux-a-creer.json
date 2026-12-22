@@ -628,5 +628,215 @@
   "matiere": "francais",
   "activite": 114,
   "mecanique": "Une phrase arrive en train : l'enfant l'envoie sur le quai Hier (passé), Aujourd'hui (présent) ou Demain (futur)."
+ },
+ {
+  "id": "enquete-foret",
+  "titre": "L'enquête de la forêt",
+  "matiere": "logique",
+  "activite": 349,
+  "mecanique": "Un goûter a disparu : quatre animaux officiels sont suspects. À chaque indice (« il a des plumes »), l'enfant écarte ceux qui ne correspondent pas, jusqu'au dernier. Le code vérifie qu'une seule solution reste."
+ },
+ {
+  "id": "sudoku-fruits",
+  "titre": "Le sudoku des fruits",
+  "matiere": "logique",
+  "activite": 350,
+  "mecanique": "Une grille 4 × 4 avec quatre fruits : chaque fruit une seule fois par ligne, par colonne et par carré. Grilles créées et vérifiées par le code (solution unique). Une erreur est expliquée en montrant la ligne concernée."
+ },
+ {
+  "id": "derniere-etoile",
+  "titre": "La dernière étoile",
+  "matiere": "logique",
+  "activite": 351,
+  "mecanique": "Jeu de Nim contre un animal : chacun prend 1, 2 ou 3 étoiles, celui qui prend la dernière gagne. L'animal joue d'abord au hasard, puis Renardeau montre l'astuce des multiples de 4."
+ },
+ {
+  "id": "chemin-cavalier",
+  "titre": "Le chemin du cavalier",
+  "matiere": "logique",
+  "activite": 354,
+  "mecanique": "Sur un petit échiquier 5 × 5, l'enfant déplace le cavalier en L pour ramasser les étoiles. Les cases possibles s'éclairent. Le code vérifie que chaque niveau est réalisable."
+ },
+ {
+  "id": "echec-et-mat",
+  "titre": "Échec et mat !",
+  "matiere": "logique",
+  "activite": 355,
+  "mecanique": "De petits problèmes de mat en 1 coup sur un échiquier 8 × 8 : l'enfant touche une pièce, puis sa case. Les coups légaux et le mat sont calculés par le code. Tout coup qui fait mat est accepté."
+ },
+ {
+  "id": "phare-attention",
+  "titre": "Le phare de l'attention",
+  "matiere": "apprendre",
+  "activite": 357,
+  "mecanique": "Renardeau annonce une cible (par exemple les étoiles bleues) : l'enfant ne touche que la cible et laisse passer les distractions. La consigne change à mi-partie. Pas de chrono affiché."
+ },
+ {
+  "id": "palais-memoire",
+  "titre": "Le palais de la mémoire",
+  "matiere": "apprendre",
+  "activite": 358,
+  "mecanique": "Renardeau place des objets dans les pièces d'une maison. Ils se cachent, puis il demande où est chacun. L'enfant répond de mémoire avant de vérifier, d'abord 3 objets, puis 5."
+ },
+ {
+  "id": "jardin-revisions",
+  "titre": "Le jardin des révisions",
+  "matiere": "apprendre",
+  "activite": 359,
+  "mecanique": "Chaque plante est une petite question ; il faut l'arroser un peu, plusieurs jours de suite. L'enfant répartit les arrosages sur un calendrier de jeu et voit qu'une révision espacée fait mieux pousser que tout le même jour."
+ },
+ {
+  "id": "cartable-demain",
+  "titre": "Le cartable de demain",
+  "matiere": "apprendre",
+  "activite": 362,
+  "mecanique": "L'emploi du temps du lendemain est montré en images : l'enfant met les bonnes affaires dans le cartable et laisse le superflu."
+ },
+ {
+  "id": "consigne-piege",
+  "titre": "La bonne consigne",
+  "matiere": "apprendre",
+  "activite": 364,
+  "mecanique": "Une consigne à deux étapes est lue et écrite (« touche le plus petit, puis le rouge ») : l'enfant la suit dans l'ordre. Les mots importants s'éclairent après une erreur."
+ },
+ {
+  "id": "traverse-renardeau",
+  "titre": "Traverse avec Renardeau",
+  "matiere": "securite",
+  "activite": 367,
+  "mecanique": "Au passage piéton, l'enfant choisit les gestes dans l'ordre : s'arrêter, donner la main à un adulte, regarder à gauche, à droite, encore à gauche, écouter, traverser sans courir. Aucun accident n'est montré."
+ },
+ {
+  "id": "permis-velo",
+  "titre": "Le permis vélo",
+  "matiere": "securite",
+  "activite": 369,
+  "mecanique": "L'enfant équipe le vélo (casque, freins, lumières, sonnette, gilet), puis suit un petit parcours en respectant le feu et le stop."
+ },
+ {
+  "id": "perdu-trouve",
+  "titre": "Si je suis perdu",
+  "matiere": "securite",
+  "activite": 371,
+  "mecanique": "Dans un parc, Renardeau est séparé de son adulte : l'enfant choisit les bons réflexes (rester sur place, appeler, demander de l'aide à une personne qui travaille là, ne suivre personne). Le ton reste rassurant."
+ },
+ {
+  "id": "maison-dangers",
+  "titre": "La maison sans danger",
+  "matiere": "securite",
+  "activite": 372,
+  "mecanique": "Dans une cuisine dessinée en code, l'enfant repère ce qui n'est pas sûr (manche de casserole qui dépasse, produit ouvert, couteau au bord) et choisit la bonne correction, faite par un adulte."
+ },
+ {
+  "id": "numeros-urgence",
+  "titre": "Le bon numéro",
+  "matiere": "securite",
+  "activite": 376,
+  "mecanique": "Une situation est lue : l'enfant choisit le numéro français utile (15 santé, 17 police, 18 pompiers, 112 partout en Europe, 119 enfance en danger). Le 112 est accepté pour toute urgence vitale. Rappel : jamais pour jouer."
+ },
+ {
+  "id": "besoin-envie",
+  "titre": "Besoin ou envie ?",
+  "matiere": "argent",
+  "activite": 377,
+  "mecanique": "Des cartes arrivent (manger, se loger, un jouet, des bonbons, un manteau) : l'enfant les range. Certaines cartes dépendent de la situation : les deux choix sont alors acceptés et expliqués."
+ },
+ {
+  "id": "juste-prix",
+  "titre": "Le meilleur prix",
+  "matiere": "argent",
+  "activite": 379,
+  "mecanique": "Deux offres sont comparées (3 pommes pour 2 € ou 6 pommes pour 3 €) : l'enfant trouve la moins chère à l'unité avec l'aide d'un dessin. Les prix sont inventés et calculés par le code, sans marque."
+ },
+ {
+  "id": "tirelire-projet",
+  "titre": "La tirelire du projet",
+  "matiere": "argent",
+  "activite": 381,
+  "mecanique": "L'enfant veut un cerf-volant : chaque semaine de jeu, il choisit d'épargner ou de dépenser un peu, et voit la barre du projet avancer. Aucun choix n'est moqué. Aucun argent réel, aucun achat dans l'app."
+ },
+ {
+  "id": "detective-pub",
+  "titre": "Le détective des pubs",
+  "matiere": "argent",
+  "activite": 382,
+  "mecanique": "Des affiches inventées et sans marque défilent : l'enfant trouve l'astuce utilisée (couleurs vives, « vite, plus que 2 », un personnage amusant) et dit si c'est une publicité ou une information."
+ },
+ {
+  "id": "kermesse-ecole",
+  "titre": "La kermesse de l'école",
+  "matiere": "argent",
+  "activite": 386,
+  "mecanique": "L'enfant tient un stand : il choisit les achats, fixe un prix juste, sert des animaux et compte ce qui reste pour la classe. Dépenses, recettes et bénéfice sont calculés par le code et montrés avec des pièces."
+ },
+ {
+  "id": "labo-saveurs",
+  "titre": "Le labo des saveurs",
+  "matiere": "cuisine",
+  "activite": 387,
+  "mecanique": "Un aliment apparaît : l'enfant choisit sa saveur principale parmi sucré, salé, acide et amer. Les exemples sont nets (citron, chocolat noir, chips, miel) et expliqués."
+ },
+ {
+  "id": "marche-saisons",
+  "titre": "Le marché des saisons",
+  "matiere": "cuisine",
+  "activite": 388,
+  "mecanique": "Un panier par saison : l'enfant range fraise, cerise, melon, pomme, poire, citrouille, poireau, orange selon la saison habituelle en France. Quand plusieurs saisons conviennent, elles sont toutes acceptées."
+ },
+ {
+  "id": "mains-propres",
+  "titre": "Les mains propres",
+  "matiere": "cuisine",
+  "activite": 390,
+  "mecanique": "Remettre les étapes dans l'ordre : mouiller, savonner, frotter partout pendant 30 secondes, rincer, sécher. L'enfant frotte ensuite l'écran pour faire disparaître les taches."
+ },
+ {
+  "id": "recette-ordre",
+  "titre": "La recette en ordre",
+  "matiere": "cuisine",
+  "activite": 392,
+  "mecanique": "Une recette illustrée est mélangée (crêpes, puis salade de fruits, puis pain) : l'enfant remet les étapes dans l'ordre. Les ordres équivalents sont acceptés. Couteau, four et feu : toujours avec un adulte."
+ },
+ {
+  "id": "frigo-malin",
+  "titre": "Le frigo malin",
+  "matiere": "cuisine",
+  "activite": 395,
+  "mecanique": "L'enfant choisit quoi manger en premier dans le frigo, puis invente un plat avec des restes. Il apprend que « à consommer jusqu'au » doit être respecté et que « à consommer de préférence avant » indique surtout la qualité."
+ },
+ {
+  "id": "conte-en-ordre",
+  "titre": "Le conte en ordre",
+  "matiere": "contes",
+  "activite": 397,
+  "mecanique": "Un conte raconté avec nos mots est découpé en 5 tableaux : début, problème, aventures, solution, fin. L'enfant les remet dans l'ordre et les relie sur un grand livre."
+ },
+ {
+  "id": "qui-dans-conte",
+  "titre": "Qui est-ce dans le conte ?",
+  "matiere": "contes",
+  "activite": 398,
+  "mecanique": "Renardeau donne des indices sur un conte de Perrault (une chaussure de verre, des bottes, des cailloux) : l'enfant touche le bon objet et retrouve le titre."
+ },
+ {
+  "id": "morale-fable",
+  "titre": "La morale de la fable",
+  "matiere": "contes",
+  "activite": 399,
+  "mecanique": "Une fable de La Fontaine est résumée en deux phrases avec les animaux officiels : l'enfant choisit la leçon à retenir parmi trois phrases simples."
+ },
+ {
+  "id": "labyrinthe-minotaure",
+  "titre": "Le fil d'Ariane",
+  "matiere": "contes",
+  "activite": 403,
+  "mecanique": "Dans un labyrinthe vu de haut, l'enfant déroule le fil jusqu'au centre, prend l'étoile, puis suit le fil pour ressortir. Le Minotaure n'est pas montré : Renardeau raconte. Labyrinthes générés et vérifiés par le code."
+ },
+ {
+  "id": "grand-forum-metiers",
+  "titre": "Le forum des métiers",
+  "matiere": "contes",
+  "activite": 404,
+  "mecanique": "Un problème arrive (un mal de dents, un animal malade, un départ de feu, une personne à secourir en mer) : l'enfant appelle le bon métier. Les métiers sont toujours nommés au féminin et au masculin."
  }
 ]

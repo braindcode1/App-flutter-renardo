@@ -3,6 +3,7 @@
 //   node tester.js scene           → la scène de Renardeau (scene-renardeau.js) ; scénario : scene-renardeau.test.js
 //   node tester.js circuit         → le circuit des jeux (scene-circuit.js) ; scénario : scene-circuit.test.js
 //   node tester.js carte           → la carte « Mon école » (scene-carte.js) ; scénario : scene-carte.test.js
+// Réglages : LARGEUR, HAUTEUR, ECHELLE (écran), ADRESSE (page), SCENARIO (autre fichier de gestes : captures-store.cjs).
 // Si jeux/<id>.test.js existe, il exporte `async (page) => {…}` : les gestes d'une partie (clics, attentes).
 // Le jeu tourne en accéléré (×4, paramètre ?vite) ; le test attend ensuite le message « fin ».
 const { chromium } = require('playwright');
@@ -39,7 +40,7 @@ const srv = http.createServer((q, r) => {
 }).listen(0, async () => {
   const base = `http://127.0.0.1:${srv.address().port}`;
   const nav = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
-  const page = await nav.newPage({ viewport: { width: 412, height: Number(process.env.HAUTEUR || 870) }, deviceScaleFactor: Number(process.env.ECHELLE || 1) });
+  const page = await nav.newPage({ viewport: { width: Number(process.env.LARGEUR || 412), height: Number(process.env.HAUTEUR || 870) }, deviceScaleFactor: Number(process.env.ECHELLE || 1) });
   const erreurs = [], dehors = [];
   page.on('pageerror', (e) => erreurs.push(String(e)));
   page.on('console', (m) => m.type() === 'error' && erreurs.push(m.text()));
@@ -58,13 +59,13 @@ const srv = http.createServer((q, r) => {
     }));
     addEventListener('DOMContentLoaded', () => { const bas = document.querySelector('#bas'); if (bas) new MutationObserver(voir).observe(bas, { childList: true }); });
   });
-  await page.goto(scene ? `${base}${pageApp.adresse}` : `${base}/?jeu=${id}&vite`);
+  await page.goto(scene ? `${base}${process.env.ADRESSE || pageApp.adresse}` : `${base}/?jeu=${id}&vite`);
   const messages = () => page.evaluate(() => (window.__messages || []).map((m) => JSON.parse(m)));
   await page.waitForFunction(() => (window.__messages || []).some((m) => /"type":"(pret|erreur)"/.test(m)), null, { timeout: 60000 }).catch(() => erreurs.push('le jeu ne démarre pas'));
   await page.waitForTimeout(1500);
   fs.mkdirSync(path.join(__dirname, 'captures-test'), { recursive: true });
   await page.screenshot({ path: path.join(__dirname, 'captures-test', `${id}.png`) });
-  const scenario = scene ? path.join(__dirname, pageApp.scenario) : path.join(__dirname, 'jeux', `${id}.test.js`);
+  const scenario = process.env.SCENARIO ? path.resolve(process.env.SCENARIO) : scene ? path.join(__dirname, pageApp.scenario) : path.join(__dirname, 'jeux', `${id}.test.js`);
   let fin = null;
   if (fs.existsSync(scenario)) {
     try { await require(scenario)(page); } catch (e) { erreurs.push(`scénario : ${e}`); }

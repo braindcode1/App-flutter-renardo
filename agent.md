@@ -1,6 +1,9 @@
 # Leçons animées, quiz et réponses de l'I.A. — plan pour plusieurs sessions d'agent
 
-Branche de départ : `claude/lecons-animees`. Chaque session travaille sur **sa propre branche**
+> **Vidéos de cours : lis d'abord `tool/lecon-video/REPARTITION.md`** (qui fait quoi, ce qui est déjà payé). Les outils
+> vidéo sont sur `main` : une branche de vidéos part de `main`. Les écrans de la section 1 ne sont pas encore sur `main`.
+
+Branche de départ pour les tâches de la section 2 : `claude/lecons-animees`. Chaque session travaille sur **sa propre branche**
 (`claude/lecons-animees-<tâche>`) créée depuis celle-ci, ne touche **que ses fichiers**, et ne pousse ni ne fusionne sur
 `main` sans l'accord du propriétaire. Commits en français. Aucune clé dans le dépôt (la clé API est lue dans
 `RENARDEAU_API_KEY`, jamais affichée). Respecter `jeux-src/CONSIGNES.md` : aucune IA, aucun réseau, aucun traceur, aucun
@@ -119,7 +122,7 @@ Tu produis les vidéos de cours de Renardeau, leçons DEBUT à FIN (dépôt brai
 Lis d'abord agent.md, sections 1 bis et 1 ter : la méthode et les outils y sont. Tout est dans ce dépôt.
 
 Règles :
-- Branche claude/lecons-video-DEBUT-FIN, créée depuis claude/lecons-animees. Jamais main. Pas de PR. Pousse cette
+- Branche claude/lecons-video-DEBUT-FIN, créée depuis main (lis d'abord tool/lecon-video/REPARTITION.md). Jamais main. Pas de PR. Pousse cette
   branche après chaque tranche de 10 leçons (git push -u origin claude/lecons-video-DEBUT-FIN), jamais une autre.
 - Chaque MP4 terminé est déposé comme fichier de la pré-release GitHub « lecons-video » (crée-la si absente,
   prerelease true, sur claude/lecons-animees), nom lecon-NN.mp4. C'est le seul endroit où les vidéos survivent.

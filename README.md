@@ -1,7 +1,7 @@
 # Renardeau — l'IA des enfants (application Flutter)
 
-Application pour les 6-11 ans, à utiliser avec un adulte : 296 activités (l'intelligence artificielle, créer un jeu, les élections, la géographie, l'histoire du CP à la 6e, l'anglais, le français, les maths, l'espagnol, les sciences, l'EMC, les arts et la technologie du CP au CM2) pour découvrir l'intelligence
-artificielle, 94 jeux en 3D avec Renardeau, lecture à voix haute (et enregistrements en anglais). Elle accompagne le livre « L'IA pour les
+Application pour les 6-11 ans, à utiliser avec un adulte : 406 activités (l'intelligence artificielle, créer un jeu, les élections, la géographie, l'histoire du CP à la 6e, l'anglais, le français, les maths, l'espagnol, les sciences, l'EMC, les arts et la technologie du CP au CM2) pour découvrir l'intelligence
+artificielle, 164 jeux en 3D avec Renardeau, lecture à voix haute (et enregistrements en anglais). Elle accompagne le livre « L'IA pour les
 enfants » des Ateliers de Renardeau.
 
 ## Principes
@@ -39,11 +39,13 @@ flutter pub get
 flutter analyze --no-fatal-infos
 flutter test
 flutter test tool/captures_test.dart --update-goldens   # refaire les maquettes
+sh tool/captures-store.sh  # refaire les 8 captures de la fiche Google Play (vrais écrans, 3D rendue dans Chromium)
 
 cd jeux-src && npm ci
 npm run build              # reconstruit assets/jeux/jeu.bundle.js
 node tester.js <id>        # joue un jeu dans Chromium sans écran (captures-test/<id>.png)
 node tester.js carte       # la carte « Mon école » (CARTE_VIDE=1 : sans aucun modèle, décor dessiné en code)
+SCENARIO=scene-carte-cadrage.test.js node tester.js carte  # la classe présentée reste bien en vue
 ```
 
 ## Le visage et les gestes de Renardeau
