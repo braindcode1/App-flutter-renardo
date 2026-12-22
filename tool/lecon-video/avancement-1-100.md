@@ -31,12 +31,12 @@
 | 21 | faite | 53 s | ≈ 424 |
 | 22 | faite | 62 s | ≈ 477 |
 | 23 | faite | 55 s | ≈ 420 |
-| 24 | rendu à venir | 51 s | ≈ 401 |
-| 25 | rendu à venir | 56 s | ≈ 442 |
-| 26 | rendu à venir | 58 s | ≈ 464 |
-| 27 | rendu à venir | 57 s | ≈ 435 |
-| 28 | rendu à venir | 59 s | ≈ 473 |
-| 29 | rendu à venir | 61 s | ≈ 500 |
+| 24 | faite | 51 s | ≈ 401 |
+| 25 | faite | 56 s | ≈ 442 |
+| 26 | faite | 58 s | ≈ 464 |
+| 27 | faite | 57 s | ≈ 435 |
+| 28 | faite | 59 s | ≈ 473 |
+| 29 | faite | 61 s | ≈ 500 |
 | 30 | rendu à venir | 62 s | ≈ 488 |
 | 31 | rendu à venir | 60 s | ≈ 470 |
 | 32 | rendu à venir | 62 s | ≈ 472 |
