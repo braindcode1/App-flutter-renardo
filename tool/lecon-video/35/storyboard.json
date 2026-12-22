@@ -5,7 +5,7 @@
  "couleur": "#1F4E9C",
  "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -222,7 +222,7 @@
   {
    "clip": "scene-7",
    "chapitre": "Le savais-tu ?",
-   "texte": "[softly] Le savais-tu ? Les femmes ont obtenu le droit de vote en 1944, et ont voté pour la première fois en 1945.",
+   "texte": "[softly] Le savais-tu ? En France, les femmes ont obtenu le droit de vote en 1944, et ont voté pour la première fois en 1945.",
    "image": "lecon-35-vote-ancien",
    "presenter": "PresenterADroite",
    "gestes": [
