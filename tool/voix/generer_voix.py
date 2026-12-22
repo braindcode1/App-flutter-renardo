@@ -33,6 +33,7 @@ VOICE_ID = "mvhJVdVoTWVUtL4keT7W"  # Simon - Voix Radio
 MODELE = "eleven_v4"
 NIVEAU = -18.7  # LUFS, celui des autres voix
 DEBIT = "40k"  # assez pour une voix seule : la moitié du poids
+TARIF = 0.5  # crédits par caractère, eleven_v4, jusqu'au 31/12/2026
 VERROU = threading.Lock()
 SALLES_V3 = ["logique", "apprendre", "securite", "argent", "cuisine", "contes"]
 
@@ -112,12 +113,17 @@ def a_faire(longs=False):
     return liste
 
 
-def ranger(clip, mp3_source, texte):
-    """Convertit au format des voix existantes, puis inscrit le clip dans index.json."""
-    sortie = VOIX / f"{clip}.mp3"
-    mesure = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(mp3_source), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True, check=True).stderr
-    gain = min(20.0, max(-20.0, NIVEAU - float(re.findall(r"I:\s+(-[\d.]+) LUFS", mesure)[-1])))
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp3_source), "-af", f"volume={gain:.2f}dB,alimiter=limit=0.95:level=false", "-map_metadata", "-1", "-ac", "1", "-ar", "44100", "-b:a", DEBIT, str(sortie)], check=True)
+def ranger(clip, octets, texte):
+    """Convertit un MP3 (ses octets) au format des voix existantes, puis inscrit le clip dans index.json."""
+    # ffmpeg ne reçoit que des chemins fabriqués ici : jamais un nom venu de la ligne de commande
+    with tempfile.TemporaryDirectory() as d:
+        entree, sortie = Path(d) / "entree.mp3", Path(d) / "sortie.mp3"
+        entree.write_bytes(octets)
+        mesure = subprocess.run(["ffmpeg", "-hide_banner", "-i", entree, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True, check=True).stderr
+        gain = min(20.0, max(-20.0, NIVEAU - float(re.findall(r"I:\s+(-[\d.]+) LUFS", mesure)[-1])))
+        filtre = f"volume={gain:.2f}dB,alimiter=limit=0.95:level=false"
+        subprocess.run(["ffmpeg", "-v", "error", "-i", entree, "-af", filtre, "-map_metadata", "-1", "-ac", "1", "-ar", "44100", "-b:a", DEBIT, sortie], check=True)
+        (VOIX / f"{clip}.mp3").write_bytes(sortie.read_bytes())
     with VERROU:
         idx = lire_index()
         idx[clip] = texte
@@ -128,46 +134,40 @@ def generer(cle, clip, texte):
     url = f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}?output_format=mp3_44100_128"
     corps = json.dumps({"text": texte, "model_id": MODELE, "language_code": "fr"}).encode()
     req = urllib.request.Request(url, data=corps, headers={"xi-api-key": cle, "Content-Type": "application/json", "Accept": "audio/mpeg"})
-    with urllib.request.urlopen(req, timeout=120) as r, tempfile.NamedTemporaryFile(suffix=".mp3") as f:
-        f.write(r.read())
-        f.flush()
-        ranger(clip, f.name, texte)
+    with urllib.request.urlopen(req, timeout=120) as r:
+        ranger(clip, r.read(), texte)
 
 
-def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--simuler", action="store_true")
-    p.add_argument("--longs", action="store_true")
-    p.add_argument("--credits", type=float)
-    p.add_argument("--a-faire", metavar="FICHIER")
-    p.add_argument("--ajouter", nargs=2, metavar=("CLIP", "MP3"))
-    a = p.parse_args()
-    if a.ajouter:
-        textes = dict(clips_voulus(longs=True))
-        clip, mp3 = a.ajouter
-        if clip not in textes:
-            sys.exit(f"clip inconnu : {clip}")
-        return ranger(clip, mp3, textes[clip])
-    liste, cout = [], 0.0
-    for c, t in a_faire(a.longs):
-        cout += len(t) * .5  # tarif eleven_v4 jusqu'au 31/12/2026
-        if a.credits and cout > a.credits:
+def ajouter(nom, mp3):
+    """Range un MP3 déjà enregistré, si son nom est un de ceux attendus."""
+    trouve = next(((c, t) for c, t in clips_voulus(longs=True) if c == nom), None)
+    if trouve is None:
+        sys.exit(f"clip inconnu : {nom}")
+    ranger(trouve[0], Path(mp3).read_bytes(), trouve[1])
+
+
+def dans_le_budget(liste, credits):
+    """Le début de la liste, sans dépasser ce nombre de crédits (None : tout)."""
+    garde, cout = [], 0.0
+    for c, t in liste:
+        cout += len(t) * TARIF
+        if credits and cout > credits:
             break
-        liste.append((c, t))
-    if a.simuler or a.a_faire:
-        genres = {}
-        for c, t in liste:
-            genres.setdefault(c.split("-")[0], []).append(len(t))
-        for genre, l in genres.items():
-            print(f"{genre:12} {len(l):5} clips {sum(l):7} caractères {sum(l) / 2:8.0f} crédits")
-        print(f"{'total':12} {len(liste):5} clips {sum(len(t) for _, t in liste):7} caractères {sum(len(t) for _, t in liste) / 2:8.0f} crédits ({MODELE}, voix {VOICE_ID})")
-        if a.a_faire:
-            Path(a.a_faire).write_text(json.dumps([{"clip": c, "texte": t} for c, t in liste], ensure_ascii=False, indent=1))
-        return
-    cle = os.environ.get("ELEVENLABS_API_KEY")
-    if not cle:
-        sys.exit("ELEVENLABS_API_KEY manquante : utilise --a-faire et le connecteur ElevenLabs (generations_count 1).")
-    # la première erreur (crédits épuisés, clé refusée) arrête les suivantes : jamais de second essai payant
+        garde.append((c, t))
+    return garde
+
+
+def compter(liste):
+    genres = {}
+    for c, t in liste:
+        genres.setdefault(c.split("-")[0], []).append(len(t))
+    genres["total"] = [len(t) for _, t in liste]
+    for genre, l in genres.items():
+        print(f"{genre:12} {len(l):5} clips {sum(l):7} caractères {sum(l) * TARIF:8.0f} crédits")
+
+
+def tout_generer(cle, liste):
+    """Quatre à la fois. La première erreur (crédits épuisés, clé refusée) arrête les suivantes : jamais de second essai payant."""
     arret = threading.Event()
 
     def un(ct):
@@ -184,6 +184,28 @@ def main():
         list(pool.map(un, liste))
     if arret.is_set():
         sys.exit(1)
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--simuler", action="store_true")
+    p.add_argument("--longs", action="store_true")
+    p.add_argument("--credits", type=float)
+    p.add_argument("--a-faire", metavar="FICHIER")
+    p.add_argument("--ajouter", nargs=2, metavar=("CLIP", "MP3"))
+    a = p.parse_args()
+    if a.ajouter:
+        return ajouter(*a.ajouter)
+    liste = dans_le_budget(a_faire(a.longs), a.credits)
+    if a.simuler or a.a_faire:
+        compter(liste)
+        if a.a_faire:
+            Path(a.a_faire).write_text(json.dumps([{"clip": c, "texte": t} for c, t in liste], ensure_ascii=False, indent=1))
+        return
+    cle = os.environ.get("ELEVENLABS_API_KEY")
+    if not cle:
+        sys.exit("ELEVENLABS_API_KEY manquante : utilise --a-faire et le connecteur ElevenLabs (generations_count 1).")
+    tout_generer(cle, liste)
 
 
 if __name__ == "__main__":
