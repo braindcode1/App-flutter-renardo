@@ -1,0 +1,345 @@
+{
+ "num": 202,
+ "titre": "Que mangent les animaux ?",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 202",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir ce que mangent les animaux. Tu es prêt ? C'est parti !",
+   "image": "assets/images/biologie/cours-202.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Que mangent les animaux ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Manger pour vivre",
+   "texte": "[warmly] Tous les animaux doivent manger pour vivre et grandir.",
+   "image": "assets/images/biologie/cours-202.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grandir",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "vivre",
+     "y": 0.78,
+     "liste": [
+      [
+       "pour vivre",
+       "vivre"
+      ],
+      [
+       "pour grandir",
+       "grandir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les herbivores",
+   "texte": "Ceux qui mangent seulement des végétaux, comme l'herbe ou les fruits, sont herbivores : le lapin, le chevreuil, l'escargot.",
+   "image": "lecon-202-herbivores",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "herbivores",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "végétaux",
+     "texte": "Seulement des végétaux",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "herbivores",
+     "texte": "Herbivores",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "lapin",
+     "y": 0.78,
+     "liste": [
+      [
+       "lapin",
+       "lapin"
+      ],
+      [
+       "chevreuil",
+       "chevreuil"
+      ],
+      [
+       "escargot",
+       "l'escargot"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les carnivores",
+   "texte": "[curious] Ceux qui mangent d'autres animaux sont carnivores : le loup, la chouette, le brochet.",
+   "image": "lecon-202-carnivores",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "carnivores",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "carnivores",
+     "texte": "Carnivores",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "loup",
+     "y": 0.78,
+     "liste": [
+      [
+       "loup",
+       "loup"
+      ],
+      [
+       "chouette",
+       "chouette"
+      ],
+      [
+       "brochet",
+       "brochet"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les omnivores",
+   "texte": "Ceux qui mangent à la fois des végétaux et des animaux sont omnivores, comme le sanglier et le blaireau.",
+   "image": "lecon-202-omnivores",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "omnivores",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "omnivores",
+     "y": 0.62,
+     "gauche": "Végétaux",
+     "droite": "Animaux",
+     "resultat": "Omnivore"
+    },
+    {
+     "type": "badge",
+     "au": "sanglier",
+     "texte": "Sanglier, blaireau",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Plus précis",
+   "texte": "On peut être plus précis ! La chauve-souris de nos régions est insectivore : elle chasse les insectes. La tourterelle est granivore : elle mange surtout des graines.",
+   "image": "lecon-202-chauve-souris",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "précis",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "insectivore",
+     "texte": "Insectivore",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "granivore",
+     "texte": "Granivore",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-202-tourterelle",
+    "au": "tourterelle"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les indices de la bouche",
+   "texte": "[curious] La bouche donne des indices. Le loup a des crocs pointus pour déchirer la viande. La vache a de grosses dents plates pour broyer l'herbe.",
+   "image": "lecon-202-vache",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "indices",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "crocs",
+     "texte": "Crocs pointus : viande",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "dents",
+     "texte": "Dents plates : herbe",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? L'estomac de la vache a 4 compartiments : la panse, le bonnet, le feuillet et la caillette.",
+   "image": "lecon-202-vache",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "4",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "4",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 4,
+     "legende": "compartiments",
+     "fin": "la"
+    },
+    {
+     "type": "puces",
+     "au": "panse",
+     "y": 0.78,
+     "liste": [
+      [
+       "panse",
+       "panse"
+      ],
+      [
+       "bonnet",
+       "bonnet"
+      ],
+      [
+       "feuillet",
+       "feuillet"
+      ],
+      [
+       "caillette",
+       "caillette"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les herbivores mangent des végétaux, les carnivores mangent des animaux, et les omnivores mangent les deux. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-202-herbivores",
+       "texte": "Herbivores",
+       "detail": "des végétaux",
+       "au": "herbivores"
+      },
+      {
+       "image": "lecon-202-carnivores",
+       "texte": "Carnivores",
+       "detail": "des animaux",
+       "au": "carnivores"
+      },
+      {
+       "image": "lecon-202-omnivores",
+       "texte": "Omnivores",
+       "detail": "les deux",
+       "au": "omnivores"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "num": 266,
+ "titre": "Monet et les nymphéas",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 266",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part découvrir un grand peintre : Claude Monet, et ses tableaux de nymphéas. C'est parti !",
+   "image": "assets/images/art/cours-266.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Monet et les nymphéas"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Claude Monet",
+   "texte": "[warmly] Claude Monet est un peintre français, né en 1840. C'est l'un des grands peintres de l'impressionnisme.",
+   "image": "lecon-266-peintre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1840",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Claude",
+     "texte": "Claude Monet",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "drapeau",
+     "au": "français"
+    },
+    {
+     "type": "duree",
+     "au": "1840",
+     "texte": "né en 1840",
+     "x": 0.75,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "l'impressionnisme",
+     "texte": "L'impressionnisme",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'impressionnisme",
+   "texte": "[curious] Les impressionnistes peignent souvent dehors. Avec de petites touches de couleur, ils montrent la lumière qui change.",
+   "image": "lecon-266-peintre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lumière",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "dehors",
+     "y": 0.78,
+     "liste": [
+      [
+       "dehors",
+       "dehors"
+      ],
+      [
+       "petites touches",
+       "touches"
+      ],
+      [
+       "la lumière",
+       "lumière"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Le mot impressionnisme vient d'un tableau de Monet : Impression, soleil levant.",
+   "image": "lecon-266-soleil-levant",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Impression",
+     "texte": "Impression, soleil levant",
+     "x": 0.25,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le jardin de Giverny",
+   "texte": "À Giverny, en Normandie, Monet a créé un jardin avec un bassin et un petit pont japonais.",
+   "image": "lecon-266-giverny",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jardin",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Giverny",
+     "texte": "Giverny · Normandie",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "puces",
+     "au": "bassin",
+     "y": 0.78,
+     "liste": [
+      [
+       "un bassin",
+       "bassin"
+      ],
+      [
+       "un pont japonais",
+       "pont"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les nymphéas",
+   "texte": "[softly] Sur l'eau flottent des nymphéas. Ce sont des fleurs aquatiques, qu'on appelle souvent nénuphars.",
+   "image": "lecon-266-nympheas",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fleurs",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nymphéas",
+     "texte": "Les nymphéas",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "aquatiques",
+     "texte": "Fleurs aquatiques",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "nénuphars",
+     "texte": "Ou nénuphars",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La lumière qui change",
+   "texte": "[excited] Monet les a peints des centaines de fois : le matin, le soir, au soleil ou sous les nuages !",
+   "image": "lecon-266-lumieres",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "centaines",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "centaines",
+     "texte": "Des centaines de fois",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "matin",
+     "y": 0.78,
+     "liste": [
+      [
+       "le matin",
+       "matin"
+      ],
+      [
+       "le soir",
+       "soir"
+      ],
+      [
+       "au soleil",
+       "soleil"
+      ],
+      [
+       "sous les nuages",
+       "nuages"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "L'Orangerie",
+   "texte": "On peut admirer de très grands Nymphéas au musée de l'Orangerie, à Paris.",
+   "image": "lecon-266-orangerie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grands",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "grands",
+     "texte": "De très grands Nymphéas",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "lieu",
+     "au": "musée",
+     "texte": "Musée de l'Orangerie · Paris",
+     "x": 0.25,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : Monet, un peintre impressionniste. Son jardin de Giverny et ses nymphéas. La lumière qui change. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-266-peintre",
+       "texte": "Claude Monet",
+       "detail": "peintre impressionniste",
+       "au": "Monet"
+      },
+      {
+       "image": "lecon-266-giverny",
+       "texte": "Giverny",
+       "detail": "son jardin",
+       "au": "Giverny"
+      },
+      {
+       "image": "lecon-266-nympheas",
+       "texte": "Les nymphéas",
+       "detail": "des nénuphars",
+       "au": "nymphéas"
+      },
+      {
+       "image": "lecon-266-lumieres",
+       "texte": "La lumière",
+       "detail": "qui change",
+       "au": "lumière"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

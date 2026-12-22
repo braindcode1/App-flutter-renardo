@@ -1,0 +1,319 @@
+{
+ "num": 323,
+ "titre": "Transparent, translucide ou opaque ?",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 323",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir si un objet est transparent, translucide ou opaque. C'est parti !",
+   "image": "assets/images/terre/cours-323.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Transparent, translucide ou opaque ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Transparent",
+   "texte": "[warmly] Un objet transparent laisse passer la lumière, et on voit nettement à travers. Par exemple : une vitre, de l'eau claire, un verre.",
+   "image": "lecon-323-transparent",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nettement",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "transparent",
+     "texte": "Transparent",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "nettement",
+     "texte": "Je vois bien",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "vitre",
+     "y": 0.78,
+     "liste": [
+      [
+       "une vitre",
+       "vitre"
+      ],
+      [
+       "de l'eau claire",
+       "l'eau"
+      ],
+      [
+       "un verre",
+       "verre"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Translucide",
+   "texte": "[curious] Un objet translucide laisse aussi passer la lumière, mais on ne voit pas nettement à travers. Les formes paraissent floues.",
+   "image": "lecon-323-translucide",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "floues",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "translucide",
+     "texte": "Translucide",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "floues",
+     "texte": "Je vois flou",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Des exemples",
+   "texte": "C'est le cas du papier calque, du verre dépoli ou du papier sulfurisé.",
+   "image": "lecon-323-calque",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "calque",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "C'est",
+     "texte": "Translucide",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "calque",
+     "y": 0.78,
+     "liste": [
+      [
+       "papier calque",
+       "calque"
+      ],
+      [
+       "verre dépoli",
+       "dépoli"
+      ],
+      [
+       "papier sulfurisé",
+       "sulfurisé"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Opaque",
+   "texte": "Un objet opaque ne laisse pas passer la lumière. Le bois, le carton, une pierre, et même ta main sont opaques !",
+   "image": "lecon-323-opaque",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "main",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "opaque",
+     "texte": "Opaque",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "lumière",
+     "texte": "Je ne vois rien",
+     "x": 0.45,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "bois",
+     "y": 0.78,
+     "liste": [
+      [
+       "le bois",
+       "bois"
+      ],
+      [
+       "le carton",
+       "carton"
+      ],
+      [
+       "une pierre",
+       "pierre"
+      ],
+      [
+       "ta main",
+       "main"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les ombres",
+   "texte": "[curious] Regarde les ombres ! Un objet opaque fait une ombre bien sombre. Un objet translucide fait une ombre plus pâle.",
+   "image": "lecon-323-ombres",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Regarde",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sombre",
+     "texte": "Opaque : ombre sombre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "pâle",
+     "texte": "Translucide : ombre pâle",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le test",
+   "texte": "[cheerfully] Pour tester un objet, place-le devant une lampe, et regarde ce qui passe de l'autre côté.",
+   "image": "lecon-323-lampe-test",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tester",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lampe",
+     "texte": "Devant une lampe",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "regarde",
+     "texte": "Que vois-tu ?",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : transparent, je vois bien. Translucide, je vois flou. Opaque, je ne vois rien. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-323-transparent",
+       "texte": "Transparent",
+       "detail": "je vois bien",
+       "au": "transparent"
+      },
+      {
+       "image": "lecon-323-translucide",
+       "texte": "Translucide",
+       "detail": "je vois flou",
+       "au": "Translucide"
+      },
+      {
+       "image": "lecon-323-opaque",
+       "texte": "Opaque",
+       "detail": "je ne vois rien",
+       "au": "Opaque"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

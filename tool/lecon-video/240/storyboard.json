@@ -1,0 +1,303 @@
+{
+ "num": 240,
+ "titre": "Respecter les autres : la politesse",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 240",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle de la politesse, pour bien respecter les autres. Tu es prêt ? C'est parti !",
+   "image": "assets/images/emc/cours-240.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La politesse"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Être poli",
+   "texte": "[warmly] Être poli, c'est montrer aux autres qu'on les respecte. Et pour ça, il y a des mots magiques !",
+   "image": "assets/images/emc/cours-240.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "magiques",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "respecte",
+     "texte": "Poli = respecter",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "magiques",
+     "texte": "Les mots magiques",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les mots magiques",
+   "texte": "On dit bonjour quand on arrive, et au revoir quand on part. Quand on demande, on dit s'il te plaît ou s'il vous plaît.",
+   "image": "lecon-240-bonjour",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bonjour",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "bonjour",
+     "y": 0.78,
+     "liste": [
+      [
+       "Bonjour",
+       "bonjour"
+      ],
+      [
+       "Au revoir",
+       "revoir"
+      ],
+      [
+       "S'il te plaît",
+       "plaît"
+      ],
+      [
+       "S'il vous plaît",
+       "plaît@2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Merci et pardon",
+   "texte": "[cheerfully] Quand on reçoit, on dit merci. Ce mot vient d'un mot latin qui voulait dire récompense ou salaire ! Et quand on a fait mal sans le vouloir, on dit pardon.",
+   "image": "lecon-240-merci",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "latin",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "merci",
+     "texte": "Merci",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "récompense",
+     "texte": "Latin : récompense",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "pardon",
+     "texte": "Pardon",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Tu ou vous ?",
+   "texte": "[curious] On dit tu à un copain. Mais on dit vous à un adulte qu'on connaît peu, comme le boulanger.",
+   "image": "lecon-240-boulangerie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "boulanger",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "copain",
+     "texte": "Tu : un copain",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "adulte",
+     "texte": "Vous : un adulte",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "boulanger",
+     "texte": "La boulangerie",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les gestes polis",
+   "texte": "La politesse, ce sont aussi des gestes : tenir la porte, attendre son tour, et ne pas couper la parole.",
+   "image": "lecon-240-porte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gestes",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "tenir",
+     "y": 0.78,
+     "liste": [
+      [
+       "Tenir la porte",
+       "tenir"
+      ],
+      [
+       "Attendre son tour",
+       "attendre"
+      ],
+      [
+       "Ne pas couper",
+       "couper"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le respect",
+   "texte": "[softly] Respecter les autres, c'est aussi ne pas se moquer, ne pas dire de gros mots, et accepter que chacun soit différent.",
+   "image": "lecon-240-differents",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gros",
+     "geste": "Chut"
+    },
+    {
+     "au": "différent",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "moquer",
+     "y": 0.78,
+     "liste": [
+      [
+       "Ne pas se moquer",
+       "moquer"
+      ],
+      [
+       "Pas de gros mots",
+       "gros"
+      ],
+      [
+       "Chacun est différent",
+       "chacun"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les mots magiques, tu ou vous, les gestes polis, et le respect de chacun. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-240-bonjour",
+       "texte": "Les mots magiques",
+       "detail": "bonjour, merci, pardon",
+       "au": "mots"
+      },
+      {
+       "image": "lecon-240-boulangerie",
+       "texte": "Tu ou vous",
+       "detail": "copain ou adulte",
+       "au": "tu"
+      },
+      {
+       "image": "lecon-240-porte",
+       "texte": "Les gestes polis",
+       "detail": "tenir la porte",
+       "au": "gestes"
+      },
+      {
+       "image": "lecon-240-differents",
+       "texte": "Le respect",
+       "detail": "chacun est différent",
+       "au": "respect"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

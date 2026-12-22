@@ -1,0 +1,317 @@
+{
+ "num": 334,
+ "titre": "Les fossiles racontent le passé",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 334",
+   "texte": "[excited] Bonjour ! Aujourd'hui, découvrons les fossiles, qui racontent le passé. C'est parti !",
+   "image": "assets/images/terre/cours-334.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les fossiles racontent le passé"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un fossile",
+   "texte": "[curious] Un fossile, c'est un reste ou une trace d'un être vivant très ancien, conservé dans la roche. Une coquille, un os, une dent, l'empreinte d'une feuille ou d'un pas.",
+   "image": "lecon-334-fossiles-types",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "coquille",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "trace",
+     "texte": "Trace très ancienne",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "coquille",
+     "y": 0.78,
+     "liste": [
+      [
+       "coquille",
+       "coquille"
+      ],
+      [
+       "os",
+       "os"
+      ],
+      [
+       "dent",
+       "dent"
+      ],
+      [
+       "empreinte",
+       "l'empreinte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les sédiments",
+   "texte": "[softly] Comment se forme un fossile ? Un animal meurt, et il est vite recouvert de boue ou de sable : ce sont les sédiments. Les parties molles disparaissent, mais les parties dures restent.",
+   "image": "lecon-334-sediments",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Comment",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "boue",
+     "texte": "Boue ou sable",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "sédiments",
+     "texte": "Les sédiments",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "molles",
+     "y": 0.78,
+     "liste": [
+      [
+       "Parties molles : disparaissent",
+       "molles"
+      ],
+      [
+       "Parties dures : restent",
+       "dures"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les couches",
+   "texte": "Pendant des millions d'années, les sédiments se transforment en roche. Les roches se déposent en couches : en général, les plus profondes sont les plus anciennes.",
+   "image": "lecon-334-couches",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "profondes",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "millions",
+     "texte": "Millions d'années",
+     "x": 0.7,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "transforment",
+     "texte": "Sédiments en roche",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "profondes",
+     "texte": "Plus profond, plus ancien",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Espèces disparues",
+   "texte": "[excited] Les fossiles prouvent que des espèces ont disparu, comme les ammonites ou les grands dinosaures, disparus il y a environ 66 millions d'années.",
+   "image": "lecon-334-dinosaures",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "66",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "disparu",
+     "texte": "Espèces disparues",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "compteur",
+     "au": "66",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 66,
+     "legende": "millions d'années"
+    },
+    {
+     "type": "puces",
+     "au": "ammonites",
+     "y": 0.78,
+     "liste": [
+      [
+       "ammonites",
+       "ammonites"
+      ],
+      [
+       "grands dinosaures",
+       "dinosaures"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Le paléontologue",
+   "texte": "[warmly] Le paléontologue étudie les fossiles pour raconter l'histoire de la vie sur Terre.",
+   "image": "lecon-334-paleontologue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "étudie",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "paléontologue",
+     "texte": "Le paléontologue",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "l'histoire",
+     "texte": "L'histoire de la vie",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Près du sommet de l'Everest, on trouve des fossiles d'animaux marins ! Ces roches se sont formées au fond d'une ancienne mer.",
+   "image": "lecon-334-everest",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "marins",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "l'Everest",
+     "texte": "Everest",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "mer",
+     "texte": "Une ancienne mer",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un fossile est une trace très ancienne, il se forme dans la roche, et il raconte les espèces disparues. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-334-fossiles-types",
+       "texte": "Un fossile",
+       "detail": "trace très ancienne",
+       "au": "fossile"
+      },
+      {
+       "image": "lecon-334-couches",
+       "texte": "Dans la roche",
+       "detail": "en couches",
+       "au": "roche"
+      },
+      {
+       "image": "lecon-334-dinosaures",
+       "texte": "Espèces disparues",
+       "detail": "ammonites, dinosaures",
+       "au": "espèces"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

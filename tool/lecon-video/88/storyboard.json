@@ -1,0 +1,362 @@
+{
+ "num": 88,
+ "titre": "My house, my family",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 88",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle anglais : la maison et la famille. Tu es prêt ? C'est parti !",
+   "image": "assets/images/anglais/cours-88.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "My house, my family"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Les pièces",
+   "texte": "[cheerfully] Voici les pièces de la maison. La cuisine, c'est the kitchen. La chambre, the bedroom. Et le salon, the living room.",
+   "image": "lecon-88-pieces-maison",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Voici",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pièces",
+     "texte": "Les pièces",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "kitchen",
+     "y": 0.78,
+     "liste": [
+      [
+       "kitchen",
+       "kitchen"
+      ],
+      [
+       "bedroom",
+       "bedroom"
+      ],
+      [
+       "living room",
+       "living"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Où es-tu ?",
+   "texte": "Pour dire où tu es, tu dis : I'm in the kitchen. Ça veut dire : je suis dans la cuisine.",
+   "image": "lecon-88-cuisine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "I'm",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "I'm",
+     "texte": "I'm in the kitchen",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "veut",
+     "texte": "Je suis dans la cuisine",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Ce que tu fais",
+   "texte": "[curious] Et pour dire ce que tu fais en ce moment ? I'm sleeping : je dors. I'm watching TV : je regarde la télé. I'm cooking dinner : je prépare le dîner.",
+   "image": "lecon-88-dormir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "moment",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "cooking",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "moment",
+     "texte": "En ce moment",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "sleeping",
+     "y": 0.78,
+     "liste": [
+      [
+       "I'm sleeping",
+       "sleeping"
+      ],
+      [
+       "I'm watching TV",
+       "watching"
+      ],
+      [
+       "I'm cooking dinner",
+       "cooking"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-88-tele",
+    "au": "watching"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · La famille",
+   "texte": "[warmly] Maintenant, la famille ! Maman, c'est mum. Papa, c'est dad. Une sœur, sister, et un frère, brother.",
+   "image": "lecon-88-famille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "famille",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "famille",
+     "texte": "La famille",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "mum",
+     "y": 0.78,
+     "liste": [
+      [
+       "mum",
+       "mum"
+      ],
+      [
+       "dad",
+       "dad"
+      ],
+      [
+       "sister",
+       "sister"
+      ],
+      [
+       "brother",
+       "brother"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Combien ?",
+   "texte": "Pour dire combien tu as de sœurs : I've got two sisters. J'ai 2 sœurs !",
+   "image": "lecon-88-famille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "two",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "I've",
+     "texte": "I've got two sisters",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "two",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 2,
+     "legende": "sisters"
+    },
+    {
+     "type": "badge",
+     "au": "J'ai",
+     "texte": "J'ai 2 sœurs",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Mum, c'est maman en Angleterre. Aux États-Unis, on dit plutôt mom ou mommy.",
+   "image": "assets/images/anglais/cours-88.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Angleterre",
+     "texte": "Angleterre : mum",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "États-Unis",
+     "texte": "États-Unis : mom, mommy",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Une astuce",
+   "texte": "[cheerfully] Une astuce : colle de petites étiquettes en anglais sur les portes, kitchen, bedroom. Tu les liras sans t'en rendre compte !",
+   "image": "lecon-88-etiquettes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "liras",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "étiquettes",
+     "texte": "Des étiquettes",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "kitchen",
+     "y": 0.78,
+     "liste": [
+      [
+       "kitchen",
+       "kitchen"
+      ],
+      [
+       "bedroom",
+       "bedroom"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les pièces, kitchen, bedroom, living room. Ce que tu fais : I'm sleeping. Et la famille : mum, dad, sister, brother. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-88-pieces-maison",
+       "texte": "Les pièces",
+       "detail": "kitchen, bedroom",
+       "au": "pièces"
+      },
+      {
+       "image": "lecon-88-dormir",
+       "texte": "Ce que tu fais",
+       "detail": "I'm sleeping",
+       "au": "fais"
+      },
+      {
+       "image": "lecon-88-famille",
+       "texte": "La famille",
+       "detail": "mum, dad",
+       "au": "famille"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

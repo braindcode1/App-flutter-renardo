@@ -1,0 +1,317 @@
+{
+ "num": 249,
+ "titre": "Le vote et la majorité",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 249",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle du vote et de la majorité. Tu es prêt ? C'est parti !",
+   "image": "assets/images/emc/cours-249.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le vote et la majorité"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Choisir ensemble",
+   "texte": "[warmly] Quand un groupe doit choisir, il peut voter. Chacun donne son choix, et chaque voix compte autant.",
+   "image": "lecon-249-groupe-choix",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "autant",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "voter",
+     "texte": "On peut voter",
+     "icone": "vote",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "chaque",
+     "texte": "Chaque voix compte",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Comment on vote",
+   "texte": "On peut voter à main levée. Ou à bulletin secret : on écrit son choix sur un papier que personne ne voit, puis on le glisse dans une urne.",
+   "image": "lecon-249-main-levee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "main",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "personne",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "main",
+     "texte": "À main levée",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "bulletin",
+     "texte": "Bulletin secret",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "urne",
+     "texte": "Dans l'urne",
+     "icone": "vote",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-249-urne",
+    "au": "bulletin"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le dépouillement",
+   "texte": "[curious] Ensuite, on compte les bulletins : c'est le dépouillement.",
+   "image": "lecon-249-depouillement",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compte",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "compte",
+     "texte": "On compte les bulletins",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "dépouillement",
+     "texte": "Le dépouillement",
+     "icone": "vote",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La majorité",
+   "texte": "La majorité, c'est le plus grand nombre de voix. Sur 25 élèves, 14 veulent un jeu de ballon et 11 un jeu de cache-cache. Le ballon gagne !",
+   "image": "lecon-249-ballon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "majorité",
+     "geste": "Idee"
+    },
+    {
+     "au": "gagne",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "25",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 25,
+     "legende": "élèves",
+     "fin": "14"
+    },
+    {
+     "type": "badge",
+     "au": "14",
+     "texte": "14 : ballon",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "11",
+     "texte": "11 : cache-cache",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "gagne",
+     "texte": "Le ballon gagne",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La démocratie",
+   "texte": "[warmly] Ceux qui ont perdu acceptent le résultat : c'est la démocratie. Mais la majorité doit respecter tout le monde.",
+   "image": "lecon-249-respect",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "respecter",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "démocratie",
+     "texte": "C'est la démocratie",
+     "icone": "vote",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "respecter",
+     "texte": "Respecter tout le monde",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "En France",
+   "texte": "En France, on vote aux élections à partir de 18 ans. Voter est un droit, mais ce n'est pas une obligation.",
+   "image": "assets/images/emc/cours-249.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "18",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "France"
+    },
+    {
+     "type": "duree",
+     "au": "18",
+     "texte": "18 ans",
+     "x": 0.8,
+     "y": 0.12
+    },
+    {
+     "type": "puces",
+     "au": "droit",
+     "y": 0.78,
+     "liste": [
+      [
+       "Un droit",
+       "droit"
+      ],
+      [
+       "Pas une obligation",
+       "obligation"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on vote à main levée ou à bulletin secret. On compte les bulletins. Et la majorité, c'est le plus grand nombre de voix. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-249-main-levee",
+       "texte": "Le vote",
+       "detail": "main levée ou secret",
+       "au": "main"
+      },
+      {
+       "image": "lecon-249-depouillement",
+       "texte": "Le dépouillement",
+       "detail": "on compte",
+       "au": "compte"
+      },
+      {
+       "image": "lecon-249-ballon",
+       "texte": "La majorité",
+       "detail": "le plus de voix",
+       "au": "majorité"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

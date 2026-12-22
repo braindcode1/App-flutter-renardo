@@ -1,0 +1,287 @@
+{
+ "num": 81,
+ "titre": "In my lunch box : ce que j'aime",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 81",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à dire en anglais ce que tu aimes et ce que tu n'aimes pas. C'est parti !",
+   "image": "assets/images/anglais/cours-81.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "In my lunch box : ce que j'aime"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "I like",
+   "texte": "[cheerfully] Pour dire j'aime, on dit I like. Par exemple : I like apples. Ça veut dire j'aime les pommes !",
+   "image": "lecon-81-apples",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "like",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "like",
+     "texte": "I like = j'aime",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "apples.",
+     "texte": "I like apples",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "I don't like",
+   "texte": "[curious] Et pour dire je n'aime pas ? On dit I don't like. I don't like bananas : je n'aime pas les bananes.",
+   "image": "lecon-81-bananas",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pas",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "don't",
+     "texte": "I don't like = je n'aime pas",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "bananas",
+     "texte": "I don't like bananas",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les couleurs",
+   "texte": "Ça marche aussi pour les couleurs. I like blue : j'aime le bleu !",
+   "image": "lecon-81-blue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "blue",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "blue",
+     "texte": "I like blue",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "bleu",
+     "texte": "j'aime le bleu",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La lunch box",
+   "texte": "[warmly] Au Royaume-Uni, beaucoup d'enfants apportent à l'école une lunch box. C'est une boîte-déjeuner !",
+   "image": "lecon-81-lunchbox",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lunch",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Royaume-Uni,",
+     "texte": "Royaume-Uni",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "lunch",
+     "texte": "lunch box",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "boîte-déjeuner",
+     "texte": "une boîte-déjeuner",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Dans ma lunch box",
+   "texte": "On peut dire ce qu'il y a dedans : In my lunch box, I have an apple. Dans ma boîte-déjeuner, j'ai une pomme. Ou a chicken sandwich, un sandwich au poulet !",
+   "image": "lecon-81-lunchbox",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "apple.",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "In",
+     "texte": "In my lunch box",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "apple.",
+     "y": 0.78,
+     "liste": [
+      [
+       "an apple : une pomme",
+       "apple."
+      ],
+      [
+       "a chicken sandwich",
+       "chicken"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-81-sandwich",
+    "au": "chicken"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Sandwich est un mot anglais ! On raconte qu'il vient d'un lord anglais, le comte de Sandwich.",
+   "image": "lecon-81-sandwich",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    },
+    {
+     "au": "Sandwich@2",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "anglais",
+     "texte": "Un mot anglais",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "comte",
+     "texte": "Le comte de Sandwich",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : I like, pour dire j'aime. I don't like, pour dire je n'aime pas. Et la lunch box, c'est la boîte-déjeuner. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-81-apples",
+       "texte": "I like",
+       "detail": "j'aime",
+       "au": "like"
+      },
+      {
+       "image": "lecon-81-bananas",
+       "texte": "I don't like",
+       "detail": "je n'aime pas",
+       "au": "don't"
+      },
+      {
+       "image": "lecon-81-lunchbox",
+       "texte": "lunch box",
+       "detail": "boîte-déjeuner",
+       "au": "lunch"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

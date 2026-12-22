@@ -1,0 +1,347 @@
+{
+ "num": 107,
+ "titre": "Noms, verbes, adjectifs",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 107",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va trier les mots : noms, déterminants, adjectifs et verbes. Tu es prêt ? C'est parti !",
+   "image": "assets/images/francais/cours-107.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Noms, verbes, adjectifs"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les classes de mots",
+   "texte": "[warmly] Les mots se rangent en classes, comme dans des boîtes. Avec 3 boîtes à chaussures et des étiquettes, trier devient un jeu !",
+   "image": "lecon-107-boites",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "classes",
+     "texte": "Des classes de mots",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "étiquettes",
+     "texte": "Boîtes et étiquettes",
+     "icone": "maison",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le nom",
+   "texte": "Les noms désignent des animaux, des personnes, des objets, des sentiments : un chat, une trousse, la peur.",
+   "image": "lecon-107-noms",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "désignent",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "noms",
+     "texte": "Le nom",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "chat",
+     "y": 0.78,
+     "liste": [
+      [
+       "un chat",
+       "chat"
+      ],
+      [
+       "une trousse",
+       "trousse"
+      ],
+      [
+       "la peur",
+       "peur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le déterminant",
+   "texte": "[cheerfully] Devant un nom, il y a souvent un déterminant : le, la, un, des, cette.",
+   "image": "lecon-107-noms",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "déterminant",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "déterminant",
+     "texte": "Le déterminant",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "le",
+     "y": 0.78,
+     "liste": [
+      [
+       "le, la",
+       "le"
+      ],
+      [
+       "un, des",
+       "un@2"
+      ],
+      [
+       "cette",
+       "cette."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les noms propres",
+   "texte": "Les noms qui commencent par une majuscule, comme Marseille, sont des noms propres : ils désignent une personne ou un lieu précis.",
+   "image": "lecon-107-marseille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "majuscule",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Marseille",
+     "texte": "Marseille",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "propres",
+     "texte": "Nom propre",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · L'adjectif",
+   "texte": "[cheerfully] L'adjectif dit comment est le nom : un renard rusé, un ogre sévère.",
+   "image": "lecon-107-adjectif",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rusé",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "L'adjectif",
+     "texte": "L'adjectif",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "renard",
+     "y": 0.78,
+     "liste": [
+      [
+       "un renard rusé",
+       "rusé"
+      ],
+      [
+       "un ogre sévère",
+       "sévère."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Le verbe",
+   "texte": "Le verbe dit souvent une action : le chat dort, Léo chante. Il change avec la personne : je chante, nous chantons.",
+   "image": "lecon-107-verbe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "change",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "verbe",
+     "texte": "Le verbe : une action",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "dort",
+     "y": 0.78,
+     "liste": [
+      [
+       "le chat dort",
+       "dort"
+      ],
+      [
+       "je chante",
+       "je"
+      ],
+      [
+       "nous chantons",
+       "chantons."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Le même mot peut changer de classe. Dans « le dîner », dîner est un nom. Dans « je vais dîner », c'est un verbe.",
+   "image": "lecon-107-diner",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "verbe",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nom",
+     "texte": "le dîner : nom",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "verbe",
+     "texte": "je vais dîner : verbe",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le nom, le déterminant devant lui, l'adjectif qui dit comment il est, et le verbe, souvent une action. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-107-noms",
+       "texte": "Le nom",
+       "detail": "un chat, la peur",
+       "au": "nom"
+      },
+      {
+       "image": "assets/images/francais/cours-107.webp",
+       "texte": "Le déterminant",
+       "detail": "le, la, un, des",
+       "au": "déterminant"
+      },
+      {
+       "image": "lecon-107-adjectif",
+       "texte": "L'adjectif",
+       "detail": "comment est le nom",
+       "au": "l'adjectif"
+      },
+      {
+       "image": "lecon-107-verbe",
+       "texte": "Le verbe",
+       "detail": "souvent une action",
+       "au": "verbe"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

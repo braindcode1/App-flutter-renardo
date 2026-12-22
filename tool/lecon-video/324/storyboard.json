@@ -1,0 +1,311 @@
+{
+ "num": 324,
+ "titre": "Comment se forme une ombre ?",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 324",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais t'expliquer comment se forme une ombre. Tu es prêt ? C'est parti !",
+   "image": "assets/images/terre/cours-324.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Comment se forme une ombre ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les 3 choses",
+   "texte": "[curious] Pour obtenir une ombre, il faut 3 choses : une source de lumière, un objet opaque et un écran, comme un mur ou le sol.",
+   "image": "lecon-324-trois-choses",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "3",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 3,
+     "legende": "choses",
+     "fin": "une"
+    },
+    {
+     "type": "puces",
+     "au": "source",
+     "y": 0.78,
+     "liste": [
+      [
+       "une lumière",
+       "source"
+      ],
+      [
+       "un objet opaque",
+       "opaque"
+      ],
+      [
+       "un écran",
+       "écran,"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'ombre portée",
+   "texte": "L'objet arrête la lumière. Derrière lui, la zone qui n'est pas éclairée, c'est l'ombre portée.",
+   "image": "lecon-324-ombre-portee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "arrête",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "arrête",
+     "texte": "La lumière est arrêtée",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "portée",
+     "texte": "Ombre portée",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'ombre propre",
+   "texte": "[warmly] Et la partie de l'objet qui n'est pas éclairée s'appelle l'ombre propre.",
+   "image": "lecon-324-ombre-portee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "propre",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "propre",
+     "texte": "Ombre propre",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Côté opposé",
+   "texte": "L'ombre se trouve toujours du côté opposé à la source de lumière.",
+   "image": "assets/images/terre/cours-324.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "toujours",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "opposé",
+     "texte": "Côté opposé",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "lumière",
+     "texte": "Loin de la lumière",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "L'ombre grandit",
+   "texte": "[excited] Si tu approches l'objet de la lampe, son ombre grandit !",
+   "image": "lecon-324-ombre-grandit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grandit",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "approches",
+     "texte": "Objet près de la lampe",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "grandit",
+     "texte": "Ombre plus grande",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Dehors, au soleil",
+   "texte": "Dehors, ton ombre est courte au milieu de la journée, quand le Soleil est haut. Elle est longue le matin et le soir, quand il est bas.",
+   "image": "lecon-324-soleil-haut",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "haut",
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": "bas",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "courte",
+     "texte": "Soleil haut : ombre courte",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "longue",
+     "texte": "Soleil bas : ombre longue",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-324-soleil-bas",
+    "au": "longue"
+   }
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Autrefois, on lisait l'heure grâce à l'ombre d'un bâton sur un cadran solaire.",
+   "image": "lecon-324-cadran",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'heure",
+     "texte": "Lire l'heure",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "cadran",
+     "texte": "Cadran solaire",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une lumière, un objet opaque et un écran. L'ombre est du côté opposé à la lumière. Et sa taille change ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-324-trois-choses",
+       "texte": "Lumière, objet, écran",
+       "detail": "il en faut 3",
+       "au": "lumière"
+      },
+      {
+       "image": "lecon-324-ombre-portee",
+       "texte": "Côté opposé",
+       "detail": "à la lumière",
+       "au": "opposé"
+      },
+      {
+       "image": "lecon-324-ombre-grandit",
+       "texte": "Sa taille change",
+       "detail": "lampe et Soleil",
+       "au": "taille"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

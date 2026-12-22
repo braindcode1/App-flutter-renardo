@@ -1,0 +1,330 @@
+{
+ "num": 243,
+ "titre": "Le drapeau tricolore et Marianne",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 243",
+   "texte": "[excited] Bonjour ! Aujourd'hui, découvrons deux symboles de la République française : le drapeau tricolore et Marianne. C'est parti !",
+   "image": "assets/images/emc/cours-243.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le drapeau tricolore et Marianne"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le drapeau tricolore",
+   "texte": "[warmly] Le drapeau tricolore est l'emblème de la France. Il a 3 bandes verticales de même largeur : bleu, blanc, rouge.",
+   "image": "lecon-243-drapeau-mat",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "drapeau"
+    },
+    {
+     "type": "badge",
+     "au": "3",
+     "texte": "3 bandes verticales",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "bleu",
+     "y": 0.78,
+     "liste": [
+      [
+       "bleu",
+       "bleu"
+      ],
+      [
+       "blanc",
+       "blanc"
+      ],
+      [
+       "rouge",
+       "rouge"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le sens du drapeau",
+   "texte": "[curious] Regarde bien : le bleu est toujours du côté du mât.",
+   "image": "lecon-243-drapeau-mat",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Regarde",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mât",
+     "texte": "Le bleu côté mât",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Sa naissance",
+   "texte": "Il est né pendant la Révolution française. Le bleu et le rouge étaient les couleurs de Paris, le blanc celle du roi.",
+   "image": "lecon-243-vieux-paris",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "roi",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Révolution",
+     "texte": "Révolution française",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Paris",
+     "texte": "Bleu et rouge : Paris",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "roi",
+     "texte": "Blanc : le roi",
+     "x": 0.55,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Où le voit-on ?",
+   "texte": "On le voit flotter sur les mairies, les écoles et lors des cérémonies.",
+   "image": "lecon-243-mairie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "flotter",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "mairies",
+     "y": 0.78,
+     "liste": [
+      [
+       "mairies",
+       "mairies"
+      ],
+      [
+       "écoles",
+       "écoles"
+      ],
+      [
+       "cérémonies",
+       "cérémonies"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Marianne",
+   "texte": "[cheerfully] Marianne est une femme qui représente la République. Elle porte souvent un bonnet phrygien, un bonnet rouge qui symbolise la liberté.",
+   "image": "lecon-243-bonnet",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "liberté",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Marianne",
+     "texte": "Marianne",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "phrygien",
+     "texte": "Bonnet phrygien",
+     "x": 0.06,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "liberté",
+     "texte": "La liberté",
+     "x": 0.55,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Où voir Marianne ?",
+   "texte": "Son buste se trouve dans les mairies, et son visage apparaît sur les timbres.",
+   "image": "lecon-243-timbre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "timbres",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "buste",
+     "y": 0.78,
+     "liste": [
+      [
+       "Buste dans les mairies",
+       "buste"
+      ],
+      [
+       "Visage sur les timbres",
+       "timbres"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le drapeau européen",
+   "texte": "[excited] À côté du drapeau français flotte souvent le drapeau européen, bleu avec 12 étoiles jaunes. Il a toujours 12 étoiles, même quand un nouveau pays entre dans l'Union européenne.",
+   "image": "lecon-243-europe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "toujours",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "européen",
+     "texte": "Drapeau européen",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "12",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 12,
+     "legende": "étoiles jaunes"
+    },
+    {
+     "type": "badge",
+     "au": "toujours",
+     "texte": "Toujours 12 étoiles",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le drapeau bleu, blanc, rouge, avec le bleu côté mât. Marianne et son bonnet rouge. Le drapeau européen et ses 12 étoiles. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-243-drapeau-mat",
+       "texte": "Le drapeau tricolore",
+       "detail": "bleu côté mât",
+       "au": "drapeau"
+      },
+      {
+       "image": "lecon-243-bonnet",
+       "texte": "Marianne",
+       "detail": "bonnet rouge",
+       "au": "Marianne"
+      },
+      {
+       "image": "lecon-243-europe",
+       "texte": "Le drapeau européen",
+       "detail": "12 étoiles",
+       "au": "européen"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

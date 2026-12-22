@@ -1,0 +1,347 @@
+{
+ "num": 213,
+ "titre": "Classer les animaux par ce qu'ils ont",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 213",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à classer les animaux selon ce qu'ils ont, pas selon ce qu'ils font. C'est parti !",
+   "image": "assets/images/biologie/cours-213.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Classer les animaux par ce qu'ils ont"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Ils volent tous",
+   "texte": "[curious] Le hibou, la chauve-souris et le papillon volent. Mais cela ne suffit pas pour les ranger ensemble !",
+   "image": "lecon-213-volants",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "suffit",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "hibou",
+     "y": 0.78,
+     "liste": [
+      [
+       "hibou",
+       "hibou"
+      ],
+      [
+       "chauve-souris",
+       "chauve-souris"
+      ],
+      [
+       "papillon",
+       "papillon"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "suffit",
+     "texte": "Voler ne suffit pas",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les vertébrés",
+   "texte": "On cherche plutôt des attributs. Par exemple, un squelette interne avec une colonne vertébrale : ce sont les vertébrés.",
+   "image": "lecon-213-squelette",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "attributs",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "attributs",
+     "texte": "Qu'est-ce qu'il a ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "vertébrés",
+     "texte": "Les vertébrés",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les attributs",
+   "texte": "On regarde aussi les poils, les plumes, les écailles ou les six pattes.",
+   "image": "assets/images/biologie/cours-213.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "poils",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "poils",
+     "y": 0.78,
+     "liste": [
+      [
+       "poils",
+       "poils"
+      ],
+      [
+       "plumes",
+       "plumes"
+      ],
+      [
+       "écailles",
+       "écailles"
+      ],
+      [
+       "6 pattes",
+       "six"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La chauve-souris",
+   "texte": "[warmly] La chauve-souris a des poils, comme le lapin. Elle est donc plus proche du lapin que du hibou, qui a des plumes.",
+   "image": "lecon-213-chauve-souris-lapin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "proche",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "poils",
+     "texte": "Des poils",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "equation",
+     "au": "proche",
+     "y": 0.62,
+     "gauche": "Chauve-souris",
+     "droite": "Lapin",
+     "resultat": "Poils"
+    },
+    {
+     "type": "badge",
+     "au": "plumes",
+     "texte": "Hibou : plumes",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le papillon",
+   "texte": "Le papillon a six pattes et un squelette externe : il est rangé avec la fourmi.",
+   "image": "lecon-213-papillon-fourmi",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "six",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "six",
+     "texte": "6 pattes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "externe",
+     "texte": "Squelette externe",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "fourmi",
+     "texte": "Avec la fourmi",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Des groupes emboîtés",
+   "texte": "[cheerfully] Les groupes sont emboîtés, comme des boîtes rangées les unes dans les autres. La boîte des poils se trouve dans la grande boîte du squelette interne.",
+   "image": "lecon-213-boites",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "boîtes",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "emboîtés",
+     "texte": "Groupes emboîtés",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "poils",
+     "texte": "A des poils",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "grande",
+     "texte": "A un squelette interne",
+     "icone": "maison",
+     "x": 0.45,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? La chauve-souris est le seul animal à poils capable de voler vraiment, en battant des ailes.",
+   "image": "lecon-213-chauve-souris-vol",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seul",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "seul",
+     "texte": "Seul animal à poils qui vole",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : demande-toi toujours qu'est-ce qu'il a. Des poils, des plumes, six pattes. Et les groupes sont emboîtés. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/biologie/cours-213.webp",
+       "texte": "Ce qu'il a",
+       "detail": "pas ce qu'il fait",
+       "au": "qu'est-ce"
+      },
+      {
+       "image": "lecon-213-chauve-souris-lapin",
+       "texte": "Poils, plumes",
+       "detail": "des attributs",
+       "au": "poils"
+      },
+      {
+       "image": "lecon-213-papillon-fourmi",
+       "texte": "6 pattes",
+       "detail": "squelette externe",
+       "au": "six"
+      },
+      {
+       "image": "lecon-213-boites",
+       "texte": "Groupes emboîtés",
+       "detail": "boîtes dans boîtes",
+       "au": "emboîtés"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

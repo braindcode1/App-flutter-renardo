@@ -1,0 +1,296 @@
+{
+ "num": 3,
+ "titre": "Trie comme une IA",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 3",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas découvrir comment une machine apprend en classant des exemples. C'est parti !",
+   "image": "assets/images/ia/cours-3.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Trie comme une IA"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Montrer des photos",
+   "texte": "[warmly] Pour apprendre à reconnaître un fruit, on montre à une IA beaucoup de photos avec leur nom.",
+   "image": "lecon-3-photos-fruits",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "montre",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "beaucoup",
+     "texte": "Beaucoup de photos",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "nom.",
+     "texte": "Avec leur nom",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Avec leur nom",
+   "texte": "Par exemple : ceci est une pomme, ceci est une banane.",
+   "image": "lecon-3-pomme-banane",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Par",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "pomme,",
+     "y": 0.78,
+     "liste": [
+      [
+       "une pomme",
+       "pomme,"
+      ],
+      [
+       "une banane",
+       "banane."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Ce qui se ressemble",
+   "texte": "[curious] Ensuite, elle cherche ce qui se ressemble : la couleur, la forme, la taille.",
+   "image": "lecon-3-trier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cherche",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ressemble",
+     "texte": "Ce qui se ressemble",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "couleur,",
+     "y": 0.78,
+     "liste": [
+      [
+       "la couleur",
+       "couleur,"
+      ],
+      [
+       "la forme",
+       "forme,"
+      ],
+      [
+       "la taille",
+       "taille."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Elle devine",
+   "texte": "[excited] Après assez d'exemples, elle peut deviner le nom d'un fruit qu'elle n'a jamais vu. C'est ce qu'on appelle apprendre avec des exemples.",
+   "image": "lecon-3-deviner",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deviner",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Un fruit jamais vu",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "apprendre",
+     "texte": "Apprendre avec des exemples",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Pour bien apprendre, une IA a besoin d'exemples variés : des pommes rouges, vertes, jaunes, entières et coupées !",
+   "image": "lecon-3-pommes-variees",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "variés",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Des exemples variés",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "rouges,",
+     "y": 0.78,
+     "liste": [
+      [
+       "rouges",
+       "rouges,"
+      ],
+      [
+       "vertes",
+       "vertes,"
+      ],
+      [
+       "jaunes",
+       "jaunes,"
+      ],
+      [
+       "entières et coupées",
+       "entières"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "[softly] Si ta règle pour trier est trop compliquée, personne ne la devine. Une IA aussi a besoin d'exemples clairs !",
+   "image": "assets/images/ia/cours-3.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "règle",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "clairs",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "compliquée",
+     "texte": "Trop compliquée ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "clairs",
+     "texte": "Des exemples clairs",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on montre des exemples avec leur nom. L'IA cherche ce qui se ressemble. Puis elle devine ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-3-photos-fruits",
+       "texte": "Des exemples",
+       "detail": "avec leur nom",
+       "au": "exemples"
+      },
+      {
+       "image": "lecon-3-trier",
+       "texte": "Ce qui se ressemble",
+       "detail": "couleur, forme, taille",
+       "au": "ressemble."
+      },
+      {
+       "image": "lecon-3-deviner",
+       "texte": "Elle devine",
+       "detail": "un fruit jamais vu",
+       "au": "devine"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

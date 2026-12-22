@@ -1,0 +1,345 @@
+{
+ "num": 341,
+ "titre": "Jouer en équipe et respecter les règles",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 341",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle des jeux d'équipe et des règles. Tu es prêt ? C'est parti !",
+   "image": "assets/images/sport/cours-341.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Jouer en équipe et respecter les règles"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le jeu collectif",
+   "texte": "[warmly] Dans un jeu collectif, tu joues avec tes partenaires, c'est-à-dire ton équipe, contre des adversaires.",
+   "image": "lecon-341-equipe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "équipe",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "partenaires",
+     "texte": "Mes partenaires",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "équipe",
+     "texte": "Mon équipe",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "adversaires",
+     "texte": "Les adversaires",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "On coopère",
+   "texte": "[cheerfully] Pour réussir, on coopère : on se fait des passes, on s'aide et on se replace.",
+   "image": "lecon-341-passes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "coopère",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "coopère",
+     "texte": "On coopère",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "passes",
+     "y": 0.78,
+     "liste": [
+      [
+       "Des passes",
+       "passes"
+      ],
+      [
+       "On s'aide",
+       "s'aide"
+      ],
+      [
+       "On se replace",
+       "replace"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les règles",
+   "texte": "[curious] Chaque jeu a des règles. Elles disent comment on gagne, ce qui est permis et ce qui est interdit.",
+   "image": "assets/images/sport/cours-341.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "règles",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "règles",
+     "texte": "Les règles",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "gagne",
+     "y": 0.78,
+     "liste": [
+      [
+       "Comment gagner",
+       "gagne"
+      ],
+      [
+       "Permis",
+       "permis"
+      ],
+      [
+       "Interdit",
+       "interdit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le jeu du loup",
+   "texte": "Par exemple, au jeu du loup, si le loup te touche, c'est toi qui deviens le loup !",
+   "image": "lecon-341-loup",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deviens",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "loup",
+     "texte": "Le jeu du loup",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "deviens",
+     "texte": "Touché ? Tu es le loup",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "L'arbitre",
+   "texte": "L'arbitre fait respecter les règles. Et on accepte ses décisions.",
+   "image": "lecon-341-arbitre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "accepte",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "L'arbitre",
+     "texte": "L'arbitre",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "accepte",
+     "texte": "On accepte ses décisions",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Être fair-play",
+   "texte": "[warmly] Être fair-play, c'est jouer sans tricher, ne pas se moquer, aider un joueur tombé et dire bravo à la fin, qu'on gagne ou qu'on perde.",
+   "image": "lecon-341-fair-play",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aider",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fair-play",
+     "texte": "Fair-play",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "tricher",
+     "y": 0.78,
+     "liste": [
+      [
+       "Sans tricher",
+       "tricher"
+      ],
+      [
+       "Sans se moquer",
+       "moquer"
+      ],
+      [
+       "Aider un joueur",
+       "aider"
+      ],
+      [
+       "Dire bravo",
+       "bravo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Fair-play est un mot anglais qui veut dire jeu loyal.",
+   "image": "lecon-341-fair-play",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "anglais",
+     "texte": "Un mot anglais",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "loyal",
+     "texte": "Fair-play = jeu loyal",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on coopère avec son équipe, on respecte les règles et l'arbitre, et on est fair-play. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-341-passes",
+       "texte": "Coopérer",
+       "detail": "avec son équipe",
+       "au": "coopère"
+      },
+      {
+       "image": "lecon-341-arbitre",
+       "texte": "Respecter",
+       "detail": "règles et arbitre",
+       "au": "respecte"
+      },
+      {
+       "image": "lecon-341-fair-play",
+       "texte": "Fair-play",
+       "detail": "gagner ou perdre",
+       "au": "fair-play"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

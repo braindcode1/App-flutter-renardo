@@ -1,0 +1,313 @@
+{
+ "num": 74,
+ "titre": "La naissance du judaïsme",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 74",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais te raconter la naissance du judaïsme. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-74.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La naissance du judaïsme"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un monde polythéiste",
+   "texte": "[curious] Au Proche-Orient, presque tous les peuples sont polythéistes : ils croient en plusieurs dieux. « Poly », en grec, veut dire plusieurs.",
+   "image": "lecon-74-polytheisme",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plusieurs",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Proche-Orient",
+     "texte": "Proche-Orient",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "plusieurs",
+     "texte": "Plusieurs dieux",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Poly@2",
+     "texte": "Poly = plusieurs",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Deux petits royaumes",
+   "texte": "Au premier millénaire avant Jésus-Christ, il existe deux petits royaumes : Israël et Juda.",
+   "image": "lecon-74-royaumes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "premier",
+     "texte": "Ier millénaire av. J.-C.",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "Israël",
+     "texte": "Israël",
+     "x": 0.1,
+     "y": 0.78
+    },
+    {
+     "type": "lieu",
+     "au": "Juda",
+     "texte": "Juda",
+     "x": 0.6,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le monothéisme",
+   "texte": "[warmly] Les Hébreux, puis les Judéens, font peu à peu le choix d'un dieu unique, Yahvé. C'est le monothéisme : « mono », un seul, et « théos », dieu.",
+   "image": "assets/images/histoire/cours-74.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "monothéisme",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "unique",
+     "texte": "Un dieu unique : Yahvé",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "equation",
+     "au": "mono@2",
+     "y": 0.62,
+     "gauche": "Mono : un seul",
+     "droite": "Théos : dieu",
+     "resultat": "Monothéisme"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La Bible hébraïque",
+   "texte": "À partir du neuvième siècle avant Jésus-Christ commence la rédaction de la Bible hébraïque. Ses premiers livres forment la Torah.",
+   "image": "lecon-74-torah",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rédaction",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Bible",
+     "texte": "La Bible hébraïque",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "duree",
+     "au": "neuvième",
+     "texte": "IXe s. av. J.-C.",
+     "x": 0.7,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "Torah",
+     "texte": "La Torah",
+     "icone": "loi",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Selon la Bible, Moïse reçoit de Dieu les Tables de la Loi, où sont écrits les 10 Commandements.",
+   "image": "lecon-74-tables",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Tables",
+     "texte": "Les Tables de la Loi",
+     "icone": "loi",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "10",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 10,
+     "legende": "commandements"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "L'exil à Babylone",
+   "texte": "[softly] Plus tard, les Babyloniens conquièrent leur royaume. Une partie des Judéens part en exil à Babylone.",
+   "image": "lecon-74-babylone",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Babylone",
+     "texte": "Babylone",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "exil",
+     "texte": "L'exil",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Aujourd'hui",
+   "texte": "[cheerfully] Le judaïsme est encore pratiqué aujourd'hui, dans le monde entier.",
+   "image": "lecon-74-synagogue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "monde",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "aujourd'hui",
+     "texte": "Encore aujourd'hui",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "monde",
+     "texte": "Dans le monde entier",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un monde polythéiste, le choix d'un dieu unique, Yahvé, et la Bible hébraïque, avec la Torah. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-74-polytheisme",
+       "texte": "Polythéisme",
+       "detail": "plusieurs dieux",
+       "au": "polythéiste"
+      },
+      {
+       "image": "assets/images/histoire/cours-74.webp",
+       "texte": "Monothéisme",
+       "detail": "un dieu unique",
+       "au": "unique"
+      },
+      {
+       "image": "lecon-74-torah",
+       "texte": "La Bible hébraïque",
+       "detail": "avec la Torah",
+       "au": "Bible"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

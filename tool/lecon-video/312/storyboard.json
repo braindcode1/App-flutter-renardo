@@ -1,0 +1,383 @@
+{
+ "num": 312,
+ "titre": "Du champ à l'assiette",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 312",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va suivre le voyage de nos aliments, du champ à l'assiette. Tu es prêt ? C'est parti !",
+   "image": "assets/images/geographie/cours-312.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Du champ à l'assiette"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · D'où ils viennent",
+   "texte": "[warmly] Nos aliments viennent de l'agriculture : le blé, les fruits, les légumes. Ils viennent aussi de l'élevage, pour le lait, la viande et les œufs, et de la pêche.",
+   "image": "lecon-312-ferme",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'agriculture",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "l'agriculture",
+     "y": 0.78,
+     "liste": [
+      [
+       "Agriculture",
+       "l'agriculture"
+      ],
+      [
+       "Élevage",
+       "l'élevage"
+      ],
+      [
+       "Pêche",
+       "pêche"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "blé",
+     "texte": "Blé, fruits, légumes",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "lait",
+     "texte": "Lait, viande, œufs",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · La transformation",
+   "texte": "Le blé est récolté, puis moulu en farine. Ensuite, le boulanger en fait du pain : c'est la transformation !",
+   "image": "lecon-312-ble-pain",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "transformation",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "récolté",
+     "y": 0.78,
+     "liste": [
+      [
+       "Blé récolté",
+       "récolté"
+      ],
+      [
+       "Farine",
+       "farine"
+      ],
+      [
+       "Pain",
+       "pain"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "transformation",
+     "texte": "La transformation",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Le transport",
+   "texte": "Des camions, des trains et des bateaux transportent ensuite les produits jusqu'aux magasins.",
+   "image": "lecon-312-transport",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "camions",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "camions",
+     "y": 0.78,
+     "liste": [
+      [
+       "Camions",
+       "camions"
+      ],
+      [
+       "Trains",
+       "trains"
+      ],
+      [
+       "Bateaux",
+       "bateaux"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "magasins",
+     "texte": "Jusqu'aux magasins",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Venus de loin",
+   "texte": "[curious] Certains aliments viennent de loin. La banane ou le cacao poussent dans des pays chauds : ils sont importés.",
+   "image": "lecon-312-pays-chauds",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "loin",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "banane",
+     "texte": "Banane, cacao",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "pays",
+     "texte": "Pays chauds",
+     "x": 0.55,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "importés",
+     "texte": "Ils sont importés",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Le cacao du chocolat vient surtout d'Afrique de l'Ouest. La Côte d'Ivoire en est le premier producteur au monde !",
+   "image": "lecon-312-pays-chauds",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "premier",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "d'Afrique",
+     "texte": "Afrique de l'Ouest",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "Côte",
+     "texte": "Côte d'Ivoire",
+     "x": 0.55,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "premier",
+     "texte": "1er producteur",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Le circuit court",
+   "texte": "[cheerfully] D'autres aliments sont achetés directement à l'agriculteur, au marché ou à la ferme. C'est un circuit court, avec moins de transport.",
+   "image": "lecon-312-marche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "circuit",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "marché",
+     "texte": "Au marché",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "ferme",
+     "texte": "À la ferme",
+     "icone": "maison",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "circuit",
+     "texte": "Circuit court",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "6 · Les produits de saison",
+   "texte": "Manger des fruits et des légumes de saison, produits près de chez toi, limite la pollution.",
+   "image": "lecon-312-saison",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pollution",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "saison",
+     "texte": "De saison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "près",
+     "texte": "Près de chez toi",
+     "icone": "maison",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "limite",
+     "texte": "Moins de pollution",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : nos aliments sont produits, transformés, transportés et vendus. Et les produits de saison d'ici polluent moins. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-312-ferme",
+       "texte": "Produits",
+       "detail": "agriculture, élevage, pêche",
+       "au": "produits"
+      },
+      {
+       "image": "lecon-312-ble-pain",
+       "texte": "Transformés",
+       "detail": "blé, farine, pain",
+       "au": "transformés"
+      },
+      {
+       "image": "lecon-312-transport",
+       "texte": "Transportés",
+       "detail": "camions, trains, bateaux",
+       "au": "transportés"
+      },
+      {
+       "image": "lecon-312-saison",
+       "texte": "De saison",
+       "detail": "moins de pollution",
+       "au": "saison"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "num": 110,
+ "titre": "J'écris en changeant des mots",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 110",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va écrire en changeant des mots. Tu es prêt ? C'est parti !",
+   "image": "assets/images/francais/cours-110.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "J'écris en changeant des mots"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La phrase modèle",
+   "texte": "[warmly] On peut écrire en transformant une phrase modèle. Voici le modèle : Le petit chat est dans la cour de la ferme.",
+   "image": "lecon-110-chat-ferme",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Voici",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "modèle.",
+     "texte": "Une phrase modèle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "chat",
+     "texte": "Le petit chat",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "On change des mots",
+   "texte": "[curious] Changeons des mots avec poules, grosses et maison. On écrit : Les grosses poules sont dans la cour de la maison.",
+   "image": "lecon-110-chat-ferme",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Changeons",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "poules",
+     "y": 0.78,
+     "liste": [
+      [
+       "poules",
+       "poules"
+      ],
+      [
+       "grosses",
+       "grosses"
+      ],
+      [
+       "maison",
+       "maison."
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "écrit",
+     "texte": "Une nouvelle phrase",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-110-poules-maison",
+    "au": "écrit"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le pluriel",
+   "texte": "Attention ! Quand on passe au pluriel, d'autres mots changent aussi : les, grosses, poules, sont.",
+   "image": "lecon-110-poules-maison",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "les,",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pluriel",
+     "texte": "Au pluriel",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "les,",
+     "y": 0.78,
+     "liste": [
+      [
+       "les",
+       "les,"
+      ],
+      [
+       "grosses",
+       "grosses,"
+      ],
+      [
+       "poules",
+       "poules,"
+      ],
+      [
+       "sont",
+       "sont."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Raconter dans l'ordre",
+   "texte": "[cheerfully] Pour raconter dans l'ordre, on relie les phrases avec des mots comme D'abord, Puis, Enfin.",
+   "image": "lecon-110-histoire-ordre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "D'abord",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'ordre",
+     "texte": "Raconter dans l'ordre",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "D'abord",
+     "y": 0.78,
+     "liste": [
+      [
+       "D'abord",
+       "D'abord"
+      ],
+      [
+       "Puis",
+       "Puis"
+      ],
+      [
+       "Enfin",
+       "Enfin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Majuscule et point",
+   "texte": "N'oublie pas : chaque phrase commence par une majuscule et finit par un point.",
+   "image": "assets/images/francais/cours-110.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "N'oublie",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "majuscule",
+     "texte": "Une majuscule au début",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "point",
+     "texte": "Un point à la fin",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? Les écrivains font des brouillons. Ils écrivent une première fois, puis ils corrigent et améliorent.",
+   "image": "lecon-110-brouillon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "brouillons",
+     "texte": "Le brouillon",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "écrivent",
+     "y": 0.78,
+     "liste": [
+      [
+       "J'écris",
+       "écrivent"
+      ],
+      [
+       "Je corrige",
+       "corrigent"
+      ],
+      [
+       "J'améliore",
+       "améliorent."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on transforme une phrase modèle, au pluriel d'autres mots changent, et on raconte avec D'abord, Puis, Enfin. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-110-chat-ferme",
+       "texte": "Le modèle",
+       "detail": "on change des mots",
+       "au": "modèle"
+      },
+      {
+       "image": "lecon-110-poules-maison",
+       "texte": "Le pluriel",
+       "detail": "d'autres mots changent",
+       "au": "pluriel"
+      },
+      {
+       "image": "lecon-110-histoire-ordre",
+       "texte": "Dans l'ordre",
+       "detail": "D'abord, Puis, Enfin",
+       "au": "D'abord"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

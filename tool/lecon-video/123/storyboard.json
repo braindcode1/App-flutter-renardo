@@ -1,0 +1,345 @@
+{
+ "num": 123,
+ "titre": "Phrase simple ou phrase complexe ?",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 123",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à reconnaître une phrase simple et une phrase complexe. C'est parti !",
+   "image": "assets/images/francais/cours-123.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Phrase simple ou phrase complexe ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le secret",
+   "texte": "[curious] Le secret ? On compte les verbes conjugués de la phrase.",
+   "image": "assets/images/francais/cours-123.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compte",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "compte",
+     "texte": "Compte les verbes conjugués",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Phrase simple",
+   "texte": "« Le chien aboie. » Il y a un seul verbe conjugué : aboie. C'est une phrase simple.",
+   "image": "lecon-123-chien-aboie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seul",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "aboie@2",
+     "texte": "aboie",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "seul",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1,
+     "legende": "verbe conjugué",
+     "fin": "C'est"
+    },
+    {
+     "type": "badge",
+     "au": "simple",
+     "texte": "Phrase simple",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Phrase complexe",
+   "texte": "[excited] « Le chien aboie quand le facteur arrive. » Ici, il y a deux verbes conjugués : aboie et arrive. C'est une phrase complexe !",
+   "image": "lecon-123-chien-facteur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "aboie@2",
+     "texte": "aboie",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "arrive@2",
+     "texte": "arrive",
+     "x": 0.7,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "deux",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 2,
+     "legende": "verbes conjugués",
+     "fin": "C'est"
+    },
+    {
+     "type": "badge",
+     "au": "complexe",
+     "texte": "Phrase complexe",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Relier les parties",
+   "texte": "Les parties d'une phrase complexe peuvent être reliées par une virgule, par une conjonction de coordination, ou par une conjonction de subordination.",
+   "image": "lecon-123-relier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "reliées",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "reliées",
+     "texte": "Relier les parties",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "virgule",
+     "y": 0.78,
+     "liste": [
+      [
+       "une virgule",
+       "virgule"
+      ],
+      [
+       "coordination",
+       "coordination"
+      ],
+      [
+       "subordination",
+       "subordination"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Coordination",
+   "texte": "[cheerfully] Les conjonctions de coordination, ce sont mais, ou, et, donc, or, ni, car. Pour les retenir, beaucoup d'élèves disent : « Mais où est donc Ornicar ? »",
+   "image": "lecon-123-ornicar",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "retenir",
+     "geste": "Idee"
+    },
+    {
+     "au": "Ornicar",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mais",
+     "texte": "mais, ou, et, donc, or, ni, car",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Ornicar",
+     "texte": "Mais où est donc Ornicar ?",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Subordination",
+   "texte": "Et les conjonctions de subordination ? Par exemple quand, parce que, si ou lorsque.",
+   "image": "lecon-123-relier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "quand",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "subordination",
+     "texte": "Subordination",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "quand",
+     "y": 0.78,
+     "liste": [
+      [
+       "quand",
+       "quand"
+      ],
+      [
+       "parce que",
+       "parce"
+      ],
+      [
+       "si",
+       "si"
+      ],
+      [
+       "lorsque",
+       "lorsque"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Attention !",
+   "texte": "[softly] Attention : un verbe à l'infinitif ne compte pas. « Je veux jouer. » est une phrase simple.",
+   "image": "lecon-123-jouer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'infinitif",
+     "texte": "L'infinitif ne compte pas",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "simple",
+     "texte": "Phrase simple",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un seul verbe conjugué, phrase simple. Deux verbes conjugués, phrase complexe. Et entoure les verbes conjugués avant de répondre ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-123-chien-aboie",
+       "texte": "Phrase simple",
+       "detail": "1 verbe conjugué",
+       "au": "seul"
+      },
+      {
+       "image": "lecon-123-chien-facteur",
+       "texte": "Phrase complexe",
+       "detail": "2 verbes conjugués",
+       "au": "Deux"
+      },
+      {
+       "image": "assets/images/francais/cours-123.webp",
+       "texte": "Entoure les verbes",
+       "detail": "avant de répondre",
+       "au": "entoure"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

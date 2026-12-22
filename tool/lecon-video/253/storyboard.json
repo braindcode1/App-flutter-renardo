@@ -1,0 +1,307 @@
+{
+ "num": 253,
+ "titre": "La loi et la justice",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 253",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle de la loi et de la justice. Qui fait la loi, et comment la justice est rendue ? C'est parti !",
+   "image": "assets/images/emc/cours-253.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La loi et la justice"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La loi",
+   "texte": "[warmly] Une loi est une règle obligatoire pour tous. Elle protège les personnes et leurs biens.",
+   "image": "lecon-253-regle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "obligatoire",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "obligatoire",
+     "texte": "Obligatoire pour tous",
+     "icone": "loi",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "personnes",
+     "y": 0.78,
+     "liste": [
+      [
+       "les personnes",
+       "personnes"
+      ],
+      [
+       "leurs biens",
+       "biens."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Qui vote la loi ?",
+   "texte": "En France, les lois sont votées par le Parlement : l'Assemblée nationale et le Sénat.",
+   "image": "lecon-253-parlement",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Parlement",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "France"
+    },
+    {
+     "type": "badge",
+     "au": "votées",
+     "texte": "Les lois sont votées",
+     "icone": "vote",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "equation",
+     "au": "l'Assemblée",
+     "y": 0.62,
+     "gauche": "Assemblée nationale",
+     "droite": "Sénat",
+     "resultat": "Parlement"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le tribunal",
+   "texte": "[curious] Et si quelqu'un ne respecte pas la loi ? C'est la justice qui intervient. Dans un tribunal, le juge écoute chaque partie, puis il décide de façon impartiale.",
+   "image": "lecon-253-tribunal",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "respecte",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "écoute",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "justice",
+     "texte": "La justice intervient",
+     "icone": "loi",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "lieu",
+     "au": "tribunal",
+     "texte": "Le tribunal",
+     "x": 0.05,
+     "y": 0.27
+    },
+    {
+     "type": "puces",
+     "au": "écoute",
+     "y": 0.78,
+     "liste": [
+      [
+       "Il écoute",
+       "écoute"
+      ],
+      [
+       "Il décide",
+       "décide"
+      ],
+      [
+       "Impartial",
+       "impartiale"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Tes droits",
+   "texte": "Chacun a droit à un avocat pour le défendre. Et toute personne est présumée innocente tant qu'on n'a pas prouvé qu'elle est coupable.",
+   "image": "lecon-253-avocat",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "présumée",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "avocat",
+     "texte": "Droit à un avocat",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "présumée",
+     "texte": "Présumé innocent",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Le juge des enfants",
+   "texte": "Pour les mineurs, il existe un juge des enfants. Le savais-tu ? En France, les jugements sont rendus au nom du peuple français.",
+   "image": "lecon-253-juge-enfants",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "juge",
+     "texte": "Le juge des enfants",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "peuple",
+     "texte": "Au nom du peuple français",
+     "icone": "loi",
+     "x": 0.25,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Et toi ?",
+   "texte": "[softly] Personne n'a le droit de se faire justice soi-même. Si quelqu'un te fait du tort, tu en parles à un adulte.",
+   "image": "lecon-253-parler-adulte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Personne",
+     "geste": "Chut"
+    },
+    {
+     "au": "adulte",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "justice",
+     "texte": "Pas de justice soi-même",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "parles",
+     "texte": "J'en parle à un adulte",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la loi est votée par le Parlement. Le juge écoute chacun, puis il décide. Et on ne se fait jamais justice soi-même. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-253-parlement",
+       "texte": "La loi",
+       "detail": "votée par le Parlement",
+       "au": "loi"
+      },
+      {
+       "image": "lecon-253-tribunal",
+       "texte": "Le juge",
+       "detail": "écoute et décide",
+       "au": "juge"
+      },
+      {
+       "image": "lecon-253-parler-adulte",
+       "texte": "Jamais soi-même",
+       "detail": "parle à un adulte",
+       "au": "jamais"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

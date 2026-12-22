@@ -1,0 +1,324 @@
+{
+ "num": 214,
+ "titre": "La biodiversité et sa protection",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 214",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part découvrir la biodiversité et comment la protéger. C'est parti !",
+   "image": "assets/images/biologie/cours-214.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La biodiversité et sa protection"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La biodiversité",
+   "texte": "[warmly] La biodiversité, c'est la variété de tous les êtres vivants : plantes, animaux, champignons, micro-organismes.",
+   "image": "assets/images/biologie/cours-214.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plantes",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "variété",
+     "texte": "La variété du vivant",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "plantes",
+     "y": 0.78,
+     "liste": [
+      [
+       "plantes",
+       "plantes"
+      ],
+      [
+       "animaux",
+       "animaux"
+      ],
+      [
+       "champignons",
+       "champignons"
+      ],
+      [
+       "micro-organismes",
+       "micro-organismes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Dans une mare",
+   "texte": "Dans une mare, on trouve des grenouilles, des libellules, des nénuphars.",
+   "image": "lecon-214-mare",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Dans",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "mare",
+     "texte": "Une mare",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "puces",
+     "au": "grenouilles",
+     "y": 0.78,
+     "liste": [
+      [
+       "grenouilles",
+       "grenouilles"
+      ],
+      [
+       "libellules",
+       "libellules"
+      ],
+      [
+       "nénuphars",
+       "nénuphars"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Chacun sa place",
+   "texte": "[curious] Chaque espèce a sa place. L'abeille pollinise les fleurs, le hérisson mange des limaces, le ver de terre aère le sol.",
+   "image": "lecon-214-roles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "place",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Chaque",
+     "texte": "Chaque espèce a sa place",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "L'abeille",
+     "y": 0.78,
+     "liste": [
+      [
+       "abeille : pollinise",
+       "L'abeille"
+      ],
+      [
+       "hérisson : limaces",
+       "hérisson"
+      ],
+      [
+       "ver de terre : aère",
+       "ver"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les menaces",
+   "texte": "[softly] Mais la biodiversité est menacée : destruction des milieux de vie, pollution, changement climatique, et espèces venues d'ailleurs, appelées espèces envahissantes.",
+   "image": "lecon-214-menaces",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Mais",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "menacée",
+     "texte": "Biodiversité menacée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "destruction",
+     "y": 0.78,
+     "liste": [
+      [
+       "milieux détruits",
+       "destruction"
+      ],
+      [
+       "pollution",
+       "pollution"
+      ],
+      [
+       "changement climatique",
+       "changement"
+      ],
+      [
+       "espèces envahissantes",
+       "envahissantes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Agir",
+   "texte": "[cheerfully] Toi aussi, tu peux agir ! Laisse un coin d'herbes hautes, installe un nichoir ou un hôtel à insectes. Ne cueille pas les plantes protégées, et ne jette jamais de déchets dans la nature.",
+   "image": "lecon-214-agir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "agir",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "agir",
+     "texte": "Tu peux agir !",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les parcs nationaux",
+   "texte": "Les parcs nationaux et les réserves naturelles protègent aussi des milieux fragiles. La France compte 11 parcs nationaux. Le plus récent, le parc national de forêts, a été créé en 2019, entre la Champagne et la Bourgogne.",
+   "image": "lecon-214-parc-national",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "11",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "protègent",
+     "texte": "Milieux fragiles protégés",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "11",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 11,
+     "legende": "parcs nationaux",
+     "fin": "plus"
+    },
+    {
+     "type": "duree",
+     "au": "2019",
+     "texte": "2019",
+     "x": 0.8,
+     "y": 0.27
+    },
+    {
+     "type": "lieu",
+     "au": "forêts",
+     "texte": "Parc national de forêts",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la biodiversité, c'est la variété du vivant. Elle est menacée, mais on peut la protéger. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-214-mare",
+       "texte": "La biodiversité",
+       "detail": "la variété du vivant",
+       "au": "variété"
+      },
+      {
+       "image": "lecon-214-menaces",
+       "texte": "Elle est menacée",
+       "detail": "pollution, climat…",
+       "au": "menacée"
+      },
+      {
+       "image": "lecon-214-agir",
+       "texte": "On la protège",
+       "detail": "nichoir, herbes hautes",
+       "au": "protéger"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

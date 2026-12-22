@@ -1,0 +1,278 @@
+{
+ "num": 173,
+ "titre": "Mesurer les angles",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 173",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à mesurer les angles. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-173.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mesurer les angles"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'angle droit",
+   "texte": "[warmly] Les angles se mesurent en degrés. Un angle droit, comme le coin d'une feuille, mesure 90 degrés.",
+   "image": "lecon-173-angle-droit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "90",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "degrés",
+     "texte": "Unité : le degré (°)",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "90",
+     "texte": "Angle droit = 90°",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les tours",
+   "texte": "[curious] Un demi-tour fait 180 degrés. Et un tour complet ? 360 degrés ! Ce nombre a été choisi par les astronomes de Babylone.",
+   "image": "lecon-173-babylone",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "360",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "180",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 180,
+     "legende": "degrés : demi-tour",
+     "fin": "Et"
+    },
+    {
+     "type": "compteur",
+     "au": "360",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 360,
+     "legende": "degrés : tour complet",
+     "fin": "Ce"
+    },
+    {
+     "type": "badge",
+     "au": "astronomes",
+     "texte": "Astronomes de Babylone",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La somme",
+   "texte": "Pour additionner deux angles, place-les côte à côte, sommet contre sommet. Le grand angle obtenu est leur somme.",
+   "image": "lecon-173-somme-angles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "place-les",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sommet",
+     "texte": "Sommet contre sommet",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "equation",
+     "au": "somme",
+     "y": 0.62,
+     "gauche": "Angle 1",
+     "droite": "Angle 2",
+     "resultat": "Somme"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La moitié",
+   "texte": "[excited] Pour trouver la moitié d'un angle, plie-le en deux ! La moitié d'un angle droit mesure 45 degrés.",
+   "image": "lecon-173-pliage-moitie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plie-le",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plie-le",
+     "texte": "Plier en deux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "compteur",
+     "au": "45",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 45,
+     "legende": "degrés"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le pliage",
+   "texte": "Avec le coin d'une feuille, tu peux plier 90 degrés, puis 45 degrés, puis 22,5 degrés. Sans rapporteur !",
+   "image": "lecon-173-pliage-coins",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "90",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Sans",
+     "texte": "Sans rapporteur",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "90",
+     "y": 0.78,
+     "liste": [
+      [
+       "90°",
+       "90"
+      ],
+      [
+       "45°",
+       "45"
+      ],
+      [
+       "22,5°",
+       "22,5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Écrire un angle",
+   "texte": "Pour écrire un angle, on met un petit chapeau sur la lettre du sommet.",
+   "image": "assets/images/maths/cours-173.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chapeau",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chapeau",
+     "texte": "Un chapeau sur le sommet",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un angle droit mesure 90 degrés. Pour la somme, on place les angles côte à côte. Pour la moitié, on plie en deux. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-173-angle-droit",
+       "texte": "Angle droit",
+       "detail": "90°",
+       "au": "90"
+      },
+      {
+       "image": "lecon-173-somme-angles",
+       "texte": "La somme",
+       "detail": "côte à côte",
+       "au": "somme"
+      },
+      {
+       "image": "lecon-173-pliage-moitie",
+       "texte": "La moitié",
+       "detail": "plier en deux",
+       "au": "moitié"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

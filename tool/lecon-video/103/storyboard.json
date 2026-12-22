@@ -1,0 +1,309 @@
+{
+ "num": 103,
+ "titre": "Un, une, des : masculin, féminin, pluriel",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 103",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va parler de un, une et des : le masculin, le féminin et le pluriel. Tu es prêt ? C'est parti !",
+   "image": "assets/images/francais/cours-103.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Un, une, des"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Masculin, féminin",
+   "texte": "[warmly] On dit un ballon : c'est masculin. On dit une balle : c'est féminin.",
+   "image": "lecon-103-ballon-balle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "féminin",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "masculin",
+     "texte": "un ballon · masculin",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "féminin",
+     "texte": "une balle · féminin",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le e du féminin",
+   "texte": "Au féminin, on ajoute souvent un e. Petit, petite. Grand, grande. Rond, ronde.",
+   "image": "lecon-103-petit-grand",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Petit",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ajoute",
+     "texte": "On ajoute un e",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "petite",
+     "y": 0.78,
+     "liste": [
+      [
+       "petit, petite",
+       "petite"
+      ],
+      [
+       "grand, grande",
+       "grande"
+      ],
+      [
+       "rond, ronde",
+       "ronde"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Singulier, pluriel",
+   "texte": "[curious] Quand il y en a un seul, c'est le singulier. Quand il y en a plusieurs, c'est le pluriel.",
+   "image": "lecon-103-un-plusieurs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plusieurs",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "singulier",
+     "texte": "Un seul : singulier",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "pluriel",
+     "texte": "Plusieurs : pluriel",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le s du pluriel",
+   "texte": "Au pluriel, on ajoute souvent un s : deux lapins, des pommes, mes amis.",
+   "image": "lecon-103-lapins-pommes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ajoute",
+     "texte": "On ajoute un s",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "deux",
+     "y": 0.78,
+     "liste": [
+      [
+       "deux lapins",
+       "lapins"
+      ],
+      [
+       "des pommes",
+       "pommes"
+      ],
+      [
+       "mes amis",
+       "amis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Attention, ce s, souvent, on ne l'entend pas ! Mais on doit l'écrire.",
+   "image": "assets/images/francais/cours-103.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'écrire",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'écrire",
+     "texte": "On l'écrit !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les mots ensemble",
+   "texte": "[cheerfully] Les mots qui vont ensemble changent ensemble : des ballons ronds.",
+   "image": "lecon-103-ballons-ronds",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "changent",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "changent",
+     "texte": "Ils changent ensemble",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "equation",
+     "au": "ballons",
+     "y": 0.62,
+     "gauche": "ballons",
+     "droite": "ronds",
+     "resultat": "des ballons ronds"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Les actions aussi",
+   "texte": "Pour les actions aussi : le chat miaule, les chats miaulent.",
+   "image": "lecon-103-chats",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "miaulent",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "chat",
+     "y": 0.78,
+     "liste": [
+      [
+       "le chat miaule",
+       "chat"
+      ],
+      [
+       "les chats miaulent",
+       "miaulent"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un ballon, masculin ; une balle, féminin. Un seul, c'est le singulier ; plusieurs, c'est le pluriel, souvent avec un s. Et les mots changent ensemble ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-103-ballon-balle",
+       "texte": "Un, une",
+       "detail": "masculin, féminin",
+       "au": "masculin"
+      },
+      {
+       "image": "lecon-103-lapins-pommes",
+       "texte": "Des",
+       "detail": "pluriel avec un s",
+       "au": "pluriel"
+      },
+      {
+       "image": "lecon-103-ballons-ronds",
+       "texte": "Ensemble",
+       "detail": "les mots changent",
+       "au": "ensemble"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

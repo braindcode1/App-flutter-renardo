@@ -1,0 +1,327 @@
+{
+ "num": 46,
+ "titre": "Les grandes périodes de l'histoire",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 46",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas découvrir les grandes périodes de l'histoire, et les ranger dans l'ordre. C'est parti !",
+   "image": "assets/images/histoire/cours-46.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les grandes périodes de l'histoire"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "5 grandes périodes",
+   "texte": "[warmly] Pour s'y retrouver, les historiens ont découpé l'histoire en grandes périodes. Il y en a 5 !",
+   "image": "lecon-46-frise",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "5",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "historiens",
+     "texte": "Les historiens",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "5",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 5,
+     "legende": "grandes périodes"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La Préhistoire",
+   "texte": "[curious] La Préhistoire commence avec les premiers humains, il y a environ 3 millions d'années.",
+   "image": "lecon-46-prehistoire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "environ",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Préhistoire",
+     "texte": "La Préhistoire",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "environ",
+     "texte": "Environ 3 millions d'années",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · L'Antiquité",
+   "texte": "Puis l'Antiquité commence avec l'invention de l'écriture, vers 3000 avant Jésus-Christ.",
+   "image": "lecon-46-ecriture",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'écriture",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'Antiquité",
+     "texte": "L'Antiquité",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "l'écriture",
+     "texte": "L'invention de l'écriture",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "duree",
+     "au": "3000",
+     "texte": "Vers 3000 av. J.-C.",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le Moyen Âge",
+   "texte": "Ensuite vient le Moyen Âge. Il va de 476 à 1492.",
+   "image": "lecon-46-chateau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "476",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Moyen",
+     "texte": "Le Moyen Âge",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "476",
+     "texte": "De 476 à 1492",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Les Temps modernes",
+   "texte": "[cheerfully] Les Temps modernes viennent après. Ils vont de 1492 à 1789.",
+   "image": "lecon-46-navires",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1492",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Temps",
+     "texte": "Les Temps modernes",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "1492",
+     "texte": "De 1492 à 1789",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · L'époque contemporaine",
+   "texte": "[excited] Enfin, l'époque contemporaine commence en 1789, et elle continue aujourd'hui !",
+   "image": "lecon-46-contemporain",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aujourd'hui",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "contemporaine",
+     "texte": "L'époque contemporaine",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "duree",
+     "au": "1789",
+     "texte": "Depuis 1789",
+     "x": 0.75,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "aujourd'hui",
+     "texte": "Jusqu'à aujourd'hui",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? Ce découpage est utilisé en Europe. D'autres régions du monde découpent leur histoire autrement.",
+   "image": "assets/images/histoire/cours-46.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Europe",
+     "texte": "Utilisé en Europe",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "autrement",
+     "texte": "Ailleurs, c'est autrement",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : d'abord la Préhistoire et l'Antiquité, puis le Moyen Âge, les Temps modernes et l'époque contemporaine. Une frise dans ta chambre t'aide à retenir l'ordre. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-46-prehistoire",
+       "texte": "Préhistoire et Antiquité",
+       "detail": "les débuts",
+       "au": "Préhistoire"
+      },
+      {
+       "image": "lecon-46-chateau",
+       "texte": "Le Moyen Âge",
+       "detail": "de 476 à 1492",
+       "au": "Moyen"
+      },
+      {
+       "image": "lecon-46-navires",
+       "texte": "Les Temps modernes",
+       "detail": "de 1492 à 1789",
+       "au": "Temps"
+      },
+      {
+       "image": "lecon-46-contemporain",
+       "texte": "L'époque contemporaine",
+       "detail": "depuis 1789",
+       "au": "contemporaine"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

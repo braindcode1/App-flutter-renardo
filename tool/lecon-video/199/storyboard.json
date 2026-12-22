@@ -1,0 +1,328 @@
+{
+ "num": 199,
+ "titre": "Les besoins d'une plante",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 199",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les besoins d'une plante. Tu es prêt ? C'est parti !",
+   "image": "assets/images/biologie/cours-199.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les besoins d'une plante"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une plante vivante",
+   "texte": "[warmly] Une plante est vivante. Alors elle a des besoins pour vivre et grandir.",
+   "image": "assets/images/biologie/cours-199.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "besoins",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vivante.",
+     "texte": "Une plante est vivante",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "besoins",
+     "texte": "Elle a des besoins",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · L'eau",
+   "texte": "[curious] D'abord, elle a besoin d'eau. Ses racines la puisent dans la terre. Sans eau, la plante se fane.",
+   "image": "lecon-199-racines",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "racines",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "d'eau.",
+     "texte": "Besoin d'eau",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "racines",
+     "texte": "Les racines puisent l'eau",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "fane.",
+     "texte": "Sans eau : elle se fane",
+     "x": 0.45,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · La lumière",
+   "texte": "Elle a besoin de lumière. Grâce à elle, ses feuilles fabriquent sa nourriture. Enfermée dans un placard, elle jaunit et pousse mal.",
+   "image": "lecon-199-lumiere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lumière.",
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": "jaunit",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lumière.",
+     "texte": "Besoin de lumière",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "feuilles",
+     "texte": "Les feuilles font la nourriture",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "jaunit",
+     "texte": "Dans le noir : elle jaunit",
+     "x": 0.45,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-199-placard",
+    "au": "Enfermée"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Une plante posée près d'une fenêtre se penche peu à peu vers la lumière.",
+   "image": "lecon-199-fenetre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "penche",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "penche",
+     "texte": "Elle se penche vers la lumière",
+     "icone": "fleche",
+     "x": 0.25,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · L'air et la chaleur",
+   "texte": "Elle a aussi besoin d'air et d'une température adaptée. Attention : le gel abîme beaucoup de plantes !",
+   "image": "lecon-199-gel",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "d'air",
+     "y": 0.78,
+     "liste": [
+      [
+       "de l'air",
+       "d'air"
+      ],
+      [
+       "bonne température",
+       "température"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "gel",
+     "texte": "Le gel abîme les plantes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "L'expérience",
+   "texte": "[curious] Pour le vérifier, fais une expérience ! Prends deux plantes pareilles. Arrose l'une et pas l'autre, puis compare au bout d'une semaine.",
+   "image": "lecon-199-experience",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    },
+    {
+     "au": "compare",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "expérience",
+     "texte": "Une expérience",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "deux",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 2,
+     "legende": "plantes pareilles",
+     "fin": "Arrose"
+    },
+    {
+     "type": "badge",
+     "au": "Arrose",
+     "texte": "Une arrosée, une non",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "semaine.",
+     "texte": "1 semaine",
+     "x": 0.8,
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une plante a besoin d'eau, de lumière, d'air et d'une bonne température. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-199-racines",
+       "texte": "L'eau",
+       "detail": "par les racines",
+       "au": "d'eau,"
+      },
+      {
+       "image": "lecon-199-lumiere",
+       "texte": "La lumière",
+       "detail": "pour se nourrir",
+       "au": "lumière,"
+      },
+      {
+       "image": "assets/images/biologie/cours-199.webp",
+       "texte": "L'air",
+       "detail": "pour vivre",
+       "au": "d'air"
+      },
+      {
+       "image": "lecon-199-gel",
+       "texte": "La température",
+       "detail": "attention au gel",
+       "au": "température."
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

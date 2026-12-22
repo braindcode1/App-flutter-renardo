@@ -1,0 +1,363 @@
+{
+ "num": 320,
+ "titre": "Quel temps fait-il ?",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 320",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va parler du temps qu'il fait. Tu es prêt ? C'est parti !",
+   "image": "assets/images/terre/cours-320.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Quel temps fait-il ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La météo",
+   "texte": "[cheerfully] Le temps qu'il fait, c'est la météo. Il peut faire beau, ou le temps peut être nuageux, pluvieux, venteux ou neigeux. Il peut aussi y avoir un orage !",
+   "image": "lecon-320-meteo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "orage",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "météo",
+     "texte": "La météo",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "nuageux",
+     "y": 0.78,
+     "liste": [
+      [
+       "nuageux",
+       "nuageux"
+      ],
+      [
+       "pluvieux",
+       "pluvieux"
+      ],
+      [
+       "venteux",
+       "venteux"
+      ],
+      [
+       "neigeux",
+       "neigeux"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "orage",
+     "texte": "Orage !",
+     "x": 0.7,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le thermomètre",
+   "texte": "[curious] Pour savoir s'il fait chaud ou froid, on utilise un thermomètre. Il mesure la température en degrés.",
+   "image": "lecon-320-thermometre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chaud",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "thermomètre",
+     "texte": "Le thermomètre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "degrés",
+     "texte": "En degrés",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Chaud ou froid ?",
+   "texte": "À 5 degrés, il fait froid. À 25 degrés, il fait chaud ! Et à 0 degré, l'eau se transforme en glace.",
+   "image": "lecon-320-thermometre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "glace",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "5",
+     "texte": "5 degrés : froid",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "25",
+     "texte": "25 degrés : chaud",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "glace",
+     "texte": "0 degré : glace",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-320-glace",
+    "au": "0"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le tableau météo",
+   "texte": "[warmly] Chaque jour, tu peux remplir un tableau météo avec des symboles : un soleil, un nuage, des gouttes de pluie ou un flocon.",
+   "image": "lecon-320-tableau-meteo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tableau",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tableau",
+     "texte": "Le tableau météo",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "soleil",
+     "y": 0.78,
+     "liste": [
+      [
+       "soleil",
+       "soleil"
+      ],
+      [
+       "nuage",
+       "nuage"
+      ],
+      [
+       "pluie",
+       "gouttes"
+      ],
+      [
+       "flocon",
+       "flocon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Chaque jour",
+   "texte": "Remplis-le au même moment chaque jour : tu pourras comparer et compter les jours de pluie ou de soleil. Attention, le temps peut changer dans une même journée !",
+   "image": "assets/images/terre/cours-320.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compter",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "moment",
+     "texte": "Au même moment",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "compter",
+     "texte": "Comparer et compter",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "changer",
+     "texte": "Le temps peut changer",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les prévisions",
+   "texte": "Les prévisions météo annoncent le temps qu'il fera demain. Elles t'aident à choisir tes vêtements.",
+   "image": "lecon-320-vetements",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "choisir",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "prévisions",
+     "texte": "Prévisions météo",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "demain",
+     "texte": "Le temps de demain",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "vêtements",
+     "texte": "Choisir ses vêtements",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Attention !",
+   "texte": "[softly] Attention : le temps qu'il fait n'est pas le temps qui passe !",
+   "image": "lecon-320-sablier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fait",
+     "texte": "Le temps qu'il fait",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "passe",
+     "texte": "Le temps qui passe",
+     "x": 0.45,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la météo, c'est le temps qu'il fait. Le thermomètre mesure la température. Et le tableau météo se remplit chaque jour. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-320-meteo",
+       "texte": "La météo",
+       "detail": "le temps qu'il fait",
+       "au": "météo"
+      },
+      {
+       "image": "lecon-320-thermometre",
+       "texte": "Le thermomètre",
+       "detail": "la température",
+       "au": "thermomètre"
+      },
+      {
+       "image": "lecon-320-tableau-meteo",
+       "texte": "Le tableau météo",
+       "detail": "chaque jour",
+       "au": "tableau"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

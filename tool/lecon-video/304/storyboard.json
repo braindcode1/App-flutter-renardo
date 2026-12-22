@@ -1,0 +1,335 @@
+{
+ "num": 304,
+ "titre": "Vivre à la montagne ou au bord de la mer",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 304",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on compare la vie à la montagne et la vie au bord de la mer. C'est parti !",
+   "image": "assets/images/geographie/cours-304.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Vivre à la montagne ou au bord de la mer"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La montagne",
+   "texte": "[curious] À la montagne, on vit en altitude. Plus on monte, plus il fait froid ! En hiver, il neige beaucoup.",
+   "image": "lecon-304-montagne-neige",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "monte",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "altitude",
+     "texte": "En altitude",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "froid",
+     "texte": "Plus haut, plus froid",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "neige",
+     "texte": "Neige en hiver",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les vallées",
+   "texte": "Les villages sont souvent dans les vallées. Les routes font beaucoup de virages : ce sont des routes en lacets.",
+   "image": "lecon-304-route-lacets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "virages",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "vallées",
+     "texte": "Les vallées",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "lacets",
+     "texte": "Routes en lacets",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Les chalets",
+   "texte": "Les chalets ont des toits en pente, pour que la neige glisse. On y élève des vaches, et on y fait du ski !",
+   "image": "lecon-304-chalet",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "glisse",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pente",
+     "texte": "Toits en pente",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "vaches",
+     "y": 0.78,
+     "liste": [
+      [
+       "les vaches",
+       "vaches"
+      ],
+      [
+       "le ski",
+       "ski"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Le bord de la mer",
+   "texte": "[cheerfully] Au bord de la mer, on vit sur le littoral, c'est-à-dire la côte. On y trouve des plages, des falaises et des ports.",
+   "image": "lecon-304-littoral",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "littoral",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "littoral",
+     "texte": "Le littoral : la côte",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "plages",
+     "y": 0.78,
+     "liste": [
+      [
+       "plages",
+       "plages"
+      ],
+      [
+       "falaises",
+       "falaises"
+      ],
+      [
+       "ports",
+       "ports"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Le port",
+   "texte": "Dans les ports arrivent les bateaux de pêche. En été, beaucoup de touristes viennent se baigner.",
+   "image": "lecon-304-port",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "touristes",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bateaux",
+     "texte": "Bateaux de pêche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "touristes",
+     "texte": "Touristes en été",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · En France",
+   "texte": "En France, les Alpes et les Pyrénées sont des montagnes. La Bretagne a un long littoral.",
+   "image": "assets/images/geographie/cours-304.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Alpes",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Alpes",
+     "texte": "Les Alpes",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "Pyrénées",
+     "texte": "Les Pyrénées",
+     "x": 0.06,
+     "y": 0.27
+    },
+    {
+     "type": "lieu",
+     "au": "Bretagne",
+     "texte": "La Bretagne",
+     "x": 0.4,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Le mont Blanc, dans les Alpes, est le plus haut sommet de France. Il mesure environ 4 800 mètres !",
+   "image": "lecon-304-mont-blanc",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sommet",
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": "mètres",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "mont",
+     "texte": "Mont Blanc · Alpes",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "sommet",
+     "texte": "Plus haut sommet",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.22,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "environ",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 4800,
+     "legende": "mètres environ"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : à la montagne, la neige et les chalets. Au bord de la mer, les plages et les bateaux. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-304-chalet",
+       "texte": "La montagne",
+       "detail": "neige et chalets",
+       "au": "montagne"
+      },
+      {
+       "image": "lecon-304-port",
+       "texte": "Le bord de la mer",
+       "detail": "plages et bateaux",
+       "au": "mer"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

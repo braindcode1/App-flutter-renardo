@@ -1,0 +1,342 @@
+{
+ "num": 277,
+ "titre": "À quoi sert cet objet ?",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 277",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre à quoi servent les objets. Tu es prêt ? C'est parti !",
+   "image": "assets/images/techno/cours-277.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "À quoi sert cet objet ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les objets",
+   "texte": "[warmly] Autour de toi, il y a des objets : un crayon, une chaise, une lampe. Un objet est fabriqué par les humains.",
+   "image": "lecon-277-objets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Autour",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "crayon",
+     "y": 0.78,
+     "liste": [
+      [
+       "un crayon",
+       "crayon"
+      ],
+      [
+       "une chaise",
+       "chaise"
+      ],
+      [
+       "une lampe",
+       "lampe"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "fabriqué",
+     "texte": "Fabriqué par les humains",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La nature",
+   "texte": "[curious] Et un caillou ou une feuille d'arbre ? Ce ne sont pas des objets fabriqués : on les trouve dans la nature.",
+   "image": "lecon-277-nature",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "caillou",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "caillou",
+     "texte": "Un caillou",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "feuille",
+     "texte": "Une feuille",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "nature",
+     "texte": "Dans la nature",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'usage",
+   "texte": "Chaque objet a un usage : il sert à quelque chose. Pour le dire, on dit « il sert à », puis un verbe.",
+   "image": "assets/images/techno/cours-277.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "verbe",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "usage",
+     "texte": "Il a un usage",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "verbe",
+     "texte": "Il sert à + un verbe",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Il sert à…",
+   "texte": "[cheerfully] Les ciseaux servent à couper. La lampe sert à éclairer. Le verre sert à boire. Le parapluie sert à protéger de la pluie.",
+   "image": "lecon-277-usages",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ciseaux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "couper",
+     "y": 0.78,
+     "liste": [
+      [
+       "couper",
+       "couper"
+      ],
+      [
+       "éclairer",
+       "éclairer"
+      ],
+      [
+       "boire",
+       "boire"
+      ],
+      [
+       "protéger",
+       "protéger"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La forme",
+   "texte": "La forme de l'objet aide à son usage. La cuillère est creuse pour garder la soupe.",
+   "image": "lecon-277-cuillere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "forme",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "creuse",
+     "texte": "Elle est creuse",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "garder",
+     "texte": "Pour garder la soupe",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Plusieurs usages",
+   "texte": "[curious] Certains objets ont plusieurs usages : une boîte peut ranger des jouets ou des crayons.",
+   "image": "lecon-277-boite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plusieurs",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plusieurs",
+     "texte": "Plusieurs usages",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "jouets",
+     "y": 0.78,
+     "liste": [
+      [
+       "ranger des jouets",
+       "jouets"
+      ],
+      [
+       "ranger des crayons",
+       "crayons"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Les premières cuillères n'étaient pas en métal : on les fabriquait en bois, en os ou avec des coquillages.",
+   "image": "lecon-277-cuilleres-anciennes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "premières",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "bois",
+     "y": 0.78,
+     "liste": [
+      [
+       "bois",
+       "bois"
+      ],
+      [
+       "os",
+       "os"
+      ],
+      [
+       "coquillages",
+       "coquillages"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un objet est fabriqué par les humains. Il sert à quelque chose, on le dit avec un verbe. Sa forme aide à son usage. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-277-objets",
+       "texte": "Un objet",
+       "detail": "fabriqué par les humains",
+       "au": "fabriqué"
+      },
+      {
+       "image": "lecon-277-usages",
+       "texte": "Il sert à…",
+       "detail": "+ un verbe",
+       "au": "verbe"
+      },
+      {
+       "image": "lecon-277-cuillere",
+       "texte": "Sa forme",
+       "detail": "aide à son usage",
+       "au": "forme"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

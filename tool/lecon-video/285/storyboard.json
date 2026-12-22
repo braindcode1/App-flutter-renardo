@@ -1,0 +1,353 @@
+{
+ "num": 285,
+ "titre": "Conducteur ou isolant ?",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 285",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir les conducteurs et les isolants, grâce à un petit circuit. C'est parti !",
+   "image": "assets/images/techno/cours-285.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Conducteur ou isolant ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les conducteurs",
+   "texte": "[curious] Certaines matières laissent passer l'électricité : ce sont des conducteurs. Ce sont surtout les métaux !",
+   "image": "lecon-285-ampoule-allumee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "métaux",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "laissent",
+     "texte": "Ça laisse passer",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "conducteurs",
+     "texte": "Conducteurs",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "métaux",
+     "texte": "Surtout les métaux",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des métaux",
+   "texte": "Le fer d'un clou, le cuivre d'un fil, l'aluminium d'une feuille de papier aluminium.",
+   "image": "lecon-285-metaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fer",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "fer",
+     "y": 0.78,
+     "liste": [
+      [
+       "fer · clou",
+       "fer"
+      ],
+      [
+       "cuivre · fil",
+       "cuivre"
+      ],
+      [
+       "aluminium",
+       "l'aluminium"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les isolants",
+   "texte": "[warmly] D'autres matières ne laissent pas passer l'électricité : ce sont des isolants. Comme le plastique, le bois, le verre, le caoutchouc ou le papier.",
+   "image": "lecon-285-isolants",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "isolants",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "isolants",
+     "texte": "Isolants",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "plastique",
+     "y": 0.78,
+     "liste": [
+      [
+       "plastique · bois",
+       "plastique"
+      ],
+      [
+       "verre",
+       "verre"
+      ],
+      [
+       "caoutchouc · papier",
+       "caoutchouc"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le test",
+   "texte": "[curious] Pour tester un objet, on ouvre le circuit. Puis on place l'objet entre les deux fils.",
+   "image": "lecon-285-circuit-ouvert",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tester",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "place",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ouvre",
+     "texte": "On ouvre le circuit",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "entre",
+     "texte": "Entre les deux fils",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Allumée ou éteinte ?",
+   "texte": "Si l'ampoule s'allume, l'objet est conducteur. Si elle reste éteinte, il est isolant. Avant chaque test, devine d'abord le résultat !",
+   "image": "lecon-285-ampoule-allumee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "s'allume",
+     "geste": "Surpris"
+    },
+    {
+     "au": "devine",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "conducteur",
+     "texte": "Allumée : conducteur",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "isolant",
+     "texte": "Éteinte : isolant",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "devine",
+     "texte": "Devine d'abord !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-285-ampoule-eteinte",
+    "au": "éteinte"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Le cuivre conduit très bien l'électricité. C'est pour cela qu'on l'utilise dans la plupart des fils électriques.",
+   "image": "lecon-285-metaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cuivre",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cuivre",
+     "texte": "Le cuivre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "très",
+     "texte": "Très bon conducteur",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "fils",
+     "texte": "Dans les fils",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-285-fil-electrique",
+    "au": "fils"
+   }
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le fil électrique",
+   "texte": "[warmly] Voilà pourquoi un fil électrique a du cuivre à l'intérieur, pour conduire, et une gaine en plastique autour, pour nous protéger !",
+   "image": "lecon-285-fil-electrique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "protéger",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cuivre",
+     "texte": "Cuivre : il conduit",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "plastique",
+     "texte": "Plastique : il protège",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les métaux sont conducteurs. Le plastique, le bois ou le verre sont isolants. Et l'ampoule nous donne la réponse ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "métaux",
+     "cartes": [
+      {
+       "image": "lecon-285-metaux",
+       "texte": "Les métaux",
+       "detail": "conducteurs",
+       "au": "métaux"
+      },
+      {
+       "image": "lecon-285-isolants",
+       "texte": "Plastique, bois, verre",
+       "detail": "isolants",
+       "au": "plastique"
+      },
+      {
+       "image": "lecon-285-ampoule-allumee",
+       "texte": "L'ampoule",
+       "detail": "donne la réponse",
+       "au": "l'ampoule"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "num": 183,
+ "titre": "Los animales de la granja",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 183",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas apprendre les animaux de la ferme en espagnol. C'est parti !",
+   "image": "assets/images/espagnol/cours-183.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Los animales de la granja"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La granja",
+   "texte": "[warmly] La ferme se dit la granja. Le j se dit comme un petit raclement de gorge : gran-kha.",
+   "image": "lecon-183-granja",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "granja",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "granja",
+     "texte": "la granja = la ferme",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "raclement",
+     "texte": "j = raclement de gorge",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les grands animaux",
+   "texte": "À la granja, voici la vaca, la vache, el caballo, le cheval, et el cerdo, le cochon.",
+   "image": "lecon-183-grands-animaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vaca",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "vaca",
+     "y": 0.78,
+     "liste": [
+      [
+       "la vaca : la vache",
+       "vaca"
+      ],
+      [
+       "el caballo : le cheval",
+       "caballo"
+      ],
+      [
+       "el cerdo : le cochon",
+       "cerdo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La basse-cour",
+   "texte": "[cheerfully] Il y a aussi la oveja, la brebis, la gallina, la poule, et el pato, le canard.",
+   "image": "lecon-183-basse-cour",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pato",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "oveja",
+     "y": 0.78,
+     "liste": [
+      [
+       "la oveja : la brebis",
+       "oveja"
+      ],
+      [
+       "la gallina : la poule",
+       "gallina"
+      ],
+      [
+       "el pato : le canard",
+       "pato"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À la maison",
+   "texte": "Et à la maison ? Le chien, c'est el perro : on roule le r ! Le chat, c'est el gato.",
+   "image": "lecon-183-perro-gato",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "roule",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "perro",
+     "texte": "el perro = le chien",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "roule",
+     "texte": "On roule le r",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "gato",
+     "texte": "el gato = le chat",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Attention !",
+   "texte": "[curious] Attention : en espagnol, le v se prononce presque comme un b. Et le ll se dit comme y.",
+   "image": "assets/images/espagnol/cours-183.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "v",
+     "texte": "v se dit presque b",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "ll",
+     "texte": "ll se dit y",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Plusieurs animaux",
+   "texte": "Pour plusieurs animaux, on ajoute un s : las vacas, les vaches, et los gatos, les chats.",
+   "image": "lecon-183-vaches",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ajoute",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "vacas",
+     "y": 0.62,
+     "gauche": "vaca",
+     "droite": "s",
+     "resultat": "vacas"
+    },
+    {
+     "type": "badge",
+     "au": "gatos",
+     "texte": "los gatos",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? En espagnol, le coq ne chante pas cocorico, mais quiquiriquí !",
+   "image": "lecon-183-coq",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "quiquiriquí",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cocorico",
+     "texte": "Pas cocorico",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "quiquiriquí",
+     "texte": "quiquiriquí !",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la granja, c'est la ferme. La vaca, el perro, el gato... Pour plusieurs, on ajoute un s. Et mime chaque mot avec un cri ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-183-granja",
+       "texte": "la granja",
+       "detail": "la ferme",
+       "au": "granja"
+      },
+      {
+       "image": "lecon-183-grands-animaux",
+       "texte": "la vaca",
+       "detail": "la vache",
+       "au": "vaca"
+      },
+      {
+       "image": "lecon-183-perro-gato",
+       "texte": "el perro, el gato",
+       "detail": "le chien, le chat",
+       "au": "perro"
+      },
+      {
+       "image": "lecon-183-vaches",
+       "texte": "+ s",
+       "detail": "pour plusieurs",
+       "au": "plusieurs"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

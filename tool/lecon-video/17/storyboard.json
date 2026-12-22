@@ -1,0 +1,278 @@
+{
+ "num": 17,
+ "titre": "Mes premiers mots d'anglais",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 17",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir tes premiers mots d'anglais, avec l'aide d'une IA. C'est parti !",
+   "image": "assets/images/ia/cours-17.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mes premiers mots d'anglais"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Ton thème préféré",
+   "texte": "[curious] Quel est ton thème préféré ? Les animaux, la nourriture, Noël… Il y a plein d'idées !",
+   "image": "lecon-17-themes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Quel",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "thème",
+     "texte": "Ton thème préféré",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "animaux,",
+     "y": 0.78,
+     "liste": [
+      [
+       "Les animaux",
+       "animaux,"
+      ],
+      [
+       "La nourriture",
+       "nourriture,"
+      ],
+      [
+       "Noël",
+       "Noël…"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'IA t'aide",
+   "texte": "[warmly] Une IA peut te proposer une petite liste de mots en anglais sur ton thème, avec une phrase pour chacun.",
+   "image": "lecon-17-ia-liste",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "IA",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "liste",
+     "texte": "Une liste de mots",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "phrase",
+     "texte": "Une phrase pour chacun",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Christmas veut dire Noël en anglais, et Santa Claus, c'est le Père Noël !",
+   "image": "lecon-17-noel",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Christmas",
+     "texte": "Christmas = Noël",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "Santa",
+     "texte": "Santa Claus = Père Noël",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Bien prononcer",
+   "texte": "Mais comment dire ces mots ? Un adulte peut t'aider à les prononcer. Tu peux aussi écouter la prononciation dans un dictionnaire en ligne, avec lui.",
+   "image": "lecon-17-ecouter",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "comment",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "dictionnaire",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "adulte",
+     "texte": "Un adulte t'aide",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "dictionnaire",
+     "texte": "Dictionnaire en ligne",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "À retenir",
+   "texte": "[softly] Retiens bien : pour la prononciation, écoute une vraie voix, plutôt que de deviner.",
+   "image": "lecon-17-ecouter",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Retiens",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vraie",
+     "texte": "Écoute une vraie voix",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "deviner",
+     "texte": "Ne devine pas",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On joue !",
+   "texte": "[cheerfully] Et le mieux, c'est de réutiliser ces mots en jouant !",
+   "image": "lecon-17-jeu",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jouant",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jouant",
+     "texte": "Joue avec les mots",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : choisis ton thème, demande une liste à l'IA, écoute une vraie voix, et joue avec les mots ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-17-themes",
+       "texte": "Ton thème",
+       "detail": "animaux, Noël…",
+       "au": "thème"
+      },
+      {
+       "image": "lecon-17-ia-liste",
+       "texte": "Une liste",
+       "detail": "avec l'IA",
+       "au": "liste"
+      },
+      {
+       "image": "lecon-17-ecouter",
+       "texte": "Une vraie voix",
+       "detail": "pour prononcer",
+       "au": "voix"
+      },
+      {
+       "image": "lecon-17-jeu",
+       "texte": "Jouer",
+       "detail": "avec les mots",
+       "au": "joue"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

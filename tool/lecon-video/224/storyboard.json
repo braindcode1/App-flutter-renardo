@@ -1,0 +1,326 @@
+{
+ "num": 224,
+ "titre": "Filtrer l'eau boueuse",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 224",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va apprendre à filtrer l'eau boueuse. Tu es prêt ? C'est parti !",
+   "image": "assets/images/chimie/cours-224.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Filtrer l'eau boueuse"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'eau de la mare",
+   "texte": "[curious] L'écureuil a ramassé de l'eau boueuse dans la mare. Pour la rendre plus claire, il la filtre.",
+   "image": "lecon-224-mare",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "filtre",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "boueuse",
+     "texte": "Eau boueuse",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "mare",
+     "texte": "La mare",
+     "x": 0.65,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "filtre",
+     "texte": "Il la filtre",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le filtre",
+   "texte": "Un filtre a de tout petits trous. L'eau passe, mais les grains de terre restent bloqués.",
+   "image": "lecon-224-filtre-trous",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "passe",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "trous",
+     "texte": "Tout petits trous",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "passe",
+     "y": 0.78,
+     "liste": [
+      [
+       "L'eau passe",
+       "passe"
+      ],
+      [
+       "La terre reste bloquée",
+       "bloqués"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le matériel",
+   "texte": "On peut utiliser du papier filtre, du coton ou un tissu, posé dans un entonnoir. L'eau qui coule en dessous est plus claire.",
+   "image": "lecon-224-entonnoir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "papier",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "papier",
+     "y": 0.78,
+     "liste": [
+      [
+       "papier filtre",
+       "papier"
+      ],
+      [
+       "coton",
+       "coton"
+      ],
+      [
+       "tissu",
+       "tissu"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "entonnoir",
+     "texte": "Dans un entonnoir",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "claire",
+     "texte": "Eau plus claire",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Ce qui est dissous",
+   "texte": "[softly] Attention : un filtre ne retient pas ce qui est dissous, comme le sucre ou le sel.",
+   "image": "lecon-224-sucre-sel",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Attention",
+     "texte": "Attention !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "dissous",
+     "texte": "Le dissous passe",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "sucre",
+     "y": 0.78,
+     "liste": [
+      [
+       "sucre",
+       "sucre"
+      ],
+      [
+       "sel",
+       "sel"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Sécurité",
+   "texte": "[warmly] Et l'eau filtrée n'est pas forcément potable : elle peut contenir des microbes invisibles. On ne la boit jamais !",
+   "image": "lecon-224-pas-boire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "microbes",
+     "geste": "Surpris"
+    },
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "potable",
+     "texte": "Pas forcément potable",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "microbes",
+     "texte": "Microbes invisibles",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "boit",
+     "texte": "On ne la boit jamais !",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Avant d'arriver au robinet, l'eau passe souvent à travers de grands filtres remplis de sable, dans les usines de traitement de l'eau.",
+   "image": "lecon-224-usine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sable",
+     "texte": "Filtres de sable",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "usines",
+     "texte": "Usine de traitement de l'eau",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la filtration sépare un liquide et des petits morceaux solides. L'eau passe, la terre reste bloquée. Et on ne boit jamais l'eau filtrée ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-224-entonnoir",
+       "texte": "La filtration",
+       "detail": "liquide et solides",
+       "au": "filtration"
+      },
+      {
+       "image": "lecon-224-filtre-trous",
+       "texte": "La terre reste",
+       "detail": "l'eau passe",
+       "au": "terre"
+      },
+      {
+       "image": "lecon-224-pas-boire",
+       "texte": "On ne boit pas",
+       "detail": "microbes invisibles",
+       "au": "boit"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

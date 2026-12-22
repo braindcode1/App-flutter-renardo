@@ -1,0 +1,348 @@
+{
+ "num": 70,
+ "titre": "Une humanité plurielle",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 70",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part à la rencontre des premiers humains. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-70.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Une humanité plurielle"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · L'Afrique",
+   "texte": "[curious] Les premiers humains apparaissent en Afrique. Peu à peu, par des migrations, ils se répandent sur d'autres continents.",
+   "image": "lecon-70-migrations",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Afrique",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Afrique",
+     "texte": "Afrique",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "migrations",
+     "texte": "Les migrations",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "continents",
+     "texte": "D'autres continents",
+     "x": 0.5,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Plusieurs espèces",
+   "texte": "Il a existé plusieurs espèces humaines : c'est une humanité plurielle. En Europe vivait l'homme de Néandertal.",
+   "image": "assets/images/histoire/cours-70.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plusieurs",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plusieurs",
+     "texte": "Plusieurs espèces humaines",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "lieu",
+     "au": "Europe",
+     "texte": "Europe",
+     "x": 0.06,
+     "y": 0.78
+    },
+    {
+     "type": "badge",
+     "au": "Néandertal",
+     "texte": "Néandertal",
+     "x": 0.45,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Homo sapiens",
+   "texte": "[excited] Les plus anciennes traces d'Homo sapiens, notre espèce, datent d'environ 300 000 avant Jésus-Christ, dans l'actuel Maroc.",
+   "image": "lecon-70-maroc",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "300",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "300",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 300000,
+     "legende": "avant J.-C. environ"
+    },
+    {
+     "type": "lieu",
+     "au": "Maroc",
+     "texte": "Actuel Maroc",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Néandertal et Homo sapiens ont vécu à la même époque. Ils se sont rencontrés en Europe et au Proche-Orient.",
+   "image": "lecon-70-rencontre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "même",
+     "y": 0.62,
+     "gauche": "Néandertal",
+     "droite": "Homo sapiens",
+     "resultat": "Même époque"
+    },
+    {
+     "type": "lieu",
+     "au": "Europe",
+     "texte": "Europe",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "Proche-Orient",
+     "texte": "Proche-Orient",
+     "x": 0.5,
+     "y": 0.08
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Le feu",
+   "texte": "Vers 400 000 avant Jésus-Christ, les humains domestiquent le feu. Ils savent l'entretenir pour se chauffer, cuire et s'éclairer.",
+   "image": "lecon-70-feu",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "feu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "400",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 400000,
+     "legende": "avant J.-C. environ",
+     "fin": "Ils"
+    },
+    {
+     "type": "badge",
+     "au": "domestiquent",
+     "texte": "Le feu domestiqué",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "chauffer,",
+     "y": 0.78,
+     "liste": [
+      [
+       "se chauffer",
+       "chauffer,"
+      ],
+      [
+       "cuire",
+       "cuire"
+      ],
+      [
+       "s'éclairer",
+       "s'éclairer."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Le Paléolithique",
+   "texte": "[warmly] Au Paléolithique, hommes et femmes sont des chasseurs-cueilleurs.",
+   "image": "lecon-70-cueillette",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chasseurs-cueilleurs",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Paléolithique",
+     "texte": "Le Paléolithique",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "chasseurs-cueilleurs",
+     "texte": "Chasseurs-cueilleurs",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "6 · Les grottes",
+   "texte": "Dans les grottes de Lascaux et de Chauvet, ils ont peint des animaux.",
+   "image": "lecon-70-grotte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "peint",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Lascaux",
+     "texte": "Lascaux",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "Chauvet",
+     "texte": "Chauvet",
+     "x": 0.5,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "animaux",
+     "texte": "Des animaux peints",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les premiers humains viennent d'Afrique. Il a existé plusieurs espèces humaines. Les humains ont domestiqué le feu et peint des animaux dans les grottes. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-70-migrations",
+       "texte": "L'Afrique",
+       "detail": "les premiers humains",
+       "au": "premiers"
+      },
+      {
+       "image": "assets/images/histoire/cours-70.webp",
+       "texte": "Plusieurs espèces",
+       "detail": "une humanité plurielle",
+       "au": "plusieurs"
+      },
+      {
+       "image": "lecon-70-feu",
+       "texte": "Le feu",
+       "detail": "domestiqué",
+       "au": "feu"
+      },
+      {
+       "image": "lecon-70-grotte",
+       "texte": "Les grottes",
+       "detail": "des animaux peints",
+       "au": "peint"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

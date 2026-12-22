@@ -1,0 +1,329 @@
+{
+ "num": 129,
+ "titre": "Ajouter et retirer",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 129",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à ajouter et à retirer, avec les signes plus, moins et égal. C'est parti !",
+   "image": "assets/images/maths/cours-129.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Ajouter et retirer"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Ajouter",
+   "texte": "[cheerfully] Ajouter, c'est mettre ensemble. Par exemple, 5 plus 3 égale 8.",
+   "image": "lecon-129-ajouter",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ensemble",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ensemble",
+     "texte": "Mettre ensemble",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "equation",
+     "au": "5",
+     "y": 0.62,
+     "gauche": "5",
+     "droite": "3",
+     "resultat": "8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Retirer",
+   "texte": "Retirer, c'est enlever : 8 moins 3 égale 5.",
+   "image": "lecon-129-retirer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "moins",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "enlever",
+     "texte": "Enlever",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "8",
+     "texte": "8 - 3 = 5",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Défaire",
+   "texte": "[curious] La soustraction défait l'addition. Si 32 plus 15 égale 47, alors 47 moins 15 égale 32 !",
+   "image": "assets/images/maths/cours-129.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "alors",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "32",
+     "texte": "32 + 15 = 47",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "alors",
+     "texte": "47 - 15 = 32",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · L'ordre",
+   "texte": "Dans une addition, l'ordre ne change rien : 3 plus 5, c'est comme 5 plus 3. Mais dans une soustraction, si !",
+   "image": "lecon-129-ordre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "si",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "comme",
+     "texte": "3 + 5 = 5 + 3",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "soustraction",
+     "texte": "Soustraction : attention !",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · Le signe égal",
+   "texte": "[warmly] Le signe égal veut dire « vaut autant que ». On le met seulement entre deux choses égales.",
+   "image": "lecon-129-balance",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seulement",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vaut",
+     "texte": "= vaut autant que",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "choses",
+     "texte": "Deux choses égales",
+     "x": 0.38,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Ce signe a été inventé en 1557 par un savant gallois : deux traits pareils, car rien n'est plus égal !",
+   "image": "lecon-129-savant",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1557",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "1557",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1557,
+     "legende": "invention du signe =",
+     "fin": "deux"
+    },
+    {
+     "type": "badge",
+     "au": "gallois",
+     "texte": "Un savant gallois",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "traits",
+     "texte": "Deux traits pareils",
+     "x": 0.38,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "6 · Compléments à 10",
+   "texte": "Apprends par cœur les compléments à 10 : 7 plus 3, 6 plus 4, 8 plus 2. Révise-les partout : en voiture, au bain, en marchant !",
+   "image": "lecon-129-complements",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "7",
+     "geste": "Compter"
+    },
+    {
+     "au": "partout",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "compléments",
+     "texte": "Compléments à 10",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "Révise",
+     "texte": "Révise partout !",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "7",
+     "y": 0.78,
+     "liste": [
+      [
+       "7 + 3",
+       "7"
+      ],
+      [
+       "6 + 4",
+       "6"
+      ],
+      [
+       "8 + 2",
+       "8"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : ajouter, c'est mettre ensemble. Retirer, c'est enlever. Et le signe égal veut dire « vaut autant que ». Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-129-ajouter",
+       "texte": "Ajouter",
+       "detail": "mettre ensemble",
+       "au": "ajouter"
+      },
+      {
+       "image": "lecon-129-retirer",
+       "texte": "Retirer",
+       "detail": "enlever",
+       "au": "Retirer"
+      },
+      {
+       "image": "lecon-129-balance",
+       "texte": "Le signe =",
+       "detail": "vaut autant que",
+       "au": "signe"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "num": 168,
+ "titre": "Prendre une fraction d'une quantité",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 168",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas apprendre à prendre une fraction d'une quantité. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-168.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Prendre une fraction d'une quantité"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une fraction agit",
+   "texte": "[warmly] Au CM2, une fraction peut agir sur une quantité. Par exemple, combien font les 3/4 de 20 ?",
+   "image": "lecon-168-partage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "combien",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fraction",
+     "texte": "Une fraction agit",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "3/4",
+     "texte": "Les 3/4 de 20 ?",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Partager, puis prendre",
+   "texte": "D'abord, je partage 20 en 4 parts égales : 20 divisé par 4, ça fait 5. Puis je prends 3 parts : 3 fois 5, ça fait 15 !",
+   "image": "lecon-168-partage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "partage",
+     "geste": "Compter"
+    },
+    {
+     "au": "15",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "partage",
+     "texte": "20 ÷ 4 = 5",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "prends",
+     "texte": "3 × 5 = 15",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "15",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 15,
+     "legende": "les 3/4 de 20"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-168-trois-parts",
+    "au": "Puis"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Moitié et tiers",
+   "texte": "[curious] Autre exemple : la moitié de 30 kg, c'est 15 kg. Et le tiers de 30 kg, c'est 10 kg.",
+   "image": "lecon-168-sacs-farine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tiers",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "moitié",
+     "texte": "Moitié : 15 kg",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "tiers",
+     "texte": "Tiers : 10 kg",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Additionner",
+   "texte": "Pour comparer ou additionner des fractions, on les écrit avec le même dénominateur. Regarde : 1/2 plus 1/4, c'est 2/4 plus 1/4, donc 3/4 !",
+   "image": "lecon-168-tarte-quarts",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Regarde",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dénominateur",
+     "texte": "Même dénominateur",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "equation",
+     "au": "2/4",
+     "y": 0.62,
+     "gauche": "2/4",
+     "droite": "1/4",
+     "resultat": "3/4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Au CM2, les dénominateurs vont jusqu'à 60. Et le savais-tu ? Un quart d'heure, c'est 15 minutes : le quart de 60 minutes !",
+   "image": "lecon-168-horloge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "60.",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 60,
+     "legende": "dénominateur maximum",
+     "fin": "Et"
+    },
+    {
+     "type": "badge",
+     "au": "quart",
+     "texte": "Un quart d'heure",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "15",
+     "texte": "15 minutes",
+     "x": 0.35,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "En cuisine !",
+   "texte": "[warmly] Pour t'entraîner, les recettes sont un terrain idéal : la moitié de la farine, le tiers du sucre.",
+   "image": "lecon-168-recette",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "recettes",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "recettes",
+     "texte": "Les recettes",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "moitié",
+     "y": 0.78,
+     "liste": [
+      [
+       "moitié de la farine",
+       "moitié"
+      ],
+      [
+       "tiers du sucre",
+       "tiers"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : je partage en parts égales, puis je prends des parts. Pour additionner, même dénominateur ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "partage",
+     "cartes": [
+      {
+       "image": "lecon-168-partage",
+       "texte": "Partager",
+       "detail": "en parts égales",
+       "au": "partage"
+      },
+      {
+       "image": "lecon-168-trois-parts",
+       "texte": "Prendre",
+       "detail": "des parts",
+       "au": "prends"
+      },
+      {
+       "image": "lecon-168-tarte-quarts",
+       "texte": "Additionner",
+       "detail": "même dénominateur",
+       "au": "dénominateur"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "num": 318,
+ "titre": "La Lune change de forme",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 318",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir pourquoi la Lune change de forme. Tu es prêt ? C'est parti !",
+   "image": "assets/images/terre/cours-318.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La Lune change de forme"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Éclairée par le Soleil",
+   "texte": "[warmly] La Lune ne brille pas toute seule. Elle est éclairée par le Soleil, comme une balle sous une lampe.",
+   "image": "lecon-318-lampe-balle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "comme",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "éclairée",
+     "texte": "Éclairée par le Soleil",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "balle",
+     "texte": "Une balle, une lampe",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Autour de la Terre",
+   "texte": "[curious] La Lune tourne autour de la Terre. Elle fait un tour en un peu moins d'un mois.",
+   "image": "lecon-318-orbite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "moins",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tourne",
+     "texte": "Autour de la Terre",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "mois",
+     "texte": "Presque 1 mois",
+     "x": 0.4,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les phases",
+   "texte": "Selon l'endroit où elle se trouve, on voit une partie plus ou moins grande de son côté éclairé. Ce sont les phases de la Lune.",
+   "image": "lecon-318-phases",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "phases",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "côté",
+     "texte": "Le côté éclairé",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "phases",
+     "texte": "Les phases de la Lune",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Du croissant au quartier",
+   "texte": "À la nouvelle lune, on ne la voit presque pas. Puis apparaît un fin croissant, ensuite un quartier, une moitié de disque.",
+   "image": "lecon-318-croissant",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Puis",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "nouvelle",
+     "y": 0.78,
+     "liste": [
+      [
+       "Nouvelle lune",
+       "nouvelle"
+      ],
+      [
+       "Fin croissant",
+       "croissant"
+      ],
+      [
+       "Quartier",
+       "quartier"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "moitié",
+     "texte": "Une moitié de disque",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La pleine lune",
+   "texte": "[excited] Puis vient la pleine lune, toute ronde ! Ensuite, la partie éclairée diminue à nouveau.",
+   "image": "lecon-318-pleine-lune",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ronde",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pleine",
+     "texte": "Pleine lune",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "diminue",
+     "texte": "Elle diminue",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Et devine : on peut parfois voir la Lune en plein jour, le matin ou l'après-midi ! Et elle nous montre toujours la même face.",
+   "image": "lecon-318-lune-jour",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "devine",
+     "geste": "Surpris"
+    },
+    {
+     "au": "face",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plein",
+     "texte": "En plein jour !",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "même",
+     "texte": "Toujours la même face",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la Lune est éclairée par le Soleil. Elle tourne autour de la Terre. Et on voit ses phases, du croissant à la pleine lune. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-318-lampe-balle",
+       "texte": "Éclairée",
+       "detail": "par le Soleil",
+       "au": "éclairée"
+      },
+      {
+       "image": "lecon-318-orbite",
+       "texte": "Elle tourne",
+       "detail": "autour de la Terre",
+       "au": "tourne"
+      },
+      {
+       "image": "lecon-318-phases",
+       "texte": "Ses phases",
+       "detail": "croissant, pleine lune",
+       "au": "phases"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

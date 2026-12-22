@@ -1,0 +1,271 @@
+{
+ "num": 91,
+ "titre": "Can I ? You can't !",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 91",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à dire en anglais ce qu'on a le droit de faire, ou pas. Tu es prêt ? C'est parti !",
+   "image": "assets/images/anglais/cours-91.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Can I ? You can't !"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Can et can't",
+   "texte": "[warmly] Pour dire qu'on peut faire quelque chose, on dit can. Pour dire qu'on ne peut pas, on dit can't.",
+   "image": "assets/images/anglais/cours-91.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "can't",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "can",
+     "texte": "can = je peux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "can't",
+     "texte": "can't = je ne peux pas",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · À la piscine",
+   "texte": "[curious] À la piscine : You can't run in the swimming pool. Tu ne peux pas courir à la piscine !",
+   "image": "lecon-91-piscine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "courir",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "piscine",
+     "texte": "La piscine",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "can't",
+     "texte": "You can't run",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Sauter dans l'eau",
+   "texte": "Can you jump in the water? Peux-tu sauter dans l'eau ? Yes, you can. Oui, tu peux !",
+   "image": "lecon-91-saut-eau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Yes",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Can",
+     "texte": "Can you jump?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Yes",
+     "texte": "Yes, you can!",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Au basket",
+   "texte": "[cheerfully] Au basket : You can dribble! Tu peux dribbler. Mais you can't push your friends. Tu ne peux pas pousser tes camarades.",
+   "image": "lecon-91-basket",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "push",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "basket",
+     "texte": "Le basket",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "dribble",
+     "texte": "You can dribble!",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "push",
+     "texte": "You can't push",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Demander poliment",
+   "texte": "Pour demander poliment : Can I have the scissors, please? Je peux avoir les ciseaux, s'il te plaît ?",
+   "image": "lecon-91-ciseaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "poliment",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Can",
+     "texte": "Can I have…?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "please",
+     "texte": "please = s'il te plaît",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Can sert aussi pour ce qu'on sait faire. I can swim : je sais nager !",
+   "image": "lecon-91-nager",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sait",
+     "texte": "Ce qu'on sait faire",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "swim",
+     "texte": "I can swim",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : can, tu peux. Can't, tu ne peux pas. Et Can I, pour demander poliment. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-91-basket",
+       "texte": "can",
+       "detail": "tu peux",
+       "au": "can"
+      },
+      {
+       "image": "lecon-91-piscine",
+       "texte": "can't",
+       "detail": "tu ne peux pas",
+       "au": "Can't"
+      },
+      {
+       "image": "lecon-91-ciseaux",
+       "texte": "Can I…?",
+       "detail": "demander poliment",
+       "au": "poliment"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

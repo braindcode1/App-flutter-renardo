@@ -1,0 +1,363 @@
+{
+ "num": 216,
+ "titre": "Les saisons et la vie des êtres vivants",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 216",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir comment les animaux et les plantes vivent au fil des saisons. Tu es prêt ? C'est parti !",
+   "image": "assets/images/biologie/cours-216.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les saisons et la vie des êtres vivants"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Tout change",
+   "texte": "[warmly] Au fil des saisons, la température, la durée du jour et la nourriture changent. Alors, les êtres vivants s'adaptent.",
+   "image": "assets/images/biologie/cours-216.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "s'adaptent",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "température",
+     "y": 0.78,
+     "liste": [
+      [
+       "température",
+       "température"
+      ],
+      [
+       "durée du jour",
+       "jour"
+      ],
+      [
+       "nourriture",
+       "nourriture"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "s'adaptent",
+     "texte": "Ils s'adaptent",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Hiberner",
+   "texte": "[softly] En hiver, le hérisson, la marmotte et le loir hibernent. Ils dorment longtemps, leur corps se refroidit et leur cœur ralentit.",
+   "image": "lecon-216-hibernation",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dorment",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "hibernent",
+     "texte": "Ils hibernent",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "dorment",
+     "y": 0.78,
+     "liste": [
+      [
+       "Longtemps endormis",
+       "dorment"
+      ],
+      [
+       "Corps refroidi",
+       "refroidit"
+      ],
+      [
+       "Cœur ralenti",
+       "ralentit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · L'écureuil",
+   "texte": "L'écureuil, lui, n'hiberne pas. Il se repose beaucoup et mange les réserves cachées à l'automne.",
+   "image": "lecon-216-ecureuil",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "réserves",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "n'hiberne",
+     "texte": "Il n'hiberne pas",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "réserves",
+     "texte": "Ses réserves cachées",
+     "icone": "maison",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Migrer",
+   "texte": "[curious] L'hirondelle migre vers l'Afrique, où elle trouve des insectes. Elle parcourt des milliers de kilomètres, puis elle revient au printemps.",
+   "image": "lecon-216-hirondelle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "milliers",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "l'Afrique",
+     "texte": "Afrique",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "milliers",
+     "texte": "Des milliers de km",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "revient",
+     "texte": "Retour au printemps",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Le pelage",
+   "texte": "Certains animaux changent de pelage, comme le lièvre variable qui devient blanc.",
+   "image": "lecon-216-lievre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lièvre",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pelage",
+     "texte": "Nouveau pelage",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "blanc",
+     "texte": "Il devient blanc",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Les plantes",
+   "texte": "Les arbres à feuilles caduques, comme l'érable, perdent leurs feuilles en automne. Le sapin, lui, garde ses aiguilles. Beaucoup de plantes passent l'hiver en graines, en bulbes ou en bourgeons.",
+   "image": "lecon-216-arbres",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Beaucoup",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "perdent",
+     "texte": "L'érable perd ses feuilles",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "sapin",
+     "texte": "Le sapin les garde",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "graines",
+     "y": 0.78,
+     "liste": [
+      [
+       "graines",
+       "graines"
+      ],
+      [
+       "bulbes",
+       "bulbes"
+      ],
+      [
+       "bourgeons",
+       "bourgeons"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "5 · Le printemps",
+   "texte": "[cheerfully] Au printemps, tout repart : les bourgeons, les fleurs et les naissances !",
+   "image": "lecon-216-printemps",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "repart",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "repart",
+     "texte": "Tout repart !",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "bourgeons",
+     "y": 0.78,
+     "liste": [
+      [
+       "bourgeons",
+       "bourgeons"
+      ],
+      [
+       "fleurs",
+       "fleurs"
+      ],
+      [
+       "naissances",
+       "naissances"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : certains animaux hibernent, d'autres migrent ou changent de pelage, et les plantes passent l'hiver à leur façon. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-216-hibernation",
+       "texte": "Hiberner",
+       "detail": "hérisson, marmotte, loir",
+       "au": "hibernent"
+      },
+      {
+       "image": "lecon-216-hirondelle",
+       "texte": "Migrer",
+       "detail": "l'hirondelle",
+       "au": "migrent"
+      },
+      {
+       "image": "lecon-216-lievre",
+       "texte": "Changer de pelage",
+       "detail": "le lièvre variable",
+       "au": "pelage"
+      },
+      {
+       "image": "lecon-216-arbres",
+       "texte": "Les plantes",
+       "detail": "graines, bulbes, bourgeons",
+       "au": "plantes"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

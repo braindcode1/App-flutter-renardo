@@ -1,0 +1,348 @@
+{
+ "num": 217,
+ "titre": "Solide, liquide ou gaz ?",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 217",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre la matière : solide, liquide ou gaz ? Tu es prêt ? C'est parti !",
+   "image": "assets/images/chimie/cours-217.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Solide, liquide ou gaz ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La matière",
+   "texte": "[warmly] La matière peut être solide, liquide ou gazeuse. Voyons chacune ensemble !",
+   "image": "assets/images/chimie/cours-217.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "solide",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "matière",
+     "texte": "La matière",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "solide",
+     "y": 0.78,
+     "liste": [
+      [
+       "solide",
+       "solide"
+      ],
+      [
+       "liquide",
+       "liquide"
+      ],
+      [
+       "gazeuse",
+       "gazeuse."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le solide",
+   "texte": "Un solide garde sa forme : une pierre, un glaçon, une cuillère. On peut le prendre dans la main.",
+   "image": "lecon-217-solides",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "main",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "garde",
+     "texte": "Il garde sa forme",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "pierre",
+     "y": 0.78,
+     "liste": [
+      [
+       "pierre",
+       "pierre"
+      ],
+      [
+       "glaçon",
+       "glaçon"
+      ],
+      [
+       "cuillère",
+       "cuillère."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le liquide",
+   "texte": "[curious] Un liquide coule et prend la forme du récipient : l'eau, le lait, l'huile. Verse de l'eau dans un verre, puis dans un bol : elle change de forme !",
+   "image": "lecon-217-verser",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Verse",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "coule",
+     "texte": "Il coule",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "forme",
+     "texte": "Forme du récipient",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "l'eau",
+     "y": 0.78,
+     "liste": [
+      [
+       "eau",
+       "l'eau"
+      ],
+      [
+       "lait",
+       "lait"
+      ],
+      [
+       "huile",
+       "l'huile."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Une surface plate",
+   "texte": "Quand un liquide ne bouge plus, sa surface est bien plate.",
+   "image": "lecon-217-surface-plate",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plate",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "surface",
+     "texte": "Surface bien plate",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Le gaz",
+   "texte": "Un gaz est souvent invisible. Il occupe toute la place qu'on lui donne : l'air dans un ballon, la vapeur d'eau.",
+   "image": "lecon-217-ballon-vapeur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "invisible",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "invisible",
+     "texte": "Souvent invisible",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "occupe",
+     "texte": "Il occupe toute la place",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "l'air",
+     "y": 0.78,
+     "liste": [
+      [
+       "air",
+       "l'air"
+      ],
+      [
+       "vapeur d'eau",
+       "vapeur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Attention au sable",
+   "texte": "[excited] Attention au sable ! Il coule comme un liquide, mais chaque grain est un petit solide qui garde sa forme.",
+   "image": "lecon-217-sable",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "grain",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Attention",
+     "texte": "Attention au sable !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "grain",
+     "texte": "Chaque grain est solide",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Il existe un métal liquide : le mercure. Autrefois, on l'utilisait dans les thermomètres.",
+   "image": "lecon-217-mercure",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "métal",
+     "texte": "Un métal liquide",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "mercure",
+     "texte": "Le mercure",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un solide garde sa forme. Un liquide coule et prend la forme du récipient. Un gaz occupe toute la place. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-217-solides",
+       "texte": "Le solide",
+       "detail": "garde sa forme",
+       "au": "solide"
+      },
+      {
+       "image": "lecon-217-verser",
+       "texte": "Le liquide",
+       "detail": "coule",
+       "au": "liquide"
+      },
+      {
+       "image": "lecon-217-ballon-vapeur",
+       "texte": "Le gaz",
+       "detail": "occupe la place",
+       "au": "gaz"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

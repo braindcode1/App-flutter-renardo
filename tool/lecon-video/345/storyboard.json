@@ -1,0 +1,293 @@
+{
+ "num": 345,
+ "titre": "Nager, rouler, marcher en sécurité",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 345",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à nager, rouler et marcher en sécurité. Bouger, c'est bien ; bouger en sécurité, c'est encore mieux ! C'est parti !",
+   "image": "assets/images/sport/cours-345.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est@2",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Nager, rouler, marcher en sécurité"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Se baigner",
+   "texte": "[warmly] À la piscine comme à la mer, baigne-toi seulement là où un surveillant de baignade peut te voir.",
+   "image": "lecon-345-piscine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "surveillant",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "piscine",
+     "texte": "Piscine ou mer",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "surveillant",
+     "texte": "Un surveillant te voit",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le drapeau",
+   "texte": "[curious] À la plage, regarde le drapeau. Vert, la baignade est surveillée. Rouge, elle est interdite !",
+   "image": "lecon-345-plage-drapeaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "interdite",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Vert",
+     "texte": "Vert : surveillée",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "Rouge",
+     "texte": "Rouge : interdite",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le casque",
+   "texte": "À vélo, le casque attaché est obligatoire avant 12 ans.",
+   "image": "lecon-345-velo-casque",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "12",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "casque",
+     "texte": "Casque attaché",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "duree",
+     "au": "12",
+     "texte": "avant 12 ans",
+     "x": 0.75,
+     "y": 0.12
+    },
+    {
+     "type": "badge",
+     "au": "obligatoire",
+     "texte": "Obligatoire",
+     "icone": "loi",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Un vélo sûr",
+   "texte": "Tes freins doivent bien marcher. Et la nuit, il faut des lumières et des vêtements qui brillent.",
+   "image": "lecon-345-velo-nuit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nuit",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nuit",
+     "texte": "La nuit",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "freins",
+     "y": 0.78,
+     "liste": [
+      [
+       "Des freins",
+       "freins"
+      ],
+      [
+       "Des lumières",
+       "lumières"
+      ],
+      [
+       "Des vêtements qui brillent",
+       "vêtements"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Traverser",
+   "texte": "[warmly] À pied, traverse sur le passage piéton. Regarde à gauche, à droite, puis encore à gauche.",
+   "image": "lecon-345-passage-pieton",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Regarde",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "passage",
+     "texte": "Passage piéton",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "puces",
+     "au": "gauche",
+     "y": 0.78,
+     "liste": [
+      [
+       "À gauche",
+       "gauche"
+      ],
+      [
+       "À droite",
+       "droite"
+      ],
+      [
+       "Encore à gauche",
+       "gauche@2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Attention !",
+   "texte": "[softly] Ne cours jamais entre deux voitures garées : les conducteurs ne peuvent pas te voir.",
+   "image": "lecon-345-voitures-garees",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Jamais entre deux voitures",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "conducteurs",
+     "texte": "On ne te voit pas",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on se baigne sous le regard du surveillant, on porte un casque à vélo, et on traverse sur le passage piéton. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-345-piscine",
+       "texte": "Le surveillant",
+       "detail": "pour se baigner",
+       "au": "surveillant"
+      },
+      {
+       "image": "lecon-345-velo-casque",
+       "texte": "Le casque",
+       "detail": "à vélo",
+       "au": "casque"
+      },
+      {
+       "image": "lecon-345-passage-pieton",
+       "texte": "Le passage piéton",
+       "detail": "pour traverser",
+       "au": "passage"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

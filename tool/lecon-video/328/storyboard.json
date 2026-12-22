@@ -1,0 +1,303 @@
+{
+ "num": 328,
+ "titre": "La Terre tourne sur elle-même",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 328",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir pourquoi il y a le jour et la nuit. C'est parti !",
+   "image": "assets/images/terre/cours-328.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La Terre tourne sur elle-même"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Comme une toupie",
+   "texte": "[curious] La Terre tourne sur elle-même, comme une toupie, autour d'un axe imaginaire. Il passe par le pôle Nord et le pôle Sud.",
+   "image": "lecon-328-toupie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "toupie",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "toupie",
+     "texte": "Comme une toupie",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "axe",
+     "texte": "Un axe imaginaire",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "Nord",
+     "y": 0.78,
+     "liste": [
+      [
+       "pôle Nord",
+       "Nord"
+      ],
+      [
+       "pôle Sud",
+       "Sud."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un tour en 24 heures",
+   "texte": "Elle fait un tour complet en 24 heures environ. C'est une journée !",
+   "image": "lecon-328-toupie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "24",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "24",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 24,
+     "legende": "heures environ"
+    },
+    {
+     "type": "badge",
+     "au": "journée",
+     "texte": "Une journée",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le jour et la nuit",
+   "texte": "[warmly] Le Soleil n'éclaire qu'une moitié de la Terre à la fois. Du côté éclairé, c'est le jour. De l'autre côté, c'est la nuit. En tournant, nous passons de l'un à l'autre.",
+   "image": "lecon-328-jour-nuit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "moitié",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "éclairé",
+     "texte": "Côté éclairé : jour",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "nuit.",
+     "texte": "Autre côté : nuit",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "tournant",
+     "texte": "On passe de l'un à l'autre",
+     "icone": "fleche",
+     "x": 0.25,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Est et ouest",
+   "texte": "Le matin, le Soleil semble se lever à l'est. Le soir, il semble se coucher à l'ouest. En réalité, c'est la Terre qui tourne, pas le Soleil !",
+   "image": "lecon-328-lever-soleil",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "réalité",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'est",
+     "texte": "Matin : à l'est",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "l'ouest",
+     "texte": "Soir : à l'ouest",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "réalité",
+     "texte": "C'est la Terre qui tourne !",
+     "x": 0.25,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Ailleurs sur la Terre",
+   "texte": "[excited] Quand il est midi en France, il fait nuit de l'autre côté de la Terre, en Nouvelle-Calédonie par exemple !",
+   "image": "lecon-328-france-caledonie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nuit",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "France",
+     "texte": "France : midi",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "Nouvelle-Calédonie",
+     "texte": "Nouvelle-Calédonie : nuit",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Près du pôle Nord, en été, le Soleil ne se couche pas pendant des semaines. C'est le soleil de minuit !",
+   "image": "lecon-328-soleil-minuit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "semaines",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "pôle",
+     "texte": "Près du pôle Nord",
+     "x": 0.55,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "minuit",
+     "texte": "Le soleil de minuit",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la Terre tourne sur elle-même en 24 heures. Côté Soleil, c'est le jour ; de l'autre côté, la nuit. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-328-toupie",
+       "texte": "24 heures",
+       "detail": "un tour complet",
+       "au": "24"
+      },
+      {
+       "image": "lecon-328-jour-nuit",
+       "texte": "Le jour",
+       "detail": "côté éclairé",
+       "au": "jour"
+      },
+      {
+       "image": "lecon-328-france-caledonie",
+       "texte": "La nuit",
+       "detail": "l'autre côté",
+       "au": "nuit."
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

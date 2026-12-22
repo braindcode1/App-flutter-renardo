@@ -1,0 +1,313 @@
+{
+ "num": 227,
+ "titre": "Mesurer la température avec un thermomètre",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 227",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à mesurer la température avec un thermomètre. Tu es prêt ? C'est parti !",
+   "image": "assets/images/chimie/cours-227.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mesurer la température"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La température",
+   "texte": "[warmly] La température dit si quelque chose est chaud ou froid. Mais ta main peut se tromper ! Pour être précis, on utilise un thermomètre.",
+   "image": "lecon-227-main-thermometre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tromper",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "thermomètre",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chaud",
+     "texte": "Chaud ou froid ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "main",
+     "texte": "La main se trompe",
+     "x": 0.45,
+     "y": 0.2,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "thermomètre",
+     "texte": "Le thermomètre",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le liquide",
+   "texte": "[curious] Dans ce thermomètre, un liquide coloré est enfermé dans un tube très fin. Quand il fait chaud, le liquide monte. Quand il fait froid, il descend.",
+   "image": "lecon-227-chaud-froid",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "monte",
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": "descend",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tube",
+     "texte": "Un tube très fin",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "chaud",
+     "y": 0.78,
+     "liste": [
+      [
+       "Chaud : il monte",
+       "monte"
+      ],
+      [
+       "Froid : il descend",
+       "descend"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Bien lire",
+   "texte": "Pour lire, regarde le nombre en face du haut du liquide, avec les yeux à la même hauteur !",
+   "image": "lecon-227-lecture-yeux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "regarde",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "haut",
+     "texte": "En face du haut",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "yeux",
+     "texte": "Yeux à la même hauteur",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les degrés Celsius",
+   "texte": "La température se mesure en degrés Celsius. Ton corps est à environ 37 degrés, et une classe à environ 20 degrés.",
+   "image": "lecon-227-corps-classe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "37",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Celsius",
+     "texte": "Degrés Celsius : °C",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "37",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 37,
+     "legende": "°C · ton corps",
+     "fin": "une"
+    },
+    {
+     "type": "compteur",
+     "au": "20",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 20,
+     "legende": "°C · une classe"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Sous zéro",
+   "texte": "[softly] Sous 0 degré, on dit moins : -5 degrés se lit moins cinq degrés. C'est plus froid que 0 degré !",
+   "image": "lecon-227-neige",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "froid",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "-5",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": -5,
+     "legende": "°C"
+    },
+    {
+     "type": "badge",
+     "au": "moins@2",
+     "texte": "Moins cinq degrés",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "froid",
+     "texte": "Plus froid que 0 °C",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Le degré Celsius porte le nom d'Anders Celsius, un savant suédois. Au début, son échelle était à l'envers : 0 pour l'eau qui bout et 100 pour la glace !",
+   "image": "lecon-227-savant",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'envers",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "suédois",
+     "texte": "Savant suédois",
+     "x": 0.55,
+     "y": 0.2,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "0",
+     "y": 0.78,
+     "liste": [
+      [
+       "0 : l'eau bout",
+       "0"
+      ],
+      [
+       "100 : la glace",
+       "100"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[cheerfully] On récapitule : quand il fait chaud, le liquide monte. On lit en face du haut du liquide, en degrés Celsius. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-227-chaud-froid",
+       "texte": "Le liquide monte",
+       "detail": "quand il fait chaud",
+       "au": "monte"
+      },
+      {
+       "image": "lecon-227-lecture-yeux",
+       "texte": "Bien lire",
+       "detail": "en face du haut",
+       "au": "lit"
+      },
+      {
+       "image": "lecon-227-corps-classe",
+       "texte": "Degrés Celsius",
+       "detail": "°C",
+       "au": "Celsius"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

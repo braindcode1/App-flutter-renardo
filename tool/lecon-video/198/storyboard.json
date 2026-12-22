@@ -1,0 +1,374 @@
+{
+ "num": 198,
+ "titre": "Animal, végétal ou objet ?",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 198",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va trier ce qu'on trouve dans la forêt : animal, végétal ou objet ? C'est parti !",
+   "image": "assets/images/biologie/cours-198.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Animal, végétal ou objet ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Trois groupes",
+   "texte": "[curious] Dans la forêt, on peut trier en 3 groupes : les animaux, les végétaux et les objets.",
+   "image": "assets/images/biologie/cours-198.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "3",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 3,
+     "legende": "groupes"
+    },
+    {
+     "type": "puces",
+     "au": "animaux",
+     "y": 0.78,
+     "liste": [
+      [
+       "animaux",
+       "animaux"
+      ],
+      [
+       "végétaux",
+       "végétaux"
+      ],
+      [
+       "objets",
+       "objets"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les animaux",
+   "texte": "Les animaux sont vivants. Ils mangent d'autres êtres vivants, et la plupart se déplacent, comme l'écureuil ou l'escargot.",
+   "image": "lecon-198-animaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "déplacent",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vivants",
+     "texte": "Vivants",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "déplacent",
+     "texte": "Ils se déplacent",
+     "icone": "fleche",
+     "x": 0.45,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "l'écureuil",
+     "y": 0.78,
+     "liste": [
+      [
+       "écureuil",
+       "l'écureuil"
+      ],
+      [
+       "escargot",
+       "l'escargot"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les végétaux",
+   "texte": "[warmly] Les végétaux sont vivants aussi : l'herbe, le noisetier, la fleur. Ils restent à leur place et poussent.",
+   "image": "lecon-198-vegetaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "poussent",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vivants",
+     "texte": "Vivants aussi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "l'herbe",
+     "y": 0.78,
+     "liste": [
+      [
+       "herbe",
+       "l'herbe"
+      ],
+      [
+       "noisetier",
+       "noisetier"
+      ],
+      [
+       "fleur",
+       "fleur"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "poussent",
+     "texte": "Ils poussent",
+     "icone": "fleche",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les objets",
+   "texte": "Les objets ne sont pas vivants : un panier, une cuillère, un ballon.",
+   "image": "lecon-198-objets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "panier",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vivants",
+     "texte": "Pas vivants",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "panier",
+     "y": 0.78,
+     "liste": [
+      [
+       "panier",
+       "panier"
+      ],
+      [
+       "cuillère",
+       "cuillère"
+      ],
+      [
+       "ballon",
+       "ballon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Attention !",
+   "texte": "[curious] Attention ! Une table en bois est un objet, même si le bois vient d'un arbre. Elle ne grandit plus et ne se nourrit pas.",
+   "image": "lecon-198-table-bois",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Surpris"
+    },
+    {
+     "au": "grandit",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "objet",
+     "texte": "Un objet",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "arbre",
+     "texte": "Bois d'un arbre",
+     "icone": "fleche",
+     "x": 0.45,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "grandit",
+     "y": 0.78,
+     "liste": [
+      [
+       "Ne grandit plus",
+       "grandit"
+      ],
+      [
+       "Ne se nourrit pas",
+       "nourrit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La feuille morte",
+   "texte": "[softly] De même, une feuille morte a été vivante, mais elle ne l'est plus.",
+   "image": "lecon-198-feuille-morte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "feuille",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "été",
+     "texte": "A été vivante",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "plus",
+     "texte": "Plus vivante",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Les champignons ne sont ni des animaux ni des végétaux : les scientifiques les classent dans un groupe à part.",
+   "image": "lecon-198-champignons",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "champignons",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ni",
+     "texte": "Ni animal, ni végétal",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "groupe",
+     "texte": "Un groupe à part",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les animaux et les végétaux sont vivants. Les objets ne sont pas vivants, même en bois. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-198-animaux",
+       "texte": "Les animaux",
+       "detail": "vivants",
+       "au": "animaux"
+      },
+      {
+       "image": "lecon-198-vegetaux",
+       "texte": "Les végétaux",
+       "detail": "vivants",
+       "au": "végétaux"
+      },
+      {
+       "image": "lecon-198-table-bois",
+       "texte": "Les objets",
+       "detail": "pas vivants",
+       "au": "objets"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

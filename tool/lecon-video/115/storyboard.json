@@ -1,0 +1,347 @@
+{
+ "num": 115,
+ "titre": "Écrire sans répéter",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 115",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais t'apprendre à écrire un texte sans répéter les mêmes mots. C'est parti !",
+   "image": "assets/images/francais/cours-115.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Écrire sans répéter"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le lecteur",
+   "texte": "[warmly] Quand on écrit, on pense à son lecteur. Le message doit être clair et bien orthographié.",
+   "image": "lecon-115-lecteur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lecteur",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lecteur",
+     "texte": "Pense au lecteur",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "clair",
+     "y": 0.78,
+     "liste": [
+      [
+       "Clair",
+       "clair"
+      ],
+      [
+       "Bien orthographié",
+       "orthographié."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ne pas répéter",
+   "texte": "[curious] Pour ne pas répéter toujours le même mot, on utilise des synonymes ou des mots plus généraux.",
+   "image": "lecon-115-lion",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "synonymes",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "synonymes",
+     "texte": "Des synonymes",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "généraux.",
+     "texte": "Des mots plus généraux",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Un exemple",
+   "texte": "Par exemple, au lieu de répéter le lion, on peut dire le félin, le carnivore ou le roi de la savane.",
+   "image": "lecon-115-lion",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "félin",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lion",
+     "texte": "Le lion",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "félin",
+     "y": 0.78,
+     "liste": [
+      [
+       "le félin",
+       "félin"
+      ],
+      [
+       "le carnivore",
+       "carnivore"
+      ],
+      [
+       "le roi de la savane",
+       "roi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les connecteurs",
+   "texte": "On relie les phrases avec des connecteurs : d'abord, ensuite, alors, parce que, enfin.",
+   "image": "assets/images/francais/cours-115.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "d'abord",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "connecteurs",
+     "texte": "Des connecteurs",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "d'abord",
+     "y": 0.78,
+     "liste": [
+      [
+       "d'abord",
+       "d'abord"
+      ],
+      [
+       "ensuite",
+       "ensuite"
+      ],
+      [
+       "alors · parce que",
+       "alors"
+      ],
+      [
+       "enfin",
+       "enfin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le brouillon",
+   "texte": "[softly] Avant de commencer, on prépare ses idées sur un brouillon.",
+   "image": "lecon-115-brouillon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "idées",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "brouillon.",
+     "texte": "Le brouillon",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On relit",
+   "texte": "À la fin, on relit. Les accords sont-ils faits ? Chaque phrase a-t-elle une majuscule et un point ?",
+   "image": "lecon-115-relire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "relit.",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "relit.",
+     "texte": "On relit",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "accords",
+     "y": 0.78,
+     "liste": [
+      [
+       "Les accords",
+       "accords"
+      ],
+      [
+       "Une majuscule",
+       "majuscule"
+      ],
+      [
+       "Un point",
+       "point"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? On souffle ses bougies, mais on peut aussi souffler une réponse à un camarade ! C'est le sens propre et le sens figuré.",
+   "image": "lecon-115-bougies",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    },
+    {
+     "au": "propre",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "propre",
+     "texte": "Sens propre",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "figuré.",
+     "texte": "Sens figuré",
+     "x": 0.45,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-115-souffler",
+    "au": "souffler"
+   }
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on pense au lecteur, on remplace les mots répétés, on relie les phrases, et on relit. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-115-lecteur",
+       "texte": "Le lecteur",
+       "detail": "un message clair",
+       "au": "lecteur"
+      },
+      {
+       "image": "lecon-115-lion",
+       "texte": "Pas de répétition",
+       "detail": "des synonymes",
+       "au": "remplace"
+      },
+      {
+       "image": "assets/images/francais/cours-115.webp",
+       "texte": "Les connecteurs",
+       "detail": "pour relier",
+       "au": "relie"
+      },
+      {
+       "image": "lecon-115-relire",
+       "texte": "On relit",
+       "detail": "accords, majuscule, point",
+       "au": "relit."
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

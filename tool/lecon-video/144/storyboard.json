@@ -1,0 +1,339 @@
+{
+ "num": 144,
+ "titre": "Mètres et centimètres",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 144",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va mesurer des longueurs avec le mètre, le centimètre et le kilomètre. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-144.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mètres et centimètres"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le centimètre",
+   "texte": "[curious] Pour les petites longueurs, on utilise le centimètre. On l'écrit avec deux lettres : c et m.",
+   "image": "lecon-144-regle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "petites",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "petites",
+     "texte": "Petites longueurs",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "centimètre",
+     "texte": "Le centimètre : cm",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Le mètre",
+   "texte": "Pour les plus grandes longueurs, on utilise le mètre. 1 mètre, c'est 100 centimètres ! Une porte mesure environ 2 mètres.",
+   "image": "lecon-144-porte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "100",
+     "geste": "Surpris"
+    },
+    {
+     "au": "porte",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mètre.",
+     "texte": "Le mètre : m",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "100",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 100,
+     "legende": "centimètres",
+     "fin": "Une"
+    },
+    {
+     "type": "badge",
+     "au": "porte",
+     "texte": "Une porte : environ 2 m",
+     "icone": "maison",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Le kilomètre",
+   "texte": "[excited] Pour les très grandes distances, comme entre deux villages, on utilise le kilomètre. 1 kilomètre, c'est 1 000 mètres !",
+   "image": "lecon-144-villages",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1@2",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "villages",
+     "texte": "Entre deux villages",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "compteur",
+     "au": "1@2",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1000,
+     "legende": "mètres"
+    },
+    {
+     "type": "badge",
+     "au": "kilomètre@2",
+     "texte": "1 km = 1 000 m",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · La ligne brisée",
+   "texte": "Pour mesurer une ligne brisée, on mesure chaque morceau, puis on additionne.",
+   "image": "lecon-144-ligne-brisee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "additionne",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ligne",
+     "texte": "Une ligne brisée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "chaque",
+     "y": 0.78,
+     "liste": [
+      [
+       "Mesure chaque morceau",
+       "chaque"
+      ],
+      [
+       "Additionne",
+       "additionne"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · La bonne unité",
+   "texte": "[cheerfully] Choisis toujours l'unité qui va bien. On ne mesure pas une fourmi en kilomètres !",
+   "image": "lecon-144-fourmi",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fourmi",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'unité",
+     "texte": "La bonne unité",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "kilomètres",
+     "texte": "Une fourmi en km ? Non !",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Le mètre a été inventé en France en 1791, pendant la Révolution.",
+   "image": "assets/images/maths/cours-144.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1791",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "France"
+    },
+    {
+     "type": "badge",
+     "au": "1791",
+     "texte": "Inventé en 1791",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Révolution",
+     "texte": "Pendant la Révolution",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pour retenir",
+   "texte": "Une astuce : fais 10 pas, puis mesure la distance. Tu auras une bonne idée de la longueur d'un pas !",
+   "image": "lecon-144-pas",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "10",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "10",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 10,
+     "legende": "pas",
+     "fin": "Tu"
+    },
+    {
+     "type": "badge",
+     "au": "mesure",
+     "texte": "Mesure la distance",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "longueur",
+     "texte": "La longueur d'un pas",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le centimètre pour les petites longueurs, le mètre pour les plus grandes, et le kilomètre pour les très grandes distances. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-144-regle",
+       "texte": "Le centimètre",
+       "detail": "petites longueurs",
+       "au": "centimètre"
+      },
+      {
+       "image": "lecon-144-porte",
+       "texte": "Le mètre",
+       "detail": "1 m = 100 cm",
+       "au": "mètre"
+      },
+      {
+       "image": "lecon-144-villages",
+       "texte": "Le kilomètre",
+       "detail": "1 km = 1 000 m",
+       "au": "kilomètre"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "num": 186,
+ "titre": "Les nombres de 11 à 20",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 186",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on compte de 11 à 20 en espagnol, et tu vas apprendre à dire ton âge. C'est parti !",
+   "image": "assets/images/espagnol/cours-186.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les nombres de 11 à 20"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · De 11 à 13",
+   "texte": "[cheerfully] Après diez, 10, viennent once, 11, doce, 12, et trece, 13.",
+   "image": "lecon-186-compter-pommes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "once",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "diez",
+     "texte": "diez · 10",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "once",
+     "y": 0.78,
+     "liste": [
+      [
+       "once · 11",
+       "once"
+      ],
+      [
+       "doce · 12",
+       "doce"
+      ],
+      [
+       "trece · 13",
+       "trece"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · 14 et 15",
+   "texte": "Puis viennent catorce, 14, et quince, 15. Tu comptes déjà jusqu'à 15 !",
+   "image": "lecon-186-marelle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Tu",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "catorce",
+     "y": 0.78,
+     "liste": [
+      [
+       "catorce · 14",
+       "catorce"
+      ],
+      [
+       "quince · 15",
+       "quince"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Dieci",
+   "texte": "[curious] Ensuite, on commence par dieci, qui veut dire « dix et ». Dieciséis, 16, c'est « dix et six », comme en français !",
+   "image": "lecon-186-dix-et",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dieci",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dieci",
+     "texte": "dieci = dix et",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "equation",
+     "au": "Dieciséis",
+     "y": 0.62,
+     "gauche": "dix et",
+     "droite": "six",
+     "resultat": "dieciséis · 16"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · De 17 à 19",
+   "texte": "Puis diecisiete, 17, dieciocho, 18, et diecinueve, 19. Le savais-tu ? Ils s'écrivent en un seul mot, sans trait d'union !",
+   "image": "assets/images/espagnol/cours-186.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "diecisiete",
+     "y": 0.78,
+     "liste": [
+      [
+       "diecisiete · 17",
+       "diecisiete"
+      ],
+      [
+       "dieciocho · 18",
+       "dieciocho"
+      ],
+      [
+       "diecinueve · 19",
+       "diecinueve"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "seul",
+     "texte": "Un seul mot",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Veinte",
+   "texte": "[excited] Enfin, 20 se dit veinte. Tu sais compter jusqu'à 20 !",
+   "image": "lecon-186-vingt-ballons",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Tu",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "20",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 20,
+     "legende": "veinte"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Quel âge as-tu ?",
+   "texte": "[warmly] Pour demander l'âge, on dit : ¿Cuántos años tienes? Ça veut dire : quel âge as-tu ?",
+   "image": "lecon-186-quel-age",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "quel",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "¿Cuántos",
+     "texte": "¿Cuántos años tienes?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "quel",
+     "texte": "Quel âge as-tu ?",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "4 · J'ai 8 ans",
+   "texte": "On répond : Tengo ocho años. Ça veut dire : j'ai 8 ans !",
+   "image": "lecon-186-gateau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Tengo",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Tengo",
+     "texte": "Tengo ocho años",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "duree",
+     "au": "8",
+     "texte": "8 ans",
+     "x": 0.8,
+     "y": 0.27
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : once à quince, puis dieci pour 16 à 19, et veinte pour 20. Pour ton âge : Tengo ocho años. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "once",
+     "cartes": [
+      {
+       "image": "lecon-186-marelle",
+       "texte": "De 11 à 15",
+       "detail": "once à quince",
+       "au": "once"
+      },
+      {
+       "image": "lecon-186-dix-et",
+       "texte": "De 16 à 19",
+       "detail": "dieci = dix et",
+       "au": "dieci"
+      },
+      {
+       "image": "lecon-186-vingt-ballons",
+       "texte": "20",
+       "detail": "veinte",
+       "au": "veinte"
+      },
+      {
+       "image": "lecon-186-gateau",
+       "texte": "Mon âge",
+       "detail": "Tengo ocho años",
+       "au": "Tengo"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

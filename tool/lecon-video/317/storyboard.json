@@ -1,0 +1,341 @@
+{
+ "num": 317,
+ "titre": "Le Soleil, notre étoile",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 317",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre le Soleil, notre étoile. C'est parti !",
+   "image": "assets/images/terre/cours-317.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le Soleil, notre étoile"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une étoile",
+   "texte": "[warmly] Le Soleil est une étoile, la plus proche de la Terre. C'est une énorme boule de gaz très chaude.",
+   "image": "lecon-317-soleil-espace",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "énorme",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "étoile",
+     "texte": "Une étoile",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "proche",
+     "texte": "La plus proche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "boule",
+     "texte": "Boule de gaz très chaude",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Lumière et chaleur",
+   "texte": "Il nous donne de la lumière et de la chaleur. Sans lui, les plantes ne pousseraient pas.",
+   "image": "lecon-317-plantes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lumière",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "lumière",
+     "y": 0.78,
+     "liste": [
+      [
+       "lumière",
+       "lumière"
+      ],
+      [
+       "chaleur",
+       "chaleur."
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "plantes",
+     "texte": "Les plantes poussent",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Attention !",
+   "texte": "[softly] Attention : on ne regarde jamais le Soleil en face, même avec des lunettes de soleil. Il abîme les yeux.",
+   "image": "lecon-317-prudence",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Jamais en face !",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "lunettes",
+     "texte": "Même avec des lunettes",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "abîme",
+     "texte": "Il abîme les yeux",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le trajet du Soleil",
+   "texte": "[curious] Le matin, le Soleil semble se lever du côté de l'est. Au milieu de la journée, il est haut dans le ciel. Le soir, il se couche du côté de l'ouest.",
+   "image": "lecon-317-lever-soleil",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "haut",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'est",
+     "texte": "Est",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "l'ouest",
+     "texte": "Ouest",
+     "icone": "fleche",
+     "x": 0.8,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "matin",
+     "y": 0.78,
+     "liste": [
+      [
+       "matin : il se lève",
+       "matin"
+      ],
+      [
+       "journée : très haut",
+       "milieu"
+      ],
+      [
+       "soir : il se couche",
+       "soir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le jour et la nuit",
+   "texte": "En vrai, c'est la Terre qui tourne sur elle-même. C'est pour cela qu'il y a le jour et la nuit.",
+   "image": "lecon-317-jour-nuit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vrai",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tourne",
+     "texte": "La Terre tourne",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "jour",
+     "texte": "Le jour et la nuit",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Ton ombre",
+   "texte": "Ton ombre change aussi : elle est longue le matin et plus courte au milieu de la journée.",
+   "image": "lecon-317-ombre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ombre",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "longue",
+     "texte": "Matin : longue",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "courte",
+     "texte": "Midi : plus courte",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? La lumière du Soleil met environ 8 minutes pour arriver jusqu'à la Terre !",
+   "image": "lecon-317-soleil-espace",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "8",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "8",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 8,
+     "legende": "minutes environ"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le Soleil est une étoile qui donne lumière et chaleur. On ne le regarde jamais. On observe les ombres. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-317-soleil-espace",
+       "texte": "Une étoile",
+       "detail": "lumière et chaleur",
+       "au": "étoile"
+      },
+      {
+       "image": "lecon-317-prudence",
+       "texte": "Jamais en face",
+       "detail": "protège tes yeux",
+       "au": "regarde"
+      },
+      {
+       "image": "lecon-317-ombre",
+       "texte": "Les ombres",
+       "detail": "on les observe",
+       "au": "ombres"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

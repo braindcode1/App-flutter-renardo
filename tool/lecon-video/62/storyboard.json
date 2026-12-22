@@ -1,0 +1,350 @@
+{
+ "num": 62,
+ "titre": "La République et l'Empire",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 62",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais te raconter la naissance de la République et l'Empire de Napoléon. C'est parti !",
+   "image": "assets/images/histoire/cours-62.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La République et l'Empire"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1792 · La Marseillaise",
+   "texte": "[curious] En 1792, la France est en guerre. En avril, on compose La Marseillaise. Écoute-la à deux, et cherche le sens de ses mots !",
+   "image": "lecon-62-marseillaise",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Écoute-la",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "1792",
+     "texte": "1792 : la guerre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "Marseillaise",
+     "texte": "La Marseillaise",
+     "x": 0.45,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Écoute-la",
+     "texte": "À écouter à deux",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1792 · La République",
+   "texte": "[excited] En septembre 1792, le roi est renversé. La République naît !",
+   "image": "lecon-62-republique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "République",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "septembre",
+     "texte": "Septembre 1792",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "roi",
+     "texte": "Le roi est renversé",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "drapeau",
+     "au": "République"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les femmes",
+   "texte": "[warmly] Des femmes participent aussi à la vie politique, comme Pauline Léon.",
+   "image": "assets/images/histoire/cours-62.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Pauline",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "femmes",
+     "texte": "Les femmes participent",
+     "icone": "vote",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "Pauline",
+     "texte": "Pauline Léon",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "1794 · L'esclavage",
+   "texte": "[warmly] En 1794, la République abolit l'esclavage pour la première fois.",
+   "image": "lecon-62-abolition",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "abolit",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "1794",
+     "texte": "1794",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "abolit",
+     "texte": "Esclavage aboli",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "première",
+     "texte": "Première fois",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "1804 · L'Empire",
+   "texte": "Puis le général Napoléon Bonaparte prend le pouvoir. Le 2 décembre 1804, il se fait sacrer empereur.",
+   "image": "lecon-62-sacre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "empereur",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Napoléon",
+     "texte": "Napoléon Bonaparte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "2",
+     "texte": "2 décembre 1804",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "empereur",
+     "texte": "Sacré empereur",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Ce qu'il crée",
+   "texte": "[curious] Il crée le Code civil, les lycées et les préfets. Ce Code civil est encore en partie utilisé aujourd'hui !",
+   "image": "lecon-62-code-civil",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Code",
+     "geste": "Compter"
+    },
+    {
+     "au": "encore",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Code",
+     "y": 0.78,
+     "liste": [
+      [
+       "le Code civil",
+       "Code"
+      ],
+      [
+       "les lycées",
+       "lycées"
+      ],
+      [
+       "les préfets",
+       "préfets."
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "encore",
+     "texte": "Encore utilisé !",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Moins de libertés",
+   "texte": "[softly] Mais il rétablit l'esclavage en 1802, et il supprime la liberté de la presse.",
+   "image": "lecon-62-presse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Mais",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rétablit",
+     "texte": "Esclavage rétabli",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "duree",
+     "au": "1802",
+     "texte": "1802",
+     "x": 0.8,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "presse",
+     "texte": "Fin de la liberté de la presse",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : en 1792, la République naît. En 1794, elle abolit l'esclavage. En 1804, Napoléon devient empereur. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-62-republique",
+       "texte": "La République",
+       "detail": "1792",
+       "au": "République"
+      },
+      {
+       "image": "lecon-62-abolition",
+       "texte": "Esclavage aboli",
+       "detail": "1794",
+       "au": "l'esclavage"
+      },
+      {
+       "image": "lecon-62-sacre",
+       "texte": "Napoléon empereur",
+       "detail": "1804",
+       "au": "Napoléon"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

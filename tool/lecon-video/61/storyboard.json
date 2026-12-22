@@ -1,0 +1,293 @@
+{
+ "num": 61,
+ "titre": "1789 : les droits de l'Homme",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 61",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on remonte le temps jusqu'en 1789, l'année des droits de l'Homme. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-61.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "1789 : les droits de l'Homme"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La nuit du 4 août",
+   "texte": "[curious] Dans la nuit du 4 août 1789, les députés abolissent les privilèges. La noblesse et le clergé perdent leurs avantages.",
+   "image": "lecon-61-privileges",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "abolissent",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "4",
+     "texte": "4 août 1789",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "abolissent",
+     "texte": "Fin des privilèges",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "noblesse",
+     "y": 0.78,
+     "liste": [
+      [
+       "la noblesse",
+       "noblesse"
+      ],
+      [
+       "le clergé",
+       "clergé"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La Déclaration",
+   "texte": "[warmly] Le 26 août 1789, ils adoptent la Déclaration des droits de l'Homme et du Citoyen.",
+   "image": "lecon-61-declaration",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Déclaration",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "26",
+     "texte": "26 août 1789",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Déclaration",
+     "texte": "Droits de l'Homme et du Citoyen",
+     "icone": "loi",
+     "x": 0.25,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Ce qu'elle dit",
+   "texte": "Elle dit que les hommes naissent et demeurent libres et égaux en droits. La loi est la même pour tous, et le pouvoir appartient à la nation.",
+   "image": "lecon-61-egalite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "libres",
+     "geste": "Compter"
+    },
+    {
+     "au": "égaux",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "libres",
+     "y": 0.78,
+     "liste": [
+      [
+       "Libres et égaux",
+       "libres"
+      ],
+      [
+       "Même loi pour tous",
+       "loi"
+      ],
+      [
+       "Pouvoir à la nation",
+       "nation."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Octobre 1789",
+   "texte": "[excited] Les 5 et 6 octobre 1789, des femmes de Paris marchent jusqu'à Versailles pour réclamer du pain. Elles ramènent le roi à Paris.",
+   "image": "lecon-61-marche-versailles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "femmes",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "5",
+     "texte": "5 et 6 octobre 1789",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "pain.",
+     "texte": "Elles réclament du pain",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "lieu",
+     "au": "ramènent",
+     "texte": "Versailles → Paris",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La fin d'une époque",
+   "texte": "La monarchie absolue et l'Ancien Régime sont terminés.",
+   "image": "lecon-61-trone-vide",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "terminés",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "monarchie",
+     "texte": "Fin de la monarchie absolue",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "l'Ancien",
+     "texte": "Fin de l'Ancien Régime",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Et le savais-tu ? La Déclaration de 1789 est toujours inscrite dans notre Constitution d'aujourd'hui.",
+   "image": "lecon-61-declaration",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "notre"
+    },
+    {
+     "type": "badge",
+     "au": "Constitution",
+     "texte": "Toujours dans la Constitution",
+     "icone": "loi",
+     "x": 0.25,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le 4 août, la fin des privilèges. Le 26 août, la Déclaration des droits. En octobre, le roi revient à Paris. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-61-privileges",
+       "texte": "4 août",
+       "detail": "fin des privilèges",
+       "au": "4"
+      },
+      {
+       "image": "lecon-61-declaration",
+       "texte": "26 août",
+       "detail": "la Déclaration",
+       "au": "26"
+      },
+      {
+       "image": "lecon-61-marche-versailles",
+       "texte": "Octobre",
+       "detail": "le roi à Paris",
+       "au": "octobre"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

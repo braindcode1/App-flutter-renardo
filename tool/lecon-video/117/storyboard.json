@@ -1,0 +1,368 @@
+{
+ "num": 117,
+ "titre": "Synonymes, antonymes et mots à plusieurs sens",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 117",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on joue avec les mots : synonymes, antonymes et mots à plusieurs sens. C'est parti !",
+   "image": "assets/images/francais/cours-117.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Synonymes, antonymes et mots à plusieurs sens"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Les synonymes",
+   "texte": "[warmly] Des synonymes ont un sens proche. Par exemple : content et joyeux.",
+   "image": "lecon-117-synonymes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "joyeux",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "synonymes",
+     "texte": "Synonymes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "proche",
+     "texte": "Sens proche",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "content",
+     "y": 0.78,
+     "liste": [
+      [
+       "content",
+       "content"
+      ],
+      [
+       "joyeux",
+       "joyeux"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Les antonymes",
+   "texte": "Des antonymes ont un sens contraire : content et triste.",
+   "image": "lecon-117-antonymes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "triste",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "antonymes",
+     "texte": "Antonymes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "contraire",
+     "texte": "Sens contraire",
+     "icone": "fleche",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "content",
+     "y": 0.78,
+     "liste": [
+      [
+       "content",
+       "content"
+      ],
+      [
+       "triste",
+       "triste"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Plusieurs sens",
+   "texte": "[curious] Certains mots ont plusieurs sens : on dit qu'ils sont polysémiques. Une souris, c'est un petit animal, mais aussi l'objet qui fait bouger la flèche sur l'écran.",
+   "image": "lecon-117-souris",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "polysémiques",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "polysémiques",
+     "texte": "Mot polysémique",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "animal",
+     "y": 0.78,
+     "liste": [
+      [
+       "un petit animal",
+       "animal"
+      ],
+      [
+       "l'objet de l'écran",
+       "l'objet"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · La feuille",
+   "texte": "Une feuille pousse sur un arbre, ou se glisse dans un cahier.",
+   "image": "lecon-117-feuille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "feuille",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "feuille",
+     "texte": "Une feuille",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "arbre",
+     "y": 0.78,
+     "liste": [
+      [
+       "sur un arbre",
+       "arbre"
+      ],
+      [
+       "dans un cahier",
+       "cahier"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Le contexte",
+   "texte": "[softly] Pour trouver le bon sens, on regarde le contexte, c'est-à-dire les mots autour.",
+   "image": "lecon-117-contexte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "contexte",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "contexte",
+     "texte": "Le contexte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "autour",
+     "texte": "Les mots autour",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Construire les mots",
+   "texte": "Les mots se construisent aussi avec un radical et des préfixes ou des suffixes : faire, refaire, défaire.",
+   "image": "lecon-117-construire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "faire",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "radical",
+     "texte": "Un radical",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "préfixes",
+     "texte": "Préfixes et suffixes",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "faire",
+     "y": 0.78,
+     "liste": [
+      [
+       "faire",
+       "faire"
+      ],
+      [
+       "refaire",
+       "refaire"
+      ],
+      [
+       "défaire",
+       "défaire"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? En mathématiques, une opération est un calcul. À l'hôpital, c'est une intervention du chirurgien !",
+   "image": "assets/images/francais/cours-117.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "opération",
+     "texte": "Une opération",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "calcul",
+     "y": 0.78,
+     "liste": [
+      [
+       "Maths : un calcul",
+       "calcul"
+      ],
+      [
+       "Hôpital : le chirurgien",
+       "chirurgien"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les synonymes ont un sens proche, les antonymes un sens contraire, et le contexte aide à trouver le bon sens. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "synonymes",
+     "cartes": [
+      {
+       "image": "lecon-117-synonymes",
+       "texte": "Synonymes",
+       "detail": "sens proche",
+       "au": "synonymes"
+      },
+      {
+       "image": "lecon-117-antonymes",
+       "texte": "Antonymes",
+       "detail": "sens contraire",
+       "au": "antonymes"
+      },
+      {
+       "image": "lecon-117-contexte",
+       "texte": "Le contexte",
+       "detail": "trouver le bon sens",
+       "au": "contexte"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

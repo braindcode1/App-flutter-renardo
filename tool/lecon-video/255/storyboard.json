@@ -1,0 +1,323 @@
+{
+ "num": 255,
+ "titre": "Bien utiliser les écrans et Internet",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 255",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais t'expliquer comment bien utiliser les écrans et Internet. Tu es prêt ? C'est parti !",
+   "image": "assets/images/emc/cours-255.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Bien utiliser les écrans et Internet"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Internet",
+   "texte": "[cheerfully] Internet permet d'apprendre, de jouer et d'échanger. Mais il faut l'utiliser avec prudence.",
+   "image": "lecon-255-internet-usages",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "prudence",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "d'apprendre",
+     "y": 0.78,
+     "liste": [
+      [
+       "apprendre",
+       "d'apprendre"
+      ],
+      [
+       "jouer",
+       "jouer"
+      ],
+      [
+       "échanger",
+       "d'échanger."
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "prudence.",
+     "texte": "Avec prudence",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Mes informations",
+   "texte": "[softly] Je garde mes informations personnelles pour moi : mon nom complet, mon adresse, mon école et mes mots de passe.",
+   "image": "lecon-255-secrets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "garde",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "garde",
+     "texte": "Je garde pour moi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "nom",
+     "y": 0.78,
+     "liste": [
+      [
+       "nom complet",
+       "nom"
+      ],
+      [
+       "adresse",
+       "adresse"
+      ],
+      [
+       "école",
+       "école"
+      ],
+      [
+       "mots de passe",
+       "mots"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les photos",
+   "texte": "Je ne publie pas la photo de quelqu'un sans son accord.",
+   "image": "lecon-255-photo-accord",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "accord",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "accord.",
+     "texte": "D'abord son accord",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Vrai ou faux ?",
+   "texte": "[curious] Attention, tout ce qu'on trouve sur Internet n'est pas vrai ! Je vérifie l'information avec plusieurs sources et avec un adulte.",
+   "image": "lecon-255-verifier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vrai",
+     "geste": "Surpris"
+    },
+    {
+     "au": "vérifie",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vrai",
+     "texte": "Pas toujours vrai",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "plusieurs",
+     "y": 0.78,
+     "liste": [
+      [
+       "plusieurs sources",
+       "plusieurs"
+      ],
+      [
+       "un adulte",
+       "adulte."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · J'en parle",
+   "texte": "[warmly] Si un message me fait peur ou me met mal à l'aise, j'en parle tout de suite à un adulte. Le 3018 est un numéro gratuit pour aider les victimes de cyberharcèlement.",
+   "image": "lecon-255-adulte-aide",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parle",
+     "geste": "Coeur"
+    },
+    {
+     "au": "3018",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "parle",
+     "texte": "J'en parle à un adulte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "3018",
+     "texte": "3018 · gratuit",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Le temps d'écran",
+   "texte": "Enfin, je limite mon temps d'écran. J'éteins les écrans avant de dormir, et je garde du temps pour bouger, lire et parler.",
+   "image": "lecon-255-ecran-eteint",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "limite",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "limite",
+     "texte": "Je limite l'écran",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "dormir",
+     "texte": "Éteint avant de dormir",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "bouger",
+     "y": 0.78,
+     "liste": [
+      [
+       "bouger",
+       "bouger"
+      ],
+      [
+       "lire",
+       "lire"
+      ],
+      [
+       "parler",
+       "parler."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : je protège mes informations, je vérifie ce que je lis, j'en parle à un adulte, et je limite mon temps d'écran. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-255-secrets",
+       "texte": "Je protège",
+       "detail": "mes informations",
+       "au": "protège"
+      },
+      {
+       "image": "lecon-255-verifier",
+       "texte": "Je vérifie",
+       "detail": "ce que je lis",
+       "au": "vérifie"
+      },
+      {
+       "image": "lecon-255-adulte-aide",
+       "texte": "J'en parle",
+       "detail": "à un adulte",
+       "au": "parle"
+      },
+      {
+       "image": "lecon-255-ecran-eteint",
+       "texte": "Je limite",
+       "detail": "mon temps d'écran",
+       "au": "limite"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

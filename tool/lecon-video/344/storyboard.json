@@ -1,0 +1,333 @@
+{
+ "num": 344,
+ "titre": "Le cerveau, chef d'orchestre",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 344",
+   "texte": "[excited] Bonjour ! Aujourd'hui, découvrons comment ton cerveau dirige ton corps. C'est parti !",
+   "image": "assets/images/sport/cours-344.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le cerveau, chef d'orchestre"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le chef d'orchestre",
+   "texte": "[warmly] Ton cerveau est bien protégé dans ton crâne. C'est le chef d'orchestre du corps !",
+   "image": "lecon-344-chef-orchestre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chef",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "protégé",
+     "texte": "Protégé par le crâne",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "chef",
+     "texte": "Chef d'orchestre",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les sens informent",
+   "texte": "[curious] Les sens lui envoient des informations par les nerfs. Par exemple : « le ballon arrive ! »",
+   "image": "lecon-344-ballon-arrive",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ballon",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sens",
+     "texte": "Les sens",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "nerfs",
+     "texte": "Message par les nerfs",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le cerveau commande",
+   "texte": "Le cerveau décide. Puis il envoie un ordre aux muscles, toujours par les nerfs, en passant par la moelle épinière, cachée dans la colonne vertébrale.",
+   "image": "lecon-344-moelle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "décide",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "colonne",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "décide",
+     "texte": "Le cerveau décide",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "ordre",
+     "texte": "Ordre aux muscles",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "moelle",
+     "texte": "Moelle épinière",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les muscles",
+   "texte": "Les muscles se contractent et tirent sur les os : tu tends les bras et tu attrapes le ballon ! Tout cela se passe en une fraction de seconde.",
+   "image": "lecon-344-attrape",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "attrapes",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tirent",
+     "texte": "Ils tirent sur les os",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "fraction",
+     "texte": "Une fraction de seconde",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Les réflexes",
+   "texte": "[excited] Certains gestes sont des réflexes : si tu touches un objet brûlant, ta main se retire toute seule, avant même d'y penser !",
+   "image": "lecon-344-reflexe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "brûlant",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "réflexes",
+     "texte": "Un réflexe !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "seule",
+     "texte": "La main se retire seule",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? Le cerveau d'un adulte pèse environ 1,4 kilogramme, et il travaille même pendant que tu dors !",
+   "image": "assets/images/sport/cours-344.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1,4",
+     "geste": "Compter"
+    },
+    {
+     "au": "dors",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "1,4",
+     "texte": "Environ 1,4 kg",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "dors",
+     "texte": "Il travaille la nuit",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Protège ton cerveau",
+   "texte": "[warmly] Alors, à vélo ou en roller, mets ton casque : il protège ton crâne, et donc ton cerveau.",
+   "image": "lecon-344-casque",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "casque",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "cerveau",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "casque",
+     "texte": "Mets ton casque !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "vélo",
+     "y": 0.78,
+     "liste": [
+      [
+       "à vélo",
+       "vélo"
+      ],
+      [
+       "en roller",
+       "roller"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les sens informent le cerveau. Il décide et commande les muscles par les nerfs. Et les réflexes sont automatiques ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-344-ballon-arrive",
+       "texte": "Les sens",
+       "detail": "informent le cerveau",
+       "au": "sens"
+      },
+      {
+       "image": "lecon-344-chef-orchestre",
+       "texte": "Le cerveau",
+       "detail": "décide",
+       "au": "décide"
+      },
+      {
+       "image": "lecon-344-moelle",
+       "texte": "Les nerfs",
+       "detail": "portent les ordres",
+       "au": "nerfs"
+      },
+      {
+       "image": "lecon-344-reflexe",
+       "texte": "Les réflexes",
+       "detail": "tout seuls",
+       "au": "réflexes"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

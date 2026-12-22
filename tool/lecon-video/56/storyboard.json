@@ -1,0 +1,347 @@
+{
+ "num": 56,
+ "titre": "François Ier et la Renaissance",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 56",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais te présenter François Premier, un roi qui aimait les artistes. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-56.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "François Ier et la Renaissance"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le roi",
+   "texte": "François Premier est roi de France de 1515 à 1547. Retiens bien ces dates !",
+   "image": "assets/images/histoire/cours-56.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1515",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "roi",
+     "texte": "Roi de France",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "1515",
+     "texte": "1515 à 1547",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La Renaissance",
+   "texte": "[curious] Il admire les artistes italiens de la Renaissance. C'est une période où les arts et les sciences connaissent un grand renouveau.",
+   "image": "lecon-56-atelier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "renouveau",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "italiens",
+     "texte": "Artistes italiens",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "Renaissance",
+     "texte": "La Renaissance",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "arts",
+     "y": 0.78,
+     "liste": [
+      [
+       "les arts",
+       "arts"
+      ],
+      [
+       "les sciences",
+       "sciences"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Un roi mécène",
+   "texte": "[warmly] François Premier est un mécène. Ça veut dire qu'il protège et paye des artistes.",
+   "image": "lecon-56-mecene",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "protège",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mécène",
+     "texte": "Un roi mécène",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "protège",
+     "y": 0.78,
+     "liste": [
+      [
+       "Il protège",
+       "protège"
+      ],
+      [
+       "Il paye",
+       "paye"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Léonard de Vinci",
+   "texte": "[excited] En 1515, il invite Léonard de Vinci. Léonard est peintre, ingénieur et inventeur !",
+   "image": "lecon-56-inventions",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "inventeur",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Léonard",
+     "texte": "Léonard de Vinci",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "1515",
+     "texte": "1515",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "puces",
+     "au": "peintre",
+     "y": 0.78,
+     "liste": [
+      [
+       "peintre",
+       "peintre"
+      ],
+      [
+       "ingénieur",
+       "ingénieur"
+      ],
+      [
+       "inventeur",
+       "inventeur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Près d'Amboise",
+   "texte": "Léonard vit en France, près d'Amboise, jusqu'à sa mort en 1519. Aujourd'hui, le château du Clos Lucé présente des maquettes de ses inventions.",
+   "image": "lecon-56-clos-luce",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "maquettes",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "d'Amboise",
+     "texte": "Amboise",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "duree",
+     "au": "1519",
+     "texte": "1519",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "lieu",
+     "au": "Clos",
+     "texte": "Château du Clos Lucé",
+     "x": 0.05,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "maquettes",
+     "texte": "Maquettes des inventions",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Léonard a apporté en France plusieurs tableaux, dont la célèbre Joconde. Elle est aujourd'hui au musée du Louvre.",
+   "image": "lecon-56-louvre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Joconde",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Joconde",
+     "texte": "La Joconde",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "lieu",
+     "au": "Louvre",
+     "texte": "Musée du Louvre",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Chambord",
+   "texte": "François Premier fait aussi construire de magnifiques châteaux, comme Chambord.",
+   "image": "lecon-56-chambord",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "magnifiques",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "châteaux",
+     "texte": "De magnifiques châteaux",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "Chambord",
+     "texte": "Château de Chambord",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : François Premier est un roi mécène. Il invite Léonard de Vinci et fait construire Chambord. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-56-mecene",
+       "texte": "Un roi mécène",
+       "detail": "il protège les artistes",
+       "au": "mécène"
+      },
+      {
+       "image": "lecon-56-inventions",
+       "texte": "Léonard de Vinci",
+       "detail": "invité en 1515",
+       "au": "Léonard"
+      },
+      {
+       "image": "lecon-56-chambord",
+       "texte": "Chambord",
+       "detail": "un magnifique château",
+       "au": "Chambord"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

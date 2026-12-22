@@ -1,0 +1,300 @@
+{
+ "num": 283,
+ "titre": "Le circuit fermé",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 283",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir comment allumer une ampoule avec une pile. Tu es prêt ? C'est parti !",
+   "image": "assets/images/techno/cours-283.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le circuit fermé"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un tour complet",
+   "texte": "[curious] Pour qu'une ampoule brille, l'électricité doit faire un tour complet. Elle part d'une borne de la pile, passe dans l'ampoule et revient par l'autre borne.",
+   "image": "assets/images/techno/cours-283.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tour",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tour",
+     "texte": "Un tour complet",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "part",
+     "y": 0.78,
+     "liste": [
+      [
+       "Part de la pile",
+       "part"
+      ],
+      [
+       "Passe dans l'ampoule",
+       "passe"
+      ],
+      [
+       "Revient à la pile",
+       "revient"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le circuit électrique",
+   "texte": "[warmly] Ce chemin en forme de boucle s'appelle un circuit électrique. Avec des fils de connexion, on peut éloigner l'ampoule de la pile.",
+   "image": "lecon-283-boucle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "circuit",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "circuit",
+     "texte": "Circuit électrique",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "fils",
+     "texte": "Fils de connexion",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Circuit fermé",
+   "texte": "[cheerfully] Si la boucle est complète, sans coupure, le circuit est fermé. Alors l'ampoule s'allume !",
+   "image": "lecon-283-circuit-ferme",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "s'allume",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fermé",
+     "texte": "Circuit fermé",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "s'allume",
+     "texte": "L'ampoule s'allume",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Circuit ouvert",
+   "texte": "[softly] Mais si un fil est débranché ou coupé, le circuit est ouvert. L'électricité ne passe plus et l'ampoule reste éteinte.",
+   "image": "lecon-283-circuit-ouvert",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "débranché",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ouvert",
+     "texte": "Circuit ouvert",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "éteinte",
+     "texte": "L'ampoule reste éteinte",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Chercher la panne",
+   "texte": "[curious] Ton ampoule ne s'allume pas ? On cherche la panne : un fil mal branché, une ampoule grillée ou une pile usée.",
+   "image": "lecon-283-panne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cherche",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "fil",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "panne",
+     "texte": "On cherche la panne",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "fil",
+     "y": 0.78,
+     "liste": [
+      [
+       "Fil mal branché",
+       "fil"
+      ],
+      [
+       "Ampoule grillée",
+       "grillée"
+      ],
+      [
+       "Pile usée",
+       "usée."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Le mot électricité vient du grec êlektron, qui veut dire ambre. C'est une résine qui attire les petits objets quand on la frotte.",
+   "image": "lecon-283-ambre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "êlektron",
+     "texte": "Êlektron",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "ambre",
+     "texte": "Ambre",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "attire",
+     "texte": "Elle attire les objets",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'électricité fait une boucle, le circuit. Circuit fermé, l'ampoule s'allume. Circuit ouvert, elle reste éteinte. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-283-boucle",
+       "texte": "Le circuit",
+       "detail": "une boucle",
+       "au": "boucle"
+      },
+      {
+       "image": "lecon-283-circuit-ferme",
+       "texte": "Circuit fermé",
+       "detail": "l'ampoule s'allume",
+       "au": "fermé"
+      },
+      {
+       "image": "lecon-283-circuit-ouvert",
+       "texte": "Circuit ouvert",
+       "detail": "l'ampoule reste éteinte",
+       "au": "ouvert"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

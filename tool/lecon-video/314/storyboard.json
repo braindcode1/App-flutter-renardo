@@ -1,0 +1,310 @@
+{
+ "num": 314,
+ "titre": "Internet relie le monde",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 314",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre comment Internet relie le monde. Tu es prêt ? C'est parti !",
+   "image": "assets/images/geographie/cours-314.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Internet relie le monde"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un immense réseau",
+   "texte": "[warmly] Internet est un immense réseau. Il relie des milliards d'ordinateurs, de tablettes et de téléphones dans le monde.",
+   "image": "lecon-314-reseau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "d'ordinateurs",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "réseau",
+     "texte": "Un immense réseau",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "milliards",
+     "texte": "Des milliards d'appareils",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "d'ordinateurs",
+     "y": 0.78,
+     "liste": [
+      [
+       "ordinateurs",
+       "d'ordinateurs"
+      ],
+      [
+       "tablettes",
+       "tablettes"
+      ],
+      [
+       "téléphones",
+       "téléphones"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Dans les câbles",
+   "texte": "[curious] Quand tu envoies un message, il voyage très vite, sous forme de signaux, dans des câbles. Certains câbles sont en fibre optique : la lumière y transporte les informations.",
+   "image": "lecon-314-fibre-optique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lumière",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "signaux",
+     "texte": "Des signaux très rapides",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "fibre",
+     "texte": "Fibre optique",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "lumière",
+     "texte": "La lumière transporte",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Sous les océans",
+   "texte": "[excited] D'énormes câbles sous-marins traversent les océans pour relier les continents. Presque toutes les informations passent par eux, et non par satellite !",
+   "image": "lecon-314-cable-sous-marin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Presque",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sous-marins",
+     "texte": "Câbles sous-marins",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "continents",
+     "texte": "D'un continent à l'autre",
+     "x": 0.05,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "satellite",
+     "texte": "Pas par satellite !",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les centres de données",
+   "texte": "Les vidéos et les photos sont stockées dans des centres de données. Ce sont de grands bâtiments remplis d'ordinateurs, qui consomment beaucoup d'électricité.",
+   "image": "lecon-314-centre-donnees",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vidéos",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "centres",
+     "texte": "Centres de données",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "d'électricité",
+     "texte": "Beaucoup d'électricité",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La fracture numérique",
+   "texte": "[softly] Mais tout le monde n'a pas accès à Internet de la même façon. Dans certaines régions isolées, la connexion est lente ou absente. On parle de fracture numérique.",
+   "image": "lecon-314-region-isolee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Mais",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lente",
+     "texte": "Lente ou absente",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "fracture",
+     "texte": "Fracture numérique",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les bonnes règles",
+   "texte": "[warmly] Et n'oublie pas : limite ton temps d'écran, et ne donne jamais d'informations personnelles en ligne.",
+   "image": "assets/images/geographie/cours-314.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "n'oublie",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "limite",
+     "y": 0.78,
+     "liste": [
+      [
+       "Moins d'écran",
+       "limite"
+      ],
+      [
+       "Pas d'infos personnelles",
+       "jamais"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : Internet relie le monde, grâce aux câbles et aux centres de données. Mais tout le monde n'y a pas accès. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-314-reseau",
+       "texte": "Internet",
+       "detail": "relie le monde",
+       "au": "Internet"
+      },
+      {
+       "image": "lecon-314-cable-sous-marin",
+       "texte": "Les câbles",
+       "detail": "même sous les océans",
+       "au": "câbles"
+      },
+      {
+       "image": "lecon-314-centre-donnees",
+       "texte": "Centres de données",
+       "detail": "photos et vidéos",
+       "au": "centres"
+      },
+      {
+       "image": "lecon-314-region-isolee",
+       "texte": "Pas pour tous",
+       "detail": "fracture numérique",
+       "au": "accès"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

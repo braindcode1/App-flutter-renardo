@@ -1,0 +1,290 @@
+{
+ "num": 161,
+ "titre": "Le hasard et les probabilités",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 161",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle du hasard et des probabilités. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-161.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le hasard et les probabilités"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le hasard",
+   "texte": "[curious] Quand tu lances une pièce ou un dé, tu ne peux pas prévoir le résultat. C'est une expérience aléatoire.",
+   "image": "lecon-161-lancer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "prévoir",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pièce",
+     "texte": "Pièce ou dé",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "aléatoire",
+     "texte": "Expérience aléatoire",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les issues",
+   "texte": "Les résultats possibles s'appellent les issues. Avec un dé, il y a 6 issues.",
+   "image": "lecon-161-de",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "6",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "issues",
+     "texte": "Les issues",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "compteur",
+     "au": "6",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 6,
+     "legende": "issues"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Impossible, possible, certain",
+   "texte": "Un évènement peut être impossible, comme faire 7 avec un dé. Il peut être possible, comme faire 6. Ou certain, comme faire moins de 7 !",
+   "image": "lecon-161-de",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "certain",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "impossible",
+     "y": 0.78,
+     "liste": [
+      [
+       "Impossible : faire 7",
+       "impossible"
+      ],
+      [
+       "Possible : faire 6",
+       "possible"
+      ],
+      [
+       "Certain : moins de 7",
+       "certain"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Comparer les chances",
+   "texte": "[excited] Dans un sac, il y a 8 billes rouges et 2 billes bleues. Tirer une bille rouge est plus probable !",
+   "image": "lecon-161-sac-billes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "probable",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "8",
+     "texte": "8 rouges",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "2",
+     "texte": "2 bleues",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Tirer",
+     "texte": "Rouge : plus probable",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Attention !",
+   "texte": "[softly] Attention : deux issues ne veulent pas toujours dire une chance sur deux ! Rouge ou bleue, ce sont deux issues, mais pas avec les mêmes chances.",
+   "image": "lecon-161-sac-billes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "issues",
+     "texte": "2 issues",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "toujours",
+     "texte": "Pas toujours 1 chance sur 2",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Si tu lances une pièce 10 fois de suite, tu n'obtiens pas forcément 5 piles et 5 faces. Note tes tirages dans un tableau !",
+   "image": "lecon-161-piece-tableau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "forcément",
+     "geste": "Surpris"
+    },
+    {
+     "au": "tableau",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "10",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 10,
+     "legende": "lancers",
+     "fin": "Note"
+    },
+    {
+     "type": "badge",
+     "au": "forcément",
+     "texte": "Pas forcément 5 et 5",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "tableau",
+     "texte": "Note dans un tableau",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le hasard, on ne peut pas le prévoir. Un évènement est impossible, possible ou certain. Et on peut comparer les chances. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "hasard",
+     "cartes": [
+      {
+       "image": "lecon-161-lancer",
+       "texte": "Le hasard",
+       "detail": "on ne peut pas prévoir",
+       "au": "hasard"
+      },
+      {
+       "image": "lecon-161-de",
+       "texte": "Les évènements",
+       "detail": "impossible, possible, certain",
+       "au": "évènement"
+      },
+      {
+       "image": "lecon-161-sac-billes",
+       "texte": "Les chances",
+       "detail": "on les compare",
+       "au": "chances"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

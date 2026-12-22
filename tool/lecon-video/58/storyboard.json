@@ -1,0 +1,325 @@
+{
+ "num": 58,
+ "titre": "Les grands voyages",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 58",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part en voyage avec les grands navigateurs. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-58.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les grands voyages"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les épices",
+   "texte": "[curious] Au quinzième siècle, les Européens cherchent de nouvelles routes vers l'Asie. Pourquoi ? Pour acheter des épices !",
+   "image": "lecon-58-epices",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Pourquoi",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "quinzième",
+     "texte": "XVe siècle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "lieu",
+     "au": "l'Asie",
+     "texte": "Vers l'Asie",
+     "x": 0.6,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "épices",
+     "texte": "Acheter des épices",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La caravelle",
+   "texte": "Des inventions les aident à aller au grand large. D'abord, la caravelle, un bateau rapide.",
+   "image": "lecon-58-caravelle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "inventions",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "grand",
+     "texte": "Au grand large",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "caravelle",
+     "texte": "La caravelle",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "rapide",
+     "texte": "Bateau rapide",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Se repérer",
+   "texte": "[excited] Il y a aussi la boussole, qui indique le nord, l'astrolabe, qui aide à se repérer avec les étoiles, et de meilleures cartes.",
+   "image": "lecon-58-instruments",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "boussole",
+     "geste": "Compter"
+    },
+    {
+     "au": "étoiles",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nord",
+     "texte": "Indique le nord",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "boussole",
+     "y": 0.78,
+     "liste": [
+      [
+       "la boussole",
+       "boussole"
+      ],
+      [
+       "l'astrolabe",
+       "l'astrolabe"
+      ],
+      [
+       "de meilleures cartes",
+       "cartes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Christophe Colomb",
+   "texte": "En 1492, Christophe Colomb débarque en Amérique. Pourtant, il pensait arriver en Asie !",
+   "image": "lecon-58-colomb",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Pourtant",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "1492",
+     "texte": "1492",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "Amérique",
+     "texte": "Amérique",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "badge",
+     "au": "pensait",
+     "texte": "Il croyait : l'Asie",
+     "x": 0.45,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Magellan",
+   "texte": "[warmly] De 1519 à 1522, l'expédition de Magellan fait pour la première fois le tour du monde.",
+   "image": "lecon-58-tour-monde",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "première",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Magellan",
+     "texte": "Expédition de Magellan",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "duree",
+     "au": "1519",
+     "texte": "1519 à 1522",
+     "x": 0.75,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "tour",
+     "texte": "Premier tour du monde",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Magellan est mort pendant le voyage. Seuls 18 marins environ, sur près de 240 au départ, sont revenus en Espagne.",
+   "image": "lecon-58-retour",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "240",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "18",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 18,
+     "legende": "marins revenus"
+    },
+    {
+     "type": "badge",
+     "au": "240",
+     "texte": "Sur près de 240",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "lieu",
+     "au": "Espagne",
+     "texte": "Retour en Espagne",
+     "x": 0.06,
+     "y": 0.08
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la caravelle, la boussole et l'astrolabe pour naviguer au grand large. Colomb en Amérique en 1492, et le premier tour du monde avec Magellan. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-58-caravelle",
+       "texte": "La caravelle",
+       "detail": "bateau rapide",
+       "au": "caravelle"
+      },
+      {
+       "image": "lecon-58-instruments",
+       "texte": "Boussole, astrolabe",
+       "detail": "se repérer",
+       "au": "boussole"
+      },
+      {
+       "image": "lecon-58-colomb",
+       "texte": "Colomb",
+       "detail": "Amérique, 1492",
+       "au": "Colomb"
+      },
+      {
+       "image": "lecon-58-tour-monde",
+       "texte": "Magellan",
+       "detail": "tour du monde",
+       "au": "Magellan"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

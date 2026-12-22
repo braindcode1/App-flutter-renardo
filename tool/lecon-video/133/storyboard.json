@@ -1,0 +1,325 @@
+{
+ "num": 133,
+ "titre": "Les figures planes",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 133",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part à la découverte des figures planes. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-133.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les figures planes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des figures plates",
+   "texte": "[warmly] Les figures planes sont toutes plates. On les dessine sur une feuille.",
+   "image": "lecon-133-feuille-figures",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dessine",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plates",
+     "texte": "Toutes plates",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "feuille",
+     "texte": "Sur une feuille",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le triangle",
+   "texte": "[curious] Voici le triangle. Il a 3 côtés. Compte avec moi : 1, 2, 3 !",
+   "image": "lecon-133-triangle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Compte",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "triangle",
+     "texte": "Le triangle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "3",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 3,
+     "legende": "côtés"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le carré",
+   "texte": "Le carré a 4 côtés, et ils ont tous la même longueur.",
+   "image": "lecon-133-carre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "même",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "carré",
+     "texte": "Le carré",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "4",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 4,
+     "legende": "côtés"
+    },
+    {
+     "type": "badge",
+     "au": "même",
+     "texte": "Même longueur",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le rectangle",
+   "texte": "Le rectangle a aussi 4 côtés : deux longs et deux courts.",
+   "image": "lecon-133-rectangle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "4",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rectangle",
+     "texte": "Le rectangle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "4",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 4,
+     "legende": "côtés"
+    },
+    {
+     "type": "puces",
+     "au": "longs",
+     "y": 0.78,
+     "liste": [
+      [
+       "2 côtés longs",
+       "longs"
+      ],
+      [
+       "2 côtés courts",
+       "courts"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le disque",
+   "texte": "[cheerfully] Le disque, lui, est tout rond. Il n'a aucun côté droit.",
+   "image": "lecon-133-disque",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rond",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rond",
+     "texte": "Tout rond",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "aucun",
+     "texte": "Aucun côté droit",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La règle",
+   "texte": "Pour tracer un côté bien droit, on utilise la règle. On appuie bien, avec les doigts écartés.",
+   "image": "lecon-133-regle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "règle",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "règle",
+     "texte": "La règle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "appuie",
+     "y": 0.78,
+     "liste": [
+      [
+       "On appuie bien",
+       "appuie"
+      ],
+      [
+       "Doigts écartés",
+       "doigts"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Points alignés",
+   "texte": "[curious] Avec la règle, on vérifie aussi que des points sont alignés.",
+   "image": "lecon-133-points-alignes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vérifie",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "alignés",
+     "texte": "Points alignés",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le triangle a 3 côtés, le carré et le rectangle en ont 4, et le disque est rond. Pour tracer droit, on prend la règle ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-133-triangle",
+       "texte": "Le triangle",
+       "detail": "3 côtés",
+       "au": "triangle"
+      },
+      {
+       "image": "lecon-133-carre",
+       "texte": "Carré, rectangle",
+       "detail": "4 côtés",
+       "au": "carré"
+      },
+      {
+       "image": "lecon-133-disque",
+       "texte": "Le disque",
+       "detail": "tout rond",
+       "au": "disque"
+      },
+      {
+       "image": "lecon-133-regle",
+       "texte": "La règle",
+       "detail": "pour tracer droit",
+       "au": "règle"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

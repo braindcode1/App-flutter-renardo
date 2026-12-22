@@ -1,0 +1,267 @@
+{
+ "num": 14,
+ "titre": "Ma dictée sur mesure",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 14",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas apprendre à préparer une dictée sur mesure, avec tes propres mots. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-14.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Ma dictée sur mesure"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Tes mots",
+   "texte": "[curious] Ta maîtresse ou ton maître t'a donné des mots à apprendre ? Ce sont eux qu'on va utiliser !",
+   "image": "lecon-14-liste-mots",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Ta",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mots",
+     "texte": "Mes mots à apprendre",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Demander à l'IA",
+   "texte": "[warmly] Avec un adulte, demande à l'IA d'écrire de petites phrases qui utilisent ces mots.",
+   "image": "lecon-14-demande-ia",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demande",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "adulte",
+     "texte": "Avec un adulte",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "phrases",
+     "texte": "De petites phrases",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · L'adulte relit",
+   "texte": "Attention ! L'adulte relit les phrases avant la dictée. L'IA peut faire des fautes ou choisir des mots trop difficiles.",
+   "image": "lecon-14-relecture",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "relit",
+     "texte": "L'adulte relit",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "fautes",
+     "y": 0.78,
+     "liste": [
+      [
+       "Des fautes",
+       "fautes"
+      ],
+      [
+       "Mots trop difficiles",
+       "difficiles."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · La dictée",
+   "texte": "Ensuite, l'adulte te dicte les phrases, et tu les écris. Puis vous corrigez ensemble.",
+   "image": "lecon-14-dictee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dicte",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "dicte",
+     "y": 0.78,
+     "liste": [
+      [
+       "L'adulte dicte",
+       "dicte"
+      ],
+      [
+       "Tu écris",
+       "écris."
+      ],
+      [
+       "On corrige ensemble",
+       "corrigez"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Écrire un mot à la main aide à mieux retenir son orthographe.",
+   "image": "lecon-14-ecriture-main",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Écrire",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "main",
+     "texte": "Écrire à la main",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Sur mesure",
+   "texte": "[warmly] Comme ça, tu t'entraînes sur tes mots, à ton niveau.",
+   "image": "assets/images/ia/cours-14.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "niveau.",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mots",
+     "texte": "Tes mots",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "niveau.",
+     "texte": "À ton niveau",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'IA écrit des phrases avec tes mots. L'adulte les relit. Puis il te les dicte, et vous corrigez ensemble. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-14-demande-ia",
+       "texte": "L'IA écrit",
+       "detail": "avec tes mots",
+       "au": "l'IA"
+      },
+      {
+       "image": "lecon-14-relecture",
+       "texte": "L'adulte relit",
+       "detail": "avant la dictée",
+       "au": "relit."
+      },
+      {
+       "image": "lecon-14-dictee",
+       "texte": "La dictée",
+       "detail": "on corrige ensemble",
+       "au": "dicte"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "num": 282,
+ "titre": "La pile et l'ampoule",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 282",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va allumer une ampoule avec une pile. Tu es prêt ? C'est parti !",
+   "image": "assets/images/techno/cours-282.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La pile et l'ampoule"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La pile plate",
+   "texte": "[warmly] Une pile est une petite réserve d'électricité. La pile plate a deux bornes : deux lamelles de métal.",
+   "image": "lecon-282-pile-plate",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "réserve",
+     "texte": "Réserve d'électricité",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "bornes",
+     "texte": "2 bornes",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les bornes",
+   "texte": "[curious] La lamelle courte est la borne plus, la longue est la borne moins. Attention : ne les relie jamais avec un objet en métal !",
+   "image": "lecon-282-pile-plate",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "courte",
+     "texte": "Courte : borne +",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "longue",
+     "texte": "Longue : borne −",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Attention",
+     "texte": "Jamais de métal entre les deux !",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'ampoule",
+   "texte": "L'ampoule a deux contacts : le culot, la partie en métal sur le côté, et le plot, le petit bout de métal tout en bas.",
+   "image": "lecon-282-ampoule",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bas",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "contacts",
+     "texte": "2 contacts",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "culot",
+     "y": 0.78,
+     "liste": [
+      [
+       "le culot : sur le côté",
+       "culot"
+      ],
+      [
+       "le plot : tout en bas",
+       "plot"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le filament",
+   "texte": "[softly] À l'intérieur, un fil très fin, le filament, chauffe et brille.",
+   "image": "lecon-282-filament",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "brille",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "filament",
+     "texte": "Le filament",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "chauffe",
+     "texte": "Il chauffe et brille",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Pour allumer",
+   "texte": "Pour allumer l'ampoule, une borne de la pile doit toucher le culot, et l'autre borne doit toucher le plot.",
+   "image": "assets/images/techno/cours-282.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'autre",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "culot",
+     "y": 0.62,
+     "gauche": "Borne et culot",
+     "droite": "Borne et plot",
+     "resultat": "Lumière"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Essayons !",
+   "texte": "[excited] Par exemple, pose le plot sur la lamelle courte et fais toucher le culot à la lamelle longue : l'ampoule brille ! Si un seul contact touche la pile, rien ne s'allume.",
+   "image": "lecon-282-ampoule-allumee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "brille",
+     "geste": "Surpris"
+    },
+    {
+     "au": "rien",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "courte",
+     "texte": "Plot sur la courte",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "longue",
+     "texte": "Culot sur la longue",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "seul",
+     "texte": "Un seul contact : rien",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? La pile a été inventée vers 1800 par le savant italien Alessandro Volta.",
+   "image": "lecon-282-volta",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1800",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "1800",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1800,
+     "legende": "vers 1800",
+     "fin": "Alessandro"
+    },
+    {
+     "type": "badge",
+     "au": "Alessandro",
+     "texte": "Alessandro Volta",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la pile a deux bornes, l'ampoule a deux contacts. Chaque borne touche un contact, et l'ampoule brille ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "bornes",
+     "cartes": [
+      {
+       "image": "lecon-282-pile-plate",
+       "texte": "2 bornes",
+       "detail": "courte + et longue −",
+       "au": "bornes"
+      },
+      {
+       "image": "lecon-282-ampoule",
+       "texte": "2 contacts",
+       "detail": "le culot et le plot",
+       "au": "contacts"
+      },
+      {
+       "image": "lecon-282-ampoule-allumee",
+       "texte": "Ça brille !",
+       "detail": "chaque borne touche un contact",
+       "au": "brille"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}
