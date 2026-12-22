@@ -138,8 +138,6 @@ class _EcranExplicationState extends State<EcranExplication> {
       await Voix.instance.pause();
     } else {
       await Voix.instance.reprendre();
-      // la voix du téléphone reprend la phrase depuis le début ; un enregistrement reprend où il était
-      if (await Voix.instance.duree() == null && _aParle) ecoule = 0;
       await controleur.reprendre(duree - ecoule);
     }
   }

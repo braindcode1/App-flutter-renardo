@@ -69,17 +69,16 @@ jobs:
 
       - name: APK de test
         run: |
-          flutter build apk --release --build-number=${{ github.run_number }}
           mkdir -p dist
-          cp build/app/outputs/flutter-apk/app-release.apk dist/renardeau.apk
-          (cd dist && sha256sum renardeau.apk > renardeau.apk.sha256)
-          cat dist/renardeau.apk.sha256
+          flutter build apk --release --flavor internet --build-number=${{ github.run_number }}
+          cp build/app/outputs/flutter-apk/app-internet-release.apk dist/renardeau.apk
+          cd dist && for f in *.apk; do sha256sum "$f" | tee "$f.sha256"; done; ls -lh
 
       - name: Bundle signé pour Google Play
         if: env.HAS_KEYSTORE == 'true'
         run: |
-          flutter build appbundle --release --build-number=${{ github.run_number }}
-          cp build/app/outputs/bundle/release/app-release.aab dist/renardeau-payant.aab
+          flutter build appbundle --release --flavor internet --build-number=${{ github.run_number }}
+          cp build/app/outputs/bundle/internetRelease/app-internet-release.aab dist/renardeau-payant.aab
 
       - name: Nettoyage de la clé
         if: always()

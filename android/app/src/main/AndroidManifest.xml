@@ -1,11 +1,13 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- Seul usage du réseau : le serveur local (127.0.0.1) qui sert les jeux 3D embarqués. Aucune donnée n'est envoyée. -->
+    <!-- Usages du réseau : le serveur local (127.0.0.1) qui sert les jeux 3D embarqués, et, dans la version avec
+         Internet seulement, les vidéos de cours lues sur le site au premier appui (lib/data/videos_site.dart). Android
+         demande cette permission même pour le serveur local : la version sans Internet la garde, sans jamais se connecter. -->
     <uses-permission android:name="android.permission.INTERNET"/>
     <!-- Rappel du défi du jour à 17 h : notification locale, programmée dans le téléphone, activée par un adulte. -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
     <application
-        android:label="Renardeau"
+        android:label="${nom}"
         android:networkSecurityConfig="@xml/network_security_config"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
@@ -54,10 +56,6 @@
         <intent>
             <action android:name="android.intent.action.PROCESS_TEXT"/>
             <data android:mimeType="text/plain"/>
-        </intent>
-        <!-- lecture à voix haute par la voix du téléphone -->
-        <intent>
-            <action android:name="android.intent.action.TTS_SERVICE"/>
         </intent>
     </queries>
 </manifest>

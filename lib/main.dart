@@ -18,7 +18,7 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   // tenu debout : une seule mise en page, plus simple pour un enfant
   await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
-  final contenu = await Contenu.charger();
+  final (contenu, _) = await (Contenu.charger(), Voix.instance.preparer()).wait;
   final progres = await Progres.charger();
   Rappels.suivre(contenu, progres); // rappel du défi à 17 h, s'il est activé
   runApp(RenardeauApp(contenu: contenu, progres: progres));
@@ -183,7 +183,7 @@ class _OuvertureState extends State<Ouverture> with SingleTickerProviderStateMix
   @override
   void initState() {
     super.initState();
-    Voix.instance.direClip('intro', secours: "Coucou ! C'est moi, Renardeau. On y va ?");
+    Voix.instance.direClip('intro');
     _c.forward().whenComplete(_finir);
   }
 

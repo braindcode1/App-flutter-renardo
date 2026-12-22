@@ -10,7 +10,7 @@ import 'voix.dart';
 mixin RenardeauQuiParle on ControleurScene {
   /// Renardeau parle pendant [secondes] (gestes de parole au hasard), puis revient au repos. Ses lèvres suivent la
   /// piste [bouche] d'un enregistrement (voir [Voix.bouche]) dont [depuis] secondes sont déjà passées ; sans
-  /// piste (voix du téléphone), elles font des syllabes.
+  /// piste, elles font des syllabes.
   void parler(double secondes, {String? bouche, double depuis = 0}) => envoyer('parler', [
         double.parse(secondes.toStringAsFixed(2)),
         {'bouche': ?bouche, 'debut': DateTime.now().millisecondsSinceEpoch - (depuis * 1000).round()},
@@ -20,11 +20,11 @@ mixin RenardeauQuiParle on ControleurScene {
   static const _fermee = 'D';
 
   /// Lit [texte] avec la voix de l'application pendant que Renardeau parle. Renvoie la durée de la lecture en
-  /// secondes : celle de l'enregistrement si elle est connue, sinon une estimation. [telephone] : voir [Voix.dire].
-  Future<double> lire(String texte, {String? clip, bool telephone = true}) async {
+  /// secondes : celle de l'enregistrement si elle est connue, sinon une estimation.
+  Future<double> lire(String texte, {String? clip}) async {
     final duree = Voix.estimation(texte);
     parler(duree, bouche: _fermee); // les gestes partent tout de suite, les lèvres attendent la voix
-    await Voix.instance.dire(texte, clip: clip, telephone: telephone);
+    await Voix.instance.dire(texte, clip: clip);
     final reelle = await _suivreLaVoix();
     if (reelle == null) parler(duree);
     return reelle ?? duree;
@@ -35,7 +35,7 @@ mixin RenardeauQuiParle on ControleurScene {
     if (await _suivreLaVoix() == null) parler(reste);
   }
 
-  /// Cale les gestes et les lèvres sur l'enregistrement en cours. Renvoie sa durée, ou null (voix du téléphone).
+  /// Cale les gestes et les lèvres sur l'enregistrement en cours. Renvoie sa durée, ou null (silence).
   Future<double?> _suivreLaVoix() async {
     final d = await Voix.instance.duree();
     if (d == null || d <= Duration.zero) return null;

@@ -109,7 +109,7 @@ function visageDe(nom, t) {
 
 /**
  * Les lèvres, les sourcils et les paupières de Renardeau. `parler(piste, debut)` : suit la piste labiale d'un enregistrement (tool/bouches.py)
- * commencé à l'instant `debut` (Date.now()) ; sans piste (voix du téléphone), des syllabes inventées tant que la
+ * commencé à l'instant `debut` (Date.now()) ; sans piste (silence), des syllabes inventées tant que la
  * parole dure. Le reste du temps : l'expression qui va avec l'animation en cours. Il cligne des yeux tout seul.
  * `maj` à chaque image.
  */

@@ -3,23 +3,20 @@ import 'dart:convert';
 import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter_tts/flutter_tts.dart';
 
-/// La voix de l'application. Les phrases prévues (accueil, tutoriel, cours,
-/// consigne des jeux) sont des enregistrements rangés dans `assets/voix/` :
-/// ils sont dans l'application, rien n'est téléchargé. Toute autre phrase est
-/// lue par la synthèse vocale DU TÉLÉPHONE. L'application n'écoute jamais
-/// l'enfant : pas de micro (règle du projet Renardeau).
+/// La voix de l'application : uniquement des enregistrements rangés dans `assets/voix/`, rien n'est téléchargé.
+/// Jamais la voix du téléphone : une phrase sans enregistrement reste écrite à l'écran, en silence, et son bouton
+/// « écouter » n'est pas montré ([existe]). Phrases à enregistrer : `python3 tool/voix/manquantes.py`.
+/// L'application n'écoute jamais l'enfant : pas de micro (règle du projet Renardeau).
 class Voix extends ChangeNotifier {
   Voix._();
   static final instance = Voix._();
 
-  /// Coupé dans les tests (pas de moteur vocal).
+  /// Coupé dans les tests (pas de son).
   static bool disponible = true;
 
-  FlutterTts? _tts;
   AudioPlayer? _lecteur;
-  bool _pret = false;
+  Future<void>? _chargement;
   String? enCours;
 
   /// phrase (nettoyée) → nom du clip, et nom du clip → phrase.
@@ -46,9 +43,15 @@ class Voix extends ChangeNotifier {
   /// Le texte d'un clip enregistré (pour l'afficher), ou null s'il n'existe pas.
   String? phrase(String clip) => _phraseDe[clip];
 
-  Future<void> _preparer() async {
-    if (_pret) return;
-    _pret = true;
+  /// Vrai si [texte] (ou [clip]) a un enregistrement. Vrai aussi dans les tests sans son, où rien n'est chargé.
+  bool existe(String texte, {String? clip}) => !disponible || _nom(texte, clip) != null;
+
+  String? _nom(String texte, String? clip) => clip != null && _phraseDe.containsKey(clip) ? clip : _clipDe[_propre(texte)];
+
+  /// Charge la liste des enregistrements (une seule fois), puis prévient les boutons « écouter ».
+  Future<void> preparer() => _chargement ??= _charger();
+
+  Future<void> _charger() async {
     try {
       final index = jsonDecode(await rootBundle.loadString('assets/voix/index.json')) as Map<String, dynamic>;
       index.forEach((clip, texte) {
@@ -61,88 +64,68 @@ class Voix extends ChangeNotifier {
       _lecteur = AudioPlayer(playerId: 'voix');
       _lecteur!.onPlayerComplete.listen((_) => _fin());
     } catch (_) {
-      // pas d'enregistrements : la voix du téléphone lit tout
+      // pas de son sur cet appareil : l'application reste utilisable, tout est écrit
     }
-    try {
-      _tts = FlutterTts();
-      await _tts!.setLanguage('fr-FR');
-      await _tts!.setSpeechRate(.45);
-      await _tts!.setPitch(1.15);
-      _tts!.setCompletionHandler(() => _fin());
-      _tts!.setCancelHandler(() => _fin());
-    } catch (_) {
-      _tts = null;
-    }
+    notifyListeners();
   }
 
   /// Vrai pendant une pause (la phrase en cours n'est pas terminée).
   bool enPause = false;
 
-  /// Vrai si la phrase en cours est un enregistrement (et non la voix du téléphone).
-  bool _parClip = false;
   String? _nomEnCours;
 
   /// Vrai dès que le son de la phrase en cours est lancé (les abonnés sont prévenus à ce moment-là aussi).
   bool sonne = false;
 
-  /// La piste labiale de l'enregistrement en cours, ou null (voix du téléphone, silence).
-  String? get bouche => _parClip && enCours != null ? _boucheDe[_nomEnCours] : null;
-  String _langueEnCours = francais;
-  String? _clipEnCours;
+  /// La piste labiale de l'enregistrement en cours, ou null (silence).
+  String? get bouche => enCours != null ? _boucheDe[_nomEnCours] : null;
 
   void _fin() {
-    if (enPause) return; // la voix du téléphone signale une fin quand on la met en pause
     enCours = null;
     notifyListeners();
   }
 
-  /// Lit [texte]. Un second appui sur le même texte arrête la lecture.
+  /// Lit [texte], s'il a un enregistrement ; sinon, silence. Un second appui sur le même texte arrête la lecture.
   /// [clip] force un enregistrement précis (sinon il est retrouvé par le texte).
-  /// [langue] : la langue de la voix du téléphone, quand aucun enregistrement n'existe.
-  /// [telephone] faux : jamais la voix du téléphone, le silence s'il n'y a pas d'enregistrement (« Mon école »).
-  Future<void> dire(String texte, {String? clip, String langue = francais, bool telephone = true}) async {
+  Future<void> dire(String texte, {String? clip}) async {
     if (!disponible) return;
     try {
-      await _preparer();
-      if (enCours == texte) {
-        await arreter();
-        return;
-      }
+      await preparer();
+      if (enCours == texte) return await arreter();
       await _taire();
-      enPause = false;
-      sonne = _parClip = false;
+      enPause = sonne = false;
+      final nom = _nom(texte, clip);
+      if (nom == null || _lecteur == null) return _fin();
       enCours = texte;
-      _clipEnCours = clip;
-      _langueEnCours = langue;
-      notifyListeners();
-      final nom = clip != null && _phraseDe.containsKey(clip) ? clip : _clipDe[_propre(texte)];
       _nomEnCours = nom;
-      _parClip = nom != null && _lecteur != null;
-      if (_parClip) {
-        try {
-          await _lecteur!.play(AssetSource('voix/$nom.mp3'));
-          _sonner(texte);
-          return;
-        } catch (_) {
-          // enregistrement illisible : la voix du téléphone prend le relais
-          _parClip = false;
-        }
-      }
-      if (!telephone) return _fin();
-      await _parler(langue == francais ? _propre(texte) : texte.trim(), langue);
+      notifyListeners();
+      await _lecteur!.play(AssetSource('voix/$nom.mp3'));
       _sonner(texte);
     } catch (_) {
-      _fin(); // pas de moteur vocal sur l'appareil : l'application reste utilisable
+      _fin(); // enregistrement illisible : l'application reste utilisable
     }
   }
 
-  /// Joue un enregistrement par son nom ; [secours] est lu par le téléphone s'il manque,
-  /// en anglais pour les clips d'anglais (`en-…`), en français sinon.
-  Future<void> direClip(String clip, {required String secours}) async {
+  /// Joue un enregistrement par son nom.
+  Future<void> direClip(String clip) async {
     if (!disponible) return;
-    await _preparer();
-    await dire(_phraseDe[clip] ?? secours, clip: clip, langue: clip.startsWith('en-') ? anglais : francais);
+    await preparer();
+    await dire(_phraseDe[clip] ?? '', clip: clip);
   }
+
+  /// Une phrase dite par un jeu. Beaucoup changent à chaque partie et ne peuvent pas être enregistrées : elles sont
+  /// écrites à l'écran, et Renardeau dit seulement si c'est réussi ou non.
+  Future<void> reagir(String texte) async {
+    if (!disponible) return;
+    await preparer();
+    await dire(texte, clip: _nom(texte, null) ?? reactionDe(texte));
+  }
+
+  static String? reactionDe(String texte) => switch (texte) {
+        _ when RegExp(r'^(Bravo|Bien joué|Oui|Super|Parfait|Gagné)(?![a-zà-ÿ])').hasMatch(texte) => 'reaction-juste',
+        _ when RegExp(r'^(Pas tout à fait|Presque|Essaie|Non|Oups|Raté|Regarde bien)(?![a-zà-ÿ])').hasMatch(texte) => 'reaction-presque',
+        _ => null,
+      };
 
   void _sonner(String texte) {
     if (enCours != texte || sonne) return;
@@ -150,29 +133,9 @@ class Voix extends ChangeNotifier {
     notifyListeners();
   }
 
-  static const francais = 'fr-FR', anglais = 'en-GB';
-  String _langue = francais;
-
-  /// La voix du téléphone, dans la bonne langue.
-  Future<void> _parler(String texte, String langue) async {
-    final tts = _tts;
-    if (tts == null) {
-      _fin();
-      return;
-    }
-    if (langue != _langue) {
-      _langue = langue;
-      await tts.setLanguage(langue);
-    }
-    await tts.speak(texte);
-  }
-
   Future<void> _taire() async {
     try {
       await _lecteur?.stop();
-    } catch (_) {}
-    try {
-      await _tts?.stop();
     } catch (_) {}
   }
 
@@ -182,9 +145,9 @@ class Voix extends ChangeNotifier {
     _fin();
   }
 
-  /// Durée de l'enregistrement en cours, si elle est connue (null pour la voix du téléphone).
+  /// Durée de l'enregistrement en cours, si elle est connue.
   Future<Duration?> duree() async {
-    if (!_parClip || enCours == null) return null;
+    if (enCours == null) return null;
     try {
       return await _lecteur?.getDuration();
     } catch (_) {
@@ -192,9 +155,9 @@ class Voix extends ChangeNotifier {
     }
   }
 
-  /// Où en est l'enregistrement en cours (null pour la voix du téléphone).
+  /// Où en est l'enregistrement en cours.
   Future<Duration?> position() async {
-    if (!_parClip || enCours == null) return null;
+    if (enCours == null) return null;
     try {
       return await _lecteur?.getCurrentPosition();
     } catch (_) {
@@ -202,29 +165,22 @@ class Voix extends ChangeNotifier {
     }
   }
 
-  /// Met la phrase en cours en pause (un enregistrement reprend où il s'était arrêté).
+  /// Met la phrase en cours en pause ; [reprendre] repart au même endroit.
   Future<void> pause() async {
     if (enCours == null || enPause) return;
     enPause = true;
     notifyListeners();
     try {
-      _parClip ? await _lecteur?.pause() : await _tts?.stop();
+      await _lecteur?.pause();
     } catch (_) {}
   }
 
-  /// Reprend après [pause] ; la voix du téléphone relit la phrase depuis le début.
   Future<void> reprendre() async {
-    final texte = enCours;
-    if (!enPause || texte == null) return;
+    if (!enPause || enCours == null) return;
     enPause = false;
     notifyListeners();
     try {
-      if (_parClip) {
-        await _lecteur?.resume();
-      } else {
-        enCours = null;
-        await dire(texte, clip: _clipEnCours, langue: _langueEnCours);
-      }
+      await _lecteur?.resume();
     } catch (_) {
       _fin();
     }
