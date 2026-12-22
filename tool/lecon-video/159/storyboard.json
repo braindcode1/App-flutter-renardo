@@ -5,7 +5,7 @@
  "couleur": "#7754BC",
  "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -209,7 +209,7 @@
   {
    "clip": "scene-7",
    "chapitre": "Le piège",
-   "texte": "[softly] Attention au piège ! 25 est plus grand que 4, mais ce n'est pas la bonne façon. Ajoute un zéro à la fin, ça ne change rien : 3,4, c'est 3,40.",
+   "texte": "[softly] Attention au piège ! 25 est plus grand que 4, mais on ne compare pas comme ça ! Écris un zéro après 3,4 : ça donne 3,40, et c'est le même nombre. 40 centièmes, c'est plus que 25 centièmes !",
    "image": "assets/images/maths/cours-159.webp",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -218,7 +218,7 @@
      "geste": "Chut"
     },
     {
-     "au": "Ajoute",
+     "au": "Écris",
      "geste": "Idee"
     }
    ],

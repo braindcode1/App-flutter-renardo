@@ -5,7 +5,7 @@
  "couleur": "#D9472B",
  "musique": "assets/musique/langues.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -31,7 +31,7 @@
   {
    "clip": "scene-2",
    "chapitre": "La question",
-   "texte": "[curious] Pour demander le temps qu'il fait, on dit : ¿Qué tiempo hace? Attention, en espagnol, le h ne se prononce jamais !",
+   "texte": "[curious] Pour demander le temps qu'il fait, on dit : ¿Qué tiempo hace? Attention, en espagnol, le h ne se prononce pas !",
    "image": "assets/images/espagnol/cours-189.webp",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -40,7 +40,7 @@
      "geste": "Reflechir"
     },
     {
-     "au": "jamais",
+     "au": "prononce",
      "geste": "Chut"
     }
    ],
