@@ -5,7 +5,7 @@
  "couleur": "#E8731A",
  "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -209,7 +209,7 @@
     {
      "type": "badge",
      "au": "connaît",
-     "texte": "Il connaît ta classe",
+     "texte": "Demande en classe",
      "icone": "maison",
      "x": 0.35,
      "y": 0.78,
@@ -253,7 +253,7 @@
       {
        "image": "lecon-15-maitresse",
        "texte": "Ta question",
-       "detail": "pour ton maître",
+       "detail": "à garder pour la classe",
        "au": "question"
       }
      ]

@@ -81,15 +81,19 @@ def _objets(texte):
 
 def mots_prononces(media):
     """Mots prononcés (balises retirées), ponctuation recollée au mot précédent."""
-    mots = []
+    mots, ouvrant = [], ""
     for w in media["words"]:
         t = w["text"].strip()
         if not t or t.startswith("["):
             continue
-        if PONCT.match(t) and mots:
-            mots[-1][0] += (" " if t in "!?:;" else "") + t
+        if t == "«":  # guillemet ouvrant : il va avec le mot suivant
+            ouvrant = "«\u00a0"
             continue
-        mots.append([t, round(w["start"], 3), round(w["end"], 3)])
+        if PONCT.match(t) and mots:
+            mots[-1][0] += (" " if t in "!?:;»" else "") + t
+            continue
+        mots.append([ouvrant + t, round(w["start"], 3), round(w["end"], 3)])
+        ouvrant = ""
     return mots
 
 
