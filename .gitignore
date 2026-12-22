@@ -59,3 +59,6 @@ jeux-src/captures-test/
 /tool/claude/sortie/
 # Local secrets written by `elevenlabs onboard`
 /.env
+
+# vidéos de la version sans Internet (tool/videos-hors-ligne.py)
+/assets/videos-cours/*.mp4

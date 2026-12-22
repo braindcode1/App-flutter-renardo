@@ -520,19 +520,19 @@ class _EcranJeuState extends State<EcranJeu> {
     switch (m['type']) {
       case 'dire':
         if (widget.progres.lectureAuto) {
-          // la consigne du jeu : la phrase courte enregistrée ; le reste : la voix du téléphone
+          // la consigne du jeu : la phrase courte enregistrée ; puis les phrases du jeu
           if (!_consigneDite) {
             _consigneDite = true;
             if (widget.regleDite) return;
-            Voix.instance.direClip('jeu-${widget.jeu.id}', secours: '${m['texte']}');
+            Voix.instance.direClip('jeu-${widget.jeu.id}');
           } else {
-            Voix.instance.dire('${m['texte']}');
+            Voix.instance.reagir('${m['texte']}');
           }
         }
       case 'clip':
         // jeux d'anglais : le mot à écouter fait partie du jeu, il est joué même sans lecture automatique
         final nom = '${m['nom'] ?? ''}';
-        if (RegExp(r'^en-[a-z0-9-]+$').hasMatch(nom)) Voix.instance.direClip(nom, secours: '${m['texte'] ?? ''}');
+        if (RegExp(r'^en-[a-z0-9-]+$').hasMatch(nom)) Voix.instance.direClip(nom);
       case 'erreur':
         if (mounted) setState(() => erreur = true);
       case 'fin':
@@ -545,7 +545,7 @@ class _EcranJeuState extends State<EcranJeu> {
 
   Future<void> _resultat(int etoiles, String phrase, bool record) async {
     HapticFeedback.mediumImpact();
-    if (widget.progres.lectureAuto) Voix.instance.direClip(record ? 'record' : 'bravo-$etoiles', secours: '${etoiles == 3 ? 'Bravo, champion !' : 'Bien joué !'} $phrase');
+    if (widget.progres.lectureAuto) Voix.instance.direClip(record ? 'record' : 'bravo-$etoiles');
     final rejouer = await showDialog<bool>(
       context: context,
       barrierDismissible: false,

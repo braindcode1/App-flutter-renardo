@@ -14,7 +14,7 @@ import '../widgets/ecouter.dart';
 import '../widgets/voix.dart';
 
 /// Renardeau parle : son image officielle et une bulle (lue à voix haute si
-/// la lecture automatique est activée, par la voix du téléphone).
+/// la lecture automatique est activée).
 class _Renardeau extends StatelessWidget {
   const _Renardeau(this.texte, {required this.pose, this.couleur = Couleurs.violet});
   final String texte, pose;
@@ -786,7 +786,7 @@ class _InviterJoueurState extends State<InviterJoueur> {
                       bord: Couleurs.orange,
                       onTap: () {
                         setState(() => pour = id);
-                        _lire(widget.progres, '$_passe $_bonjour');
+                        if (widget.progres.lectureAuto) Voix.instance.direClip('atelier-$id');
                       },
                       child: Row(children: [
                         Renardeau(pose, hauteur: 70),
@@ -880,7 +880,7 @@ class _EcranJeuAtelierState extends State<EcranJeuAtelier> {
     }
     switch (m['type']) {
       case 'dire':
-        if (widget.progres.lectureAuto) Voix.instance.dire('${m['texte']}');
+        if (widget.progres.lectureAuto) Voix.instance.reagir('${m['texte']}');
       case 'erreur':
         if (mounted) setState(() => erreur = true);
       case 'fin':

@@ -27,7 +27,7 @@ const phrasesEcole = {
 /// restent toujours accessibles.
 ///
 /// Renardeau présente son école à la première ouverture ; le petit drapeau lance la visite, classe par classe. Tout ce
-/// qu'il dit ici est enregistré ([phrasesEcole], et `salle-<id>` pour chaque classe) : jamais la voix du téléphone.
+/// qu'il dit ici est enregistré ([phrasesEcole], et `salle-<id>` pour chaque classe).
 class MonEcole extends StatefulWidget {
   const MonEcole({super.key, required this.contenu, required this.progres, this.visible = false});
   final Contenu contenu;
@@ -107,7 +107,7 @@ class _MonEcoleState extends State<MonEcole> {
     return mounted && tour == _tour;
   }
 
-  Future<double> _lire(String texte, String clip) => carte.lire(texte, clip: clip, telephone: false);
+  Future<double> _lire(String texte, String clip) => carte.lire(texte, clip: clip);
 
   /// Oublie ce qui devait suivre (la voix en cours continue).
   int _nouveauTour() {
