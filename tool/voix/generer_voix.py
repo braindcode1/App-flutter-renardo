@@ -9,7 +9,7 @@ textes pour l'adulte et les réponses de l'I.A. (longs : --longs pour les inclur
   python3 tool/voix/generer_voix.py                    # génère avec ELEVENLABS_API_KEY (jamais écrite dans un fichier), 4 à la fois
   python3 tool/voix/generer_voix.py --credits 20000    # s'arrête avant de dépasser ce nombre de crédits (0,5 par caractère)
   python3 tool/voix/generer_voix.py --a-faire f.json   # écrit la liste à faire (pour passer par le connecteur ElevenLabs)
-  python3 tool/voix/generer_voix.py --ajouter clip fichier.mp3   # range un MP3 reçu (conversion + index.json)
+  python3 tool/voix/generer_voix.py --ajouter clip < fichier.mp3   # range un MP3 reçu (conversion + index.json)
 
 Un clip déjà présent (fichier et entrée d'index) est sauté : relancer reprend là où une coupure a arrêté le travail.
 Les MP3 sont ramenés au volume des autres voix, en mono 44,1 kHz. Relancer ensuite tool/bouches.py (lèvres).
@@ -138,12 +138,12 @@ def generer(cle, clip, texte):
         ranger(clip, r.read(), texte)
 
 
-def ajouter(nom, mp3):
-    """Range un MP3 déjà enregistré, si son nom est un de ceux attendus."""
+def ajouter(nom):
+    """Range le MP3 reçu sur l'entrée standard, si son nom est un de ceux attendus."""
     trouve = next(((c, t) for c, t in clips_voulus(longs=True) if c == nom), None)
     if trouve is None:
         sys.exit(f"clip inconnu : {nom}")
-    ranger(trouve[0], Path(mp3).read_bytes(), trouve[1])
+    ranger(trouve[0], sys.stdin.buffer.read(), trouve[1])
 
 
 def dans_le_budget(liste, credits):
@@ -192,10 +192,10 @@ def main():
     p.add_argument("--longs", action="store_true")
     p.add_argument("--credits", type=float)
     p.add_argument("--a-faire", metavar="FICHIER")
-    p.add_argument("--ajouter", nargs=2, metavar=("CLIP", "MP3"))
+    p.add_argument("--ajouter", metavar="CLIP")
     a = p.parse_args()
     if a.ajouter:
-        return ajouter(*a.ajouter)
+        return ajouter(a.ajouter)
     liste = dans_le_budget(a_faire(a.longs), a.credits)
     if a.simuler or a.a_faire:
         compter(liste)
