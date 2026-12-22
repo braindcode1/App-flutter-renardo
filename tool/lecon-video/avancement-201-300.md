@@ -1,0 +1,132 @@
+# Vidéos de cours, leçons 201 à 300
+
+## Où reprendre
+- Relecture : leçons 201 à 300 toutes relues.
+- Voix : aucune voix générée. Le connecteur ElevenLabs ne répond pas (erreur 404). Extension ElevenLabs installée le 22/12/2026, connexion en attente de l'accord de l'utilisateur. Reprendre à la leçon 201.
+- Rendus : aucun (il faut les voix d'abord).
+
+## Crédits
+- ElevenLabs : 0 crédit utilisé. Flow « Renardeau, voix 201 à 300 » : pas encore créé, faute de connecteur.
+- Lovable : lot 5 demandé le 22/12/2026 vers 08 h 55 (message umsg_01maefdfyrfzzsck7jqf784v54, budget 20 crédits au plus). Lot 6 : pas encore demandé.
+
+## Images
+- Manquantes dans images-a-creer.json, à demander à Lovable avec les reprises (les scènes y renvoient, sinon la couverture s'affiche) :
+  lecon-203-faucon ; lecon-231-usine-traitement, -chateau-eau, -eaux-usees, -station-epuration, -robinet-dents ;
+  lecon-246-soins, -ecole-jeu, -protection, -monde, -confiance.
+- Images 201 à 225 : 134 rangées. Refusées (à redemander en -v2, anciennes gardées sur Lovable) :
+  201-pattes (coccinelle à 7 pattes), 203-nager (écureuil sous l'eau), 205-tetard (nageoires de poisson),
+  207-bras (triceps pas montré), 209-cotes (colonne devant le cœur, poumons égaux), 211-rituel-soir (tablette),
+  213-papillon-fourmi (fourmi à 9 ou 10 pattes), 214-parc-national (geai bleu d'Amérique),
+  219-verre-eau (verre à l'endroit, pas d'air), 225-depot (terre qui tombe d'en haut).
+- Images 226 à 250 : 124 rangées. Refusées : 235-produits (faux pictogrammes), 241-ecole et 241-ensemble (lapins à queue d'écureuil),
+  243-vieux-paris (Sacré-Cœur au XVIIIe), 243-timbre (logo de La Poste), 244-marseille-paris (tour Eiffel en 1792), 244-defile (écureuils roux).
+  À regarder sur la planche : 250-seul (animal orange flou au fond, sans doute un faon).
+
+## Corrections faites pendant la relecture (aucune erreur dans les leçons de l'appli)
+- Prononciation : siècles en chiffres romains écrits en toutes lettres (215, 271, 275, 292), « 1er » → « premier » (251), « 3018 » → « 30 18 » (255), « -5 degrés » (227), « 97 % » → « 97 pour cent » (230).
+- 207 : la taille de l'étrier n'est plus une étiquette de durée (icône horloge), mais une étiquette simple.
+- 226 : « Guérande, en Bretagne » → « au bord de l'océan Atlantique » (Guérande est en Loire-Atlantique).
+- Étiquettes déplacées pour ne rien cacher : 272 scène 4 (deux étiquettes l'une sur l'autre), 249 scène 7 et 266 scène 2 (étiquette de durée sous le drapeau).
+
+| Leçon | Statut | Durée | Caractères de voix |
+|---|---|---|---|
+| 201 | relue, en attente de voix |  |  |
+| 202 | relue, en attente de voix |  |  |
+| 203 | relue, en attente de voix |  |  |
+| 204 | relue, en attente de voix |  |  |
+| 205 | relue, en attente de voix |  |  |
+| 206 | relue, en attente de voix |  |  |
+| 207 | relue, en attente de voix |  |  |
+| 208 | relue, en attente de voix |  |  |
+| 209 | relue, en attente de voix |  |  |
+| 210 | relue, en attente de voix |  |  |
+| 211 | relue, en attente de voix |  |  |
+| 212 | relue, en attente de voix |  |  |
+| 213 | relue, en attente de voix |  |  |
+| 214 | relue, en attente de voix |  |  |
+| 215 | relue, en attente de voix |  |  |
+| 216 | relue, en attente de voix |  |  |
+| 217 | relue, en attente de voix |  |  |
+| 218 | relue, en attente de voix |  |  |
+| 219 | relue, en attente de voix |  |  |
+| 220 | relue, en attente de voix |  |  |
+| 221 | relue, en attente de voix |  |  |
+| 222 | relue, en attente de voix |  |  |
+| 223 | relue, en attente de voix |  |  |
+| 224 | relue, en attente de voix |  |  |
+| 225 | relue, en attente de voix |  |  |
+| 226 | relue, en attente de voix |  |  |
+| 227 | relue, en attente de voix |  |  |
+| 228 | relue, en attente de voix |  |  |
+| 229 | relue, en attente de voix |  |  |
+| 230 | relue, en attente de voix |  |  |
+| 231 | relue, en attente de voix |  |  |
+| 232 | relue, en attente de voix |  |  |
+| 233 | relue, en attente de voix |  |  |
+| 234 | relue, en attente de voix |  |  |
+| 235 | relue, en attente de voix |  |  |
+| 236 | relue, en attente de voix |  |  |
+| 237 | relue, en attente de voix |  |  |
+| 238 | relue, en attente de voix |  |  |
+| 239 | relue, en attente de voix |  |  |
+| 240 | relue, en attente de voix |  |  |
+| 241 | relue, en attente de voix |  |  |
+| 242 | relue, en attente de voix |  |  |
+| 243 | relue, en attente de voix |  |  |
+| 244 | relue, en attente de voix |  |  |
+| 245 | relue, en attente de voix |  |  |
+| 246 | relue, en attente de voix |  |  |
+| 247 | relue, en attente de voix |  |  |
+| 248 | relue, en attente de voix |  |  |
+| 249 | relue, en attente de voix |  |  |
+| 250 | relue, en attente de voix |  |  |
+| 251 | relue, en attente de voix |  |  |
+| 252 | relue, en attente de voix |  |  |
+| 253 | relue, en attente de voix |  |  |
+| 254 | relue, en attente de voix |  |  |
+| 255 | relue, en attente de voix |  |  |
+| 256 | relue, en attente de voix |  |  |
+| 257 | relue, en attente de voix |  |  |
+| 258 | relue, en attente de voix |  |  |
+| 259 | relue, en attente de voix |  |  |
+| 260 | relue, en attente de voix |  |  |
+| 261 | relue, en attente de voix |  |  |
+| 262 | relue, en attente de voix |  |  |
+| 263 | relue, en attente de voix |  |  |
+| 264 | relue, en attente de voix |  |  |
+| 265 | relue, en attente de voix |  |  |
+| 266 | relue, en attente de voix |  |  |
+| 267 | relue, en attente de voix |  |  |
+| 268 | relue, en attente de voix |  |  |
+| 269 | relue, en attente de voix |  |  |
+| 270 | relue, en attente de voix |  |  |
+| 271 | relue, en attente de voix |  |  |
+| 272 | relue, en attente de voix |  |  |
+| 273 | relue, en attente de voix |  |  |
+| 274 | relue, en attente de voix |  |  |
+| 275 | relue, en attente de voix |  |  |
+| 276 | relue, en attente de voix |  |  |
+| 277 | relue, en attente de voix |  |  |
+| 278 | relue, en attente de voix |  |  |
+| 279 | relue, en attente de voix |  |  |
+| 280 | relue, en attente de voix |  |  |
+| 281 | relue, en attente de voix |  |  |
+| 282 | relue, en attente de voix |  |  |
+| 283 | relue, en attente de voix |  |  |
+| 284 | relue, en attente de voix |  |  |
+| 285 | relue, en attente de voix |  |  |
+| 286 | relue, en attente de voix |  |  |
+| 287 | relue, en attente de voix |  |  |
+| 288 | relue, en attente de voix |  |  |
+| 289 | relue, en attente de voix |  |  |
+| 290 | relue, en attente de voix |  |  |
+| 291 | relue, en attente de voix |  |  |
+| 292 | relue, en attente de voix |  |  |
+| 293 | relue, en attente de voix |  |  |
+| 294 | relue, en attente de voix |  |  |
+| 295 | relue, en attente de voix |  |  |
+| 296 | relue, en attente de voix |  |  |
+| 297 | relue, en attente de voix |  |  |
+| 298 | relue, en attente de voix |  |  |
+| 299 | relue, en attente de voix |  |  |
+| 300 | relue, en attente de voix |  |  |

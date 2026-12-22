@@ -5,7 +5,7 @@
  "couleur": "#B27800",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -163,7 +163,7 @@
   {
    "clip": "scene-6",
    "chapitre": "Sa vie",
-   "texte": "[softly] Mozart meurt à Vienne en 1791, à 35 ans seulement. Il a vécu au XVIIIe siècle.",
+   "texte": "[softly] Mozart meurt à Vienne en 1791, à 35 ans seulement. Il a vécu au dix-huitième siècle.",
    "image": "assets/images/art/cours-271.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -184,7 +184,7 @@
     },
     {
      "type": "badge",
-     "au": "XVIIIe",
+     "au": "dix-huitième",
      "texte": "XVIIIe siècle",
      "x": 0.35,
      "y": 0.78,

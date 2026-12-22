@@ -60,3 +60,5 @@ jeux-src/captures-test/
 
 # Vidéos de cours en cours de compression
 /android/videos_cours/**/.*.mp4
+# Local secrets written by `elevenlabs onboard`
+/.env
