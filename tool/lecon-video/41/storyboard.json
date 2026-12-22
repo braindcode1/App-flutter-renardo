@@ -5,7 +5,7 @@
  "couleur": "#B7791F",
  "musique": "assets/musique/aventure.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -148,7 +148,7 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "forme",
+     "au": "forme@2",
      "geste": "Reflechir"
     }
    ],
@@ -162,7 +162,7 @@
     },
     {
      "type": "badge",
-     "au": "forme",
+     "au": "forme@2",
      "texte": "La France a changé",
      "x": 0.3,
      "y": 0.78,
