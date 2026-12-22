@@ -13,7 +13,11 @@
 - Manquantes dans images-a-creer.json, à demander à Lovable avec les reprises (les scènes y renvoient, sinon la couverture s'affiche) :
   lecon-203-faucon ; lecon-231-usine-traitement, -chateau-eau, -eaux-usees, -station-epuration, -robinet-dents ;
   lecon-246-soins, -ecole-jeu, -protection, -monde, -confiance.
-- Images refusées : aucune pour l'instant.
+- Images 201 à 225 : 134 rangées. Refusées (à redemander en -v2, anciennes gardées sur Lovable) :
+  201-pattes (coccinelle à 7 pattes), 203-nager (écureuil sous l'eau), 205-tetard (nageoires de poisson),
+  207-bras (triceps pas montré), 209-cotes (colonne devant le cœur, poumons égaux), 211-rituel-soir (tablette),
+  213-papillon-fourmi (fourmi à 9 ou 10 pattes), 214-parc-national (geai bleu d'Amérique),
+  219-verre-eau (verre à l'endroit, pas d'air), 225-depot (terre qui tombe d'en haut).
 
 ## Corrections faites pendant la relecture (aucune erreur dans les leçons de l'appli)
 - Prononciation : siècles en chiffres romains écrits en toutes lettres (215, 271, 275, 292), « 1er » → « premier » (251), « 3018 » → « 30 18 » (255), « -5 degrés » (227), « 97 % » → « 97 pour cent » (230).
