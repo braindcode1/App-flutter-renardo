@@ -2,12 +2,13 @@
 
 ## Où reprendre
 - Relecture : leçons 201 à 300 toutes relues.
-- Voix : aucune voix générée. Le connecteur ElevenLabs ne répond pas (erreur 404). Extension ElevenLabs installée le 22/12/2026, connexion en attente de l'accord de l'utilisateur. Reprendre à la leçon 201.
+- Voix : ElevenLabs revenu le 22/12/2026. Leçon 201 faite. Reprendre à la leçon 202.
+- Solde ElevenLabs : 40 000 crédits par mois (formule Starter). Coût réel mesuré sur la leçon 201 : 528 crédits pour 1 056 caractères (0,5 par caractère, remise comprise). Les 100 leçons demandent environ 51 700 crédits : le solde ne suffit pas pour tout, il manquera environ 20 leçons. Recharge le 27/01/2027.
 - Rendus : aucun (il faut les voix d'abord).
 
 ## Crédits
-- ElevenLabs : 0 crédit utilisé. Flow « Renardeau, voix 201 à 300 » : pas encore créé, faute de connecteur.
-- Lovable : lot 5 demandé le 22/12/2026 vers 08 h 55 (message umsg_01maefdfyrfzzsck7jqf784v54, budget 20 crédits au plus). Lot 6 : pas encore demandé.
+- ElevenLabs : 528 crédits utilisés (leçon 201). Flow « Renardeau, voix 201 à 300 » : yS25uljTam9A0JLYUmYc.
+- Lovable : lot 5 demandé le 22/12/2026 vers 08 h 55 (message umsg_01maefdfyrfzzsck7jqf784v54, budget 20 crédits au plus). Lot 6 + 12 reprises (-v2) + 11 images oubliées : demandés le 22/12/2026 vers 13 h 15 (message umsg_01maey7b1veekvm5xzx376ft6t, budget 20 crédits au plus).
 
 ## Images
 - Manquantes dans images-a-creer.json, à demander à Lovable avec les reprises (les scènes y renvoient, sinon la couverture s'affiche) :
@@ -20,6 +21,8 @@
   219-verre-eau (verre à l'endroit, pas d'air), 225-depot (terre qui tombe d'en haut).
 - Images 226 à 250 : 124 rangées. Refusées : 235-produits (faux pictogrammes), 241-ecole et 241-ensemble (lapins à queue d'écureuil),
   243-vieux-paris (Sacré-Cœur au XVIIIe), 243-timbre (logo de La Poste), 244-marseille-paris (tour Eiffel en 1792), 244-defile (écureuils roux).
+  Refaites par Lovable et acceptées le 22/12 : 201-pattes, 224-usine, 235-produits, 243-timbre, 243-vieux-paris, 244-marseille-paris.
+  244-defile refaite puis refusée encore (animaux orange à oreilles pointues dans la foule) : redemandée en -v2.
   À regarder sur la planche : 250-seul (animal orange flou au fond, sans doute un faon).
 
 ## Corrections faites pendant la relecture (aucune erreur dans les leçons de l'appli)
