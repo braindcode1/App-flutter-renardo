@@ -1,0 +1,324 @@
+{
+ "num": 272,
+ "titre": "L'art des cavernes : Lascaux",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 272",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part découvrir l'art des cavernes, dans la grotte de Lascaux. Tu es prêt ? C'est parti !",
+   "image": "assets/images/art/cours-272.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "L'art des cavernes : Lascaux"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La grotte de Lascaux",
+   "texte": "[warmly] Il y a environ 18 000 ans, des hommes de la Préhistoire ont peint les murs d'une grotte, en Dordogne. C'est Lascaux !",
+   "image": "lecon-272-grotte-lascaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "18",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "18",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 18000,
+     "legende": "ans environ",
+     "fin": "Dordogne"
+    },
+    {
+     "type": "badge",
+     "au": "Préhistoire",
+     "texte": "La Préhistoire",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "lieu",
+     "au": "Dordogne",
+     "texte": "Lascaux · Dordogne",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les animaux",
+   "texte": "[curious] On y voit surtout des animaux : des chevaux, des aurochs, de grands bœufs sauvages, des cerfs et des bisons.",
+   "image": "lecon-272-grotte-lascaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chevaux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "aurochs",
+     "texte": "Aurochs = bœuf sauvage",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "chevaux",
+     "y": 0.78,
+     "liste": [
+      [
+       "chevaux",
+       "chevaux"
+      ],
+      [
+       "aurochs",
+       "aurochs"
+      ],
+      [
+       "cerfs",
+       "cerfs"
+      ],
+      [
+       "bisons",
+       "bisons."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les couleurs",
+   "texte": "Pour peindre, ils utilisaient des pigments naturels : l'ocre pour le rouge et le jaune, le charbon de bois ou le manganèse pour le noir.",
+   "image": "lecon-272-pigments",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pigments",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pigments",
+     "texte": "Pigments naturels",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "l'ocre",
+     "texte": "Ocre : rouge, jaune",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "charbon",
+     "texte": "Charbon, manganèse : noir",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les techniques",
+   "texte": "Ils peignaient avec les doigts, des tampons de fourrure, ou en soufflant la couleur ! Ils s'éclairaient avec des lampes à graisse.",
+   "image": "lecon-272-techniques",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "soufflant",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "doigts",
+     "y": 0.78,
+     "liste": [
+      [
+       "les doigts",
+       "doigts"
+      ],
+      [
+       "la fourrure",
+       "fourrure"
+      ],
+      [
+       "le souffle",
+       "soufflant"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "lampes",
+     "texte": "Lampes à graisse",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-272-lampe",
+    "au": "s'éclairaient"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · La découverte",
+   "texte": "[excited] La grotte a été découverte en 1940 par des adolescents.",
+   "image": "lecon-272-decouverte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "découverte",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "1940",
+     "texte": "Découverte en 1940",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "adolescents",
+     "texte": "Par des adolescents",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Protéger la grotte",
+   "texte": "[softly] Pour la protéger, elle est fermée au public depuis 1963. Le souffle de trop nombreux visiteurs abîmait les peintures. Aujourd'hui, on visite une copie très fidèle.",
+   "image": "lecon-272-copie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "protéger",
+     "geste": "Chut"
+    },
+    {
+     "au": "copie",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "1963",
+     "texte": "Fermée en 1963",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "souffle",
+     "texte": "Le souffle abîme",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "copie",
+     "texte": "On visite une copie",
+     "icone": "maison",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : des animaux peints il y a 18 000 ans, des couleurs naturelles, et des doigts, de la fourrure ou du souffle pour peindre. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "animaux",
+     "cartes": [
+      {
+       "image": "lecon-272-grotte-lascaux",
+       "texte": "Les animaux",
+       "detail": "il y a 18 000 ans",
+       "au": "animaux"
+      },
+      {
+       "image": "lecon-272-pigments",
+       "texte": "Les couleurs",
+       "detail": "ocre, charbon",
+       "au": "couleurs"
+      },
+      {
+       "image": "lecon-272-techniques",
+       "texte": "Les techniques",
+       "detail": "doigts, fourrure, souffle",
+       "au": "doigts"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

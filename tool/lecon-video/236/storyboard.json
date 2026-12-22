@@ -1,0 +1,367 @@
+{
+ "num": 236,
+ "titre": "Trier et recycler les matériaux",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 236",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à trier et recycler les matériaux. C'est parti !",
+   "image": "assets/images/chimie/cours-236.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Trier et recycler les matériaux"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les matériaux",
+   "texte": "[curious] Nos objets sont faits de matériaux : verre, papier et carton, plastique, métal, bois.",
+   "image": "lecon-236-materiaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "verre",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "matériaux",
+     "texte": "Les matériaux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "verre",
+     "y": 0.78,
+     "liste": [
+      [
+       "Verre",
+       "verre"
+      ],
+      [
+       "Papier, carton",
+       "papier"
+      ],
+      [
+       "Plastique",
+       "plastique"
+      ],
+      [
+       "Métal, bois",
+       "métal"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le bac jaune",
+   "texte": "Pour les recycler, il faut d'abord les trier. Dans beaucoup de communes, les emballages en plastique, en métal, en papier et en carton vont dans le bac jaune.",
+   "image": "lecon-236-bac-jaune",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trier",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "jaune",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "trier",
+     "texte": "D'abord, on trie",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "bac",
+     "texte": "Le bac jaune",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "plastique",
+     "y": 0.78,
+     "liste": [
+      [
+       "Plastique",
+       "plastique"
+      ],
+      [
+       "Métal",
+       "métal"
+      ],
+      [
+       "Papier, carton",
+       "papier"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Verre et compost",
+   "texte": "Les bouteilles et les pots en verre vont dans le conteneur à verre. Les épluchures et les restes de repas peuvent aller au compost.",
+   "image": "lecon-236-conteneur-verre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compost",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "conteneur",
+     "texte": "Conteneur à verre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "compost",
+     "texte": "Au compost",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-236-compost",
+    "au": "épluchures"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · À l'usine",
+   "texte": "[cheerfully] À l'usine, le verre est fondu pour fabriquer de nouvelles bouteilles. Et il peut être recyclé à l'infini, encore et encore !",
+   "image": "lecon-236-usine-verre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'infini",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fondu",
+     "texte": "Le verre est fondu",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "l'infini",
+     "texte": "Recyclé à l'infini",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Le plastique",
+   "texte": "Le plastique de certaines bouteilles devient de nouvelles bouteilles, ou des fibres pour des vêtements.",
+   "image": "lecon-236-plastique-vetements",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vêtements",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nouvelles",
+     "texte": "Nouvelles bouteilles",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "fibres",
+     "texte": "Fibres pour vêtements",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pourquoi recycler ?",
+   "texte": "[warmly] Recycler permet d'économiser des matières premières, comme le sable ou le pétrole. On peut aussi réduire ses déchets et réutiliser les objets.",
+   "image": "assets/images/chimie/cours-236.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "matières",
+     "texte": "Matières premières",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "réduire",
+     "texte": "Réduire",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "réutiliser",
+     "texte": "Réutiliser",
+     "x": 0.45,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "sable",
+     "y": 0.78,
+     "liste": [
+      [
+       "Sable",
+       "sable"
+      ],
+      [
+       "Pétrole",
+       "pétrole."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Ta commune",
+   "texte": "[softly] Attention, les consignes de tri changent selon les communes. Vérifie celles de ta mairie : elles sont souvent affichées sur les bacs.",
+   "image": "lecon-236-bac-jaune",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Vérifie",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "changent",
+     "texte": "Ça change selon la commune",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "mairie",
+     "texte": "Demande à ta mairie",
+     "icone": "maison",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on trie, les emballages au bac jaune, le verre au conteneur, et recycler économise des matières premières. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-236-materiaux",
+       "texte": "On trie",
+       "detail": "d'abord",
+       "au": "trie"
+      },
+      {
+       "image": "lecon-236-bac-jaune",
+       "texte": "Bac jaune",
+       "detail": "les emballages",
+       "au": "bac"
+      },
+      {
+       "image": "lecon-236-conteneur-verre",
+       "texte": "Conteneur à verre",
+       "detail": "bouteilles et pots",
+       "au": "verre"
+      },
+      {
+       "image": "lecon-236-usine-verre",
+       "texte": "Recycler",
+       "detail": "économise les matières",
+       "au": "recycler"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

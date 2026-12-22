@@ -1,0 +1,347 @@
+{
+ "num": 284,
+ "titre": "L'interrupteur",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 284",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre l'interrupteur. Tu es prêt ? C'est parti !",
+   "image": "assets/images/techno/cours-284.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "L'interrupteur"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À quoi ça sert ?",
+   "texte": "[curious] Un interrupteur sert à ouvrir ou à fermer un circuit, sans débrancher les fils. On le place dans la boucle, entre la pile et l'ampoule.",
+   "image": "lecon-284-circuit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "boucle",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ouvrir",
+     "texte": "Ouvrir ou fermer",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "débrancher",
+     "texte": "Sans débrancher",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "pile",
+     "y": 0.78,
+     "liste": [
+      [
+       "la pile",
+       "pile"
+      ],
+      [
+       "l'interrupteur",
+       "et"
+      ],
+      [
+       "l'ampoule",
+       "l'ampoule"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Interrupteur fermé",
+   "texte": "[cheerfully] Quand l'interrupteur est fermé, le chemin est complet : l'ampoule s'allume !",
+   "image": "lecon-284-interrupteur-ferme",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "complet",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fermé",
+     "texte": "Interrupteur fermé",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "s'allume",
+     "texte": "Lampe allumée",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Interrupteur ouvert",
+   "texte": "Quand il est ouvert, le chemin est coupé : l'ampoule s'éteint.",
+   "image": "lecon-284-interrupteur-ouvert",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "coupé",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ouvert",
+     "texte": "Interrupteur ouvert",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "s'éteint",
+     "texte": "Lampe éteinte",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Attention au piège !",
+   "texte": "[excited] Attention, c'est le contraire d'une porte ! Une porte ouverte laisse passer, mais un interrupteur ouvert bloque l'électricité.",
+   "image": "lecon-284-interrupteur-ouvert",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "bloque",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "porte@2",
+     "texte": "Porte ouverte : ça passe",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "bloque",
+     "texte": "Interrupteur ouvert : bloqué",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Partout !",
+   "texte": "On trouve des interrupteurs partout : sur la lampe de chevet, la lampe de poche ou les jouets électriques.",
+   "image": "lecon-284-partout",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "partout",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "chevet",
+     "y": 0.78,
+     "liste": [
+      [
+       "lampe de chevet",
+       "chevet"
+      ],
+      [
+       "lampe de poche",
+       "poche"
+      ],
+      [
+       "jouets électriques",
+       "jouets"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[warmly] Le savais-tu ? Une lampe de poche est un vrai circuit électrique. Elle contient des piles, une ampoule et un interrupteur, reliés par des pièces en métal.",
+   "image": "lecon-284-lampe-poche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "contient",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "métal",
+     "texte": "Pièces en métal",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "piles",
+     "y": 0.78,
+     "liste": [
+      [
+       "piles",
+       "piles"
+      ],
+      [
+       "ampoule",
+       "ampoule"
+      ],
+      [
+       "interrupteur",
+       "interrupteur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Fabrique-le !",
+   "texte": "[curious] Tu peux même en fabriquer un avec un carton, deux attaches parisiennes et un trombone.",
+   "image": "lecon-284-fabriquer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fabriquer",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "carton",
+     "y": 0.78,
+     "liste": [
+      [
+       "1 carton",
+       "carton"
+      ],
+      [
+       "2 attaches parisiennes",
+       "attaches"
+      ],
+      [
+       "1 trombone",
+       "trombone"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : interrupteur fermé, lampe allumée. Interrupteur ouvert, lampe éteinte. Et on en trouve partout ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-284-interrupteur-ferme",
+       "texte": "Fermé",
+       "detail": "lampe allumée",
+       "au": "fermé"
+      },
+      {
+       "image": "lecon-284-interrupteur-ouvert",
+       "texte": "Ouvert",
+       "detail": "lampe éteinte",
+       "au": "ouvert"
+      },
+      {
+       "image": "lecon-284-partout",
+       "texte": "Partout",
+       "detail": "lampes et jouets",
+       "au": "partout"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

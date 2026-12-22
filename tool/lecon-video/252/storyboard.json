@@ -1,0 +1,315 @@
+{
+ "num": 252,
+ "titre": "La laïcité à l'école",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 252",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais t'expliquer ce qu'est la laïcité à l'école. Tu es prêt ? C'est parti !",
+   "image": "assets/images/emc/cours-252.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La laïcité à l'école"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La liberté de conscience",
+   "texte": "[warmly] La France est une République laïque. La laïcité garantit la liberté de conscience : chacun est libre de croire en une religion, ou de ne pas croire.",
+   "image": "lecon-252-liberte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chacun",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "France"
+    },
+    {
+     "type": "badge",
+     "au": "laïque",
+     "texte": "République laïque",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "croire",
+     "y": 0.78,
+     "liste": [
+      [
+       "Croire",
+       "croire"
+      ],
+      [
+       "Ne pas croire",
+       "croire.@2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'État est neutre",
+   "texte": "L'État est neutre : il ne favorise aucune religion. Depuis la loi de 1905, les Églises et l'État sont séparés.",
+   "image": "lecon-252-separation",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "neutre",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "neutre",
+     "texte": "L'État est neutre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "1905",
+     "texte": "Loi de 1905",
+     "icone": "loi",
+     "x": 0.6,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "séparés",
+     "texte": "Églises et État séparés",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "À l'école publique",
+   "texte": "[curious] Et à l'école publique ? Les enseignants ne montrent pas leurs convictions. Depuis 2004, les élèves ne portent pas de signes qui montrent clairement leur religion.",
+   "image": "lecon-252-ecole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "publique",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "publique",
+     "texte": "École publique",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "2004",
+     "texte": "2004",
+     "x": 0.8,
+     "y": 0.12
+    },
+    {
+     "type": "puces",
+     "au": "enseignants",
+     "y": 0.78,
+     "liste": [
+      [
+       "Enseignants neutres",
+       "enseignants"
+      ],
+      [
+       "Pas de signes religieux",
+       "signes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Toutes les leçons",
+   "texte": "Aucun élève ne peut refuser une leçon du programme à cause de ses croyances.",
+   "image": "lecon-252-lecon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Aucun",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "programme",
+     "texte": "Tout le programme",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Vivre ensemble",
+   "texte": "[softly] Attention : la laïcité n'est pas contre les religions. Elle protège tout le monde, et permet de vivre ensemble dans le respect des différences.",
+   "image": "lecon-252-ensemble",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "protège",
+     "geste": "Coeur"
+    },
+    {
+     "au": "ensemble",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "contre",
+     "texte": "Pas contre les religions",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "protège",
+     "y": 0.78,
+     "liste": [
+      [
+       "Elle protège",
+       "protège"
+      ],
+      [
+       "Vivre ensemble",
+       "ensemble"
+      ],
+      [
+       "Respect",
+       "respect"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La Charte",
+   "texte": "[excited] La Charte de la laïcité est affichée dans les écoles publiques depuis 2013. Elle compte 15 articles !",
+   "image": "lecon-252-charte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "15",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Charte",
+     "texte": "Charte de la laïcité",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "duree",
+     "au": "2013",
+     "texte": "2013",
+     "x": 0.8,
+     "y": 0.27
+    },
+    {
+     "type": "compteur",
+     "au": "15",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 15,
+     "legende": "articles"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la laïcité, c'est la liberté de croire ou de ne pas croire. L'État est neutre. Et elle permet de vivre ensemble. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-252-liberte",
+       "texte": "La liberté",
+       "detail": "croire ou ne pas croire",
+       "au": "liberté"
+      },
+      {
+       "image": "lecon-252-separation",
+       "texte": "L'État neutre",
+       "detail": "aucune religion favorisée",
+       "au": "neutre"
+      },
+      {
+       "image": "lecon-252-ensemble",
+       "texte": "Vivre ensemble",
+       "detail": "dans le respect",
+       "au": "ensemble"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

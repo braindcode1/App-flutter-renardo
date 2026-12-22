@@ -1,0 +1,323 @@
+{
+ "num": 319,
+ "titre": "Les étoiles et les constellations",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 319",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on lève les yeux vers le ciel pour découvrir les étoiles et les constellations. C'est parti !",
+   "image": "assets/images/terre/cours-319.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les étoiles et les constellations"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une étoile",
+   "texte": "[curious] Une étoile, c'est une énorme boule de gaz très chaude, comme le Soleil. Elle est tellement loin qu'elle nous paraît toute petite, comme un point lumineux.",
+   "image": "lecon-319-etoiles-loin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "énorme",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "énorme",
+     "texte": "Boule de gaz très chaude",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Soleil",
+     "texte": "Comme le Soleil",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "point",
+     "texte": "Un point lumineux",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Et le jour ?",
+   "texte": "[softly] Le jour, les étoiles sont toujours là ! Mais la lumière du Soleil est trop forte pour qu'on les voie.",
+   "image": "lecon-319-jour",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "toujours",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "toujours",
+     "texte": "Toujours là, le jour !",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "lumière",
+     "texte": "Le Soleil est trop fort",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les constellations",
+   "texte": "[warmly] Depuis très longtemps, les gens relient des étoiles en imaginant des dessins : ce sont les constellations.",
+   "image": "lecon-319-constellations",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "constellations",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dessins",
+     "texte": "Des dessins d'étoiles",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "constellations",
+     "texte": "Les constellations",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La Grande Ourse",
+   "texte": "[excited] Dans la Grande Ourse, 7 étoiles brillantes dessinent une casserole.",
+   "image": "lecon-319-grande-ourse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "7",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Grande",
+     "texte": "La Grande Ourse",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "7",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 7,
+     "legende": "étoiles"
+    },
+    {
+     "type": "badge",
+     "au": "casserole",
+     "texte": "Une casserole",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "L'étoile Polaire",
+   "texte": "En prolongeant le bord de la casserole, on trouve l'étoile Polaire, qui montre la direction du nord.",
+   "image": "lecon-319-grande-ourse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Polaire",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Polaire",
+     "texte": "L'étoile Polaire",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "nord",
+     "texte": "Direction du nord",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Vénus, qu'on appelle souvent l'étoile du Berger, n'est pas une étoile : c'est une planète éclairée par le Soleil.",
+   "image": "lecon-319-venus",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "n'est",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Berger",
+     "texte": "L'étoile du Berger",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "planète",
+     "texte": "C'est une planète !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Bien observer",
+   "texte": "Pour voir beaucoup d'étoiles, il faut une nuit sans nuages, loin des lumières de la ville. Laisse tes yeux s'habituer au noir une dizaine de minutes, sans écran.",
+   "image": "lecon-319-observer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "noir",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "nuages",
+     "y": 0.78,
+     "liste": [
+      [
+       "Pas de nuages",
+       "nuages"
+      ],
+      [
+       "Loin de la ville",
+       "ville"
+      ],
+      [
+       "Sans écran",
+       "écran"
+      ]
+     ]
+    },
+    {
+     "type": "duree",
+     "au": "dizaine",
+     "texte": "10 minutes",
+     "x": 0.8,
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les étoiles sont d'énormes boules de gaz. Les constellations sont des dessins d'étoiles. La Grande Ourse t'aide à trouver l'étoile Polaire. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-319-etoiles-loin",
+       "texte": "Les étoiles",
+       "detail": "boules de gaz",
+       "au": "étoiles"
+      },
+      {
+       "image": "lecon-319-constellations",
+       "texte": "Les constellations",
+       "detail": "des dessins",
+       "au": "constellations"
+      },
+      {
+       "image": "lecon-319-grande-ourse",
+       "texte": "La Grande Ourse",
+       "detail": "vers la Polaire",
+       "au": "Grande"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

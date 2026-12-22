@@ -1,0 +1,289 @@
+{
+ "num": 169,
+ "titre": "Calculer avec les décimaux",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 169",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va calculer avec les nombres décimaux : additionner, soustraire et multiplier. C'est parti !",
+   "image": "assets/images/maths/cours-169.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Calculer avec les décimaux"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Aligner les virgules",
+   "texte": "[curious] Pour poser une addition ou une soustraction de décimaux, on aligne les virgules. Par exemple : 2,50 plus 1,75 égale 4,25.",
+   "image": "lecon-169-colonnes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aligne",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "aligne",
+     "texte": "On aligne les virgules",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "equation",
+     "au": "2,50",
+     "y": 0.62,
+     "gauche": "2,50",
+     "droite": "1,75",
+     "resultat": "4,25"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Ajouter des zéros",
+   "texte": "[warmly] Astuce : on peut ajouter des zéros à droite, pour avoir autant de chiffres. Comme dans 2,50 !",
+   "image": "lecon-169-colonnes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Astuce",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "zéros",
+     "texte": "Ajouter des zéros",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "2,50",
+     "texte": "2,5 = 2,50",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Multiplier par 10",
+   "texte": "Pour multiplier par 10, chaque chiffre prend une valeur dix fois plus grande. Ainsi, 3,45 fois 10 égale 34,5.",
+   "image": "lecon-169-dix-fois",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grande",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dix",
+     "texte": "Dix fois plus grand",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Ainsi",
+     "texte": "3,45 × 10 = 34,5",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Multiplier par 100",
+   "texte": "[excited] Et fois 100 ? 3,45 fois 100 égale 345 !",
+   "image": "lecon-169-dix-fois",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "345",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "100",
+     "texte": "× 100",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "345",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 345,
+     "legende": "3,45 × 100"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Décimal × entier",
+   "texte": "On peut aussi multiplier un décimal par un entier. Par exemple, 2,4 fois 3 égale 7,2.",
+   "image": "lecon-169-trois-sacs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "entier.",
+     "texte": "Décimal × entier",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "2,4",
+     "texte": "2,4 × 3 = 7,2",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Aux Jeux olympiques, les sauts en longueur se mesurent au centimètre. Le record du monde, c'est 8,95 mètres !",
+   "image": "lecon-169-saut-longueur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "8,95",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "centimètre",
+     "texte": "Au centimètre près",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "8,95",
+     "texte": "Record : 8,95 m",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pour retenir",
+   "texte": "[cheerfully] Pour t'entraîner, le plus motivant, c'est de faire les comptes des courses !",
+   "image": "lecon-169-courses",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "courses",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "comptes",
+     "texte": "Les comptes des courses",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on aligne les virgules pour additionner et soustraire. Pour multiplier par 10, chaque chiffre vaut dix fois plus. Et on peut multiplier un décimal par un entier. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-169-colonnes",
+       "texte": "Aligner les virgules",
+       "detail": "+ et −",
+       "au": "aligne"
+      },
+      {
+       "image": "lecon-169-dix-fois",
+       "texte": "× 10",
+       "detail": "dix fois plus",
+       "au": "dix"
+      },
+      {
+       "image": "lecon-169-trois-sacs",
+       "texte": "Décimal × entier",
+       "detail": "2,4 × 3 = 7,2",
+       "au": "entier."
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "num": 85,
+ "titre": "Pancake Day : des crêpes en anglais",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 85",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va faire des crêpes en anglais ! Tu es prêt ? C'est parti !",
+   "image": "assets/images/anglais/cours-85.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Pancake Day : des crêpes en anglais"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Pancake Day",
+   "texte": "[warmly] Au Royaume-Uni, le jour de Mardi gras s'appelle Pancake Day. Ce jour-là, on mange des pancakes, des crêpes.",
+   "image": "lecon-85-pancake-day",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mange",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Royaume-Uni",
+     "texte": "Royaume-Uni",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "Pancake",
+     "texte": "Mardi gras = Pancake Day",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "crêpes",
+     "texte": "pancakes = crêpes",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les ingrédients",
+   "texte": "Pour la pâte, you need, il te faut : flour, de la farine, eggs, des œufs, et milk, du lait.",
+   "image": "lecon-85-ingredients",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "flour",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "need",
+     "texte": "you need = il te faut",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "flour",
+     "y": 0.78,
+     "liste": [
+      [
+       "flour · farine",
+       "flour"
+      ],
+      [
+       "eggs · œufs",
+       "eggs"
+      ],
+      [
+       "milk · lait",
+       "milk"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les étapes",
+   "texte": "[cheerfully] Maintenant, les étapes ! Take a bowl : prends un bol. Put the flour in : mets la farine dedans.",
+   "image": "lecon-85-bol-farine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "étapes",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Take",
+     "texte": "Take a bowl",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Put",
+     "texte": "Put the flour in",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Les étapes",
+   "texte": "Crack two eggs : casse deux œufs. Add the milk : ajoute le lait. Mix them all : mélange tout !",
+   "image": "lecon-85-melanger",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Mix",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Crack",
+     "y": 0.78,
+     "liste": [
+      [
+       "Crack two eggs",
+       "Crack"
+      ],
+      [
+       "Add the milk",
+       "Add"
+      ],
+      [
+       "Mix them all",
+       "Mix"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Donner un ordre",
+   "texte": "[curious] Tu as remarqué ? Ces phrases donnent un ordre. Elles commencent par un verbe : take, put, crack, add, mix.",
+   "image": "assets/images/anglais/cours-85.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "remarqué",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "take",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ordre",
+     "texte": "Un ordre",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "verbe",
+     "texte": "Le verbe d'abord",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "take",
+     "texte": "take · put · crack · add · mix",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? À Londres, le jour de Pancake Day, il y a des courses où l'on court en faisant sauter une crêpe dans une poêle : la pancake race !",
+   "image": "lecon-85-pancake-race",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sauter",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Londres",
+     "texte": "Londres",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "race",
+     "texte": "la pancake race",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : Pancake Day, c'est le jour des crêpes. Flour, eggs, milk pour la pâte. Et des ordres qui commencent par un verbe. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-85-pancake-day",
+       "texte": "Pancake Day",
+       "detail": "le jour des crêpes",
+       "au": "Pancake"
+      },
+      {
+       "image": "lecon-85-ingredients",
+       "texte": "flour, eggs, milk",
+       "detail": "pour la pâte",
+       "au": "Flour"
+      },
+      {
+       "image": "lecon-85-melanger",
+       "texte": "Le verbe d'abord",
+       "detail": "pour donner un ordre",
+       "au": "verbe"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "num": 184,
+ "titre": "Mi casa : les pièces de la maison",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 184",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on visite une maison en espagnol. Ma maison se dit mi casa. C'est parti !",
+   "image": "assets/images/espagnol/cours-184.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mi casa : les pièces de la maison"
+    },
+    {
+     "type": "badge",
+     "au": "casa",
+     "texte": "mi casa = ma maison",
+     "icone": "maison",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La cuisine et le salon",
+   "texte": "[cheerfully] Voici les pièces. La cuisine, c'est la cocina. Le salon, c'est el salón.",
+   "image": "lecon-184-cuisine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Voici",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cocina",
+     "texte": "la cocina",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "salón",
+     "texte": "el salón",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-184-salon",
+    "au": "Le"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La chambre et le jardin",
+   "texte": "La chambre, c'est el dormitorio. Et le jardin, c'est el jardín.",
+   "image": "lecon-184-chambre",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dormitorio",
+     "texte": "el dormitorio",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "jardín",
+     "texte": "el jardín",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-184-jardin",
+    "au": "jardin"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La salle de bains",
+   "texte": "[curious] La salle de bains, c'est el baño. Le ñ se prononce comme « gn » dans « montagne ».",
+   "image": "lecon-184-salle-bains",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "montagne",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "baño",
+     "texte": "el baño",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "montagne",
+     "texte": "ñ se dit gn",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[warmly] Le savais-tu ? Cette lettre s'appelle eñe. Elle n'existe pas en français, mais elle fait partie de l'alphabet espagnol.",
+   "image": "assets/images/espagnol/cours-184.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "eñe",
+     "texte": "La lettre eñe",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Où est papa ?",
+   "texte": "Pour demander où est papa, on dit : ¿Dónde está papá? On répond : Está en la cocina, il est dans la cuisine.",
+   "image": "lecon-184-ou-est",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demander",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "¿Dónde",
+     "texte": "¿Dónde está papá?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Está",
+     "texte": "Está en la cocina.",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La question à l'envers",
+   "texte": "[curious] Attention ! En espagnol écrit, une question commence par un point d'interrogation à l'envers, et finit par un point d'interrogation normal.",
+   "image": "lecon-184-ou-est",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "commence",
+     "texte": "Au début : ¿",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "finit",
+     "texte": "À la fin : ?",
+     "x": 0.45,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : mi casa, c'est ma maison. Le ñ se dit « gn ». Et pour demander où est quelqu'un, on dit ¿Dónde está? Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/espagnol/cours-184.webp",
+       "texte": "mi casa",
+       "detail": "ma maison",
+       "au": "casa"
+      },
+      {
+       "image": "lecon-184-salle-bains",
+       "texte": "La lettre ñ",
+       "detail": "se dit gn",
+       "au": "ñ"
+      },
+      {
+       "image": "lecon-184-ou-est",
+       "texte": "¿Dónde está?",
+       "detail": "où est… ?",
+       "au": "¿Dónde"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

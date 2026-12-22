@@ -1,0 +1,344 @@
+{
+ "num": 92,
+ "titre": "My day : ma journée",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 92",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à raconter sa journée en anglais. C'est parti !",
+   "image": "assets/images/anglais/cours-92.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "My day : ma journée"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les moments",
+   "texte": "[cheerfully] D'abord, les moments de la journée : in the morning, le matin. At lunchtime, à midi. In the afternoon, l'après-midi. Et in the evening, le soir.",
+   "image": "lecon-92-journee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "moments",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "moments",
+     "texte": "Moments de la journée",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "morning",
+     "y": 0.78,
+     "liste": [
+      [
+       "in the morning",
+       "morning"
+      ],
+      [
+       "at lunchtime",
+       "lunchtime"
+      ],
+      [
+       "in the afternoon",
+       "afternoon"
+      ],
+      [
+       "in the evening",
+       "evening"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? On dit in the morning pour le matin, mais at night pour la nuit !",
+   "image": "lecon-92-nuit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "night",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "morning",
+     "texte": "in the morning",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "night",
+     "texte": "at night",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Mes habitudes",
+   "texte": "[warmly] Pour raconter tes habitudes : I wake up at 7 o'clock, je me réveille à 7 heures. I have breakfast, je prends mon petit-déjeuner.",
+   "image": "lecon-92-reveil",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "7",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "wake",
+     "texte": "I wake up",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "7",
+     "texte": "7 o'clock",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "breakfast",
+     "texte": "I have breakfast",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "1 · Mes habitudes",
+   "texte": "I go to school, je vais à l'école. I play basketball, je joue au basket.",
+   "image": "lecon-92-ecole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "basketball",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "go",
+     "texte": "I go to school",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "basketball",
+     "texte": "I play basketball",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-92-basket",
+    "au": "basketball"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · He et she",
+   "texte": "Pour parler de quelqu'un d'autre, on ajoute un s au verbe. He wakes up at 8 o'clock, il se réveille à 8 heures. She goes to school, elle va à l'école.",
+   "image": "lecon-92-ecole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ajoute",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ajoute",
+     "texte": "Verbe + s",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "duree",
+     "au": "8",
+     "texte": "8 o'clock",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "puces",
+     "au": "wakes",
+     "y": 0.78,
+     "liste": [
+      [
+       "He wakes up",
+       "wakes"
+      ],
+      [
+       "She goes",
+       "goes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · And, or",
+   "texte": "Pour relier deux phrases : and veut dire et, or veut dire ou.",
+   "image": "assets/images/anglais/cours-92.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "relier",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "and",
+     "texte": "and = et",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "or",
+     "texte": "or = ou",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "L'astuce",
+   "texte": "[softly] Une astuce : lis tes phrases à voix haute, même lentement. Ça t'aide à bien placer l'accent et l'intonation.",
+   "image": "lecon-92-lire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lis",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "voix",
+     "texte": "À voix haute",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "l'accent",
+     "y": 0.78,
+     "liste": [
+      [
+       "l'accent",
+       "l'accent"
+      ],
+      [
+       "l'intonation",
+       "l'intonation"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les moments de la journée, I pour toi, et un s au verbe pour he et she. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-92-journee",
+       "texte": "Les moments",
+       "detail": "in the morning…",
+       "au": "moments"
+      },
+      {
+       "image": "lecon-92-reveil",
+       "texte": "I",
+       "detail": "I wake up",
+       "au": "I"
+      },
+      {
+       "image": "lecon-92-ecole",
+       "texte": "He / She",
+       "detail": "verbe + s",
+       "au": "he"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "num": 237,
+ "titre": "Joie, peur, colère, tristesse",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 237",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va parler des émotions : la joie, la peur, la colère et la tristesse. C'est parti !",
+   "image": "assets/images/emc/cours-237.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Joie, peur, colère, tristesse"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une émotion",
+   "texte": "[warmly] Une émotion, c'est ce que tu ressens à l'intérieur, dans ton cœur et dans ton corps. Il y a 4 grandes émotions.",
+   "image": "assets/images/emc/cours-237.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cœur",
+     "geste": "Coeur"
+    },
+    {
+     "au": "4",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cœur",
+     "texte": "Dans ton cœur",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "corps",
+     "texte": "Dans ton corps",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "4",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 4,
+     "legende": "grandes émotions"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La joie",
+   "texte": "[cheerfully] La joie : tu souris, tu as envie de sauter, comme l'écureuil qui trouve une noisette.",
+   "image": "lecon-237-joie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "souris",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "joie",
+     "texte": "La joie",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "souris",
+     "y": 0.78,
+     "liste": [
+      [
+       "Tu souris",
+       "souris"
+      ],
+      [
+       "Tu sautes",
+       "sauter"
+      ],
+      [
+       "Une noisette",
+       "noisette"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · La peur",
+   "texte": "[softly] La peur : ton cœur bat vite, tu veux te cacher, comme le lapin qui entend un bruit.",
+   "image": "lecon-237-peur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "peur",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "peur",
+     "texte": "La peur",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "bat",
+     "y": 0.78,
+     "liste": [
+      [
+       "Le cœur bat vite",
+       "bat"
+      ],
+      [
+       "Se cacher",
+       "cacher"
+      ],
+      [
+       "Un bruit",
+       "bruit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · La colère",
+   "texte": "La colère : tu serres les poings, ton visage devient tout rouge, comme quand on fait tomber ta tour de cubes.",
+   "image": "lecon-237-colere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "poings",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "colère",
+     "texte": "La colère",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "serres",
+     "y": 0.78,
+     "liste": [
+      [
+       "Poings serrés",
+       "serres"
+      ],
+      [
+       "Visage rouge",
+       "rouge"
+      ],
+      [
+       "Tour de cubes",
+       "tour"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · La tristesse",
+   "texte": "[softly] La tristesse : tu as envie de pleurer, comme quand ton ami part loin.",
+   "image": "lecon-237-tristesse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ami",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tristesse",
+     "texte": "La tristesse",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "pleurer",
+     "y": 0.78,
+     "liste": [
+      [
+       "Envie de pleurer",
+       "pleurer"
+      ],
+      [
+       "Un ami part loin",
+       "ami"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Sur un visage",
+   "texte": "[warmly] Toutes les émotions sont normales. On peut les reconnaître sur un visage : la bouche, les yeux et les sourcils nous aident.",
+   "image": "lecon-237-visages",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "normales",
+     "geste": "PouceLeve"
+    },
+    {
+     "au": "visage",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "normales",
+     "texte": "Toutes sont normales",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "bouche",
+     "y": 0.78,
+     "liste": [
+      [
+       "La bouche",
+       "bouche"
+      ],
+      [
+       "Les yeux",
+       "yeux"
+      ],
+      [
+       "Les sourcils",
+       "sourcils"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la joie, la peur, la colère et la tristesse. Toutes sont normales ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-237-joie",
+       "texte": "La joie",
+       "detail": "on sourit",
+       "au": "joie"
+      },
+      {
+       "image": "lecon-237-peur",
+       "texte": "La peur",
+       "detail": "le cœur bat vite",
+       "au": "peur"
+      },
+      {
+       "image": "lecon-237-colere",
+       "texte": "La colère",
+       "detail": "les poings serrés",
+       "au": "colère"
+      },
+      {
+       "image": "lecon-237-tristesse",
+       "texte": "La tristesse",
+       "detail": "envie de pleurer",
+       "au": "tristesse"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

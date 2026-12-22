@@ -1,0 +1,293 @@
+{
+ "num": 16,
+ "titre": "Le quiz du détective",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 16",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas devenir un détective de la lecture. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-16.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le quiz du détective"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Je lis",
+   "texte": "[warmly] D'abord, lis un chapitre de ton livre préféré.",
+   "image": "lecon-16-lecture",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lis",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chapitre",
+     "texte": "Un chapitre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "livre",
+     "texte": "Ton livre préféré",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Les questions",
+   "texte": "Ensuite, demande à un adulte de faire préparer par l'IA quelques questions sur l'histoire.",
+   "image": "lecon-16-ia-questions",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "adulte",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "adulte",
+     "texte": "Avec un adulte",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "questions",
+     "texte": "L'IA prépare des questions",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Qui ? Où ?",
+   "texte": "[curious] Les questions sont simples : qui ? Où ? Quand ? Pourquoi ? Ce sont les questions du détective !",
+   "image": "lecon-16-ia-questions",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "qui",
+     "geste": "Compter"
+    },
+    {
+     "au": "détective",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "qui",
+     "y": 0.78,
+     "liste": [
+      [
+       "Qui ?",
+       "qui"
+      ],
+      [
+       "Où ?",
+       "Où"
+      ],
+      [
+       "Quand ?",
+       "Quand"
+      ],
+      [
+       "Pourquoi ?",
+       "Pourquoi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Je réponds",
+   "texte": "Maintenant, réponds sans regarder le livre. Puis vérifie tes réponses dans le texte.",
+   "image": "lecon-16-reponse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vérifie",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sans",
+     "texte": "Sans regarder le livre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "vérifie",
+     "texte": "Je vérifie dans le texte",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-16-verification",
+    "au": "Puis"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Attention !",
+   "texte": "[softly] Attention ! Si une question parle d'un détail qui n'est pas dans le livre, c'est que l'IA a inventé. Bien vu, détective !",
+   "image": "lecon-16-invention",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "inventé",
+     "geste": "Surpris"
+    },
+    {
+     "au": "Bien",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "détail",
+     "texte": "Pas dans le livre ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "inventé",
+     "texte": "L'IA a inventé !",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Se poser des questions après une lecture aide à mieux retenir l'histoire.",
+   "image": "lecon-16-lecture",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "retenir",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "equation",
+     "au": "aide",
+     "y": 0.62,
+     "gauche": "Lecture",
+     "droite": "Questions",
+     "resultat": "Je retiens"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : tu lis un chapitre, l'IA prépare des questions, tu réponds sans le livre, puis tu vérifies dans le texte. Bravo, tu es un vrai détective de la lecture ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-16-lecture",
+       "texte": "Je lis",
+       "detail": "un chapitre",
+       "au": "lis"
+      },
+      {
+       "image": "lecon-16-ia-questions",
+       "texte": "Les questions",
+       "detail": "préparées par l'IA",
+       "au": "questions"
+      },
+      {
+       "image": "lecon-16-reponse",
+       "texte": "Je réponds",
+       "detail": "sans le livre",
+       "au": "réponds"
+      },
+      {
+       "image": "lecon-16-verification",
+       "texte": "Je vérifie",
+       "detail": "dans le texte",
+       "au": "vérifies"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

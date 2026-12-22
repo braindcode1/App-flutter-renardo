@@ -1,0 +1,334 @@
+{
+ "num": 208,
+ "titre": "Le trajet des aliments : la digestion",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 208",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on suit le trajet des aliments dans ton corps : c'est la digestion ! C'est parti !",
+   "image": "assets/images/biologie/cours-208.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le trajet des aliments"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La bouche",
+   "texte": "[warmly] La digestion transforme les aliments en tout petits morceaux utiles à ton corps. Tout commence dans la bouche : les dents broient et la salive mouille la nourriture.",
+   "image": "lecon-208-bouche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "commence",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bouche",
+     "texte": "La bouche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "dents",
+     "y": 0.78,
+     "liste": [
+      [
+       "Les dents broient",
+       "dents"
+      ],
+      [
+       "La salive mouille",
+       "salive"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · L'estomac",
+   "texte": "Puis tu avales : les aliments descendent par l'œsophage jusqu'à l'estomac, qui les malaxe comme un pétrin.",
+   "image": "lecon-208-estomac",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "descendent",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'œsophage",
+     "texte": "L'œsophage",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "l'estomac",
+     "texte": "L'estomac",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "malaxe",
+     "texte": "Il malaxe",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? On peut avaler même la tête en bas ! Les muscles de l'œsophage poussent les aliments jusqu'à l'estomac.",
+   "image": "lecon-208-tete-en-bas",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tête",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "muscles",
+     "texte": "Les muscles poussent",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · L'intestin grêle",
+   "texte": "Ensuite, dans l'intestin grêle, un long tuyau tout replié, les nutriments passent dans le sang.",
+   "image": "lecon-208-intestin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nutriments",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'intestin",
+     "texte": "L'intestin grêle",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "tuyau",
+     "texte": "Long tuyau replié",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "sang",
+     "texte": "Vers le sang",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Le sang",
+   "texte": "Le sang les apporte à tout le corps : muscles, cerveau, os.",
+   "image": "lecon-208-sang",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "muscles",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sang",
+     "texte": "Le sang",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "muscles",
+     "y": 0.78,
+     "liste": [
+      [
+       "muscles",
+       "muscles"
+      ],
+      [
+       "cerveau",
+       "cerveau"
+      ],
+      [
+       "os",
+       "os."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Le gros intestin",
+   "texte": "Ce qui ne sert pas va dans le gros intestin, puis sort par l'anus : ce sont les selles.",
+   "image": "assets/images/biologie/cours-208.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sort",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gros",
+     "texte": "Le gros intestin",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "selles",
+     "texte": "Les selles",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Attention !",
+   "texte": "[softly] Attention : les aliments ne vont jamais dans les poumons ! L'eau et les aliments passent tous par l'œsophage et l'estomac.",
+   "image": "assets/images/biologie/cours-208.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Jamais dans les poumons",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "equation",
+     "au": "L'eau",
+     "y": 0.62,
+     "gauche": "Eau",
+     "droite": "Aliments",
+     "resultat": "Même chemin"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la bouche, l'estomac, puis l'intestin grêle, où les nutriments passent dans le sang. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-208-bouche",
+       "texte": "La bouche",
+       "detail": "dents et salive",
+       "au": "bouche"
+      },
+      {
+       "image": "lecon-208-estomac",
+       "texte": "L'estomac",
+       "detail": "il malaxe",
+       "au": "l'estomac"
+      },
+      {
+       "image": "lecon-208-intestin",
+       "texte": "L'intestin grêle",
+       "detail": "vers le sang",
+       "au": "l'intestin"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

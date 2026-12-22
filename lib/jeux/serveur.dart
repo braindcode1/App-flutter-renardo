@@ -19,10 +19,20 @@ class ServeurJeux {
   static String? fichier(String chemin) {
     if (chemin.contains('..')) return null;
     if (chemin == '/' || chemin == '/index.html') return 'assets/jeux/index.html';
-    if (chemin == '/jeu.bundle.js') return 'assets/jeux/jeu.bundle.js';
+    if (chemin == '/scene') return 'assets/jeux/scene.html';
+    if (chemin == '/carte') return 'assets/jeux/carte.html';
+    if (const ['/jeu.bundle.js', '/scene-renardeau.bundle.js', '/scene-carte.bundle.js', '/scene-circuit.bundle.js'].contains(chemin)) return 'assets/jeux$chemin';
+    // circuit des jeux : page, modèles assets/3d/circuit/, affiches des jeux, Renardeau 2D officiel des affiches de repli
+    if (chemin == '/circuit') return 'assets/jeux/circuit.html';
+    if (RegExp(r'^/affiches/affiche-[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
+    if (RegExp(r'^/renardeau/renardeau-[a-z-]+\.webp$').hasMatch(chemin)) return 'assets$chemin';
     if (chemin == '/polices/Baloo2-ExtraBold.ttf') return 'assets/fonts/Baloo2-800.ttf';
-    if (RegExp(r'^/3d/(objets/)?[a-z0-9-]+\.glb$').hasMatch(chemin)) return 'assets$chemin';
+    if (chemin == '/3d/bouche.json') return 'assets/3d/bouche.json'; // la bouche mobile de Renardeau
+    if (RegExp(r'^/3d/(objets/|animaux/|objets-anim/|carte/|circuit/)?[a-z0-9-]+\.glb$').hasMatch(chemin)) return 'assets$chemin';
     if (RegExp(r'^/images/[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
+    // fond de la scène de Renardeau : l'illustration de la leçon
+    final fond = RegExp(r'^/fond/((histoire|anglais|francais|maths|ia|espagnol|biologie|chimie|emc|art|techno|geographie|terre|sport|logique|apprendre|securite|argent|cuisine|contes)/[a-z0-9-]+\.webp)$').firstMatch(chemin);
+    if (fond != null) return 'assets/images/${fond.group(1)}';
     return null;
   }
 
@@ -34,12 +44,52 @@ class ServeurJeux {
 
   Uri adresse(String jeu) => Uri.parse('http://127.0.0.1:${_serveur.port}/?jeu=$jeu');
 
+  static Future<ServeurJeux>? _partage;
+
+  /// Serveur commun à toutes les scènes de Renardeau, démarré une fois et gardé ouvert.
+  static Future<ServeurJeux> partage() => _partage ??= demarrer(const {}).catchError((Object e) {
+        _partage = null;
+        throw e;
+      });
+
+  /// Adresse de la scène de Renardeau (`cadre` : plein | boite ; `entree` : il arrive en marchant).
+  Uri adresseScene({String cadre = 'boite', bool entree = false}) => Uri.parse('http://127.0.0.1:${_serveur.port}/scene?cadre=$cadre${entree ? '&entree' : ''}');
+
+  /// Adresse de la carte « Mon école » (jeux-src/scene-carte.js).
+  Uri adresseCarte() => Uri.parse('http://127.0.0.1:${_serveur.port}/carte');
+
+  /// Noms des modèles de la carte présents dans l'application (`assets/3d/carte/<nom>.glb`) : la carte ne demande
+  /// que ceux-là et dessine les autres en code.
+  static Future<List<String>> modelesCarte([AssetBundle? bundle]) async {
+    final manifeste = await AssetManifest.loadFromAssetBundle(bundle ?? rootBundle);
+    final re = RegExp(r'^assets/3d/carte/([a-z0-9-]+)\.glb$');
+    return [for (final a in manifeste.listAssets()) ?re.firstMatch(a)?.group(1)]..sort();
+  }
+
+  /// Adresse du circuit des jeux.
+  Uri adresseCircuit() => Uri.parse('http://127.0.0.1:${_serveur.port}/circuit');
+
+  /// Noms (sans extension) des fichiers embarqués d'un dossier, ex. `assets/3d/circuit/` → {kart-renardeau, …}.
+  static Future<Set<String>> fichiers(String dossier, String extension, [AssetBundle? bundle]) async {
+    final manifeste = await AssetManifest.loadFromAssetBundle(bundle ?? rootBundle);
+    return {
+      for (final a in manifeste.listAssets())
+        if (a.startsWith(dossier) && a.endsWith(extension) && !a.substring(dossier.length).contains('/')) a.substring(dossier.length, a.length - extension.length),
+    };
+  }
+
+  /// Adresse locale d'une illustration de leçon (assets/images/…) pour le fond de la scène, ou null.
+  static String? adresseFond(String? image) {
+    final chemin = image == null ? null : '/fond/${image.replaceFirst('assets/images/', '')}';
+    return chemin != null && fichier(chemin) == image ? chemin : null;
+  }
+
   Future<void> _repondre(HttpRequest q) async {
     final r = q.response;
     try {
-      if (q.uri.path == '/config.json') {
+      if (q.uri.path == '/config.json' || q.uri.path == '/3d/carte/liste.json') {
         r.headers.set('content-type', _types['json']!);
-        r.add(utf8.encode(jsonEncode(config)));
+        r.add(utf8.encode(jsonEncode(q.uri.path == '/config.json' ? config : await modelesCarte())));
       } else {
         final f = fichier(q.uri.path);
         if (f == null) {

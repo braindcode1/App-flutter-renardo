@@ -1,0 +1,368 @@
+{
+ "num": 76,
+ "titre": "Athènes et la démocratie",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 76",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part à Athènes pour découvrir la démocratie. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-76.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Athènes et la démocratie"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Athènes puissante",
+   "texte": "[warmly] Au cinquième siècle avant Jésus-Christ, Athènes est très puissante, sous Périclès. Elle domine d'autres cités.",
+   "image": "lecon-76-parthenon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "puissante",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cinquième",
+     "texte": "Ve siècle av. J.-C.",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Périclès",
+     "texte": "Périclès",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "domine",
+     "texte": "Domine d'autres cités",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La démocratie",
+   "texte": "Athènes est une démocratie : le pouvoir appartient au peuple des citoyens. Ce mot vient du grec : dêmos, le peuple, et kratos, le pouvoir.",
+   "image": "assets/images/histoire/cours-76.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grec",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pouvoir",
+     "texte": "Le pouvoir au peuple",
+     "icone": "vote",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "equation",
+     "au": "dêmos",
+     "y": 0.62,
+     "gauche": "dêmos",
+     "droite": "kratos",
+     "resultat": "démocratie"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · L'Assemblée",
+   "texte": "[curious] Le citoyen a des droits. Il se réunit à l'Assemblée, sur la colline de la Pnyx, pour voter les lois et décider de la paix ou de la guerre.",
+   "image": "lecon-76-pnyx",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lois",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "droits",
+     "texte": "Ses droits",
+     "icone": "loi",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "lieu",
+     "au": "Pnyx",
+     "texte": "Colline de la Pnyx",
+     "x": 0.05,
+     "y": 0.27
+    },
+    {
+     "type": "puces",
+     "au": "lois",
+     "y": 0.78,
+     "liste": [
+      [
+       "les lois",
+       "lois"
+      ],
+      [
+       "la paix",
+       "paix"
+      ],
+      [
+       "la guerre",
+       "guerre."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "1 · Le tirage au sort",
+   "texte": "Il peut aussi être tiré au sort pour juger ou gouverner.",
+   "image": "lecon-76-tirage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tiré",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tiré",
+     "texte": "Tiré au sort",
+     "icone": "vote",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "juger",
+     "y": 0.78,
+     "liste": [
+      [
+       "juger",
+       "juger"
+      ],
+      [
+       "gouverner",
+       "gouverner."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Les devoirs",
+   "texte": "Le citoyen a aussi des devoirs : défendre la cité et participer aux fêtes religieuses.",
+   "image": "lecon-76-devoirs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "défendre",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "devoirs",
+     "texte": "Ses devoirs",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "défendre",
+     "y": 0.78,
+     "liste": [
+      [
+       "défendre la cité",
+       "défendre"
+      ],
+      [
+       "fêtes religieuses",
+       "fêtes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Les lieux",
+   "texte": "Sur l'agora, on se rencontre et on discute. Et sur l'Acropole se dresse le Parthénon, un temple dédié à la déesse Athéna, protectrice de la cité.",
+   "image": "lecon-76-agora",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Parthénon",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "l'agora",
+     "texte": "L'agora",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "l'Acropole",
+     "texte": "L'Acropole",
+     "x": 0.05,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "temple",
+     "texte": "Temple d'Athéna",
+     "icone": "maison",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-76-parthenon",
+    "au": "l'Acropole"
+   }
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "4 · Les limites",
+   "texte": "[softly] Mais attention : seuls les hommes libres, nés de parents athéniens, sont citoyens. Les femmes, les esclaves et les étrangers sont exclus.",
+   "image": "assets/images/histoire/cours-76.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Mais",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "seuls",
+     "texte": "Seuls les hommes libres",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "femmes",
+     "y": 0.78,
+     "liste": [
+      [
+       "les femmes",
+       "femmes"
+      ],
+      [
+       "les esclaves",
+       "esclaves"
+      ],
+      [
+       "les étrangers",
+       "étrangers"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'Assemblée, les droits et les devoirs du citoyen, et ceux qui sont exclus. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-76-pnyx",
+       "texte": "L'Assemblée",
+       "detail": "sur la Pnyx",
+       "au": "l'Assemblée"
+      },
+      {
+       "image": "lecon-76-tirage",
+       "texte": "Des droits",
+       "detail": "voter, juger",
+       "au": "droits"
+      },
+      {
+       "image": "lecon-76-devoirs",
+       "texte": "Des devoirs",
+       "detail": "défendre la cité",
+       "au": "devoirs"
+      },
+      {
+       "image": "assets/images/histoire/cours-76.webp",
+       "texte": "Les exclus",
+       "detail": "femmes, esclaves, étrangers",
+       "au": "exclus"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

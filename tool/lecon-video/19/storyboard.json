@@ -1,0 +1,304 @@
+{
+ "num": 19,
+ "titre": "J'invente une histoire",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 19",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas inventer ta propre histoire. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-19.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "J'invente une histoire"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les ingrédients",
+   "texte": "[warmly] Une histoire a un héros, un lieu, un problème et une solution.",
+   "image": "lecon-19-histoire-ingredients",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "héros",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "histoire",
+     "texte": "Une histoire, c'est…",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "héros",
+     "y": 0.78,
+     "liste": [
+      [
+       "un héros",
+       "héros"
+      ],
+      [
+       "un lieu",
+       "lieu"
+      ],
+      [
+       "un problème",
+       "problème"
+      ],
+      [
+       "une solution",
+       "solution."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Tu choisis",
+   "texte": "[curious] Qui sera ton héros ? Où vit-il ? Quel problème va-t-il rencontrer, et quelle solution va-t-il trouver ? Choisis-les toi-même !",
+   "image": "lecon-19-choisir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Qui",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "toi-même",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Choisis",
+     "texte": "Tu choisis !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'IA t'aide",
+   "texte": "Ensuite, l'IA peut t'aider. Elle te donne des idées pour la suite, ou des mots pour décrire.",
+   "image": "lecon-19-ia-aide",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "idées",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'IA",
+     "texte": "L'IA t'aide",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "idées",
+     "y": 0.78,
+     "liste": [
+      [
+       "des idées pour la suite",
+       "idées"
+      ],
+      [
+       "des mots pour décrire",
+       "mots"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "C'est toi l'auteur",
+   "texte": "[warmly] Mais attention : c'est toi l'auteur ! Tu gardes ce que tu aimes, et tu changes ce qui ne te plaît pas.",
+   "image": "lecon-19-auteur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "aimes",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'auteur",
+     "texte": "C'est toi l'auteur !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "gardes",
+     "y": 0.78,
+     "liste": [
+      [
+       "Tu gardes",
+       "gardes"
+      ],
+      [
+       "Tu changes",
+       "changes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Les auteurs de livres réécrivent souvent leur histoire plusieurs fois avant d'être contents.",
+   "image": "lecon-19-reecrire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plusieurs",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "réécrivent",
+     "texte": "Réécrire plusieurs fois",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le moment magique",
+   "texte": "[cheerfully] Et quand ton histoire est finie, lis-la à voix haute à ta famille. C'est ça, le vrai moment magique !",
+   "image": "lecon-19-lecture-famille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lis-la",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "voix",
+     "texte": "À voix haute",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "famille",
+     "texte": "Avec ta famille",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "magique",
+     "texte": "Moment magique",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un héros, un lieu, un problème, une solution. Tu choisis, l'IA t'aide, et c'est toi l'auteur ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-19-histoire-ingredients",
+       "texte": "Les ingrédients",
+       "detail": "héros, lieu, problème, solution",
+       "au": "héros"
+      },
+      {
+       "image": "lecon-19-ia-aide",
+       "texte": "L'IA t'aide",
+       "detail": "idées et mots",
+       "au": "l'IA"
+      },
+      {
+       "image": "lecon-19-auteur",
+       "texte": "Toi, l'auteur",
+       "detail": "tu gardes ou tu changes",
+       "au": "l'auteur"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

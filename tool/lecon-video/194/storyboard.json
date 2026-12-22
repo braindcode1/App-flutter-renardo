@@ -1,0 +1,296 @@
+{
+ "num": 194,
+ "titre": "El cuerpo : les parties du corps",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 194",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend les parties du corps en espagnol. Le corps se dit el cuerpo. C'est parti !",
+   "image": "assets/images/espagnol/cours-194.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "El cuerpo : les parties du corps"
+    },
+    {
+     "type": "badge",
+     "au": "cuerpo",
+     "texte": "el cuerpo = le corps",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La tête",
+   "texte": "[curious] En haut, il y a la cabeza, la tête. Sur le visage, il y a los ojos, les yeux, et la nariz, le nez.",
+   "image": "lecon-194-visage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "haut",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cabeza",
+     "texte": "la cabeza = la tête",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "ojos",
+     "y": 0.78,
+     "liste": [
+      [
+       "los ojos = les yeux",
+       "ojos"
+      ],
+      [
+       "la nariz = le nez",
+       "nariz"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le visage",
+   "texte": "Il y a aussi la boca, la bouche, et las orejas, les oreilles.",
+   "image": "lecon-194-visage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "orejas",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "boca",
+     "y": 0.78,
+     "liste": [
+      [
+       "la boca = la bouche",
+       "boca"
+      ],
+      [
+       "las orejas = les oreilles",
+       "orejas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le bras et la main",
+   "texte": "Ensuite, el brazo, c'est le bras, et la mano, c'est la main. Attention : la mano est un mot féminin, même s'il se termine par -o !",
+   "image": "lecon-194-bras-main",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "brazo",
+     "y": 0.78,
+     "liste": [
+      [
+       "el brazo = le bras",
+       "brazo"
+      ],
+      [
+       "la mano = la main",
+       "mano"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "féminin",
+     "texte": "la mano : féminin !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · La jambe et le pied",
+   "texte": "Et pour finir, la pierna, c'est la jambe, et el pie, c'est le pied.",
+   "image": "lecon-194-jambe-pied",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pie",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "pierna",
+     "y": 0.78,
+     "liste": [
+      [
+       "la pierna = la jambe",
+       "pierna"
+      ],
+      [
+       "el pie = le pied",
+       "pie"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · J'ai mal !",
+   "texte": "[softly] Pour dire où tu as mal, on dit : Me duele la cabeza. Ça veut dire « j'ai mal à la tête ».",
+   "image": "lecon-194-mal-tete",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "duele",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "duele",
+     "texte": "Me duele la cabeza",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "veut",
+     "texte": "J'ai mal à la tête",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Simón dice",
+   "texte": "[cheerfully] Joue à Simón dice, le « Jacques a dit » espagnol ! Simón dice : tócate la nariz, touche ton nez. Bouger en parlant aide à retenir !",
+   "image": "lecon-194-simon-dice",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Joue",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "Bouger",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Simón",
+     "texte": "Simón dice = Jacques a dit",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "tócate",
+     "texte": "tócate la nariz = touche ton nez",
+     "x": 0.1,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la cabeza, los ojos, la nariz et la boca. El brazo et la mano. La pierna et el pie. Et Me duele, pour dire où tu as mal. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "cabeza",
+     "cartes": [
+      {
+       "image": "lecon-194-visage",
+       "texte": "La cabeza",
+       "detail": "la tête et le visage",
+       "au": "cabeza"
+      },
+      {
+       "image": "lecon-194-bras-main",
+       "texte": "El brazo, la mano",
+       "detail": "le bras, la main",
+       "au": "brazo"
+      },
+      {
+       "image": "lecon-194-jambe-pied",
+       "texte": "La pierna, el pie",
+       "detail": "la jambe, le pied",
+       "au": "pierna"
+      },
+      {
+       "image": "lecon-194-mal-tete",
+       "texte": "Me duele",
+       "detail": "j'ai mal",
+       "au": "duele"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

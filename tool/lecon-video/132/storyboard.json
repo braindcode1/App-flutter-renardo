@@ -1,0 +1,296 @@
+{
+ "num": 132,
+ "titre": "Les solides",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 132",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les solides : le cube, le pavé, la boule, le cylindre et le cône. C'est parti !",
+   "image": "assets/images/maths/cours-132.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les solides"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les solides",
+   "texte": "[warmly] Les solides sont des objets en volume. Tu peux les prendre dans la main !",
+   "image": "assets/images/maths/cours-132.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "main",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "volume",
+     "texte": "Objets en volume",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "main",
+     "texte": "Dans la main",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Une face",
+   "texte": "[curious] Et une face, c'est quoi ? Une face, c'est une partie plate du solide.",
+   "image": "lecon-132-face",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "quoi",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "plate",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plate",
+     "texte": "Une face = partie plate",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Le cube",
+   "texte": "Le cube a 6 faces, toutes des carrés pareils. Comme un dé !",
+   "image": "lecon-132-cube-de",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "6",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cube",
+     "texte": "Le cube",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "compteur",
+     "au": "6",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 6,
+     "legende": "faces",
+     "fin": "Comme"
+    },
+    {
+     "type": "badge",
+     "au": "carrés",
+     "texte": "Des carrés pareils",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Le pavé",
+   "texte": "[cheerfully] Le pavé, lui, ressemble à une boîte à chaussures.",
+   "image": "lecon-132-pave-boite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "boîte",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pavé",
+     "texte": "Le pavé",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "boîte",
+     "texte": "Une boîte à chaussures",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · La boule",
+   "texte": "[excited] La boule roule dans tous les sens ! Hop, hop, hop !",
+   "image": "lecon-132-boule",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "roule",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "boule",
+     "texte": "La boule",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "roule",
+     "texte": "Elle roule partout",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Cylindre et cône",
+   "texte": "Le cylindre ressemble à une boîte de conserve. Et le cône ressemble à un cornet de glace. Miam !",
+   "image": "lecon-132-cylindre-conserve",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Miam",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cylindre",
+     "texte": "Le cylindre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "cône",
+     "texte": "Le cône",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "conserve",
+     "y": 0.78,
+     "liste": [
+      [
+       "une conserve",
+       "conserve"
+      ],
+      [
+       "un cornet de glace",
+       "cornet"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-132-cone-glace",
+    "au": "cône"
+   }
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le cube, comme un dé. Le pavé, comme une boîte. La boule, qui roule. Le cylindre et le cône. Cherche-les dans ta cuisine ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-132-cube-de",
+       "texte": "Le cube",
+       "detail": "comme un dé",
+       "au": "cube"
+      },
+      {
+       "image": "lecon-132-pave-boite",
+       "texte": "Le pavé",
+       "detail": "comme une boîte",
+       "au": "pavé"
+      },
+      {
+       "image": "lecon-132-boule",
+       "texte": "La boule",
+       "detail": "elle roule",
+       "au": "boule"
+      },
+      {
+       "image": "lecon-132-cylindre-conserve",
+       "texte": "Cylindre et cône",
+       "detail": "conserve et cornet",
+       "au": "cylindre"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

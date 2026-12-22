@@ -1,0 +1,313 @@
+{
+ "num": 256,
+ "titre": "Protéger la planète au quotidien",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 256",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais te montrer des petits gestes pour protéger la planète. Chaque jour, ils comptent ! C'est parti !",
+   "image": "assets/images/emc/cours-256.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Protéger la planète au quotidien"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Réduire",
+   "texte": "[curious] D'abord, on peut réduire ses déchets. Prends une gourde plutôt que des bouteilles en plastique. Une bouteille jetée dans la nature peut mettre des centaines d'années à se dégrader !",
+   "image": "lecon-256-gourde",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "centaines",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "réduire",
+     "texte": "Réduire ses déchets",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "gourde",
+     "texte": "Une gourde",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "centaines",
+     "texte": "Des centaines d'années",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Réutiliser",
+   "texte": "[cheerfully] Ensuite, on réutilise. Un pot de confiture vide devient une boîte à crayons !",
+   "image": "lecon-256-pot-crayons",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "devient",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "réutilise",
+     "texte": "Réutiliser",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "boîte",
+     "texte": "Une boîte à crayons",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Trier",
+   "texte": "Enfin, on trie pour recycler. Le verre, le papier et les emballages vont dans les bonnes poubelles.",
+   "image": "lecon-256-tri",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "verre",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "trie",
+     "texte": "Trier pour recycler",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "verre",
+     "y": 0.78,
+     "liste": [
+      [
+       "verre",
+       "verre"
+      ],
+      [
+       "papier",
+       "papier"
+      ],
+      [
+       "emballages",
+       "emballages"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · L'eau",
+   "texte": "[warmly] On économise l'eau en fermant le robinet pendant le brossage des dents. Et on préfère une douche à un bain.",
+   "image": "lecon-256-robinet",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "douche",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'eau",
+     "texte": "Économiser l'eau",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "robinet",
+     "y": 0.78,
+     "liste": [
+      [
+       "Fermer le robinet",
+       "robinet"
+      ],
+      [
+       "Une douche",
+       "douche"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · L'énergie",
+   "texte": "On économise l'énergie en éteignant la lumière quand on quitte une pièce. Et marcher ou faire du vélo pollue moins que prendre la voiture.",
+   "image": "lecon-256-lumiere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "éteignant",
+     "geste": "Idee"
+    },
+    {
+     "au": "vélo",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "éteignant",
+     "texte": "Éteindre la lumière",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "vélo",
+     "texte": "Marcher ou pédaler",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-256-velo",
+    "au": "marcher"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "6 · La biodiversité",
+   "texte": "[softly] Respecter les plantes et les animaux protège la biodiversité.",
+   "image": "assets/images/emc/cours-256.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Respecter",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "biodiversité",
+     "texte": "La biodiversité",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "plantes",
+     "y": 0.78,
+     "liste": [
+      [
+       "les plantes",
+       "plantes"
+      ],
+      [
+       "les animaux",
+       "animaux"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on réduit, on réutilise et on trie ses déchets. On économise l'eau et l'énergie. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-256-gourde",
+       "texte": "Réduire",
+       "detail": "une gourde",
+       "au": "réduit"
+      },
+      {
+       "image": "lecon-256-tri",
+       "texte": "Trier",
+       "detail": "les bonnes poubelles",
+       "au": "trie"
+      },
+      {
+       "image": "lecon-256-robinet",
+       "texte": "L'eau",
+       "detail": "fermer le robinet",
+       "au": "l'eau"
+      },
+      {
+       "image": "lecon-256-lumiere",
+       "texte": "L'énergie",
+       "detail": "éteindre la lumière",
+       "au": "l'énergie"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

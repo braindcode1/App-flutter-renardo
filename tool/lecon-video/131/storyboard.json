@@ -1,0 +1,321 @@
+{
+ "num": 131,
+ "titre": "Mes premiers problèmes",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 131",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va résoudre nos premiers problèmes de maths. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-131.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mes premiers problèmes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Étape 1 · Lire",
+   "texte": "[warmly] Pour résoudre un problème, il y a 4 étapes. D'abord, je lis l'histoire deux fois.",
+   "image": "lecon-131-lire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "4",
+     "geste": "Compter"
+    },
+    {
+     "au": "lis",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "4",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 4,
+     "legende": "étapes",
+     "fin": "D'abord"
+    },
+    {
+     "type": "badge",
+     "au": "lis",
+     "texte": "1. Je lis 2 fois",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Étape 2 · Dessiner",
+   "texte": "Ensuite, je dessine ou je fais un schéma. Dessiner, ce n'est pas tricher : c'est la meilleure façon de comprendre !",
+   "image": "lecon-131-dessiner",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "meilleure",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dessine",
+     "texte": "2. Je dessine",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "tricher",
+     "texte": "Ce n'est pas tricher",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Étapes 3 et 4",
+   "texte": "Puis je choisis le calcul. Et enfin, je réponds par une phrase.",
+   "image": "lecon-131-calculer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "choisis",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "choisis",
+     "texte": "3. Je choisis le calcul",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "réponds",
+     "texte": "4. Je réponds par une phrase",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Un exemple",
+   "texte": "[curious] Un exemple : Jan a 3 paquets de 20 biscuits. Combien a-t-il de biscuits ?",
+   "image": "lecon-131-biscuits",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Combien",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "3",
+     "texte": "3 paquets",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "20",
+     "texte": "20 biscuits chacun",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "Combien",
+     "texte": "Combien en tout ?",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le calcul",
+   "texte": "Jan a trois fois vingt biscuits : 20 plus 20 plus 20, ça fait 60. Il a 60 biscuits !",
+   "image": "lecon-131-biscuits",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Il",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "trois",
+     "texte": "3 fois 20",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "equation",
+     "au": "20",
+     "y": 0.62,
+     "gauche": "20 + 20",
+     "droite": "20",
+     "resultat": "60"
+    },
+    {
+     "type": "badge",
+     "au": "Il",
+     "texte": "Il a 60 biscuits",
+     "x": 0.45,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le mot « fois »",
+   "texte": "[softly] Le mot « fois » annonce la multiplication. Tu l'apprendras au CE1 !",
+   "image": "lecon-131-biscuits",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "annonce",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "multiplication",
+     "texte": "fois = multiplication",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "CE1",
+     "texte": "Au CE1",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Les plus vieux problèmes de maths connus ont été écrits en Égypte, il y a près de 4 000 ans !",
+   "image": "lecon-131-egypte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "4",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Égypte",
+     "texte": "Égypte",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "duree",
+     "au": "4",
+     "texte": "4 000 ans",
+     "x": 0.7,
+     "y": 0.12
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : je lis deux fois, je dessine, je choisis le calcul, et je réponds par une phrase. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-131-lire",
+       "texte": "Je lis",
+       "detail": "deux fois",
+       "au": "lis"
+      },
+      {
+       "image": "lecon-131-dessiner",
+       "texte": "Je dessine",
+       "detail": "ou un schéma",
+       "au": "dessine"
+      },
+      {
+       "image": "lecon-131-calculer",
+       "texte": "Je calcule",
+       "detail": "je choisis le calcul",
+       "au": "choisis"
+      },
+      {
+       "image": "lecon-131-biscuits",
+       "texte": "Je réponds",
+       "detail": "par une phrase",
+       "au": "réponds"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "num": 238,
+ "titre": "Dire ce que je ressens",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 238",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va apprendre à dire ce que tu ressens. Tu es prêt ? C'est parti !",
+   "image": "assets/images/emc/cours-238.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Dire ce que je ressens"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une émotion forte",
+   "texte": "[warmly] Quand une émotion est très forte, elle peut déborder, comme une rivière. Pour aller mieux, on peut la dire avec des mots.",
+   "image": "lecon-238-riviere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Pour",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "forte",
+     "texte": "Émotion très forte",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "mots",
+     "texte": "La dire avec des mots",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Commencer par « Je »",
+   "texte": "On commence par « Je ». Je suis en colère parce que tu as pris mon crayon. Je suis triste parce que je n'ai pas gagné.",
+   "image": "lecon-238-crayon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "colère",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "commence",
+     "texte": "Commencer par « Je »",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "colère",
+     "y": 0.78,
+     "liste": [
+      [
+       "Je suis en colère",
+       "colère"
+      ],
+      [
+       "Je suis triste",
+       "triste"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Sans taper",
+   "texte": "[softly] On dit ce qu'on ressent et pourquoi. Mais on ne tape pas, on ne crie pas, on n'insulte pas.",
+   "image": "assets/images/emc/cours-238.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "crie",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ressent",
+     "texte": "Ce qu'on ressent",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "pourquoi",
+     "texte": "Et pourquoi",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "tape",
+     "y": 0.78,
+     "liste": [
+      [
+       "On ne tape pas",
+       "tape"
+      ],
+      [
+       "On ne crie pas",
+       "crie"
+      ],
+      [
+       "On n'insulte pas",
+       "n'insulte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Se calmer",
+   "texte": "[curious] Et si la colère est trop grosse ? On peut d'abord respirer lentement, comme si on soufflait sur une plume, ou aller au coin calme.",
+   "image": "lecon-238-plume",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grosse",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "respirer",
+     "texte": "Respirer lentement",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "coin",
+     "texte": "Le coin calme",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ],
+   "image2": {
+    "nom": "lecon-238-coin-calme",
+    "au": "coin"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Respirer lentement et profondément aide vraiment à se calmer : cela ralentit les battements du cœur.",
+   "image": "lecon-238-respirer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vraiment",
+     "geste": "Surpris"
+    },
+    {
+     "au": "cœur",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "profondément",
+     "texte": "Respirer profondément",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "ralentit",
+     "texte": "Le cœur ralentit",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · En parler",
+   "texte": "[warmly] On peut aussi parler à un adulte de confiance : un parent, la maîtresse ou le maître. Et on écoute aussi ce que les autres ressentent.",
+   "image": "lecon-238-confiance",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "adulte",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "adulte",
+     "texte": "Adulte de confiance",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "parent",
+     "y": 0.78,
+     "liste": [
+      [
+       "un parent",
+       "parent"
+      ],
+      [
+       "la maîtresse",
+       "maîtresse"
+      ],
+      [
+       "le maître",
+       "maître"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "écoute",
+     "texte": "On écoute les autres",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on dit avec des mots ce qu'on ressent et pourquoi. On respire lentement. Et on parle à un adulte de confiance. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-238-crayon",
+       "texte": "Le dire avec des mots",
+       "detail": "ce que je ressens et pourquoi",
+       "au": "mots"
+      },
+      {
+       "image": "lecon-238-plume",
+       "texte": "Respirer lentement",
+       "detail": "pour se calmer",
+       "au": "respire"
+      },
+      {
+       "image": "lecon-238-confiance",
+       "texte": "Un adulte de confiance",
+       "detail": "pour en parler",
+       "au": "adulte"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "num": 276,
+ "titre": "L'art d'aujourd'hui : collage et street art",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 276",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre l'art d'aujourd'hui : le collage et le street art. Tu es prêt ? C'est parti !",
+   "image": "assets/images/art/cours-276.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Collage et street art"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le collage",
+   "texte": "[curious] Un collage, c'est quoi ? On assemble des morceaux de papier, de tissu, de journal ou d'images, collés sur un support.",
+   "image": "lecon-276-collage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "c'est",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "papier",
+     "y": 0.78,
+     "liste": [
+      [
+       "papier",
+       "papier"
+      ],
+      [
+       "tissu",
+       "tissu"
+      ],
+      [
+       "journal",
+       "journal"
+      ],
+      [
+       "images",
+       "d'images"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "support",
+     "texte": "Sur un support",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les premiers collages",
+   "texte": "Vers 1912, Picasso et Braque ont été parmi les premiers à coller des papiers dans leurs tableaux.",
+   "image": "lecon-276-papiers-colles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "premiers",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "1912",
+     "texte": "Vers 1912",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "Picasso",
+     "texte": "Picasso et Braque",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "coller",
+     "texte": "Papiers collés",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Henri Matisse",
+   "texte": "[warmly] Plus tard, Henri Matisse a découpé des formes dans des papiers peints à la gouache. À la fin de sa vie, malade, il créait surtout avec des ciseaux !",
+   "image": "lecon-276-formes-gouache",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ciseaux",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Henri",
+     "texte": "Henri Matisse",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "gouache",
+     "texte": "Papiers peints à la gouache",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "ciseaux",
+     "texte": "Avec des ciseaux",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-276-matisse-ciseaux",
+    "au": "fin"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Le street art",
+   "texte": "[excited] Le street art, ou art urbain, est un art créé dans la rue : grandes fresques sur les murs, graffitis, mosaïques, affiches collées.",
+   "image": "lecon-276-fresque-rue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rue",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "urbain",
+     "texte": "Art urbain",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "fresques",
+     "y": 0.78,
+     "liste": [
+      [
+       "fresques",
+       "fresques"
+      ],
+      [
+       "graffitis",
+       "graffitis"
+      ],
+      [
+       "mosaïques",
+       "mosaïques"
+      ],
+      [
+       "affiches",
+       "affiches"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Le pochoir",
+   "texte": "Beaucoup d'artistes utilisent le pochoir : un carton découpé qui permet de peindre plusieurs fois la même forme.",
+   "image": "lecon-276-pochoir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plusieurs",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pochoir",
+     "texte": "Le pochoir",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "carton",
+     "texte": "Un carton découpé",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "plusieurs",
+     "texte": "La même forme",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "2 · Des murs autorisés",
+   "texte": "[softly] Attention : on ne peint que sur des murs autorisés. Aujourd'hui, des villes invitent des artistes à décorer leurs murs.",
+   "image": "lecon-276-mur-ville",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Chut"
+    },
+    {
+     "au": "invitent",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "autorisés",
+     "texte": "Murs autorisés",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "villes",
+     "texte": "Les villes invitent",
+     "icone": "maison",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le collage assemble des morceaux collés. Le street art se crée dans la rue, souvent avec un pochoir. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-276-collage",
+       "texte": "Le collage",
+       "detail": "des morceaux collés",
+       "au": "collage"
+      },
+      {
+       "image": "lecon-276-fresque-rue",
+       "texte": "Le street art",
+       "detail": "dans la rue",
+       "au": "street"
+      },
+      {
+       "image": "lecon-276-pochoir",
+       "texte": "Le pochoir",
+       "detail": "la même forme",
+       "au": "pochoir"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "num": 68,
+ "titre": "Mesurer et découper le temps",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 68",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va apprendre à mesurer et à découper le temps. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-68.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mesurer et découper le temps"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les unités du temps",
+   "texte": "[warmly] Pour se repérer, on découpe le temps en unités : la seconde, la minute, l'heure, le jour, la semaine, le mois et l'année.",
+   "image": "assets/images/histoire/cours-68.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seconde",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "unités",
+     "texte": "Les unités du temps",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "seconde",
+     "y": 0.78,
+     "liste": [
+      [
+       "seconde, minute",
+       "seconde"
+      ],
+      [
+       "heure, jour",
+       "l'heure"
+      ],
+      [
+       "semaine, mois, année",
+       "semaine"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Siècle et millénaire",
+   "texte": "[curious] Et pour les très longues durées ? Un siècle, c'est 100 ans. Un millénaire, c'est 1 000 ans !",
+   "image": "assets/images/histoire/cours-68.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "siècle",
+     "geste": "Compter"
+    },
+    {
+     "au": "1@2",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "100",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 100,
+     "legende": "ans : un siècle",
+     "fin": "millénaire"
+    },
+    {
+     "type": "compteur",
+     "au": "1@2",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1000,
+     "legende": "ans : un millénaire"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'horloge solaire",
+   "texte": "Au fil de l'histoire, les humains ont inventé des instruments pour mesurer le temps. D'abord, l'horloge solaire : l'ombre d'un bâton tourne avec le Soleil.",
+   "image": "lecon-68-horloge-solaire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Soleil",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'horloge",
+     "texte": "Horloge solaire",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "l'ombre",
+     "texte": "L'ombre tourne",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Eau et sable",
+   "texte": "Puis la clepsydre, une horloge à eau : on regarde le niveau de l'eau monter ou descendre. Et aussi le sablier !",
+   "image": "lecon-68-clepsydre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "niveau",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "clepsydre",
+     "texte": "Clepsydre : horloge à eau",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "sablier",
+     "texte": "Le sablier",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-68-sablier",
+    "au": "sablier"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "De plus en plus précis",
+   "texte": "[excited] Ensuite sont arrivées l'horloge mécanique, l'horloge à quartz et l'horloge atomique. Des instruments de plus en plus précis !",
+   "image": "lecon-68-horloges",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "atomique",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "mécanique",
+     "y": 0.78,
+     "liste": [
+      [
+       "Horloge mécanique",
+       "mécanique"
+      ],
+      [
+       "Horloge à quartz",
+       "quartz"
+      ],
+      [
+       "Horloge atomique",
+       "atomique"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "précis",
+     "texte": "De plus en plus précis",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les périodes de l'histoire",
+   "texte": "Les historiens découpent aussi le passé en grandes périodes. Mais attention : c'est une convention. Ce découpage a été choisi par des humains, et il est parfois débattu.",
+   "image": "lecon-68-frise",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "convention",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "périodes",
+     "texte": "Grandes périodes",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "convention",
+     "texte": "Une convention",
+     "icone": "loi",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "débattu",
+     "texte": "Parfois débattu",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[cheerfully] On récapitule : des unités pour se repérer, des instruments pour mesurer, et des périodes choisies par les humains. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/histoire/cours-68.webp",
+       "texte": "Les unités",
+       "detail": "pour se repérer",
+       "au": "unités"
+      },
+      {
+       "image": "lecon-68-horloges",
+       "texte": "Les instruments",
+       "detail": "pour mesurer",
+       "au": "instruments"
+      },
+      {
+       "image": "lecon-68-frise",
+       "texte": "Les périodes",
+       "detail": "choisies par les humains",
+       "au": "périodes"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

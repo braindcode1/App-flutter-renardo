@@ -1,0 +1,346 @@
+{
+ "num": 36,
+ "titre": "Pourquoi voter, c'est important ?",
+ "matiere": "Citoyenneté",
+ "couleur": "#1F4E9C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 36",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais t'expliquer pourquoi voter, c'est important. C'est parti !",
+   "image": "assets/images/ia/cours-36.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Pourquoi voter, c'est important ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Choisir ensemble",
+   "texte": "[warmly] Voter, c'est choisir ensemble les personnes qui vont décider : construire une école, réparer une route, écrire une loi.",
+   "image": "lecon-36-choisir-ensemble",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "construire",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "choisir",
+     "texte": "Choisir ensemble",
+     "icone": "vote",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "construire",
+     "y": 0.78,
+     "liste": [
+      [
+       "une école",
+       "construire"
+      ],
+      [
+       "une route",
+       "réparer"
+      ],
+      [
+       "une loi",
+       "écrire"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Une voix chacun",
+   "texte": "Chaque citoyen a une voix, et toutes les voix comptent pareil.",
+   "image": "lecon-36-urne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pareil",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "voix",
+     "texte": "Une voix chacun",
+     "icone": "vote",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "pareil",
+     "texte": "Toutes comptent pareil",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Un droit précieux",
+   "texte": "[softly] Ce droit n'a pas toujours existé pour tout le monde, et il n'existe pas dans tous les pays. C'est pour cela qu'on dit qu'il est précieux.",
+   "image": "lecon-36-precieux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "précieux",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "n'existe",
+     "texte": "Pas dans tous les pays",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "précieux",
+     "texte": "Un droit précieux",
+     "icone": "loi",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Après le vote",
+   "texte": "Après le vote, on accepte le résultat, même si son candidat a perdu. On pourra voter de nouveau à l'élection suivante.",
+   "image": "lecon-36-resultat",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "accepte",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "accepte",
+     "texte": "On accepte le résultat",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "suivante",
+     "texte": "Élection suivante",
+     "icone": "vote",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "S'informer",
+   "texte": "[curious] Avant de choisir, les adultes s'informent : ils lisent, écoutent et comparent les idées.",
+   "image": "lecon-36-informer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lisent",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "s'informent",
+     "texte": "S'informer",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "lisent",
+     "y": 0.78,
+     "liste": [
+      [
+       "lire",
+       "lisent"
+      ],
+      [
+       "écouter",
+       "écoutent"
+      ],
+      [
+       "comparer",
+       "comparent"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Attention !",
+   "texte": "Attention : pendant une élection, de fausses informations et de fausses images, parfois fabriquées avec une IA, peuvent circuler. On vérifie toujours avec plusieurs sources sérieuses.",
+   "image": "lecon-36-verifier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Surpris"
+    },
+    {
+     "au": "vérifie",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Attention",
+     "texte": "Attention !",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "IA",
+     "texte": "Fausses images avec une IA",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "plusieurs",
+     "texte": "Plusieurs sources sérieuses",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Et toi ?",
+   "texte": "[cheerfully] À l'école aussi, on vote ! Tu ne votes pas encore aux élections, mais tu peux déjà apprendre à écouter, à donner ton avis et à respecter celui des autres.",
+   "image": "assets/images/ia/cours-36.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vote",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'école",
+     "texte": "À l'école aussi",
+     "icone": "vote",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "écouter",
+     "y": 0.78,
+     "liste": [
+      [
+       "écouter",
+       "écouter"
+      ],
+      [
+       "donner ton avis",
+       "donner"
+      ],
+      [
+       "respecter",
+       "respecter"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : chaque voix compte, on accepte le résultat, et on vérifie les informations. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-36-urne",
+       "texte": "Chaque voix compte",
+       "detail": "toutes pareil",
+       "au": "voix"
+      },
+      {
+       "image": "lecon-36-resultat",
+       "texte": "On accepte le résultat",
+       "detail": "même si on perd",
+       "au": "accepte"
+      },
+      {
+       "image": "lecon-36-verifier",
+       "texte": "On vérifie",
+       "detail": "plusieurs sources",
+       "au": "vérifie"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

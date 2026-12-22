@@ -1,0 +1,321 @@
+{
+ "num": 274,
+ "titre": "Les monuments : châteaux et cathédrales",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 274",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part découvrir les châteaux et les cathédrales. Tu es prêt ? C'est parti !",
+   "image": "assets/images/art/cours-274.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Châteaux et cathédrales"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le château fort",
+   "texte": "[curious] Au Moyen Âge, les seigneurs construisent des châteaux forts pour se défendre. Il y a un donjon, de hauts remparts avec des créneaux, des douves et un pont-levis.",
+   "image": "lecon-274-chateau-fort",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "donjon",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "défendre",
+     "texte": "Pour se défendre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "donjon",
+     "y": 0.78,
+     "liste": [
+      [
+       "donjon",
+       "donjon"
+      ],
+      [
+       "remparts",
+       "remparts"
+      ],
+      [
+       "douves",
+       "douves"
+      ],
+      [
+       "pont-levis",
+       "pont-levis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · L'église romane",
+   "texte": "[warmly] On bâtit aussi des églises. Les églises romanes ont des murs épais, de petites fenêtres et des arcs arrondis.",
+   "image": "lecon-274-eglise-romane",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "arrondis",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "romanes",
+     "texte": "Art roman",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "murs",
+     "y": 0.78,
+     "liste": [
+      [
+       "murs épais",
+       "murs"
+      ],
+      [
+       "petites fenêtres",
+       "petites"
+      ],
+      [
+       "arcs arrondis",
+       "arcs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · La cathédrale gothique",
+   "texte": "[excited] Plus tard, les cathédrales gothiques, comme Notre-Dame de Paris, montent très haut. Leurs arcs sont brisés, c'est-à-dire pointus.",
+   "image": "lecon-274-notre-dame",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "haut",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gothiques",
+     "texte": "Art gothique",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "lieu",
+     "au": "Notre-Dame",
+     "texte": "Notre-Dame de Paris",
+     "x": 0.45,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "pointus",
+     "texte": "Arcs pointus",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les vitraux",
+   "texte": "Leurs grandes fenêtres sont décorées de vitraux : des images en verre coloré.",
+   "image": "lecon-274-vitraux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "coloré",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vitraux",
+     "texte": "Les vitraux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "verre",
+     "texte": "Du verre coloré",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · La Renaissance",
+   "texte": "À la Renaissance, les rois font construire des châteaux plus confortables, avec de grandes fenêtres et des jardins, comme Chambord, parmi les châteaux de la Loire.",
+   "image": "lecon-274-chambord",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "confortables",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Renaissance",
+     "texte": "Renaissance",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "grandes",
+     "texte": "Fenêtres et jardins",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "Chambord",
+     "texte": "Chambord · Loire",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? À Chambord, un célèbre escalier à double révolution permet à deux personnes de monter et descendre en même temps, sans jamais se croiser !",
+   "image": "lecon-274-escalier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "croiser",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "escalier",
+     "texte": "Escalier à double révolution",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "deux",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 2,
+     "legende": "personnes"
+    },
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Jamais croisées",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le château fort pour se défendre. Arcs arrondis, c'est roman ; arcs pointus, c'est gothique. Et le château de la Renaissance, plus confortable. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-274-chateau-fort",
+       "texte": "Château fort",
+       "detail": "pour se défendre",
+       "au": "fort"
+      },
+      {
+       "image": "lecon-274-eglise-romane",
+       "texte": "Roman",
+       "detail": "arcs arrondis",
+       "au": "roman"
+      },
+      {
+       "image": "lecon-274-notre-dame",
+       "texte": "Gothique",
+       "detail": "arcs pointus",
+       "au": "gothique"
+      },
+      {
+       "image": "lecon-274-chambord",
+       "texte": "Renaissance",
+       "detail": "plus confortable",
+       "au": "Renaissance"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

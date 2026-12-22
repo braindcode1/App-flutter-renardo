@@ -1,0 +1,297 @@
+{
+ "num": 151,
+ "titre": "Les tableaux et les diagrammes",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 151",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à lire et à construire des tableaux et des diagrammes. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-151.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les tableaux et les diagrammes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le tableau",
+   "texte": "[warmly] Pour présenter des données, on peut faire un tableau. Un tableau, ce sont des lignes et des colonnes.",
+   "image": "lecon-151-tableau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tableau",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "données",
+     "texte": "Présenter des données",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "equation",
+     "au": "lignes",
+     "y": 0.62,
+     "gauche": "Lignes",
+     "droite": "Colonnes",
+     "resultat": "Tableau"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La double entrée",
+   "texte": "[curious] Dans un tableau à double entrée, on lit une case au croisement d'une ligne et d'une colonne.",
+   "image": "lecon-151-croisement",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "croisement",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "double",
+     "texte": "Tableau à double entrée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "ligne",
+     "texte": "Une ligne",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "colonne",
+     "texte": "Une colonne",
+     "icone": "fleche",
+     "x": 0.5,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le diagramme en barres",
+   "texte": "Un diagramme en barres montre les nombres par des barres. Plus la barre est haute, plus le nombre est grand !",
+   "image": "lecon-151-diagramme",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "haute",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "diagramme",
+     "texte": "Diagramme en barres",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "haute",
+     "texte": "Plus haut, plus grand",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Le plus grand, le plus petit",
+   "texte": "[excited] Avec un diagramme, on repère tout de suite le plus grand et le plus petit !",
+   "image": "lecon-151-plus-grand",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tout",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "grand",
+     "y": 0.78,
+     "liste": [
+      [
+       "le plus grand",
+       "grand"
+      ],
+      [
+       "le plus petit",
+       "petit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Attention !",
+   "texte": "[softly] Attention ! Il faut toujours lire le titre et les graduations.",
+   "image": "lecon-151-graduations",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "lire",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "toujours",
+     "texte": "Toujours lire",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "titre",
+     "y": 0.78,
+     "liste": [
+      [
+       "le titre",
+       "titre"
+      ],
+      [
+       "les graduations",
+       "graduations"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Les diagrammes en barres ont été inventés par un Écossais, William Playfair, en 1786 !",
+   "image": "lecon-151-playfair",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "1786",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "William",
+     "texte": "William Playfair",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "lieu",
+     "au": "Écossais",
+     "texte": "Écosse",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "compteur",
+     "au": "1786",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1786,
+     "legende": "l'année de l'invention"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un tableau, avec des lignes et des colonnes. Un diagramme en barres, où la barre la plus haute montre le plus grand nombre. Et on lit toujours le titre ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-151-tableau",
+       "texte": "Le tableau",
+       "detail": "lignes et colonnes",
+       "au": "tableau"
+      },
+      {
+       "image": "lecon-151-diagramme",
+       "texte": "Le diagramme",
+       "detail": "plus haut, plus grand",
+       "au": "diagramme"
+      },
+      {
+       "image": "lecon-151-graduations",
+       "texte": "Bien lire",
+       "detail": "titre et graduations",
+       "au": "titre"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

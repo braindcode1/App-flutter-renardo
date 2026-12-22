@@ -1,0 +1,299 @@
+{
+ "num": 218,
+ "titre": "L'eau qui gèle et la glace qui fond",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 218",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle de l'eau qui gèle et de la glace qui fond. Tu es prêt ? C'est parti !",
+   "image": "assets/images/chimie/cours-218.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "L'eau qui gèle et la glace qui fond"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · L'eau gèle",
+   "texte": "[curious] Quand il fait très froid, l'eau liquide devient de la glace : on dit qu'elle gèle. Cela arrive à 0 degré.",
+   "image": "lecon-218-gel",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "froid",
+     "geste": "Surpris"
+    },
+    {
+     "au": "0",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "froid",
+     "texte": "Très froid",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "gèle",
+     "texte": "L'eau gèle",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "0",
+     "texte": "0 °C",
+     "x": 0.8,
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · La glace fond",
+   "texte": "La glace, c'est de l'eau solide. Quand il fait plus chaud, la glace fond : elle redevient de l'eau liquide.",
+   "image": "lecon-218-glacon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fond",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "solide",
+     "texte": "Glace = eau solide",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "fond",
+     "texte": "La glace fond",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Des exemples",
+   "texte": "[cheerfully] Un bonhomme de neige fond au printemps. Un glaçon fond dans un verre.",
+   "image": "lecon-218-bonhomme-neige",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bonhomme",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "bonhomme",
+     "y": 0.78,
+     "liste": [
+      [
+       "Bonhomme de neige",
+       "bonhomme"
+      ],
+      [
+       "Glaçon dans un verre",
+       "glaçon"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-218-glacon",
+    "au": "glaçon"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Toujours de l'eau",
+   "texte": "[warmly] Dans tous les cas, c'est toujours de l'eau : elle change d'état !",
+   "image": "assets/images/chimie/cours-218.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "toujours",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "toujours",
+     "texte": "Toujours de l'eau",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "change",
+     "y": 0.78,
+     "liste": [
+      [
+       "solide",
+       "change"
+      ],
+      [
+       "liquide",
+       "d'état"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · L'eau s'évapore",
+   "texte": "[curious] Au soleil, une flaque finit par disparaître : l'eau s'évapore. Elle devient de la vapeur d'eau, un gaz invisible.",
+   "image": "lecon-218-flaque",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "disparaître",
+     "geste": "Surpris"
+    },
+    {
+     "au": "invisible",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "s'évapore",
+     "texte": "L'eau s'évapore",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "gaz",
+     "texte": "Un gaz invisible",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Soleil ou ombre ?",
+   "texte": "Et un glaçon fond plus vite au soleil qu'à l'ombre.",
+   "image": "lecon-218-soleil-ombre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vite",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "soleil",
+     "texte": "Au soleil : plus vite",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "l'ombre",
+     "texte": "À l'ombre : moins vite",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : quand il fait froid, l'eau gèle. Quand il fait chaud, la glace fond. Au soleil, l'eau s'évapore. Et c'est toujours de l'eau ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-218-gel",
+       "texte": "L'eau gèle",
+       "detail": "quand il fait froid",
+       "au": "gèle"
+      },
+      {
+       "image": "lecon-218-bonhomme-neige",
+       "texte": "La glace fond",
+       "detail": "quand il fait chaud",
+       "au": "fond"
+      },
+      {
+       "image": "lecon-218-flaque",
+       "texte": "L'eau s'évapore",
+       "detail": "au soleil",
+       "au": "s'évapore"
+      },
+      {
+       "image": "assets/images/chimie/cours-218.webp",
+       "texte": "Toujours de l'eau",
+       "detail": "elle change d'état",
+       "au": "toujours"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

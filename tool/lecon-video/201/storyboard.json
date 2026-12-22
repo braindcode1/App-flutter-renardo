@@ -1,0 +1,373 @@
+{
+ "num": 201,
+ "titre": "Les petites bêtes du jardin",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 201",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part au jardin observer les petites bêtes. Tu es prêt ? C'est parti !",
+   "image": "assets/images/biologie/cours-201.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les petites bêtes du jardin"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Au jardin",
+   "texte": "[curious] Le jardin est plein de petites bêtes : coccinelles, fourmis, escargots, vers de terre, araignées, cloportes.",
+   "image": "lecon-201-petites-betes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plein",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "coccinelles",
+     "y": 0.78,
+     "liste": [
+      [
+       "coccinelles",
+       "coccinelles"
+      ],
+      [
+       "fourmis",
+       "fourmis"
+      ],
+      [
+       "escargots",
+       "escargots"
+      ],
+      [
+       "vers de terre",
+       "vers"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "araignées",
+     "texte": "araignées",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "cloportes",
+     "texte": "cloportes",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des êtres vivants",
+   "texte": "[warmly] Toutes ces petites bêtes sont des animaux, donc des êtres vivants.",
+   "image": "assets/images/biologie/cours-201.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vivants",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "animaux",
+     "texte": "Des animaux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "vivants",
+     "texte": "Des êtres vivants",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les insectes",
+   "texte": "Pour les reconnaître, on compte leurs pattes. Un insecte en a 6, comme la fourmi ou la coccinelle.",
+   "image": "lecon-201-pattes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compte",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "compte",
+     "texte": "On compte les pattes",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "6",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 6,
+     "legende": "pattes"
+    },
+    {
+     "type": "badge",
+     "au": "insecte",
+     "texte": "Un insecte",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "L'araignée",
+   "texte": "[curious] Et l'araignée ? Elle en a 8 : ce n'est donc pas un insecte ! Le ver de terre et l'escargot, eux, n'ont pas de pattes.",
+   "image": "lecon-201-araignee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "8",
+     "geste": "Surpris"
+    },
+    {
+     "au": "n'ont",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "8",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 8,
+     "legende": "pattes",
+     "fin": "Le"
+    },
+    {
+     "type": "badge",
+     "au": "pas",
+     "texte": "Pas un insecte",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "n'ont",
+     "texte": "Pas de pattes",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-201-escargot-ver",
+    "au": "ver"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Leurs repas",
+   "texte": "Chacun se nourrit à sa façon. La coccinelle mange des pucerons, l'escargot mange des feuilles, et le ver de terre avale de la terre et des débris de plantes.",
+   "image": "lecon-201-repas",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Chacun",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nourrit",
+     "texte": "Chacun sa façon",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "pucerons",
+     "y": 0.78,
+     "liste": [
+      [
+       "coccinelle : pucerons",
+       "pucerons"
+      ],
+      [
+       "escargot : feuilles",
+       "feuilles"
+      ],
+      [
+       "ver : terre, débris",
+       "avale"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Une coccinelle peut manger des dizaines de pucerons en une seule journée !",
+   "image": "lecon-201-coccinelle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dizaines",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "dizaines",
+     "texte": "Des dizaines de pucerons",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "duree",
+     "au": "journée",
+     "texte": "1 journée",
+     "x": 0.8,
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Observer",
+   "texte": "[softly] Pour les observer, on utilise une loupe. Puis on les relâche doucement, là où on les a trouvées.",
+   "image": "lecon-201-loupe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "loupe",
+     "geste": "Lire"
+    },
+    {
+     "au": "relâche",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "loupe",
+     "texte": "Avec une loupe",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "relâche",
+     "texte": "On les relâche",
+     "icone": "maison",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les petites bêtes sont des êtres vivants. L'insecte a 6 pattes, l'araignée 8. On observe avec une loupe, puis on relâche. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-201-petites-betes",
+       "texte": "Êtres vivants",
+       "detail": "les petites bêtes",
+       "au": "vivants"
+      },
+      {
+       "image": "lecon-201-pattes",
+       "texte": "Insecte",
+       "detail": "6 pattes",
+       "au": "L'insecte"
+      },
+      {
+       "image": "lecon-201-araignee",
+       "texte": "Araignée",
+       "detail": "8 pattes",
+       "au": "l'araignée"
+      },
+      {
+       "image": "lecon-201-loupe",
+       "texte": "Une loupe",
+       "detail": "puis on relâche",
+       "au": "loupe"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "num": 182,
+ "titre": "La familia : papá, mamá, hermano…",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 182",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à nommer les membres de la famille en espagnol. Tu es prêt ? C'est parti !",
+   "image": "assets/images/espagnol/cours-182.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La familia : papá, mamá, hermano…"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Papá y mamá",
+   "texte": "[warmly] En espagnol, la famille se dit la familia. Le papa, c'est papá, et la maman, c'est mamá : l'accent montre qu'on appuie sur la fin du mot.",
+   "image": "lecon-182-parents",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'accent",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "familia",
+     "texte": "la familia",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "papá",
+     "texte": "papá = papa",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "mamá",
+     "texte": "mamá = maman",
+     "x": 0.5,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Hermano y hermana",
+   "texte": "[curious] Le frère, c'est el hermano, et la sœur, c'est la hermana. Attention, le h ne se prononce pas !",
+   "image": "lecon-182-freres-soeurs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "hermano",
+     "texte": "el hermano = le frère",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "hermana",
+     "texte": "la hermana = la sœur",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "prononce",
+     "texte": "Le h est muet",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Abuelo y abuela",
+   "texte": "Le grand-père, c'est el abuelo, et la grand-mère, c'est la abuela.",
+   "image": "lecon-182-grands-parents",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "abuela",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "abuelo",
+     "texte": "el abuelo = le grand-père",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "abuela",
+     "texte": "la abuela = la grand-mère",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Présenter sa famille",
+   "texte": "[cheerfully] Pour présenter quelqu'un, on dit : Este es mi hermano, ceci est mon frère. Ou bien : Esta es mi abuela, ceci est ma grand-mère.",
+   "image": "lecon-182-presenter",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "présenter",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Este",
+     "texte": "Este es mi hermano",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Esta",
+     "texte": "Esta es mi abuela",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Mi, masculin, féminin",
+   "texte": "Mi veut dire mon ou ma. Et souvent, les mots en o sont masculins, et les mots en a sont féminins.",
+   "image": "lecon-182-presenter",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "souvent",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Mi",
+     "texte": "mi = mon / ma",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "masculins",
+     "y": 0.78,
+     "liste": [
+      [
+       "-o : masculin",
+       "masculins"
+      ],
+      [
+       "-a : féminin",
+       "féminins"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? En Espagne, chaque personne a en général deux noms de famille : celui de son père et celui de sa mère.",
+   "image": "lecon-182-espagne-famille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Espagne",
+     "texte": "Espagne",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "equation",
+     "au": "celui",
+     "y": 0.62,
+     "gauche": "Nom du père",
+     "droite": "Nom de la mère",
+     "resultat": "2 noms"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : papá et mamá, hermano et hermana, abuelo et abuela. Et pour présenter : este es mi. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-182-parents",
+       "texte": "papá, mamá",
+       "detail": "papa, maman",
+       "au": "papá"
+      },
+      {
+       "image": "lecon-182-freres-soeurs",
+       "texte": "hermano, hermana",
+       "detail": "frère, sœur",
+       "au": "hermano"
+      },
+      {
+       "image": "lecon-182-grands-parents",
+       "texte": "abuelo, abuela",
+       "detail": "grands-parents",
+       "au": "abuelo"
+      },
+      {
+       "image": "lecon-182-presenter",
+       "texte": "este es mi…",
+       "detail": "pour présenter",
+       "au": "este"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

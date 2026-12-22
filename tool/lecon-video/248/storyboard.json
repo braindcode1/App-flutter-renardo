@@ -1,0 +1,335 @@
+{
+ "num": 248,
+ "titre": "Débattre : écouter et donner son avis",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 248",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à débattre : écouter les autres et donner son avis. Tu es prêt ? C'est parti !",
+   "image": "assets/images/emc/cours-248.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Débattre : écouter et donner son avis"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un débat",
+   "texte": "[warmly] Un débat, c'est une discussion organisée où chacun donne son avis sur une question. Par exemple : faut-il une récréation plus longue ?",
+   "image": "lecon-248-debat",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "faut-il",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "discussion",
+     "texte": "Une discussion organisée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "chacun",
+     "texte": "Chacun donne son avis",
+     "icone": "vote",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "faut-il",
+     "texte": "Une récré plus longue ?",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les règles",
+   "texte": "[curious] Pour bien débattre, on respecte des règles. On lève la main, on attend son tour et on ne coupe pas la parole.",
+   "image": "lecon-248-main-levee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lève",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "règles",
+     "texte": "Les règles",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "lève",
+     "y": 0.78,
+     "liste": [
+      [
+       "Lever la main",
+       "lève"
+      ],
+      [
+       "Attendre son tour",
+       "attend"
+      ],
+      [
+       "Ne pas couper",
+       "coupe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Écouter",
+   "texte": "On écoute vraiment les autres, même quand on n'est pas d'accord.",
+   "image": "lecon-248-ecoute",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "même",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "écoute",
+     "texte": "Écouter vraiment",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "même",
+     "texte": "Même pas d'accord",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Un argument",
+   "texte": "Pour donner ton avis, explique pourquoi avec un argument : je pense que… parce que…",
+   "image": "lecon-248-argument",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "argument",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pourquoi",
+     "texte": "Explique pourquoi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "equation",
+     "au": "pense",
+     "y": 0.62,
+     "gauche": "Je pense que",
+     "droite": "parce que",
+     "resultat": "Un argument"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Le respect",
+   "texte": "[softly] On discute des idées, jamais des personnes. On ne se moque pas.",
+   "image": "lecon-248-respect",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "moque",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "idées",
+     "texte": "Les idées",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "personnes",
+     "texte": "Pas les personnes",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "moque",
+     "texte": "On ne se moque pas",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Les rôles",
+   "texte": "Un président de séance distribue la parole, et un secrétaire note les idées.",
+   "image": "lecon-248-seance",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "secrétaire",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "président",
+     "texte": "Président de séance",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "distribue",
+     "texte": "Il donne la parole",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "secrétaire",
+     "texte": "Le secrétaire note",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Changer d'avis",
+   "texte": "[cheerfully] Et tu as le droit de changer d'avis après avoir écouté un bon argument !",
+   "image": "assets/images/emc/cours-248.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "droit",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "changer",
+     "texte": "Changer d'avis",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "bon",
+     "texte": "Un bon argument",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on respecte les règles, on écoute les autres, et on donne un argument. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-248-main-levee",
+       "texte": "Les règles",
+       "detail": "lever la main",
+       "au": "règles"
+      },
+      {
+       "image": "lecon-248-ecoute",
+       "texte": "Écouter",
+       "detail": "les autres",
+       "au": "écoute"
+      },
+      {
+       "image": "lecon-248-argument",
+       "texte": "Un argument",
+       "detail": "parce que…",
+       "au": "argument"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

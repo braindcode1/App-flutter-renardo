@@ -1,0 +1,310 @@
+{
+ "num": 336,
+ "titre": "Météo ou climat ?",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 336",
+   "texte": "[excited] Bonjour ! Aujourd'hui : météo ou climat ? Tu vas voir, ce n'est pas pareil. C'est parti !",
+   "image": "assets/images/terre/cours-336.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Météo ou climat ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La météo",
+   "texte": "[curious] La météo, c'est le temps qu'il fait à un endroit, à un moment précis. Par exemple : demain, il pleuvra à Lille.",
+   "image": "lecon-336-meteo-lille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "moment",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "météo",
+     "texte": "La météo",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "endroit",
+     "texte": "Un endroit, un moment",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "Lille.",
+     "texte": "Lille",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les instruments",
+   "texte": "Pour la mesurer : le thermomètre pour la température, le pluviomètre pour la pluie, l'anémomètre pour la vitesse du vent, et la girouette pour sa direction.",
+   "image": "lecon-336-station-meteo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "thermomètre",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mesurer",
+     "texte": "Les instruments",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "thermomètre",
+     "y": 0.78,
+     "liste": [
+      [
+       "thermomètre",
+       "thermomètre"
+      ],
+      [
+       "pluviomètre",
+       "pluviomètre"
+      ],
+      [
+       "anémomètre",
+       "l'anémomètre"
+      ],
+      [
+       "girouette",
+       "girouette"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le climat",
+   "texte": "[warmly] Le climat, c'est le temps habituel d'une région, calculé sur de nombreuses années. Les scientifiques font des moyennes sur au moins 30 ans !",
+   "image": "assets/images/terre/cours-336.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "30",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "climat",
+     "texte": "Le climat",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "habituel",
+     "texte": "Le temps habituel",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "30",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 30,
+     "legende": "ans au moins"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les climats de France",
+   "texte": "En France, le climat océanique de la Bretagne est doux et humide. Le climat méditerranéen a des étés chauds et secs.",
+   "image": "lecon-336-bretagne",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Bretagne",
+     "texte": "Bretagne",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "doux",
+     "texte": "Doux et humide",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "chauds",
+     "texte": "Étés chauds et secs",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-336-mediterranee",
+    "au": "méditerranéen"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Les climats de France",
+   "texte": "Le climat continental de l'Est a des hivers froids. Le climat montagnard est frais, avec de la neige en hiver.",
+   "image": "lecon-336-montagne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "montagnard",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "continental",
+     "texte": "Continental : hivers froids",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "montagnard",
+     "texte": "Montagnard : frais",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "neige",
+     "texte": "Neige en hiver",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · La Terre se réchauffe",
+   "texte": "[softly] Une journée froide ne change pas le climat. Mais depuis plus d'un siècle, le climat de la Terre se réchauffe, surtout à cause des activités humaines.",
+   "image": "lecon-336-terre-chaude",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "activités",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "journée",
+     "texte": "Une journée, pas le climat",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "siècle",
+     "texte": "+ d'un siècle",
+     "x": 0.8,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "réchauffe",
+     "texte": "La Terre se réchauffe",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[cheerfully] On récapitule avec une astuce : la météo, c'est ce qu'on met aujourd'hui, un manteau. Le climat, c'est ce qu'on a dans son armoire. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-336-meteo-lille",
+       "texte": "La météo",
+       "detail": "le manteau d'aujourd'hui",
+       "au": "météo"
+      },
+      {
+       "image": "assets/images/terre/cours-336.webp",
+       "texte": "Le climat",
+       "detail": "toute l'armoire",
+       "au": "climat"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

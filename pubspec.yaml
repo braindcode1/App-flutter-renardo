@@ -1,7 +1,7 @@
 name: renardeau
 description: "Renardeau : apprendre, jouer, progresser — et découvrir l'IA en famille."
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.5.0+7
 
 environment:
   sdk: ^3.10.0
@@ -10,10 +10,11 @@ dependencies:
   audioplayers: ^6.8.1
   flutter:
     sdk: flutter
+  flutter_local_notifications: ^23.2.0
+  flutter_timezone: ^5.1.1
   flutter_tts: ^4.2.5
-  model_viewer_plus: ^1.10.0
   shared_preferences: ^2.5.3
-  url_launcher: ^6.3.2
+  timezone: ^0.11.2
   webview_flutter: ^4.14.1
 
 dev_dependencies:
@@ -29,9 +30,35 @@ flutter:
     - assets/data/
     - assets/3d/
     - assets/3d/objets/
+    - assets/3d/animaux/
+    - assets/3d/objets-anim/
+    - assets/3d/carte/
+    - assets/3d/circuit/
     - assets/jeux/
     - assets/jeux/images/
+    - assets/jeux/affiches/
     - assets/voix/
+    - assets/musique/
+    - assets/images/histoire/
+    - assets/images/anglais/
+    - assets/images/francais/
+    - assets/images/maths/
+    - assets/images/ia/
+    - assets/images/espagnol/
+    - assets/images/biologie/
+    - assets/images/chimie/
+    - assets/images/emc/
+    - assets/images/art/
+    - assets/images/techno/
+    - assets/images/contes/
+    - assets/images/cuisine/
+    - assets/images/argent/
+    - assets/images/securite/
+    - assets/images/apprendre/
+    - assets/images/logique/
+    - assets/images/terre/
+    - assets/images/sport/
+    - assets/images/geographie/
   fonts:
     - family: Baloo2
       fonts:

@@ -1,0 +1,280 @@
+{
+ "num": 27,
+ "titre": "Le bon temps d'écran",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 27",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle du bon temps d'écran. Comment bien partager ton temps entre les écrans et le reste ? C'est parti !",
+   "image": "assets/images/ia/cours-27.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le bon temps d'écran"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'IA, c'est passionnant",
+   "texte": "[warmly] L'IA peut être passionnante. Mais ton cerveau et ton corps ont besoin de plein d'autres choses !",
+   "image": "assets/images/ia/cours-27.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cerveau",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "passionnante",
+     "texte": "L'IA, passionnante",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "cerveau",
+     "texte": "Ton cerveau et ton corps",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Plein d'autres choses",
+   "texte": "[cheerfully] Bouger, jouer dehors, lire, dormir, et rire avec les copains. Tout ça, c'est important aussi !",
+   "image": "lecon-27-activites",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rire",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Bouger,",
+     "y": 0.78,
+     "liste": [
+      [
+       "Bouger",
+       "Bouger,"
+      ],
+      [
+       "Jouer dehors",
+       "jouer"
+      ],
+      [
+       "Lire, dormir",
+       "lire,"
+      ],
+      [
+       "Rire ensemble",
+       "rire"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Avec tes parents",
+   "texte": "[curious] Alors, comment faire ? Avec tes parents, fixe un moment et une durée pour les écrans.",
+   "image": "lecon-27-parents",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "moment",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "parents",
+     "texte": "Avec tes parents",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "moment",
+     "texte": "Un moment",
+     "x": 0.06,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "duree",
+     "au": "durée",
+     "texte": "Une durée",
+     "x": 0.6,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le soir",
+   "texte": "[softly] Et le soir, l'écran se repose avant toi, pour que tu dormes bien.",
+   "image": "lecon-27-soir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "soir",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "repose",
+     "texte": "L'écran se repose",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "dormes",
+     "texte": "Tu dors bien",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? La lumière des écrans le soir peut rendre l'endormissement plus difficile.",
+   "image": "lecon-27-lumiere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lumière",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "lumière",
+     "texte": "Lumière le soir",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Un champion",
+   "texte": "[excited] Quand le temps d'écran est fini, on éteint sans râler. C'est ça, être un champion !",
+   "image": "lecon-27-champion",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "champion",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "éteint",
+     "texte": "On éteint sans râler",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "champion",
+     "texte": "Un champion !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : plein d'autres activités, un moment et une durée avec tes parents, et le soir, l'écran se repose avant toi. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-27-activites",
+       "texte": "Autres activités",
+       "detail": "bouger, lire, rire",
+       "au": "activités"
+      },
+      {
+       "image": "lecon-27-parents",
+       "texte": "Avec tes parents",
+       "detail": "un moment, une durée",
+       "au": "moment"
+      },
+      {
+       "image": "lecon-27-soir",
+       "texte": "Le soir",
+       "detail": "l'écran se repose",
+       "au": "soir"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "num": 152,
+ "titre": "Faces, sommets, arêtes",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 152",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va décrire des solides avec trois mots : face, sommet et arête. C'est parti !",
+   "image": "assets/images/maths/cours-152.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Faces, sommets, arêtes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les trois mots",
+   "texte": "[curious] Une face, c'est une partie plate du solide. Une arête, c'est un bord où deux faces se rencontrent. Un sommet, c'est un coin pointu.",
+   "image": "assets/images/maths/cours-152.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "face",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "face",
+     "texte": "Face : partie plate",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "arête",
+     "texte": "Arête : un bord",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "sommet",
+     "texte": "Sommet : coin pointu",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le cube",
+   "texte": "[excited] Regarde le cube ! Il a 6 faces carrées, 12 arêtes et 8 sommets.",
+   "image": "lecon-152-cube",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "6",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cube",
+     "texte": "Le cube",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "6",
+     "y": 0.78,
+     "liste": [
+      [
+       "6 faces carrées",
+       "6"
+      ],
+      [
+       "12 arêtes",
+       "12"
+      ],
+      [
+       "8 sommets",
+       "8"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le pavé",
+   "texte": "Le pavé a aussi 6 faces, mais elles sont rectangulaires. Parfois, 2 de ses faces sont carrées.",
+   "image": "lecon-152-pave",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Parfois",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "6",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 6,
+     "legende": "faces",
+     "fin": "Parfois"
+    },
+    {
+     "type": "badge",
+     "au": "rectangulaires",
+     "texte": "Faces rectangulaires",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "carrées",
+     "texte": "Parfois 2 carrées",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La pyramide",
+   "texte": "[warmly] La pyramide a une base et des faces triangulaires. Elles se rejoignent en haut.",
+   "image": "lecon-152-pyramide",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "haut",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "base",
+     "texte": "Une base",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "triangulaires",
+     "texte": "Faces triangulaires",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Les pyramides d'Égypte ont une base carrée et 4 faces triangulaires.",
+   "image": "lecon-152-egypte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "d'Égypte",
+     "texte": "Égypte",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "carrée",
+     "texte": "Base carrée",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "4",
+     "texte": "4 faces triangulaires",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La boule",
+   "texte": "Et la boule, elle ? Elle n'a ni face plate, ni arête, ni sommet !",
+   "image": "lecon-152-boule",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "boule",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "face",
+     "y": 0.78,
+     "liste": [
+      [
+       "Pas de face",
+       "face"
+      ],
+      [
+       "Pas d'arête",
+       "arête"
+      ],
+      [
+       "Pas de sommet",
+       "sommet"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "L'astuce",
+   "texte": "[cheerfully] Une astuce : avec des cure-dents et de la pâte à modeler, tu fabriques un cube. Les cure-dents sont les arêtes, les boules de pâte sont les sommets. Tu peux les compter !",
+   "image": "lecon-152-cure-dents",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compter",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "arêtes",
+     "texte": "Cure-dents = arêtes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "sommets",
+     "texte": "Pâte = sommets",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une face est plate, une arête est un bord, un sommet est un coin pointu. Le cube a 6 faces, 12 arêtes et 8 sommets. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "face",
+     "cartes": [
+      {
+       "image": "assets/images/maths/cours-152.webp",
+       "texte": "La face",
+       "detail": "partie plate",
+       "au": "face"
+      },
+      {
+       "image": "lecon-152-cure-dents",
+       "texte": "L'arête",
+       "detail": "un bord",
+       "au": "arête"
+      },
+      {
+       "image": "lecon-152-pyramide",
+       "texte": "Le sommet",
+       "detail": "coin pointu",
+       "au": "sommet"
+      },
+      {
+       "image": "lecon-152-cube",
+       "texte": "Le cube",
+       "detail": "6 faces, 12 arêtes, 8 sommets",
+       "au": "cube"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

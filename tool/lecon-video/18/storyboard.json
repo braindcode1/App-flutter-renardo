@@ -1,0 +1,276 @@
+{
+ "num": 18,
+ "titre": "Je fais, je ne copie pas",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 18",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle de l'IA et de ton travail : je fais, je ne copie pas ! C'est parti !",
+   "image": "assets/images/ia/cours-18.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Je fais, je ne copie pas"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Copier, c'est comme…",
+   "texte": "[curious] Recopier une réponse de l'IA, c'est comme demander à quelqu'un de faire ton sport à ta place. Tu ne deviens pas plus fort !",
+   "image": "lecon-18-sport",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sport",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Recopier",
+     "texte": "Recopier l'IA",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "fort",
+     "texte": "Pas plus fort !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'IA peut t'aider",
+   "texte": "[warmly] L'IA peut t'aider à comprendre une consigne, ou te donner un indice.",
+   "image": "lecon-18-indice",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "indice",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "L'IA",
+     "texte": "L'IA t'aide",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "comprendre",
+     "y": 0.78,
+     "liste": [
+      [
+       "Comprendre la consigne",
+       "comprendre"
+      ],
+      [
+       "Un indice",
+       "indice"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La réponse",
+   "texte": "Mais la réponse, c'est toi qui la trouves !",
+   "image": "lecon-18-reponse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "toi",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "toi",
+     "texte": "C'est toi qui trouves !",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Ton travail",
+   "texte": "Ta maîtresse ou ton maître veut voir ton travail, même avec des erreurs.",
+   "image": "lecon-18-maitre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "erreurs",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "travail",
+     "texte": "Ton travail",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "erreurs",
+     "texte": "Même avec des erreurs",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Chez Renardeau, on donne d'abord un petit indice, puis un plus grand, avant de montrer la réponse. C'est comme ça qu'on apprend !",
+   "image": "lecon-18-indices",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "petit",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Le",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "petit",
+     "y": 0.78,
+     "liste": [
+      [
+       "Petit indice",
+       "petit"
+      ],
+      [
+       "Plus grand indice",
+       "grand"
+      ],
+      [
+       "La réponse",
+       "réponse"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "[softly] Retiens bien : une erreur que tu corriges toi-même t'apprend plus qu'une réponse juste recopiée.",
+   "image": "lecon-18-erreur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Retiens",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "erreur",
+     "texte": "Erreur corrigée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "plus",
+     "texte": "J'apprends plus !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'IA t'aide à comprendre. La réponse, c'est toi qui la trouves. Et tes erreurs t'aident à apprendre. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-18-indice",
+       "texte": "L'IA aide",
+       "detail": "à comprendre",
+       "au": "comprendre"
+      },
+      {
+       "image": "lecon-18-reponse",
+       "texte": "La réponse",
+       "detail": "c'est toi",
+       "au": "réponse"
+      },
+      {
+       "image": "lecon-18-erreur",
+       "texte": "Les erreurs",
+       "detail": "aident à apprendre",
+       "au": "erreurs"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

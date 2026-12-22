@@ -1,0 +1,307 @@
+{
+ "num": 329,
+ "titre": "La Terre tourne autour du Soleil",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 329",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on voyage avec la Terre autour du Soleil. C'est parti !",
+   "image": "assets/images/terre/cours-329.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La Terre tourne autour du Soleil"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La révolution",
+   "texte": "[warmly] En plus de tourner sur elle-même, la Terre tourne autour du Soleil. Ce grand voyage, la révolution, dure environ 365 jours et un quart : c'est une année.",
+   "image": "lecon-329-orbite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "365",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "révolution",
+     "texte": "La révolution",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "compteur",
+     "au": "365",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 365,
+     "legende": "jours et un quart"
+    },
+    {
+     "type": "badge",
+     "au": "année.",
+     "texte": "1 année",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'année bissextile",
+   "texte": "[curious] On ne compte pas les quarts de jour. Alors, tous les 4 ans, on ajoute un jour : le 29 février. Cette année de 366 jours est une année bissextile.",
+   "image": "lecon-329-calendrier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ajoute",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "4",
+     "texte": "4 ans",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "29",
+     "texte": "29 février",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "366",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 366,
+     "legende": "jours"
+    },
+    {
+     "type": "badge",
+     "au": "bissextile.",
+     "texte": "Année bissextile",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'axe penché",
+   "texte": "L'axe de la Terre est penché. Alors, selon la période de l'année, la France reçoit les rayons du Soleil plus ou moins directement : ce sont les saisons.",
+   "image": "lecon-329-axe-penche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "penché.",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "penché.",
+     "texte": "Axe penché",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "saisons.",
+     "texte": "Les saisons",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Été et hiver",
+   "texte": "En été, le Soleil monte haut dans le ciel et les journées sont longues. En hiver, il reste bas et les journées sont courtes.",
+   "image": "lecon-329-ete",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "haut",
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": "bas",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "haut",
+     "texte": "Soleil haut",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "bas",
+     "texte": "Soleil bas",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "longues.",
+     "y": 0.78,
+     "liste": [
+      [
+       "Été : journées longues",
+       "longues."
+      ],
+      [
+       "Hiver : journées courtes",
+       "courtes."
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-329-hiver",
+    "au": "hiver"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Attention !",
+   "texte": "[excited] Attention : les saisons ne viennent pas de la distance avec le Soleil ! Début janvier, en plein hiver, la Terre est même un peu plus proche qu'en juillet.",
+   "image": "lecon-329-orbite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "distance",
+     "geste": "Chut"
+    },
+    {
+     "au": "proche",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "distance",
+     "texte": "Pas la distance !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "janvier,",
+     "texte": "Janvier : plus proche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "En Australie",
+   "texte": "[cheerfully] Et quand c'est l'hiver en France, c'est l'été en Australie !",
+   "image": "lecon-329-australie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Australie",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Australie",
+     "texte": "Australie : été",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la Terre fait le tour du Soleil en une année. Son axe penché crée les saisons. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-329-orbite",
+       "texte": "Le tour du Soleil",
+       "detail": "une année",
+       "au": "tour"
+      },
+      {
+       "image": "lecon-329-axe-penche",
+       "texte": "Axe penché",
+       "detail": "il crée les saisons",
+       "au": "axe"
+      },
+      {
+       "image": "lecon-329-ete",
+       "texte": "Les saisons",
+       "detail": "Soleil haut ou bas",
+       "au": "saisons."
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,355 @@
+{
+ "num": 343,
+ "titre": "Les cinq sens",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 343",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les 5 sens. Ton corps en a 5 pour découvrir le monde. C'est parti !",
+   "image": "assets/images/sport/cours-343.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les cinq sens"
+    },
+    {
+     "type": "compteur",
+     "au": "5@2",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 5,
+     "legende": "sens",
+     "fin": "C'est"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La vue",
+   "texte": "[curious] La vue, avec les yeux : tu vois le ballon arriver.",
+   "image": "lecon-343-vue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vue",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vue",
+     "texte": "La vue",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "yeux",
+     "texte": "Les yeux",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · L'ouïe",
+   "texte": "L'ouïe, avec les oreilles : tu entends le coup de sifflet.",
+   "image": "lecon-343-ouie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sifflet",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "L'ouïe",
+     "texte": "L'ouïe",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "oreilles",
+     "texte": "Les oreilles",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · L'odorat",
+   "texte": "L'odorat, avec le nez : tu sens l'herbe coupée du stade.",
+   "image": "lecon-343-odorat",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "L'odorat",
+     "texte": "L'odorat",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "nez",
+     "texte": "Le nez",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Le goût",
+   "texte": "Le goût, avec la langue : tu reconnais le sucré, le salé, l'acide ou l'amer.",
+   "image": "lecon-343-gout",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sucré",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "goût",
+     "texte": "Le goût",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "langue",
+     "texte": "La langue",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "sucré",
+     "y": 0.78,
+     "liste": [
+      [
+       "sucré",
+       "sucré"
+      ],
+      [
+       "salé",
+       "salé"
+      ],
+      [
+       "acide",
+       "l'acide"
+      ],
+      [
+       "amer",
+       "l'amer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · Le toucher",
+   "texte": "Le toucher, avec la peau : tu sens si le ballon est lisse ou rugueux, chaud ou froid. Et la peau est le plus grand organe du corps humain !",
+   "image": "lecon-343-toucher",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plus",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "toucher",
+     "texte": "Le toucher",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "peau",
+     "texte": "La peau",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "lisse",
+     "y": 0.78,
+     "liste": [
+      [
+       "lisse",
+       "lisse"
+      ],
+      [
+       "rugueux",
+       "rugueux"
+      ],
+      [
+       "chaud",
+       "chaud"
+      ],
+      [
+       "froid",
+       "froid"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "grand",
+     "texte": "Le plus grand organe",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le cerveau",
+   "texte": "[warmly] Les organes des sens envoient des informations au cerveau, qui les comprend.",
+   "image": "lecon-343-cerveau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cerveau",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "envoient",
+     "texte": "Message au cerveau",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "comprend",
+     "texte": "Il comprend",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Nez et langue",
+   "texte": "[curious] Quand on a le nez bouché, les aliments ont moins de goût. L'odorat et le goût travaillent ensemble !",
+   "image": "lecon-343-gout",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ensemble",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bouché",
+     "texte": "Nez bouché",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "equation",
+     "au": "L'odorat",
+     "y": 0.62,
+     "gauche": "Odorat",
+     "droite": "Goût",
+     "resultat": "Ensemble"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : tu as 5 sens. Chacun a son organe : les yeux, les oreilles, le nez, la langue et la peau. Le cerveau comprend tout. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/sport/cours-343.webp",
+       "texte": "5 sens",
+       "detail": "pour découvrir le monde",
+       "au": "sens"
+      },
+      {
+       "image": "lecon-343-vue",
+       "texte": "Un organe chacun",
+       "detail": "yeux, oreilles, nez, langue, peau",
+       "au": "organe"
+      },
+      {
+       "image": "lecon-343-cerveau",
+       "texte": "Le cerveau",
+       "detail": "il comprend tout",
+       "au": "cerveau"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

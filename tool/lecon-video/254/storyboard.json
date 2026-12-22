@@ -1,0 +1,322 @@
+{
+ "num": 254,
+ "titre": "Les gestes qui sauvent et le 112",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 254",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas apprendre les gestes qui sauvent et le numéro 112. C'est parti !",
+   "image": "assets/images/emc/cours-254.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les gestes qui sauvent et le 112"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Trois mots",
+   "texte": "[warmly] Face à un accident, retiens trois mots : protéger, alerter, secourir.",
+   "image": "assets/images/emc/cours-254.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trois",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "protéger",
+     "y": 0.78,
+     "liste": [
+      [
+       "1. Protéger",
+       "protéger"
+      ],
+      [
+       "2. Alerter",
+       "alerter"
+      ],
+      [
+       "3. Secourir",
+       "secourir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Protéger",
+   "texte": "D'abord, je protège la victime d'un nouveau danger, sans me mettre moi-même en danger.",
+   "image": "lecon-254-proteger",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "moi-même",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "protège",
+     "texte": "Protéger",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "moi-même",
+     "texte": "Sans danger pour toi",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Alerter",
+   "texte": "Ensuite, j'alerte un adulte ou j'appelle les secours. Le 112 est le numéro d'urgence européen. Il fonctionne dans tous les pays de l'Union européenne, et il est gratuit.",
+   "image": "lecon-254-appel",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "112",
+     "geste": "Surpris"
+    },
+    {
+     "au": "gratuit",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "j'alerte",
+     "texte": "Alerter",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "compteur",
+     "au": "112",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 112,
+     "legende": "numéro d'urgence",
+     "fin": "Il"
+    },
+    {
+     "type": "badge",
+     "au": "gratuit",
+     "texte": "Gratuit",
+     "x": 0.6,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les autres numéros",
+   "texte": "[curious] Tu peux aussi appeler le 15 pour le Samu, le 17 pour la police ou la gendarmerie, ou le 18 pour les pompiers.",
+   "image": "lecon-254-vehicules",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "15",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "15",
+     "y": 0.78,
+     "liste": [
+      [
+       "15 : Samu",
+       "15"
+      ],
+      [
+       "17 : police, gendarmerie",
+       "17"
+      ],
+      [
+       "18 : pompiers",
+       "18"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Au téléphone",
+   "texte": "Au téléphone, je dis qui je suis, où je suis et ce qui s'est passé. Je ne raccroche que lorsqu'on me le dit. Et on n'appelle jamais les secours pour jouer !",
+   "image": "lecon-254-appel",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "téléphone",
+     "geste": "Lire"
+    },
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "qui",
+     "y": 0.78,
+     "liste": [
+      [
+       "Qui je suis",
+       "qui"
+      ],
+      [
+       "Où je suis",
+       "où"
+      ],
+      [
+       "Ce qui s'est passé",
+       "ce"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "raccroche",
+     "texte": "Attendre avant de raccrocher",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Jamais pour jouer",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Secourir",
+   "texte": "Enfin, je secours : je ne déplace pas la victime, je lui parle, je la couvre pour qu'elle n'ait pas froid, et j'attends les secours avec elle.",
+   "image": "lecon-254-secourir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "couvre",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "secours",
+     "texte": "Secourir",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "déplace",
+     "y": 0.78,
+     "liste": [
+      [
+       "Ne pas la déplacer",
+       "déplace"
+      ],
+      [
+       "Lui parler",
+       "parle"
+      ],
+      [
+       "La couvrir",
+       "couvre"
+      ],
+      [
+       "Attendre avec elle",
+       "j'attends"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : je protège, j'alerte avec le 112, et je secours en restant avec la victime. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-254-proteger",
+       "texte": "Protéger",
+       "detail": "pas de nouveau danger",
+       "au": "protège"
+      },
+      {
+       "image": "lecon-254-appel",
+       "texte": "Alerter",
+       "detail": "le 112, gratuit",
+       "au": "j'alerte"
+      },
+      {
+       "image": "lecon-254-secourir",
+       "texte": "Secourir",
+       "detail": "rester avec la victime",
+       "au": "secours"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

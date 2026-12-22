@@ -1,0 +1,320 @@
+{
+ "num": 223,
+ "titre": "Le sucre disparaît-il dans l'eau ?",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 223",
+   "texte": "[excited] Bonjour ! Aujourd'hui, une question : le sucre disparaît-il dans l'eau ? C'est parti !",
+   "image": "assets/images/chimie/cours-223.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le sucre disparaît-il dans l'eau ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'expérience",
+   "texte": "[curious] Le blaireau verse du sucre dans un verre d'eau et remue. Les grains deviennent de plus en plus petits, puis on ne les voit plus !",
+   "image": "lecon-223-verre-sucre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "voit",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "remue",
+     "texte": "Il remue",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "petits",
+     "texte": "Grains plus petits",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le sucre est dissous",
+   "texte": "[warmly] Le sucre s'est dissous. Il n'a pas disparu ! Goûte l'eau : elle est sucrée.",
+   "image": "assets/images/chimie/cours-223.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Goûte",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dissous",
+     "texte": "Dissous",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "disparu",
+     "texte": "Pas disparu !",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "sucrée",
+     "texte": "L'eau est sucrée",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "On pèse",
+   "texte": "Si on pèse l'eau et le sucre avant de mélanger, puis l'eau sucrée, on trouve la même masse.",
+   "image": "lecon-223-balance",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pèse",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "mélanger",
+     "y": 0.62,
+     "gauche": "Eau",
+     "droite": "Sucre",
+     "resultat": "Eau sucrée"
+    },
+    {
+     "type": "badge",
+     "au": "masse",
+     "texte": "La même masse",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Soluble ou insoluble",
+   "texte": "Le sucre et le sel sont solubles dans l'eau. Le sable, lui, est insoluble : il reste au fond.",
+   "image": "lecon-223-sable",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fond",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "solubles",
+     "texte": "Solubles",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "sucre",
+     "y": 0.78,
+     "liste": [
+      [
+       "sucre",
+       "sucre"
+      ],
+      [
+       "sel",
+       "sel"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "insoluble",
+     "texte": "Sable : insoluble",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Eau chaude",
+   "texte": "[cheerfully] Le sucre se dissout plus vite dans l'eau chaude. Mais si on en met beaucoup trop, il en reste au fond.",
+   "image": "lecon-223-eau-chaude",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "beaucoup",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chaude",
+     "texte": "Plus vite si chaud",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "trop",
+     "texte": "Trop : il en reste",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Fondre",
+   "texte": "[curious] Attention : se dissoudre, ce n'est pas fondre. Un glaçon fond : la glace devient de l'eau liquide grâce à la chaleur.",
+   "image": "lecon-223-glacon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Attention",
+     "texte": "Dissoudre, pas fondre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "glace",
+     "texte": "Glace en eau liquide",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? L'eau de mer est salée, car du sel y est dissous. On ne le voit pas, mais on le sent sur la langue !",
+   "image": "lecon-223-mer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mer",
+     "texte": "Eau de mer salée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "dissous",
+     "texte": "Sel dissous",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le sucre se dissout, sans disparaître. Le sel est soluble, le sable insoluble. Et fondre, ce n'est pas se dissoudre. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-223-verre-sucre",
+       "texte": "Il se dissout",
+       "detail": "sans disparaître",
+       "au": "dissout"
+      },
+      {
+       "image": "lecon-223-sable",
+       "texte": "Soluble, insoluble",
+       "detail": "le sable reste au fond",
+       "au": "sable"
+      },
+      {
+       "image": "lecon-223-glacon",
+       "texte": "Fondre",
+       "detail": "pas se dissoudre",
+       "au": "fondre"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

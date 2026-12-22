@@ -1,0 +1,293 @@
+{
+ "num": 226,
+ "titre": "Évaporation : où va l'eau ?",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 226",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir où va l'eau quand elle disparaît. Tu es prêt ? C'est parti !",
+   "image": "assets/images/chimie/cours-226.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Évaporation : où va l'eau ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La flaque",
+   "texte": "[curious] Ce matin, il y avait une flaque devant le terrier du lapin. Ce soir, elle a disparu !",
+   "image": "lecon-226-flaque",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "disparu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "matin",
+     "texte": "Ce matin : une flaque",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "soir",
+     "texte": "Ce soir : disparue !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La vapeur d'eau",
+   "texte": "[warmly] L'eau ne s'est pas perdue : elle s'est transformée en vapeur d'eau, un gaz invisible qui part dans l'air. C'est l'évaporation.",
+   "image": "lecon-226-vapeur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'évaporation",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vapeur",
+     "texte": "Vapeur d'eau",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "gaz",
+     "texte": "Un gaz invisible",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "l'évaporation",
+     "texte": "L'évaporation",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le linge sèche",
+   "texte": "Le linge mouillé sèche de la même façon : son eau s'évapore.",
+   "image": "lecon-226-linge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "linge",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "linge",
+     "texte": "Le linge sèche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Plus vite !",
+   "texte": "L'eau s'évapore plus vite au soleil, avec du vent, et quand elle est étalée sur une grande surface.",
+   "image": "lecon-226-sechage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "soleil",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vite",
+     "texte": "Plus vite !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "soleil",
+     "y": 0.78,
+     "liste": [
+      [
+       "au soleil",
+       "soleil"
+      ],
+      [
+       "avec du vent",
+       "vent"
+      ],
+      [
+       "grande surface",
+       "grande"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Séparer le sel",
+   "texte": "[excited] L'évaporation sert aussi à séparer ! Si on laisse de l'eau salée dans une assiette, l'eau s'évapore et le sel reste.",
+   "image": "lecon-226-assiette-sel",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "reste",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "salée",
+     "texte": "Eau salée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "s'évapore",
+     "texte": "L'eau s'évapore",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "reste",
+     "texte": "Le sel reste !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les marais salants",
+   "texte": "Dans les marais salants de Guérande, au bord de l'océan Atlantique, le soleil et le vent font s'évaporer l'eau de mer. On récolte le sel qui reste.",
+   "image": "lecon-226-guerande",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "récolte",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "soleil",
+     "texte": "Soleil et vent",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "récolte",
+     "texte": "On récolte le sel",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "lieu",
+     "au": "Guérande",
+     "texte": "Guérande · Atlantique",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'eau se transforme en vapeur invisible. Le soleil et le vent l'aident à s'évaporer. Et le sel, lui, reste ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-226-vapeur",
+       "texte": "Vapeur d'eau",
+       "detail": "un gaz invisible",
+       "au": "vapeur"
+      },
+      {
+       "image": "lecon-226-sechage",
+       "texte": "Soleil et vent",
+       "detail": "plus vite",
+       "au": "soleil"
+      },
+      {
+       "image": "lecon-226-assiette-sel",
+       "texte": "Le sel reste",
+       "detail": "on le récolte",
+       "au": "sel"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

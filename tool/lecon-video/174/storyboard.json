@@ -1,0 +1,315 @@
+{
+ "num": 174,
+ "titre": "Prisme, pyramide et patrons",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 174",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre deux solides : le prisme droit et la pyramide. Et on va apprendre à dessiner leur patron. C'est parti !",
+   "image": "assets/images/maths/cours-174.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Prisme, pyramide et patrons"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le prisme droit",
+   "texte": "Le prisme droit a deux bases identiques, l'une en face de l'autre. Par exemple, deux triangles.",
+   "image": "assets/images/maths/cours-174.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "prisme",
+     "texte": "Prisme droit",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "bases",
+     "texte": "2 bases identiques",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Une tente",
+   "texte": "[curious] Ces deux bases sont reliées par des faces rectangulaires. Une tente canadienne, c'est un prisme ! Un emballage triangulaire aussi.",
+   "image": "lecon-174-tente",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tente",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rectangulaires.",
+     "texte": "Faces rectangulaires",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "tente",
+     "y": 0.78,
+     "liste": [
+      [
+       "tente canadienne",
+       "tente"
+      ],
+      [
+       "emballage triangulaire",
+       "emballage"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Cube et pavé",
+   "texte": "[warmly] Et le cube et le pavé ? Ce sont aussi des prismes, des prismes particuliers !",
+   "image": "lecon-174-solides",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Et",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "particuliers",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "cube",
+     "y": 0.78,
+     "liste": [
+      [
+       "le cube",
+       "cube"
+      ],
+      [
+       "le pavé",
+       "pavé"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "particuliers",
+     "texte": "Prismes particuliers",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · La pyramide",
+   "texte": "La pyramide, elle, a une base, par exemple un triangle ou un carré. Ses faces triangulaires se rejoignent en un sommet.",
+   "image": "lecon-174-pyramide",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sommet.",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pyramide",
+     "texte": "Pyramide",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "base",
+     "texte": "1 base",
+     "x": 0.7,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "triangulaires",
+     "texte": "Faces triangulaires",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "sommet.",
+     "texte": "Un sommet",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? La pyramide du Louvre, à Paris, est une pyramide à base carrée, en verre !",
+   "image": "lecon-174-louvre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Louvre",
+     "texte": "Pyramide du Louvre · Paris",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "badge",
+     "au": "carrée",
+     "texte": "Base carrée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "verre",
+     "texte": "En verre",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Le patron",
+   "texte": "Pour construire un solide en carton, on dessine son patron : toutes ses faces dépliées, reliées par leurs arêtes.",
+   "image": "lecon-174-patron",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "patron",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "patron",
+     "texte": "Le patron",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "dépliées",
+     "texte": "Faces dépliées",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "arêtes.",
+     "texte": "Reliées par les arêtes",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le prisme a deux bases et des faces rectangulaires. La pyramide a une base et des faces triangulaires. Le patron, c'est le solide déplié. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-174-tente",
+       "texte": "Le prisme",
+       "detail": "2 bases",
+       "au": "prisme"
+      },
+      {
+       "image": "lecon-174-pyramide",
+       "texte": "La pyramide",
+       "detail": "1 base, 1 sommet",
+       "au": "pyramide"
+      },
+      {
+       "image": "lecon-174-patron",
+       "texte": "Le patron",
+       "detail": "le solide déplié",
+       "au": "patron"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,342 @@
+{
+ "num": 261,
+ "titre": "Le rythme : frapper dans ses mains",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 261",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on frappe dans nos mains pour découvrir le rythme. C'est parti !",
+   "image": "assets/images/art/cours-261.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le rythme : frapper dans ses mains"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La pulsation",
+   "texte": "[warmly] Dans une musique, il y a un battement régulier, comme le tic-tac d'une horloge : c'est la pulsation. Tu peux la suivre en tapant du pied ou en marchant.",
+   "image": "lecon-261-horloge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pulsation",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tic-tac",
+     "texte": "Tic-tac",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "pulsation",
+     "texte": "La pulsation",
+     "x": 0.06,
+     "y": 0.24,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "pied",
+     "y": 0.78,
+     "liste": [
+      [
+       "taper du pied",
+       "pied"
+      ],
+      [
+       "marcher",
+       "marchant"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-261-marche",
+    "au": "pied"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Le rythme",
+   "texte": "[curious] Le rythme, lui, c'est la façon d'enchaîner des sons longs et courts, et des silences.",
+   "image": "assets/images/art/cours-261.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rythme",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rythme",
+     "texte": "Le rythme",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "longs",
+     "y": 0.78,
+     "liste": [
+      [
+       "sons longs",
+       "longs"
+      ],
+      [
+       "sons courts",
+       "courts"
+      ],
+      [
+       "silences",
+       "silences"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · On essaie",
+   "texte": "Essaie ! Dis « la-pin » en frappant 2 fois dans tes mains. Puis « é-cu-reuil » en frappant 3 fois.",
+   "image": "lecon-261-frapper",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "2",
+     "geste": "Compter"
+    },
+    {
+     "au": "3",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "2",
+     "texte": "la-pin : 2 frappes",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "3",
+     "texte": "é-cu-reuil : 3 frappes",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le silence",
+   "texte": "[softly] Un silence, c'est un moment où l'on ne joue pas. Mais il compte quand même !",
+   "image": "lecon-261-silence",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "silence",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "silence",
+     "texte": "Le silence",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "compte",
+     "texte": "Il compte aussi !",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Jouer ensemble",
+   "texte": "Pour bien jouer ensemble, on écoute d'abord, puis on reproduit. L'adulte frappe un petit rythme, et tu le répètes à l'identique.",
+   "image": "lecon-261-ecouter",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "écoute",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'identique",
+     "texte": "À l'identique",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "écoute",
+     "y": 0.78,
+     "liste": [
+      [
+       "1. J'écoute",
+       "écoute"
+      ],
+      [
+       "2. Je reproduis",
+       "reproduit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "Commence par des rythmes très courts, de 2 ou 3 frappes, puis allonge petit à petit.",
+   "image": "lecon-261-frapper",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "2",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "2",
+     "texte": "2 ou 3 frappes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "allonge",
+     "texte": "Puis on allonge",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Ton cœur bat avec une pulsation régulière. Pose ta main sur ta poitrine : il fait comme un petit tambour !",
+   "image": "lecon-261-coeur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cœur",
+     "geste": "Coeur"
+    },
+    {
+     "au": "tambour",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cœur",
+     "texte": "Ton cœur bat",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "tambour",
+     "texte": "Comme un tambour",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la pulsation, c'est le battement régulier. Le rythme, ce sont des sons longs, courts, et des silences. Et on écoute avant de reproduire. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "pulsation",
+     "cartes": [
+      {
+       "image": "lecon-261-horloge",
+       "texte": "La pulsation",
+       "detail": "battement régulier",
+       "au": "pulsation"
+      },
+      {
+       "image": "lecon-261-frapper",
+       "texte": "Le rythme",
+       "detail": "longs, courts, silences",
+       "au": "rythme"
+      },
+      {
+       "image": "lecon-261-ecouter",
+       "texte": "Écouter",
+       "detail": "puis reproduire",
+       "au": "écoute"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

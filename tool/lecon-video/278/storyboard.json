@@ -1,0 +1,335 @@
+{
+ "num": 278,
+ "titre": "De quoi est fait un objet ?",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 278",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir de quoi est fait un objet. Tu es prêt ? C'est parti !",
+   "image": "assets/images/techno/cours-278.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "De quoi est fait un objet ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les matériaux",
+   "texte": "[warmly] Un objet est fait d'une ou de plusieurs matières. On dit aussi des matériaux.",
+   "image": "assets/images/techno/cours-278.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aussi",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plusieurs",
+     "texte": "Une ou plusieurs matières",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "matériaux",
+     "texte": "On dit des matériaux",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les plus courants",
+   "texte": "[curious] Les plus courants sont le bois, le métal, le plastique, le verre, le tissu et le papier.",
+   "image": "lecon-278-materiaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bois",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bois",
+     "texte": "Bois",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "métal",
+     "texte": "Métal",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "plastique",
+     "y": 0.78,
+     "liste": [
+      [
+       "plastique",
+       "plastique"
+      ],
+      [
+       "verre",
+       "verre"
+      ],
+      [
+       "tissu",
+       "tissu"
+      ],
+      [
+       "papier",
+       "papier."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Verre et métal",
+   "texte": "Chaque matériau a ses qualités. Le verre est transparent, mais il casse facilement. Le métal est solide.",
+   "image": "lecon-278-verre-metal",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "casse",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "transparent",
+     "texte": "Verre : transparent",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "casse",
+     "texte": "Il casse facilement",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "solide",
+     "texte": "Métal : solide",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Tissu et plastique",
+   "texte": "Le tissu est doux et souple. Le plastique est léger.",
+   "image": "lecon-278-tissu-plastique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "léger",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "doux",
+     "texte": "Tissu : doux et souple",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "léger",
+     "texte": "Plastique : léger",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Selon l'usage",
+   "texte": "[cheerfully] On choisit le matériau selon l'usage. Une vitre est en verre pour laisser passer la lumière. Une casserole est en métal pour aller sur le feu.",
+   "image": "lecon-278-cuisine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "choisit",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'usage",
+     "texte": "Selon l'usage",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "lumière",
+     "texte": "Vitre : la lumière passe",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "feu",
+     "texte": "Casserole : sur le feu",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Plusieurs matériaux",
+   "texte": "Beaucoup d'objets mélangent plusieurs matériaux. Une paire de ciseaux a des lames en métal et des poignées en plastique.",
+   "image": "lecon-278-ciseaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ciseaux",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mélangent",
+     "texte": "Plusieurs matériaux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "equation",
+     "au": "poignées",
+     "y": 0.62,
+     "gauche": "Lames en métal",
+     "droite": "Poignées en plastique",
+     "resultat": "Ciseaux"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Le verre est fabriqué avec du sable que l'on chauffe très, très fort, jusqu'à ce qu'il fonde.",
+   "image": "lecon-278-sable-verre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fonde",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "chauffe",
+     "texte": "Sable chauffé très fort",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un objet est fait de matériaux. Chacun a ses qualités. On le choisit selon l'usage. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-278-materiaux",
+       "texte": "Les matériaux",
+       "detail": "bois, métal, verre…",
+       "au": "matériaux"
+      },
+      {
+       "image": "lecon-278-verre-metal",
+       "texte": "Leurs qualités",
+       "detail": "solide, léger, doux…",
+       "au": "qualités"
+      },
+      {
+       "image": "lecon-278-cuisine",
+       "texte": "Selon l'usage",
+       "detail": "vitre, casserole",
+       "au": "l'usage"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

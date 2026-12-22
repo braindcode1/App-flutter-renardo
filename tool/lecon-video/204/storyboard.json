@@ -1,0 +1,306 @@
+{
+ "num": 204,
+ "titre": "Œuf ou bébé : naître chez les animaux",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 204",
+   "texte": "[excited] Bonjour ! Aujourd'hui : œuf ou bébé, comment naissent les animaux ? C'est parti !",
+   "image": "assets/images/biologie/cours-204.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Œuf ou bébé ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Deux façons de naître",
+   "texte": "[curious] Chez les animaux, il y a deux façons de naître : d'un œuf, ou du ventre de leur mère.",
+   "image": "assets/images/biologie/cours-204.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "œuf",
+     "texte": "D'un œuf",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "ventre",
+     "texte": "Du ventre de la mère",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les ovipares",
+   "texte": "Quand le petit naît d'un œuf pondu par sa mère, l'animal est ovipare. C'est le cas des oiseaux comme la poule, des tortues, des grenouilles, de la plupart des poissons et des insectes.",
+   "image": "lecon-204-ovipares",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "oiseaux",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ovipare",
+     "texte": "Ovipares",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "oiseaux",
+     "y": 0.78,
+     "liste": [
+      [
+       "oiseaux",
+       "oiseaux"
+      ],
+      [
+       "tortues",
+       "tortues"
+      ],
+      [
+       "grenouilles",
+       "grenouilles"
+      ],
+      [
+       "poissons, insectes",
+       "poissons"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · L'œuf éclot",
+   "texte": "[warmly] Le petit se développe dans l'œuf, puis l'œuf éclot ! Un œuf de poule couvé éclot au bout d'environ 21 jours.",
+   "image": "lecon-204-eclosion",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "éclot",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "éclot",
+     "texte": "L'œuf éclot",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "21",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 21,
+     "legende": "jours environ"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Les vivipares",
+   "texte": "D'autres petits grandissent dans le ventre de leur mère et naissent vivants : ce sont les vivipares, comme le chat, le lapin, la vache ou la baleine.",
+   "image": "lecon-204-vivipares",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vivants",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vivipares",
+     "texte": "Vivipares",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "chat",
+     "y": 0.78,
+     "liste": [
+      [
+       "chat",
+       "chat"
+      ],
+      [
+       "lapin",
+       "lapin"
+      ],
+      [
+       "vache",
+       "vache"
+      ],
+      [
+       "baleine",
+       "baleine"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Les mammifères",
+   "texte": "Ce sont des mammifères : leurs petits boivent le lait de leur mère. Le lapereau naît environ 1 mois après le début de la gestation.",
+   "image": "lecon-204-lait",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mammifères",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mammifères",
+     "texte": "Mammifères",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "lait",
+     "texte": "Ils boivent du lait",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "duree",
+     "au": "1",
+     "texte": "1 mois",
+     "x": 0.8,
+     "y": 0.27
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? L'ornithorynque est un mammifère très étrange : il pond des œufs, puis nourrit ses petits avec son lait !",
+   "image": "lecon-204-ornithorynque",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "étrange",
+     "geste": "Surpris"
+    },
+    {
+     "au": "lait",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "equation",
+     "au": "lait",
+     "y": 0.62,
+     "gauche": "Des œufs",
+     "droite": "Du lait",
+     "resultat": "Ornithorynque"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les ovipares naissent d'un œuf. Les vivipares naissent du ventre de leur mère et boivent son lait. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-204-ovipares",
+       "texte": "Les ovipares",
+       "detail": "naissent d'un œuf",
+       "au": "ovipares"
+      },
+      {
+       "image": "lecon-204-vivipares",
+       "texte": "Les vivipares",
+       "detail": "naissent du ventre",
+       "au": "vivipares"
+      },
+      {
+       "image": "lecon-204-lait",
+       "texte": "Les mammifères",
+       "detail": "boivent du lait",
+       "au": "lait"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

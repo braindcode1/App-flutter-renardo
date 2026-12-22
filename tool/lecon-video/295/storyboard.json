@@ -1,0 +1,333 @@
+{
+ "num": 295,
+ "titre": "Concevoir un objet : du croquis au prototype",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 295",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas découvrir comment on conçoit un objet, du croquis au prototype. C'est parti !",
+   "image": "assets/images/techno/cours-295.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Du croquis au prototype"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le besoin",
+   "texte": "[curious] Avant de fabriquer un objet, on part d'un besoin. Par exemple, nourrir les oiseaux en hiver.",
+   "image": "lecon-295-besoin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "besoin",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "besoin",
+     "texte": "Le besoin",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "nourrir",
+     "texte": "Nourrir les oiseaux",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Le cahier des charges",
+   "texte": "On écrit ensuite un cahier des charges : ce que l'objet doit faire et ses contraintes. Il doit résister à la pluie, être solide et ne pas coûter cher.",
+   "image": "lecon-295-cahier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "résister",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cahier",
+     "texte": "Cahier des charges",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "résister",
+     "y": 0.78,
+     "liste": [
+      [
+       "Résister à la pluie",
+       "résister"
+      ],
+      [
+       "Être solide",
+       "solide"
+      ],
+      [
+       "Pas cher",
+       "coûter"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Le croquis",
+   "texte": "Puis on dessine un croquis : un dessin rapide, à main levée, avec des légendes et des mesures.",
+   "image": "lecon-295-croquis",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dessine",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "croquis",
+     "texte": "Le croquis",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "main",
+     "y": 0.78,
+     "liste": [
+      [
+       "À main levée",
+       "main"
+      ],
+      [
+       "Des légendes",
+       "légendes"
+      ],
+      [
+       "Des mesures",
+       "mesures."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Les matériaux",
+   "texte": "[cheerfully] On choisit les matériaux : bois, carton, plastique recyclé…",
+   "image": "lecon-295-materiaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bois",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "matériaux",
+     "texte": "Les matériaux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "bois",
+     "y": 0.78,
+     "liste": [
+      [
+       "Bois",
+       "bois"
+      ],
+      [
+       "Carton",
+       "carton"
+      ],
+      [
+       "Plastique recyclé",
+       "plastique"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · Le prototype",
+   "texte": "Ensuite, on fabrique un prototype, un premier modèle pour essayer l'idée.",
+   "image": "lecon-295-prototype",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "prototype",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "prototype",
+     "texte": "Le prototype",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "premier",
+     "texte": "Un premier modèle",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "6 · Tester et améliorer",
+   "texte": "[curious] On le teste ! Les graines tombent-elles bien ? L'eau entre-t-elle ? Enfin, on l'améliore.",
+   "image": "lecon-295-test",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "graines",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "Enfin",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "teste",
+     "texte": "On teste",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Les ingénieurs",
+   "texte": "[warmly] Les ingénieurs recommencent souvent plusieurs fois. Chaque erreur aide à trouver une meilleure solution.",
+   "image": "assets/images/techno/cours-295.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "erreur",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "recommencent",
+     "texte": "On recommence",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "erreur",
+     "texte": "Chaque erreur aide",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le besoin, le croquis, puis le prototype qu'on teste et qu'on améliore. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-295-besoin",
+       "texte": "Le besoin",
+       "detail": "le point de départ",
+       "au": "besoin"
+      },
+      {
+       "image": "lecon-295-croquis",
+       "texte": "Le croquis",
+       "detail": "un dessin rapide",
+       "au": "croquis"
+      },
+      {
+       "image": "lecon-295-prototype",
+       "texte": "Le prototype",
+       "detail": "un premier modèle",
+       "au": "prototype"
+      },
+      {
+       "image": "lecon-295-test",
+       "texte": "Tester",
+       "detail": "et améliorer",
+       "au": "teste"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

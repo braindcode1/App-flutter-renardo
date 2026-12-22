@@ -1,0 +1,268 @@
+{
+ "num": 142,
+ "titre": "L'angle droit et l'équerre",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 142",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre l'angle droit et l'équerre. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-142.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "L'angle droit et l'équerre"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'angle droit",
+   "texte": "[curious] Regarde autour de toi ! Le coin d'une feuille, d'un livre ou d'une porte forme un angle droit.",
+   "image": "lecon-142-coins",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Regarde",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "angle",
+     "texte": "Angle droit",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "feuille",
+     "y": 0.78,
+     "liste": [
+      [
+       "feuille",
+       "feuille"
+      ],
+      [
+       "livre",
+       "livre"
+      ],
+      [
+       "porte",
+       "porte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Vérifier avec l'équerre",
+   "texte": "Pour vérifier qu'un angle est droit, on place l'équerre. Son coin droit doit se coller parfaitement à l'angle.",
+   "image": "lecon-142-equerre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parfaitement",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "place",
+     "texte": "On place l'équerre",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "coller",
+     "texte": "Coin contre coin",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le codage",
+   "texte": "Sur un dessin, on code l'angle droit avec un petit carré dans le coin.",
+   "image": "lecon-142-codage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "carré",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "carré",
+     "texte": "Un petit carré",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Aigu ou obtus",
+   "texte": "[cheerfully] Les angles plus petits sont aigus. Les angles plus grands sont obtus.",
+   "image": "lecon-142-angles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "petits",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "aigus",
+     "texte": "Plus petit : aigu",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "obtus",
+     "texte": "Plus grand : obtus",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Une équerre en papier",
+   "texte": "[excited] Tu n'as pas d'équerre ? On peut en fabriquer une en pliant deux fois une feuille ! Elle tient dans la poche.",
+   "image": "lecon-142-pliage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fabriquer",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pliant",
+     "texte": "Plier 2 fois",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "poche",
+     "texte": "Dans la poche !",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? On raconte que les bâtisseurs de l'Égypte ancienne vérifiaient les angles droits avec une corde à 13 nœuds.",
+   "image": "lecon-142-egypte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "13",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "l'Égypte",
+     "texte": "Égypte ancienne",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "compteur",
+     "au": "13",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 13,
+     "legende": "nœuds"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un angle droit, c'est le coin d'une feuille. L'équerre sert à le vérifier. Plus petit, il est aigu ; plus grand, il est obtus. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-142-coins",
+       "texte": "L'angle droit",
+       "detail": "le coin d'une feuille",
+       "au": "droit"
+      },
+      {
+       "image": "lecon-142-equerre",
+       "texte": "L'équerre",
+       "detail": "pour vérifier",
+       "au": "L'équerre"
+      },
+      {
+       "image": "lecon-142-angles",
+       "texte": "Aigu ou obtus",
+       "detail": "plus petit, plus grand",
+       "au": "aigu"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

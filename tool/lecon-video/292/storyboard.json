@@ -1,0 +1,359 @@
+{
+ "num": 292,
+ "titre": "Un algorithme, c'est une recette",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 292",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais t'expliquer ce qu'est un algorithme. Tu es prêt ? C'est parti !",
+   "image": "assets/images/techno/cours-292.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Un algorithme, c'est une recette"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "C'est quoi ?",
+   "texte": "[warmly] Un algorithme, c'est une suite d'instructions précises, rangées dans un ordre, pour résoudre un problème.",
+   "image": "assets/images/techno/cours-292.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ordre",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ordre",
+     "texte": "Dans un ordre",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "résoudre",
+     "texte": "Résoudre un problème",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La recette",
+   "texte": "Une recette de cuisine en est un bon exemple : casser les œufs, ajouter la farine, mélanger, faire cuire.",
+   "image": "lecon-292-recette",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "recette",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "recette",
+     "texte": "Une recette",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "casser",
+     "y": 0.78,
+     "liste": [
+      [
+       "casser",
+       "casser"
+      ],
+      [
+       "ajouter",
+       "ajouter"
+      ],
+      [
+       "mélanger",
+       "mélanger"
+      ],
+      [
+       "cuire",
+       "cuire"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'ordre compte",
+   "texte": "[curious] Et si on change l'ordre ? Le gâteau est raté !",
+   "image": "lecon-292-gateau-rate",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "change",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "raté",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "change",
+     "texte": "Ordre changé",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "raté",
+     "texte": "Gâteau raté !",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La boucle",
+   "texte": "Un algorithme peut contenir une boucle : répète 3 fois, fais un pas.",
+   "image": "lecon-292-boucle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "boucle",
+     "texte": "Une boucle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "3",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 3,
+     "legende": "fois"
+    },
+    {
+     "type": "badge",
+     "au": "pas",
+     "texte": "Fais un pas",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La condition",
+   "texte": "Il peut aussi contenir une condition : s'il pleut, alors prends ton parapluie, sinon prends ta casquette.",
+   "image": "lecon-292-condition",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "condition",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "condition",
+     "texte": "Une condition",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "parapluie",
+     "texte": "S'il pleut : parapluie",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "casquette",
+     "texte": "Sinon : casquette",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le programme",
+   "texte": "Quand on écrit un algorithme dans un langage que la machine comprend, on obtient un programme. L'ordinateur obéit exactement, sans jamais deviner. Chaque instruction doit donc être claire et complète.",
+   "image": "lecon-292-ordinateur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "programme",
+     "geste": "Idee"
+    },
+    {
+     "au": "claire",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "obtient",
+     "y": 0.62,
+     "gauche": "Algorithme",
+     "droite": "Langage",
+     "resultat": "Programme"
+    },
+    {
+     "type": "badge",
+     "au": "deviner",
+     "texte": "Il ne devine pas",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "claire",
+     "texte": "Claire et complète",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? Le mot algorithme vient du nom d'un savant du neuvième siècle, al-Khwârizmî, qui a écrit des livres de mathématiques très célèbres.",
+   "image": "lecon-292-bibliotheque",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "livres",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "duree",
+     "au": "neuvième",
+     "texte": "IXe siècle",
+     "x": 0.8,
+     "y": 0.12
+    },
+    {
+     "type": "badge",
+     "au": "al-Khwârizmî",
+     "texte": "al-Khwârizmî",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un algorithme, ce sont des instructions dans un ordre. Il peut avoir des boucles et des conditions. Écrit pour la machine, c'est un programme. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-292-recette",
+       "texte": "Des instructions",
+       "detail": "dans un ordre",
+       "au": "instructions"
+      },
+      {
+       "image": "lecon-292-boucle",
+       "texte": "Les boucles",
+       "detail": "on répète",
+       "au": "boucles"
+      },
+      {
+       "image": "lecon-292-condition",
+       "texte": "Les conditions",
+       "detail": "si… sinon…",
+       "au": "conditions"
+      },
+      {
+       "image": "lecon-292-ordinateur",
+       "texte": "Le programme",
+       "detail": "pour la machine",
+       "au": "programme"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

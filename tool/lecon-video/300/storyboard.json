@@ -1,0 +1,289 @@
+{
+ "num": 300,
+ "titre": "Du globe au planisphère",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 300",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part du globe pour arriver au planisphère. Tu es prêt ? C'est parti !",
+   "image": "assets/images/geographie/cours-300.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Du globe au planisphère"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le globe",
+   "texte": "[warmly] La Terre a la forme d'une boule. Le globe est une petite maquette de la Terre : on peut le faire tourner.",
+   "image": "lecon-300-globe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "maquette",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "boule",
+     "texte": "Une boule",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "maquette",
+     "texte": "Petite maquette",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "tourner",
+     "texte": "On le fait tourner",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Océans et continents",
+   "texte": "[curious] Sur le globe, on voit en bleu les océans et les mers. On voit aussi les continents : ce sont de très grandes terres.",
+   "image": "lecon-300-continents",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "voit",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "océans",
+     "y": 0.78,
+     "liste": [
+      [
+       "océans",
+       "océans"
+      ],
+      [
+       "mers",
+       "mers."
+      ],
+      [
+       "continents",
+       "continents"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "grandes",
+     "texte": "Très grandes terres",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le planisphère",
+   "texte": "Le planisphère, c'est une carte de toute la Terre mise à plat sur une feuille, comme si on avait déplié la boule.",
+   "image": "lecon-300-planisphere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "carte",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "planisphère",
+     "texte": "Planisphère",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "plat",
+     "texte": "La Terre à plat",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Moitié ou tout ?",
+   "texte": "Sur le globe, tu ne vois qu'une moitié de la Terre à la fois. Sur le planisphère, tu vois toute la Terre d'un seul coup d'œil !",
+   "image": "lecon-300-cote-a-cote",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "coup",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "moitié",
+     "texte": "Globe : une moitié",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "toute",
+     "texte": "Planisphère : toute la Terre",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Sur la Terre, il y a plus d'eau que de terre. L'océan Pacifique est le plus grand océan : il est plus grand que tous les continents réunis !",
+   "image": "lecon-300-ocean",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "réunis",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "d'eau",
+     "texte": "Plus d'eau que de terre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "grand",
+     "texte": "Le plus grand océan",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "lieu",
+     "au": "Pacifique",
+     "texte": "Océan Pacifique",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La France",
+   "texte": "[warmly] Et la France ? Elle se trouve sur le continent européen : l'Europe.",
+   "image": "lecon-300-europe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "France",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "France"
+    },
+    {
+     "type": "badge",
+     "au": "continent",
+     "texte": "Continent européen",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "lieu",
+     "au": "l'Europe",
+     "texte": "L'Europe",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le globe montre la Terre ronde, et le planisphère la montre à plat. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "globe",
+     "cartes": [
+      {
+       "image": "lecon-300-globe",
+       "texte": "Le globe",
+       "detail": "la Terre ronde",
+       "au": "globe"
+      },
+      {
+       "image": "lecon-300-planisphere",
+       "texte": "Le planisphère",
+       "detail": "la Terre à plat",
+       "au": "planisphère"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

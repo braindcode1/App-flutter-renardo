@@ -1,0 +1,350 @@
+{
+ "num": 139,
+ "titre": "Le signe ×",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 139",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais te présenter un nouveau signe en maths : le signe fois. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-139.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le signe ×"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Multiplier",
+   "texte": "[warmly] Quand on ajoute plusieurs fois le même nombre, on peut faire une multiplication.",
+   "image": "lecon-139-paniers",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "multiplication",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "même",
+     "texte": "Le même nombre",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "multiplication",
+     "texte": "On multiplie !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "7 × 20",
+   "texte": "[curious] Regarde : on ajoute 20, 7 fois de suite. On écrit 7 fois 20, et ça fait 140 !",
+   "image": "lecon-139-paniers",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Regarde",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "140",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ajoute",
+     "texte": "20 + 20 + … 7 fois",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "140",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 140,
+     "legende": "7 × 20"
+    },
+    {
+     "type": "badge",
+     "au": "écrit",
+     "texte": "7 × 20 = 140",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le potager",
+   "texte": "Dans ce potager, il y a 8 colonnes de 4 salades. Ça fait 8 fois 4 salades.",
+   "image": "lecon-139-potager",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "colonnes",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "colonnes",
+     "texte": "8 colonnes",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "salades",
+     "texte": "4 salades",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Ça",
+     "texte": "8 × 4",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Dans l'autre sens",
+   "texte": "[excited] Mais on voit aussi 4 rangées de 8 salades ! 8 fois 4, c'est comme 4 fois 8 : ça fait 32.",
+   "image": "lecon-139-potager",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "32",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rangées",
+     "texte": "4 rangées de 8",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "32",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 32,
+     "legende": "salades"
+    },
+    {
+     "type": "badge",
+     "au": "comme",
+     "texte": "8 × 4 = 4 × 8",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "L'ordre",
+   "texte": "[cheerfully] L'ordre ne change pas le résultat. Avec des rangées de gommettes, on voit très bien que 3 fois 5 égale 5 fois 3.",
+   "image": "lecon-139-gommettes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "L'ordre",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "égale",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "résultat",
+     "texte": "Même résultat !",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "égale",
+     "texte": "3 × 5 = 5 × 3",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Le signe fois a été utilisé pour la première fois par un mathématicien anglais, William Oughtred, en 1631.",
+   "image": "lecon-139-bureau-1631",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "William",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "William",
+     "texte": "William Oughtred",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "duree",
+     "au": "1631",
+     "texte": "1631",
+     "x": 0.8,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "anglais",
+     "texte": "Mathématicien anglais",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Les tables",
+   "texte": "[warmly] Au CE1, tu vas apprendre les tables de 2, de 5 et de 10.",
+   "image": "lecon-139-ecole-tables",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tables",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "CE1",
+     "texte": "Au CE1",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "2",
+     "y": 0.78,
+     "liste": [
+      [
+       "Table de 2",
+       "2"
+      ],
+      [
+       "Table de 5",
+       "5"
+      ],
+      [
+       "Table de 10",
+       "10"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : multiplier, c'est ajouter plusieurs fois le même nombre. L'ordre ne change pas le résultat. Et on commence par les tables de 2, 5 et 10. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "multiplier",
+     "cartes": [
+      {
+       "image": "lecon-139-paniers",
+       "texte": "Multiplier",
+       "detail": "le même nombre plusieurs fois",
+       "au": "multiplier"
+      },
+      {
+       "image": "lecon-139-gommettes",
+       "texte": "L'ordre",
+       "detail": "même résultat",
+       "au": "L'ordre"
+      },
+      {
+       "image": "lecon-139-ecole-tables",
+       "texte": "Les tables",
+       "detail": "de 2, 5 et 10",
+       "au": "tables"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

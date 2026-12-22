@@ -1,0 +1,368 @@
+{
+ "num": 242,
+ "titre": "Liberté, Égalité, Fraternité",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 242",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais t'expliquer la devise de notre pays. Tu es prêt ? C'est parti !",
+   "image": "assets/images/emc/cours-242.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Liberté, Égalité, Fraternité"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La devise",
+   "texte": "[warmly] La France est une République. Sa devise tient en 3 mots : Liberté, Égalité, Fraternité. On la lit sur la façade des écoles et des mairies.",
+   "image": "assets/images/emc/cours-242.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "France"
+    },
+    {
+     "type": "badge",
+     "au": "République",
+     "texte": "République",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "3",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 3,
+     "legende": "mots",
+     "fin": "Liberté"
+    },
+    {
+     "type": "puces",
+     "au": "Liberté",
+     "y": 0.78,
+     "liste": [
+      [
+       "Liberté",
+       "Liberté"
+      ],
+      [
+       "Égalité",
+       "Égalité"
+      ],
+      [
+       "Fraternité",
+       "Fraternité"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-242-ecole-facade",
+    "au": "façade"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La liberté",
+   "texte": "[curious] La liberté, c'est pouvoir penser, parler, choisir ses amis. Mais en respectant les autres et la loi !",
+   "image": "lecon-242-liberte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "respectant",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "liberté",
+     "texte": "Liberté",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "penser",
+     "y": 0.78,
+     "liste": [
+      [
+       "penser",
+       "penser"
+      ],
+      [
+       "parler",
+       "parler"
+      ],
+      [
+       "choisir ses amis",
+       "choisir"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "loi",
+     "texte": "Respecter la loi",
+     "icone": "loi",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · La liberté des autres",
+   "texte": "Retiens bien : ma liberté s'arrête où commence celle des autres.",
+   "image": "lecon-242-chacun-son-jeu",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Retiens",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "liberté",
+     "texte": "Ma liberté",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "celle",
+     "texte": "La liberté des autres",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · L'égalité",
+   "texte": "L'égalité, c'est avoir les mêmes droits et les mêmes devoirs, que l'on soit fille ou garçon, riche ou pauvre, d'ici ou d'ailleurs.",
+   "image": "lecon-242-egalite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "droits",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "L'égalité",
+     "texte": "Égalité",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "droits",
+     "texte": "Mêmes droits",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "devoirs",
+     "texte": "Mêmes devoirs",
+     "x": 0.5,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "fille",
+     "y": 0.78,
+     "liste": [
+      [
+       "fille ou garçon",
+       "fille"
+      ],
+      [
+       "riche ou pauvre",
+       "riche"
+      ],
+      [
+       "d'ici ou d'ailleurs",
+       "d'ici"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · La fraternité",
+   "texte": "[cheerfully] La fraternité, c'est s'entraider comme des frères et sœurs. On aide un camarade tombé dans la cour, on partage son goûter, on accueille bien un nouvel élève.",
+   "image": "lecon-242-fraternite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "s'entraider",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fraternité",
+     "texte": "Fraternité",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "aide",
+     "y": 0.78,
+     "liste": [
+      [
+       "aider",
+       "aide"
+      ],
+      [
+       "partager",
+       "partage"
+      ],
+      [
+       "bien accueillir",
+       "accueille"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? La loi demande que la devise soit écrite sur la façade des écoles publiques, avec le drapeau français et le drapeau européen.",
+   "image": "lecon-242-ecole-facade",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    },
+    {
+     "au": "drapeau",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "loi",
+     "texte": "La loi le demande",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "lieu",
+     "au": "publiques",
+     "texte": "Écoles publiques",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "drapeau",
+     "au": "drapeau"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la liberté, l'égalité et la fraternité. Ce sont les 3 mots de notre devise. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-242-liberte",
+       "texte": "Liberté",
+       "detail": "en respectant les autres",
+       "au": "liberté"
+      },
+      {
+       "image": "lecon-242-egalite",
+       "texte": "Égalité",
+       "detail": "mêmes droits, mêmes devoirs",
+       "au": "l'égalité"
+      },
+      {
+       "image": "lecon-242-fraternite",
+       "texte": "Fraternité",
+       "detail": "s'entraider",
+       "au": "fraternité"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

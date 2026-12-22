@@ -1,0 +1,304 @@
+{
+ "num": 325,
+ "titre": "Les phases de la Lune",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 325",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre pourquoi la Lune change de forme. C'est parti !",
+   "image": "assets/images/terre/cours-325.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les phases de la Lune"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La lumière du Soleil",
+   "texte": "[warmly] La Lune ne produit pas de lumière : elle est éclairée par le Soleil. Une moitié est toujours éclairée, mais on ne la voit pas toujours en entier.",
+   "image": "lecon-325-soleil-lune",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Soleil",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "éclairée",
+     "texte": "Éclairée par le Soleil",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "moitié",
+     "texte": "Une moitié éclairée",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Autour de la Terre",
+   "texte": "[curious] La Lune tourne autour de la Terre. Selon sa position, on voit une partie plus ou moins grande de sa face éclairée : ce sont les phases.",
+   "image": "lecon-325-orbite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "phases",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tourne",
+     "texte": "Elle tourne autour",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "phases",
+     "texte": "Les phases",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les 4 phases",
+   "texte": "À la nouvelle lune, on ne la voit presque pas. Puis viennent le premier quartier, la pleine lune, toute ronde, et le dernier quartier.",
+   "image": "lecon-325-phases",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "premier",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "nouvelle",
+     "y": 0.78,
+     "liste": [
+      [
+       "nouvelle lune",
+       "nouvelle"
+      ],
+      [
+       "premier quartier",
+       "premier"
+      ],
+      [
+       "pleine lune",
+       "pleine"
+      ],
+      [
+       "dernier quartier",
+       "dernier"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Un cycle",
+   "texte": "[excited] Il se passe environ 29 jours et demi entre deux pleines lunes.",
+   "image": "lecon-325-pleine-lune",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "29",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "29",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 29,
+     "legende": "jours et demi"
+    },
+    {
+     "type": "badge",
+     "au": "pleines",
+     "texte": "Entre 2 pleines lunes",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "L'astuce",
+   "texte": "[cheerfully] Astuce : la Lune est menteuse ! Quand elle forme un D, elle croît. Quand elle forme un C, elle décroît.",
+   "image": "lecon-325-croissant",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "menteuse",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "croît",
+     "texte": "D : elle croît",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "décroît",
+     "texte": "C : elle décroît",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? La Lune montre toujours la même face à la Terre : on ne voit jamais sa face cachée.",
+   "image": "assets/images/terre/cours-325.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cachée",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "même",
+     "texte": "Toujours la même face",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "cachée",
+     "texte": "Face cachée",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Observer la Lune",
+   "texte": "Un calendrier lunaire aide à choisir les bons soirs d'observation. Le premier quartier est visible dès le début de soirée.",
+   "image": "lecon-325-observation",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "calendrier",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "calendrier",
+     "texte": "Calendrier lunaire",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "début",
+     "texte": "Dès le début de soirée",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le Soleil éclaire la Lune, qui tourne autour de la Terre. Voilà ses phases ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-325-soleil-lune",
+       "texte": "Le Soleil l'éclaire",
+       "detail": "pas de lumière propre",
+       "au": "Soleil"
+      },
+      {
+       "image": "lecon-325-orbite",
+       "texte": "Elle tourne",
+       "detail": "autour de la Terre",
+       "au": "tourne"
+      },
+      {
+       "image": "lecon-325-phases",
+       "texte": "Ses phases",
+       "detail": "nouvelle, pleine…",
+       "au": "phases"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

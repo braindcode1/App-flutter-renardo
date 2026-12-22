@@ -1,0 +1,282 @@
+{
+ "num": 286,
+ "titre": "Les dangers de l'électricité",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 286",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais te parler des dangers de l'électricité. Tu es prêt ? C'est parti !",
+   "image": "assets/images/techno/cours-286.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les dangers de l'électricité"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Pile ou prise ?",
+   "texte": "[warmly] L'électricité d'une petite pile plate n'est pas dangereuse. Mais celle des prises de la maison est très forte !",
+   "image": "lecon-286-piles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "forte",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pile",
+     "texte": "Pile plate : pas dangereuse",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "forte",
+     "texte": "Prise : très forte !",
+     "icone": "maison",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-286-prise",
+    "au": "Mais"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Attention danger",
+   "texte": "[softly] Si elle traverse ton corps, elle peut te brûler gravement, et même tuer. Alors, voici les règles d'or.",
+   "image": "assets/images/techno/cours-286.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "règles",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "brûler",
+     "texte": "Brûlures graves",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "règles",
+     "texte": "Les règles d'or",
+     "icone": "loi",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Les prises",
+   "texte": "D'abord, ne mets jamais les doigts ou un objet dans une prise. Ne fais jamais d'expérience avec une prise.",
+   "image": "lecon-286-prise",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "doigts",
+     "y": 0.78,
+     "liste": [
+      [
+       "Pas les doigts",
+       "doigts"
+      ],
+      [
+       "Pas d'objet",
+       "objet"
+      ],
+      [
+       "Pas d'expérience",
+       "d'expérience"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Fils et eau",
+   "texte": "Ne touche jamais un fil abîmé. Et n'utilise jamais un appareil électrique avec les mains mouillées ou près de l'eau, car l'eau conduit l'électricité.",
+   "image": "lecon-286-fil-abime",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "conduit",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "fil",
+     "y": 0.78,
+     "liste": [
+      [
+       "Fil abîmé",
+       "fil"
+      ],
+      [
+       "Mains mouillées",
+       "mouillées"
+      ],
+      [
+       "Près de l'eau",
+       "près"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "conduit",
+     "texte": "L'eau conduit l'électricité",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-286-eau",
+    "au": "n'utilise"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Les piles",
+   "texte": "[curious] Ne mets jamais une pile dans ta bouche. Les piles usagées vont dans un bac de recyclage.",
+   "image": "lecon-286-recyclage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "recyclage",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bouche",
+     "texte": "Jamais dans la bouche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "recyclage",
+     "texte": "Bac de recyclage",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Dehors",
+   "texte": "Dehors, on ne fait pas voler de cerf-volant près des lignes électriques.",
+   "image": "lecon-286-cerf-volant",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lignes",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lignes",
+     "texte": "Loin des lignes électriques",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les prises, c'est très dangereux. Jamais de doigts ni d'objet dedans, jamais d'eau près des appareils, et les piles usagées au recyclage. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-286-prise",
+       "texte": "Les prises",
+       "detail": "très dangereuses",
+       "au": "prises"
+      },
+      {
+       "image": "lecon-286-eau",
+       "texte": "L'eau",
+       "detail": "loin des appareils",
+       "au": "d'eau"
+      },
+      {
+       "image": "lecon-286-recyclage",
+       "texte": "Piles usagées",
+       "detail": "au recyclage",
+       "au": "recyclage"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

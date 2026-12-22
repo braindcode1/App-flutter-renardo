@@ -1,0 +1,329 @@
+{
+ "num": 211,
+ "titre": "Le sommeil, les dents et l'hygiène",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 211",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle du sommeil, des dents et de l'hygiène. Tu es prêt ? C'est parti !",
+   "image": "assets/images/biologie/cours-211.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le sommeil, les dents et l'hygiène"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Prendre soin de son corps",
+   "texte": "[warmly] Pour être en bonne santé, il faut prendre soin de ton corps. D'abord, le sommeil est indispensable !",
+   "image": "assets/images/biologie/cours-211.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "corps",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "corps",
+     "texte": "Prendre soin de son corps",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "sommeil",
+     "texte": "Le sommeil",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le sommeil",
+   "texte": "Un enfant de ton âge a besoin de 9 à 12 heures de sommeil par nuit. Pendant que tu dors, ton corps grandit et ton cerveau range ce que tu as appris.",
+   "image": "lecon-211-sommeil",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "9",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "9",
+     "texte": "9 à 12 heures",
+     "x": 0.7,
+     "y": 0.1
+    },
+    {
+     "type": "puces",
+     "au": "grandit",
+     "y": 0.78,
+     "liste": [
+      [
+       "Le corps grandit",
+       "grandit"
+      ],
+      [
+       "Le cerveau range",
+       "range"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Le rituel du soir",
+   "texte": "[softly] Évite les écrans avant de dormir. Un rituel du soir régulier, sans écran, avec brossage des dents et lecture, aide à s'endormir plus facilement.",
+   "image": "lecon-211-rituel-soir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Évite",
+     "geste": "Chut"
+    },
+    {
+     "au": "lecture",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Évite",
+     "texte": "Pas d'écran le soir",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "sans",
+     "y": 0.78,
+     "liste": [
+      [
+       "Sans écran",
+       "sans"
+      ],
+      [
+       "Brossage des dents",
+       "brossage"
+      ],
+      [
+       "Lecture",
+       "lecture"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Les dents",
+   "texte": "[cheerfully] Pour tes dents, brosse-les 2 fois par jour, pendant 2 minutes, avec un dentifrice au fluor. Sinon, le sucre et les microbes provoquent des caries.",
+   "image": "lecon-211-brossage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "2",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "2",
+     "texte": "2 fois par jour",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "2@2",
+     "texte": "2 minutes",
+     "x": 0.75,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "fluor",
+     "texte": "Dentifrice au fluor",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "caries",
+     "texte": "Sinon : des caries !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Un enfant a 20 dents de lait. Un adulte peut avoir jusqu'à 32 dents définitives !",
+   "image": "lecon-211-sourire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "32",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "20",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 20,
+     "legende": "dents de lait",
+     "fin": "Un@2"
+    },
+    {
+     "type": "compteur",
+     "au": "32",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 32,
+     "legende": "dents définitives"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Les mains",
+   "texte": "Enfin, lave-toi les mains avec de l'eau et du savon : avant de manger, après être allé aux toilettes et après t'être mouché. Cela chasse les microbes. Quand tu éternues, fais-le dans ton coude !",
+   "image": "lecon-211-lavage-mains",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chasse",
+     "geste": "PouceLeve"
+    },
+    {
+     "au": "coude",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savon",
+     "texte": "Eau et savon",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "manger",
+     "y": 0.78,
+     "liste": [
+      [
+       "Avant de manger",
+       "manger"
+      ],
+      [
+       "Après les toilettes",
+       "toilettes"
+      ],
+      [
+       "Après s'être mouché",
+       "mouché"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "coude",
+     "texte": "Dans ton coude",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-211-eternuer",
+    "au": "éternues"
+   }
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : bien dormir, se brosser les dents, se laver les mains. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-211-sommeil",
+       "texte": "Bien dormir",
+       "detail": "9 à 12 heures",
+       "au": "dormir"
+      },
+      {
+       "image": "lecon-211-brossage",
+       "texte": "Brosser ses dents",
+       "detail": "2 fois par jour",
+       "au": "dents"
+      },
+      {
+       "image": "lecon-211-lavage-mains",
+       "texte": "Se laver les mains",
+       "detail": "eau et savon",
+       "au": "mains"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

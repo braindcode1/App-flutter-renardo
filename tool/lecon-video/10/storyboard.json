@@ -1,0 +1,311 @@
+{
+ "num": 10,
+ "titre": "Mes secrets restent secrets",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 10",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle de tes secrets. Quelles informations ne faut-il jamais écrire à une IA ? C'est parti !",
+   "image": "assets/images/ia/cours-10.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mes secrets restent secrets"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Ce que tu écris",
+   "texte": "[curious] Ce que tu écris à une IA peut être enregistré. Et d'autres personnes peuvent le lire !",
+   "image": "lecon-10-ecran-ia",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lire",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "enregistré",
+     "texte": "Enregistré !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "lire",
+     "texte": "D'autres peuvent lire",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Toujours secret",
+   "texte": "[warmly] Alors certaines informations restent toujours secrètes : ton nom de famille, ton adresse, et le nom de ton école.",
+   "image": "lecon-10-coffre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "secrètes",
+     "geste": "Chut"
+    },
+    {
+     "au": "adresse",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "secrètes",
+     "texte": "Toujours secret",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "nom",
+     "y": 0.78,
+     "liste": [
+      [
+       "Nom de famille",
+       "nom"
+      ],
+      [
+       "Adresse",
+       "adresse"
+      ],
+      [
+       "École",
+       "école."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Secret aussi",
+   "texte": "Ton numéro de téléphone et tes mots de passe sont secrets aussi. Et les photos de toi ou de ta famille, pareil !",
+   "image": "lecon-10-telephone-photos",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "numéro",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "secrets",
+     "texte": "Secret aussi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "téléphone",
+     "y": 0.78,
+     "liste": [
+      [
+       "Téléphone",
+       "téléphone"
+      ],
+      [
+       "Mots de passe",
+       "mots"
+      ],
+      [
+       "Photos",
+       "photos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Un surnom",
+   "texte": "[cheerfully] Pour parler de toi, utilise un surnom. Dire « un enfant de 8 ans qui aime le foot », ça suffit !",
+   "image": "lecon-10-surnom",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "surnom",
+     "geste": "Idee"
+    },
+    {
+     "au": "suffit",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "surnom",
+     "texte": "Un surnom",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "duree",
+     "au": "8",
+     "texte": "8 ans",
+     "x": 0.8,
+     "y": 0.12
+    },
+    {
+     "type": "badge",
+     "au": "suffit",
+     "texte": "Ça suffit !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? Un bon mot de passe ne se partage qu'avec tes parents. Jamais avec tes copains, ni avec une machine.",
+   "image": "lecon-10-mot-de-passe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Jamais",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "parents",
+     "texte": "Seulement tes parents",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "Jamais",
+     "texte": "Ni copains, ni machine",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Appelle un adulte",
+   "texte": "Si une IA, un jeu ou un site te demande une information secrète, arrête et appelle un adulte.",
+   "image": "lecon-10-adulte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "arrête",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "arrête",
+     "texte": "Arrête !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "appelle",
+     "texte": "Appelle un adulte",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : tes informations secrètes restent secrètes. Utilise un surnom. Et si on te demande un secret, appelle un adulte. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-10-coffre",
+       "texte": "Mes secrets",
+       "detail": "jamais écrits",
+       "au": "informations"
+      },
+      {
+       "image": "lecon-10-surnom",
+       "texte": "Un surnom",
+       "detail": "pour parler de toi",
+       "au": "surnom"
+      },
+      {
+       "image": "lecon-10-adulte",
+       "texte": "Un adulte",
+       "detail": "si on te demande",
+       "au": "adulte"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

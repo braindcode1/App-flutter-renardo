@@ -1,0 +1,298 @@
+{
+ "num": 337,
+ "titre": "Je m'échauffe",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 337",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle de l'échauffement, avant de faire du sport. Tu es prêt ? C'est parti !",
+   "image": "assets/images/sport/cours-337.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Je m'échauffe"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Pourquoi s'échauffer",
+   "texte": "[warmly] Avant de faire du sport, on s'échauffe. L'échauffement prépare le corps : le cœur bat plus vite, les muscles deviennent plus chauds et plus souples.",
+   "image": "lecon-337-preparer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "prépare",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cœur",
+     "texte": "Le cœur bat plus vite",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "chauds",
+     "y": 0.78,
+     "liste": [
+      [
+       "Muscles plus chauds",
+       "chauds"
+      ],
+      [
+       "Muscles plus souples",
+       "souples."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Attention !",
+   "texte": "[curious] Pourquoi c'est important ? Sans échauffement, on risque de se faire mal.",
+   "image": "assets/images/sport/cours-337.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Pourquoi",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "risque",
+     "texte": "Risque de se faire mal",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Doucement",
+   "texte": "On commence doucement : on marche, puis on trottine.",
+   "image": "lecon-337-trottiner",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "doucement",
+     "texte": "Doucement",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "marche",
+     "y": 0.78,
+     "liste": [
+      [
+       "On marche",
+       "marche"
+      ],
+      [
+       "On trottine",
+       "trottine"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Les articulations",
+   "texte": "Ensuite, on fait bouger les articulations : on tourne les chevilles, les genoux, les poignets et les épaules. Et on penche la tête lentement.",
+   "image": "lecon-337-articulations",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chevilles",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "articulations",
+     "texte": "Les articulations",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "chevilles",
+     "y": 0.78,
+     "liste": [
+      [
+       "chevilles",
+       "chevilles"
+      ],
+      [
+       "genoux",
+       "genoux"
+      ],
+      [
+       "poignets",
+       "poignets"
+      ],
+      [
+       "épaules",
+       "épaules"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "tête",
+     "texte": "La tête, lentement",
+     "x": 0.05,
+     "y": 0.24,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Les petits sauts",
+   "texte": "[cheerfully] On finit par de petits sauts sur place. Un bon échauffement dure environ 10 minutes.",
+   "image": "lecon-337-sauts",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "10",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sauts",
+     "texte": "Petits sauts",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "duree",
+     "au": "10",
+     "texte": "10 min",
+     "x": 0.8,
+     "y": 0.12
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Boire et récupérer",
+   "texte": "Pendant l'effort, on boit de l'eau par petites gorgées. Après le sport, on récupère au calme : on marche et on respire lentement.",
+   "image": "lecon-337-gourde",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "respire",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gorgées",
+     "texte": "De l'eau, petites gorgées",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "calme",
+     "texte": "Récupérer au calme",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-337-recuperer",
+    "au": "Après"
+   }
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on s'échauffe pour préparer le corps. On marche, on trottine, on bouge les articulations et on saute. Après, on récupère au calme. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-337-preparer",
+       "texte": "S'échauffer",
+       "detail": "préparer le corps",
+       "au": "préparer"
+      },
+      {
+       "image": "lecon-337-trottiner",
+       "texte": "Marcher, trottiner",
+       "detail": "doucement",
+       "au": "marche"
+      },
+      {
+       "image": "lecon-337-articulations",
+       "texte": "Bouger, sauter",
+       "detail": "articulations et sauts",
+       "au": "articulations"
+      },
+      {
+       "image": "lecon-337-recuperer",
+       "texte": "Au calme",
+       "detail": "après le sport",
+       "au": "calme"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

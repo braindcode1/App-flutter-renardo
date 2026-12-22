@@ -1,0 +1,320 @@
+{
+ "num": 234,
+ "titre": "Masse et volume",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 234",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir la masse et le volume. Tu es prêt ? C'est parti !",
+   "image": "assets/images/chimie/cours-234.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Masse et volume"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La masse",
+   "texte": "[curious] La masse, c'est la quantité de matière. On la mesure avec une balance, en grammes ou en kilogrammes.",
+   "image": "lecon-234-balance",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "balance",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "quantité",
+     "texte": "Quantité de matière",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "balance",
+     "texte": "Une balance",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "grammes",
+     "y": 0.78,
+     "liste": [
+      [
+       "grammes (g)",
+       "grammes"
+      ],
+      [
+       "kilogrammes (kg)",
+       "kilogrammes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Le volume",
+   "texte": "Le volume, c'est la place qu'occupe une matière. On le mesure avec un verre doseur, en litres ou en millilitres.",
+   "image": "lecon-234-verre-doseur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "place",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "place",
+     "texte": "La place occupée",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "verre",
+     "texte": "Un verre doseur",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "litres",
+     "y": 0.78,
+     "liste": [
+      [
+       "litres (L)",
+       "litres"
+      ],
+      [
+       "millilitres (mL)",
+       "millilitres"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Gros ou lourd ?",
+   "texte": "[curious] Deux objets de même volume n'ont pas forcément la même masse. Un caillou est bien plus lourd qu'un bouchon de liège de même taille !",
+   "image": "lecon-234-caillou-bouchon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "forcément",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "lourd",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "volume",
+     "texte": "Même volume",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "masse",
+     "texte": "Pas la même masse",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "lourd",
+     "texte": "Caillou plus lourd",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Le glaçon fond",
+   "texte": "[warmly] Quand un glaçon fond, sa masse ne change pas. La matière ne disparaît pas !",
+   "image": "lecon-234-glacon-fond",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "disparaît",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "masse",
+     "texte": "Même masse",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "matière",
+     "texte": "Rien ne disparaît",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · L'eau gèle",
+   "texte": "Pourtant, le volume change : l'eau prend plus de place quand elle gèle. C'est pour cela qu'une bouteille d'eau pleine peut éclater au congélateur.",
+   "image": "lecon-234-bouteille-eclatee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "éclater",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "volume",
+     "texte": "Le volume change",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "place",
+     "texte": "Glace : plus de place",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "éclater",
+     "texte": "La bouteille éclate",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? 1 litre d'eau a une masse d'environ 1 kilogramme.",
+   "image": "assets/images/chimie/cours-234.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "kilogramme",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "litre",
+     "texte": "1 litre d'eau",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "kilogramme",
+     "texte": "Environ 1 kg",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la masse se mesure avec une balance, le volume avec un verre doseur. Et quand l'eau change d'état, sa masse reste la même. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-234-balance",
+       "texte": "La masse",
+       "detail": "balance · g, kg",
+       "au": "masse"
+      },
+      {
+       "image": "lecon-234-verre-doseur",
+       "texte": "Le volume",
+       "detail": "verre doseur · L, mL",
+       "au": "volume"
+      },
+      {
+       "image": "lecon-234-glacon-fond",
+       "texte": "L'eau change d'état",
+       "detail": "même masse",
+       "au": "change"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

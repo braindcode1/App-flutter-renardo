@@ -1,0 +1,300 @@
+{
+ "num": 189,
+ "titre": "¿Qué tiempo hace? La météo",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 189",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à parler de la météo en espagnol. Tu es prêt ? C'est parti !",
+   "image": "assets/images/espagnol/cours-189.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "¿Qué tiempo hace?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La question",
+   "texte": "[curious] Pour demander le temps qu'il fait, on dit : ¿Qué tiempo hace? Attention, en espagnol, le h ne se prononce jamais !",
+   "image": "assets/images/espagnol/cours-189.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demander",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "¿Qué",
+     "texte": "¿Qué tiempo hace?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "h",
+     "texte": "Le h est muet",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Soleil et chaleur",
+   "texte": "[cheerfully] On répond souvent avec hace. Hace sol, il fait soleil. Hace calor, il fait chaud.",
+   "image": "lecon-189-soleil",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sol",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "hace",
+     "texte": "On répond avec hace",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "sol",
+     "y": 0.78,
+     "liste": [
+      [
+       "hace sol : soleil",
+       "sol"
+      ],
+      [
+       "hace calor : chaud",
+       "calor"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Froid et vent",
+   "texte": "Hace frío, il fait froid. Et hace viento, il y a du vent.",
+   "image": "lecon-189-froid-vent",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "viento",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "frío",
+     "y": 0.78,
+     "liste": [
+      [
+       "hace frío : froid",
+       "frío"
+      ],
+      [
+       "hace viento : vent",
+       "viento"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Pluie et neige",
+   "texte": "Pour la pluie et la neige, un seul mot suffit : llueve, il pleut. Nieva, il neige.",
+   "image": "lecon-189-pluie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seul",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "seul",
+     "texte": "Un seul mot",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "llueve",
+     "y": 0.78,
+     "liste": [
+      [
+       "llueve : il pleut",
+       "llueve"
+      ],
+      [
+       "nieva : il neige",
+       "Nieva"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-189-neige",
+    "au": "Nieva"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les nuages",
+   "texte": "Quand le ciel est gris, on dit está nublado : c'est nuageux.",
+   "image": "lecon-189-nuages",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ciel",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "está",
+     "texte": "está nublado",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "nuageux",
+     "texte": "c'est nuageux",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[warmly] Le savais-tu ? En Argentine, il fait chaud en décembre : c'est l'été, car ce pays se trouve dans l'hémisphère Sud.",
+   "image": "lecon-189-argentine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Argentine",
+     "texte": "Argentine",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "l'été",
+     "texte": "Décembre = été",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "l'hémisphère",
+     "texte": "Hémisphère Sud",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : ¿Qué tiempo hace? pour demander. Hace sol, hace frío, llueve ou nieva pour répondre. Chaque matin, regarde par la fenêtre et fais ton bulletin météo ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/espagnol/cours-189.webp",
+       "texte": "¿Qué tiempo hace?",
+       "detail": "pour demander",
+       "au": "¿Qué"
+      },
+      {
+       "image": "lecon-189-soleil",
+       "texte": "Hace sol",
+       "detail": "il fait soleil",
+       "au": "sol"
+      },
+      {
+       "image": "lecon-189-froid-vent",
+       "texte": "Hace frío",
+       "detail": "il fait froid",
+       "au": "frío"
+      },
+      {
+       "image": "lecon-189-pluie",
+       "texte": "Llueve, nieva",
+       "detail": "il pleut, il neige",
+       "au": "llueve"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

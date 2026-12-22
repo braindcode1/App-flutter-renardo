@@ -1,0 +1,348 @@
+{
+ "num": 140,
+ "titre": "Pair ou impair",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 140",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir les nombres pairs et impairs, et aussi les doubles et les moitiés. C'est parti !",
+   "image": "assets/images/maths/cours-140.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Pair ou impair"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Pair",
+   "texte": "[warmly] Un nombre est pair si on peut faire des paires sans qu'il reste personne. 8 lapins font 4 paires, alors 8 est pair !",
+   "image": "lecon-140-lapins-paires",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "alors",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "personne",
+     "texte": "Personne ne reste",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "8",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 8,
+     "legende": "lapins"
+    },
+    {
+     "type": "badge",
+     "au": "4",
+     "texte": "4 paires",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "alors",
+     "texte": "8 est pair",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Impair",
+   "texte": "[curious] Et avec 7 lapins ? On fait 3 paires, et il en reste 1 tout seul. Alors 7 est impair !",
+   "image": "lecon-140-lapins-impairs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seul",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "7",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 7,
+     "legende": "lapins"
+    },
+    {
+     "type": "badge",
+     "au": "3",
+     "texte": "3 paires",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "1",
+     "texte": "1 tout seul",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "impair",
+     "texte": "7 est impair",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · L'astuce",
+   "texte": "Une astuce : un nombre pair se termine par 0, 2, 4, 6 ou 8.",
+   "image": "assets/images/maths/cours-140.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "astuce",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "termine",
+     "texte": "Pair : il finit par",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "0",
+     "texte": "0 · 2 · 4 · 6 · 8",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Un exemple",
+   "texte": "Exemple : les nombres pairs entre 767 et 778 sont 768, 770, 772, 774 et 776.",
+   "image": "assets/images/maths/cours-140.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "768",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "767",
+     "texte": "Entre 767 et 778",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "768",
+     "texte": "768 · 770 · 772 · 774 · 776",
+     "x": 0.15,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Double et moitié",
+   "texte": "Le double de 6, c'est 12. Et la moitié de 12, c'est 6 !",
+   "image": "lecon-140-doubles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "moitié",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "double",
+     "texte": "Le double",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "equation",
+     "au": "12",
+     "y": 0.62,
+     "gauche": "6",
+     "droite": "6",
+     "resultat": "12"
+    },
+    {
+     "type": "badge",
+     "au": "moitié",
+     "texte": "Moitié de 12 : 6",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Avec tes doigts",
+   "texte": "[cheerfully] Pour retenir les doubles, compte avec tes doigts : 3 + 3, 4 + 4, 5 + 5, et ainsi de suite !",
+   "image": "lecon-140-doigts",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "doigts",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "doubles",
+     "texte": "Les doubles",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "3",
+     "y": 0.78,
+     "liste": [
+      [
+       "3 + 3",
+       "3"
+      ],
+      [
+       "4 + 4",
+       "4"
+      ],
+      [
+       "5 + 5",
+       "5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Un dé normal a autant de faces paires que de faces impaires : 3 de chaque !",
+   "image": "lecon-140-de",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "paires",
+     "texte": "3 faces paires",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "impaires",
+     "texte": "3 faces impaires",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : pair, il ne reste personne. Impair, il en reste 1. Et le double de 6, c'est 12. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-140-lapins-paires",
+       "texte": "Pair",
+       "detail": "personne ne reste",
+       "au": "pair"
+      },
+      {
+       "image": "lecon-140-lapins-impairs",
+       "texte": "Impair",
+       "detail": "il en reste 1",
+       "au": "Impair"
+      },
+      {
+       "image": "lecon-140-doubles",
+       "texte": "Le double",
+       "detail": "6 + 6 = 12",
+       "au": "double"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

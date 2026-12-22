@@ -1,0 +1,325 @@
+{
+ "num": 32,
+ "titre": "Je décris mon jeu à l'IA",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 32",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas apprendre à décrire ton jeu à une IA. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-32.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Je décris mon jeu à l'IA"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une IA et un jeu",
+   "texte": "[warmly] Avec un adulte, on peut demander à une IA d'écrire le programme d'un petit jeu. Mais elle a besoin d'une description claire.",
+   "image": "lecon-32-demande",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "claire",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "adulte",
+     "texte": "Avec un adulte",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "description",
+     "texte": "Une description claire",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le héros et le but",
+   "texte": "[curious] D'abord, dis-lui qui est le héros, et quel est le but du jeu.",
+   "image": "lecon-32-heros",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "héros",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "héros",
+     "texte": "Le héros",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "but",
+     "texte": "Le but",
+     "icone": "fleche",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Comment on joue",
+   "texte": "Ensuite, explique comment on joue : toucher, glisser le doigt, ou appuyer sur un bouton.",
+   "image": "lecon-32-gestes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "toucher",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "toucher",
+     "y": 0.78,
+     "liste": [
+      [
+       "toucher",
+       "toucher"
+      ],
+      [
+       "glisser le doigt",
+       "glisser"
+      ],
+      [
+       "appuyer sur un bouton",
+       "appuyer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Gagner et perdre",
+   "texte": "Dis-lui aussi ce qui rapporte des points, et ce qu'il faut éviter.",
+   "image": "lecon-32-points",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "éviter",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "points",
+     "texte": "Gagner des points",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "éviter",
+     "texte": "À éviter",
+     "x": 0.6,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Petit à petit",
+   "texte": "Demande une petite chose à la fois : d'abord le héros qui bouge, ensuite les fruits qui sautent, ensuite le score.",
+   "image": "lecon-32-etapes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "d'abord",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chose",
+     "texte": "Une chose à la fois",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "héros",
+     "y": 0.78,
+     "liste": [
+      [
+       "le héros bouge",
+       "héros"
+      ],
+      [
+       "les fruits sautent",
+       "fruits"
+      ],
+      [
+       "le score",
+       "score."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Attention !",
+   "texte": "[softly] Attention ! N'écris jamais ton nom, ton adresse ou ton école dans la demande.",
+   "image": "lecon-32-secret",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Jamais dans la demande",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "nom",
+     "y": 0.78,
+     "liste": [
+      [
+       "ton nom",
+       "nom"
+      ],
+      [
+       "ton adresse",
+       "adresse"
+      ],
+      [
+       "ton école",
+       "école"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pas grave !",
+   "texte": "[cheerfully] Si la réponse de l'IA ne te plaît pas, ce n'est pas grave : change un mot de ta description et redemande.",
+   "image": "assets/images/ia/cours-32.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grave",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "change",
+     "texte": "Change un mot",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "redemande",
+     "texte": "Redemande !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : décris le héros, le but et les gestes. Demande une chose à la fois. Et n'écris jamais ton nom. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-32-heros",
+       "texte": "Décris ton jeu",
+       "detail": "héros, but, gestes",
+       "au": "décris"
+      },
+      {
+       "image": "lecon-32-etapes",
+       "texte": "Une chose à la fois",
+       "detail": "petit à petit",
+       "au": "Demande"
+      },
+      {
+       "image": "lecon-32-secret",
+       "texte": "Jamais ton nom",
+       "detail": "ni adresse, ni école",
+       "au": "jamais"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

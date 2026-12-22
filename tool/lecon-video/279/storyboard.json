@@ -1,0 +1,343 @@
+{
+ "num": 279,
+ "titre": "Objets d'hier et d'aujourd'hui",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 279",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on compare les objets d'hier et d'aujourd'hui. C'est parti !",
+   "image": "assets/images/techno/cours-279.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Objets d'hier et d'aujourd'hui"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La lumière",
+   "texte": "[warmly] Les objets changent avec le temps. On dit qu'ils évoluent. Autrefois, on s'éclairait avec des bougies ou des lampes à huile. Aujourd'hui, on allume une ampoule électrique.",
+   "image": "lecon-279-lumiere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "évoluent",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "évoluent",
+     "texte": "Ils évoluent",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "bougies",
+     "texte": "Hier : bougie",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "ampoule",
+     "texte": "Aujourd'hui : ampoule",
+     "x": 0.45,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le linge",
+   "texte": "Avant, on lavait le linge à la main, au lavoir. Maintenant, une machine à laver fait le travail.",
+   "image": "lecon-279-lavoir",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "main",
+     "texte": "Avant : à la main",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "lavoir",
+     "texte": "Le lavoir",
+     "x": 0.6,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "machine",
+     "texte": "Machine à laver",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'écriture",
+   "texte": "[curious] On écrivait avec une plume trempée dans l'encre. Aujourd'hui, on utilise un stylo.",
+   "image": "lecon-279-plume",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "stylo",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plume",
+     "texte": "Plume et encre",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "stylo",
+     "texte": "Le stylo",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le téléphone",
+   "texte": "Le téléphone était fixé au mur. Il tient maintenant dans la poche !",
+   "image": "lecon-279-telephone",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "poche",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fixé",
+     "texte": "Fixé au mur",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "poche",
+     "texte": "Dans la poche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Même usage",
+   "texte": "[warmly] Souvent, l'objet garde le même usage, mais il devient plus pratique, plus rapide ou plus petit.",
+   "image": "assets/images/techno/cours-279.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pratique",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "usage",
+     "texte": "Même usage",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "pratique",
+     "y": 0.78,
+     "liste": [
+      [
+       "plus pratique",
+       "pratique"
+      ],
+      [
+       "plus rapide",
+       "rapide"
+      ],
+      [
+       "plus petit",
+       "petit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La frise du temps",
+   "texte": "On peut ranger les objets sur une frise du temps, du plus ancien au plus récent. Demande à tes grands-parents une photo ancienne ou un vieil objet !",
+   "image": "lecon-279-frise",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "frise",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Demande",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "frise",
+     "texte": "La frise du temps",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "ancien",
+     "texte": "Du plus ancien au plus récent",
+     "x": 0.15,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "grands-parents",
+     "texte": "Demande aux grands-parents",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Le premier vélo, inventé il y a plus de 200 ans, n'avait pas de pédales ! On avançait en poussant le sol avec les pieds.",
+   "image": "lecon-279-velo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pédales",
+     "geste": "Surpris"
+    },
+    {
+     "au": "poussant",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "duree",
+     "au": "200",
+     "texte": "200 ans",
+     "x": 0.8,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "pédales",
+     "texte": "Pas de pédales !",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les objets évoluent. Ils deviennent plus pratiques. On les range du plus ancien au plus récent. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-279-lumiere",
+       "texte": "Ils évoluent",
+       "detail": "avec le temps",
+       "au": "évoluent"
+      },
+      {
+       "image": "lecon-279-telephone",
+       "texte": "Plus pratiques",
+       "detail": "même usage",
+       "au": "pratiques"
+      },
+      {
+       "image": "lecon-279-frise",
+       "texte": "La frise",
+       "detail": "du plus ancien au plus récent",
+       "au": "range"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

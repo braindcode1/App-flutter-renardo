@@ -1,0 +1,329 @@
+{
+ "num": 83,
+ "titre": "How's the weather ?",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 83",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à saluer en anglais, à dire le jour et le temps qu'il fait. C'est parti !",
+   "image": "assets/images/anglais/cours-83.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "How's the weather ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Saluer",
+   "texte": "[cheerfully] Le matin, on se salue avec Good morning ! L'après-midi, on dit Good afternoon !",
+   "image": "lecon-83-matin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "morning",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "morning",
+     "texte": "Good morning !",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "afternoon",
+     "texte": "Good afternoon !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Dire au revoir",
+   "texte": "En partant, on dit See you tomorrow ! Ça veut dire : à demain.",
+   "image": "lecon-83-au-revoir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "See",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "See",
+     "texte": "See you tomorrow !",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "demain",
+     "texte": "À demain",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Dire le jour",
+   "texte": "Pour dire le jour : Today is Monday, aujourd'hui, c'est lundi. Dans Monday, on appuie plus fort sur la première syllabe : MON-day.",
+   "image": "lecon-83-calendrier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "MON-day",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Today",
+     "texte": "Today is Monday",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "aujourd'hui",
+     "texte": "Aujourd'hui, c'est lundi",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "MON-day",
+     "texte": "MON-day",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? En anglais, les jours de la semaine s'écrivent toujours avec une majuscule : Monday, Tuesday, Wednesday.",
+   "image": "lecon-83-calendrier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "majuscule",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "majuscule",
+     "texte": "Toujours une majuscule",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "Monday",
+     "y": 0.78,
+     "liste": [
+      [
+       "Monday",
+       "Monday"
+      ],
+      [
+       "Tuesday",
+       "Tuesday"
+      ],
+      [
+       "Wednesday",
+       "Wednesday"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le temps qu'il fait",
+   "texte": "Pour demander le temps qu'il fait, on dit How's the weather ? On répond par exemple It's sunny, il y a du soleil, ou It's rainy, il pleut.",
+   "image": "lecon-83-meteo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "How's",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "How's",
+     "texte": "How's the weather ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "sunny",
+     "y": 0.78,
+     "liste": [
+      [
+       "It's sunny : soleil",
+       "sunny"
+      ],
+      [
+       "It's rainy : il pleut",
+       "rainy"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Encore la météo",
+   "texte": "Il y a aussi It's windy, il y a du vent, It's cloudy, c'est nuageux, et It's snowy, il neige.",
+   "image": "lecon-83-vent-neige",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "windy",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "windy",
+     "y": 0.78,
+     "liste": [
+      [
+       "It's windy : vent",
+       "windy"
+      ],
+      [
+       "It's cloudy : nuageux",
+       "cloudy"
+      ],
+      [
+       "It's snowy : il neige",
+       "snowy"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pour retenir",
+   "texte": "[warmly] Chaque matin au petit-déjeuner, tu peux annoncer la météo en anglais, comme à la télévision !",
+   "image": "lecon-83-petit-dejeuner",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "télévision",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "matin",
+     "texte": "Chaque matin",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "télévision",
+     "texte": "Comme à la télé !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : Good morning pour saluer, Today is Monday pour le jour, et How's the weather pour la météo. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-83-matin",
+       "texte": "Good morning",
+       "detail": "pour saluer",
+       "au": "morning"
+      },
+      {
+       "image": "lecon-83-calendrier",
+       "texte": "Today is Monday",
+       "detail": "pour le jour",
+       "au": "Monday"
+      },
+      {
+       "image": "lecon-83-meteo",
+       "texte": "How's the weather ?",
+       "detail": "pour la météo",
+       "au": "weather"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

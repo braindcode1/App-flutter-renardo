@@ -1,0 +1,347 @@
+{
+ "num": 69,
+ "titre": "Les siècles en chiffres romains",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 69",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on écrit les siècles en chiffres romains et on voyage sur la frise de l'histoire. C'est parti !",
+   "image": "assets/images/histoire/cours-69.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les siècles en chiffres romains"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les chiffres romains",
+   "texte": "Les siècles s'écrivent en chiffres romains. I vaut 1, V vaut 5, X vaut 10, L vaut 50, C vaut 100, et M vaut 1 000.",
+   "image": "lecon-69-monument-romain",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "I",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "1,",
+     "y": 0.78,
+     "liste": [
+      [
+       "I = 1",
+       "1,"
+      ],
+      [
+       "V = 5",
+       "5,"
+      ],
+      [
+       "X = 10",
+       "10,"
+      ],
+      [
+       "L = 50",
+       "50,"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "100,",
+     "texte": "C = 100",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "M",
+     "texte": "M = 1 000",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Petit avant grand",
+   "texte": "[curious] Attention ! Un petit chiffre placé avant un grand se retire. I V, c'est 4. I X, c'est 9. Et X I V, c'est 14.",
+   "image": "assets/images/histoire/cours-69.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "petit",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "14",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "retire",
+     "texte": "Petit avant grand : on retire",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "4",
+     "y": 0.78,
+     "liste": [
+      [
+       "IV = 4",
+       "4"
+      ],
+      [
+       "IX = 9",
+       "9"
+      ],
+      [
+       "XIV = 14",
+       "14"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Notre siècle",
+   "texte": "[warmly] Nous vivons au vingt et unième siècle. Il a commencé en 2001.",
+   "image": "lecon-69-aujourdhui",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Nous",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vingt",
+     "texte": "XXIe siècle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "2001.",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 2001,
+     "legende": "début du XXIe siècle"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "1 · L'Antiquité",
+   "texte": "L'Antiquité commence au quatrième millénaire avant notre ère, avec la naissance de l'écriture. Elle se termine en 395 ou 476 après Jésus-Christ.",
+   "image": "lecon-69-antiquite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'écriture",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "L'Antiquité",
+     "texte": "L'Antiquité",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "naissance",
+     "texte": "Naissance de l'écriture",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "395",
+     "texte": "Fin : 395 ou 476",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Moyen Âge et après",
+   "texte": "Le Moyen Âge se termine en 1453 ou 1492, au début des Temps modernes. L'époque contemporaine commence en 1789 ou 1815, et dure jusqu'à aujourd'hui.",
+   "image": "lecon-69-chateau-fort",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aujourd'hui",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Moyen",
+     "texte": "Moyen Âge",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "1453",
+     "texte": "Fin : 1453 ou 1492",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Temps",
+     "texte": "Temps modernes",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "contemporaine",
+     "texte": "Contemporaine : 1789 ou 1815",
+     "x": 0.25,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-69-train-vapeur",
+    "au": "L'époque"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Deux dates possibles ? Oui, car les historiens en débattent ! Et avant Jésus-Christ, on compte les années à l'envers : l'an 3000 avant Jésus-Christ est plus ancien que l'an 1000 avant Jésus-Christ.",
+   "image": "lecon-69-historiens",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "historiens",
+     "geste": "Rire"
+    },
+    {
+     "au": "l'envers",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "historiens",
+     "texte": "Les historiens débattent",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "l'envers",
+     "texte": "On compte à l'envers",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "3000",
+     "texte": "3000 av. J.-C. : plus ancien",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[cheerfully] On récapitule : les siècles en chiffres romains, le petit chiffre avant un grand qui se retire, et les grandes périodes sur la frise. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "siècles",
+     "cartes": [
+      {
+       "image": "lecon-69-monument-romain",
+       "texte": "Chiffres romains",
+       "detail": "I, V, X, L, C, M",
+       "au": "chiffres"
+      },
+      {
+       "image": "assets/images/histoire/cours-69.webp",
+       "texte": "Petit avant grand",
+       "detail": "on retire : IV = 4",
+       "au": "petit"
+      },
+      {
+       "image": "lecon-69-antiquite",
+       "texte": "La frise",
+       "detail": "de l'Antiquité à aujourd'hui",
+       "au": "frise."
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

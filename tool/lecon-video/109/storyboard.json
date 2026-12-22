@@ -1,0 +1,314 @@
+{
+ "num": 109,
+ "titre": "Mots de sens proche et expressions",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 109",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va jouer avec les mots : des mots de sens proche et des expressions. C'est parti !",
+   "image": "assets/images/francais/cours-109.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mots de sens proche et expressions"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Les synonymes",
+   "texte": "[warmly] Pour ne pas répéter le même mot, on peut utiliser un mot de sens proche : un synonyme. La voiture, l'automobile, le véhicule.",
+   "image": "lecon-109-voitures",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "synonyme",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "synonyme",
+     "texte": "Un synonyme",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "voiture",
+     "y": 0.78,
+     "liste": [
+      [
+       "la voiture",
+       "voiture"
+      ],
+      [
+       "l'automobile",
+       "l'automobile"
+      ],
+      [
+       "le véhicule",
+       "véhicule"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Du général au précis",
+   "texte": "[curious] Certains mots sont généraux, d'autres plus précis. Un aliment, puis un laitage, puis un fromage, puis le gruyère !",
+   "image": "lecon-109-fromages",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aliment",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "généraux",
+     "texte": "Général",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "précis",
+     "texte": "Précis",
+     "icone": "fleche",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "aliment",
+     "y": 0.78,
+     "liste": [
+      [
+       "aliment",
+       "aliment"
+      ],
+      [
+       "laitage",
+       "laitage"
+      ],
+      [
+       "fromage",
+       "fromage"
+      ],
+      [
+       "gruyère",
+       "gruyère"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Les expressions",
+   "texte": "Certaines expressions ne veulent pas dire ce que disent les mots. Avoir une peur bleue, c'est avoir très peur.",
+   "image": "lecon-109-peur-bleue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bleue",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "peur",
+     "texte": "Avoir une peur bleue",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "très",
+     "texte": "Avoir très peur",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le sens figuré",
+   "texte": "[cheerfully] Prendre ses jambes à son cou, c'est s'enfuir en courant. Et la nuit tombe veut dire qu'il commence à faire nuit. On parle de sens figuré.",
+   "image": "lecon-109-jambes-cou",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jambes",
+     "geste": "Rire"
+    },
+    {
+     "au": "figuré",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "s'enfuir",
+     "texte": "S'enfuir en courant",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "commence",
+     "texte": "Il commence à faire nuit",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "figuré",
+     "texte": "Sens figuré",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Le parapluie protège de la pluie, et l'antivol protège contre le vol. Para et anti veulent dire contre !",
+   "image": "lecon-109-parapluie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Para",
+     "texte": "para = contre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "anti",
+     "texte": "anti = contre",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "[softly] Une astuce : dessine l'expression au pied de la lettre, par exemple quelqu'un tout bleu de peur. Ça aide à comprendre le sens figuré.",
+   "image": "lecon-109-dessin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "astuce",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pied",
+     "texte": "Au pied de la lettre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "comprendre",
+     "texte": "Comprendre le sens figuré",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les synonymes évitent les répétitions. Les mots vont du général au précis. Et les expressions ont un sens figuré. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "synonymes",
+     "cartes": [
+      {
+       "image": "lecon-109-voitures",
+       "texte": "Les synonymes",
+       "detail": "pas de répétitions",
+       "au": "synonymes"
+      },
+      {
+       "image": "lecon-109-fromages",
+       "texte": "Général et précis",
+       "detail": "aliment, gruyère",
+       "au": "général"
+      },
+      {
+       "image": "lecon-109-peur-bleue",
+       "texte": "Les expressions",
+       "detail": "sens figuré",
+       "au": "expressions"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

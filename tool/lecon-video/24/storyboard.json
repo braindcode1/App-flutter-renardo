@@ -1,0 +1,274 @@
+{
+ "num": 24,
+ "titre": "Ma carte de Noël",
+ "matiere": "L'I.A.",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 24",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on prépare ta carte de Noël. Tu es prêt ? C'est parti !",
+   "image": "assets/images/ia/cours-24.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Ma carte de Noël"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'IA propose",
+   "texte": "[curious] Une IA peut te proposer des idées de petits poèmes ou de jolies formules pour souhaiter un joyeux Noël.",
+   "image": "lecon-24-idees-ia",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "idées",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "idées",
+     "texte": "L'IA propose des idées",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "poèmes",
+     "y": 0.78,
+     "liste": [
+      [
+       "petits poèmes",
+       "poèmes"
+      ],
+      [
+       "jolies formules",
+       "formules"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ton message",
+   "texte": "[warmly] Mais une carte réussie, c'est surtout ton message à toi ! Que peux-tu y mettre ?",
+   "image": "assets/images/ia/cours-24.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "message",
+     "geste": "Coeur"
+    },
+    {
+     "au": "Que",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "message",
+     "texte": "Surtout ton message",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Que mettre ?",
+   "texte": "D'abord, un souvenir avec la personne. Puis, ce que tu aimes chez elle. Et un dessin !",
+   "image": "lecon-24-souvenir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "D'abord",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "souvenir",
+     "y": 0.78,
+     "liste": [
+      [
+       "un souvenir",
+       "souvenir"
+      ],
+      [
+       "ce que tu aimes",
+       "aimes"
+      ],
+      [
+       "un dessin",
+       "dessin"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-24-dessin",
+    "au": "dessin"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Toi, tu sais",
+   "texte": "[cheerfully] Une machine ne peut pas savoir tout ça. Toi oui !",
+   "image": "lecon-24-machine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Toi",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "machine",
+     "texte": "La machine ne sait pas",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Toi",
+     "texte": "Toi, tu sais !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? Les gens gardent souvent les cartes écrites à la main pendant des années.",
+   "image": "lecon-24-cartes-gardees",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "écrites",
+     "texte": "Écrite à la main",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "duree",
+     "au": "années",
+     "texte": "Des années",
+     "x": 0.4,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Pour retenir",
+   "texte": "[warmly] Pour retenir : ajoute un souvenir que vous avez vécu ensemble. C'est ce qui rend ta carte unique !",
+   "image": "lecon-24-carte-unique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "unique",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "souvenir",
+     "texte": "Un souvenir ensemble",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "unique",
+     "texte": "Une carte unique",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'IA donne des idées. Mais ton message, avec un souvenir, ce que tu aimes et un dessin, rend ta carte unique. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-24-idees-ia",
+       "texte": "L'IA",
+       "detail": "donne des idées",
+       "au": "l'IA"
+      },
+      {
+       "image": "lecon-24-souvenir",
+       "texte": "Ton message",
+       "detail": "souvenir, dessin",
+       "au": "message"
+      },
+      {
+       "image": "lecon-24-carte-unique",
+       "texte": "Ta carte",
+       "detail": "elle est unique",
+       "au": "unique"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

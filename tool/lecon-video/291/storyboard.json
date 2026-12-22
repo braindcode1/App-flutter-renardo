@@ -1,0 +1,323 @@
+{
+ "num": 291,
+ "titre": "Le plan incliné",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 291",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre le plan incliné. Tu es prêt ? C'est parti !",
+   "image": "assets/images/techno/cours-291.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le plan incliné"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "C'est quoi ?",
+   "texte": "[curious] Un plan incliné, c'est une surface en pente. Elle relie un endroit bas à un endroit haut.",
+   "image": "assets/images/techno/cours-291.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "surface",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "surface",
+     "texte": "Surface en pente",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "bas",
+     "texte": "Endroit bas",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "haut",
+     "texte": "Endroit haut",
+     "icone": "fleche",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La caisse lourde",
+   "texte": "Pour monter une caisse lourde dans un camion, tu peux la soulever tout droit… ou la pousser sur une rampe.",
+   "image": "lecon-291-caisse-rampe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ou",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "soulever",
+     "texte": "Soulever tout droit",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "pousser",
+     "texte": "Pousser sur une rampe",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le secret de la rampe",
+   "texte": "[excited] Avec la rampe, on force moins, mais le chemin est plus long !",
+   "image": "lecon-291-caisse-rampe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "force",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "force",
+     "texte": "On force moins",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "chemin",
+     "texte": "Chemin plus long",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La pente douce",
+   "texte": "Plus la pente est douce, moins on force, et plus on parcourt de distance.",
+   "image": "lecon-291-pente-douce",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Plus",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "douce",
+     "texte": "Pente douce",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "force",
+     "texte": "Moins de force",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "distance",
+     "texte": "Plus de distance",
+     "icone": "fleche",
+     "x": 0.45,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les lacets",
+   "texte": "C'est pourquoi les routes de montagne font des lacets.",
+   "image": "lecon-291-lacets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "montagne",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "routes",
+     "texte": "Routes de montagne",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "badge",
+     "au": "lacets",
+     "texte": "Des lacets",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Partout autour de toi",
+   "texte": "Tu vois des plans inclinés partout : la rampe pour les fauteuils roulants, le toboggan, la passerelle d'un bateau ou le chemin qui grimpe la colline.",
+   "image": "lecon-291-partout",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "partout",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "rampe",
+     "y": 0.78,
+     "liste": [
+      [
+       "rampe",
+       "rampe"
+      ],
+      [
+       "toboggan",
+       "toboggan"
+      ],
+      [
+       "passerelle",
+       "passerelle"
+      ],
+      [
+       "chemin",
+       "chemin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Une vis est un plan incliné enroulé autour d'une tige. Son filet tourne comme une route de montagne !",
+   "image": "lecon-291-vis",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vis",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "equation",
+     "au": "enroulé",
+     "y": 0.62,
+     "gauche": "Plan incliné",
+     "droite": "Tige",
+     "resultat": "Vis"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : avec un plan incliné, on force moins. Mais le chemin est plus long. Et plus la pente est douce, moins on force ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-291-caisse-rampe",
+       "texte": "On force moins",
+       "detail": "avec une rampe",
+       "au": "force"
+      },
+      {
+       "image": "lecon-291-lacets",
+       "texte": "Chemin plus long",
+       "detail": "comme les lacets",
+       "au": "chemin"
+      },
+      {
+       "image": "lecon-291-pente-douce",
+       "texte": "Pente douce",
+       "detail": "encore moins de force",
+       "au": "douce"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

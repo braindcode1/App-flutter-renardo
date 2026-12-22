@@ -1,0 +1,339 @@
+{
+ "num": 251,
+ "titre": "S'engager : délégués et associations",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 251",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle de s'engager : les délégués et les associations. C'est parti !",
+   "image": "assets/images/emc/cours-251.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "S'engager : délégués et associations"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "S'engager",
+   "texte": "[warmly] S'engager, c'est agir pour les autres ou pour une cause.",
+   "image": "assets/images/emc/cours-251.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "autres",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "agir",
+     "texte": "Agir pour les autres",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "cause",
+     "texte": "Pour une cause",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le délégué",
+   "texte": "[curious] À l'école, la classe peut élire des délégués. Le délégué porte la parole de ses camarades au conseil d'élèves.",
+   "image": "lecon-251-election-classe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "élire",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "élire",
+     "texte": "La classe vote",
+     "icone": "vote",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "délégués",
+     "texte": "Les délégués",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "conseil",
+     "texte": "Conseil d'élèves",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Son rôle",
+   "texte": "Il propose des idées, comme un coin lecture dans la cour. Mais il ne décide pas seul : il représente tout le monde.",
+   "image": "lecon-251-coin-lecture",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "idées",
+     "geste": "Idee"
+    },
+    {
+     "au": "représente",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "propose",
+     "texte": "Il propose des idées",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "représente",
+     "texte": "Il représente tout le monde",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · La commune",
+   "texte": "Dans certaines communes, il existe aussi un conseil municipal des enfants.",
+   "image": "lecon-251-conseil-enfants",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "conseil",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "conseil",
+     "texte": "Conseil municipal des enfants",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · L'association",
+   "texte": "[cheerfully] Petits et grands peuvent rejoindre une association : un groupe de personnes qui s'unissent pour un but commun, sans chercher à gagner de l'argent.",
+   "image": "lecon-251-association-nature",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "association",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "association",
+     "texte": "Une association",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "but",
+     "texte": "Un but commun",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "sans",
+     "texte": "Sans gagner d'argent",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Les bénévoles",
+   "texte": "Les associations protègent la nature, aident les personnes en difficulté ou organisent du sport. Être bénévole, c'est donner de son temps gratuitement.",
+   "image": "lecon-251-benevoles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nature",
+     "geste": "Compter"
+    },
+    {
+     "au": "bénévole",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "nature",
+     "y": 0.78,
+     "liste": [
+      [
+       "la nature",
+       "nature"
+      ],
+      [
+       "aider",
+       "aident"
+      ],
+      [
+       "le sport",
+       "sport"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "bénévole",
+     "texte": "Bénévole : temps gratuit",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? En France, les associations sont organisées par une loi du premier juillet 1901. On parle souvent d'associations loi 1901 !",
+   "image": "assets/images/emc/cours-251.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "loi",
+     "geste": "Lire"
+    },
+    {
+     "au": "1901",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "loi",
+     "texte": "Une loi",
+     "icone": "loi",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "1901",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 1901,
+     "legende": "loi 1901"
+    },
+    {
+     "type": "badge",
+     "au": "premier",
+     "texte": "1er juillet 1901",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le délégué porte la parole de sa classe. Une association réunit des personnes pour un but commun. Et ramasser un déchet, c'est déjà s'engager ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-251-election-classe",
+       "texte": "Le délégué",
+       "detail": "la parole de la classe",
+       "au": "délégué"
+      },
+      {
+       "image": "lecon-251-benevoles",
+       "texte": "L'association",
+       "detail": "un but commun",
+       "au": "association"
+      },
+      {
+       "image": "lecon-251-association-nature",
+       "texte": "S'engager",
+       "detail": "ramasser un déchet",
+       "au": "déchet"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

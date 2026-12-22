@@ -1,0 +1,355 @@
+{
+ "num": 212,
+ "titre": "Les chaînes alimentaires",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 212",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les chaînes alimentaires. Qui mange qui dans la nature ? C'est parti !",
+   "image": "assets/images/biologie/cours-212.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les chaînes alimentaires"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La flèche",
+   "texte": "Une chaîne alimentaire montre qui mange qui. La flèche veut dire « est mangé par » : gland, écureuil, martre.",
+   "image": "lecon-212-ecureuil-gland",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "flèche",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "veut",
+     "texte": "→ est mangé par",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "gland",
+     "y": 0.78,
+     "liste": [
+      [
+       "gland",
+       "gland"
+      ],
+      [
+       "écureuil",
+       "écureuil"
+      ],
+      [
+       "martre",
+       "martre"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le sens de la flèche",
+   "texte": "[curious] Attention au sens : la flèche va de celui qui est mangé vers celui qui mange.",
+   "image": "assets/images/biologie/cours-212.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mangé",
+     "texte": "Celui qui est mangé",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "vers",
+     "texte": "→ celui qui mange",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Le producteur",
+   "texte": "Au début, il y a toujours un végétal : c'est un producteur. Il fabrique sa matière grâce à la lumière, l'eau, les sels minéraux et le gaz carbonique.",
+   "image": "lecon-212-producteur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "producteur",
+     "geste": "Idee"
+    },
+    {
+     "au": "lumière",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "végétal",
+     "texte": "Un végétal",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "producteur",
+     "texte": "Producteur",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "lumière",
+     "y": 0.78,
+     "liste": [
+      [
+       "lumière",
+       "lumière"
+      ],
+      [
+       "eau",
+       "l'eau"
+      ],
+      [
+       "sels minéraux",
+       "sels"
+      ],
+      [
+       "gaz carbonique",
+       "gaz"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Les consommateurs",
+   "texte": "Les animaux sont des consommateurs : ils mangent d'autres êtres vivants. Herbe, criquet, grenouille, héron !",
+   "image": "lecon-212-mare",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Herbe",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "consommateurs",
+     "texte": "Consommateurs",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "Herbe",
+     "y": 0.78,
+     "liste": [
+      [
+       "herbe",
+       "Herbe"
+      ],
+      [
+       "criquet",
+       "criquet"
+      ],
+      [
+       "grenouille",
+       "grenouille"
+      ],
+      [
+       "héron",
+       "héron"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Le réseau",
+   "texte": "Des chaînes qui se croisent forment un réseau alimentaire. Si un maillon disparaît, tout est perturbé : sans criquets, les grenouilles ont moins à manger.",
+   "image": "lecon-212-reseau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "disparaît",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "réseau",
+     "texte": "Réseau alimentaire",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "maillon",
+     "texte": "Un maillon disparaît",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "moins",
+     "texte": "Moins à manger",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Les décomposeurs",
+   "texte": "[softly] Les décomposeurs, comme les champignons, les bactéries et des petits animaux du sol, transforment les feuilles mortes en sels minéraux utiles aux plantes.",
+   "image": "lecon-212-decomposeurs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sels",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "décomposeurs",
+     "texte": "Décomposeurs",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "sels",
+     "texte": "Sels minéraux",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "champignons",
+     "y": 0.78,
+     "liste": [
+      [
+       "champignons",
+       "champignons"
+      ],
+      [
+       "bactéries",
+       "bactéries"
+      ],
+      [
+       "petits animaux du sol",
+       "petits"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la flèche veut dire « est mangé par ». Au début, un producteur, puis des consommateurs, et les décomposeurs aident les plantes. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-212-ecureuil-gland",
+       "texte": "La flèche",
+       "detail": "est mangé par",
+       "au": "flèche"
+      },
+      {
+       "image": "lecon-212-producteur",
+       "texte": "Producteur",
+       "detail": "un végétal",
+       "au": "producteur"
+      },
+      {
+       "image": "lecon-212-mare",
+       "texte": "Consommateurs",
+       "detail": "les animaux",
+       "au": "consommateurs"
+      },
+      {
+       "image": "lecon-212-decomposeurs",
+       "texte": "Décomposeurs",
+       "detail": "aident les plantes",
+       "au": "décomposeurs"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

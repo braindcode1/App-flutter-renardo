@@ -1,0 +1,304 @@
+{
+ "num": 264,
+ "titre": "La nature morte",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 264",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre la nature morte, une œuvre d'art un peu spéciale. Tu es prêt ? C'est parti !",
+   "image": "assets/images/art/cours-264.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La nature morte"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des objets immobiles",
+   "texte": "[warmly] Une nature morte représente des objets immobiles : des fruits, des fleurs coupées, un vase ou des livres. Aucun personnage ne bouge.",
+   "image": "lecon-264-objets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fruits",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "immobiles",
+     "texte": "Objets immobiles",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "fruits",
+     "y": 0.78,
+     "liste": [
+      [
+       "fruits",
+       "fruits"
+      ],
+      [
+       "fleurs",
+       "fleurs"
+      ],
+      [
+       "vase",
+       "vase"
+      ],
+      [
+       "livres",
+       "livres"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "Aucun",
+     "texte": "Personne ne bouge",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La composition",
+   "texte": "[curious] D'abord, l'artiste choisit ses objets et les dispose sur une table. C'est la composition !",
+   "image": "lecon-264-composition",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "composition",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "choisit",
+     "texte": "Choisir les objets",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "composition",
+     "texte": "La composition",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Observer",
+   "texte": "Ensuite, il observe les formes et les couleurs. Il regarde aussi la lumière : de quel côté éclaire-t-elle ? Où se trouve l'ombre ?",
+   "image": "assets/images/art/cours-264.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "quel",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "formes",
+     "y": 0.78,
+     "liste": [
+      [
+       "formes",
+       "formes"
+      ],
+      [
+       "couleurs",
+       "couleurs"
+      ],
+      [
+       "lumière",
+       "lumière"
+      ],
+      [
+       "ombre",
+       "l'ombre"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · L'astuce",
+   "texte": "[cheerfully] Une astuce : place une lampe sur le côté des objets. Les ombres apparaissent nettement, et tu les observes mieux !",
+   "image": "lecon-264-lumiere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mieux",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lampe",
+     "texte": "Une lampe sur le côté",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "ombres",
+     "texte": "Des ombres nettes",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Paul Cézanne",
+   "texte": "Le peintre français Paul Cézanne a peint de très nombreuses natures mortes avec des pommes. Il les plaçait avec soin, parfois sur une nappe froissée, pour créer de beaux reliefs.",
+   "image": "lecon-264-pommes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "beaux",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Paul",
+     "texte": "Paul Cézanne",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "pommes",
+     "texte": "Des pommes",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "nappe",
+     "texte": "Une nappe froissée",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? En anglais, une nature morte se dit still life, ce qui veut dire vie immobile.",
+   "image": "lecon-264-objets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "anglais",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "still",
+     "texte": "still life",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "vie",
+     "texte": "vie immobile",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une nature morte montre des objets immobiles. On compose, puis on observe les formes, les couleurs et la lumière. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-264-objets",
+       "texte": "Objets immobiles",
+       "detail": "fruits, fleurs, vase",
+       "au": "objets"
+      },
+      {
+       "image": "lecon-264-composition",
+       "texte": "La composition",
+       "detail": "on dispose les objets",
+       "au": "compose"
+      },
+      {
+       "image": "lecon-264-lumiere",
+       "texte": "Observer",
+       "detail": "formes, couleurs, lumière",
+       "au": "observe"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

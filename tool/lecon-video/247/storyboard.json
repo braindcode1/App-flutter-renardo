@@ -1,0 +1,302 @@
+{
+ "num": 247,
+ "titre": "Coopérer pour réussir",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 247",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je vais t'expliquer ce que veut dire coopérer. Tu es prêt ? C'est parti !",
+   "image": "assets/images/emc/cours-247.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Coopérer pour réussir"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Coopérer",
+   "texte": "[warmly] Coopérer, c'est travailler ensemble vers un but commun.",
+   "image": "lecon-247-but-commun",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ensemble",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "travailler",
+     "texte": "Travailler ensemble",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "but",
+     "texte": "Un but commun",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les rôles",
+   "texte": "[curious] Dans un groupe, chacun peut avoir un rôle. Le secrétaire écrit, le gardien du temps surveille l'horloge, et le porte-parole présente le travail.",
+   "image": "lecon-247-roles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "secrétaire",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rôle",
+     "texte": "Chacun son rôle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "secrétaire",
+     "y": 0.78,
+     "liste": [
+      [
+       "Secrétaire : écrit",
+       "secrétaire"
+      ],
+      [
+       "Gardien du temps",
+       "gardien"
+      ],
+      [
+       "Porte-parole : présente",
+       "porte-parole"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Bien coopérer",
+   "texte": "Pour bien coopérer, on écoute les idées des autres, on partage le matériel, et on accepte les erreurs de chacun.",
+   "image": "lecon-247-partage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "écoute",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "écoute",
+     "y": 0.78,
+     "liste": [
+      [
+       "Écouter",
+       "écoute"
+      ],
+      [
+       "Partager",
+       "partage"
+      ],
+      [
+       "Accepter les erreurs",
+       "accepte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La cabane",
+   "texte": "[cheerfully] Par exemple, pour construire une cabane, le castor coupe les branches, l'écureuil les porte et le hérisson les range. Seul, personne n'irait aussi vite !",
+   "image": "lecon-247-cabane",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Seul",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "castor",
+     "y": 0.78,
+     "liste": [
+      [
+       "Le castor coupe",
+       "castor"
+      ],
+      [
+       "L'écureuil porte",
+       "l'écureuil"
+      ],
+      [
+       "Le hérisson range",
+       "hérisson"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "vite",
+     "texte": "Plus vite ensemble",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Aider",
+   "texte": "[softly] Attention : coopérer, ce n'est pas faire le travail à la place d'un camarade. C'est l'aider à réussir en lui expliquant.",
+   "image": "lecon-247-aider",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "expliquant",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "place",
+     "texte": "Pas à sa place",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "expliquant",
+     "texte": "Aider en expliquant",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Certaines fourmis s'accrochent les unes aux autres pour former des ponts vivants, et traverser un trou ensemble !",
+   "image": "lecon-247-fourmis-pont",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ponts",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "ponts",
+     "texte": "Des ponts vivants",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : coopérer, c'est travailler ensemble. Chacun a un rôle. On écoute, on partage et on aide. Quand le groupe réussit, tout le monde réussit ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "coopérer",
+     "cartes": [
+      {
+       "image": "lecon-247-but-commun",
+       "texte": "Coopérer",
+       "detail": "travailler ensemble",
+       "au": "coopérer"
+      },
+      {
+       "image": "lecon-247-roles",
+       "texte": "Un rôle",
+       "detail": "pour chacun",
+       "au": "rôle"
+      },
+      {
+       "image": "lecon-247-partage",
+       "texte": "Écouter",
+       "detail": "et partager",
+       "au": "écoute"
+      },
+      {
+       "image": "lecon-247-aider",
+       "texte": "Aider",
+       "detail": "en expliquant",
+       "au": "aide"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

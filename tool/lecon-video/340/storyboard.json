@@ -1,0 +1,342 @@
+{
+ "num": 340,
+ "titre": "Danser et suivre un rythme",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 340",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va apprendre à danser et à suivre un rythme. Tu es prêt ? C'est parti !",
+   "image": "assets/images/sport/cours-340.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Danser et suivre un rythme"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Danser, c'est quoi ?",
+   "texte": "[warmly] Danser, c'est s'exprimer avec son corps. On peut bouger vite ou lentement, se faire grand ou petit.",
+   "image": "lecon-340-danse-libre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grand",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "s'exprimer",
+     "texte": "S'exprimer avec son corps",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "vite",
+     "y": 0.78,
+     "liste": [
+      [
+       "vite ou lentement",
+       "vite"
+      ],
+      [
+       "grand ou petit",
+       "grand"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Léger ou lourd",
+   "texte": "[cheerfully] On peut être léger comme une plume, ou lourd comme un ours !",
+   "image": "lecon-340-plume-ours",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ours",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "léger",
+     "texte": "Léger comme une plume",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "lourd",
+     "texte": "Lourd comme un ours",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La pulsation",
+   "texte": "[curious] Pour danser en musique, on écoute le rythme. Le battement régulier de la musique s'appelle la pulsation.",
+   "image": "assets/images/sport/cours-340.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pulsation.",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "écoute",
+     "texte": "Écouter le rythme",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "pulsation.",
+     "texte": "La pulsation",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-340-pulsation",
+    "au": "battement"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Sur chaque temps",
+   "texte": "Sur chaque temps, tu peux frapper dans tes mains ou taper du pied.",
+   "image": "lecon-340-pulsation",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "frapper",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chaque",
+     "texte": "Sur chaque temps",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "frapper",
+     "y": 0.78,
+     "liste": [
+      [
+       "frapper dans les mains",
+       "frapper"
+      ],
+      [
+       "taper du pied",
+       "taper"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "L'enchaînement",
+   "texte": "[excited] Une suite de mouvements que l'on peut répéter, c'est un enchaînement. Par exemple : 2 pas à droite, 2 pas à gauche, un tour sur soi, puis on salue !",
+   "image": "lecon-340-enchainement",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "2",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "enchaînement.",
+     "texte": "Un enchaînement",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "2",
+     "y": 0.78,
+     "liste": [
+      [
+       "2 pas à droite",
+       "2"
+      ],
+      [
+       "2 pas à gauche",
+       "2@2"
+      ],
+      [
+       "un tour",
+       "tour"
+      ],
+      [
+       "on salue",
+       "salue"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Danser ensemble",
+   "texte": "[warmly] On peut aussi danser à plusieurs, en regardant les autres. Quand quelqu'un montre sa danse, le public regarde en silence et applaudit à la fin.",
+   "image": "lecon-340-spectacle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "silence",
+     "geste": "Chut"
+    },
+    {
+     "au": "applaudit",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plusieurs",
+     "texte": "Danser à plusieurs",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "silence",
+     "texte": "En silence",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "applaudit",
+     "texte": "On applaudit à la fin",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Les abeilles dansent en dessinant une sorte de huit, pour indiquer à leurs compagnes où trouver des fleurs.",
+   "image": "lecon-340-abeilles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "abeilles",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "huit",
+     "texte": "Une danse en huit",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on écoute la pulsation, on invente un enchaînement, et le public applaudit à la fin. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-340-pulsation",
+       "texte": "La pulsation",
+       "detail": "on l'écoute",
+       "au": "pulsation"
+      },
+      {
+       "image": "lecon-340-enchainement",
+       "texte": "L'enchaînement",
+       "detail": "on l'invente",
+       "au": "enchaînement"
+      },
+      {
+       "image": "lecon-340-spectacle",
+       "texte": "Le public",
+       "detail": "applaudit à la fin",
+       "au": "public"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

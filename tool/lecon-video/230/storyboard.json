@@ -1,0 +1,341 @@
+{
+ "num": 230,
+ "titre": "Le cycle de l'eau dans la nature",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 230",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on suit le grand voyage de l'eau dans la nature. Tu es prêt ? C'est parti !",
+   "image": "assets/images/chimie/cours-230.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le cycle de l'eau"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'eau voyage",
+   "texte": "[warmly] L'eau de la Terre voyage sans cesse : c'est le cycle de l'eau. Environ 97 pour cent de cette eau est salée, dans les mers et les océans.",
+   "image": "lecon-230-ocean",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "97",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cycle",
+     "texte": "Le cycle de l'eau",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "97",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 97,
+     "legende": "% d'eau salée"
+    },
+    {
+     "type": "lieu",
+     "au": "océans",
+     "texte": "Mers et océans",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · L'évaporation",
+   "texte": "Le Soleil chauffe les mers, les lacs et les rivières. Une partie de l'eau s'évapore et monte dans l'air en vapeur. Les plantes rejettent aussi de la vapeur par leurs feuilles.",
+   "image": "lecon-230-evaporation",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "monte",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "mers",
+     "y": 0.78,
+     "liste": [
+      [
+       "mers",
+       "mers"
+      ],
+      [
+       "lacs",
+       "lacs"
+      ],
+      [
+       "rivières",
+       "rivières"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "s'évapore",
+     "texte": "Évaporation",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "plantes",
+     "texte": "Les plantes aussi",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · La condensation",
+   "texte": "[curious] En altitude, l'air est froid. La vapeur se condense en minuscules gouttelettes ou en petits cristaux de glace, qui forment les nuages.",
+   "image": "lecon-230-nuages",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "froid",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "froid",
+     "texte": "Air froid",
+     "x": 0.65,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "condense",
+     "texte": "Condensation",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "nuages",
+     "texte": "Les nuages",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les précipitations",
+   "texte": "Quand les gouttes grossissent, elles tombent : ce sont les précipitations. Pluie, neige ou grêle !",
+   "image": "lecon-230-precipitations",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tombent",
+     "geste": "MontrerEnBas"
+    },
+    {
+     "au": "Pluie",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "précipitations",
+     "texte": "Précipitations",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "Pluie",
+     "y": 0.78,
+     "liste": [
+      [
+       "pluie",
+       "Pluie"
+      ],
+      [
+       "neige",
+       "neige"
+      ],
+      [
+       "grêle",
+       "grêle"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Ruissellement et infiltration",
+   "texte": "L'eau ruisselle vers les rivières, ou elle s'infiltre dans le sol jusqu'aux nappes souterraines. Puis elle rejoint la mer… et tout recommence !",
+   "image": "lecon-230-ruissellement",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sol",
+     "geste": "MontrerEnBas"
+    },
+    {
+     "au": "recommence",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ruisselle",
+     "texte": "Ruissellement",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "s'infiltre",
+     "texte": "Infiltration",
+     "icone": "fleche",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "nappes",
+     "texte": "Nappes souterraines",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le sel reste",
+   "texte": "[curious] Et pourquoi la pluie n'est pas salée ? L'expérience de l'eau salée le montre : le sel ne s'évapore pas !",
+   "image": "lecon-230-eau-salee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pourquoi",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "sel",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pluie",
+     "texte": "Pluie pas salée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "sel",
+     "texte": "Le sel reste",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'eau s'évapore, se condense en nuages, tombe en pluie, puis ruisselle ou s'infiltre. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-230-evaporation",
+       "texte": "Évaporation",
+       "detail": "l'eau monte",
+       "au": "s'évapore"
+      },
+      {
+       "image": "lecon-230-nuages",
+       "texte": "Condensation",
+       "detail": "les nuages",
+       "au": "condense"
+      },
+      {
+       "image": "lecon-230-precipitations",
+       "texte": "Précipitations",
+       "detail": "pluie, neige, grêle",
+       "au": "tombe"
+      },
+      {
+       "image": "lecon-230-ruissellement",
+       "texte": "Ruissellement",
+       "detail": "et infiltration",
+       "au": "ruisselle"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

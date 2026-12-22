@@ -1,0 +1,314 @@
+{
+ "num": 101,
+ "titre": "Je lis des syllabes et des mots",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 101",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à lire des syllabes et des mots. Tu es prêt ? C'est parti !",
+   "image": "assets/images/francais/cours-101.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Je lis des syllabes et des mots"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les syllabes",
+   "texte": "[warmly] Pour lire, on assemble les sons. L et a font la. L et u font lu.",
+   "image": "lecon-101-syllabes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "assemble",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "font",
+     "y": 0.62,
+     "gauche": "l",
+     "droite": "a",
+     "resultat": "la"
+    },
+    {
+     "type": "badge",
+     "au": "font@2",
+     "texte": "l + u = lu",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des mots",
+   "texte": "Avec des syllabes, on lit des mots : la lune, un ami.",
+   "image": "lecon-101-lune-ami",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lit",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mots",
+     "texte": "Syllabes = mots",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "lune",
+     "y": 0.78,
+     "liste": [
+      [
+       "la lune",
+       "lune"
+      ],
+      [
+       "un ami",
+       "ami."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les petits mots",
+   "texte": "[curious] Certains mots reviennent très souvent, comme le et la. À force de les lire, on les reconnaît tout de suite !",
+   "image": "assets/images/francais/cours-101.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "reconnaît",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "souvent",
+     "texte": "Mots très fréquents",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "le",
+     "y": 0.78,
+     "liste": [
+      [
+       "le",
+       "le"
+      ],
+      [
+       "la",
+       "la."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le point",
+   "texte": "Une phrase se termine par un point. Quand tu lis à voix haute, tu fais une petite pause sur le point.",
+   "image": "lecon-101-voix-haute",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pause",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "point",
+     "texte": "Fin de phrase : un point",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "pause",
+     "texte": "Une petite pause",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les lettres muettes",
+   "texte": "[curious] Attention aux lettres muettes ! On écrit le t de chat, mais on ne l'entend pas. On l'entend dans chaton !",
+   "image": "lecon-101-chat-chaton",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "muettes",
+     "geste": "Chut"
+    },
+    {
+     "au": "chaton",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chat,",
+     "texte": "chat : t muet",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "chaton",
+     "texte": "chaton : on entend t",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? La lettre muette de gros s'entend dans grossir. Un mot de la même famille aide à savoir comment écrire.",
+   "image": "assets/images/francais/cours-101.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "famille",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "grossir",
+     "texte": "gros → grossir",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "famille",
+     "texte": "Mots de la même famille",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Chaque jour",
+   "texte": "[warmly] Lis un peu chaque jour, 5 minutes. C'est mieux qu'une longue séance le dimanche !",
+   "image": "lecon-101-chaque-jour",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "minutes",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chaque",
+     "texte": "Un peu chaque jour",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "duree",
+     "au": "5",
+     "texte": "5 minutes",
+     "x": 0.75,
+     "y": 0.27
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on assemble les sons, on reconnaît les petits mots, et on fait une pause sur le point. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-101-syllabes",
+       "texte": "Les sons",
+       "detail": "on les assemble",
+       "au": "sons"
+      },
+      {
+       "image": "assets/images/francais/cours-101.webp",
+       "texte": "Les petits mots",
+       "detail": "on les reconnaît",
+       "au": "mots"
+      },
+      {
+       "image": "lecon-101-voix-haute",
+       "texte": "Le point",
+       "detail": "une petite pause",
+       "au": "point"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

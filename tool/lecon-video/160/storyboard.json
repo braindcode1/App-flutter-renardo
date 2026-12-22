@@ -1,0 +1,346 @@
+{
+ "num": 160,
+ "titre": "La division posée",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 160",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à poser une division. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-160.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La division posée"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les mots",
+   "texte": "[warmly] On partage 157 glands entre 4 écureuils. 157, c'est le dividende, et 4, c'est le diviseur. On cherche le quotient et le reste.",
+   "image": "lecon-160-partage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cherche",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dividende",
+     "texte": "Dividende : 157",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "diviseur",
+     "texte": "Diviseur : 4",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "quotient",
+     "y": 0.78,
+     "liste": [
+      [
+       "le quotient ?",
+       "quotient"
+      ],
+      [
+       "le reste ?",
+       "reste"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les dizaines",
+   "texte": "[curious] D'abord, en 15 dizaines, combien de fois 4 ? 3 fois, ça fait 12. Il reste 3 dizaines.",
+   "image": "lecon-160-paniers-dizaines",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "combien",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "15",
+     "texte": "15 dizaines",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "12",
+     "texte": "3 × 4 = 12",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "reste",
+     "texte": "Reste : 3 dizaines",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · On abaisse",
+   "texte": "Ensuite, on abaisse le 7. En 37, combien de fois 4 ? 9 fois, ça fait 36. Il reste 1.",
+   "image": "assets/images/maths/cours-160.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "abaisse",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "abaisse",
+     "texte": "On abaisse le 7",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "36",
+     "texte": "9 × 4 = 36",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "reste",
+     "texte": "Reste : 1",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le résultat",
+   "texte": "[excited] Le quotient est 39 et le reste est 1. Chaque écureuil a 39 glands, et il en reste 1.",
+   "image": "lecon-160-reste-un",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Chaque",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "39",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 39,
+     "legende": "quotient"
+    },
+    {
+     "type": "badge",
+     "au": "reste",
+     "texte": "Reste : 1",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Chaque",
+     "texte": "39 glands chacun",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La règle du reste",
+   "texte": "[softly] Attention : le reste est toujours plus petit que le diviseur. Ici, 1 est plus petit que 4.",
+   "image": "lecon-160-reste-un",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plus",
+     "texte": "Reste < diviseur",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "Ici",
+     "texte": "1 < 4",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On vérifie",
+   "texte": "Pour vérifier, on calcule : 4 fois 39, plus 1, égale 157. Ce réflexe, garde-le toujours !",
+   "image": "lecon-160-balance-verif",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "réflexe",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "plus",
+     "y": 0.62,
+     "gauche": "4 × 39",
+     "droite": "1",
+     "resultat": "157"
+    },
+    {
+     "type": "badge",
+     "au": "réflexe",
+     "texte": "Le bon réflexe",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Nos chiffres et le calcul posé ont été popularisés en Europe par un livre italien de 1202, écrit par Fibonacci.",
+   "image": "lecon-160-livre-ancien",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "livre",
+     "geste": "Lire"
+    },
+    {
+     "au": "1202",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Europe",
+     "texte": "Europe",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "duree",
+     "au": "1202",
+     "texte": "1202",
+     "x": 0.8,
+     "y": 0.12
+    },
+    {
+     "type": "badge",
+     "au": "Fibonacci",
+     "texte": "Fibonacci",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on divise les dizaines, puis on abaisse le chiffre suivant. Le reste est plus petit que le diviseur. Et on vérifie toujours ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-160-paniers-dizaines",
+       "texte": "Les dizaines",
+       "detail": "puis on abaisse",
+       "au": "dizaines"
+      },
+      {
+       "image": "lecon-160-reste-un",
+       "texte": "Le reste",
+       "detail": "plus petit que le diviseur",
+       "au": "reste"
+      },
+      {
+       "image": "lecon-160-balance-verif",
+       "texte": "On vérifie",
+       "detail": "4 × 39 + 1 = 157",
+       "au": "vérifie"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

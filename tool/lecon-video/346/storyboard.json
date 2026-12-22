@@ -1,0 +1,330 @@
+{
+ "num": 346,
+ "titre": "Récupérer : boire, respirer, dormir",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 346",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à récupérer après le sport : boire, respirer et dormir. C'est parti !",
+   "image": "assets/images/sport/cours-346.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Récupérer : boire, respirer, dormir"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La récupération",
+   "texte": "[warmly] Après l'effort vient la récupération. Voici 3 secrets pour bien récupérer.",
+   "image": "assets/images/sport/cours-346.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "récupération",
+     "texte": "La récupération",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "3",
+     "texte": "3 secrets",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Boire",
+   "texte": "D'abord, bois de l'eau ! Quand tu bouges, tu transpires et ton corps perd de l'eau.",
+   "image": "lecon-346-gourde",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "D'abord",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bois",
+     "texte": "Bois de l'eau",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "transpires",
+     "texte": "Tu transpires",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Petites gorgées",
+   "texte": "Bois par petites gorgées, avant, pendant et après le sport.",
+   "image": "lecon-346-gourde",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pendant",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "petites",
+     "texte": "Petites gorgées",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "avant",
+     "y": 0.78,
+     "liste": [
+      [
+       "avant",
+       "avant"
+      ],
+      [
+       "pendant",
+       "pendant"
+      ],
+      [
+       "après",
+       "après"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Respirer",
+   "texte": "[softly] Ensuite, respire calmement : inspire par le nez, souffle longtemps par la bouche. Ton cœur ralentit peu à peu.",
+   "image": "lecon-346-respirer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cœur",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "inspire",
+     "texte": "Inspire par le nez",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "souffle",
+     "texte": "Souffle par la bouche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "cœur",
+     "texte": "Le cœur ralentit",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Bouger doucement",
+   "texte": "Tu peux aussi marcher doucement et t'étirer sans forcer.",
+   "image": "lecon-346-etirer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "forcer",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "marcher",
+     "y": 0.78,
+     "liste": [
+      [
+       "Marcher doucement",
+       "marcher"
+      ],
+      [
+       "S'étirer sans forcer",
+       "t'étirer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Dormir",
+   "texte": "[curious] Enfin, le sommeil est le meilleur des repos ! Pendant la nuit, tes muscles récupèrent et ton cerveau range ce que tu as appris.",
+   "image": "lecon-346-dormir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cerveau",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "meilleur",
+     "texte": "Le meilleur repos",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "muscles",
+     "y": 0.78,
+     "liste": [
+      [
+       "Les muscles récupèrent",
+       "muscles"
+      ],
+      [
+       "Le cerveau range",
+       "cerveau"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "3 · Bien dormir",
+   "texte": "À ton âge, il faut dormir environ 10 heures par nuit. Attention : les écrans juste avant le coucher retardent l'endormissement.",
+   "image": "lecon-346-dormir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "10",
+     "geste": "Compter"
+    },
+    {
+     "au": "Attention",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "10",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 10,
+     "legende": "heures par nuit",
+     "fin": "Attention"
+    },
+    {
+     "type": "badge",
+     "au": "écrans",
+     "texte": "Pas d'écran au coucher",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-346-ecran",
+    "au": "écrans"
+   }
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : bois de l'eau, respire calmement et dors bien. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-346-gourde",
+       "texte": "Boire",
+       "detail": "par petites gorgées",
+       "au": "bois"
+      },
+      {
+       "image": "lecon-346-respirer",
+       "texte": "Respirer",
+       "detail": "calmement",
+       "au": "respire"
+      },
+      {
+       "image": "lecon-346-dormir",
+       "texte": "Dormir",
+       "detail": "environ 10 heures",
+       "au": "dors"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

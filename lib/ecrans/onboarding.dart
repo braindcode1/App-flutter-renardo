@@ -5,9 +5,10 @@ import '../data/progres.dart';
 import '../widgets/anim.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/renardeau3d.dart';
+import '../widgets/scene_renardeau.dart';
 import '../widgets/voix.dart';
 
-/// Une page racontée par Renardeau (présentation ou tutoriel).
+/// Une page racontée par Renardeau.
 class PageRenardeau {
   const PageRenardeau({required this.titre, required this.texte, required this.animation, required this.pose, required this.couleur, this.icone});
   final String titre, texte, animation, pose;
@@ -22,27 +23,19 @@ const pagesPresentation = [
   PageRenardeau(titre: 'Gagne des étoiles !', texte: 'Plein d\'activités t\'attendent. Tu gagnes des étoiles, tu ouvres mes jeux en 3D, et à la fin tu reçois ton diplôme.', animation: Animations3D.bravo, pose: 'eleve-trophee', couleur: Couleurs.violet),
 ];
 
-const pagesTutoriel = [
-  PageRenardeau(titre: 'Appuie sur le gros bouton', texte: 'Sur l\'accueil, le gros bouton orange lance ta prochaine activité. Un seul appui, et c\'est parti !', animation: Animations3D.parleDroite, pose: 'tableau', couleur: Couleurs.orange, icone: Icons.play_circle_fill_rounded),
-  PageRenardeau(titre: 'Je te lis tout', texte: 'Tu vois le haut-parleur ? Appuie dessus et je lis le texte à voix haute. Appuie encore pour m\'arrêter.', animation: Animations3D.ecoute, pose: 'lecture', couleur: Couleurs.bleu, icone: Icons.volume_up_rounded),
-  PageRenardeau(titre: 'Coche ce que tu as fait', texte: 'Dans chaque activité, il y a trois étapes. Coche-les une par une, puis appuie sur « J\'ai terminé ».', animation: Animations3D.parleGauche, pose: 'eleve-tablette', couleur: Couleurs.vert, icone: Icons.check_circle_rounded),
-  PageRenardeau(titre: 'Ouvre mes jeux 3D', texte: 'Chaque activité terminée te rapproche d\'un jeu. Dans l\'onglet Jeux, cours, trie et choisis la bonne porte avec moi !', animation: Animations3D.saute, pose: 'eleve-trophee', couleur: Couleurs.rouge, icone: Icons.sports_esports_rounded),
-  PageRenardeau(titre: 'À toi de jouer !', texte: 'Tu peux revoir ce tutoriel quand tu veux, dans l\'espace Parents. Allez, on y va !', animation: Animations3D.danse, pose: 'applaudit', couleur: Couleurs.violet, icone: Icons.star_rounded),
-];
-
 /// « Comment on fabrique un jeu avec l'I.A. ? », raconté par Renardeau dans la
 /// salle de jeux. Les activités 31 à 33 font faire chaque étape à l'enfant.
 const pagesCreerJeu = [
   PageRenardeau(titre: 'Un jeu, ça se fabrique !', texte: 'Mes jeux ne sont pas apparus par magie. Des adultes les ont fabriqués avec l\'aide d\'une I.A. Je te montre comment, en cinq étapes.', animation: Animations3D.coucou, pose: 'eleve-tablette', couleur: Couleurs.sapin, icone: Icons.sports_esports_rounded),
-  PageRenardeau(titre: '1. Trouve ton idée', texte: 'Qui est le héros ? Quel est le but ? Dessine ton jeu sur une feuille. Si tu peux l\'expliquer en trois phrases, ton idée est prête.', animation: Animations3D.parle, pose: 'reflechit', couleur: Couleurs.orange, icone: Icons.lightbulb_rounded),
-  PageRenardeau(titre: '2. Écris les règles', texte: 'Un jeu, c\'est des règles simples. Par exemple : une ligne pleine disparaît. Un fruit coupé donne un point. À zéro vie, la partie s\'arrête.', animation: Animations3D.parleDroite, pose: 'tableau', couleur: Couleurs.bleu, icone: Icons.rule_rounded),
+  PageRenardeau(titre: '1. Trouve ton idée', texte: 'Qui est le héros ? Quel est le but ? Dessine ton jeu sur une feuille. Si tu peux l\'expliquer en trois phrases, ton idée est prête.', animation: Animations3D.idee, pose: 'reflechit', couleur: Couleurs.orange, icone: Icons.lightbulb_rounded),
+  PageRenardeau(titre: '2. Écris les règles', texte: 'Un jeu, c\'est des règles simples. Par exemple : une ligne pleine disparaît. Un fruit coupé donne un point. À zéro vie, la partie s\'arrête.', animation: Animations3D.compter, pose: 'tableau', couleur: Couleurs.bleu, icone: Icons.rule_rounded),
   PageRenardeau(titre: '3. Décris-le à l\'I.A.', texte: 'Avec un adulte, explique ton jeu à l\'I.A., une petite chose à la fois. Plus tu es précis, mieux elle écrit le programme. Et tes secrets restent secrets !', animation: Animations3D.parleGauche, pose: 'dictee', couleur: Couleurs.violet, icone: Icons.chat_rounded),
-  PageRenardeau(titre: '4. Joue et cherche les erreurs', texte: 'L\'I.A. peut se tromper. Alors on joue pour de vrai, plusieurs fois, et on note ce qui ne va pas. Ces erreurs s\'appellent des bugs.', animation: Animations3D.doute, pose: 'erreur', couleur: Couleurs.rouge, icone: Icons.bug_report_rounded),
+  PageRenardeau(titre: '4. Joue et cherche les erreurs', texte: 'L\'I.A. peut se tromper. Alors on joue pour de vrai, plusieurs fois, et on note ce qui ne va pas. Ces erreurs s\'appellent des bugs.', animation: Animations3D.reflechir, pose: 'erreur', couleur: Couleurs.rouge, icone: Icons.bug_report_rounded),
   PageRenardeau(titre: '5. Corrige et recommence', texte: 'Dis à l\'I.A. ce qu\'il faut changer, une seule chose à la fois. Puis rejoue. C\'est toi, avec l\'adulte, qui décides quand le jeu est réussi.', animation: Animations3D.daccord, pose: 'applaudit', couleur: Couleurs.vert, icone: Icons.build_rounded),
   PageRenardeau(titre: 'À toi de créer !', texte: 'Dans le chapitre « Je crée mon jeu avec l\'I.A. », trois activités t\'apprennent tout ça. Chacune ouvre un de mes nouveaux jeux : les briques, les fruits et les karts !', animation: Animations3D.danse, pose: 'eleve-trophee', couleur: Couleurs.sapin, icone: Icons.star_rounded),
 ];
 
-/// Présentation (avec choix du surnom) puis tutoriel, racontés par Renardeau.
+/// Des pages racontées par Renardeau, avec le choix du surnom à la première ouverture.
 class Parcours extends StatefulWidget {
   const Parcours({super.key, required this.pages, required this.progres, required this.onFini, this.demanderSurnom = false, this.etiquette = 'Bienvenue'});
   final List<PageRenardeau> pages;
@@ -71,15 +64,19 @@ class _ParcoursState extends State<Parcours> {
     WidgetsBinding.instance.addPostFrameCallback((_) => _lire());
   }
 
+  /// Renardeau en 3D, gardé d'une page à l'autre (il parle pendant la lecture).
+  final renard = ControleurRenardeau();
+
   void _lire() {
-    if (!widget.progres.lectureAuto) return;
-    Voix.instance.dire(surSurnom ? _surnomTexte : widget.pages[i].texte);
+    if (!widget.progres.lectureAuto || !mounted) return;
+    renard.lire(surSurnom ? _surnomTexte : widget.pages[i].texte);
   }
 
   Future<void> _suivant() async {
     if (i < total - 1) {
       setState(() => i++);
-      _lire();
+      // après la nouvelle image : le geste de la page part d'abord, la parole suit
+      WidgetsBinding.instance.addPostFrameCallback((_) => _lire());
       return;
     }
     await Voix.instance.arreter();
@@ -128,63 +125,73 @@ class _ParcoursState extends State<Parcours> {
                 child: const Text('Passer', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
               ),
             ]),
+            // Renardeau en grand : une seule scène 3D pour toutes les pages, l'animation change en fondu
             Expanded(
-              child: KeyedSubtree(
-                key: ValueKey(i),
-                child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-                  Expanded(
-                    child: Stack(alignment: Alignment.bottomCenter, children: [
-                      Entree(echelle: .4, dy: 0, child: Container(width: 250, height: 250, decoration: BoxDecoration(color: couleur.withValues(alpha: .16), shape: BoxShape.circle))),
-                      Entree(ordre: 1, dy: 60, child: LayoutBuilder(builder: (context, c) => Renardeau3D(animation: p?.animation ?? Animations3D.saute, pose2d: p?.pose ?? 'cartable', hauteur: c.maxHeight.clamp(120, 360)))),
-                      if (p?.icone != null)
-                        Positioned(
-                          right: 6,
-                          top: 10,
-                          child: Entree(
-                            ordre: 4,
-                            echelle: 0,
-                            child: Flotte(
-                              amplitude: 5,
-                              child: Container(
-                                padding: const EdgeInsets.all(12),
-                                decoration: BoxDecoration(color: couleur, shape: BoxShape.circle, boxShadow: const [BoxShadow(color: Colors.black26, blurRadius: 8, offset: Offset(0, 4))]),
-                                child: Icon(p!.icone, color: Colors.white, size: 44),
-                              ),
-                            ),
-                          ),
-                        ),
-                    ]),
+              child: Stack(alignment: Alignment.center, children: [
+                AnimatedContainer(
+                  duration: const Duration(milliseconds: 400),
+                  width: 260,
+                  height: 260,
+                  decoration: BoxDecoration(color: couleur.withValues(alpha: .16), shape: BoxShape.circle),
+                ),
+                Positioned.fill(
+                  child: LayoutBuilder(
+                    builder: (context, c) => Renardeau3D(controleur: renard, animation: p?.animation ?? Animations3D.saute, pose2d: p?.pose ?? 'cartable', hauteur: c.maxHeight),
                   ),
-                  const SizedBox(height: 10),
-                  Entree(
-                    ordre: 2,
-                    child: Text(p?.titre ?? _surnomTitre, textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineMedium!.copyWith(color: couleur, fontSize: 28)),
-                  ),
-                  const SizedBox(height: 10),
-                  Entree(ordre: 3, child: Bulle(texte, couleur: couleur)),
-                  if (surSurnom) ...[
-                    const SizedBox(height: 12),
-                    Entree(
+                ),
+                if (p?.icone != null)
+                  Positioned(
+                    right: 6,
+                    top: 10,
+                    child: Entree(
+                      key: ValueKey('icone-$i'),
                       ordre: 4,
-                      child: TextField(
-                        key: const Key('surnom'),
-                        controller: champ,
-                        maxLength: 16,
-                        textAlign: TextAlign.center,
-                        textCapitalization: TextCapitalization.words,
-                        style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 26),
-                        decoration: InputDecoration(
-                          hintText: 'Super Renard',
-                          filled: true,
-                          fillColor: Colors.white,
-                          border: OutlineInputBorder(borderRadius: BorderRadius.circular(22), borderSide: const BorderSide(color: Couleurs.orange, width: 3)),
-                          enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(22), borderSide: const BorderSide(color: Couleurs.orange, width: 3)),
+                      echelle: 0,
+                      child: Flotte(
+                        amplitude: 5,
+                        child: Container(
+                          padding: const EdgeInsets.all(12),
+                          decoration: BoxDecoration(color: couleur, shape: BoxShape.circle, boxShadow: const [BoxShadow(color: Colors.black26, blurRadius: 8, offset: Offset(0, 4))]),
+                          child: Icon(p!.icone, color: Colors.white, size: 44),
                         ),
                       ),
                     ),
-                  ],
-                ]),
-              ),
+                  ),
+              ]),
+            ),
+            // le texte, réduit en sous-titre lisible (avec son haut-parleur)
+            KeyedSubtree(
+              key: ValueKey(i),
+              child: Column(mainAxisSize: MainAxisSize.min, children: [
+                const SizedBox(height: 8),
+                Entree(
+                  ordre: 1,
+                  child: Text(p?.titre ?? _surnomTitre, textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineMedium!.copyWith(color: couleur, fontSize: 26)),
+                ),
+                const SizedBox(height: 8),
+                Entree(ordre: 2, child: SousTitre(texte, couleur: couleur)),
+                if (surSurnom) ...[
+                  const SizedBox(height: 12),
+                  Entree(
+                    ordre: 3,
+                    child: TextField(
+                      key: const Key('surnom'),
+                      controller: champ,
+                      maxLength: 16,
+                      textAlign: TextAlign.center,
+                      textCapitalization: TextCapitalization.words,
+                      style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 26),
+                      decoration: InputDecoration(
+                        hintText: 'Super Renard',
+                        filled: true,
+                        fillColor: Colors.white,
+                        border: OutlineInputBorder(borderRadius: BorderRadius.circular(22), borderSide: const BorderSide(color: Couleurs.orange, width: 3)),
+                        enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(22), borderSide: const BorderSide(color: Couleurs.orange, width: 3)),
+                      ),
+                    ),
+                  ),
+                ],
+              ]),
             ),
             const SizedBox(height: 14),
             SizedBox(

@@ -1,0 +1,322 @@
+{
+ "num": 275,
+ "titre": "La photographie et le cinéma",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 275",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre la photographie et le cinéma. Tu es prêt ? C'est parti !",
+   "image": "assets/images/art/cours-275.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La photographie et le cinéma"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La première photo",
+   "texte": "[curious] La photographie est inventée au dix-neuvième siècle. Vers 1827, Nicéphore Niépce réalise l'une des premières photos. Il faut plusieurs heures de pose !",
+   "image": "lecon-275-niepce",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "heures",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dix-neuvième",
+     "texte": "XIXᵉ siècle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Nicéphore",
+     "texte": "Nicéphore Niépce · 1827",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "duree",
+     "au": "heures",
+     "texte": "Des heures",
+     "x": 0.8,
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Aujourd'hui",
+   "texte": "[cheerfully] Aujourd'hui, une photo se prend en une fraction de seconde. Clic, c'est fait !",
+   "image": "assets/images/art/cours-275.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Clic",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fraction",
+     "texte": "Une fraction de seconde",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le cadrage",
+   "texte": "[warmly] Le photographe choisit son cadrage. Un gros plan montre un détail. Un plan large montre tout un paysage.",
+   "image": "lecon-275-cadrage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cadrage",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cadrage",
+     "texte": "Le cadrage",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "gros",
+     "y": 0.78,
+     "liste": [
+      [
+       "Gros plan : un détail",
+       "gros"
+      ],
+      [
+       "Plan large : un paysage",
+       "large"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · L'angle",
+   "texte": "Il choisit aussi l'angle : en plongée, vu d'en haut, ou en contre-plongée, vu d'en bas.",
+   "image": "lecon-275-plongee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "haut",
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": "bas",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plongée",
+     "texte": "Plongée : d'en haut",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "contre-plongée",
+     "texte": "Contre-plongée : d'en bas",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Le cinéma",
+   "texte": "[curious] Le cinéma est une suite d'images qui défilent très vite. Elles donnent l'illusion du mouvement. En général, 24 images par seconde !",
+   "image": "lecon-275-pellicule",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "24",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'illusion",
+     "texte": "Illusion du mouvement",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "24",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 24,
+     "legende": "images par seconde"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Les frères Lumière",
+   "texte": "[excited] En 1895, les frères Lumière présentent leurs films au public, à Paris. Les premiers films sont muets et en noir et blanc.",
+   "image": "lecon-275-lumiere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "frères",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "1895",
+     "texte": "1895",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "frères",
+     "texte": "Les frères Lumière",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "lieu",
+     "au": "Paris",
+     "texte": "Paris",
+     "x": 0.06,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "muets",
+     "texte": "Muets, noir et blanc",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "3 · Georges Méliès",
+   "texte": "[cheerfully] Ensuite, Georges Méliès invente des trucages magiques !",
+   "image": "lecon-275-melies",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "magiques",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Georges",
+     "texte": "Georges Méliès",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "trucages",
+     "texte": "Trucages magiques",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la photo est inventée au dix-neuvième siècle. Le photographe choisit son cadrage et son angle. Le cinéma, ce sont des images qui défilent. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-275-niepce",
+       "texte": "La photo",
+       "detail": "XIXᵉ siècle",
+       "au": "photo"
+      },
+      {
+       "image": "lecon-275-cadrage",
+       "texte": "Cadrage et angle",
+       "detail": "gros plan, plongée",
+       "au": "cadrage"
+      },
+      {
+       "image": "lecon-275-pellicule",
+       "texte": "Le cinéma",
+       "detail": "des images qui défilent",
+       "au": "cinéma"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

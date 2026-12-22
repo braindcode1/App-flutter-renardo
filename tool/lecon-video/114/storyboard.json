@@ -1,0 +1,346 @@
+{
+ "num": 114,
+ "titre": "Hier, aujourd'hui, demain : les temps du verbe",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 114",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle des temps du verbe : hier, aujourd'hui, demain. Tu es prêt ? C'est parti !",
+   "image": "assets/images/francais/cours-114.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Hier, aujourd'hui, demain : les temps du verbe"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le présent",
+   "texte": "[warmly] Le verbe change selon le moment de l'action. Au présent, on dit : je joue au ballon.",
+   "image": "lecon-114-present-ballon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "moment",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "moment",
+     "texte": "Le verbe change",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "joue",
+     "texte": "Présent : je joue",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Imparfait et futur",
+   "texte": "[curious] Pour le passé, il y a l'imparfait : je jouais au ballon. Et pour plus tard, le futur : je jouerai au ballon.",
+   "image": "lecon-114-hier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jouerai",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jouais",
+     "texte": "Imparfait : je jouais",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "jouerai",
+     "texte": "Futur : je jouerai",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-114-demain",
+    "au": "futur"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le passé composé",
+   "texte": "Il y a aussi le passé composé : j'ai joué au ballon. Il est formé de deux mots : avoir ou être, puis le verbe.",
+   "image": "lecon-114-passe-compose",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "joué",
+     "texte": "J'ai joué",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "equation",
+     "au": "avoir",
+     "y": 0.62,
+     "gauche": "avoir ou être",
+     "droite": "le verbe",
+     "resultat": "passé composé"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Au futur, les verbes en -er gardent tout leur infinitif : jouer, je jouerai ; chanter, je chanterai.",
+   "image": "lecon-114-demain",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "infinitif",
+     "texte": "Tout l'infinitif",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "equation",
+     "au": "jouer",
+     "y": 0.62,
+     "gauche": "jouer",
+     "droite": "ai",
+     "resultat": "je jouerai"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Des verbes qui changent",
+   "texte": "Certains verbes très utiles changent beaucoup : faire, aller, dire, venir, pouvoir, voir, vouloir, prendre.",
+   "image": "assets/images/francais/cours-114.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "faire",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "changent",
+     "texte": "Ils changent beaucoup",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "faire",
+     "y": 0.78,
+     "liste": [
+      [
+       "faire, aller",
+       "faire"
+      ],
+      [
+       "dire, venir",
+       "dire"
+      ],
+      [
+       "pouvoir, voir",
+       "pouvoir"
+      ],
+      [
+       "vouloir, prendre",
+       "vouloir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le verbe vouloir",
+   "texte": "Par exemple : la petite fille veut boire un chocolat. Les petits garçons veulent boire un chocolat. J'ai voulu boire un chocolat.",
+   "image": "lecon-114-chocolat",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Par",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Par",
+     "texte": "Le verbe vouloir",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "veut",
+     "y": 0.78,
+     "liste": [
+      [
+       "elle veut",
+       "veut"
+      ],
+      [
+       "ils veulent",
+       "veulent"
+      ],
+      [
+       "j'ai voulu",
+       "voulu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le jeu du coucher",
+   "texte": "[cheerfully] Au coucher, joue à ce petit jeu : hier, je…, aujourd'hui, je…, demain, je… Tu révises les temps sans en avoir l'air !",
+   "image": "lecon-114-coucher",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "révises",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "coucher",
+     "texte": "Le jeu du coucher",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "hier",
+     "y": 0.78,
+     "liste": [
+      [
+       "Hier, je…",
+       "hier"
+      ],
+      [
+       "Aujourd'hui, je…",
+       "aujourd'hui"
+      ],
+      [
+       "Demain, je…",
+       "demain"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le présent, l'imparfait, le futur et le passé composé. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-114-present-ballon",
+       "texte": "Présent",
+       "detail": "je joue",
+       "au": "présent"
+      },
+      {
+       "image": "lecon-114-hier",
+       "texte": "Imparfait",
+       "detail": "je jouais",
+       "au": "l'imparfait"
+      },
+      {
+       "image": "lecon-114-demain",
+       "texte": "Futur",
+       "detail": "je jouerai",
+       "au": "futur"
+      },
+      {
+       "image": "lecon-114-passe-compose",
+       "texte": "Passé composé",
+       "detail": "j'ai joué",
+       "au": "passé"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "num": 287,
+ "titre": "Le levier",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 287",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre le levier, un outil génial. Tu es prêt ? C'est parti !",
+   "image": "assets/images/techno/cours-287.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le levier"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le levier",
+   "texte": "[curious] Un levier est une barre rigide qui tourne autour d'un point d'appui. Quand tu appuies sur un bout, l'autre bout se soulève et peut lever une charge.",
+   "image": "lecon-287-levier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "appuies",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "barre",
+     "texte": "Barre rigide",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "point",
+     "texte": "Point d'appui",
+     "x": 0.5,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "charge",
+     "texte": "Lever une charge",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La règle",
+   "texte": "[warmly] La règle à retenir : plus tu appuies loin du point d'appui, moins tu dois forcer.",
+   "image": "lecon-287-levier-loin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "règle",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "loin",
+     "texte": "Appuie loin",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "moins",
+     "texte": "Moins de force",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La bascule",
+   "texte": "Sur une bascule, le hérisson léger peut faire monter le blaireau lourd. Le blaireau s'assoit près du milieu, et le hérisson tout au bout !",
+   "image": "lecon-287-bascule",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "monter",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "hérisson",
+     "texte": "Hérisson léger",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "blaireau",
+     "texte": "Blaireau lourd",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "milieu",
+     "texte": "Près du milieu",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "bout",
+     "texte": "Tout au bout",
+     "x": 0.55,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Partout !",
+   "texte": "[excited] Les leviers sont partout : la balançoire à bascule, le pied-de-biche, le décapsuleur, la brouette, les ciseaux ou la pince.",
+   "image": "lecon-287-leviers-partout",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "balançoire",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "partout",
+     "texte": "Partout !",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "balançoire",
+     "y": 0.78,
+     "liste": [
+      [
+       "balançoire",
+       "balançoire"
+      ],
+      [
+       "brouette",
+       "brouette"
+      ],
+      [
+       "ciseaux",
+       "ciseaux"
+      ],
+      [
+       "pince",
+       "pince"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Attention",
+   "texte": "[softly] Attention : un levier ne fabrique pas de force. Il la rend plus efficace : on force moins, mais on appuie sur une plus grande distance.",
+   "image": "assets/images/techno/cours-287.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fabrique",
+     "texte": "Pas de force en plus",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "moins",
+     "texte": "On force moins",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "distance",
+     "texte": "Plus grande distance",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? On raconte que le savant grec Archimède, il y a plus de 2 000 ans, aurait dit : « Donnez-moi un point d'appui et je soulèverai le monde. »",
+   "image": "lecon-287-archimede",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "soulèverai",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Archimède",
+     "texte": "Archimède",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "duree",
+     "au": "ans",
+     "texte": "+ de 2 000 ans",
+     "x": 0.72,
+     "y": 0.12
+    },
+    {
+     "type": "badge",
+     "au": "monde",
+     "texte": "Soulever le monde",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un levier tourne autour d'un point d'appui. Plus tu appuies loin, moins tu forces. Et les leviers sont partout ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-287-levier",
+       "texte": "Le levier",
+       "detail": "un point d'appui",
+       "au": "levier"
+      },
+      {
+       "image": "lecon-287-levier-loin",
+       "texte": "Appuie loin",
+       "detail": "on force moins",
+       "au": "loin"
+      },
+      {
+       "image": "lecon-287-leviers-partout",
+       "texte": "Partout",
+       "detail": "brouette, ciseaux…",
+       "au": "partout"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

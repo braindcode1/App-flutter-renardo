@@ -1,0 +1,304 @@
+{
+ "num": 290,
+ "titre": "La poulie",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 290",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre la poulie, un objet tout simple et très utile. Tu es prêt ? C'est parti !",
+   "image": "assets/images/techno/cours-290.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La poulie"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "C'est quoi ?",
+   "texte": "[curious] Une poulie est une petite roue qui tourne autour d'un axe. Sur son bord, une rainure appelée gorge guide une corde.",
+   "image": "lecon-290-roue-poulie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "roue",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "roue",
+     "texte": "Une petite roue",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "axe",
+     "texte": "Un axe",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "gorge",
+     "texte": "La gorge guide la corde",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La poulie fixe",
+   "texte": "Avec une poulie fixe, accrochée en haut, tu tires la corde vers le bas, et la charge monte vers le haut.",
+   "image": "lecon-290-poulie-fixe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bas",
+     "geste": "MontrerEnBas"
+    },
+    {
+     "au": "monte",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fixe",
+     "texte": "Poulie fixe",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "tires",
+     "texte": "Tu tires vers le bas",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "monte",
+     "texte": "La charge monte",
+     "icone": "fleche",
+     "x": 0.5,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Plus pratique",
+   "texte": "[warmly] Tu forces autant, mais c'est plus pratique : tu peux t'aider de ton poids. La poulie fixe change le sens de l'effort.",
+   "image": "lecon-290-poulie-fixe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "poids",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "autant",
+     "texte": "Même effort",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "pratique",
+     "texte": "Plus pratique",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "sens",
+     "texte": "Change le sens de l'effort",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Le palan",
+   "texte": "[excited] Si on associe plusieurs poulies, on obtient un palan. On force moins, mais il faut tirer plus de corde.",
+   "image": "lecon-290-palan",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "moins",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "palan",
+     "texte": "Le palan",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "moins",
+     "y": 0.78,
+     "liste": [
+      [
+       "On force moins",
+       "moins"
+      ],
+      [
+       "Plus de corde",
+       "corde"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "À quoi ça sert ?",
+   "texte": "On utilise des poulies pour remonter le seau d'un puits, hisser un drapeau, lever une voile ou soulever de lourdes charges avec une grue.",
+   "image": "lecon-290-puits",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "puits",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "puits",
+     "y": 0.78,
+     "liste": [
+      [
+       "un puits",
+       "puits"
+      ],
+      [
+       "un drapeau",
+       "drapeau"
+      ],
+      [
+       "une voile",
+       "voile"
+      ],
+      [
+       "une grue",
+       "grue"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Les Romains utilisaient déjà des grues équipées de plusieurs poulies pour soulever de lourdes pierres.",
+   "image": "lecon-290-grue-romaine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Romains",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Romains",
+     "texte": "Les Romains",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "grues",
+     "texte": "Des grues à poulies",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une poulie fixe change le sens de l'effort. Plusieurs poulies diminuent l'effort. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-290-poulie-fixe",
+       "texte": "Une poulie fixe",
+       "detail": "change le sens",
+       "au": "fixe"
+      },
+      {
+       "image": "lecon-290-palan",
+       "texte": "Plusieurs poulies",
+       "detail": "moins d'effort",
+       "au": "Plusieurs"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

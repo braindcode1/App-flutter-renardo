@@ -1,0 +1,289 @@
+{
+ "num": 233,
+ "titre": "La cuisine, un laboratoire",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 233",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre que la cuisine est un vrai laboratoire. Tu es prêt ? C'est parti !",
+   "image": "assets/images/chimie/cours-233.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La cuisine, un laboratoire"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le sucre se dissout",
+   "texte": "[curious] Quand on verse du sucre dans l'eau et qu'on remue, il devient invisible : il se dissout. Si on laisse l'eau s'évaporer, on retrouve le sucre.",
+   "image": "lecon-233-sucre-eau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "retrouve",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dissout",
+     "texte": "Il se dissout",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "retrouve",
+     "texte": "On retrouve le sucre",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Le beurre fond",
+   "texte": "[warmly] Quand le beurre fond dans la casserole, il change d'état. Au frais, il redevient solide.",
+   "image": "lecon-233-beurre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "change",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "change",
+     "texte": "Il change d'état",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "frais",
+     "texte": "Au frais : solide",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Le gâteau cuit",
+   "texte": "Mais quand le gâteau cuit, la pâte devient moelleuse et dorée. Impossible de retrouver la farine, les œufs et le sucre : c'est une transformation chimique.",
+   "image": "lecon-233-gateau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Impossible",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "farine",
+     "y": 0.78,
+     "liste": [
+      [
+       "farine",
+       "farine"
+      ],
+      [
+       "œufs",
+       "œufs"
+      ],
+      [
+       "sucre",
+       "sucre"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "transformation",
+     "texte": "Transformation chimique",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le caramel",
+   "texte": "Le sucre chauffé longtemps devient du caramel, brun et parfumé. C'est aussi une transformation !",
+   "image": "lecon-233-caramel",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parfumé",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "brun",
+     "texte": "Brun et parfumé",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "transformation",
+     "texte": "Une transformation",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Quand on mélange du bicarbonate de soude et du vinaigre, les bulles qui apparaissent sont un gaz : du dioxyde de carbone.",
+   "image": "lecon-233-bulles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bulles",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "mélange",
+     "y": 0.62,
+     "gauche": "Bicarbonate",
+     "droite": "Vinaigre",
+     "resultat": "Bulles de gaz"
+    },
+    {
+     "type": "badge",
+     "au": "dioxyde",
+     "texte": "Dioxyde de carbone",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Attention !",
+   "texte": "[softly] Attention : le four, les plaques et le caramel brûlent. Alors on chauffe toujours avec un adulte.",
+   "image": "assets/images/chimie/cours-233.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "four",
+     "y": 0.78,
+     "liste": [
+      [
+       "four",
+       "four"
+      ],
+      [
+       "plaques",
+       "plaques"
+      ],
+      [
+       "caramel",
+       "caramel"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "adulte",
+     "texte": "Avec un adulte",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le sucre se dissout, le beurre change d'état, et le gâteau cuit se transforme. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-233-sucre-eau",
+       "texte": "Le sucre",
+       "detail": "se dissout",
+       "au": "sucre"
+      },
+      {
+       "image": "lecon-233-beurre",
+       "texte": "Le beurre",
+       "detail": "change d'état",
+       "au": "beurre"
+      },
+      {
+       "image": "lecon-233-gateau",
+       "texte": "Le gâteau",
+       "detail": "se transforme",
+       "au": "gâteau"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

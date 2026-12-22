@@ -1,0 +1,326 @@
+{
+ "num": 338,
+ "titre": "Courir, sauter, lancer",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 338",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va courir, sauter et lancer, comme en athlétisme ! Tu es prêt ? C'est parti !",
+   "image": "assets/images/sport/cours-338.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Courir, sauter, lancer"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'athlétisme",
+   "texte": "[cheerfully] En athlétisme, on apprend 3 grandes actions : courir, sauter et lancer.",
+   "image": "assets/images/sport/cours-338.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "3",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 3,
+     "legende": "grandes actions"
+    },
+    {
+     "type": "puces",
+     "au": "courir",
+     "y": 0.78,
+     "liste": [
+      [
+       "courir",
+       "courir"
+      ],
+      [
+       "sauter",
+       "sauter"
+      ],
+      [
+       "lancer",
+       "lancer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Courir vite",
+   "texte": "Courir vite : on part au signal, on regarde droit devant, on lève les genoux et on balance les bras.",
+   "image": "lecon-338-course-vite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "regarde",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Courir",
+     "texte": "Courir vite",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "signal",
+     "y": 0.78,
+     "liste": [
+      [
+       "partir au signal",
+       "signal"
+      ],
+      [
+       "regarder devant",
+       "regarde"
+      ],
+      [
+       "lever les genoux",
+       "lève"
+      ],
+      [
+       "balancer les bras",
+       "balance"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Courir longtemps",
+   "texte": "[curious] Courir longtemps, c'est différent ! On va moins vite, à son rythme, pour ne pas s'essouffler.",
+   "image": "lecon-338-course-longue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "différent",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Courir",
+     "texte": "Courir longtemps",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "moins",
+     "texte": "Moins vite",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "rythme",
+     "texte": "À son rythme",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Sauter loin",
+   "texte": "Sauter loin : on prend de l'élan, on pousse sur un seul pied, puis on retombe sur les deux pieds en pliant les genoux.",
+   "image": "lecon-338-saut",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pousse",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Sauter",
+     "texte": "Sauter loin",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "l'élan",
+     "y": 0.78,
+     "liste": [
+      [
+       "prendre de l'élan",
+       "l'élan"
+      ],
+      [
+       "pousser sur 1 pied",
+       "pousse"
+      ],
+      [
+       "retomber sur 2 pieds",
+       "retombe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Lancer loin",
+   "texte": "Lancer loin : on met le bras en arrière et le pied opposé devant. Main droite, pied gauche devant ! Puis on lance vers l'avant et vers le haut.",
+   "image": "lecon-338-lancer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Main",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "haut",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Lancer",
+     "texte": "Lancer loin",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Main",
+     "texte": "Main droite, pied gauche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "l'avant",
+     "texte": "Vers l'avant et le haut",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Lancer précis",
+   "texte": "[warmly] On peut aussi lancer précis : on vise une cible, comme un cerceau posé au sol.",
+   "image": "lecon-338-cible",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vise",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lancer",
+     "texte": "Lancer précis",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "cible",
+     "texte": "Vise une cible",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on court vite ou longtemps, on saute loin, on lance loin ou précis. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-338-course-vite",
+       "texte": "Courir",
+       "detail": "vite ou longtemps",
+       "au": "court"
+      },
+      {
+       "image": "lecon-338-saut",
+       "texte": "Sauter",
+       "detail": "loin",
+       "au": "saute"
+      },
+      {
+       "image": "lecon-338-lancer",
+       "texte": "Lancer",
+       "detail": "loin ou précis",
+       "au": "lance"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

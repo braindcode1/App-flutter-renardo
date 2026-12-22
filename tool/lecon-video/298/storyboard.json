@@ -1,0 +1,330 @@
+{
+ "num": 298,
+ "titre": "Le chemin de l'école",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 298",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre le chemin de l'école. Tu es prêt ? C'est parti !",
+   "image": "assets/images/geographie/cours-298.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le chemin de l'école"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le trajet",
+   "texte": "[warmly] Pour aller à l'école, tu fais un trajet. Tu as un point de départ et un point d'arrivée.",
+   "image": "lecon-298-trajet",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trajet",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "trajet",
+     "texte": "Un trajet",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "départ",
+     "texte": "Départ",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "d'arrivée",
+     "texte": "Arrivée",
+     "icone": "fleche",
+     "x": 0.6,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les repères",
+   "texte": "[curious] Sur ce chemin, tu vois des repères : un grand arbre, une boulangerie, un parc, une fontaine. Les repères t'aident à ne pas te perdre.",
+   "image": "lecon-298-reperes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "arbre",
+     "geste": "Compter"
+    },
+    {
+     "au": "perdre",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "arbre",
+     "y": 0.78,
+     "liste": [
+      [
+       "grand arbre",
+       "arbre"
+      ],
+      [
+       "boulangerie",
+       "boulangerie"
+      ],
+      [
+       "parc",
+       "parc"
+      ],
+      [
+       "fontaine",
+       "fontaine"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "perdre",
+     "texte": "Pour ne pas se perdre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Dans l'ordre",
+   "texte": "On peut raconter le trajet dans l'ordre : je sors, je passe devant le parc, je tourne au feu, je traverse au passage piéton et j'arrive à l'école.",
+   "image": "assets/images/geographie/cours-298.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'ordre",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'ordre",
+     "texte": "Dans l'ordre",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "sors",
+     "y": 0.78,
+     "liste": [
+      [
+       "Je sors",
+       "sors"
+      ],
+      [
+       "Je tourne au feu",
+       "tourne"
+      ],
+      [
+       "Je traverse",
+       "traverse"
+      ],
+      [
+       "J'arrive à l'école",
+       "j'arrive"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le plan",
+   "texte": "[cheerfully] On peut aussi dessiner ce chemin sur un plan, avec une flèche qui va du départ à l'arrivée.",
+   "image": "lecon-298-plan",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dessiner",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plan",
+     "texte": "Un plan",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "flèche",
+     "texte": "Du départ à l'arrivée",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Traverser",
+   "texte": "[softly] Pour traverser, on attend le petit bonhomme vert. Puis on regarde à gauche, à droite, et encore à gauche.",
+   "image": "lecon-298-traverser",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "attend",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bonhomme",
+     "texte": "Bonhomme vert",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "gauche",
+     "y": 0.78,
+     "liste": [
+      [
+       "à gauche",
+       "gauche"
+      ],
+      [
+       "à droite",
+       "droite"
+      ],
+      [
+       "encore à gauche",
+       "gauche@2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Au Royaume-Uni, le passage piéton s'appelle zebra crossing, le passage zèbre, à cause de ses bandes blanches.",
+   "image": "lecon-298-zebra",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "zèbre",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Royaume-Uni",
+     "texte": "Royaume-Uni",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "zebra",
+     "texte": "zebra crossing",
+     "x": 0.06,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "bandes",
+     "texte": "Bandes blanches",
+     "x": 0.55,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un départ et une arrivée, des repères pour ne pas te perdre, et une flèche sur le plan. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-298-trajet",
+       "texte": "Le trajet",
+       "detail": "départ et arrivée",
+       "au": "départ"
+      },
+      {
+       "image": "lecon-298-reperes",
+       "texte": "Les repères",
+       "detail": "pour ne pas se perdre",
+       "au": "repères"
+      },
+      {
+       "image": "lecon-298-plan",
+       "texte": "La flèche",
+       "detail": "sur le plan",
+       "au": "flèche"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

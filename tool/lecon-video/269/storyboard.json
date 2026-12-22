@@ -1,0 +1,353 @@
+{
+ "num": 269,
+ "titre": "Fort ou doux : les nuances",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 269",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va écouter les sons forts et les sons doux. Tu es prêt ? C'est parti !",
+   "image": "assets/images/art/cours-269.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Fort ou doux : les nuances"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'intensité",
+   "texte": "[warmly] Un son peut être fort ou doux : c'est son intensité. Les musiciens parlent de nuances.",
+   "image": "assets/images/art/cours-269.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nuances",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fort",
+     "texte": "Fort ou doux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "intensité",
+     "texte": "L'intensité",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "nuances",
+     "texte": "Les nuances",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Piano et forte",
+   "texte": "[curious] Ils utilisent des mots italiens. Piano veut dire doux, et forte veut dire fort.",
+   "image": "lecon-269-nuances",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "italiens",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "italiens",
+     "texte": "Mots italiens",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "Piano",
+     "y": 0.78,
+     "liste": [
+      [
+       "piano : doux",
+       "Piano"
+      ],
+      [
+       "forte : fort",
+       "forte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Très doux, très fort",
+   "texte": "Pianissimo, c'est très doux. Fortissimo, c'est très fort !",
+   "image": "lecon-269-nuances",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Pianissimo",
+     "geste": "Chut"
+    },
+    {
+     "au": "Fortissimo",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Pianissimo",
+     "texte": "Pianissimo : très doux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Fortissimo",
+     "texte": "Fortissimo : très fort",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le crescendo",
+   "texte": "[excited] Quand le son devient de plus en plus fort, c'est un crescendo, comme un orage qui approche. Écarte les mains !",
+   "image": "lecon-269-orage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "orage",
+     "geste": "Surpris"
+    },
+    {
+     "au": "Écarte",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "crescendo",
+     "texte": "Crescendo",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "plus",
+     "texte": "De plus en plus fort",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "Écarte",
+     "texte": "Mains qui s'écartent",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le decrescendo",
+   "texte": "[softly] Quand le son devient de plus en plus doux, c'est un decrescendo, comme un oiseau qui s'éloigne. Rapproche les mains.",
+   "image": "lecon-269-oiseau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "doux",
+     "geste": "Chut"
+    },
+    {
+     "au": "Rapproche",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "decrescendo",
+     "texte": "Decrescendo",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "plus",
+     "texte": "De plus en plus doux",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Rapproche",
+     "texte": "Mains qui se rapprochent",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Attention !",
+   "texte": "[curious] Attention : fort ou doux, ce n'est pas aigu ou grave. Une souris peut couiner doucement ou très fort : son cri reste aigu.",
+   "image": "lecon-269-souris",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "reste",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fort",
+     "texte": "Fort ou doux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "aigu",
+     "texte": "Pas aigu ou grave",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "reste",
+     "texte": "Son cri reste aigu",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Le piano s'appelait d'abord pianoforte, parce qu'il peut jouer doux ou fort, selon la force avec laquelle on appuie sur les touches.",
+   "image": "lecon-269-pianoforte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "equation",
+     "au": "pianoforte",
+     "y": 0.62,
+     "gauche": "Piano",
+     "droite": "Forte",
+     "resultat": "Pianoforte"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : piano, c'est doux, et forte, c'est fort. Crescendo, de plus en plus fort. Decrescendo, de plus en plus doux. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-269-nuances",
+       "texte": "Piano et forte",
+       "detail": "doux et fort",
+       "au": "piano"
+      },
+      {
+       "image": "lecon-269-orage",
+       "texte": "Crescendo",
+       "detail": "de plus en plus fort",
+       "au": "Crescendo"
+      },
+      {
+       "image": "lecon-269-oiseau",
+       "texte": "Decrescendo",
+       "detail": "de plus en plus doux",
+       "au": "Decrescendo"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

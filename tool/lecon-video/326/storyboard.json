@@ -1,0 +1,335 @@
+{
+ "num": 326,
+ "titre": "La station météo",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 326",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre la station météo et ses instruments. Tu es prêt ? C'est parti !",
+   "image": "assets/images/terre/cours-326.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La station météo"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les instruments",
+   "texte": "[warmly] Pour décrire le temps qu'il fait, on utilise des instruments de mesure. Allons les découvrir un par un !",
+   "image": "assets/images/terre/cours-326.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "instruments",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "instruments",
+     "texte": "Instruments de mesure",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le thermomètre",
+   "texte": "Le thermomètre mesure la température de l'air, en degrés Celsius. On le place à l'ombre. Et l'eau gèle à 0 degré !",
+   "image": "lecon-326-thermometre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gèle",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "température",
+     "texte": "Température en °C",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "l'ombre",
+     "texte": "À l'ombre",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "gèle",
+     "texte": "L'eau gèle à 0 °C",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le pluviomètre",
+   "texte": "[curious] Le pluviomètre recueille la pluie. On mesure la hauteur d'eau tombée, en millimètres.",
+   "image": "lecon-326-pluviometre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mesure",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pluviomètre",
+     "texte": "Pluviomètre",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "hauteur",
+     "texte": "Hauteur d'eau",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "duree",
+     "au": "millimètres.",
+     "texte": "en mm",
+     "x": 0.8,
+     "y": 0.12
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le vent",
+   "texte": "Pour le vent, il y a deux instruments. La girouette indique sa direction, et l'anémomètre mesure sa vitesse.",
+   "image": "lecon-326-vent",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vent",
+     "texte": "Le vent",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "girouette",
+     "y": 0.78,
+     "liste": [
+      [
+       "Girouette : direction",
+       "girouette"
+      ],
+      [
+       "Anémomètre : vitesse",
+       "l'anémomètre"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Le baromètre",
+   "texte": "Le baromètre, lui, mesure la pression de l'air.",
+   "image": "lecon-326-barometre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pression",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "baromètre",
+     "texte": "Baromètre",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "pression",
+     "texte": "Pression de l'air",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les relevés",
+   "texte": "[warmly] Les météorologues relèvent ces mesures chaque jour, à la même heure et au même endroit.",
+   "image": "lecon-326-releve",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chaque",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "météorologues",
+     "texte": "Les météorologues",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "chaque",
+     "y": 0.78,
+     "liste": [
+      [
+       "Chaque jour",
+       "chaque"
+      ],
+      [
+       "Même heure",
+       "heure"
+      ],
+      [
+       "Même endroit",
+       "endroit."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le tableau",
+   "texte": "Ils les notent dans un tableau, pour comparer les jours et les saisons.",
+   "image": "lecon-326-tableau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "notent",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tableau",
+     "texte": "Un tableau",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "comparer",
+     "y": 0.78,
+     "liste": [
+      [
+       "Les jours",
+       "jours"
+      ],
+      [
+       "Les saisons",
+       "saisons."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le thermomètre pour la température, le pluviomètre pour la pluie, la girouette et l'anémomètre pour le vent. Et on mesure chaque jour, à la même heure ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-326-thermometre",
+       "texte": "Le thermomètre",
+       "detail": "la température",
+       "au": "thermomètre"
+      },
+      {
+       "image": "lecon-326-pluviometre",
+       "texte": "Le pluviomètre",
+       "detail": "la pluie",
+       "au": "pluviomètre"
+      },
+      {
+       "image": "lecon-326-vent",
+       "texte": "Girouette, anémomètre",
+       "detail": "le vent",
+       "au": "girouette"
+      },
+      {
+       "image": "lecon-326-releve",
+       "texte": "Chaque jour",
+       "detail": "même heure",
+       "au": "chaque"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

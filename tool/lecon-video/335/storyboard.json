@@ -1,0 +1,342 @@
+{
+ "num": 335,
+ "titre": "Tempêtes et inondations : se protéger",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 335",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle des tempêtes et des inondations, et des bons réflexes pour se protéger. C'est parti !",
+   "image": "assets/images/terre/cours-335.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Tempêtes et inondations : se protéger"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La tempête",
+   "texte": "[curious] Une tempête, c'est un vent très violent. Ses rafales peuvent dépasser 100 km/h : des arbres tombent, des toits s'envolent !",
+   "image": "lecon-335-tempete",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "100",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vent",
+     "texte": "Vent très violent",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "100",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 100,
+     "legende": "km/h"
+    },
+    {
+     "type": "puces",
+     "au": "arbres",
+     "y": 0.78,
+     "liste": [
+      [
+       "Arbres qui tombent",
+       "arbres"
+      ],
+      [
+       "Toits qui s'envolent",
+       "toits"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · L'inondation",
+   "texte": "Une inondation, c'est quand l'eau recouvre des terres habituellement sèches : une rivière en crue déborde de son lit après de fortes pluies, ou la mer envahit la côte pendant une tempête.",
+   "image": "lecon-335-inondation",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "déborde",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "recouvre",
+     "texte": "L'eau recouvre les terres",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "rivière",
+     "y": 0.78,
+     "liste": [
+      [
+       "Rivière en crue",
+       "rivière"
+      ],
+      [
+       "La mer envahit",
+       "mer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · La vigilance",
+   "texte": "[warmly] Ces risques naturels sont annoncés à l'avance sur la carte de vigilance : vert, jaune, orange, et rouge pour le danger le plus fort.",
+   "image": "lecon-335-vigilance",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "carte",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "carte",
+     "texte": "Carte de vigilance",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "danger",
+     "texte": "Rouge : danger maximum",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "vert",
+     "y": 0.78,
+     "liste": [
+      [
+       "Vert",
+       "vert"
+      ],
+      [
+       "Jaune",
+       "jaune"
+      ],
+      [
+       "Orange",
+       "orange"
+      ],
+      [
+       "Rouge",
+       "rouge"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Les bons réflexes",
+   "texte": "Les bons réflexes : reste à l'abri, écoute la radio, ne t'approche pas des rivières. Si l'eau entre, monte à l'étage.",
+   "image": "lecon-335-abri",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "reste",
+     "geste": "Compter"
+    },
+    {
+     "au": "monte",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bons",
+     "texte": "Les bons réflexes",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "reste",
+     "y": 0.78,
+     "liste": [
+      [
+       "Rester à l'abri",
+       "reste"
+      ],
+      [
+       "Écouter la radio",
+       "écoute"
+      ],
+      [
+       "Loin des rivières",
+       "t'approche"
+      ],
+      [
+       "Monter à l'étage",
+       "monte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Route inondée",
+   "texte": "[softly] Ne traverse jamais une route inondée, à pied ou en voiture. Le savais-tu ? 30 centimètres d'eau qui coule suffisent à emporter une voiture !",
+   "image": "lecon-335-route-inondee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    },
+    {
+     "au": "30",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Jamais sur une route inondée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "compteur",
+     "au": "30",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 30,
+     "legende": "centimètres d'eau"
+    },
+    {
+     "type": "badge",
+     "au": "emporter",
+     "texte": "Ça emporte une voiture",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · À l'école",
+   "texte": "[warmly] Si tu es à l'école, tes parents ne viennent pas te chercher : l'école te protège.",
+   "image": "lecon-335-ecole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "protège",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "l'école",
+     "texte": "À l'école",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "protège",
+     "texte": "L'école te protège",
+     "icone": "maison",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la tempête, un vent très violent. L'inondation, l'eau qui recouvre les terres. Et les bons réflexes pour te protéger. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-335-tempete",
+       "texte": "La tempête",
+       "detail": "vent très violent",
+       "au": "tempête"
+      },
+      {
+       "image": "lecon-335-inondation",
+       "texte": "L'inondation",
+       "detail": "l'eau recouvre les terres",
+       "au": "L'inondation"
+      },
+      {
+       "image": "lecon-335-abri",
+       "texte": "Les bons réflexes",
+       "detail": "pour te protéger",
+       "au": "réflexes"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

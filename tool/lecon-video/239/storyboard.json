@@ -1,0 +1,314 @@
+{
+ "num": 239,
+ "titre": "Les règles de la classe",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 239",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle des règles de la classe. À quoi servent-elles ? C'est parti !",
+   "image": "assets/images/emc/cours-239.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les règles de la classe"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Vivre ensemble",
+   "texte": "[warmly] Dans une classe, il y a beaucoup d'élèves. Pour bien vivre et bien apprendre ensemble, on suit des règles.",
+   "image": "lecon-239-classe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ensemble",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "beaucoup",
+     "texte": "Beaucoup d'élèves",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "vivre",
+     "y": 0.78,
+     "liste": [
+      [
+       "Bien vivre",
+       "vivre"
+      ],
+      [
+       "Bien apprendre",
+       "apprendre"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Parler et écouter",
+   "texte": "Par exemple : on lève le doigt pour parler, et on écoute celui qui parle.",
+   "image": "lecon-239-lever-doigt",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lève",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "lève",
+     "y": 0.78,
+     "liste": [
+      [
+       "Lever le doigt",
+       "lève"
+      ],
+      [
+       "Écouter",
+       "écoute"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le matériel",
+   "texte": "On prend soin du matériel, et on range sa place.",
+   "image": "lecon-239-ranger",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "range",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "soin",
+     "y": 0.78,
+     "liste": [
+      [
+       "Prendre soin du matériel",
+       "soin"
+      ],
+      [
+       "Ranger sa place",
+       "range"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À quoi ça sert ?",
+   "texte": "[curious] À quoi servent les règles ? Elles protègent tout le monde, et elles permettent à chacun de travailler.",
+   "image": "assets/images/emc/cours-239.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "servent",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "protègent",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "protègent",
+     "texte": "Protéger tout le monde",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "travailler",
+     "texte": "Chacun peut travailler",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le règlement",
+   "texte": "Les règles sont souvent écrites sur une affiche : c'est le règlement de la classe. Elles sont les mêmes pour tous les élèves.",
+   "image": "lecon-239-affiche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "affiche",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "règlement",
+     "texte": "Le règlement de la classe",
+     "icone": "loi",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "mêmes",
+     "texte": "Pareilles pour tous",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La sanction",
+   "texte": "[softly] Si on ne respecte pas une règle, il peut y avoir une sanction : par exemple, réparer ce qu'on a abîmé, ou s'excuser.",
+   "image": "lecon-239-excuses",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sanction",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sanction",
+     "texte": "Une sanction",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "réparer",
+     "y": 0.78,
+     "liste": [
+      [
+       "Réparer",
+       "réparer"
+      ],
+      [
+       "S'excuser",
+       "s'excuser"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "À la maison",
+   "texte": "[cheerfully] À la maison aussi, il y a des règles, comme se laver les mains avant de manger.",
+   "image": "lecon-239-mains",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "laver",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "maison",
+     "texte": "À la maison aussi",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "laver",
+     "texte": "Se laver les mains",
+     "x": 0.38,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les règles nous aident à vivre ensemble. Elles sont les mêmes pour tous. Et à la maison aussi, il y a des règles ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-239-classe",
+       "texte": "Vivre ensemble",
+       "detail": "on suit des règles",
+       "au": "vivre"
+      },
+      {
+       "image": "lecon-239-affiche",
+       "texte": "Le règlement",
+       "detail": "pareil pour tous",
+       "au": "mêmes"
+      },
+      {
+       "image": "lecon-239-mains",
+       "texte": "À la maison",
+       "detail": "des règles aussi",
+       "au": "maison"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

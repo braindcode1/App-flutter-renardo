@@ -1,0 +1,342 @@
+{
+ "num": 207,
+ "titre": "Le squelette et les muscles",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 207",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre ton squelette et tes muscles. Tu es prêt ? C'est parti !",
+   "image": "assets/images/biologie/cours-207.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le squelette et les muscles"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le squelette",
+   "texte": "[warmly] Ton corps tient debout grâce à ton squelette. Un adulte a environ 206 os !",
+   "image": "lecon-207-squelette",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "206",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "debout",
+     "texte": "Il te tient debout",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "206",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 206,
+     "legende": "os environ"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Des os qui protègent",
+   "texte": "Certains os protègent des organes. Le crâne protège le cerveau, et les côtes protègent le cœur et les poumons.",
+   "image": "lecon-207-squelette",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "protègent",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "protègent",
+     "texte": "Les os protègent",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "crâne",
+     "y": 0.78,
+     "liste": [
+      [
+       "Crâne : cerveau",
+       "crâne"
+      ],
+      [
+       "Côtes : cœur, poumons",
+       "côtes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · La colonne vertébrale",
+   "texte": "[curious] Ta colonne vertébrale est faite de petites vertèbres. Elle te permet de te pencher.",
+   "image": "lecon-207-colonne",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "colonne",
+     "texte": "Colonne vertébrale",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "vertèbres",
+     "texte": "Petites vertèbres",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "pencher",
+     "texte": "Pour te pencher",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Les articulations",
+   "texte": "Deux os se rejoignent à une articulation : le coude, le genou, l'épaule. Touche ton genou, tu le sens ?",
+   "image": "lecon-207-articulations",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Touche",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "articulation",
+     "texte": "Articulation",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "coude",
+     "y": 0.78,
+     "liste": [
+      [
+       "coude",
+       "coude"
+      ],
+      [
+       "genou",
+       "genou"
+      ],
+      [
+       "épaule",
+       "l'épaule"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Les muscles",
+   "texte": "[excited] Mais les os ne bougent pas tout seuls ! Les muscles, attachés aux os par des tendons, les tirent en se contractant.",
+   "image": "lecon-207-muscles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seuls",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "muscles",
+     "texte": "Les muscles",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "tendons",
+     "texte": "Attachés par des tendons",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "tirent",
+     "texte": "Ils tirent les os",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Biceps et triceps",
+   "texte": "Pour plier le bras, le biceps se contracte et le triceps se relâche. Pour déplier le bras, c'est l'inverse : le triceps se contracte.",
+   "image": "lecon-207-bras",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'inverse",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plier",
+     "texte": "Plier : le biceps",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "déplier",
+     "texte": "Déplier : le triceps",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Le plus petit os du corps, l'étrier, se trouve dans l'oreille. Il mesure seulement quelques millimètres !",
+   "image": "lecon-207-etrier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "l'étrier",
+     "texte": "L'étrier",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "lieu",
+     "au": "l'oreille",
+     "texte": "Dans l'oreille",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "badge",
+     "au": "millimètres",
+     "texte": "Quelques millimètres",
+     "x": 0.4,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le squelette te tient debout, les articulations relient les os, et les muscles les font bouger. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-207-squelette",
+       "texte": "Le squelette",
+       "detail": "te tient debout",
+       "au": "squelette"
+      },
+      {
+       "image": "lecon-207-articulations",
+       "texte": "Les articulations",
+       "detail": "relient les os",
+       "au": "articulations"
+      },
+      {
+       "image": "lecon-207-muscles",
+       "texte": "Les muscles",
+       "detail": "font bouger",
+       "au": "muscles"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

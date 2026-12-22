@@ -1,0 +1,318 @@
+{
+ "num": 305,
+ "titre": "Vivre dans le froid ou dans le désert",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 305",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part très loin, là où il fait très froid ou très sec. Comment vit-on là-bas ? C'est parti !",
+   "image": "assets/images/geographie/cours-305.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Vivre dans le froid ou dans le désert"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "S'adapter",
+   "texte": "[curious] Certaines personnes vivent dans des lieux aux conditions difficiles. Alors, elles s'adaptent !",
+   "image": "assets/images/geographie/cours-305.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "s'adaptent",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "conditions",
+     "texte": "Conditions difficiles",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "s'adaptent",
+     "texte": "On s'adapte !",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le Grand Nord",
+   "texte": "Dans le Grand Nord, près du pôle Nord, l'hiver est très long et très froid. Même la mer gèle !",
+   "image": "lecon-305-grand-nord",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gèle",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Grand",
+     "texte": "Grand Nord · pôle Nord",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "gèle",
+     "texte": "La mer gèle",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Les Inuits autrefois",
+   "texte": "[warmly] Les Inuits y vivent depuis très longtemps. Autrefois, ils chassaient le phoque et construisaient parfois des igloos en blocs de neige.",
+   "image": "lecon-305-igloo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Autrefois",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Inuits",
+     "texte": "Les Inuits",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "phoque",
+     "y": 0.78,
+     "liste": [
+      [
+       "chasse au phoque",
+       "phoque"
+      ],
+      [
+       "igloos en neige",
+       "igloos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "1 · Les Inuits aujourd'hui",
+   "texte": "Aujourd'hui, ils habitent dans des maisons chauffées et se déplacent souvent en motoneige.",
+   "image": "lecon-305-maisons-nord",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "motoneige",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Aujourd'hui",
+     "texte": "Aujourd'hui",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "maisons",
+     "y": 0.78,
+     "liste": [
+      [
+       "maisons chauffées",
+       "maisons"
+      ],
+      [
+       "motoneige",
+       "motoneige."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Le désert",
+   "texte": "[curious] Dans le désert, comme le Sahara, il pleut très peu. Il fait très chaud le jour et froid la nuit. Le Sahara, en Afrique, est le plus grand désert chaud du monde !",
+   "image": "lecon-305-sahara",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plus",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Sahara",
+     "texte": "Sahara · Afrique",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "puces",
+     "au": "pleut",
+     "y": 0.78,
+     "liste": [
+      [
+       "très peu de pluie",
+       "pleut"
+      ],
+      [
+       "chaud le jour",
+       "chaud"
+      ],
+      [
+       "froid la nuit",
+       "nuit."
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "plus",
+     "texte": "Plus grand désert chaud",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "2 · Oasis et nomades",
+   "texte": "Les habitants s'installent près des oasis, des lieux où il y a de l'eau et des palmiers. Certains sont nomades : ils se déplacent avec leurs tentes et leurs dromadaires.",
+   "image": "lecon-305-oasis",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nomades",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "oasis",
+     "texte": "Oasis : eau et palmiers",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "nomades",
+     "texte": "Les nomades",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "tentes",
+     "y": 0.78,
+     "liste": [
+      [
+       "tentes",
+       "tentes"
+      ],
+      [
+       "dromadaires",
+       "dromadaires."
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-305-nomades",
+    "au": "nomades"
+   }
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : dans le froid comme dans le désert, on s'adapte. Les vêtements, les maisons et les déplacements changent selon le climat. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "froid",
+     "cartes": [
+      {
+       "image": "lecon-305-igloo",
+       "texte": "Dans le froid",
+       "detail": "igloo, maison chauffée",
+       "au": "froid"
+      },
+      {
+       "image": "lecon-305-oasis",
+       "texte": "Dans le désert",
+       "detail": "oasis, tentes",
+       "au": "désert"
+      },
+      {
+       "image": "assets/images/geographie/cours-305.webp",
+       "texte": "On s'adapte",
+       "detail": "selon le climat",
+       "au": "climat."
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

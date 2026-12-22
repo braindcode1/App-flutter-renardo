@@ -1,0 +1,356 @@
+{
+ "num": 63,
+ "titre": "La France devient républicaine",
+ "matiere": "L'histoire",
+ "couleur": "#9A3412",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 63",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir comment la France devient républicaine. Tu es prêt ? C'est parti !",
+   "image": "assets/images/histoire/cours-63.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La France devient républicaine"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · 1848",
+   "texte": "[curious] En 1848, la Deuxième République crée le suffrage universel masculin : tous les hommes peuvent voter. Les femmes, elles, ont dû attendre 1944 !",
+   "image": "lecon-63-vote-1848",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1944",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "1848",
+     "texte": "1848",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "suffrage",
+     "texte": "Tous les hommes votent",
+     "icone": "vote",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "1944",
+     "texte": "Les femmes : 1944",
+     "icone": "vote",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · L'esclavage",
+   "texte": "[warmly] La Deuxième République abolit aussi définitivement l'esclavage.",
+   "image": "lecon-63-fin-esclavage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "abolit",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "abolit",
+     "texte": "Fin de l'esclavage",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · La IIIe République",
+   "texte": "À partir de 1870, la Troisième République vote de grandes lois. D'abord, la liberté de la presse.",
+   "image": "lecon-63-presse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "presse",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "1870",
+     "texte": "1870",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Troisième",
+     "texte": "IIIe République",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "liberté",
+     "texte": "Liberté de la presse",
+     "icone": "loi",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Les lois Ferry",
+   "texte": "[cheerfully] Puis, en 1882, les lois Ferry rendent l'école gratuite, obligatoire et laïque.",
+   "image": "lecon-63-ecole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gratuite",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "1882",
+     "texte": "Lois Ferry · 1882",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "gratuite",
+     "y": 0.78,
+     "liste": [
+      [
+       "gratuite",
+       "gratuite"
+      ],
+      [
+       "obligatoire",
+       "obligatoire"
+      ],
+      [
+       "laïque",
+       "laïque"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · La laïcité",
+   "texte": "Le 9 décembre 1905, la loi sépare les Églises et l'État : c'est la laïcité.",
+   "image": "lecon-63-laicite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "c'est",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "9",
+     "texte": "9 décembre 1905",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "Églises",
+     "y": 0.6,
+     "liste": [
+      [
+       "Les Églises",
+       "Églises"
+      ],
+      [
+       "L'État",
+       "l'État"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "laïcité",
+     "texte": "La laïcité",
+     "icone": "loi",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les symboles",
+   "texte": "[excited] La République a ses symboles : le drapeau tricolore, le 14 juillet, Marianne, La Marseillaise et la devise Liberté, Égalité, Fraternité.",
+   "image": "lecon-63-symboles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "symboles",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "drapeau"
+    },
+    {
+     "type": "puces",
+     "au": "14",
+     "y": 0.78,
+     "liste": [
+      [
+       "14 juillet",
+       "14"
+      ],
+      [
+       "Marianne",
+       "Marianne"
+      ],
+      [
+       "La Marseillaise",
+       "Marseillaise"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "devise",
+     "texte": "Liberté, Égalité, Fraternité",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "L'empire colonial",
+   "texte": "[softly] À la même époque, la France se constitue aussi un vaste empire colonial, en Afrique et en Asie.",
+   "image": "assets/images/histoire/cours-63.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "époque",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "empire",
+     "texte": "Un empire colonial",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "lieu",
+     "au": "Afrique",
+     "texte": "Afrique et Asie",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : le droit de vote, l'école gratuite, obligatoire et laïque, la laïcité et les symboles de la République. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-63-vote-1848",
+       "texte": "Le droit de vote",
+       "detail": "1848",
+       "au": "vote"
+      },
+      {
+       "image": "lecon-63-ecole",
+       "texte": "L'école",
+       "detail": "gratuite, obligatoire, laïque",
+       "au": "l'école"
+      },
+      {
+       "image": "lecon-63-laicite",
+       "texte": "La laïcité",
+       "detail": "1905",
+       "au": "laïcité"
+      },
+      {
+       "image": "lecon-63-symboles",
+       "texte": "Les symboles",
+       "detail": "drapeau, Marianne…",
+       "au": "symboles"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

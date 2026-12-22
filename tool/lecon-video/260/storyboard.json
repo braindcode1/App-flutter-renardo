@@ -1,0 +1,339 @@
+{
+ "num": 260,
+ "titre": "Lignes et formes",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 260",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir les lignes et les formes. Prends ton crayon ! C'est parti !",
+   "image": "assets/images/art/cours-260.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Lignes et formes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La ligne droite",
+   "texte": "[cheerfully] Avec un crayon, on peut tracer plusieurs sortes de lignes. Une ligne droite va tout droit, comme un fil tendu.",
+   "image": "lecon-260-ligne-droite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plusieurs",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "droite",
+     "texte": "Ligne droite",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "fil",
+     "texte": "Comme un fil tendu",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · La ligne courbe",
+   "texte": "Une ligne courbe est arrondie, comme un arc-en-ciel.",
+   "image": "lecon-260-ligne-courbe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "arc-en-ciel",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "courbe",
+     "texte": "Ligne courbe",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "arc-en-ciel",
+     "texte": "Comme un arc-en-ciel",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · La ligne brisée",
+   "texte": "[curious] Une ligne brisée fait des pointes, comme un éclair ou les dents d'une scie.",
+   "image": "lecon-260-ligne-brisee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "éclair",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "brisée",
+     "texte": "Ligne brisée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "éclair",
+     "y": 0.78,
+     "liste": [
+      [
+       "un éclair",
+       "éclair"
+      ],
+      [
+       "les dents d'une scie",
+       "dents"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · La ligne ondulée",
+   "texte": "Une ligne ondulée fait des vagues, comme un serpent.",
+   "image": "lecon-260-ligne-ondulee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "serpent",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ondulée",
+     "texte": "Ligne ondulée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "serpent",
+     "texte": "Comme un serpent",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · Les formes",
+   "texte": "[warmly] Quand une ligne se referme, elle dessine une forme. Le rond n'a pas de coin. Le carré a 4 côtés égaux.",
+   "image": "lecon-260-formes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "referme",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "forme",
+     "texte": "Une ligne fermée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "rond",
+     "y": 0.78,
+     "liste": [
+      [
+       "Rond : pas de coin",
+       "rond"
+      ],
+      [
+       "Carré : 4 côtés égaux",
+       "carré"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Rectangle et triangle",
+   "texte": "Le rectangle a 4 côtés, deux longs et deux courts. Le triangle a 3 côtés.",
+   "image": "lecon-260-formes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "3",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rectangle",
+     "texte": "Rectangle : 4 côtés",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "longs",
+     "y": 0.78,
+     "fin": "triangle",
+     "liste": [
+      [
+       "2 longs",
+       "longs"
+      ],
+      [
+       "2 courts",
+       "courts."
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "triangle",
+     "texte": "Triangle : 3 côtés",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "6 · Les artistes",
+   "texte": "[excited] Les artistes assemblent lignes et formes pour créer des maisons, des animaux ou des tableaux sans sujet précis. Le peintre Vassily Kandinsky a peint des tableaux remplis de cercles, de triangles et de lignes.",
+   "image": "lecon-260-artistes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Kandinsky",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "maisons",
+     "y": 0.78,
+     "fin": "Vassily",
+     "liste": [
+      [
+       "des maisons",
+       "maisons"
+      ],
+      [
+       "des animaux",
+       "animaux"
+      ],
+      [
+       "sans sujet précis",
+       "sujet"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "Vassily",
+     "texte": "Vassily Kandinsky",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les lignes droites, courbes, brisées et ondulées. Une ligne qui se referme dessine une forme. Et les artistes les assemblent. Avant de tracer, suis les lignes avec ton doigt ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "lignes",
+     "cartes": [
+      {
+       "image": "lecon-260-ligne-ondulee",
+       "texte": "4 lignes",
+       "detail": "droite, courbe, brisée, ondulée",
+       "au": "lignes"
+      },
+      {
+       "image": "lecon-260-formes",
+       "texte": "Les formes",
+       "detail": "une ligne fermée",
+       "au": "forme."
+      },
+      {
+       "image": "lecon-260-artistes",
+       "texte": "Les artistes",
+       "detail": "ils assemblent tout",
+       "au": "artistes"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

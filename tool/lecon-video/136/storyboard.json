@@ -1,0 +1,310 @@
+{
+ "num": 136,
+ "titre": "Les jours et les mois",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 136",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va parler des jours, des mois et du calendrier. C'est parti !",
+   "image": "assets/images/maths/cours-136.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les jours et les mois"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La semaine",
+   "texte": "[warmly] Une semaine a 7 jours : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.",
+   "image": "lecon-136-semaine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "7",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "7",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 7,
+     "legende": "jours"
+    },
+    {
+     "type": "badge",
+     "au": "lundi",
+     "texte": "De lundi à dimanche",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · L'année",
+   "texte": "Une année a 12 mois, de janvier à décembre. Ça fait beaucoup de mois !",
+   "image": "lecon-136-annee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "beaucoup",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "12",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 12,
+     "legende": "mois"
+    },
+    {
+     "type": "badge",
+     "au": "janvier",
+     "texte": "De janvier à décembre",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Le calendrier",
+   "texte": "[curious] Sur un calendrier, on lit la date. Par exemple : mardi 3 mars.",
+   "image": "lecon-136-calendrier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lit",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "calendrier",
+     "texte": "Le calendrier",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "mardi",
+     "texte": "mardi 3 mars",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Hier, aujourd'hui, demain",
+   "texte": "Hier, aujourd'hui, demain : ces mots disent si un jour est passé, présent ou à venir.",
+   "image": "assets/images/maths/cours-136.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Hier",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "passé",
+     "y": 0.78,
+     "liste": [
+      [
+       "Hier : passé",
+       "passé"
+      ],
+      [
+       "Aujourd'hui : présent",
+       "présent"
+      ],
+      [
+       "Demain : à venir",
+       "venir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · L'horloge",
+   "texte": "Tu peux aussi lire les heures pile sur une horloge. Quand la grande aiguille est sur le 12, la petite montre l'heure.",
+   "image": "lecon-136-horloge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grande",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pile",
+     "texte": "Les heures pile",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "grande",
+     "texte": "Grande aiguille sur 12",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "petite",
+     "texte": "La petite dit l'heure",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Le mot lundi vient de la Lune, et mardi vient de Mars, une planète.",
+   "image": "lecon-136-lune-mars",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Lune",
+     "texte": "Lundi : la Lune",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Mars",
+     "texte": "Mardi : Mars",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Pour retenir",
+   "texte": "[softly] Une astuce : chaque soir, barre sur le calendrier le jour qui finit. Tu sentiras le temps qui passe !",
+   "image": "lecon-136-barrer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "astuce",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "soir",
+     "texte": "Chaque soir",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "barre",
+     "texte": "Je barre le jour",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : 7 jours dans une semaine, 12 mois dans une année, et le calendrier pour lire la date. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-136-semaine",
+       "texte": "7 jours",
+       "detail": "une semaine",
+       "au": "jours"
+      },
+      {
+       "image": "lecon-136-annee",
+       "texte": "12 mois",
+       "detail": "une année",
+       "au": "mois"
+      },
+      {
+       "image": "lecon-136-calendrier",
+       "texte": "Le calendrier",
+       "detail": "lire la date",
+       "au": "calendrier"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

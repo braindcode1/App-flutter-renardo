@@ -28,6 +28,9 @@ class Progres extends ChangeNotifier {
   int get terminees => _carte.values.where((v) => v > 0).length;
   bool faite(int activite) => etoiles(activite) > 0;
 
+  /// Numéros des activités terminées (les jeux d'anglais préfèrent les mots déjà vus).
+  List<int> get faites => [for (final e in _carte.entries) if (e.value > 0) e.key]..sort();
+
   /// Le diplôme récompense les 30 activités du livre ; le chapitre « Je crée
   /// mon jeu » est un bonus qui ne le retarde pas.
   bool get diplome {
@@ -40,6 +43,7 @@ class Progres extends ChangeNotifier {
 
   /// Garde la meilleure note obtenue.
   Future<void> noter(int activite, int nb) async {
+    await _faitAujourdhui('lecon:$activite');
     final c = _carte;
     final v = nb.clamp(0, 3);
     if ((c[activite] ?? 0) >= v) return;
@@ -61,10 +65,30 @@ class Progres extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// La visite guidée des boutons est à faire : après la présentation, ou redemandée dans l'espace Parents.
+  bool get visite => _prefs.getBool('visite_v1') ?? false;
+  Future<void> demanderVisite() => _changerVisite(true);
+  Future<void> terminerVisite() => _changerVisite(false);
+  Future<void> _changerVisite(bool v) async {
+    await _prefs.setBool('visite_v1', v);
+    notifyListeners();
+  }
+
+  /// Renardeau a déjà présenté « Mon école » (à la première ouverture de la carte).
+  bool get ecoleVue => _prefs.getBool('ecole_v1') ?? false;
+  Future<void> marquerEcoleVue() => _prefs.setBool('ecole_v1', true);
+
   /// La petite musique de fond.
   bool get musique => _prefs.getBool('musique_v1') ?? true;
   Future<void> changerMusique(bool v) async {
     await _prefs.setBool('musique_v1', v);
+    notifyListeners();
+  }
+
+  /// Les bruitages du circuit des jeux (moteur, étoiles, fanfare). Par défaut : comme la musique de l'application.
+  bool get sonsCircuit => _prefs.getBool('sons_circuit_v1') ?? musique;
+  Future<void> changerSonsCircuit(bool v) async {
+    await _prefs.setBool('sons_circuit_v1', v);
     notifyListeners();
   }
 
@@ -90,6 +114,7 @@ class Progres extends ChangeNotifier {
 
   /// Garde le meilleur résultat. Renvoie vrai si le record est battu.
   Future<bool> noterJeu(String id, {required int etoiles, required int score}) async {
+    await _faitAujourdhui('jeu:$id');
     final j = _jeux;
     final (e0, s0) = j[id] ?? (0, 0);
     j[id] = (etoiles > e0 ? etoiles.clamp(0, 3) : e0, score > s0 ? score : s0);
@@ -98,7 +123,70 @@ class Progres extends ChangeNotifier {
     return score > s0;
   }
 
+  // ---- Défi du jour : 1 jour, 1 leçon, 1 jeu ----
+
+  static String cleJour(DateTime d) => '${d.year}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
+
+  /// Horloge du défi (remplacée dans les tests).
+  static DateTime Function() maintenant = DateTime.now;
+  String get _aujourdhui => cleJour(maintenant());
+
+  /// Ce qui a été fait aujourd'hui (« lecon:34 », « jeu:tri ») ; la liste repart à zéro chaque jour.
+  Set<String> get _duJour {
+    final l = _prefs.getStringList('faits_du_jour_v1') ?? const [];
+    return {for (final e in l) if (e.startsWith('$_aujourdhui|')) e.substring(11)};
+  }
+
+  bool faitAujourdhui(String cle) => _duJour.contains(cle);
+
+  Future<void> _faitAujourdhui(String cle) async {
+    final d = _duJour..add(cle);
+    await _prefs.setStringList('faits_du_jour_v1', [for (final e in d) '$_aujourdhui|$e']);
+    final defi = defiEnregistre;
+    if (defi != null && d.contains('lecon:${defi.$1}') && d.contains('jeu:${defi.$2}')) {
+      final jours = joursDefis..add(_aujourdhui);
+      await _prefs.setStringList('defis_reussis_v1', jours.toList()..sort());
+    }
+    notifyListeners();
+  }
+
+  /// Le défi tiré pour aujourd'hui (leçon, jeu), s'il l'a déjà été.
+  (int, String)? get defiEnregistre {
+    final p = (_prefs.getString('defi_v1') ?? '').split('|');
+    if (p.length != 3 || p[0] != _aujourdhui) return null;
+    final n = int.tryParse(p[1]);
+    return n == null ? null : (n, p[2]);
+  }
+
+  Future<void> enregistrerDefi(int lecon, String jeu) => _prefs.setString('defi_v1', '$_aujourdhui|$lecon|$jeu');
+
+  Set<String> get joursDefis => {...?_prefs.getStringList('defis_reussis_v1')};
+  bool get defiReussi => joursDefis.contains(_aujourdhui);
+
+  /// Jours de suite avec le défi réussi, en comptant hier si celui d'aujourd'hui reste à faire.
+  int get serieDefis {
+    final jours = joursDefis;
+    var d = maintenant();
+    if (!jours.contains(cleJour(d))) d = d.subtract(const Duration(days: 1));
+    var n = 0;
+    while (jours.contains(cleJour(d))) {
+      n++;
+      d = DateTime(d.year, d.month, d.day - 1);
+    }
+    return n;
+  }
+
+  /// Rappel du défi chaque jour à 17 h, activé par un adulte.
+  bool get rappelDefi => _prefs.getBool('rappel_17h_v1') ?? false;
+  Future<void> changerRappelDefi(bool v) async {
+    await _prefs.setBool('rappel_17h_v1', v);
+    notifyListeners();
+  }
+
   Future<void> toutEffacer() async {
+    for (final c in ['faits_du_jour_v1', 'defi_v1', 'defis_reussis_v1']) {
+      await _prefs.remove(c);
+    }
     await _prefs.remove(_cleJeux);
     await _prefs.remove(_cle);
     await _prefs.remove(_cleSurnom);

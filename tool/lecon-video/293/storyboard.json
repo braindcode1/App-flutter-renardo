@@ -1,0 +1,310 @@
+{
+ "num": 293,
+ "titre": "Programmer un déplacement",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 293",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va apprendre à programmer un robot pour le faire bouger sur un quadrillage. C'est parti !",
+   "image": "assets/images/techno/cours-293.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Programmer un déplacement"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les instructions",
+   "texte": "[warmly] Pour déplacer un robot, on lui donne des instructions simples : avancer d'une case, tourner à gauche ou tourner à droite d'un quart de tour, sur place.",
+   "image": "lecon-293-quadrillage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "instructions",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "avancer",
+     "y": 0.78,
+     "liste": [
+      [
+       "Avancer d'une case",
+       "avancer"
+      ],
+      [
+       "Tourner à gauche",
+       "gauche"
+      ],
+      [
+       "Tourner à droite",
+       "droite"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "quart",
+     "texte": "Un quart de tour",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Gauche ou droite ?",
+   "texte": "[curious] Attention ! La gauche et la droite dépendent de la direction où regarde le robot, pas de la tienne !",
+   "image": "lecon-293-direction",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "tienne",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "robot",
+     "texte": "La droite du robot !",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "tienne",
+     "texte": "Pas la tienne",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Un exemple",
+   "texte": "Exemple : avancer, avancer, tourner à droite, avancer. Le robot va 2 cases tout droit, puis 1 case vers sa droite.",
+   "image": "lecon-293-quadrillage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "2",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "2",
+     "texte": "2 cases tout droit",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "1",
+     "texte": "1 case à droite",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La boucle",
+   "texte": "[cheerfully] Pour gagner du temps, on utilise une boucle : répéter 4 fois, avancer. Sur une tablette, on assemble des blocs d'instructions comme des pièces de puzzle.",
+   "image": "lecon-293-quadrillage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "boucle",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "boucle",
+     "texte": "Une boucle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "compteur",
+     "au": "4",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 4,
+     "legende": "fois avancer",
+     "fin": "Sur"
+    },
+    {
+     "type": "badge",
+     "au": "blocs",
+     "texte": "Des blocs puzzle",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-293-blocs",
+    "au": "tablette"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le débogage",
+   "texte": "Si le robot se trompe de chemin, le programme a un bug. Chercher l'erreur et la corriger, c'est le débogage.",
+   "image": "lecon-293-bug",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trompe",
+     "geste": "Surpris"
+    },
+    {
+     "au": "débogage",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bug",
+     "texte": "Un bug !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "débogage",
+     "texte": "Corriger : le débogage",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? En 1947, des informaticiens ont trouvé un vrai papillon de nuit coincé dans un ordinateur géant. Un bug, c'est un insecte !",
+   "image": "lecon-293-papillon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vrai",
+     "geste": "Surpris"
+    },
+    {
+     "au": "insecte",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "duree",
+     "au": "1947",
+     "texte": "1947",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "insecte",
+     "texte": "Bug = insecte",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : des instructions simples, la droite du robot, la boucle et le débogage. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-293-quadrillage",
+       "texte": "Instructions",
+       "detail": "avancer, tourner",
+       "au": "instructions"
+      },
+      {
+       "image": "lecon-293-direction",
+       "texte": "La droite",
+       "detail": "celle du robot",
+       "au": "droite"
+      },
+      {
+       "image": "lecon-293-blocs",
+       "texte": "La boucle",
+       "detail": "répéter 4 fois",
+       "au": "boucle"
+      },
+      {
+       "image": "lecon-293-bug",
+       "texte": "Le débogage",
+       "detail": "corriger le bug",
+       "au": "débogage"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

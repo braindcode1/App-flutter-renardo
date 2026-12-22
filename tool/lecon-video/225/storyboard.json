@@ -1,0 +1,296 @@
+{
+ "num": 225,
+ "titre": "La décantation",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 225",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va apprendre à séparer un mélange en le laissant reposer. C'est parti !",
+   "image": "assets/images/chimie/cours-225.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La décantation"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le bocal",
+   "texte": "[curious] La grenouille remplit un bocal avec de l'eau de la mare et de la terre. Puis elle le laisse reposer, sans le toucher.",
+   "image": "lecon-225-bocal-mare",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "toucher",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "terre",
+     "texte": "Eau + terre",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "toucher",
+     "texte": "Sans toucher !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le dépôt",
+   "texte": "Petit à petit, les grains de terre, plus lourds, tombent au fond : ils forment un dépôt. Au-dessus, l'eau devient plus claire. C'est la décantation !",
+   "image": "lecon-225-depot",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "décantation",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lourds",
+     "texte": "Plus lourds",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "claire",
+     "texte": "Eau plus claire",
+     "x": 0.55,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "dépôt",
+     "texte": "Le dépôt",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "décantation",
+     "texte": "La décantation",
+     "x": 0.5,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Verser l'eau",
+   "texte": "Ensuite, on peut verser doucement l'eau claire dans un autre récipient, sans faire bouger le dépôt.",
+   "image": "lecon-225-verser",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Ensuite",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "verser",
+     "texte": "Verser doucement",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "dépôt",
+     "texte": "Le dépôt reste",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Ça prend du temps",
+   "texte": "[softly] La décantation prend du temps : quelques minutes ou plusieurs heures. Prends une photo du bocal à chaque observation, et compare !",
+   "image": "lecon-225-attente",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "temps",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "minutes",
+     "y": 0.78,
+     "liste": [
+      [
+       "quelques minutes",
+       "minutes"
+      ],
+      [
+       "plusieurs heures",
+       "heures"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "photo",
+     "texte": "Prends une photo",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "L'eau et l'huile",
+   "texte": "[excited] Avec l'eau et l'huile, c'est pareil ! On attend, et l'huile, plus légère, remonte au-dessus de l'eau. On voit deux couches bien séparées.",
+   "image": "lecon-225-eau-huile",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "remonte",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "légère",
+     "texte": "Plus légère",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "couches",
+     "texte": "Deux couches",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Dans les stations d'épuration, de grands bassins appelés décanteurs laissent les saletés de l'eau se déposer au fond.",
+   "image": "lecon-225-decanteur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "stations",
+     "texte": "Station d'épuration",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "décanteurs",
+     "texte": "Les décanteurs",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on laisse reposer, le lourd tombe au fond, et le léger remonte. Décanter, c'est séparer grâce à la patience ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-225-bocal-mare",
+       "texte": "Laisser reposer",
+       "detail": "sans toucher",
+       "au": "reposer"
+      },
+      {
+       "image": "lecon-225-depot",
+       "texte": "Le lourd tombe",
+       "detail": "il fait un dépôt",
+       "au": "lourd"
+      },
+      {
+       "image": "lecon-225-eau-huile",
+       "texte": "Le léger remonte",
+       "detail": "l'huile au-dessus",
+       "au": "léger"
+      },
+      {
+       "image": "lecon-225-attente",
+       "texte": "De la patience",
+       "detail": "ça prend du temps",
+       "au": "patience"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

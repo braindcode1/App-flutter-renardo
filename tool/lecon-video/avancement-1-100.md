@@ -1,0 +1,110 @@
+# Vidéos de cours, leçons 1 à 100 : avancement
+
+- Images : lots 1 et 2 demandés à Lovable le 21/12/2026 (558 images), elles arrivent dans l'ordre des leçons.
+- Voix : forfait ElevenLabs limité, leçons 1 à 66 d'abord ; 67 à 100 en attente de crédits (0,5 crédit par caractère jusqu'au 31/12/2026).
+- Flows ElevenLabs : Z9EDEP7D2ikmjTENBk21 (plein, 1 000 nœuds au plus), puis v3sfUX2nEsFcIzM9dWvn (celui d'agent.md est refusé à ce compte).
+- MP4 : la pré-release « lecons-video » n'existe pas encore (création refusée aux sessions, 403).
+- Avant la voix de la 95 : épeler « -er » et « -est » (scènes 3, 4 et 9), sinon « est » risque d'être lu comme le verbe.
+
+| Leçon | Statut | Durée | Crédits |
+|---|---|---|---|
+| 1 | faite | 59 s | ≈ 463 |
+| 2 | faite | 62 s | ≈ 473 |
+| 3 | faite | 59 s | ≈ 458 |
+| 4 | faite | 57 s | ≈ 443 |
+| 5 | faite | 55 s | ≈ 431 |
+| 6 | faite | 53 s | ≈ 400 |
+| 7 | faite | 58 s | ≈ 444 |
+| 8 | faite | 56 s | ≈ 462 |
+| 9 | faite | 62 s | ≈ 498 |
+| 10 | faite | 61 s | ≈ 473 |
+| 11 | faite | 54 s | ≈ 439 |
+| 12 | faite | 56 s | ≈ 457 |
+| 13 | faite | 52 s | ≈ 402 |
+| 14 | faite | 54 s | ≈ 418 |
+| 15 | faite | 59 s | ≈ 475 |
+| 16 | faite | 56 s | ≈ 431 |
+| 17 | faite | 55 s | ≈ 433 |
+| 18 | faite | 55 s | ≈ 434 |
+| 19 | faite | 57 s | ≈ 440 |
+| 20 | faite | 54 s | ≈ 424 |
+| 21 | faite | 53 s | ≈ 424 |
+| 22 | faite | 62 s | ≈ 477 |
+| 23 | faite | 55 s | ≈ 420 |
+| 24 | faite | 51 s | ≈ 401 |
+| 25 | faite | 56 s | ≈ 442 |
+| 26 | faite | 58 s | ≈ 464 |
+| 27 | faite | 57 s | ≈ 435 |
+| 28 | faite | 59 s | ≈ 473 |
+| 29 | faite | 61 s | ≈ 500 |
+| 30 | faite | 62 s | ≈ 488 |
+| 31 | faite | 60 s | ≈ 470 |
+| 32 | faite | 62 s | ≈ 472 |
+| 33 | faite | 60 s | ≈ 472 |
+| 34 | déjà faite |  |  |
+| 35 | faite | 67 s | ≈ 536 |
+| 36 | faite | 71 s | ≈ 573 |
+| 37 | rendu à venir | 73 s | ≈ 558 |
+| 38 | rendu à venir | 70 s | ≈ 519 |
+| 39 | rendu à venir | 68 s | ≈ 541 |
+| 40 | faite | 71 s | ≈ 548 |
+| 41 | faite | 69 s | ≈ 552 |
+| 42 | faite | 60 s | ≈ 470 |
+| 43 | faite | 59 s | ≈ 426 |
+| 44 | rendu à venir | 59 s | ≈ 467 |
+| 45 | faite | 60 s | ≈ 467 |
+| 46 | faite | 64 s | ≈ 472 |
+| 47 | rendu à venir | 60 s | ≈ 472 |
+| 48 | rendu à venir | 60 s | ≈ 484 |
+| 49 | rendu à venir | 61 s | ≈ 499 |
+| 50 | rendu à venir | 65 s | ≈ 511 |
+| 51 | rendu à venir | 69 s | ≈ 536 |
+| 52 | rendu à venir | 60 s | ≈ 454 |
+| 53 | rendu à venir | 71 s | ≈ 562 |
+| 54 | rendu à venir | 71 s | ≈ 538 |
+| 55 | rendu à venir | 70 s | ≈ 562 |
+| 56 | rendu à venir | 69 s | ≈ 522 |
+| 57 | rendu à venir | 67 s | ≈ 470 |
+| 58 | rendu à venir | 66 s | ≈ 484 |
+| 59 | rendu à venir | 74 s | ≈ 582 |
+| 60 | rendu à venir | 69 s | ≈ 507 |
+| 61 | rendu à venir | 66 s | ≈ 481 |
+| 62 | rendu à venir | 69 s | ≈ 472 |
+| 63 | rendu à venir | 71 s | ≈ 503 |
+| 64 | rendu à venir | 68 s | ≈ 518 |
+| 65 | rendu à venir | 72 s | ≈ 531 |
+| 66 | rendu à venir | 77 s | ≈ 531 |
+| 67 | relue, en attente de voix et d'images |  |  |
+| 68 | relue, en attente de voix et d'images |  |  |
+| 69 | relue, en attente de voix et d'images |  |  |
+| 70 | relue, en attente de voix et d'images |  |  |
+| 71 | relue, en attente de voix et d'images |  |  |
+| 72 | relue, en attente de voix et d'images |  |  |
+| 73 | relue, en attente de voix et d'images |  |  |
+| 74 | relue, en attente de voix et d'images |  |  |
+| 75 | relue, en attente de voix et d'images |  |  |
+| 76 | relue, en attente de voix et d'images |  |  |
+| 77 | relue, en attente de voix et d'images |  |  |
+| 78 | relue, en attente de voix et d'images |  |  |
+| 79 | relue, en attente de voix et d'images |  |  |
+| 80 | relue, en attente de voix et d'images |  |  |
+| 81 | relue, en attente de voix et d'images |  |  |
+| 82 | relue, en attente de voix et d'images |  |  |
+| 83 | relue, en attente de voix et d'images |  |  |
+| 84 | relue, en attente de voix et d'images |  |  |
+| 85 | relue, en attente de voix et d'images |  |  |
+| 86 | relue, en attente de voix et d'images |  |  |
+| 87 | relue, en attente de voix et d'images |  |  |
+| 88 | relue, en attente de voix et d'images |  |  |
+| 89 | relue, en attente de voix et d'images |  |  |
+| 90 | relue, en attente de voix et d'images |  |  |
+| 91 | relue, en attente de voix et d'images |  |  |
+| 92 | relue, en attente de voix et d'images |  |  |
+| 93 | relue, en attente de voix et d'images |  |  |
+| 94 | relue, en attente de voix et d'images |  |  |
+| 95 | relue, en attente de voix et d'images |  |  |
+| 96 | relue, en attente de voix et d'images |  |  |
+| 97 | relue, en attente de voix et d'images |  |  |
+| 98 | relue, en attente de voix et d'images |  |  |
+| 99 | relue, en attente de voix et d'images |  |  |
+| 100 | relue, en attente de voix et d'images |  |  |

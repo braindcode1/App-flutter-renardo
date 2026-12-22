@@ -1,0 +1,314 @@
+// jeux/orchestre-chef.js
+// Jeu — Chef d'orchestre (arts, leçon 270 « L'orchestre et le chef »).
+// Renardeau dirige un petit orchestre de quatre animaux musiciens : le lion au tambour (percussions), le canard à la
+// trompette (cuivres), le mouton au violon (cordes) et le cochon à la flûte (bois). Renardeau lit une partition simple
+// (« d'abord le tambour, puis la flûte… »). L'enfant touche les musiciens dans l'ordre pour faire jouer le morceau.
+// Une erreur est toujours expliquée et l'enfant peut réessayer. Pas de chrono, pas de vies.
+// Les instruments, les estrades et le rideau sont dessinés en code ; les musiciens sont les animaux officiels.
+const MUSICIENS = [
+  { id: 'tambour', animal: 'lion', qui: 'Le lion', nom: 'le tambour', de: 'du tambour', mot: 'tambour', emoji: '🥁', famille: 'famille des percussions', couleur: '#2E8B57', x: -1.5, z: -1.8, haut: 2.48 },
+  { id: 'trompette', animal: 'canard', qui: 'Le canard', nom: 'la trompette', de: 'de la trompette', mot: 'trompette', emoji: '🎺', famille: 'famille des cuivres', couleur: '#7754BC', x: 1.5, z: -1.8, haut: 2.48 },
+  { id: 'violon', animal: 'mouton', qui: 'Le mouton', nom: 'le violon', de: 'du violon', mot: 'violon', emoji: '🎻', famille: 'famille des cordes', couleur: '#F2B33D', x: -1.6, z: 0.8, haut: 0.2 },
+  { id: 'flute', animal: 'cochon', qui: 'Le cochon', nom: 'la flûte', de: 'de la flûte', mot: 'flûte', emoji: '🎵', famille: 'famille des bois', couleur: '#2864B7', x: 1.6, z: 0.8, haut: 0.2 },
+];
+const LONGUEURS = [2, 2, 3, 3, 3, 4, 4, 4];
+const MANCHES = LONGUEURS.length;
+const IDEE = "Le chef d'orchestre guide les musiciens : il montre à chacun quand jouer, en suivant la partition.";
+
+export default {
+  id: 'orchestre-chef',
+  async creer(api) {
+    const { THREE, scene, camera, renard, hud } = api;
+    api.foret(false);
+    api.cadrer({ debout: [[0, 4.2, 11.5], [0, 2.2, 0]], couche: [[0, 3.4, 12], [0, 1.9, 0]] });
+
+    const mat = (c, o = {}) => new THREE.MeshLambertMaterial({ color: c, ...o });
+    const boite = (l, h, p, c, x, y, z) => {
+      const m = new THREE.Mesh(new THREE.BoxGeometry(l, h, p), mat(c));
+      m.position.set(x, y, z);
+      m.castShadow = m.receiveShadow = true;
+      scene.add(m);
+      return m;
+    };
+
+    // ---------- la salle de concert : plancher, gradin, rideau, estrade du chef
+    boite(6.6, 0.2, 3.2, '#C8955A', 0, 0.1, 0.7);
+    boite(6.0, 2.4, 1.8, '#23324A', 0, 1.2, -1.8);
+    boite(6.0, 0.08, 1.8, '#C8955A', 0, 2.44, -1.8);
+    const pli = new THREE.CylinderGeometry(0.27, 0.27, 6.6, 12);
+    for (let i = 0; i < 21; i++) {
+      const r = new THREE.Mesh(pli, mat(i % 2 ? '#A93226' : '#C0392B'));
+      r.position.set(-5 + i * 0.5, 3.3, -3.0);
+      scene.add(r);
+    }
+    boite(10.6, 0.5, 0.5, '#F2B33D', 0, 6.5, -2.9);
+    const estrade = new THREE.Mesh(new THREE.CylinderGeometry(0.6, 0.65, 0.25, 32), mat('#7754BC'));
+    estrade.position.set(0, 0.125, 3.6);
+    estrade.castShadow = estrade.receiveShadow = true;
+    scene.add(estrade);
+
+    // ---------- instruments dessinés en code (formes simples)
+    const INSTRUMENTS = {
+      tambour: () => {
+        const g = new THREE.Group();
+        const corps = new THREE.Mesh(new THREE.CylinderGeometry(0.26, 0.26, 0.28, 28), mat('#C0392B'));
+        corps.position.y = 0.14;
+        const peau = new THREE.Mesh(new THREE.CylinderGeometry(0.265, 0.265, 0.02, 28), mat('#FFF8EC'));
+        peau.position.y = 0.29;
+        for (const y of [0.02, 0.27]) {
+          const cercle = new THREE.Mesh(new THREE.CylinderGeometry(0.275, 0.275, 0.035, 28), mat('#F2B33D'));
+          cercle.position.y = y;
+          g.add(cercle);
+        }
+        for (const s of [-1, 1]) {
+          const baguette = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.42, 8), mat('#8A5A33'));
+          baguette.position.set(s * 0.08, 0.36, 0.05);
+          baguette.rotation.z = s * 1.1;
+          g.add(baguette);
+        }
+        g.add(corps, peau);
+        return g;
+      },
+      trompette: () => {
+        const g = new THREE.Group();
+        const or = mat('#F2B33D', { side: THREE.DoubleSide });
+        const tube = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 0.46, 12), or);
+        tube.rotation.z = Math.PI / 2;
+        tube.position.y = 0.12;
+        const pavillon = new THREE.Mesh(new THREE.ConeGeometry(0.14, 0.22, 20, 1, true), or);
+        pavillon.rotation.z = Math.PI / 2;
+        pavillon.position.set(0.32, 0.12, 0);
+        const embout = new THREE.Mesh(new THREE.SphereGeometry(0.04, 10, 8), or);
+        embout.position.set(-0.24, 0.12, 0);
+        g.add(tube, pavillon, embout);
+        for (const x of [-0.07, 0, 0.07]) {
+          const piston = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.022, 0.12, 10), or);
+          piston.position.set(x, 0.2, 0);
+          g.add(piston);
+        }
+        return g;
+      },
+      violon: () => {
+        const g = new THREE.Group();
+        const v = new THREE.Group();
+        const bois = mat('#9A5524');
+        const bas = new THREE.Mesh(new THREE.SphereGeometry(0.15, 20, 14), bois);
+        bas.scale.set(1, 1.15, 0.4);
+        bas.position.y = 0.17;
+        const haut = new THREE.Mesh(new THREE.SphereGeometry(0.12, 20, 14), bois);
+        haut.scale.set(1, 1.1, 0.4);
+        haut.position.y = 0.38;
+        const manche = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.32, 0.04), mat('#3A2A1E'));
+        manche.position.y = 0.6;
+        const tete = new THREE.Mesh(new THREE.SphereGeometry(0.04, 10, 8), mat('#3A2A1E'));
+        tete.position.y = 0.78;
+        v.add(bas, haut, manche, tete);
+        v.rotation.z = 0.22;
+        v.scale.setScalar(0.85);
+        g.add(v);
+        return g;
+      },
+      flute: () => {
+        const g = new THREE.Group();
+        const tube = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.72, 14), mat('#D5DBE3'));
+        tube.rotation.z = Math.PI / 2;
+        tube.position.y = 0.06;
+        g.add(tube);
+        for (let k = 0; k < 6; k++) {
+          const cle = new THREE.Mesh(new THREE.SphereGeometry(0.022, 8, 6), mat('#5B6472'));
+          cle.position.set(-0.15 + k * 0.07, 0.09, 0);
+          g.add(cle);
+        }
+        return g;
+      },
+    };
+
+    // ---------- les postes des musiciens (disque de couleur + pied + instrument) : c'est ce que l'enfant touche
+    const postes = MUSICIENS.map((m, i) => {
+      const cote = Math.sign(m.x);
+      const g = new THREE.Group();
+      g.position.set(m.x, m.haut, m.z);
+      const disque = new THREE.Mesh(new THREE.CylinderGeometry(0.8, 0.8, 0.08, 36), mat(m.couleur));
+      disque.position.y = 0.04;
+      disque.receiveShadow = true;
+      const dx = -cote * 0.55;
+      const pied = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.05, 0.6, 10), mat('#5B6472'));
+      pied.position.set(dx, 0.38, 0.35);
+      const plateau = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, 0.03, 18), mat('#5B6472'));
+      plateau.position.set(dx, 0.69, 0.35);
+      const inst = INSTRUMENTS[m.id]();
+      inst.position.set(dx, 0.72, 0.35);
+      g.add(disque, pied, plateau, inst);
+      scene.add(g);
+      api.touchable(g, () => choisir(i));
+      return { ...m, g, disque, inst, dx, ami: null };
+    });
+
+    // les musiciens : animaux officiels (le jeu continue sans eux s'ils ne chargent pas)
+    await Promise.all(postes.map(async (p) => {
+      try {
+        p.ami = await api.animal(p.animal, { taille: 0.85, position: [p.x + Math.sign(p.x) * 0.2, p.haut + 0.08, p.z - 0.1], tourne: 0 });
+      } catch (e) {
+        p.ami = null;
+      }
+    }));
+
+    // ---------- Renardeau, le chef, sur son estrade
+    renard.groupe.position.set(0, 0.25, 3.6);
+    renard.groupe.scale.setScalar(0.9);
+    api.boutons([]);
+
+    let manche = -1, pas = 0, seq = [], ouvert = false, faute = false, parfaites = 0, temps = 0;
+
+    const partition = () => 'Partition : ' + seq.map((i, k) => (k < pas ? '✅' : `${MUSICIENS[i].emoji} ${MUSICIENS[i].mot}`)).join('  ➜  ');
+    const lecture = () => 'La partition : ' + seq.map((i, k) => (k === 0 ? "d'abord " : 'puis ') + MUSICIENS[i].nom).join(', ') + '.';
+
+    const exposer = () => {
+      window.__orchestreChef = {
+        ouvert, manche, pas, seq: [...seq], attendu: seq[pas] ?? -1,
+        points: postes.map((p) => {
+          const v = new THREE.Vector3(p.x, p.haut + 0.5, p.z).project(camera);
+          return [Math.round((v.x + 1) / 2 * innerWidth), Math.round((1 - v.y) / 2 * innerHeight)];
+        }),
+      };
+    };
+
+    // petites notes de musique qui s'envolent (formes simples)
+    const geoNote = new THREE.SphereGeometry(0.09, 12, 8);
+    const geoTige = new THREE.BoxGeometry(0.025, 0.28, 0.025);
+    const notes = (p) => {
+      for (let k = 0; k < 3; k++) {
+        const m = new THREE.MeshBasicMaterial({ color: p.couleur, transparent: true });
+        const n = new THREE.Group();
+        const tete = new THREE.Mesh(geoNote, m);
+        tete.scale.set(1.2, 0.9, 0.6);
+        const tige = new THREE.Mesh(geoTige, m);
+        tige.position.set(0.09, 0.14, 0);
+        n.add(tete, tige);
+        n.position.set(p.x + p.dx + (k - 1) * 0.22, p.haut + 1.0 + k * 0.1, p.z + 0.45);
+        scene.add(n);
+        api.tween(n.position, { y: n.position.y + 1.2, x: n.position.x + (k - 1) * 0.3 }, 0.9 + k * 0.15, 'sortie');
+        api.tween(m, { opacity: 0 }, 0.9 + k * 0.15, 'lineaire').then(() => scene.remove(n));
+      }
+    };
+
+    /** Le musicien joue : il saute ou danse, son instrument grossit, des notes s'envolent. Renardeau se tourne vers lui. */
+    const fairejouer = (i, saut = true) => {
+      const p = postes[i];
+      p.ami?.jouer(saut ? 'Saut' : 'Danse');
+      api.tween(p.inst.scale, { x: 1.35, y: 1.35, z: 1.35 }, 0.12, 'sortie').then(() => api.tween(p.inst.scale, { x: 1, y: 1, z: 1 }, 0.45, 'elastique'));
+      api.tween(renard.groupe.rotation, { y: Math.sign(p.x) * 0.4 }, 0.25, 'sortie');
+      notes(p);
+    };
+
+    const finir = () => {
+      ouvert = false;
+      exposer();
+      hud.question(null);
+      hud.consigne('');
+      hud.temps(1);
+      postes.forEach((p, i) => api.apres(i * 0.15, () => fairejouer(i, false)));
+      api.tween(renard.groupe.rotation, { y: 0 }, 0.3);
+      api.jouer(parfaites >= 4 ? 'Victory_Cheer' : 'Motivational_Cheer', { boucle: false, puis: 'Idle_11' });
+      const mot = parfaites > 1 ? 'morceaux' : 'morceau';
+      api.terminer(parfaites >= 7 ? 3 : parfaites >= 4 ? 2 : 1, `${parfaites} ${mot} sans faute sur ${MANCHES}. Le chef guide l'orchestre en suivant la partition !`);
+    };
+
+    const nouvelle = () => {
+      manche++;
+      if (manche >= MANCHES) return finir();
+      const n = LONGUEURS[manche];
+      seq = [];
+      while (seq.length < n) {
+        const i = api.hasard(MUSICIENS.length);
+        if (i !== seq[seq.length - 1]) seq.push(i);
+      }
+      pas = 0;
+      faute = false;
+      ouvert = false;
+      hud.consigne(`Morceau ${manche + 1} / ${MANCHES} — joue dans l'ordre`);
+      hud.question(partition());
+      api.dire(lecture());
+      api.tween(renard.groupe.rotation, { y: 0 }, 0.3);
+      api.jouer('Talk_with_Hands_Open', { boucle: false, puis: 'Idle_11' });
+      exposer();
+      api.apres(0.8, () => { ouvert = true; exposer(); });
+    };
+
+    const choisir = (i) => {
+      if (!ouvert) return;
+      const a = seq[pas];
+      const p = postes[a];
+      if (i === a) {
+        fairejouer(i);
+        pas++;
+        hud.question(partition());
+        if (pas >= seq.length) {
+          ouvert = false;
+          if (!faute) hud.score(++parfaites);
+          hud.temps((manche + 1) / MANCHES);
+          api.apres(0.7, () => {
+            api.tween(renard.groupe.rotation, { y: 0 }, 0.3);
+            if (!faute) {
+              hud.bandeau('Bravo, chef !', '#2E8B57', 1300);
+              api.dire("Bravo, chef ! L'orchestre a joué dans le bon ordre.");
+              api.jouer('Victory_Cheer', { boucle: false, puis: 'Idle_11' });
+              for (const q of postes) q.ami?.reagir(true);
+              api.etinceler(new THREE.Vector3(0, 2.2, 1.2));
+            } else {
+              hud.bandeau('Morceau terminé !', '#2864B7', 1300);
+              api.dire("Le morceau est fini. Tu as suivi la partition jusqu'au bout.");
+              api.jouer('Agree_Gesture', { boucle: false, puis: 'Idle_11' });
+            }
+            api.apres(3, nouvelle);
+          });
+        }
+        exposer();
+      } else {
+        ouvert = false;
+        faute = true;
+        exposer();
+        const f = postes[i];
+        f.ami?.reagir(false);
+        api.tween(f.inst.rotation, { z: 0.3 }, 0.1, 'sortie').then(() => api.tween(f.inst.rotation, { z: 0 }, 0.5, 'elastique'));
+        api.etinceler(new THREE.Vector3(f.x, f.haut + 0.8, f.z + 0.4), '#C0392B');
+        hud.bandeau(`C'est au tour ${p.de}`, '#C0392B', 2200);
+        api.dire(`Ce n'est pas le tour ${f.de}. Regarde la partition : maintenant, c'est au tour ${p.de}.`);
+        api.jouer('Confused_Scratch', { boucle: false, puis: 'Idle_11' });
+        // le bon musicien se signale, puis l'enfant réessaie
+        api.apres(0.5, () => {
+          api.tween(p.disque.scale, { x: 1.15, z: 1.15 }, 0.2, 'sortie').then(() => api.tween(p.disque.scale, { x: 1, z: 1 }, 0.5, 'elastique'));
+          api.tween(p.inst.scale, { x: 1.25, y: 1.25, z: 1.25 }, 0.2, 'sortie').then(() => api.tween(p.inst.scale, { x: 1, y: 1, z: 1 }, 0.5, 'elastique'));
+        });
+        api.apres(2.4, () => { ouvert = true; exposer(); });
+      }
+    };
+
+    // toucher Renardeau : il relit la partition
+    api.touchable(renard.groupe, () => {
+      if (ouvert) { api.dire(lecture()); api.jouer('Talk_with_Right_Hand_Open', { boucle: false, puis: 'Idle_11' }); }
+    });
+
+    // ---------- présentation : l'idée de la leçon, puis chaque musicien joue une fois
+    hud.consigne("Écoute Renardeau, le chef d'orchestre.");
+    hud.question(IDEE);
+    hud.temps(0);
+    hud.score(0);
+    api.dire(`Chef d'orchestre ! ${IDEE}`);
+    api.jouer('Wave_One_Hand', { boucle: false, puis: 'Idle_11' });
+    exposer();
+    const PRESENTE = 5.5;
+    api.apres(PRESENTE, () => api.dire("Voici l'orchestre : le lion au tambour, le canard à la trompette, le mouton au violon et le cochon à la flûte."));
+    postes.forEach((p, i) => api.apres(PRESENTE + i * 1.5, () => {
+      fairejouer(i);
+      hud.question(`${p.emoji} ${p.qui} joue ${p.de} (${p.famille}).`);
+    }));
+    api.apres(PRESENTE + 6.5, nouvelle);
+
+    return (dt) => {
+      temps += dt;
+      // les instruments flottent un tout petit peu sur leur pied
+      postes.forEach((p, i) => { p.inst.position.y = 0.72 + Math.sin(temps * 2 + i) * 0.02; });
+    };
+  },
+};

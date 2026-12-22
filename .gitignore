@@ -55,3 +55,7 @@ android/key.properties
 # Jeux 3D : dépendances et captures de test
 jeux-src/node_modules/
 jeux-src/captures-test/
+/videos/
+/tool/claude/sortie/
+# Local secrets written by `elevenlabs onboard`
+/.env

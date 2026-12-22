@@ -1,0 +1,352 @@
+{
+ "num": 231,
+ "titre": "L'eau potable et les eaux usées",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 231",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle de l'eau potable et des eaux usées. Tu es prêt ? C'est parti !",
+   "image": "assets/images/chimie/cours-231.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "L'eau potable et les eaux usées"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'eau potable",
+   "texte": "[warmly] L'eau potable, c'est une eau qu'on peut boire sans danger. Une eau claire n'est pas forcément potable : elle peut contenir des microbes invisibles !",
+   "image": "assets/images/chimie/cours-231.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "microbes",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "danger",
+     "texte": "Sans danger",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "microbes",
+     "texte": "Microbes invisibles",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · D'où vient l'eau ?",
+   "texte": "[curious] D'où vient l'eau du robinet ? On la prélève dans une rivière ou dans une nappe souterraine.",
+   "image": "lecon-231-riviere-nappe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "D'où",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "souterraine",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "rivière",
+     "texte": "Rivière",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "nappe",
+     "texte": "Nappe souterraine",
+     "x": 0.3,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · L'usine de traitement",
+   "texte": "Dans une usine de traitement, on la filtre et on la désinfecte. Elle est stockée dans un château d'eau, puis arrive au robinet par des tuyaux.",
+   "image": "lecon-231-usine-traitement",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "filtre",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "usine",
+     "texte": "Usine de traitement",
+     "x": 0.05,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "château",
+     "texte": "Château d'eau",
+     "icone": "maison",
+     "x": 0.05,
+     "y": 0.24,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "filtre",
+     "y": 0.78,
+     "liste": [
+      [
+       "On filtre",
+       "filtre"
+      ],
+      [
+       "On désinfecte",
+       "désinfecte"
+      ],
+      [
+       "Au robinet",
+       "robinet"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-231-chateau-eau",
+    "au": "château"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les eaux usées",
+   "texte": "Après la douche, la vaisselle ou les toilettes, l'eau est sale : ce sont les eaux usées. Elles partent par les égouts jusqu'à la station d'épuration.",
+   "image": "lecon-231-eaux-usees",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "douche",
+     "y": 0.78,
+     "liste": [
+      [
+       "douche",
+       "douche"
+      ],
+      [
+       "vaisselle",
+       "vaisselle"
+      ],
+      [
+       "toilettes",
+       "toilettes"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "usées",
+     "texte": "Eaux usées",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "égouts",
+     "texte": "Par les égouts",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.24,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · La station d'épuration",
+   "texte": "[cheerfully] La station d'épuration les nettoie, avant de les rendre à la rivière.",
+   "image": "lecon-231-station-epuration",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rivière",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "station",
+     "texte": "Station d'épuration",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "rendre",
+     "texte": "Retour à la rivière",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? En France, chaque habitant utilise en moyenne environ 150 litres d'eau potable par jour à la maison !",
+   "image": "assets/images/chimie/cours-231.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "150",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "150",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 150,
+     "legende": "litres par jour"
+    },
+    {
+     "type": "badge",
+     "au": "maison",
+     "texte": "À la maison",
+     "icone": "maison",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "4 · Protéger l'eau",
+   "texte": "Pour protéger l'eau, on ne jette ni huile ni médicaments dans l'évier. Et on ferme le robinet en se brossant les dents.",
+   "image": "lecon-231-robinet-dents",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "huile",
+     "geste": "Chut"
+    },
+    {
+     "au": "ferme",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "protéger",
+     "texte": "Protéger l'eau",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "huile",
+     "y": 0.78,
+     "liste": [
+      [
+       "Pas d'huile",
+       "huile"
+      ],
+      [
+       "Pas de médicaments",
+       "médicaments"
+      ],
+      [
+       "Robinet fermé",
+       "ferme"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'eau potable est traitée à l'usine, les eaux usées à la station d'épuration, et on protège l'eau. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-231-usine-traitement",
+       "texte": "L'eau potable",
+       "detail": "l'usine de traitement",
+       "au": "potable"
+      },
+      {
+       "image": "lecon-231-station-epuration",
+       "texte": "Les eaux usées",
+       "detail": "la station d'épuration",
+       "au": "usées"
+      },
+      {
+       "image": "lecon-231-robinet-dents",
+       "texte": "Protéger l'eau",
+       "detail": "fermer le robinet",
+       "au": "protège"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

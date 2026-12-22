@@ -1,0 +1,304 @@
+{
+ "num": 219,
+ "titre": "L'air existe, même invisible",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 219",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part à la découverte de l'air. On ne le voit pas, mais il existe ! C'est parti !",
+   "image": "assets/images/chimie/cours-219.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "L'air existe, même invisible"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Partout autour de nous",
+   "texte": "[curious] On ne voit pas l'air, mais il est partout autour de nous. Alors, comment savoir qu'il est là ?",
+   "image": "assets/images/chimie/cours-219.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Alors",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "voit",
+     "texte": "Invisible",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "partout",
+     "texte": "Partout autour de nous",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · On le sent",
+   "texte": "Souffle sur ta main : tu le sens ! Regarde aussi le vent faire bouger les feuilles. Le vent, c'est de l'air qui se déplace.",
+   "image": "lecon-219-souffle-vent",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "c'est",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Souffle",
+     "y": 0.78,
+     "liste": [
+      [
+       "Souffler sur sa main",
+       "Souffle"
+      ],
+      [
+       "Les feuilles bougent",
+       "feuilles."
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "déplace",
+     "texte": "Vent = air qui bouge",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Il prend de la place",
+   "texte": "[cheerfully] L'air prend de la place. Il gonfle un ballon, une bulle de savon, un pneu de vélo !",
+   "image": "lecon-219-ballon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ballon,",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "place.",
+     "texte": "Il prend de la place",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "ballon,",
+     "y": 0.78,
+     "liste": [
+      [
+       "un ballon",
+       "ballon,"
+      ],
+      [
+       "une bulle de savon",
+       "bulle"
+      ],
+      [
+       "un pneu de vélo",
+       "pneu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · L'expérience du verre",
+   "texte": "[curious] Enfonce un verre retourné dans l'eau. L'eau ne monte pas jusqu'au fond, car l'air est emprisonné dans le verre.",
+   "image": "lecon-219-verre-eau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "car",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "retourné",
+     "texte": "Un verre retourné",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "emprisonné",
+     "texte": "L'air est emprisonné",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Les bulles",
+   "texte": "Penche le verre : des bulles d'air s'échappent et remontent. Un verre vide n'est donc pas vraiment vide : il est plein d'air !",
+   "image": "lecon-219-bulles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plein",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bulles",
+     "texte": "Des bulles d'air",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "plein",
+     "texte": "Plein d'air !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Un gaz",
+   "texte": "[excited] L'air est un gaz, et c'est bien de la matière. Il contient surtout un gaz appelé azote, et environ un cinquième d'oxygène.",
+   "image": "assets/images/chimie/cours-219.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "matière.",
+     "geste": "PouceLeve"
+    },
+    {
+     "au": "azote,",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gaz,",
+     "texte": "Un gaz",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "matière.",
+     "texte": "C'est de la matière",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "azote,",
+     "y": 0.78,
+     "liste": [
+      [
+       "Surtout de l'azote",
+       "azote,"
+      ],
+      [
+       "Environ 1/5 d'oxygène",
+       "cinquième"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'air, on le sent. Il prend de la place. Et il fait bouger les objets. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/chimie/cours-219.webp",
+       "texte": "On le sent",
+       "detail": "souffle sur ta main",
+       "au": "sent."
+      },
+      {
+       "image": "lecon-219-ballon",
+       "texte": "Il prend de la place",
+       "detail": "ballon, verre",
+       "au": "place."
+      },
+      {
+       "image": "lecon-219-souffle-vent",
+       "texte": "Il fait bouger",
+       "detail": "le vent",
+       "au": "bouger"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "num": 126,
+ "titre": "J'écris un dialogue et une description",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 126",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à écrire un dialogue et une description. Tu es prêt ? C'est parti !",
+   "image": "assets/images/francais/cours-126.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "J'écris un dialogue et une description"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le dialogue",
+   "texte": "[warmly] Pour faire parler des personnages, on écrit un dialogue. On ouvre les guillemets, puis on met un tiret chaque fois qu'un autre personnage prend la parole.",
+   "image": "lecon-126-dialogue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tiret",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dialogue.",
+     "texte": "Un dialogue",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "guillemets",
+     "texte": "On ouvre « »",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "tiret",
+     "texte": "— nouveau personnage",
+     "icone": "fleche",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les verbes de parole",
+   "texte": "[curious] On varie les verbes de parole : dit, demande, répond, s'écrie, murmure. Par exemple : Tu viens ? demande Sam. J'arrive ! répond Inès.",
+   "image": "lecon-126-chuchote",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dit",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "demande",
+     "y": 0.78,
+     "liste": [
+      [
+       "demande",
+       "demande"
+      ],
+      [
+       "répond",
+       "répond"
+      ],
+      [
+       "s'écrie",
+       "s'écrie"
+      ],
+      [
+       "murmure",
+       "murmure"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "Tu",
+     "texte": "« Tu viens ? demande Sam.",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "J'arrive",
+     "texte": "— J'arrive ! répond Inès. »",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-126-dialogue",
+    "au": "Par"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Nos guillemets français ne sont pas les mêmes partout. En anglais, on écrit plutôt d'autres guillemets pour faire parler les personnages.",
+   "image": "assets/images/francais/cours-126.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "anglais",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "français",
+     "texte": "En français : « »",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "anglais",
+     "texte": "En anglais : “ ”",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · La description",
+   "texte": "[softly] Pour décrire, on aide le lecteur à voir. On choisit des adjectifs précis, des couleurs, des sons, des odeurs.",
+   "image": "lecon-126-paysage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "voir",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "voir",
+     "texte": "Aider à voir",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "adjectifs",
+     "y": 0.78,
+     "liste": [
+      [
+       "adjectifs précis",
+       "adjectifs"
+      ],
+      [
+       "couleurs",
+       "couleurs"
+      ],
+      [
+       "sons",
+       "sons"
+      ],
+      [
+       "odeurs",
+       "odeurs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Dans un ordre",
+   "texte": "Et on décrit dans un ordre : de haut en bas, ou de loin à près.",
+   "image": "lecon-126-ordre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "haut",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "haut",
+     "texte": "De haut en bas",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "loin",
+     "texte": "De loin à près",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Je relis",
+   "texte": "On prépare au brouillon, puis on relit en vérifiant les accords et la ponctuation.",
+   "image": "lecon-126-brouillon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "relit",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "brouillon",
+     "texte": "Au brouillon",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "accords",
+     "y": 0.78,
+     "liste": [
+      [
+       "les accords",
+       "accords"
+      ],
+      [
+       "la ponctuation",
+       "ponctuation."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : des guillemets et des tirets pour le dialogue, des détails précis pour la description, et une relecture. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-126-dialogue",
+       "texte": "Le dialogue",
+       "detail": "guillemets et tirets",
+       "au": "guillemets"
+      },
+      {
+       "image": "lecon-126-paysage",
+       "texte": "La description",
+       "detail": "détails précis",
+       "au": "description"
+      },
+      {
+       "image": "lecon-126-brouillon",
+       "texte": "Je relis",
+       "detail": "accords et ponctuation",
+       "au": "relecture"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

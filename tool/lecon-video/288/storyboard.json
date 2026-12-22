@@ -1,0 +1,309 @@
+{
+ "num": 288,
+ "titre": "La roue et l'axe",
+ "matiere": "La technologie",
+ "couleur": "#1F7A5A",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 288",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre la roue et l'axe. Pourquoi est-ce si pratique ? C'est parti !",
+   "image": "assets/images/techno/cours-288.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La roue et l'axe"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La roue et l'axe",
+   "texte": "[curious] Une roue, c'est un disque qui tourne autour d'un axe. L'axe, c'est une tige placée en son centre.",
+   "image": "lecon-288-roue-axe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tige",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "disque",
+     "texte": "La roue : un disque",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "tige",
+     "texte": "L'axe : une tige",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Rouler ou glisser ?",
+   "texte": "Faire rouler un objet demande beaucoup moins d'effort que le faire glisser. La roue diminue les frottements avec le sol.",
+   "image": "lecon-288-rouler-glisser",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "frottements",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rouler",
+     "texte": "Rouler : moins d'effort",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "frottements",
+     "texte": "Moins de frottements",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Essaie !",
+   "texte": "[cheerfully] Essaie de traîner une caisse lourde, puis pose-la sur un chariot. C'est bien plus facile !",
+   "image": "lecon-288-caisse-chariot",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "facile",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "traîner",
+     "texte": "Traîner : difficile",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "chariot",
+     "texte": "Sur un chariot : facile",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Des roues partout",
+   "texte": "On trouve des roues partout : sur la brouette, la trottinette, le vélo ou le chariot de courses.",
+   "image": "lecon-288-roues-partout",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "brouette",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "brouette",
+     "y": 0.78,
+     "liste": [
+      [
+       "brouette",
+       "brouette"
+      ],
+      [
+       "trottinette",
+       "trottinette"
+      ],
+      [
+       "vélo",
+       "vélo"
+      ],
+      [
+       "chariot de courses",
+       "chariot"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Pour faire tourner",
+   "texte": "[warmly] La roue et l'axe servent aussi à faire tourner plus facilement : le volant, la poignée ronde d'une porte, la manivelle d'un puits.",
+   "image": "lecon-288-manivelle-puits",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tourner",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tourner",
+     "texte": "Tourner plus facilement",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "volant",
+     "y": 0.78,
+     "liste": [
+      [
+       "volant",
+       "volant"
+      ],
+      [
+       "poignée de porte",
+       "poignée"
+      ],
+      [
+       "manivelle d'un puits",
+       "manivelle"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Une grande roue",
+   "texte": "Plus la roue est grande, plus il est facile de faire tourner l'axe.",
+   "image": "assets/images/techno/cours-288.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grande",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "facile",
+     "y": 0.62,
+     "gauche": "Grande roue",
+     "droite": "Axe",
+     "resultat": "Plus facile"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[excited] Le savais-tu ? Les plus anciennes roues retrouvées par les archéologues ont plus de 5 000 ans !",
+   "image": "lecon-288-roue-ancienne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "5",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "archéologues",
+     "texte": "Les archéologues",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "5",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 5000,
+     "legende": "ans"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la roue tourne autour d'un axe. Rouler, c'est plus facile que glisser. Et la roue aide aussi à faire tourner. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-288-roue-axe",
+       "texte": "La roue et l'axe",
+       "detail": "elle tourne autour",
+       "au": "axe"
+      },
+      {
+       "image": "lecon-288-caisse-chariot",
+       "texte": "Rouler",
+       "detail": "plus facile que glisser",
+       "au": "Rouler"
+      },
+      {
+       "image": "lecon-288-manivelle-puits",
+       "texte": "Faire tourner",
+       "detail": "volant, manivelle",
+       "au": "aide"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

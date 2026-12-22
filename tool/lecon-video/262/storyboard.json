@@ -1,0 +1,342 @@
+{
+ "num": 262,
+ "titre": "Le portrait",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 262",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre le portrait, en art. Tu es prêt ? C'est parti !",
+   "image": "assets/images/art/cours-262.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Le portrait"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un portrait",
+   "texte": "[warmly] Un portrait est une œuvre qui représente une personne : son visage, et parfois tout son corps.",
+   "image": "lecon-262-portrait-atelier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "personne",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "portrait",
+     "texte": "Un portrait",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "visage",
+     "y": 0.78,
+     "liste": [
+      [
+       "le visage",
+       "visage"
+      ],
+      [
+       "parfois tout le corps",
+       "corps."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Observer le visage",
+   "texte": "Le peintre observe la forme des yeux, du nez et de la bouche.",
+   "image": "assets/images/art/cours-262.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "yeux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "observe",
+     "texte": "Il observe",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "yeux",
+     "y": 0.78,
+     "liste": [
+      [
+       "les yeux",
+       "yeux"
+      ],
+      [
+       "le nez",
+       "nez"
+      ],
+      [
+       "la bouche",
+       "bouche."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'expression",
+   "texte": "[curious] Il observe aussi l'expression : joyeuse, triste ou sérieuse. Que ressent la personne ? Comment le sais-tu ?",
+   "image": "lecon-262-expressions",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ressent",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'expression",
+     "texte": "L'expression",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "joyeuse",
+     "y": 0.78,
+     "liste": [
+      [
+       "joyeuse",
+       "joyeuse"
+      ],
+      [
+       "triste",
+       "triste"
+      ],
+      [
+       "sérieuse",
+       "sérieuse."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Face, profil, trois quarts",
+   "texte": "Le modèle peut être de face, de profil ou de trois quarts. De profil, on ne voit qu'un côté du visage.",
+   "image": "lecon-262-poses",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "côté",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "face",
+     "y": 0.78,
+     "liste": [
+      [
+       "de face",
+       "face"
+      ],
+      [
+       "de profil",
+       "profil"
+      ],
+      [
+       "de trois quarts",
+       "trois"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "côté",
+     "texte": "Un seul côté",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "L'autoportrait",
+   "texte": "[cheerfully] Quand l'artiste se représente lui-même, c'est un autoportrait !",
+   "image": "lecon-262-autoportrait",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "autoportrait",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lui-même",
+     "texte": "L'artiste lui-même",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "autoportrait",
+     "texte": "Un autoportrait",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La Joconde",
+   "texte": "[excited] Un portrait très célèbre est La Joconde, peinte par Léonard de Vinci il y a plus de 500 ans.",
+   "image": "lecon-262-atelier-ancien",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "célèbre",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Joconde",
+     "texte": "La Joconde",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "Léonard",
+     "texte": "Léonard de Vinci",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "duree",
+     "au": "500",
+     "texte": "+ de 500 ans",
+     "x": 0.75,
+     "y": 0.12
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Au Louvre",
+   "texte": "On peut l'admirer au musée du Louvre, à Paris. Son sourire mystérieux intrigue le monde entier.",
+   "image": "lecon-262-louvre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mystérieux",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Louvre",
+     "texte": "Musée du Louvre · Paris",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "sourire",
+     "texte": "Un sourire mystérieux",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un portrait représente une personne. On observe son expression. Et un autoportrait, c'est l'artiste lui-même ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-262-portrait-atelier",
+       "texte": "Le portrait",
+       "detail": "une personne",
+       "au": "portrait"
+      },
+      {
+       "image": "lecon-262-expressions",
+       "texte": "L'expression",
+       "detail": "que ressent-elle ?",
+       "au": "expression"
+      },
+      {
+       "image": "lecon-262-autoportrait",
+       "texte": "L'autoportrait",
+       "detail": "l'artiste lui-même",
+       "au": "autoportrait"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

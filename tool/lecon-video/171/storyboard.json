@@ -1,0 +1,275 @@
+{
+ "num": 171,
+ "titre": "Les problèmes en plusieurs étapes",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 171",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va apprendre à résoudre des problèmes en plusieurs étapes. Tu es prêt ? C'est parti !",
+   "image": "assets/images/maths/cours-171.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les problèmes en plusieurs étapes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 et 2 · Comprendre",
+   "texte": "[warmly] D'abord, je reformule l'histoire avec mes mots. Ensuite, je cherche les questions intermédiaires : ce qu'il faut trouver avant.",
+   "image": "lecon-171-reformuler",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "questions",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "reformule",
+     "texte": "1 · Je reformule",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "intermédiaires",
+     "texte": "2 · Questions intermédiaires",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "3 · Le schéma",
+   "texte": "[curious] Puis je fais un schéma en barres. C'est l'outil le plus puissant pour les problèmes de l'école élémentaire !",
+   "image": "lecon-171-schema-barres",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "schéma",
+     "texte": "3 · Schéma en barres",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "puissant",
+     "texte": "L'outil le plus puissant",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Un exemple",
+   "texte": "Prenons un exemple : 3 billets à 12 euros et un goûter à 5 euros. Combien ça coûte en tout ?",
+   "image": "lecon-171-billets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Combien",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "billets",
+     "y": 0.78,
+     "liste": [
+      [
+       "3 billets à 12 €",
+       "billets"
+      ],
+      [
+       "1 goûter à 5 €",
+       "goûter"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Je calcule",
+   "texte": "Je calcule étape par étape. D'abord, 3 fois 12 égale 36. Puis 36 plus 5 égale 41 euros.",
+   "image": "lecon-171-calcul",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "D'abord",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "étape",
+     "texte": "4 · Étape par étape",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "compteur",
+     "au": "36",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 36,
+     "legende": "3 × 12",
+     "fin": "Puis"
+    },
+    {
+     "type": "equation",
+     "au": "36@2",
+     "y": 0.62,
+     "gauche": "36 €",
+     "droite": "5 €",
+     "resultat": "41 €"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 et 6 · Je vérifie",
+   "texte": "[curious] Je vérifie : 41 euros, est-ce réaliste ? Oui ! Alors je réponds par une phrase : en tout, ça coûte 41 euros.",
+   "image": "lecon-171-verifier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Oui",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vérifie",
+     "texte": "5 · Je vérifie",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "phrase",
+     "texte": "6 · Phrase réponse",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[softly] Le savais-tu ? Les grands chercheurs aussi découpent les gros problèmes en petits morceaux.",
+   "image": "lecon-171-chercheurs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chercheurs",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "petits",
+     "texte": "En petits morceaux",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : je reformule, je fais un schéma en barres, je calcule étape par étape, et je réponds par une phrase. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-171-reformuler",
+       "texte": "Je reformule",
+       "detail": "avec mes mots",
+       "au": "reformule"
+      },
+      {
+       "image": "lecon-171-schema-barres",
+       "texte": "Schéma en barres",
+       "detail": "l'outil puissant",
+       "au": "schéma"
+      },
+      {
+       "image": "lecon-171-calcul",
+       "texte": "Je calcule",
+       "detail": "étape par étape",
+       "au": "calcule"
+      },
+      {
+       "image": "lecon-171-verifier",
+       "texte": "Je réponds",
+       "detail": "par une phrase",
+       "au": "réponds"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

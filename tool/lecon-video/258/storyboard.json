@@ -1,0 +1,301 @@
+{
+ "num": 258,
+ "titre": "Mélanger les couleurs",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 258",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va mélanger les couleurs, comme de vrais peintres. Tu es prêt ? C'est parti !",
+   "image": "assets/images/art/cours-258.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Mélanger les couleurs"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Primaires et secondaires",
+   "texte": "[warmly] Quand on mélange deux couleurs primaires, on obtient une couleur secondaire. C'est un peu magique !",
+   "image": "lecon-258-primaires",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "magique",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "primaires,",
+     "texte": "Couleurs primaires",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "secondaire.",
+     "texte": "Couleur secondaire",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · L'orange",
+   "texte": "Rouge plus jaune, ça donne orange, comme une carotte. Le savais-tu ? Le mot orange a d'abord été le nom du fruit.",
+   "image": "lecon-258-carotte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "donne",
+     "y": 0.62,
+     "gauche": "Rouge",
+     "droite": "Jaune",
+     "resultat": "Orange"
+    },
+    {
+     "type": "badge",
+     "au": "carotte.",
+     "texte": "Comme une carotte",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "fruit.",
+     "texte": "D'abord un fruit",
+     "x": 0.05,
+     "y": 0.24,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le vert",
+   "texte": "Jaune plus bleu, ça donne vert, comme une feuille. Et si tu mets plus de jaune que de bleu, le vert devient plus jaune et plus lumineux.",
+   "image": "lecon-258-feuille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lumineux",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "donne",
+     "y": 0.62,
+     "gauche": "Jaune",
+     "droite": "Bleu",
+     "resultat": "Vert"
+    },
+    {
+     "type": "badge",
+     "au": "feuille.",
+     "texte": "Comme une feuille",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "lumineux.",
+     "texte": "Plus de jaune : plus lumineux",
+     "x": 0.05,
+     "y": 0.24,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le violet",
+   "texte": "[cheerfully] Bleu plus rouge, ça donne violet, comme une prune.",
+   "image": "lecon-258-prune",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "prune",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "equation",
+     "au": "donne",
+     "y": 0.62,
+     "gauche": "Bleu",
+     "droite": "Rouge",
+     "resultat": "Violet"
+    },
+    {
+     "type": "badge",
+     "au": "prune.",
+     "texte": "Comme une prune",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Éclaircir ou foncer",
+   "texte": "[curious] Pour éclaircir une couleur, on ajoute un peu de blanc : rouge plus blanc donne du rose. Pour la foncer, on ajoute une toute petite goutte de noir.",
+   "image": "lecon-258-nuances",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "petite",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "blanc",
+     "texte": "Blanc : éclaircir",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "equation",
+     "au": "rouge",
+     "y": 0.62,
+     "gauche": "Rouge",
+     "droite": "Blanc",
+     "resultat": "Rose"
+    },
+    {
+     "type": "badge",
+     "au": "noir.",
+     "texte": "Noir : foncer",
+     "x": 0.05,
+     "y": 0.24,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "L'astuce",
+   "texte": "[cheerfully] Une astuce : mélange sur une palette ou une vieille assiette, et rince ton pinceau entre deux couleurs.",
+   "image": "lecon-258-palette",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "astuce",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "astuce",
+     "texte": "Astuce",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "palette",
+     "y": 0.78,
+     "liste": [
+      [
+       "Une palette",
+       "palette"
+      ],
+      [
+       "Une vieille assiette",
+       "assiette"
+      ],
+      [
+       "Rincer le pinceau",
+       "rince"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : deux couleurs primaires donnent une couleur secondaire. Le blanc éclaircit, le noir fonce. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-258-primaires",
+       "texte": "2 primaires",
+       "detail": "une secondaire",
+       "au": "primaires"
+      },
+      {
+       "image": "lecon-258-nuances",
+       "texte": "Le blanc",
+       "detail": "éclaircit",
+       "au": "blanc"
+      },
+      {
+       "image": "assets/images/art/cours-258.webp",
+       "texte": "Le noir",
+       "detail": "fonce",
+       "au": "noir"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

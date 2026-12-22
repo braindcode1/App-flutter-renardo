@@ -1,0 +1,333 @@
+{
+ "num": 232,
+ "titre": "Transformation : on ne peut pas revenir en arrière",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 232",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va découvrir les transformations où l'on ne peut pas revenir en arrière. C'est parti !",
+   "image": "assets/images/chimie/cours-232.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "On ne peut pas revenir en arrière"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Le glaçon",
+   "texte": "[curious] Quand un glaçon fond, l'eau change d'état, mais elle reste de l'eau. Au congélateur, on retrouve de la glace. C'est un changement d'état : on peut revenir en arrière !",
+   "image": "lecon-232-glacon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "retrouve",
+     "geste": "Idee"
+    },
+    {
+     "au": "revenir",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fond",
+     "texte": "Le glaçon fond",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "retrouve",
+     "texte": "On retrouve la glace",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "changement",
+     "texte": "Changement d'état",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Œuf, bûche, clou",
+   "texte": "[excited] Mais quand on fait cuire un œuf, quand une bûche brûle ou quand un clou rouille, de nouvelles substances apparaissent.",
+   "image": "lecon-232-oeuf",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "œuf",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "œuf",
+     "y": 0.78,
+     "liste": [
+      [
+       "un œuf cuit",
+       "œuf"
+      ],
+      [
+       "une bûche brûle",
+       "bûche"
+      ],
+      [
+       "un clou rouille",
+       "clou"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "nouvelles",
+     "texte": "Nouvelles substances",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-232-buche",
+    "au": "bûche"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Transformation chimique",
+   "texte": "Le blanc devient solide. La bûche donne de la cendre et des fumées. Le clou se couvre de rouille. C'est une transformation chimique.",
+   "image": "lecon-232-buche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "transformation",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "blanc",
+     "y": 0.78,
+     "liste": [
+      [
+       "blanc solide",
+       "blanc"
+      ],
+      [
+       "cendre et fumées",
+       "cendre"
+      ],
+      [
+       "rouille",
+       "rouille"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "transformation",
+     "texte": "Transformation chimique",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-232-clou-rouille",
+    "au": "clou"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Pas de retour",
+   "texte": "[softly] Là, impossible de revenir en arrière : on ne peut pas retrouver l'œuf cru ni la bûche entière.",
+   "image": "lecon-232-oeuf",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "impossible",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "impossible",
+     "texte": "Impossible de revenir",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "l'œuf",
+     "y": 0.78,
+     "liste": [
+      [
+       "pas d'œuf cru",
+       "l'œuf"
+      ],
+      [
+       "pas de bûche entière",
+       "bûche"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Les indices",
+   "texte": "[curious] Des indices montrent une transformation : un changement de couleur, une nouvelle odeur, des bulles de gaz, de la chaleur ou de la lumière.",
+   "image": "assets/images/chimie/cours-232.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "indices",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "couleur",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "indices",
+     "texte": "Les indices",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "couleur",
+     "y": 0.78,
+     "liste": [
+      [
+       "couleur",
+       "couleur"
+      ],
+      [
+       "odeur",
+       "odeur"
+      ],
+      [
+       "bulles de gaz",
+       "bulles"
+      ],
+      [
+       "chaleur, lumière",
+       "chaleur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? La rouille se forme quand le fer est en contact avec l'air et l'eau. Un vélo laissé sous la pluie rouille plus vite !",
+   "image": "lecon-232-velo-pluie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    },
+    {
+     "au": "vite",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "equation",
+     "au": "fer",
+     "y": 0.62,
+     "gauche": "Fer",
+     "droite": "Air et eau",
+     "resultat": "Rouille"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un changement d'état, on peut revenir en arrière. Une transformation chimique fabrique de nouvelles substances. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-232-glacon",
+       "texte": "Changement d'état",
+       "detail": "on peut revenir",
+       "au": "changement"
+      },
+      {
+       "image": "lecon-232-buche",
+       "texte": "Transformation chimique",
+       "detail": "nouvelles substances",
+       "au": "transformation"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

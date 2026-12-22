@@ -1,0 +1,321 @@
+{
+ "num": 241,
+ "titre": "Fille ou garçon, tous égaux",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 241",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle des filles et des garçons. Sont-ils égaux ? C'est parti !",
+   "image": "assets/images/emc/cours-241.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Fille ou garçon, tous égaux"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les mêmes droits",
+   "texte": "[warmly] Les filles et les garçons ont les mêmes droits. C'est écrit dans la loi : on parle d'égalité.",
+   "image": "lecon-241-balance-droits",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "loi",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "droits",
+     "texte": "Les mêmes droits",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "loi",
+     "texte": "C'est la loi",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "d'égalité",
+     "texte": "L'égalité",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À l'école",
+   "texte": "À l'école, tout le monde apprend les mêmes choses : lire, compter, faire du sport.",
+   "image": "lecon-241-ecole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lire",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tout",
+     "texte": "Tout le monde apprend",
+     "icone": "maison",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "lire",
+     "y": 0.78,
+     "liste": [
+      [
+       "lire",
+       "lire"
+      ],
+      [
+       "compter",
+       "compter"
+      ],
+      [
+       "faire du sport",
+       "sport"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les jeux",
+   "texte": "[cheerfully] Une fille peut aimer le football, et un garçon peut aimer la danse. Il n'y a pas de jeux de filles ou de jeux de garçons : chacun choisit ce qu'il aime !",
+   "image": "lecon-241-jeux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chacun",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "football",
+     "texte": "Le football",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "danse",
+     "texte": "La danse",
+     "x": 0.6,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "choisit",
+     "texte": "Chacun choisit",
+     "icone": "fleche",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Plus tard",
+   "texte": "Plus tard, une fille peut devenir pilote ou maçonne. Un garçon peut devenir infirmier ou fleuriste.",
+   "image": "lecon-241-metiers",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pilote",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "devenir",
+     "texte": "Tous les métiers",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "pilote",
+     "y": 0.78,
+     "liste": [
+      [
+       "pilote",
+       "pilote"
+      ],
+      [
+       "maçonne",
+       "maçonne"
+      ],
+      [
+       "infirmier",
+       "infirmier"
+      ],
+      [
+       "fleuriste",
+       "fleuriste"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le préjugé",
+   "texte": "[curious] Dire « les filles ne savent pas grimper » ou « les garçons ne pleurent pas », c'est un préjugé : une idée fausse.",
+   "image": "lecon-241-prejuge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "préjugé",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "préjugé",
+     "texte": "Un préjugé",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "fausse",
+     "texte": "Une idée fausse",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Tous ensemble",
+   "texte": "[softly] Tout le monde peut avoir peur, être triste ou être fort. On respecte chacun, et on joue tous ensemble.",
+   "image": "lecon-241-ensemble",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "respecte",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "peur",
+     "y": 0.78,
+     "liste": [
+      [
+       "avoir peur",
+       "peur"
+      ],
+      [
+       "être triste",
+       "triste"
+      ],
+      [
+       "être fort",
+       "fort"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "ensemble",
+     "texte": "On joue ensemble",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : filles et garçons ont les mêmes droits. Chacun choisit ses jeux et son métier. Et un préjugé, c'est une idée fausse. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "On",
+     "cartes": [
+      {
+       "image": "lecon-241-balance-droits",
+       "texte": "Mêmes droits",
+       "detail": "c'est la loi",
+       "au": "droits"
+      },
+      {
+       "image": "lecon-241-jeux",
+       "texte": "Chacun choisit",
+       "detail": "jeux et métiers",
+       "au": "Chacun"
+      },
+      {
+       "image": "lecon-241-prejuge",
+       "texte": "Un préjugé",
+       "detail": "une idée fausse",
+       "au": "préjugé"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

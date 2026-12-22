@@ -1,0 +1,314 @@
+{
+ "num": 273,
+ "titre": "Les sculptures",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 273",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les sculptures. Tu es prêt ? C'est parti !",
+   "image": "assets/images/art/cours-273.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les sculptures"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une œuvre en volume",
+   "texte": "[warmly] Une sculpture est une œuvre en volume. Elle a une hauteur, une largeur et une épaisseur.",
+   "image": "lecon-273-ronde-bosse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "hauteur",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "volume",
+     "texte": "Une œuvre en volume",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "hauteur",
+     "y": 0.78,
+     "liste": [
+      [
+       "hauteur",
+       "hauteur"
+      ],
+      [
+       "largeur",
+       "largeur"
+      ],
+      [
+       "épaisseur",
+       "épaisseur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ronde-bosse ou bas-relief",
+   "texte": "[curious] Si on peut tourner autour, c'est une ronde-bosse. Si elle reste attachée à un mur, c'est un bas-relief.",
+   "image": "lecon-273-ronde-bosse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tourner",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ronde-bosse",
+     "texte": "Ronde-bosse",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "bas-relief",
+     "texte": "Bas-relief",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-273-bas-relief",
+    "au": "attachée"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Tailler",
+   "texte": "Le sculpteur peut tailler : il enlève de la matière dans la pierre, le marbre ou le bois.",
+   "image": "lecon-273-tailler",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "enlève",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tailler",
+     "texte": "Tailler",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "pierre",
+     "y": 0.78,
+     "liste": [
+      [
+       "pierre",
+       "pierre"
+      ],
+      [
+       "marbre",
+       "marbre"
+      ],
+      [
+       "bois",
+       "bois"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Modeler et mouler",
+   "texte": "Il peut modeler : il façonne de l'argile avec ses mains. Il peut aussi mouler : il verse du métal fondu, comme le bronze, dans un moule.",
+   "image": "lecon-273-atelier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mouler",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "modeler",
+     "texte": "Modeler l'argile",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "mouler",
+     "texte": "Mouler le bronze",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "moule",
+     "texte": "Dans un moule",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Des œuvres célèbres",
+   "texte": "[excited] Connais-tu la Vénus de Milo ? Elle est en marbre, au musée du Louvre. Et Le Penseur d'Auguste Rodin est en bronze.",
+   "image": "lecon-273-louvre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Vénus",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Vénus",
+     "texte": "Vénus de Milo · marbre",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "lieu",
+     "au": "Louvre",
+     "texte": "Musée du Louvre",
+     "x": 0.3,
+     "y": 0.78
+    },
+    {
+     "type": "badge",
+     "au": "Penseur",
+     "texte": "Le Penseur · bronze",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? La statue de la Liberté, à New York, a été imaginée par le sculpteur français Bartholdi. Gustave Eiffel a conçu sa structure intérieure.",
+   "image": "lecon-273-liberte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "New",
+     "texte": "New York",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "Bartholdi",
+     "texte": "Sculpteur : Bartholdi",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "Gustave",
+     "texte": "Structure : Gustave Eiffel",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une sculpture est une œuvre en volume. Le sculpteur peut tailler, modeler ou mouler. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-273-ronde-bosse",
+       "texte": "En volume",
+       "detail": "on tourne autour",
+       "au": "volume"
+      },
+      {
+       "image": "lecon-273-tailler",
+       "texte": "Tailler",
+       "detail": "pierre, marbre, bois",
+       "au": "tailler"
+      },
+      {
+       "image": "lecon-273-atelier",
+       "texte": "Modeler, mouler",
+       "detail": "argile, bronze",
+       "au": "modeler"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

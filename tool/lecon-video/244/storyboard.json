@@ -1,0 +1,340 @@
+{
+ "num": 244,
+ "titre": "La Marseillaise et le 14 Juillet",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 244",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle de la Marseillaise et du 14 juillet. Tu es prêt ? C'est parti !",
+   "image": "assets/images/emc/cours-244.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La Marseillaise et le 14 Juillet"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'hymne national",
+   "texte": "[warmly] La Marseillaise est l'hymne national de la France. C'est le chant officiel du pays.",
+   "image": "assets/images/emc/cours-244.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chant",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "France"
+    },
+    {
+     "type": "badge",
+     "au": "chant",
+     "texte": "Le chant officiel",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Écrite en 1792",
+   "texte": "[curious] Elle a été écrite en 1792 à Strasbourg, par Rouget de Lisle, pour les soldats.",
+   "image": "lecon-244-rouget",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1792",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "1792",
+     "texte": "En 1792",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "lieu",
+     "au": "Strasbourg",
+     "texte": "Strasbourg",
+     "x": 0.06,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "Rouget",
+     "texte": "Rouget de Lisle",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Pourquoi ce nom ?",
+   "texte": "Des soldats venus de Marseille l'ont chantée en arrivant à Paris. C'est pour cela qu'on l'appelle la Marseillaise !",
+   "image": "lecon-244-marseille-paris",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Marseille",
+     "texte": "Marseille",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "Paris",
+     "texte": "Paris",
+     "x": 0.65,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "Marseillaise",
+     "texte": "La Marseillaise",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "1 · On l'écoute",
+   "texte": "[softly] On l'écoute debout, avec respect, lors des cérémonies ou avant les matchs de l'équipe de France.",
+   "image": "lecon-244-hymne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "respect",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "debout",
+     "y": 0.78,
+     "liste": [
+      [
+       "Debout",
+       "debout"
+      ],
+      [
+       "Avec respect",
+       "respect"
+      ],
+      [
+       "Cérémonies",
+       "cérémonies"
+      ],
+      [
+       "Matchs",
+       "matchs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Le 14 juillet",
+   "texte": "[excited] Le 14 juillet, c'est la fête nationale ! Il rappelle la prise de la Bastille, le 14 juillet 1789, au début de la Révolution française.",
+   "image": "lecon-244-bastille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fête",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fête",
+     "texte": "Fête nationale",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "lieu",
+     "au": "Bastille",
+     "texte": "La Bastille",
+     "x": 0.06,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "1789",
+     "texte": "14 juillet 1789",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "2 · La Fédération",
+   "texte": "Il rappelle aussi la fête de la Fédération, un an plus tard. Et c'est la fête nationale depuis 1880 !",
+   "image": "assets/images/emc/cours-244.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1880",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Fédération",
+     "texte": "Fête de la Fédération",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "duree",
+     "au": "an",
+     "texte": "+ 1 an",
+     "x": 0.75,
+     "y": 0.27
+    },
+    {
+     "type": "badge",
+     "au": "1880",
+     "texte": "Depuis 1880",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "2 · La fête",
+   "texte": "Ce jour-là, il y a un défilé militaire à Paris, des bals et des feux d'artifice.",
+   "image": "lecon-244-defile",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "feux",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Paris",
+     "texte": "Paris",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "puces",
+     "au": "défilé",
+     "y": 0.78,
+     "liste": [
+      [
+       "Défilé militaire",
+       "défilé"
+      ],
+      [
+       "Bals",
+       "bals"
+      ],
+      [
+       "Feux d'artifice",
+       "feux"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-244-feux-artifice",
+    "au": "feux"
+   }
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la Marseillaise, c'est notre hymne national. Le 14 juillet, c'est la fête nationale, avec un défilé et des feux d'artifice. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-244-hymne",
+       "texte": "La Marseillaise",
+       "detail": "hymne national",
+       "au": "Marseillaise"
+      },
+      {
+       "image": "lecon-244-bastille",
+       "texte": "Le 14 juillet",
+       "detail": "fête nationale",
+       "au": "juillet"
+      },
+      {
+       "image": "lecon-244-feux-artifice",
+       "texte": "Défilé et feux",
+       "detail": "à Paris",
+       "au": "défilé"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

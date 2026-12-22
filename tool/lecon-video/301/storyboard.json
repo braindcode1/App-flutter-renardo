@@ -1,0 +1,352 @@
+{
+ "num": 301,
+ "titre": "Nord, sud, est, ouest",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 301",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à se repérer avec le nord, le sud, l'est et l'ouest. Tu es prêt ? C'est parti !",
+   "image": "assets/images/geographie/cours-301.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Nord, sud, est, ouest"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les points cardinaux",
+   "texte": "[warmly] Pour se repérer sur la Terre, on utilise quatre directions : les points cardinaux. Ce sont le nord, le sud, l'est et l'ouest.",
+   "image": "assets/images/geographie/cours-301.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "quatre",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "quatre",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 4,
+     "legende": "directions",
+     "fin": "Ce"
+    },
+    {
+     "type": "badge",
+     "au": "points",
+     "texte": "Points cardinaux",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "nord",
+     "y": 0.78,
+     "liste": [
+      [
+       "nord",
+       "nord"
+      ],
+      [
+       "sud",
+       "sud"
+      ],
+      [
+       "est",
+       "l'est"
+      ],
+      [
+       "ouest",
+       "l'ouest"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le Soleil",
+   "texte": "[curious] Le matin, le Soleil se lève du côté de l'est. Le soir, il se couche du côté de l'ouest.",
+   "image": "lecon-301-lever-soleil",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lève",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'est",
+     "texte": "Le matin : l'est",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "l'ouest",
+     "texte": "Le soir : l'ouest",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-301-coucher-soleil",
+    "au": "soir"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Le midi",
+   "texte": "En France, au milieu de la journée, le Soleil est du côté du sud.",
+   "image": "lecon-301-midi-sud",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sud",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "drapeau",
+     "au": "France"
+    },
+    {
+     "type": "badge",
+     "au": "sud",
+     "texte": "Midi : le sud",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Attention !",
+   "texte": "[softly] Attention : on ne regarde jamais le Soleil directement ! On observe simplement de quel côté il éclaire.",
+   "image": "assets/images/geographie/cours-301.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Jamais dans les yeux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "éclaire",
+     "texte": "Où il éclaire",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Sur une carte",
+   "texte": "Sur la plupart des cartes, le nord est en haut, le sud en bas, l'est à droite et l'ouest à gauche.",
+   "image": "lecon-301-carte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "haut",
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": "bas",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nord",
+     "texte": "Nord en haut",
+     "x": 0.4,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "sud",
+     "texte": "Sud en bas",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "l'est",
+     "texte": "Est à droite",
+     "x": 0.75,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "l'ouest",
+     "texte": "Ouest à gauche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · La rose des vents",
+   "texte": "Ces directions sont dessinées sur une rose des vents, une étoile à 4 branches.",
+   "image": "lecon-301-rose-vents",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "4",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rose",
+     "texte": "La rose des vents",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "compteur",
+     "au": "4",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 4,
+     "legende": "branches"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "4 · La boussole",
+   "texte": "[excited] Et la boussole ? Son aiguille se tourne vers le nord. C'est un petit aimant : voilà pourquoi elle se tourne toujours vers le nord !",
+   "image": "lecon-301-boussole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aimant",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "aiguille",
+     "texte": "L'aiguille montre le nord",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "aimant",
+     "texte": "Un petit aimant",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les 4 points cardinaux, le Soleil qui se lève à l'est, le nord en haut des cartes, et la boussole qui montre le nord. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/geographie/cours-301.webp",
+       "texte": "4 points cardinaux",
+       "detail": "nord, sud, est, ouest",
+       "au": "points"
+      },
+      {
+       "image": "lecon-301-lever-soleil",
+       "texte": "Le Soleil",
+       "detail": "se lève à l'est",
+       "au": "lève"
+      },
+      {
+       "image": "lecon-301-carte",
+       "texte": "La carte",
+       "detail": "le nord en haut",
+       "au": "cartes"
+      },
+      {
+       "image": "lecon-301-boussole",
+       "texte": "La boussole",
+       "detail": "montre le nord",
+       "au": "boussole"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

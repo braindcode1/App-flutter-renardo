@@ -1,0 +1,324 @@
+{
+ "num": 228,
+ "titre": "0 °C et 100 °C : glace et ébullition",
+ "matiere": "La matière",
+ "couleur": "#2F6FBF",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 228",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre la glace et l'ébullition. Tu es prêt ? C'est parti !",
+   "image": "assets/images/chimie/cours-228.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "0 °C et 100 °C : glace et ébullition"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les 3 états",
+   "texte": "[warmly] L'eau existe sous trois états : solide, la glace ; liquide, l'eau du robinet ; et gazeux, la vapeur d'eau, invisible.",
+   "image": "lecon-228-etats-eau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trois",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "trois",
+     "texte": "3 états",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "solide",
+     "y": 0.78,
+     "liste": [
+      [
+       "solide : glace",
+       "solide"
+      ],
+      [
+       "liquide : eau",
+       "liquide"
+      ],
+      [
+       "gazeux : vapeur",
+       "gazeux"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Geler et fondre",
+   "texte": "[curious] Quand on refroidit de l'eau, elle devient de la glace à 0 degré : c'est la solidification. Et quand la glace se réchauffe, elle fond à 0 degré : c'est la fusion.",
+   "image": "lecon-228-gel-fonte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "refroidit",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "fusion",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "solidification",
+     "texte": "Solidification",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "duree",
+     "au": "0",
+     "texte": "0 °C",
+     "x": 0.8,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "fusion",
+     "texte": "Fusion",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'ébullition",
+   "texte": "Quand on chauffe de l'eau dans la cuisine, elle se met à bouillir à 100 degrés : c'est l'ébullition. De grosses bulles de vapeur se forment.",
+   "image": "lecon-228-ebullition",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "100",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "100",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 100,
+     "legende": "degrés",
+     "fin": "De"
+    },
+    {
+     "type": "badge",
+     "au": "l'ébullition",
+     "texte": "Ébullition",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "bulles",
+     "texte": "Grosses bulles de vapeur",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Prudence !",
+   "texte": "[softly] Attention : l'ébullition s'observe uniquement avec un adulte, et de loin. L'eau bouillante et la vapeur brûlent gravement.",
+   "image": "lecon-228-prudence",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "adulte",
+     "texte": "Avec un adulte",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "loin",
+     "texte": "De loin",
+     "x": 0.75,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "brûlent",
+     "texte": "Ça brûle !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Des surprises",
+   "texte": "Pendant un changement d'état, la température ne bouge pas : un verre d'eau avec des glaçons reste à environ 0 degré tant qu'il reste de la glace. Autre surprise : la glace prend plus de place que l'eau liquide !",
+   "image": "lecon-228-verre-glacons",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "surprise",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "température",
+     "texte": "Température stable",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "duree",
+     "au": "environ",
+     "texte": "environ 0 °C",
+     "x": 0.75,
+     "y": 0.1
+    },
+    {
+     "type": "badge",
+     "au": "place",
+     "texte": "Glace : plus de place",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? En haut du mont Blanc, l'air est moins pesant : l'eau y bout vers 85 degrés au lieu de 100.",
+   "image": "lecon-228-mont-blanc",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "haut",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "mont",
+     "texte": "Mont Blanc",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "l'air",
+     "texte": "Air moins pesant",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "compteur",
+     "au": "85",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 85,
+     "legende": "degrés"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : trois états, la glace à 0 degré, l'ébullition à 100 degrés, et toujours avec un adulte. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "trois",
+     "cartes": [
+      {
+       "image": "lecon-228-etats-eau",
+       "texte": "3 états",
+       "detail": "solide, liquide, gazeux",
+       "au": "trois"
+      },
+      {
+       "image": "lecon-228-gel-fonte",
+       "texte": "La glace",
+       "detail": "0 °C",
+       "au": "glace"
+      },
+      {
+       "image": "lecon-228-ebullition",
+       "texte": "L'ébullition",
+       "detail": "100 °C",
+       "au": "l'ébullition"
+      },
+      {
+       "image": "lecon-228-prudence",
+       "texte": "Prudence",
+       "detail": "avec un adulte",
+       "au": "adulte"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

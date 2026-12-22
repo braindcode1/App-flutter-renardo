@@ -1,0 +1,355 @@
+{
+ "num": 268,
+ "titre": "Son aigu, son grave",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 268",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va écouter les sons aigus et les sons graves. Tu es prêt ? C'est parti !",
+   "image": "assets/images/art/cours-268.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Son aigu, son grave"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La hauteur",
+   "texte": "[warmly] Un son peut être aigu ou grave : c'est sa hauteur.",
+   "image": "assets/images/art/cours-268.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "hauteur",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "aigu",
+     "texte": "Aigu",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "grave",
+     "texte": "Grave",
+     "x": 0.6,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "hauteur",
+     "texte": "La hauteur du son",
+     "x": 0.3,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Mésange et orage",
+   "texte": "[cheerfully] Le chant de la mésange est aigu, comme un petit sifflet. Le grondement de l'orage est grave, il fait vibrer le ventre.",
+   "image": "lecon-268-mesange",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grondement",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "aigu",
+     "texte": "Aigu",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "sifflet",
+     "texte": "Comme un sifflet",
+     "x": 0.45,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "grave",
+     "texte": "Grave",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "vibrer",
+     "texte": "Ça fait vibrer",
+     "x": 0.45,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-268-orage",
+    "au": "grondement"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les instruments",
+   "texte": "[curious] En général, plus un instrument est petit, plus son son est aigu. Le violon est plus aigu que la contrebasse, et la petite flûte est plus aiguë que le tuba.",
+   "image": "lecon-268-violon-contrebasse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "violon",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "petit",
+     "texte": "Plus petit, plus aigu",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "violon",
+     "y": 0.78,
+     "liste": [
+      [
+       "Violon : aigu",
+       "violon"
+      ],
+      [
+       "Contrebasse : grave",
+       "contrebasse"
+      ],
+      [
+       "Petite flûte : aiguë",
+       "flûte"
+      ],
+      [
+       "Tuba : grave",
+       "tuba"
+      ]
+     ]
+    }
+   ],
+   "image2": {
+    "nom": "lecon-268-flute-tuba",
+    "au": "petite"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La guitare",
+   "texte": "Sur une guitare, une corde fine et courte donne un son aigu. Une corde épaisse et longue donne un son grave.",
+   "image": "lecon-268-guitare",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "guitare",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fine",
+     "texte": "Fine et courte : aigu",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "épaisse",
+     "texte": "Épaisse et longue : grave",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le piano",
+   "texte": "Sur un piano, les sons graves sont à gauche, et les sons aigus à droite.",
+   "image": "lecon-268-piano",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "piano",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gauche",
+     "texte": "Graves à gauche",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "droite",
+     "texte": "Aigus à droite",
+     "icone": "fleche",
+     "x": 0.55,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Attention !",
+   "texte": "[softly] Attention : aigu ne veut pas dire fort ! Un son grave peut être très doux.",
+   "image": "assets/images/art/cours-268.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "doux",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Attention",
+     "texte": "Aigu ne veut pas dire fort",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "doux",
+     "texte": "Grave et doux",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] Le savais-tu ? Les chauves-souris poussent des cris si aigus que nos oreilles ne peuvent pas les entendre : ce sont des ultrasons.",
+   "image": "lecon-268-chauve-souris",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "entendre",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "ultrasons",
+     "texte": "Des ultrasons",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la mésange, c'est aigu, l'orage, c'est grave. Petit instrument, son aigu. Et aigu ne veut pas dire fort ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-268-mesange",
+       "texte": "Aigu",
+       "detail": "comme la mésange",
+       "au": "mésange"
+      },
+      {
+       "image": "lecon-268-orage",
+       "texte": "Grave",
+       "detail": "comme l'orage",
+       "au": "l'orage"
+      },
+      {
+       "image": "lecon-268-violon-contrebasse",
+       "texte": "Petit instrument",
+       "detail": "son aigu",
+       "au": "Petit"
+      },
+      {
+       "image": "assets/images/art/cours-268.webp",
+       "texte": "Aigu, pas fort",
+       "detail": "un grave peut être doux",
+       "au": "fort"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

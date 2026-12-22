@@ -1,0 +1,355 @@
+{
+ "num": 119,
+ "titre": "La terminaison du verbe : temps et personne",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "brouillon",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 119",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on regarde la fin des verbes : la terminaison. Tu es prêt ? C'est parti !",
+   "image": "assets/images/francais/cours-119.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La terminaison du verbe"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Deux informations",
+   "texte": "[warmly] La terminaison d'un verbe conjugué donne deux informations : la marque du temps et la marque de la personne.",
+   "image": "assets/images/francais/cours-119.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "temps",
+     "texte": "Marque du temps",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "personne",
+     "texte": "Marque de la personne",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le temps",
+   "texte": "[curious] Pour l'imparfait, on voit « ai » ou « i » : je chantais, nous chantions. Pour le futur, on voit « r » : nous chanterons.",
+   "image": "lecon-119-horloge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "futur",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'imparfait",
+     "texte": "Imparfait : -ai- / -i-",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "futur",
+     "texte": "Futur : -r-",
+     "icone": "fleche",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "chantais",
+     "y": 0.78,
+     "liste": [
+      [
+       "je chantais",
+       "chantais"
+      ],
+      [
+       "nous chantions",
+       "chantions"
+      ],
+      [
+       "nous chanterons",
+       "chanterons"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · La personne",
+   "texte": "Ensuite, la marque de la personne : nous chantons, vous chantez, ils chantent.",
+   "image": "lecon-119-chorale",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nous",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "personne",
+     "texte": "Marque de la personne",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "chantons",
+     "y": 0.78,
+     "liste": [
+      [
+       "nous chantons",
+       "chantons"
+      ],
+      [
+       "vous chantez",
+       "chantez"
+      ],
+      [
+       "ils chantent",
+       "chantent"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le passé composé",
+   "texte": "[excited] Le passé composé a deux parties : un auxiliaire, être ou avoir, et un participe passé. J'ai chanté, elle est venue !",
+   "image": "lecon-119-passe-compose",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "être",
+     "texte": "Être ou avoir",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "equation",
+     "au": "participe",
+     "y": 0.62,
+     "gauche": "Auxiliaire",
+     "droite": "Participe passé",
+     "resultat": "Passé composé"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · La forme négative",
+   "texte": "À la forme négative, ne et pas entourent l'auxiliaire : je n'ai pas chanté.",
+   "image": "lecon-119-silence",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "négative",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ne",
+     "texte": "ne … pas",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "n'ai",
+     "texte": "je n'ai pas chanté",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Attention !",
+   "texte": "[curious] Attention : il élève, c'est un verbe, et une élève, c'est un nom. Au pluriel : ils élèvent, mais des élèves.",
+   "image": "lecon-119-eleve",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "verbe",
+     "texte": "il élève : verbe",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "nom",
+     "texte": "une élève : nom",
+     "x": 0.05,
+     "y": 0.27,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "élèvent",
+     "y": 0.78,
+     "liste": [
+      [
+       "ils élèvent",
+       "élèvent"
+      ],
+      [
+       "des élèves",
+       "élèves"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Les verbes en -ger gardent un e devant a et o, pour garder le son « j » : nous mangeons, je mangeais.",
+   "image": "lecon-119-repas",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "savais-tu",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "savais-tu",
+     "texte": "Le savais-tu ?",
+     "x": 0.05,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "mangeons",
+     "y": 0.78,
+     "liste": [
+      [
+       "nous mangeons",
+       "mangeons"
+      ],
+      [
+       "je mangeais",
+       "mangeais"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la terminaison donne le temps et la personne. Le passé composé, c'est un auxiliaire et un participe passé. Et colorie chaque marque d'une couleur ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-119-horloge",
+       "texte": "Le temps",
+       "detail": "-ai-, -i-, -r-",
+       "au": "temps"
+      },
+      {
+       "image": "lecon-119-chorale",
+       "texte": "La personne",
+       "detail": "chantons, chantez",
+       "au": "personne"
+      },
+      {
+       "image": "lecon-119-passe-compose",
+       "texte": "Passé composé",
+       "detail": "auxiliaire + participe",
+       "au": "auxiliaire"
+      },
+      {
+       "image": "assets/images/francais/cours-119.webp",
+       "texte": "Colorie !",
+       "detail": "une couleur par marque",
+       "au": "colorie"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

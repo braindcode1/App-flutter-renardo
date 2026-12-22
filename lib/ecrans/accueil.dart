@@ -1,14 +1,22 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
 import '../data/contenu.dart';
+import '../data/matieres.dart';
 import '../data/progres.dart';
+import '../jeux/catalogue.dart';
 import '../widgets/anim.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/renardeau3d.dart';
 import 'activite.dart';
+import 'jeux.dart';
+import 'livre.dart';
+import 'presentation.dart';
 
+/// L'accueil : Renardeau au centre, entouré des matières, présente tous les cours et tous les jeux.
 class Accueil extends StatelessWidget {
   const Accueil({super.key, required this.contenu, required this.progres, required this.allerA});
   final Contenu contenu;
@@ -24,26 +32,75 @@ class Accueil extends StatelessWidget {
         final suivante = contenu.activites.firstWhere((a) => progres.etoiles(a.num) == 0, orElse: () => contenu.activites.last);
         final chap = contenu.chapitre(suivante.chap);
         final couleur = couleurHex(chap.couleur);
-        final bonjour = progres.surnom.isEmpty ? 'Bonjour !' : 'Bonjour ${progres.surnom} !';
-        final phrase = '$bonjour Prêt à découvrir l\'I.A. en t\'amusant ? Appuie sur le gros bouton orange pour jouer.';
+        final bonjour = progres.surnom.isEmpty ? 'Bonjour\u00a0!' : 'Bonjour ${progres.surnom}\u00a0!';
+        final presentes = matieres.where((m) => m.activites(contenu).isNotEmpty).toList();
+        final phrase = "$bonjour Je suis Renardeau. Ici, il y a ${contenu.activites.length} leçons : "
+            "${presentes.map((m) => m.court.replaceAll('I.A.', "l'I.A.")).join(', ')}, et ${jeux.length} jeux en 3D. "
+            'Touche une matière autour de moi, ou appuie sur le gros bouton orange pour jouer.';
         void jouer() => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranActivite(contenu: contenu, progres: progres, activite: suivante)));
+        void matiere(Matiere m) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranMatiere(contenu: contenu, progres: progres, matiere: m)));
+        void presenter() => Navigator.of(context).push(PageRouteBuilder<void>(
+              transitionDuration: const Duration(milliseconds: 450),
+              pageBuilder: (_, _, _) => EcranPresentation(contenu: contenu, progres: progres, versJeux: () => allerA(2)),
+              transitionsBuilder: (_, a, _, child) => FadeTransition(opacity: a, child: ScaleTransition(scale: Tween(begin: .96, end: 1.0).animate(CurvedAnimation(parent: a, curve: Curves.easeOutCubic)), child: child)),
+            ));
+        void ouvrirJeu(Jeu j) => progres.jeuOuvert(j.seuil, activite: j.activite)
+            ? unawaited(FicheJeu.ouvrir(context, jeu: j, contenu: contenu, progres: progres, versActivites: () => allerA(1)))
+            : allerA(2);
+        // Au plus 4 bulles de chaque côté de Renardeau (sa hauteur) ; au-delà de 12 matières, les autres se rangent dessous.
+        final autour = presentes.length > 12 ? presentes.take(8).toList() : presentes;
+        final dessous = presentes.skip(autour.length).toList();
+        final serre = presentes.length > 8;
+        final gauche = autour.take((autour.length + 1) ~/ 2).toList();
+        final droite = autour.skip(gauche.length).toList();
+
         return ListView(
-          padding: const EdgeInsets.fromLTRB(18, 14, 18, 24),
+          padding: const EdgeInsets.fromLTRB(16, 14, 16, 24),
           children: [
+            // ——— Renardeau au centre de sa forêt, les matières autour de lui ———
             Entree(
               child: Container(
                 decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(30),
-                  gradient: const LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [Color(0xFF2C7A5B), Couleurs.sapin]),
+                  gradient: const LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color(0xFF3E9A72), Couleurs.sapin]),
                 ),
-                padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
+                padding: const EdgeInsets.fromLTRB(12, 14, 12, 16),
                 child: Column(children: [
                   Row(children: [
+                    const SizedBox(width: 4),
                     Expanded(child: Text(bonjour, style: t.headlineMedium!.copyWith(color: Colors.white, fontSize: 30))),
-                    BoutonEcouter(phrase, couleur: Couleurs.orange),
+                    BoutonEcouter(phrase, key: const Key('ecouter-accueil'), couleur: Couleurs.orange),
                   ]),
-                  const Renardeau3D(animation: Animations3D.coucou, pose2d: 'eleve-marche', hauteur: 210),
                   const SizedBox(height: 6),
+                  Row(key: const Key('matieres-autour'), crossAxisAlignment: CrossAxisAlignment.center, children: [
+                    Column(children: [for (final (i, m) in gauche.indexed) _BulleMatiere(matiere: m, ordre: i, serre: serre, onTap: () => matiere(m))]),
+                    Expanded(
+                      child: Semantics(
+                        button: true,
+                        label: 'Renardeau te présente l\'appli',
+                        child: GestureDetector(
+                          key: const Key('renardeau-centre'),
+                          onTap: presenter,
+                          child: const Renardeau3D(animation: Animations3D.coucou, pose2d: 'eleve-marche', hauteur: 250),
+                        ),
+                      ),
+                    ),
+                    Column(children: [for (final (i, m) in droite.indexed) _BulleMatiere(matiere: m, ordre: i + gauche.length, serre: serre, onTap: () => matiere(m))]),
+                  ]),
+                  if (dessous.isNotEmpty)
+                    // une rangée qui défile du bout du doigt
+                    SingleChildScrollView(
+                      key: const Key('autres-matieres'),
+                      scrollDirection: Axis.horizontal,
+                      child: Row(children: [
+                        for (final (i, m) in dessous.indexed) _BulleMatiere(matiere: m, ordre: i + autour.length, serre: true, onTap: () => matiere(m)),
+                      ]),
+                    ),
+                  const SizedBox(height: 6),
+                  _BulleParole(contenu: contenu, matieres: presentes),
+                  const SizedBox(height: 12),
+                  _BoutonPresentation(onTap: presenter),
+                  const SizedBox(height: 12),
                   Wrap(alignment: WrapAlignment.center, spacing: 10, runSpacing: 8, children: [
                     _Compteur(icone: Icons.star_rounded, texte: '${progres.total} / ${contenu.activites.length * 3}'),
                     _Compteur(icone: Icons.check_circle_rounded, texte: '${progres.terminees} / ${contenu.activites.length}'),
@@ -54,24 +111,39 @@ class Accueil extends StatelessWidget {
             const SizedBox(height: 16),
             Entree(
               ordre: 2,
-              child: GrosBouton(key: const Key('jouer'), texte: 'Jouer !', sousTexte: 'Activité ${suivante.num} · ${suivante.titre}', icone: Icons.play_circle_fill_rounded, hauteur: 92, couleur: Couleurs.orange, onTap: jouer),
+              child: GrosBouton(key: const Key('jouer'), texte: 'Jouer !', sousTexte: 'Leçon ${suivante.num} · ${suivante.titre}', icone: Icons.play_circle_fill_rounded, hauteur: 92, couleur: Couleurs.orange, onTap: jouer),
             ),
             const SizedBox(height: 6),
             Entree(ordre: 3, child: Center(child: Pastille('${chap.titre} · ${suivante.duree} · avec un adulte', couleur: couleur))),
-            const SizedBox(height: 16),
-            Row(children: [
-              Expanded(child: Entree(ordre: 4, dx: -30, dy: 0, child: _Tuile(pose: 'lecture', titre: 'Toutes les activités', couleur: Couleurs.bleu, onTap: () => allerA(1)))),
-              const SizedBox(width: 12),
-              Expanded(child: Entree(ordre: 5, dx: 30, dy: 0, child: _Tuile(pose: 'eleve-trophee', titre: 'Mes jeux 3D', couleur: Couleurs.violet, onTap: () => allerA(2)))),
-            ]),
             const SizedBox(height: 18),
-            Entree(ordre: 6, child: Text('Mes ${contenu.chapitres.length} chapitres', style: t.headlineSmall)),
+
+            // ——— Tous les cours ———
+            Entree(ordre: 4, child: _Titre(texte: 'Mes cours', detail: '${contenu.activites.length} leçons', action: 'Tout voir', onTap: () => allerA(1))),
             const SizedBox(height: 8),
-            for (final c in contenu.chapitres) ...[
-              Entree(ordre: 6 + c.n, child: _LigneChapitre(chapitre: c, activites: contenu.duChapitre(c.n), progres: progres, onTap: () => allerA(1))),
-              const SizedBox(height: 10),
-            ],
-            const SizedBox(height: 4),
+            LayoutBuilder(builder: (context, c) {
+              final colonnes = c.maxWidth > 640 ? 3 : 2;
+              final largeur = (c.maxWidth - 12 * (colonnes - 1)) / colonnes;
+              return Wrap(spacing: 12, runSpacing: 12, children: [
+                for (final (i, m) in presentes.indexed)
+                  SizedBox(width: largeur, child: Entree(ordre: 5 + i, child: _CarteMatiere(matiere: m, contenu: contenu, progres: progres, onTap: () => matiere(m)))),
+              ]);
+            }),
+            const SizedBox(height: 20),
+
+            // ——— Tous les jeux ———
+            Entree(ordre: 12, child: _Titre(texte: 'Mes jeux 3D', detail: '${jeux.where((j) => progres.jeuOuvert(j.seuil, activite: j.activite)).length} / ${jeux.length} ouverts', action: 'Salle de jeux', onTap: () => allerA(2))),
+            const SizedBox(height: 8),
+            SizedBox(
+              height: 150,
+              child: ListView.separated(
+                key: const Key('jeux-accueil'),
+                scrollDirection: Axis.horizontal,
+                itemCount: jeux.length,
+                separatorBuilder: (_, _) => const SizedBox(width: 10),
+                itemBuilder: (context, i) => _CarteJeu(jeu: jeux[i], ouvert: progres.jeuOuvert(jeux[i].seuil, activite: jeux[i].activite), onTap: () => ouvrirJeu(jeux[i])),
+              ),
+            ),
+            const SizedBox(height: 20),
             Carte(
               couleur: Couleurs.orangeClair,
               onTap: () => allerA(3),
@@ -94,6 +166,237 @@ class Accueil extends StatelessWidget {
   }
 }
 
+/// Une matière en petite bulle flottante, autour de Renardeau.
+class _BulleMatiere extends StatelessWidget {
+  const _BulleMatiere({required this.matiere, required this.ordre, required this.onTap, this.serre = false});
+  final Matiere matiere;
+  final int ordre;
+
+  /// Beaucoup de matières : bulles plus petites.
+  final bool serre;
+
+  final VoidCallback onTap;
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: EdgeInsets.symmetric(vertical: serre ? 2 : 5),
+        child: Entree(
+          ordre: 2 + ordre,
+          echelle: .4,
+          child: Flotte(
+            amplitude: 3 + (ordre % 3).toDouble(),
+            duree: Duration(milliseconds: 2200 + 300 * ordre),
+            child: Semantics(
+              button: true,
+              label: matiere.titre,
+              child: GestureDetector(
+                key: Key('bulle-${matiere.id}'),
+                onTap: onTap,
+                child: SizedBox(
+                  width: serre ? 66 : 74,
+                  child: Column(children: [
+                    Container(
+                      width: serre ? 42 : 54,
+                      height: serre ? 42 : 54,
+                      decoration: BoxDecoration(
+                        color: matiere.couleur,
+                        shape: BoxShape.circle,
+                        border: Border.all(color: Colors.white, width: 3),
+                        boxShadow: const [BoxShadow(color: Colors.black26, blurRadius: 8, offset: Offset(0, 3))],
+                      ),
+                      child: Icon(matiere.icone, color: Colors.white, size: serre ? 22 : 28),
+                    ),
+                    SizedBox(height: 3),
+                    Text(matiere.court, textAlign: TextAlign.center, maxLines: 1, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: serre ? 12.5 : 14, height: 1, color: Colors.white)),
+                  ]),
+                ),
+              ),
+            ),
+          ),
+        ),
+      );
+}
+
+/// La bulle de Renardeau : il présente, à tour de rôle, chaque matière puis les jeux.
+class _BulleParole extends StatefulWidget {
+  const _BulleParole({required this.contenu, required this.matieres});
+  final Contenu contenu;
+  final List<Matiere> matieres;
+  @override
+  State<_BulleParole> createState() => _BulleParoleState();
+}
+
+class _BulleParoleState extends State<_BulleParole> {
+  int i = 0;
+  Timer? _tic;
+
+  List<String> get _phrases => [
+        'Coucou ! Ici, ${widget.contenu.activites.length} leçons et ${jeux.length} jeux t\'attendent.',
+        for (final m in widget.matieres) '${m.titre} : ${m.accroche.toLowerCase()} (${m.activites(widget.contenu).length} leçons).',
+        'Et ${jeux.length} jeux en 3D pour jouer après les leçons !',
+        'Touche-moi : je te fais la visite !',
+      ];
+
+  @override
+  void initState() {
+    super.initState();
+    if (Anim.actives) _tic = Timer.periodic(const Duration(seconds: 4), (_) => setState(() => i = (i + 1) % _phrases.length));
+  }
+
+  @override
+  void dispose() {
+    _tic?.cancel();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final p = _phrases[i % _phrases.length];
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+      decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(20)),
+      child: AnimatedSwitcher(
+        duration: Anim.permises(context) ? const Duration(milliseconds: 300) : Duration.zero,
+        child: Text(p, key: ValueKey(p), textAlign: TextAlign.center, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w700, fontSize: 16.5, height: 1.2, color: Couleurs.encre)),
+      ),
+    );
+  }
+}
+
+class _BoutonPresentation extends StatelessWidget {
+  const _BoutonPresentation({required this.onTap});
+  final VoidCallback onTap;
+  @override
+  Widget build(BuildContext context) => Material(
+        color: Couleurs.or,
+        borderRadius: BorderRadius.circular(22),
+        elevation: 4,
+        child: InkWell(
+          key: const Key('presentation'),
+          borderRadius: BorderRadius.circular(22),
+          onTap: onTap,
+          child: const Padding(
+            padding: EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+            child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+              Icon(Icons.view_in_ar_rounded, color: Couleurs.encre, size: 28),
+              SizedBox(width: 8),
+              Flexible(child: Text('Renardeau te fait la visite en 3D', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 18, color: Couleurs.encre))),
+            ]),
+          ),
+        ),
+      );
+}
+
+class _Titre extends StatelessWidget {
+  const _Titre({required this.texte, required this.detail, required this.action, required this.onTap});
+  final String texte, detail, action;
+  final VoidCallback onTap;
+  @override
+  Widget build(BuildContext context) => Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(texte, style: Theme.of(context).textTheme.headlineSmall),
+            Text(detail, style: const TextStyle(fontWeight: FontWeight.w700, color: Couleurs.orange)),
+          ]),
+        ),
+        TextButton(onPressed: onTap, child: Text(action, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16))),
+      ]);
+}
+
+/// Une matière : son illustration, son nom, et où on en est.
+class _CarteMatiere extends StatelessWidget {
+  const _CarteMatiere({required this.matiere, required this.contenu, required this.progres, required this.onTap});
+  final Matiere matiere;
+  final Contenu contenu;
+  final Progres progres;
+  final VoidCallback onTap;
+  @override
+  Widget build(BuildContext context) {
+    final activites = matiere.activites(contenu);
+    final faites = activites.where((a) => progres.etoiles(a.num) > 0).length;
+    final image = matiere.vitrine(contenu);
+    return Semantics(
+      button: true,
+      label: matiere.titre,
+      child: Material(
+        color: Colors.white,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(22), side: BorderSide(color: matiere.couleur, width: 2.5)),
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          key: Key('matiere-${matiere.id}'),
+          onTap: onTap,
+          child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            AspectRatio(
+              aspectRatio: 16 / 10,
+              child: Stack(fit: StackFit.expand, children: [
+                Container(color: matiere.clair),
+                if (image != null) Image.asset(image, fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox.shrink()),
+                if (image == null) Align(alignment: Alignment.bottomRight, child: Renardeau(matiere.pose, hauteur: 90)),
+                Positioned(
+                  left: 8,
+                  top: 8,
+                  child: CircleAvatar(radius: 18, backgroundColor: matiere.couleur, child: Icon(matiere.icone, color: Colors.white, size: 20)),
+                ),
+              ]),
+            ),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(10, 8, 10, 10),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(matiere.titre, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16.5, height: 1.1)),
+                const SizedBox(height: 6),
+                ClipRRect(
+                  borderRadius: BorderRadius.circular(6),
+                  child: LinearProgressIndicator(value: activites.isEmpty ? 0 : faites / activites.length, minHeight: 9, backgroundColor: matiere.clair, color: matiere.couleur),
+                ),
+                const SizedBox(height: 4),
+                Text('$faites / ${activites.length} leçons', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 13, color: matiere.couleur)),
+              ]),
+            ),
+          ]),
+        ),
+      ),
+    );
+  }
+}
+
+/// Un jeu 3D, dans la rangée de l'accueil (cadenas s'il est encore fermé).
+class _CarteJeu extends StatelessWidget {
+  const _CarteJeu({required this.jeu, required this.ouvert, required this.onTap});
+  final Jeu jeu;
+  final bool ouvert;
+  final VoidCallback onTap;
+  @override
+  Widget build(BuildContext context) => Semantics(
+        button: true,
+        label: ouvert ? jeu.titre : '${jeu.titre}, encore fermé',
+        child: SizedBox(
+          width: 124,
+          child: Material(
+            color: ouvert ? jeu.couleur : Colors.grey.shade400,
+            borderRadius: BorderRadius.circular(22),
+            child: InkWell(
+              key: Key('accueil-jeu-${jeu.id}'),
+              borderRadius: BorderRadius.circular(22),
+              onTap: onTap,
+              child: Padding(
+                padding: const EdgeInsets.all(10),
+                child: Column(children: [
+                  Stack(clipBehavior: Clip.none, children: [
+                    CircleAvatar(radius: 30, backgroundColor: Colors.white, child: Icon(jeu.icone, size: 34, color: ouvert ? jeu.couleur : Colors.grey)),
+                    if (!ouvert) const Positioned(right: -4, bottom: -4, child: CircleAvatar(radius: 13, backgroundColor: Couleurs.encre, child: Icon(Icons.lock_rounded, size: 15, color: Colors.white))),
+                  ]),
+                  const SizedBox(height: 8),
+                  Expanded(
+                    child: Text(jeu.titre, textAlign: TextAlign.center, maxLines: 3, overflow: TextOverflow.ellipsis, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 14.5, height: 1.05, color: Colors.white)),
+                  ),
+                ]),
+              ),
+            ),
+          ),
+        ),
+      );
+}
+
 class _Compteur extends StatelessWidget {
   const _Compteur({required this.icone, required this.texte});
   final IconData icone;
@@ -108,82 +411,4 @@ class _Compteur extends StatelessWidget {
           Text(texte, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 19, color: Couleurs.sapin)),
         ]),
       );
-}
-
-/// Grande tuile carrée avec Renardeau : une image, deux mots.
-class _Tuile extends StatelessWidget {
-  const _Tuile({required this.pose, required this.titre, required this.couleur, required this.onTap});
-  final String pose, titre;
-  final Color couleur;
-  final VoidCallback onTap;
-  @override
-  Widget build(BuildContext context) {
-    final sombre = HSLColor.fromColor(couleur).withLightness(.3).toColor();
-    return Semantics(
-      button: true,
-      label: titre,
-      child: Material(
-        color: couleur,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(26)),
-        shadowColor: sombre,
-        elevation: 5,
-        child: InkWell(
-          customBorder: RoundedRectangleBorder(borderRadius: BorderRadius.circular(26)),
-          onTap: onTap,
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(10, 12, 10, 12),
-            child: Column(children: [
-              Flotte(amplitude: 4, child: Renardeau(pose, hauteur: 96)),
-              const SizedBox(height: 6),
-              Text(titre, textAlign: TextAlign.center, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 19, height: 1.05, color: Colors.white)),
-            ]),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _LigneChapitre extends StatelessWidget {
-  const _LigneChapitre({required this.chapitre, required this.activites, required this.progres, required this.onTap});
-  final Chapitre chapitre;
-  final List<Activite> activites;
-  final Progres progres;
-  final VoidCallback onTap;
-  @override
-  Widget build(BuildContext context) {
-    final couleur = couleurHex(chapitre.couleur);
-    final faites = activites.where((a) => progres.etoiles(a.num) > 0).length;
-    return Carte(
-      padding: const EdgeInsets.all(12),
-      onTap: onTap,
-      child: Row(children: [
-        Container(
-          width: 54,
-          height: 54,
-          alignment: Alignment.center,
-          decoration: BoxDecoration(color: couleur, shape: BoxShape.circle),
-          child: Text('${chapitre.n}', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 28, color: Colors.white)),
-        ),
-        const SizedBox(width: 12),
-        Expanded(
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(chapitre.titre, style: Theme.of(context).textTheme.titleMedium),
-            const SizedBox(height: 6),
-            ClipRRect(
-              borderRadius: BorderRadius.circular(8),
-              child: TweenAnimationBuilder<double>(
-                tween: Tween(begin: 0, end: faites / activites.length),
-                duration: Anim.permises(context) ? const Duration(milliseconds: 900) : Duration.zero,
-                curve: Curves.easeOutCubic,
-                builder: (context, v, _) => LinearProgressIndicator(value: v, minHeight: 12, backgroundColor: couleurHex(chapitre.clair), color: couleur),
-              ),
-            ),
-          ]),
-        ),
-        const SizedBox(width: 12),
-        Text('$faites/${activites.length}', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 18, color: couleur)),
-      ]),
-    );
-  }
 }
