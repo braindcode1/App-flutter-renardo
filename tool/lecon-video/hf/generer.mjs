@@ -207,11 +207,11 @@ const phrases = [];
 S.forEach((s) => {
   let p = [];
   s.mots.forEach(([texte, debut, fin], j) => {
-    p.push({ texte, debut: s.debut + debut, fin: s.debut + fin });
+    p.push({ texte: texte.replace(/\s*»/, '\u00a0»'), debut: s.debut + debut, fin: s.debut + fin });
     // phrase trop longue pour deux lignes : coupée à une virgule ou un deux-points, sinon avant de déborder
-    const dit = p.reduce((t, m) => t + m.texte.length + 1, 0), reste = s.mots.slice(j + 1).findIndex(([m]) => /[.!?]$/.test(m)) + 1;
+    const dit = p.reduce((t, m) => t + m.texte.length + 1, 0), reste = s.mots.slice(j + 1).findIndex(([m]) => /[.!?]\s*»?$/.test(m)) + 1;
     const coupe = reste > 2 && ((/[,;:]$/.test(texte) && dit > 38) || dit > 82);
-    if (/[.!?]$/.test(texte) || coupe || j === s.mots.length - 1) { phrases.push(p); p = []; }
+    if (/[.!?]\s*»?$/.test(texte) || coupe || j === s.mots.length - 1) { phrases.push(p); p = []; }
   });
 });
 phrases.forEach((mots, i) => {
