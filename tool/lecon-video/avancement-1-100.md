@@ -46,7 +46,7 @@
 | 36 | faite | 71 s | 1147 |
 | 37 | faite | 73 s | 1116 |
 | 38 | faite | 70 s | 1039 |
-| 39 | rendu à venir | 68 s | 1083 |
+| 39 | faite | 68 s | 1083 |
 | 40 | faite | 71 s | 1096 |
 | 41 | faite | 69 s | 1104 |
 | 42 | faite | 60 s | 941 |
@@ -54,10 +54,10 @@
 | 44 | faite | 59 s | 935 |
 | 45 | faite | 60 s | 934 |
 | 46 | faite | 64 s | 945 |
-| 47 | rendu à venir | 60 s | 945 |
-| 48 | rendu à venir | 60 s | 969 |
-| 49 | rendu à venir | 61 s | 998 |
-| 50 | rendu à venir | 65 s | 1023 |
+| 47 | faite | 60 s | 945 |
+| 48 | faite | 60 s | 969 |
+| 49 | faite | 61 s | 998 |
+| 50 | faite | 65 s | 1023 |
 | 51 | rendu à venir | 69 s | 1073 |
 | 52 | rendu à venir | 60 s | 909 |
 | 53 | rendu à venir | 71 s | 1125 |
