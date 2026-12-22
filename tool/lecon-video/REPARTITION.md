@@ -9,7 +9,7 @@ Mis à jour le 22/12/2026.
 | 67 à 100 | faite | en cours | **créées, ne pas redemander** ; à regarder et ranger | à faire | `claude/lecons-video-67-100` | **réservé**, session dédiée lancée le 22/12, message : `prompt-67-100.md` |
 | 101 à 200 | **faite, ne pas refaire** : elle est dans le fichier `lecons-video-101-200.bundle`, pas encore sur GitHub | à faire | à demander (lots 3 et 4), après l'arrivée du bundle | à faire | `claude/lecons-video-101-200` | attend le bundle : ne pas commencer |
 | 201 à 300 | faite | à faire | lot 5 demandé, lot 6 à demander | à faire | `claude/lecons-video-201-300` | **réservé**, une autre session y travaille |
-| 301 à 346 | à faire | à faire | à demander (lot 7) | à faire | `claude/lecons-video-301-346` | libre |
+| 301 à 400 | à relire (301 à 346), à écrire (347 à 400) | à faire | à demander (lot 7, puis lot 8 à décrire) | à faire | `claude/lecons-video-301-400` | **réservé**, message prêt : `prompt-301-400.md` |
 
 La leçon 34 est faite depuis le 21/12.
 
