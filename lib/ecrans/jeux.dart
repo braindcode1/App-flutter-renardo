@@ -12,6 +12,7 @@ import '../jeux/catalogue.dart';
 import '../jeux/circuit.dart';
 import '../jeux/serveur.dart';
 import '../widgets/anim.dart';
+import '../widgets/defi_du_jour.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/renardeau3d.dart';
@@ -170,6 +171,7 @@ class _SalleDeJeuxState extends State<SalleDeJeux> {
             ),
           ]),
         ),
+        Positioned(left: 0, right: 0, bottom: 14, child: Center(child: BoutonDefi(contenu: widget.contenu, progres: widget.progres))),
       ]);
 }
 
