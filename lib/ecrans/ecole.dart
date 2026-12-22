@@ -212,7 +212,7 @@ class _MonEcoleState extends State<MonEcole> {
           progres: widget.progres,
           liste: liste,
           visiter: e == null ? _visiter : null,
-          basculer: SceneWeb.actif ? () => setState(() => liste = !liste) : null,
+          basculer: SceneWeb.actif || SceneWeb.rendu != null ? () => setState(() => liste = !liste) : null,
         ),
       ),
       if (e != null)

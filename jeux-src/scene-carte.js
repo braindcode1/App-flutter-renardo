@@ -127,13 +127,12 @@ function calculerPlan(n) {
   for (let r = 0; r < rangs; r++) {
     const z = -r * ECART;
     const fin = r % 2 ? -BORD : BORD;
-    pts.push([fin, z]);
-    pts.push([fin, r < rangs - 1 ? z - ECART : z - 2]);
+    pts.push([fin, z], [fin, r < rangs - 1 ? z - ECART : z - 2]);
     const cols = r % 2 ? [...colonnes].reverse() : colonnes;
     for (let k = 0; k < par; k++) (places.length < n ? places : vides).push({ x: cols[k], z, rang: r });
   }
   const zDernier = -(rangs - 1) * ECART;
-  return { par, colonnes, BORD, rangs, pts, places, vides, riviere: 2, xMin: -BORD - 3, xMax: BORD + 3, zMax: 5, zMin: zDernier - 7, arrivee: pts[pts.length - 1] };
+  return { par, colonnes, BORD, rangs, pts, places, vides, riviere: 2, xMin: -BORD - 3, xMax: BORD + 3, zMax: 5, zMin: zDernier - 7, arrivee: pts.at(-1) };
 }
 
 /** Chemin principal en mètres, avec ses longueurs cumulées (pour marcher dessus). */
@@ -725,7 +724,8 @@ function viser(p, haut = 0) {
 }
 
 function majCamera(dt) {
-  if (suivre && renard && deplacement.points.length) viser(renard.position, innerWidth < innerHeight ? 0.18 : 0.06);
+  // en portrait : le panneau de la classe reste sous l'en-tête, et Renardeau au-dessus de la feuille ou du bandeau
+  if (suivre && renard && deplacement.points.length) viser(renard.position, innerWidth < innerHeight ? -0.05 : 0.06);
   cible.lerp(cibleVoulue, 1 - Math.exp(-dt * 4));
   camera.zoom += (zoom - camera.zoom) * (1 - Math.exp(-dt * 8));
   camera.updateProjectionMatrix();
@@ -737,8 +737,15 @@ function majCamera(dt) {
   const k = THREE.MathUtils.clamp(1.2 / camera.zoom, 0.75, 1.36);
   vueLoin = camera.zoom < (zoomEnsemble + zoomPres()) / 2;
   for (const b of batiments.values()) if (b.panneau.userData.loin !== vueLoin) b.panneau.userData.dessiner();
-  for (const b of batiments.values()) b.panneau.scale.set(5.4 * k, 2.7 * k, 1);
+  const presentee = suivre && !ensemble ? batiments.get(ici.salle)?.place.centre : null;
+  for (const b of batiments.values()) {
+    b.panneau.scale.set(5.4 * k, 2.7 * k, 1);
+    b.panneau.visible = !presentee || !devant(b.place.centre, presentee);
+  }
 }
+
+/** La classe `a` est juste devant la classe `b` : son panneau cacherait Renardeau à la porte de `b`. */
+const devant = (a, b) => a.z - b.z > 1 && a.z - b.z < ECART * C * 1.5 && Math.abs(a.x - b.x) < PAS * C * 0.6;
 
 /** Tout dézoomé : la vue d'ensemble se recentre, les classes ne sortent jamais de l'écran. */
 function retourEnsemble() { if (zoom < zoomEnsemble * 1.08) voirEnsemble(); }
@@ -800,7 +807,7 @@ function choisir(id) {
   const p = plan?.salles.find((x) => x.id === id);
   if (!p) return;
   approcher();
-  viser(p.centre, innerWidth < innerHeight ? 0.2 : 0.08); // la feuille de la salle s'ouvre en bas de l'écran
+  viser(p.centre, innerWidth < innerHeight ? 0.07 : 0.08); // la feuille de la salle s'ouvre en bas de l'écran
   allerA(id);
 }
 

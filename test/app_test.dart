@@ -234,6 +234,39 @@ void main() {
       expect(File('assets/voix/musique.mp3').existsSync(), isTrue);
     });
 
+    test('chaque phrase fixe dite dans un jeu a son enregistrement', () {
+      final index = (jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map<String, dynamic>).cast<String, String>();
+      final phrases = <String, String>{};
+      final appel = RegExp(r'''api\.dire\(\s*(?:'((?:[^'\\]|\\.)*)'|"((?:[^"\\]|\\.)*)")\s*[,)]''');
+      for (final f in Directory('jeux-src/jeux').listSync().whereType<File>()) {
+        if (!f.path.endsWith('.js') || f.path.endsWith('.test.js')) continue;
+        for (final m in appel.allMatches(f.readAsStringSync())) {
+          final texte = (m[1] ?? m[2]!).replaceAllMapped(RegExp(r'\\u([0-9a-fA-F]{4})'), (u) => String.fromCharCode(int.parse(u[1]!, radix: 16))).replaceAll(r"\'", "'").replaceAll(r'\"', '"');
+          phrases[texte] = f.path;
+        }
+      }
+      expect(phrases.length, greaterThan(50));
+      // pas encore enregistrées : la voix du téléphone les lit. À retirer d'ici dès que l'enregistrement est posé.
+      const aEnregistrer = {
+        "Petit coup de pouce : essaie la case dorée.",
+        "Essaie la case dorée : elle te rapproche des étoiles.",
+        "Quel est le verbe d'action ? Entoure ou souligne ? Choisis-le en bas, puis touche le solide.",
+        "La souris commence.",
+        "On réessaie ! Mets un arrosage par jour, sur des jours différents.",
+        "Tu connais les cinq étapes ! Maintenant, frotte les taches avec ton doigt.",
+        "Les microbes sont invisibles. Alors, avant de manger et après avoir joué dehors : mouiller, savonner, frotter, rincer, sécher !",
+        "Un fruit de saison a mûri au soleil : il est souvent plus savoureux.",
+        "Voici la maison : la cuisine, la chambre, le salon et le bureau.",
+        "Je ferme la maison, comme on ferme son cahier. Maintenant, cherche dans ta mémoire !",
+        "Bravo !",
+      };
+      expect(aEnregistrer.where((t) => index.containsValue(t) || !phrases.containsKey(t)), isEmpty, reason: 'liste à raccourcir');
+      for (final MapEntry(key: texte, value: jeu) in phrases.entries) {
+        if (aEnregistrer.contains(texte)) continue;
+        expect(index.containsValue(texte), isTrue, reason: '$jeu : $texte');
+      }
+    });
+
     test('chaque jeu a sa musique, sauf ceux où il faut écouter', () {
       final ids = {for (final j in jeux) j.id};
       final ranges = [for (final v in ambiances.values) ...v, ...jeuxSansMusique];
@@ -326,7 +359,7 @@ void main() {
       }
       expect(bulle, findsNothing);
       expect(p.visite, isFalse);
-      expect(find.text('Bonjour Zorro !'), findsOneWidget);
+      expect(find.text('Bonjour Zorro\u00a0!'), findsOneWidget);
       expect(find.byKey(const Key('jouer')), findsOneWidget);
     });
 
@@ -349,7 +382,7 @@ void main() {
       await t.pumpAndSettle();
       expect(find.byKey(const Key('visite')), findsNothing);
       expect(p.visite, isFalse);
-      expect(find.text('Bonjour !'), findsOneWidget, reason: 'retour à l\'accueil');
+      expect(find.text('Bonjour\u00a0!'), findsOneWidget, reason: 'retour à l\'accueil');
     });
 
     test('les matières couvrent tous les chapitres, sans chevauchement', () {

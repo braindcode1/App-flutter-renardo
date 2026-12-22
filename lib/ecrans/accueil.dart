@@ -32,7 +32,7 @@ class Accueil extends StatelessWidget {
         final suivante = contenu.activites.firstWhere((a) => progres.etoiles(a.num) == 0, orElse: () => contenu.activites.last);
         final chap = contenu.chapitre(suivante.chap);
         final couleur = couleurHex(chap.couleur);
-        final bonjour = progres.surnom.isEmpty ? 'Bonjour !' : 'Bonjour ${progres.surnom} !';
+        final bonjour = progres.surnom.isEmpty ? 'Bonjour\u00a0!' : 'Bonjour ${progres.surnom}\u00a0!';
         final presentes = matieres.where((m) => m.activites(contenu).isNotEmpty).toList();
         final phrase = "$bonjour Je suis Renardeau. Ici, il y a ${contenu.activites.length} leçons : "
             "${presentes.map((m) => m.court.replaceAll('I.A.', "l'I.A.")).join(', ')}, et ${jeux.length} jeux en 3D. "
