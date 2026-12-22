@@ -12,8 +12,8 @@ for n; do
   [ -f "$src/$n/rendu-ok" ] && [ -s "$de" ] || { echo "lecon $n : pas prête"; continue; }
   [ "$vers" -nt "$de" ] && continue
   nice ffmpeg -v error -y -i "$de" -vf fps=24,scale=960:540:flags=lanczos -pix_fmt yuv420p -c:v libx265 -preset fast -crf 30 \
-    -x265-params log-level=error -tag:v hvc1 -c:a aac -b:a 56k -ac 1 -movflags +faststart "$sortie/.$n.mp4" </dev/null \
-    && mv "$sortie/.$n.mp4" "$vers" && echo "lecon $n : $(du -k "$vers" | cut -f1) Ko" || { rm -f "$sortie/.$n.mp4"; echo "lecon $n ECHEC"; }
+    -x265-params log-level=error -tag:v hvc1 -c:a aac -b:a 56k -ac 1 -movflags +faststart "$sortie/.$n-$$.mp4" </dev/null \
+    && mv "$sortie/.$n-$$.mp4" "$vers" && echo "lecon $n : $(du -k "$vers" | cut -f1) Ko" || { rm -f "$sortie/.$n-$$.mp4"; echo "lecon $n ECHEC"; }
 done
 python3 - "$sortie" "$racine/assets/data/videos-cours.json" <<'P'
 import json, pathlib, sys
