@@ -8,13 +8,13 @@
 
 | Leçon | Statut | Durée | Crédits |
 |---|---|---|---|
-| 1 | faite | 59 s | ≈ 462 |
-| 2 | rendu à venir | 62 s | ≈ 473 |
-| 3 | rendu à venir | 59 s | ≈ 458 |
-| 4 | rendu à venir | 57 s | ≈ 443 |
-| 5 | rendu à venir | 55 s | ≈ 431 |
-| 6 | rendu à venir | 53 s | ≈ 400 |
-| 7 | rendu à venir | 58 s | ≈ 444 |
+| 1 | faite | 59 s | ≈ 463 |
+| 2 | faite | 62 s | ≈ 473 |
+| 3 | faite | 59 s | ≈ 458 |
+| 4 | faite | 57 s | ≈ 443 |
+| 5 | faite | 55 s | ≈ 431 |
+| 6 | faite | 53 s | ≈ 400 |
+| 7 | faite | 58 s | ≈ 444 |
 | 8 | rendu à venir | 56 s | ≈ 462 |
 | 9 | rendu à venir | 62 s | ≈ 498 |
 | 10 | rendu à venir | 61 s | ≈ 473 |
