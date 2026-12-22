@@ -167,3 +167,4 @@
 - 17 h 10 : la machine a redémarré vers 17 h 06, file des rendus relancée. Couvertures de l'application avec écureuil roux remplacées par une image de la leçon : 203, 208, 212 (déjà livrées, à relivrer), 217, 219, 223, 224, 228. Couvertures 230-300 en vérification.
 - Lovable umsg_01mafasv32eeh9hzn0yae291n2 : retouches 213-papillon-fourmi-v5 et 246-monde-v4 (0,2 crédit d'images ; Lovable affiche 2,5 crédits pour le message car un autre travail, « lot 3 », tourne en même temps sur le même projet). Lovable total : environ 30 crédits sur 40.
 - Voix 225 toujours en attente chez ElevenLabs (rien de facturé).
+- 18 h 22 : à la demande de l'utilisateur, une autre session (session_0191gutC7Vs78D1Tj2mHvAPt) prend les leçons 250 à 300 (fichier tool/lecon-video/avancement-250-300.md). Cette session-ci garde 201 à 249. Livrées en plus : 203, 208, 212 (versions corrigées).
