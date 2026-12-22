@@ -3,11 +3,11 @@
 Cette session ne touche que tool/lecon-video/250 à 300 et ce fichier. Les leçons 201 à 249 restent à l'autre session.
 
 ## Où reprendre
-- Voix : 250 à 259 faites. Reprendre à la 260 (scènes 1 à 3 déjà générées, identifiants : jIU0hB4s40gLmQNOUdo7, GFaVsKRd1uR1WF6lYRk8, zJwZnT9puKgC9uZKFPUj).
-- Rendus : file en marche ; livrées dans la conversation : 251.
+- Voix : 250 à 271 faites et poussées (toutes marquées « pret »). ARRÊT à la 272 : solde ElevenLabs trop bas (1 309 crédits à 22 h 49 UTC ; une leçon coûte environ 450). Reprendre à la 272, scène 1, quand le compte aura des crédits.
+- Rendus : file en marche (une leçon à la fois, environ 8 minutes chacune) ; livrées dans la conversation : 250, 251, 254. Les autres (252, 253, 255 à 271) attendent leur tour dans la file.
 
 ## Crédits
-- ElevenLabs (compte partagé) : environ 5 400 crédits utilisés par cette session pour 250 à 259 (environ 525 par leçon). Solde 17 972 / 40 000 à 22 h 25 UTC.
+- ElevenLabs (compte partagé) : environ 11 000 crédits utilisés par cette session pour 250 à 271 (environ 450 à 525 par leçon). Solde 1 309 / 40 000 à 22 h 49 UTC.
 - Flow ElevenLabs : 87v7UTGU3bQqm3uXv6iA (partagé).
 - Lovable : aucune génération demandée par cette session.
 
