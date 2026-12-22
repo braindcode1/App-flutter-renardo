@@ -25,8 +25,11 @@ function quand(s, au) {
   if (au == null) return s.debut;
   if (typeof au === 'number') return s.debut + au;
   const [mot, rang = '1'] = au.split('@');
-  let n = Number(rang);
-  for (const [texte, debut] of s.mots) if (sans(texte).startsWith(sans(mot)) && --n === 0) return s.debut + debut;
+  // le mot exact d'abord (« para » n'est pas « parapluie »), sinon un mot qui commence pareil
+  for (const pareil of [(t) => t === sans(mot), (t) => t.startsWith(sans(mot))]) {
+    const trouve = s.mots.filter(([texte]) => pareil(sans(texte)))[Number(rang) - 1];
+    if (trouve) return s.debut + trouve[1];
+  }
   console.warn(`mot introuvable : ${au}`);
   return s.debut;
 }

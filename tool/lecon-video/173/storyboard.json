@@ -5,7 +5,7 @@
  "couleur": "#7754BC",
  "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -62,7 +62,7 @@
   {
    "clip": "scene-3",
    "chapitre": "Les tours",
-   "texte": "[curious] Un demi-tour fait 180 degrés. Et un tour complet ? 360 degrés ! Ce nombre a été choisi par les astronomes de Babylone.",
+   "texte": "[curious] Un demi-tour fait 180 degrés. Et un tour complet ? 360 degrés ! Ce nombre nous vient des astronomes de Babylone.",
    "image": "lecon-173-babylone",
    "presenter": "PresenterADroite",
    "gestes": [
