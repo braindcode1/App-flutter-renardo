@@ -5,7 +5,7 @@
  "couleur": "#1F7A5A",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -267,7 +267,7 @@
   {
    "clip": "scene-8",
    "chapitre": "Le savais-tu ?",
-   "texte": "[softly] Le savais-tu ? Le mot algorithme vient du nom d'un savant du IXe siècle, al-Khwârizmî, qui a écrit des livres de mathématiques très célèbres.",
+   "texte": "[softly] Le savais-tu ? Le mot algorithme vient du nom d'un savant du neuvième siècle, al-Khwârizmî, qui a écrit des livres de mathématiques très célèbres.",
    "image": "lecon-292-bibliotheque",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -287,7 +287,7 @@
     },
     {
      "type": "duree",
-     "au": "IXe",
+     "au": "neuvième",
      "texte": "IXe siècle",
      "x": 0.8,
      "y": 0.12

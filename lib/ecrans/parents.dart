@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 
+import '../app/rappels.dart';
 import '../app/theme.dart';
 import '../data/contenu.dart';
 import '../data/progres.dart';
+import '../jeux/catalogue.dart';
 import '../widgets/communs.dart';
 import 'onboarding.dart';
 import '../widgets/porte_parentale.dart';
@@ -22,11 +24,18 @@ class Parents extends StatelessWidget {
       context: context,
       builder: (context) => AlertDialog(
         backgroundColor: Colors.white,
-        title: const Text('Surnom de détective', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800)),
-        content: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
-          const Text("Un surnom, pas le vrai nom de l'enfant. Il reste sur cet appareil."),
-          TextField(controller: champ, maxLength: 16, autofocus: true, textCapitalization: TextCapitalization.words),
-        ]),
+        title: const Text(
+          'Surnom de détective',
+          style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800),
+        ),
+        content: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const Text("Un surnom, pas le vrai nom de l'enfant. Il reste sur cet appareil."),
+            TextField(controller: champ, maxLength: 16, autofocus: true, textCapitalization: TextCapitalization.words),
+          ],
+        ),
         actions: [
           TextButton(onPressed: () => Navigator.of(context).pop(), child: const Text('Annuler')),
           FilledButton(onPressed: () => Navigator.of(context).pop(champ.text), child: const Text('Enregistrer')),
@@ -41,97 +50,137 @@ class Parents extends StatelessWidget {
       context: context,
       builder: (context) => AlertDialog(
         backgroundColor: Colors.white,
-        title: const Text('Effacer la progression ?', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800)),
+        title: const Text(
+          'Effacer la progression ?',
+          style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800),
+        ),
         content: const Text('Les étoiles et le surnom seront supprimés de cet appareil.'),
         actions: [
           TextButton(onPressed: () => Navigator.of(context).pop(false), child: const Text('Annuler')),
-          FilledButton(style: FilledButton.styleFrom(backgroundColor: Couleurs.rouge), onPressed: () => Navigator.of(context).pop(true), child: const Text('Effacer')),
+          FilledButton(
+            style: FilledButton.styleFrom(backgroundColor: Couleurs.rouge),
+            onPressed: () => Navigator.of(context).pop(true),
+            child: const Text('Effacer'),
+          ),
         ],
       ),
     );
     if (ok ?? false) await progres.toutEffacer();
   }
 
+  static const version = '1.5.0';
+
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ListenableBuilder(listenable: progres, builder: _page);
+
+  Widget _page(BuildContext context, Widget? _) {
     final t = Theme.of(context).textTheme;
+    final lecons = contenu.activites.where((a) => progres.faite(a.num)).length;
+    final etoiles = contenu.activites.fold(0, (n, a) => n + progres.etoiles(a.num));
+    final jeuxGagnes = jeux.where((j) => progres.etoilesJeu(j.id) > 0).length;
     return ListView(
-      padding: const EdgeInsets.fromLTRB(18, 14, 18, 24),
+      padding: const EdgeInsets.fromLTRB(18, 14, 18, 28),
       children: [
-        Text('Espace parents', style: t.headlineLarge),
-        const Text("Un premier pas dans l'IA, main dans la main", style: TextStyle(fontWeight: FontWeight.w700, color: Couleurs.orange)),
-        const SizedBox(height: 14),
+        // En-tête : Renardeau en famille et le tableau de bord de l'enfant.
+        Container(
+          decoration: BoxDecoration(
+            gradient: const LinearGradient(colors: [Couleurs.sapin, Color(0xFF2E7D5B)], begin: Alignment.topLeft, end: Alignment.bottomRight),
+            borderRadius: BorderRadius.circular(26),
+          ),
+          padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                children: [
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text('Espace parents', style: t.headlineLarge!.copyWith(color: Colors.white)),
+                        Text(
+                          progres.surnom.isEmpty
+                              ? "Suivez les progrès de votre enfant, main dans la main."
+                              : 'Les progrès de ${progres.surnom}, main dans la main.',
+                          style: const TextStyle(color: Color(0xFFDDF3E6), fontWeight: FontWeight.w700, height: 1.3),
+                        ),
+                      ],
+                    ),
+                  ),
+                  const Renardeau('famille', hauteur: 92),
+                ],
+              ),
+              const SizedBox(height: 12),
+              Row(
+                children: [
+                  _Chiffre(icone: Icons.menu_book_rounded, valeur: '$lecons', libelle: 'leçons faites', couleur: Couleurs.bleu),
+                  const SizedBox(width: 8),
+                  _Chiffre(icone: Icons.star_rounded, valeur: '$etoiles', libelle: 'étoiles', couleur: Couleurs.or),
+                  const SizedBox(width: 8),
+                  _Chiffre(icone: Icons.sports_esports_rounded, valeur: '$jeuxGagnes', libelle: 'jeux réussis', couleur: Couleurs.violet),
+                ],
+              ),
+              const SizedBox(height: 10),
+              _Semaine(progres: progres),
+            ],
+          ),
+        ),
+        const SizedBox(height: 16),
         Carte(
           couleur: const Color(0xFFFBE1DE),
-          bord: Couleurs.rouge,
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text('À lire avant de commencer', style: t.titleLarge!.copyWith(color: Couleurs.rouge)),
-            const SizedBox(height: 6),
-            const TexteRiche(
-              "Cette application ne contient <b>aucune IA</b> et ne se connecte à aucun assistant. Les « phrases magiques » sont à taper <b>par l'adulte, sur son propre compte</b>, dans l'assistant de son choix, avec l'enfant à côté. Chaque assistant fixe un <b>âge minimum</b> dans ses conditions d'utilisation : vérifiez-le. L'enfant n'a besoin d'aucun compte.",
-              style: TextStyle(fontSize: 15, height: 1.45, fontWeight: FontWeight.w600, color: Couleurs.encre),
-            ),
-          ]),
-        ),
-        const SizedBox(height: 18),
-        Text("Les 5 règles d'or", style: t.headlineSmall),
-        const SizedBox(height: 8),
-        for (var i = 0; i < contenu.regles.length; i++) ...[
-          Carte(
-            padding: const EdgeInsets.all(12),
-            child: Row(children: [
-              CircleAvatar(backgroundColor: _couleurs[i % 5], child: Text('${i + 1}', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, color: Colors.white, fontSize: 20))),
-              const SizedBox(width: 12),
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Icon(Icons.info_rounded, color: Couleurs.rouge, size: 28),
+              const SizedBox(width: 10),
               Expanded(
-                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(contenu.regles[i].titre, style: t.titleMedium!.copyWith(color: _couleurs[i % 5])),
-                  Text(contenu.regles[i].texte, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600)),
-                ]),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text('À lire avant de commencer', style: t.titleMedium!.copyWith(color: Couleurs.rouge)),
+                    const SizedBox(height: 4),
+                    const TexteRiche(
+                      "Cette application ne contient <b>aucune IA</b> et ne se connecte à aucun assistant. Les « phrases magiques » sont à taper <b>par l'adulte, sur son propre compte</b>, dans l'assistant de son choix, avec l'enfant à côté. Chaque assistant fixe un <b>âge minimum</b> dans ses conditions d'utilisation : vérifiez-le. L'enfant n'a besoin d'aucun compte.",
+                      style: TextStyle(fontSize: 14, height: 1.45, fontWeight: FontWeight.w600, color: Couleurs.encre),
+                    ),
+                  ],
+                ),
               ),
-            ]),
-          ),
-          const SizedBox(height: 8),
-        ],
-        const SizedBox(height: 10),
-        Carte(
-          padding: EdgeInsets.zero,
-          child: Theme(
-            data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
-            child: ExpansionTile(
-              leading: const Icon(Icons.menu_book_rounded, color: Couleurs.bleu),
-              title: Text("Le petit dico de l'IA", style: t.titleLarge),
-              childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
-              children: [
-                for (final (mot, def) in contenu.lexique)
-                  Padding(
-                    padding: const EdgeInsets.symmetric(vertical: 5),
-                    child: Align(alignment: Alignment.centerLeft, child: TexteRiche('<b>$mot</b> : $def', style: t.bodyMedium)),
-                  ),
-              ],
-            ),
+            ],
           ),
         ),
-        const SizedBox(height: 18),
-        Text('Réglages', style: t.headlineSmall),
-        const SizedBox(height: 8),
+        _Titre('Réglages', Icons.tune_rounded),
         Carte(
           padding: EdgeInsets.zero,
-          child: Column(children: [
-            ListenableBuilder(
-              listenable: progres,
-              builder: (context, _) => ListTile(
-                leading: const Icon(Icons.badge_rounded, color: Couleurs.orange),
+          child: Column(
+            children: [
+              ListTile(
+                leading: const _Pastille(Icons.badge_rounded, Couleurs.orange),
                 title: const Text('Surnom de détective', style: TextStyle(fontWeight: FontWeight.w800)),
                 subtitle: Text(progres.surnom.isEmpty ? 'Aucun' : progres.surnom),
                 trailing: const Icon(Icons.edit_rounded),
                 onTap: () => _surnom(context),
               ),
-            ),
-            ListenableBuilder(
-              listenable: progres,
-              builder: (context, _) => SwitchListTile(
+              const Divider(height: 1, indent: 72),
+              SwitchListTile(
+                key: const Key('rappel-defi'),
+                secondary: const _Pastille(Icons.notifications_active_rounded, Couleurs.orange),
+                title: const Text('Rappel du défi à 17 h', style: TextStyle(fontWeight: FontWeight.w800)),
+                subtitle: const Text('« 1 jour, 1 leçon, 1 jeu » : Renardeau le rappelle chaque jour. Programmé dans le téléphone, sans Internet.'),
+                value: progres.rappelDefi,
+                activeThumbColor: Couleurs.orange,
+                onChanged: (v) async {
+                  if (v) {
+                    if (!await porteParentale(context) || !await Rappels.autoriser()) return;
+                  }
+                  await progres.changerRappelDefi(v);
+                  await Rappels.planifier(contenu, progres);
+                },
+              ),
+              const Divider(height: 1, indent: 72),
+              SwitchListTile(
                 key: const Key('musique'),
-                secondary: const Icon(Icons.music_note_rounded, color: Couleurs.violet),
+                secondary: const _Pastille(Icons.music_note_rounded, Couleurs.violet),
                 title: const Text('Musique de fond', style: TextStyle(fontWeight: FontWeight.w800)),
                 subtitle: const Text('Douce pendant les activités, différente selon les jeux. Elle baisse quand Renardeau parle.'),
                 value: progres.musique,
@@ -141,82 +190,325 @@ class Parents extends StatelessWidget {
                   v ? Musique.instance.jouer() : Musique.instance.arreter();
                 },
               ),
-            ),
-            ListenableBuilder(
-              listenable: progres,
-              builder: (context, _) => SwitchListTile(
-                secondary: const Icon(Icons.volume_up_rounded, color: Couleurs.bleu),
+              const Divider(height: 1, indent: 72),
+              SwitchListTile(
+                secondary: const _Pastille(Icons.volume_up_rounded, Couleurs.bleu),
                 title: const Text('Renardeau lit à voix haute', style: TextStyle(fontWeight: FontWeight.w800)),
                 subtitle: const Text("Lecture automatique à l'ouverture d'une activité. Voix enregistrée dans l'application, sans Internet."),
                 value: progres.lectureAuto,
                 activeThumbColor: Couleurs.orange,
                 onChanged: progres.changerLectureAuto,
               ),
-            ),
-            ListTile(
-              key: const Key('revoir-tutoriel'),
-              leading: const Icon(Icons.school_rounded, color: Couleurs.vert),
-              title: const Text('Revoir le tutoriel', style: TextStyle(fontWeight: FontWeight.w800)),
-              subtitle: const Text("Renardeau se présente, puis remontre chaque bouton"),
-              trailing: const Icon(Icons.play_arrow_rounded),
-              onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
-                builder: (context) => Parcours(
-                  pages: pagesPresentation,
-                  progres: progres,
-                  onFini: () {
-                    Navigator.of(context).pop();
-                    progres.demanderVisite();
-                  },
+              const Divider(height: 1, indent: 72),
+              ListTile(
+                key: const Key('revoir-tutoriel'),
+                leading: const _Pastille(Icons.school_rounded, Couleurs.vert),
+                title: const Text('Revoir le tutoriel', style: TextStyle(fontWeight: FontWeight.w800)),
+                subtitle: const Text('Renardeau se présente, puis remontre chaque bouton'),
+                trailing: const Icon(Icons.play_arrow_rounded),
+                onTap: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (context) => Parcours(
+                      pages: pagesPresentation,
+                      progres: progres,
+                      onFini: () {
+                        Navigator.of(context).pop();
+                        progres.demanderVisite();
+                      },
+                    ),
+                  ),
                 ),
-              )),
-            ),
-            ListTile(
-              leading: const Icon(Icons.restart_alt_rounded, color: Couleurs.rouge),
-              title: const Text('Effacer la progression', style: TextStyle(fontWeight: FontWeight.w800)),
-              onTap: () => _effacer(context),
-            ),
-          ]),
+              ),
+            ],
+          ),
         ),
-        const SizedBox(height: 18),
+        _Titre("Les 5 règles d'or", Icons.workspace_premium_rounded),
         Carte(
-          couleur: const Color(0xFFDDF3E6),
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Row(children: [
-              const Icon(Icons.shield_rounded, color: Couleurs.sapin),
-              const SizedBox(width: 8),
-              Text('Confidentialité', style: t.titleLarge!.copyWith(color: Couleurs.sapin)),
-            ]),
-            const SizedBox(height: 6),
-            const Text(
-              "Aucun compte, aucune publicité, aucun traceur. L'application ne collecte et n'envoie aucune donnée : les étoiles et le surnom restent sur cet appareil. Pas de micro (Renardeau lit, il n'écoute jamais), pas d'appareil photo, pas de localisation. La lecture à voix haute utilise la voix déjà installée sur le téléphone.",
-              style: TextStyle(fontSize: 14.5, height: 1.45, fontWeight: FontWeight.w600),
-            ),
-            TextButton.icon(
-              onPressed: () => ouvrirSite(context, '$siteRenardeau/confidentialite'),
-              icon: const Icon(Icons.open_in_new_rounded, size: 18),
-              label: const Text('Politique de confidentialité'),
-            ),
-          ]),
+          padding: const EdgeInsets.symmetric(vertical: 6),
+          child: Column(
+            children: [
+              for (var i = 0; i < contenu.regles.length; i++) ...[
+                if (i > 0) const Divider(height: 1, indent: 64),
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(12, 8, 12, 8),
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      CircleAvatar(
+                        radius: 18,
+                        backgroundColor: _couleurs[i % 5],
+                        child: Text(
+                          '${i + 1}',
+                          style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, color: Colors.white, fontSize: 18),
+                        ),
+                      ),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(contenu.regles[i].titre, style: t.titleMedium!.copyWith(color: _couleurs[i % 5])),
+                            Text(contenu.regles[i].texte, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600)),
+                          ],
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ],
+          ),
+        ),
+        const SizedBox(height: 12),
+        _Repli(
+          icone: Icons.menu_book_rounded,
+          couleur: Couleurs.bleu,
+          titre: "Le petit dico de l'IA",
+          enfants: [
+            for (final (mot, def) in contenu.lexique)
+              Padding(
+                padding: const EdgeInsets.symmetric(vertical: 5),
+                child: Align(
+                  alignment: Alignment.centerLeft,
+                  child: TexteRiche('<b>$mot</b> : $def', style: t.bodyMedium),
+                ),
+              ),
+          ],
         ),
         const SizedBox(height: 12),
         Carte(
-          couleur: Couleurs.sapin,
-          onTap: () => ouvrirSite(context, siteRenardeau),
-          child: Row(children: [
-            ClipOval(child: Container(color: Couleurs.orangeClair, child: const Renardeau('tete', hauteur: 56))),
-            const SizedBox(width: 12),
-            Expanded(
-              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text('Les Ateliers de Renardeau', style: t.titleLarge!.copyWith(color: Colors.white)),
-                const Text('Ateliers, stages et séances en ligne, du CP à la terminale.', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 13.5)),
-              ]),
-            ),
-            const Icon(Icons.open_in_new_rounded, color: Colors.white),
-          ]),
+          couleur: const Color(0xFFDDF3E6),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                children: [
+                  const Icon(Icons.shield_rounded, color: Couleurs.sapin),
+                  const SizedBox(width: 8),
+                  Text('Confidentialité', style: t.titleLarge!.copyWith(color: Couleurs.sapin)),
+                ],
+              ),
+              const SizedBox(height: 8),
+              Wrap(
+                spacing: 6,
+                runSpacing: 6,
+                children: [
+                  for (final m in ['Aucun compte', 'Aucune publicité', 'Aucun traceur', 'Sans micro'])
+                    Chip(
+                      label: Text(
+                        m,
+                        style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 12.5, color: Couleurs.sapin),
+                      ),
+                      avatar: const Icon(Icons.check_rounded, size: 16, color: Couleurs.sapin),
+                      backgroundColor: Colors.white,
+                      side: BorderSide.none,
+                      visualDensity: VisualDensity.compact,
+                    ),
+                ],
+              ),
+            ],
+          ),
         ),
-        const SizedBox(height: 14),
-        const Center(child: Text('Renardeau · version 1.0.0', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700))),
+        const SizedBox(height: 8),
+        _Repli(
+          cle: 'politique',
+          icone: Icons.policy_rounded,
+          couleur: Couleurs.sapin,
+          titre: 'Politique de confidentialité',
+          enfants: [
+            for (final (titre, texte) in politique)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 10),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      titre,
+                      style: const TextStyle(fontWeight: FontWeight.w800, color: Couleurs.sapin),
+                    ),
+                    Text(texte, style: const TextStyle(fontSize: 14, height: 1.4, fontWeight: FontWeight.w600)),
+                  ],
+                ),
+              ),
+          ],
+        ),
+        const SizedBox(height: 18),
+        Carte(
+          padding: EdgeInsets.zero,
+          bord: const Color(0xFFF3C9C4),
+          child: ListTile(
+            leading: const _Pastille(Icons.restart_alt_rounded, Couleurs.rouge),
+            title: const Text(
+              'Effacer la progression',
+              style: TextStyle(fontWeight: FontWeight.w800, color: Couleurs.rouge),
+            ),
+            subtitle: const Text('Étoiles, défis et surnom de cet appareil'),
+            onTap: () => _effacer(context),
+          ),
+        ),
+        const SizedBox(height: 16),
+        const Center(
+          child: Text('Renardeau · version $version · achat unique, sans abonnement', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700)),
+        ),
       ],
     );
   }
+
+  /// La politique de confidentialité, lisible dans l'application (aucun lien vers un site).
+  static const politique = [
+    (
+      'Ce que l\'application garde',
+      'Les étoiles, les défis du jour, les réglages et le surnom choisi restent sur ce téléphone. Rien n\'est envoyé : il n\'y a ni compte, ni serveur, ni nuage.',
+    ),
+    (
+      'Ce que l\'application n\'utilise pas',
+      'Pas de micro, pas d\'appareil photo, pas de localisation, pas de contacts, aucune publicité ni outil de mesure d\'audience.',
+    ),
+    (
+      'Notifications',
+      'Le rappel du défi de 17 h est programmé dans le téléphone, uniquement si un adulte l\'active. Il se coupe ici ou dans les réglages du téléphone.',
+    ),
+    (
+      'Voix et jeux',
+      'La voix de Renardeau et les jeux 3D sont enregistrés dans l\'application. Les jeux passent par un petit serveur interne au téléphone, jamais par Internet.',
+    ),
+    (
+      'Vidéos de cours',
+      'La seule connexion à Internet : une vidéo (environ 4 Mo) est téléchargée depuis le site de Renardeau quand on appuie dessus, puis gardée sur le téléphone pour être revue sans connexion. Comme pour toute page web, l\'hébergeur du site voit alors l\'adresse Internet de l\'appareil.',
+    ),
+    ('Achat', 'L\'application s\'achète une seule fois sur Google Play. Le paiement est géré par Google : l\'application ne voit aucune donnée bancaire.'),
+    ('Effacer ses données', '« Effacer la progression » ci-dessous supprime tout. Désinstaller l\'application efface aussi toutes ses données.'),
+  ];
+}
+
+class _Titre extends StatelessWidget {
+  const _Titre(this.texte, this.icone);
+  final String texte;
+  final IconData icone;
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.fromLTRB(4, 20, 4, 8),
+    child: Row(
+      children: [
+        Icon(icone, color: Couleurs.orange),
+        const SizedBox(width: 8),
+        Flexible(child: Text(texte, style: Theme.of(context).textTheme.headlineSmall)),
+      ],
+    ),
+  );
+}
+
+class _Pastille extends StatelessWidget {
+  const _Pastille(this.icone, this.couleur);
+  final IconData icone;
+  final Color couleur;
+  @override
+  Widget build(BuildContext context) => Container(
+    width: 40,
+    height: 40,
+    decoration: BoxDecoration(color: couleur.withValues(alpha: .14), borderRadius: BorderRadius.circular(12)),
+    child: Icon(icone, color: couleur),
+  );
+}
+
+class _Chiffre extends StatelessWidget {
+  const _Chiffre({required this.icone, required this.valeur, required this.libelle, required this.couleur});
+  final IconData icone;
+  final String valeur, libelle;
+  final Color couleur;
+  @override
+  Widget build(BuildContext context) => Expanded(
+    child: Container(
+      padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 6),
+      decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(18)),
+      child: Column(
+        children: [
+          Icon(icone, color: couleur, size: 24),
+          Text(
+            valeur,
+            style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 24, height: 1.1),
+          ),
+          Text(
+            libelle,
+            textAlign: TextAlign.center,
+            style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w700),
+          ),
+        ],
+      ),
+    ),
+  );
+}
+
+/// Les sept derniers jours du défi : une flamme par défi réussi.
+class _Semaine extends StatelessWidget {
+  const _Semaine({required this.progres});
+  final Progres progres;
+  static const _jours = ['L', 'M', 'M', 'J', 'V', 'S', 'D'];
+  @override
+  Widget build(BuildContext context) {
+    final aujourdhui = Progres.maintenant();
+    final reussis = progres.joursDefis;
+    final n = progres.serieDefis;
+    return Container(
+      padding: const EdgeInsets.fromLTRB(12, 10, 12, 10),
+      decoration: BoxDecoration(color: Colors.white.withValues(alpha: .12), borderRadius: BorderRadius.circular(18)),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            n == 0 ? 'Défis du jour : la série commence aujourd\'hui !' : 'Défis du jour : $n jour${n > 1 ? 's' : ''} de suite',
+            style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800),
+          ),
+          const SizedBox(height: 8),
+          Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              for (var i = 6; i >= 0; i--)
+                () {
+                  final d = DateTime(aujourdhui.year, aujourdhui.month, aujourdhui.day - i);
+                  final ok = reussis.contains(Progres.cleJour(d));
+                  return Column(
+                    children: [
+                      CircleAvatar(
+                        radius: 17,
+                        backgroundColor: ok ? Couleurs.orange : Colors.white.withValues(alpha: i == 0 ? .35 : .18),
+                        child: Icon(ok ? Icons.local_fire_department_rounded : Icons.circle_outlined, size: ok ? 20 : 12, color: Colors.white),
+                      ),
+                      const SizedBox(height: 3),
+                      Text(
+                        _jours[d.weekday - 1],
+                        style: TextStyle(color: Colors.white, fontWeight: i == 0 ? FontWeight.w900 : FontWeight.w600, fontSize: 12),
+                      ),
+                    ],
+                  );
+                }(),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _Repli extends StatelessWidget {
+  const _Repli({required this.icone, required this.couleur, required this.titre, required this.enfants, this.cle});
+  final IconData icone;
+  final Color couleur;
+  final String titre;
+  final List<Widget> enfants;
+  final String? cle;
+  @override
+  Widget build(BuildContext context) => Carte(
+    padding: EdgeInsets.zero,
+    child: Theme(
+      data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
+      child: ExpansionTile(
+        key: cle == null ? null : Key(cle!),
+        leading: _Pastille(icone, couleur),
+        title: Text(titre, style: Theme.of(context).textTheme.titleMedium),
+        childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+        children: enfants,
+      ),
+    ),
+  );
 }

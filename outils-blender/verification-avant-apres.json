@@ -1,0 +1,3050 @@
+{
+ "circuit/ballon-geant.glb": {
+  "mesh": [
+   27,
+   11
+  ],
+  "tris": [
+   5152,
+   3295
+  ],
+  "ko": [
+   56,
+   98
+  ],
+  "pistes": [
+   3,
+   3
+  ],
+  "couleur": 11,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/boite-surprise.glb": {
+  "mesh": [
+   22,
+   16
+  ],
+  "tris": [
+   9424,
+   4472
+  ],
+  "ko": [
+   58,
+   105
+  ],
+  "pistes": [
+   20,
+   20
+  ],
+  "couleur": 8,
+  "err_anim": 0.0,
+  "err_repos": 6e-05,
+  "problemes": []
+ },
+ "circuit/bordure-rouge-blanche.glb": {
+  "mesh": [
+   8,
+   2
+  ],
+  "tris": [
+   864,
+   864
+  ],
+  "ko": [
+   6,
+   14
+  ],
+  "pistes": [
+   1,
+   1
+  ],
+  "couleur": 2,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": [
+   "fichier ×2.3"
+  ]
+ },
+ "circuit/cones.glb": {
+  "mesh": [
+   12,
+   6
+  ],
+  "tris": [
+   3612,
+   1755
+  ],
+  "ko": [
+   39,
+   36
+  ],
+  "pistes": [
+   3,
+   3
+  ],
+  "couleur": 6,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/coupe.glb": {
+  "mesh": [
+   13,
+   7
+  ],
+  "tris": [
+   2708,
+   2231
+  ],
+  "ko": [
+   63,
+   67
+  ],
+  "pistes": [
+   7,
+   7
+  ],
+  "couleur": 7,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/drapeau-controle.glb": {
+  "mesh": [
+   6,
+   6
+  ],
+  "tris": [
+   1468,
+   849
+  ],
+  "ko": [
+   41,
+   26
+  ],
+  "pistes": [
+   3,
+   3
+  ],
+  "couleur": 6,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-apprendre.glb": {
+  "mesh": [
+   81,
+   39
+  ],
+  "tris": [
+   7296,
+   7063
+  ],
+  "ko": [
+   245,
+   231
+  ],
+  "pistes": [
+   14,
+   14
+  ],
+  "couleur": 39,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-argent.glb": {
+  "mesh": [
+   116,
+   39
+  ],
+  "tris": [
+   10120,
+   9762
+  ],
+  "ko": [
+   239,
+   273
+  ],
+  "pistes": [
+   11,
+   11
+  ],
+  "couleur": 39,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-arts.glb": {
+  "mesh": [
+   89,
+   40
+  ],
+  "tris": [
+   32036,
+   17704
+  ],
+  "ko": [
+   258,
+   370
+  ],
+  "pistes": [
+   13,
+   13
+  ],
+  "couleur": 40,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-atelier.glb": {
+  "mesh": [
+   51,
+   29
+  ],
+  "tris": [
+   16676,
+   9977
+  ],
+  "ko": [
+   270,
+   233
+  ],
+  "pistes": [
+   6,
+   6
+  ],
+  "couleur": 29,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-bibliotheque.glb": {
+  "mesh": [
+   49,
+   25
+  ],
+  "tris": [
+   10080,
+   7838
+  ],
+  "ko": [
+   255,
+   189
+  ],
+  "pistes": [
+   5,
+   5
+  ],
+  "couleur": 25,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-chateau.glb": {
+  "mesh": [
+   87,
+   27
+  ],
+  "tris": [
+   13988,
+   11603
+  ],
+  "ko": [
+   229,
+   271
+  ],
+  "pistes": [
+   8,
+   8
+  ],
+  "couleur": 27,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-contes.glb": {
+  "mesh": [
+   87,
+   38
+  ],
+  "tris": [
+   10364,
+   10272
+  ],
+  "ko": [
+   263,
+   281
+  ],
+  "pistes": [
+   15,
+   15
+  ],
+  "couleur": 38,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-cuisine.glb": {
+  "mesh": [
+   99,
+   46
+  ],
+  "tris": [
+   11480,
+   10608
+  ],
+  "ko": [
+   244,
+   283
+  ],
+  "pistes": [
+   19,
+   19
+  ],
+  "couleur": 46,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-espace.glb": {
+  "mesh": [
+   76,
+   39
+  ],
+  "tris": [
+   24688,
+   15061
+  ],
+  "ko": [
+   302,
+   385
+  ],
+  "pistes": [
+   18,
+   18
+  ],
+  "couleur": 39,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-espagnol.glb": {
+  "mesh": [
+   246,
+   62
+  ],
+  "tris": [
+   117328,
+   39935
+  ],
+  "ko": [
+   284,
+   744
+  ],
+  "pistes": [
+   25,
+   25
+  ],
+  "couleur": 62,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": [
+   "fichier ×2.6"
+  ]
+ },
+ "circuit/ile-foret.glb": {
+  "mesh": [
+   73,
+   36
+  ],
+  "tris": [
+   46324,
+   21076
+  ],
+  "ko": [
+   224,
+   388
+  ],
+  "pistes": [
+   12,
+   12
+  ],
+  "couleur": 36,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-geographie.glb": {
+  "mesh": [
+   143,
+   44
+  ],
+  "tris": [
+   33880,
+   20790
+  ],
+  "ko": [
+   244,
+   441
+  ],
+  "pistes": [
+   10,
+   10
+  ],
+  "couleur": 44,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-geometrie.glb": {
+  "mesh": [
+   32,
+   14
+  ],
+  "tris": [
+   6564,
+   5610
+  ],
+  "ko": [
+   198,
+   147
+  ],
+  "pistes": [
+   6,
+   6
+  ],
+  "couleur": 14,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-laboratoire.glb": {
+  "mesh": [
+   121,
+   40
+  ],
+  "tris": [
+   50024,
+   24003
+  ],
+  "ko": [
+   279,
+   461
+  ],
+  "pistes": [
+   33,
+   33
+  ],
+  "couleur": 40,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-logique.glb": {
+  "mesh": [
+   67,
+   21
+  ],
+  "tris": [
+   10108,
+   8986
+  ],
+  "ko": [
+   262,
+   251
+  ],
+  "pistes": [
+   10,
+   10
+  ],
+  "couleur": 21,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-londres-imaginaire.glb": {
+  "mesh": [
+   121,
+   42
+  ],
+  "tris": [
+   43300,
+   22856
+  ],
+  "ko": [
+   270,
+   412
+  ],
+  "pistes": [
+   22,
+   22
+  ],
+  "couleur": 42,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-monde.glb": {
+  "mesh": [
+   56,
+   27
+  ],
+  "tris": [
+   37744,
+   19152
+  ],
+  "ko": [
+   207,
+   342
+  ],
+  "pistes": [
+   4,
+   4
+  ],
+  "couleur": 27,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-republique.glb": {
+  "mesh": [
+   124,
+   47
+  ],
+  "tris": [
+   41816,
+   22679
+  ],
+  "ko": [
+   274,
+   454
+  ],
+  "pistes": [
+   10,
+   10
+  ],
+  "couleur": 47,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-securite.glb": {
+  "mesh": [
+   84,
+   29
+  ],
+  "tris": [
+   8728,
+   8194
+  ],
+  "ko": [
+   212,
+   216
+  ],
+  "pistes": [
+   7,
+   7
+  ],
+  "couleur": 29,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-stade.glb": {
+  "mesh": [
+   106,
+   32
+  ],
+  "tris": [
+   28220,
+   18454
+  ],
+  "ko": [
+   327,
+   419
+  ],
+  "pistes": [
+   10,
+   10
+  ],
+  "couleur": 32,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-techno.glb": {
+  "mesh": [
+   76,
+   37
+  ],
+  "tris": [
+   36920,
+   18568
+  ],
+  "ko": [
+   333,
+   419
+  ],
+  "pistes": [
+   11,
+   11
+  ],
+  "couleur": 37,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-temps.glb": {
+  "mesh": [
+   98,
+   28
+  ],
+  "tris": [
+   54940,
+   17112
+  ],
+  "ko": [
+   211,
+   317
+  ],
+  "pistes": [
+   4,
+   4
+  ],
+  "couleur": 28,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-ville.glb": {
+  "mesh": [
+   105,
+   34
+  ],
+  "tris": [
+   26832,
+   17161
+  ],
+  "ko": [
+   265,
+   328
+  ],
+  "pistes": [
+   9,
+   9
+  ],
+  "couleur": 34,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/ile-vivant.glb": {
+  "mesh": [
+   144,
+   78
+  ],
+  "tris": [
+   94640,
+   28171
+  ],
+  "ko": [
+   262,
+   497
+  ],
+  "pistes": [
+   26,
+   26
+  ],
+  "couleur": 78,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/kart-renardeau.glb": {
+  "mesh": [
+   87,
+   40
+  ],
+  "tris": [
+   39476,
+   18674
+  ],
+  "ko": [
+   156,
+   313
+  ],
+  "pistes": [
+   40,
+   40
+  ],
+  "couleur": 30,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": [
+   "fichier ×2.0"
+  ]
+ },
+ "circuit/ligne-arrivee.glb": {
+  "mesh": [
+   114,
+   14
+  ],
+  "tris": [
+   14792,
+   13352
+  ],
+  "ko": [
+   102,
+   228
+  ],
+  "pistes": [
+   6,
+   6
+  ],
+  "couleur": 14,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": [
+   "fichier ×2.2"
+  ]
+ },
+ "circuit/ligne-depart.glb": {
+  "mesh": [
+   54,
+   20
+  ],
+  "tris": [
+   13536,
+   10827
+  ],
+  "ko": [
+   105,
+   171
+  ],
+  "pistes": [
+   8,
+   8
+  ],
+  "couleur": 17,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/medaille-argent.glb": {
+  "mesh": [
+   7,
+   4
+  ],
+  "tris": [
+   1312,
+   1312
+  ],
+  "ko": [
+   36,
+   34
+  ],
+  "pistes": [
+   2,
+   2
+  ],
+  "couleur": 4,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/medaille-bronze.glb": {
+  "mesh": [
+   7,
+   4
+  ],
+  "tris": [
+   1312,
+   1312
+  ],
+  "ko": [
+   36,
+   34
+  ],
+  "pistes": [
+   2,
+   2
+  ],
+  "couleur": 4,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/medaille-or.glb": {
+  "mesh": [
+   7,
+   4
+  ],
+  "tris": [
+   1312,
+   1312
+  ],
+  "ko": [
+   36,
+   34
+  ],
+  "pistes": [
+   2,
+   2
+  ],
+  "couleur": 4,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/panneau-fleche.glb": {
+  "mesh": [
+   7,
+   6
+  ],
+  "tris": [
+   852,
+   772
+  ],
+  "ko": [
+   21,
+   20
+  ],
+  "pistes": [
+   3,
+   3
+  ],
+  "couleur": 6,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/piece-etoile.glb": {
+  "mesh": [
+   4,
+   3
+  ],
+  "tris": [
+   712,
+   712
+  ],
+  "ko": [
+   25,
+   24
+  ],
+  "pistes": [
+   2,
+   2
+  ],
+  "couleur": 3,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/piste-droite.glb": {
+  "mesh": [
+   29,
+   7
+  ],
+  "tris": [
+   3348,
+   3348
+  ],
+  "ko": [
+   35,
+   65
+  ],
+  "pistes": [
+   2,
+   2
+  ],
+  "couleur": 7,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/piste-montee.glb": {
+  "mesh": [
+   34,
+   9
+  ],
+  "tris": [
+   3742,
+   3742
+  ],
+  "ko": [
+   42,
+   77
+  ],
+  "pistes": [
+   2,
+   2
+  ],
+  "couleur": 9,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/piste-pont.glb": {
+  "mesh": [
+   56,
+   13
+  ],
+  "tris": [
+   16896,
+   9064
+  ],
+  "ko": [
+   82,
+   159
+  ],
+  "pistes": [
+   8,
+   8
+  ],
+  "couleur": 13,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/piste-tunnel.glb": {
+  "mesh": [
+   31,
+   15
+  ],
+  "tris": [
+   15716,
+   6545
+  ],
+  "ko": [
+   67,
+   122
+  ],
+  "pistes": [
+   3,
+   3
+  ],
+  "couleur": 15,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/piste-virage.glb": {
+  "mesh": [
+   26,
+   8
+  ],
+  "tris": [
+   3764,
+   3287
+  ],
+  "ko": [
+   67,
+   70
+  ],
+  "pistes": [
+   2,
+   2
+  ],
+  "couleur": 8,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/plaque-turbo.glb": {
+  "mesh": [
+   8,
+   6
+  ],
+  "tris": [
+   720,
+   720
+  ],
+  "ko": [
+   18,
+   18
+  ],
+  "pistes": [
+   3,
+   3
+  ],
+  "couleur": 3,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "circuit/pneus-empiles.glb": {
+  "mesh": [
+   5,
+   4
+  ],
+  "tris": [
+   1920,
+   1920
+  ],
+  "ko": [
+   12,
+   31
+  ],
+  "pistes": [
+   1,
+   1
+  ],
+  "couleur": 4,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": [
+   "fichier ×2.5"
+  ]
+ },
+ "circuit/stand-jeu.glb": {
+  "mesh": [
+   54,
+   36
+  ],
+  "tris": [
+   29916,
+   19353
+  ],
+  "ko": [
+   119,
+   198
+  ],
+  "pistes": [
+   31,
+   31
+  ],
+  "couleur": 11,
+  "err_anim": 0.0,
+  "err_repos": 6e-05,
+  "problemes": []
+ },
+ "circuit/tribune.glb": {
+  "mesh": [
+   41,
+   15
+  ],
+  "tris": [
+   5548,
+   5548
+  ],
+  "ko": [
+   61,
+   108
+  ],
+  "pistes": [
+   6,
+   6
+  ],
+  "couleur": 15,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/bille.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   7951,
+   5720
+  ],
+  "ko": [
+   195,
+   175
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/bocal-ferme.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   7919,
+   5475
+  ],
+  "ko": [
+   220,
+   210
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/bocal-ouvert.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   7958,
+   5850
+  ],
+  "ko": [
+   192,
+   169
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/boite-fermee.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   15983,
+   11933
+  ],
+  "ko": [
+   374,
+   336
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/boite-ouverte.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   7998,
+   5962
+  ],
+  "ko": [
+   183,
+   161
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/bonbon.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   5222,
+   3911
+  ],
+  "ko": [
+   204,
+   189
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/champignon.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   7975,
+   5742
+  ],
+  "ko": [
+   206,
+   188
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/coccinelle.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   6316,
+   4736
+  ],
+  "ko": [
+   198,
+   179
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/crayon.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   6000,
+   4500
+  ],
+  "ko": [
+   153,
+   130
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/crepe.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   6000,
+   4500
+  ],
+  "ko": [
+   151,
+   127
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/domino.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   7200,
+   5386
+  ],
+  "ko": [
+   195,
+   170
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/etoile.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   6028,
+   4515
+  ],
+  "ko": [
+   163,
+   142
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/gobelet.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   7983,
+   5907
+  ],
+  "ko": [
+   192,
+   169
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/lampion.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   7959,
+   5706
+  ],
+  "ko": [
+   184,
+   168
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/luciole.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   7896,
+   5525
+  ],
+  "ko": [
+   199,
+   187
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/papillon.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   7802,
+   5426
+  ],
+  "ko": [
+   201,
+   191
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/poisson.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   7970,
+   5714
+  ],
+  "ko": [
+   194,
+   178
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/pomme.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   7949,
+   5737
+  ],
+  "ko": [
+   202,
+   184
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/sachet-ferme.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   9980,
+   7109
+  ],
+  "ko": [
+   381,
+   359
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/sachet-ouvert.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   8894,
+   6354
+  ],
+  "ko": [
+   325,
+   302
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets/voiture.glb": {
+  "mesh": [
+   1,
+   1
+  ],
+  "tris": [
+   9674,
+   5945
+  ],
+  "ko": [
+   278,
+   283
+  ],
+  "pistes": [
+   0,
+   0
+  ],
+  "couleur": 1,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/arbre.glb": {
+  "mesh": [
+   32,
+   20
+  ],
+  "tris": [
+   28840,
+   10700
+  ],
+  "ko": [
+   119,
+   198
+  ],
+  "pistes": [
+   54,
+   56
+  ],
+  "couleur": 18,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/avion.glb": {
+  "mesh": [
+   26,
+   20
+  ],
+  "tris": [
+   17936,
+   7941
+  ],
+  "ko": [
+   217,
+   161
+  ],
+  "pistes": [
+   42,
+   42
+  ],
+  "couleur": 18,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/banane.glb": {
+  "mesh": [
+   27,
+   20
+  ],
+  "tris": [
+   23896,
+   9058
+  ],
+  "ko": [
+   150,
+   186
+  ],
+  "pistes": [
+   62,
+   64
+  ],
+  "couleur": 18,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/bonnet.glb": {
+  "mesh": [
+   43,
+   18
+  ],
+  "tris": [
+   21044,
+   9755
+  ],
+  "ko": [
+   163,
+   207
+  ],
+  "pistes": [
+   44,
+   44
+  ],
+  "couleur": 16,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/botte.glb": {
+  "mesh": [
+   26,
+   20
+  ],
+  "tris": [
+   7348,
+   6202
+  ],
+  "ko": [
+   150,
+   144
+  ],
+  "pistes": [
+   44,
+   44
+  ],
+  "couleur": 18,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/carotte.glb": {
+  "mesh": [
+   30,
+   20
+  ],
+  "tris": [
+   8964,
+   7479
+  ],
+  "ko": [
+   129,
+   177
+  ],
+  "pistes": [
+   62,
+   64
+  ],
+  "couleur": 18,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/cartable.glb": {
+  "mesh": [
+   28,
+   20
+  ],
+  "tris": [
+   21568,
+   9266
+  ],
+  "ko": [
+   241,
+   185
+  ],
+  "pistes": [
+   54,
+   56
+  ],
+  "couleur": 18,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/casque.glb": {
+  "mesh": [
+   27,
+   21
+  ],
+  "tris": [
+   7964,
+   6350
+  ],
+  "ko": [
+   140,
+   151
+  ],
+  "pistes": [
+   50,
+   52
+  ],
+  "couleur": 19,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/casserole.glb": {
+  "mesh": [
+   27,
+   20
+  ],
+  "tris": [
+   6912,
+   6234
+  ],
+  "ko": [
+   140,
+   157
+  ],
+  "pistes": [
+   54,
+   54
+  ],
+  "couleur": 18,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/cavalier-echecs.glb": {
+  "mesh": [
+   40,
+   25
+  ],
+  "tris": [
+   11248,
+   8777
+  ],
+  "ko": [
+   160,
+   215
+  ],
+  "pistes": [
+   68,
+   72
+  ],
+  "couleur": 23,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/chapeau.glb": {
+  "mesh": [
+   23,
+   18
+  ],
+  "tris": [
+   19432,
+   7987
+  ],
+  "ko": [
+   112,
+   150
+  ],
+  "pistes": [
+   44,
+   44
+  ],
+  "couleur": 16,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/chaussure.glb": {
+  "mesh": [
+   28,
+   18
+  ],
+  "tris": [
+   20580,
+   9380
+  ],
+  "ko": [
+   220,
+   182
+  ],
+  "pistes": [
+   44,
+   44
+  ],
+  "couleur": 16,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/chocolat.glb": {
+  "mesh": [
+   28,
+   20
+  ],
+  "tris": [
+   21308,
+   9964
+  ],
+  "ko": [
+   227,
+   192
+  ],
+  "pistes": [
+   54,
+   56
+  ],
+  "couleur": 18,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/ciseaux.glb": {
+  "mesh": [
+   21,
+   17
+  ],
+  "tris": [
+   13152,
+   6040
+  ],
+  "ko": [
+   197,
+   152
+  ],
+  "pistes": [
+   56,
+   56
+  ],
+  "couleur": 15,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/citron.glb": {
+  "mesh": [
+   26,
+   19
+  ],
+  "tris": [
+   23112,
+   9292
+  ],
+  "ko": [
+   130,
+   184
+  ],
+  "pistes": [
+   62,
+   64
+  ],
+  "couleur": 17,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/citrouille.glb": {
+  "mesh": [
+   33,
+   21
+  ],
+  "tris": [
+   10320,
+   9537
+  ],
+  "ko": [
+   136,
+   210
+  ],
+  "pistes": [
+   62,
+   64
+  ],
+  "couleur": 19,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/cle.glb": {
+  "mesh": [
+   25,
+   17
+  ],
+  "tris": [
+   20464,
+   8554
+  ],
+  "ko": [
+   189,
+   175
+  ],
+  "pistes": [
+   54,
+   56
+  ],
+  "couleur": 15,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/coffre.glb": {
+  "mesh": [
+   28,
+   19
+  ],
+  "tris": [
+   20696,
+   9251
+  ],
+  "ko": [
+   194,
+   179
+  ],
+  "pistes": [
+   46,
+   46
+  ],
+  "couleur": 17,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/couronne.glb": {
+  "mesh": [
+   37,
+   20
+  ],
+  "tris": [
+   8280,
+   7602
+  ],
+  "ko": [
+   109,
+   156
+  ],
+  "pistes": [
+   36,
+   36
+  ],
+  "couleur": 18,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/dame-echecs.glb": {
+  "mesh": [
+   33,
+   21
+  ],
+  "tris": [
+   10152,
+   8014
+  ],
+  "ko": [
+   167,
+   194
+  ],
+  "pistes": [
+   62,
+   64
+  ],
+  "couleur": 19,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/feu-tricolore.glb": {
+  "mesh": [
+   36,
+   27
+  ],
+  "tris": [
+   10540,
+   9805
+  ],
+  "ko": [
+   166,
+   220
+  ],
+  "pistes": [
+   84,
+   86
+  ],
+  "couleur": 25,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/feuille.glb": {
+  "mesh": [
+   29,
+   19
+  ],
+  "tris": [
+   25064,
+   9804
+  ],
+  "ko": [
+   135,
+   199
+  ],
+  "pistes": [
+   62,
+   64
+  ],
+  "couleur": 17,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/fleur.glb": {
+  "mesh": [
+   29,
+   19
+  ],
+  "tris": [
+   25968,
+   9581
+  ],
+  "ko": [
+   120,
+   191
+  ],
+  "pistes": [
+   56,
+   58
+  ],
+  "couleur": 17,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/fou-echecs.glb": {
+  "mesh": [
+   27,
+   20
+  ],
+  "tris": [
+   8892,
+   6878
+  ],
+  "ko": [
+   159,
+   166
+  ],
+  "pistes": [
+   54,
+   56
+  ],
+  "couleur": 18,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/fouet.glb": {
+  "mesh": [
+   30,
+   19
+  ],
+  "tris": [
+   8376,
+   7123
+  ],
+  "ko": [
+   117,
+   176
+  ],
+  "pistes": [
+   60,
+   62
+  ],
+  "couleur": 17,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/fraise.glb": {
+  "mesh": [
+   37,
+   20
+  ],
+  "tris": [
+   34192,
+   12359
+  ],
+  "ko": [
+   169,
+   232
+  ],
+  "pistes": [
+   62,
+   64
+  ],
+  "couleur": 18,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/fromage.glb": {
+  "mesh": [
+   31,
+   19
+  ],
+  "tris": [
+   7296,
+   6246
+  ],
+  "ko": [
+   107,
+   158
+  ],
+  "pistes": [
+   54,
+   56
+  ],
+  "couleur": 17,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/fusee.glb": {
+  "mesh": [
+   26,
+   19
+  ],
+  "tris": [
+   18068,
+   7810
+  ],
+  "ko": [
+   153,
+   162
+  ],
+  "pistes": [
+   44,
+   44
+  ],
+  "couleur": 17,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/lampe.glb": {
+  "mesh": [
+   22,
+   16
+  ],
+  "tris": [
+   17624,
+   7518
+  ],
+  "ko": [
+   105,
+   137
+  ],
+  "pistes": [
+   36,
+   36
+  ],
+  "couleur": 14,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/lit.glb": {
+  "mesh": [
+   26,
+   19
+  ],
+  "tris": [
+   16632,
+   8181
+  ],
+  "ko": [
+   264,
+   159
+  ],
+  "pistes": [
+   36,
+   36
+  ],
+  "couleur": 17,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/livre.glb": {
+  "mesh": [
+   28,
+   21
+  ],
+  "tris": [
+   6540,
+   6330
+  ],
+  "ko": [
+   147,
+   164
+  ],
+  "pistes": [
+   62,
+   64
+  ],
+  "couleur": 19,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/melon.glb": {
+  "mesh": [
+   28,
+   19
+  ],
+  "tris": [
+   24624,
+   9820
+  ],
+  "ko": [
+   145,
+   192
+  ],
+  "pistes": [
+   62,
+   64
+  ],
+  "couleur": 17,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/montre.glb": {
+  "mesh": [
+   43,
+   22
+  ],
+  "tris": [
+   35180,
+   11934
+  ],
+  "ko": [
+   264,
+   227
+  ],
+  "pistes": [
+   54,
+   56
+  ],
+  "couleur": 20,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/nid.glb": {
+  "mesh": [
+   31,
+   18
+  ],
+  "tris": [
+   18920,
+   8248
+  ],
+  "ko": [
+   123,
+   168
+  ],
+  "pistes": [
+   46,
+   46
+  ],
+  "couleur": 16,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/nuage.glb": {
+  "mesh": [
+   29,
+   17
+  ],
+  "tris": [
+   24112,
+   9370
+  ],
+  "ko": [
+   122,
+   190
+  ],
+  "pistes": [
+   58,
+   60
+  ],
+  "couleur": 15,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/orange.glb": {
+  "mesh": [
+   33,
+   20
+  ],
+  "tris": [
+   29776,
+   10714
+  ],
+  "ko": [
+   132,
+   204
+  ],
+  "pistes": [
+   62,
+   64
+  ],
+  "couleur": 18,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/pain.glb": {
+  "mesh": [
+   27,
+   19
+  ],
+  "tris": [
+   24268,
+   9627
+  ],
+  "ko": [
+   140,
+   183
+  ],
+  "pistes": [
+   54,
+   56
+  ],
+  "couleur": 17,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/panier.glb": {
+  "mesh": [
+   26,
+   21
+  ],
+  "tris": [
+   20704,
+   8523
+  ],
+  "ko": [
+   171,
+   166
+  ],
+  "pistes": [
+   46,
+   46
+  ],
+  "couleur": 19,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/pantalon.glb": {
+  "mesh": [
+   30,
+   21
+  ],
+  "tris": [
+   22428,
+   10034
+  ],
+  "ko": [
+   271,
+   200
+  ],
+  "pistes": [
+   54,
+   56
+  ],
+  "couleur": 19,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/parapluie.glb": {
+  "mesh": [
+   29,
+   18
+  ],
+  "tris": [
+   23444,
+   9432
+  ],
+  "ko": [
+   133,
+   179
+  ],
+  "pistes": [
+   44,
+   44
+  ],
+  "couleur": 16,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/piece.glb": {
+  "mesh": [
+   27,
+   20
+  ],
+  "tris": [
+   6768,
+   6558
+  ],
+  "ko": [
+   119,
+   168
+  ],
+  "pistes": [
+   62,
+   64
+  ],
+  "couleur": 18,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/pion.glb": {
+  "mesh": [
+   25,
+   19
+  ],
+  "tris": [
+   8472,
+   6764
+  ],
+  "ko": [
+   134,
+   161
+  ],
+  "pistes": [
+   54,
+   56
+  ],
+  "couleur": 17,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/plume.glb": {
+  "mesh": [
+   26,
+   18
+  ],
+  "tris": [
+   21352,
+   8464
+  ],
+  "ko": [
+   96,
+   154
+  ],
+  "pistes": [
+   36,
+   36
+  ],
+  "couleur": 16,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/poireau.glb": {
+  "mesh": [
+   35,
+   22
+  ],
+  "tris": [
+   9772,
+   7113
+  ],
+  "ko": [
+   154,
+   186
+  ],
+  "pistes": [
+   62,
+   64
+  ],
+  "couleur": 20,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/porte-monnaie.glb": {
+  "mesh": [
+   27,
+   19
+  ],
+  "tris": [
+   7560,
+   6462
+  ],
+  "ko": [
+   129,
+   166
+  ],
+  "pistes": [
+   62,
+   64
+  ],
+  "couleur": 17,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/poupee.glb": {
+  "mesh": [
+   36,
+   26
+  ],
+  "tris": [
+   32256,
+   11996
+  ],
+  "ko": [
+   166,
+   240
+  ],
+  "pistes": [
+   76,
+   80
+  ],
+  "couleur": 24,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/regle.glb": {
+  "mesh": [
+   34,
+   19
+  ],
+  "tris": [
+   23760,
+   9418
+  ],
+  "ko": [
+   198,
+   189
+  ],
+  "pistes": [
+   54,
+   56
+  ],
+  "couleur": 17,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/robot.glb": {
+  "mesh": [
+   32,
+   26
+  ],
+  "tris": [
+   22996,
+   10111
+  ],
+  "ko": [
+   269,
+   226
+  ],
+  "pistes": [
+   78,
+   82
+  ],
+  "couleur": 24,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/roi-echecs.glb": {
+  "mesh": [
+   29,
+   21
+  ],
+  "tris": [
+   9804,
+   7666
+  ],
+  "ko": [
+   191,
+   188
+  ],
+  "pistes": [
+   62,
+   64
+  ],
+  "couleur": 19,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/sac-a-dos.glb": {
+  "mesh": [
+   30,
+   21
+  ],
+  "tris": [
+   22820,
+   10392
+  ],
+  "ko": [
+   289,
+   214
+  ],
+  "pistes": [
+   68,
+   72
+  ],
+  "couleur": 19,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/soulier.glb": {
+  "mesh": [
+   26,
+   17
+  ],
+  "tris": [
+   6716,
+   4731
+  ],
+  "ko": [
+   174,
+   130
+  ],
+  "pistes": [
+   44,
+   44
+  ],
+  "couleur": 15,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/table.glb": {
+  "mesh": [
+   24,
+   15
+  ],
+  "tris": [
+   17988,
+   7882
+  ],
+  "ko": [
+   119,
+   145
+  ],
+  "pistes": [
+   36,
+   36
+  ],
+  "couleur": 13,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/tambour.glb": {
+  "mesh": [
+   34,
+   22
+  ],
+  "tris": [
+   19672,
+   8838
+  ],
+  "ko": [
+   139,
+   189
+  ],
+  "pistes": [
+   56,
+   56
+  ],
+  "couleur": 20,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/tasse.glb": {
+  "mesh": [
+   24,
+   18
+  ],
+  "tris": [
+   19584,
+   8131
+  ],
+  "ko": [
+   139,
+   158
+  ],
+  "pistes": [
+   44,
+   44
+  ],
+  "couleur": 16,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/telephone.glb": {
+  "mesh": [
+   28,
+   20
+  ],
+  "tris": [
+   6720,
+   6195
+  ],
+  "ko": [
+   126,
+   153
+  ],
+  "pistes": [
+   54,
+   56
+  ],
+  "couleur": 18,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/tirelire.glb": {
+  "mesh": [
+   32,
+   22
+  ],
+  "tris": [
+   6732,
+   5844
+  ],
+  "ko": [
+   138,
+   161
+  ],
+  "pistes": [
+   58,
+   60
+  ],
+  "couleur": 20,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/toque.glb": {
+  "mesh": [
+   38,
+   17
+  ],
+  "tris": [
+   9392,
+   8246
+  ],
+  "ko": [
+   113,
+   176
+  ],
+  "pistes": [
+   44,
+   44
+  ],
+  "couleur": 15,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/tour-echecs.glb": {
+  "mesh": [
+   31,
+   18
+  ],
+  "tris": [
+   8632,
+   7547
+  ],
+  "ko": [
+   149,
+   172
+  ],
+  "pistes": [
+   54,
+   56
+  ],
+  "couleur": 16,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/train.glb": {
+  "mesh": [
+   45,
+   28
+  ],
+  "tris": [
+   32224,
+   11785
+  ],
+  "ko": [
+   269,
+   233
+  ],
+  "pistes": [
+   62,
+   62
+  ],
+  "couleur": 26,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "objets-anim/velo.glb": {
+  "mesh": [
+   49,
+   29
+  ],
+  "tris": [
+   8492,
+   6511
+  ],
+  "ko": [
+   159,
+   172
+  ],
+  "pistes": [
+   64,
+   64
+  ],
+  "couleur": 27,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "animaux/canard.glb": {
+  "mesh": [
+   27,
+   18
+  ],
+  "tris": [
+   32832,
+   10940
+  ],
+  "ko": [
+   116,
+   199
+  ],
+  "pistes": [
+   56,
+   58
+  ],
+  "couleur": 18,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "animaux/cochon.glb": {
+  "mesh": [
+   29,
+   21
+  ],
+  "tris": [
+   30080,
+   9930
+  ],
+  "ko": [
+   173,
+   220
+  ],
+  "pistes": [
+   75,
+   79
+  ],
+  "couleur": 21,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "animaux/lion.glb": {
+  "mesh": [
+   44,
+   26
+  ],
+  "tris": [
+   51376,
+   17097
+  ],
+  "ko": [
+   158,
+   313
+  ],
+  "pistes": [
+   75,
+   79
+  ],
+  "couleur": 26,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "animaux/loup.glb": {
+  "mesh": [
+   32,
+   25
+  ],
+  "tris": [
+   33248,
+   10849
+  ],
+  "ko": [
+   155,
+   233
+  ],
+  "pistes": [
+   75,
+   79
+  ],
+  "couleur": 25,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "animaux/mouton.glb": {
+  "mesh": [
+   60,
+   21
+  ],
+  "tris": [
+   67520,
+   18730
+  ],
+  "ko": [
+   133,
+   323
+  ],
+  "pistes": [
+   57,
+   59
+  ],
+  "couleur": 19,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": [
+   "fichier ×2.4"
+  ]
+ },
+ "animaux/poule.glb": {
+  "mesh": [
+   29,
+   19
+  ],
+  "tris": [
+   34104,
+   11420
+  ],
+  "ko": [
+   122,
+   213
+  ],
+  "pistes": [
+   56,
+   58
+  ],
+  "couleur": 19,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "animaux/poussin.glb": {
+  "mesh": [
+   26,
+   18
+  ],
+  "tris": [
+   30456,
+   10148
+  ],
+  "ko": [
+   121,
+   194
+  ],
+  "pistes": [
+   56,
+   58
+  ],
+  "couleur": 18,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "animaux/souris.glb": {
+  "mesh": [
+   31,
+   24
+  ],
+  "tris": [
+   34732,
+   11541
+  ],
+  "ko": [
+   163,
+   234
+  ],
+  "pistes": [
+   75,
+   79
+  ],
+  "couleur": 24,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "animaux/tortue.glb": {
+  "mesh": [
+   31,
+   21
+  ],
+  "tris": [
+   35512,
+   13874
+  ],
+  "ko": [
+   128,
+   229
+  ],
+  "pistes": [
+   56,
+   58
+  ],
+  "couleur": 19,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ },
+ "animaux/vache.glb": {
+  "mesh": [
+   35,
+   25
+  ],
+  "tris": [
+   38112,
+   12672
+  ],
+  "ko": [
+   161,
+   254
+  ],
+  "pistes": [
+   75,
+   79
+  ],
+  "couleur": 25,
+  "err_anim": 0.0,
+  "err_repos": 0.0,
+  "problemes": []
+ }
+}

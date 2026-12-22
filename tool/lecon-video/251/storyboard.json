@@ -5,7 +5,7 @@
  "couleur": "#7754BC",
  "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -247,7 +247,7 @@
   {
    "clip": "scene-8",
    "chapitre": "Le savais-tu ?",
-   "texte": "[excited] Le savais-tu ? En France, les associations sont organisées par une loi du 1er juillet 1901. On parle souvent d'associations loi 1901 !",
+   "texte": "[excited] Le savais-tu ? En France, les associations sont organisées par une loi du premier juillet 1901. On parle souvent d'associations loi 1901 !",
    "image": "assets/images/emc/cours-251.webp",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -280,7 +280,7 @@
     },
     {
      "type": "badge",
-     "au": "1er",
+     "au": "premier",
      "texte": "1er juillet 1901",
      "x": 0.3,
      "y": 0.78,

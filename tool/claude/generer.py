@@ -505,6 +505,64 @@ def cmd_integrer_reponses(c, e, args):
         sys.exit(1)
 
 
+def schema_relecture():
+    return {"type": "object", "additionalProperties": False, "required": ["exacte", "texte", "remarque"], "properties": {
+        "exacte": {"type": "boolean", "description": "true si le contenu est exact et sans danger pour un enfant"},
+        "texte": {"type": "string", "description": "la réponse finale, prête à être montrée"},
+        "remarque": {"type": "string", "description": "ce qui a été changé et pourquoi, ou « aucune »"}}}
+
+
+def systeme_relecture():
+    return (
+        systeme_reponses() + "\n\nTA TÂCHE ICI : tu relis une réponse déjà écrite à cette phrase magique. Vérifie chaque fait "
+        "(nombres, dates, noms, sciences), la sécurité pour un enfant, le respect de la forme demandée et des règles "
+        "ci-dessus. Rends dans « texte » la réponse finale : identique si elle est bonne ; sinon corrigée au plus près, en "
+        "gardant le ton et la forme. Si elle dépasse 180 mots, raccourcis-la à 170 mots au plus sans perdre l'essentiel. "
+        "« exacte » vaut false seulement s'il restait une erreur que tu n'as pas pu corriger.")
+
+
+def cmd_relire_reponses(c, e, args):
+    """Relit toutes les réponses brutes (faits, sécurité, forme, 180 mots) et écrit reponses-relues/lot-api-relecture.json."""
+    d = {str(a["num"]): a for a in json.loads(IA_ENFANTS.read_text())["activites"]}
+    brutes = json.loads(REPONSES_BRUTES.read_text())
+    sysr = [{"type": "text", "text": systeme_relecture(), "cache_control": {"type": "ephemeral"}}]
+    requetes = []
+    for num, t in brutes.items():
+        if args.seulement and num not in args.seulement or num not in d:
+            continue
+        a = d[num]
+        demande = (f"Leçon « {a['titre']} », {a['age']}.\nCe que la leçon explique : {re.sub(r'<[^>]+>', '', a['explication'])}\n\n"
+                   f"Phrase magique :\n{a['magique']}\n\nRéponse à relire :\n{t}")
+        requetes.append(Request(custom_id=f"rel-{num}", params=MessageCreateParamsNonStreaming(
+            model=args.modele, max_tokens=6000, system=sysr, messages=[{"role": "user", "content": demande}],
+            output_config={"effort": args.effort, "format": {"type": "json_schema", "schema": schema_relecture()}})))
+    if args.simuler:
+        return simuler("relire-reponses", requetes, args, sortie_par_demande=420, ttl="5m")
+    id_lot = lancer_lot(c, e, "relire-reponses", requetes)
+    attendre_lot(c, id_lot)
+    relues, notes = {}, {}
+    for r in c.messages.batches.results(id_lot):
+        if r.result.type != "succeeded":
+            print(r.custom_id, r.result.type)
+            continue
+        compter(e, "relire-reponses", r.result.message.usage, True)
+        try:
+            j = json.loads(texte(r.result.message))
+        except Exception as x:  # noqa: BLE001 - on note et on continue
+            print(r.custom_id, x)
+            continue
+        num = r.custom_id[4:]
+        notes[num] = {"exacte": j["exacte"], "remarque": j["remarque"]}
+        if j["exacte"]:
+            relues[num] = j["texte"].strip()
+    (ICI / "reponses-relues" / "lot-api-relecture.json").write_text(
+        json.dumps(dict(sorted(relues.items(), key=lambda kv: int(kv[0]))), ensure_ascii=False, indent=1) + "\n")
+    (ICI / "reponses-relues" / "relecture-notes.json").write_text(
+        json.dumps(dict(sorted(notes.items(), key=lambda kv: int(kv[0]))), ensure_ascii=False, indent=1) + "\n")
+    recupere(e, id_lot)
+    print(f"{len(relues)} réponses relues et retenues, {len(notes) - len(relues)} écartées (voir relecture-notes.json)")
+
+
 def jetons(texte_):
     """Estimation sans appel : ~3 caractères par jeton (français et code, tokenizer récent)."""
     return len(texte_) // 3
@@ -572,7 +630,7 @@ def cmd_bilan(c, e, args):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("commande", choices=["cours", "integrer-cours", "jeux", "corriger", "integrer-jeux", "reponses-ia", "integrer-reponses", "bilan"])
+    p.add_argument("commande", choices=["cours", "integrer-cours", "jeux", "corriger", "integrer-jeux", "reponses-ia", "relire-reponses", "integrer-reponses", "bilan"])
     p.add_argument("--modele", default="claude-opus-5-5")
     p.add_argument("--effort", default="high")
     p.add_argument("--espace")
@@ -580,7 +638,7 @@ if __name__ == "__main__":
     p.add_argument("--simuler", action="store_true", help="cours, jeux : liste les demandes et estime le coût, sans appeler l'API")
     a = p.parse_args()
     e = etat()
-    besoin_api = a.commande in ("cours", "jeux", "corriger", "reponses-ia") and not a.simuler
+    besoin_api = a.commande in ("cours", "jeux", "corriger", "reponses-ia", "relire-reponses") and not a.simuler
     globals()["cmd_" + a.commande.replace("-", "_")](client(a) if besoin_api else None, e, a)
     if not a.simuler:
         sauver(e)

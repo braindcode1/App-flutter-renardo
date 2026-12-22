@@ -5,7 +5,7 @@
  "couleur": "#7754BC",
  "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -246,8 +246,8 @@
      "type": "duree",
      "au": "18",
      "texte": "18 ans",
-     "x": 0.8,
-     "y": 0.12
+     "x": 0.06,
+     "y": 0.1
     },
     {
      "type": "puces",

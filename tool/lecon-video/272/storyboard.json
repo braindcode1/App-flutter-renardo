@@ -5,7 +5,7 @@
  "couleur": "#B27800",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -139,14 +139,14 @@
      "au": "l'ocre",
      "texte": "Ocre : rouge, jaune",
      "x": 0.06,
-     "y": 0.78,
+     "y": 0.27,
      "couleur": "#E0393E"
     },
     {
      "type": "badge",
      "au": "charbon",
      "texte": "Charbon, manganèse : noir",
-     "x": 0.5,
+     "x": 0.3,
      "y": 0.78,
      "couleur": "#7A4FC9"
     }
