@@ -11,7 +11,7 @@
    "clip": "scene-1",
    "chapitre": "Leçon 219",
    "texte": "[excited] Bonjour ! Aujourd'hui, on part à la découverte de l'air. On ne le voit pas, mais il existe ! C'est parti !",
-   "image": "assets/images/chimie/cours-219.webp",
+   "image": "lecon-219-bulles",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "Partout autour de nous",
    "texte": "[curious] On ne voit pas l'air, mais il est partout autour de nous. Alors, comment savoir qu'il est là ?",
-   "image": "assets/images/chimie/cours-219.webp",
+   "image": "lecon-219-souffle-vent",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -207,7 +207,7 @@
    "clip": "scene-7",
    "chapitre": "4 · Un gaz",
    "texte": "[excited] L'air est un gaz, et c'est bien de la matière. Il contient surtout un gaz appelé azote, et environ un cinquième d'oxygène.",
-   "image": "assets/images/chimie/cours-219.webp",
+   "image": "lecon-219-ballon",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -275,7 +275,7 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/chimie/cours-219.webp",
+       "image": "lecon-219-souffle-vent",
        "texte": "On le sent",
        "detail": "souffle sur ta main",
        "au": "sent."
