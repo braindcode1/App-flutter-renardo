@@ -46,6 +46,13 @@ android {
         }
     }
 
+    // Vidéos de cours : un paquet à part dans le bundle Google Play, directement dedans pour un APK (qui n'a pas de paquets) :
+    //   flutter build apk --android-project-arg=videosDansApk=true
+    assetPacks += listOf(":videos_cours")
+    if (project.hasProperty("videosDansApk")) {
+        sourceSets.getByName("main").assets.srcDir("../videos_cours/src/main/assets")
+    }
+
     buildTypes {
         release {
             // Sans clé (poste de développement, PR) : signature de débogage, APK de test seulement.

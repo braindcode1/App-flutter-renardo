@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 /// Contenu du livre « L'IA pour les enfants » (assets/data/ia-enfants.json).
@@ -59,6 +60,7 @@ class Activite {
         voix = j['voix'] as String? ?? '',
         image = j['image'] as String?,
         reponseIa = j['reponse_ia'] as String?,
+        video = j['video'] as bool? ?? false,
         apprendre = j['apprendre'] as String,
         explication = j['explication'] as String,
         savais = j['savais'] as String,
@@ -81,6 +83,9 @@ class Activite {
   /// La réponse d'une I.A. à la phrase magique, préparée à l'avance (assets/data/reponses-ia.json) : rien à copier,
   /// aucune connexion.
   final String? reponseIa;
+
+  /// Vrai si la vidéo de cours (`lecon-34.mp4`) est dans l'application.
+  final bool video;
   final List<String> etapes, items;
   final List<bool> reponses;
 
@@ -145,14 +150,14 @@ class Contenu {
   Chapitre chapitre(int n) => chapitres.firstWhere((c) => c.n == n);
 
   /// [reponsesIa] : le contenu de assets/data/reponses-ia.json (numéro de l'activité → réponse de l'I.A.).
-  static Contenu depuisJson(String texte, {String? reponsesIa}) {
+  static Contenu depuisJson(String texte, {String? reponsesIa, Set<int> videos = const {}}) {
     final j = jsonDecode(texte) as Map<String, dynamic>;
     final ia = reponsesIa == null ? const <String, dynamic>{} : jsonDecode(reponsesIa) as Map<String, dynamic>;
     return Contenu._(
       [for (final c in j['chapitres'] as List) Chapitre.fromJson(c as Map<String, dynamic>)],
       [
         for (final a in j['activites'] as List)
-          Activite.fromJson({...a as Map<String, dynamic>, if (ia['${a['num']}'] != null) 'reponse_ia': ia['${a['num']}']}),
+          Activite.fromJson({...a as Map<String, dynamic>, if (ia['${a['num']}'] != null) 'reponse_ia': ia['${a['num']}'], 'video': videos.contains(a['num'])}),
       ],
       [for (final r in j['regles'] as List) Regle(r['titre'] as String, r['texte'] as String)],
       [for (final l in j['lexique'] as List) (l['mot'] as String, l['definition'] as String)],
@@ -168,7 +173,16 @@ class Contenu {
     } catch (_) {
       // pas encore de réponses préparées : la phrase magique reste à taper
     }
-    return depuisJson(await b.loadString('assets/data/ia-enfants.json'), reponsesIa: ia);
+    var videos = <int>{};
+    // les fichiers vidéo ne sont rangés que dans la version Android (android/videos_cours)
+    if (defaultTargetPlatform == TargetPlatform.android) {
+      try {
+        videos = (jsonDecode(await b.loadString('assets/data/videos-cours.json')) as List).cast<int>().toSet();
+      } catch (_) {
+        // pas de vidéo : la leçon animée
+      }
+    }
+    return depuisJson(await b.loadString('assets/data/ia-enfants.json'), reponsesIa: ia, videos: videos);
   }
 }
 

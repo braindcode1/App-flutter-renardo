@@ -489,6 +489,37 @@ void main() {
       expect(find.byType(EcranVideoLecon), findsNothing);
     });
 
+    testWidgets('une leçon avec vidéo de cours montre la vidéo, et la leçon animée si elle est illisible', (t) async {
+      final p = await progresAvec({'accueil_vu_v1': true});
+      final texte = File('assets/data/ia-enfants.json').readAsStringSync();
+      final avecVideo = Contenu.depuisJson(texte, videos: {34});
+      expect(avecVideo.activites.where((a) => a.video).map((a) => a.num), [34]);
+      final a = avecVideo.activites.firstWhere((a) => a.num == 34);
+      await t.pumpWidget(MaterialApp(home: EcranActivite(contenu: avecVideo, progres: p, activite: a)));
+      expect(find.byKey(const Key('video-cours')), findsOneWidget);
+      expect(find.text('Regarder la vidéo'), findsOneWidget);
+      expect(find.byKey(const Key('lecon-animee')), findsNothing);
+      // pas de lecteur vidéo dans les tests : l'ouverture échoue, la leçon animée prend la place
+      await t.ensureVisible(find.byKey(const Key('video-cours')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('video-cours')));
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('video-cours')), findsNothing);
+      expect(find.byKey(const Key('lecon-animee')), findsOneWidget);
+    });
+
+    test('chaque vidéo de cours annoncée est rangée dans la version Android, et rien d\'autre', () {
+      final liste = (jsonDecode(File('assets/data/videos-cours.json').readAsStringSync()) as List).cast<int>();
+      final dossier = Directory('android/videos_cours/src/main/assets/flutter_assets/assets/videos');
+      final fichiers = dossier.listSync().map((f) => f.uri.pathSegments.last).toSet();
+      expect(fichiers, {for (final n in liste) 'lecon-$n.mp4'});
+      final nums = contenu.activites.map((a) => a.num).toSet();
+      expect(liste.where((n) => !nums.contains(n)), isEmpty);
+      for (final f in dossier.listSync()) {
+        expect((f as File).lengthSync(), inInclusiveRange(500000, 8000000), reason: f.path);
+      }
+    });
+
     testWidgets('une leçon : animation à la place du texte, secret à découvrir, réponse de l\'I.A. enregistrée', (t) async {
       telephone(t);
       final p = await progresAvec({'accueil_vu_v1': true});

@@ -1,0 +1,225 @@
+import 'dart:async';
+
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:video_player/video_player.dart';
+
+import '../app/theme.dart';
+import '../data/contenu.dart';
+import 'voix.dart';
+
+/// La vidéo de cours d'une leçon, présentée par Renardeau : un fichier rangé dans l'application, lu sans connexion.
+/// La vidéo n'est ouverte qu'au premier appui. Si le téléphone ne sait pas la lire, [secours] est appelé et la page
+/// montre la leçon animée à la place.
+class VideoCours extends StatefulWidget {
+  const VideoCours({super.key, required this.activite, required this.couleur, required this.secours});
+  final Activite activite;
+  final Color couleur;
+  final VoidCallback secours;
+
+  static String fichier(int num) => 'assets/videos/lecon-$num.mp4';
+
+  @override
+  State<VideoCours> createState() => _VideoCoursState();
+}
+
+class _VideoCoursState extends State<VideoCours> with WidgetsBindingObserver {
+  VideoPlayerController? video;
+  bool ouverture = false;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+    Voix.instance.addListener(_voix);
+  }
+
+  /// Une autre lecture à voix haute commence : la vidéo se met en pause, on n'entend jamais deux voix.
+  void _voix() {
+    if (Voix.instance.enCours != null && (video?.value.isPlaying ?? false)) video!.pause();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state != AppLifecycleState.resumed) video?.pause();
+  }
+
+  Future<void> _jouer() async {
+    if (ouverture) return;
+    if (video != null) return basculerVideo(video!);
+    setState(() => ouverture = true);
+    await Voix.instance.arreter();
+    final v = VideoPlayerController.asset(VideoCours.fichier(widget.activite.num), videoPlayerOptions: VideoPlayerOptions(mixWithOthers: true));
+    try {
+      await v.initialize().timeout(const Duration(seconds: 12));
+      if (!mounted) return unawaited(v.dispose());
+      v.addListener(_suivre);
+      setState(() {
+        video = v;
+        ouverture = false;
+      });
+      await v.play();
+    } catch (_) {
+      unawaited(v.dispose().catchError((_) {}));
+      if (mounted) widget.secours();
+    }
+  }
+
+  void _suivre() {
+    final v = video;
+    if (v == null) return;
+    if (v.value.hasError) {
+      v.removeListener(_suivre);
+      widget.secours();
+      return;
+    }
+    EcranAllume.garder(v.value.isPlaying);
+  }
+
+  Future<void> _pleinEcran() async {
+    await Navigator.of(context).push(MaterialPageRoute<void>(fullscreenDialog: true, builder: (_) => _PleinEcran(video: video!, titre: widget.activite.titre, couleur: widget.couleur)));
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    Voix.instance.removeListener(_voix);
+    video?.removeListener(_suivre);
+    video?.dispose();
+    EcranAllume.garder(false);
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+        label: 'Vidéo de la leçon : ${widget.activite.titre}',
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(20),
+          child: AspectRatio(
+            aspectRatio: 16 / 9,
+            child: video == null ? _affiche() : LecteurVideo(video: video!, couleur: widget.couleur, grand: _pleinEcran),
+          ),
+        ),
+      );
+
+  Widget _affiche() => GestureDetector(
+        key: const Key('video-cours'),
+        onTap: _jouer,
+        child: Stack(fit: StackFit.expand, children: [
+          ColoredBox(color: widget.couleur),
+          if (widget.activite.image != null) Image.asset(widget.activite.image!, fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox.shrink()),
+          const ColoredBox(color: Colors.black26),
+          Center(child: ouverture ? const CircularProgressIndicator(color: Colors.white) : _BoutonRond(icone: Icons.play_arrow_rounded, couleur: widget.couleur)),
+          Positioned(
+            left: 0,
+            right: 0,
+            bottom: 10,
+            child: Center(
+              child: Container(
+                padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 4),
+                decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(14)),
+                child: Text('Regarder la vidéo', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 17, color: widget.couleur)),
+              ),
+            ),
+          ),
+        ]),
+      );
+}
+
+/// Lecture ou pause ; une vidéo finie repart du début.
+Future<void> basculerVideo(VideoPlayerController v) async {
+  if (v.value.isPlaying) return v.pause();
+  await Voix.instance.arreter();
+  if (v.value.position >= v.value.duration - const Duration(milliseconds: 300)) await v.seekTo(Duration.zero);
+  await v.play();
+}
+
+/// L'image, un appui n'importe où pour la pause, la barre d'avancement et le bouton « en grand ».
+class LecteurVideo extends StatelessWidget {
+  const LecteurVideo({super.key, required this.video, required this.couleur, required this.grand, this.dejaGrand = false});
+  final VideoPlayerController video;
+  final Color couleur;
+  final VoidCallback grand;
+  final bool dejaGrand;
+
+  @override
+  Widget build(BuildContext context) => ValueListenableBuilder(
+        valueListenable: video,
+        builder: (context, v, _) {
+          final fini = v.isInitialized && v.position >= v.duration - const Duration(milliseconds: 300);
+          return Stack(fit: StackFit.expand, children: [
+            GestureDetector(key: const Key('video-lecteur'), onTap: () => basculerVideo(video), child: ColoredBox(color: Colors.black, child: Center(child: AspectRatio(aspectRatio: 16 / 9, child: VideoPlayer(video))))),
+            if (!v.isPlaying) IgnorePointer(child: ColoredBox(color: Colors.black26, child: Center(child: _BoutonRond(icone: fini ? Icons.replay_rounded : Icons.play_arrow_rounded, couleur: couleur)))),
+            Positioned(left: 0, right: 0, bottom: 0, child: VideoProgressIndicator(video, allowScrubbing: true, padding: const EdgeInsets.only(top: 14), colors: const VideoProgressColors(playedColor: Couleurs.or, bufferedColor: Colors.white24, backgroundColor: Colors.white38))),
+            Positioned(
+              right: 6,
+              top: 6,
+              child: IconButton.filled(
+                key: const Key('video-grand'),
+                tooltip: dejaGrand ? 'Revenir à la leçon' : 'Voir en grand',
+                style: IconButton.styleFrom(backgroundColor: Colors.black38, minimumSize: const Size(48, 48)),
+                onPressed: grand,
+                icon: Icon(dejaGrand ? Icons.fullscreen_exit_rounded : Icons.fullscreen_rounded, color: Colors.white, size: 30),
+              ),
+            ),
+          ]);
+        },
+      );
+}
+
+class _BoutonRond extends StatelessWidget {
+  const _BoutonRond({required this.icone, required this.couleur});
+  final IconData icone;
+  final Color couleur;
+  @override
+  Widget build(BuildContext context) => Container(
+        width: 84,
+        height: 84,
+        decoration: BoxDecoration(color: couleur, shape: BoxShape.circle, border: Border.all(color: Colors.white, width: 5), boxShadow: const [BoxShadow(blurRadius: 14, color: Colors.black38)]),
+        child: Icon(icone, color: Colors.white, size: 56),
+      );
+}
+
+/// La même vidéo, téléphone couché, sans interrompre la lecture.
+class _PleinEcran extends StatefulWidget {
+  const _PleinEcran({required this.video, required this.titre, required this.couleur});
+  final VideoPlayerController video;
+  final String titre;
+  final Color couleur;
+  @override
+  State<_PleinEcran> createState() => _PleinEcranState();
+}
+
+class _PleinEcranState extends State<_PleinEcran> {
+  @override
+  void initState() {
+    super.initState();
+    SystemChrome.setPreferredOrientations([DeviceOrientation.landscapeLeft, DeviceOrientation.landscapeRight]);
+    SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
+  }
+
+  @override
+  void dispose() {
+    SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
+    SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+        backgroundColor: Colors.black,
+        body: LecteurVideo(video: widget.video, couleur: widget.couleur, dejaGrand: true, grand: () => Navigator.of(context).pop()),
+      );
+}
+
+/// L'écran du téléphone reste allumé pendant la vidéo (MainActivity.kt).
+class EcranAllume {
+  static const _canal = MethodChannel('renardeau/ecran');
+  static bool _allume = false;
+
+  static void garder(bool oui) {
+    if (oui == _allume) return;
+    _allume = oui;
+    _canal.invokeMethod<void>('garder', oui).catchError((_) {});
+  }
+}

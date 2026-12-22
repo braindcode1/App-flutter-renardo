@@ -11,6 +11,7 @@ import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/lecon_animee.dart';
 import '../widgets/renardeau3d.dart';
+import '../widgets/video_cours.dart';
 import '../widgets/voix.dart';
 import 'quiz.dart';
 import 'video_lecon.dart';
@@ -38,6 +39,7 @@ class _EcranActiviteState extends State<EcranActivite> {
   late final couleur = couleurHex(chap.couleur);
   late final clair = couleurHex(chap.clair);
   late final etapesFaites = List<bool>.filled(a.etapes.length, false);
+  bool videoIllisible = false;
   late final coches = List<bool>.filled(a.items.length, false);
 
   Future<void> _quiz() async {
@@ -96,7 +98,8 @@ class _EcranActiviteState extends State<EcranActivite> {
   @override
   void initState() {
     super.initState();
-    if (widget.progres.lectureAuto) WidgetsBinding.instance.addPostFrameCallback((_) => Voix.instance.dire(a.parole, clip: clipCours));
+    // avec une vidéo de cours, Renardeau ne lit pas toute la leçon avant : il la raconte dans la vidéo
+    if (widget.progres.lectureAuto) WidgetsBinding.instance.addPostFrameCallback((_) => a.video ? Voix.instance.dire(a.bulle, telephone: false) : Voix.instance.dire(a.parole, clip: clipCours));
   }
 
   Future<void> _pleinEcran() async {
@@ -147,8 +150,13 @@ class _EcranActiviteState extends State<EcranActivite> {
               const SizedBox(height: 6),
               Entree(ordre: 1, child: Bulle(a.bulle, couleur: couleur, taille: 17.5)),
               const SizedBox(height: 10),
-              // la leçon en dessin animé, à la place du long texte
-              Entree(ordre: 2, child: LeconAnimee(key: const Key('lecon'), activite: a, couleur: couleur, clair: clair, pleinEcran: _pleinEcran, dureeVoix: widget.dureeVoix)),
+              // la vidéo de cours si elle est prête, sinon la leçon en dessin animé, à la place du long texte
+              Entree(
+                ordre: 2,
+                child: a.video && !videoIllisible
+                    ? VideoCours(key: const Key('video'), activite: a, couleur: couleur, secours: () => setState(() => videoIllisible = true))
+                    : LeconAnimee(key: const Key('lecon'), activite: a, couleur: couleur, clair: clair, pleinEcran: _pleinEcran, dureeVoix: widget.dureeVoix),
+              ),
               const SizedBox(height: 14),
               Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Pastille("J'apprends", couleur: couleur, plein: true),
