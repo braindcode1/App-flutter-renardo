@@ -2,7 +2,7 @@
 
 ## Où reprendre
 - Relecture : leçons 201 à 300 toutes relues.
-- Voix : aucune voix générée. Le connecteur ElevenLabs ne répond pas depuis le début de la session (erreur 404), le 22/12/2026. Reprendre à la leçon 201.
+- Voix : aucune voix générée. Le connecteur ElevenLabs ne répond pas (erreur 404). Extension ElevenLabs installée le 22/12/2026, connexion en attente de l'accord de l'utilisateur. Reprendre à la leçon 201.
 - Rendus : aucun (il faut les voix d'abord).
 
 ## Crédits
@@ -18,6 +18,9 @@
   207-bras (triceps pas montré), 209-cotes (colonne devant le cœur, poumons égaux), 211-rituel-soir (tablette),
   213-papillon-fourmi (fourmi à 9 ou 10 pattes), 214-parc-national (geai bleu d'Amérique),
   219-verre-eau (verre à l'endroit, pas d'air), 225-depot (terre qui tombe d'en haut).
+- Images 226 à 250 : 124 rangées. Refusées : 235-produits (faux pictogrammes), 241-ecole et 241-ensemble (lapins à queue d'écureuil),
+  243-vieux-paris (Sacré-Cœur au XVIIIe), 243-timbre (logo de La Poste), 244-marseille-paris (tour Eiffel en 1792), 244-defile (écureuils roux).
+  À regarder sur la planche : 250-seul (animal orange flou au fond, sans doute un faon).
 
 ## Corrections faites pendant la relecture (aucune erreur dans les leçons de l'appli)
 - Prononciation : siècles en chiffres romains écrits en toutes lettres (215, 271, 275, 292), « 1er » → « premier » (251), « 3018 » → « 30 18 » (255), « -5 degrés » (227), « 97 % » → « 97 pour cent » (230).
