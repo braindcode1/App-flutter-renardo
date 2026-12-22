@@ -5,7 +5,7 @@
  "couleur": "#4338CA",
  "musique": "assets/musique/nature.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -82,11 +82,12 @@
      "couleur": "#2B6CD4"
     },
     {
-     "type": "duree",
+     "type": "badge",
      "au": "mois",
      "texte": "Presque 1 mois",
      "x": 0.4,
-     "y": 0.78
+     "y": 0.78,
+     "couleur": "#2B6CD4"
     }
    ]
   },

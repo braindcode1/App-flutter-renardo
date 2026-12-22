@@ -5,7 +5,7 @@
  "couleur": "#4338CA",
  "musique": "assets/musique/nature.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -236,28 +236,6 @@
   },
   {
    "clip": "scene-7",
-   "chapitre": "En Australie",
-   "texte": "[cheerfully] Et quand c'est l'hiver en France, c'est l'été en Australie !",
-   "image": "lecon-329-australie",
-   "presenter": "PresenterADroite",
-   "gestes": [
-    {
-     "au": "Australie",
-     "geste": "Rire"
-    }
-   ],
-   "elements": [
-    {
-     "type": "lieu",
-     "au": "Australie",
-     "texte": "Australie : été",
-     "x": 0.3,
-     "y": 0.78
-    }
-   ]
-  },
-  {
-   "clip": "scene-8",
    "chapitre": "On récapitule !",
    "texte": "[excited] On récapitule : la Terre fait le tour du Soleil en une année. Son axe penché crée les saisons. Bravo ! À toi de jouer !",
    "image": null,
