@@ -13,7 +13,7 @@ if (cleFichier.exists()) cleFichier.inputStream().use { cleProps.load(it) }
 
 android {
     namespace = "com.braindcode.renardeau"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37 // flutter_local_notifications et androidx.core 1.19 l’exigent ; targetSdk inchangé
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
