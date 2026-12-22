@@ -1,5 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- Seul usage du réseau : le serveur local (127.0.0.1) qui sert les jeux 3D embarqués. Aucune donnée n'est envoyée. -->
+    <!-- Usages du réseau : le serveur local (127.0.0.1) qui sert les jeux 3D embarqués, et les vidéos de cours lues sur le
+         site au premier appui (lib/data/videos_site.dart). Rien n'est envoyé. -->
     <uses-permission android:name="android.permission.INTERNET"/>
     <!-- Rappel du défi du jour à 17 h : notification locale, programmée dans le téléphone, activée par un adulte. -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>

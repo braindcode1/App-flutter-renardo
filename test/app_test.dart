@@ -8,6 +8,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/progres.dart';
+import 'package:renardeau/data/videos_site.dart';
 import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/explication.dart';
 import 'package:renardeau/ecrans/jeux.dart';
@@ -487,6 +488,46 @@ void main() {
       await t.tap(find.byKey(const Key('video-fermer')));
       await t.pumpAndSettle();
       expect(find.byType(EcranVideoLecon), findsNothing);
+    });
+
+    testWidgets('une leçon avec vidéo de cours montre la vidéo, et la leçon animée si elle est illisible', (t) async {
+      final p = await progresAvec({'accueil_vu_v1': true});
+      final texte = File('assets/data/ia-enfants.json').readAsStringSync();
+      final avecVideo = Contenu.depuisJson(texte, videos: VideoSite.depuisJson(File('assets/data/videos-cours.json').readAsStringSync())..removeWhere((n, _) => n != 34));
+      expect(avecVideo.activites.where((a) => a.video != null).map((a) => a.num), [34]);
+      final a = avecVideo.activites.firstWhere((a) => a.num == 34);
+      await t.pumpWidget(MaterialApp(home: EcranActivite(contenu: avecVideo, progres: p, activite: a)));
+      expect(find.byKey(const Key('video-cours')), findsOneWidget);
+      expect(find.text('Regarder la vidéo'), findsOneWidget);
+      expect(find.byKey(const Key('lecon-animee')), findsNothing);
+      // sans connexion, la leçon animée prend la place et on peut réessayer
+      VideothequeSite.instance = VideothequeSite(dossier: () => Future.error(const SocketException('hors ligne')));
+      addTearDown(() => VideothequeSite.instance = VideothequeSite());
+      await t.ensureVisible(find.byKey(const Key('video-cours')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('video-cours')));
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('video-cours')), findsNothing);
+      expect(find.byKey(const Key('lecon-animee')), findsOneWidget);
+      await t.ensureVisible(find.byKey(const Key('video-reessayer')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('video-reessayer')));
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('video-cours')), findsOneWidget);
+    });
+
+    test('la liste des vidéos du site est complète et sûre', () {
+      final v = VideoSite.depuisJson(File('assets/data/videos-cours.json').readAsStringSync());
+      final nums = contenu.activites.map((a) => a.num).toSet();
+      expect(v, isNotEmpty);
+      for (final x in v.values) {
+        expect(nums, contains(x.num));
+        expect(x.adresse.scheme, 'https');
+        expect(x.adresse.path, endsWith('/lecon-${x.num}.mp4'));
+        expect(x.sha256, matches(RegExp(r'^[0-9a-f]{64}$')));
+        expect(x.taille, inInclusiveRange(500000, 8000000));
+      }
+      expect(() => VideoSite.depuisJson('{"site":"http://exemple.fr","videos":{}}'), throwsFormatException);
     });
 
     testWidgets('une leçon : animation à la place du texte, secret à découvrir, réponse de l\'I.A. enregistrée', (t) async {

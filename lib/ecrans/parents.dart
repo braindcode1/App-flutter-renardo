@@ -293,7 +293,7 @@ class Parents extends StatelessWidget {
                 spacing: 6,
                 runSpacing: 6,
                 children: [
-                  for (final m in ['Aucun compte', 'Aucune publicité', 'Aucun traceur', 'Sans micro', 'Sans Internet'])
+                  for (final m in ['Aucun compte', 'Aucune publicité', 'Aucun traceur', 'Sans micro'])
                     Chip(
                       label: Text(
                         m,
@@ -371,6 +371,10 @@ class Parents extends StatelessWidget {
     (
       'Voix et jeux',
       'La voix de Renardeau et les jeux 3D sont enregistrés dans l\'application. Les jeux passent par un petit serveur interne au téléphone, jamais par Internet.',
+    ),
+    (
+      'Vidéos de cours',
+      'La seule connexion à Internet : une vidéo (environ 4 Mo) est téléchargée depuis le site de Renardeau quand on appuie dessus, puis gardée sur le téléphone pour être revue sans connexion. Comme pour toute page web, l\'hébergeur du site voit alors l\'adresse Internet de l\'appareil.',
     ),
     ('Achat', 'L\'application s\'achète une seule fois sur Google Play. Le paiement est géré par Google : l\'application ne voit aucune donnée bancaire.'),
     ('Effacer ses données', '« Effacer la progression » ci-dessous supprime tout. Désinstaller l\'application efface aussi toutes ses données.'),
