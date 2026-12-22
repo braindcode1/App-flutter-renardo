@@ -1,5 +1,6 @@
+import 'dart:math';
+
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 
 import '../app/theme.dart';
 import '../data/contenu.dart';
@@ -8,17 +9,23 @@ import '../widgets/anglais.dart';
 import '../widgets/anim.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
+import '../widgets/lecon_animee.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/voix.dart';
-import 'explication.dart';
+import 'quiz.dart';
 import 'video_lecon.dart';
 
-/// Étoiles d'un « vrai ou faux » : 3 sans erreur, 2 avec une erreur, 1 sinon.
-int etoilesQuiz(int justes, int total) => justes == total ? 3 : (justes == total - 1 ? 2 : 1);
+export 'quiz.dart' show etoilesQuiz;
+
+/// Le texte de la leçon est remplacé par l'animation : « Lis le texte » devient « Regarde la leçon ».
+String etapeAffichee(String etape) => etape.replaceFirst(RegExp(r"^Lis (le texte|ce texte|la leçon|l'explication)"), 'Regarde la leçon animée');
 
 class EcranActivite extends StatefulWidget {
-  const EcranActivite({super.key, required this.contenu, required this.progres, required this.activite});
+  const EcranActivite({super.key, required this.contenu, required this.progres, required this.activite, this.dureeVoix});
   final Contenu contenu;
+
+  /// Durée connue de la voix du cours (enregistrement de la vidéo d'exemple).
+  final Duration? dureeVoix;
   final Progres progres;
   final Activite activite;
   @override
@@ -31,29 +38,19 @@ class _EcranActiviteState extends State<EcranActivite> {
   late final couleur = couleurHex(chap.couleur);
   late final clair = couleurHex(chap.clair);
   late final etapesFaites = List<bool>.filled(a.etapes.length, false);
-  late final reponses = List<bool?>.filled(a.items.length, null);
   late final coches = List<bool>.filled(a.items.length, false);
-  bool corrige = false;
+
+  Future<void> _quiz() async {
+    await Voix.instance.arreter();
+    if (!mounted) return;
+    await EcranQuiz.ouvrir(context, activite: a, progres: widget.progres, couleur: couleur, clair: clair);
+  }
 
   Future<void> _terminer() async {
-    final int nb;
-    if (a.quiz) {
-      if (reponses.contains(null)) {
-        ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Réponds à toutes les phrases !')));
-        return;
-      }
-      setState(() => corrige = true);
-      var justes = 0;
-      for (var i = 0; i < reponses.length; i++) {
-        if (reponses[i] == a.reponses[i]) justes++;
-      }
-      nb = etoilesQuiz(justes, reponses.length);
-    } else {
-      nb = etapesFaites.where((e) => e).length;
-      if (nb == 0) {
-        ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Coche les étapes que tu as faites !')));
-        return;
-      }
+    final nb = etapesFaites.where((e) => e).length;
+    if (nb == 0) {
+      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Coche les étapes que tu as faites !')));
+      return;
     }
     await widget.progres.noter(a.num, nb);
     if (!mounted) return;
@@ -94,9 +91,6 @@ class _EcranActiviteState extends State<EcranActivite> {
     await Voix.instance.arreter();
   }
 
-  /// Tout ce que Renardeau lit à voix haute pour cette activité.
-  late final lecture = '${a.titre}. ${a.bulle} ${a.explication} À toi de jouer ! ${[for (var i = 0; i < a.etapes.length; i++) 'Étape ${i + 1}. ${a.etapes[i]}'].join(' ')}';
-
   late final clipCours = 'cours-${a.num.toString().padLeft(2, '0')}';
 
   @override
@@ -105,8 +99,11 @@ class _EcranActiviteState extends State<EcranActivite> {
     if (widget.progres.lectureAuto) WidgetsBinding.instance.addPostFrameCallback((_) => Voix.instance.dire(a.parole, clip: clipCours));
   }
 
-  /// « Renardeau t'explique » en plein écran : Renardeau en 3D lit le cours devant l'illustration de la leçon.
-  void _expliquer() => Navigator.of(context).push(EcranExplication.route(EcranExplication(parole: a.parole, clip: clipCours, image: a.image, couleur: couleur, pose2d: a.pose)));
+  Future<void> _pleinEcran() async {
+    await Voix.instance.arreter();
+    if (!mounted) return;
+    await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranVideoLecon(activite: a, chapitre: chap)));
+  }
 
   @override
   void dispose() {
@@ -147,64 +144,41 @@ class _EcranActiviteState extends State<EcranActivite> {
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
               // Renardeau en 3D présente la leçon : il dit lui-même tout ce qui est lu sur cette page
               Renardeau3D(key: const Key('presentateur'), animation: Animations3D.coucou, pose2d: a.pose, hauteur: 230, suitVoix: true, montre: Animations3D.montrerEnBas),
-              if (a.image != null) ...[
-                const SizedBox(height: 8),
-                Entree(child: ClipRRect(borderRadius: BorderRadius.circular(22), child: AspectRatio(aspectRatio: 1.6, child: Image.asset(a.image!, key: const Key('image-lecon'), fit: BoxFit.cover)))),
-              ],
               const SizedBox(height: 6),
               Entree(ordre: 1, child: Bulle(a.bulle, couleur: couleur, taille: 17.5)),
               const SizedBox(height: 10),
-              Entree(ordre: 2, child: GrosBouton(key: const Key('tout-ecouter'), texte: 'Écouter Renardeau', sousTexte: 'Il t\'explique l\'activité', icone: Icons.volume_up_rounded, couleur: Couleurs.encre, hauteur: 60, onTap: _expliquer)),
-              const SizedBox(height: 10),
-              Entree(
-                ordre: 3,
-                child: GrosBouton(
-                  key: const Key('voir-video'),
-                  texte: 'Regarder la leçon en vidéo',
-                  sousTexte: 'Renardeau te la raconte en dessin animé',
-                  icone: Icons.smart_display_rounded,
-                  couleur: couleur,
-                  hauteur: 60,
-                  onTap: () async {
-                    await Voix.instance.arreter();
-                    if (!context.mounted) return;
-                    await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranVideoLecon(activite: a, chapitre: chap)));
-                  },
-                ),
-              ),
+              // la leçon en dessin animé, à la place du long texte
+              Entree(ordre: 2, child: LeconAnimee(key: const Key('lecon'), activite: a, couleur: couleur, clair: clair, pleinEcran: _pleinEcran, dureeVoix: widget.dureeVoix)),
               const SizedBox(height: 14),
               Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Pastille("J'apprends", couleur: couleur, plein: true),
                 const SizedBox(width: 8),
                 Expanded(child: Text(a.apprendre, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15.5))),
               ]),
-              const SizedBox(height: 12),
-              Carte(
-                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Row(children: [
-                    Expanded(child: Text("Renardeau t'explique", style: t.titleLarge!.copyWith(color: couleur))),
-                    BoutonEcouter(a.explication, couleur: couleur, taille: 44),
-                  ]),
-                  const SizedBox(height: 6),
-                  TexteRiche(a.explication),
-                ]),
-              ),
               if (a.anglais.isNotEmpty) ...[
                 const SizedBox(height: 12),
                 ListeAnglais(key: const Key('anglais'), paires: a.anglais, couleur: couleur),
               ],
               const SizedBox(height: 12),
-              Carte(
-                couleur: Couleurs.papier,
-                bord: Couleurs.or,
-                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Row(children: [
-                    Expanded(child: Text('Le savais-tu ?', style: t.titleLarge!.copyWith(color: const Color(0xFFB27800)))),
-                    BoutonEcouter(a.savais, couleur: const Color(0xFFB27800), taille: 44),
-                  ]),
-                  const SizedBox(height: 4),
-                  TexteRiche(a.savais, style: t.bodyMedium),
-                ]),
+              _SavaisTu(key: const Key('savais'), texte: a.savais),
+              const SizedBox(height: 8),
+              // le texte reste disponible, replié, pour l'adulte qui lit avec l'enfant
+              Theme(
+                data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
+                child: ExpansionTile(
+                  key: const Key('texte-adulte'),
+                  tilePadding: const EdgeInsets.symmetric(horizontal: 6),
+                  leading: Icon(Icons.menu_book_rounded, color: couleur),
+                  title: Text('Le texte de la leçon (pour l\'adulte)', style: TextStyle(fontWeight: FontWeight.w800, color: couleur, fontSize: 15)),
+                  children: [
+                    Carte(
+                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                        Align(alignment: Alignment.centerRight, child: BoutonEcouter(a.explication, couleur: couleur, taille: 44)),
+                        TexteRiche(a.explication),
+                      ]),
+                    ),
+                  ],
+                ),
               ),
               const SizedBox(height: 20),
               Text('À toi de jouer !', style: t.headlineMedium!.copyWith(color: couleur)),
@@ -215,7 +189,7 @@ class _EcranActiviteState extends State<EcranActivite> {
                   child: _Etape(
                     key: Key('etape-$i'),
                     numero: i + 1,
-                    texte: a.etapes[i],
+                    texte: etapeAffichee(a.etapes[i]),
                     faite: etapesFaites[i],
                     couleur: couleur,
                     clair: clair,
@@ -223,26 +197,26 @@ class _EcranActiviteState extends State<EcranActivite> {
                   ),
                 ),
               const SizedBox(height: 8),
-              _PhraseMagique(texte: a.magique, couleur: couleur),
+              _PhraseMagique(texte: a.magique, reponse: a.reponseIa, couleur: couleur),
               const SizedBox(height: 12),
-              if (a.items.isNotEmpty && (a.quiz || a.type == 'cocher' || a.type == 'pacte'))
+              if (a.quiz)
+                Carte(
+                  bord: clair,
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                    Text('Le quiz de Renardeau', style: t.titleLarge!.copyWith(color: couleur)),
+                    Text('${a.items.length} questions, une à la fois : vrai ou faux ?', style: const TextStyle(fontWeight: FontWeight.w700)),
+                    const SizedBox(height: 10),
+                    GrosBouton(key: const Key('quiz'), texte: 'Jouer au quiz', icone: Icons.quiz_rounded, couleur: couleur, hauteur: 72, onTap: _quiz),
+                  ]),
+                )
+              else if (a.items.isNotEmpty && (a.type == 'cocher' || a.type == 'pacte'))
                 Carte(
                   bord: clair,
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text(a.quiz ? 'Vrai ou faux ?' : (a.type == 'pacte' ? 'Je promets…' : 'Coche tes réponses'), style: t.titleLarge!.copyWith(color: couleur)),
+                    Text(a.type == 'pacte' ? 'Je promets…' : 'Coche tes réponses', style: t.titleLarge!.copyWith(color: couleur)),
                     const SizedBox(height: 4),
                     for (var i = 0; i < a.items.length; i++)
-                      a.quiz
-                          ? _VraiFaux(
-                              phrase: a.items[i],
-                              choix: reponses[i],
-                              bonne: corrige ? a.reponses[i] : null,
-                              onChoix: (v) => setState(() {
-                                reponses[i] = v;
-                                corrige = false;
-                              }),
-                            )
-                          : CheckboxListTile(
+                      CheckboxListTile(
                               value: coches[i],
                               onChanged: (v) => setState(() => coches[i] = v ?? false),
                               activeColor: couleur,
@@ -251,7 +225,7 @@ class _EcranActiviteState extends State<EcranActivite> {
                               contentPadding: EdgeInsets.zero,
                               title: Text(a.items[i], style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15)),
                             ),
-                    if (!a.quiz) const Text('Compare tes réponses avec un adulte.', style: TextStyle(fontSize: 13, fontStyle: FontStyle.italic)),
+                    const Text('Compare tes réponses avec un adulte.', style: TextStyle(fontSize: 13, fontStyle: FontStyle.italic)),
                   ]),
                 )
               else
@@ -279,7 +253,7 @@ class _EcranActiviteState extends State<EcranActivite> {
                 ]),
               ),
               const SizedBox(height: 18),
-              GrosBouton(key: const Key('terminer'), texte: a.quiz ? 'Vérifier mes réponses' : "J'ai terminé !", icone: Icons.star_rounded, couleur: couleur, hauteur: 72, onTap: _terminer),
+              if (!a.quiz) GrosBouton(key: const Key('terminer'), texte: "J'ai terminé !", icone: Icons.star_rounded, couleur: couleur, hauteur: 72, onTap: _terminer),
             ]),
           ),
         ],
@@ -330,91 +304,153 @@ class _Etape extends StatelessWidget {
       );
 }
 
-class _PhraseMagique extends StatelessWidget {
-  const _PhraseMagique({required this.texte, required this.couleur});
+/// « Le savais-tu ? » : une carte fermée qui se retourne quand on la touche, et Renardeau lit le secret.
+class _SavaisTu extends StatefulWidget {
+  const _SavaisTu({super.key, required this.texte});
   final String texte;
-  final Color couleur;
   @override
-  Widget build(BuildContext context) => Container(
-        decoration: BoxDecoration(color: couleur, borderRadius: BorderRadius.circular(20)),
-        padding: const EdgeInsets.all(12),
-        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Row(children: [
-            const Icon(Icons.auto_awesome_rounded, color: Colors.white, size: 20),
-            const SizedBox(width: 6),
-            const Expanded(child: Text('La phrase magique', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, color: Colors.white, fontSize: 17))),
-            Container(
-              padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 3),
-              decoration: BoxDecoration(color: Colors.white24, borderRadius: BorderRadius.circular(12)),
-              child: const Text('à taper avec un adulte', style: TextStyle(color: Colors.white, fontSize: 11.5, fontWeight: FontWeight.w700)),
-            ),
-          ]),
-          const SizedBox(height: 8),
-          Container(
-            decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(14)),
-            padding: const EdgeInsets.fromLTRB(12, 10, 4, 10),
-            child: Row(children: [
-              Expanded(child: Text('« $texte »', style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15, height: 1.35))),
-              IconButton(
-                tooltip: 'Copier la phrase',
-                icon: Icon(Icons.copy_rounded, color: couleur),
-                onPressed: () async {
-                  final messager = ScaffoldMessenger.of(context);
-                  await Clipboard.setData(ClipboardData(text: texte));
-                  messager.showSnackBar(const SnackBar(content: Text('Phrase copiée. À coller avec un adulte !')));
-                },
+  State<_SavaisTu> createState() => _SavaisTuState();
+}
+
+class _SavaisTuState extends State<_SavaisTu> {
+  bool ouvert = false;
+  static const brun = Color(0xFFB27800);
+
+  void _ouvrir() {
+    setState(() => ouvert = true);
+    Voix.instance.dire(widget.texte);
+  }
+
+  @override
+  Widget build(BuildContext context) => AnimatedSwitcher(
+        duration: Anim.permises(context) ? const Duration(milliseconds: 550) : Duration.zero,
+        transitionBuilder: (child, anim) => AnimatedBuilder(
+          animation: anim,
+          child: child,
+          builder: (_, child) => Transform(alignment: Alignment.center, transform: Matrix4.identity()..setEntry(3, 2, .0015)..rotateY((1 - anim.value) * pi / 2), child: child),
+        ),
+        child: ouvert
+            ? Carte(
+                key: const ValueKey('ouvert'),
+                couleur: Couleurs.papier,
+                bord: Couleurs.or,
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Row(children: [
+                    const Icon(Icons.lightbulb_rounded, color: brun, size: 30),
+                    const SizedBox(width: 6),
+                    Expanded(child: Text('Le savais-tu ?', style: Theme.of(context).textTheme.titleLarge!.copyWith(color: brun))),
+                    BoutonEcouter(widget.texte, couleur: brun, taille: 44),
+                  ]),
+                  const SizedBox(height: 4),
+                  TexteRiche(widget.texte, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 17, height: 1.35)),
+                ]),
+              )
+            : Carte(
+                key: const ValueKey('ferme'),
+                couleur: Couleurs.or,
+                onTap: _ouvrir,
+                child: const Row(children: [
+                  Icon(Icons.card_giftcard_rounded, color: Colors.white, size: 44),
+                  SizedBox(width: 12),
+                  Expanded(
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      Text('Le savais-tu ?', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 22, color: Colors.white)),
+                      Text('Touche la carte pour découvrir le secret', style: TextStyle(fontWeight: FontWeight.w800, color: Colors.white)),
+                    ]),
+                  ),
+                  Icon(Icons.touch_app_rounded, color: Colors.white, size: 34),
+                ]),
               ),
-            ]),
-          ),
-        ]),
       );
 }
 
-class _VraiFaux extends StatelessWidget {
-  const _VraiFaux({required this.phrase, required this.choix, required this.bonne, required this.onChoix});
-  final String phrase;
-  final bool? choix;
+/// La phrase magique et la réponse qu'une I.A. lui a donnée, déjà enregistrée dans l'application : l'enfant n'a rien
+/// à copier ni à taper. La réponse s'écrit lettre après lettre, comme quand une I.A. répond.
+class _PhraseMagique extends StatefulWidget {
+  const _PhraseMagique({required this.texte, required this.reponse, required this.couleur});
+  final String texte;
+  final String? reponse;
+  final Color couleur;
+  @override
+  State<_PhraseMagique> createState() => _PhraseMagiqueState();
+}
 
-  /// Bonne réponse, connue seulement après la correction.
-  final bool? bonne;
-  final ValueChanged<bool> onChoix;
+class _PhraseMagiqueState extends State<_PhraseMagique> with SingleTickerProviderStateMixin {
+  late final AnimationController ecrit = AnimationController(vsync: this, duration: Duration(milliseconds: (widget.reponse?.length ?? 0) * 22 + 400));
+  bool visible = false;
+
+  void _montrer() {
+    setState(() => visible = true);
+    if (Anim.permises(context)) {
+      ecrit.forward(from: 0);
+    } else {
+      ecrit.value = 1;
+    }
+  }
+
+  @override
+  void dispose() {
+    ecrit.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
-    Widget bouton(bool valeur) {
-      final choisi = choix == valeur;
-      final c = valeur ? Couleurs.vert : Couleurs.rouge;
-      return Padding(
-        padding: const EdgeInsets.only(left: 6),
-        child: ChoiceChip(
-          label: Text(valeur ? 'Vrai' : 'Faux'),
-          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 10),
-          selected: choisi,
-          onSelected: (_) => onChoix(valeur),
-          selectedColor: c,
-          showCheckmark: false,
-          backgroundColor: Colors.white,
-          side: BorderSide(color: c, width: 2),
-          labelStyle: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 17, color: choisi ? Colors.white : c),
-        ),
-      );
-    }
-
-    final juste = bonne != null && choix == bonne;
-    return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 5),
-      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Row(children: [
-          Expanded(child: Text(phrase, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15))),
-          bouton(true),
-          bouton(false),
+    final couleur = widget.couleur;
+    final reponse = widget.reponse;
+    return Container(
+      decoration: BoxDecoration(color: couleur, borderRadius: BorderRadius.circular(20)),
+      padding: const EdgeInsets.all(12),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        const Row(children: [
+          Icon(Icons.auto_awesome_rounded, color: Colors.white, size: 22),
+          SizedBox(width: 6),
+          Expanded(child: Text('La phrase magique', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, color: Colors.white, fontSize: 19))),
         ]),
-        if (bonne != null)
-          Row(children: [
-            Icon(juste ? Icons.check_circle_rounded : Icons.cancel_rounded, size: 18, color: juste ? Couleurs.vert : Couleurs.rouge),
-            const SizedBox(width: 4),
-            Text(juste ? 'Bien vu !' : 'La bonne réponse : ${bonne! ? 'vrai' : 'faux'}', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: juste ? Couleurs.vert : Couleurs.rouge)),
-          ]),
+        const SizedBox(height: 8),
+        // la question posée à l'I.A., en bulle de conversation
+        Align(
+          alignment: Alignment.centerRight,
+          child: Container(
+            margin: const EdgeInsets.only(left: 30),
+            decoration: const BoxDecoration(color: Colors.white, borderRadius: BorderRadius.only(topLeft: Radius.circular(18), topRight: Radius.circular(18), bottomLeft: Radius.circular(18), bottomRight: Radius.circular(4))),
+            padding: const EdgeInsets.fromLTRB(12, 10, 12, 10),
+            child: Text('« ${widget.texte} »', key: const Key('phrase-magique'), style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15, height: 1.35)),
+          ),
+        ),
+        const SizedBox(height: 10),
+        if (reponse == null)
+          const Text('À taper avec un adulte dans une I.A.', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w700))
+        else if (!visible)
+          GrosBouton(key: const Key('voir-reponse-ia'), texte: 'Voir la réponse de l\'I.A.', sousTexte: 'déjà enregistrée, rien à copier', icone: Icons.smart_toy_rounded, couleur: Couleurs.encre, onTap: _montrer)
+        else
+          Entree(
+            echelle: .9,
+            child: Container(
+              key: const Key('reponse-ia'),
+              margin: const EdgeInsets.only(right: 18),
+              decoration: const BoxDecoration(color: Color(0xFFF1F4FF), borderRadius: BorderRadius.only(topLeft: Radius.circular(18), topRight: Radius.circular(18), bottomRight: Radius.circular(18), bottomLeft: Radius.circular(4))),
+              padding: const EdgeInsets.fromLTRB(12, 10, 8, 12),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Row(children: [
+                  const Icon(Icons.smart_toy_rounded, color: Couleurs.encre, size: 26),
+                  const SizedBox(width: 6),
+                  const Expanded(child: Text('L\'I.A. répond', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 17, color: Couleurs.encre))),
+                  BoutonEcouter(reponse, couleur: couleur, taille: 44),
+                ]),
+                const SizedBox(height: 4),
+                AnimatedBuilder(
+                  animation: ecrit,
+                  builder: (_, _) {
+                    final n = (reponse.length * ecrit.value).round();
+                    return Text(n >= reponse.length ? reponse : '${reponse.substring(0, n)}▌', style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 15.5, height: 1.4, color: Couleurs.encre));
+                  },
+                ),
+                const SizedBox(height: 8),
+                const Text('Réponse préparée par une I.A. et relue. Une I.A. peut se tromper : vérifie avec un adulte !', style: TextStyle(fontSize: 12.5, fontStyle: FontStyle.italic, fontWeight: FontWeight.w600)),
+              ]),
+            ),
+          ),
       ]),
     );
   }
