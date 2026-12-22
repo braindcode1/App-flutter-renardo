@@ -172,3 +172,4 @@
 - 22 h 55 : voix faites et importées pour 228 à 238 (flow 87v7UTGU3bQqm3uXv6iA, une génération par scène, identifiants dans voix-ids.txt). Toutes en file de rendu (pret). Rendus terminés : 201 à 221. Livrées en plus : 219, 220.
 - Crédits ElevenLabs : 39 090 / 40 000 utilisés à 22 h 55 (il en reste 910, sous la limite de 1 000). Voix arrêtées. Recharge du forfait le 22 janvier 2027. Il manque les voix de 239 à 249.
 - Pas de voix → 239 à 249 restent sans vidéo tant que les crédits ne reviennent pas. Ne rien acheter.
+- 23 h 40 : à la demande de l'utilisateur (une seule vidéo de plus avec le crédit restant), voix 248 faites (9 scènes, environ 525 crédits), leçon prête pour le rendu. Il reste 456 crédits ElevenLabs. Machine redémarrée à 23 h 35 : file des rendus relancée (222 à 238, puis 248).
