@@ -216,7 +216,7 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
         return ClipRect(
           child: Stack(fit: StackFit.expand, children: [
             _fond(s),
-            Positioned.fill(child: IgnorePointer(child: CustomPaint(painter: _Foret(boucle.value, couleur: clair)))),
+            Positioned.fill(child: IgnorePointer(child: CustomPaint(painter: ForetAnimee(boucle.value, couleur: clair)))),
             if (s == Scene.titre) _titre(w, h),
             _renardeau(s, w, h),
             if (s == Scene.recit) ..._recit(w, h),
@@ -386,8 +386,8 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
 }
 
 /// Feuilles qui tombent et lucioles qui clignotent (dessinées, aucune image).
-class _Foret extends CustomPainter {
-  _Foret(this.v, {required this.couleur});
+class ForetAnimee extends CustomPainter {
+  ForetAnimee(this.v, {required this.couleur});
   final double v;
   final Color couleur;
   static final _hasard = Random(7);
@@ -415,5 +415,5 @@ class _Foret extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(_Foret old) => old.v != v;
+  bool shouldRepaint(ForetAnimee old) => old.v != v;
 }

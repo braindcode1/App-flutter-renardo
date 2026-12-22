@@ -58,6 +58,7 @@ class Activite {
         bulle = j['bulle'] as String,
         voix = j['voix'] as String? ?? '',
         image = j['image'] as String?,
+        reponseIa = j['reponse_ia'] as String?,
         apprendre = j['apprendre'] as String,
         explication = j['explication'] as String,
         savais = j['savais'] as String,
@@ -76,6 +77,10 @@ class Activite {
 
   /// Illustration de la leçon (assets/images/…), s'il y en a une.
   final String? image;
+
+  /// La réponse d'une I.A. à la phrase magique, préparée à l'avance (assets/data/reponses-ia.json) : rien à copier,
+  /// aucune connexion.
+  final String? reponseIa;
   final List<String> etapes, items;
   final List<bool> reponses;
 
@@ -139,19 +144,32 @@ class Contenu {
   Salle salleDuChapitre(int n) => salles.firstWhere((s) => s.chapitres.any((c) => c.n == n));
   Chapitre chapitre(int n) => chapitres.firstWhere((c) => c.n == n);
 
-  static Contenu depuisJson(String texte) {
+  /// [reponsesIa] : le contenu de assets/data/reponses-ia.json (numéro de l'activité → réponse de l'I.A.).
+  static Contenu depuisJson(String texte, {String? reponsesIa}) {
     final j = jsonDecode(texte) as Map<String, dynamic>;
+    final ia = reponsesIa == null ? const <String, dynamic>{} : jsonDecode(reponsesIa) as Map<String, dynamic>;
     return Contenu._(
       [for (final c in j['chapitres'] as List) Chapitre.fromJson(c as Map<String, dynamic>)],
-      [for (final a in j['activites'] as List) Activite.fromJson(a as Map<String, dynamic>)],
+      [
+        for (final a in j['activites'] as List)
+          Activite.fromJson({...a as Map<String, dynamic>, if (ia['${a['num']}'] != null) 'reponse_ia': ia['${a['num']}']}),
+      ],
       [for (final r in j['regles'] as List) Regle(r['titre'] as String, r['texte'] as String)],
       [for (final l in j['lexique'] as List) (l['mot'] as String, l['definition'] as String)],
       [for (final m in (j['matieres'] as List?) ?? const []) MatiereEcole.fromJson(m as Map<String, dynamic>)],
     );
   }
 
-  static Future<Contenu> charger([AssetBundle? bundle]) async =>
-      depuisJson(await (bundle ?? rootBundle).loadString('assets/data/ia-enfants.json'));
+  static Future<Contenu> charger([AssetBundle? bundle]) async {
+    final b = bundle ?? rootBundle;
+    String? ia;
+    try {
+      ia = await b.loadString('assets/data/reponses-ia.json');
+    } catch (_) {
+      // pas encore de réponses préparées : la phrase magique reste à taper
+    }
+    return depuisJson(await b.loadString('assets/data/ia-enfants.json'), reponsesIa: ia);
+  }
 }
 
 /// Une salle de classe de la carte « Mon école » : une matière et ses chapitres, dans l'ordre du livre.

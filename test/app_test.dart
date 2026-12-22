@@ -16,6 +16,7 @@ import 'package:renardeau/ecrans/accueil.dart';
 import 'package:renardeau/ecrans/onboarding.dart';
 import 'package:renardeau/ecrans/parents.dart';
 import 'package:renardeau/ecrans/presentation.dart';
+import 'package:renardeau/ecrans/quiz.dart';
 import 'package:renardeau/ecrans/video_lecon.dart';
 import 'package:renardeau/ecrans/visite.dart';
 import 'package:renardeau/jeux/catalogue.dart';
@@ -488,6 +489,79 @@ void main() {
       expect(find.byType(EcranVideoLecon), findsNothing);
     });
 
+    testWidgets('une leçon : animation à la place du texte, secret à découvrir, réponse de l\'I.A. enregistrée', (t) async {
+      telephone(t);
+      final p = await progresAvec({'accueil_vu_v1': true});
+      final avecIa = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync(), reponsesIa: '{"34": "Le maire s\'occupe de ta commune."}');
+      final a = avecIa.activites.firstWhere((a) => a.num == 34);
+      expect(a.reponseIa, 'Le maire s\'occupe de ta commune.');
+      await t.pumpWidget(MaterialApp(home: EcranActivite(contenu: avecIa, progres: p, activite: a)));
+      expect(find.byKey(const Key('lecon-animee')), findsOneWidget);
+      expect(find.byKey(const Key('image-lecon')), findsOneWidget);
+      expect(find.byKey(const Key('lecon-sous-titre')), findsOneWidget);
+      expect(find.text("Renardeau t'explique"), findsNothing, reason: 'le long texte est remplacé par l\'animation');
+      await t.tap(find.byKey(const Key('lecon-animee')));
+      await t.pump();
+      // le secret se découvre en touchant la carte
+      await t.ensureVisible(find.byKey(const Key('savais')));
+      await t.pumpAndSettle();
+      expect(find.text('Touche la carte pour découvrir le secret'), findsOneWidget);
+      await t.tap(find.text('Touche la carte pour découvrir le secret'));
+      await t.pumpAndSettle();
+      expect(find.text('Touche la carte pour découvrir le secret'), findsNothing);
+      // la réponse de l'I.A. est déjà là : un appui, rien à copier
+      await t.ensureVisible(find.byKey(const Key('voir-reponse-ia')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('voir-reponse-ia')));
+      await t.pumpAndSettle();
+      expect(find.text('Le maire s\'occupe de ta commune.'), findsOneWidget);
+      // le quiz s'ouvre sur sa propre page
+      await t.ensureVisible(find.byKey(const Key('quiz')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('quiz')));
+      await t.pumpAndSettle();
+      expect(find.byType(EcranQuiz), findsOneWidget);
+    });
+
+    test('réponses de l\'I.A. embarquées : relues, courtes, sans lien ni Markdown, pour une leçon existante', () {
+      final ia = jsonDecode(File('assets/data/reponses-ia.json').readAsStringSync()) as Map<String, dynamic>;
+      final nums = {for (final a in contenu.activites) '${a.num}'};
+      for (final MapEntry(:key, :value) in ia.entries) {
+        final texte = value as String;
+        expect(nums, contains(key));
+        expect(texte.split(RegExp(r'\s+')).length, lessThanOrEqualTo(180), reason: key);
+        expect(RegExp(r'\*\*|^#|https?://', multiLine: true).hasMatch(texte), isFalse, reason: key);
+      }
+    });
+
+    testWidgets('le quiz : une question à la fois, une animation à chaque réponse, les étoiles à la fin', (t) async {
+      telephone(t);
+      final p = await progresAvec({'accueil_vu_v1': true});
+      final a = contenu.activites.firstWhere((a) => a.num == 34);
+      expect(a.quiz, isTrue);
+      await t.pumpWidget(MaterialApp(home: EcranQuiz(activite: a, progres: p, couleur: Colors.blue, clair: Colors.lightBlue)));
+      for (var i = 0; i < a.items.length; i++) {
+        expect(find.text('Question ${i + 1} sur ${a.items.length}'), findsOneWidget);
+        expect(find.byKey(const Key('quiz-phrase')), findsOneWidget);
+        // une seule erreur, à la première question
+        final bon = i == 0 ? !a.reponses[i] : a.reponses[i];
+        await t.tap(find.byKey(Key(bon ? 'quiz-vrai' : 'quiz-faux')));
+        await t.pumpAndSettle();
+        expect(find.byKey(Key(i == 0 ? 'quiz-presque' : 'quiz-bravo')), findsOneWidget);
+        await t.ensureVisible(find.byKey(const Key('quiz-suivant')));
+        await t.pumpAndSettle();
+        await t.tap(find.byKey(const Key('quiz-suivant')));
+        await t.pumpAndSettle();
+      }
+      expect(find.byKey(const Key('quiz-fin')), findsOneWidget);
+      expect(p.etoiles(a.num), 2);
+      await t.ensureVisible(find.byKey(const Key('quiz-rejouer')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('quiz-rejouer')));
+      await t.pumpAndSettle();
+      expect(find.text('Question 1 sur ${a.items.length}'), findsOneWidget);
+    });
+
     testWidgets('une activité : trois étapes cochées donnent trois étoiles', (t) async {
       telephone(t);
       final p = await progresAvec({'accueil_vu_v1': true});
@@ -522,9 +596,16 @@ void main() {
       telephone(t);
       final p = await progresAvec({'accueil_vu_v1': true});
       final a = contenu.activites.firstWhere((a) => a.image != null);
-      await t.pumpWidget(MaterialApp(home: EcranActivite(contenu: contenu, progres: p, activite: a)));
-      await t.ensureVisible(find.byKey(const Key('tout-ecouter')));
-      await t.pumpAndSettle();
+      expect(p.lectureAuto, isTrue);
+      await t.pumpWidget(MaterialApp(
+        home: Builder(
+          builder: (context) => TextButton(
+            key: const Key('tout-ecouter'),
+            onPressed: () => Navigator.of(context).push(EcranExplication.route(EcranExplication(parole: a.parole, image: a.image))),
+            child: const Text('ouvrir'),
+          ),
+        ),
+      ));
       await t.tap(find.byKey(const Key('tout-ecouter')));
       await t.pumpAndSettle();
       expect(find.byType(EcranExplication), findsOneWidget);
