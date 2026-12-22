@@ -58,12 +58,12 @@
 | 48 | faite | 60 s | 969 |
 | 49 | faite | 61 s | 998 |
 | 50 | faite | 65 s | 1023 |
-| 51 | rendu à venir | 69 s | 1073 |
-| 52 | rendu à venir | 60 s | 909 |
-| 53 | rendu à venir | 71 s | 1125 |
-| 54 | rendu à venir | 71 s | 1076 |
-| 55 | rendu à venir | 70 s | 1125 |
-| 56 | rendu à venir | 69 s | 1045 |
+| 51 | faite | 69 s | 1073 |
+| 52 | faite | 60 s | 909 |
+| 53 | faite | 71 s | 1125 |
+| 54 | faite | 71 s | 1076 |
+| 55 | faite | 70 s | 1125 |
+| 56 | faite | 69 s | 1045 |
 | 57 | rendu à venir | 67 s | 941 |
 | 58 | rendu à venir | 66 s | 969 |
 | 59 | rendu à venir | 74 s | 1165 |
