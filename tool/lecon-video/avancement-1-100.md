@@ -31,10 +31,10 @@
 | 21 | faite | 53 s | ≈ 424 |
 | 22 | faite | 62 s | ≈ 477 |
 | 23 | faite | 55 s | ≈ 420 |
-| 24 | rendu à venir | 51 s | ≈ 401 |
+| 24 | faite | 51 s | ≈ 401 |
 | 25 | faite | 56 s | ≈ 442 |
 | 26 | faite | 58 s | ≈ 464 |
-| 27 | rendu à venir | 57 s | ≈ 435 |
+| 27 | faite | 57 s | ≈ 435 |
 | 28 | faite | 59 s | ≈ 473 |
 | 29 | faite | 61 s | ≈ 500 |
 | 30 | faite | 62 s | ≈ 488 |
@@ -42,7 +42,7 @@
 | 32 | faite | 62 s | ≈ 472 |
 | 33 | faite | 60 s | ≈ 472 |
 | 34 | déjà faite |  |  |
-| 35 | rendu à venir | 67 s | ≈ 536 |
+| 35 | faite | 67 s | ≈ 536 |
 | 36 | faite | 71 s | ≈ 573 |
 | 37 | relue, voix faites, en attente d'images | 73 s | ≈ 558 |
 | 38 | relue, voix faites, en attente d'images | 70 s | ≈ 519 |
@@ -52,7 +52,7 @@
 | 42 | rendu à venir | 60 s | ≈ 470 |
 | 43 | faite | 59 s | ≈ 426 |
 | 44 | relue, voix faites, en attente d'images | 59 s | ≈ 467 |
-| 45 | rendu à venir | 60 s | ≈ 467 |
+| 45 | faite | 60 s | ≈ 467 |
 | 46 | rendu à venir | 64 s | ≈ 472 |
 | 47 | rendu à venir | 60 s | ≈ 472 |
 | 48 | rendu à venir | 60 s | ≈ 484 |
