@@ -64,14 +64,14 @@
 | 54 | faite | 71 s | 1076 |
 | 55 | faite | 70 s | 1125 |
 | 56 | faite | 69 s | 1045 |
-| 57 | rendu à venir | 67 s | 941 |
-| 58 | rendu à venir | 66 s | 969 |
-| 59 | rendu à venir | 74 s | 1165 |
-| 60 | rendu à venir | 69 s | 1014 |
-| 61 | rendu à venir | 66 s | 962 |
-| 62 | rendu à venir | 69 s | 944 |
-| 63 | rendu à venir | 71 s | 1006 |
-| 64 | rendu à venir | 68 s | 1036 |
+| 57 | faite | 67 s | 941 |
+| 58 | faite | 66 s | 969 |
+| 59 | faite | 74 s | 1165 |
+| 60 | faite | 69 s | 1014 |
+| 61 | faite | 66 s | 962 |
+| 62 | faite | 69 s | 944 |
+| 63 | faite | 71 s | 1006 |
+| 64 | faite | 68 s | 1036 |
 | 65 | rendu à venir | 72 s | 1062 |
 | 66 | rendu à venir | 77 s | 1063 |
 | 67 | relue, en attente de voix |  |  |
