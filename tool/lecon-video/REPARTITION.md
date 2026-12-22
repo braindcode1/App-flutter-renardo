@@ -7,8 +7,8 @@ Mis à jour le 22/12/2026.
 |---|---|---|---|---|---|---|
 | 1 à 66 | faite | **faites, ne pas refaire** | **faites, ne pas refaire** | en cours de rendu | `claude/lecons-video-1-100` | **réservé**, session en cours |
 | 67 à 100 | faite | **faites**, sauf 89 et 90 (scènes refusées par ElevenLabs, à relancer) | **créées, ne pas redemander** | **faites et en ligne sur le site**, sauf 89 et 90 | `claude/lecons-video-67-100` | 89 et 90 **réservées**, en attente des voix |
-| 101 à 150 | **faite, ne pas refaire** (22/12, à la demande de Mika, sans attendre le bundle) | à faire par la session des voix, en attente d'ElevenLabs | **créées, regardées et rangées, ne pas redemander** (269 images ; 21 images fausses de 101 à 200 en correction) | à faire : 101 à 125 session des voix, 126 à 150 session « Vidéos de cours Renardeau » | `claude/lecons-video-101-150` | **réservé** |
-| 151 à 200 | faite dans `lecons-video-101-200.bundle`, pas encore sur GitHub | à faire | **créées, regardées et rangées, ne pas redemander** (269 images) | à faire | `claude/lecons-video-101-200` | attend le bundle : ne pas commencer |
+| 101 à 150 | **faite, ne pas refaire** (22/12, à la demande de Mika, sans attendre le bundle) | à faire par la session des voix, en attente d'ElevenLabs | **créées, regardées et rangées, ne pas redemander** (269 images ; versions corrigées : `images-corrigees/LISEZMOI.md`) | à faire : 101 à 125 session des voix, 126 à 150 session « Vidéos de cours Renardeau » | `claude/lecons-video-101-150` | **réservé** |
+| 151 à 200 | faite dans `lecons-video-101-200.bundle`, pas encore sur GitHub | à faire | **créées, regardées et rangées, ne pas redemander** (269 images ; versions corrigées : `images-corrigees/LISEZMOI.md`) | à faire | `claude/lecons-video-101-200` | attend le bundle : ne pas commencer |
 | 201 à 300 | faite | à faire | lot 5 demandé, lot 6 à demander | à faire | `claude/lecons-video-201-300` | **réservé**, une autre session y travaille |
 | 301 à 400 | à relire (301 à 346), à écrire (347 à 400) | à faire | à demander (lot 7, puis lot 8 à décrire) | à faire | `claude/lecons-video-301-400` | **réservé**, message prêt : `prompt-301-400.md` |
 
