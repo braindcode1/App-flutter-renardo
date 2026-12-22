@@ -2,7 +2,7 @@
 
 ## Où reprendre
 - Relecture : leçons 201 à 300 toutes relues.
-- Voix : ElevenLabs revenu le 22/12/2026. Leçon 201 faite. Reprendre à la leçon 202.
+- Voix : ElevenLabs revenu le 22/12/2026. Leçons 201 à 205 faites. Reprendre à la leçon 206.
 - Solde ElevenLabs : 40 000 crédits par mois (formule Starter). Coût réel mesuré sur la leçon 201 : 528 crédits pour 1 056 caractères (0,5 par caractère, remise comprise). Les 100 leçons demandent environ 51 700 crédits : le solde ne suffit pas pour tout, il manquera environ 20 leçons. Recharge le 27/01/2027.
 - Rendus : aucun (il faut les voix d'abord).
 
@@ -23,7 +23,10 @@
   243-vieux-paris (Sacré-Cœur au XVIIIe), 243-timbre (logo de La Poste), 244-marseille-paris (tour Eiffel en 1792), 244-defile (écureuils roux).
   Refaites par Lovable et acceptées le 22/12 : 201-pattes, 224-usine, 235-produits, 243-timbre, 243-vieux-paris, 244-marseille-paris.
   244-defile refaite puis refusée encore (animaux orange à oreilles pointues dans la foule) : redemandée en -v2.
-  À regarder sur la planche : 250-seul (animal orange flou au fond, sans doute un faon).
+  Nouvelles refusées le 22/12 (à redemander en -v2 quand Lovable aura fini le lot 6) : 244-bastille (silhouette en robe bleue vue de dos qui ressemble à une humaine), 245-ecole-cantine (petit personnage au visage d'enfant humain derrière la vitre).
+  Rangées malgré un petit doute : 207-squelette (squelette d'école, sujet de la leçon), 236 (symbole de recyclage générique), 241-metiers (croix rouge d'infirmier).
+  250-seul vérifiée : c'est un faon (taches blanches, sabots), rangée.
+  Ancien point : 250-seul (animal orange flou au fond, sans doute un faon).
 
 ## Corrections faites pendant la relecture (aucune erreur dans les leçons de l'appli)
 - Prononciation : siècles en chiffres romains écrits en toutes lettres (215, 271, 275, 292), « 1er » → « premier » (251), « 3018 » → « 30 18 » (255), « -5 degrés » (227), « 97 % » → « 97 pour cent » (230).
