@@ -5,7 +5,7 @@
  "couleur": "#E8731A",
  "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -63,7 +63,7 @@
   {
    "clip": "scene-3",
    "chapitre": "Trop vague",
-   "texte": "[curious] Par exemple, si tu écris : « Parle-moi des animaux. » C'est trop vague !",
+   "texte": "[curious] Par exemple : « Parle-moi des animaux. » C'est trop vague !",
    "image": "lecon-7-vague",
    "presenter": "PresenterADroite",
    "gestes": [

@@ -5,7 +5,7 @@
  "couleur": "#E8731A",
  "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -95,6 +95,10 @@
    "chapitre": "2 · Chansons et fautes",
    "texte": "L'application qui propose la prochaine chanson, c'est de l'IA. Le correcteur qui souligne les fautes, c'est encore de l'IA !",
    "image": "lecon-4-chanson",
+   "image2": {
+    "nom": "lecon-4-correcteur",
+    "au": "correcteur"
+   },
    "presenter": "PresenterADroite",
    "gestes": [
     {

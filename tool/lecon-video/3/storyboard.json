@@ -5,7 +5,7 @@
  "couleur": "#E8731A",
  "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -213,7 +213,7 @@
   {
    "clip": "scene-7",
    "chapitre": "Pour retenir",
-   "texte": "[softly] Attention : si ta règle est trop compliquée, personne ne la devine. Une IA aussi a besoin d'exemples clairs !",
+   "texte": "[softly] Si ta règle pour trier est trop compliquée, personne ne la devine. Une IA aussi a besoin d'exemples clairs !",
    "image": "assets/images/ia/cours-3.webp",
    "presenter": "PresenterADroite",
    "gestes": [

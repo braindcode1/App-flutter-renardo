@@ -5,7 +5,7 @@
  "couleur": "#E8731A",
  "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -207,7 +207,7 @@
     {
      "type": "badge",
      "au": "travail",
-     "texte": "Robot = travail",
+     "texte": "Un mot : « travail »",
      "x": 0.4,
      "y": 0.78,
      "couleur": "#2B6CD4"
