@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- Seul usage du réseau : le serveur local (127.0.0.1) qui sert les jeux 3D embarqués,
-         et l'ouverture du site dans le navigateur après la porte parentale. Aucune donnée n'est envoyée. -->
+    <!-- Usages du réseau : le serveur local (127.0.0.1) qui sert les jeux 3D embarqués, l'ouverture du site dans le
+         navigateur après la porte parentale, et les vidéos de cours lues sur le site (lib/data/videos_site.dart). -->
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
         android:label="Renardeau"

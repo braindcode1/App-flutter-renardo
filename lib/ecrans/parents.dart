@@ -188,7 +188,7 @@ class Parents extends StatelessWidget {
             ]),
             const SizedBox(height: 6),
             const Text(
-              "Aucun compte, aucune publicité, aucun traceur. L'application ne collecte et n'envoie aucune donnée : les étoiles et le surnom restent sur cet appareil. Pas de micro (Renardeau lit, il n'écoute jamais), pas d'appareil photo, pas de localisation. La lecture à voix haute utilise la voix déjà installée sur le téléphone.",
+              "Aucun compte, aucune publicité, aucun traceur. L'application ne collecte aucune donnée : les étoiles et le surnom restent sur cet appareil. Pas de micro (Renardeau lit, il n'écoute jamais), pas d'appareil photo, pas de localisation. La lecture à voix haute utilise la voix déjà installée sur le téléphone. Une seule connexion à Internet : une vidéo de cours (environ 4 Mo) est téléchargée depuis le site de Renardeau quand on appuie dessus, puis gardée sur l'appareil pour être revue sans connexion. Comme pour toute page web, l'hébergeur du site voit alors l'adresse Internet de l'appareil.",
               style: TextStyle(fontSize: 14.5, height: 1.45, fontWeight: FontWeight.w600),
             ),
             TextButton.icon(
