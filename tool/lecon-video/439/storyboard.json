@@ -1,0 +1,237 @@
+{
+ "num": 439,
+ "titre": "D'où viennent nos mots ?",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 439",
+   "texte": "Bonjour ! Creuse sous les mots : tu trouveras du latin et du grec ! C'est parti !",
+   "image": "assets/images/francais/cours-439.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "D'où viennent nos mots ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Latin et grec",
+   "texte": "Beaucoup de mots français viennent du latin ou du grec. C'est leur étymologie : l'histoire des mots.",
+   "image": "assets/images/francais/cours-439.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "latin",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "latin",
+     "y": 0.78,
+     "liste": [
+      [
+       "latin",
+       "latin"
+      ],
+      [
+       "grec",
+       "grec"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'eau",
+   "texte": "Le latin était la langue des Romains. Aqua, l'eau, a donné aquarium et aquatique, mais aussi le mot eau.",
+   "image": "lecon-439-aquarium",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aquarium",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "aquarium",
+     "y": 0.78,
+     "liste": [
+      [
+       "aquarium",
+       "aquarium"
+      ],
+      [
+       "aquatique",
+       "aquatique"
+      ],
+      [
+       "eau",
+       "eau"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Téléphone",
+   "texte": "Télé veut dire loin, phone veut dire voix : téléphone ! Il porte la voix au loin.",
+   "image": "lecon-439-telephone",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "loin",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "loin",
+     "y": 0.78,
+     "liste": [
+      [
+       "télé = loin",
+       "loin"
+      ],
+      [
+       "phone = voix",
+       "voix"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les racines grecques",
+   "texte": "[curious] Bio veut dire vie. Géo veut dire terre. Et logie veut dire étude. Alors, la biologie étudie la vie !",
+   "image": "lecon-439-globe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vie",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "vie",
+     "y": 0.78,
+     "liste": [
+      [
+       "bio = vie",
+       "vie"
+      ],
+      [
+       "géo = terre",
+       "terre"
+      ],
+      [
+       "logie = étude",
+       "étude"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "D'autres langues",
+   "texte": "Le français a aussi emprunté à d'autres langues. Le mot sucre vient de l'arabe, par l'italien, et pyjama vient de l'Inde.",
+   "image": "lecon-439-sucre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sucre",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "sucre",
+     "y": 0.78,
+     "liste": [
+      [
+       "sucre : arabe",
+       "sucre"
+      ],
+      [
+       "pyjama : Inde",
+       "pyjama"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : beaucoup de mots viennent du latin, d'autres du grec, et d'autres langues encore. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-439-aquarium",
+       "texte": "Le latin",
+       "detail": "aqua, l'eau",
+       "au": "latin"
+      },
+      {
+       "image": "lecon-439-telephone",
+       "texte": "Le grec",
+       "detail": "télé, phone",
+       "au": "grec"
+      },
+      {
+       "image": "lecon-439-sucre",
+       "texte": "Ailleurs",
+       "detail": "sucre, pyjama",
+       "au": "langues"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

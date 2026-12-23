@@ -1,0 +1,227 @@
+{
+ "num": 576,
+ "titre": "L'objet devient œuvre",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 576",
+   "texte": "Bonjour ! Une passoire, deux cuillères… Et si c'était un personnage endormi ? C'est parti !",
+   "image": "assets/images/art/cours-576.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "L'objet devient œuvre"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Déjà fait !",
+   "texte": "En 1913, Marcel Duchamp fixe une roue de vélo sur un tabouret. Plus tard, il appelle ce genre d'œuvre ready-made, déjà fait.",
+   "image": "lecon-576-roue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "1913",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "1913",
+     "texte": "Duchamp, 1913",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "fait",
+     "texte": "ready-made = déjà fait",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Une tête de taureau",
+   "texte": "Une selle, un guidon, et voilà une tête de taureau ! Pablo Picasso l'a imaginée en 1942. C'est un assemblage.",
+   "image": "lecon-576-selle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "selle",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "selle",
+     "y": 0.78,
+     "liste": [
+      [
+       "une selle",
+       "selle"
+      ],
+      [
+       "un guidon",
+       "guidon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Un autre rôle",
+   "texte": "[curious] Détourner un objet, c'est lui donner un autre rôle. Une fourchette devient une main. Un bouton devient un œil.",
+   "image": "lecon-576-bouton",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "main",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "main",
+     "y": 0.78,
+     "liste": [
+      [
+       "fourchette : une main",
+       "main"
+      ],
+      [
+       "bouton : un œil",
+       "œil"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À toi !",
+   "texte": "On peut le retourner, le répéter, l'associer. Et le titre compte beaucoup : il guide le regard.",
+   "image": "assets/images/art/cours-576.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "retourner",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "retourner",
+     "y": 0.78,
+     "liste": [
+      [
+       "retourner",
+       "retourner"
+      ],
+      [
+       "répéter",
+       "répéter"
+      ],
+      [
+       "associer",
+       "l'associer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Mon œuvre",
+   "texte": "En oubliant à quoi sert un objet, je peux en faire une œuvre.",
+   "image": "assets/images/art/cours-576.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "œuvre",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "œuvre",
+     "texte": "Objet → œuvre",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : choisir un ready-made, faire un assemblage, détourner un objet. Et trouver un bon titre ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-576-roue",
+       "texte": "Ready-made",
+       "detail": "déjà fait",
+       "au": "ready-made"
+      },
+      {
+       "image": "lecon-576-selle",
+       "texte": "Assemblage",
+       "detail": "selle + guidon",
+       "au": "assemblage"
+      },
+      {
+       "image": "lecon-576-bouton",
+       "texte": "Détourner",
+       "detail": "un autre rôle",
+       "au": "détourner"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "num": 432,
+ "titre": "Le théâtre : jouer un dialogue",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 432",
+   "texte": "Bonjour ! Trois coups, le rideau se lève… et les mots deviennent des gestes ! C'est parti !",
+   "image": "assets/images/francais/cours-432.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Le théâtre : jouer un dialogue"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Dire et jouer",
+   "texte": "Au théâtre, je dis les répliques et je joue les didascalies.",
+   "image": "assets/images/francais/cours-432.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "répliques",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "répliques",
+     "y": 0.78,
+     "liste": [
+      [
+       "je dis : répliques",
+       "répliques"
+      ],
+      [
+       "je joue : didascalies",
+       "didascalies"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La réplique",
+   "texte": "Une réplique, c'est ce que dit un personnage. Son nom est écrit juste avant.",
+   "image": "lecon-432-replique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nom",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nom",
+     "texte": "Le nom est écrit avant",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les didascalies",
+   "texte": "Les didascalies indiquent les gestes, le ton et le décor. Par exemple : Léo, à voix basse. Quelqu'un vient !",
+   "image": "lecon-432-chuchote",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gestes",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "gestes",
+     "y": 0.78,
+     "liste": [
+      [
+       "gestes",
+       "gestes"
+      ],
+      [
+       "ton",
+       "ton"
+      ],
+      [
+       "décor",
+       "décor"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Mes gestes",
+   "texte": "Mes gestes racontent autant que les mots.",
+   "image": "assets/images/francais/cours-432.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gestes",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gestes",
+     "texte": "Mes gestes racontent",
+     "x": 0.05,
+     "y": 0.8,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La pièce",
+   "texte": "La pièce est découpée en actes, puis en scènes.",
+   "image": "assets/images/francais/cours-432.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "actes",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "actes",
+     "y": 0.78,
+     "liste": [
+      [
+       "des actes",
+       "actes"
+      ],
+      [
+       "des scènes",
+       "scènes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Seul en scène",
+   "texte": "[curious] Une longue réplique est une tirade. Seul sur scène, c'est un monologue. Et parler au public en secret, c'est un aparté !",
+   "image": "lecon-432-monologue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tirade",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "tirade",
+     "y": 0.78,
+     "liste": [
+      [
+       "tirade",
+       "tirade"
+      ],
+      [
+       "monologue",
+       "monologue"
+      ],
+      [
+       "aparté",
+       "aparté"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : on dit les répliques, on fait les didascalies, et la pièce a des actes et des scènes. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-432-replique",
+       "texte": "Les répliques",
+       "detail": "on les dit",
+       "au": "répliques"
+      },
+      {
+       "image": "lecon-432-chuchote",
+       "texte": "Didascalies",
+       "detail": "on les fait",
+       "au": "didascalies"
+      },
+      {
+       "image": "assets/images/francais/cours-432.webp",
+       "texte": "La pièce",
+       "detail": "actes et scènes",
+       "au": "actes"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

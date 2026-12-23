@@ -1,0 +1,213 @@
+{
+ "num": 488,
+ "titre": "Mi colegio",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 488",
+   "texte": "Bonjour ! Matemáticas, ciencias, música… Et toi, quelle est ta matière préférée ? C'est parti !",
+   "image": "assets/images/espagnol/cours-488.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Mi colegio"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Mon collège",
+   "texte": "En mi colegio hay un patio grande. Dans mon collège, il y a une grande cour. Hay veut dire il y a.",
+   "image": "lecon-488-cour",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "hay",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "hay",
+     "texte": "hay = il y a",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les matières",
+   "texte": "Une matière se dit una asignatura. Voici la lengua, la langue. El inglés, l'anglais. La historia, l'histoire.",
+   "image": "lecon-477-matieres",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lengua",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "lengua",
+     "y": 0.78,
+     "liste": [
+      [
+       "la lengua",
+       "lengua"
+      ],
+      [
+       "el inglés",
+       "inglés"
+      ],
+      [
+       "la historia",
+       "historia"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Ma préférée",
+   "texte": "Mi asignatura favorita es la música, porque es divertida. Ma matière préférée est la musique, parce qu'elle est amusante.",
+   "image": "lecon-488-musique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "favorita",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "favorita",
+     "texte": "favorita = préférée",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "porque",
+     "texte": "porque = parce que",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les jours",
+   "texte": "Pour le jour : el lunes tengo inglés. Le lundi, j'ai anglais.",
+   "image": "lecon-418-calendrier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lunes",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lunes",
+     "texte": "el lunes = le lundi",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "J'aime",
+   "texte": "[curious] Avec plusieurs choses, on dit me gustan : me gustan las ciencias. J'aime les sciences.",
+   "image": "lecon-477-sciences",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gustan",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gustan",
+     "texte": "Me gustan las ciencias",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : hay, il y a. El lunes, le lundi. Mi asignatura favorita, ma matière préférée. Et toi, laquelle préfères-tu ? Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-488-cour",
+       "texte": "Hay",
+       "detail": "il y a",
+       "au": "hay"
+      },
+      {
+       "image": "lecon-418-calendrier",
+       "texte": "El lunes",
+       "detail": "le lundi",
+       "au": "lunes"
+      },
+      {
+       "image": "lecon-488-musique",
+       "texte": "Mi favorita",
+       "detail": "ma préférée",
+       "au": "favorita"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

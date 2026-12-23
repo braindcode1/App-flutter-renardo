@@ -1,0 +1,245 @@
+{
+ "num": 480,
+ "titre": "Heroes and legends",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 480",
+   "texte": "Bonjour ! Un arc, une épée, un château dans la brume… Who is your hero? C'est parti !",
+   "image": "assets/images/anglais/cours-480.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Heroes and legends"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Robin Hood",
+   "texte": "Robin Hood lives in Sherwood Forest. Robin des Bois vit dans la forêt de Sherwood.",
+   "image": "lecon-480-arc",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Robin",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Robin",
+     "texte": "Robin Hood = Robin des Bois",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "A bow and arrows",
+   "texte": "He has a bow and arrows. Il a un arc et des flèches.",
+   "image": "lecon-480-arc",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bow",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "bow",
+     "y": 0.78,
+     "liste": [
+      [
+       "a bow = un arc",
+       "bow"
+      ],
+      [
+       "arrows = des flèches",
+       "arrows"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "He is brave",
+   "texte": "He is brave, and he helps poor people. Il est courageux, et il aide les pauvres.",
+   "image": "assets/images/anglais/cours-480.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "brave",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "brave",
+     "y": 0.78,
+     "liste": [
+      [
+       "brave = courageux",
+       "brave"
+      ],
+      [
+       "he helps = il aide",
+       "helps"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "King Arthur",
+   "texte": "Une autre légende parle de King Arthur, le roi Arthur, de son épée Excalibur, et des chevaliers de la Table ronde.",
+   "image": "lecon-480-epee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Excalibur",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Excalibur",
+     "y": 0.78,
+     "liste": [
+      [
+       "l'épée Excalibur",
+       "Excalibur"
+      ],
+      [
+       "la Table ronde",
+       "Table"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Décrire un héros",
+   "texte": "Pour décrire un héros : she is clever, elle est intelligente. He can ride a horse, il sait monter à cheval.",
+   "image": "lecon-480-cheval",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "clever",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "clever",
+     "y": 0.78,
+     "liste": [
+      [
+       "she is clever",
+       "clever"
+      ],
+      [
+       "he can ride",
+       "ride"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Une légende",
+   "texte": "[curious] Une légende mêle le vrai et l'imaginaire : on n'est pas sûr que ces héros aient existé !",
+   "image": "assets/images/anglais/cours-480.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'imaginaire",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'imaginaire",
+     "texte": "Le vrai et l'imaginaire",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Robin Hood et King Arthur sont des légendes. Et avec he ou she, le verbe prend un s. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-480-arc",
+       "texte": "Robin Hood",
+       "detail": "a bow and arrows",
+       "au": "Robin"
+      },
+      {
+       "image": "lecon-480-epee",
+       "texte": "King Arthur",
+       "detail": "Excalibur",
+       "au": "Arthur"
+      },
+      {
+       "image": "assets/images/anglais/cours-480.webp",
+       "texte": "He, she",
+       "detail": "un s au verbe",
+       "au": "s@3"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

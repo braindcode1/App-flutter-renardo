@@ -1,0 +1,230 @@
+{
+ "num": 426,
+ "titre": "L'attribut du sujet",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 426",
+   "texte": "Bonjour ! Miroir, dis-moi comment est le sujet : grand, calme ou étonné ? C'est parti !",
+   "image": "assets/images/francais/cours-426.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "L'attribut du sujet"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'attribut du sujet",
+   "texte": "L'attribut dit comment est le sujet, ou qui il est.",
+   "image": "assets/images/francais/cours-426.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "comment",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "comment",
+     "y": 0.78,
+     "liste": [
+      [
+       "comment il est",
+       "comment"
+      ],
+      [
+       "qui il est",
+       "qui"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des exemples",
+   "texte": "La mer est calme. Les vagues deviennent hautes. Il s'accorde avec lui.",
+   "image": "lecon-426-mer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "calme",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "calme",
+     "y": 0.78,
+     "liste": [
+      [
+       "la mer est calme",
+       "calme"
+      ],
+      [
+       "les vagues sont hautes",
+       "hautes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les verbes d'état",
+   "texte": "Il vient après un verbe d'état : être, paraître, sembler, devenir, rester ou avoir l'air.",
+   "image": "assets/images/francais/cours-426.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "être",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "être",
+     "y": 0.78,
+     "liste": [
+      [
+       "être",
+       "être"
+      ],
+      [
+       "sembler",
+       "sembler"
+      ],
+      [
+       "devenir",
+       "devenir"
+      ],
+      [
+       "rester",
+       "rester"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Un nom aussi",
+   "texte": "L'attribut peut être un adjectif, ou un groupe avec un nom : mon oncle est un bon cuisinier.",
+   "image": "lecon-426-cuisinier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cuisinier",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cuisinier",
+     "texte": "un bon cuisinier",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Ne confonds pas",
+   "texte": "[curious] Mon oncle est un cuisinier : il y a une seule personne. Mon oncle appelle un cuisinier : il y en a deux ! Là, c'est un complément d'objet.",
+   "image": "lecon-426-telephone",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seule",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "seule",
+     "y": 0.78,
+     "liste": [
+      [
+       "est : 1 personne",
+       "seule"
+      ],
+      [
+       "appelle : 2 personnes",
+       "deux"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : l'attribut parle du sujet. Il suit un verbe d'état, et l'adjectif s'accorde avec le sujet. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-426-mer",
+       "texte": "L'attribut",
+       "detail": "calme, hautes",
+       "au": "l'attribut"
+      },
+      {
+       "image": "assets/images/francais/cours-426.webp",
+       "texte": "Un verbe d'état",
+       "detail": "être, sembler",
+       "au": "d'état"
+      },
+      {
+       "image": "lecon-426-cuisinier",
+       "texte": "L'accord",
+       "detail": "avec le sujet",
+       "au": "s'accorde"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

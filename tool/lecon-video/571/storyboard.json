@@ -1,0 +1,214 @@
+{
+ "num": 571,
+ "titre": "La perspective",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 571",
+   "texte": "Bonjour ! Regarde cette route : elle devient toute fine et disparaît à l'horizon ! C'est parti !",
+   "image": "assets/images/art/cours-571.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "La perspective"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Plus petit",
+   "texte": "Plus c'est loin, plus je dessine petit. Ce qui est loin se place aussi plus haut sur la feuille, près de l'horizon.",
+   "image": "lecon-571-arbres",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "loin",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "loin",
+     "texte": "Loin = petit",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Caché derrière",
+   "texte": "Deuxième secret : un objet proche cache une partie de ce qui est derrière.",
+   "image": "lecon-571-cache",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cache",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cache",
+     "texte": "Le proche cache le loin",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Plus pâle",
+   "texte": "Troisième secret : au loin, les couleurs sont plus pâles, et les détails disparaissent.",
+   "image": "lecon-571-montagnes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pâles",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "pâles",
+     "y": 0.78,
+     "liste": [
+      [
+       "couleurs pâles",
+       "pâles"
+      ],
+      [
+       "moins de détails",
+       "détails"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Le point de fuite",
+   "texte": "Les bords de la route se rejoignent au point de fuite, sur la ligne d'horizon. C'est la perspective !",
+   "image": "assets/images/art/cours-571.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "point",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "point",
+     "y": 0.78,
+     "liste": [
+      [
+       "point de fuite",
+       "point"
+      ],
+      [
+       "ligne d'horizon",
+       "ligne"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Un effet de l'œil",
+   "texte": "[curious] En vrai, les bords de la route ne se touchent jamais. Mais notre œil les voit se rapprocher.",
+   "image": "lecon-571-rails",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "touchent",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "touchent",
+     "texte": "Ils ne se touchent jamais",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : au loin, c'est plus petit, souvent caché, plus pâle, et tout file vers le point de fuite. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-571-arbres",
+       "texte": "Plus petit",
+       "detail": "au loin",
+       "au": "petit"
+      },
+      {
+       "image": "lecon-571-cache",
+       "texte": "Caché",
+       "detail": "derrière",
+       "au": "caché"
+      },
+      {
+       "image": "lecon-571-montagnes",
+       "texte": "Plus pâle",
+       "detail": "au loin",
+       "au": "pâle"
+      },
+      {
+       "image": "assets/images/art/cours-571.webp",
+       "texte": "Point de fuite",
+       "detail": "sur l'horizon",
+       "au": "fuite"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

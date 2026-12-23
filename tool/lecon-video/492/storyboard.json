@@ -1,0 +1,242 @@
+{
+ "num": 492,
+ "titre": "Me presento : mon portrait complet",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 492",
+   "texte": "Bonjour ! Un cadre vide t'attend : dessine ton portrait… avec des mots espagnols ! C'est parti !",
+   "image": "assets/images/espagnol/cours-492.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Me presento : mon portrait complet"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Mon prénom, mon âge",
+   "texte": "Me llamo Alba y tengo once años. Je m'appelle Alba et j'ai onze ans. Pour l'âge, on dit tengo, jamais soy !",
+   "image": "lecon-492-gateau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "onze",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "onze",
+     "texte": "J'ai 11 ans : tengo once años",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Mon pays",
+   "texte": "Vivo en Francia. J'habite en France.",
+   "image": "lecon-492-maison",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "France",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "France",
+     "texte": "J'habite en France",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Mon portrait",
+   "texte": "Tengo el pelo corto : j'ai les cheveux courts. Soy curiosa. Je suis curieuse.",
+   "image": "lecon-492-miroir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "corto",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "corto",
+     "y": 0.78,
+     "liste": [
+      [
+       "pelo corto : cheveux courts",
+       "corto"
+      ],
+      [
+       "curiosa : curieuse",
+       "curieuse"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Mes goûts",
+   "texte": "Me gusta leer, pero no me gusta correr. J'aime lire, mais je n'aime pas courir.",
+   "image": "lecon-492-lire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gusta",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "gusta",
+     "y": 0.78,
+     "liste": [
+      [
+       "me gusta : j'aime",
+       "gusta"
+      ],
+      [
+       "no me gusta : je n'aime pas",
+       "gusta@2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Je relie",
+   "texte": "Relie tes phrases avec y, et. También, aussi. Pero, mais.",
+   "image": "assets/images/espagnol/cours-492.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "y",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "y",
+     "y": 0.78,
+     "liste": [
+      [
+       "y = et",
+       "y"
+      ],
+      [
+       "también = aussi",
+       "también"
+      ],
+      [
+       "pero = mais",
+       "pero"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Je respire",
+   "texte": "[softly] Respire à chaque point, souris, et va doucement.",
+   "image": "assets/images/espagnol/cours-492.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "doucement",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "doucement",
+     "texte": "Doucement !",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : mon prénom, mon âge, mon pays, mon portrait et mes goûts. ¿Y tú? Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-492-gateau",
+       "texte": "Tengo",
+       "detail": "mon âge",
+       "au": "âge"
+      },
+      {
+       "image": "lecon-492-maison",
+       "texte": "Vivo",
+       "detail": "mon pays",
+       "au": "pays"
+      },
+      {
+       "image": "lecon-492-lire",
+       "texte": "Me gusta",
+       "detail": "mes goûts",
+       "au": "goûts"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

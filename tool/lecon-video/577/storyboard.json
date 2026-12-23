@@ -1,0 +1,230 @@
+{
+ "num": 577,
+ "titre": "Exposer une œuvre",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 577",
+   "texte": "Bonjour ! Chut, l'exposition ouvre ! Où vais-je accrocher mon chef-d'œuvre ? C'est parti !",
+   "image": "assets/images/art/cours-577.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Exposer une œuvre"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le mur et la lumière",
+   "texte": "Pour exposer mon œuvre, je choisis un mur clair et une lumière douce. Le soleil direct abîme les couleurs avec le temps.",
+   "image": "lecon-577-mur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mur",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "mur",
+     "y": 0.78,
+     "liste": [
+      [
+       "un mur clair",
+       "mur"
+      ],
+      [
+       "une lumière douce",
+       "lumière"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La hauteur",
+   "texte": "On place souvent le milieu du tableau à peu près au niveau des yeux des visiteurs. Pour des petits, on l'accroche donc plus bas !",
+   "image": "lecon-577-hauteur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "yeux",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "yeux",
+     "texte": "Au niveau des yeux",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'espace",
+   "texte": "Laisse du vide autour de chaque œuvre, pour bien la voir.",
+   "image": "assets/images/art/cours-577.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vide",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vide",
+     "texte": "Du vide autour",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "La sculpture",
+   "texte": "Une sculpture se pose sur un socle, et on doit pouvoir en faire le tour.",
+   "image": "lecon-577-socle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "socle",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "socle",
+     "texte": "Sur un socle",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le cartel",
+   "texte": "Puis j'écris son titre sur un cartel. On y ajoute l'artiste, la date et la technique.",
+   "image": "assets/images/art/cours-577.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cartel",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cartel",
+     "texte": "Le cartel",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Qui choisit ?",
+   "texte": "[curious] La personne qui imagine une exposition s'appelle un ou une commissaire d'exposition.",
+   "image": "lecon-577-commissaire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "commissaire",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "commissaire",
+     "texte": "Commissaire d'exposition",
+     "x": 0.05,
+     "y": 0.8,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : un mur clair, la bonne hauteur, du vide autour, et un cartel. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-577-mur",
+       "texte": "Le mur",
+       "detail": "clair",
+       "au": "mur"
+      },
+      {
+       "image": "lecon-577-hauteur",
+       "texte": "La hauteur",
+       "detail": "des yeux",
+       "au": "hauteur"
+      },
+      {
+       "image": "lecon-577-socle",
+       "texte": "Le vide",
+       "detail": "tout autour",
+       "au": "vide"
+      },
+      {
+       "image": "assets/images/art/cours-577.webp",
+       "texte": "Le cartel",
+       "detail": "titre, artiste",
+       "au": "cartel"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

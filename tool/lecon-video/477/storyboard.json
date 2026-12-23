@@ -1,0 +1,239 @@
+{
+ "num": 477,
+ "titre": "Welcome to my school",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 477",
+   "texte": "Bonjour ! Welcome! Pousse la porte : aujourd'hui, on visite le collège en anglais ! C'est parti !",
+   "image": "assets/images/anglais/cours-477.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Welcome to my school"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Welcome!",
+   "texte": "Welcome to my school! Bienvenue dans mon école !",
+   "image": "assets/images/anglais/cours-477.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "school",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "school",
+     "texte": "Bienvenue dans mon école",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les jours",
+   "texte": "I have maths on Monday. J'ai maths le lundi. Devant un jour, on met on.",
+   "image": "lecon-418-calendrier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Monday",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Monday",
+     "texte": "on Monday = le lundi",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'heure",
+   "texte": "Pour l'heure, on met at : English starts at nine o'clock. L'anglais commence à neuf heures.",
+   "image": "lecon-477-horloge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nine",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nine",
+     "texte": "at nine o'clock = à 9 h",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les matières",
+   "texte": "Voici des matières : science, history, art, music. Et le sport se dit PE.",
+   "image": "lecon-477-matieres",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "science",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "science",
+     "y": 0.78,
+     "liste": [
+      [
+       "science",
+       "science"
+      ],
+      [
+       "history",
+       "history"
+      ],
+      [
+       "art",
+       "art"
+      ],
+      [
+       "music",
+       "music"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Ma matière préférée",
+   "texte": "My favourite subject is science. Ma matière préférée, c'est les sciences.",
+   "image": "lecon-477-sciences",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "favourite",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "favourite",
+     "texte": "favourite = préférée",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les lieux",
+   "texte": "[curious] La salle de classe, c'est the classroom. La bibliothèque, c'est the library.",
+   "image": "lecon-477-bibliotheque",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "classroom",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "classroom",
+     "y": 0.78,
+     "liste": [
+      [
+       "classroom : salle de classe",
+       "classroom"
+      ],
+      [
+       "library : bibliothèque",
+       "library"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : on, pour un jour. At, pour l'heure. Et my favourite subject, pour ma matière préférée. Et toi, quelle est ta matière préférée ? Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-418-calendrier",
+       "texte": "on",
+       "detail": "pour un jour",
+       "au": "on"
+      },
+      {
+       "image": "lecon-477-horloge",
+       "texte": "at",
+       "detail": "pour l'heure",
+       "au": "at"
+      },
+      {
+       "image": "lecon-477-sciences",
+       "texte": "My favourite…",
+       "detail": "ma préférée",
+       "au": "favourite"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}
