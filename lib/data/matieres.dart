@@ -3,9 +3,12 @@ import 'package:flutter/material.dart';
 import '../app/theme.dart';
 import 'contenu.dart';
 
+/// La clé de sol (assets/fonts/Musique.ttf, un seul dessin tiré de Noto Music, licence OFL).
+const cleDeSol = IconData(0xE001, fontFamily: 'Musique');
+
 /// Une matière de l'application : un groupe de chapitres que Renardeau présente sur l'accueil.
 class Matiere {
-  const Matiere({required this.id, required this.court, required this.titre, required this.accroche, required this.presentation, required this.couleur, required this.clair, required this.pose, required this.icone, required this.premier, required this.dernier});
+  const Matiere({required this.id, required this.court, required this.titre, required this.accroche, required this.presentation, required this.couleur, required this.clair, required this.pose, required this.icone, this.regroupe = const {}});
   final String id, court, titre, accroche, pose;
 
   /// Ce que dit Renardeau quand il présente la matière (enregistré : `presente-<id>` dans assets/voix/).
@@ -13,12 +16,15 @@ class Matiere {
   final Color couleur, clair;
   final IconData icone;
 
-  /// Chapitres compris entre [premier] et [dernier] (inclus).
-  final int premier, dernier;
+  /// Les matières des données (champ `matiere` des chapitres) réunies ici ; vide : seulement [id].
+  final Set<String> regroupe;
 
-  bool contient(Chapitre c) => c.n >= premier && c.n <= dernier;
+  bool contient(Chapitre c) => regroupe.isEmpty ? c.matiere == id : regroupe.contains(c.matiere);
   List<Chapitre> chapitres(Contenu contenu) => contenu.chapitres.where(contient).toList();
-  List<Activite> activites(Contenu contenu) => contenu.activites.where((a) => a.chap >= premier && a.chap <= dernier).toList();
+  List<Activite> activites(Contenu contenu) {
+    final siens = {for (final c in chapitres(contenu)) c.n};
+    return [for (final a in contenu.activites) if (siens.contains(a.chap)) a];
+  }
 
   /// L'illustration de vitrine : celle de la première leçon illustrée de la matière, s'il y en a une.
   String? vitrine(Contenu contenu) {
@@ -29,7 +35,7 @@ class Matiere {
   }
 }
 
-/// Les matières, dans l'ordre où Renardeau les présente (l'I.A. en dernier : ses cours sont pour la sixième). Les chapitres sont rangés par numéro.
+/// Les matières, dans l'ordre où Renardeau les présente (l'I.A. en dernier : ses cours sont pour la sixième).
 const matieres = <Matiere>[
   Matiere(
     id: 'monde',
@@ -41,8 +47,7 @@ const matieres = <Matiere>[
     clair: Color(0xFFDDE8F7),
     pose: 'cartable',
     icone: Icons.public_rounded,
-    premier: 7,
-    dernier: 8,
+    regroupe: {'citoyennete', 'monde'},
   ),
   Matiere(
     id: 'histoire',
@@ -54,8 +59,7 @@ const matieres = <Matiere>[
     clair: Color(0xFFF7DEDA),
     pose: 'lecture',
     icone: Icons.castle_rounded,
-    premier: 9,
-    dernier: 15,
+    regroupe: {'temps', 'histoire'},
   ),
   Matiere(
     id: 'anglais',
@@ -67,8 +71,6 @@ const matieres = <Matiere>[
     clair: Color(0xFFEDE4FA),
     pose: 'applaudit',
     icone: Icons.translate_rounded,
-    premier: 16,
-    dernier: 20,
   ),
   Matiere(
     id: 'francais',
@@ -80,8 +82,6 @@ const matieres = <Matiere>[
     clair: Color(0xFFDDF3E6),
     pose: 'dictee',
     icone: Icons.menu_book_rounded,
-    premier: 21,
-    dernier: 25,
   ),
   Matiere(
     id: 'maths',
@@ -93,8 +93,7 @@ const matieres = <Matiere>[
     clair: Color(0xFFE2F4E9),
     pose: 'tableau',
     icone: Icons.calculate_rounded,
-    premier: 26,
-    dernier: 35,
+    regroupe: {'maths', 'geometrie'},
   ),
   Matiere(
     id: 'espagnol',
@@ -106,8 +105,6 @@ const matieres = <Matiere>[
     clair: Color(0xFFF7DEDA),
     pose: 'applaudit',
     icone: Icons.record_voice_over_rounded,
-    premier: 36,
-    dernier: 39,
   ),
   Matiere(
     id: 'biologie',
@@ -119,8 +116,6 @@ const matieres = <Matiere>[
     clair: Color(0xFFE2F4E9),
     pose: 'reflechit',
     icone: Icons.eco_rounded,
-    premier: 40,
-    dernier: 43,
   ),
   Matiere(
     id: 'chimie',
@@ -132,8 +127,6 @@ const matieres = <Matiere>[
     clair: Color(0xFFDDE8F7),
     pose: 'tableau',
     icone: Icons.science_rounded,
-    premier: 44,
-    dernier: 47,
   ),
   Matiere(
     id: 'emc',
@@ -145,21 +138,28 @@ const matieres = <Matiere>[
     clair: Color(0xFFEDE4FA),
     pose: 'famille',
     icone: Icons.diversity_3_rounded,
-    premier: 48,
-    dernier: 51,
   ),
   Matiere(
     id: 'art',
     court: 'Art',
     titre: "L'art",
-    accroche: 'Couleurs, artistes et musique',
-    presentation: "En art, on joue avec les couleurs et les formes, on découvre les grands artistes, les instruments de musique et l'histoire des arts.",
+    accroche: 'Couleurs, formes et artistes',
+    presentation: "En art, on joue avec les couleurs et les formes, on découvre les grands artistes et l'histoire des arts.",
     couleur: Color(0xFFB27800),
     clair: Color(0xFFFFF0C2),
     pose: 'lecture',
     icone: Icons.palette_rounded,
-    premier: 52,
-    dernier: 55,
+  ),
+  Matiere(
+    id: 'musique',
+    court: 'Musique',
+    titre: 'La musique',
+    accroche: 'Chanter, écouter, inventer',
+    presentation: "En musique, on chante, on écoute, on découvre les instruments du monde entier, et on invente ses propres mélodies.",
+    couleur: Color(0xFF9D174D),
+    clair: Color(0xFFFCE7F0),
+    pose: 'applaudit',
+    icone: cleDeSol,
   ),
   Matiere(
     id: 'techno',
@@ -171,8 +171,6 @@ const matieres = <Matiere>[
     clair: Color(0xFFDDF3E6),
     pose: 'eleve-tablette',
     icone: Icons.precision_manufacturing_rounded,
-    premier: 56,
-    dernier: 59,
   ),
   Matiere(
     id: 'geographie',
@@ -184,8 +182,6 @@ const matieres = <Matiere>[
     clair: Color(0xFFDBF1F6),
     pose: 'cartable',
     icone: Icons.map_rounded,
-    premier: 60,
-    dernier: 63,
   ),
   Matiere(
     id: 'terre',
@@ -197,8 +193,6 @@ const matieres = <Matiere>[
     clair: Color(0xFFE4E3FB),
     pose: 'reflechit',
     icone: Icons.rocket_launch_rounded,
-    premier: 64,
-    dernier: 67,
   ),
   Matiere(
     id: 'sport',
@@ -210,8 +204,6 @@ const matieres = <Matiere>[
     clair: Color(0xFFFBE1EC),
     pose: 'applaudit',
     icone: Icons.sports_soccer_rounded,
-    premier: 68,
-    dernier: 69,
   ),
   Matiere(
     id: 'logique',
@@ -223,8 +215,6 @@ const matieres = <Matiere>[
     clair: Color(0xFFECE4FC),
     pose: 'reflechit',
     icone: Icons.extension_rounded,
-    premier: 70,
-    dernier: 71,
   ),
   Matiere(
     id: 'apprendre',
@@ -236,8 +226,6 @@ const matieres = <Matiere>[
     clair: Color(0xFFD9F2EE),
     pose: 'eleve-livre',
     icone: Icons.psychology_rounded,
-    premier: 72,
-    dernier: 73,
   ),
   Matiere(
     id: 'securite',
@@ -249,8 +237,6 @@ const matieres = <Matiere>[
     clair: Color(0xFFFCE5D8),
     pose: 'eleve-marche',
     icone: Icons.health_and_safety_rounded,
-    premier: 74,
-    dernier: 75,
   ),
   Matiere(
     id: 'argent',
@@ -262,8 +248,6 @@ const matieres = <Matiere>[
     clair: Color(0xFFFAEFD0),
     pose: 'eleve-tablette',
     icone: Icons.savings_rounded,
-    premier: 76,
-    dernier: 77,
   ),
   Matiere(
     id: 'cuisine',
@@ -275,8 +259,6 @@ const matieres = <Matiere>[
     clair: Color(0xFFFBE0DE),
     pose: 'applaudit',
     icone: Icons.restaurant_rounded,
-    premier: 78,
-    dernier: 79,
   ),
   Matiere(
     id: 'contes',
@@ -288,8 +270,6 @@ const matieres = <Matiere>[
     clair: Color(0xFFDEE7FC),
     pose: 'lecture',
     icone: Icons.auto_stories_rounded,
-    premier: 80,
-    dernier: 81,
   ),
   Matiere(
     id: 'ia',
@@ -301,8 +281,6 @@ const matieres = <Matiere>[
     clair: Couleurs.orangeClair,
     pose: 'eleve-tablette',
     icone: Icons.smart_toy_rounded,
-    premier: 1,
-    dernier: 6,
   ),
 ];
 
