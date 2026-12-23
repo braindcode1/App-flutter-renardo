@@ -27,10 +27,10 @@ Mis à jour le 22/12/2026 à 18 h (UTC), montage 301 à 325 terminé.
 
 ## Plan à jour (23/12/2026, session voix 326 à 349)
 - **ElevenLabs débloqué** : le connecteur répond de nouveau. Flow : evgXoUd0IVGkbHlxMVU6. Une génération par scène, aucune relance.
-- **Voix faites** : 326 à 335, importées dans `tool/lecon-video/NN/voix/`. Non écoutées (impossible pour l'agent).
-- **Montage** : 326 à 335 préparées et générées sans image ni voix manquante, lint 0 erreur, `pret` posé.
+- **Voix faites** : 326 à 345, importées dans `tool/lecon-video/NN/voix/`. Non écoutées (impossible pour l'agent).
+- **Montage** : 326 à 345 préparées et générées sans image ni voix manquante, lint 0 erreur, `pret` posé.
 - **Attention** : `build/` est ignoré par git. Les images, la timeline, `hf/` et `pret` restent dans le conteneur de cette session. La session de rendu doit reprendre les images dans Lovable (projet des images, `media/images/`), puis relancer preparer, generer et lint.
 - **Images -v2 relues et acceptées** : 327-systeme-solaire (8 planètes dans l'ordre, sans visage), 335-route-inondee (voiture arrêtée avant l'eau), 335-vigilance (pictogrammes), 338-saut (un seul sujet). Utiliser les fichiers `-v2` à la place des premiers.
 - **Réserves sur des images déjà acceptées (laissées telles quelles)** : 328-lever-soleil et 328-soleil-minuit montrent des animaux tournés vers le Soleil bas ; 328-france-caledonie place le pique-nique « en France » sur l'Amérique ; 335-vigilance ne montre pas les couleurs vert, jaune, orange, rouge.
-- **Reprendre à** : voix 336 (336 et 337 déjà lancées, ne pas relancer), puis 338 à 349.
+- **Reprendre à** : voix 346 (346 et 347 déjà lancées, ne pas relancer), puis 348 et 349.
 - **Reste ensuite** : rendu et publication par lot de 25 (autre session), application (liste-site.py, tests, PR brouillon).
