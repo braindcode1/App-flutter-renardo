@@ -8,16 +8,16 @@ from PIL import Image, ImageDraw, ImageFont
 from scipy.signal import butter, sosfilt
 ICI = os.path.dirname(os.path.abspath(__file__)); A = os.path.join(ICI, '..', '..', 'assets'); F, SORTIE = sys.argv[1:3]; IPS, SR, W, H = 30, 44100, 720, 1280
 # scène, première image, dernière, titre
-PLAN = [('arbre', 1, 120, 'Renardeau et les cinq éléments'), ('lecon', 1, 80, 'Chaque pierre est une leçon'), ('vilains', 22, 170, 'Saute sur les vilains !'), ('roi', 20, 125, 'Trouve la fleur de lumière'), ('ami', 8, 95, 'Le petit Renardeau te protège'), ('roule', 1, 95, 'Prends le volant…'), ('air', 1, 100, '… dans les cinq mondes'), ('course', 1, 285, 'Cours contre tes amis'), ('garage', 1, 55, 'Gagne des karts'), ('atelier', 1, 162, 'Dessine ta piste'), ('ile', 1, 255, 'Construis ton île'), ('fin', 1, 135, "Apprendre, c'est l'aventure")]
-MUSIQUES = [('foret', 'arbre'), ('monde', 'vilains'), ('invincible', 'ami'), ('course', 'roule'), ('foret', 'garage'), ('course', 'ile'), ('foret', 'fin')]
-VOIX = [('intro', 'arbre', 0.4), ('presente-jeux', 'course', 1.2), ('presente-fin', 'fin', 0.0)]
+PLAN = [('arbre', 1, 120, 'Renardeau et les cinq éléments'), ('lecon', 1, 80, 'Chaque pierre est une leçon'), ('conte', 1, 264, ''), ('vilains', 22, 170, 'Saute sur les vilains !'), ('roi', 20, 125, 'Trouve la fleur de lumière'), ('ami', 8, 95, 'Le petit Renardeau te protège'), ('roule', 1, 95, 'Prends le volant…'), ('air', 1, 100, '… dans les cinq mondes'), ('course', 1, 285, 'Cours contre tes amis'), ('garage', 1, 55, 'Gagne des karts'), ('atelier', 1, 162, 'Dessine ta piste'), ('tunnel', 14, 125, 'Construis ton île'), ('ile', 118, 255, ''), ('fin', 1, 135, "Apprendre, c'est l'aventure")]
+MUSIQUES = [('foret', 'arbre'), ('conte', 'conte'), ('monde', 'vilains'), ('invincible', 'ami'), ('course', 'roule'), ('foret', 'garage'), ('course', 'tunnel'), ('foret', 'fin')]
+VOIX = [('intro', 'arbre', 0.4), ('contes/lecon-317-3', 'conte', 5.85), ('presente-jeux', 'course', 1.2), ('presente-fin', 'fin', 0.0)]
 police = lambda t: ImageFont.truetype(os.path.join(A, 'fonts', 'Baloo2-800.ttf'), t)
 PLAN = [(s, a, min(b, len([f for f in os.listdir(f'{F}/{s}') if f.endswith('.jpg')])), t) for s, a, b, t in PLAN if os.path.isdir(f'{F}/{s}')]
 
 def titre(texte):
     im = Image.new('RGBA', (W, 210)); d = ImageDraw.Draw(im); t = 62
     while d.textlength(texte, font=police(t)) > W - 90: t -= 2
-    d.text((W / 2, 105), texte, font=police(t), fill='#ffd23d', stroke_width=9, stroke_fill='#173a5e', anchor='mm'); return im
+    if texte: d.text((W / 2, 105), texte, font=police(t), fill='#ffd23d', stroke_width=9, stroke_fill='#173a5e', anchor='mm'); return im
 
 debuts, n = {}, 0
 v = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(IPS), '-i', '-', '-c:v', 'libx264', '-crf', '19', '-preset', 'medium', '-pix_fmt', 'yuv420p', SORTIE + '.muet.mp4'], stdin=subprocess.PIPE)

@@ -66,7 +66,7 @@ export const ARTEFACTS = [
   { id: 'arc-ballons', nom: "L'arc de ballons", mot: 'Une arche de fête au-dessus de ta piste.', pieces: 40, etoiles: 3, h: 7.5, sur: true },
   { id: 'fontaine', nom: "La fontaine à l'étoile", mot: 'Elle rend un cœur quand on la touche.', pieces: 60, etoiles: 4, h: 5.5 },
   { id: 'tribune', nom: 'La tribune', mot: 'Tes amis viennent t\'encourager.', pieces: 80, etoiles: 5, h: 5 },
-  { id: 'tunnel-tronc', nom: 'Le tunnel du vieux tronc', mot: 'On roule à travers !', pieces: 100, etoiles: 6, h: 7.5, sur: true },
+  { id: 'tunnel-tronc', nom: 'Le tunnel du vieux tronc', mot: 'On roule à travers !', pieces: 100, etoiles: 6, h: 9, sur: true },
   { id: 'maison-citrouille', nom: 'La maison citrouille', mot: 'Un Végéfruité y habite.', pieces: 120, etoiles: 7, h: 6.5 },
   { id: 'carrousel', nom: 'Le grand manège', mot: 'Il tourne en musique.', pieces: 150, etoiles: 9, h: 7, tourne: 0.35 },
   { id: 'phare', nom: 'Le phare', mot: 'Il guide les karts, la nuit.', pieces: 180, etoiles: 10, h: 11 },

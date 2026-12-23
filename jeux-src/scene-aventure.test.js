@@ -27,7 +27,7 @@ module.exports = async (page) => {
   // l'énigme : trois objets, puis le passage
   await page.evaluate(() => window.aventure.aller('eau')); await calme();
   for (let i = 0; i < 3; i++) { const o = (await etat()).objets.find((x) => x.type === 'enigme'); await page.evaluate((q) => window.aventure.placer(q.x, q.z + 1.3), o); await page.waitForSelector('#agir.la'); await page.waitForTimeout(350); await page.click('#agir'); await page.waitForTimeout(1600); }
-  await dit('"type":"enigme","id":"eau"'); await page.waitForTimeout(3500); await photo('enigme'); if ((await etat()).passages < 5) throw new Error('le passage n\'est pas apparu');
+  await dit('"type":"enigme","id":"eau"'); await page.waitForFunction(() => window.aventure.etat().passages >= 5, null, { timeout: 40000 }).catch(() => { throw new Error('le passage n\'est pas apparu'); }); await photo('enigme');
   // un Brumeux
   const b = (await etat()).objets.find((x) => x.type === 'brume'); await page.evaluate((q) => window.aventure.placer(q.x, q.z + 2), b); await page.waitForSelector('#agir.la'); await page.waitForTimeout(350); await photo('brume'); await page.click('#agir'); await page.waitForSelector('#parole.la'); await page.waitForTimeout(500); await photo('question'); await page.click('#choix button'); await dit('"type":"reponse"');
   await page.waitForTimeout(800); if ((await etat()).parle) await page.click('#choix button');

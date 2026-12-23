@@ -336,7 +336,7 @@ function gagnerEclat(id) { donnees.eclats.push(id); envoyer('eclat', { id }); ma
 async function construire(id) {
   const ile = id === 'ile' ? reparer(donnees.piste) : null, plan = planifier(id, (donnees.mondes[id]?.villages || []).map((v) => v.id), ile && { theme: ile.theme, piste: pisteLibre(ile.r), places: emplacements(ile.r) }), peau = plan.monde, style = D.STYLES[peau];
   if (monde) { scene.remove(monde.groupe); monde.groupe.traverse((m) => { if (m.isInstancedMesh) m.dispose(); }); }
-  monde = { id, plan, piste: plan.piste || (plan.anneau ? pisteAnneau(plan.anneau) : null), groupe: new THREE.Group(), objets: [], murs: [], passerelles: [], feuillages: [], majs: [], mixers: [], aPrendre: [], lointains: [], suivis: 0 };
+  monde = { id, plan, piste: plan.piste || (plan.anneau ? pisteAnneau(plan.anneau) : null), groupe: new THREE.Group(), objets: [], murs: [], passerelles: [], feuillages: [], couverts: [], majs: [], mixers: [], aPrendre: [], lointains: [], suivis: 0 };
   scene.add(monde.groupe);
   scene.fog = new THREE.Fog(style.brume, 38, 165); soleil.color.set(style.soleil); ambiance.color.set(style.bas).lerp(new THREE.Color('#ffffff'), 0.55); cam.distance = id === 'arbre' ? 10.5 : id === 'harmonie' ? 10 : 8.4; cam.recul = cam.distance; cam.hauteur = id === 'arbre' ? 0.3 : 0.38; ambiance.groundColor.set(style.herbe[1]);
   const [voute, sol2] = await Promise.all([M.ciel(peau), M.matiereSol(peau)]);
@@ -539,11 +539,12 @@ function filmer(dt) {
   if (!cam.libre && joueur.vitesse > 1 && !joueur.vehicule && kart.actif) cam.lacet = angleVers(cam.lacet, joueur.cap - Math.PI, Math.min(1, dt * 2.6));
   else if (!cam.libre && joueur.vitesse > 1 && !joueur.vehicule) { const arriere = Math.abs(Math.sin((joueur.cap - Math.PI - cam.lacet) / 2)) > 0.93; if (!arriere) cam.lacet = angleVers(cam.lacet, joueur.cap - Math.PI, Math.min(1, dt * 0.85)); }
   if (joueur.vehicule) cam.lacet = angleVers(cam.lacet, joueur.cap - Math.PI, Math.min(1, dt * 1.2));
-  const debout = innerHeight > innerWidth, h = cam.hauteur;
+  const debout = innerHeight > innerWidth, dessous = monde.couverts.some(([x, z, r]) => Math.hypot(x - joueur.x, z - joueur.z) < r); cam.bas = (cam.bas || 0) + ((dessous ? 1 : 0) - (cam.bas || 0)) * Math.min(1, dt * 5); const h = cam.hauteur + (0.1 - cam.hauteur) * cam.bas; // sous un tunnel, la caméra descend et se rapproche
   // un arbre ou un mur entre la caméra et lui : la caméra se rapproche
   let d = (kart.actif ? 8.6 + joueur.vitesse * 0.1 : cam.distance) * (debout ? 1 : 0.85);
   const champ = (debout ? 58 : 46) + (kart.actif ? Math.max(0, joueur.vitesse - 6) * 0.95 : 0); if (Math.abs(champ - camera.fov) > 0.05) { camera.fov += (champ - camera.fov) * Math.min(1, dt * 4); camera.updateProjectionMatrix(); }
-  for (const [mx, mz, mr] of monde.murs) { const ex = mx - joueur.x, ez = mz - joueur.z, le = ex * Math.sin(cam.lacet) + ez * Math.cos(cam.lacet), cote = Math.abs(ex * Math.cos(cam.lacet) - ez * Math.sin(cam.lacet)), large = mr + 0.5; if (le > 0.8 && le < d + large && cote < large) d = Math.max(3.1, Math.min(d, le - large * 0.75)); }
+  d += (3.9 - d) * cam.bas;
+  if (cam.bas < 0.3) for (const [mx, mz, mr] of monde.murs) { const ex = mx - joueur.x, ez = mz - joueur.z, le = ex * Math.sin(cam.lacet) + ez * Math.cos(cam.lacet), cote = Math.abs(ex * Math.cos(cam.lacet) - ez * Math.sin(cam.lacet)), large = mr + 0.5; if (le > 0.8 && le < d + large && cote < large) d = Math.max(3.1, Math.min(d, le - large * 0.75)); }
   for (const [fx, fz, fr] of monde.feuillages) { const ex = fx - joueur.x, ez = fz - joueur.z, le = ex * Math.sin(cam.lacet) + ez * Math.cos(cam.lacet), cote = Math.abs(ex * Math.cos(cam.lacet) - ez * Math.sin(cam.lacet)); if (le > 0 && le < d + fr && cote < fr) d = Math.max(3.4, Math.min(d, le - Math.sqrt(Math.max(0, fr * fr - cote * cote)))); }
   cam.recul = (cam.recul ?? d) + (d - (cam.recul ?? d)) * Math.min(1, dt * (d < (cam.recul ?? d) ? 9 : 2)); d = cam.recul;
   const x = joueur.x + Math.sin(cam.lacet) * Math.cos(h) * d, z = joueur.z + Math.cos(cam.lacet) * Math.cos(h) * d;
@@ -689,6 +690,7 @@ window.aventure = {
   poids() { const c = {}; scene.traverse((m) => { if (!m.isMesh && !m.isPoints) return; let v = true; for (let q = m; q; q = q.parent) if (!q.visible) v = false; if (!v) return; const g = m.geometry, n = (g.index?.count ?? g.attributes.position.count) / 3 * (m.isInstancedMesh ? m.count : 1), k = `${m.material.type}|${m.material.map?.source?.data?.width || 0}|${m.isInstancedMesh ? 'i' : ''}${Math.round((g.index?.count ?? g.attributes.position.count) / 3)}|${m.material.color?.getHexString()}|${g.type}`; (c[k] ??= [0, 0])[0] += n; c[k][1]++; }); return Object.entries(c).sort((a, b) => b[1][0] - a[1][0]).slice(0, 14).map(([k, [n, q]]) => `${k} x${q} = ${Math.round(n)}`); },
   cap: () => cam.lacet + Math.PI,
   tomber(h) { joueur.air = h; joueur.vy = -0.5; },
+  raconter: (id) => raconter(id, true),
   aller, garage, prendreKart, quitterKart, lancerCourse: (o) => jeu.lancerCourse(o), course: () => jeu.etat().course, jeu: () => jeu, menus: () => menus, cinema: () => cinema, piste: () => monde.piste,
 };
 
