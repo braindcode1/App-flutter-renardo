@@ -22,7 +22,7 @@ const mondesElements = [
   MondeElement('terre', 'Le monde de la Terre', ['biologie', 'geographie', 'histoire', 'cuisine'], 'kart'),
   MondeElement('feu', 'Le monde du Feu', ['techno', 'ia', 'art', 'sport', 'securite'], 'train'),
   MondeElement('eau', 'Le monde de l\'Eau', ['chimie', 'maths', 'argent', 'emc'], 'bateau'),
-  MondeElement('vent', 'Le monde du Vent', ['francais', 'anglais', 'espagnol', 'contes'], 'avion'),
+  MondeElement('vent', 'Le monde du Vent', ['francais', 'anglais', 'espagnol', 'contes', 'musique'], 'avion'),
   MondeElement('air', 'Le monde de l\'Air', ['terre', 'temps', 'logique', 'apprendre', 'monde', 'citoyennete'], 'fusee-tables'),
 ];
 
@@ -32,11 +32,11 @@ const _batiments = {'biologie': 'ile-vivant', 'geographie': 'ile-geographie', 't
 /// L'animal de la forêt qui accueille dans chaque village.
 const _animaux = {
   'biologie': 'blaireau', 'geographie': 'lapin', 'histoire': 'loup', 'cuisine': 'poule', 'techno': 'castor', 'ia': 'souris', 'art': 'canard', 'sport': 'faon', 'securite': 'ours', 'chimie': 'canard', 'maths': 'castor', //
-  'argent': 'cochon', 'emc': 'mouton', 'francais': 'souris', 'anglais': 'lapin', 'espagnol': 'vache', 'contes': 'loup', 'terre': 'chouette', 'temps': 'ours', 'logique': 'herisson', 'apprendre': 'ecureuil', 'monde': 'poussin', 'citoyennete': 'mouton',
+  'argent': 'cochon', 'emc': 'mouton', 'francais': 'souris', 'anglais': 'lapin', 'espagnol': 'vache', 'contes': 'loup', 'musique': 'canard', 'terre': 'chouette', 'temps': 'ours', 'logique': 'herisson', 'apprendre': 'ecureuil', 'monde': 'poussin', 'citoyennete': 'mouton',
 };
 
 /// Le nom court d'un village, pour son enseigne.
-const _courts = {'terre': 'L\'espace', 'sport': 'Le sport', 'logique': 'La logique', 'apprendre': 'Apprendre', 'cuisine': 'La cuisine', 'contes': 'Les contes'};
+const _courts = {'terre': 'L\'espace', 'sport': 'Le sport', 'logique': 'La logique', 'apprendre': 'Apprendre', 'cuisine': 'La cuisine', 'contes': 'Les contes', 'musique': 'La musique'};
 
 /// Ce que l'enfant a gagné dans l'aventure. Les pierres, elles, viennent des étoiles des leçons : rien n'est compté deux fois.
 class EtatAventure {

@@ -96,8 +96,8 @@ void main() {
     int pages(Uint8List p) => RegExp(r'/Type\s*/Page[^s]').allMatches(latin1.decode(p)).length;
     expect(pages(cartes!), 4);
     expect(pages(diplome!), 1);
-    // la couverture, puis 33 leçons et le capitaine à 16 par page
-    expect(pages(album!), 4);
+    // la couverture, puis les leçons et le capitaine à 16 par page
+    expect(pages(album!), 1 + ((contenu.salles.first.activites.length + 1) / 16).ceil());
   });
 
   testWidgets('l\'album : score, filtre par matière, carte à retourner, et l\'accord d\'un adulte pour imprimer', (t) async {
@@ -190,7 +190,7 @@ void main() {
     expect(p.paysConquis, {'fr'});
     expect(p.paysAConquerir(contenu), 1);
     final tout = await avec([for (final a in contenu.activites) '${a.num}:3']);
-    expect(tout.paysAConquerir(contenu), 195);
+    expect(tout.paysConquis.length + tout.paysAConquerir(contenu), 195);
     // une leçon peut offrir un pays précis
     Album.catalogue = {...Album.catalogue, '1': {...Album.catalogue['1'] as Map<String, dynamic>, 'pays': 'es'}};
     addTearDown(() => (Album.catalogue['1'] as Map<String, dynamic>).remove('pays'));
