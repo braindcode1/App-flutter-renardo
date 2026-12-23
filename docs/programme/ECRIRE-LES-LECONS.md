@@ -10,8 +10,6 @@
 
 N'écris jamais une leçon d'une autre part, même si elle manque.
 
-**Déjà écrites, à ne pas refaire** : français 430 à 439, dans `tool/programme/lecons/francais.json` de cette branche. La part A garde ce fichier et y ajoute 407 à 429.
-
 **Longueur des voix** : `bulle` et `voix` ensemble, vise moins de 185 caractères. Les crédits ElevenLabs sont comptés.
 
 ## Où écrire
