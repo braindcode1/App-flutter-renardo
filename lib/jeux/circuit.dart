@@ -31,6 +31,7 @@ const iles = <Ile>[
   Ile('laboratoire', 'chimie', "L'île du laboratoire", Couleurs.bleu, Icons.science_rounded),
   Ile('republique', 'emc', "L'île du vivre-ensemble", Couleurs.rouge, Icons.diversity_3_rounded),
   Ile('arts', 'art', "L'île des arts", Couleurs.violet, Icons.palette_rounded),
+  Ile('musique', 'musique', "L'île de la musique", Color(0xFF9D174D), Icons.music_note_rounded),
   Ile('techno', 'techno', "L'île de la technologie", Couleurs.sapin, Icons.settings_rounded),
   Ile('geographie', 'geographie', "L'île de la géographie", Color(0xFF0E7490), Icons.map_rounded),
   Ile('espace', 'terre', "L'île de la Terre et de l'espace", Color(0xFF4338CA), Icons.rocket_launch_rounded),
@@ -45,33 +46,10 @@ const iles = <Ile>[
 ];
 
 /// Matière d'un chapitre du livre (null : jeu ouvert au nombre d'activités, ce sont les jeux de l'I.A.).
-String matiereDuChapitre(int? chapitre) => switch (chapitre) {
-      null => 'ia',
-      >= 1 && <= 6 => 'ia',
-      7 => 'citoyennete',
-      8 => 'monde',
-      9 => 'temps',
-      >= 10 && <= 15 => 'histoire',
-      >= 16 && <= 20 => 'anglais',
-      >= 21 && <= 25 => 'francais',
-      >= 26 && <= 35 => 'maths',
-      >= 36 && <= 39 => 'espagnol',
-      >= 40 && <= 43 => 'biologie',
-      >= 44 && <= 47 => 'chimie',
-      >= 48 && <= 51 => 'emc',
-      >= 52 && <= 55 => 'art',
-      >= 56 && <= 59 => 'techno',
-      >= 60 && <= 63 => 'geographie',
-      >= 64 && <= 67 => 'terre',
-      >= 68 && <= 69 => 'sport',
-      >= 70 && <= 71 => 'logique',
-      >= 72 && <= 73 => 'apprendre',
-      >= 74 && <= 75 => 'securite',
-      >= 76 && <= 77 => 'argent',
-      >= 78 && <= 79 => 'cuisine',
-      >= 80 && <= 81 => 'contes',
-      _ => 'libre',
-    };
+String matiereDuChapitre(int? chapitre, Contenu contenu) {
+  if (chapitre == null) return 'ia';
+  return contenu.chapitres.where((c) => c.n == chapitre).firstOrNull?.matiere ?? 'libre';
+}
 
 /// L'île d'un jeu : activité qui l'ouvre → chapitre → matière → île. Une activité inconnue mène à l'atelier.
 Ile ileDuJeu(Jeu jeu, Contenu contenu) {
@@ -79,7 +57,7 @@ Ile ileDuJeu(Jeu jeu, Contenu contenu) {
   if (jeu.activite != null) {
     chapitre = contenu.activites.where((a) => a.num == jeu.activite).firstOrNull?.chap ?? -1;
   }
-  final matiere = matiereDuChapitre(chapitre);
+  final matiere = matiereDuChapitre(chapitre, contenu);
   return iles.firstWhere((i) => i.matiere == matiere, orElse: () => iles.last);
 }
 

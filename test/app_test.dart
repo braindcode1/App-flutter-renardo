@@ -596,7 +596,9 @@ void main() {
       for (final MapEntry(:key, :value) in ia.entries) {
         final texte = value as String;
         expect(nums, contains(key));
-        expect(texte.split(RegExp(r'\s+')).length, lessThanOrEqualTo(180), reason: key);
+        // de vrais mots (la ponctuation isolée ne compte pas) : le format de partage des leçons permet 1 100 caractères
+        expect(texte.split(RegExp(r'\s+')).where(RegExp(r'[0-9A-Za-zÀ-ÿ]').hasMatch).length, lessThanOrEqualTo(200), reason: key);
+        expect(texte.length, lessThanOrEqualTo(1100), reason: key);
         expect(RegExp(r'\*\*|^#|https?://', multiLine: true).hasMatch(texte), isFalse, reason: key);
       }
     });

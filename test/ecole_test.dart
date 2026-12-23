@@ -74,11 +74,11 @@ void main() {
         expect(contenu.matieres.map((m) => m.id), contains(e.key));
         final m = app.matieres.firstWhere((m) => m.id == e.key);
         expect([for (final c in m.chapitres(contenu)) c.n], containsAll([e.value, e.value + 1]), reason: e.key);
-        expect(matiereDuChapitre(e.value), e.key);
-        expect(matiereDuChapitre(e.value + 1), e.key);
+        expect(matiereDuChapitre(e.value, contenu), e.key);
+        expect(matiereDuChapitre(e.value + 1, contenu), e.key);
         expect(iles.where((i) => i.matiere == e.key), hasLength(1), reason: e.key);
       }
-      expect(matiereDuChapitre(82), 'libre');
+      expect(matiereDuChapitre(900, contenu), 'libre');
     });
 
     test('une salle par matière qui a des chapitres, dans l\'ordre des matières', () {
