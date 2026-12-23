@@ -25,9 +25,12 @@ Mis à jour le 22/12/2026 à 18 h (UTC), montage 301 à 325 terminé.
 - **Nouvelle tentative ElevenLabs (22/12/2026, UTC)** : une seule génération, scène 1 de 326 (flow créé automatiquement, voix Simon, eleven_v4). Refus « Query rejected by admin query settings » (code 411), à nouveau. Aucune génération lancée, aucun crédit consommé. Aucune relance faite. Arrêt : voix 326 à 350 toujours bloquées côté ElevenLabs (réglages admin du compte ou de l'espace de travail à vérifier).
 - **Reprendre à** : voix 326 à 349 (session dédiée lancée le 22/12/2026, bloquée par ElevenLabs : connecteur MCP en 404, clé API en 401). Reste à faire, dans l'ordre : 1) voix 326 à 349 ; 2) prépare, génère, lint, `pret` pour chaque leçon ; 3) lot 8 : refus -v2 envoyés (327, 335 ×2, 338, 392, 368, 352-coin-clair), à relire quand Lovable répond ; 4) application : PR #20 déjà fusionnée sur main ; reste liste-site.py, tests, PR brouillon, et ta validation avant fusion. Fusion vers main : non faite, en attente du « oui » écrit de Mika (la mission interdit tout push direct sur main).
 
-## Plan à jour (23/12/2026)
-- **Bloqué** : voix 326 à 349. Le connecteur ElevenLabs répond 404 et la clé API 401. Aucune génération lancée, aucun crédit consommé.
-- **Déblocage** : reconnecter ElevenLabs dans les réglages des connecteurs, ou fournir une clé API neuve par le formulaire sécurisé.
-- **Prompt pour un autre agent** : `tool/lecon-video/prompt-326-349.md`.
-- **Fait** : leçons 301 à 325 publiées ; PR #20 et PR #22 fusionnées dans main (le 22/12).
-- **Reste** : voix 326 à 349, montage, images -v2 à relire, publication par lot de 25, application (liste-site.py, tests, PR brouillon).
+## Plan à jour (23/12/2026, session voix 326 à 349)
+- **ElevenLabs débloqué** : le connecteur répond de nouveau. Flow : evgXoUd0IVGkbHlxMVU6. Une génération par scène, aucune relance.
+- **Voix faites** : 326 à 335, importées dans `tool/lecon-video/NN/voix/`. Non écoutées (impossible pour l'agent).
+- **Montage** : 326 à 335 préparées et générées sans image ni voix manquante, lint 0 erreur, `pret` posé.
+- **Attention** : `build/` est ignoré par git. Les images, la timeline, `hf/` et `pret` restent dans le conteneur de cette session. La session de rendu doit reprendre les images dans Lovable (projet des images, `media/images/`), puis relancer preparer, generer et lint.
+- **Images -v2 relues et acceptées** : 327-systeme-solaire (8 planètes dans l'ordre, sans visage), 335-route-inondee (voiture arrêtée avant l'eau), 335-vigilance (pictogrammes), 338-saut (un seul sujet). Utiliser les fichiers `-v2` à la place des premiers.
+- **Réserves sur des images déjà acceptées (laissées telles quelles)** : 328-lever-soleil et 328-soleil-minuit montrent des animaux tournés vers le Soleil bas ; 328-france-caledonie place le pique-nique « en France » sur l'Amérique ; 335-vigilance ne montre pas les couleurs vert, jaune, orange, rouge.
+- **Reprendre à** : voix 336 (336 et 337 déjà lancées, ne pas relancer), puis 338 à 349.
+- **Reste ensuite** : rendu et publication par lot de 25 (autre session), application (liste-site.py, tests, PR brouillon).
