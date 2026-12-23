@@ -1,0 +1,6418 @@
+{
+ "1": {
+  "animal": "Chouette",
+  "nom": "Hulotte",
+  "pouvoir": "Question lumineuse",
+  "effet": "S",
+  "fiche": "chouette",
+  "vege": {
+   "fiche": "*fraise",
+   "animal": "Fraise",
+   "nom": "Fraisie"
+  }
+ },
+ "2": {
+  "animal": "Castor",
+  "nom": "Boulon",
+  "pouvoir": "Coup de tournevis",
+  "effet": "C",
+  "fiche": "castor",
+  "vege": {
+   "fiche": "*carotte",
+   "animal": "Carotte",
+   "nom": "Carotine"
+  }
+ },
+ "3": {
+  "animal": "Écureuil gris",
+  "nom": "Trinoisette",
+  "pouvoir": "Tri éclair",
+  "effet": "V",
+  "fiche": "ecureuil",
+  "vege": {
+   "fiche": "*petitpois",
+   "animal": "Petit pois",
+   "nom": "Pisette"
+  }
+ },
+ "4": {
+  "animal": "Souris",
+  "nom": "Pistache",
+  "pouvoir": "Flair malin",
+  "effet": "S",
+  "fiche": "souris",
+  "vege": {
+   "fiche": "*citron",
+   "animal": "Citron",
+   "nom": "Citronella"
+  }
+ },
+ "5": {
+  "animal": "Chat gris",
+  "nom": "Moustache",
+  "pouvoir": "Œil qui reconnaît",
+  "effet": "S",
+  "fiche": "chat",
+  "vege": {
+   "fiche": "*myrtille",
+   "animal": "Myrtille",
+   "nom": "Myrtillou"
+  }
+ },
+ "6": {
+  "animal": "Raton laveur",
+  "nom": "Méprise",
+  "pouvoir": "Oups utile",
+  "effet": "R",
+  "fiche": "raton",
+  "vege": {
+   "fiche": "*aubergine",
+   "animal": "Aubergine",
+   "nom": "Aubergina"
+  }
+ },
+ "7": {
+  "animal": "Hibou",
+  "nom": "Quidonc",
+  "pouvoir": "Question en or",
+  "effet": "S",
+  "fiche": "hibou",
+  "vege": {
+   "fiche": "*cerise",
+   "animal": "Cerise",
+   "nom": "Cerisette"
+  }
+ },
+ "8": {
+  "animal": "Lapin",
+  "nom": "Clairette",
+  "pouvoir": "Mots tout simples",
+  "effet": "D",
+  "fiche": "lapin",
+  "vege": {
+   "fiche": "*pomme",
+   "animal": "Pomme",
+   "nom": "Pommeline"
+  }
+ },
+ "9": {
+  "animal": "Hérisson",
+  "nom": "Trois-Pistes",
+  "pouvoir": "Triple vérification",
+  "effet": "B",
+  "fiche": "herisson",
+  "vege": {
+   "fiche": "*poire",
+   "animal": "Poire",
+   "nom": "Poirella"
+  }
+ },
+ "10": {
+  "animal": "Taupe",
+  "nom": "Chutt",
+  "pouvoir": "Coffre secret",
+  "effet": "B",
+  "fiche": "taupe",
+  "vege": {
+   "fiche": "*chataigne",
+   "animal": "Châtaigne",
+   "nom": "Chataigna"
+  }
+ },
+ "11": {
+  "animal": "Biche",
+  "nom": "Mercia",
+  "pouvoir": "Mot magique",
+  "effet": "P",
+  "fiche": "biche",
+  "vege": {
+   "fiche": "*peche",
+   "animal": "Pêche",
+   "nom": "Pêchita"
+  }
+ },
+ "12": {
+  "animal": "Corbeau",
+  "nom": "Jesépa",
+  "pouvoir": "Aveu courageux",
+  "effet": "C",
+  "fiche": "corbeau",
+  "vege": {
+   "fiche": "*oignon",
+   "animal": "Oignon rose",
+   "nom": "Oignonette"
+  }
+ },
+ "13": {
+  "animal": "Coccinelle",
+  "nom": "Septpoints",
+  "pouvoir": "Table tournante",
+  "effet": "V",
+  "fiche": "coccinelle",
+  "vege": {
+   "fiche": "*framboise",
+   "animal": "Framboise",
+   "nom": "Framboisine"
+  }
+ },
+ "14": {
+  "animal": "Martre",
+  "nom": "Plumette",
+  "pouvoir": "Plume appliquée",
+  "effet": "S",
+  "fiche": "martre",
+  "vege": {
+   "fiche": "*asperge",
+   "animal": "Asperge",
+   "nom": "Aspergia"
+  }
+ },
+ "15": {
+  "animal": "Geai",
+  "nom": "Autrement",
+  "pouvoir": "Point de vue",
+  "effet": "R",
+  "fiche": "geai",
+  "vege": {
+   "fiche": "*kiwi",
+   "animal": "Kiwi",
+   "nom": "Kiwinette"
+  }
+ },
+ "16": {
+  "animal": "Blaireau",
+  "nom": "Limier",
+  "pouvoir": "Enquête finale",
+  "effet": "S",
+  "fiche": "blaireau",
+  "vege": {
+   "fiche": "*artichaut",
+   "animal": "Artichaut",
+   "nom": "Artichouette"
+  }
+ },
+ "17": {
+  "animal": "Moineau",
+  "nom": "Hellopiou",
+  "pouvoir": "Cri d'amitié",
+  "effet": "V",
+  "fiche": "moineau",
+  "vege": {
+   "fiche": "*mure",
+   "animal": "Mûre",
+   "nom": "Mûrielle"
+  }
+ },
+ "18": {
+  "animal": "Fourmi",
+  "nom": "Toutseule",
+  "pouvoir": "Effort vaillant",
+  "effet": "C",
+  "fiche": "fourmi",
+  "vege": {
+   "fiche": "*radis",
+   "animal": "Radis",
+   "nom": "Radisette"
+  }
+ },
+ "19": {
+  "animal": "Rossignol",
+  "nom": "Ilétaitune",
+  "pouvoir": "Récit enchanté",
+  "effet": "P",
+  "fiche": "rossignol",
+  "vege": {
+   "fiche": "*figue",
+   "animal": "Figue",
+   "nom": "Figuella"
+  }
+ },
+ "20": {
+  "animal": "Pie",
+  "nom": "Bulle",
+  "pouvoir": "Case surprise",
+  "effet": "R",
+  "fiche": "pie",
+  "vege": {
+   "fiche": "*orange",
+   "animal": "Orange",
+   "nom": "Orangine"
+  }
+ },
+ "21": {
+  "animal": "Rouge-gorge",
+  "nom": "Grelot",
+  "pouvoir": "Chant de Noël",
+  "effet": "P",
+  "fiche": "rougegorge",
+  "vege": {
+   "fiche": "*canneberge",
+   "animal": "Canneberge",
+   "nom": "Canneberge"
+  }
+ },
+ "22": {
+  "animal": "Salamandre",
+  "nom": "Imagine",
+  "pouvoir": "Métamorphose",
+  "effet": "R",
+  "fiche": "salamandre",
+  "vege": {
+   "fiche": "*dragon",
+   "animal": "Fruit du dragon",
+   "nom": "Pitaya"
+  }
+ },
+ "23": {
+  "animal": "Marcassin",
+  "nom": "Dédé",
+  "pouvoir": "Lancer chanceux",
+  "effet": "R",
+  "fiche": "marcassin",
+  "vege": {
+   "fiche": "*noisette",
+   "animal": "Noisette",
+   "nom": "Noisettine"
+  }
+ },
+ "24": {
+  "animal": "Hermine",
+  "nom": "Flocon",
+  "pouvoir": "Vœu brillant",
+  "effet": "P",
+  "fiche": "hermine",
+  "vege": {
+   "fiche": "*litchi",
+   "animal": "Litchi",
+   "nom": "Litchia"
+  }
+ },
+ "25": {
+  "animal": "Faucon",
+  "nom": "Vraifaux",
+  "pouvoir": "Regard perçant",
+  "effet": "S",
+  "fiche": "faucon",
+  "vege": {
+   "fiche": "*citronvert",
+   "animal": "Citron vert",
+   "nom": "Limette"
+  }
+ },
+ "26": {
+  "animal": "Papillon",
+  "nom": "Portrait",
+  "pouvoir": "Aile qui dit non",
+  "effet": "B",
+  "fiche": "papillon",
+  "vege": {
+   "fiche": "*abricot",
+   "animal": "Abricot",
+   "nom": "Abricotine",
+   "pouvoir": "Portrait gardé"
+  }
+ },
+ "27": {
+  "animal": "Escargot",
+  "nom": "Pause",
+  "pouvoir": "Lenteur sage",
+  "effet": "B",
+  "fiche": "escargot",
+  "vege": {
+   "fiche": "*courge",
+   "animal": "Courge",
+   "nom": "Courgelle"
+  }
+ },
+ "28": {
+  "animal": "Ours",
+  "nom": "Grandcœur",
+  "pouvoir": "Main tendue",
+  "effet": "C",
+  "fiche": "ours",
+  "vege": {
+   "fiche": "*pasteque",
+   "animal": "Pastèque",
+   "nom": "Pastella"
+  }
+ },
+ "29": {
+  "animal": "Chauve-souris",
+  "nom": "Quicéça",
+  "pouvoir": "Écho prudent",
+  "effet": "B",
+  "fiche": "chauve-souris",
+  "vege": {
+   "fiche": "*panais",
+   "animal": "Panais",
+   "nom": "Panaisia"
+  }
+ },
+ "30": {
+  "animal": "Cerf",
+  "nom": "Serment",
+  "pouvoir": "Promesse tenue",
+  "effet": "C",
+  "fiche": "cerf",
+  "vege": {
+   "fiche": "*ananas",
+   "animal": "Ananas",
+   "nom": "Ananasia"
+  }
+ },
+ "31": {
+  "animal": "Loir",
+  "nom": "Réglo",
+  "pouvoir": "Règle claire",
+  "effet": "B",
+  "fiche": "loir",
+  "vege": {
+   "fiche": "*navet",
+   "animal": "Navet",
+   "nom": "Navette"
+  }
+ },
+ "32": {
+  "animal": "Castor",
+  "nom": "Plan-Plan",
+  "pouvoir": "Croquis précis",
+  "effet": "S",
+  "fiche": "castor",
+  "vege": {
+   "fiche": "*celeri",
+   "animal": "Céleri",
+   "nom": "Célerine"
+  }
+ },
+ "33": {
+  "animal": "Abeille",
+  "nom": "Rebute",
+  "pouvoir": "Nouvel essai",
+  "effet": "R",
+  "fiche": "abeille",
+  "vege": {
+   "fiche": "*mandarine",
+   "animal": "Mandarine",
+   "nom": "Mandarina"
+  }
+ },
+ "34": {
+  "animal": "Chouette",
+  "nom": "Marianelle",
+  "pouvoir": "Voix de sagesse",
+  "effet": "S",
+  "fiche": "chouette",
+  "vege": {
+   "fiche": "*chou",
+   "animal": "Chou",
+   "nom": "Choupette"
+  }
+ },
+ "35": {
+  "animal": "Hérisson",
+  "nom": "Urnette",
+  "pouvoir": "Bulletin secret",
+  "effet": "B",
+  "fiche": "herisson",
+  "vege": {
+   "fiche": "*endive",
+   "animal": "Endive",
+   "nom": "Endivine"
+  }
+ },
+ "36": {
+  "animal": "Fourmi",
+  "nom": "Chacune",
+  "pouvoir": "Force du nombre",
+  "effet": "C",
+  "fiche": "fourmi",
+  "vege": {
+   "fiche": "*raisin",
+   "animal": "Raisin",
+   "nom": "Raisinette"
+  }
+ },
+ "37": {
+  "animal": "Cigogne",
+  "nom": "Globe-Trotte",
+  "pouvoir": "Tour du monde",
+  "effet": "V",
+  "fiche": "cigogne",
+  "vege": {
+   "fiche": "*melon",
+   "animal": "Melon",
+   "nom": "Melonia"
+  }
+ },
+ "38": {
+  "animal": "Chamois",
+  "nom": "Panorama",
+  "pouvoir": "Bond des sommets",
+  "effet": "V",
+  "fiche": "chamois",
+  "vege": {
+   "fiche": "*rhubarbe",
+   "animal": "Rhubarbe",
+   "nom": "Rhubarbelle"
+  }
+ },
+ "39": {
+  "animal": "Mésange",
+  "nom": "Fanion",
+  "pouvoir": "Ronde des couleurs",
+  "effet": "D",
+  "fiche": "mesange",
+  "vege": {
+   "fiche": "*poivron",
+   "animal": "Poivron",
+   "nom": "Poivronne"
+  }
+ },
+ "40": {
+  "animal": "Hirondelle",
+  "nom": "Capitale",
+  "pouvoir": "Vol direct",
+  "effet": "V",
+  "fiche": "hirondelle",
+  "vege": {
+   "fiche": "*mirabelle",
+   "animal": "Mirabelle",
+   "nom": "Mirabella"
+  }
+ },
+ "41": {
+  "animal": "Tortue",
+  "nom": "Frontière",
+  "pouvoir": "Mémoire longue",
+  "effet": "S",
+  "fiche": "tortue",
+  "vege": {
+   "fiche": "*pommedeterre",
+   "animal": "Pomme de terre",
+   "nom": "Patatine"
+  }
+ },
+ "42": {
+  "animal": "Luciole",
+  "nom": "Solstice",
+  "pouvoir": "Jour et nuit",
+  "effet": "R",
+  "fiche": "luciole",
+  "vege": {
+   "fiche": "*tournesol",
+   "animal": "Tournesol",
+   "nom": "Tournesolle"
+  }
+ },
+ "43": {
+  "animal": "Loir",
+  "nom": "Calendrin",
+  "pouvoir": "Page tournée",
+  "effet": "V",
+  "fiche": "loir",
+  "vege": {
+   "fiche": "*quetsche",
+   "animal": "Quetsche",
+   "nom": "Quetschina"
+  }
+ },
+ "44": {
+  "animal": "Escargot",
+  "nom": "Demain",
+  "pouvoir": "Trace du temps",
+  "effet": "S",
+  "fiche": "escargot",
+  "vege": {
+   "fiche": "*haricot",
+   "animal": "Haricot",
+   "nom": "Haricota"
+  }
+ },
+ "45": {
+  "animal": "Tortue",
+  "nom": "Jadis",
+  "pouvoir": "Souvenir ancien",
+  "effet": "S",
+  "fiche": "tortue",
+  "vege": {
+   "fiche": "*betterave",
+   "animal": "Betterave",
+   "nom": "Betteravine"
+  }
+ },
+ "46": {
+  "animal": "Cerf",
+  "nom": "Époque",
+  "pouvoir": "Marche des siècles",
+  "effet": "D",
+  "fiche": "cerf",
+  "vege": {
+   "fiche": "*grenade",
+   "animal": "Grenade",
+   "nom": "Grenadine"
+  }
+ },
+ "47": {
+  "animal": "Taupe",
+  "nom": "Fouillette",
+  "pouvoir": "Découverte",
+  "effet": "P",
+  "fiche": "taupe",
+  "vege": {
+   "fiche": "*topinambour",
+   "animal": "Topinambour",
+   "nom": "Topina"
+  }
+ },
+ "48": {
+  "animal": "Loup",
+  "nom": "Silex",
+  "pouvoir": "Piste sauvage",
+  "effet": "V",
+  "fiche": "loup",
+  "vege": {
+   "fiche": "*noix",
+   "animal": "Noix",
+   "nom": "Noisia"
+  }
+ },
+ "49": {
+  "animal": "Mulot",
+  "nom": "Épi",
+  "pouvoir": "Récolte dorée",
+  "effet": "P",
+  "fiche": "mulot",
+  "vege": {
+   "fiche": "*mais",
+   "animal": "Maïs",
+   "nom": "Maïsella"
+  }
+ },
+ "50": {
+  "animal": "Aigle",
+  "nom": "Aquila",
+  "pouvoir": "Aile impériale",
+  "effet": "C",
+  "fiche": "aigle",
+  "vege": {
+   "fiche": "*olive",
+   "animal": "Olive",
+   "nom": "Olivina",
+   "pouvoir": "Laurier impérial"
+  }
+ },
+ "51": {
+  "animal": "Sanglier",
+  "nom": "Gergovin",
+  "pouvoir": "Charge gauloise",
+  "effet": "C",
+  "fiche": "sanglier",
+  "vege": {
+   "fiche": "*chourave",
+   "animal": "Chou-rave",
+   "nom": "Chouravelle"
+  }
+ },
+ "52": {
+  "animal": "Cygne",
+  "nom": "Clovissa",
+  "pouvoir": "Couronne d'eau",
+  "effet": "C",
+  "fiche": "cygne",
+  "vege": {
+   "fiche": "*poire",
+   "animal": "Poire",
+   "nom": "Clotilda"
+  }
+ },
+ "53": {
+  "animal": "Chevreuil",
+  "nom": "Capet",
+  "pouvoir": "Pas royal",
+  "effet": "V",
+  "fiche": "chevreuil",
+  "vege": {
+   "fiche": "*prune",
+   "animal": "Prune",
+   "nom": "Prunella"
+  }
+ },
+ "54": {
+  "animal": "Blaireau",
+  "nom": "Donjon",
+  "pouvoir": "Rempart",
+  "effet": "B",
+  "fiche": "blaireau",
+  "vege": {
+   "fiche": "*artichaut",
+   "animal": "Artichaut",
+   "nom": "Armurine"
+  }
+ },
+ "55": {
+  "animal": "Lièvre",
+  "nom": "Gerbe",
+  "pouvoir": "Marché animé",
+  "effet": "P",
+  "fiche": "lievre",
+  "vege": {
+   "fiche": "*poireau",
+   "animal": "Poireau",
+   "nom": "Poirelle"
+  }
+ },
+ "56": {
+  "animal": "Martin-pêcheur",
+  "nom": "Renaissance",
+  "pouvoir": "Éclat d'artiste",
+  "effet": "D",
+  "fiche": "martin",
+  "vege": {
+   "fiche": "*peche",
+   "animal": "Pêche",
+   "nom": "Florentine"
+  }
+ },
+ "57": {
+  "animal": "Cygne",
+  "nom": "Versailline",
+  "pouvoir": "Révérence",
+  "effet": "C",
+  "fiche": "cygne",
+  "vege": {
+   "fiche": "*rose",
+   "animal": "Rose",
+   "nom": "Rosalie"
+  }
+ },
+ "58": {
+  "animal": "Mouette",
+  "nom": "Caravelle",
+  "pouvoir": "Cap au large",
+  "effet": "V",
+  "fiche": "mouette",
+  "vege": {
+   "fiche": "*coco",
+   "animal": "Noix de coco",
+   "nom": "Cocorine"
+  }
+ },
+ "59": {
+  "animal": "Tortue",
+  "nom": "Mémoire",
+  "pouvoir": "N'oublie pas",
+  "effet": "S",
+  "fiche": "tortue",
+  "vege": {
+   "fiche": "*datte",
+   "animal": "Datte",
+   "nom": "Dattia"
+  }
+ },
+ "60": {
+  "animal": "Hibou",
+  "nom": "Lumières",
+  "pouvoir": "Idée claire",
+  "effet": "S",
+  "fiche": "hibou",
+  "vege": {
+   "fiche": "*coing",
+   "animal": "Coing",
+   "nom": "Coinelle"
+  }
+ },
+ "61": {
+  "animal": "Moineau",
+  "nom": "Liberté",
+  "pouvoir": "Ailes ouvertes",
+  "effet": "V",
+  "fiche": "moineau",
+  "vege": {
+   "fiche": "*physalis",
+   "animal": "Physalis",
+   "nom": "Physalie",
+   "pouvoir": "Graine au vent"
+  }
+ },
+ "62": {
+  "animal": "Aigle",
+  "nom": "Étendard",
+  "pouvoir": "Regard d'aigle",
+  "effet": "C",
+  "fiche": "aigle",
+  "vege": {
+   "fiche": "*prune",
+   "animal": "Prune",
+   "nom": "Impératrine",
+   "pouvoir": "Regard royal"
+  }
+ },
+ "63": {
+  "animal": "Chouette",
+  "nom": "Écolière",
+  "pouvoir": "Leçon pour tous",
+  "effet": "S",
+  "fiche": "chouette",
+  "vege": {
+   "fiche": "*pomme",
+   "animal": "Pomme",
+   "nom": "Marianne-Pomme"
+  }
+ },
+ "64": {
+  "animal": "Castor",
+  "nom": "Vapeur",
+  "pouvoir": "Pleine vapeur",
+  "effet": "V",
+  "fiche": "castor",
+  "vege": {
+   "fiche": "*charbon",
+   "animal": "Truffe",
+   "nom": "Trufflette"
+  }
+ },
+ "65": {
+  "animal": "Colombe",
+  "nom": "Coquelicot",
+  "pouvoir": "Trêve",
+  "effet": "B",
+  "fiche": "colombe",
+  "vege": {
+   "fiche": "*coquelicot",
+   "animal": "Coquelicot",
+   "nom": "Coquelicotte"
+  }
+ },
+ "66": {
+  "animal": "Colombe",
+  "nom": "Résistance",
+  "pouvoir": "Lueur d'espoir",
+  "effet": "C",
+  "fiche": "colombe",
+  "vege": {
+   "fiche": "*lavande",
+   "animal": "Lavande",
+   "nom": "Lavandine"
+  }
+ },
+ "67": {
+  "animal": "Lapin",
+  "nom": "Moderne",
+  "pouvoir": "Élan neuf",
+  "effet": "V",
+  "fiche": "lapin",
+  "vege": {
+   "fiche": "*tomate",
+   "animal": "Tomate",
+   "nom": "Tomatine"
+  }
+ },
+ "68": {
+  "animal": "Coucou",
+  "nom": "Tic-Tac",
+  "pouvoir": "Heure juste",
+  "effet": "V",
+  "fiche": "coucou",
+  "vege": {
+   "fiche": "*noixdecajou",
+   "animal": "Noix de cajou",
+   "nom": "Cajoute"
+  }
+ },
+ "69": {
+  "animal": "Corbeau",
+  "nom": "Romulus",
+  "pouvoir": "Gravure",
+  "effet": "S",
+  "fiche": "corbeau",
+  "vege": {
+   "fiche": "*navet",
+   "animal": "Navet",
+   "nom": "Romaine"
+  }
+ },
+ "70": {
+  "animal": "Souris",
+  "nom": "Diversité",
+  "pouvoir": "Tous cousins",
+  "effet": "D",
+  "fiche": "souris",
+  "vege": {
+   "fiche": "*igname",
+   "animal": "Igname",
+   "nom": "Ignamée"
+  }
+ },
+ "71": {
+  "animal": "Chèvre",
+  "nom": "Néolia",
+  "pouvoir": "Premier enclos",
+  "effet": "P",
+  "fiche": "chevre",
+  "vege": {
+   "fiche": "*lentille",
+   "animal": "Lentille",
+   "nom": "Lentillette"
+  }
+ },
+ "72": {
+  "animal": "Héron",
+  "nom": "Ziggour",
+  "pouvoir": "Tablette d'argile",
+  "effet": "S",
+  "fiche": "heron",
+  "vege": {
+   "fiche": "*datte",
+   "animal": "Datte",
+   "nom": "Babylonia"
+  }
+ },
+ "73": {
+  "animal": "Scarabée",
+  "nom": "Kheper",
+  "pouvoir": "Soleil du Nil",
+  "effet": "C",
+  "fiche": "scarabee",
+  "vege": {
+   "fiche": "*figue",
+   "animal": "Figue",
+   "nom": "Cléofigue"
+  }
+ },
+ "74": {
+  "animal": "Colombe",
+  "nom": "Sagesse",
+  "pouvoir": "Chemin de paix",
+  "effet": "S",
+  "fiche": "colombe",
+  "vege": {
+   "fiche": "*olive",
+   "animal": "Olive",
+   "nom": "Olivette"
+  }
+ },
+ "75": {
+  "animal": "Chouette",
+  "nom": "Athéna",
+  "pouvoir": "Conseil avisé",
+  "effet": "S",
+  "fiche": "chouette",
+  "vege": {
+   "fiche": "*raisin",
+   "animal": "Raisin",
+   "nom": "Dionysette"
+  }
+ },
+ "76": {
+  "animal": "Chouette",
+  "nom": "Agora",
+  "pouvoir": "Parole partagée",
+  "effet": "D",
+  "fiche": "chouette",
+  "vege": {
+   "fiche": "*olive",
+   "animal": "Olive",
+   "nom": "Athénaïs"
+  }
+ },
+ "77": {
+  "animal": "Sanglier",
+  "nom": "Torque",
+  "pouvoir": "Forge celte",
+  "effet": "C",
+  "fiche": "sanglier",
+  "vege": {
+   "fiche": "*gland",
+   "animal": "Gland",
+   "nom": "Celtina"
+  }
+ },
+ "78": {
+  "animal": "Grenouille",
+  "nom": "Hoppy",
+  "pouvoir": "Bonjour bondissant",
+  "effet": "V",
+  "fiche": "grenouille",
+  "vege": {
+   "fiche": "*pomme",
+   "animal": "Pomme",
+   "nom": "Appy"
+  }
+ },
+ "79": {
+  "animal": "Coccinelle",
+  "nom": "Onetwo",
+  "pouvoir": "Compte arc-en-ciel",
+  "effet": "D",
+  "fiche": "coccinelle",
+  "vege": {
+   "fiche": "*bonbonpiment",
+   "animal": "Mini-poivron",
+   "nom": "Piquinette"
+  }
+ },
+ "80": {
+  "animal": "Élan",
+  "nom": "Shoulder",
+  "pouvoir": "Danse des genoux",
+  "effet": "V",
+  "fiche": "elan",
+  "vege": {
+   "fiche": "*courgette",
+   "animal": "Courgette",
+   "nom": "Courgina"
+  }
+ },
+ "81": {
+  "animal": "Raton laveur",
+  "nom": "Lunchy",
+  "pouvoir": "Goûter partagé",
+  "effet": "P",
+  "fiche": "raton",
+  "vege": {
+   "fiche": "*sandwichconcombre",
+   "animal": "Concombre",
+   "nom": "Concombrine"
+  }
+ },
+ "82": {
+  "animal": "Lapin",
+  "nom": "Myname",
+  "pouvoir": "Présentation",
+  "effet": "C",
+  "fiche": "lapin",
+  "vege": {
+   "fiche": "*fraise",
+   "animal": "Fraise",
+   "nom": "Berryl"
+  }
+ },
+ "83": {
+  "animal": "Canard",
+  "nom": "Rainy",
+  "pouvoir": "Parapluie",
+  "effet": "B",
+  "fiche": "canard",
+  "vege": {
+   "fiche": "*champignon",
+   "animal": "Champignon",
+   "nom": "Champignonne"
+  }
+ },
+ "84": {
+  "animal": "Ours",
+  "nom": "Brown",
+  "pouvoir": "Grand regard",
+  "effet": "S",
+  "fiche": "ours",
+  "vege": {
+   "fiche": "*chataigne",
+   "animal": "Châtaigne",
+   "nom": "Brownie"
+  }
+ },
+ "85": {
+  "animal": "Blaireau",
+  "nom": "Pancake",
+  "pouvoir": "Saut de crêpe",
+  "effet": "R",
+  "fiche": "blaireau",
+  "vege": {
+   "fiche": "*banane",
+   "animal": "Banane",
+   "nom": "Bananette"
+  }
+ },
+ "86": {
+  "animal": "Chenille",
+  "nom": "Gourmandine",
+  "pouvoir": "Appétit géant",
+  "effet": "D",
+  "fiche": "chenille",
+  "vege": {
+   "fiche": "*poire",
+   "animal": "Poire",
+   "nom": "Mangetout"
+  }
+ },
+ "87": {
+  "animal": "Loup",
+  "nom": "Wolfie",
+  "pouvoir": "Quelle heure ?",
+  "effet": "V",
+  "fiche": "loup",
+  "vege": {
+   "fiche": "*kiwi",
+   "animal": "Kiwi",
+   "nom": "Kiwitime"
+  }
+ },
+ "88": {
+  "animal": "Mésange",
+  "nom": "Homey",
+  "pouvoir": "Doux nid",
+  "effet": "B",
+  "fiche": "mesange",
+  "vege": {
+   "fiche": "*cerise",
+   "animal": "Cerise",
+   "nom": "Cherry",
+   "pouvoir": "Doux foyer"
+  }
+ },
+ "89": {
+  "animal": "Abeille",
+  "nom": "Spelling",
+  "pouvoir": "Lettre à lettre",
+  "effet": "S",
+  "fiche": "abeille",
+  "vege": {
+   "fiche": "*petitpois",
+   "animal": "Petit pois",
+   "nom": "Spellina"
+  }
+ },
+ "90": {
+  "animal": "Wallaby",
+  "nom": "Aussie",
+  "pouvoir": "Bond du bout du monde",
+  "effet": "V",
+  "fiche": "wallaby",
+  "vege": {
+   "fiche": "*macadamia",
+   "animal": "Noix de macadamia",
+   "nom": "Macadamia"
+  }
+ },
+ "91": {
+  "animal": "Grenouille",
+  "nom": "Canny",
+  "pouvoir": "Oui je peux",
+  "effet": "C",
+  "fiche": "grenouille",
+  "vege": {
+   "fiche": "*radis",
+   "animal": "Radis",
+   "nom": "Canelle"
+  }
+ },
+ "92": {
+  "animal": "Merle",
+  "nom": "Morning",
+  "pouvoir": "Réveil chantant",
+  "effet": "V",
+  "fiche": "merle",
+  "vege": {
+   "fiche": "*orange",
+   "animal": "Orange",
+   "nom": "Sunny"
+  }
+ },
+ "93": {
+  "animal": "Hérisson",
+  "nom": "Shortbread",
+  "pouvoir": "Biscuit écossais",
+  "effet": "P",
+  "fiche": "herisson",
+  "vege": {
+   "fiche": "*mure",
+   "animal": "Mûre",
+   "nom": "Highlandine"
+  }
+ },
+ "94": {
+  "animal": "Hirondelle",
+  "nom": "Postcard",
+  "pouvoir": "Message ailé",
+  "effet": "V",
+  "fiche": "hirondelle",
+  "vege": {
+   "fiche": "*citron",
+   "animal": "Citron",
+   "nom": "Postine",
+   "pouvoir": "Message du vent"
+  }
+ },
+ "95": {
+  "animal": "Girafon",
+  "nom": "Bigger",
+  "pouvoir": "Plus grand encore",
+  "effet": "D",
+  "fiche": "girafon",
+  "vege": {
+   "fiche": "*citrouille",
+   "animal": "Citrouille",
+   "nom": "Giganta"
+  }
+ },
+ "96": {
+  "animal": "Souris",
+  "nom": "Museum",
+  "pouvoir": "Bon chemin",
+  "effet": "S",
+  "fiche": "souris",
+  "vege": {
+   "fiche": "*avocat",
+   "animal": "Avocat",
+   "nom": "Avocatine"
+  }
+ },
+ "97": {
+  "animal": "Loutre",
+  "nom": "Swimmy",
+  "pouvoir": "Plongeon joyeux",
+  "effet": "V",
+  "fiche": "loutre",
+  "vege": {
+   "fiche": "*pasteque",
+   "animal": "Pastèque",
+   "nom": "Splashy"
+  }
+ },
+ "98": {
+  "animal": "Corbeau",
+  "nom": "Pumpkin",
+  "pouvoir": "Nuit des lanternes",
+  "effet": "R",
+  "fiche": "corbeau",
+  "vege": {
+   "fiche": "*citrouille",
+   "animal": "Citrouille",
+   "nom": "Halloweena"
+  }
+ },
+ "99": {
+  "animal": "Perroquet",
+  "nom": "Traducteur",
+  "pouvoir": "Double langue",
+  "effet": "D",
+  "fiche": "perroquet",
+  "vege": {
+   "fiche": "*mangue",
+   "animal": "Mangue",
+   "nom": "Mangolita"
+  }
+ },
+ "100": {
+  "animal": "Grillon",
+  "nom": "Phonème",
+  "pouvoir": "Son pur",
+  "effet": "S",
+  "fiche": "grillon",
+  "vege": {
+   "fiche": "*petitpois",
+   "animal": "Petit pois",
+   "nom": "Phonette"
+  }
+ },
+ "101": {
+  "animal": "Fourmi",
+  "nom": "Syllabe",
+  "pouvoir": "Pas à pas",
+  "effet": "V",
+  "fiche": "fourmi",
+  "vege": {
+   "fiche": "*haricot",
+   "animal": "Haricot",
+   "nom": "Syllabelle"
+  }
+ },
+ "102": {
+  "animal": "Merle",
+  "nom": "Majuscule",
+  "pouvoir": "Phrase bien faite",
+  "effet": "S",
+  "fiche": "merle",
+  "vege": {
+   "fiche": "*carotte",
+   "animal": "Carotte",
+   "nom": "Plumeline"
+  }
+ },
+ "103": {
+  "animal": "Canard",
+  "nom": "Accordine",
+  "pouvoir": "Tous ensemble",
+  "effet": "D",
+  "fiche": "canard",
+  "vege": {
+   "fiche": "*raisin",
+   "animal": "Raisin",
+   "nom": "Grappeline"
+  }
+ },
+ "104": {
+  "animal": "Geai",
+  "nom": "Contraire",
+  "pouvoir": "Volte-face",
+  "effet": "R",
+  "fiche": "geai",
+  "vege": {
+   "fiche": "*piment",
+   "animal": "Piment",
+   "nom": "Pimentine"
+  }
+ },
+ "105": {
+  "animal": "Souris",
+  "nom": "Premiermot",
+  "pouvoir": "Première ligne",
+  "effet": "C",
+  "fiche": "souris",
+  "vege": {
+   "fiche": "*fraise",
+   "animal": "Fraise",
+   "nom": "Premièra"
+  }
+ },
+ "106": {
+  "animal": "Hibou",
+  "nom": "Lecturne",
+  "pouvoir": "Page magique",
+  "effet": "S",
+  "fiche": "hibou",
+  "vege": {
+   "fiche": "*figue",
+   "animal": "Figue",
+   "nom": "Lisette"
+  }
+ },
+ "107": {
+  "animal": "Raton laveur",
+  "nom": "Grammaire",
+  "pouvoir": "Trois sacs",
+  "effet": "S",
+  "fiche": "raton",
+  "vege": {
+   "fiche": "*noisette",
+   "animal": "Noisette",
+   "nom": "Trielle"
+  }
+ },
+ "108": {
+  "animal": "Belette",
+  "nom": "Quifait",
+  "pouvoir": "Action !",
+  "effet": "V",
+  "fiche": "belette",
+  "vege": {
+   "fiche": "*courgette",
+   "animal": "Courgette",
+   "nom": "Zucchina"
+  }
+ },
+ "109": {
+  "animal": "Pie",
+  "nom": "Pendant",
+  "pouvoir": "Mot jumeau",
+  "effet": "D",
+  "fiche": "pie",
+  "vege": {
+   "fiche": "*cerise",
+   "animal": "Cerise",
+   "nom": "Jumeline"
+  }
+ },
+ "110": {
+  "animal": "Caméléon",
+  "nom": "Variante",
+  "pouvoir": "Changement de mot",
+  "effet": "R",
+  "fiche": "cameleon",
+  "vege": {
+   "fiche": "*poivron",
+   "animal": "Poivron",
+   "nom": "Variantine"
+  }
+ },
+ "111": {
+  "animal": "Corbeau",
+  "nom": "Fabliau",
+  "pouvoir": "Ton de maître",
+  "effet": "C",
+  "fiche": "corbeau",
+  "vege": {
+   "fiche": "*aubergine",
+   "animal": "Aubergine",
+   "nom": "Théâtrine"
+  }
+ },
+ "112": {
+  "animal": "Chouette",
+  "nom": "Documentine",
+  "pouvoir": "Fait vérifié",
+  "effet": "S",
+  "fiche": "chouette",
+  "vege": {
+   "fiche": "*brocoli",
+   "animal": "Brocoli",
+   "nom": "Brocolivre"
+  }
+ },
+ "113": {
+  "animal": "Perdrix",
+  "nom": "Accord",
+  "pouvoir": "Pas de deux",
+  "effet": "D",
+  "fiche": "perdrix",
+  "vege": {
+   "fiche": "*petitpois",
+   "animal": "Petit pois",
+   "nom": "Duoline"
+  }
+ },
+ "114": {
+  "animal": "Lièvre",
+  "nom": "Conjugo",
+  "pouvoir": "Saut dans le temps",
+  "effet": "V",
+  "fiche": "lievre",
+  "vege": {
+   "fiche": "*banane",
+   "animal": "Banane",
+   "nom": "Conjugaline"
+  }
+ },
+ "115": {
+  "animal": "Pinson",
+  "nom": "Pronom",
+  "pouvoir": "Joker",
+  "effet": "R",
+  "fiche": "pinson",
+  "vege": {
+   "fiche": "*abricot",
+   "animal": "Abricot",
+   "nom": "Échangine"
+  }
+ },
+ "116": {
+  "animal": "Lynx",
+  "nom": "Devinette",
+  "pouvoir": "Entre les lignes",
+  "effet": "S",
+  "fiche": "lynx",
+  "vege": {
+   "fiche": "*chourouge",
+   "animal": "Chou rouge",
+   "nom": "Mystérine"
+  }
+ },
+ "117": {
+  "animal": "Papillon",
+  "nom": "Synonyma",
+  "pouvoir": "Double sens",
+  "effet": "D",
+  "fiche": "papillon",
+  "vege": {
+   "fiche": "*peche",
+   "animal": "Pêche",
+   "nom": "Synonelle"
+  }
+ },
+ "118": {
+  "animal": "Escargot",
+  "nom": "Complément",
+  "pouvoir": "Coquille mobile",
+  "effet": "R",
+  "fiche": "escargot",
+  "vege": {
+   "fiche": "*cosse",
+   "animal": "Petit pois en cosse",
+   "nom": "Cossette",
+   "pouvoir": "Cosse mobile"
+  }
+ },
+ "119": {
+  "animal": "Loir",
+  "nom": "Terminaison",
+  "pouvoir": "Bout de queue",
+  "effet": "S",
+  "fiche": "loir",
+  "vege": {
+   "fiche": "*ciboule",
+   "animal": "Ciboule",
+   "nom": "Cibouline",
+   "pouvoir": "Bout de tige"
+  }
+ },
+ "120": {
+  "animal": "Castor",
+  "nom": "Brouillon",
+  "pouvoir": "Retouche",
+  "effet": "R",
+  "fiche": "castor",
+  "vege": {
+   "fiche": "*pommedeterre",
+   "animal": "Pomme de terre",
+   "nom": "Retouchine"
+  }
+ },
+ "121": {
+  "animal": "Chouette",
+  "nom": "Bidoc",
+  "pouvoir": "Double lecture",
+  "effet": "D",
+  "fiche": "chouette",
+  "vege": {
+   "fiche": "*poire",
+   "animal": "Poire",
+   "nom": "Doublette"
+  }
+ },
+ "122": {
+  "animal": "Blaireau",
+  "nom": "Lexique",
+  "pouvoir": "Piste du mot",
+  "effet": "S",
+  "fiche": "blaireau",
+  "vege": {
+   "fiche": "*artichaut",
+   "animal": "Artichaut",
+   "nom": "Enquêtine"
+  }
+ },
+ "123": {
+  "animal": "Araignée",
+  "nom": "Complexe",
+  "pouvoir": "Fil de liaison",
+  "effet": "S",
+  "fiche": "araignee",
+  "vege": {
+   "fiche": "*haricotvert",
+   "animal": "Haricot vert",
+   "nom": "Tricotine"
+  }
+ },
+ "124": {
+  "animal": "Hirondelle",
+  "nom": "Circonstance",
+  "pouvoir": "Où, quand, pourquoi",
+  "effet": "V",
+  "fiche": "hirondelle",
+  "vege": {
+   "fiche": "*physalis",
+   "animal": "Physalis",
+   "nom": "Boussoline"
+  }
+ },
+ "125": {
+  "animal": "Cygne",
+  "nom": "Auxiliaire",
+  "pouvoir": "Accord parfait",
+  "effet": "D",
+  "fiche": "cygne",
+  "vege": {
+   "fiche": "*cerise",
+   "animal": "Cerise",
+   "nom": "Harmonie"
+  }
+ },
+ "126": {
+  "animal": "Perroquet",
+  "nom": "Dialogue",
+  "pouvoir": "Réplique",
+  "effet": "R",
+  "fiche": "perroquet",
+  "vege": {
+   "fiche": "*mangue",
+   "animal": "Mangue",
+   "nom": "Bavardine"
+  }
+ },
+ "127": {
+  "animal": "Fourmi",
+  "nom": "Centina",
+  "pouvoir": "Colonne sans fin",
+  "effet": "V",
+  "fiche": "fourmi",
+  "vege": {
+   "fiche": "*groseille",
+   "animal": "Groseille",
+   "nom": "Groseilline"
+  }
+ },
+ "128": {
+  "animal": "Écureuil gris",
+  "nom": "Dizaine",
+  "pouvoir": "Paquet de dix",
+  "effet": "D",
+  "fiche": "ecureuil",
+  "vege": {
+   "fiche": "*asperge",
+   "animal": "Asperge",
+   "nom": "Bottine"
+  }
+ },
+ "129": {
+  "animal": "Raton laveur",
+  "nom": "Plusmoins",
+  "pouvoir": "Ajoute ou retire",
+  "effet": "R",
+  "fiche": "raton",
+  "vege": {
+   "fiche": "*pomme",
+   "animal": "Pomme",
+   "nom": "Paniera"
+  }
+ },
+ "130": {
+  "animal": "Castor",
+  "nom": "Colonne",
+  "pouvoir": "Pile solide",
+  "effet": "B",
+  "fiche": "castor",
+  "vege": {
+   "fiche": "*chou",
+   "animal": "Chou",
+   "nom": "Empiline"
+  }
+ },
+ "131": {
+  "animal": "Mulot",
+  "nom": "Problémo",
+  "pouvoir": "Bonne idée",
+  "effet": "S",
+  "fiche": "mulot",
+  "vege": {
+   "fiche": "*noisette",
+   "animal": "Noisette",
+   "nom": "Pensine"
+  }
+ },
+ "132": {
+  "animal": "Scarabée",
+  "nom": "Solido",
+  "pouvoir": "Carapace cubique",
+  "effet": "B",
+  "fiche": "scarabee",
+  "vege": {
+   "fiche": "*pommedeterre",
+   "animal": "Pomme de terre",
+   "nom": "Cubine",
+   "pouvoir": "Peau cubique"
+  }
+ },
+ "133": {
+  "animal": "Papillon",
+  "nom": "Géométrine",
+  "pouvoir": "Figure parfaite",
+  "effet": "S",
+  "fiche": "papillon",
+  "vege": {
+   "fiche": "*carambole",
+   "animal": "Carambole",
+   "nom": "Étoiline"
+  }
+ },
+ "134": {
+  "animal": "Chenille",
+  "nom": "Millimètre",
+  "pouvoir": "Petit pas exact",
+  "effet": "S",
+  "fiche": "chenille",
+  "vege": {
+   "fiche": "*haricotvert",
+   "animal": "Haricot vert",
+   "nom": "Ruby"
+  }
+ },
+ "135": {
+  "animal": "Pie",
+  "nom": "Piécette",
+  "pouvoir": "Trésor brillant",
+  "effet": "P",
+  "fiche": "pie",
+  "vege": {
+   "fiche": "*pois",
+   "animal": "Pois chiche",
+   "nom": "Bijoutine"
+  }
+ },
+ "136": {
+  "animal": "Coucou",
+  "nom": "Semainier",
+  "pouvoir": "Ronde des jours",
+  "effet": "V",
+  "fiche": "coucou",
+  "vege": {
+   "fiche": "*poivron",
+   "animal": "Poivron",
+   "nom": "Hebdine"
+  }
+ },
+ "137": {
+  "animal": "Abeille",
+  "nom": "Centaine",
+  "pouvoir": "Ruche pleine",
+  "effet": "D",
+  "fiche": "abeille",
+  "vege": {
+   "fiche": "*grenade",
+   "animal": "Grenade",
+   "nom": "Centelle"
+  }
+ },
+ "138": {
+  "animal": "Taupe",
+  "nom": "Retenue",
+  "pouvoir": "Échange malin",
+  "effet": "X",
+  "fiche": "taupe",
+  "vege": {
+   "fiche": "*navet",
+   "animal": "Navet",
+   "nom": "Troquette"
+  }
+ },
+ "139": {
+  "animal": "Lapin",
+  "nom": "Multiplio",
+  "pouvoir": "Portée joyeuse",
+  "effet": "D",
+  "fiche": "lapin",
+  "vege": {
+   "fiche": "*raisin",
+   "animal": "Raisin",
+   "nom": "Multipline",
+   "pouvoir": "Récolte joyeuse"
+  }
+ },
+ "140": {
+  "animal": "Souris",
+  "nom": "Paire",
+  "pouvoir": "Deux par deux",
+  "effet": "D",
+  "fiche": "souris",
+  "vege": {
+   "fiche": "*cerise",
+   "animal": "Cerise",
+   "nom": "Pairette"
+  }
+ },
+ "141": {
+  "animal": "Souris",
+  "nom": "Fraction",
+  "pouvoir": "Part égale",
+  "effet": "P",
+  "fiche": "souris",
+  "vege": {
+   "fiche": "*pasteque",
+   "animal": "Pastèque",
+   "nom": "Tranchine"
+  }
+ },
+ "142": {
+  "animal": "Pic-vert",
+  "nom": "Équerre",
+  "pouvoir": "Coup droit",
+  "effet": "C",
+  "fiche": "pic",
+  "vege": {
+   "fiche": "*poireau",
+   "animal": "Poireau",
+   "nom": "Droiture"
+  }
+ },
+ "143": {
+  "animal": "Coccinelle",
+  "nom": "Compas",
+  "pouvoir": "Cercle parfait",
+  "effet": "B",
+  "fiche": "coccinelle",
+  "vege": {
+   "fiche": "*orange",
+   "animal": "Orange",
+   "nom": "Rondine"
+  }
+ },
+ "144": {
+  "animal": "Grenouille",
+  "nom": "Mètre",
+  "pouvoir": "Grand saut mesuré",
+  "effet": "V",
+  "fiche": "grenouille",
+  "vege": {
+   "fiche": "*courgette",
+   "animal": "Courgette",
+   "nom": "Longuette"
+  }
+ },
+ "145": {
+  "animal": "Éléphanteau",
+  "nom": "Kilo",
+  "pouvoir": "Poids lourd",
+  "effet": "C",
+  "fiche": "elephanteau",
+  "vege": {
+   "fiche": "*citrouille",
+   "animal": "Citrouille",
+   "nom": "Kilotte"
+  }
+ },
+ "146": {
+  "animal": "Coucou",
+  "nom": "Minutine",
+  "pouvoir": "Aiguille rapide",
+  "effet": "V",
+  "fiche": "coucou",
+  "vege": {
+   "fiche": "*citron",
+   "animal": "Citron",
+   "nom": "Minutie"
+  }
+ },
+ "147": {
+  "animal": "Étourneau",
+  "nom": "Millier",
+  "pouvoir": "Nuée",
+  "effet": "D",
+  "fiche": "etourneau",
+  "vege": {
+   "fiche": "*myrtille",
+   "animal": "Myrtille",
+   "nom": "Milline"
+  }
+ },
+ "148": {
+  "animal": "Araignée",
+  "nom": "Produit",
+  "pouvoir": "Toile croisée",
+  "effet": "S",
+  "fiche": "araignee",
+  "vege": {
+   "fiche": "*chou",
+   "animal": "Chou",
+   "nom": "Broderine"
+  }
+ },
+ "149": {
+  "animal": "Écureuil gris",
+  "nom": "Partage",
+  "pouvoir": "Même part pour tous",
+  "effet": "P",
+  "fiche": "ecureuil",
+  "vege": {
+   "fiche": "*clementine",
+   "animal": "Clémentine",
+   "nom": "Partageline"
+  }
+ },
+ "150": {
+  "animal": "Escargot",
+  "nom": "Graduel",
+  "pouvoir": "Trait par trait",
+  "effet": "S",
+  "fiche": "escargot",
+  "vege": {
+   "fiche": "*celeri",
+   "animal": "Céleri",
+   "nom": "Graduelle"
+  }
+ },
+ "151": {
+  "animal": "Abeille",
+  "nom": "Diagramme",
+  "pouvoir": "Alvéoles rangées",
+  "effet": "S",
+  "fiche": "abeille",
+  "vege": {
+   "fiche": "*mais",
+   "animal": "Maïs",
+   "nom": "Diagrammine"
+  }
+ },
+ "152": {
+  "animal": "Scarabée",
+  "nom": "Arête",
+  "pouvoir": "Facette",
+  "effet": "B",
+  "fiche": "scarabee",
+  "vege": {
+   "fiche": "*navet",
+   "animal": "Navet",
+   "nom": "Arêtine"
+  }
+ },
+ "153": {
+  "animal": "Bernard-l'ermite",
+  "nom": "Patron",
+  "pouvoir": "Dépliage",
+  "effet": "R",
+  "fiche": "bernard",
+  "vege": {
+   "fiche": "*chou",
+   "animal": "Chou",
+   "nom": "Origamine"
+  }
+ },
+ "154": {
+  "animal": "Lézard",
+  "nom": "Losange",
+  "pouvoir": "Écaille taillée",
+  "effet": "V",
+  "fiche": "lezard",
+  "vege": {
+   "fiche": "*ananas",
+   "animal": "Ananas",
+   "nom": "Losangine",
+   "pouvoir": "Peau facettée"
+  }
+ },
+ "155": {
+  "animal": "Papillon",
+  "nom": "Symétrix",
+  "pouvoir": "Miroir",
+  "effet": "X",
+  "fiche": "papillon",
+  "vege": {
+   "fiche": "*papaye",
+   "animal": "Papaye",
+   "nom": "Miroitine"
+  }
+ },
+ "156": {
+  "animal": "Loutre",
+  "nom": "Litre",
+  "pouvoir": "Verse juste",
+  "effet": "S",
+  "fiche": "loutre",
+  "vege": {
+   "fiche": "*coco",
+   "animal": "Noix de coco",
+   "nom": "Litrelle"
+  }
+ },
+ "157": {
+  "animal": "Baleineau",
+  "nom": "Million",
+  "pouvoir": "Vague immense",
+  "effet": "C",
+  "fiche": "baleineau",
+  "vege": {
+   "fiche": "*pasteque",
+   "animal": "Pastèque",
+   "nom": "Océanne"
+  }
+ },
+ "158": {
+  "animal": "Souris",
+  "nom": "Dixième",
+  "pouvoir": "Petit morceau",
+  "effet": "S",
+  "fiche": "souris",
+  "vege": {
+   "fiche": "*chocolat",
+   "animal": "Fève de cacao",
+   "nom": "Cacaotine"
+  }
+ },
+ "159": {
+  "animal": "Fourmi",
+  "nom": "Virgule",
+  "pouvoir": "Précision fine",
+  "effet": "S",
+  "fiche": "fourmi",
+  "vege": {
+   "fiche": "*groseille",
+   "animal": "Groseille",
+   "nom": "Précisette"
+  }
+ },
+ "160": {
+  "animal": "Castor",
+  "nom": "Quotient",
+  "pouvoir": "Reste à zéro",
+  "effet": "B",
+  "fiche": "castor",
+  "vege": {
+   "fiche": "*chourave",
+   "animal": "Chou-rave",
+   "nom": "Quotientine"
+  }
+ },
+ "161": {
+  "animal": "Geai",
+  "nom": "Probable",
+  "pouvoir": "Coup de chance",
+  "effet": "R",
+  "fiche": "geai",
+  "vege": {
+   "fiche": "*raisin",
+   "animal": "Raisin",
+   "nom": "Chanceline"
+  }
+ },
+ "162": {
+  "animal": "Martin-pêcheur",
+  "nom": "Parallèle",
+  "pouvoir": "Trajectoire droite",
+  "effet": "V",
+  "fiche": "martin",
+  "vege": {
+   "fiche": "*asperge",
+   "animal": "Asperge",
+   "nom": "Railette"
+  }
+ },
+ "163": {
+  "animal": "Hérisson",
+  "nom": "Périmètre",
+  "pouvoir": "Tour complet",
+  "effet": "B",
+  "fiche": "herisson",
+  "vege": {
+   "fiche": "*courge",
+   "animal": "Courge",
+   "nom": "Clôturine"
+  }
+ },
+ "164": {
+  "animal": "Taupe",
+  "nom": "Pavage",
+  "pouvoir": "Terrain couvert",
+  "effet": "C",
+  "fiche": "taupe",
+  "vege": {
+   "fiche": "*laitue",
+   "animal": "Laitue",
+   "nom": "Carreline"
+  }
+ },
+ "165": {
+  "animal": "Pic-vert",
+  "nom": "Angulo",
+  "pouvoir": "Bec ouvert",
+  "effet": "C",
+  "fiche": "pic",
+  "vege": {
+   "fiche": "*banane",
+   "animal": "Banane",
+   "nom": "Écartine",
+   "pouvoir": "Grand écart"
+  }
+ },
+ "166": {
+  "animal": "Raton laveur",
+  "nom": "Unité",
+  "pouvoir": "Bonne mesure",
+  "effet": "S",
+  "fiche": "raton",
+  "vege": {
+   "fiche": "*poire",
+   "animal": "Poire",
+   "nom": "Mesurine"
+  }
+ },
+ "167": {
+  "animal": "Étourneau",
+  "nom": "Mégalo",
+  "pouvoir": "Ciel rempli",
+  "effet": "D",
+  "fiche": "etourneau",
+  "vege": {
+   "fiche": "*cassis",
+   "animal": "Cassis",
+   "nom": "Galaxine"
+  }
+ },
+ "168": {
+  "animal": "Mulot",
+  "nom": "Quartier",
+  "pouvoir": "Part choisie",
+  "effet": "P",
+  "fiche": "mulot",
+  "vege": {
+   "fiche": "*melon",
+   "animal": "Melon",
+   "nom": "Quartine"
+  }
+ },
+ "169": {
+  "animal": "Belette",
+  "nom": "Décima",
+  "pouvoir": "Calcul filant",
+  "effet": "V",
+  "fiche": "belette",
+  "vege": {
+   "fiche": "*piment",
+   "animal": "Piment",
+   "nom": "Calculine"
+  }
+ },
+ "170": {
+  "animal": "Cigogne",
+  "nom": "Proportio",
+  "pouvoir": "Recette double",
+  "effet": "D",
+  "fiche": "cigogne",
+  "vege": {
+   "fiche": "*fraise",
+   "animal": "Fraise",
+   "nom": "Recettine"
+  }
+ },
+ "171": {
+  "animal": "Lynx",
+  "nom": "Étape",
+  "pouvoir": "Pas après pas",
+  "effet": "S",
+  "fiche": "lynx",
+  "vege": {
+   "fiche": "*haricot",
+   "animal": "Haricot",
+   "nom": "Marcheline"
+  }
+ },
+ "172": {
+  "animal": "Castor",
+  "nom": "Rectangle",
+  "pouvoir": "Grand plancher",
+  "effet": "B",
+  "fiche": "castor",
+  "vege": {
+   "fiche": "*pommedeterre",
+   "animal": "Pomme de terre",
+   "nom": "Parquetine"
+  }
+ },
+ "173": {
+  "animal": "Faucon",
+  "nom": "Rapporteur",
+  "pouvoir": "Virage exact",
+  "effet": "V",
+  "fiche": "faucon",
+  "vege": {
+   "fiche": "*physalis",
+   "animal": "Physalis",
+   "nom": "Virageline"
+  }
+ },
+ "174": {
+  "animal": "Scarabée",
+  "nom": "Prisma",
+  "pouvoir": "Lumière éclatée",
+  "effet": "D",
+  "fiche": "scarabee",
+  "vege": {
+   "fiche": "*dragon",
+   "animal": "Fruit du dragon",
+   "nom": "Prismine"
+  }
+ },
+ "175": {
+  "animal": "Libellule",
+  "nom": "Reflet",
+  "pouvoir": "Double ailes",
+  "effet": "X",
+  "fiche": "libellule",
+  "vege": {
+   "fiche": "*peche",
+   "animal": "Pêche",
+   "nom": "Refletine",
+   "pouvoir": "Double feuille"
+  }
+ },
+ "176": {
+  "animal": "Araignée",
+  "nom": "Construction",
+  "pouvoir": "Plan suivi",
+  "effet": "S",
+  "fiche": "araignee",
+  "vege": {
+   "fiche": "*carambole",
+   "animal": "Carambole",
+   "nom": "Planette"
+  }
+ },
+ "177": {
+  "animal": "Perroquet",
+  "nom": "Hola",
+  "pouvoir": "Salut du soleil",
+  "effet": "V",
+  "fiche": "perroquet",
+  "vege": {
+   "fiche": "*orange",
+   "animal": "Orange",
+   "nom": "Naranjita"
+  }
+ },
+ "178": {
+  "animal": "Lézard",
+  "nom": "Mellamo",
+  "pouvoir": "Nom de feu",
+  "effet": "C",
+  "fiche": "lezard",
+  "vege": {
+   "fiche": "*piment",
+   "animal": "Piment",
+   "nom": "Guindilla"
+  }
+ },
+ "179": {
+  "animal": "Coccinelle",
+  "nom": "Unodos",
+  "pouvoir": "Dix petits pas",
+  "effet": "V",
+  "fiche": "coccinelle",
+  "vege": {
+   "fiche": "*olive",
+   "animal": "Olive",
+   "nom": "Aceituna"
+  }
+ },
+ "180": {
+  "animal": "Tortue",
+  "nom": "Años",
+  "pouvoir": "Grand âge",
+  "effet": "S",
+  "fiche": "tortue",
+  "vege": {
+   "fiche": "*figue",
+   "animal": "Figue",
+   "nom": "Abuelita"
+  }
+ },
+ "181": {
+  "animal": "Toucan",
+  "nom": "Colores",
+  "pouvoir": "Palette vive",
+  "effet": "D",
+  "fiche": "toucan",
+  "vege": {
+   "fiche": "*papaye",
+   "animal": "Papaye",
+   "nom": "Colorina"
+  }
+ },
+ "182": {
+  "animal": "Canard",
+  "nom": "Familia",
+  "pouvoir": "Union familiale",
+  "effet": "D",
+  "fiche": "canard",
+  "vege": {
+   "fiche": "*tomate",
+   "animal": "Tomate",
+   "nom": "Mamita"
+  }
+ },
+ "183": {
+  "animal": "Coq",
+  "nom": "Granja",
+  "pouvoir": "Réveil de la ferme",
+  "effet": "C",
+  "fiche": "coq",
+  "vege": {
+   "fiche": "*mais",
+   "animal": "Maïs",
+   "nom": "Granjera"
+  }
+ },
+ "184": {
+  "animal": "Hirondelle",
+  "nom": "Casita",
+  "pouvoir": "Toit douillet",
+  "effet": "B",
+  "fiche": "hirondelle",
+  "vege": {
+   "fiche": "*aubergine",
+   "animal": "Aubergine",
+   "nom": "Berenjena"
+  }
+ },
+ "185": {
+  "animal": "Souris",
+  "nom": "Mochila",
+  "pouvoir": "Cartable plein",
+  "effet": "P",
+  "fiche": "souris",
+  "vege": {
+   "fiche": "*mandarine",
+   "animal": "Mandarine",
+   "nom": "Mochilita"
+  }
+ },
+ "186": {
+  "animal": "Lièvre",
+  "nom": "Veinte",
+  "pouvoir": "Compte à rebours",
+  "effet": "V",
+  "fiche": "lievre",
+  "vege": {
+   "fiche": "*poivron",
+   "animal": "Poivron",
+   "nom": "Pimienta"
+  }
+ },
+ "187": {
+  "animal": "Escargot",
+  "nom": "Semana",
+  "pouvoir": "Sept matins",
+  "effet": "S",
+  "fiche": "escargot",
+  "vege": {
+   "fiche": "*citronvert",
+   "animal": "Citron vert",
+   "nom": "Semanita"
+  }
+ },
+ "188": {
+  "animal": "Raton laveur",
+  "nom": "Cumple",
+  "pouvoir": "Bougie soufflée",
+  "effet": "P",
+  "fiche": "raton",
+  "vege": {
+   "fiche": "*mangue",
+   "animal": "Mangue",
+   "nom": "Fiestina"
+  }
+ },
+ "189": {
+  "animal": "Grenouille",
+  "nom": "Tiempo",
+  "pouvoir": "Météo changeante",
+  "effet": "R",
+  "fiche": "grenouille",
+  "vege": {
+   "fiche": "*avocat",
+   "animal": "Avocat",
+   "nom": "Aguacata"
+  }
+ },
+ "190": {
+  "animal": "Ours",
+  "nom": "Comida",
+  "pouvoir": "Grand festin",
+  "effet": "P",
+  "fiche": "ours",
+  "vege": {
+   "fiche": "*tomate",
+   "animal": "Tomate",
+   "nom": "Gazpachina"
+  }
+ },
+ "191": {
+  "animal": "Coucou",
+  "nom": "Hora",
+  "pouvoir": "Midi pile",
+  "effet": "V",
+  "fiche": "coucou",
+  "vege": {
+   "fiche": "*melon",
+   "animal": "Melon",
+   "nom": "Melonita"
+  }
+ },
+ "192": {
+  "animal": "Lama",
+  "nom": "América",
+  "pouvoir": "Pas des Andes",
+  "effet": "C",
+  "fiche": "lama",
+  "vege": {
+   "fiche": "*pommedeterre",
+   "animal": "Pomme de terre",
+   "nom": "Papita"
+  }
+ },
+ "193": {
+  "animal": "Papillon",
+  "nom": "Fiesta",
+  "pouvoir": "Fleurs de mémoire",
+  "effet": "D",
+  "fiche": "papillon",
+  "vege": {
+   "fiche": "*courge",
+   "animal": "Courge",
+   "nom": "Calabacita"
+  }
+ },
+ "194": {
+  "animal": "Lézard",
+  "nom": "Cuerpo",
+  "pouvoir": "Queue qui repousse",
+  "effet": "R",
+  "fiche": "lezard",
+  "vege": {
+   "fiche": "*carotte",
+   "animal": "Carotte",
+   "nom": "Zanahoria",
+   "pouvoir": "Tige qui repousse"
+  }
+ },
+ "195": {
+  "animal": "Loutre",
+  "nom": "Megusta",
+  "pouvoir": "Joie de jouer",
+  "effet": "V",
+  "fiche": "loutre",
+  "vege": {
+   "fiche": "*ananas",
+   "animal": "Ananas",
+   "nom": "Piñita"
+  }
+ },
+ "196": {
+  "animal": "Girafon",
+  "nom": "Alto",
+  "pouvoir": "Tête haute",
+  "effet": "C",
+  "fiche": "girafon",
+  "vege": {
+   "fiche": "*poireau",
+   "animal": "Poireau",
+   "nom": "Altita"
+  }
+ },
+ "197": {
+  "animal": "Chevreuil",
+  "nom": "Vivante",
+  "pouvoir": "Souffle de vie",
+  "effet": "C",
+  "fiche": "chevreuil",
+  "vege": {
+   "fiche": "*pousse",
+   "animal": "Jeune pousse",
+   "nom": "Pousseline"
+  }
+ },
+ "198": {
+  "animal": "Escargot",
+  "nom": "Vraivie",
+  "pouvoir": "Vivant ou pas ?",
+  "effet": "S",
+  "fiche": "escargot",
+  "vege": {
+   "fiche": "*champignon",
+   "animal": "Champignon",
+   "nom": "Vivantine"
+  }
+ },
+ "199": {
+  "animal": "Abeille",
+  "nom": "Pollen",
+  "pouvoir": "Soif de soleil",
+  "effet": "P",
+  "fiche": "abeille",
+  "vege": {
+   "fiche": "*tournesol",
+   "animal": "Tournesol",
+   "nom": "Soleillade"
+  }
+ },
+ "200": {
+  "animal": "Mulot",
+  "nom": "Germe",
+  "pouvoir": "Pousse rapide",
+  "effet": "V",
+  "fiche": "mulot",
+  "vege": {
+   "fiche": "*haricot",
+   "animal": "Haricot",
+   "nom": "Germinelle"
+  }
+ },
+ "201": {
+  "animal": "Cloporte",
+  "nom": "Roulette",
+  "pouvoir": "En boule !",
+  "effet": "B",
+  "fiche": "cloporte",
+  "vege": {
+   "fiche": "*radis",
+   "animal": "Radis",
+   "nom": "Jardinette"
+  }
+ },
+ "202": {
+  "animal": "Loir",
+  "nom": "Gourmet",
+  "pouvoir": "Bon repas",
+  "effet": "P",
+  "fiche": "loir",
+  "vege": {
+   "fiche": "*noisette",
+   "animal": "Noisette",
+   "nom": "Gourmette"
+  }
+ },
+ "203": {
+  "animal": "Libellule",
+  "nom": "Voltige",
+  "pouvoir": "Vol, nage et saut",
+  "effet": "V",
+  "fiche": "libellule",
+  "vege": {
+   "fiche": "*grain",
+   "animal": "Grain de raisin blanc",
+   "nom": "Sautillette"
+  }
+ },
+ "204": {
+  "animal": "Canard",
+  "nom": "Coquille",
+  "pouvoir": "Éclosion",
+  "effet": "P",
+  "fiche": "canard",
+  "vege": {
+   "fiche": "*pois",
+   "animal": "Pois chiche",
+   "nom": "Écossine"
+  }
+ },
+ "205": {
+  "animal": "Papillon",
+  "nom": "Chrysalia",
+  "pouvoir": "Grande transformation",
+  "effet": "D",
+  "fiche": "papillon",
+  "vege": {
+   "fiche": "*chou",
+   "animal": "Chou",
+   "nom": "Métamorphine"
+  }
+ },
+ "206": {
+  "animal": "Martin-pêcheur",
+  "nom": "Milieu",
+  "pouvoir": "Chez soi",
+  "effet": "B",
+  "fiche": "martin",
+  "vege": {
+   "fiche": "*cresson",
+   "animal": "Cresson",
+   "nom": "Cressonnette"
+  }
+ },
+ "207": {
+  "animal": "Sanglier",
+  "nom": "Vertèbre",
+  "pouvoir": "Muscle d'acier",
+  "effet": "C",
+  "fiche": "sanglier",
+  "vege": {
+   "fiche": "*epinard",
+   "animal": "Épinard",
+   "nom": "Épinardine"
+  }
+ },
+ "208": {
+  "animal": "Marcassin",
+  "nom": "Digesto",
+  "pouvoir": "Énergie du repas",
+  "effet": "C",
+  "fiche": "marcassin",
+  "vege": {
+   "fiche": "*pomme",
+   "animal": "Pomme",
+   "nom": "Digestine"
+  }
+ },
+ "209": {
+  "animal": "Loutre",
+  "nom": "Apnée",
+  "pouvoir": "Grande respiration",
+  "effet": "C",
+  "fiche": "loutre",
+  "vege": {
+   "fiche": "*menthe",
+   "animal": "Menthe",
+   "nom": "Respirine"
+  }
+ },
+ "210": {
+  "animal": "Lapin",
+  "nom": "Équilibre",
+  "pouvoir": "Assiette vitaminée",
+  "effet": "C",
+  "fiche": "lapin",
+  "vege": {
+   "fiche": "*carotte",
+   "animal": "Carotte",
+   "nom": "Vitaminette"
+  }
+ },
+ "211": {
+  "animal": "Loir",
+  "nom": "Dodo",
+  "pouvoir": "Sommeil réparateur",
+  "effet": "B",
+  "fiche": "loir",
+  "vege": {
+   "fiche": "*camomille",
+   "animal": "Camomille",
+   "nom": "Dodoline"
+  }
+ },
+ "212": {
+  "animal": "Vautour fauve",
+  "nom": "Chaînon",
+  "pouvoir": "Au sommet",
+  "effet": "C",
+  "fiche": "vautour",
+  "vege": {
+   "fiche": "*trefle",
+   "animal": "Trèfle",
+   "nom": "Chaînette"
+  }
+ },
+ "213": {
+  "animal": "Chauve-souris",
+  "nom": "Mammifère",
+  "pouvoir": "Classement surprise",
+  "effet": "S",
+  "fiche": "chauve-souris",
+  "vege": {
+   "fiche": "*chourouge",
+   "animal": "Chou rouge",
+   "nom": "Classine"
+  }
+ },
+ "214": {
+  "animal": "Hérisson",
+  "nom": "Biodiv",
+  "pouvoir": "Jardin protégé",
+  "effet": "B",
+  "fiche": "herisson",
+  "vege": {
+   "fiche": "*rose",
+   "animal": "Rose",
+   "nom": "Biodivine"
+  }
+ },
+ "215": {
+  "animal": "Mouche",
+  "nom": "Levurine",
+  "pouvoir": "Force invisible",
+  "effet": "D",
+  "fiche": "mouche",
+  "vege": {
+   "fiche": "*champignon",
+   "animal": "Champignon",
+   "nom": "Levurette"
+  }
+ },
+ "216": {
+  "animal": "Ours",
+  "nom": "Hiverna",
+  "pouvoir": "Réveil du printemps",
+  "effet": "R",
+  "fiche": "ours",
+  "vege": {
+   "fiche": "*abricot",
+   "animal": "Abricot",
+   "nom": "Saisonnelle"
+  }
+ },
+ "217": {
+  "animal": "Pingouin",
+  "nom": "Troisétats",
+  "pouvoir": "Glace, eau, vapeur",
+  "effet": "R",
+  "fiche": "pingouin",
+  "vege": {
+   "fiche": "*pasteque",
+   "animal": "Pastèque",
+   "nom": "Glacine"
+  }
+ },
+ "218": {
+  "animal": "Hermine",
+  "nom": "Dégel",
+  "pouvoir": "Glace fondante",
+  "effet": "R",
+  "fiche": "hermine",
+  "vege": {
+   "fiche": "*litchi",
+   "animal": "Litchi",
+   "nom": "Givrette"
+  }
+ },
+ "219": {
+  "animal": "Hirondelle",
+  "nom": "Zéphyr",
+  "pouvoir": "Vent invisible",
+  "effet": "V",
+  "fiche": "hirondelle",
+  "vege": {
+   "fiche": "*physalis",
+   "animal": "Physalis",
+   "nom": "Brisette"
+  }
+ },
+ "220": {
+  "animal": "Castor",
+  "nom": "Matério",
+  "pouvoir": "Bon matériau",
+  "effet": "B",
+  "fiche": "castor",
+  "vege": {
+   "fiche": "*noix",
+   "animal": "Noix",
+   "nom": "Matérine"
+  }
+ },
+ "221": {
+  "animal": "Canard",
+  "nom": "Flotte",
+  "pouvoir": "Insubmersible",
+  "effet": "B",
+  "fiche": "canard",
+  "vege": {
+   "fiche": "*pomme",
+   "animal": "Pomme",
+   "nom": "Flottine"
+  }
+ },
+ "222": {
+  "animal": "Grenouille",
+  "nom": "Mixture",
+  "pouvoir": "Mélange mystère",
+  "effet": "R",
+  "fiche": "grenouille",
+  "vege": {
+   "fiche": "*avocat",
+   "animal": "Avocat",
+   "nom": "Vinaigrine"
+  }
+ },
+ "223": {
+  "animal": "Fourmi",
+  "nom": "Dissous",
+  "pouvoir": "Disparition sucrée",
+  "effet": "S",
+  "fiche": "fourmi",
+  "vege": {
+   "fiche": "*framboise",
+   "animal": "Framboise",
+   "nom": "Sucrette"
+  }
+ },
+ "224": {
+  "animal": "Raton laveur",
+  "nom": "Filtre",
+  "pouvoir": "Eau claire",
+  "effet": "S",
+  "fiche": "raton",
+  "vege": {
+   "fiche": "*cresson",
+   "animal": "Cresson",
+   "nom": "Filtrine"
+  }
+ },
+ "225": {
+  "animal": "Héron",
+  "nom": "Décante",
+  "pouvoir": "Patience",
+  "effet": "B",
+  "fiche": "heron",
+  "vege": {
+   "fiche": "*orange",
+   "animal": "Orange",
+   "nom": "Pulpine"
+  }
+ },
+ "226": {
+  "animal": "Escargot",
+  "nom": "Évapor",
+  "pouvoir": "Flaque envolée",
+  "effet": "V",
+  "fiche": "escargot",
+  "vege": {
+   "fiche": "*laitue",
+   "animal": "Laitue",
+   "nom": "Vaporine"
+  }
+ },
+ "227": {
+  "animal": "Lézard",
+  "nom": "Celsius",
+  "pouvoir": "Sang chaud",
+  "effet": "C",
+  "fiche": "lezard",
+  "vege": {
+   "fiche": "*tomate",
+   "animal": "Tomate",
+   "nom": "Thermelle",
+   "pouvoir": "Sève chaude"
+  }
+ },
+ "228": {
+  "animal": "Manchot",
+  "nom": "Zérocent",
+  "pouvoir": "Gel et bouillon",
+  "effet": "D",
+  "fiche": "manchot",
+  "vege": {
+   "fiche": "*petitpois",
+   "animal": "Petit pois",
+   "nom": "Surgeline"
+  }
+ },
+ "229": {
+  "animal": "Mésange",
+  "nom": "Buée",
+  "pouvoir": "Souffle sur la vitre",
+  "effet": "S",
+  "fiche": "mesange",
+  "vege": {
+   "fiche": "*menthe",
+   "animal": "Menthe",
+   "nom": "Buéline"
+  }
+ },
+ "230": {
+  "animal": "Saumon",
+  "nom": "Cyclo",
+  "pouvoir": "Retour à la source",
+  "effet": "R",
+  "fiche": "saumon",
+  "vege": {
+   "fiche": "*concombre",
+   "animal": "Concombre",
+   "nom": "Aquarine"
+  }
+ },
+ "231": {
+  "animal": "Truite",
+  "nom": "Limpide",
+  "pouvoir": "Source pure",
+  "effet": "C",
+  "fiche": "truite",
+  "vege": {
+   "fiche": "*cresson",
+   "animal": "Cresson",
+   "nom": "Sourcine"
+  }
+ },
+ "232": {
+  "animal": "Salamandre",
+  "nom": "Irréversible",
+  "pouvoir": "Flamme unique",
+  "effet": "C",
+  "fiche": "salamandre",
+  "vege": {
+   "fiche": "*mais",
+   "animal": "Maïs",
+   "nom": "Popcornette"
+  }
+ },
+ "233": {
+  "animal": "Blaireau",
+  "nom": "Labocuisine",
+  "pouvoir": "Potion moussante",
+  "effet": "R",
+  "fiche": "blaireau",
+  "vege": {
+   "fiche": "*citron",
+   "animal": "Citron",
+   "nom": "Moussette"
+  }
+ },
+ "234": {
+  "animal": "Éléphanteau",
+  "nom": "Volume",
+  "pouvoir": "Bain débordant",
+  "effet": "C",
+  "fiche": "elephanteau",
+  "vege": {
+   "fiche": "*pasteque",
+   "animal": "Pastèque",
+   "nom": "Volumine"
+  }
+ },
+ "235": {
+  "animal": "Vipère",
+  "nom": "Attention",
+  "pouvoir": "Avertissement",
+  "effet": "B",
+  "fiche": "vipere",
+  "vege": {
+   "fiche": "*piment",
+   "animal": "Piment",
+   "nom": "Attentionne"
+  }
+ },
+ "236": {
+  "animal": "Raton laveur",
+  "nom": "Recyclo",
+  "pouvoir": "Seconde vie",
+  "effet": "P",
+  "fiche": "raton",
+  "vege": {
+   "fiche": "*banane",
+   "animal": "Banane",
+   "nom": "Recycline"
+  }
+ },
+ "237": {
+  "animal": "Caméléon",
+  "nom": "Émotion",
+  "pouvoir": "Couleur du cœur",
+  "effet": "R",
+  "fiche": "cameleon",
+  "vege": {
+   "fiche": "*poivron",
+   "animal": "Poivron",
+   "nom": "Émotine"
+  }
+ },
+ "238": {
+  "animal": "Biche",
+  "nom": "Ressenti",
+  "pouvoir": "Parole douce",
+  "effet": "C",
+  "fiche": "biche",
+  "vege": {
+   "fiche": "*peche",
+   "animal": "Pêche",
+   "nom": "Confidentine"
+  }
+ },
+ "239": {
+  "animal": "Fourmi",
+  "nom": "Règlement",
+  "pouvoir": "Rang serré",
+  "effet": "B",
+  "fiche": "fourmi",
+  "vege": {
+   "fiche": "*haricot",
+   "animal": "Haricot",
+   "nom": "Réglette"
+  }
+ },
+ "240": {
+  "animal": "Cygne",
+  "nom": "Courtoise",
+  "pouvoir": "Salut poli",
+  "effet": "P",
+  "fiche": "cygne",
+  "vege": {
+   "fiche": "*rose",
+   "animal": "Rose",
+   "nom": "Politessine"
+  }
+ },
+ "241": {
+  "animal": "Loup",
+  "nom": "Égalia",
+  "pouvoir": "Même élan",
+  "effet": "D",
+  "fiche": "loup",
+  "vege": {
+   "fiche": "*pomme",
+   "animal": "Pomme",
+   "nom": "Égaline"
+  }
+ },
+ "242": {
+  "animal": "Rouge-gorge",
+  "nom": "Devise",
+  "pouvoir": "Trois ailes",
+  "effet": "D",
+  "fiche": "rougegorge",
+  "vege": {
+   "fiche": "*cerise",
+   "animal": "Cerise",
+   "nom": "Fraternelle",
+   "pouvoir": "Trois feuilles"
+  }
+ },
+ "243": {
+  "animal": "Coq",
+  "nom": "Tricolore",
+  "pouvoir": "Chant fier",
+  "effet": "C",
+  "fiche": "coq",
+  "vege": {
+   "fiche": "*coquelicot",
+   "animal": "Coquelicot",
+   "nom": "Tricolorine"
+  }
+ },
+ "244": {
+  "animal": "Alouette",
+  "nom": "Quatorze",
+  "pouvoir": "Bouquet final",
+  "effet": "D",
+  "fiche": "alouette",
+  "vege": {
+   "fiche": "*dragon",
+   "animal": "Fruit du dragon",
+   "nom": "Feudartifine"
+  }
+ },
+ "245": {
+  "animal": "Blaireau",
+  "nom": "Mairin",
+  "pouvoir": "Bonne décision",
+  "effet": "S",
+  "fiche": "blaireau",
+  "vege": {
+   "fiche": "*chou",
+   "animal": "Chou",
+   "nom": "Mairesse"
+  }
+ },
+ "246": {
+  "animal": "Lapereau",
+  "nom": "Droit",
+  "pouvoir": "Bouclier d'enfance",
+  "effet": "B",
+  "fiche": "lapereau",
+  "vege": {
+   "fiche": "*myrtille",
+   "animal": "Myrtille",
+   "nom": "Droitine"
+  }
+ },
+ "247": {
+  "animal": "Castor",
+  "nom": "Coop",
+  "pouvoir": "Barrage commun",
+  "effet": "D",
+  "fiche": "castor",
+  "vege": {
+   "fiche": "*petitpois",
+   "animal": "Petit pois",
+   "nom": "Solidarine"
+  }
+ },
+ "248": {
+  "animal": "Hibou",
+  "nom": "Débat",
+  "pouvoir": "Écoute active",
+  "effet": "S",
+  "fiche": "hibou",
+  "vege": {
+   "fiche": "*artichaut",
+   "animal": "Artichaut",
+   "nom": "Débatine"
+  }
+ },
+ "249": {
+  "animal": "Abeille",
+  "nom": "Majorité",
+  "pouvoir": "Voix de la ruche",
+  "effet": "D",
+  "fiche": "abeille",
+  "vege": {
+   "fiche": "*raisin",
+   "animal": "Raisin",
+   "nom": "Votine",
+   "pouvoir": "Voix du panier"
+  }
+ },
+ "250": {
+  "animal": "Ours",
+  "nom": "Stoppe",
+  "pouvoir": "Protection",
+  "effet": "B",
+  "fiche": "ours",
+  "vege": {
+   "fiche": "*chataigne",
+   "animal": "Châtaigne",
+   "nom": "Courageline"
+  }
+ },
+ "251": {
+  "animal": "Mésange",
+  "nom": "Déléguée",
+  "pouvoir": "Engagement",
+  "effet": "C",
+  "fiche": "mesange",
+  "vege": {
+   "fiche": "*fraise",
+   "animal": "Fraise",
+   "nom": "Déléguette"
+  }
+ },
+ "252": {
+  "animal": "Colombe",
+  "nom": "Laïca",
+  "pouvoir": "Respect de chacun",
+  "effet": "B",
+  "fiche": "colombe",
+  "vege": {
+   "fiche": "*figue",
+   "animal": "Figue",
+   "nom": "Sérénade"
+  }
+ },
+ "253": {
+  "animal": "Hibou",
+  "nom": "Balance",
+  "pouvoir": "Juste verdict",
+  "effet": "S",
+  "fiche": "hibou",
+  "vege": {
+   "fiche": "*poire",
+   "animal": "Poire",
+   "nom": "Justine"
+  }
+ },
+ "254": {
+  "animal": "Saint-bernard",
+  "nom": "Secourin",
+  "pouvoir": "Appel qui sauve",
+  "effet": "C",
+  "fiche": "saint",
+  "vege": {
+   "fiche": "*aloe",
+   "animal": "Aloe vera",
+   "nom": "Secourette"
+  }
+ },
+ "255": {
+  "animal": "Taupe",
+  "nom": "Netprudent",
+  "pouvoir": "Écran éteint",
+  "effet": "B",
+  "fiche": "taupe",
+  "vege": {
+   "fiche": "*kiwi",
+   "animal": "Kiwi",
+   "nom": "Déconnectine"
+  }
+ },
+ "256": {
+  "animal": "Abeille",
+  "nom": "Verdure",
+  "pouvoir": "Geste vert",
+  "effet": "P",
+  "fiche": "abeille",
+  "vege": {
+   "fiche": "*trefle",
+   "animal": "Trèfle",
+   "nom": "Écoline"
+  }
+ },
+ "257": {
+  "animal": "Papillon",
+  "nom": "Primaire",
+  "pouvoir": "Rouge, jaune, bleu",
+  "effet": "D",
+  "fiche": "papillon",
+  "vege": {
+   "fiche": "*carambole",
+   "animal": "Carambole",
+   "nom": "Primarette"
+  }
+ },
+ "258": {
+  "animal": "Grenouille",
+  "nom": "Palette",
+  "pouvoir": "Mélange secret",
+  "effet": "R",
+  "fiche": "grenouille",
+  "vege": {
+   "fiche": "*citronvert",
+   "animal": "Citron vert",
+   "nom": "Nuancine"
+  }
+ },
+ "259": {
+  "animal": "Salamandre",
+  "nom": "Chaufroid",
+  "pouvoir": "Feu et glace",
+  "effet": "R",
+  "fiche": "salamandre",
+  "vege": {
+   "fiche": "*orange",
+   "animal": "Orange",
+   "nom": "Tiédine"
+  }
+ },
+ "260": {
+  "animal": "Araignée",
+  "nom": "Ligne",
+  "pouvoir": "Trait vivant",
+  "effet": "S",
+  "fiche": "araignee",
+  "vege": {
+   "fiche": "*haricotvert",
+   "animal": "Haricot vert",
+   "nom": "Courbine"
+  }
+ },
+ "261": {
+  "animal": "Pic-vert",
+  "nom": "Tempo",
+  "pouvoir": "Tambour battant",
+  "effet": "V",
+  "fiche": "pic",
+  "vege": {
+   "fiche": "*noix",
+   "animal": "Noix",
+   "nom": "Percussine"
+  }
+ },
+ "262": {
+  "animal": "Chat gris",
+  "nom": "Portraitiste",
+  "pouvoir": "Pose parfaite",
+  "effet": "B",
+  "fiche": "chat",
+  "vege": {
+   "fiche": "*peche",
+   "animal": "Pêche",
+   "nom": "Portraitine"
+  }
+ },
+ "263": {
+  "animal": "Cerf",
+  "nom": "Horizon",
+  "pouvoir": "Vue lointaine",
+  "effet": "S",
+  "fiche": "cerf",
+  "vege": {
+   "fiche": "*lavande",
+   "animal": "Lavande",
+   "nom": "Provençaline"
+  }
+ },
+ "264": {
+  "animal": "Souris",
+  "nom": "Naturmorte",
+  "pouvoir": "Panier de fruits",
+  "effet": "P",
+  "fiche": "souris",
+  "vege": {
+   "fiche": "*raisin",
+   "animal": "Raisin",
+   "nom": "Corbeillette"
+  }
+ },
+ "265": {
+  "animal": "Abeille",
+  "nom": "Tournesol",
+  "pouvoir": "Champ doré",
+  "effet": "C",
+  "fiche": "abeille",
+  "vege": {
+   "fiche": "*tournesol",
+   "animal": "Tournesol",
+   "nom": "Vincente"
+  }
+ },
+ "266": {
+  "animal": "Grenouille",
+  "nom": "Nymphéa",
+  "pouvoir": "Étang calme",
+  "effet": "B",
+  "fiche": "grenouille",
+  "vege": {
+   "fiche": "*nenuphar",
+   "animal": "Nénuphar",
+   "nom": "Nymphelle"
+  }
+ },
+ "267": {
+  "animal": "Grillon",
+  "nom": "Archet",
+  "pouvoir": "Famille de sons",
+  "effet": "D",
+  "fiche": "grillon",
+  "vege": {
+   "fiche": "*poireau",
+   "animal": "Poireau",
+   "nom": "Orchestrine"
+  }
+ },
+ "268": {
+  "animal": "Chauve-souris",
+  "nom": "Aiguë",
+  "pouvoir": "Ultrason",
+  "effet": "V",
+  "fiche": "chauve-souris",
+  "vege": {
+   "fiche": "*groseille",
+   "animal": "Groseille",
+   "nom": "Sopranelle"
+  }
+ },
+ "269": {
+  "animal": "Ours",
+  "nom": "Crescendo",
+  "pouvoir": "Rugissement doux",
+  "effet": "C",
+  "fiche": "ours",
+  "vege": {
+   "fiche": "*citrouille",
+   "animal": "Citrouille",
+   "nom": "Doucine"
+  }
+ },
+ "270": {
+  "animal": "Merle",
+  "nom": "Maestro",
+  "pouvoir": "Baguette d'or",
+  "effet": "D",
+  "fiche": "merle",
+  "vege": {
+   "fiche": "*asperge",
+   "animal": "Asperge",
+   "nom": "Cheffine"
+  }
+ },
+ "271": {
+  "animal": "Rossignol",
+  "nom": "Wolfgang",
+  "pouvoir": "Petit génie",
+  "effet": "S",
+  "fiche": "rossignol",
+  "vege": {
+   "fiche": "*litchi",
+   "animal": "Litchi",
+   "nom": "Mozartine"
+  }
+ },
+ "272": {
+  "animal": "Bison",
+  "nom": "Lascaux",
+  "pouvoir": "Fresque ancienne",
+  "effet": "C",
+  "fiche": "bison",
+  "vege": {
+   "fiche": "*truffe",
+   "animal": "Truffe",
+   "nom": "Lascaline"
+  }
+ },
+ "273": {
+  "animal": "Castor",
+  "nom": "Sculpteur",
+  "pouvoir": "Coup de ciseau",
+  "effet": "C",
+  "fiche": "castor",
+  "vege": {
+   "fiche": "*pommedeterre",
+   "animal": "Pomme de terre",
+   "nom": "Sculptine"
+  }
+ },
+ "274": {
+  "animal": "Choucas",
+  "nom": "Cathédra",
+  "pouvoir": "Flèche de pierre",
+  "effet": "V",
+  "fiche": "choucas",
+  "vege": {
+   "fiche": "*artichaut",
+   "animal": "Artichaut",
+   "nom": "Rosacine"
+  }
+ },
+ "275": {
+  "animal": "Lynx",
+  "nom": "Objectif",
+  "pouvoir": "Arrêt sur image",
+  "effet": "B",
+  "fiche": "lynx",
+  "vege": {
+   "fiche": "*mure",
+   "animal": "Mûre",
+   "nom": "Clapine"
+  }
+ },
+ "276": {
+  "animal": "Geai",
+  "nom": "Collage",
+  "pouvoir": "Mur en fête",
+  "effet": "R",
+  "fiche": "geai",
+  "vege": {
+   "fiche": "*poivron",
+   "animal": "Poivron",
+   "nom": "Collagine"
+  }
+ },
+ "277": {
+  "animal": "Raton laveur",
+  "nom": "Utilo",
+  "pouvoir": "Bon usage",
+  "effet": "S",
+  "fiche": "raton",
+  "vege": {
+   "fiche": "*carotte",
+   "animal": "Carotte",
+   "nom": "Utilette"
+  }
+ },
+ "278": {
+  "animal": "Castor",
+  "nom": "Composant",
+  "pouvoir": "Cœur de bois",
+  "effet": "B",
+  "fiche": "castor",
+  "vege": {
+   "fiche": "*noix",
+   "animal": "Noix",
+   "nom": "Démontine"
+  }
+ },
+ "279": {
+  "animal": "Tortue",
+  "nom": "Lampion",
+  "pouvoir": "Hier et demain",
+  "effet": "R",
+  "fiche": "tortue",
+  "vege": {
+   "fiche": "*courge",
+   "animal": "Courge",
+   "nom": "Vintagine"
+  }
+ },
+ "280": {
+  "animal": "Pic-vert",
+  "nom": "Outillage",
+  "pouvoir": "Bec-marteau",
+  "effet": "C",
+  "fiche": "pic",
+  "vege": {
+   "fiche": "*betterave",
+   "animal": "Betterave",
+   "nom": "Bricoline",
+   "pouvoir": "Coup de marteau"
+  }
+ },
+ "281": {
+  "animal": "Hérisson",
+  "nom": "Gants",
+  "pouvoir": "Prudence",
+  "effet": "B",
+  "fiche": "herisson",
+  "vege": {
+   "fiche": "*ananas",
+   "animal": "Ananas",
+   "nom": "Prudencine"
+  }
+ },
+ "282": {
+  "animal": "Luciole",
+  "nom": "Ampoule",
+  "pouvoir": "Étincelle",
+  "effet": "D",
+  "fiche": "luciole",
+  "vege": {
+   "fiche": "*citron",
+   "animal": "Citron",
+   "nom": "Électrine"
+  }
+ },
+ "283": {
+  "animal": "Anguille",
+  "nom": "Circuito",
+  "pouvoir": "Boucle fermée",
+  "effet": "V",
+  "fiche": "anguille",
+  "vege": {
+   "fiche": "*concombre",
+   "animal": "Concombre",
+   "nom": "Circuitine"
+  }
+ },
+ "284": {
+  "animal": "Luciole",
+  "nom": "Clic",
+  "pouvoir": "Marche-arrêt",
+  "effet": "R",
+  "fiche": "luciole",
+  "vege": {
+   "fiche": "*poire",
+   "animal": "Poire",
+   "nom": "Interruptine"
+  }
+ },
+ "285": {
+  "animal": "Castor",
+  "nom": "Isolant",
+  "pouvoir": "Courant coupé",
+  "effet": "B",
+  "fiche": "castor",
+  "vege": {
+   "fiche": "*patatedouce",
+   "animal": "Patate douce",
+   "nom": "Conductrine"
+  }
+ },
+ "286": {
+  "animal": "Corbeau",
+  "nom": "Danger",
+  "pouvoir": "Alerte rouge",
+  "effet": "B",
+  "fiche": "corbeau",
+  "vege": {
+   "fiche": "*piment",
+   "animal": "Piment",
+   "nom": "Alertine"
+  }
+ },
+ "287": {
+  "animal": "Fourmi",
+  "nom": "Levier",
+  "pouvoir": "Force multipliée",
+  "effet": "D",
+  "fiche": "fourmi",
+  "vege": {
+   "fiche": "*radis",
+   "animal": "Radis",
+   "nom": "Soulevine"
+  }
+ },
+ "288": {
+  "animal": "Cloporte",
+  "nom": "Roulis",
+  "pouvoir": "Roue libre",
+  "effet": "V",
+  "fiche": "cloporte",
+  "vege": {
+   "fiche": "*petitpois",
+   "animal": "Petit pois",
+   "nom": "Roulottine"
+  }
+ },
+ "289": {
+  "animal": "Scarabée",
+  "nom": "Engrenage",
+  "pouvoir": "Dent pour dent",
+  "effet": "C",
+  "fiche": "scarabee",
+  "vege": {
+   "fiche": "*orange",
+   "animal": "Orange",
+   "nom": "Rouagine"
+  }
+ },
+ "290": {
+  "animal": "Écureuil gris",
+  "nom": "Poulie",
+  "pouvoir": "Montée facile",
+  "effet": "P",
+  "fiche": "ecureuil",
+  "vege": {
+   "fiche": "*cerise",
+   "animal": "Cerise",
+   "nom": "Hisseline"
+  }
+ },
+ "291": {
+  "animal": "Lapin",
+  "nom": "Rampe",
+  "pouvoir": "Glissade",
+  "effet": "V",
+  "fiche": "lapin",
+  "vege": {
+   "fiche": "*tomate",
+   "animal": "Tomate",
+   "nom": "Glissette"
+  }
+ },
+ "292": {
+  "animal": "Raton laveur",
+  "nom": "Algo",
+  "pouvoir": "Suite d'étapes",
+  "effet": "S",
+  "fiche": "raton",
+  "vege": {
+   "fiche": "*avocat",
+   "animal": "Avocat",
+   "nom": "Algorine"
+  }
+ },
+ "293": {
+  "animal": "Tortue",
+  "nom": "Codette",
+  "pouvoir": "Droite, avance !",
+  "effet": "V",
+  "fiche": "tortue",
+  "vege": {
+   "fiche": "*kiwi",
+   "animal": "Kiwi",
+   "nom": "Codeline"
+  }
+ },
+ "294": {
+  "animal": "Chauve-souris",
+  "nom": "Capteur",
+  "pouvoir": "Détection",
+  "effet": "S",
+  "fiche": "chauve-souris",
+  "vege": {
+   "fiche": "*brocoli",
+   "animal": "Brocoli",
+   "nom": "Sensorine"
+  }
+ },
+ "295": {
+  "animal": "Martre",
+  "nom": "Prototype",
+  "pouvoir": "Croquis vivant",
+  "effet": "R",
+  "fiche": "martre",
+  "vege": {
+   "fiche": "*carotte",
+   "animal": "Carotte",
+   "nom": "Prototypine"
+  }
+ },
+ "296": {
+  "animal": "Souris",
+  "nom": "Clavier",
+  "pouvoir": "Clic rapide",
+  "effet": "V",
+  "fiche": "souris",
+  "vege": {
+   "fiche": "*mure",
+   "animal": "Mûre",
+   "nom": "Souricette"
+  }
+ },
+ "297": {
+  "animal": "Fourmi",
+  "nom": "Plano",
+  "pouvoir": "Vue d'en haut",
+  "effet": "S",
+  "fiche": "fourmi",
+  "vege": {
+   "fiche": "*laitue",
+   "animal": "Laitue",
+   "nom": "Cartoline"
+  }
+ },
+ "298": {
+  "animal": "Hérisson",
+  "nom": "Chemin",
+  "pouvoir": "Raccourci sûr",
+  "effet": "V",
+  "fiche": "herisson",
+  "vege": {
+   "fiche": "*pomme",
+   "animal": "Pomme",
+   "nom": "Écolinette"
+  }
+ },
+ "299": {
+  "animal": "Crabe",
+  "nom": "Latéral",
+  "pouvoir": "Pas de côté",
+  "effet": "R",
+  "fiche": "crabe",
+  "vege": {
+   "fiche": "*banane",
+   "animal": "Banane",
+   "nom": "Latérine"
+  }
+ },
+ "300": {
+  "animal": "Tortue",
+  "nom": "Planis",
+  "pouvoir": "Monde déplié",
+  "effet": "S",
+  "fiche": "tortue",
+  "vege": {
+   "fiche": "*orange",
+   "animal": "Orange",
+   "nom": "Mappemondine"
+  }
+ },
+ "301": {
+  "animal": "Oie",
+  "nom": "Boussole",
+  "pouvoir": "Cap au nord",
+  "effet": "V",
+  "fiche": "oie",
+  "vege": {
+   "fiche": "*carambole",
+   "animal": "Carambole",
+   "nom": "Nordine"
+  }
+ },
+ "302": {
+  "animal": "Fourmi",
+  "nom": "Peuplade",
+  "pouvoir": "Foule",
+  "effet": "D",
+  "fiche": "fourmi",
+  "vege": {
+   "fiche": "*groseille",
+   "animal": "Groseille",
+   "nom": "Populine"
+  }
+ },
+ "303": {
+  "animal": "Souris",
+  "nom": "Rurbaine",
+  "pouvoir": "Ville ou champs",
+  "effet": "R",
+  "fiche": "souris",
+  "vege": {
+   "fiche": "*tomate",
+   "animal": "Tomate",
+   "nom": "Citadine"
+  }
+ },
+ "304": {
+  "animal": "Chamois",
+  "nom": "Altitude",
+  "pouvoir": "Air des cimes",
+  "effet": "C",
+  "fiche": "chamois",
+  "vege": {
+   "fiche": "*myrtille",
+   "animal": "Myrtille",
+   "nom": "Alpestrine"
+  }
+ },
+ "305": {
+  "animal": "Chamelon",
+  "nom": "Extrême",
+  "pouvoir": "Survivant",
+  "effet": "C",
+  "fiche": "chameau",
+  "vege": {
+   "fiche": "*datte",
+   "animal": "Datte",
+   "nom": "Saharine"
+  }
+ },
+ "306": {
+  "animal": "Faucon",
+  "nom": "Paysagiste",
+  "pouvoir": "Premier plan",
+  "effet": "S",
+  "fiche": "faucon",
+  "vege": {
+   "fiche": "*poire",
+   "animal": "Poire",
+   "nom": "Panoramine"
+  }
+ },
+ "307": {
+  "animal": "Hirondelle",
+  "nom": "Littorale",
+  "pouvoir": "Vers la côte",
+  "effet": "V",
+  "fiche": "hirondelle",
+  "vege": {
+   "fiche": "*artichaut",
+   "animal": "Artichaut",
+   "nom": "Bretonnine"
+  }
+ },
+ "308": {
+  "animal": "Pinson",
+  "nom": "Logis",
+  "pouvoir": "Nid sûr",
+  "effet": "B",
+  "fiche": "pinson",
+  "vege": {
+   "fiche": "*oignon",
+   "animal": "Oignon rose",
+   "nom": "Logette",
+   "pouvoir": "Abri sûr"
+  }
+ },
+ "309": {
+  "animal": "Pigeon",
+  "nom": "Citadin",
+  "pouvoir": "Tour de ville",
+  "effet": "V",
+  "fiche": "pigeon",
+  "vege": {
+   "fiche": "*endive",
+   "animal": "Endive",
+   "nom": "Quartierine"
+  }
+ },
+ "310": {
+  "animal": "Fourmi",
+  "nom": "Ouvrière",
+  "pouvoir": "Travail d'équipe",
+  "effet": "D",
+  "fiche": "fourmi",
+  "vege": {
+   "fiche": "*houblon",
+   "animal": "Houblon",
+   "nom": "Labeurine"
+  }
+ },
+ "311": {
+  "animal": "Marmotte",
+  "nom": "Vacance",
+  "pouvoir": "Sieste d'altitude",
+  "effet": "B",
+  "fiche": "marmotte",
+  "vege": {
+   "fiche": "*coco",
+   "animal": "Noix de coco",
+   "nom": "Vacancine"
+  }
+ },
+ "312": {
+  "animal": "Mulot",
+  "nom": "Moisson",
+  "pouvoir": "Du blé au pain",
+  "effet": "P",
+  "fiche": "mulot",
+  "vege": {
+   "fiche": "*epi",
+   "animal": "Épi de blé",
+   "nom": "Farinette"
+  }
+ },
+ "313": {
+  "animal": "Pigeon",
+  "nom": "Voyageur",
+  "pouvoir": "Grand départ",
+  "effet": "V",
+  "fiche": "pigeon",
+  "vege": {
+   "fiche": "*banane",
+   "animal": "Banane",
+   "nom": "Voyageline"
+  }
+ },
+ "314": {
+  "animal": "Araignée",
+  "nom": "Réseau",
+  "pouvoir": "Toile mondiale",
+  "effet": "D",
+  "fiche": "araignee",
+  "vege": {
+   "fiche": "*petitpois",
+   "animal": "Petit pois",
+   "nom": "Webine"
+  }
+ },
+ "315": {
+  "animal": "Truite",
+  "nom": "Affluent",
+  "pouvoir": "Courant fort",
+  "effet": "V",
+  "fiche": "truite",
+  "vege": {
+   "fiche": "*cresson",
+   "animal": "Cresson",
+   "nom": "Rivièrine"
+  }
+ },
+ "316": {
+  "animal": "Cigogne",
+  "nom": "Europa",
+  "pouvoir": "Cercle d'étoiles",
+  "effet": "D",
+  "fiche": "cigogne",
+  "vege": {
+   "fiche": "*cerise",
+   "animal": "Cerise",
+   "nom": "Europine"
+  }
+ },
+ "317": {
+  "animal": "Lézard",
+  "nom": "Hélios",
+  "pouvoir": "Rayon d'or",
+  "effet": "C",
+  "fiche": "lezard",
+  "vege": {
+   "fiche": "*tournesol",
+   "animal": "Tournesol",
+   "nom": "Solarine"
+  }
+ },
+ "318": {
+  "animal": "Loup",
+  "nom": "Séléné",
+  "pouvoir": "Chant de lune",
+  "effet": "C",
+  "fiche": "loup",
+  "vege": {
+   "fiche": "*poire",
+   "animal": "Poire",
+   "nom": "Lunelle"
+  }
+ },
+ "319": {
+  "animal": "Chouette",
+  "nom": "Constella",
+  "pouvoir": "Étoile filante",
+  "effet": "V",
+  "fiche": "chouette",
+  "vege": {
+   "fiche": "*carambole",
+   "animal": "Carambole",
+   "nom": "Stellarine"
+  }
+ },
+ "320": {
+  "animal": "Grenouille",
+  "nom": "Baromètre",
+  "pouvoir": "Bon présage",
+  "effet": "S",
+  "fiche": "grenouille",
+  "vege": {
+   "fiche": "*champignon",
+   "animal": "Champignon",
+   "nom": "Météorine"
+  }
+ },
+ "321": {
+  "animal": "Cygne",
+  "nom": "Nimbus",
+  "pouvoir": "Nuage de neige",
+  "effet": "B",
+  "fiche": "cygne",
+  "vege": {
+   "fiche": "*choufleur",
+   "animal": "Chou-fleur",
+   "nom": "Nuagine"
+  }
+ },
+ "322": {
+  "animal": "Luciole",
+  "nom": "Lumina",
+  "pouvoir": "Lumière propre",
+  "effet": "D",
+  "fiche": "luciole",
+  "vege": {
+   "fiche": "*citron",
+   "animal": "Citron",
+   "nom": "Luminelle"
+  }
+ },
+ "323": {
+  "animal": "Libellule",
+  "nom": "Transpar",
+  "pouvoir": "Ailes de verre",
+  "effet": "B",
+  "fiche": "libellule",
+  "vege": {
+   "fiche": "*raisin",
+   "animal": "Raisin",
+   "nom": "Translucine",
+   "pouvoir": "Peau de verre"
+  }
+ },
+ "324": {
+  "animal": "Chat gris",
+  "nom": "Ombrelle",
+  "pouvoir": "Ombre jumelle",
+  "effet": "X",
+  "fiche": "chat",
+  "vege": {
+   "fiche": "*aubergine",
+   "animal": "Aubergine",
+   "nom": "Ombreline"
+  }
+ },
+ "325": {
+  "animal": "Chauve-souris",
+  "nom": "Quartelune",
+  "pouvoir": "Croissant",
+  "effet": "R",
+  "fiche": "chauve-souris",
+  "vege": {
+   "fiche": "*banane",
+   "animal": "Banane",
+   "nom": "Croissantine"
+  }
+ },
+ "326": {
+  "animal": "Coq",
+  "nom": "Girouette",
+  "pouvoir": "Sens du vent",
+  "effet": "R",
+  "fiche": "coq",
+  "vege": {
+   "fiche": "*coquelicot",
+   "animal": "Coquelicot",
+   "nom": "Anémonette"
+  }
+ },
+ "327": {
+  "animal": "Hibou",
+  "nom": "Planétaire",
+  "pouvoir": "Huit orbites",
+  "effet": "D",
+  "fiche": "hibou",
+  "vege": {
+   "fiche": "*orange",
+   "animal": "Orange",
+   "nom": "Planétine"
+  }
+ },
+ "328": {
+  "animal": "Hamster",
+  "nom": "Rotation",
+  "pouvoir": "Tour complet",
+  "effet": "V",
+  "fiche": "hamster",
+  "vege": {
+   "fiche": "*peche",
+   "animal": "Pêche",
+   "nom": "Toupine"
+  }
+ },
+ "329": {
+  "animal": "Hirondelle",
+  "nom": "Révolution",
+  "pouvoir": "Voyage d'un an",
+  "effet": "R",
+  "fiche": "hirondelle",
+  "vege": {
+   "fiche": "*abricot",
+   "animal": "Abricot",
+   "nom": "Orbitine"
+  }
+ },
+ "330": {
+  "animal": "Souris",
+  "nom": "Cosmo",
+  "pouvoir": "Décollage",
+  "effet": "V",
+  "fiche": "souris",
+  "vege": {
+   "fiche": "*fraise",
+   "animal": "Fraise",
+   "nom": "Astronelle"
+  }
+ },
+ "331": {
+  "animal": "Tortue",
+  "nom": "Rover",
+  "pouvoir": "Exploration",
+  "effet": "S",
+  "fiche": "tortue",
+  "vege": {
+   "fiche": "*betterave",
+   "animal": "Betterave",
+   "nom": "Martienne"
+  }
+ },
+ "332": {
+  "animal": "Salamandre",
+  "nom": "Magma",
+  "pouvoir": "Éruption",
+  "effet": "C",
+  "fiche": "salamandre",
+  "vege": {
+   "fiche": "*piment",
+   "animal": "Piment",
+   "nom": "Volcanelle"
+  }
+ },
+ "333": {
+  "animal": "Taupe",
+  "nom": "Sismo",
+  "pouvoir": "Secousse",
+  "effet": "C",
+  "fiche": "taupe",
+  "vege": {
+   "fiche": "*patatedouce",
+   "animal": "Patate douce",
+   "nom": "Tremblotine"
+  }
+ },
+ "334": {
+  "animal": "Escargot",
+  "nom": "Ammonite",
+  "pouvoir": "Spirale fossile",
+  "effet": "B",
+  "fiche": "escargot",
+  "vege": {
+   "fiche": "*fougere",
+   "animal": "Fougère",
+   "nom": "Fossiline"
+  }
+ },
+ "335": {
+  "animal": "Castor",
+  "nom": "Digue",
+  "pouvoir": "Barrage de tempête",
+  "effet": "B",
+  "fiche": "castor",
+  "vege": {
+   "fiche": "*chou",
+   "animal": "Chou",
+   "nom": "Tempêtine"
+  }
+ },
+ "336": {
+  "animal": "Cigogne",
+  "nom": "Climat",
+  "pouvoir": "Longue saison",
+  "effet": "S",
+  "fiche": "cigogne",
+  "vege": {
+   "fiche": "*melon",
+   "animal": "Melon",
+   "nom": "Climatine"
+  }
+ },
+ "337": {
+  "animal": "Lièvre",
+  "nom": "Échauffe",
+  "pouvoir": "Départ souple",
+  "effet": "V",
+  "fiche": "lievre",
+  "vege": {
+   "fiche": "*haricotvert",
+   "animal": "Haricot vert",
+   "nom": "Souplette"
+  }
+ },
+ "338": {
+  "animal": "Écureuil gris",
+  "nom": "Triathlon",
+  "pouvoir": "Triple saut",
+  "effet": "V",
+  "fiche": "ecureuil",
+  "vege": {
+   "fiche": "*carotte",
+   "animal": "Carotte",
+   "nom": "Sprintine"
+  }
+ },
+ "339": {
+  "animal": "Martre",
+  "nom": "Gymna",
+  "pouvoir": "Équilibre parfait",
+  "effet": "B",
+  "fiche": "martre",
+  "vege": {
+   "fiche": "*celeri",
+   "animal": "Céleri",
+   "nom": "Équilibrine"
+  }
+ },
+ "340": {
+  "animal": "Grue",
+  "nom": "Ballerine",
+  "pouvoir": "Danse nuptiale",
+  "effet": "D",
+  "fiche": "grue",
+  "vege": {
+   "fiche": "*tulipe",
+   "animal": "Tulipe",
+   "nom": "Ballerina",
+   "pouvoir": "Danse des pétales"
+  }
+ },
+ "341": {
+  "animal": "Loup",
+  "nom": "Meute",
+  "pouvoir": "Esprit d'équipe",
+  "effet": "D",
+  "fiche": "loup",
+  "vege": {
+   "fiche": "*petitpois",
+   "animal": "Petit pois",
+   "nom": "Équipine"
+  }
+ },
+ "342": {
+  "animal": "Lièvre",
+  "nom": "Cardio",
+  "pouvoir": "Cœur battant",
+  "effet": "C",
+  "fiche": "lievre",
+  "vege": {
+   "fiche": "*fraise",
+   "animal": "Fraise",
+   "nom": "Cardelle"
+  }
+ },
+ "343": {
+  "animal": "Taupe",
+  "nom": "Cinqsens",
+  "pouvoir": "Flair absolu",
+  "effet": "S",
+  "fiche": "taupe",
+  "vege": {
+   "fiche": "*menthe",
+   "animal": "Menthe",
+   "nom": "Sensine"
+  }
+ },
+ "344": {
+  "animal": "Corbeau",
+  "nom": "Neurone",
+  "pouvoir": "Éclair d'esprit",
+  "effet": "S",
+  "fiche": "corbeau",
+  "vege": {
+   "fiche": "*noix",
+   "animal": "Noix",
+   "nom": "Cervelline"
+  }
+ },
+ "345": {
+  "animal": "Canard",
+  "nom": "Bouée",
+  "pouvoir": "Sécurité",
+  "effet": "B",
+  "fiche": "canard",
+  "vege": {
+   "fiche": "*orange",
+   "animal": "Orange",
+   "nom": "Bouéline"
+  }
+ },
+ "346": {
+  "animal": "Loir",
+  "nom": "Récup",
+  "pouvoir": "Repos gagné",
+  "effet": "B",
+  "fiche": "loir",
+  "vege": {
+   "fiche": "*concombre",
+   "animal": "Concombre",
+   "nom": "Zénithine"
+  }
+ },
+ "347": {
+  "animal": "Chenille",
+  "nom": "Motif",
+  "pouvoir": "Suite logique",
+  "effet": "S",
+  "fiche": "chenille",
+  "vege": {
+   "fiche": "*petitpois",
+   "animal": "Petit pois",
+   "nom": "Perline"
+  }
+ },
+ "348": {
+  "animal": "Chouette",
+  "nom": "Peutêtre",
+  "pouvoir": "Doute utile",
+  "effet": "B",
+  "fiche": "chouette",
+  "vege": {
+   "fiche": "*poire",
+   "animal": "Poire",
+   "nom": "Doutine"
+  }
+ },
+ "349": {
+  "animal": "Blaireau",
+  "nom": "Indice",
+  "pouvoir": "Déduction",
+  "effet": "S",
+  "fiche": "blaireau",
+  "vege": {
+   "fiche": "*aubergine",
+   "animal": "Aubergine",
+   "nom": "Sherlockine"
+  }
+ },
+ "350": {
+  "animal": "Papillon",
+  "nom": "Sudoku",
+  "pouvoir": "Case libre",
+  "effet": "S",
+  "fiche": "papillon",
+  "vege": {
+   "fiche": "*clementine",
+   "animal": "Clémentine",
+   "nom": "Sudokine"
+  }
+ },
+ "351": {
+  "animal": "Loup",
+  "nom": "Stratège",
+  "pouvoir": "Coup d'avance",
+  "effet": "S",
+  "fiche": "loup",
+  "vege": {
+   "fiche": "*artichaut",
+   "animal": "Artichaut",
+   "nom": "Stratégine"
+  }
+ },
+ "352": {
+  "animal": "Zèbre",
+  "nom": "Échiquier",
+  "pouvoir": "Camp de base",
+  "effet": "B",
+  "fiche": "zebre",
+  "vege": {
+   "fiche": "*radis",
+   "animal": "Radis",
+   "nom": "Damier"
+  }
+ },
+ "353": {
+  "animal": "Éléphanteau",
+  "nom": "Tour",
+  "pouvoir": "Ligne droite",
+  "effet": "C",
+  "fiche": "elephanteau",
+  "vege": {
+   "fiche": "*citrouille",
+   "animal": "Citrouille",
+   "nom": "Tourelle"
+  }
+ },
+ "354": {
+  "animal": "Poulain",
+  "nom": "Cavalier",
+  "pouvoir": "Saut en L",
+  "effet": "V",
+  "fiche": "poulain",
+  "vege": {
+   "fiche": "*carotte",
+   "animal": "Carotte",
+   "nom": "Cavalière"
+  }
+ },
+ "355": {
+  "animal": "Aigle",
+  "nom": "Mat",
+  "pouvoir": "Coup final",
+  "effet": "C",
+  "fiche": "aigle",
+  "vege": {
+   "fiche": "*ananas",
+   "animal": "Ananas",
+   "nom": "Reine"
+  }
+ },
+ "356": {
+  "animal": "Ours",
+  "nom": "Fairplay",
+  "pouvoir": "Poignée de main",
+  "effet": "P",
+  "fiche": "ours",
+  "vege": {
+   "fiche": "*peche",
+   "animal": "Pêche",
+   "nom": "Loyaline"
+  }
+ },
+ "357": {
+  "animal": "Héron",
+  "nom": "Concentra",
+  "pouvoir": "Fixe et calme",
+  "effet": "B",
+  "fiche": "heron",
+  "vege": {
+   "fiche": "*lavande",
+   "animal": "Lavande",
+   "nom": "Zénine"
+  }
+ },
+ "358": {
+  "animal": "Écureuil gris",
+  "nom": "Mémorine",
+  "pouvoir": "Cachette retrouvée",
+  "effet": "P",
+  "fiche": "ecureuil",
+  "vege": {
+   "fiche": "*noisette",
+   "animal": "Noisette",
+   "nom": "Mémorelle"
+  }
+ },
+ "359": {
+  "animal": "Fourmi",
+  "nom": "Révise",
+  "pouvoir": "Chaque jour un peu",
+  "effet": "D",
+  "fiche": "fourmi",
+  "vege": {
+   "fiche": "*fraise",
+   "animal": "Fraise",
+   "nom": "Régulière"
+  }
+ },
+ "360": {
+  "animal": "Marcassin",
+  "nom": "Rebond",
+  "pouvoir": "Chute et relance",
+  "effet": "R",
+  "fiche": "marcassin",
+  "vege": {
+   "fiche": "*kiwi",
+   "animal": "Kiwi",
+   "nom": "Rebondine"
+  }
+ },
+ "361": {
+  "animal": "Loutre",
+  "nom": "Détente",
+  "pouvoir": "Flottaison",
+  "effet": "B",
+  "fiche": "loutre",
+  "vege": {
+   "fiche": "*camomille",
+   "animal": "Camomille",
+   "nom": "Reposine"
+  }
+ },
+ "362": {
+  "animal": "Escargot",
+  "nom": "Cartable",
+  "pouvoir": "Tout sur le dos",
+  "effet": "P",
+  "fiche": "escargot",
+  "vege": {
+   "fiche": "*mandarine",
+   "animal": "Mandarine",
+   "nom": "Cartabline"
+  }
+ },
+ "363": {
+  "animal": "Abeille",
+  "nom": "Agenda",
+  "pouvoir": "Semaine en ordre",
+  "effet": "S",
+  "fiche": "abeille",
+  "vege": {
+   "fiche": "*poivron",
+   "animal": "Poivron",
+   "nom": "Plannine"
+  }
+ },
+ "364": {
+  "animal": "Hibou",
+  "nom": "Consigne",
+  "pouvoir": "Lecture attentive",
+  "effet": "S",
+  "fiche": "hibou",
+  "vege": {
+   "fiche": "*myrtille",
+   "animal": "Myrtille",
+   "nom": "Attentine"
+  }
+ },
+ "365": {
+  "animal": "Cerf",
+  "nom": "Serein",
+  "pouvoir": "Souffle tranquille",
+  "effet": "C",
+  "fiche": "cerf",
+  "vege": {
+   "fiche": "*tilleul",
+   "animal": "Tilleul",
+   "nom": "Calmine"
+  }
+ },
+ "366": {
+  "animal": "Faon",
+  "nom": "Aidemoi",
+  "pouvoir": "Appel à l'aide",
+  "effet": "P",
+  "fiche": "faon",
+  "vege": {
+   "fiche": "*abricot",
+   "animal": "Abricot",
+   "nom": "Entraidine"
+  }
+ },
+ "367": {
+  "animal": "Canard",
+  "nom": "Piéton",
+  "pouvoir": "Traversée",
+  "effet": "B",
+  "fiche": "canard",
+  "vege": {
+   "fiche": "*asperge",
+   "animal": "Asperge",
+   "nom": "Passagine"
+  }
+ },
+ "368": {
+  "animal": "Coccinelle",
+  "nom": "Feurouge",
+  "pouvoir": "Stop !",
+  "effet": "B",
+  "fiche": "coccinelle",
+  "vege": {
+   "fiche": "*tomate",
+   "animal": "Tomate",
+   "nom": "Stopette"
+  }
+ },
+ "369": {
+  "animal": "Lièvre",
+  "nom": "Casque",
+  "pouvoir": "Roue prudente",
+  "effet": "V",
+  "fiche": "lievre",
+  "vege": {
+   "fiche": "*pomme",
+   "animal": "Pomme",
+   "nom": "Cyclette"
+  }
+ },
+ "370": {
+  "animal": "Loutre",
+  "nom": "Baigneuse",
+  "pouvoir": "Nage surveillée",
+  "effet": "B",
+  "fiche": "loutre",
+  "vege": {
+   "fiche": "*pasteque",
+   "animal": "Pastèque",
+   "nom": "Brassardine"
+  }
+ },
+ "371": {
+  "animal": "Oison",
+  "nom": "Repère",
+  "pouvoir": "Point de rencontre",
+  "effet": "S",
+  "fiche": "oison",
+  "vege": {
+   "fiche": "*cerise",
+   "animal": "Cerise",
+   "nom": "Retrouvine"
+  }
+ },
+ "372": {
+  "animal": "Ours",
+  "nom": "Manique",
+  "pouvoir": "Main protégée",
+  "effet": "B",
+  "fiche": "ours",
+  "vege": {
+   "fiche": "*patatedouce",
+   "animal": "Patate douce",
+   "nom": "Maniquette"
+  }
+ },
+ "373": {
+  "animal": "Crapaud",
+  "nom": "Pastouche",
+  "pouvoir": "Venin interdit",
+  "effet": "B",
+  "fiche": "crapaud",
+  "vege": {
+   "fiche": "*amanite",
+   "animal": "Amanite",
+   "nom": "Interdine",
+   "pouvoir": "Poison interdit"
+  }
+ },
+ "374": {
+  "animal": "Salamandre",
+  "nom": "Pompier",
+  "pouvoir": "Eau contre feu",
+  "effet": "C",
+  "fiche": "salamandre",
+  "vege": {
+   "fiche": "*tomate",
+   "animal": "Tomate",
+   "nom": "Pompierine"
+  }
+ },
+ "375": {
+  "animal": "Hérisson",
+  "nom": "Pansement",
+  "pouvoir": "Soin rapide",
+  "effet": "P",
+  "fiche": "herisson",
+  "vege": {
+   "fiche": "*aloe",
+   "animal": "Aloe vera",
+   "nom": "Pansine"
+  }
+ },
+ "376": {
+  "animal": "Cigogne",
+  "nom": "Urgence",
+  "pouvoir": "Sirène",
+  "effet": "V",
+  "fiche": "cigogne",
+  "vege": {
+   "fiche": "*piment",
+   "animal": "Piment",
+   "nom": "Sirénelle"
+  }
+ },
+ "377": {
+  "animal": "Écureuil gris",
+  "nom": "Besoin",
+  "pouvoir": "Choix sage",
+  "effet": "S",
+  "fiche": "ecureuil",
+  "vege": {
+   "fiche": "*avocat",
+   "animal": "Avocat",
+   "nom": "Raisonnine"
+  }
+ },
+ "378": {
+  "animal": "Castor",
+  "nom": "Salaire",
+  "pouvoir": "Travail payé",
+  "effet": "P",
+  "fiche": "castor",
+  "vege": {
+   "fiche": "*mais",
+   "animal": "Maïs",
+   "nom": "Gagnette"
+  }
+ },
+ "379": {
+  "animal": "Pie",
+  "nom": "Compare",
+  "pouvoir": "Œil au prix",
+  "effet": "S",
+  "fiche": "pie",
+  "vege": {
+   "fiche": "*pomme",
+   "animal": "Pomme",
+   "nom": "Comparine"
+  }
+ },
+ "380": {
+  "animal": "Souris",
+  "nom": "Budget",
+  "pouvoir": "Petite bourse",
+  "effet": "S",
+  "fiche": "souris",
+  "vege": {
+   "fiche": "*noisette",
+   "animal": "Noisette",
+   "nom": "Budgetine"
+  }
+ },
+ "381": {
+  "animal": "Écureuil gris",
+  "nom": "Tirelire",
+  "pouvoir": "Réserve d'hiver",
+  "effet": "P",
+  "fiche": "ecureuil",
+  "vege": {
+   "fiche": "*chataigne",
+   "animal": "Châtaigne",
+   "nom": "Épargnette"
+  }
+ },
+ "382": {
+  "animal": "Paon",
+  "nom": "Réclame",
+  "pouvoir": "Plumes trompeuses",
+  "effet": "X",
+  "fiche": "paon",
+  "vege": {
+   "fiche": "*dragon",
+   "animal": "Fruit du dragon",
+   "nom": "Publicine",
+   "pouvoir": "Belle étiquette"
+  }
+ },
+ "383": {
+  "animal": "Taupe",
+  "nom": "Achatin",
+  "pouvoir": "Panier verrouillé",
+  "effet": "B",
+  "fiche": "taupe",
+  "vege": {
+   "fiche": "*mure",
+   "animal": "Mûre",
+   "nom": "Clickette"
+  }
+ },
+ "384": {
+  "animal": "Pie",
+  "nom": "Troc",
+  "pouvoir": "Bon échange",
+  "effet": "X",
+  "fiche": "pie",
+  "vege": {
+   "fiche": "*prune",
+   "animal": "Prune",
+   "nom": "Swapette"
+  }
+ },
+ "385": {
+  "animal": "Pélican",
+  "nom": "Pélicart",
+  "pouvoir": "Grand panier",
+  "effet": "P",
+  "fiche": "pelican",
+  "vege": {
+   "fiche": "*raisin",
+   "animal": "Raisin",
+   "nom": "Généreuse"
+  }
+ },
+ "386": {
+  "animal": "Raton laveur",
+  "nom": "Kermesse",
+  "pouvoir": "Stand gagnant",
+  "effet": "D",
+  "fiche": "raton",
+  "vege": {
+   "fiche": "*framboise",
+   "animal": "Framboise",
+   "nom": "Kermessine"
+  }
+ },
+ "387": {
+  "animal": "Papillon",
+  "nom": "Saveurs",
+  "pouvoir": "Quatre goûts",
+  "effet": "D",
+  "fiche": "papillon",
+  "vege": {
+   "fiche": "*citron",
+   "animal": "Citron",
+   "nom": "Papillette"
+  }
+ },
+ "388": {
+  "animal": "Sanglier",
+  "nom": "Saison",
+  "pouvoir": "Récolte du moment",
+  "effet": "P",
+  "fiche": "sanglier",
+  "vege": {
+   "fiche": "*courge",
+   "animal": "Courge",
+   "nom": "Récoltine"
+  }
+ },
+ "389": {
+  "animal": "Abeille",
+  "nom": "Origine",
+  "pouvoir": "Du miel au pot",
+  "effet": "P",
+  "fiche": "abeille",
+  "vege": {
+   "fiche": "*cacao",
+   "animal": "Cabosse de cacao",
+   "nom": "Originelle"
+  }
+ },
+ "390": {
+  "animal": "Raton laveur",
+  "nom": "Savonnette",
+  "pouvoir": "Mousse protectrice",
+  "effet": "B",
+  "fiche": "raton",
+  "vege": {
+   "fiche": "*concombre",
+   "animal": "Concombre",
+   "nom": "Savonnine"
+  }
+ },
+ "391": {
+  "animal": "Taupe",
+  "nom": "Goûteur",
+  "pouvoir": "Sens en éveil",
+  "effet": "S",
+  "fiche": "taupe",
+  "vege": {
+   "fiche": "*fraise",
+   "animal": "Fraise",
+   "nom": "Dégustine"
+  }
+ },
+ "392": {
+  "animal": "Souris",
+  "nom": "Cuistot",
+  "pouvoir": "Recette suivie",
+  "effet": "S",
+  "fiche": "souris",
+  "vege": {
+   "fiche": "*tomate",
+   "animal": "Tomate",
+   "nom": "Cheffelette"
+  }
+ },
+ "393": {
+  "animal": "Loutre",
+  "nom": "Dosette",
+  "pouvoir": "Dose exacte",
+  "effet": "S",
+  "fiche": "loutre",
+  "vege": {
+   "fiche": "*noisette",
+   "animal": "Noisette",
+   "nom": "Doseline"
+  }
+ },
+ "394": {
+  "animal": "Blaireau",
+  "nom": "Marmiton",
+  "pouvoir": "Double chef",
+  "effet": "D",
+  "fiche": "blaireau",
+  "vege": {
+   "fiche": "*champignon",
+   "animal": "Champignon",
+   "nom": "Mijotine"
+  }
+ },
+ "395": {
+  "animal": "Fourmi",
+  "nom": "Zérogaspi",
+  "pouvoir": "Rien ne se perd",
+  "effet": "P",
+  "fiche": "fourmi",
+  "vege": {
+   "fiche": "*banane",
+   "animal": "Banane",
+   "nom": "Zérodéchette"
+  }
+ },
+ "396": {
+  "animal": "Perroquet",
+  "nom": "Voyagoût",
+  "pouvoir": "Tour des saveurs",
+  "effet": "R",
+  "fiche": "perroquet",
+  "vege": {
+   "fiche": "*mangue",
+   "animal": "Mangue",
+   "nom": "Épicette"
+  }
+ },
+ "397": {
+  "animal": "Mésange",
+  "nom": "Ilétait",
+  "pouvoir": "Trois épreuves",
+  "effet": "D",
+  "fiche": "mesange",
+  "vege": {
+   "fiche": "*haricot",
+   "animal": "Haricot",
+   "nom": "Jacqueline"
+  }
+ },
+ "398": {
+  "animal": "Chat gris",
+  "nom": "Botté",
+  "pouvoir": "Ruse de bottes",
+  "effet": "X",
+  "fiche": "chat",
+  "vege": {
+   "fiche": "*citrouille",
+   "animal": "Citrouille",
+   "nom": "Cendrine"
+  }
+ },
+ "399": {
+  "animal": "Cigale",
+  "nom": "Fabuline",
+  "pouvoir": "Morale",
+  "effet": "S",
+  "fiche": "cigale",
+  "vege": {
+   "fiche": "*raisin",
+   "animal": "Raisin",
+   "nom": "Fablette"
+  }
+ },
+ "400": {
+  "animal": "Cerf",
+  "nom": "Héroïk",
+  "pouvoir": "Courage de héros",
+  "effet": "C",
+  "fiche": "cerf",
+  "vege": {
+   "fiche": "*rose",
+   "animal": "Rose",
+   "nom": "Héroïne"
+  }
+ },
+ "401": {
+  "animal": "Luciole",
+  "nom": "Conteuse",
+  "pouvoir": "Fil d'histoire",
+  "effet": "R",
+  "fiche": "luciole",
+  "vege": {
+   "fiche": "*myrtille",
+   "animal": "Myrtille",
+   "nom": "Contelle"
+  }
+ },
+ "402": {
+  "animal": "Aigle",
+  "nom": "Olympe",
+  "pouvoir": "Foudre dorée",
+  "effet": "C",
+  "fiche": "aigle",
+  "vege": {
+   "fiche": "*olive",
+   "animal": "Olive",
+   "nom": "Olympia"
+  }
+ },
+ "403": {
+  "animal": "Taurillon",
+  "nom": "Minos",
+  "pouvoir": "Labyrinthe",
+  "effet": "B",
+  "fiche": "taureau",
+  "vege": {
+   "fiche": "*haricotvert",
+   "animal": "Haricot vert",
+   "nom": "Ariane"
+  }
+ },
+ "404": {
+  "animal": "Saint-bernard",
+  "nom": "Docteur",
+  "pouvoir": "Soin du jour",
+  "effet": "P",
+  "fiche": "saint",
+  "vege": {
+   "fiche": "*pomme",
+   "animal": "Pomme",
+   "nom": "Docteresse"
+  }
+ },
+ "405": {
+  "animal": "Abeille",
+  "nom": "Artisane",
+  "pouvoir": "Savoir-faire",
+  "effet": "C",
+  "fiche": "abeille",
+  "vege": {
+   "fiche": "*poireau",
+   "animal": "Poireau",
+   "nom": "Potagine"
+  }
+ },
+ "406": {
+  "animal": "Chouette",
+  "nom": "Futura",
+  "pouvoir": "Idée de demain",
+  "effet": "S",
+  "fiche": "chouette",
+  "vege": {
+   "fiche": "*dragon",
+   "animal": "Fruit du dragon",
+   "nom": "Futurelle"
+  }
+ },
+ "fiches": {
+  "chouette": [
+   "Forêts et vieux arbres creux",
+   "Souris, mulots, insectes",
+   "Environ 40 cm",
+   "Jusqu'à 20 ans",
+   "Elle tourne la tête presque jusque dans son dos."
+  ],
+  "castor": [
+   "Rivières d'Europe et d'Amérique du Nord",
+   "Écorces, feuilles, plantes",
+   "Environ 1 m, sans la queue",
+   "10 à 15 ans",
+   "Ses dents orange contiennent du fer et poussent toute sa vie."
+  ],
+  "ecureuil": [
+   "Bois et parcs d'Amérique du Nord",
+   "Glands, noisettes, bourgeons",
+   "25 cm, plus la queue",
+   "6 à 10 ans",
+   "Il oublie des graines enterrées : elles deviennent des arbres."
+  ],
+  "souris": [
+   "Maisons, champs et jardins",
+   "Graines, fruits, insectes",
+   "8 à 10 cm, sans la queue",
+   "1 à 2 ans",
+   "Elle passe par un trou large comme un stylo épais."
+  ],
+  "chat": [
+   "Avec les humains, partout",
+   "C'est un carnivore : de la viande",
+   "Environ 46 cm",
+   "12 à 18 ans",
+   "Il dort de 12 à 16 heures par jour."
+  ],
+  "raton": [
+   "Forêts et villes d'Amérique du Nord",
+   "Un peu de tout : fruits, poissons, œufs",
+   "40 à 70 cm",
+   "3 à 5 ans en liberté",
+   "Ses mains sentent si bien qu'il « voit » en touchant."
+  ],
+  "hibou": [
+   "Bois et bosquets",
+   "Campagnols et petits oiseaux",
+   "Environ 36 cm",
+   "Plus de 10 ans",
+   "Ses aigrettes ne sont pas des oreilles, mais des plumes."
+  ],
+  "lapin": [
+   "Terriers des prés et des dunes",
+   "Herbes et jeunes pousses",
+   "35 à 45 cm",
+   "Jusqu'à 9 ans",
+   "Il tape du pied pour prévenir d'un danger."
+  ],
+  "herisson": [
+   "Haies, jardins et bois",
+   "Limaces, vers, insectes",
+   "20 à 30 cm",
+   "3 à 7 ans",
+   "Il porte plus de 5 000 piquants."
+  ],
+  "taupe": [
+   "Galeries sous les prés",
+   "Vers de terre et larves",
+   "12 à 16 cm",
+   "3 à 5 ans",
+   "Elle creuse jusqu'à 20 mètres de tunnel en une journée."
+  ],
+  "biche": [
+   "Forêts d'Europe",
+   "Herbes, feuilles, glands",
+   "Environ 1,10 m au garrot",
+   "Jusqu'à 15 ans",
+   "C'est la femelle du cerf, pas celle du chevreuil !"
+  ],
+  "corbeau": [
+   "Montagnes, falaises et forêts",
+   "Un peu de tout",
+   "Environ 64 cm",
+   "10 à 15 ans",
+   "Il sait résoudre des problèmes et se servir d'outils simples."
+  ],
+  "coccinelle": [
+   "Jardins et prés",
+   "Des pucerons, jusqu'à 100 par jour",
+   "5 à 8 mm",
+   "1 à 2 ans",
+   "Ses points ne disent pas son âge, mais son espèce."
+  ],
+  "martre": [
+   "Forêts d'Europe",
+   "Petits animaux, fruits, œufs",
+   "45 à 55 cm",
+   "8 à 10 ans",
+   "Elle saute d'arbre en arbre à plusieurs mètres."
+  ],
+  "geai": [
+   "Forêts de chênes",
+   "Glands, insectes, fruits",
+   "Environ 34 cm",
+   "Jusqu'à 15 ans",
+   "Il cache des milliers de glands et plante ainsi des chênes."
+  ],
+  "blaireau": [
+   "Terriers dans les bois",
+   "Vers, fruits, racines",
+   "70 à 80 cm",
+   "Jusqu'à 14 ans",
+   "Sa famille garde le même terrier pendant des dizaines d'années."
+  ],
+  "moineau": [
+   "Près des maisons",
+   "Graines et insectes",
+   "14 à 16 cm",
+   "3 à 5 ans",
+   "Il prend des bains de poussière pour nettoyer ses plumes."
+  ],
+  "fourmi": [
+   "Presque partout, sauf en Antarctique",
+   "Miellat, graines, insectes",
+   "2 à 10 mm",
+   "Ouvrière : quelques mois à 3 ans",
+   "Elle porte plusieurs dizaines de fois son poids."
+  ],
+  "rossignol": [
+   "Buissons ; l'hiver, en Afrique",
+   "Insectes et baies",
+   "Environ 16 cm",
+   "2 à 5 ans",
+   "Il connaît plus de cent phrases musicales et chante la nuit."
+  ],
+  "pie": [
+   "Campagnes et villes",
+   "Insectes, graines, restes",
+   "45 cm avec la queue",
+   "5 à 10 ans",
+   "Elle se reconnaît dans un miroir."
+  ],
+  "rougegorge": [
+   "Bois et jardins",
+   "Insectes, vers, baies",
+   "Environ 14 cm",
+   "2 à 5 ans",
+   "Il chante même en hiver pour défendre son jardin."
+  ],
+  "salamandre": [
+   "Forêts humides",
+   "Vers, limaces, insectes",
+   "15 à 20 cm",
+   "Plus de 20 ans",
+   "Ses couleurs préviennent : « Ma peau est toxique ! »"
+  ],
+  "marcassin": [
+   "Forêts d'Europe",
+   "Lait, puis glands et racines",
+   "Environ 25 cm à la naissance",
+   "8 à 10 ans une fois sanglier",
+   "Ses rayures le cachent et s'effacent vers 4 mois."
+  ],
+  "hermine": [
+   "Prés et montagnes",
+   "Campagnols et souris",
+   "20 à 30 cm",
+   "3 à 7 ans",
+   "Brune en été, elle devient blanche en hiver, sauf le bout de sa queue."
+  ],
+  "faucon": [
+   "Falaises, et parfois clochers",
+   "D'autres oiseaux",
+   "40 à 50 cm",
+   "Jusqu'à 15 ans",
+   "En piqué, le faucon pèlerin dépasse 300 km/h : le plus rapide du monde."
+  ],
+  "papillon": [
+   "Prés et jardins fleuris",
+   "Le nectar des fleurs",
+   "Ailes de 1 à 10 cm",
+   "Quelques semaines, souvent",
+   "Il goûte avec ses pattes."
+  ],
+  "escargot": [
+   "Jardins et haies humides",
+   "Feuilles et plantes",
+   "3 à 5 cm",
+   "5 à 10 ans",
+   "Il a des milliers de dents minuscules sur sa langue."
+  ],
+  "ours": [
+   "Montagnes et grandes forêts",
+   "Baies, racines, poissons, miel",
+   "Jusqu'à 2,50 m debout",
+   "20 à 30 ans",
+   "En hiver, il reste des mois sans manger dans sa tanière."
+  ],
+  "chauve-souris": [
+   "Grottes, greniers et arbres creux",
+   "Des milliers d'insectes par nuit",
+   "4 à 8 cm",
+   "Jusqu'à 30 ans",
+   "C'est le seul mammifère qui vole vraiment."
+  ],
+  "cerf": [
+   "Forêts d'Europe",
+   "Herbes, feuilles, bourgeons",
+   "1,20 à 1,50 m au garrot",
+   "Jusqu'à 15 ans",
+   "Ses bois tombent et repoussent chaque année."
+  ],
+  "loir": [
+   "Bois et greniers",
+   "Fruits, noisettes, faînes",
+   "Environ 16 cm, sans la queue",
+   "Jusqu'à 9 ans",
+   "Il dort sept mois par an : on dit « dormir comme un loir »."
+  ],
+  "abeille": [
+   "Ruches et arbres creux",
+   "Nectar et pollen",
+   "12 à 15 mm",
+   "5 à 6 semaines en été",
+   "Elle danse pour montrer aux autres où sont les fleurs."
+  ],
+  "cigogne": [
+   "Toits d'Alsace ; l'hiver, en Afrique ou en Espagne",
+   "Insectes, grenouilles, souris",
+   "Environ 1 m",
+   "Plus de 20 ans",
+   "Elle ne chante pas : elle claque du bec."
+  ],
+  "chamois": [
+   "Alpes, Jura et Vosges",
+   "Herbes, lichens, bourgeons",
+   "75 cm au garrot",
+   "15 à 20 ans",
+   "Ses sabots s'agrippent à la roche comme des chaussons d'escalade."
+  ],
+  "mesange": [
+   "Bois et jardins",
+   "Chenilles et graines",
+   "Environ 12 cm",
+   "2 à 5 ans",
+   "Elle attrape des centaines de chenilles par jour pour ses petits."
+  ],
+  "hirondelle": [
+   "Granges ; l'hiver, en Afrique",
+   "Insectes attrapés en vol",
+   "17 à 19 cm",
+   "2 à 5 ans",
+   "Elle parcourt jusqu'à 10 000 km pour migrer."
+  ],
+  "tortue": [
+   "Garrigues du sud de la France",
+   "Herbes et fleurs",
+   "15 à 20 cm",
+   "Plus de 60 ans",
+   "Sa carapace fait partie de son squelette : elle ne peut pas en sortir."
+  ],
+  "luciole": [
+   "Prés et lisières, l'été",
+   "Petits escargots, quand elle est larve",
+   "Environ 1 cm",
+   "Quelques semaines une fois adulte",
+   "Sa lumière est froide : elle ne brûle pas."
+  ],
+  "loup": [
+   "Forêts et montagnes",
+   "Cerfs, sangliers, petits animaux",
+   "60 à 80 cm au garrot",
+   "6 à 10 ans",
+   "Il vit en famille et hurle pour appeler les siens."
+  ],
+  "mulot": [
+   "Champs et lisières",
+   "Graines, baies, insectes",
+   "8 à 11 cm, sans la queue",
+   "Environ 1 an",
+   "Il saute comme un petit kangourou pour s'échapper."
+  ],
+  "aigle": [
+   "Montagnes",
+   "Marmottes et lièvres",
+   "Ailes de plus de 2 m",
+   "Plus de 20 ans",
+   "Il repère une proie à plus de 2 km."
+  ],
+  "sanglier": [
+   "Forêts et champs",
+   "Glands, racines, vers",
+   "Jusqu'à 1 m au garrot",
+   "8 à 10 ans",
+   "Il adore les bains de boue, qui chassent les insectes."
+  ],
+  "cygne": [
+   "Lacs et rivières",
+   "Plantes d'eau",
+   "Environ 1,50 m",
+   "10 à 20 ans",
+   "Il pèse plus de 10 kg : c'est l'un des oiseaux volants les plus lourds."
+  ],
+  "chevreuil": [
+   "Bois et champs d'Europe",
+   "Bourgeons, feuilles, ronces",
+   "65 à 75 cm au garrot",
+   "10 à 12 ans",
+   "Ses faons ont des taches blanches pour se cacher."
+  ],
+  "lievre": [
+   "Champs et plaines",
+   "Herbes et céréales",
+   "50 à 70 cm",
+   "4 à 8 ans",
+   "Il court à 70 km/h."
+  ],
+  "martin": [
+   "Bords des rivières",
+   "Petits poissons",
+   "Environ 17 cm",
+   "2 à 5 ans",
+   "Son bec a inspiré l'avant d'un train à grande vitesse japonais."
+  ],
+  "mouette": [
+   "Côtes, lacs et villes",
+   "Poissons, vers, restes",
+   "Environ 38 cm",
+   "10 à 20 ans",
+   "Elle peut boire de l'eau de mer : elle rejette le sel par le bec."
+  ],
+  "colombe": [
+   "Villes, falaises et pigeonniers",
+   "Graines",
+   "Environ 33 cm",
+   "5 à 15 ans",
+   "Avec un rameau d'olivier, elle est le symbole de la paix."
+  ],
+  "coucou": [
+   "Forêts ; l'hiver, en Afrique",
+   "Chenilles poilues",
+   "Environ 33 cm",
+   "4 à 6 ans",
+   "Il pond ses œufs dans le nid des autres oiseaux."
+  ],
+  "chevre": [
+   "Fermes et montagnes",
+   "Herbes, feuilles, ronces",
+   "60 à 80 cm au garrot",
+   "10 à 15 ans",
+   "Ses pupilles sont rectangulaires : elle voit presque tout autour d'elle."
+  ],
+  "heron": [
+   "Étangs et rivières",
+   "Poissons et grenouilles",
+   "Environ 95 cm",
+   "5 à 20 ans",
+   "Il reste immobile de longues minutes pour pêcher."
+  ],
+  "scarabee": [
+   "Prés, forêts et déserts",
+   "Plantes, bois mort ou crottes",
+   "De 1 mm à plus de 10 cm",
+   "De quelques mois à plusieurs années",
+   "En Égypte ancienne, il représentait le soleil qui renaît."
+  ],
+  "grenouille": [
+   "Mares et étangs",
+   "Insectes, vers, araignées",
+   "5 à 10 cm",
+   "5 à 10 ans",
+   "Elle ne boit pas : l'eau passe par sa peau."
+  ],
+  "elan": [
+   "Forêts du Grand Nord",
+   "Feuilles, écorces, plantes d'eau",
+   "Jusqu'à 2 m au garrot",
+   "15 à 20 ans",
+   "C'est le plus grand des cerfs, et il nage très bien."
+  ],
+  "canard": [
+   "Mares, lacs et rivières",
+   "Plantes, graines, insectes",
+   "50 à 65 cm",
+   "5 à 10 ans",
+   "Une huile rend ses plumes imperméables."
+  ],
+  "chenille": [
+   "Sur les feuilles",
+   "Des feuilles, toute la journée",
+   "De quelques mm à 10 cm",
+   "Quelques semaines",
+   "Dans sa chrysalide, elle devient papillon."
+  ],
+  "merle": [
+   "Bois et jardins",
+   "Vers, insectes, baies",
+   "Environ 25 cm",
+   "3 à 5 ans",
+   "C'est souvent le premier oiseau qui chante le matin."
+  ],
+  "wallaby": [
+   "Australie",
+   "Herbes et feuilles",
+   "45 à 90 cm",
+   "10 à 15 ans",
+   "Son bébé grandit plusieurs mois dans une poche."
+  ],
+  "loutre": [
+   "Rivières et côtes",
+   "Poissons et écrevisses",
+   "60 à 90 cm",
+   "5 à 10 ans",
+   "Sa fourrure est si serrée que l'eau ne touche pas sa peau."
+  ],
+  "girafon": [
+   "Savanes d'Afrique",
+   "Lait, puis feuilles d'acacia",
+   "1,80 m dès la naissance",
+   "Environ 25 ans",
+   "Son long cou a sept vertèbres, comme le tien."
+  ],
+  "perroquet": [
+   "Forêts chaudes",
+   "Fruits, graines, noix",
+   "De 10 cm à 1 m",
+   "20 à 60 ans",
+   "Il imite des mots avec un organe spécial, la syrinx."
+  ],
+  "grillon": [
+   "Prés secs",
+   "Herbes et petits insectes",
+   "Environ 2 cm",
+   "Environ 1 an",
+   "Seul le mâle chante, en frottant ses ailes."
+  ],
+  "belette": [
+   "Champs et haies",
+   "Souris et campagnols",
+   "17 à 23 cm",
+   "2 à 3 ans",
+   "C'est le plus petit carnivore d'Europe."
+  ],
+  "cameleon": [
+   "Madagascar, Afrique, sud de l'Europe",
+   "Insectes",
+   "De 3 à 60 cm",
+   "2 à 9 ans",
+   "Sa langue est plus longue que son corps."
+  ],
+  "perdrix": [
+   "Champs et prairies",
+   "Graines, herbes, insectes",
+   "Environ 30 cm",
+   "2 à 5 ans",
+   "Ses petits courent dès leur naissance."
+  ],
+  "pinson": [
+   "Bois et jardins",
+   "Graines et insectes",
+   "Environ 15 cm",
+   "3 à 5 ans",
+   "Son chant change d'une région à l'autre, comme un accent."
+  ],
+  "lynx": [
+   "Vosges, Jura et Alpes",
+   "Chevreuils et chamois",
+   "50 à 70 cm au garrot",
+   "10 à 15 ans",
+   "Ses larges pattes lui servent de raquettes dans la neige."
+  ],
+  "araignee": [
+   "Partout, ou presque",
+   "Mouches et moustiques",
+   "De moins de 1 mm à 10 cm",
+   "1 à 2 ans, souvent",
+   "Ce n'est pas un insecte : elle a huit pattes."
+  ],
+  "pic": [
+   "Bois, parcs et vergers",
+   "Surtout des fourmis",
+   "Environ 32 cm",
+   "5 à 7 ans",
+   "Son cri ressemble à un rire."
+  ],
+  "elephanteau": [
+   "Savanes et forêts d'Afrique",
+   "Lait, puis herbes et feuilles",
+   "Environ 1 m et 100 kg à la naissance",
+   "60 à 70 ans",
+   "Il apprend pendant des mois à se servir de sa trompe."
+  ],
+  "etourneau": [
+   "Champs et villes",
+   "Insectes et fruits",
+   "Environ 21 cm",
+   "3 à 5 ans",
+   "Il vole en nuages de milliers d'oiseaux sans jamais se cogner."
+  ],
+  "bernard": [
+   "Bords de mer",
+   "Algues et petits restes",
+   "2 à 10 cm",
+   "Plusieurs années",
+   "Quand il grandit, il déménage dans un plus gros coquillage."
+  ],
+  "lezard": [
+   "Talus et vieux murs au soleil",
+   "Insectes et araignées",
+   "Jusqu'à 40 cm avec la queue",
+   "5 à 10 ans",
+   "Il peut abandonner sa queue, puis elle repousse."
+  ],
+  "baleineau": [
+   "Tous les océans",
+   "Le lait très gras de sa mère",
+   "Jusqu'à 7 m à la naissance",
+   "50 à 90 ans, selon l'espèce",
+   "La baleine bleue est le plus gros animal de tous les temps."
+  ],
+  "libellule": [
+   "Mares et ruisseaux",
+   "Moustiques et mouches",
+   "3 à 8 cm",
+   "Quelques semaines une fois adulte",
+   "Elle vole aussi en marche arrière."
+  ],
+  "toucan": [
+   "Forêts d'Amérique du Sud",
+   "Fruits, insectes, œufs",
+   "40 à 65 cm",
+   "Jusqu'à 20 ans",
+   "Son grand bec est creux, donc très léger."
+  ],
+  "cigale": [
+   "Pinèdes du sud de la France",
+   "La sève des arbres",
+   "2 à 5 cm",
+   "Des années sous terre, un mois au soleil",
+   "Son chant peut être aussi fort qu'une tondeuse."
+  ],
+  "cloporte": [
+   "Sous les pierres et le bois",
+   "Feuilles mortes",
+   "1 à 2 cm",
+   "2 à 3 ans",
+   "Ce n'est pas un insecte, mais un cousin du crabe."
+  ],
+  "oie": [
+   "Fermes, lacs et marais",
+   "Herbes et graines",
+   "75 à 90 cm",
+   "15 à 20 ans",
+   "Les oies volent en V pour se fatiguer moins."
+  ],
+  "vautour": [
+   "Falaises des Pyrénées et des Cévennes",
+   "Animaux déjà morts",
+   "Ailes de plus de 2,50 m",
+   "Plus de 30 ans",
+   "Il nettoie la nature : grâce à lui, moins de maladies."
+  ],
+  "pigeon": [
+   "Villes et campagnes",
+   "Graines",
+   "30 à 35 cm",
+   "3 à 6 ans",
+   "Il retrouve son nid à des centaines de kilomètres."
+  ],
+  "faon": [
+   "Lisières et hautes herbes",
+   "Le lait de sa mère",
+   "Environ 40 cm de haut",
+   "10 à 15 ans une fois adulte",
+   "Presque sans odeur, il échappe aux loups en restant immobile."
+  ],
+  "bison": [
+   "Plaines d'Amérique et forêts de Pologne",
+   "Herbes",
+   "Jusqu'à 1,90 m au garrot",
+   "15 à 20 ans",
+   "Malgré ses 900 kg, il court à 50 km/h."
+  ],
+  "lapereau": [
+   "Dans un nid de poils, sous terre",
+   "Lait, puis herbe tendre",
+   "Environ 10 cm à la naissance",
+   "Jusqu'à 9 ans",
+   "Il naît sans poils et les yeux fermés."
+  ],
+  "oison": [
+   "Près de l'eau, avec sa famille",
+   "Herbe tendre",
+   "Environ 15 cm",
+   "15 à 20 ans",
+   "Il suit le premier être qu'il voit en naissant."
+  ],
+  "coq": [
+   "Fermes et basses-cours",
+   "Graines, vers, insectes",
+   "50 à 70 cm",
+   "5 à 8 ans",
+   "Il chante avant même le lever du soleil : il a une horloge dans le corps."
+  ],
+  "grue": [
+   "Marais et champs",
+   "Graines, racines, insectes",
+   "Environ 1,15 m",
+   "15 à 20 ans",
+   "Elle danse en couple et vole en longs V dans le ciel."
+  ],
+  "pingouin": [
+   "Côtes de l'Atlantique Nord",
+   "Petits poissons",
+   "Environ 40 cm",
+   "Environ 20 ans",
+   "Le pingouin sait voler, le manchot non."
+  ],
+  "poulain": [
+   "Prés et écuries",
+   "Lait, puis herbe",
+   "Environ 1 m à la naissance",
+   "25 à 30 ans",
+   "Il se lève dès sa première heure de vie."
+  ],
+  "crabe": [
+   "Rochers et plages",
+   "Un peu de tout",
+   "De 1 cm à plus de 3 m, pattes ouvertes",
+   "3 à 10 ans, souvent",
+   "Il change de carapace pour grandir."
+  ],
+  "marmotte": [
+   "Alpes et Pyrénées",
+   "Herbes et fleurs",
+   "45 à 60 cm",
+   "10 à 15 ans",
+   "Elle hiberne six mois et siffle en cas de danger."
+  ],
+  "anguille": [
+   "Rivières et océan",
+   "Vers, poissons, crustacés",
+   "40 cm à 1,20 m",
+   "10 à 20 ans",
+   "Elle traverse l'Atlantique pour pondre ses œufs."
+  ],
+  "vipere": [
+   "Landes et pierres au soleil",
+   "Petits rongeurs",
+   "50 à 70 cm",
+   "10 à 15 ans",
+   "Elle est timide et protégée : on la laisse tranquille."
+  ],
+  "pelican": [
+   "Lacs et côtes",
+   "Poissons",
+   "1,40 à 1,80 m",
+   "15 à 25 ans",
+   "Sa poche sous le bec contient plus de 10 litres d'eau."
+  ],
+  "manchot": [
+   "Antarctique et mers du Sud",
+   "Poissons et krill",
+   "De 35 cm à 1,20 m",
+   "15 à 20 ans",
+   "Le papa manchot empereur couve l'œuf sur ses pattes."
+  ],
+  "hamster": [
+   "Champs d'Alsace et d'Europe de l'Est",
+   "Graines et racines",
+   "20 à 30 cm",
+   "2 à 4 ans",
+   "Il transporte sa nourriture dans ses joues."
+  ],
+  "chameau": [
+   "Déserts d'Asie",
+   "Herbes et buissons secs",
+   "Environ 2 m à la bosse",
+   "40 à 50 ans",
+   "Ses bosses gardent de la graisse, pas de l'eau."
+  ],
+  "crapaud": [
+   "Jardins et bois",
+   "Limaces et insectes",
+   "8 à 15 cm",
+   "10 à 12 ans",
+   "Il revient pondre dans la mare où il est né."
+  ],
+  "zebre": [
+   "Savanes d'Afrique",
+   "Herbes",
+   "1,30 m au garrot",
+   "20 à 25 ans",
+   "Aucun zèbre n'a les mêmes rayures qu'un autre."
+  ],
+  "truite": [
+   "Rivières fraîches et propres",
+   "Insectes et petits poissons",
+   "25 à 50 cm",
+   "5 à 10 ans",
+   "Elle remonte le courant et saute hors de l'eau."
+  ],
+  "taureau": [
+   "Prairies",
+   "Herbe et foin",
+   "1,30 à 1,50 m au garrot",
+   "15 à 20 ans",
+   "Il voit mal le rouge : c'est le mouvement qui l'attire."
+  ],
+  "paon": [
+   "Forêts d'Inde et parcs",
+   "Graines, insectes, fruits",
+   "Plus de 2 m avec la traîne",
+   "15 à 20 ans",
+   "Sa traîne compte environ 150 plumes et tombe chaque été."
+  ],
+  "lama": [
+   "Andes, en Amérique du Sud",
+   "Herbes",
+   "1,20 m au garrot",
+   "15 à 20 ans",
+   "Quand il est fâché, il crache !"
+  ],
+  "mouche": [
+   "Presque partout",
+   "Des liquides sucrés",
+   "6 à 8 mm",
+   "Environ un mois",
+   "Elle bat des ailes environ 200 fois par seconde."
+  ],
+  "alouette": [
+   "Champs et prairies",
+   "Insectes et graines",
+   "Environ 18 cm",
+   "2 à 5 ans",
+   "Elle chante en montant tout droit dans le ciel."
+  ],
+  "saumon": [
+   "Océan Atlantique et rivières",
+   "Crevettes et poissons",
+   "60 cm à 1 m",
+   "4 à 8 ans",
+   "Il retrouve sa rivière de naissance grâce à son odeur."
+  ],
+  "choucas": [
+   "Clochers, falaises et villes",
+   "Insectes, graines, restes",
+   "Environ 33 cm",
+   "5 à 10 ans",
+   "Il garde le même compagnon toute sa vie."
+  ],
+  "saint": [
+   "Montagnes suisses",
+   "C'est un chien : viande et croquettes",
+   "65 à 90 cm au garrot",
+   "8 à 10 ans",
+   "Ce chien retrouvait les voyageurs perdus dans la neige."
+  ],
+  "*fraise": [
+   "D'avril à juillet",
+   "Croisée en France, au XVIIIe siècle",
+   "33 kcal",
+   "Fraises au fromage blanc",
+   "Ses vrais fruits sont les petits grains sur sa peau."
+  ],
+  "*carotte": [
+   "Toute l'année",
+   "Afghanistan et Iran",
+   "40 kcal",
+   "Carottes râpées au citron",
+   "Autrefois, elle était surtout violette ou jaune."
+  ],
+  "*petitpois": [
+   "De mai à juillet",
+   "Proche-Orient",
+   "80 kcal",
+   "Petits pois à la menthe",
+   "Mendel a découvert les lois de l'hérédité grâce à lui."
+  ],
+  "*citron": [
+   "De novembre à mars",
+   "Asie, au pied de l'Himalaya",
+   "29 kcal",
+   "Tarte au citron",
+   "Son jus fait de l'encre invisible."
+  ],
+  "*myrtille": [
+   "De juillet à septembre",
+   "Europe et Amérique du Nord",
+   "57 kcal",
+   "Muffins aux myrtilles",
+   "Elle fait la langue toute bleue !"
+  ],
+  "*aubergine": [
+   "De juin à septembre",
+   "Inde",
+   "25 kcal",
+   "Caviar d'aubergine",
+   "Pour les botanistes, c'est un fruit, et même une baie."
+  ],
+  "*cerise": [
+   "De mai à juillet",
+   "Autour de la mer Noire",
+   "56 kcal",
+   "Clafoutis",
+   "Cueillie avec sa queue, elle se garde plus longtemps."
+  ],
+  "*pomme": [
+   "De septembre à mars",
+   "Kazakhstan",
+   "53 kcal",
+   "Compote de pommes",
+   "Elle flotte, car elle contient beaucoup d'air."
+  ],
+  "*poire": [
+   "D'août à février",
+   "Asie centrale et Caucase",
+   "55 kcal",
+   "Poires au chocolat",
+   "Elle mûrit mieux une fois cueillie."
+  ],
+  "*chataigne": [
+   "D'octobre à décembre",
+   "Autour de la Méditerranée",
+   "180 kcal",
+   "Châtaignes grillées",
+   "On appelait le châtaignier « l'arbre à pain »."
+  ],
+  "*peche": [
+   "De juin à septembre",
+   "Chine",
+   "40 kcal",
+   "Salade de pêches",
+   "En Chine, elle est le symbole d'une longue vie."
+  ],
+  "*oignon": [
+   "Toute l'année",
+   "Asie centrale",
+   "40 kcal",
+   "Soupe à l'oignon",
+   "Un gaz s'échappe quand on le coupe : c'est lui qui fait pleurer."
+  ],
+  "*framboise": [
+   "De juin à octobre",
+   "Europe et Asie",
+   "45 kcal",
+   "Coulis de framboises",
+   "Elle est faite de dizaines de tout petits fruits collés."
+  ],
+  "*asperge": [
+   "D'avril à juin",
+   "Autour de la Méditerranée",
+   "22 kcal",
+   "Asperges à la vinaigrette",
+   "Elle peut pousser de 10 cm en une journée."
+  ],
+  "*kiwi": [
+   "De novembre à mai",
+   "Chine",
+   "60 kcal",
+   "Salade de kiwis",
+   "Il porte le nom d'un oiseau de Nouvelle-Zélande."
+  ],
+  "*artichaut": [
+   "De mai à septembre",
+   "Autour de la Méditerranée",
+   "45 kcal",
+   "Artichaut et sa sauce",
+   "On mange le bouton d'une fleur !"
+  ],
+  "*mure": [
+   "D'août à octobre",
+   "Europe et Asie",
+   "43 kcal",
+   "Confiture de mûres",
+   "Elle pousse sur les ronces : attention aux épines."
+  ],
+  "*radis": [
+   "De mars à octobre",
+   "Asie et Méditerranée",
+   "16 kcal",
+   "Radis au beurre",
+   "Il pousse en trois à quatre semaines."
+  ],
+  "*figue": [
+   "De juillet à octobre",
+   "Proche-Orient",
+   "70 kcal",
+   "Figues au miel",
+   "Ses fleurs sont cachées à l'intérieur."
+  ],
+  "*orange": [
+   "De novembre à avril",
+   "Chine",
+   "46 kcal",
+   "Salade d'oranges à la cannelle",
+   "Elle donne son nom à la couleur, et non l'inverse."
+  ],
+  "*canneberge": [
+   "D'octobre à décembre",
+   "Amérique du Nord",
+   "46 kcal",
+   "Sauce aux canneberges",
+   "Mûre, elle rebondit comme une balle."
+  ],
+  "*dragon": [
+   "Fruit des pays chauds",
+   "Mexique et Amérique centrale",
+   "55 kcal",
+   "Brochettes de fruits",
+   "Il pousse sur un cactus."
+  ],
+  "*noisette": [
+   "De septembre à octobre",
+   "Europe et Turquie",
+   "630 kcal",
+   "Gâteau aux noisettes",
+   "Très riche : une petite poignée suffit."
+  ],
+  "*litchi": [
+   "De novembre à février",
+   "Chine",
+   "68 kcal",
+   "Salade de litchis",
+   "Sa coque rose cache une perle blanche. On ne mange pas le noyau."
+  ],
+  "*citronvert": [
+   "Fruit des pays chauds",
+   "Asie du Sud-Est",
+   "30 kcal",
+   "Citronnade",
+   "Les marins en buvaient le jus pour éviter une maladie, le scorbut."
+  ],
+  "*abricot": [
+   "De juin à août",
+   "Chine et Asie centrale",
+   "45 kcal",
+   "Tarte aux abricots",
+   "Il est voisin de la pêche et de la prune."
+  ],
+  "*courge": [
+   "De septembre à mars",
+   "Amérique",
+   "38 kcal",
+   "Gratin de courge",
+   "Elle se garde des mois au frais."
+  ],
+  "*pasteque": [
+   "De juin à septembre",
+   "Afrique",
+   "33 kcal",
+   "Salade pastèque et feta",
+   "Elle contient plus de 90 % d'eau."
+  ],
+  "*panais": [
+   "D'octobre à mars",
+   "Europe",
+   "70 kcal",
+   "Purée de panais",
+   "Il était très courant avant la pomme de terre."
+  ],
+  "*ananas": [
+   "Fruit des pays chauds",
+   "Amérique du Sud",
+   "52 kcal",
+   "Ananas rôti",
+   "Un pied ne donne qu'un ananas à la fois."
+  ],
+  "*navet": [
+   "D'octobre à mai",
+   "Europe et Asie",
+   "22 kcal",
+   "Navets glacés",
+   "Avant la citrouille, on creusait des navets pour Halloween."
+  ],
+  "*celeri": [
+   "De juin à novembre",
+   "Autour de la Méditerranée",
+   "16 kcal",
+   "Bâtonnets de céleri au fromage",
+   "Les anciens Grecs en faisaient des couronnes."
+  ],
+  "*mandarine": [
+   "De novembre à janvier",
+   "Chine",
+   "50 kcal",
+   "Quartiers de mandarine au chocolat",
+   "Son zeste sent bon quand on le pince."
+  ],
+  "*chou": [
+   "De septembre à avril",
+   "Côtes de l'Europe",
+   "30 kcal",
+   "Soupe au chou",
+   "Brocoli, chou-fleur et chou-rave sont tous ses frères."
+  ],
+  "*endive": [
+   "D'octobre à avril",
+   "Belgique",
+   "16 kcal",
+   "Endives au jambon",
+   "Elle pousse dans le noir pour rester blanche."
+  ],
+  "*raisin": [
+   "D'août à octobre",
+   "Caucase",
+   "70 kcal",
+   "Tarte aux raisins",
+   "Séché, il devient un raisin sec."
+  ],
+  "*melon": [
+   "De juin à septembre",
+   "Afrique et Asie",
+   "34 kcal",
+   "Melon bien frais",
+   "Il est cousin du concombre."
+  ],
+  "*rhubarbe": [
+   "D'avril à juin",
+   "Asie",
+   "15 kcal",
+   "Compote de rhubarbe",
+   "On mange la tige, jamais les feuilles : elles sont toxiques."
+  ],
+  "*poivron": [
+   "De juin à septembre",
+   "Amérique centrale",
+   "28 kcal",
+   "Poivrons farcis",
+   "Vert, puis jaune ou rouge : il change de couleur en mûrissant."
+  ],
+  "*mirabelle": [
+   "D'août à septembre",
+   "Asie, puis la Lorraine",
+   "65 kcal",
+   "Tarte aux mirabelles",
+   "La Lorraine en produit la plus grande partie du monde."
+  ],
+  "*pommedeterre": [
+   "Toute l'année",
+   "Pérou, dans les Andes",
+   "80 kcal",
+   "Purée maison",
+   "Ce n'est pas une racine, mais une tige gonflée."
+  ],
+  "*tournesol": [
+   "Fleurs de juillet à août",
+   "Amérique du Nord",
+   "580 kcal (graines)",
+   "Pain aux graines de tournesol",
+   "Jeune, il tourne avec le soleil."
+  ],
+  "*quetsche": [
+   "De septembre à octobre",
+   "Asie, puis l'Alsace",
+   "50 kcal",
+   "Tarte aux quetsches",
+   "Elle est parfaite cuite, car elle garde sa forme."
+  ],
+  "*haricot": [
+   "De juillet à octobre",
+   "Amérique centrale",
+   "115 kcal (cuit)",
+   "Chili aux haricots",
+   "Les haricots secs se mangent toujours bien cuits."
+  ],
+  "*betterave": [
+   "De juin à mars",
+   "Autour de la Méditerranée",
+   "43 kcal",
+   "Salade de betteraves",
+   "Son jus rouge sert de colorant."
+  ],
+  "*grenade": [
+   "De septembre à décembre",
+   "Iran",
+   "75 kcal",
+   "Taboulé à la grenade",
+   "Elle contient des centaines de grains brillants."
+  ],
+  "*topinambour": [
+   "D'octobre à mars",
+   "Amérique du Nord",
+   "75 kcal",
+   "Velouté de topinambour",
+   "C'est un cousin du tournesol."
+  ],
+  "*noix": [
+   "De septembre à novembre",
+   "Asie centrale",
+   "690 kcal",
+   "Salade aux noix",
+   "Elle ressemble à un petit cerveau !"
+  ],
+  "*mais": [
+   "De juillet à octobre",
+   "Mexique",
+   "96 kcal",
+   "Maïs grillé",
+   "Le pop-corn vient d'un maïs spécial dont le grain éclate."
+  ],
+  "*olive": [
+   "D'octobre à janvier",
+   "Autour de la Méditerranée",
+   "150 kcal",
+   "Tapenade",
+   "Un olivier peut vivre plus de mille ans."
+  ],
+  "*chourave": [
+   "De mai à novembre",
+   "Europe",
+   "27 kcal",
+   "Chou-rave râpé",
+   "On mange sa tige ronde, pas sa racine."
+  ],
+  "*prune": [
+   "De juillet à septembre",
+   "Caucase et Chine",
+   "46 kcal",
+   "Tarte aux prunes",
+   "Séchée, elle devient un pruneau."
+  ],
+  "*poireau": [
+   "De septembre à avril",
+   "Proche-Orient",
+   "30 kcal",
+   "Tarte aux poireaux",
+   "C'est l'un des symboles du pays de Galles."
+  ],
+  "*rose": [
+   "Fleurs de mai à octobre",
+   "Asie",
+   "Une fleur, pas un repas",
+   "Sirop de rose",
+   "Il existe des milliers de variétés de roses."
+  ],
+  "*coco": [
+   "Fruit des pays chauds",
+   "Asie du Sud-Est",
+   "350 kcal",
+   "Rochers à la noix de coco",
+   "Elle flotte et voyage sur la mer."
+  ],
+  "*datte": [
+   "D'octobre à décembre",
+   "Moyen-Orient",
+   "280 kcal",
+   "Dattes fourrées aux noix",
+   "Elle pousse sur un palmier."
+  ],
+  "*coing": [
+   "D'octobre à novembre",
+   "Caucase et Iran",
+   "35 kcal",
+   "Gelée de coings",
+   "Cru, il est trop dur ; cuit, il devient rose."
+  ],
+  "*physalis": [
+   "D'août à octobre",
+   "Pérou",
+   "50 kcal",
+   "Physalis au chocolat",
+   "Il s'habille d'une petite lanterne de papier."
+  ],
+  "*charbon": [
+   "De novembre à mars",
+   "France, Italie et Espagne",
+   "30 kcal",
+   "Omelette à la truffe",
+   "Des chiens la trouvent sous terre grâce à son odeur."
+  ],
+  "*truffe": [
+   "De novembre à mars",
+   "France, Italie et Espagne",
+   "30 kcal",
+   "Purée à la truffe",
+   "C'est un champignon qui vit avec les racines des chênes."
+  ],
+  "*coquelicot": [
+   "Fleurs de mai à juillet",
+   "Moyen-Orient",
+   "Une fleur, pas un repas",
+   "Sirop de coquelicot",
+   "Ses pétales s'envolent en un jour ou deux."
+  ],
+  "*lavande": [
+   "Fleurs de juin à août",
+   "Autour de la Méditerranée",
+   "Une fleur, pas un repas",
+   "Sablés à la lavande",
+   "Elle attire des nuages d'abeilles."
+  ],
+  "*tomate": [
+   "De juin à septembre",
+   "Amérique du Sud",
+   "18 kcal",
+   "Tomates à la mozzarella",
+   "On l'a longtemps crue toxique en Europe."
+  ],
+  "*noixdecajou": [
+   "Fruit des pays chauds",
+   "Brésil",
+   "580 kcal",
+   "Riz aux noix de cajou",
+   "Elle pousse accrochée sous un fruit, la pomme de cajou."
+  ],
+  "*igname": [
+   "Légume des pays chauds",
+   "Afrique et Asie",
+   "115 kcal",
+   "Foutou d'igname",
+   "Certaines ignames pèsent plus de 50 kg."
+  ],
+  "*lentille": [
+   "Récoltée en été",
+   "Proche-Orient",
+   "115 kcal (cuite)",
+   "Salade de lentilles",
+   "C'est l'une des plus anciennes plantes cultivées."
+  ],
+  "*gland": [
+   "D'octobre à novembre",
+   "Europe",
+   "Pas pour nous !",
+   "Laisse-le aux écureuils",
+   "Un gland peut devenir un chêne de 500 ans."
+  ],
+  "*bonbonpiment": [
+   "De juin à septembre",
+   "Amérique centrale",
+   "28 kcal",
+   "Mini-poivrons au fromage frais",
+   "Il croque et il est tout doux."
+  ],
+  "*courgette": [
+   "De mai à octobre",
+   "Amérique, puis l'Italie",
+   "17 kcal",
+   "Gratin de courgettes",
+   "Sa fleur se mange aussi."
+  ],
+  "*sandwichconcombre": [
+   "De mai à septembre",
+   "Inde",
+   "15 kcal",
+   "Sandwichs au concombre",
+   "Les Anglais adorent ce sandwich à l'heure du thé."
+  ],
+  "*concombre": [
+   "De mai à septembre",
+   "Inde",
+   "15 kcal",
+   "Concombre au yaourt",
+   "Il est fait d'eau à 96 %."
+  ],
+  "*champignon": [
+   "Toute l'année",
+   "France, dans les carrières de Paris",
+   "25 kcal",
+   "Omelette aux champignons",
+   "Ce n'est ni une plante ni un animal."
+  ],
+  "*banane": [
+   "Fruit des pays chauds",
+   "Asie du Sud-Est",
+   "90 kcal",
+   "Pancakes à la banane",
+   "Le bananier est une herbe géante, pas un arbre."
+  ],
+  "*macadamia": [
+   "Fruit des pays chauds",
+   "Australie",
+   "720 kcal",
+   "Cookies aux noix de macadamia",
+   "Sa coque est l'une des plus dures du monde."
+  ],
+  "*citrouille": [
+   "De septembre à novembre",
+   "Amérique du Nord",
+   "20 kcal",
+   "Soupe à la citrouille",
+   "Le record dépasse 1 000 kg !"
+  ],
+  "*avocat": [
+   "Fruit des pays chauds",
+   "Mexique",
+   "190 kcal",
+   "Guacamole",
+   "Il mûrit seulement après la cueillette."
+  ],
+  "*mangue": [
+   "Fruit des pays chauds",
+   "Inde",
+   "65 kcal",
+   "Lassi à la mangue",
+   "C'est l'un des fruits les plus mangés au monde."
+  ],
+  "*piment": [
+   "De juillet à octobre",
+   "Mexique",
+   "40 kcal",
+   "Chili très doux",
+   "Le piquant n'est pas un goût : c'est une sensation de chaleur."
+  ],
+  "*brocoli": [
+   "De juin à novembre",
+   "Italie",
+   "34 kcal",
+   "Brocolis au fromage",
+   "On mange ses fleurs avant qu'elles s'ouvrent."
+  ],
+  "*chourouge": [
+   "D'août à février",
+   "Europe",
+   "30 kcal",
+   "Salade de chou rouge",
+   "Son jus change de couleur avec du citron."
+  ],
+  "*cosse": [
+   "De mai à juillet",
+   "Proche-Orient",
+   "80 kcal",
+   "Potage aux cosses",
+   "Une cosse abrite de 5 à 10 petits pois."
+  ],
+  "*ciboule": [
+   "D'avril à octobre",
+   "Chine",
+   "30 kcal",
+   "Omelette à la ciboule",
+   "C'est la petite cousine de l'oignon."
+  ],
+  "*haricotvert": [
+   "De juin à octobre",
+   "Amérique centrale",
+   "30 kcal",
+   "Haricots verts à l'ail",
+   "On le mange avant que ses graines grossissent."
+  ],
+  "*groseille": [
+   "De juin à août",
+   "Europe",
+   "55 kcal",
+   "Gelée de groseilles",
+   "Une grappe porte jusqu'à vingt perles rouges."
+  ],
+  "*carambole": [
+   "Fruit des pays chauds",
+   "Asie du Sud-Est",
+   "31 kcal",
+   "Salade de fruits étoilée",
+   "Coupée en tranches, elle donne des étoiles."
+  ],
+  "*pois": [
+   "Récolté en été",
+   "Turquie et Syrie",
+   "160 kcal (cuit)",
+   "Houmous",
+   "Il est cultivé depuis près de 10 000 ans."
+  ],
+  "*clementine": [
+   "De novembre à février",
+   "Algérie",
+   "47 kcal",
+   "Clémentines en quartiers",
+   "Elle porte le nom du frère Clément, qui l'a fait connaître."
+  ],
+  "*papaye": [
+   "Fruit des pays chauds",
+   "Mexique et Amérique centrale",
+   "43 kcal",
+   "Papaye au citron vert",
+   "Ses graines noires ont un goût de poivre."
+  ],
+  "*chocolat": [
+   "Récolté dans les pays chauds",
+   "Amérique du Sud",
+   "540 kcal (chocolat)",
+   "Mousse au chocolat",
+   "Pour les Mayas et les Aztèques, il valait de l'or."
+  ],
+  "*cacao": [
+   "Récolté dans les pays chauds",
+   "Amérique du Sud",
+   "Il faut le transformer",
+   "Chocolat chaud",
+   "Une cabosse contient de 20 à 50 fèves."
+  ],
+  "*laitue": [
+   "D'avril à octobre",
+   "Égypte et Méditerranée",
+   "14 kcal",
+   "Salade verte",
+   "Les Égyptiens la cultivaient déjà."
+  ],
+  "*cassis": [
+   "De juin à août",
+   "Europe du Nord et Asie",
+   "60 kcal",
+   "Sirop de cassis",
+   "Il a plus de vitamine C que l'orange."
+  ],
+  "*pousse": [
+   "Au printemps",
+   "Partout où il y a une graine",
+   "Très léger",
+   "Graines germées en salade",
+   "Elle sort de terre en suivant la lumière."
+  ],
+  "*grain": [
+   "D'août à octobre",
+   "Caucase",
+   "70 kcal",
+   "Brochettes de raisin",
+   "On le coupe en deux pour les tout-petits."
+  ],
+  "*cresson": [
+   "D'octobre à mai",
+   "Europe et Asie",
+   "20 kcal",
+   "Velouté de cresson",
+   "Il pousse les pieds dans l'eau claire."
+  ],
+  "*epinard": [
+   "De mars à novembre",
+   "Iran",
+   "23 kcal",
+   "Lasagnes aux épinards",
+   "Il fond à la cuisson : un grand plat devient tout petit."
+  ],
+  "*menthe": [
+   "D'avril à octobre",
+   "Europe et Asie",
+   "Très léger",
+   "Thé glacé à la menthe",
+   "Elle donne une impression de froid sans refroidir."
+  ],
+  "*camomille": [
+   "Fleurs de mai à septembre",
+   "Europe",
+   "Très léger",
+   "Tisane du soir",
+   "Elle pousse au bord des chemins."
+  ],
+  "*trefle": [
+   "Fleurs de mai à septembre",
+   "Europe et Asie",
+   "Plutôt pour les vaches !",
+   "Laisse-le aux lapins",
+   "Un trèfle à quatre feuilles est très rare."
+  ],
+  "*aloe": [
+   "Toute l'année",
+   "Arabie",
+   "Pas à table",
+   "On l'utilise en crème",
+   "Ses feuilles gardent l'eau pour vivre au soleil."
+  ],
+  "*nenuphar": [
+   "Fleurs de juin à septembre",
+   "Europe et Asie",
+   "Pas à table",
+   "On l'admire sur l'étang",
+   "Claude Monet l'a peint environ 250 fois."
+  ],
+  "*patatedouce": [
+   "De septembre à novembre",
+   "Amérique centrale",
+   "86 kcal",
+   "Frites de patate douce au four",
+   "Elle n'est pas de la famille de la pomme de terre."
+  ],
+  "*houblon": [
+   "De septembre à octobre",
+   "Europe et Asie",
+   "Pas à table",
+   "On l'admire dans les champs",
+   "Cette liane pousse de plusieurs mètres en un été."
+  ],
+  "*epi": [
+   "Moisson en juillet",
+   "Proche-Orient",
+   "350 kcal (farine)",
+   "Pain maison",
+   "Un épi porte de 40 à 60 grains."
+  ],
+  "*choufleur": [
+   "De septembre à mai",
+   "Proche-Orient et Méditerranée",
+   "25 kcal",
+   "Gratin de chou-fleur",
+   "Il reste blanc car ses feuilles le protègent du soleil."
+  ],
+  "*fougere": [
+   "D'avril à octobre",
+   "Née avant les dinosaures",
+   "Pas à table",
+   "On l'admire en forêt",
+   "Elle n'a ni fleurs ni graines, mais des spores."
+  ],
+  "*tulipe": [
+   "Fleurs de mars à mai",
+   "Asie centrale et Turquie",
+   "Pas à table",
+   "On l'offre en bouquet",
+   "Aux Pays-Bas, un bulbe a déjà coûté le prix d'une maison."
+  ],
+  "*tilleul": [
+   "Fleurs de juin à juillet",
+   "Europe",
+   "Très léger",
+   "Tisane de tilleul",
+   "Un tilleul peut vivre plus de 500 ans."
+  ],
+  "*amanite": [
+   "De septembre à novembre",
+   "Europe et Asie",
+   "DANGER : toxique",
+   "Jamais dans une assiette !",
+   "Ne touche ni ne mange un champignon sans un spécialiste."
+  ]
+ }
+}
