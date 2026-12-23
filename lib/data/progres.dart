@@ -7,6 +7,10 @@ class Progres extends ChangeNotifier {
   Progres(this._prefs);
   final SharedPreferences _prefs;
 
+  /// Accès aux réglages du contrôle parental (lib/data/controle_parental.dart), même stockage que la progression.
+  SharedPreferences get prefs => _prefs;
+  void rafraichir() => notifyListeners();
+
   static const _cle = 'etoiles_v1';
   static const _cleSurnom = 'surnom_v1';
   static const _cleAccueil = 'accueil_vu_v1';

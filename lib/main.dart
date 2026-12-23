@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import 'app/theme.dart';
+import 'widgets/controle_overlay.dart';
 import 'data/contenu.dart';
 import 'data/progres.dart';
 import 'ecrans/accueil.dart';
@@ -13,6 +14,9 @@ import 'ecrans/parents.dart';
 import 'ecrans/visite.dart';
 import 'widgets/voix.dart';
 import 'app/rappels.dart';
+
+/// Navigation de l'application (partagée avec le contrôle parental, qui s'affiche au-dessus des écrans).
+final clefNavigation = GlobalKey<NavigatorState>();
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -35,6 +39,9 @@ class RenardeauApp extends StatelessWidget {
         title: 'Renardeau',
         debugShowCheckedModeBanner: false,
         theme: themeRenardeau(),
+        // Contrôle parental : limite de temps au-dessus de tout l'écran (lib/widgets/controle_overlay.dart).
+        navigatorKey: clefNavigation,
+        builder: (context, child) => ControleOverlay(progres: progres, navigatorKey: clefNavigation, child: child!),
         home: Demarrage(contenu: contenu, progres: progres, ongletInitial: ongletInitial),
       );
 }
