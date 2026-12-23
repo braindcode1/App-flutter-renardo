@@ -1,6 +1,7 @@
 // Les jeux faits avec musique.js ou panneau.js disent quel bouton toucher (window.__aide) : la main le suit.
 // Le même bouton plusieurs fois de suite (chanter en rythme) est touché tout de suite, sans temps de lecture.
 module.exports = async function suivre(page) {
+  await page.evaluate(() => { window.__choix = ['histoire', 'foret', 'pluie']; }); // la fabrique à chansons montre une histoire animée
   let avant = null;
   for (;;) {
     await page.waitForFunction(() => { const k = window.__aide?.(); return k && document.querySelector(`#mus [data-k="${k}"]:not(:disabled)`); });

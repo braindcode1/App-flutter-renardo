@@ -26,8 +26,8 @@ const regard = { name: 'regard', setup(b) { if (REGARD[id]) b.onLoad({ filter: n
 const pret = esbuild.build({ plugins: [regard], entryPoints: [path.join(tmp, 'e.js')], bundle: true, format: 'iife', target: 'es2019', outfile: path.join(tmp, 'jeu.bundle.js'), nodePaths: [path.join(R, 'jeux-src/node_modules')], logLevel: 'error' });
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.glb': 'model/gltf-binary', '.json': 'application/json', '.ttf': 'font/ttf', '.webp': 'image/webp', '.mp3': 'audio/mpeg', '.ogg': 'audio/ogg' };
 // la liste fermée des fichiers servis : l'adresse demandée y est cherchée, elle ne forme jamais un chemin
-const servis = new Map([['/', path.join(racine, 'jeux/index.html')], ['/jeu.bundle.js', path.join(tmp, 'jeu.bundle.js')], ['/config.json', path.join(R, 'jeux-src/config-test.json')]]);
-for (const [dossier, adresse] of [['3d', '/3d/'], ['jeux/images', '/images/'], ['musique', '/musique/']]) {
+const servis = new Map([['/', path.join(racine, 'jeux/index.html')], ['/jeu.bundle.js', path.join(tmp, 'jeu.bundle.js')], ['/config.json', path.join(R, 'jeux-src/config-test.json')], ['/cartes/cartes.json', path.join(racine, 'data/cartes.json')]]);
+for (const [dossier, adresse] of [['3d', '/3d/'], ['jeux/images', '/images/'], ['musique', '/musique/'], ['cartes', '/cartes/']]) {
   for (const f of fs.readdirSync(path.join(racine, dossier), { recursive: true, withFileTypes: true })) {
     if (!f.isFile()) continue;
     const complet = path.join(f.parentPath, f.name);
@@ -55,7 +55,7 @@ function carnetDeSons() {
     resume() { this.state = 'running'; return Promise.resolve(); }
     suspend() { return Promise.resolve(); }
     createDynamicsCompressor() { return noeud(); }
-    decodeAudioData(d) { return Promise.resolve({ nom: noms.get(d), duration: 0 }); }
+    async decodeAudioData(d) { const nom = noms.get(d), son = await new OfflineAudioContext(1, 1, 48000).decodeAudioData(d); return { nom, duration: son.duration }; }
     createGain() { const points = []; return { ...noeud(), points, gain: { set value(v) { points.push([heure(), v]); }, get value() { return points.at(-1)?.[1] ?? 1; }, setTargetAtTime(v, t) { points.push([Math.max(t, heure()), v]); } } }; }
     createBufferSource() {
       let son = null;
