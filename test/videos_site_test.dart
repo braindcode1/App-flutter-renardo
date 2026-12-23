@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:crypto/crypto.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/data/videos_site.dart';
+import 'package:renardeau/jeux/catalogue.dart';
 
 void main() {
   late Directory dossier;
@@ -57,5 +58,20 @@ void main() {
     await serveur.close(force: true);
     await expectLater(videotheque().obtenir(v), throwsA(isA<SocketException>()));
     expect(fichiers(), isEmpty);
+  });
+
+  test('les tutoriels de jeux : chacun a son jeu au catalogue, une adresse du site et une durée', () {
+    final tutos = VideoSite.tutos(File('assets/data/tutos-jeux.json').readAsStringSync());
+    final ids = {for (final j in jeux) j.id};
+    expect(tutos, isNotEmpty);
+    for (final MapEntry(key: id, value: v) in tutos.entries) {
+      expect(ids, contains(id));
+      expect(v.nom, 'tuto-$id');
+      expect(v.adresse.host, 'renardeau-learn-and-play.lovable.app');
+      expect(v.adresse.path, endsWith('/tuto-$id.mp4'));
+      expect(v.sha256, matches(RegExp(r'^[0-9a-f]{64}$')), reason: id);
+      expect(v.taille, greaterThan(100000), reason: id);
+      expect(v.duree, inInclusiveRange(10, 90), reason: id);
+    }
   });
 }
