@@ -12,6 +12,9 @@ class VideoSite {
   final Uri adresse;
   final String sha256;
 
+  /// Son emplacement dans la version sans Internet (`tool/videos-hors-ligne.py`).
+  String get embarquee => 'assets/videos-cours/lecon-$num.mp4';
+
   static Map<int, VideoSite> depuisJson(String texte) {
     final j = jsonDecode(texte) as Map<String, dynamic>;
     final site = Uri.parse(j['site'] as String);
@@ -24,7 +27,7 @@ class VideoSite {
 }
 
 /// Va chercher une vidéo de cours sur le site au premier visionnage, puis la garde sur l'appareil : elle se revoit sans
-/// connexion. C'est la seule connexion de l'application à Internet ; rien n'est envoyé, aucun compte, aucun cookie gardé.
+/// connexion. C'est la seule connexion à Internet de la version avec Internet, et la version sans Internet ne s'en sert jamais ; rien n'est envoyé, aucun compte, aucun cookie gardé.
 class VideothequeSite {
   VideothequeSite({Future<Directory> Function()? dossier, HttpClient Function()? client})
       : _dossier = dossier ?? getApplicationCacheDirectory,

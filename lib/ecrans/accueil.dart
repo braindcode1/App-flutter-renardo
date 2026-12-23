@@ -17,6 +17,9 @@ import 'livre.dart';
 import 'presentation.dart';
 
 /// L'accueil : Renardeau au centre, entouré des matières, présente tous les cours et tous les jeux.
+/// Ce que Renardeau dit sur l'accueil (enregistré : ni surnom, ni nombre qui change).
+const phraseAccueil = 'Bonjour ! Je suis Renardeau. Touche une matière autour de moi, ou appuie sur le gros bouton orange pour jouer.';
+
 class Accueil extends StatelessWidget {
   const Accueil({super.key, required this.contenu, required this.progres, required this.allerA});
   final Contenu contenu;
@@ -34,9 +37,6 @@ class Accueil extends StatelessWidget {
         final couleur = couleurHex(chap.couleur);
         final bonjour = progres.surnom.isEmpty ? 'Bonjour\u00a0!' : 'Bonjour ${progres.surnom}\u00a0!';
         final presentes = matieres.where((m) => m.activites(contenu).isNotEmpty).toList();
-        final phrase = "$bonjour Je suis Renardeau. Ici, il y a ${contenu.activites.length} leçons : "
-            "${presentes.map((m) => m.court.replaceAll('I.A.', "l'I.A.")).join(', ')}, et ${jeux.length} jeux en 3D. "
-            'Touche une matière autour de moi, ou appuie sur le gros bouton orange pour jouer.';
         void jouer() => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranActivite(contenu: contenu, progres: progres, activite: suivante)));
         void matiere(Matiere m) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranMatiere(contenu: contenu, progres: progres, matiere: m)));
         void presenter() => Navigator.of(context).push(PageRouteBuilder<void>(
@@ -69,7 +69,7 @@ class Accueil extends StatelessWidget {
                   Row(children: [
                     const SizedBox(width: 4),
                     Expanded(child: Text(bonjour, style: t.headlineMedium!.copyWith(color: Colors.white, fontSize: 30))),
-                    BoutonEcouter(phrase, key: const Key('ecouter-accueil'), couleur: Couleurs.orange),
+                    BoutonEcouter(phraseAccueil, key: const Key('ecouter-accueil'), couleur: Couleurs.orange),
                   ]),
                   const SizedBox(height: 6),
                   Row(key: const Key('matieres-autour'), crossAxisAlignment: CrossAxisAlignment.center, children: [

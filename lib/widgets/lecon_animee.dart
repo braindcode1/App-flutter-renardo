@@ -58,7 +58,7 @@ class _LeconAnimeeState extends State<LeconAnimee> with TickerProviderStateMixin
       final d = await sonde.getDuration();
       if (d != null && d.inMilliseconds > 1000 && mounted && !lancee) temps.duration = d + const Duration(milliseconds: 400);
     } catch (_) {
-      // pas d'enregistrement : la voix du téléphone lira, durée estimée
+      // pas d'enregistrement : durée estimée
     } finally {
       await sonde?.dispose();
     }

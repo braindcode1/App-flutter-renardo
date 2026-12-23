@@ -5,12 +5,13 @@ import 'package:flutter/services.dart';
 import 'package:video_player/video_player.dart';
 
 import '../app/theme.dart';
+import '../app/version.dart';
 import '../data/contenu.dart';
 import '../data/videos_site.dart';
 import 'voix.dart';
 
-/// La vidéo de cours d'une leçon, présentée par Renardeau : téléchargée depuis le site au premier
-/// appui, puis gardée sur l'appareil. Sans connexion, ou si le téléphone ne sait pas la lire, [secours] est appelé et la
+/// La vidéo de cours d'une leçon, présentée par Renardeau : incluse dans la version sans Internet ; dans l'autre, téléchargée
+/// depuis le site au premier appui, puis gardée sur l'appareil. Sans connexion, ou si le téléphone ne sait pas la lire, [secours] est appelé et la
 /// page montre la leçon animée à la place.
 class VideoCours extends StatefulWidget {
   const VideoCours({super.key, required this.activite, required this.couleur, required this.secours});
@@ -54,12 +55,17 @@ class _VideoCoursState extends State<VideoCours> with WidgetsBindingObserver {
     VideoPlayerController? v;
     try {
       await Voix.instance.arreter();
-      final fichier = await VideothequeSite.instance.obtenir(widget.activite.video!, annule: () => !mounted, avance: (x) {
-        // un pas de 2 % suffit à l'œil
-        if (mounted && (x - avance > .02 || x == 1)) setState(() => avance = x);
-      });
-      if (!mounted) return;
-      v = VideoPlayerController.file(fichier, videoPlayerOptions: VideoPlayerOptions(mixWithOthers: true));
+      final options = VideoPlayerOptions(mixWithOthers: true);
+      if (Version.horsLigne) {
+        v = VideoPlayerController.asset(widget.activite.video!.embarquee, videoPlayerOptions: options);
+      } else {
+        final fichier = await VideothequeSite.instance.obtenir(widget.activite.video!, annule: () => !mounted, avance: (x) {
+          // un pas de 2 % suffit à l'œil
+          if (mounted && (x - avance > .02 || x == 1)) setState(() => avance = x);
+        });
+        if (!mounted) return;
+        v = VideoPlayerController.file(fichier, videoPlayerOptions: options);
+      }
       await v.initialize().timeout(const Duration(seconds: 12));
       if (!mounted) return unawaited(v.dispose());
       v.addListener(_suivre);

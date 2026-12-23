@@ -248,18 +248,8 @@ void main() {
         }
       }
       expect(phrases.length, greaterThan(50));
-      // pas encore enregistrées : la voix du téléphone les lit. À retirer d'ici dès que l'enregistrement est posé.
+      // pas encore enregistrées : la phrase reste écrite, en silence. À retirer d’ici dès que l’enregistrement est posé.
       const aEnregistrer = {
-        "Petit coup de pouce : essaie la case dorée.",
-        "Essaie la case dorée : elle te rapproche des étoiles.",
-        "Quel est le verbe d'action ? Entoure ou souligne ? Choisis-le en bas, puis touche le solide.",
-        "La souris commence.",
-        "On réessaie ! Mets un arrosage par jour, sur des jours différents.",
-        "Tu connais les cinq étapes ! Maintenant, frotte les taches avec ton doigt.",
-        "Les microbes sont invisibles. Alors, avant de manger et après avoir joué dehors : mouiller, savonner, frotter, rincer, sécher !",
-        "Un fruit de saison a mûri au soleil : il est souvent plus savoureux.",
-        "Voici la maison : la cuisine, la chambre, le salon et le bureau.",
-        "Je ferme la maison, comme on ferme son cahier. Maintenant, cherche dans ta mémoire !",
         "Bravo !",
       };
       expect(aEnregistrer.where((t) => index.containsValue(t) || !phrases.containsKey(t)), isEmpty, reason: 'liste à raccourcir');

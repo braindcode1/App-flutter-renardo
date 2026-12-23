@@ -56,8 +56,7 @@ class _EcranActiviteState extends State<EcranActivite> {
     }
     await widget.progres.noter(a.num, nb);
     if (!mounted) return;
-    final bravo = nb == 3 ? 'Bravo, champion ! Trois étoiles !' : 'Bravo ! Activité terminée. Tu gagnes des étoiles !';
-    if (widget.progres.lectureAuto) Voix.instance.direClip(nb == 3 ? 'bravo-3' : 'activite-finie', secours: bravo);
+    if (widget.progres.lectureAuto) Voix.instance.direClip(nb == 3 ? 'bravo-3' : 'activite-finie');
     await showDialog<void>(
       context: context,
       builder: (context) => Stack(children: [
@@ -99,7 +98,7 @@ class _EcranActiviteState extends State<EcranActivite> {
   void initState() {
     super.initState();
     // avec une vidéo de cours, Renardeau ne lit pas toute la leçon avant : il la raconte dans la vidéo
-    if (widget.progres.lectureAuto) WidgetsBinding.instance.addPostFrameCallback((_) => a.video != null ? Voix.instance.dire(a.bulle, telephone: false) : Voix.instance.dire(a.parole, clip: clipCours));
+    if (widget.progres.lectureAuto && a.video == null) WidgetsBinding.instance.addPostFrameCallback((_) => Voix.instance.dire(a.parole, clip: clipCours));
   }
 
   Future<void> _pleinEcran() async {
@@ -148,7 +147,7 @@ class _EcranActiviteState extends State<EcranActivite> {
               // Renardeau en 3D présente la leçon : il dit lui-même tout ce qui est lu sur cette page
               Renardeau3D(key: const Key('presentateur'), animation: Animations3D.coucou, pose2d: a.pose, hauteur: 230, suitVoix: true, montre: Animations3D.montrerEnBas),
               const SizedBox(height: 6),
-              Entree(ordre: 1, child: Bulle(a.bulle, couleur: couleur, taille: 17.5)),
+              Entree(ordre: 1, child: Bulle(a.bulle, lu: a.parole, clip: clipCours, couleur: couleur, taille: 17.5)),
               const SizedBox(height: 10),
               // la vidéo de cours si elle est prête, sinon la leçon en dessin animé, à la place du long texte
               Entree(

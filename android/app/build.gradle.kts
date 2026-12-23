@@ -36,6 +36,20 @@ android {
         versionName = flutter.versionName
     }
 
+    // Deux versions du même code : README, « Avec ou sans Internet ».
+    flavorDimensions += "connexion"
+    productFlavors {
+        create("internet") {
+            dimension = "connexion"
+            manifestPlaceholders["nom"] = "Renardeau"
+        }
+        create("horsligne") {
+            dimension = "connexion"
+            applicationIdSuffix = ".horsligne" // les deux versions s'installent côte à côte pour les comparer
+            manifestPlaceholders["nom"] = "Renardeau sans Internet"
+        }
+    }
+
     signingConfigs {
         if (cleFichier.exists()) {
             create("release") {
