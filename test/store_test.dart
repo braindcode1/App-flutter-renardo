@@ -59,6 +59,14 @@ void main() {
     expect(FiltresStore(classe: classes.first).appliquer(contenu, p).every((j) => contenu.activites.firstWhere((a) => a.num == j.activite).ageMin == 6), isTrue);
   });
 
+  test('chaque écran de jeu annoncé existe', () {
+    final avec = jeux.where((j) => j.ecrans.isNotEmpty).toList();
+    expect(avec, isNotEmpty);
+    for (final c in avec.expand((j) => j.ecrans)) {
+      expect(File(c).existsSync(), isTrue, reason: c);
+    }
+  });
+
   testWidgets('la vitrine met le formulaire de création en avant', (t) async {
     await ouvrir(t, await neuf());
     await t.tap(find.byKey(const Key('creer-mon-jeu')));
@@ -80,7 +88,7 @@ void main() {
     expect(find.text('${jeux.where((j) => logiqueDuJeu(j.id) == Logique.memoriser).length} jeux'), findsOneWidget);
     await t.tap(find.byKey(const Key('store-jeu-paires')));
     await t.pumpAndSettle();
-    expect(find.byKey(const Key('ecrans-jeu')), findsOneWidget);
+    expect(find.byKey(const Key('ecrans-jeu')), jeux.firstWhere((j) => j.id == 'paires').ecrans.isEmpty ? findsNothing : findsOneWidget);
     expect(find.byKey(const Key('jouer')), findsNothing);
     await t.tap(find.byKey(const Key('retour-store')));
     await t.pumpAndSettle();

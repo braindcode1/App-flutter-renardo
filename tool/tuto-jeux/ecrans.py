@@ -26,4 +26,6 @@ for f in films:
     for i, x in enumerate(sorted(pris), 1):
         im = Image.open(f.parent / f'f-{max(1, min(n, x)):05d}.jpg').convert('RGB')
         im.resize((300, round(300 * im.height / im.width)), Image.LANCZOS).save(SORTIE / f'ecran-{film["id"]}-{i}.webp', quality=74, method=6)
+ids = sorted({p.name[6:-7] for p in SORTIE.glob('ecran-*-1.webp')})
+(R / 'lib/jeux/ecrans_jeux.dart').write_text("/// Les jeux qui ont leurs trois écrans : liste écrite par `tool/tuto-jeux/ecrans.py`, ne pas modifier à la main.\nfinal jeuxAvecEcrans = '" + ' '.join(ids) + "'.split(' ').toSet();\n")
 print(len(films), 'jeux,', sum(p.stat().st_size for p in SORTIE.glob('*.webp')) // 1024, 'Ko')

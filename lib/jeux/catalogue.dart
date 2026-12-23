@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../app/theme.dart';
 import '../data/contenu.dart';
 import '../data/progres.dart';
+import 'ecrans_jeux.dart';
 
 /// Un jeu 3D de l'application.
 class Jeu {
@@ -28,8 +29,8 @@ class Jeu {
   /// Icône du jeu (objet seul, fond transparent) ; si elle manque, [icone] sur la couleur du jeu.
   String get image => 'assets/jeux/icones/icone-$id.webp';
 
-  /// Trois écrans du jeu, pris pendant une vraie partie (`tool/tuto-jeux/ecrans.py`).
-  List<String> get ecrans => [for (var i = 1; i <= 3; i++) 'assets/jeux/ecrans/ecran-$id-$i.webp'];
+  /// Trois écrans du jeu, pris pendant une vraie partie (`tool/tuto-jeux/ecrans.py`) ; vide tant qu'ils n'existent pas.
+  List<String> get ecrans => !jeuxAvecEcrans.contains(id) ? const [] : [for (var i = 1; i <= 3; i++) 'assets/jeux/ecrans/ecran-$id-$i.webp'];
 }
 
 /// `assets/jeux/affiches/affiche-<id>.webp`

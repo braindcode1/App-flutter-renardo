@@ -272,6 +272,7 @@ class EcransDuJeu extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l = jeu.ecrans;
+    if (l.isEmpty) return const SizedBox.shrink();
     return SizedBox(
       height: 262,
       child: ListView.builder(
