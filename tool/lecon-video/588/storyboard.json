@@ -1,0 +1,85 @@
+{
+ "num": 588,
+ "titre": "Je prépare mon entrée en 6e",
+ "matiere": "Apprendre à apprendre",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 588",
+   "texte": "De l'école au collège, il y a un pont : viens, on le traverse ensemble !",
+   "image": "assets/images/apprendre/cours-588.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "au",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Je prépare mon entrée en 6e"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Ce qui change",
+   "texte": "Au collège, j'ai plusieurs professeurs et je change de salle.",
+   "image": "assets/images/apprendre/cours-588.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plusieurs",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "professeurs",
+     "y": 0.8,
+     "liste": [
+      [
+       "plusieurs professeurs",
+       "professeurs"
+      ],
+      [
+       "plusieurs salles",
+       "salle"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Si je suis perdu",
+   "texte": "Si je suis perdu, je demande à un adulte.",
+   "image": "assets/images/apprendre/cours-588.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "adulte",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "demande",
+     "texte": "Je demande à un adulte",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

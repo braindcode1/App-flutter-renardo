@@ -1,0 +1,85 @@
+{
+ "num": 421,
+ "titre": "J'écris une petite histoire",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 421",
+   "texte": "Une carte, une croix rouge… et si on écrivait l'aventure ensemble ?",
+   "image": "assets/images/francais/cours-421.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "une",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "J'écris une petite histoire"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le début et le milieu",
+   "texte": "Au début, je présente mon héros. Ensuite, un problème arrive.",
+   "image": "assets/images/francais/cours-421.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "problème",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "héros",
+     "y": 0.8,
+     "liste": [
+      [
+       "1. mon héros",
+       "héros"
+      ],
+      [
+       "2. un problème",
+       "problème"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La fin",
+   "texte": "À la fin, il trouve une solution. Et voilà mon histoire !",
+   "image": "assets/images/francais/cours-421.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "voilà",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "solution",
+     "texte": "3. une solution",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

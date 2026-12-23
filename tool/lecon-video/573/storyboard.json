@@ -1,0 +1,78 @@
+{
+ "num": 573,
+ "titre": "L'image animée",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 573",
+   "texte": "Un dessin, puis un autre, puis un autre… et mon oiseau s'envole !",
+   "image": "assets/images/art/cours-573.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "puis",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "L'image animée"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un petit peu à chaque page",
+   "texte": "Je dessine un ballon, puis je le déplace un tout petit peu à chaque page.",
+   "image": "lecon-573-ballon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dessine",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "déplace",
+     "texte": "Un petit déplacement",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ça bouge !",
+   "texte": "Quand les pages défilent, mon ballon rebondit !",
+   "image": "lecon-573-ballon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rebondit",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rebondit",
+     "texte": "Mon ballon rebondit !",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "num": 436,
+ "titre": "Les temps du récit",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 436",
+   "texte": "Un décor peint derrière, un héros qui court devant : deux temps, un récit !",
+   "image": "assets/images/francais/cours-436.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "peint",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Les temps du récit"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'imparfait",
+   "texte": "La forêt dormait, le vent soufflait : l'imparfait peint le décor.",
+   "image": "lecon-436-foret",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dormait",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'imparfait",
+     "texte": "Imparfait : le décor",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "dormait",
+     "y": 0.8,
+     "liste": [
+      [
+       "dormait",
+       "dormait"
+      ],
+      [
+       "soufflait",
+       "soufflait"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le passé simple",
+   "texte": "Soudain, une branche craqua : le passé simple lance l'action.",
+   "image": "lecon-436-foret",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Soudain",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "craqua",
+     "texte": "craqua",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "simple",
+     "texte": "Passé simple : l'action",
+     "x": 0.04,
+     "y": 0.2,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

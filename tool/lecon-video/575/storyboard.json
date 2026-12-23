@@ -1,0 +1,85 @@
+{
+ "num": 575,
+ "titre": "L'art de l'Antiquité",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 575",
+   "texte": "Un vase, des petits cailloux, une statue sans bras : enquête antique !",
+   "image": "assets/images/art/cours-575.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "des",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "L'art de l'Antiquité"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le vase et la mosaïque",
+   "texte": "Le vase grec raconte une histoire. La mosaïque assemble de petites pierres.",
+   "image": "assets/images/art/cours-575.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "histoire",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "vase",
+     "y": 0.8,
+     "liste": [
+      [
+       "un vase grec",
+       "vase"
+      ],
+      [
+       "une mosaïque",
+       "mosaïque"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La statue",
+   "texte": "Et la statue antique était souvent peinte !",
+   "image": "lecon-575-statue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "peinte",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "peinte",
+     "texte": "Souvent peinte !",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

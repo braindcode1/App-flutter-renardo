@@ -1,0 +1,93 @@
+{
+ "num": 589,
+ "titre": "Plusieurs professeurs, un seul agenda",
+ "matiere": "Apprendre à apprendre",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 589",
+   "texte": "Maths, histoire, anglais… Mon agenda retient tout, et moi, je respire !",
+   "image": "assets/images/apprendre/cours-589.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "anglais",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Plusieurs professeurs, un seul agenda"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Ce que je note",
+   "texte": "Je note la matière, le travail et la page, au jour où il faut le rendre.",
+   "image": "assets/images/apprendre/cours-589.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "note",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "matière",
+     "y": 0.8,
+     "liste": [
+      [
+       "la matière",
+       "matière"
+      ],
+      [
+       "le travail",
+       "travail"
+      ],
+      [
+       "la page",
+       "page"
+      ],
+      [
+       "le bon jour",
+       "jour"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Chaque soir",
+   "texte": "Chaque soir, je regarde mon agenda.",
+   "image": "assets/images/apprendre/cours-589.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "agenda",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "soir",
+     "texte": "Je regarde mon agenda",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

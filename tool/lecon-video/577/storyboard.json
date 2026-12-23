@@ -1,0 +1,85 @@
+{
+ "num": 577,
+ "titre": "Exposer une œuvre",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 577",
+   "texte": "Chut, l'exposition ouvre ! Où vais-je accrocher mon chef-d'œuvre ?",
+   "image": "assets/images/art/cours-577.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ouvre",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Exposer une œuvre"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Je choisis la place",
+   "texte": "Pour exposer mon œuvre, je choisis un mur clair et une lumière douce.",
+   "image": "assets/images/art/cours-577.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mur",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "mur",
+     "y": 0.8,
+     "liste": [
+      [
+       "un mur clair",
+       "mur"
+      ],
+      [
+       "une lumière douce",
+       "lumière"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le cartel",
+   "texte": "Puis j'écris son titre sur un cartel.",
+   "image": "assets/images/art/cours-577.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cartel",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cartel",
+     "texte": "Le cartel : la petite étiquette",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "num": 478,
+ "titre": "What are you doing ?",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 478",
+   "texte": "Regarde par la fenêtre : qui court, qui saute, qui lit ? Dis-le en anglais !",
+   "image": "assets/images/anglais/cours-478.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "la",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "What are you doing ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "What are you doing?",
+   "texte": "What are you doing? I'm reading. She is playing. They are running.",
+   "image": "assets/images/anglais/cours-478.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "What",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "reading",
+     "y": 0.05,
+     "liste": [
+      [
+       "I'm reading",
+       "reading"
+      ],
+      [
+       "She is playing",
+       "playing"
+      ],
+      [
+       "They are running",
+       "running"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le verbe en -ing",
+   "texte": "Pour parler de maintenant, je mets le verbe en i, n, g.",
+   "image": "assets/images/anglais/cours-478.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "g",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "maintenant",
+     "texte": "am / is / are",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "verbe",
+     "texte": "verbe + -ing",
+     "x": 0.04,
+     "y": 0.2,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

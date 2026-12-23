@@ -1,0 +1,89 @@
+{
+ "num": 409,
+ "titre": "Le point et la majuscule",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 409",
+   "texte": "Ma phrase est un petit train : la grande lettre devant, le point derrière !",
+   "image": "assets/images/francais/cours-409.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "est",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Le point et la majuscule"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Au début",
+   "texte": "Ma phrase commence par une majuscule.",
+   "image": "assets/images/francais/cours-409.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "majuscule",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "majuscule",
+     "texte": "Majuscule au début",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À la fin",
+   "texte": "À la fin, je mets un point et je respire. Puis une autre phrase commence.",
+   "image": "assets/images/francais/cours-409.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "commence",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "point",
+     "y": 0.8,
+     "liste": [
+      [
+       "un point",
+       "point"
+      ],
+      [
+       "je respire",
+       "respire"
+      ],
+      [
+       "autre phrase",
+       "autre"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

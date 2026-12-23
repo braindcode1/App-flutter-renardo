@@ -1,0 +1,85 @@
+{
+ "num": 432,
+ "titre": "Le théâtre : jouer un dialogue",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 432",
+   "texte": "Trois coups, le rideau se lève… et les mots deviennent des gestes !",
+   "image": "assets/images/francais/cours-432.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "le",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Le théâtre : jouer un dialogue"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Dire et jouer",
+   "texte": "Au théâtre, je dis les répliques et je joue les didascalies.",
+   "image": "assets/images/francais/cours-432.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "joue",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "répliques",
+     "y": 0.8,
+     "liste": [
+      [
+       "je dis : répliques",
+       "répliques"
+      ],
+      [
+       "je joue : didascalies",
+       "didascalies"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Mes gestes",
+   "texte": "Mes gestes racontent autant que les mots.",
+   "image": "assets/images/francais/cours-432.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mots",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gestes",
+     "texte": "Mes gestes racontent",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

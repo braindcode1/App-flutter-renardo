@@ -1,0 +1,82 @@
+{
+ "num": 572,
+ "titre": "Le musée imaginaire",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 572",
+   "texte": "Des cadres vides et toute l'histoire du monde : à toi de les remplir !",
+   "image": "assets/images/art/cours-572.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vides",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Le musée imaginaire"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Dans l'ordre du temps",
+   "texte": "Dans mon musée imaginaire, je range les œuvres dans le temps : Lascaux, la Vénus de Milo, La Joconde, Monet, Matisse.",
+   "image": "assets/images/art/cours-572.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "range",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "temps",
+     "texte": "Du plus ancien au plus récent",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "Lascaux",
+     "y": 0.8,
+     "liste": [
+      [
+       "Lascaux",
+       "Lascaux"
+      ],
+      [
+       "Vénus de Milo",
+       "Vénus"
+      ],
+      [
+       "La Joconde",
+       "Joconde"
+      ],
+      [
+       "Monet",
+       "Monet"
+      ],
+      [
+       "Matisse",
+       "Matisse"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

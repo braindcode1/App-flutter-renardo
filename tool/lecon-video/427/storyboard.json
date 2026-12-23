@@ -1,0 +1,104 @@
+{
+ "num": 427,
+ "titre": "Lire un article de presse",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 427",
+   "texte": "Qui, quoi, où, quand, pourquoi : cinq questions pour lire le journal !",
+   "image": "assets/images/francais/cours-427.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "où",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Lire un article de presse"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Cinq questions",
+   "texte": "Pour lire un article, je pose cinq questions : qui, quoi, où, quand et pourquoi.",
+   "image": "assets/images/francais/cours-427.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cinq",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "qui",
+     "y": 0.8,
+     "liste": [
+      [
+       "qui ?",
+       "qui"
+      ],
+      [
+       "quoi ?",
+       "quoi"
+      ],
+      [
+       "où ?",
+       "où"
+      ],
+      [
+       "quand ?",
+       "quand"
+      ],
+      [
+       "pourquoi ?",
+       "pourquoi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La date et la source",
+   "texte": "Puis je regarde la date et la source.",
+   "image": "assets/images/francais/cours-427.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "source",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "date",
+     "y": 0.8,
+     "liste": [
+      [
+       "la date",
+       "date"
+      ],
+      [
+       "la source",
+       "source"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

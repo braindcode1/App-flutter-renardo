@@ -1,0 +1,104 @@
+{
+ "num": 484,
+ "titre": "Mi día : ma journée",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 484",
+   "texte": "Me levanto, desayuno… Raconte ta journée au rythme de l'horloge !",
+   "image": "assets/images/espagnol/cours-484.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "desayuno",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Mi día : ma journée"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Por la mañana",
+   "texte": "Me levanto a las siete. Desayuno y voy al colegio.",
+   "image": "assets/images/espagnol/cours-484.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "levanto",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "siete",
+     "texte": "a las siete = à 7 h",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "levanto",
+     "y": 0.2,
+     "liste": [
+      [
+       "me levanto",
+       "levanto"
+      ],
+      [
+       "voy al colegio",
+       "colegio"
+      ],
+      [
+       "desayuno",
+       "Desayuno"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Por la noche",
+   "texte": "Por la noche, ceno y me acuesto. Voilà ma journée en espagnol !",
+   "image": "assets/images/espagnol/cours-484.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "acuesto",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "ceno",
+     "y": 0.8,
+     "liste": [
+      [
+       "ceno",
+       "ceno"
+      ],
+      [
+       "me acuesto",
+       "acuesto"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

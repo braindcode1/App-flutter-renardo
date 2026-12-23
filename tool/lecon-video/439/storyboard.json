@@ -1,0 +1,92 @@
+{
+ "num": 439,
+ "titre": "D'où viennent nos mots ?",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 439",
+   "texte": "Creuse sous les mots : tu trouveras du latin et du grec !",
+   "image": "assets/images/francais/cours-439.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "les",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "D'où viennent nos mots ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Latin et grec",
+   "texte": "Beaucoup de mots français viennent du latin ou du grec.",
+   "image": "assets/images/francais/cours-439.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "latin",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "latin",
+     "y": 0.8,
+     "liste": [
+      [
+       "latin",
+       "latin"
+      ],
+      [
+       "grec",
+       "grec"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Télé + phone",
+   "texte": "Télé veut dire loin, phone veut dire voix : téléphone !",
+   "image": "assets/images/francais/cours-439.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "téléphone",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Télé",
+     "y": 0.8,
+     "liste": [
+      [
+       "télé = loin",
+       "Télé"
+      ],
+      [
+       "phone = voix",
+       "phone"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

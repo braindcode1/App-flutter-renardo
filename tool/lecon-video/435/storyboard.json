@@ -1,0 +1,74 @@
+{
+ "num": 435,
+ "titre": "Phrase simple, phrase complexe : les propositions",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 435",
+   "texte": "Deux wagons, un crochet : voilà une phrase complexe prête à partir !",
+   "image": "assets/images/francais/cours-435.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "un",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Phrase simple, phrase complexe : les propositions"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les propositions",
+   "texte": "Je compte les verbes conjugués pour trouver les propositions : juxtaposées, coordonnées ou subordonnées.",
+   "image": "assets/images/francais/cours-435.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compte",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "verbes",
+     "texte": "Je compte les verbes",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "juxtaposées",
+     "y": 0.8,
+     "liste": [
+      [
+       "juxtaposées",
+       "juxtaposées"
+      ],
+      [
+       "coordonnées",
+       "coordonnées"
+      ],
+      [
+       "subordonnées",
+       "subordonnées"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

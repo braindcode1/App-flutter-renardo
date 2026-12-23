@@ -1,0 +1,92 @@
+{
+ "num": 574,
+ "titre": "Ressembler ou inventer ?",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 574",
+   "texte": "Un arbre bleu ? Pourquoi pas ! L'artiste a le droit de choisir.",
+   "image": "assets/images/art/cours-574.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bleu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Ressembler ou inventer ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Deux artistes",
+   "texte": "Dürer peint un lièvre presque vrai. Franz Marc peint des chevaux bleus.",
+   "image": "lecon-574-tableaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bleus",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Dürer",
+     "y": 0.8,
+     "liste": [
+      [
+       "Dürer : un lièvre",
+       "Dürer"
+      ],
+      [
+       "Franz Marc : chevaux bleus",
+       "Marc"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'artiste choisit",
+   "texte": "Ressembler ou inventer : c'est l'artiste qui choisit.",
+   "image": "lecon-574-tableaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "choisit",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Ressembler",
+     "y": 0.8,
+     "liste": [
+      [
+       "ressembler",
+       "Ressembler"
+      ],
+      [
+       "inventer",
+       "inventer"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

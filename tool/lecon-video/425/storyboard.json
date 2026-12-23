@@ -1,0 +1,100 @@
+{
+ "num": 425,
+ "titre": "Expliquer par écrit",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 425",
+   "texte": "Pour expliquer ta cabane, imagine un ami qui ne l'a jamais vue !",
+   "image": "assets/images/francais/cours-425.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ta",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Expliquer par écrit"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Mon plan",
+   "texte": "Pour bien expliquer, je donne un titre, le matériel, puis les étapes dans l'ordre.",
+   "image": "assets/images/francais/cours-425.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "titre",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "titre",
+     "y": 0.8,
+     "liste": [
+      [
+       "titre",
+       "titre"
+      ],
+      [
+       "matériel",
+       "matériel"
+      ],
+      [
+       "étapes",
+       "étapes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Une étape",
+   "texte": "Une étape, une action, un verbe précis.",
+   "image": "assets/images/francais/cours-425.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "précis",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "étape",
+     "y": 0.8,
+     "liste": [
+      [
+       "1 étape",
+       "étape"
+      ],
+      [
+       "1 action",
+       "action"
+      ],
+      [
+       "1 verbe précis",
+       "verbe"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "num": 418,
+ "titre": "Le futur et l'imparfait",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 418",
+   "texte": "Quand j'étais petit, je rampais. Quand je serai grand, je volerai… en avion !",
+   "image": "assets/images/francais/cours-418.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "petit",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Le futur et l'imparfait"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Avant : l'imparfait",
+   "texte": "Avant, je jouais, tu jouais, il jouait.",
+   "image": "assets/images/francais/cours-418.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Avant",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Avant",
+     "texte": "Avant",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "jouais",
+     "y": 0.8,
+     "liste": [
+      [
+       "je jouais",
+       "jouais"
+      ],
+      [
+       "tu jouais",
+       "jouais@2"
+      ],
+      [
+       "il jouait",
+       "jouait"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Plus tard : le futur",
+   "texte": "Plus tard, je jouerai, tu joueras, il jouera. La fin du verbe dit le moment.",
+   "image": "assets/images/francais/cours-418.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fin",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Plus",
+     "texte": "Plus tard",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "jouerai",
+     "y": 0.8,
+     "liste": [
+      [
+       "je jouerai",
+       "jouerai"
+      ],
+      [
+       "tu joueras",
+       "joueras"
+      ],
+      [
+       "il jouera",
+       "jouera"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

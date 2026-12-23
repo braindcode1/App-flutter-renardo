@@ -1,0 +1,104 @@
+{
+ "num": 492,
+ "titre": "Me presento : mon portrait complet",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 492",
+   "texte": "Un cadre vide t'attend : dessine ton portrait… avec des mots espagnols !",
+   "image": "assets/images/espagnol/cours-492.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vide",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Me presento : mon portrait complet"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Me llamo Alba",
+   "texte": "Me llamo Alba y tengo once años. Vivo en Francia. Soy curiosa.",
+   "image": "assets/images/espagnol/cours-492.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "llamo",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "llamo",
+     "texte": "Me llamo Alba",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "once",
+     "y": 0.8,
+     "liste": [
+      [
+       "once años",
+       "once"
+      ],
+      [
+       "en Francia",
+       "Francia"
+      ],
+      [
+       "curiosa",
+       "curiosa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Me gusta",
+   "texte": "Me gusta leer, pero no me gusta correr. ¿Y tú?",
+   "image": "assets/images/espagnol/cours-492.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tú",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "leer",
+     "y": 0.8,
+     "liste": [
+      [
+       "me gusta leer",
+       "leer"
+      ],
+      [
+       "no me gusta correr",
+       "correr"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

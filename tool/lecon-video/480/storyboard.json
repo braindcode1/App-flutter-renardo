@@ -1,0 +1,101 @@
+{
+ "num": 480,
+ "titre": "Heroes and legends",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 480",
+   "texte": "Un arc, une épée, un château dans la brume… Who is your hero?",
+   "image": "assets/images/anglais/cours-480.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "une",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Heroes and legends"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Robin Hood",
+   "texte": "Robin Hood lives in Sherwood Forest. He has a bow and arrows.",
+   "image": "lecon-480-arc",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bow",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Robin",
+     "texte": "Robin Hood",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "bow",
+     "y": 0.8,
+     "liste": [
+      [
+       "a bow = un arc",
+       "bow"
+      ],
+      [
+       "arrows = des flèches",
+       "arrows"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "He is brave",
+   "texte": "He is brave, and he helps poor people.",
+   "image": "assets/images/anglais/cours-480.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "people",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "brave",
+     "texte": "brave = courageux",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "helps",
+     "texte": "he helps = il aide",
+     "x": 0.04,
+     "y": 0.2,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

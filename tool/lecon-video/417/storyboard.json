@@ -1,0 +1,94 @@
+{
+ "num": 417,
+ "titre": "a ou à ? et ou est ?",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 417",
+   "texte": "Deux mots jumeaux à l'oreille, mais pas dans le cahier : ouvre l'œil !",
+   "image": "assets/images/francais/cours-417.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jumeaux",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "a ou à ? et ou est ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "a = avait",
+   "texte": "Si je peux dire avait, j'écris a sans accent.",
+   "image": "assets/images/francais/cours-417.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "avait",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "avait",
+     "texte": "a = avait",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "a",
+     "texte": "sans accent",
+     "x": 0.04,
+     "y": 0.2,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "est = était",
+   "texte": "Si je peux dire était, j'écris est, le verbe être. Sinon, je réfléchis encore !",
+   "image": "assets/images/francais/cours-417.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "réfléchis",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "était",
+     "texte": "est = était",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "verbe",
+     "texte": "verbe être",
+     "x": 0.04,
+     "y": 0.2,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

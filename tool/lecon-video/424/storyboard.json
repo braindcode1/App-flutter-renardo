@@ -1,0 +1,85 @@
+{
+ "num": 424,
+ "titre": "Les héros et les héroïnes",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 424",
+   "texte": "Une cape ? Pas besoin ! Ce sont ses choix qui font le héros.",
+   "image": "assets/images/francais/cours-424.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Pas",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Les héros et les héroïnes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Il fait des choix",
+   "texte": "Un héros peut avoir peur, mais il fait des choix.",
+   "image": "assets/images/francais/cours-424.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "choix",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "peur",
+     "y": 0.8,
+     "liste": [
+      [
+       "il a peur",
+       "peur"
+      ],
+      [
+       "il choisit",
+       "choix"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je cherche des preuves",
+   "texte": "Je cherche dans le texte ce qui le prouve.",
+   "image": "assets/images/francais/cours-424.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "prouve",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "prouve",
+     "texte": "Une preuve dans le texte",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

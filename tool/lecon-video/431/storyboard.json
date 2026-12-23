@@ -1,0 +1,86 @@
+{
+ "num": 431,
+ "titre": "Les monstres des récits d'aventures",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 431",
+   "texte": "Chut, le dragon dort… Mais à quoi sert-il donc dans cette histoire ?",
+   "image": "assets/images/francais/cours-431.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dragon",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Les monstres des récits d'aventures"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Il montre le courage",
+   "texte": "Le monstre barre la route du héros et montre son courage.",
+   "image": "assets/images/francais/cours-431.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "barre",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "barre",
+     "texte": "Il barre la route",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "courage",
+     "texte": "Le héros est courageux",
+     "x": 0.04,
+     "y": 0.2,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Il nous apprend",
+   "texte": "Parfois, il nous apprend à ne pas juger sur l'apparence.",
+   "image": "assets/images/francais/cours-431.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'apparence",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "juger",
+     "texte": "Ne pas juger trop vite",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

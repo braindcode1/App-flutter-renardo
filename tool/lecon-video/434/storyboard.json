@@ -1,0 +1,92 @@
+{
+ "num": 434,
+ "titre": "Résumer un texte",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 434",
+   "texte": "Un grand texte entre dans l'entonnoir… il en sort trois phrases !",
+   "image": "assets/images/francais/cours-434.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "texte",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Résumer un texte"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'essentiel",
+   "texte": "Pour résumer, je garde l'essentiel et j'enlève les détails.",
+   "image": "assets/images/francais/cours-434.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "j'enlève",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "l'essentiel",
+     "y": 0.8,
+     "liste": [
+      [
+       "je garde l'essentiel",
+       "l'essentiel"
+      ],
+      [
+       "j'enlève les détails",
+       "détails"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Avec mes mots",
+   "texte": "J'écris avec mes propres mots, sans donner mon avis.",
+   "image": "assets/images/francais/cours-434.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "avis",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "propres",
+     "y": 0.8,
+     "liste": [
+      [
+       "mes propres mots",
+       "propres"
+      ],
+      [
+       "sans mon avis",
+       "avis"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

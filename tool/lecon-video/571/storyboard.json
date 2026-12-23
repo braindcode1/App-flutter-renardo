@@ -1,0 +1,85 @@
+{
+ "num": 571,
+ "titre": "La perspective",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 571",
+   "texte": "Regarde cette route : elle devient toute fine et disparaît à l'horizon !",
+   "image": "assets/images/art/cours-571.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "route",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "La perspective"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Loin, c'est petit",
+   "texte": "Plus c'est loin, plus je dessine petit.",
+   "image": "assets/images/art/cours-571.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "petit",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "loin",
+     "texte": "Loin = petit",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le point de fuite",
+   "texte": "Les bords de la route se rejoignent au point de fuite, sur la ligne d'horizon.",
+   "image": "assets/images/art/cours-571.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "point",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "point",
+     "y": 0.8,
+     "liste": [
+      [
+       "point de fuite",
+       "point"
+      ],
+      [
+       "ligne d'horizon",
+       "ligne"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

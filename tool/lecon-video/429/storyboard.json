@@ -1,0 +1,96 @@
+{
+ "num": 429,
+ "titre": "Je présente un exposé",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 429",
+   "texte": "Respire, souris, regarde ton public : c'est toi le spécialiste !",
+   "image": "assets/images/francais/cours-429.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "regarde",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Je présente un exposé"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Je prépare",
+   "texte": "Je prépare mon plan et mes mots-clés.",
+   "image": "assets/images/francais/cours-429.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plan",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "plan",
+     "y": 0.8,
+     "liste": [
+      [
+       "mon plan",
+       "plan"
+      ],
+      [
+       "mes mots-clés",
+       "mots-clés"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je présente",
+   "texte": "Je me tiens droit, je regarde le public et je parle lentement. Je peux le faire !",
+   "image": "assets/images/francais/cours-429.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "faire",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "droit",
+     "y": 0.8,
+     "liste": [
+      [
+       "droit",
+       "droit"
+      ],
+      [
+       "je regarde",
+       "regarde"
+      ],
+      [
+       "lentement",
+       "lentement"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

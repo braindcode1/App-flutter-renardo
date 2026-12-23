@@ -1,0 +1,108 @@
+{
+ "num": 489,
+ "titre": "Ayer… je raconte au passé",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 489",
+   "texte": "Ayer… j'ouvre ma valise à souvenirs, et je raconte en espagnol !",
+   "image": "assets/images/espagnol/cours-489.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ma",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Ayer… je raconte au passé"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Ayer…",
+   "texte": "Ayer fui al parque, jugué con mi prima y comí un helado.",
+   "image": "lecon-489-parc",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Ayer",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Ayer",
+     "texte": "Ayer = hier",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "fui",
+     "y": 0.8,
+     "liste": [
+      [
+       "fui",
+       "fui"
+      ],
+      [
+       "jugué",
+       "jugué"
+      ],
+      [
+       "comí",
+       "comí"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Hier…",
+   "texte": "Hier, je suis allé au parc, j'ai joué et j'ai mangé une glace.",
+   "image": "lecon-489-parc",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "glace",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "allé",
+     "y": 0.8,
+     "liste": [
+      [
+       "je suis allé",
+       "allé"
+      ],
+      [
+       "j'ai joué",
+       "joué"
+      ],
+      [
+       "j'ai mangé",
+       "mangé"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

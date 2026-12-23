@@ -1,0 +1,89 @@
+{
+ "num": 491,
+ "titre": "Madrid, México, Buenos Aires",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 491",
+   "texte": "Tres ciudades, tres plazas : prépare ton passeport imaginaire !",
+   "image": "assets/images/espagnol/cours-491.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tres",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Madrid, México, Buenos Aires"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Tres ciudades",
+   "texte": "Madrid está en España. Ciudad de México está en México. Buenos Aires está en Argentina.",
+   "image": "assets/images/espagnol/cours-491.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Madrid",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Madrid",
+     "y": 0.8,
+     "liste": [
+      [
+       "Madrid",
+       "Madrid"
+      ],
+      [
+       "México",
+       "México"
+      ],
+      [
+       "Buenos Aires",
+       "Buenos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "On y parle espagnol",
+   "texte": "On y parle espagnol !",
+   "image": "assets/images/espagnol/cours-491.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "espagnol",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "espagnol",
+     "texte": "On y parle espagnol",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

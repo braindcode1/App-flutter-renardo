@@ -1,0 +1,93 @@
+{
+ "num": 419,
+ "titre": "Il, elle, le, lui : à qui parle-t-on ?",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 419",
+   "texte": "Qui se cache derrière « il » ou « lui » ? Prends ta loupe, détective !",
+   "image": "assets/images/francais/cours-419.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cache",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Il, elle, le, lui : à qui parle-t-on ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'histoire",
+   "texte": "Zoé trouve un chaton. Elle le caresse et lui donne de l'eau.",
+   "image": "assets/images/francais/cours-419.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "caresse",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Zoé",
+     "texte": "Zoé",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "chaton",
+     "texte": "un chaton",
+     "x": 0.04,
+     "y": 0.2,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Qui est qui ?",
+   "texte": "Elle, c'est Zoé. Le et lui, c'est le chaton.",
+   "image": "assets/images/francais/cours-419.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chaton",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Zoé",
+     "y": 0.05,
+     "liste": [
+      [
+       "elle = Zoé",
+       "Zoé"
+      ],
+      [
+       "le, lui = le chaton",
+       "chaton"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

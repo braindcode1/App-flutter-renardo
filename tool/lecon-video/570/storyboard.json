@@ -1,0 +1,89 @@
+{
+ "num": 570,
+ "titre": "Raconter avec des images",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 570",
+   "texte": "Trois cases, un crayon, et voilà : mon histoire tient dans ma poche !",
+   "image": "assets/images/art/cours-570.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "un",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Raconter avec des images"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Trois cases",
+   "texte": "Une case pour avant, une pour pendant, une pour après.",
+   "image": "assets/images/art/cours-570.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "avant",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "avant",
+     "y": 0.8,
+     "liste": [
+      [
+       "1. avant",
+       "avant"
+      ],
+      [
+       "2. pendant",
+       "pendant"
+      ],
+      [
+       "3. après",
+       "après"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Entre les images",
+   "texte": "Entre les images, c'est toi, lecteur, qui imagines la suite.",
+   "image": "assets/images/art/cours-570.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "suite",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "imagines",
+     "texte": "Tu imagines la suite",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

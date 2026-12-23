@@ -1,0 +1,93 @@
+{
+ "num": 413,
+ "titre": "Le pluriel des noms et des adjectifs",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 413",
+   "texte": "Un ballon rouge, trois ballons rouges : le s aime voyager en famille !",
+   "image": "assets/images/francais/cours-413.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rouge",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Le pluriel des noms et des adjectifs"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un ou plusieurs ?",
+   "texte": "Un ballon rouge, trois ballons rouges.",
+   "image": "assets/images/francais/cours-413.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trois",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Un",
+     "texte": "un ballon rouge",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "trois",
+     "texte": "trois ballons rouges",
+     "x": 0.04,
+     "y": 0.2,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le s du pluriel",
+   "texte": "Le nom et l'adjectif prennent tous les deux un s, même si on ne l'entend pas.",
+   "image": "assets/images/francais/cours-413.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'entend",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "nom",
+     "y": 0.8,
+     "liste": [
+      [
+       "nom + s",
+       "nom"
+      ],
+      [
+       "adjectif + s",
+       "l'adjectif"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "num": 420,
+ "titre": "Préfixes et suffixes",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 420",
+   "texte": "Des morceaux de mots à emboîter, comme des briques : on construit !",
+   "image": "assets/images/francais/cours-420.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "de",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Préfixes et suffixes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Devant et derrière",
+   "texte": "Un préfixe se met devant, un suffixe se met derrière.",
+   "image": "assets/images/francais/cours-420.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "devant",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "préfixe",
+     "y": 0.8,
+     "liste": [
+      [
+       "préfixe devant",
+       "préfixe"
+      ],
+      [
+       "suffixe derrière",
+       "suffixe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je construis",
+   "texte": "Relire, démonter, danseur : je construis des mots comme avec des briques.",
+   "image": "assets/images/francais/cours-420.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "briques",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Relire",
+     "y": 0.8,
+     "liste": [
+      [
+       "re + lire",
+       "Relire"
+      ],
+      [
+       "dé + monter",
+       "démonter"
+      ],
+      [
+       "dans + eur",
+       "danseur"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "num": 412,
+ "titre": "Devant m, b, p",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 412",
+   "texte": "Devant m, b et p, le n s'en va et le m prend sa place !",
+   "image": "assets/images/francais/cours-412.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "b",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Devant m, b, p"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La règle",
+   "texte": "Devant les lettres m, b et p, j'écris un m à la place du n.",
+   "image": "assets/images/francais/cours-412.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "place",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "m",
+     "texte": "m devant m, b, p",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les exemples",
+   "texte": "Tambour, lampe, timbre, pompier. Mais bonbon garde son n !",
+   "image": "assets/images/francais/cours-412.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bonbon",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bonbon",
+     "texte": "Exception : bonbon",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "tambour",
+     "y": 0.8,
+     "liste": [
+      [
+       "tambour",
+       "tambour"
+      ],
+      [
+       "timbre",
+       "timbre"
+      ],
+      [
+       "pompier",
+       "pompier"
+      ],
+      [
+       "lampe",
+       "lampe"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

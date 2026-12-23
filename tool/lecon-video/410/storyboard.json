@@ -1,0 +1,89 @@
+{
+ "num": 410,
+ "titre": "J'écris en attaché",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 410",
+   "texte": "En attaché, les lettres se tiennent par la main sans se lâcher !",
+   "image": "assets/images/francais/cours-410.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "les",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "J'écris en attaché"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les lettres se tiennent",
+   "texte": "En attaché, les lettres se tiennent.",
+   "image": "assets/images/francais/cours-410.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tiennent",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "attaché",
+     "texte": "En attaché",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je m'applique",
+   "texte": "Je regarde leur hauteur, je suis le bon sens, et j'écris lentement.",
+   "image": "assets/images/francais/cours-410.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lentement",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "hauteur",
+     "y": 0.8,
+     "liste": [
+      [
+       "la hauteur",
+       "hauteur"
+      ],
+      [
+       "le bon sens",
+       "sens"
+      ],
+      [
+       "lentement",
+       "lentement"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

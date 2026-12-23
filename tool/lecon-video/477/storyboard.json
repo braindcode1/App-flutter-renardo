@@ -1,0 +1,86 @@
+{
+ "num": 477,
+ "titre": "Welcome to my school",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 477",
+   "texte": "Welcome! Pousse la porte : aujourd'hui, on visite le collège en anglais !",
+   "image": "assets/images/anglais/cours-477.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "la",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Welcome to my school"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Welcome!",
+   "texte": "Welcome to my school! I have maths on Monday.",
+   "image": "assets/images/anglais/cours-477.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Welcome",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "maths",
+     "texte": "I have maths",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "Monday",
+     "texte": "on Monday = lundi",
+     "x": 0.04,
+     "y": 0.2,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "My favourite subject",
+   "texte": "My favourite subject is science. Et toi, quelle est ta matière préférée ?",
+   "image": "assets/images/anglais/cours-477.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "toi",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "science",
+     "texte": "science = les sciences",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "num": 590,
+ "titre": "Prendre des notes",
+ "matiere": "Apprendre à apprendre",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 590",
+   "texte": "Écrire moins, retenir plus : le carnet secret des bons élèves !",
+   "image": "assets/images/apprendre/cours-590.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "retenir",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Prendre des notes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "J'écoute et je choisis",
+   "texte": "J'écoute, je choisis, puis j'écris les mots importants.",
+   "image": "assets/images/apprendre/cours-590.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "choisis",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "J'écoute",
+     "y": 0.8,
+     "liste": [
+      [
+       "j'écoute",
+       "J'écoute"
+      ],
+      [
+       "je choisis",
+       "choisis"
+      ],
+      [
+       "j'écris",
+       "j'écris"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je relis",
+   "texte": "Une idée par ligne. Le soir, je relis mes notes.",
+   "image": "assets/images/apprendre/cours-590.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "notes",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "idée",
+     "y": 0.8,
+     "liste": [
+      [
+       "une idée par ligne",
+       "idée"
+      ],
+      [
+       "je relis le soir",
+       "relis"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

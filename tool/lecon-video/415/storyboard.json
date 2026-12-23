@@ -1,0 +1,85 @@
+{
+ "num": 415,
+ "titre": "Ranger les mots : l'alphabet et le dictionnaire",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 415",
+   "texte": "A, b, c, d… Dans le dictionnaire, chaque mot a sa place bien rangée !",
+   "image": "assets/images/francais/cours-415.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "c",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Ranger les mots : l'alphabet et le dictionnaire"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'ordre de l'alphabet",
+   "texte": "Dans le dictionnaire, les mots suivent l'ordre de l'alphabet.",
+   "image": "assets/images/francais/cours-415.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'alphabet",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'ordre",
+     "texte": "A, B, C, D…",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La deuxième lettre",
+   "texte": "Si la première lettre est la même, je regarde la deuxième.",
+   "image": "assets/images/francais/cours-415.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deuxième",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "première",
+     "y": 0.8,
+     "liste": [
+      [
+       "1re lettre",
+       "première"
+      ],
+      [
+       "2e lettre",
+       "deuxième"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

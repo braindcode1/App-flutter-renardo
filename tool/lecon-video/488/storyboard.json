@@ -1,0 +1,93 @@
+{
+ "num": 488,
+ "titre": "Mi colegio",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 488",
+   "texte": "Matemáticas, ciencias, música… Et toi, quelle est ta matière préférée ?",
+   "image": "assets/images/espagnol/cours-488.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "música",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Mi colegio"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Mi colegio",
+   "texte": "En mi colegio hay un patio grande. Mi asignatura favorita es la música, porque es divertida.",
+   "image": "assets/images/espagnol/cours-488.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "favorita",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "patio",
+     "texte": "un patio grande",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "música",
+     "y": 0.8,
+     "liste": [
+      [
+       "la música",
+       "música"
+      ],
+      [
+       "es divertida",
+       "divertida"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "¿Y tú?",
+   "texte": "Et toi, laquelle préfères-tu ?",
+   "image": "assets/images/espagnol/cours-488.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "préfères-tu",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "toi",
+     "texte": "¿Y tú?",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

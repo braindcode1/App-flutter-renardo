@@ -1,0 +1,86 @@
+{
+ "num": 423,
+ "titre": "Le complément d'objet",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 423",
+   "texte": "Le verbe lance sa flèche… Qui ou quoi va-t-elle toucher ?",
+   "image": "assets/images/francais/cours-423.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lance",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Le complément d'objet"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Regarde quoi ?",
+   "texte": "Lina regarde quoi ? Un film : c'est le complément d'objet.",
+   "image": "assets/images/francais/cours-423.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "complément",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "quoi",
+     "texte": "Lina regarde quoi ?",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "film",
+     "texte": "Un film !",
+     "x": 0.04,
+     "y": 0.2,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je remplace",
+   "texte": "Je peux dire aussi : Lina le regarde.",
+   "image": "assets/images/francais/cours-423.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "regarde",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Lina",
+     "texte": "Lina le regarde.",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

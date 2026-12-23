@@ -1,0 +1,85 @@
+{
+ "num": 490,
+ "titre": "Leyendas de América",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 490",
+   "texte": "Lève les yeux : un lapin se cache sur la pleine lune ! Écoute sa légende.",
+   "image": "lecon-490-lune",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "yeux",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Leyendas de América"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Au Mexique, on raconte",
+   "texte": "Au Mexique, on raconte qu'un lapin généreux vit dans la lune.",
+   "image": "assets/images/espagnol/cours-490.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lune",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lapin",
+     "texte": "un lapin généreux",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "El conejo",
+   "texte": "El conejo está en la luna. Le vois-tu, les soirs de pleine lune ?",
+   "image": "lecon-490-lune",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lune",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "conejo",
+     "y": 0.8,
+     "liste": [
+      [
+       "el conejo = le lapin",
+       "conejo"
+      ],
+      [
+       "la luna = la lune",
+       "luna"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

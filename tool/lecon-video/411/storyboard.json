@@ -1,0 +1,92 @@
+{
+ "num": 411,
+ "titre": "Je dis un poème",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 411",
+   "texte": "Le rideau s'ouvre, la lune se lève… À toi de dire ton poème !",
+   "image": "assets/images/francais/cours-411.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "s'ouvre",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Je dis un poème"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Mon poème",
+   "texte": "Petite lune dans la nuit, tu veilles sur mon lit.",
+   "image": "assets/images/francais/cours-411.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lune",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "nuit",
+     "y": 0.8,
+     "liste": [
+      [
+       "nuit",
+       "nuit"
+      ],
+      [
+       "lit",
+       "lit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Mon poème",
+   "texte": "Le vent se tait sans bruit, et moi, je te souris.",
+   "image": "assets/images/francais/cours-411.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "souris",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "bruit",
+     "y": 0.8,
+     "liste": [
+      [
+       "bruit",
+       "bruit"
+      ],
+      [
+       "souris",
+       "souris"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

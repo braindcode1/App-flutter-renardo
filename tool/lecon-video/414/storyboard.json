@@ -1,0 +1,101 @@
+{
+ "num": 414,
+ "titre": "Le présent des verbes en -er",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 414",
+   "texte": "Je saute, tu sautes, nous sautons : à la corde, on conjugue en rythme !",
+   "image": "assets/images/francais/cours-414.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tu",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Le présent des verbes en -er"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Je conjugue",
+   "texte": "Je saute, tu sautes, il saute, nous sautons, vous sautez, ils sautent.",
+   "image": "assets/images/francais/cours-414.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nous",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "saute",
+     "y": 0.8,
+     "liste": [
+      [
+       "je saute",
+       "saute"
+      ],
+      [
+       "tu sautes",
+       "sautes"
+      ],
+      [
+       "il saute",
+       "saute@2"
+      ],
+      [
+       "nous sautons",
+       "sautons"
+      ],
+      [
+       "vous sautez",
+       "sautez"
+      ],
+      [
+       "ils sautent",
+       "sautent"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Qui fait l'action ?",
+   "texte": "J'écoute, puis je cherche qui fait l'action.",
+   "image": "assets/images/francais/cours-414.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'action",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cherche",
+     "texte": "Qui fait l'action ?",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "num": 437,
+ "titre": "Donner son avis et le défendre",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 437",
+   "texte": "Je ne suis pas d'accord… et je peux dire pourquoi, calmement !",
+   "image": "assets/images/francais/cours-437.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "suis",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Donner son avis et le défendre"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Mes raisons",
+   "texte": "Je pense que… D'abord, voici ma première raison. Ensuite, la deuxième, avec un exemple.",
+   "image": "assets/images/francais/cours-437.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "première",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pense",
+     "texte": "Je pense que…",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "première",
+     "y": 0.8,
+     "liste": [
+      [
+       "1re raison",
+       "première"
+      ],
+      [
+       "2e raison",
+       "deuxième"
+      ],
+      [
+       "un exemple",
+       "exemple"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "J'écoute",
+   "texte": "Et j'écoute les autres avec respect.",
+   "image": "assets/images/francais/cours-437.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "respect",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "respect",
+     "texte": "Avec respect",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

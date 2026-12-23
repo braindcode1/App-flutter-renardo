@@ -1,0 +1,100 @@
+{
+ "num": 483,
+ "titre": "¿Dónde está? Demander son chemin",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 483",
+   "texte": "Perdona, ¿dónde está la plaza? Je me suis trompé de rue !",
+   "image": "assets/images/espagnol/cours-483.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "está",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "¿Dónde está? Demander son chemin"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "¿Dónde está?",
+   "texte": "¿Dónde está la plaza? Sigue todo recto y gira a la derecha.",
+   "image": "assets/images/espagnol/cours-483.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Sigue",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Dónde",
+     "texte": "¿Dónde está la plaza?",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "todo",
+     "y": 0.8,
+     "liste": [
+      [
+       "todo recto",
+       "todo"
+      ],
+      [
+       "a la derecha",
+       "derecha"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "En français",
+   "texte": "Où est la place ? Continue tout droit et tourne à droite.",
+   "image": "assets/images/espagnol/cours-483.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "droite",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "droit",
+     "y": 0.8,
+     "liste": [
+      [
+       "tout droit",
+       "droit"
+      ],
+      [
+       "à droite",
+       "droite"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

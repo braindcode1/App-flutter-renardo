@@ -1,0 +1,89 @@
+{
+ "num": 481,
+ "titre": "London, New York, Sydney",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 481",
+   "texte": "London, New York, Sydney : trois villes, trois continents, une langue !",
+   "image": "assets/images/anglais/cours-481.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "York",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "London, New York, Sydney"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Three cities",
+   "texte": "London is in the United Kingdom. New York is in the United States. Sydney is in Australia.",
+   "image": "assets/images/anglais/cours-481.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "London",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "London",
+     "y": 0.8,
+     "liste": [
+      [
+       "London",
+       "London"
+      ],
+      [
+       "New York",
+       "New"
+      ],
+      [
+       "Sydney",
+       "Sydney"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Une langue",
+   "texte": "On y parle anglais.",
+   "image": "assets/images/anglais/cours-481.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "anglais",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "anglais",
+     "texte": "On y parle anglais",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

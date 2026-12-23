@@ -1,0 +1,93 @@
+{
+ "num": 407,
+ "titre": "Deux lettres, un seul son : ou, on, an, in",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 407",
+   "texte": "Deux lettres se donnent la main, et hop : elles font un seul son !",
+   "image": "assets/images/francais/cours-407.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "se",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Deux lettres, un seul son : ou, on, an, in"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un seul son",
+   "texte": "Deux lettres peuvent faire un seul son.",
+   "image": "assets/images/francais/cours-407.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seul",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Deux",
+     "texte": "2 lettres, 1 son",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "J'écoute",
+   "texte": "J'entends ou dans hibou, on dans savon, an dans ruban et in dans lapin.",
+   "image": "assets/images/francais/cours-407.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lapin",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "hibou",
+     "y": 0.05,
+     "liste": [
+      [
+       "ou : hibou",
+       "hibou"
+      ],
+      [
+       "on : savon",
+       "savon"
+      ],
+      [
+       "an : ruban",
+       "ruban"
+      ],
+      [
+       "in : lapin",
+       "lapin"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

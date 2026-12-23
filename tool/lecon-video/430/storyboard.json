@@ -1,0 +1,96 @@
+{
+ "num": 430,
+ "titre": "Les récits des origines",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 430",
+   "texte": "Comment le monde a-t-il commencé ? Partout, on a raconté des histoires !",
+   "image": "assets/images/francais/cours-430.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "monde",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Les récits des origines"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Au commencement",
+   "texte": "Dans beaucoup de récits des origines, le monde est d'abord vide ou mélangé.",
+   "image": "assets/images/francais/cours-430.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vide",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "vide",
+     "y": 0.8,
+     "liste": [
+      [
+       "vide",
+       "vide"
+      ],
+      [
+       "mélangé",
+       "mélangé"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le monde s'organise",
+   "texte": "Puis il s'organise : le ciel, la terre, la mer.",
+   "image": "assets/images/francais/cours-430.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ciel",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "ciel",
+     "y": 0.8,
+     "liste": [
+      [
+       "le ciel",
+       "ciel"
+      ],
+      [
+       "la terre",
+       "terre"
+      ],
+      [
+       "la mer",
+       "mer"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

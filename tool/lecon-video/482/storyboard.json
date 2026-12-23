@@ -1,0 +1,94 @@
+{
+ "num": 482,
+ "titre": "A letter to my pen pal",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 482",
+   "texte": "Une enveloppe, un timbre, et mon ami de papier me lit à l'autre bout du monde !",
+   "image": "assets/images/anglais/cours-482.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "un",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "A letter to my pen pal"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Dear Emma",
+   "texte": "Dear Emma, my name is Sacha and I'm eleven. I love drawing.",
+   "image": "assets/images/anglais/cours-482.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "love",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Dear",
+     "texte": "Dear Emma,",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "eleven",
+     "texte": "I'm eleven = j'ai onze ans",
+     "x": 0.04,
+     "y": 0.2,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Write back soon!",
+   "texte": "Do you have any pets? Write back soon!",
+   "image": "assets/images/anglais/cours-482.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "soon",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pets",
+     "texte": "pets = des animaux",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "Write",
+     "texte": "Write back soon!",
+     "x": 0.04,
+     "y": 0.2,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "num": 422,
+ "titre": "Le passé composé",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 422",
+   "texte": "Avoir ou être ? Choisis la bonne clé pour ouvrir le passé composé !",
+   "image": "assets/images/francais/cours-422.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "être",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Le passé composé"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La recette",
+   "texte": "Au passé composé, j'utilise avoir ou être, puis le participe passé.",
+   "image": "assets/images/francais/cours-422.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "participe",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "avoir",
+     "y": 0.8,
+     "liste": [
+      [
+       "avoir ou être",
+       "avoir"
+      ],
+      [
+       "+ participe passé",
+       "participe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les exemples",
+   "texte": "J'ai chanté, j'ai pris, je suis tombé, elle est partie.",
+   "image": "assets/images/francais/cours-422.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "partie",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "chanté",
+     "y": 0.8,
+     "liste": [
+      [
+       "j'ai chanté",
+       "chanté"
+      ],
+      [
+       "j'ai pris",
+       "pris"
+      ],
+      [
+       "je suis tombé",
+       "tombé"
+      ],
+      [
+       "elle est partie",
+       "partie"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

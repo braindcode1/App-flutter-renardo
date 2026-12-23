@@ -1,0 +1,92 @@
+{
+ "num": 433,
+ "titre": "La poésie : jouer avec les sons et les mots",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 433",
+   "texte": "Compte les syllabes sur tes doigts : le poème bat comme un cœur !",
+   "image": "assets/images/francais/cours-433.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "syllabes",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "La poésie : jouer avec les sons et les mots"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le vers et la strophe",
+   "texte": "Un vers est une ligne du poème. Un groupe de vers est une strophe.",
+   "image": "assets/images/francais/cours-433.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ligne",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "vers",
+     "y": 0.8,
+     "liste": [
+      [
+       "un vers : une ligne",
+       "vers"
+      ],
+      [
+       "une strophe : un groupe de vers",
+       "strophe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La musique du poème",
+   "texte": "Les rimes et les syllabes lui donnent sa musique.",
+   "image": "assets/images/francais/cours-433.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "musique",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "rimes",
+     "y": 0.8,
+     "liste": [
+      [
+       "les rimes",
+       "rimes"
+      ],
+      [
+       "les syllabes",
+       "syllabes"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

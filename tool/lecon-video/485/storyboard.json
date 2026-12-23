@@ -1,0 +1,104 @@
+{
+ "num": 485,
+ "titre": "En el mercado : acheter",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 485",
+   "texte": "¡Qué colores! Des tomates, des pommes… Bienvenue au marché !",
+   "image": "assets/images/espagnol/cours-485.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Des",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "En el mercado : acheter"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Quisiera…",
+   "texte": "Quisiera un kilo de tomates, por favor. ¿Cuánto cuesta? Son dos euros.",
+   "image": "assets/images/espagnol/cours-485.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Cuánto",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Quisiera",
+     "texte": "un kilo de tomates",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "Cuánto",
+     "y": 0.8,
+     "liste": [
+      [
+       "¿Cuánto cuesta?",
+       "Cuánto"
+      ],
+      [
+       "dos euros",
+       "dos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les mots utiles",
+   "texte": "Je voudrais, combien, merci !",
+   "image": "assets/images/espagnol/cours-485.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "merci",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "voudrais",
+     "y": 0.8,
+     "liste": [
+      [
+       "quisiera",
+       "voudrais"
+      ],
+      [
+       "¿cuánto?",
+       "combien"
+      ],
+      [
+       "gracias",
+       "merci"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

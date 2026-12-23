@@ -1,0 +1,89 @@
+{
+ "num": 416,
+ "titre": "Lire à voix haute, sans hésiter",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 416",
+   "texte": "Je lis à mon chien : il écoute sans jamais se moquer, lui !",
+   "image": "assets/images/francais/cours-416.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "à",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Lire à voix haute, sans hésiter"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Par groupes de mots",
+   "texte": "Le petit chat dort sur le canapé. Je lis par groupes de mots, puis je relis.",
+   "image": "assets/images/francais/cours-416.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "groupes",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "chat",
+     "y": 0.8,
+     "liste": [
+      [
+       "Le petit chat",
+       "chat"
+      ],
+      [
+       "dort",
+       "dort"
+      ],
+      [
+       "sur le canapé",
+       "canapé"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je relis",
+   "texte": "Et ma phrase coule toute seule.",
+   "image": "assets/images/francais/cours-416.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seule",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "coule",
+     "texte": "Ma phrase coule !",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

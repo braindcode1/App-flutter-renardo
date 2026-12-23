@@ -1,0 +1,89 @@
+{
+ "num": 591,
+ "titre": "Travailler en groupe",
+ "matiere": "Apprendre à apprendre",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 591",
+   "texte": "Quatre mains, un seul puzzle : à plusieurs, on voit plus de pièces !",
+   "image": "assets/images/apprendre/cours-591.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "un",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Travailler en groupe"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Chacun son rôle",
+   "texte": "Dans un groupe, chacun a un rôle : écrire, surveiller le temps, donner la parole.",
+   "image": "assets/images/apprendre/cours-591.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rôle",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "écrire",
+     "y": 0.8,
+     "liste": [
+      [
+       "écrire",
+       "écrire"
+      ],
+      [
+       "le temps",
+       "temps"
+      ],
+      [
+       "la parole",
+       "parole"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ensemble",
+   "texte": "On s'écoute, et on réussit ensemble.",
+   "image": "assets/images/apprendre/cours-591.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ensemble",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "s'écoute",
+     "texte": "On s'écoute",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

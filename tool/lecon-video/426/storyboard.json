@@ -1,0 +1,92 @@
+{
+ "num": 426,
+ "titre": "L'attribut du sujet",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 426",
+   "texte": "Miroir, dis-moi comment est le sujet : grand, calme ou étonné ?",
+   "image": "assets/images/francais/cours-426.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "comment",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "L'attribut du sujet"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À quoi sert-il ?",
+   "texte": "L'attribut dit comment est le sujet, ou qui il est.",
+   "image": "assets/images/francais/cours-426.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sujet",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "comment",
+     "y": 0.8,
+     "liste": [
+      [
+       "comment il est",
+       "comment"
+      ],
+      [
+       "qui il est",
+       "qui"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des exemples",
+   "texte": "La mer est calme. Les vagues deviennent hautes. Il s'accorde avec lui.",
+   "image": "assets/images/francais/cours-426.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "s'accorde",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "calme",
+     "y": 0.8,
+     "liste": [
+      [
+       "la mer est calme",
+       "calme"
+      ],
+      [
+       "les vagues sont hautes",
+       "hautes"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

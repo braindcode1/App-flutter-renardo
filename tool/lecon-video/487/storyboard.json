@@ -1,0 +1,97 @@
+{
+ "num": 487,
+ "titre": "Una carta a un amigo",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 487",
+   "texte": "Le sable, le soleil, une carte postale… ¡Un abrazo desde la playa!",
+   "image": "assets/images/espagnol/cours-487.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "le",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Una carta a un amigo"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Querida Ana",
+   "texte": "Querida Ana, ¿qué tal? Estoy en la playa. Hace sol y nado en el mar.",
+   "image": "assets/images/espagnol/cours-487.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sol",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Querida",
+     "texte": "Querida Ana,",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "playa",
+     "y": 0.8,
+     "liste": [
+      [
+       "la playa",
+       "playa"
+      ],
+      [
+       "hace sol",
+       "sol"
+      ],
+      [
+       "el mar",
+       "mar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un abrazo",
+   "texte": "Un abrazo. Et voilà une jolie carte en espagnol !",
+   "image": "assets/images/espagnol/cours-487.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "abrazo",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "abrazo",
+     "texte": "Un abrazo",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "num": 428,
+ "titre": "Les images des poètes",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 428",
+   "texte": "Ce nuage est une baleine ! Non, je ne rêve pas : je suis poète.",
+   "image": "assets/images/francais/cours-428.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "est",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Les images des poètes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La comparaison",
+   "texte": "Le nuage est comme une baleine : c'est une comparaison.",
+   "image": "assets/images/francais/cours-428.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "comme",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "comme",
+     "texte": "avec « comme »",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "comparaison",
+     "texte": "une comparaison",
+     "x": 0.04,
+     "y": 0.2,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La métaphore",
+   "texte": "Une baleine glisse dans le ciel : c'est une métaphore.",
+   "image": "assets/images/francais/cours-428.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "métaphore",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "glisse",
+     "texte": "sans « comme »",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "métaphore",
+     "texte": "une métaphore",
+     "x": 0.04,
+     "y": 0.2,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

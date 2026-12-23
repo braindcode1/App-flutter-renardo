@@ -1,0 +1,92 @@
+{
+ "num": 486,
+ "titre": "La ropa y los colores",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 486",
+   "texte": "Une chaussette verte, un pull bleu… La corde à linge parle espagnol !",
+   "image": "lecon-486-linge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "verte",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "La ropa y los colores"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Mis colores",
+   "texte": "Llevo una camiseta blanca y un pantalón azul.",
+   "image": "lecon-486-tenue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Llevo",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "blanca",
+     "y": 0.8,
+     "liste": [
+      [
+       "camiseta blanca",
+       "blanca"
+      ],
+      [
+       "pantalón azul",
+       "azul"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La règle",
+   "texte": "En espagnol, la couleur se place après le vêtement et s'accorde avec lui.",
+   "image": "lecon-486-linge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "s'accorde",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "après",
+     "y": 0.8,
+     "liste": [
+      [
+       "vêtement + couleur",
+       "après"
+      ],
+      [
+       "ils s'accordent",
+       "s'accorde"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

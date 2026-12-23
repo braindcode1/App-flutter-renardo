@@ -1,0 +1,85 @@
+{
+ "num": 576,
+ "titre": "L'objet devient œuvre",
+ "matiere": "L'art",
+ "couleur": "#B27800",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 576",
+   "texte": "Une passoire, deux cuillères… Et si c'était un personnage endormi ?",
+   "image": "assets/images/art/cours-576.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "L'objet devient œuvre"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une tête de taureau",
+   "texte": "Une selle, un guidon, et voilà une tête de taureau !",
+   "image": "lecon-576-selle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "taureau",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "selle",
+     "y": 0.8,
+     "liste": [
+      [
+       "une selle",
+       "selle"
+      ],
+      [
+       "un guidon",
+       "guidon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'objet devient œuvre",
+   "texte": "En oubliant à quoi sert un objet, je peux en faire une œuvre.",
+   "image": "assets/images/art/cours-576.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "œuvre",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "œuvre",
+     "texte": "Objet → œuvre",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

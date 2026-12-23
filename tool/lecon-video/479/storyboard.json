@@ -1,0 +1,108 @@
+{
+ "num": 479,
+ "titre": "Last weekend : je raconte au passé",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 479",
+   "texte": "J'ouvre mon album photo : last weekend, il s'est passé plein de choses !",
+   "image": "assets/images/anglais/cours-479.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "album",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Last weekend : je raconte au passé"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Last weekend",
+   "texte": "Last weekend, I went to the beach. I played with my cousins. It was great!",
+   "image": "assets/images/anglais/cours-479.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "great",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Last",
+     "texte": "Last weekend",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "went",
+     "y": 0.8,
+     "liste": [
+      [
+       "I went",
+       "went"
+      ],
+      [
+       "I played",
+       "played"
+      ],
+      [
+       "It was great!",
+       "great"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Au passé",
+   "texte": "Je raconte au passé avec went, played et was.",
+   "image": "assets/images/anglais/cours-479.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "was",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "went",
+     "y": 0.8,
+     "liste": [
+      [
+       "went",
+       "went"
+      ],
+      [
+       "played",
+       "played"
+      ],
+      [
+       "was",
+       "was"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

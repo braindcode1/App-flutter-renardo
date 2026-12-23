@@ -1,0 +1,86 @@
+{
+ "num": 408,
+ "titre": "Les lettres qu'on n'entend pas",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 408",
+   "texte": "Chut ! Certaines lettres sont là, mais elles ne font aucun bruit.",
+   "image": "assets/images/francais/cours-408.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lettres",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Les lettres qu'on n'entend pas"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La lettre muette",
+   "texte": "Dans petit, on écrit un t qu'on n'entend pas.",
+   "image": "assets/images/francais/cours-408.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "n'entend",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "petit",
+     "texte": "petit",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "t",
+     "texte": "t : on ne l'entend pas",
+     "x": 0.04,
+     "y": 0.2,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Mon astuce",
+   "texte": "Je dis petite, et je l'entends. C'est mon astuce !",
+   "image": "assets/images/francais/cours-408.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "astuce",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "petite",
+     "texte": "petite : on l'entend !",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

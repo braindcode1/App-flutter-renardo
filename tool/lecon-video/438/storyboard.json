@@ -1,0 +1,116 @@
+{
+ "num": 438,
+ "titre": "Les classes et les fonctions des mots",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 438",
+   "texte": "Ta carte d'identité dit qui tu es. Et ton rôle dans l'équipe, alors ?",
+   "image": "assets/images/francais/cours-438.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "d'identité",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Les classes et les fonctions des mots"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La classe",
+   "texte": "La classe dit ce qu'est le mot : un nom, un verbe, un adjectif.",
+   "image": "assets/images/francais/cours-438.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mot",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "classe",
+     "texte": "Classe : ce qu'il est",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "nom",
+     "y": 0.8,
+     "liste": [
+      [
+       "nom",
+       "nom"
+      ],
+      [
+       "verbe",
+       "verbe"
+      ],
+      [
+       "adjectif",
+       "adjectif"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La fonction",
+   "texte": "La fonction dit ce qu'il fait : sujet, complément ou attribut.",
+   "image": "assets/images/francais/cours-438.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fait",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fonction",
+     "texte": "Fonction : ce qu'il fait",
+     "x": 0.04,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "sujet",
+     "y": 0.8,
+     "liste": [
+      [
+       "sujet",
+       "sujet"
+      ],
+      [
+       "complément",
+       "complément"
+      ],
+      [
+       "attribut",
+       "attribut"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
