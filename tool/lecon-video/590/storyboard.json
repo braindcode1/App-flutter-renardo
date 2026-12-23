@@ -66,7 +66,7 @@
    "clip": "scene-3",
    "chapitre": "Un exemple",
    "texte": "Le professeur dit : les volcans se forment là où du magma remonte vers la surface. Je note : volcan, égale, magma remonte.",
-   "image": "assets/images/apprendre/cours-590.webp",
+   "image": "lecon-590-volcan",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -89,7 +89,7 @@
    "clip": "scene-4",
    "chapitre": "Des signes",
    "texte": "Une flèche, pour une conséquence. Égale, pour c'est. Plus, pour et.",
-   "image": "assets/images/apprendre/cours-590.webp",
+   "image": "lecon-590-signes",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -176,7 +176,7 @@
    "clip": "scene-7",
    "chapitre": "Le soir",
    "texte": "Le soir, je relis mes notes. Je les complète, car je me souviens encore !",
-   "image": "assets/images/apprendre/cours-590.webp",
+   "image": "lecon-590-soir",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -223,13 +223,13 @@
        "au": "choisis"
       },
       {
-       "image": "assets/images/apprendre/cours-590.webp",
+       "image": "lecon-590-signes",
        "texte": "Des signes",
        "detail": "→ = +",
        "au": "signes"
       },
       {
-       "image": "assets/images/apprendre/cours-590.webp",
+       "image": "lecon-590-soir",
        "texte": "Le soir",
        "detail": "je relis",
        "au": "soir"

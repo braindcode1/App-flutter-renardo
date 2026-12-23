@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "Mon prénom, mon âge",
    "texte": "Me llamo Alba y tengo once años. Je m'appelle Alba et j'ai onze ans. Pour l'âge, on dit tengo, jamais soy !",
-   "image": "assets/images/espagnol/cours-492.webp",
+   "image": "lecon-492-gateau",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -55,7 +55,7 @@
    "clip": "scene-3",
    "chapitre": "Mon pays",
    "texte": "Vivo en Francia. J'habite en France.",
-   "image": "assets/images/espagnol/cours-492.webp",
+   "image": "lecon-492-maison",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -78,7 +78,7 @@
    "clip": "scene-4",
    "chapitre": "Mon portrait",
    "texte": "Tengo el pelo corto : j'ai les cheveux courts. Soy curiosa. Je suis curieuse.",
-   "image": "assets/images/espagnol/cours-492.webp",
+   "image": "lecon-492-miroir",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -108,7 +108,7 @@
    "clip": "scene-5",
    "chapitre": "Mes goûts",
    "texte": "Me gusta leer, pero no me gusta correr. J'aime lire, mais je n'aime pas courir.",
-   "image": "assets/images/espagnol/cours-492.webp",
+   "image": "lecon-492-lire",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -213,19 +213,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/espagnol/cours-492.webp",
+       "image": "lecon-492-gateau",
        "texte": "Tengo",
        "detail": "mon âge",
        "au": "âge"
       },
       {
-       "image": "assets/images/espagnol/cours-492.webp",
+       "image": "lecon-492-maison",
        "texte": "Vivo",
        "detail": "mon pays",
        "au": "pays"
       },
       {
-       "image": "assets/images/espagnol/cours-492.webp",
+       "image": "lecon-492-lire",
        "texte": "Me gusta",
        "detail": "mes goûts",
        "au": "goûts"

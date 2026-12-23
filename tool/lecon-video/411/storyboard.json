@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "Mon poème",
    "texte": "Petite lune dans la nuit, tu veilles sur mon lit.",
-   "image": "assets/images/francais/cours-411.webp",
+   "image": "lecon-411-lune",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -62,7 +62,7 @@
    "clip": "scene-3",
    "chapitre": "La suite",
    "texte": "Le vent se tait sans bruit, et moi, je te souris.",
-   "image": "assets/images/francais/cours-411.webp",
+   "image": "lecon-411-vent",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -123,7 +123,7 @@
    "clip": "scene-5",
    "chapitre": "1 · J'apprends",
    "texte": "Pour l'apprendre, dis le premier vers trois fois. Ajoute le deuxième, puis le troisième, puis le dernier. Ferme les yeux et imagine la lune.",
-   "image": "assets/images/francais/cours-411.webp",
+   "image": "lecon-411-apprendre",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -209,13 +209,13 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-411.webp",
+       "image": "lecon-411-apprendre",
        "texte": "J'apprends",
        "detail": "vers par vers",
        "au": "j'apprends"
       },
       {
-       "image": "assets/images/francais/cours-411.webp",
+       "image": "lecon-411-lune",
        "texte": "J'imagine",
        "detail": "la lune, le lit",
        "au": "j'imagine"

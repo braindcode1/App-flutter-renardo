@@ -62,7 +62,7 @@
    "clip": "scene-3",
    "chapitre": "L'eau",
    "texte": "Le latin était la langue des Romains. Aqua, l'eau, a donné aquarium et aquatique, mais aussi le mot eau.",
-   "image": "assets/images/francais/cours-439.webp",
+   "image": "lecon-439-aquarium",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -96,7 +96,7 @@
    "clip": "scene-4",
    "chapitre": "Téléphone",
    "texte": "Télé veut dire loin, phone veut dire voix : téléphone ! Il porte la voix au loin.",
-   "image": "assets/images/francais/cours-439.webp",
+   "image": "lecon-439-telephone",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -126,7 +126,7 @@
    "clip": "scene-5",
    "chapitre": "Les racines grecques",
    "texte": "[curious] Bio veut dire vie. Géo veut dire terre. Et logie veut dire étude. Alors, la biologie étudie la vie !",
-   "image": "assets/images/francais/cours-439.webp",
+   "image": "lecon-439-globe",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -160,7 +160,7 @@
    "clip": "scene-6",
    "chapitre": "D'autres langues",
    "texte": "Le français a aussi emprunté à d'autres langues. Le mot sucre vient de l'arabe, par l'italien, et pyjama vient de l'Inde.",
-   "image": "assets/images/francais/cours-439.webp",
+   "image": "lecon-439-sucre",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -208,19 +208,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-439.webp",
+       "image": "lecon-439-aquarium",
        "texte": "Le latin",
        "detail": "aqua, l'eau",
        "au": "latin"
       },
       {
-       "image": "assets/images/francais/cours-439.webp",
+       "image": "lecon-439-telephone",
        "texte": "Le grec",
        "detail": "télé, phone",
        "au": "grec"
       },
       {
-       "image": "assets/images/francais/cours-439.webp",
+       "image": "lecon-439-sucre",
        "texte": "Ailleurs",
        "detail": "sucre, pyjama",
        "au": "langues"

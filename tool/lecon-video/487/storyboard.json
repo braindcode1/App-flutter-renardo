@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "Je commence",
    "texte": "Querida Ana, ¿qué tal? Chère Ana, comment ça va ? On écrit querido pour un garçon, querida pour une fille.",
-   "image": "assets/images/espagnol/cours-487.webp",
+   "image": "lecon-487-lettre",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -62,7 +62,7 @@
    "clip": "scene-3",
    "chapitre": "Où je suis",
    "texte": "Estoy en la playa. Je suis à la plage.",
-   "image": "assets/images/espagnol/cours-487.webp",
+   "image": "lecon-487-plage",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -85,7 +85,7 @@
    "clip": "scene-4",
    "chapitre": "Ce que je fais",
    "texte": "Hace sol y nado en el mar. Il y a du soleil, et je nage dans la mer.",
-   "image": "assets/images/espagnol/cours-487.webp",
+   "image": "lecon-487-mer",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -115,7 +115,7 @@
    "clip": "scene-5",
    "chapitre": "Mon avis",
    "texte": "Como helados : je mange des glaces. ¡Es genial! C'est génial.",
-   "image": "assets/images/espagnol/cours-487.webp",
+   "image": "lecon-487-glaces",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -193,19 +193,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/espagnol/cours-487.webp",
+       "image": "lecon-487-lettre",
        "texte": "Querido, querida",
        "detail": "je commence",
        "au": "querido"
       },
       {
-       "image": "assets/images/espagnol/cours-487.webp",
+       "image": "lecon-487-plage",
        "texte": "Estoy en…",
        "detail": "où je suis",
        "au": "estoy"
       },
       {
-       "image": "assets/images/espagnol/cours-487.webp",
+       "image": "lecon-487-glaces",
        "texte": "¡Es genial!",
        "detail": "mon avis",
        "au": "genial"

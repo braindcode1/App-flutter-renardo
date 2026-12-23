@@ -96,7 +96,7 @@
    "clip": "scene-4",
    "chapitre": "Chez les Grecs",
    "texte": "Chez les Grecs, le poète Hésiode raconte qu'il y avait d'abord Chaos, un grand vide. Puis Gaïa, la Terre, est apparue.",
-   "image": "assets/images/francais/cours-430.webp",
+   "image": "lecon-430-gaia",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -126,7 +126,7 @@
    "clip": "scene-5",
    "chapitre": "Dans la Bible",
    "texte": "Dans la Bible, le livre de la Genèse raconte que Dieu crée le monde en six jours, et se repose le septième.",
-   "image": "assets/images/francais/cours-430.webp",
+   "image": "lecon-430-jour",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -157,7 +157,7 @@
    "clip": "scene-6",
    "chapitre": "Chez les Mayas",
    "texte": "Chez les Mayas, le Popol Vuh raconte que les dieux ont façonné les humains avec du maïs.",
-   "image": "assets/images/francais/cours-430.webp",
+   "image": "lecon-430-mais",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -198,19 +198,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-430.webp",
+       "image": "lecon-430-gaia",
        "texte": "Les Grecs",
        "detail": "Chaos et Gaïa",
        "au": "Grecs"
       },
       {
-       "image": "assets/images/francais/cours-430.webp",
+       "image": "lecon-430-jour",
        "texte": "La Genèse",
        "detail": "six jours",
        "au": "Genèse"
       },
       {
-       "image": "assets/images/francais/cours-430.webp",
+       "image": "lecon-430-mais",
        "texte": "Les Mayas",
        "detail": "le maïs",
        "au": "Mayas"

@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "1 · a, le verbe avoir",
    "texte": "Si je peux dire avait, j'écris a sans accent. Léo a un vélo. Léo avait un vélo : ça marche !",
-   "image": "assets/images/francais/cours-417.webp",
+   "image": "lecon-417-velo",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -63,7 +63,7 @@
    "clip": "scene-3",
    "chapitre": "2 · à, avec un accent",
    "texte": "Le mot à, avec un accent, ne change jamais : il va à l'école. Ici, on ne peut pas dire avait.",
-   "image": "assets/images/francais/cours-417.webp",
+   "image": "lecon-417-ecole",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -86,7 +86,7 @@
    "clip": "scene-4",
    "chapitre": "3 · est, le verbe être",
    "texte": "Si je peux dire était, j'écris est, le verbe être. Le chat est noir. Le chat était noir : ça marche !",
-   "image": "assets/images/francais/cours-417.webp",
+   "image": "lecon-417-chatnoir",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -117,7 +117,7 @@
    "clip": "scene-5",
    "chapitre": "4 · et, pour ajouter",
    "texte": "Et le petit mot et, e, t ? Il sert à ajouter : une pomme et une poire. Je peux dire : et puis.",
-   "image": "assets/images/francais/cours-417.webp",
+   "image": "lecon-417-fruits",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -189,19 +189,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-417.webp",
+       "image": "lecon-417-velo",
        "texte": "a",
        "detail": "avait",
        "au": "avait"
       },
       {
-       "image": "assets/images/francais/cours-417.webp",
+       "image": "lecon-417-chatnoir",
        "texte": "est",
        "detail": "était",
        "au": "était"
       },
       {
-       "image": "assets/images/francais/cours-417.webp",
+       "image": "lecon-417-fruits",
        "texte": "et",
        "detail": "et puis",
        "au": "puis"

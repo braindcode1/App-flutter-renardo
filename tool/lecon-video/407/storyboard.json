@@ -55,7 +55,7 @@
    "clip": "scene-3",
    "chapitre": "J'écoute",
    "texte": "J'entends ou dans hibou, on dans savon, an dans ruban et in dans lapin.",
-   "image": "assets/images/francais/cours-407.webp",
+   "image": "lecon-407-mots",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -93,7 +93,7 @@
    "clip": "scene-4",
    "chapitre": "Deux sons dans un mot",
    "texte": "[curious] Et dans mouton ? Il y a deux de ces sons : mou, et ton. Mou-ton !",
-   "image": "assets/images/francais/cours-407.webp",
+   "image": "lecon-407-mouton",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -146,7 +146,7 @@
    "clip": "scene-6",
    "chapitre": "Pour écrire",
    "texte": "Quand tu écris, dis le mot lentement, écoute le son, puis écris ses deux lettres.",
-   "image": "assets/images/francais/cours-407.webp",
+   "image": "lecon-407-ecrire",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -198,19 +198,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-407.webp",
+       "image": "lecon-407-mots",
        "texte": "ou, on, an, in",
        "detail": "4 sons",
        "au": "ou"
       },
       {
-       "image": "assets/images/francais/cours-407.webp",
+       "image": "lecon-407-mouton",
        "texte": "2 lettres",
        "detail": "un seul son",
        "au": "seul"
       },
       {
-       "image": "assets/images/francais/cours-407.webp",
+       "image": "lecon-407-ecrire",
        "texte": "J'écoute",
        "detail": "puis j'écris",
        "au": "écris"

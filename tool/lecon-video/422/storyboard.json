@@ -62,7 +62,7 @@
    "clip": "scene-3",
    "chapitre": "Les exemples",
    "texte": "J'ai chanté, j'ai pris, je suis tombé, elle est partie.",
-   "image": "assets/images/francais/cours-422.webp",
+   "image": "lecon-422-chanter",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -100,7 +100,7 @@
    "clip": "scene-4",
    "chapitre": "Avoir ou être ?",
    "texte": "La plupart des verbes prennent avoir. Quelques verbes prennent être, comme aller, venir, naître ou rester. Les verbes avec se aussi : elle s'est lavée.",
-   "image": "assets/images/francais/cours-422.webp",
+   "image": "lecon-422-tomber",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -165,7 +165,7 @@
    "clip": "scene-6",
    "chapitre": "L'accord",
    "texte": "Avec être, le participe s'accorde avec le sujet. Dans elle est tombée, j'ajoute un e à la fin.",
-   "image": "assets/images/francais/cours-422.webp",
+   "image": "lecon-422-tomber",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -206,13 +206,13 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-422.webp",
+       "image": "lecon-422-chanter",
        "texte": "Avoir",
        "detail": "j'ai chanté",
        "au": "avoir"
       },
       {
-       "image": "assets/images/francais/cours-422.webp",
+       "image": "lecon-422-tomber",
        "texte": "Être",
        "detail": "je suis tombé",
        "au": "être"

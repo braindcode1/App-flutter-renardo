@@ -63,7 +63,7 @@
    "clip": "scene-3",
    "chapitre": "D'autres exemples",
    "texte": "Dans grand, on n'entend pas le d. Et dans gros, on n'entend pas le s.",
-   "image": "assets/images/francais/cours-408.webp",
+   "image": "lecon-408-gros",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -75,7 +75,7 @@
     {
      "type": "puces",
      "au": "grand",
-     "y": 0.78,
+     "y": 0.04,
      "liste": [
       [
        "grand : d",
@@ -93,7 +93,7 @@
    "clip": "scene-4",
    "chapitre": "Mon astuce",
    "texte": "[curious] Comment la deviner ? Cherche un mot de la même famille. Je dis petite, et je l'entends. C'est mon astuce !",
-   "image": "assets/images/francais/cours-408.webp",
+   "image": "lecon-408-famille",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -116,7 +116,7 @@
    "clip": "scene-5",
    "chapitre": "Ça marche encore",
    "texte": "Grand, grande : j'entends le d ! Dent, dentiste : j'entends le t !",
-   "image": "assets/images/francais/cours-408.webp",
+   "image": "lecon-408-dentiste",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -146,7 +146,7 @@
    "clip": "scene-6",
    "chapitre": "Attention !",
    "texte": "Mais l'astuce ne marche pas toujours. Pour souris ou toujours, il faut apprendre le mot par cœur.",
-   "image": "assets/images/francais/cours-408.webp",
+   "image": "lecon-408-souris",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -200,13 +200,13 @@
        "au": "muette"
       },
       {
-       "image": "assets/images/francais/cours-408.webp",
+       "image": "lecon-408-dentiste",
        "texte": "Même famille",
        "detail": "dent, dentiste",
        "au": "famille"
       },
       {
-       "image": "assets/images/francais/cours-408.webp",
+       "image": "lecon-408-souris",
        "texte": "Par cœur",
        "detail": "souris, toujours",
        "au": "cœur"

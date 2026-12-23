@@ -100,7 +100,7 @@
    "clip": "scene-4",
    "chapitre": "Le chat dort",
    "texte": "Le chat dort. Ici, chat est le sujet.",
-   "image": "assets/images/francais/cours-438.webp",
+   "image": "lecon-438-chatdort",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -123,7 +123,7 @@
    "clip": "scene-5",
    "chapitre": "Je caresse le chat",
    "texte": "Je caresse le chat. Ici, c'est un complément d'objet direct.",
-   "image": "assets/images/francais/cours-438.webp",
+   "image": "lecon-438-caresse",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -146,7 +146,7 @@
    "clip": "scene-6",
    "chapitre": "C'est un chat",
    "texte": "Cet animal est un chat. Ici, c'est un attribut. Pourtant, chat est toujours un nom !",
-   "image": "assets/images/francais/cours-438.webp",
+   "image": "lecon-438-chatdort",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -169,7 +169,7 @@
    "clip": "scene-7",
    "chapitre": "Comme un joueur",
    "texte": "[curious] C'est comme un joueur : il reste la même personne, qu'il soit gardien ou attaquant.",
-   "image": "assets/images/francais/cours-438.webp",
+   "image": "lecon-438-ballon",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -216,13 +216,13 @@
        "au": "classe"
       },
       {
-       "image": "assets/images/francais/cours-438.webp",
+       "image": "lecon-438-caresse",
        "texte": "La fonction",
        "detail": "ce qu'il fait",
        "au": "fonction"
       },
       {
-       "image": "assets/images/francais/cours-438.webp",
+       "image": "lecon-438-ballon",
        "texte": "Le joueur",
        "detail": "change de rôle",
        "au": "rôle"

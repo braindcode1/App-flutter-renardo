@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "Je lis et je questionne",
    "texte": "Commence par lire le texte deux fois. Demande-toi : qui ? Que veut-il ? Quel est le problème ? Comment cela finit-il ?",
-   "image": "assets/images/francais/cours-434.webp",
+   "image": "lecon-434-lire",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -96,7 +96,7 @@
    "clip": "scene-4",
    "chapitre": "J'écris",
    "texte": "J'écris avec mes propres mots, sans donner mon avis. J'ai adoré n'a pas sa place dans un résumé !",
-   "image": "assets/images/francais/cours-434.webp",
+   "image": "lecon-434-ecrire",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -126,7 +126,7 @@
    "clip": "scene-5",
    "chapitre": "Je relie",
    "texte": "Garde l'ordre du texte et relie tes phrases : d'abord, mais, alors, finalement.",
-   "image": "assets/images/francais/cours-434.webp",
+   "image": "lecon-434-train",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -205,7 +205,7 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-434.webp",
+       "image": "lecon-434-lire",
        "texte": "Je lis",
        "detail": "deux fois",
        "au": "lis"
@@ -217,7 +217,7 @@
        "au": "trie"
       },
       {
-       "image": "assets/images/francais/cours-434.webp",
+       "image": "lecon-434-ecrire",
        "texte": "J'écris",
        "detail": "avec mes mots",
        "au": "j'écris"

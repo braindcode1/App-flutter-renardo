@@ -70,7 +70,7 @@
    "clip": "scene-3",
    "chapitre": "Un exemple",
    "texte": "Par exemple : maths, exercice quatre, page trente-deux. C'est mieux que : faire les maths !",
-   "image": "assets/images/apprendre/cours-589.webp",
+   "image": "lecon-589-exercice",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -93,7 +93,7 @@
    "clip": "scene-4",
    "chapitre": "Je regarde plus loin",
    "texte": "[curious] Une évaluation dans une semaine ? Écris des petits rappels les jours d'avant.",
-   "image": "assets/images/apprendre/cours-589.webp",
+   "image": "lecon-418-calendrier",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -116,7 +116,7 @@
    "clip": "scene-5",
    "chapitre": "Des couleurs",
    "texte": "Donne une couleur à chaque matière, la même sur le cahier et sur l'agenda.",
-   "image": "assets/images/apprendre/cours-589.webp",
+   "image": "lecon-589-couleurs",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -139,7 +139,7 @@
    "clip": "scene-6",
    "chapitre": "Chaque soir",
    "texte": "Chaque soir, je regarde mon agenda. Et je coche ce qui est fait !",
-   "image": "assets/images/apprendre/cours-589.webp",
+   "image": "lecon-589-soir",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -209,13 +209,13 @@
        "au": "jour"
       },
       {
-       "image": "assets/images/apprendre/cours-589.webp",
+       "image": "lecon-589-couleurs",
        "texte": "Des couleurs",
        "detail": "par matière",
        "au": "couleurs"
       },
       {
-       "image": "assets/images/apprendre/cours-589.webp",
+       "image": "lecon-589-soir",
        "texte": "Le soir",
        "detail": "je coche",
        "au": "soir"

@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "Où est la place ?",
    "texte": "¿Dónde está la plaza? Où est la place ? Pour un adulte que je ne connais pas, je dis perdone.",
-   "image": "assets/images/espagnol/cours-483.webp",
+   "image": "lecon-483-place",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -85,7 +85,7 @@
    "clip": "scene-4",
    "chapitre": "À gauche",
    "texte": "[curious] Et pour tourner à gauche ? Gira a la izquierda.",
-   "image": "assets/images/espagnol/cours-483.webp",
+   "image": "lecon-483-gauche",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -108,7 +108,7 @@
    "clip": "scene-5",
    "chapitre": "Près ou loin ?",
    "texte": "Está cerca, c'est près. Está lejos, c'est loin. Al lado del parque, à côté du parc.",
-   "image": "assets/images/espagnol/cours-483.webp",
+   "image": "lecon-483-parc",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -138,7 +138,7 @@
    "clip": "scene-6",
    "chapitre": "Des lieux utiles",
    "texte": "Des lieux utiles : la calle, la rue. La estación, la gare. El museo, le musée.",
-   "image": "assets/images/espagnol/cours-483.webp",
+   "image": "lecon-483-gare",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -190,7 +190,7 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/espagnol/cours-483.webp",
+       "image": "lecon-483-place",
        "texte": "¿Dónde está?",
        "detail": "où est ?",
        "au": "Dónde"
@@ -202,7 +202,7 @@
        "au": "recto"
       },
       {
-       "image": "assets/images/espagnol/cours-483.webp",
+       "image": "lecon-483-gauche",
        "texte": "Izquierda",
        "detail": "à gauche",
        "au": "izquierda"

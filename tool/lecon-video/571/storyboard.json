@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "1 · Plus petit",
    "texte": "Plus c'est loin, plus je dessine petit. Ce qui est loin se place aussi plus haut sur la feuille, près de l'horizon.",
-   "image": "assets/images/art/cours-571.webp",
+   "image": "lecon-571-arbres",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -55,7 +55,7 @@
    "clip": "scene-3",
    "chapitre": "2 · Caché derrière",
    "texte": "Deuxième secret : un objet proche cache une partie de ce qui est derrière.",
-   "image": "assets/images/art/cours-571.webp",
+   "image": "lecon-571-cache",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -78,7 +78,7 @@
    "clip": "scene-4",
    "chapitre": "3 · Plus pâle",
    "texte": "Troisième secret : au loin, les couleurs sont plus pâles, et les détails disparaissent.",
-   "image": "assets/images/art/cours-571.webp",
+   "image": "lecon-571-montagnes",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -138,7 +138,7 @@
    "clip": "scene-6",
    "chapitre": "Un effet de l'œil",
    "texte": "[curious] En vrai, les bords de la route ne se touchent jamais. Mais notre œil les voit se rapprocher.",
-   "image": "assets/images/art/cours-571.webp",
+   "image": "lecon-571-rails",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -179,19 +179,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/art/cours-571.webp",
+       "image": "lecon-571-arbres",
        "texte": "Plus petit",
        "detail": "au loin",
        "au": "petit"
       },
       {
-       "image": "assets/images/art/cours-571.webp",
+       "image": "lecon-571-cache",
        "texte": "Caché",
        "detail": "derrière",
        "au": "caché"
       },
       {
-       "image": "assets/images/art/cours-571.webp",
+       "image": "lecon-571-montagnes",
        "texte": "Plus pâle",
        "detail": "au loin",
        "au": "pâle"

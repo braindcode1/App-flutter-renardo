@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "La proposition",
    "texte": "Une proposition est un groupe de mots autour d'un verbe conjugué. Une seule proposition : la phrase est simple. Plusieurs : elle est complexe.",
-   "image": "assets/images/francais/cours-435.webp",
+   "image": "lecon-435-wagon",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -89,7 +89,7 @@
    "clip": "scene-4",
    "chapitre": "1 · Juxtaposées",
    "texte": "Juxtaposées : une virgule les sépare. Le vent souffle, les volets claquent.",
-   "image": "assets/images/francais/cours-435.webp",
+   "image": "lecon-435-volets",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -112,7 +112,7 @@
    "clip": "scene-5",
    "chapitre": "2 · Coordonnées",
    "texte": "Coordonnées : un mot comme mais, ou, et, donc les relie. Il pleut, mais nous sortons.",
-   "image": "assets/images/francais/cours-435.webp",
+   "image": "lecon-435-pluie",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -135,7 +135,7 @@
    "clip": "scene-6",
    "chapitre": "3 · Subordonnée",
    "texte": "Subordonnée : elle dépend d'une autre. Nous rentrons parce qu'il pleut. Toute seule, elle n'est pas complète !",
-   "image": "assets/images/francais/cours-435.webp",
+   "image": "lecon-435-maison",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -176,19 +176,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-435.webp",
+       "image": "lecon-435-volets",
        "texte": "Une virgule",
        "detail": "juxtaposées",
        "au": "virgule"
       },
       {
-       "image": "assets/images/francais/cours-435.webp",
+       "image": "lecon-435-pluie",
        "texte": "Mais, ou, et",
        "detail": "coordonnées",
        "au": "mais"
       },
       {
-       "image": "assets/images/francais/cours-435.webp",
+       "image": "lecon-435-maison",
        "texte": "Parce que",
        "detail": "subordonnée",
        "au": "parce"

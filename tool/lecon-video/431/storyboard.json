@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "Un drôle de corps",
    "texte": "Souvent, le corps du monstre est un mélange. La Chimère des Grecs a une tête de lion, un corps de chèvre et une queue de serpent.",
-   "image": "assets/images/francais/cours-431.webp",
+   "image": "lecon-431-chimere",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -66,7 +66,7 @@
    "clip": "scene-3",
    "chapitre": "Un pouvoir",
    "texte": "Il peut aussi avoir un pouvoir : le regard de Méduse change en pierre !",
-   "image": "assets/images/francais/cours-431.webp",
+   "image": "lecon-431-bouclier",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -120,7 +120,7 @@
    "clip": "scene-5",
    "chapitre": "Persée et Méduse",
    "texte": "[curious] Persée ne gagne pas par la force : il regarde Méduse dans le reflet de son bouclier.",
-   "image": "assets/images/francais/cours-431.webp",
+   "image": "lecon-431-bouclier",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -143,7 +143,7 @@
    "clip": "scene-6",
    "chapitre": "Il nous apprend",
    "texte": "Parfois, il nous apprend à ne pas juger sur l'apparence. Dans La Belle et la Bête, la Bête a l'air effrayante, mais elle a bon cœur.",
-   "image": "assets/images/francais/cours-431.webp",
+   "image": "lecon-431-bete",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -157,7 +157,7 @@
      "au": "juger",
      "texte": "Ne pas juger trop vite",
      "x": 0.05,
-     "y": 0.06,
+     "y": 0.8,
      "couleur": "#7A4FC9"
     }
    ]
@@ -184,7 +184,7 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-431.webp",
+       "image": "lecon-431-chimere",
        "texte": "Il étonne",
        "detail": "et fait peur",
        "au": "étonne"
@@ -196,7 +196,7 @@
        "au": "obstacle"
       },
       {
-       "image": "assets/images/francais/cours-431.webp",
+       "image": "lecon-431-bete",
        "texte": "L'apparence",
        "detail": "ne pas juger",
        "au": "réfléchir"

@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "Déjà fait !",
    "texte": "En 1913, Marcel Duchamp fixe une roue de vélo sur un tabouret. Plus tard, il appelle ce genre d'œuvre ready-made, déjà fait.",
-   "image": "assets/images/art/cours-576.webp",
+   "image": "lecon-576-roue",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -93,7 +93,7 @@
    "clip": "scene-4",
    "chapitre": "Un autre rôle",
    "texte": "[curious] Détourner un objet, c'est lui donner un autre rôle. Une fourchette devient une main. Un bouton devient un œil.",
-   "image": "assets/images/art/cours-576.webp",
+   "image": "lecon-576-bouton",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -198,7 +198,7 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/art/cours-576.webp",
+       "image": "lecon-576-roue",
        "texte": "Ready-made",
        "detail": "déjà fait",
        "au": "ready-made"
@@ -210,7 +210,7 @@
        "au": "assemblage"
       },
       {
-       "image": "assets/images/art/cours-576.webp",
+       "image": "lecon-576-bouton",
        "texte": "Détourner",
        "detail": "un autre rôle",
        "au": "détourner"

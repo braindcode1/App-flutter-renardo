@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "London",
    "texte": "London is in the United Kingdom. C'est la capitale. There is a big river, the Thames. On y voit Big Ben et Tower Bridge.",
-   "image": "assets/images/anglais/cours-481.webp",
+   "image": "lecon-481-londres",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -66,7 +66,7 @@
    "clip": "scene-3",
    "chapitre": "New York",
    "texte": "New York is in the United States. There are many skyscrapers : il y a beaucoup de gratte-ciel. Mais la capitale, c'est Washington.",
-   "image": "assets/images/anglais/cours-481.webp",
+   "image": "lecon-481-newyork",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -89,7 +89,7 @@
    "clip": "scene-4",
    "chapitre": "Sydney",
    "texte": "Sydney is in Australia. There is a famous opera house, avec un toit qui ressemble à des voiles. Mais la capitale, c'est Canberra.",
-   "image": "assets/images/anglais/cours-481.webp",
+   "image": "lecon-481-sydney",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -183,19 +183,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/anglais/cours-481.webp",
+       "image": "lecon-481-londres",
        "texte": "London",
        "detail": "the Thames",
        "au": "London"
       },
       {
-       "image": "assets/images/anglais/cours-481.webp",
+       "image": "lecon-481-newyork",
        "texte": "New York",
        "detail": "skyscrapers",
        "au": "New"
       },
       {
-       "image": "assets/images/anglais/cours-481.webp",
+       "image": "lecon-481-sydney",
        "texte": "Sydney",
        "detail": "opera house",
        "au": "Sydney"

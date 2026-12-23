@@ -55,7 +55,7 @@
    "clip": "scene-3",
    "chapitre": "Quisiera…",
    "texte": "Quisiera un kilo de tomates, por favor. Je voudrais un kilo de tomates, s'il vous plaît.",
-   "image": "assets/images/espagnol/cours-485.webp",
+   "image": "lecon-485-tomates",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -78,7 +78,7 @@
    "clip": "scene-4",
    "chapitre": "Le prix",
    "texte": "¿Cuánto cuesta? Son dos euros. Combien ça coûte ? Ça fait deux euros.",
-   "image": "assets/images/espagnol/cours-485.webp",
+   "image": "lecon-485-balance",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -109,7 +109,7 @@
    "clip": "scene-5",
    "chapitre": "Des mots utiles",
    "texte": "Des mots utiles : las naranjas, les oranges. Las fresas, les fraises. El pan, le pain.",
-   "image": "assets/images/espagnol/cours-485.webp",
+   "image": "lecon-485-fruits",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -184,13 +184,13 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/espagnol/cours-485.webp",
+       "image": "lecon-485-tomates",
        "texte": "Quisiera",
        "detail": "je voudrais",
        "au": "quisiera"
       },
       {
-       "image": "assets/images/espagnol/cours-485.webp",
+       "image": "lecon-485-balance",
        "texte": "¿Cuánto cuesta?",
        "detail": "combien ?",
        "au": "cuánto"

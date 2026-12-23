@@ -62,7 +62,7 @@
    "clip": "scene-3",
    "chapitre": "La réplique",
    "texte": "Une réplique, c'est ce que dit un personnage. Son nom est écrit juste avant.",
-   "image": "assets/images/francais/cours-432.webp",
+   "image": "lecon-432-replique",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -85,7 +85,7 @@
    "clip": "scene-4",
    "chapitre": "Les didascalies",
    "texte": "Les didascalies indiquent les gestes, le ton et le décor. Par exemple : Léo, à voix basse. Quelqu'un vient !",
-   "image": "assets/images/francais/cours-432.webp",
+   "image": "lecon-432-chuchote",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -133,7 +133,7 @@
      "au": "gestes",
      "texte": "Mes gestes racontent",
      "x": 0.05,
-     "y": 0.06,
+     "y": 0.8,
      "couleur": "#7A4FC9"
     }
    ]
@@ -172,7 +172,7 @@
    "clip": "scene-7",
    "chapitre": "Seul en scène",
    "texte": "[curious] Une longue réplique est une tirade. Seul sur scène, c'est un monologue. Et parler au public en secret, c'est un aparté !",
-   "image": "assets/images/francais/cours-432.webp",
+   "image": "lecon-432-monologue",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -224,13 +224,13 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-432.webp",
+       "image": "lecon-432-replique",
        "texte": "Les répliques",
        "detail": "on les dit",
        "au": "répliques"
       },
       {
-       "image": "assets/images/francais/cours-432.webp",
+       "image": "lecon-432-chuchote",
        "texte": "Didascalies",
        "detail": "on les fait",
        "au": "didascalies"

@@ -44,7 +44,7 @@
     {
      "type": "puces",
      "au": "préfixe",
-     "y": 0.78,
+     "y": 0.6,
      "liste": [
       [
        "préfixe devant",
@@ -74,7 +74,7 @@
     {
      "type": "puces",
      "au": "Relire",
-     "y": 0.78,
+     "y": 0.6,
      "liste": [
       [
        "re + lire",
@@ -96,7 +96,7 @@
    "clip": "scene-4",
    "chapitre": "Devant",
    "texte": "Au début, in veut dire pas : invisible. Pré veut dire avant : préhistoire.",
-   "image": "assets/images/francais/cours-420.webp",
+   "image": "lecon-420-dinosaure",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -126,7 +126,7 @@
    "clip": "scene-5",
    "chapitre": "Derrière",
    "texte": "À la fin, ette veut souvent dire petit : maisonnette. Et able veut dire qu'on peut : lavable.",
-   "image": "assets/images/francais/cours-420.webp",
+   "image": "lecon-420-maisonnette",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -168,7 +168,7 @@
     {
      "type": "puces",
      "au": "In",
-     "y": 0.78,
+     "y": 0.6,
      "liste": [
       [
        "in",
@@ -190,7 +190,7 @@
    "clip": "scene-7",
    "chapitre": "Le piège",
    "texte": "Mais dans reine, re n'est pas un préfixe : ine ne veut rien dire.",
-   "image": "assets/images/francais/cours-420.webp",
+   "image": "lecon-420-reine",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -231,7 +231,7 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-420.webp",
+       "image": "lecon-420-dinosaure",
        "texte": "Préfixe",
        "detail": "devant",
        "au": "préfixe"
@@ -243,7 +243,7 @@
        "au": "radical"
       },
       {
-       "image": "assets/images/francais/cours-420.webp",
+       "image": "lecon-420-maisonnette",
        "texte": "Suffixe",
        "detail": "derrière",
        "au": "suffixe"

@@ -63,7 +63,7 @@
    "clip": "scene-3",
    "chapitre": "La première lettre",
    "texte": "Pour ranger des mots, regarde la première lettre : arbre, ballon, chat.",
-   "image": "assets/images/francais/cours-415.webp",
+   "image": "lecon-415-arbre",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -75,7 +75,7 @@
     {
      "type": "puces",
      "au": "arbre",
-     "y": 0.78,
+     "y": 0.05,
      "liste": [
       [
        "arbre",
@@ -97,7 +97,7 @@
    "clip": "scene-4",
    "chapitre": "La deuxième lettre",
    "texte": "Si la première lettre est la même, je regarde la deuxième. Lapin, lion, loup.",
-   "image": "assets/images/francais/cours-415.webp",
+   "image": "lecon-415-animaux",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -154,7 +154,7 @@
    "clip": "scene-6",
    "chapitre": "La forme du mot",
    "texte": "[curious] Et pour chevaux ? Cherche cheval, au singulier. Pour nous chantons, cherche chanter, à l'infinitif.",
-   "image": "assets/images/francais/cours-415.webp",
+   "image": "lecon-415-cheval",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -202,19 +202,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-415.webp",
+       "image": "lecon-415-arbre",
        "texte": "Première lettre",
        "detail": "arbre, ballon",
        "au": "première"
       },
       {
-       "image": "assets/images/francais/cours-415.webp",
+       "image": "lecon-415-animaux",
        "texte": "Deuxième lettre",
        "detail": "lapin, lion",
        "au": "deuxième"
       },
       {
-       "image": "assets/images/francais/cours-415.webp",
+       "image": "lecon-415-cheval",
        "texte": "La forme",
        "detail": "cheval, chanter",
        "au": "singulier"

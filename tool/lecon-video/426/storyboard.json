@@ -62,7 +62,7 @@
    "clip": "scene-3",
    "chapitre": "Des exemples",
    "texte": "La mer est calme. Les vagues deviennent hautes. Il s'accorde avec lui.",
-   "image": "assets/images/francais/cours-426.webp",
+   "image": "lecon-426-mer",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -130,7 +130,7 @@
    "clip": "scene-5",
    "chapitre": "Un nom aussi",
    "texte": "L'attribut peut être un adjectif, ou un groupe avec un nom : mon oncle est un bon cuisinier.",
-   "image": "assets/images/francais/cours-426.webp",
+   "image": "lecon-426-cuisinier",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -153,7 +153,7 @@
    "clip": "scene-6",
    "chapitre": "Ne confonds pas",
    "texte": "[curious] Mon oncle est un cuisinier : il y a une seule personne. Mon oncle appelle un cuisinier : il y en a deux ! Là, c'est un complément d'objet.",
-   "image": "assets/images/francais/cours-426.webp",
+   "image": "lecon-426-telephone",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -201,7 +201,7 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-426.webp",
+       "image": "lecon-426-mer",
        "texte": "L'attribut",
        "detail": "calme, hautes",
        "au": "l'attribut"
@@ -213,7 +213,7 @@
        "au": "d'état"
       },
       {
-       "image": "assets/images/francais/cours-426.webp",
+       "image": "lecon-426-cuisinier",
        "texte": "L'accord",
        "detail": "avec le sujet",
        "au": "s'accorde"

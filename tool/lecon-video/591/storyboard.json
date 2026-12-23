@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "La consigne",
    "texte": "Commencez par relire la consigne ensemble : que faut-il rendre, et pour quand ?",
-   "image": "assets/images/apprendre/cours-591.webp",
+   "image": "lecon-591-consigne",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -62,7 +62,7 @@
    "clip": "scene-3",
    "chapitre": "Chacun son rôle",
    "texte": "Dans un groupe, chacun a un rôle : écrire, surveiller le temps, donner la parole. Un porte-parole présente le travail. Et la fois suivante, on change de rôle !",
-   "image": "assets/images/apprendre/cours-591.webp",
+   "image": "lecon-591-roles",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -96,7 +96,7 @@
    "clip": "scene-4",
    "chapitre": "Des petites tâches",
    "texte": "Partagez aussi le travail en petites tâches, avec un prénom à côté de chacune.",
-   "image": "assets/images/apprendre/cours-591.webp",
+   "image": "lecon-591-taches",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -119,7 +119,7 @@
    "clip": "scene-5",
    "chapitre": "Pas d'accord ?",
    "texte": "[curious] Pas d'accord ? Dites : je comprends ton idée, mais je propose autre chose. Vous pouvez mélanger deux idées, ou voter.",
-   "image": "assets/images/apprendre/cours-591.webp",
+   "image": "lecon-591-debat",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -183,19 +183,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/apprendre/cours-591.webp",
+       "image": "lecon-591-consigne",
        "texte": "La consigne",
        "detail": "relue ensemble",
        "au": "consigne"
       },
       {
-       "image": "assets/images/apprendre/cours-591.webp",
+       "image": "lecon-591-roles",
        "texte": "Des rôles",
        "detail": "pour chacun",
        "au": "rôles"
       },
       {
-       "image": "assets/images/apprendre/cours-591.webp",
+       "image": "lecon-591-debat",
        "texte": "On s'écoute",
        "detail": "sans se couper",
        "au": "s'écoute"

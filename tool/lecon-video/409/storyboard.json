@@ -55,7 +55,7 @@
    "clip": "scene-3",
    "chapitre": "Tout est collé !",
    "texte": "[curious] Écoute : le chat dort il est fatigué. C'est difficile, car tout est collé ! Il y a en fait deux phrases. Le chat dort. Il est fatigué.",
-   "image": "assets/images/francais/cours-409.webp",
+   "image": "lecon-409-chat",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -78,7 +78,7 @@
    "clip": "scene-4",
    "chapitre": "Le point",
    "texte": "Pour trouver le point, lis à voix haute. Quand l'idée est finie, ta voix descend. À la fin, je mets un point et je respire. Puis une autre phrase commence.",
-   "image": "assets/images/francais/cours-409.webp",
+   "image": "lecon-409-voix",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -109,7 +109,7 @@
    "clip": "scene-5",
    "chapitre": "Les prénoms",
    "texte": "Les prénoms aussi prennent une majuscule, même au milieu de la phrase : je joue avec Léa.",
-   "image": "assets/images/francais/cours-409.webp",
+   "image": "lecon-409-prenom",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -156,13 +156,13 @@
        "au": "majuscule"
       },
       {
-       "image": "assets/images/francais/cours-409.webp",
+       "image": "lecon-409-voix",
        "texte": "Point",
        "detail": "à la fin",
        "au": "point"
       },
       {
-       "image": "assets/images/francais/cours-409.webp",
+       "image": "lecon-409-prenom",
        "texte": "Prénoms",
        "detail": "avec majuscule",
        "au": "prénoms"

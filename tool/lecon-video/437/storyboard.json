@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "1 · Mon avis",
    "texte": "Je pense que. Il faut dire clairement son avis. Par exemple, je veux un jardin au collège.",
-   "image": "assets/images/francais/cours-437.webp",
+   "image": "lecon-437-jardin",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -55,7 +55,7 @@
    "clip": "scene-3",
    "chapitre": "2 · Une raison",
    "texte": "D'abord, voici ma première raison. On y apprend comment poussent les plantes.",
-   "image": "assets/images/francais/cours-437.webp",
+   "image": "lecon-437-plantes",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -78,7 +78,7 @@
    "clip": "scene-4",
    "chapitre": "3 · Une autre raison",
    "texte": "Ensuite, la deuxième, avec un exemple. On travaille ensemble : chaque groupe peut arroser une semaine.",
-   "image": "assets/images/francais/cours-437.webp",
+   "image": "lecon-437-arroser",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -101,7 +101,7 @@
    "clip": "scene-5",
    "chapitre": "4 · Ma conclusion",
    "texte": "Et je conclus : c'est pourquoi ce jardin serait utile à tous.",
-   "image": "assets/images/francais/cours-437.webp",
+   "image": "lecon-437-jardin",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -188,13 +188,13 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-437.webp",
+       "image": "lecon-437-jardin",
        "texte": "Mon avis",
        "detail": "clairement",
        "au": "avis"
       },
       {
-       "image": "assets/images/francais/cours-437.webp",
+       "image": "lecon-437-plantes",
        "texte": "Deux raisons",
        "detail": "et un exemple",
        "au": "raisons"

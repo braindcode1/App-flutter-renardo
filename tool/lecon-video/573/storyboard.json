@@ -46,7 +46,7 @@
      "au": "pareilles",
      "texte": "Des images presque pareilles",
      "x": 0.05,
-     "y": 0.06,
+     "y": 0.8,
      "couleur": "#E8731A"
     }
    ]
@@ -101,7 +101,7 @@
    "clip": "scene-5",
    "chapitre": "Lent ou rapide ?",
    "texte": "[curious] Si le changement est petit, le geste paraît lent et doux. S'il est grand, le geste paraît rapide.",
-   "image": "assets/images/art/cours-573.webp",
+   "image": "lecon-573-escargot",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -131,7 +131,7 @@
    "clip": "scene-6",
    "chapitre": "Image par image",
    "texte": "On peut aussi animer de la pâte à modeler. On prend une photo, on déplace un peu, on reprend une photo. Il faut de la patience !",
-   "image": "assets/images/art/cours-573.webp",
+   "image": "lecon-573-pate",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -189,13 +189,13 @@
        "au": "dessins"
       },
       {
-       "image": "assets/images/art/cours-573.webp",
+       "image": "lecon-573-escargot",
        "texte": "Lent, rapide",
        "detail": "selon le changement",
        "au": "changement"
       },
       {
-       "image": "assets/images/art/cours-573.webp",
+       "image": "lecon-573-pate",
        "texte": "Image par image",
        "detail": "avec des photos",
        "au": "photos"

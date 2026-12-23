@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "Le mur et la lumière",
    "texte": "Pour exposer mon œuvre, je choisis un mur clair et une lumière douce. Le soleil direct abîme les couleurs avec le temps.",
-   "image": "assets/images/art/cours-577.webp",
+   "image": "lecon-577-mur",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -62,7 +62,7 @@
    "clip": "scene-3",
    "chapitre": "La hauteur",
    "texte": "On place souvent le milieu du tableau à peu près au niveau des yeux des visiteurs. Pour des petits, on l'accroche donc plus bas !",
-   "image": "assets/images/art/cours-577.webp",
+   "image": "lecon-577-hauteur",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -108,7 +108,7 @@
    "clip": "scene-5",
    "chapitre": "La sculpture",
    "texte": "Une sculpture se pose sur un socle, et on doit pouvoir en faire le tour.",
-   "image": "assets/images/art/cours-577.webp",
+   "image": "lecon-577-socle",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -154,7 +154,7 @@
    "clip": "scene-7",
    "chapitre": "Qui choisit ?",
    "texte": "[curious] La personne qui imagine une exposition s'appelle un ou une commissaire d'exposition.",
-   "image": "assets/images/art/cours-577.webp",
+   "image": "lecon-577-commissaire",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -168,7 +168,7 @@
      "au": "commissaire",
      "texte": "Commissaire d'exposition",
      "x": 0.05,
-     "y": 0.06,
+     "y": 0.8,
      "couleur": "#E0393E"
     }
    ]
@@ -195,19 +195,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/art/cours-577.webp",
+       "image": "lecon-577-mur",
        "texte": "Le mur",
        "detail": "clair",
        "au": "mur"
       },
       {
-       "image": "assets/images/art/cours-577.webp",
+       "image": "lecon-577-hauteur",
        "texte": "La hauteur",
        "detail": "des yeux",
        "au": "hauteur"
       },
       {
-       "image": "assets/images/art/cours-577.webp",
+       "image": "lecon-577-socle",
        "texte": "Le vide",
        "detail": "tout autour",
        "au": "vide"

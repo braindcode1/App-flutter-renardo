@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "Por la mañana",
    "texte": "Por la mañana, c'est le matin. Me levanto a las siete. Je me lève à sept heures.",
-   "image": "assets/images/espagnol/cours-484.webp",
+   "image": "lecon-484-reveil",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -63,7 +63,7 @@
    "clip": "scene-3",
    "chapitre": "Je déjeune",
    "texte": "Desayuno y voy al colegio. Je prends mon petit déjeuner et je vais à l'école.",
-   "image": "assets/images/espagnol/cours-484.webp",
+   "image": "lecon-484-petitdej",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -93,7 +93,7 @@
    "clip": "scene-4",
    "chapitre": "Por la tarde",
    "texte": "Por la tarde, l'après-midi : hago los deberes. Je fais mes devoirs.",
-   "image": "assets/images/espagnol/cours-484.webp",
+   "image": "lecon-484-devoirs",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -116,7 +116,7 @@
    "clip": "scene-5",
    "chapitre": "Por la noche",
    "texte": "Por la noche, ceno y me acuesto. Le soir, je dîne et je me couche.",
-   "image": "assets/images/espagnol/cours-484.webp",
+   "image": "lecon-484-nuit",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -217,19 +217,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/espagnol/cours-484.webp",
+       "image": "lecon-484-reveil",
        "texte": "La mañana",
        "detail": "le matin",
        "au": "mañana"
       },
       {
-       "image": "assets/images/espagnol/cours-484.webp",
+       "image": "lecon-484-devoirs",
        "texte": "La tarde",
        "detail": "l'après-midi",
        "au": "tarde"
       },
       {
-       "image": "assets/images/espagnol/cours-484.webp",
+       "image": "lecon-484-nuit",
        "texte": "La noche",
        "detail": "le soir",
        "au": "noche"

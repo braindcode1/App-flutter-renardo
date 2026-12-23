@@ -55,7 +55,7 @@
    "clip": "scene-3",
    "chapitre": "Je lis",
    "texte": "I'm reading. Je suis en train de lire.",
-   "image": "assets/images/anglais/cours-478.webp",
+   "image": "lecon-478-lire",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -78,7 +78,7 @@
    "clip": "scene-4",
    "chapitre": "Elle joue, ils courent",
    "texte": "She is playing. They are running. Elle joue. Ils courent.",
-   "image": "assets/images/anglais/cours-478.webp",
+   "image": "lecon-478-jouer",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -138,7 +138,7 @@
    "clip": "scene-6",
    "chapitre": "Dire non",
    "texte": "Pour dire non, on ajoute not : he is not sleeping. Il ne dort pas.",
-   "image": "assets/images/anglais/cours-478.webp",
+   "image": "lecon-478-dormir",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -161,7 +161,7 @@
    "clip": "scene-7",
    "chapitre": "Attention au piège",
    "texte": "[curious] Ne confonds pas ! I play tennis on Monday, c'est une habitude. I'm playing tennis, c'est maintenant.",
-   "image": "assets/images/anglais/cours-478.webp",
+   "image": "lecon-478-tennis",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -215,13 +215,13 @@
        "au": "are"
       },
       {
-       "image": "assets/images/anglais/cours-478.webp",
+       "image": "lecon-478-lire",
        "texte": "-ing",
        "detail": "reading",
        "au": "i@2"
       },
       {
-       "image": "assets/images/anglais/cours-478.webp",
+       "image": "lecon-478-dormir",
        "texte": "not",
        "detail": "pour dire non",
        "au": "not"

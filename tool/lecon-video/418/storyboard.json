@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "Avant : l'imparfait",
    "texte": "Avant, je jouais, tu jouais, il jouait. C'est l'imparfait, pour raconter avant.",
-   "image": "assets/images/francais/cours-418.webp",
+   "image": "lecon-418-moulin",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -66,7 +66,7 @@
    "clip": "scene-3",
    "chapitre": "Plus tard : le futur",
    "texte": "Plus tard, je jouerai, tu joueras, il jouera. C'est le futur, pour dire ce qui se passera.",
-   "image": "assets/images/francais/cours-418.webp",
+   "image": "lecon-418-ville",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -153,7 +153,7 @@
    "clip": "scene-6",
    "chapitre": "Les mots qui aident",
    "texte": "[curious] Des mots t'aident à choisir : autrefois, pour l'imparfait. Demain, pour le futur.",
-   "image": "assets/images/francais/cours-418.webp",
+   "image": "lecon-418-calendrier",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -201,19 +201,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-418.webp",
+       "image": "lecon-418-moulin",
        "texte": "Avant",
        "detail": "l'imparfait",
        "au": "l'imparfait"
       },
       {
-       "image": "assets/images/francais/cours-418.webp",
+       "image": "lecon-418-ville",
        "texte": "Plus tard",
        "detail": "le futur",
        "au": "futur"
       },
       {
-       "image": "assets/images/francais/cours-418.webp",
+       "image": "lecon-418-calendrier",
        "texte": "Des mots",
        "detail": "autrefois, demain",
        "au": "mots"

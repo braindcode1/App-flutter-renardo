@@ -89,7 +89,7 @@
    "clip": "scene-4",
    "chapitre": "1 · La hauteur",
    "texte": "Les petites lettres, comme a, e, i, m, o, restent au premier étage. Les lettres l, b et h montent très haut. Et g, j, y descendent sous la ligne.",
-   "image": "assets/images/francais/cours-410.webp",
+   "image": "lecon-410-echelle",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -123,7 +123,7 @@
    "clip": "scene-5",
    "chapitre": "2 · Le bon sens",
    "texte": "Pour a, o, d et g, commence le rond en haut et tourne vers la gauche.",
-   "image": "assets/images/francais/cours-410.webp",
+   "image": "lecon-410-toupie",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -198,13 +198,13 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-410.webp",
+       "image": "lecon-410-echelle",
        "texte": "La hauteur",
        "detail": "petites ou grandes",
        "au": "hauteur"
       },
       {
-       "image": "assets/images/francais/cours-410.webp",
+       "image": "lecon-410-toupie",
        "texte": "Le sens",
        "detail": "vers la gauche",
        "au": "sens"

@@ -66,7 +66,7 @@
    "clip": "scene-3",
    "chapitre": "Le titre et le matériel",
    "texte": "Mon titre : construire une cabane avec un drap. Mon matériel : deux chaises, un drap, des coussins.",
-   "image": "assets/images/francais/cours-425.webp",
+   "image": "lecon-425-materiel",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -78,7 +78,7 @@
     {
      "type": "puces",
      "au": "chaises",
-     "y": 0.78,
+     "y": 0.05,
      "liste": [
       [
        "deux chaises",
@@ -100,7 +100,7 @@
    "clip": "scene-4",
    "chapitre": "Une étape, une action",
    "texte": "Une étape, une action, un verbe précis. Placer, étendre, fixer, c'est plus clair que faire ou mettre.",
-   "image": "assets/images/francais/cours-425.webp",
+   "image": "lecon-425-chaises",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -157,7 +157,7 @@
    "clip": "scene-6",
    "chapitre": "Dis pourquoi",
    "texte": "[curious] Dis aussi pourquoi : écarter les chaises, pour avoir assez de place. Et un dessin avec des légendes peut remplacer beaucoup de mots.",
-   "image": "assets/images/francais/cours-425.webp",
+   "image": "lecon-425-cabane",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -206,19 +206,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-425.webp",
+       "image": "lecon-425-materiel",
        "texte": "Titre",
        "detail": "et matériel",
        "au": "titre"
       },
       {
-       "image": "assets/images/francais/cours-425.webp",
+       "image": "lecon-425-chaises",
        "texte": "Les étapes",
        "detail": "dans l'ordre",
        "au": "étapes"
       },
       {
-       "image": "assets/images/francais/cours-425.webp",
+       "image": "lecon-425-cabane",
        "texte": "Pourquoi",
        "detail": "et un dessin",
        "au": "pourquoi"

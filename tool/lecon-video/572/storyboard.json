@@ -55,7 +55,7 @@
    "clip": "scene-3",
    "chapitre": "Très ancien",
    "texte": "Les chevaux de Lascaux datent de la Préhistoire. La Vénus de Milo est une statue grecque de l'Antiquité.",
-   "image": "assets/images/art/cours-572.webp",
+   "image": "lecon-572-grotte",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -85,7 +85,7 @@
    "clip": "scene-4",
    "chapitre": "Moyen Âge et Renaissance",
    "texte": "Les vitraux des cathédrales racontent le Moyen Âge. Et Léonard de Vinci peint La Joconde à la Renaissance.",
-   "image": "assets/images/art/cours-572.webp",
+   "image": "lecon-572-vitrail",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -115,7 +115,7 @@
    "clip": "scene-5",
    "chapitre": "Plus près de nous",
    "texte": "Claude Monet peint un soleil levant au dix-neuvième siècle. Et Matisse découpe des papiers colorés au vingtième.",
-   "image": "assets/images/art/cours-572.webp",
+   "image": "lecon-572-soleil",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -205,19 +205,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/art/cours-572.webp",
+       "image": "lecon-572-grotte",
        "texte": "Préhistoire",
        "detail": "Lascaux",
        "au": "Préhistoire"
       },
       {
-       "image": "assets/images/art/cours-572.webp",
+       "image": "lecon-572-vitrail",
        "texte": "Moyen Âge",
        "detail": "les vitraux",
        "au": "Moyen"
       },
       {
-       "image": "assets/images/art/cours-572.webp",
+       "image": "lecon-572-soleil",
        "texte": "19e siècle",
        "detail": "Monet",
        "au": "Monet"

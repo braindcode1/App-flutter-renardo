@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "Ce qui change",
    "texte": "Au collège, j'ai plusieurs professeurs et je change de salle. Et mon emploi du temps n'est pas le même chaque jour.",
-   "image": "assets/images/apprendre/cours-588.webp",
+   "image": "assets/images/anglais/cours-477.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -62,7 +62,7 @@
    "clip": "scene-3",
    "chapitre": "Des adultes m'aident",
    "texte": "Le professeur principal suit ta classe. Le CPE et les surveillants veillent sur la vie des élèves. L'infirmier ou l'infirmière peut t'écouter.",
-   "image": "assets/images/apprendre/cours-588.webp",
+   "image": "lecon-588-adultes",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -96,7 +96,7 @@
    "clip": "scene-4",
    "chapitre": "Des lieux",
    "texte": "Au CDI, tu peux lire et faire des recherches. Quand tu n'as pas cours, tu peux aller en permanence.",
-   "image": "assets/images/apprendre/cours-588.webp",
+   "image": "lecon-588-cdi",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -126,7 +126,7 @@
    "clip": "scene-5",
    "chapitre": "Si je suis perdu",
    "texte": "Si je suis perdu, je demande à un adulte.",
-   "image": "assets/images/apprendre/cours-588.webp",
+   "image": "lecon-588-couloir",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -201,13 +201,13 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/apprendre/cours-588.webp",
+       "image": "assets/images/anglais/cours-477.webp",
        "texte": "Des salles",
        "detail": "et des professeurs",
        "au": "salles"
       },
       {
-       "image": "assets/images/apprendre/cours-588.webp",
+       "image": "lecon-588-adultes",
        "texte": "Des adultes",
        "detail": "pour m'aider",
        "au": "adultes"

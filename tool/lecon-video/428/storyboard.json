@@ -94,7 +94,7 @@
    "clip": "scene-4",
    "chapitre": "Le point commun",
    "texte": "Pour comprendre une image, cherche le point commun. Victor Hugo appelle la lune une faucille d'or. Le croissant est courbe et brillant, comme la lame d'une faucille.",
-   "image": "assets/images/francais/cours-428.webp",
+   "image": "lecon-428-lune",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -117,7 +117,7 @@
    "clip": "scene-5",
    "chapitre": "Le vent chuchote",
    "texte": "[softly] Le vent chuchote. Ici, on donne un geste humain à une chose : c'est une personnification.",
-   "image": "assets/images/francais/cours-428.webp",
+   "image": "lecon-428-vent",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -187,13 +187,13 @@
        "au": "comparaison"
       },
       {
-       "image": "assets/images/francais/cours-428.webp",
+       "image": "lecon-428-lune",
        "texte": "Métaphore",
        "detail": "sans mot-outil",
        "au": "métaphore"
       },
       {
-       "image": "assets/images/francais/cours-428.webp",
+       "image": "lecon-428-vent",
        "texte": "Personnification",
        "detail": "le vent chuchote",
        "au": "personnification"

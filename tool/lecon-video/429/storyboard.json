@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "Ma question",
    "texte": "D'abord, choisis une question précise : comment vivent les pingouins ? C'est mieux que : les animaux.",
-   "image": "assets/images/francais/cours-429.webp",
+   "image": "lecon-429-pingouin",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -55,7 +55,7 @@
    "clip": "scene-3",
    "chapitre": "Je cherche",
    "texte": "Cherche dans deux ou trois sources, avec un adulte, et note-les. Puis trie tes idées en trois parties.",
-   "image": "assets/images/francais/cours-429.webp",
+   "image": "lecon-429-livres",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -85,7 +85,7 @@
    "clip": "scene-4",
    "chapitre": "Je prépare",
    "texte": "Je prépare mon plan et mes mots-clés. Pas besoin de tout écrire !",
-   "image": "assets/images/francais/cours-429.webp",
+   "image": "lecon-429-fiches",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -224,13 +224,13 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-429.webp",
+       "image": "lecon-429-pingouin",
        "texte": "Une question",
        "detail": "précise",
        "au": "question"
       },
       {
-       "image": "assets/images/francais/cours-429.webp",
+       "image": "lecon-429-fiches",
        "texte": "Une fiche",
        "detail": "de mots-clés",
        "au": "fiche"

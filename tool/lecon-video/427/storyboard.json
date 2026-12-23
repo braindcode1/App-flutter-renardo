@@ -97,7 +97,7 @@
    "clip": "scene-4",
    "chapitre": "Un exemple inventé",
    "texte": "Samedi, à Belle-Rive, trente habitants ont planté des arbres, pour donner de l'ombre à la cour de l'école.",
-   "image": "assets/images/francais/cours-427.webp",
+   "image": "lecon-427-arbres",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -161,7 +161,7 @@
    "clip": "scene-6",
    "chapitre": "Fait ou opinion ?",
    "texte": "[curious] Sépare le fait de l'opinion. Trente habitants, c'est un fait. C'est la plus belle cour, c'est une opinion !",
-   "image": "assets/images/francais/cours-427.webp",
+   "image": "lecon-427-cour",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -210,7 +210,7 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-427.webp",
+       "image": "lecon-427-arbres",
        "texte": "5 questions",
        "detail": "qui, quoi, où…",
        "au": "cinq"
@@ -222,7 +222,7 @@
        "au": "date"
       },
       {
-       "image": "assets/images/francais/cours-427.webp",
+       "image": "lecon-427-cour",
        "texte": "Je sépare",
        "detail": "fait et opinion",
        "au": "l'opinion"

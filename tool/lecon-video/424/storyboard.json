@@ -46,7 +46,7 @@
      "au": "principal",
      "texte": "Le personnage principal",
      "x": 0.05,
-     "y": 0.06,
+     "y": 0.8,
      "couleur": "#2F9E6E"
     }
    ]
@@ -55,7 +55,7 @@
    "clip": "scene-3",
    "chapitre": "Ses qualités",
    "texte": "Il a des qualités : il peut être courageux, rusé, généreux ou patient.",
-   "image": "assets/images/francais/cours-424.webp",
+   "image": "lecon-424-loutre",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -93,7 +93,7 @@
    "clip": "scene-4",
    "chapitre": "Il fait des choix",
    "texte": "Un héros peut avoir peur, mais il fait des choix. Il peut douter ou se tromper : c'est ce qui nous le rend proche !",
-   "image": "assets/images/francais/cours-424.webp",
+   "image": "lecon-424-chemin",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -157,7 +157,7 @@
    "clip": "scene-6",
    "chapitre": "La preuve",
    "texte": "Je cherche dans le texte ce qui le prouve. Elle est courageuse, car elle retourne chercher son ami dans la tempête.",
-   "image": "assets/images/francais/cours-424.webp",
+   "image": "lecon-424-tempete",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -198,19 +198,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-424.webp",
+       "image": "lecon-424-loutre",
        "texte": "Des qualités",
        "detail": "et des faiblesses",
        "au": "qualités"
       },
       {
-       "image": "assets/images/francais/cours-424.webp",
+       "image": "lecon-424-chemin",
        "texte": "Des choix",
        "detail": "difficiles",
        "au": "choix"
       },
       {
-       "image": "assets/images/francais/cours-424.webp",
+       "image": "lecon-424-tempete",
        "texte": "Une preuve",
        "detail": "dans le texte",
        "au": "preuve"

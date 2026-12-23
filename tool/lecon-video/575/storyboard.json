@@ -55,7 +55,7 @@
    "clip": "scene-3",
    "chapitre": "Noir et rouge",
    "texte": "Sur certains vases, les personnages sont noirs sur un fond rouge orangé. Sur d'autres, plus récents, c'est l'inverse.",
-   "image": "assets/images/art/cours-575.webp",
+   "image": "lecon-575-vases",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -85,7 +85,7 @@
    "clip": "scene-4",
    "chapitre": "La mosaïque",
    "texte": "La mosaïque assemble de petites pierres. Ces petits morceaux s'appellent des tesselles. Les mosaïques romaines décoraient surtout les sols.",
-   "image": "assets/images/art/cours-575.webp",
+   "image": "lecon-575-mosaique",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -139,7 +139,7 @@
    "clip": "scene-6",
    "chapitre": "Les copies",
    "texte": "[curious] Beaucoup de statues en bronze ont disparu, car on a fondu le métal. On les connaît grâce à des copies en marbre.",
-   "image": "assets/images/art/cours-575.webp",
+   "image": "lecon-575-atelier",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -180,13 +180,13 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/art/cours-575.webp",
+       "image": "lecon-575-vases",
        "texte": "Le vase",
        "detail": "raconte",
        "au": "vase"
       },
       {
-       "image": "assets/images/art/cours-575.webp",
+       "image": "lecon-575-mosaique",
        "texte": "La mosaïque",
        "detail": "des tesselles",
        "au": "mosaïque"

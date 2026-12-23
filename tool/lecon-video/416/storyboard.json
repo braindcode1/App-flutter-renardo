@@ -55,7 +55,7 @@
    "clip": "scene-3",
    "chapitre": "Les groupes de mots",
    "texte": "Le petit chat, dort, sur le canapé. On ne coupe pas le petit de chat, car ces mots vont ensemble.",
-   "image": "assets/images/francais/cours-416.webp",
+   "image": "lecon-416-canape",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -89,7 +89,7 @@
    "clip": "scene-4",
    "chapitre": "Je m'entraîne",
    "texte": "Pour t'entraîner, trace des barres au crayon. Puis lis d'un seul souffle ce qui est entre deux barres.",
-   "image": "assets/images/francais/cours-416.webp",
+   "image": "lecon-416-crayon",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -112,7 +112,7 @@
    "clip": "scene-5",
    "chapitre": "Les liaisons",
    "texte": "Pense aussi aux liaisons : dans les amis, on entend un z entre les deux mots.",
-   "image": "assets/images/francais/cours-416.webp",
+   "image": "lecon-416-amis",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -176,19 +176,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-416.webp",
+       "image": "lecon-416-canape",
        "texte": "Des groupes",
        "detail": "de mots",
        "au": "groupes"
       },
       {
-       "image": "assets/images/francais/cours-416.webp",
+       "image": "lecon-416-amis",
        "texte": "Les liaisons",
        "detail": "les amis",
        "au": "liaisons"
       },
       {
-       "image": "assets/images/francais/cours-416.webp",
+       "image": "lecon-416-crayon",
        "texte": "Je relis",
        "detail": "plusieurs fois",
        "au": "relis"

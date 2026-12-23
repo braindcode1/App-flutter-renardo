@@ -55,7 +55,7 @@
    "clip": "scene-3",
    "chapitre": "Je me présente",
    "texte": "Dear Emma, my name is Sacha and I'm eleven. Chère Emma, je m'appelle Sacha et j'ai onze ans.",
-   "image": "assets/images/anglais/cours-482.webp",
+   "image": "lecon-482-bureau",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -86,7 +86,7 @@
    "clip": "scene-4",
    "chapitre": "J'aime",
    "texte": "I love drawing. J'adore dessiner.",
-   "image": "assets/images/anglais/cours-482.webp",
+   "image": "lecon-482-dessin",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -109,7 +109,7 @@
    "clip": "scene-5",
    "chapitre": "Je pose des questions",
    "texte": "Do you have any pets? As-tu des animaux ? Sans question, ton ami ne sait pas quoi répondre !",
-   "image": "assets/images/anglais/cours-482.webp",
+   "image": "lecon-482-animaux",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -132,7 +132,7 @@
    "clip": "scene-6",
    "chapitre": "Je conclus",
    "texte": "Write back soon! Réponds-moi vite ! Puis on signe, avec best wishes : amitiés.",
-   "image": "assets/images/anglais/cours-482.webp",
+   "image": "lecon-482-boite",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -196,19 +196,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/anglais/cours-482.webp",
+       "image": "lecon-482-bureau",
        "texte": "Dear…",
        "detail": "je salue",
        "au": "salue"
       },
       {
-       "image": "assets/images/anglais/cours-482.webp",
+       "image": "lecon-482-animaux",
        "texte": "Do you…?",
        "detail": "je questionne",
        "au": "questions"
       },
       {
-       "image": "assets/images/anglais/cours-482.webp",
+       "image": "lecon-482-boite",
        "texte": "Write back!",
        "detail": "je conclus",
        "au": "conclus"

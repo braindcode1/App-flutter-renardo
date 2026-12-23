@@ -55,7 +55,7 @@
    "clip": "scene-3",
    "chapitre": "Les jours",
    "texte": "I have maths on Monday. J'ai maths le lundi. Devant un jour, on met on.",
-   "image": "assets/images/anglais/cours-477.webp",
+   "image": "lecon-418-calendrier",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -78,7 +78,7 @@
    "clip": "scene-4",
    "chapitre": "L'heure",
    "texte": "Pour l'heure, on met at : English starts at nine o'clock. L'anglais commence à neuf heures.",
-   "image": "assets/images/anglais/cours-477.webp",
+   "image": "lecon-477-horloge",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -101,7 +101,7 @@
    "clip": "scene-5",
    "chapitre": "Les matières",
    "texte": "Voici des matières : science, history, art, music. Et le sport se dit PE.",
-   "image": "assets/images/anglais/cours-477.webp",
+   "image": "lecon-477-matieres",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -139,7 +139,7 @@
    "clip": "scene-6",
    "chapitre": "Ma matière préférée",
    "texte": "My favourite subject is science. Ma matière préférée, c'est les sciences.",
-   "image": "assets/images/anglais/cours-477.webp",
+   "image": "lecon-477-sciences",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -162,7 +162,7 @@
    "clip": "scene-7",
    "chapitre": "Les lieux",
    "texte": "[curious] La salle de classe, c'est the classroom. La bibliothèque, c'est the library.",
-   "image": "assets/images/anglais/cours-477.webp",
+   "image": "lecon-477-bibliotheque",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -210,19 +210,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/anglais/cours-477.webp",
+       "image": "lecon-418-calendrier",
        "texte": "on",
        "detail": "pour un jour",
        "au": "on"
       },
       {
-       "image": "assets/images/anglais/cours-477.webp",
+       "image": "lecon-477-horloge",
        "texte": "at",
        "detail": "pour l'heure",
        "au": "at"
       },
       {
-       "image": "assets/images/anglais/cours-477.webp",
+       "image": "lecon-477-sciences",
        "texte": "My favourite…",
        "detail": "ma préférée",
        "au": "favourite"

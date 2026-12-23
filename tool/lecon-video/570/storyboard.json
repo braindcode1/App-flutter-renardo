@@ -55,7 +55,7 @@
    "clip": "scene-3",
    "chapitre": "Trois cases",
    "texte": "Une case pour avant, une pour pendant, une pour après. Un chat regarde une pelote. Il saute ! Et le voilà tout emmêlé.",
-   "image": "assets/images/art/cours-570.webp",
+   "image": "lecon-570-pelote",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -112,7 +112,7 @@
    "clip": "scene-5",
    "chapitre": "Le même personnage",
    "texte": "Pour qu'on comprenne, garde le même personnage : même forme, mêmes couleurs.",
-   "image": "assets/images/art/cours-570.webp",
+   "image": "lecon-570-emmele",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -142,7 +142,7 @@
    "clip": "scene-6",
    "chapitre": "La taille du plan",
    "texte": "[curious] Un plan large montre le lieu. Un gros plan montre une émotion. Et tu peux ajouter une bulle, ou un grand plouf !",
-   "image": "assets/images/art/cours-570.webp",
+   "image": "lecon-570-gros",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -190,19 +190,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/art/cours-570.webp",
+       "image": "lecon-570-pelote",
        "texte": "3 cases",
        "detail": "avant, pendant, après",
        "au": "cases"
       },
       {
-       "image": "assets/images/art/cours-570.webp",
+       "image": "lecon-570-emmele",
        "texte": "Un personnage",
        "detail": "toujours le même",
        "au": "personnage"
       },
       {
-       "image": "assets/images/art/cours-570.webp",
+       "image": "lecon-570-gros",
        "texte": "Des plans",
        "detail": "large ou gros",
        "au": "plans"

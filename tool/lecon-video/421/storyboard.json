@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "1 · Le début",
    "texte": "Au début, je présente mon héros. Dis qui, où et quand. Un matin, Lili trouve une vieille carte dans le jardin.",
-   "image": "assets/images/francais/cours-421.webp",
+   "image": "lecon-421-jardin",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -66,7 +66,7 @@
    "clip": "scene-3",
    "chapitre": "2 · Le problème",
    "texte": "Ensuite, un problème arrive. Une partie de la carte est déchirée ! Sans problème, il n'y a pas d'aventure.",
-   "image": "assets/images/francais/cours-421.webp",
+   "image": "lecon-421-dechiree",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -89,7 +89,7 @@
    "clip": "scene-4",
    "chapitre": "3 · La fin",
    "texte": "À la fin, il trouve une solution. Lili regarde le vieux puits, reconnaît le dessin et creuse au bon endroit. Et voilà mon histoire !",
-   "image": "assets/images/francais/cours-421.webp",
+   "image": "lecon-421-puits",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -198,19 +198,19 @@
      "au": "récapitule",
      "cartes": [
       {
-       "image": "assets/images/francais/cours-421.webp",
+       "image": "lecon-421-jardin",
        "texte": "Le début",
        "detail": "qui, où, quand",
        "au": "début"
       },
       {
-       "image": "assets/images/francais/cours-421.webp",
+       "image": "lecon-421-dechiree",
        "texte": "Le problème",
        "detail": "l'aventure",
        "au": "problème"
       },
       {
-       "image": "assets/images/francais/cours-421.webp",
+       "image": "lecon-421-puits",
        "texte": "La fin",
        "detail": "la solution",
        "au": "fin"
