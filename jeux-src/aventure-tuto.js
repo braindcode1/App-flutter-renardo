@@ -16,7 +16,7 @@ export function creerTuto(S) {
   const retirer = () => { for (const e of etoiles) e.o.parent?.remove(e.o); etoiles = []; };
   function etape(n) {
     i = n; fait = 0; attente = 0; const e = ETAPES[i]; if (!e) return arreter(); depart = { x: joueur.x, z: joueur.z, lacet: S.lacet() };
-    $('#tphrase').textContent = e.t; $('#tpoints').innerHTML = ETAPES.map((_, k) => `<i class="${k < i ? 'fait' : k === i ? 'ici' : ''}"></i>`).join(''); boite.dataset.geste = e.montre || ''; boite.classList.add('la'); parler(e);
+    $('#tphrase').textContent = e.t; $('#tpoints').innerHTML = ETAPES.map((_, k) => `<i class="${k < i ? 'fait' : k === i ? 'ici' : ''}"></i>`).join(''); boite.dataset.geste = e.montre || ''; boite.classList.add('la'); void parler(e);
     if (e.id === 'tourner') poserEtoiles([[-3, 3], [3, 4], [0, 7]]); if (e.id === 'courir') poserEtoiles([[0, 6], [0, 9], [0, 12]]); if (e.id === 'sauter') poserEtoiles([[0, 2, 2], [0, 4, 2]]); if (e.id === 'grand-saut') poserEtoiles([[0, 3, 2.9]]);
     if (e.id === 'agir') S.ecureuil(); if (e.id === 'fin') setTimeout(() => { if (ETAPES[i]?.id === 'fin') arreter(); }, 6500);
   }

@@ -56,7 +56,7 @@ export function ciel(style, etoiles) {
 
 /** Le sol d'un monde : `sol` est la matière à quatre textures (aventure-matieres.js), `poids` dit laquelle où. */
 export function terrain(plan, style, sol) {
-  if (plan.flottant) return ilesFlottantes(plan, style, sol);
+  if (plan.flottant) return ilesFlottantes(plan);
   const cote = (plan.rayon + 26) * 2, n = 170, geo = new THREE.PlaneGeometry(cote, cote, n, n).rotateX(-Math.PI / 2);
   const p = geo.attributes.position, c = new Float32Array(p.count * 3), w = new Float32Array(p.count * 3), r = graine(11), borne = (x) => Math.min(1, Math.max(0, x));
   for (let i = 0; i < p.count; i++) {

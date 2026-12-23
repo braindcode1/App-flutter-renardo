@@ -105,7 +105,7 @@ if ILE:
         a = 2 * math.pi * (i + U(-.3, .3)) / (9 if RAY > 5 else 6); L = HAUT * U(.26, .5); r0 = U(.16, .24) * E**.6; n = 8; pts = []; rmin = None
         for j in range(n):
             t = j / (n - 1); hit, _, d = surface(a + .10 * math.sin(3 * t + i), -.45 - L * t); rad = (hit.xy.length if hit else 0) + r0 * .55
-            rad = max(rad, (rmin or 0) - (1.5 if t < .7 else .5) * E); rmin = rad if j else rad; pts.append(d * (rad + .12 * E * math.sin(5 * t + i)) + Vector((0, 0, -.45 - L * t)))
+            rad = max(rad, (rmin or 0) - (1.5 if t < .7 else .5) * E); rmin = rad; pts.append(d * (rad + .12 * E * math.sin(5 * t + i)) + Vector((0, 0, -.45 - L * t)))
         for j, p in enumerate(pts):
             t = j / (n - 1); T = (pts[min(j + 1, n - 1)] - pts[max(j - 1, 0)]).normalized(); e1 = T.cross(Vector((0, 1, 0)) if abs(T.y) < .8 else Vector((1, 0, 0))).normalized(); e2 = T.cross(e1); b = len(V) if j == 0 else b
             V += [p + (e1 * math.cos(2 * math.pi * k / 5) + e2 * math.sin(2 * math.pi * k / 5)) * r0 * (1 - .82 * t) for k in range(5)]

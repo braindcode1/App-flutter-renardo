@@ -1,14 +1,15 @@
 # Arbres et buissons du mode aventure, modelises par code (aucun service payant).
 # Usage : python3 -m venv bl && bl/bin/pip install bpy   (Python 3.13)
-#         bl/bin/python tool/blender/arbres_aventure.py <feuillu-1|feuillu-2|sapin|palmier|cerisier|buisson-1|buisson-2> <dossier de sortie>
-# Ensuite : node tool/blender/alleger_decors.mjs <dossier de sortie> assets/3d/aventure
+#         bl/bin/python tool/blender/arbres_aventure.py <feuillu-1|feuillu-2|sapin|palmier|cerisier|buisson-1|buisson-2>   -> build/blender
+# Ensuite : node tool/blender/alleger_decors.mjs build/blender assets/3d/aventure
 # Volumes pleins + plans de feuilles decoupes (alphaMode MASK). Une matiere, une texture 512 (feuillage x2, fond de feuilles, ecorce).
 # Attribut de sommet _VENT : 0 au tronc, 1 au bout des feuilles. COLOR_0 (rvb) : lumiere douce. Les feuilles sont dessinees en 3D puis photographiees.
 import bpy, sys, math, os
 import numpy as np
 from mathutils import Vector
-NOM, OUT = sys.argv[1], sys.argv[2]
-graine = {'feuillu-1': 3, 'feuillu-2': 12, 'sapin': 5, 'palmier': 7, 'cerisier': 9, 'buisson-1': 21, 'buisson-2': 34}[NOM]
+NOMS = {'feuillu-1': 3, 'feuillu-2': 12, 'sapin': 5, 'palmier': 7, 'cerisier': 9, 'buisson-1': 21, 'buisson-2': 34}
+NOM = next(n for n in NOMS if n == sys.argv[1]); OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'build', 'blender'); os.makedirs(OUT, exist_ok=True)
+graine = NOMS[NOM]
 rng = np.random.default_rng(graine); U = rng.uniform; TAU = 2 * math.pi
 def rgb(h):
     g = lambda u: u / 12.92 if u <= .04045 else ((u + .055) / 1.055)**2.4

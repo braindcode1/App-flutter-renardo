@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """L'album ultime : les 195 pays (pays.txt).
-  python3 tool/monde/monde.py donnees <countries.json> <wikidata.json> <countries-50m.json>  -> assets/data/monde.json et contours.json
+  python3 tool/monde/monde.py donnees : build/monde/{countries,wikidata,countries-50m}.json  -> assets/data/monde.json et contours.json
       (npm : world-countries, world-atlas ; Wikidata pour la population et le point culminant)
   python3 tool/monde/monde.py prompts                -> JSON {pays-xx | capitale-xx: prompt} pour Lovable (sans texte ni drapeau)
   python3 tool/monde/monde.py decouper <planche> nom1 nom2 …  -> assets/monde/<nom>.webp (planche 5 colonnes)
@@ -35,7 +35,8 @@ def rond(n):
         x = round(n / 1e6, 1) if n < 1e7 else round(n / 1e6)
         return f'{x:g} million'.replace('.', ',') + ('s' if x >= 2 else '')
     return milliers(int(round(n, -3) if n >= 1e4 else round(n, -2)))
-def donnees(fc, fw, ft):
+def donnees():
+    fc, fw, ft = (os.path.join(racine, 'build/monde', n) for n in ('countries.json', 'wikidata.json', 'countries-50m.json'))
     pays = {c['cca2'].lower(): c for c in json.load(open(fc))}
     wd = json.load(open(fw)); iso = {c['cca3']: k for k, c in pays.items()}
     json.dump({k: [pays[k]['name']['common'], (pays[k]['capital'] or [''])[0]] for k in P}, open(os.path.join(ici, 'noms-en.json'), 'w'), ensure_ascii=False)
@@ -96,7 +97,7 @@ def simplifier(p, e):
     return simplifier(p[:j + 1], e)[:-1] + simplifier(p[j:], e) if m > e else [p[0], p[-1]]
 if __name__ == '__main__':
     cmd = sys.argv[1]
-    if cmd == 'donnees': print(len(donnees(*sys.argv[2:5])), 'pays')
+    if cmd == 'donnees': print(len(donnees()), 'pays')
     elif cmd == 'prompts': print(json.dumps(prompts(), ensure_ascii=False, indent=1))
     elif cmd == 'decouper':
         from PIL import Image

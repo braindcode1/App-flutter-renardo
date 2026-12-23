@@ -83,7 +83,7 @@ button { font: inherit; border: 0; cursor: pointer; }
 <div id="pieces"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#ffc62e" stroke="#b97a00" stroke-width="4"/><path d="m24 11 4 8.500 9 1-6.700 6.200L32 36l-8-4.500L16 36l1.700-9.300L11 20.500l9-1z" fill="#fff3b8"/></svg><b>0</b></div>
 <div id="course"></div><div id="pouvoir"></div>
 <button id="kart" aria-label="Monter dans le kart, ou en descendre"><svg viewBox="0 0 48 48"><circle cx="12" cy="36" r="7" fill="#fff"/><circle cx="37" cy="36" r="7" fill="#fff"/><path d="M4 31c0-6 5-8 11-8l4-9h8l2 9h9c5 0 7 3 7 8h-3a8 8 0 0 0-14 2H20a8 8 0 0 0-15-2z" fill="#fff"/><path d="M29 13l7-3" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></button>
-<canvas id="plan" width="132" height="132" role="button" aria-label="Ouvrir la carte des mondes"></canvas>
+<canvas id="plan" width="132" height="132" role="button" tabindex="0" onkeydown="if (event.key === 'Enter' || event.key === ' ') this.click()" aria-label="Ouvrir la carte des mondes"></canvas>
 <div id="bandeau"><div id="titre"></div><div id="sous"></div></div>
 <div id="manche"><div id="boule"></div></div>
 <div id="compteur"></div>

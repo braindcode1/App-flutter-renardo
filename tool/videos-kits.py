@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """La vidéo de chaque jeu en papier : le tutoriel de Renardeau, puis l'animation finale.
 
-Usage : python3 tool/videos-kits.py <dossier de sortie> <kit> [kit ...]
+Usage : python3 tool/videos-kits.py <kit> [kit ...] → build/videos-kits/
 Filme les kits demandés (flutter test tool/site_test.dart), monte les vidéos, puis efface les images brutes.
 Les voix (assets/voix/kit-<voix>-intro|1..5|regle.mp3) sont calées sur chaque moment si elles existent ; sinon le texte
 reste à l'écran le temps de le lire, sur la musique de l'application. Une vidéo déjà montée n'est pas refaite.
@@ -11,7 +11,11 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 S = R + '/build/site/'
 L, H = 540, 1170
 IMAGE = L * H * 4
-sortie, choix = sys.argv[1], sys.argv[2:]
+sortie = R + '/build/videos-kits'
+# les noms viennent des fichiers du dépôt, pas de la ligne de commande ni des JSON
+KITS = [f[4:-5] for f in sorted(os.listdir(R + '/assets/kits')) if f.startswith('kit-') and f.endswith('.webp')]
+VOIX = {f: f'{R}/assets/voix/{f}' for f in os.listdir(R + '/assets/voix')}
+choix = [k for k in KITS if k in sys.argv[1:]]
 os.makedirs(sortie, exist_ok=True)
 choix = [k for k in choix if not os.path.exists(f'{sortie}/jeu-papier-{k}.webp')]
 if not choix: sys.exit()
@@ -28,8 +32,8 @@ for k in choix:
     for m, (nom, texte) in enumerate(info['textes']):
         f = f'{tuto}/{m}.rgba'
         n = os.path.getsize(f) // IMAGE
-        son = f"{R}/assets/voix/kit-{info['voix']}-{nom}.mp3"
-        a_voix = os.path.exists(son)
+        son = VOIX.get(f"kit-{info['voix']}-{nom}.mp3")
+        a_voix = son is not None
         total = max(n / 15 + .8, (duree(son) + 1.1) if a_voix else 1.4 + len(texte) / 15)
         if a_voix: voix.append((son, t + .3))
         total = round(total * 15)

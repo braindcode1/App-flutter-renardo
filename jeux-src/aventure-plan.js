@@ -147,4 +147,4 @@ export const MELANGES = {
 };
 /** Le mélange demandé par le temple de chaque monde. */
 export const EPREUVES = { terre: 'eau+terre', feu: 'feu+vent', eau: 'eau+feu', vent: 'eau+vent', air: 'air+feu' };
-export const melanger = (a, b) => (a === b ? null : MELANGES[[a, b].sort().join('+')] || null);
+export const melanger = (a, b) => (a === b ? null : MELANGES[[a, b].sort((x, y) => x.localeCompare(y)).join('+')] || null);

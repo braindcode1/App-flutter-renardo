@@ -20,7 +20,7 @@ async function jouer() {
   } catch (e) { lue = { nom, source: { stop() {} }, gain: { gain: { setTargetAtTime() {} } } }; } // pas de musique : le jeu continue
 }
 /** Demande une ambiance ; sans effet si elle joue déjà. */
-export function musique(nom) { voulue = nom; jouer(); }
+export function musique(nom) { voulue = nom; void jouer(); }
 /** À chaque toucher (le son n'est permis qu'après le premier), et quand le réglage du son change. */
-export function reveiller() { const { ctx } = audio(); if (ctx?.state === 'running') { sortie(ctx); jouer(); } else if (ctx) setTimeout(() => { if (audio().ctx?.state === 'running') { sortie(audio().ctx); jouer(); } }, 250); }
+export function reveiller() { const { ctx } = audio(); if (ctx?.state === 'running') { sortie(ctx); void jouer(); } else if (ctx) setTimeout(() => { if (audio().ctx?.state === 'running') { sortie(audio().ctx); void jouer(); } }, 250); }
 export function pauseMusique(oui) { coupe = !!oui; const { ctx } = audio(); if (ctx && maitre) sortie(ctx); }

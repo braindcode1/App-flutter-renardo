@@ -153,7 +153,7 @@ export function creerJeu(S) {
       if (x.qui === 'toi') { if (kart.bulle > 0) { kart.bulle = 0; sons.plop(); S.bandeau('Plop !', 'Ta bulle t\'a protégé'); } else if (!x.protege) { etourdir(); S.bandeau(x.objet === 'miel' ? 'Ça colle !' : 'Oups !', 'On repart !'); } } else { const p = course.pilotes[x.qui]; S.eclabousser(p.g.position.x, p.g.position.y + 1.4, p.g.position.z, '#ffe35c', 14); if (x.de === 'toi') { sons.toucher(); S.bandeau('Touché !', `${AMIS[p.nom]} tourne sur place`); } }
     }
     if (e.place !== course.place || e.tour !== course.tour) { if (e.tour > course.tour) { S.bandeau(e.tour === course.c.tours ? 'Dernier tour !' : `Tour ${e.tour}`, 'Continue !'); sons.eclat(); } course.place = e.place; course.tour = e.tour; afficher(e); }
-    if (e.fini) finirCourse(e.place);
+    if (e.fini) void finirCourse(e.place);
   }
   async function finirCourse(place) {
     const c = course; course = null; $('#course').classList.remove('la'); if (!c) return; const g = S.monde.groupe; if (!place) coupe = null;
@@ -211,7 +211,7 @@ export function creerJeu(S) {
 
   return {
     peupler, fleurs, decorer, surprise, donner, sauter, lancerBoule, utiliser, lancerCourse, demarrerCourse, finirCourse, majBoutons, ecouter, reglage: () => reglage,
-    bouton() { if (kart.actif) utiliser(); else sauter(); }, lacher,
+    bouton() { if (kart.actif) void utiliser(); else sauter(); }, lacher,
     enCourse: () => course, aimant: () => pouvoir.type === 'renardeau', invincible,
     etat: () => ({ air: joueur.air, pouvoir: pouvoir.type, objet: kart.objetTenu, bulle: kart.bulle, vilains: vilains.map((x) => ({ type: x.v.type, x: x.v.x, z: x.v.z, parti: x.v.parti > 0 })), course: course && { d: course.d, place: course.place, tour: course.tour, partie: course.partie, L: course.c.L, but: course.c.but }, coupe: coupe && { i: coupe.i } }),
     essai: { tenir(n) { kart.objetTenu = n; majBoutons(); }, avancerCourse(d) { if (course) course.d += d; } },

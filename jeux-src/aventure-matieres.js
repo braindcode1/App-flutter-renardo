@@ -63,7 +63,7 @@ export function matiere(nom, couleur = '#ffffff', echelle = 0.35, { plat = false
   const k = [nom, couleur, echelle, plat, lueur, peint].join('|');
   if (pierres.has(k)) return pierres.get(k);
   const u = { t: { value: null } }, m = new THREE.MeshStandardMaterial({ color: couleur, roughness: 0.88, flatShading: plat, vertexColors: peint, emissive: lueur ? couleur : '#000000', emissiveIntensity: lueur, envMapIntensity: 0.6 });
-  const blanc = new THREE.DataTexture(new Uint8Array([210, 210, 210, 255]), 1, 1); blanc.needsUpdate = true; u.t.value = blanc; texture(nom).then((t) => { u.t.value = t; });
+  const blanc = new THREE.DataTexture(new Uint8Array([210, 210, 210, 255]), 1, 1); blanc.needsUpdate = true; u.t.value = blanc; void texture(nom).then((t) => { u.t.value = t; });
   m.onBeforeCompile = (s) => {
     s.uniforms.tMat = u.t;
     s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vMonde; varying vec3 vNormale;').replace('#include <begin_vertex>', `#include <begin_vertex>\n${AU_MONDE}`);

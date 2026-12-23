@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Monte la bande-annonce de l'aventure à partir des images de jeux-src/outils/film-aventure.cjs : interface, titres, musiques,
 bruitages (recalculés d'après les notes du jeu) et voix de Renardeau déjà enregistrées.
-Usage : python3 monter.py <dossier du film> <sortie.mp4>"""
-import json, os, subprocess, sys
+Usage : python3 monter.py : build/film-aventure/ → build/film-aventure.mp4"""
+import json, os, subprocess
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from scipy.signal import butter, sosfilt
-ICI = os.path.dirname(os.path.abspath(__file__)); A = os.path.join(ICI, '..', '..', 'assets'); F, SORTIE = sys.argv[1:3]; IPS, SR, W, H = 30, 44100, 720, 1280
+ICI = os.path.dirname(os.path.abspath(__file__)); A = os.path.join(ICI, '..', '..', 'assets'); BUILD = os.path.join(ICI, '..', '..', 'build'); F, SORTIE = os.path.join(BUILD, 'film-aventure'), os.path.join(BUILD, 'film-aventure.mp4'); IPS, SR, W, H = 30, 44100, 720, 1280
 # scène, première image, dernière, titre
 PLAN = [('arbre', 1, 120, 'Renardeau et les cinq éléments'), ('lecon', 1, 80, 'Chaque pierre est une leçon'), ('conte', 1, 264, ''), ('vilains', 22, 170, 'Saute sur les vilains !'), ('roi', 20, 125, 'Trouve la fleur de lumière'), ('ami', 8, 95, 'Le petit Renardeau te protège'), ('roule', 1, 95, 'Prends le volant…'), ('air', 1, 100, '… dans les cinq mondes'), ('course', 1, 285, 'Cours contre tes amis'), ('garage', 1, 55, 'Gagne des karts'), ('atelier', 1, 162, 'Dessine ta piste'), ('tunnel', 14, 125, 'Construis ton île'), ('ile', 118, 255, ''), ('fin', 1, 135, "Apprendre, c'est l'aventure")]
 MUSIQUES = [('foret', 'arbre'), ('conte', 'conte'), ('monde', 'vilains'), ('invincible', 'ami'), ('course', 'roule'), ('foret', 'garage'), ('course', 'tunnel'), ('foret', 'fin')]

@@ -1,16 +1,21 @@
 // Tourne la bande-annonce de l'aventure, image par image (30 par seconde, horloge simulée) : aucune saccade, même sur une
-// machine lente. usage : node film-aventure.cjs <scene> <dossier> → <dossier>/<scene>/0001.jpg… et <scene>.json (les sons).
+// machine lente. usage : node film-aventure.cjs <scene> → build/film-aventure/<scene>/0001.jpg… et <scene>.json (les sons).
 // Le montage (titres, musique, bruitages) : tool/musique-aventure/monter.py
 const path = require('path'), fs = require('fs'), http = require('http'), { chromium } = require('playwright');
 const { donnees } = require('../scene-aventure-donnees.cjs');
-const [, , nom, dossier] = process.argv, A = path.join(__dirname, '..', '..', 'assets'), IPS = 30;
+const SCENES = ['arbre', 'lecon', 'vilains', 'roi', 'ami', 'roule', 'course', 'air', 'atelier', 'ile', 'conte', 'tunnel', 'chefs', 'tremplin', 'garage', 'fin'], MONDES = ['terre', 'feu', 'eau', 'vent', 'air', 'harmonie'];
+const nom = SCENES.find((s) => s === process.argv[2]), dossier = path.join(__dirname, '..', '..', 'build', 'film-aventure'), A = path.join(__dirname, '..', '..', 'assets'), IPS = 30;
 const T = { '.html': 'text/html', '.js': 'text/javascript', '.glb': 'model/gltf-binary', '.webp': 'image/webp', '.ttf': 'font/ttf', '.ogg': 'audio/ogg' };
-const srv = http.createServer((q, r) => { const p = decodeURI(q.url.split('?')[0]), f = p === '/' ? 'jeux/aventure.html' : p.startsWith('/polices/') ? 'fonts/Baloo2-800.ttf' : p.startsWith('/3d/') || p.startsWith('/renardeau/') ? p : p.startsWith('/musique/') ? 'musique/aventure' + p.slice(8) : 'jeux' + p; fs.readFile(path.join(A, f), (e, b) => { r.writeHead(e ? 404 : 200, { 'content-type': T[path.extname(f)] || 'application/octet-stream' }); r.end(b); }); });
+// seuls les fichiers de assets/, listés au départ, sont servis (et seulement à cette machine)
+const FICHIERS = new Map(fs.readdirSync(A, { recursive: true }).map((f) => [f.split(path.sep).join('/'), path.join(A, f)]));
+const demande = (p) => (p === '/' ? 'jeux/aventure.html' : p.startsWith('/polices/') ? 'fonts/Baloo2-800.ttf' : p.startsWith('/3d/') || p.startsWith('/renardeau/') || p.startsWith('/voix/') ? p.slice(1) : p.startsWith('/musique/') ? `musique/aventure${p.slice(8)}` : `jeux${p}`);
+const srv = http.createServer((q, r) => { const f = FICHIERS.get(demande(decodeURI(q.url.split('?')[0]))); if (!f) { r.writeHead(404); r.end(); return; } r.writeHead(200, { 'content-type': T[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r); });
 const ILE = { r: [32, 28, 20, 27, 33, 30, 26, 30], theme: 'terre', poses: { 0: 'art:chateau', 1: 'art:tunnel-tronc', 2: 'art:phare', 3: 'art:grande-roue', 4: 'art:arc-ballons', 5: 'art:maison-citrouille', 6: 'jeu:pont-anglais', 7: 'art:tribune', 8: 'art:carrousel', 9: 'art:fontaine', 10: 'art:dragon-bois', 11: 'art:fusee-jeu' } };
 const SAC = { pieces: 460, depense: 0, karts: ['foret', 'feu', 'nuage'], kart: 'renardeau', artefacts: ['arc-ballons', 'fontaine', 'tunnel-tronc', 'carrousel', 'dragon-bois', 'grande-roue', 'tribune', 'phare', 'maison-citrouille', 'fusee-jeu'], coupes: [], vu: true, tuto: true, famille: [], moteurs: {}, baskets: 0, ressorts: 0, contes: ['arbre', 'terre', 'feu', 'eau', 'vent', 'air', 'ile', 'harmonie', 'famille'], piste: ILE };
 
-(async () => {
-  await new Promise((ok) => srv.listen(0, ok));
+void (async () => {
+  if (!nom) { console.log('scènes :', SCENES.join(', ')); process.exit(1); }
+  await new Promise((ok) => srv.listen(0, '127.0.0.1', ok));
   const nav = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), page = await nav.newPage({ viewport: { width: 412, height: 732 }, deviceScaleFactor: 720 / 412 });
   page.on('pageerror', (e) => console.log('ERREUR', String(e).slice(0, 300)));
   await page.clock.install({ time: new Date('2026-12-23T10:00:00') }); await page.addInitScript(() => { window.__film = []; });
@@ -55,8 +60,8 @@ const SAC = { pieces: 460, depense: 0, karts: ['foret', 'feu', 'nuage'], kart: '
     async tunnel() { await debut('ile'); a(() => { window.aventure.prendreKart('foret'); }); await laisser(1); const q = await a(() => { const P = window.aventure.piste(), l = P.lire(Math.sin(1.178) * 26, Math.cos(1.178) * 26).s; return P.sur(l - 19); }); await placer(q.x, q.z, q.cap); await laisser(0.3); await piloter(4.4); },
     /** Pas un film : chaque chef se bat vraiment (30 pas par seconde, sans affichage), en sautant du sol comme un enfant. */
     async chefs() {
-      for (const m of (process.env.MONDES || 'terre,feu,eau,vent,air,harmonie').split(',')) {
-        if (m === (process.env.MONDES || 'terre').split(',')[0]) await debut(m, { cristaux: ['terre', 'feu', 'eau', 'vent', 'air'] }); else { a((x) => { window.aventure.aller(x); }, m); await attendre((x) => window.aventure.etat().monde === x, m); await calme(); await laisser(4); }
+      const choisis = MONDES.filter((m) => !process.env.MONDES || process.env.MONDES.split(',').includes(m)); for (const m of choisis) {
+        if (m === choisis[0]) await debut(m, { cristaux: ['terre', 'feu', 'eau', 'vent', 'air'] }); else { a((x) => { window.aventure.aller(x); }, m); await attendre((x) => window.aventure.etat().monde === x, m); await calme(); await laisser(4); }
         const r = await a(() => window.aventure.etat().vilains.find((v) => v.type === 'roi')); if (!r) { console.log(m, 'PAS DE CHEF'); continue; } await placer(r.x, r.z + 7.5); await filmer(0.07); fs.copyFileSync(path.join(dir, String(n).padStart(4, '0') + '.jpg'), path.join(dossier, `chef-${m}.jpg`));
         const bilan = await a(() => { const J = window.aventure; let sauts = 0, chocs = 0, t = 0, c = J.etat().coeurs; for (; t < 60 * 30; t++) { const e = J.etat(), v = e.vilains.find((x) => x.type === 'roi'); if (v.parti) return { ok: true, sauts, chocs, s: Math.round(t / 30) }; if (e.coeurs < c) chocs++; c = e.coeurs; if (e.parle) { document.querySelector('#choix button')?.click(); } else if (e.air === 0 && t % 12 === 0) { const d = Math.hypot(v.x - e.x, v.z - e.z) || 1; if (d > 4) J.placer(v.x + (e.x - v.x) / d * 3.4, v.z + (e.z - v.z) / d * 3.4, Math.atan2(v.x - e.x, v.z - e.z)); J.jeu().sauter(); sauts++; } else if (e.air > 0) { const d = Math.hypot(v.x - e.x, v.z - e.z) || 1, p = Math.min(d, 5.4 / 30); J.glisser((v.x - e.x) / d * p, (v.z - e.z) / d * p); } J.pas(1 / 30); } return { ok: false, sauts, chocs }; }); console.log(m, JSON.stringify(bilan));
       }

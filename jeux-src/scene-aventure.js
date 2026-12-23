@@ -221,13 +221,13 @@ function enigme(plan) {
       await animer(0.8, (k) => o.userData.eveil(k));
       if (++faits < 3) { bandeau(E.consigne, `${faits} sur 3`); return; }
       sons.fanfare(); bandeau(E.fini, 'Un trésor t\'attend de l\'autre côté'); envoyer('enigme', { id: e });
-      for (const p of pas) { p.o.visible = true; animer(0.7, (k) => { p.o.position.y = plan.mer - 4 + (plan.base - plan.mer + 4) * (1 - (1 - k) ** 3); if (k === 1) p.y = plan.base; }); await new Promise((r) => setTimeout(r, 160)); }
+      for (const p of pas) { p.o.visible = true; void animer(0.7, (k) => { p.o.position.y = plan.mer - 4 + (plan.base - plan.mer + 4) * (1 - (1 - k) ** 3); if (k === 1) p.y = plan.base; }); await new Promise((r) => setTimeout(r, 160)); }
     }, { icone: e, type: 'enigme' });
   });
 }
 
 function tresor(plan, ilot, id) {
-  modele('carte/coffre-tresor', 1.5).then((m) => {
+  void modele('carte/coffre-tresor', 1.5).then((m) => {
     if (!m || monde.plan !== plan) return;
     poser(m.objet, ilot.x, ilot.z, Math.atan2(ilot.quai[0] - ilot.x, ilot.quai[1] - ilot.z)); mur(ilot.x, ilot.z, 0.9);
     if (m.anim) monde.mixers.push(m.anim.mixer);
@@ -311,7 +311,7 @@ async function epreuve(e, questions) {
   for (;;) {
     const c = await melange(but); if (!c) return false;
     const m = melanger(...c);
-    if ([...c].sort().join('+') === attendu) { sons.fanfare(); await dialogue('Bravo !', `${NOMS[c[0]]} et ${NOMS[c[1]]} font ${mot}. La porte s'ouvre !`, ['Continuer']); break; }
+    if ([...c].sort((x, y) => x.localeCompare(y)).join('+') === attendu) { sons.fanfare(); await dialogue('Bravo !', `${NOMS[c[0]]} et ${NOMS[c[1]]} font ${mot}. La porte s'ouvre !`, ['Continuer']); break; }
     sons.verrou(); await dialogue('Joli mélange', `${NOMS[c[0]]} et ${NOMS[c[1]]} font ${m[0]}. Mais ici, il faut autre chose. Essaie encore !`, ['Je réessaie']);
   }
   for (const [i, q] of questions.slice(-3).entries()) {
@@ -344,9 +344,9 @@ async function forets(plan) {
     poser(D.porteJeu('#7754bc'), -6.8, 18.5, 0.9).scale.setScalar(1.35); for (const c of [-1.3, 1.3]) mur(-6.8 + Math.cos(0.9) * c, 18.5 - Math.sin(0.9) * c, 0.35); objet(-5.9, 19.1, 2.5, ['Jouer', 'Tous les jeux'], () => menus.jeux(), { icone: 'jeu', type: 'jeu' });
     const e = texte('Tous les jeux', `${donnees.jeux.filter((j) => !j.num && !j.manque).length} ouverts sur ${donnees.jeux.length}`, '#7754bc'); e.position.set(-6.8, plan.base + 5.5, 18.5); e.scale.multiplyScalar(0.7); monde.groupe.add(horsFilm(e));
   }
-  if (!equipe.some((a) => a.id === 'luciole')) (async () => { // Luciole invite au village de la famille
+  if (!equipe.some((a) => a.id === 'luciole')) void (async () => { // Luciole invite au village de la famille
     const g = await gabarit('aventure/famille'); if (!g || monde.plan !== plan) return; const c = cloner(g.scene); c.updateMatrixWorld(true); const o = habiller(normaliser(c, 1.7), 'soeur'); poser(o, 3.4, 13.4, -0.5); mur(3.4, 13.4, 0.4); const mx = new THREE.AnimationMixer(o); mx.clipAction(g.animations.find((a) => a.name === 'Wave_One_Hand')).play(); monde.mixers.push(mx);
-    objet(3.1, 13.9, 2.1, ['Suivre', 'Luciole, ta petite sœur'], async () => { sons.clic(); if (await dialogue('Luciole', 'Tout le monde est à la maison ! Tu viens ? Mémé a fait des crêpes.', ['On y va !', 'Plus tard']) === 0) aller('famille'); }, { icone: 'coeur', type: 'ami' });
+    objet(3.1, 13.9, 2.1, ['Suivre', 'Luciole, ta petite sœur'], async () => { sons.clic(); if (await dialogue('Luciole', 'Tout le monde est à la maison ! Tu viens ? Mémé a fait des crêpes.', ['On y va !', 'Plus tard']) === 0) void aller('famille'); }, { icone: 'coeur', type: 'ami' });
   })();
   await Promise.all([['ecureuil', -4.6, 15], ['herisson', 5.6, 8.5], ['lapin', -5.4, 7.5]].filter(([id]) => !equipe.some((a) => a.id === id)).map(([id, x, z]) => animal(id, x, z, '')));
 }
@@ -554,8 +554,8 @@ function garage() {
     for (const k of K.KARTS) {
       const a = k.prix === 0 || donnees.karts.includes(k.id), ici = (donnees.kart || 'renardeau') === k.id, n = donnees.moteurs[k.id] || 0, b = document.createElement('div'); b.className = `kart ${ici ? 'ici' : a ? '' : 'ferme'}`;
       b.innerHTML = `<img src="/aventure/kart-${k.id}.webp" alt=""><span><b>${k.nom}</b><i><u style="width:${Math.min(100, (K.vitesseDe(k, n) - 9) * 14.5)}%"></u></i><small>${K.chevaux(k, n)} chevaux</small></span><p><button class="prendre">${ici ? 'choisi' : a ? 'prendre' : `${k.prix} pièces`}</button>${a && n < 3 ? `<button class="moteur">+${K.MOTEUR.ch} ch · ${K.MOTEUR.prix[n]} ●</button>` : a ? '<small>moteur au maximum</small>' : ''}</p>`;
-      b.querySelector('.prendre').onclick = () => { if (!a) { if (!payer(k.prix)) return; donnees.karts.push(k.id); dit(`${k.nom} est à toi !`); } else sons.piece(); donnees.kart = k.id; garder(); dessiner(); if (kart.actif) prendreKart(); };
-      const m = b.querySelector('.moteur'); if (m) m.onclick = () => { if (!payer(K.MOTEUR.prix[n])) return; donnees.moteurs[k.id] = n + 1; garder(); dit(`Moteur renforcé : ${K.chevaux(k, n + 1)} chevaux !`); dessiner(); if (kart.actif && kart.id === k.id) prendreKart(); };
+      b.querySelector('.prendre').onclick = () => { if (!a) { if (!payer(k.prix)) return; donnees.karts.push(k.id); dit(`${k.nom} est à toi !`); } else sons.piece(); donnees.kart = k.id; garder(); dessiner(); if (kart.actif) void prendreKart(); };
+      const m = b.querySelector('.moteur'); if (m) m.onclick = () => { if (!payer(K.MOTEUR.prix[n])) return; donnees.moteurs[k.id] = n + 1; garder(); dit(`Moteur renforcé : ${K.chevaux(k, n + 1)} chevaux !`); dessiner(); if (kart.actif && kart.id === k.id) void prendreKart(); };
       l.append(b);
     }
   };
@@ -698,7 +698,7 @@ function ouvrirCarte() {
   for (const [e, x, y] of [['arbre', 50, 37], ['terre', 13, 21], ['feu', 60, 17], ['eau', 15, 50], ['vent', 86, 50], ['air', 86, 25], ['harmonie', 50, 64], ['ile', 84, 72], ['famille', 17, 73]]) {
     if (e === 'harmonie' && donnees.cristaux.length < 5) continue;
     const b = document.createElement('button'), d = donnees.mondes[e]; b.style.cssText = `left:${x}%;top:${y}%`; b.innerHTML = `<i style="background:${D.COULEURS[e] || '#e8731a'}">${svg(e === 'famille' ? 'coeur' : e === 'arbre' || e === 'ile' ? 'maison' : e === 'harmonie' ? 'etoile' : e)}</i><b>${NOMS[e]}</b>${d ? `<small>${donnees.cristaux.includes(e) ? 'rallumé !' : `${d.faites} sur ${d.total}`}</small>` : ''}`;
-    if (e === monde.id) b.classList.add('ici'); b.onclick = () => { if (e === monde.id) fermerCarte(); else aller(e); }; l.append(b);
+    if (e === monde.id) b.classList.add('ici'); b.onclick = () => { if (e === monde.id) fermerCarte(); else void aller(e); }; l.append(b);
   }
   $('#carte').classList.add('la');
 }
@@ -716,7 +716,7 @@ function commandes() {
   const fin = (e) => { if (e.pointerId === manche.id) { Object.assign(manche, { id: null, x: 0, y: 0 }); boule.style.transform = ''; base.style.cssText = ''; base.classList.remove('tenu'); } if (glisse?.id === e.pointerId) glisse = null; };
   zone.addEventListener('pointerup', fin); zone.addEventListener('pointercancel', fin);
   $('#agir').onclick = () => { debloquer(); if (proche && !parle && !transition) { const o = proche; joueur.vitesse = 0; proche = null; $('#agir').classList.remove('la'); $('#aide').classList.remove('la'); o.action(); } };
-  $('#kart').onclick = () => { debloquer(); if (parle || transition || joueur.vehicule) return; if (kart.actif) quitterKart(); else prendreKart(); };
+  $('#kart').onclick = () => { debloquer(); if (parle || transition || joueur.vehicule) return; if (kart.actif) quitterKart(); else void prendreKart(); };
   $('#sortir').onclick = fermerGarage; $('#menu').onclick = () => { debloquer(); reveiller(); menus.menu(); };
   for (const [n, f] of [['#sauter', () => { jeu.bouton(); }], ['#lancer', () => jeu.lancerBoule()]]) $(n).addEventListener('pointerdown', (e) => { e.preventDefault(); debloquer(); f(); });
   $('#plan').onclick = ouvrirCarte; $('#fermer').onclick = fermerCarte;
@@ -780,9 +780,9 @@ async function demarrer() {
     joueur, kart, scene, modele, sculpte, poser, objet, mur, caches, sol, auSec, eclabousser, bandeau, dialogue, gagnerPieces, horsFilm, gagnerEclat, garder, envoyer, prendreKart, fondu, aller, garage, svg, etoiles, carte: ouvrirCarte, panneau: D.panneau, couleur: (e) => D.COULEURS[e] || '#e8731a',
     get monde() { return monde; }, get donnees() { return donnees; }, get jeu() { return jeu; }, repeindre: D.repeindre, parure: D.parure, etoile: () => modeleEtoile && cloner(modeleEtoile), lacet: () => cam.lacet, regarde: () => cam.libre > 0, equipe: () => equipe, parleAvec: () => parle, ecureuil: () => { const o = monde.objets.find((x) => x.type === 'ami'); if (o) eclabousser(o.x, sol(o.x, o.z) + 2, o.z, '#ffd84a', 30); }, occupe: () => parle || transition, parle: (o) => { parle = o; majInterface(); }, transition: (o) => { transition = o; },
     modeleRenardeau: () => renard, animations: () => g.animations, geste: (n) => { if (n && !kart.actif) geste(n); }, sauteAnime: () => { joueur.geste = 0; pilote.jouer('Hop_with_Arms_Raised', { boucle: false }); },
-    derriere: () => { cam.lacet = joueur.cap - Math.PI; cam.libre = 0; }, soigner: () => { coeurs = 3; majHud(true); }, perdreCoeur: () => { coeurs--; majHud(true); if (coeurs <= 0) repos(); },
+    derriere: () => { cam.lacet = joueur.cap - Math.PI; cam.libre = 0; }, soigner: () => { coeurs = 3; majHud(true); }, perdreCoeur: () => { coeurs--; majHud(true); if (coeurs <= 0) void repos(); },
   };
-  Object.assign(S, { eclairer, raconter, tutoriel: () => { if (kart.actif) quitterKart(); placerDepart(); return tuto.lancer(); }, nom: (id) => (id === 'arbre' ? "dans la forêt de l'Arbre-Livre" : id === 'ile' ? 'sur ton île' : id === 'harmonie' ? "dans le jardin de l'Harmonie" : D_NOM(id).replace('Le', 'dans le')) }); jeu = creerJeu(S); menus = creerMenus(S); cinema = creerCinema(S); tuto = creerTuto(S); modele('objets/etoile', 0.75).then((x) => { modeleEtoile = x?.objet; }); $('#passer').onclick = () => { debloquer(); cinema.passer(); };
+  Object.assign(S, { eclairer, raconter, tutoriel: () => { if (kart.actif) quitterKart(); placerDepart(); return tuto.lancer(); }, nom: (id) => (id === 'arbre' ? "dans la forêt de l'Arbre-Livre" : id === 'ile' ? 'sur ton île' : id === 'harmonie' ? "dans le jardin de l'Harmonie" : D_NOM(id).replace('Le', 'dans le')) }); jeu = creerJeu(S); menus = creerMenus(S); cinema = creerCinema(S); tuto = creerTuto(S); void modele('objets/etoile', 0.75).then((x) => { modeleEtoile = x?.objet; }); $('#passer').onclick = () => { debloquer(); cinema.passer(); };
   cadrer(); addEventListener('resize', cadrer); commandes(); if (globalThis.__film) window.aventure.pas = (dt, garder) => { image(dt); if (!garder) return null; renderer.render(scene, camera); return $('#scene').toDataURL('image/jpeg', 0.93); }; else boucleImages(renderer, image);
   envoyer('pret');
 }
