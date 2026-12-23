@@ -1,0 +1,243 @@
+{
+ "num": 406,
+ "titre": "Les métiers d'hier et de demain",
+ "matiere": "Contes, mythes et métiers",
+ "couleur": "#1D4ED8",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 406",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre des métiers d'hier et de demain. C'est parti !",
+   "image": "assets/images/contes/cours-406.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les métiers d'hier et de demain"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Hier",
+   "texte": "[warmly] Les métiers changent avec le temps et les inventions. Autrefois, l'allumeuse ou l'allumeur de réverbères allumait chaque soir les lampes des rues.",
+   "image": "lecon-406-reverbere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Autrefois",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "réverbères",
+     "texte": "Allumer les réverbères",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'eau à la maison",
+   "texte": "La porteuse ou le porteur d'eau apportait l'eau dans les maisons. Aujourd'hui, elle arrive au robinet !",
+   "image": "lecon-406-porteur-eau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "robinet",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "apportait",
+     "texte": "Porter l'eau",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4",
+     "fin": "Aujourd'hui"
+    },
+    {
+     "type": "badge",
+     "au": "robinet",
+     "texte": "Le robinet",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-406-robinet",
+    "au": "Aujourd'hui"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "De village en village",
+   "texte": "La rémouleuse ou le rémouleur passait dans les villages pour aiguiser les couteaux.",
+   "image": "lecon-406-remouleur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "villages",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "aiguiser",
+     "texte": "Aiguiser les couteaux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Toujours là",
+   "texte": "D'autres métiers existent toujours, mais ils ont évolué. La forgeronne ou le forgeron travaille encore le métal chauffé.",
+   "image": "lecon-406-forgeron",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "métal",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "métal",
+     "texte": "Travailler le métal",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Aujourd'hui",
+   "texte": "[curious] De nouveaux métiers apparaissent. La développeuse ou le développeur crée des applications. La technicienne ou le technicien d'éoliennes entretient ces grandes machines qui produisent de l'électricité avec le vent.",
+   "image": "lecon-406-developpeur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "applications",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "crée",
+     "texte": "Créer des applications",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4",
+     "fin": "technicienne"
+    },
+    {
+     "type": "badge",
+     "au": "entretient",
+     "texte": "Entretenir les éoliennes",
+     "x": 0.12,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-406-eolienne",
+    "au": "technicienne"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Demain",
+   "texte": "[cheerfully] Et demain, il y aura des métiers qui n'existent pas encore !",
+   "image": "lecon-406-futur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demain",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "demain",
+     "texte": "Demain",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : des métiers disparaissent, d'autres évoluent, et de nouveaux métiers apparaissent. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-406-reverbere",
+       "texte": "Hier",
+       "detail": "des métiers disparus",
+       "au": "disparaissent"
+      },
+      {
+       "image": "lecon-406-forgeron",
+       "texte": "Toujours là",
+       "detail": "ils évoluent",
+       "au": "évoluent"
+      },
+      {
+       "image": "lecon-406-eolienne",
+       "texte": "Nouveaux",
+       "detail": "grâce aux inventions",
+       "au": "nouveaux"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

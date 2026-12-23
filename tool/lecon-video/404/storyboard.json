@@ -1,0 +1,271 @@
+{
+ "num": 404,
+ "titre": "Les métiers qui soignent et protègent",
+ "matiere": "Contes, mythes et métiers",
+ "couleur": "#1D4ED8",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 404",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre des métiers qui soignent et qui protègent. C'est parti !",
+   "image": "assets/images/contes/cours-404.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Soigner et protéger"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Soigner",
+   "texte": "[warmly] Certains métiers servent à soigner. La médecin ou le médecin examine les malades. L'infirmière ou l'infirmier fait les pansements et donne les soins.",
+   "image": "lecon-404-medecin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "soigner",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "examine",
+     "texte": "Examiner les malades",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4",
+     "fin": "L'infirmière"
+    },
+    {
+     "type": "badge",
+     "au": "pansements",
+     "texte": "Faire les pansements",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-404-infirmier",
+    "au": "L'infirmière"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Médicaments et animaux",
+   "texte": "La pharmacienne ou le pharmacien délivre les médicaments. La vétérinaire ou le vétérinaire soigne les animaux.",
+   "image": "lecon-404-pharmacie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "animaux",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "délivre",
+     "texte": "La pharmacie",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E",
+     "fin": "vétérinaire"
+    },
+    {
+     "type": "badge",
+     "au": "soigne",
+     "texte": "Soigner les animaux",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-404-veterinaire",
+    "au": "vétérinaire"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Protéger",
+   "texte": "D'autres métiers servent à protéger. La pompière ou le pompier éteint les incendies et porte secours.",
+   "image": "lecon-404-pompier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "protéger",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "éteint",
+     "texte": "Éteindre les incendies",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Veiller sur tous",
+   "texte": "La policière ou le policier veille à la sécurité de tous. La sauveteuse ou le sauveteur surveille la baignade.",
+   "image": "lecon-404-policier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "surveille",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sécurité",
+     "texte": "La sécurité de tous",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4",
+     "fin": "sauveteuse"
+    },
+    {
+     "type": "badge",
+     "au": "baignade",
+     "texte": "Surveiller la baignade",
+     "x": 0.15,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-404-sauveteur",
+    "au": "sauveteuse"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Pour tout le monde",
+   "texte": "[cheerfully] Tous ces métiers sont ouverts aux filles comme aux garçons !",
+   "image": "lecon-404-ensemble",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "filles",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ouverts",
+     "texte": "Pour les filles et les garçons",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les numéros d'urgence",
+   "texte": "[softly] En cas de vraie urgence, on peut appeler le quinze pour le SAMU, le dix-sept pour la police, le dix-huit pour les pompiers, ou le cent douze, le numéro d'urgence européen.",
+   "image": "lecon-404-telephone",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "quinze",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "quinze",
+     "y": 0.78,
+     "liste": [
+      [
+       "15 · SAMU",
+       "quinze"
+      ],
+      [
+       "17 · police",
+       "dix-sept"
+      ],
+      [
+       "18 · pompiers",
+       "dix-huit"
+      ],
+      [
+       "112 · Europe",
+       "cent"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : des métiers soignent, et d'autres protègent. Les numéros d'urgence ne servent jamais pour jouer. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-404-infirmier",
+       "texte": "Soigner",
+       "detail": "les malades",
+       "au": "soignent"
+      },
+      {
+       "image": "lecon-404-pompier",
+       "texte": "Protéger",
+       "detail": "tout le monde",
+       "au": "protègent"
+      },
+      {
+       "image": "lecon-404-telephone",
+       "texte": "L'urgence",
+       "detail": "jamais pour jouer",
+       "au": "numéros"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}
