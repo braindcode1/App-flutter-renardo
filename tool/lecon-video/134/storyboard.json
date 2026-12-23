@@ -5,7 +5,7 @@
  "couleur": "#7754BC",
  "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -101,7 +101,7 @@
   {
    "clip": "scene-4",
    "chapitre": "Le centimètre",
-   "texte": "[cheerfully] L'unité, c'est le centimètre, qu'on écrit cm. Un crayon neuf mesure environ 18 cm.",
+   "texte": "[cheerfully] L'unité, c'est le centimètre. On l'écrit avec deux lettres : c et m. Un crayon neuf mesure environ 18 centimètres.",
    "image": "lecon-134-crayon",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -113,7 +113,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": "cm",
+     "au": "lettres",
      "texte": "centimètre = cm",
      "x": 0.06,
      "y": 0.08,
@@ -168,7 +168,7 @@
   {
    "clip": "scene-6",
    "chapitre": "Le savais-tu ?",
-   "texte": "[excited] Le savais-tu ? Ta main ouverte, du pouce au petit doigt, mesure environ 15 cm. C'est ton empan !",
+   "texte": "[excited] Le savais-tu ? Ta main ouverte, du pouce au petit doigt, mesure environ 15 centimètres. C'est ton empan !",
    "image": "assets/images/maths/cours-134.webp",
    "presenter": "PresenterADroite",
    "gestes": [

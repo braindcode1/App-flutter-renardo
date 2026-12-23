@@ -5,7 +5,7 @@
  "couleur": "#D9472B",
  "musique": "assets/musique/langues.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -188,7 +188,7 @@
   },
   {
    "clip": "scene-6",
-   "chapitre": "3 · En Afrique",
+   "chapitre": "3 · Afrique et Brésil",
    "texte": "En Afrique, on parle aussi espagnol en Guinée équatoriale. Attention : au Brésil, on parle portugais !",
    "image": "lecon-192-guinee",
    "presenter": "PresenterADroite",
@@ -202,6 +202,7 @@
     {
      "type": "lieu",
      "au": "Guinée",
+     "fin": "Attention",
      "texte": "Guinée équatoriale",
      "x": 0.06,
      "y": 0.08

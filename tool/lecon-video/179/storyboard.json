@@ -5,7 +5,7 @@
  "couleur": "#D9472B",
  "musique": "assets/musique/langues.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -44,7 +44,7 @@
     {
      "type": "puces",
      "au": "uno",
-     "y": 0.78,
+     "y": 0.8,
      "liste": [
       [
        "uno · 1",
@@ -219,7 +219,7 @@
      "type": "badge",
      "au": "Seis",
      "texte": "seis = 6",
-     "x": 0.06,
+     "x": 0.42,
      "y": 0.08,
      "couleur": "#E0393E"
     },
@@ -227,8 +227,8 @@
      "type": "badge",
      "au": "siete",
      "texte": "siete = 7",
-     "x": 0.06,
-     "y": 0.27,
+     "x": 0.42,
+     "y": 0.25,
      "couleur": "#2B6CD4"
     }
    ]

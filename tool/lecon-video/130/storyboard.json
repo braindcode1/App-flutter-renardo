@@ -5,7 +5,7 @@
  "couleur": "#7754BC",
  "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -31,7 +31,7 @@
   {
    "clip": "scene-2",
    "chapitre": "1 · Bien aligner",
-   "texte": "[warmly] Pour calculer 45 + 37, on écrit les nombres l'un sous l'autre : les unités sous les unités, les dizaines sous les dizaines.",
+   "texte": "[warmly] Pour calculer 45 plus 37, on écrit les nombres l'un sous l'autre : les unités sous les unités, les dizaines sous les dizaines.",
    "image": "lecon-130-colonnes",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -70,7 +70,7 @@
   {
    "clip": "scene-3",
    "chapitre": "2 · Les unités",
-   "texte": "[curious] On commence par la droite : 5 + 7 = 12. On écrit 2, et on garde 1 dizaine en retenue.",
+   "texte": "[curious] On commence par la droite : 5 plus 7 égale 12. On écrit 2, et on garde 1 dizaine en retenue.",
    "image": "lecon-130-colonnes",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -146,7 +146,7 @@
   {
    "clip": "scene-5",
    "chapitre": "3 · Les dizaines",
-   "texte": "[cheerfully] Puis on calcule les dizaines : 1 + 4 + 3 = 8. Résultat : 82 !",
+   "texte": "[cheerfully] Puis on calcule les dizaines : 1 plus 4 plus 3 égale 8. Résultat : 82 !",
    "image": "lecon-130-retenue",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -185,7 +185,7 @@
   {
    "clip": "scene-6",
    "chapitre": "Estimer",
-   "texte": "[curious] Avant de poser, tu peux toujours estimer : 45 + 37, c'est environ 40 + 40, donc à peu près 80.",
+   "texte": "[curious] Avant de poser, tu peux toujours estimer : 45 plus 37, c'est environ 40 plus 40, donc à peu près 80.",
    "image": "lecon-130-estimer",
    "presenter": "PresenterADroite",
    "gestes": [

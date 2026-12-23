@@ -25,8 +25,11 @@ function quand(s, au) {
   if (au == null) return s.debut;
   if (typeof au === 'number') return s.debut + au;
   const [mot, rang = '1'] = au.split('@');
-  let n = Number(rang);
-  for (const [texte, debut] of s.mots) if (sans(texte).startsWith(sans(mot)) && --n === 0) return s.debut + debut;
+  // le mot exact d'abord (« para » n'est pas « parapluie »), sinon un mot qui commence pareil
+  for (const pareil of [(t) => t === sans(mot), (t) => t.startsWith(sans(mot))]) {
+    const trouve = s.mots.filter(([texte]) => pareil(sans(texte)))[Number(rang) - 1];
+    if (trouve) return s.debut + trouve[1];
+  }
   console.warn(`mot introuvable : ${au}`);
   return s.debut;
 }
@@ -108,6 +111,7 @@ S.forEach((s, i) => {
   entreeSortie(`#chap${i}`, { opacity: 0, x: -40 }, { opacity: 1, x: 0 }, i === 0 ? 0.3 : s.debut - 0.45, i + 1 < S.length ? finScene(i) - 0.1 : null, 0.55);
 });
 
+const ENTIERES = new Set(JSON.parse(readFileSync(new URL('../images-entieres.json', import.meta.url), 'utf8')).images);
 // carte
 html.push('<div id="carte">');
 S.forEach((s, i) => {
@@ -116,12 +120,17 @@ S.forEach((s, i) => {
   tw(`tl.set("#couche${i}", {visibility:"visible"}, ${r3(debut)});`);
   if (i + 1 < S.length) tw(`tl.set("#couche${i}", {visibility:"hidden"}, ${r3(fin)});`);
   const photos = [];
-  if (s.image) photos.push({ url: image(s.image), de: debut });
-  if (s.image2) photos.push({ url: image(s.image2.nom), de: quand(s, s.image2.au) - 0.3 });
+  if (s.image) photos.push({ url: image(s.image), de: debut, entiere: ENTIERES.has(s.image) });
+  if (s.image2) photos.push({ url: image(s.image2.nom), de: quand(s, s.image2.au) - 0.3, entiere: ENTIERES.has(s.image2.nom) });
   photos.forEach((p, j) => {
     const pid = `photo${i}-${j}`;
-    html.push(`<div class="photo" id="${pid}" style="background-image:url('${p.url}')"></div>`);
-    tw(`tl.fromTo("#${pid}", {scale:1.05,xPercent:${-1.2 * sens},yPercent:0.8}, {scale:1.16,xPercent:${1.2 * sens},yPercent:-0.8,duration:${r3(fin - p.de)},ease:"none"}, ${r3(p.de)});`);
+    if (p.entiere) { // image à compter : montrée entière, sur un fond flou de la même image
+      html.push(`<div class="photo entiere" id="${pid}"><div class="flou" style="background-image:url('${p.url}')"></div><div class="nette" id="${pid}n" style="background-image:url('${p.url}')"></div></div>`);
+      tw(`tl.fromTo("#${pid}n", {scale:0.985}, {scale:1,duration:${r3(fin - p.de)},ease:"none"}, ${r3(p.de)});`);
+    } else {
+      html.push(`<div class="photo" id="${pid}" style="background-image:url('${p.url}')"></div>`);
+      tw(`tl.fromTo("#${pid}", {scale:1.05,xPercent:${-1.2 * sens},yPercent:0.8}, {scale:1.16,xPercent:${1.2 * sens},yPercent:-0.8,duration:${r3(fin - p.de)},ease:"none"}, ${r3(p.de)});`);
+    }
     if (j > 0) tw(`tl.fromTo("#${pid}", {opacity:0}, {opacity:1,duration:0.6,ease:"power2.inOut"}, ${r3(p.de)});`);
   });
   for (const e of s.elements || []) element(e, s, i);

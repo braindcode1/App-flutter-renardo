@@ -7,15 +7,17 @@ dessiné. --reparer remplace ces images isolées par la suivante, puis contrôle
 import os
 import subprocess
 import sys
+from pathlib import Path
 
 import numpy as np
 
 L, H = 64, 72
+BUILD = Path(__file__).resolve().parents[2] / "build"
 
 
 def absences(mp4):
     """Numéros des images où le côté droit n'a presque pas d'orange vif ni de bleu du pull."""
-    brut = subprocess.run(["ffmpeg", "-v", "error", "-i", mp4, "-vf", f"crop=480:600:800:60,scale={L}:{H}", "-f", "rawvideo",
+    brut = subprocess.run(["ffmpeg", "-v", "error", "-i", mp4, "-vf", f"scale=1280:720,crop=480:600:800:60,scale={L}:{H}", "-f", "rawvideo",
                            "-pix_fmt", "rgb24", "-"], check=True, capture_output=True).stdout
     im = np.frombuffer(brut, np.uint8).reshape(-1, H, L, 3).astype(int)
     r, v, b = im[..., 0], im[..., 1], im[..., 2]
@@ -41,8 +43,17 @@ def reparer(mp4, n, a):
     return True
 
 
+def video(f):
+    """La vidéo du dossier build/ qui correspond au chemin donné ; refuse tout autre fichier."""
+    demandee = Path(f).resolve()
+    for v in BUILD.rglob("*.mp4"):
+        if v.resolve() == demandee:
+            return str(v)
+    sys.exit("vidéo refusée : elle doit être un .mp4 du dossier build/")
+
+
 if __name__ == "__main__":
-    fichiers = [f for f in sys.argv[1:] if f != "--reparer"]
+    fichiers = [video(f) for f in sys.argv[1:] if f != "--reparer"]
     mauvais = 0
     for f in fichiers:
         n, a = absences(f)

@@ -5,7 +5,7 @@
  "couleur": "#A21CAF",
  "musique": "assets/musique/langues.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -275,6 +275,30 @@
     }
    ],
    "elements": [
+    {
+     "type": "recap",
+     "au": "sujet",
+     "cartes": [
+      {
+       "image": "lecon-118-boulanger",
+       "texte": "Sujet et verbe",
+       "detail": "qui fait quoi ?",
+       "au": "sujet"
+      },
+      {
+       "image": "lecon-118-pain-four",
+       "texte": "L'objet",
+       "detail": "près du verbe",
+       "au": "d'objet"
+      },
+      {
+       "image": "lecon-118-bandes",
+       "texte": "Circonstanciel",
+       "detail": "on le déplace",
+       "au": "circonstanciel"
+      }
+     ]
+    },
     {
      "type": "confettis",
      "au": "Bravo"
