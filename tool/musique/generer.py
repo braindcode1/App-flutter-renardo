@@ -147,7 +147,7 @@ def karaoke(cle):
     titre, tempo, temps, origine, classe, lignes, acc = AIRS[cle]
     t, intro, syl, notes = 4, 4, [], [(k, .3, 9, 37, 90) for k in range(4)]
     for i, l in enumerate(lignes):
-        for s in re.findall(r'(.+?)/([A-G]#?\d)/([\d.]+)(?: |$)', l):
+        for s in re.findall(r'([^/]+)/([A-G]#?\d)/([\d.]+)(?: |$)', l):
             d = float(s[2])
             mot = s[0]
             syl.append({'debut': round(t * 60 / tempo, 3), 'duree': round(d * 60 / tempo, 3), 'texte': mot.rstrip('-').replace('=', '-'), 'lie': mot.endswith(('-', '=')), 'note': nom_note(s[1]), 'ligne': i})

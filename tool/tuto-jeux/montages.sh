@@ -1,5 +1,5 @@
 #!/bin/sh
-# Monte les tutoriels au fur et à mesure du tournage, un à la fois. S'arrête quand les 164 jeux sont montés.
+# Monte les tutoriels au fur et à mesure du tournage, un à la fois. S'arrête quand tous les jeux sont montés.
 cd "$(dirname "$0")/../.." || exit 1
 total=$(grep -c "^  Jeu(id:" lib/jeux/catalogue.dart)
 vide=0

@@ -7,8 +7,10 @@ import json
 import re
 import subprocess
 import sys
+import wave
 from pathlib import Path
 
+import numpy as np
 from playwright.sync_api import sync_playwright
 
 R = Path(__file__).resolve().parents[2]
@@ -28,7 +30,7 @@ def jeux():
 def musique(j):
     if j in re.search(r'jeuxSansMusique = \{(.*?)\}', CAT)[1]:
         return None
-    for nom, bloc in re.findall(r"^  '(\w+)': \{(.*?)\n  \}", CAT, re.S | re.M):
+    for nom, bloc in re.findall(r"^  '([\w/-]+)': \{(.*?)\}", CAT, re.S | re.M):
         if f"'{j}'" in bloc:
             return R / f'assets/musique/{nom}.mp3'
     return R / 'assets/musique/reflexion.mp3'
@@ -36,6 +38,53 @@ def musique(j):
 
 def duree(f):
     return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], capture_output=True, text=True, check=True).stdout)
+
+
+SONS = {}
+
+
+def onde(nom):
+    if nom not in SONS:
+        brut = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(R / 'assets' / nom.lstrip('/')), '-ac', '1', '-ar', '48000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+        SONS[nom] = np.frombuffer(brut, np.float32)
+    return SONS[nom]
+
+
+def sons_du_jeu(film, T, voix, sortie):
+    """Les sons joués par le jeu, à leur heure ; ils baissent pendant que Renardeau parle."""
+    H = 48000
+    piste = np.zeros(int(T * H) + 1, np.float32)
+    n = film['images'] / 20
+    for s in film['musique']:
+        o = onde(s['nom'])
+        duree_o = len(o) / H / s['taux']
+        a = max(0, s['t'])
+        b = min(n, s['arret'] if s['arret'] is not None else n if s['boucle'] else s['t'] + duree_o)
+        if b <= a:
+            continue
+        t = np.arange(int(a * H), int(b * H)) / H
+        lu = (t - s['t']) * s['taux'] * H
+        if s['boucle']:
+            lu = lu % len(o)
+        v = np.interp(lu, np.arange(len(o)), o, right=0)
+        g = np.array(s['gains']) if s['gains'] else np.array([[0, 1.0]])
+        v *= g[np.clip(np.searchsorted(g[:, 0], t, 'right') - 1, 0, len(g) - 1), 1]
+        k = min(len(v) // 2, 480)
+        if k and (s['arret'] is not None or b == n):
+            v[-k:] *= np.linspace(1, 0, k)
+        d = int(a * H) + int(INTRO * H)
+        piste[d:d + len(v)] += v[:len(piste) - d]
+    force = np.ones(len(piste), np.float32)
+    for f, t, _ in voix:
+        force[int(max(0, t - .1) * H):int((t + duree(f) + .1) * H)] = .3
+    m = H // 8
+    force = np.convolve(np.pad(force, m, 'edge'), np.ones(m) / m, 'same')[m:-m]
+    piste *= force
+    crete = np.abs(piste).max()
+    piste *= min(.8, .7 / crete if crete else 1)
+    with wave.open(str(sortie), 'wb') as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(H)
+        w.writeframes((piste * 32767).astype('<i2').tobytes())
 
 
 TYPES = {a['num']: a['type'] for a in json.loads((R / 'assets/data/ia-enfants.json').read_text())['activites']}
@@ -137,6 +186,9 @@ def monter(nav, i, j):
         if fs and fs.exists() and t >= libre and t + duree(fs) < INTRO + n + .3:
             sons.append((fs, t, 1.0))
             libre = t + duree(fs) + .1
+    if film.get('musique'):
+        sons_du_jeu(film, T, sons, d / 'jeu.wav')
+        sons.append((d / 'jeu.wav', 0, 1.0))
     a, noms = '', []
     base = k + 4
     for q, (fs, t, g) in enumerate(sons):

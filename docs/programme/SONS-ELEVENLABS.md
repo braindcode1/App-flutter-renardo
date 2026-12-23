@@ -6,14 +6,19 @@ notes à jouer (piano, guitare, flûte, xylophone, batterie), 24 instruments à 
 14 exemples pour les cours et 7 karaokés (avec et sans mélodie, syllabes minutées).
 Ces dossiers ne sont pas encore déclarés dans `pubspec.yaml` : ils n'entrent dans l'application qu'avec leurs jeux.
 
-## À demander à ElevenLabs au retour des crédits
-Une seule génération par ligne, dans la limite de l'abonnement, sans achat de crédits. Ne rien demander « à la manière de » un artiste.
+## Faits avec ElevenLabs le 23 décembre 2026
+Une seule génération par son, sans achat de crédits. Volume aligné sur les autres musiques de l'application.
 
-| Fichier | Outil | Demande |
-|---|---|---|
-| ambiance-musique.mp3 | Musique, 60 s, sans paroles | Gentle playful instrumental for a children's music classroom game, acoustic guitar, glockenspiel, soft hand percussion, 96 bpm, C major, warm, loopable, no vocals |
-| ambiance-scene.mp3 | Musique, 60 s, sans paroles | Cheerful small stage show instrumental for a children's karaoke menu, ukulele, claps, light drums, 112 bpm, G major, loopable, no vocals |
-| ambiance-monde.mp3 | Musique, 60 s, sans paroles | Curious travel instrumental for a children's world music game, kalimba, hand drums, bamboo flute, 100 bpm, loopable, no vocals |
-| voix guide des 7 karaokés | Musique avec paroles | Une voix d'adulte douce chante les paroles exactes de `sons.json`, au tempo indiqué. À recaler sur les syllabes, ou à écarter si le tempo bouge |
-| sons d'animaux et d'objets | Effets sonores, 1 à 3 s | chat, chien, vache, coq, cheval, abeille, pluie, vent, porte, sonnette, train, vélo : un son net, sans musique ni voix |
-| applaudissements, faux départ, compte à rebours | Effets sonores, 1 à 3 s | small friendly crowd applause / soft comic wrong note / four gentle wood block clicks |
+- `assets/musique/ambiances/` : trois musiques sans paroles, coupées sur un nombre entier de mesures pour tourner en boucle.
+  `ambiance-musique.mp3` (96 à la noire, 60 s), `ambiance-scene.mp3` (112, 51,4 s), `ambiance-monde.mp3` (100, 57,6 s).
+- `assets/musique/effets/` : chat, chien, vache, coq, cheval, abeille, pluie, vent, porte, sonnette, train, velo,
+  applaudissements, faux-depart, compte-a-rebours (quatre coups, un toutes les 0,6 s, soit 100 à la noire).
+
+Utilisés : tous les bruitages d'animaux et d'objets dans le memory des sons, le compte à rebours au départ du karaoké,
+les applaudissements à la fin réussie des jeux de musique, `ambiance-scene` et `ambiance-monde` en fond de cinq jeux du programme.
+Pas encore utilisés : `faux-depart` et `ambiance-musique` (non inclus dans l'application).
+
+## Écarté : la voix guide des karaokés
+Essai fait sur « Frère Jacques » : bonnes paroles et bon tempo, mais l'air chanté n'est pas celui de la chanson, et les
+syllabes ne tombent pas au bon moment. L'essai avec notre mélodie en modèle a échoué chez ElevenLabs. Les six autres chansons n'ont
+pas été demandées. Les karaokés gardent leur mélodie jouée ; pour une voix guide, il faut un vrai enregistrement chanté.
