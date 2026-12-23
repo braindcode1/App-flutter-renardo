@@ -33,9 +33,37 @@ const effets = {
   'X': 'Échange tes trois forces avec la carte adverse.',
 };
 
+/// Les deux collections de cartes. Chaque enfant choisit la sienne et peut en changer quand il veut : mêmes leçons,
+/// mêmes pouvoirs, mêmes forces.
+enum Collection {
+  foret('Les animaux', 'de la forêt', 'carte', 48),
+  vege('Les Végéfruités', 'du jardin', 'vege', 1);
+
+  const Collection(this.nom, this.lieu, this.fichier, this.vedette);
+  final String nom, lieu, fichier;
+  final int vedette;
+  /// Les titres du dos des cartes (tool/cartes/fiches.txt).
+  List<(String, IconData)> get rubriques => this == foret
+      ? const [('Il vit', Icons.forest_rounded), ('Il mange', Icons.restaurant_rounded), ('Sa taille', Icons.straighten_rounded), ('Sa vie', Icons.hourglass_bottom_rounded), ('Le savais-tu ?', Icons.lightbulb_rounded)]
+      : const [('Sa saison', Icons.calendar_month_rounded), ('Son origine', Icons.public_rounded), ('Pour 100 g', Icons.local_fire_department_rounded), ('En cuisine', Icons.soup_kitchen_rounded), ('Le savais-tu ?', Icons.lightbulb_rounded)];
+  String image(int lecon) => 'assets/cartes/$fichier-$lecon.webp';
+}
+
+extension ChoixCollection on Progres {
+  Collection get collection => Collection.values.asNameMap()[prefs.getString(cle('collection_v1'))] ?? Collection.foret;
+  Future<void> choisirCollection(Collection c) async {
+    await prefs.setString(cle('collection_v1'), c.name);
+    rafraichir();
+  }
+}
+
 /// Une carte de l'album : l'animal d'une leçon, ou Renardeau pour une matière entière.
 class CarteAlbum {
-  const CarteAlbum({required this.cle, required this.numero, required this.nom, required this.espece, required this.pouvoir, required this.effet, required this.lecon, required this.matiere, required this.image, required this.forces, this.maitresse = false});
+  const CarteAlbum({required this.cle, required this.numero, required this.nom, required this.espece, required this.pouvoir, required this.effet, required this.lecon, required this.matiere, required this.image, required this.forces, this.maitresse = false, this.collection = Collection.foret, this.fiche = const []});
+  final Collection collection;
+
+  /// Le dos de la carte : cinq informations dans l'ordre de [Collection.rubriques].
+  final List<String> fiche;
   final String cle, numero, nom, espece, pouvoir, effet, lecon, image;
   final MatiereEcole matiere;
 
@@ -76,6 +104,7 @@ class Album {
   Album(this.contenu, this.progres);
   final Contenu contenu;
   final Progres progres;
+  late final Collection collection = progres.collection;
 
   /// Les cartes des leçons (assets/data/cartes.json, écrit par tool/cartes/cartes.py).
   static Map<String, dynamic> catalogue = const {};
@@ -90,16 +119,19 @@ class Album {
   CarteAlbum? deLecon(Activite a) {
     final d = catalogue['${a.num}'] as Map<String, dynamic>?;
     if (d == null) return null;
+    final v = collection == Collection.vege ? d['vege'] as Map<String, dynamic> : const <String, dynamic>{};
     return CarteAlbum(
       cle: 'lecon-${a.num}',
       numero: '${a.num}',
-      nom: d['nom'] as String,
-      espece: d['animal'] as String,
-      pouvoir: d['pouvoir'] as String,
+      nom: (v['nom'] ?? d['nom']) as String,
+      espece: (v['animal'] ?? d['animal']) as String,
+      pouvoir: (v['pouvoir'] ?? d['pouvoir']) as String,
       effet: effets[d['effet']]!,
       lecon: a.titre,
       matiere: contenu.salleDuChapitre(a.chap).matiere,
-      image: 'assets/cartes/carte-${a.num}.webp',
+      image: collection.image(a.num),
+      collection: collection,
+      fiche: (((catalogue['fiches'] as Map<String, dynamic>?)?[v['fiche'] ?? d['fiche']] as List?) ?? const []).cast<String>(),
       forces: _forces(a.num),
     );
   }
@@ -116,6 +148,7 @@ class Album {
         image: 'assets/renardeau/renardeau-${s.matiere.pose}.webp',
         forces: const (80, 80, 80),
         maitresse: true,
+        collection: collection,
       );
 
   Metal? metalLecon(int num) => Metal.desEtoiles(progres.etoiles(num));

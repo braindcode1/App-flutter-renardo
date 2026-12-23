@@ -10,7 +10,9 @@ import 'package:printing/printing.dart';
 
 import '../data/cartes.dart';
 import '../data/contenu.dart';
+import '../data/monde.dart';
 import '../widgets/carte_collection.dart';
+import '../widgets/carte_pays.dart';
 import '../widgets/equipe.dart';
 import 'theme.dart';
 
@@ -62,23 +64,37 @@ Future<Uint8List> dessiner(BuildContext context, Widget dessin, Size taille, {re
 const _mm = PdfPageFormat.mm;
 const _parFeuille = 9;
 
+/// Une carte prête à imprimer : ses deux faces et les images à charger avant.
+typedef CarteAImprimer = ({Widget recto, Widget verso, List<String> images});
+
+CarteAImprimer carteDeLecon(CarteAlbum c, Metal m) => (recto: RectoCarte(c, m), verso: VersoFiche(c), images: [c.image, 'assets/renardeau/renardeau-tete.webp']);
+CarteAImprimer carteDePays(Pays p) => (recto: RectoPays(p), verso: VersoPays(p), images: [p.paysage, p.ville, p.drapeau]);
+
 /// Les cartes sur des feuilles A4, neuf par page (63 × 88 mm), chaque page suivie de son verso. Le verso est en miroir :
 /// imprimé en recto verso « bord long », chaque dos tombe derrière sa carte. [avance] : de 0 à 1.
-Future<Uint8List> pdfCartes(BuildContext context, List<(CarteAlbum, Metal)> cartes, {void Function(double)? avance}) async {
+Future<Uint8List> pdfCartes(BuildContext context, List<CarteAImprimer> cartes, {void Function(double)? avance}) async {
   final doc = pw.Document(title: 'Les cartes de Renardeau');
-  final verso = pw.MemoryImage(await dessiner(context, const VersoCarte(), tailleCarte, echelle: 2.2, assets: const ['assets/renardeau/renardeau-tete.webp']));
   for (var i = 0; i < cartes.length; i += _parFeuille) {
-    final feuille = cartes.skip(i).take(_parFeuille).toList();
-    final rectos = <pw.ImageProvider>[];
-    for (final (k, (c, m)) in feuille.indexed) {
+    final rectos = <pw.ImageProvider>[], versos = <pw.ImageProvider>[];
+    for (final (k, c) in cartes.skip(i).take(_parFeuille).indexed) {
       if (!context.mounted) return Uint8List(0);
-      rectos.add(pw.MemoryImage(await dessiner(context, RectoCarte(c, m), tailleCarte, echelle: 2.2, assets: [c.image])));
+      rectos.add(pw.MemoryImage(await dessiner(context, c.recto, tailleCarte, echelle: 2.2, assets: c.images)));
+      if (!context.mounted) return Uint8List(0);
+      versos.add(pw.MemoryImage(await dessiner(context, c.verso, tailleCarte, echelle: 2.6)));
       avance?.call((i + k + 1) / cartes.length);
     }
     doc
-      ..addPage(_feuille([for (final r in rectos) r], miroir: false))
-      ..addPage(_feuille([for (final _ in rectos) verso], miroir: true));
+      ..addPage(_feuille(rectos, miroir: false))
+      ..addPage(_feuille(versos, miroir: true));
   }
+  return doc.save();
+}
+
+/// La carte du monde en affiche, sur une feuille A4 couchée.
+Future<Uint8List> pdfPlanisphere(BuildContext context, AfficheMonde affiche) async {
+  final image = pw.MemoryImage(await dessiner(context, affiche, tailleDiplome, echelle: 2.6, assets: const ['assets/renardeau/renardeau-eleve-trophee.webp']));
+  final doc = pw.Document(title: 'Le monde de Renardeau')
+    ..addPage(pw.Page(pageFormat: PdfPageFormat.a4.landscape, margin: pw.EdgeInsets.zero, build: (_) => pw.Image(image, fit: pw.BoxFit.fill, width: PdfPageFormat.a4.height, height: PdfPageFormat.a4.width)));
   return doc.save();
 }
 
@@ -128,7 +144,7 @@ Future<Uint8List> pdfDiplomes(BuildContext context, List<FeuilleDiplome> diplome
   final doc = pw.Document(title: 'Diplômes de Renardeau');
   for (final d in diplomes) {
     if (!context.mounted) return Uint8List(0);
-    final image = pw.MemoryImage(await dessiner(context, d, tailleDiplome, echelle: 2, assets: ['assets/renardeau/renardeau-${d.pose}.webp']));
+    final image = pw.MemoryImage(await dessiner(context, d, tailleDiplome, echelle: 2, assets: ['assets/renardeau/renardeau-${d.pose}.webp', ...d.joueurs]));
     doc.addPage(pw.Page(pageFormat: PdfPageFormat.a4.landscape, margin: pw.EdgeInsets.zero, build: (_) => pw.Image(image, fit: pw.BoxFit.fill, width: PdfPageFormat.a4.height, height: PdfPageFormat.a4.width)));
   }
   return doc.save();

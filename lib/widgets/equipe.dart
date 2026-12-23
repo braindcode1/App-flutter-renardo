@@ -9,7 +9,7 @@ import 'communs.dart';
 LinearGradient _reflet(Metal m) => LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [m.couleur, m.eclat, m.couleur, m.sombre, m.couleur]);
 const _gris = Color(0xFFB9C7BE);
 
-/// Un joueur sur le terrain : le portrait de l'animal, cerclé de son métal. Pas encore gagné : son numéro.
+/// Un joueur sur le terrain : le portrait du personnage, cerclé de son métal. Pas encore gagné : son numéro.
 class Joueur extends StatelessWidget {
   const Joueur(this.carte, this.metal, {super.key, this.taille = 64});
   final CarteAlbum carte;

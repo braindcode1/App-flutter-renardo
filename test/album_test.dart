@@ -8,12 +8,16 @@ import 'package:renardeau/app/impression.dart';
 import 'package:renardeau/app/theme.dart';
 import 'package:renardeau/data/cartes.dart';
 import 'package:renardeau/data/contenu.dart';
+import 'package:renardeau/data/monde.dart';
+import 'package:renardeau/data/profils.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/ecrans/album.dart';
 import 'package:renardeau/ecrans/equipe.dart';
 import 'package:renardeau/ecrans/quiz.dart';
 import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/carte_collection.dart';
+import 'package:renardeau/widgets/carte_pays.dart';
+import 'package:renardeau/widgets/globe.dart';
 import 'package:renardeau/widgets/renardeau3d.dart';
 import 'package:renardeau/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -26,6 +30,7 @@ void main() {
     Renardeau3D.actif = false;
     contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync());
     Album.catalogue = jsonDecode(File('assets/data/cartes.json').readAsStringSync()) as Map<String, dynamic>;
+    Monde.lire(File('assets/data/monde.json').readAsStringSync(), File('assets/data/contours.json').readAsStringSync());
   });
   Future<Progres> avec(List<String> etoiles) async {
     SharedPreferences.setMockInitialValues({'surnom_v1': 'Léo', 'etoiles_v1': etoiles});
@@ -43,6 +48,22 @@ void main() {
       expect([s, co, v], everyElement(inInclusiveRange(10, 90)), reason: c.nom);
     }
     expect({for (final c in cartes) c!.forces}.length, greaterThan(40));
+  });
+
+  test('les Végéfruités : chaque enfant choisit sa collection, mêmes forces, noms uniques', () async {
+    final p = await avec(['1:3']);
+    final foret = Album(contenu, p);
+    await p.choisirCollection(Collection.vege);
+    final vege = Album(contenu, p);
+    expect({for (final x in contenu.activites) vege.deLecon(x)!.nom}, hasLength(contenu.activites.length));
+    for (final x in contenu.activites) {
+      final (a, b) = (foret.deLecon(x)!, vege.deLecon(x)!);
+      expect((a.forces, a.effet, a.cle), (b.forces, b.effet, b.cle));
+      expect(b.image, 'assets/cartes/vege-${x.num}.webp');
+    }
+    await p.ajouterProfil('Zoé');
+    await p.choisirProfil('p2');
+    expect(p.collection, Collection.foret);
   });
 
   test('étoiles : bronze, argent, or ; diplôme et carte de Renardeau par matière', () async {
@@ -64,11 +85,11 @@ void main() {
     final c = t.element(find.byType(Scaffold));
     Uint8List? cartes, diplome, album;
     await t.runAsync(() async {
-      cartes = await pdfCartes(c, [for (final g in a.gagnees) if (!g.$1.maitresse) g]);
+      cartes = await pdfCartes(c, [for (final g in a.gagnees) if (!g.$1.maitresse) carteDeLecon(g.$1, g.$2), carteDePays(Monde.de('fr'))]);
       if (!c.mounted) return;
       album = await pdfAlbum(c, a, [contenu.salles.first]);
       if (!c.mounted) return;
-      diplome = await pdfDiplomes(c, [FeuilleDiplome(titre: 'Diplôme Renardeau', surnom: 'Léo', texte: 'a gagné 10 cartes.', metal: Metal.or, date: DateTime(2026, 12, 23))]);
+      diplome = await pdfDiplomes(c, [FeuilleDiplome(titre: 'École de Renardeau', surnom: 'Léo', texte: 'a gagné 10 cartes.', metal: Metal.or, date: DateTime(2026, 12, 23))]);
     });
     int pages(Uint8List p) => RegExp(r'/Type\s*/Page[^s]').allMatches(latin1.decode(p)).length;
     expect(pages(cartes!), 4);
@@ -92,7 +113,7 @@ void main() {
     await t.pumpAndSettle();
     await t.tap(find.byKey(const Key('retourner')));
     await t.pumpAndSettle();
-    expect(find.byType(VersoCarte), findsOneWidget);
+    expect(find.byType(VersoFiche), findsOneWidget);
     await t.tap(find.byKey(const Key('carte-imprimer')));
     await t.pumpAndSettle();
     expect(find.textContaining('Combien font'), findsOneWidget);
@@ -131,7 +152,8 @@ void main() {
     await p.noter(n3, 2);
     await t.pumpAndSettle();
     expect(find.byKey(const Key('equipe-complete')), findsOneWidget);
-    expect(find.text('18/20'), findsOneWidget);
+    // dans le compte de l'équipe et sur le diplôme
+    expect(find.text('18/20'), findsNWidgets(2));
     await p.toutEffacer();
     await t.pumpAndSettle();
     await t.ensureVisible(find.byKey(Key('joueur-$n1')));
@@ -139,5 +161,88 @@ void main() {
     await t.tap(find.byKey(Key('joueur-$n1')));
     await t.pumpAndSettle();
     expect(find.text('Activité $n1'), findsOneWidget);
+  });
+
+  test('chaque carte a son dos : cinq informations, pour les animaux et les Végéfruités', () async {
+    final p = await avec([]);
+    for (final c in Collection.values) {
+      await p.choisirCollection(c);
+      final a = Album(contenu, p);
+      for (final x in contenu.activites) {
+        expect(a.deLecon(x)!.fiche, hasLength(5), reason: '${x.num}');
+      }
+    }
+  });
+
+  test('le tour du monde : 195 pays complets, avec leur drapeau ; toutes les leçons en or ouvrent le monde entier', () async {
+    expect(Monde.pays, hasLength(195));
+    expect({for (final x in Monde.pays) x.nom}, hasLength(195));
+    for (final x in Monde.pays) {
+      expect(File(x.drapeau).existsSync(), isTrue, reason: x.nom);
+      expect([x.capitale, x.langues, x.monnaie, x.histoire, x.culture, x.plat, x.population, x.sommet, x.fois], everyElement(isNotEmpty), reason: x.nom);
+    }
+    expect((await avec(['1:2'])).mondeOuvert(contenu), isFalse);
+    final p = await avec(['1:3', '2:3', '34:3']);
+    expect((p.mondeOuvert(contenu), p.paysAConquerir(contenu)), (true, 2));
+    await p.conquerir('fr');
+    expect(p.paysConquis, {'fr'});
+    expect(p.paysAConquerir(contenu), 1);
+    final tout = await avec([for (final a in contenu.activites) '${a.num}:3']);
+    expect(tout.paysAConquerir(contenu), 195);
+    // toucher la Terre au bon endroit
+    expect([paysA(46, 2)?.code, paysA(-15, -50)?.code, paysA(36, 138)?.code, paysA(43.73, 7.42)?.code, paysA(45.3, 34.2)?.code, paysA(0, -30)?.code, paysA(66, -175)?.code, paysA(66, 175)?.code], ['fr', 'br', 'jp', 'mc', 'ua', null, 'ru', 'ru']);
+  });
+
+  testWidgets('conquérir un pays : une erreur montre la capitale, la bonne réponse donne la carte', (t) async {
+    t.view.physicalSize = const Size(420, 900);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    final p = await avec(['1:3']);
+    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranAlbum(contenu: contenu, progres: p, vue: Vue.monde)));
+    await t.pumpAndSettle();
+    Future<void> choisir() async {
+      await t.scrollUntilVisible(find.byKey(const Key('continent-Afrique')), 200, scrollable: find.byType(Scrollable).first);
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('continent-Afrique')));
+      await t.pumpAndSettle();
+      await t.scrollUntilVisible(find.byKey(const Key('pays-za')), 200, scrollable: find.byType(Scrollable).first);
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('pays-za')));
+      await t.pumpAndSettle();
+    }
+
+    await choisir();
+    final faux = find.byWidgetPredicate((w) => w is FilledButton && w.key is ValueKey<String> && (w.key! as ValueKey<String>).value.startsWith('capitale-') && (w.key! as ValueKey<String>).value != 'capitale-juste');
+    expect(faux, findsNWidgets(2));
+    await t.tap(faux.first);
+    await t.pumpAndSettle();
+    expect(find.textContaining('Presque !'), findsOneWidget);
+    await t.tap(find.byKey(const Key('epreuve-fermer')));
+    await t.pumpAndSettle();
+    expect(p.paysConquis, isEmpty);
+    await t.tap(find.byKey(const Key('pays-za')));
+    await t.pumpAndSettle();
+    await t.tap(find.byKey(const Key('capitale-juste')));
+    await t.pumpAndSettle();
+    expect(p.paysConquis, {'za'});
+    await t.tap(find.byKey(const Key('retourner')));
+    await t.pumpAndSettle();
+    expect(find.byType(VersoPays), findsOneWidget);
+  });
+
+  testWidgets('la carte gagnée arrive face cachée, se dévoile, puis montre sa fiche', (t) async {
+    Anim.actives = true;
+    addTearDown(() => Anim.actives = false);
+    final a = Album(contenu, await avec(['1:3']));
+    final (c, m) = a.gagnees.firstWhere((g) => !g.$1.maitresse);
+    await t.pumpWidget(MaterialApp(home: Center(child: SizedBox(width: 300, child: CarteARetourner(recto: RectoCarte(c, m), verso: VersoFiche(c), mystere: const VersoCarte(), eclat: m.eclat)))));
+    expect(find.byType(VersoCarte), findsOneWidget);
+    await t.pumpAndSettle(const Duration(milliseconds: 100), EnginePhase.sendSemanticsUpdate, const Duration(seconds: 6));
+    await t.pump(const Duration(seconds: 1));
+    await t.pumpAndSettle();
+    expect(find.byType(RectoCarte), findsOneWidget);
+    await t.tap(find.byKey(const Key('retourner')));
+    await t.pumpAndSettle();
+    expect(find.byType(VersoFiche), findsOneWidget);
   });
 }

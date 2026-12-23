@@ -7,7 +7,6 @@ import '../app/impression.dart';
 import '../app/theme.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
-import '../data/profils.dart';
 import '../data/progres.dart';
 import '../widgets/anim.dart';
 import '../widgets/carte_collection.dart';
@@ -15,6 +14,7 @@ import '../widgets/communs.dart';
 import '../widgets/equipe.dart';
 import '../widgets/saisie_code.dart';
 import 'equipe.dart';
+import 'monde.dart';
 
 /// Fabrique un PDF (avec une barre d'avancement), puis l'imprime ou le télécharge. Un adulte donne son accord : cela
 /// sort de l'application et use de l'encre.
@@ -69,11 +69,12 @@ class Sorties extends StatelessWidget {
       ]);
 }
 
-/// Les trois vues de l'album.
+/// Les vues de l'album.
 enum Vue {
   equipes('Équipes', Icons.groups_rounded),
   cartes('Cartes', Icons.style_rounded),
-  diplomes('Diplômes', Icons.workspace_premium_rounded);
+  diplomes('Diplômes', Icons.workspace_premium_rounded),
+  monde('Monde', Icons.public_rounded);
 
   const Vue(this.nom, this.icone);
   final String nom;
@@ -100,7 +101,7 @@ class _EcranAlbumState extends State<EcranAlbum> {
 
   void _diplomes(List<FeuilleDiplome> d, String nom, bool imprimer) => sortirPdf(context, p, nom: nom, imprimer: imprimer, couche: true, fabriquer: (_) => pdfDiplomes(context, d));
 
-  void _cartes(List<(CarteAlbum, Metal)> c, String nom, bool imprimer) => sortirPdf(context, p, nom: nom, imprimer: imprimer, fabriquer: (avance) => pdfCartes(context, c, avance: avance));
+  void _cartes(List<(CarteAlbum, Metal)> c, String nom, bool imprimer) => sortirPdf(context, p, nom: nom, imprimer: imprimer, fabriquer: (avance) => pdfCartes(context, [for (final (x, m) in c) carteDeLecon(x, m)], avance: avance));
 
   @override
   Widget build(BuildContext context) => Scaffold(
@@ -115,6 +116,8 @@ class _EcranAlbumState extends State<EcranAlbum> {
           sliver: SliverList.list(children: [
             _Score(a),
             const SizedBox(height: 14),
+            _ChoixCollection(p),
+            const SizedBox(height: 14),
             Row(children: [
               for (final v in Vue.values)
                 Expanded(
@@ -127,7 +130,7 @@ class _EcranAlbumState extends State<EcranAlbum> {
                       onTap: () => setState(() => vue = v),
                       child: Column(children: [
                         Icon(v.icone, color: vue == v ? Colors.white : Couleurs.orange),
-                        Text(v.nom, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 15, color: vue == v ? Colors.white : Couleurs.encre)),
+                        FittedBox(child: Text(v.nom, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 14, color: vue == v ? Colors.white : Couleurs.encre))),
                       ]),
                     ),
                   ),
@@ -135,7 +138,7 @@ class _EcranAlbumState extends State<EcranAlbum> {
             ]),
           ]),
         ),
-        ...switch (vue) { Vue.equipes => _vueEquipes(context, a), Vue.cartes => _vueCartes(context, a), Vue.diplomes => _vueDiplomes(context, a) },
+        ...switch (vue) { Vue.equipes => _vueEquipes(context, a), Vue.cartes => _vueCartes(context, a), Vue.diplomes => _vueDiplomes(context, a), Vue.monde => [_bloc([VueMonde(contenu: widget.contenu, progres: p)])] },
       ]);
 
   SliverPadding _bloc(List<Widget> enfants) => SliverPadding(padding: const EdgeInsets.fromLTRB(18, 0, 18, 14), sliver: SliverList.list(children: enfants));
@@ -270,14 +273,48 @@ Future<void> voirCarte(BuildContext context, Progres progres, CarteAlbum c, Meta
         elevation: 0,
         insetPadding: const EdgeInsets.all(22),
         child: Column(mainAxisSize: MainAxisSize.min, children: [
-          Flexible(child: CarteARetourner(RectoCarte(c, m))),
+          Flexible(child: CarteARetourner(recto: RectoCarte(c, m), verso: VersoFiche(c), mystere: VersoCarte(c.collection), eclat: m.eclat)),
           const SizedBox(height: 8),
-          const Text('Touche la carte pour la retourner', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w700)),
+          const Text('Touche ou fais glisser la carte pour la retourner', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w700)),
           const SizedBox(height: 12),
-          Sorties(cle: 'carte', onTap: (i) => sortirPdf(context, progres, nom: 'Carte-${c.nom}', imprimer: i, fabriquer: (av) => pdfCartes(context, [(c, m)], avance: av))),
+          Sorties(cle: 'carte', onTap: (i) => sortirPdf(context, progres, nom: 'Carte-${c.nom}', imprimer: i, fabriquer: (av) => pdfCartes(context, [carteDeLecon(c, m)], avance: av))),
         ]),
       ),
     );
+
+/// « Ma collection » : les animaux de la forêt ou les Végéfruités, au choix de l'enfant.
+class _ChoixCollection extends StatelessWidget {
+  const _ChoixCollection(this.p);
+  final Progres p;
+  @override
+  Widget build(BuildContext context) => Row(children: [
+        for (final c in Collection.values) ...[
+          if (c.index > 0) const SizedBox(width: 10),
+          Expanded(
+            child: Semantics(
+              selected: p.collection == c,
+              child: Carte(
+                key: Key('collection-${c.name}'),
+                padding: const EdgeInsets.all(8),
+                couleur: p.collection == c ? const [Color(0xFFE3F3E9), Color(0xFFFFE6F1)][c.index] : Colors.white,
+                bord: p.collection == c ? const [Couleurs.sapin, Color(0xFFC2457F)][c.index] : null,
+                onTap: () => p.choisirCollection(c),
+                child: Row(children: [
+                  ClipRRect(borderRadius: BorderRadius.circular(12), child: Image.asset(c.image(c.vedette), width: 52, height: 52, fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox(width: 52, height: 52))),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      FittedBox(fit: BoxFit.scaleDown, child: Text(c.nom, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16, height: 1.1))),
+                      Text(p.collection == c ? 'Ma collection' : c.lieu, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12.5)),
+                    ]),
+                  ),
+                ]),
+              ),
+            ),
+          ),
+        ],
+      ]);
+}
 
 /// Le score total Renardeau, son détail, et le compte des cartes par métal.
 class _Score extends StatelessWidget {
@@ -349,42 +386,90 @@ class _VignetteDiplome extends StatelessWidget {
   }
 }
 
-/// Une carte qui se retourne au toucher.
+/// Une carte qui se retourne au toucher ou en la faisant glisser. Elle arrive face cachée, puis se dévoile dans un
+/// éclat de lumière.
 class CarteARetourner extends StatefulWidget {
-  const CarteARetourner(this.recto, {super.key});
-  final Widget recto;
+  const CarteARetourner({super.key, required this.recto, required this.verso, required this.mystere, required this.eclat, this.attente = const Duration(milliseconds: 450)});
+
+  /// [mystere] : le dos montré à l'arrivée, avant de savoir quelle carte c'est.
+  final Widget recto, verso, mystere;
+  final Color eclat;
+
+  /// Le temps passé face cachée avant de se dévoiler.
+  final Duration attente;
   @override
   State<CarteARetourner> createState() => _CarteARetournerState();
 }
 
-class _CarteARetournerState extends State<CarteARetourner> with SingleTickerProviderStateMixin {
-  late final _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 450));
+class _CarteARetournerState extends State<CarteARetourner> with TickerProviderStateMixin {
+  /// En demi-tours : pair, le recto ; impair, le dos.
+  late final _tour = AnimationController.unbounded(vsync: this);
+  late final _eclat = AnimationController(vsync: this, duration: const Duration(milliseconds: 1100));
+  bool _arrivee = false, _devoilee = false;
+
   @override
-  void dispose() {
-    _c.dispose();
-    super.dispose();
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (_arrivee) return;
+    _arrivee = true;
+    if (!Anim.permises(context)) {
+      _devoilee = true;
+      return;
+    }
+    _tour.value = -1;
+    Future.delayed(widget.attente, () {
+      if (mounted && _tour.value == -1) _vers(0);
+    });
   }
 
   @override
-  Widget build(BuildContext context) => GestureDetector(
-        key: const Key('retourner'),
-        onTap: () {
-          final verso = _c.value < .5;
-          Anim.permises(context) ? (verso ? _c.forward() : _c.reverse()) : _c.value = verso ? 1 : 0;
-        },
-        child: AnimatedBuilder(
-          animation: _c,
-          builder: (_, _) {
-            final angle = _c.value * pi;
-            final dos = angle > pi / 2;
-            return Transform(
-              alignment: Alignment.center,
-              transform: Matrix4.identity()
-                ..setEntry(3, 2, .0012)
-                ..rotateY(dos ? angle - pi : angle),
-              child: dos ? const VersoCarte() : widget.recto,
-            );
-          },
+  void dispose() {
+    _tour.dispose();
+    _eclat.dispose();
+    super.dispose();
+  }
+
+  Future<void> _vers(int face) async {
+    if (!Anim.permises(context)) {
+      _tour.value = face.toDouble();
+      return;
+    }
+    await _tour.animateTo(face.toDouble(), duration: const Duration(milliseconds: 850), curve: Curves.easeInOutBack);
+    if (mounted && face.isEven && _tour.value == face) await _eclat.forward(from: 0);
+  }
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(
+        builder: (context, place) => GestureDetector(
+          key: const Key('retourner'),
+          onTap: () => _vers(_tour.value.round() + 1),
+          onHorizontalDragUpdate: (d) => _tour.value += d.primaryDelta! / (place.maxWidth.isFinite ? place.maxWidth : 300),
+          onHorizontalDragEnd: (d) => _vers((_tour.value + (d.primaryVelocity ?? 0) / 2000).round()),
+          child: AnimatedBuilder(
+            animation: Listenable.merge([_tour, _eclat]),
+            builder: (_, _) {
+              final angle = _tour.value * pi;
+              final dos = cos(angle) < 0;
+              if (!dos) _devoilee = true;
+              // la carte se soulève un peu au milieu du tour
+              final leve = sin(angle).abs();
+              return Transform(
+                alignment: Alignment.center,
+                transform: Matrix4.identity()
+                  ..setEntry(3, 2, .0014)
+                  ..scaleByDouble(1 + .07 * leve, 1 + .07 * leve, 1, 1)
+                  ..rotateY(dos ? angle + pi : angle)
+                  ..rotateZ(.05 * sin(angle)),
+                child: CustomPaint(
+                  foregroundPainter: EclatCarte(_eclat.value, widget.eclat),
+                  child: DecoratedBox(
+                    decoration: BoxDecoration(borderRadius: BorderRadius.circular(18), boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: .28), blurRadius: 10 + 22 * leve, offset: Offset(0, 4 + 14 * leve))]),
+                    child: dos ? (_devoilee ? widget.verso : widget.mystere) : widget.recto,
+                  ),
+                ),
+              );
+            },
+          ),
         ),
       );
 }
@@ -413,7 +498,7 @@ class CarteGagnee extends StatelessWidget {
         style: Theme.of(context).textTheme.titleLarge!.copyWith(color: metal.sombre),
       ),
       const SizedBox(height: 8),
-      SizedBox(width: largeur, child: Entree(echelle: .3, child: CarteARetourner(RectoCarte(carte, metal)))),
+      SizedBox(width: largeur, child: Entree(echelle: .3, child: CarteARetourner(recto: RectoCarte(carte, metal), verso: VersoFiche(carte), mystere: VersoCarte(carte.collection), eclat: metal.eclat, attente: const Duration(milliseconds: 900)))),
       if (diplome.gagne && avant == 0) ...[
         const SizedBox(height: 8),
         Text('Équipe complète ! Ton diplôme : ${diplome.matiere.titre}', textAlign: TextAlign.center, style: Theme.of(context).textTheme.titleMedium!.copyWith(color: Couleurs.orange)),

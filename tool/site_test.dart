@@ -7,6 +7,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/app/theme.dart';
 import 'package:renardeau/data/cartes.dart';
 import 'package:renardeau/data/contenu.dart';
+import 'package:renardeau/data/monde.dart';
 import 'package:renardeau/data/controle_parental.dart';
 import 'package:renardeau/data/profils.dart';
 import 'package:renardeau/data/progres.dart';
@@ -14,7 +15,6 @@ import 'package:renardeau/data/revisions.dart';
 import 'package:renardeau/app/impression.dart';
 import 'package:renardeau/ecrans/album.dart';
 import 'package:renardeau/ecrans/bilan.dart';
-import 'package:renardeau/ecrans/classes.dart';
 import 'package:renardeau/ecrans/controle_parental.dart';
 import 'package:renardeau/ecrans/enfants.dart';
 import 'package:renardeau/ecrans/equipe.dart';
@@ -23,6 +23,7 @@ import 'package:renardeau/ecrans/quiz.dart';
 import 'package:renardeau/main.dart';
 import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/carte_collection.dart';
+import 'package:renardeau/widgets/carte_pays.dart';
 import 'package:renardeau/widgets/limite_temps.dart';
 import 'package:renardeau/widgets/renardeau3d.dart';
 import 'package:renardeau/widgets/saisie_code.dart';
@@ -40,6 +41,7 @@ void main() {
     EcranJeu.actif = false;
     contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync());
     Album.catalogue = jsonDecode(File('assets/data/cartes.json').readAsStringSync()) as Map<String, dynamic>;
+    Monde.lire(File('assets/data/monde.json').readAsStringSync(), File('assets/data/contours.json').readAsStringSync());
     Future<void> police(String famille, List<String> fichiers) async {
       final l = FontLoader(famille);
       for (final f in fichiers) {
@@ -183,6 +185,46 @@ void main() {
     }
     await capturer(t, 'accueil-album', RenardeauApp(contenu: contenu, progres: p), avant: () => voir(t, 'jouer', haut: 90));
   });
+  const visites = ['fr', 'eg', 'jp', 'br', 'ke', 'in', 'us', 'ma', 'is', 'sn', 'au', 'gr', 'es', 'dz', 'it', 'ca'];
+  testWidgets('monde', (t) async {
+    final p = await collection();
+    await capturer(t, 'monde-ferme', app(EcranAlbum(contenu: contenu, progres: await Progres.charger(), vue: Vue.monde)));
+    for (final c in visites) {
+      await p.conquerir(c);
+    }
+    await capturer(t, 'monde', app(EcranAlbum(contenu: contenu, progres: p, vue: Vue.monde)), avant: () => voir(t, 'vue-monde', haut: 80));
+    await capturer(t, 'monde-cartes', app(EcranAlbum(contenu: contenu, progres: p, vue: Vue.monde)), avant: () => voir(t, 'continent-conquis', haut: 90));
+    await p.choisirCollection(Collection.vege);
+    await capturer(t, 'album-vegefruites', app(EcranAlbum(contenu: contenu, progres: p, vue: Vue.cartes)), avant: () => voir(t, 'collection-vege', haut: 90));
+  });
+  testWidgets('planche du monde', (t) async {
+    t.view.physicalSize = const Size(1600, 1130);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    final p = await collection();
+    await p.choisirCollection(Collection.vege);
+    final a = Album(contenu, p)..collection;
+    CarteAlbum c(int n) => a.deLecon(contenu.activites.firstWhere((x) => x.num == n))!;
+    await p.choisirCollection(Collection.foret);
+    final b = Album(contenu, p);
+    Future<void> planche(String nom, Widget w) async {
+      await t.pumpWidget(app(Scaffold(backgroundColor: Couleurs.creme, body: Center(child: w))));
+      for (var i = 0; i < 2; i++) {
+        await t.runAsync(() async {
+          for (final e in find.byType(Image).evaluate()) {
+            await precacheImage((e.widget as Image).image, e, onError: (_, _) {});
+          }
+        });
+        await t.pumpAndSettle();
+      }
+      await expectLater(find.byType(MaterialApp), matchesGoldenFile('../build/site/$nom.png'));
+    }
+
+    await planche('cartes-monde', Wrap(spacing: 24, runSpacing: 24, alignment: WrapAlignment.center, children: [
+      for (final w in [RectoPays(Monde.de('fr')), VersoPays(Monde.de('fr')), RectoPays(Monde.de('sn')), VersoPays(Monde.de('sn')), RectoCarte(c(312), Metal.or), VersoFiche(c(312)), VersoFiche(b.deLecon(contenu.activites.firstWhere((x) => x.num == 48))!), const VersoMonde()]) SizedBox(width: 360, child: w),
+    ]));
+    await planche('affiche-monde', AfficheMonde(conquis: visites.toSet(), surnom: 'Léo'));
+  });
   testWidgets('cartes et diplôme', (t) async {
     final p = await collection();
     final a = Album(contenu, p);
@@ -206,9 +248,9 @@ void main() {
     await planche('cartes', Wrap(spacing: 24, runSpacing: 24, alignment: WrapAlignment.center, children: [
       for (final w in [RectoCarte(c(48), Metal.or), RectoCarte(c(332), Metal.argent), RectoCarte(c(24), Metal.bronze), RectoCarte(a.deMatiere(contenu.salles[1]), Metal.or), RectoCarte(c(155), Metal.or), RectoCarte(c(282), Metal.argent), const VersoCarte(), CarteAGagner(c(343))]) SizedBox(width: 360, child: w),
     ]));
-    await planche('diplome', FeuilleDiplome.matiere(a.diplome(contenu.salles.firstWhere((s) => s.id == 'citoyennete')), surnom: 'Léo', date: DateTime(2026, 12, 23)));
+    await planche('diplome', FeuilleDiplome.matiere(a.diplome(contenu.salles.firstWhere((s) => s.id == 'citoyennete')), surnom: 'Léo', date: DateTime(2026, 12, 23), joueurs: a.feuille(a.diplome(contenu.salles.firstWhere((s) => s.id == 'citoyennete'))).joueurs));
     final ctx = t.element(find.byType(Scaffold));
-    await t.runAsync(() async => File('build/site/cartes.pdf').writeAsBytesSync(await pdfCartes(ctx, a.gagnees.take(14).toList())));
+    await t.runAsync(() async => File('build/site/cartes.pdf').writeAsBytesSync(await pdfCartes(ctx, [for (final g in a.gagnees.take(7)) carteDeLecon(g.$1, g.$2), carteDePays(Monde.de('fr')), carteDePays(Monde.de('sn'))])));
     if (!ctx.mounted) return;
     await t.runAsync(() async => File('build/site/album.pdf').writeAsBytesSync(await pdfAlbum(ctx, a, [for (final s in contenu.salles) if (const ['terre', 'histoire'].contains(s.id)) s])));
   });
