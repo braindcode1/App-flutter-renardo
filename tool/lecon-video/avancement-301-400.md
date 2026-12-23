@@ -34,5 +34,7 @@ Mis à jour le 23/12/2026 : voix et montage 326 à 349 terminés (voir le plan �
 - **Réserves sur des images déjà acceptées (laissées telles quelles)** : 328-lever-soleil et 328-soleil-minuit montrent des animaux tournés vers le Soleil bas ; 328-france-caledonie place le pique-nique « en France » sur l'Amérique ; 335-vigilance ne montre pas les couleurs vert, jaune, orange, rouge ; 349-tableau et 349-loupe-indices montrent une grille décorative, qui ne correspond pas exactement au tableau du raisonnement.
 - **Images réutilisées** : 342-course vient de lecon-209-course ; 346-dormir vient de lecon-88-dormir.
 - **Crédits ElevenLabs** : 24 550 / 40 000 utilisés le 23/12/2026 à 10 h 33 UTC (compte partagé avec la session des voix 174 à 200). Aucun achat.
-- **Reprendre à** : rendu de 326 à 349 (autre session). Les voix à partir de 350 ne sont pas faites.
-- **Reste ensuite** : rendu et publication par lot de 25 (autre session), application (liste-site.py, tests, PR brouillon).
+- **Voix 350 à 359** : faites le 23/12/2026 (accord de Mika : dans l'ordre, jusqu'à épuisement des crédits, sans achat). Même flow, une génération par scène, non écoutées. Montage 350+ non fait.
+- **Rendu 326 à 349** : en cours dans cette session depuis le 23/12 à 10 h 36 UTC (Mika l'a demandé), puis publication sur le site et application.
+- **Reprendre à** : voix 360 et suivantes, rendu de 326 à 349.
+- **Reste ensuite** : publication du lot 326 à 349, application (liste-site.py, tests, PR brouillon).
