@@ -83,7 +83,9 @@ Mis à jour le 23/12/2026 : voix et montage 326 à 349 terminés (voir le plan �
 ## Vidéos corrigées, bruitages et voix des jeux en papier (23/12/2026)
 
 - Site : 11 leçons remplacées par leur version corrigée (149, 171, 173, 175, 182, 184, 186, 194, 195, 197, 200), publié vers 20 h 01 UTC avec l'accord de Mika, avec « Les cartes » et les nouveautés pour les parents. Nouvelles adresses ; les anciennes vidéos restent en ligne pour l'application installée. 22 empreintes sur 22 conformes, 415 vidéos, le reste de `lecons.json` identique.
-- Application : PR #43, `videos-cours.json` 383 → 402 vidéos (149, 150, 360 à 376) et les 11 corrigées. Manquent 377 à 380.
+- Application : PR #43 (383 → 402 vidéos, plus les 11 corrigées) et PR #45 (377 à 380) fusionnées dans main avec l'accord de Mika : les 406 leçons ont leur vidéo, visible après la prochaine mise à jour. Google Play non touché.
+- Site : 377 à 380 publiées à 20 h 24 UTC, 419 vidéos.
+- Prêtes, non envoyées : versions corrigées de 196 et 199 (étiquettes), à remplacer après accord de Mika.
 - Bruitages : 16 sur 16 dans `sons-appli/` (bruts). Sept sont très faibles (crête sous -19 dB : rideau, étoile 1, étoile 2, carte, monde, papier, ciseaux) : monter le volume au montage, sans les générer de nouveau.
 - Voix des jeux en papier : 71 sur 83 dans `kits-appli/` (brutes, voix Simon). Manquent les 12 « intro » : crédits insuffisants, recharge le 23/01/2027.
 - Coût : 2 589 crédits ElevenLabs, une seule génération par ligne ; reste 284. Aucun son n'a été écouté.
