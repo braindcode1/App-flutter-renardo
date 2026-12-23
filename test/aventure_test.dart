@@ -96,7 +96,7 @@ void main() {
           'piste': {'theme': 'eau', 'r': [30, 28, 20, 27, 33, 30, 26, 30], 'poses': {'3': 'art:phare'}},
         }));
     final d = donneesAventure(contenu, await Progres.charger()), sac = d['sac']! as Map;
-    expect((sac['pieces'], sac['depense'], sac['karts'], sac['vu'], sac['intrus']), (120, 4, ['foret'], true, null));
+    expect([sac['pieces'], sac['depense'], sac['karts'], sac['vu'], sac['intrus']], [120, 4, ['foret'], true, null]);
     expect((sac['piste'] as Map)['theme'], 'eau');
     expect(EtatAventure.trierSac('n\'importe quoi'), isEmpty);
     expect(EtatAventure.trierSac({'pieces': -5})['pieces'], 0);

@@ -444,7 +444,7 @@ function pieceOr() {
   if (geoPiece) return geoPiece;
   const e = new THREE.Shape(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, l = i % 2 ? 0.145 : 0.32; e[i ? 'lineTo' : 'moveTo'](Math.cos(a) * l, -Math.sin(a) * l); }
   const et = new THREE.ExtrudeGeometry(e, { depth: 0.2, bevelEnabled: false }).translate(0, 0, -0.1), t = new THREE.TorusGeometry(0.42, 0.07, 6, 20), c = new THREE.CylinderGeometry(0.42, 0.42, 0.1, 20).rotateX(Math.PI / 2);
-  geoPiece = D.fusionner([et, t, c]); const N = geoPiece.attributes.position.count, k = et.toNonIndexed ? (et.index ? et.toNonIndexed() : et).attributes.position.count : 0, a = new THREE.Color('#fff3a6'), b = new THREE.Color('#ffb412'), v = new Float32Array(N * 3); for (let i = 0; i < N; i++) (i < k ? a : b).toArray(v, i * 3); geoPiece.setAttribute('color', new THREE.BufferAttribute(v, 3)); return geoPiece; // l'étoile est plus claire que la pièce
+  geoPiece = D.fusionner([et, t, c]); const N = geoPiece.attributes.position.count, k = et.toNonIndexed ? (et.index ? et.toNonIndexed() : et).attributes.position.count : 0, a = new THREE.Color('#ffeaa0'), b = new THREE.Color('#ffb412'), v = new Float32Array(N * 3); for (let i = 0; i < N; i++) (i < k ? a : b).toArray(v, i * 3); geoPiece.setAttribute('color', new THREE.BufferAttribute(v, 3)); return geoPiece; // l'étoile est plus claire que la pièce
 }
 /** Des lanternes le long des chemins et sur les places. */
 async function lanternes(plan) {
@@ -453,7 +453,7 @@ async function lanternes(plan) {
   for (const [a, b] of plan.chemins) { const d = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1; for (let s = 7, k = 0; s < d - 5; s += 13, k++) { const c = k % 2 ? 2.5 : -2.5, x = a[0] + (b[0] - a[0]) * s / d - (b[1] - a[1]) / d * c, z = a[1] + (b[1] - a[1]) * s / d + (b[0] - a[0]) / d * c; if (!auSec(x, z) || plan.auChemin(x, z) < 1.7 || (plan.anneau && Math.abs(Math.hypot(x, z) - plan.anneau) < 4) || monde.murs.some(([mx, mz, r]) => Math.hypot(mx - x, mz - z) < r + 1.2)) continue; caches(poser(cloner(l), x, z, 0, -0.05), 46); mur(x, z, 0.4); } }
 }
 async function route(plan) {
-  const o = K.objetsDeRoute(plan, monde.piste), n = o.pieces.length, m = new THREE.InstancedMesh(pieceOr(), new THREE.MeshStandardMaterial({ vertexColors: true, metalness: 0.55, roughness: 0.25, emissive: '#8a5200', emissiveIntensity: 0.3, envMapIntensity: 1.5 }), Math.max(1, n));
+  const o = K.objetsDeRoute(plan, monde.piste), n = o.pieces.length, m = new THREE.InstancedMesh(pieceOr(), new THREE.MeshStandardMaterial({ vertexColors: true, metalness: 0.55, roughness: 0.25, emissive: '#b06a10', emissiveIntensity: 0.4, envMapIntensity: 1.5 }), Math.max(1, n));
   m.frustumCulled = false; monde.groupe.add(horsFilm(m)); const P = o.pieces.map(([x, z]) => ({ x, z, y: plan.hauteur(x, z) + 0.75, prise: -99 })), ob = new THREE.Object3D();
   monde.majs.push((t) => { // seules les pièces proches tournent
     const portee = jeu.aimant() ? 6 : kart.actif ? 1.75 : 1.15;
