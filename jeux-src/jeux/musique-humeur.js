@@ -55,7 +55,7 @@ export default {
           if (k.startsWith('e-')) {
             m.bouton(k.slice(2)).dataset.vu = 1;
             if (m.bouton(a).dataset.vu && m.bouton(b).dataset.vu) { m.bouton(a).disabled = !!m.bouton(a).dataset.non; m.bouton(b).disabled = !!m.bouton(b).dataset.non; }
-            entendre(MUSIQUES[k.slice(2)]);
+            entendre(MUSIQUES[k.slice(2)]).catch(console.error);
             continue;
           }
           if (k === bon) break;
@@ -86,7 +86,7 @@ export default {
           }
           if (k === 'lent' || k === 'vite') t = k; else f = k;
           dessiner();
-          entendre({ notes: P('do4 mi4 sol4 mi4 do4 mi4 sol4 do5'), pas: t === 'vite' ? 0.17 : 0.5, gain: f === 'fort' ? 1 : f === 'doux' ? 0.22 : 0.55 });
+          entendre({ notes: P('do4 mi4 sol4 mi4 do4 mi4 sol4 do5'), pas: t === 'vite' ? 0.17 : 0.5, gain: f === 'fort' ? 1 : f === 'doux' ? 0.22 : 0.55 }).catch(console.error);
         }
         ecoute++;
         if (premier) hud.score(++justes);

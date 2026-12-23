@@ -1,0 +1,205 @@
+{
+ "num": 416,
+ "titre": "Lire à voix haute, sans hésiter",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 416",
+   "texte": "Bonjour ! Je lis à mon chien : il écoute sans jamais se moquer, lui ! C'est parti !",
+   "image": "assets/images/francais/cours-416.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Lire à voix haute, sans hésiter"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Mot après mot",
+   "texte": "[curious] Quand on lit mot, après, mot, on comprend mal. Un bon lecteur lit par groupes de mots. Écoute.",
+   "image": "assets/images/francais/cours-416.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mal",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mal",
+     "texte": "Mot… après… mot…",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les groupes de mots",
+   "texte": "Le petit chat, dort, sur le canapé. On ne coupe pas le petit de chat, car ces mots vont ensemble.",
+   "image": "lecon-416-canape",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chat",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "chat",
+     "y": 0.78,
+     "liste": [
+      [
+       "Le petit chat",
+       "chat"
+      ],
+      [
+       "dort",
+       "dort"
+      ],
+      [
+       "sur le canapé",
+       "canapé"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Je m'entraîne",
+   "texte": "Pour t'entraîner, trace des barres au crayon. Puis lis d'un seul souffle ce qui est entre deux barres.",
+   "image": "lecon-416-crayon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "barres",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "barres",
+     "texte": "Je trace des barres",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les liaisons",
+   "texte": "Pense aussi aux liaisons : dans les amis, on entend un z entre les deux mots.",
+   "image": "lecon-416-amis",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "amis",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "amis",
+     "texte": "les amis : on entend z",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Je relis",
+   "texte": "Je lis par groupes de mots, puis je relis. Et ma phrase coule toute seule.",
+   "image": "assets/images/francais/cours-416.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "coule",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "coule",
+     "texte": "Ma phrase coule !",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : je lis par groupes de mots, je pense aux liaisons, et je relis plusieurs fois. Le but, ce n'est pas d'aller vite : c'est de lire juste ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-416-canape",
+       "texte": "Des groupes",
+       "detail": "de mots",
+       "au": "groupes"
+      },
+      {
+       "image": "lecon-416-amis",
+       "texte": "Les liaisons",
+       "detail": "les amis",
+       "au": "liaisons"
+      },
+      {
+       "image": "lecon-416-crayon",
+       "texte": "Je relis",
+       "detail": "plusieurs fois",
+       "au": "relis"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

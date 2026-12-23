@@ -1,0 +1,9 @@
+import { NodeIO } from '@gltf-transform/core'; import { ALL_EXTENSIONS } from '@gltf-transform/extensions'; import { dedup, prune, weld, simplify, textureCompress, quantize, resample } from '@gltf-transform/functions'; import { MeshoptSimplifier } from 'meshoptimizer'; import sharp from 'sharp'; import fs from 'fs';
+const io = new NodeIO().registerExtensions(ALL_EXTENSIONS), d = await io.read('/home/user/appli/assets/3d/renardeau.glb'), R = d.getRoot();
+const G = ['Idle_11', 'Walking', 'Running', 'Wave_One_Hand', 'Agree_Gesture', 'Victory_Cheer', 'Bubble_Dance', 'Talk_with_Hands_Open', 'Clapping_Run', 'Listening_Gesture'];
+for (const a of R.listAnimations()) if (!G.includes(a.getName())) a.dispose();
+for (const m of R.listMeshes()) for (const p of m.listPrimitives()) { p.setAttribute('TANGENT', null); console.log(p.getMaterial()?.getName(), p.getIndices().getCount() / 3, p.listTargets().length); }
+for (const m of R.listMaterials()) { m.setNormalTexture(null); m.setMetallicRoughnessTexture(null); m.setOcclusionTexture(null); m.setMetallicFactor(0); m.setRoughnessFactor(0.75); }
+await d.transform(dedup(), weld(), simplify({ simplifier: MeshoptSimplifier, ratio: Number(process.argv[2]), error: Number(process.argv[3]) }), resample(), prune(), textureCompress({ encoder: sharp, targetFormat: 'webp', resize: [768, 768], quality: 84 }), quantize({ quantizePosition: 14, quantizeTexcoord: 12, quantizeNormal: 8, quantizeWeight: 8 }));
+let t = 0; for (const m of R.listMeshes()) for (const p of m.listPrimitives()) t += p.getIndices().getCount() / 3; await io.write('../fait/famille.glb', d); console.log('triangles', t, fs.statSync('../fait/famille.glb').size / 1000 | 0, 'ko');
+for (const [i, x] of R.listTextures().entries()) { fs.writeFileSync(`../fam-tex-${i}.webp`, x.getImage()); console.log(i, x.getName(), x.getSize()); }

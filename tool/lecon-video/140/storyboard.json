@@ -5,7 +5,7 @@
  "couleur": "#7754BC",
  "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -227,7 +227,7 @@
   {
    "clip": "scene-7",
    "chapitre": "4 · Avec tes doigts",
-   "texte": "[cheerfully] Pour retenir les doubles, compte avec tes doigts : 3 + 3, 4 + 4, 5 + 5, et ainsi de suite !",
+   "texte": "[cheerfully] Pour retenir les doubles, compte avec tes doigts : 3 plus 3, 4 plus 4, 5 plus 5, et ainsi de suite !",
    "image": "lecon-140-doigts",
    "presenter": "PresenterADroite",
    "gestes": [

@@ -5,7 +5,7 @@
  "couleur": "#7754BC",
  "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -101,7 +101,7 @@
   {
    "clip": "scene-4",
    "chapitre": "Les unités",
-   "texte": "Le chiffre 7 compte les unités : ce sont 7 objets tout seuls. Donc 47, c'est 40 + 7 !",
+   "texte": "Le chiffre 7 compte les unités : ce sont 7 objets tout seuls. Donc 47, c'est 40 plus 7 !",
    "image": "lecon-128-unites",
    "presenter": "PresenterADroite",
    "gestes": [

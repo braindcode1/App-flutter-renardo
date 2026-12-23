@@ -5,7 +5,7 @@
  "couleur": "#7754BC",
  "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -101,7 +101,7 @@
   {
    "clip": "scene-4",
    "chapitre": "Et demie",
-   "texte": "[cheerfully] Quand la grande aiguille est sur le 6, c'est et demie. Par exemple : 3 h 30.",
+   "texte": "[cheerfully] Quand la grande aiguille est sur le 6, c'est et demie. Par exemple : 3 heures 30.",
    "image": "lecon-146-et-demie",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -176,7 +176,7 @@
   {
    "clip": "scene-6",
    "chapitre": "Le goûter",
-   "texte": "[warmly] Si le goûter commence à 4 h et dure 30 minutes, il finit à 4 h 30.",
+   "texte": "[warmly] Si le goûter commence à 4 heures et dure 30 minutes, il finit à 4 heures 30.",
    "image": "lecon-146-gouter",
    "presenter": "PresenterADroite",
    "gestes": [

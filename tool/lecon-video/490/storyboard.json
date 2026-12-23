@@ -1,0 +1,209 @@
+{
+ "num": 490,
+ "titre": "Leyendas de América",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 490",
+   "texte": "Bonjour ! Lève les yeux : un lapin se cache sur la pleine lune ! Écoute sa légende. C'est parti !",
+   "image": "lecon-490-lune",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Leyendas de América"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une légende",
+   "texte": "Au Mexique, on raconte qu'un lapin généreux vit dans la lune. Une légende, una leyenda, est un récit ancien, transmis de bouche à oreille.",
+   "image": "assets/images/espagnol/cours-490.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "leyenda",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "leyenda",
+     "texte": "Una leyenda",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le voyageur",
+   "texte": "Un jour, le dieu Quetzalcóatl voyage sur la Terre. Il marche longtemps. Tiene hambre : il a faim.",
+   "image": "lecon-490-voyage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Quetzalcóatl",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Quetzalcóatl",
+     "texte": "Quetzalcóatl, dieu serpent à plumes",
+     "x": 0.05,
+     "y": 0.66,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "hambre",
+     "texte": "Tiene hambre = il a faim",
+     "x": 0.05,
+     "y": 0.81,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le petit lapin",
+   "texte": "[softly] Un petit lapin veut l'aider. Il lui propose son herbe, puis s'offre lui-même.",
+   "image": "lecon-490-lapin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'aider",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'aider",
+     "texte": "Il veut l'aider",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Dans la lune",
+   "texte": "Touché par sa générosité, le dieu ne lui fait aucun mal. Il le soulève très haut, jusqu'à la lune. El conejo está en la luna.",
+   "image": "lecon-490-lune",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "conejo",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "conejo",
+     "y": 0.78,
+     "liste": [
+      [
+       "el conejo = le lapin",
+       "conejo"
+      ],
+      [
+       "la luna = la lune",
+       "luna"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La leçon",
+   "texte": "El conejo es pequeño, pero generoso. Il est petit, mais généreux. Le vois-tu, les soirs de pleine lune ?",
+   "image": "lecon-490-lapin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "généreux",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "généreux",
+     "texte": "Petit, mais généreux",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : un dieu qui voyage, el conejo généreux, et son image sur la luna. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-490-voyage",
+       "texte": "Le dieu",
+       "detail": "a faim",
+       "au": "dieu"
+      },
+      {
+       "image": "lecon-490-lapin",
+       "texte": "El conejo",
+       "detail": "généreux",
+       "au": "conejo"
+      },
+      {
+       "image": "lecon-490-lune",
+       "texte": "La luna",
+       "detail": "garde son image",
+       "au": "luna"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

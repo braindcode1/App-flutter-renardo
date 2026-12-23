@@ -1,24 +1,32 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 
 import '../app/theme.dart';
+import '../data/cartes.dart';
 import '../data/contenu.dart';
+import '../data/kits.dart';
 import '../data/progres.dart';
 import '../jeux/catalogue.dart';
 import '../jeux/circuit.dart';
 import '../jeux/serveur.dart';
 import '../widgets/anim.dart';
+import '../widgets/carte_kit.dart';
 import '../widgets/defi_du_jour.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
+import '../widgets/fete.dart';
+import '../widgets/montage.dart';
+import '../widgets/ouverture_jeu.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/scene_web.dart';
 import '../widgets/voix.dart';
 import 'atelier.dart';
+import 'kits.dart';
 import 'fiche_jeu.dart';
 import 'onboarding.dart';
 import 'store.dart';
@@ -183,6 +191,28 @@ class _SalleDeJeuxState extends State<SalleDeJeux> {
               ),
             ),
           ]),
+        ),
+        Positioned(
+          top: 70,
+          right: 12,
+          child: Material(
+            color: Couleurs.orange,
+            elevation: 3,
+            borderRadius: BorderRadius.circular(22),
+            child: InkWell(
+              key: const Key('jeux-papier'),
+              borderRadius: BorderRadius.circular(22),
+              onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranKits(contenu: widget.contenu, progres: widget.progres))),
+              child: const Padding(
+                padding: EdgeInsets.symmetric(horizontal: 14, vertical: 9),
+                child: Row(mainAxisSize: MainAxisSize.min, children: [
+                  Icon(Icons.content_cut_rounded, color: Colors.white, size: 22),
+                  SizedBox(width: 6),
+                  Text('Jeux à fabriquer', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16, color: Colors.white)),
+                ]),
+              ),
+            ),
+          ),
         ),
         Positioned(left: 0, right: 0, bottom: 14, child: Center(child: BoutonDefi(contenu: widget.contenu, progres: widget.progres))),
       ]);
@@ -371,6 +401,9 @@ class _EcranJeuState extends State<EcranJeu> {
     super.initState();
     Musique.instance.changer(musiqueDuJeu(widget.jeu.id));
     if (EcranJeu.actif) _lancer();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted && kit != null && Anim.permises(context)) _papier = papierDuKit(context, kit!);
+    });
   }
 
   Future<void> _lancer() async {
@@ -431,9 +464,38 @@ class _EcranJeuState extends State<EcranJeu> {
     }
   }
 
+  late final kit = Kit.duJeu(widget.jeu.id);
+
+  /// Les feuilles du jeu en papier, dessinées pendant la partie pour se plier à la fin.
+  Future<List<ui.Image>>? _papier;
+
+  /// La fête de fin de partie : les étoiles, puis le jeu en papier qui se fabrique, ou la carte du jeu.
+  Future<void> _feter(int etoiles, String phrase, bool record) async {
+    if (!Anim.permises(context)) return;
+    final metal = Metal.desEtoiles(etoiles)!;
+    final papier = kit == null ? const <ui.Image>[] : await (_papier ??= papierDuKit(context, kit!));
+    if (!mounted) return;
+    final monte = kit != null && papier.isNotEmpty;
+    await Fete.montrer(
+      context,
+      Fete(
+        titre: record ? 'Record !' : const ['', 'Bien joué !', 'Super !', 'Champion !'][etoiles],
+        couleur: widget.jeu.couleur,
+        etoiles: etoiles,
+        phrase: phrase.isEmpty ? null : phrase,
+        recto: monte ? null : RectoJeu(widget.jeu, metal: metal),
+        verso: monte ? null : VersoJeu(widget.jeu),
+        mot: 'RÉUSSI',
+        montage: monte ? MontageFete(kit: kit!, papier: papier) : null,
+      ),
+    );
+  }
+
   Future<void> _resultat(int etoiles, String phrase, bool record) async {
     HapticFeedback.mediumImpact();
     if (widget.progres.lectureAuto) Voix.instance.direClip(record ? 'record' : 'bravo-$etoiles');
+    await _feter(etoiles, phrase, record);
+    if (!mounted) return;
     final rejouer = await showDialog<bool>(
       context: context,
       barrierDismissible: false,
@@ -457,6 +519,20 @@ class _EcranJeuState extends State<EcranJeu> {
                     Text(phrase, textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15.5)),
                     if (record) const Padding(padding: EdgeInsets.only(top: 6), child: Pastille('Nouveau record !', couleur: Couleurs.orange, plein: true)),
                     const SizedBox(height: 12),
+                    if (kit case final k?) ...[
+                      SizedBox(
+                        width: double.infinity,
+                        child: GrosBouton(
+                          key: const Key('fabriquer-kit'),
+                          texte: 'Je le fabrique !',
+                          sousTexte: k.titre,
+                          icone: Icons.content_cut_rounded,
+                          couleur: Couleurs.orange,
+                          onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranKit(kit: k, contenu: widget.contenu, progres: widget.progres))),
+                        ),
+                      ),
+                      const SizedBox(height: 4),
+                    ],
                     SizedBox(width: double.infinity, child: GrosBouton(key: const Key('rejouer'), texte: 'Rejouer', icone: Icons.replay_rounded, couleur: widget.jeu.couleur, onTap: () => Navigator.of(context).pop(true))),
                     const SizedBox(height: 4),
                     SizedBox(width: double.infinity, child: GrosBouton(key: const Key('quitter-jeu'), texte: 'Retour', icone: Icons.home_rounded, couleur: Couleurs.encre, hauteur: 56, onTap: () => Navigator.of(context).pop(false))),
@@ -481,6 +557,11 @@ class _EcranJeuState extends State<EcranJeu> {
   @override
   void dispose() {
     serveur?.arreter();
+    unawaited(_papier?.then((l) {
+      for (final i in l) {
+        i.dispose();
+      }
+    }));
     Musique.instance.changer(Musique.accueil);
     Voix.instance.arreter();
     super.dispose();
@@ -504,6 +585,7 @@ class _EcranJeuState extends State<EcranJeu> {
                 ]),
               ),
             ),
+          Positioned.fill(child: OuvertureJeu(jeu: widget.jeu, pret: web != null || erreur || !EcranJeu.actif)),
           SafeArea(
             child: Align(
               alignment: Alignment.topRight,

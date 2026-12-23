@@ -1,0 +1,218 @@
+{
+ "num": 522,
+ "titre": "De quoi est fait l'air ?",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 522",
+   "texte": "Bonjour ! Je suis entouré d'un mélange invisible : l'air est fait de plusieurs gaz ! C'est parti !",
+   "image": "assets/images/chimie/cours-522.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.99,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.84,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "De quoi est fait l'air ?"
+    },
+    {
+     "type": "badge",
+     "au": 4.33,
+     "texte": "L'air : plusieurs gaz",
+     "x": 0.302,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "78 billes bleues",
+   "texte": "Imagine 100 billes pour représenter l'air sec. 78 billes bleues : c'est le diazote, souvent appelé azote.",
+   "image": "lecon-522-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.2,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-522-2-suite",
+    "au": 3.04
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "21 billes rouges",
+   "texte": "21 billes rouges : c'est le dioxygène, l'oxygène dont notre corps a besoin pour vivre. La dernière bille représente tous les autres gaz, surtout l'argon.",
+   "image": "lecon-522-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.57,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.97,
+     "texte": "Notre corps en a besoin",
+     "x": 0.26,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-522-3-suite",
+    "au": 5.97
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Très rare",
+   "texte": "Le dioxyde de carbone est très rare : environ 4 parts sur 10 000 !",
+   "image": "lecon-522-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.22,
+     "texte": "Le dioxyde de carbone",
+     "x": 0.27,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-522-4-suite",
+    "au": 2.86
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Sans aucun effet de serre naturel, la Terre serait glacée. Mais quand ces gaz augmentent trop, le climat se réchauffe.",
+   "image": "lecon-522-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.53,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.74,
+     "texte": "La Terre serait glacée",
+     "x": 0.28,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.98
+    },
+    {
+     "type": "badge",
+     "au": 6.98,
+     "texte": "Le climat se réchauffe",
+     "x": 0.273,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-522-5-suite",
+    "au": 4.78
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : L'air est un mélange de gaz. Sur cent parts d'air, il y a environ soixante-dix-huit parts d'azote et vingt et une d'oxygène. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/chimie/cours-522.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.94,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.5,
+     "texte": "Sur 100 parts d'air",
+     "x": 0.31,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.98
+    },
+    {
+     "type": "badge",
+     "au": 4.98,
+     "texte": "Azote : environ 78",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 6.68
+    },
+    {
+     "type": "badge",
+     "au": 6.68,
+     "texte": "Oxygène : environ 21",
+     "x": 0.288,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

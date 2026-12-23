@@ -1,0 +1,200 @@
+{
+ "num": 449,
+ "titre": "Problèmes en deux étapes",
+ "matiere": "Les maths",
+ "couleur": "#C0392B",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 449",
+   "texte": "Bonjour ! Deux marches à monter : je pose le pied sur la première avant la deuxième ! C'est parti !",
+   "image": "assets/images/maths/cours-449.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.89,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.47,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Problèmes en deux étapes"
+    },
+    {
+     "type": "badge",
+     "au": 3.33,
+     "texte": "Une marche après l'autre",
+     "x": 0.249,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le problème",
+   "texte": "Exemple : « Lila achète 4 paquets de 6 images. Elle en donne 9. Combien lui en reste-t-il ? » Je ne peux pas enlever 9 tout de suite, car je ne sais pas combien elle a d'images.",
+   "image": "lecon-449-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 6.18,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.52,
+     "texte": "Combien en reste-t-il ?",
+     "x": 0.269,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-449-2-suite",
+    "au": 4.12
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Marche 1",
+   "texte": "Marche 1 : je cherche ce qui manque, le nombre d'images achetées. 4 × 6 = 24.",
+   "image": "lecon-449-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.8,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.0,
+     "texte": "1. Combien d'images achetées ?",
+     "x": 0.192,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-449-3-suite",
+    "au": 4.41
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Marche 2",
+   "texte": "Marche 2 : j'enlève les images données. 24 - 9 = 15. Il lui reste 15 images.",
+   "image": "lecon-449-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 4.12,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.8,
+     "texte": "Il lui reste 15 images",
+     "x": 0.292,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-449-4-suite",
+    "au": 2.96
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Parfois, un problème contient un nombre qui ne sert à rien. Il faut alors trier les informations, comme un détective !",
+   "image": "lecon-449-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.19,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.75,
+     "texte": "Je trie les informations",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Dans un problème en deux étapes, je me demande d'abord ce que je dois savoir avant de pouvoir répondre. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/maths/cours-449.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.26,
+     "geste": "Reflechir"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.52,
+     "texte": "Que dois-je savoir d'abord ?",
+     "x": 0.223,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

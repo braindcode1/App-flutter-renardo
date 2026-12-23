@@ -5,7 +5,7 @@
  "couleur": "#D9472B",
  "musique": "assets/musique/langues.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -29,8 +29,8 @@
      "type": "badge",
      "au": "cuerpo",
      "texte": "el cuerpo = le corps",
-     "x": 0.3,
-     "y": 0.78,
+     "x": 0.06,
+     "y": 0.04,
      "couleur": "#E8731A"
     }
    ],
@@ -225,7 +225,7 @@
      "type": "badge",
      "au": "Simón",
      "texte": "Simón dice = Jacques a dit",
-     "x": 0.06,
+     "x": 0.02,
      "y": 0.08,
      "couleur": "#2F9E6E"
     },

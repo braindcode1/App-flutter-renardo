@@ -4,11 +4,13 @@ import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
 import '../data/contenu.dart';
+import '../data/kits.dart';
 import '../data/progres.dart';
 import '../jeux/catalogue.dart';
 import '../jeux/circuit.dart';
 import '../jeux/logiques.dart';
 import '../widgets/anim.dart';
+import '../widgets/carte_kit.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/jeu_du_cours.dart';
@@ -17,6 +19,7 @@ import '../widgets/video_cours.dart';
 import '../widgets/voix.dart';
 import 'activite.dart';
 import 'jeux.dart';
+import 'kits.dart';
 import 'store.dart';
 
 /// La leçon qui ouvre un jeu, s'il y en a une précise.
@@ -151,6 +154,7 @@ class _FicheJeuState extends State<FicheJeu> {
                         Expanded(child: Bulle(ouvert ? jeu.regle : phrase, clip: ouvert ? clip : 'jeu-ferme', couleur: jeu.couleur, taille: 15.5)),
                       ]),
                     ),
+                    if (Kit.duJeu(jeu.id) case final k?) ...[TitreRang(p.kitGagne(k) ? 'Ton jeu à fabriquer' : 'À gagner : un jeu à fabriquer'), Padding(padding: const EdgeInsets.symmetric(horizontal: 18), child: _kit(k))],
                     if (lecon != null) ...[const TitreRang('Le cours qui va avec'), Padding(padding: const EdgeInsets.symmetric(horizontal: 18), child: _cours(lecon))],
                     const TitreRang('Des jeux qui se ressemblent'),
                     RangJeux(jeux: voisins, contenu: widget.contenu, progres: p, onJeu: (j) => unawaited(FicheJeu.ouvrir(context, jeu: j, contenu: widget.contenu, progres: p, versActivites: widget.onActivites))),
@@ -245,6 +249,25 @@ class _FicheJeuState extends State<FicheJeu> {
         GrosBouton(key: const Key('vers-activites'), texte: 'Faire une activité', icone: Icons.auto_stories_rounded, couleur: jeu.couleur, onTap: widget.onActivites),
     ]);
   }
+
+  /// Le jeu en papier que ce jeu fait gagner, avec sa carte et son tampon.
+  Widget _kit(Kit k) => Carte(
+        key: const Key('fiche-kit'),
+        bord: Couleurs.or,
+        padding: const EdgeInsets.all(10),
+        onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranKit(kit: k, contenu: widget.contenu, progres: widget.progres))),
+        child: Row(children: [
+          SizedBox(width: 112, child: Stack(clipBehavior: Clip.none, children: [RectoKit(k), Positioned(right: -14, bottom: -4, child: TamponKit(k, widget.progres, taille: 54))])),
+          const SizedBox(width: 24),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(k.titre, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 20, height: 1.15, color: k.couleur)),
+              const SizedBox(height: 4),
+              Text(widget.progres.kitGagne(k) ? 'Touche pour l\'imprimer et le fabriquer.' : 'Termine ce jeu : tu gagnes sa carte et ses feuilles à découper.', style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14, height: 1.25)),
+            ]),
+          ),
+        ]),
+      );
 
   Widget _cours(Activite a) => Carte(
         key: const Key('cours-du-jeu'),

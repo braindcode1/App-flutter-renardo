@@ -228,7 +228,7 @@ void main() {
         if ((j.activite ?? 0) >= 127 && !index.containsKey('jeu-${j.id}')) continue; // jeux de maths : voix par lots
         expect(index.containsKey('jeu-${j.id}'), isTrue, reason: j.id);
       }
-      for (final p in [...pagesPresentation, ...pagesCreerJeu]) {
+      for (final p in [...pagesPresentation, ...pagesCreerJeu, ...pagesCartes]) {
         expect(index.containsValue(p.texte), isTrue, reason: p.titre);
       }
       for (final e in etapesVisite) {
@@ -237,6 +237,32 @@ void main() {
         expect(File('assets/voix/${clip.first}.mp3').existsSync(), isTrue, reason: clip.first);
       }
       expect(File('assets/voix/musique.mp3').existsSync(), isTrue);
+    });
+
+    test('les cartes, les chansons et les histoires des jeux de musique sont là', () {
+      final cartes = jsonDecode(File('assets/data/cartes.json').readAsStringSync()) as Map<String, dynamic>;
+      final nums = cartes.keys.where((n) => int.tryParse(n) != null);
+      expect(nums, hasLength(623));
+      for (final n in nums) {
+        for (final sorte in ['carte', 'vege']) {
+          expect(File(ServeurJeux.fichier('/cartes/$sorte-$n.webp')!).existsSync(), isTrue, reason: '$sorte-$n');
+        }
+      }
+      expect(ServeurJeux.fichier('/cartes/cartes.json'), 'assets/data/cartes.json');
+      expect(ServeurJeux.fichier('/cartes/../data/cartes.json'), isNull);
+      final histoires = jsonDecode(File('assets/musique/histoires/textes.json').readAsStringSync()) as Map<String, dynamic>;
+      expect(histoires, hasLength(56));
+      for (final nom in histoires.keys) {
+        expect(File(ServeurJeux.fichier('/musique/histoires/$nom.mp3')!).existsSync(), isTrue, reason: nom);
+      }
+      final sons = jsonDecode(File('assets/musique/sons.json').readAsStringSync()) as Map<String, dynamic>;
+      final chansons = (sons['karaoke'] as List).cast<Map<String, dynamic>>();
+      expect(chansons, hasLength(18));
+      for (final c in chansons) {
+        for (final f in [c['fichier'], c['sans_melodie']]) {
+          expect(File('assets/musique/$f').existsSync(), isTrue, reason: '$f');
+        }
+      }
     });
 
     test('chaque phrase fixe dite dans un jeu a son enregistrement', () {
@@ -325,7 +351,7 @@ void main() {
       expect(find.textContaining('Coucou'), findsOneWidget);
       expect(find.byType(SousTitre), findsOneWidget, reason: 'le texte est un sous-titre sous Renardeau en grand');
       expect(find.text(pagesPresentation.first.texte), findsOneWidget);
-      for (var i = 0; i < 4; i++) {
+      for (var i = 0; i < pagesPresentation.length; i++) {
         await t.tap(find.byKey(const Key('suivant')));
         await t.pumpAndSettle();
       }
@@ -398,7 +424,9 @@ void main() {
       for (final m in matieres) {
         expect(find.byKey(Key('bulle-${m.id}'), skipOffstage: false), m.chapitres(contenu).isEmpty ? findsNothing : findsOneWidget, reason: m.id);
       }
-      expect(find.byKey(const Key('jouer')), findsOneWidget);
+      // la porte de l'aventure ouvre l'accueil ; la suite est juste dessous
+      expect(find.byKey(const Key('aventure')), findsOneWidget);
+      await t.scrollUntilVisible(find.byKey(const Key('jouer')), 200, scrollable: find.byType(Scrollable).first);
       // une matière ouvre ses seules leçons
       await t.scrollUntilVisible(find.byKey(const Key('matiere-maths')), 300, scrollable: find.byType(Scrollable).first);
       await t.ensureVisible(find.byKey(const Key('matiere-maths')));

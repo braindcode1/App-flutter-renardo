@@ -1,0 +1,178 @@
+{
+ "num": 462,
+ "titre": "La fraction est un quotient",
+ "matiere": "Les maths",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 462",
+   "texte": "Bonjour ! Quatre gâteaux pour cinq assiettes : chacun aura quatre cinquièmes de gâteau ! C'est parti !",
+   "image": "lecon-462-1",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.11,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.51,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "La fraction est un quotient"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "texte": "4 gâteaux pour 5 assiettes",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "4 gâteaux, 5 personnes",
+   "texte": "Comment partager 4 gâteaux entre 5 personnes ? Je coupe chaque gâteau en 5 parts égales. Chacun reçoit une part de chaque gâteau : 4 parts d'un cinquième, donc 4/5 de gâteau.",
+   "image": "lecon-462-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.82,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-462-2-suite",
+    "au": 6.2
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un nombre entier",
+   "texte": "La fraction est le quotient : le résultat exact de la division du haut par le bas. Ce quotient peut être un nombre entier : 10/5 = 2.",
+   "image": "lecon-462-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.16,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.01,
+     "texte": "La fraction est le quotient",
+     "x": 0.239,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-462-3-suite",
+    "au": 7.09
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Un nombre décimal",
+   "texte": "Il peut être un nombre décimal : 4/5 = 0,8 et 3/4 = 0,75.",
+   "image": "lecon-462-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 4.3,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-462-4-suite",
+    "au": 4.44
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? La barre d'une fraction joue le même rôle que le signe de la division.",
+   "image": "lecon-462-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.81,
+     "texte": "La barre : une division",
+     "x": 0.275,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Une fraction, c'est le résultat exact d'une division. Quatre cinquièmes, c'est quatre divisé par cinq. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-462-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.34,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.32,
+     "texte": "4/5 = 4 ÷ 5",
+     "x": 0.383,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

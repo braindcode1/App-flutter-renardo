@@ -72,8 +72,8 @@
 | 62 | faite | 69 s | 944 |
 | 63 | faite | 71 s | 1006 |
 | 64 | faite | 68 s | 1036 |
-| 65 | rendu à venir | 72 s | 1062 |
-| 66 | rendu à venir | 77 s | 1063 |
+| 65 | faite | 72 s | 1062 |
+| 66 | faite | 77 s | 1063 |
 | 67 | relue, en attente de voix |  |  |
 | 68 | relue, en attente de voix |  |  |
 | 69 | relue, en attente de voix |  |  |

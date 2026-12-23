@@ -1,0 +1,256 @@
+{
+ "num": 486,
+ "titre": "La ropa y los colores",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 486",
+   "texte": "Bonjour ! Une chaussette verte, un pull bleu… La corde à linge parle espagnol ! C'est parti !",
+   "image": "lecon-486-linge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "La ropa y los colores"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Ce que je porte",
+   "texte": "Llevo una camiseta blanca y un pantalón azul. Je porte un tee-shirt blanc et un pantalon bleu.",
+   "image": "lecon-486-tenue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "blanca",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "blanca",
+     "y": 0.78,
+     "liste": [
+      [
+       "camiseta blanca",
+       "blanca"
+      ],
+      [
+       "pantalón azul",
+       "azul"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les vêtements",
+   "texte": "Les vêtements, c'est la ropa. La falda, la jupe. El jersey, le pull. Los zapatos, les chaussures.",
+   "image": "lecon-486-vetements",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "falda",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "falda",
+     "y": 0.78,
+     "liste": [
+      [
+       "la falda = la jupe",
+       "falda"
+      ],
+      [
+       "el jersey = le pull",
+       "jersey"
+      ],
+      [
+       "los zapatos = les chaussures",
+       "zapatos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La règle",
+   "texte": "En espagnol, la couleur se place après le vêtement et s'accorde avec lui.",
+   "image": "lecon-486-linge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "après",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "après",
+     "y": 0.78,
+     "liste": [
+      [
+       "vêtement + couleur",
+       "après"
+      ],
+      [
+       "ils s'accordent",
+       "s'accorde"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Au féminin",
+   "texte": "Un jersey rojo, una camiseta roja : le o devient a au féminin.",
+   "image": "lecon-486-rouge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rojo",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "rojo",
+     "y": 0.78,
+     "liste": [
+      [
+       "un jersey rojo",
+       "rojo"
+      ],
+      [
+       "una camiseta roja",
+       "roja"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Verde et azul",
+   "texte": "[curious] Mais verde et azul sont pareils au masculin et au féminin : una falda azul.",
+   "image": "assets/images/espagnol/cours-486.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pareils",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pareils",
+     "texte": "Pareils : verde, azul",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Au pluriel",
+   "texte": "Au pluriel, on ajoute un s : los zapatos negros. Et azul devient azules.",
+   "image": "lecon-486-chaussures",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "negros",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "negros",
+     "y": 0.78,
+     "liste": [
+      [
+       "zapatos negros",
+       "negros"
+      ],
+      [
+       "azules",
+       "azules"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : llevo, je porte. Rojo, roja, la couleur s'accorde. Et un s au pluriel. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-486-tenue",
+       "texte": "Llevo",
+       "detail": "je porte",
+       "au": "llevo"
+      },
+      {
+       "image": "lecon-486-rouge",
+       "texte": "rojo, roja",
+       "detail": "masculin, féminin",
+       "au": "rojo"
+      },
+      {
+       "image": "lecon-486-chaussures",
+       "texte": "negros",
+       "detail": "au pluriel",
+       "au": "pluriel"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

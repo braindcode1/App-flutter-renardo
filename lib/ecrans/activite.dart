@@ -7,6 +7,7 @@ import '../data/contenu.dart';
 import '../data/progres.dart';
 import '../widgets/anglais.dart';
 import '../widgets/anim.dart';
+import '../widgets/cartes_a_gagner.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/jeu_du_cours.dart';
@@ -14,6 +15,7 @@ import '../widgets/lecon_animee.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/video_cours.dart';
 import '../widgets/voix.dart';
+import 'album.dart';
 import '../jeux/catalogue.dart';
 import 'jeux.dart';
 import 'quiz.dart';
@@ -48,7 +50,7 @@ class _EcranActiviteState extends State<EcranActivite> {
   Future<void> _quiz() async {
     await Voix.instance.arreter();
     if (!mounted) return;
-    await EcranQuiz.ouvrir(context, activite: a, progres: widget.progres, couleur: couleur, clair: clair);
+    await EcranQuiz.ouvrir(context, activite: a, progres: widget.progres, couleur: couleur, clair: clair, contenu: widget.contenu);
   }
 
   Future<void> _terminer() async {
@@ -57,9 +59,12 @@ class _EcranActiviteState extends State<EcranActivite> {
       ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Coche les étapes que tu as faites !')));
       return;
     }
+    final avant = widget.progres.etoiles(a.num);
     await widget.progres.noter(a.num, nb);
     if (!mounted) return;
     if (widget.progres.lectureAuto) Voix.instance.direClip(nb == 3 ? 'bravo-3' : 'activite-finie');
+    await CarteGagnee.feter(context, contenu: widget.contenu, progres: widget.progres, fete: CarteGagnee.fete(contenu: widget.contenu, progres: widget.progres, activite: a, avant: avant, etoiles: nb, couleur: couleur));
+    if (!mounted) return;
     await showDialog<void>(
       context: context,
       builder: (context) => Stack(children: [
@@ -73,7 +78,7 @@ class _EcranActiviteState extends State<EcranActivite> {
                 padding: const EdgeInsets.fromLTRB(22, 14, 22, 18),
                 child: SizedBox(
                   width: 300,
-                  child: Column(mainAxisSize: MainAxisSize.min, children: [
+                  child: SingleChildScrollView(child: Column(mainAxisSize: MainAxisSize.min, children: [
                     Renardeau3D(animation: nb == 3 ? Animations3D.leverLesBras : Animations3D.applaudir, pose2d: nb == 3 ? 'eleve-trophee' : 'applaudit', hauteur: 190),
                     Text(nb == 3 ? 'Bravo, champion !' : 'Bien joué !', style: Theme.of(context).textTheme.headlineMedium),
                     const SizedBox(height: 4),
@@ -81,9 +86,11 @@ class _EcranActiviteState extends State<EcranActivite> {
                       for (var i = 0; i < 3; i++) Entree(ordre: 3 + i * 3, echelle: 0, dy: 0, child: Icon(i < nb ? Icons.star_rounded : Icons.star_outline_rounded, color: Couleurs.or, size: 58)),
                     ]),
                     if (nb < 3) const Padding(padding: EdgeInsets.only(top: 6), child: Text('Tu peux recommencer pour gagner plus d\'étoiles.', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w700))),
+                    const SizedBox(height: 10),
+                    CarteGagnee(contenu: widget.contenu, progres: widget.progres, activite: a, avant: avant, largeur: 170),
                     const SizedBox(height: 14),
                     SizedBox(width: double.infinity, child: GrosBouton(key: const Key('continuer'), texte: 'Continuer', icone: Icons.arrow_forward_rounded, couleur: couleur, onTap: () => Navigator.of(context).pop())),
-                  ]),
+                  ])),
                 ),
               ),
             ),
@@ -161,6 +168,9 @@ class _EcranActiviteState extends State<EcranActivite> {
           Padding(
             padding: const EdgeInsets.fromLTRB(18, 14, 18, 28),
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+              CartesAGagner(contenu: widget.contenu, progres: widget.progres, lecon: a, couleur: couleur),
+              CartesDuJeu(contenu: widget.contenu, progres: widget.progres, lecon: a),
+              const SizedBox(height: 10),
               // Renardeau en 3D présente la leçon : il dit lui-même tout ce qui est lu sur cette page
               Renardeau3D(key: const Key('presentateur'), animation: Animations3D.coucou, pose2d: a.pose, hauteur: 230, suitVoix: true, montre: Animations3D.montrerEnBas),
               const SizedBox(height: 6),

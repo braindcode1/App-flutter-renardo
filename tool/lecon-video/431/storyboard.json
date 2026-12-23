@@ -1,0 +1,213 @@
+{
+ "num": 431,
+ "titre": "Les monstres des récits d'aventures",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 431",
+   "texte": "Bonjour ! Chut, le dragon dort… Mais à quoi sert-il donc dans cette histoire ? C'est parti !",
+   "image": "assets/images/francais/cours-431.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Les monstres des récits d'aventures"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un drôle de corps",
+   "texte": "Souvent, le corps du monstre est un mélange. La Chimère des Grecs a une tête de lion, un corps de chèvre et une queue de serpent.",
+   "image": "lecon-431-chimere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lion",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "lion",
+     "y": 0.78,
+     "liste": [
+      [
+       "tête de lion",
+       "lion"
+      ],
+      [
+       "corps de chèvre",
+       "chèvre"
+      ],
+      [
+       "queue de serpent",
+       "serpent"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un pouvoir",
+   "texte": "Il peut aussi avoir un pouvoir : le regard de Méduse change en pierre !",
+   "image": "lecon-431-bouclier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pierre",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pierre",
+     "texte": "Méduse change en pierre",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Il montre le courage",
+   "texte": "Le monstre barre la route du héros et montre son courage.",
+   "image": "assets/images/francais/cours-431.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "barre",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "barre",
+     "texte": "Il barre la route",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "courage",
+     "texte": "Le héros est courageux",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Persée et Méduse",
+   "texte": "[curious] Persée ne gagne pas par la force : il regarde Méduse dans le reflet de son bouclier.",
+   "image": "lecon-431-bouclier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "force",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "force",
+     "texte": "La ruse, pas la force",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Il nous apprend",
+   "texte": "Parfois, il nous apprend à ne pas juger sur l'apparence. Dans La Belle et la Bête, la Bête a l'air effrayante, mais elle a bon cœur.",
+   "image": "lecon-431-bete",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "juger",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "juger",
+     "texte": "Ne pas juger trop vite",
+     "x": 0.05,
+     "y": 0.8,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : le monstre étonne et fait peur. C'est un obstacle, qui révèle le héros. Et il nous fait réfléchir. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-431-chimere",
+       "texte": "Il étonne",
+       "detail": "et fait peur",
+       "au": "étonne"
+      },
+      {
+       "image": "assets/images/francais/cours-431.webp",
+       "texte": "Un obstacle",
+       "detail": "pour le héros",
+       "au": "obstacle"
+      },
+      {
+       "image": "lecon-431-bete",
+       "texte": "L'apparence",
+       "detail": "ne pas juger",
+       "au": "réfléchir"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

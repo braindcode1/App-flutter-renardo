@@ -1,0 +1,227 @@
+{
+ "num": 407,
+ "titre": "Deux lettres, un seul son : ou, on, an, in",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 407",
+   "texte": "Bonjour ! Deux lettres se donnent la main, et hop : elles font un seul son ! C'est parti !",
+   "image": "assets/images/francais/cours-407.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Deux lettres, un seul son : ou, on, an, in"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un seul son",
+   "texte": "Deux lettres peuvent faire un seul son. O et u font ou. O et n font on. A et n font an. I et n font in.",
+   "image": "assets/images/francais/cours-407.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "un",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "un",
+     "texte": "2 lettres = 1 son",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "J'écoute",
+   "texte": "J'entends ou dans hibou, on dans savon, an dans ruban et in dans lapin.",
+   "image": "lecon-407-mots",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "hibou",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "hibou",
+     "y": 0.78,
+     "liste": [
+      [
+       "ou : hibou",
+       "hibou"
+      ],
+      [
+       "on : savon",
+       "savon"
+      ],
+      [
+       "an : ruban",
+       "ruban"
+      ],
+      [
+       "in : lapin",
+       "lapin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Deux sons dans un mot",
+   "texte": "[curious] Et dans mouton ? Il y a deux de ces sons : mou, et ton. Mou-ton !",
+   "image": "lecon-407-mouton",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mou@2",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "mou@2",
+     "y": 0.78,
+     "liste": [
+      [
+       "mou",
+       "mou@2"
+      ],
+      [
+       "ton",
+       "ton"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Pour lire",
+   "texte": "Pour lire, garde les deux lettres ensemble. Ne dis pas o, puis u. Dis tout de suite ou !",
+   "image": "assets/images/francais/cours-407.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ensemble",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ensemble",
+     "texte": "Les 2 lettres ensemble",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Pour écrire",
+   "texte": "Quand tu écris, dis le mot lentement, écoute le son, puis écris ses deux lettres.",
+   "image": "lecon-407-ecrire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dis",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "dis",
+     "y": 0.78,
+     "liste": [
+      [
+       "je dis",
+       "dis"
+      ],
+      [
+       "j'écoute",
+       "écoute"
+      ],
+      [
+       "j'écris",
+       "écris"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : ou, on, an, in. Deux lettres pour un seul son. Je les lis ensemble, et je les écris ensemble. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-407-mots",
+       "texte": "ou, on, an, in",
+       "detail": "4 sons",
+       "au": "ou"
+      },
+      {
+       "image": "lecon-407-mouton",
+       "texte": "2 lettres",
+       "detail": "un seul son",
+       "au": "seul"
+      },
+      {
+       "image": "lecon-407-ecrire",
+       "texte": "J'écoute",
+       "detail": "puis j'écris",
+       "au": "écris"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

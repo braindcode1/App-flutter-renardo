@@ -1,0 +1,187 @@
+{
+ "num": 461,
+ "titre": "Milliards et grands nombres",
+ "matiere": "Les maths",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 461",
+   "texte": "Bonjour ! Tant de lumières vues du ciel ! La Terre compte plus de huit milliards d'habitants. C'est parti !",
+   "image": "assets/images/maths/cours-461.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.03,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.84,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Milliards et grands nombres"
+    },
+    {
+     "type": "badge",
+     "au": 3.81,
+     "texte": "Plus de 8 milliards",
+     "x": 0.309,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un milliard",
+   "texte": "Un milliard, c'est mille millions : 1 000 000 000, un 1 suivi de 9 zéros.",
+   "image": "lecon-461-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 3.14,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.2,
+     "texte": "1 milliard = 1 000 millions",
+     "x": 0.249,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-461-2-suite",
+    "au": 4
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "J'arrondis",
+   "texte": "Souvent, on n'a pas besoin de tous les chiffres : on arrondit. Pour arrondir au milliard, je regarde le chiffre des centaines de millions.",
+   "image": "lecon-461-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.07,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.79,
+     "texte": "Le chiffre des centaines de millions",
+     "x": 0.155,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-461-3-suite",
+    "au": 4.91
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Écrire plus court",
+   "texte": "Et 2 500 000 000 peut aussi s'écrire 2,5 milliards.",
+   "image": "lecon-461-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-461-4-suite",
+    "au": 2.22
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Un milliard de secondes, c'est presque 32 ans ! Un million de secondes, c'est moins de 12 jours.",
+   "image": "lecon-461-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.18,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Un milliard, c'est mille millions. Pour lire un grand nombre, je sépare les chiffres par paquets de trois. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/maths/cours-461.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.24,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.38,
+     "texte": "1 milliard = 1 000 millions",
+     "x": 0.249,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.7
+    },
+    {
+     "type": "badge",
+     "au": 5.7,
+     "texte": "1 000 000 000",
+     "x": 0.344,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

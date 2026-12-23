@@ -13,7 +13,7 @@ class ServeurJeux {
   /// Données passées au jeu (questions du livre pour les portes vrai/faux).
   final Map<String, Object?> config;
 
-  static const _types = {'html': 'text/html; charset=utf-8', 'js': 'text/javascript; charset=utf-8', 'glb': 'model/gltf-binary', 'ttf': 'font/ttf', 'json': 'application/json; charset=utf-8', 'webp': 'image/webp', 'mp3': 'audio/mpeg', 'ogg': 'audio/ogg'};
+  static const _types = {'html': 'text/html; charset=utf-8', 'js': 'text/javascript; charset=utf-8', 'glb': 'model/gltf-binary', 'ttf': 'font/ttf', 'json': 'application/json; charset=utf-8', 'webp': 'image/webp', 'ogg': 'audio/ogg', 'mp3': 'audio/mpeg'};
 
   /// Chemin demandé par la page → fichier embarqué. `null` : refusé.
   static String? fichier(String chemin) {
@@ -21,17 +21,27 @@ class ServeurJeux {
     if (chemin == '/' || chemin == '/index.html') return 'assets/jeux/index.html';
     if (chemin == '/scene') return 'assets/jeux/scene.html';
     if (chemin == '/carte') return 'assets/jeux/carte.html';
-    if (const ['/jeu.bundle.js', '/scene-renardeau.bundle.js', '/scene-carte.bundle.js', '/scene-circuit.bundle.js'].contains(chemin)) return 'assets/jeux$chemin';
+    // le grand monde : page, image de la carte et de l'attente
+    if (chemin == '/aventure') return 'assets/jeux/aventure.html';
+    if (RegExp(r'^/aventure/(mat/)?[a-z-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
+    // ses musiques (tool/musique-aventure/composer.py)
+    if (RegExp(r'^/musique/[a-z]+\.ogg$').hasMatch(chemin)) return 'assets/musique/aventure${chemin.substring(8)}';
+    // la voix de Renardeau qui raconte les contes
+    if (RegExp(r'^/voix/(contes/)?[a-z0-9-]+\.mp3$').hasMatch(chemin)) return 'assets$chemin';
+    if (const ['/jeu.bundle.js', '/scene-renardeau.bundle.js', '/scene-carte.bundle.js', '/scene-circuit.bundle.js', '/scene-aventure.bundle.js'].contains(chemin)) return 'assets/jeux$chemin';
     // circuit des jeux : page, modèles assets/3d/circuit/, affiches des jeux, Renardeau 2D officiel des affiches de repli
     if (chemin == '/circuit') return 'assets/jeux/circuit.html';
     if (RegExp(r'^/affiches/affiche-[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
     if (RegExp(r'^/renardeau/renardeau-[a-z-]+\.webp$').hasMatch(chemin)) return 'assets$chemin';
     if (chemin == '/polices/Baloo2-ExtraBold.ttf') return 'assets/fonts/Baloo2-800.ttf';
     if (chemin == '/3d/bouche.json') return 'assets/3d/bouche.json'; // la bouche mobile de Renardeau
-    if (RegExp(r'^/3d/(objets/|animaux/|objets-anim/|carte/|circuit/)?[a-z0-9-]+\.glb$').hasMatch(chemin)) return 'assets$chemin';
+    if (RegExp(r'^/3d/(objets/|animaux/|objets-anim/|carte/|circuit/|aventure/)?[a-z0-9-]+\.glb$').hasMatch(chemin)) return 'assets$chemin';
     if (RegExp(r'^/images/[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
     // jeux de musique : notes, boucles et chansons, avec les paroles minutées
-    if (RegExp(r'^/musique/(sons\.json|(instruments|qui-joue|boucles|karaoke)/[a-z0-9-]+\.(mp3|ogg))$').hasMatch(chemin)) return 'assets$chemin';
+    if (RegExp(r'^/musique/(sons\.json|histoires/textes\.json|(instruments|qui-joue|boucles|karaoke|effets|histoires)/[a-z0-9-]+\.(mp3|ogg))$').hasMatch(chemin)) return 'assets$chemin';
+    // les cartes à collectionner, personnages des chansons, des comptines et des histoires
+    if (chemin == '/cartes/cartes.json') return 'assets/data/cartes.json';
+    if (RegExp(r'^/cartes/(carte|vege)-[0-9]+\.webp$').hasMatch(chemin)) return 'assets$chemin';
     // fond de la scène de Renardeau : l'illustration de la leçon
     final fond = RegExp(r'^/fond/((histoire|anglais|francais|maths|ia|espagnol|biologie|chimie|emc|art|musique|techno|geographie|terre|sport|logique|apprendre|securite|argent|cuisine|contes)/[a-z0-9-]+\.webp)$').firstMatch(chemin);
     if (fond != null) return 'assets/images/${fond.group(1)}';
@@ -67,6 +77,9 @@ class ServeurJeux {
     final re = RegExp(r'^assets/3d/carte/([a-z0-9-]+)\.glb$');
     return [for (final a in manifeste.listAssets()) ?re.firstMatch(a)?.group(1)]..sort();
   }
+
+  /// Adresse de l'aventure (jeux-src/scene-aventure.js).
+  Uri adresseAventure() => Uri.parse('http://127.0.0.1:${_serveur.port}/aventure');
 
   /// Adresse du circuit des jeux.
   Uri adresseCircuit() => Uri.parse('http://127.0.0.1:${_serveur.port}/circuit');

@@ -1,0 +1,228 @@
+{
+ "num": 523,
+ "titre": "Vite, lentement, de plus en plus vite",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 523",
+   "texte": "Bonjour ! Dans la montée, je ralentis ; dans la descente, je vais de plus en plus vite ! C'est parti !",
+   "image": "assets/images/chimie/cours-523.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.99,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.76,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Vite, lentement, de plus en plus vite"
+    },
+    {
+     "type": "badge",
+     "au": 3.17,
+     "texte": "Descente : de plus en plus vite",
+     "x": 0.202,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Vitesse constante",
+   "texte": "Maintenant, suivons un seul cycliste et notons sa position chaque seconde. Sur le plat : 0 m, 4 m, 8 m, 12 m. Il parcourt 4 m à chaque seconde : sa vitesse est constante.",
+   "image": "lecon-523-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 8.0,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.28,
+     "texte": "Une position par seconde",
+     "x": 0.243,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 12.64
+    },
+    {
+     "type": "badge",
+     "au": 12.64,
+     "texte": "Vitesse constante",
+     "x": 0.31,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-523-2-suite",
+    "au": 9.6
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Il accélère",
+   "texte": "Dans la descente : 0 m, 1 m, 4 m, 9 m. Les écarts grandissent, 1 m, puis 3 m, puis 5 m : il va de plus en plus vite. On dit qu'il accélère.",
+   "image": "lecon-523-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 7.43,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 11.72,
+     "texte": "Il va de plus en plus vite",
+     "x": 0.258,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-523-3-suite",
+    "au": 5.52
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Il ralentit",
+   "texte": "Dans la montée, les écarts rétrécissent : il ralentit.",
+   "image": "lecon-523-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.64,
+     "texte": "Les écarts rétrécissent",
+     "x": 0.266,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Vers 1880, le savant français Étienne-Jules Marey prenait plusieurs images d'un mouvement sur une même photo : c'est la chronophotographie.",
+   "image": "lecon-523-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.19,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.72,
+     "texte": "Plusieurs images, une seule photo",
+     "x": 0.166,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.64
+    },
+    {
+     "type": "badge",
+     "au": 7.64,
+     "texte": "La chronophotographie",
+     "x": 0.26,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Si l'objet parcourt la même distance à chaque seconde, sa vitesse est constante. Si la distance grandit, il accélère. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/chimie/cours-523.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.68,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.2,
+     "texte": "Même distance chaque seconde",
+     "x": 0.187,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.68
+    },
+    {
+     "type": "badge",
+     "au": 4.68,
+     "texte": "Vitesse constante",
+     "x": 0.31,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 6.16
+    },
+    {
+     "type": "badge",
+     "au": 6.16,
+     "texte": "La distance grandit : il accélère",
+     "x": 0.196,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

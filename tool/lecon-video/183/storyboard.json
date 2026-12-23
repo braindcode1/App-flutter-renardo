@@ -5,7 +5,7 @@
  "couleur": "#D9472B",
  "musique": "assets/musique/langues.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -185,7 +185,7 @@
      "au": "v",
      "texte": "v se dit presque b",
      "x": 0.06,
-     "y": 0.08,
+     "y": 0.02,
      "couleur": "#E8731A"
     },
     {

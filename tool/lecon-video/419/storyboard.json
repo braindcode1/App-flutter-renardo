@@ -1,0 +1,228 @@
+{
+ "num": 419,
+ "titre": "Il, elle, le, lui : à qui parle-t-on ?",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 419",
+   "texte": "Bonjour ! Qui se cache derrière « il » ou « lui » ? Prends ta loupe, détective ! C'est parti !",
+   "image": "assets/images/francais/cours-419.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Il, elle, le, lui : à qui parle-t-on ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le pronom",
+   "texte": "Pour ne pas répéter un nom, on le remplace par un pronom. Écoute cette histoire.",
+   "image": "assets/images/francais/cours-419.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nom",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nom",
+     "texte": "Il remplace un nom",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'histoire",
+   "texte": "Zoé trouve un chaton. Elle le caresse et lui donne de l'eau. Qui se cache derrière ces petits mots ?",
+   "image": "lecon-419-chaton",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Zoé",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Zoé",
+     "texte": "Zoé",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "chaton",
+     "texte": "un chaton",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Qui est qui ?",
+   "texte": "Elle, c'est Zoé. Le et lui, c'est le chaton.",
+   "image": "lecon-419-eau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Zoé",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Zoé",
+     "y": 0.78,
+     "liste": [
+      [
+       "elle = Zoé",
+       "Zoé"
+      ],
+      [
+       "le, lui = le chaton",
+       "chaton"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Mon enquête",
+   "texte": "Pour mener l'enquête, reviens en arrière et cherche un nom qui va bien. Vérifie : masculin ou féminin ? Un ou plusieurs ? Puis remplace le pronom par ce nom.",
+   "image": "assets/images/francais/cours-419.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "arrière",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "arrière",
+     "y": 0.78,
+     "liste": [
+      [
+       "je reviens en arrière",
+       "arrière"
+      ],
+      [
+       "je vérifie",
+       "Vérifie"
+      ],
+      [
+       "je remplace",
+       "remplace"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Un petit piège",
+   "texte": "Un piège ! Dans le chaton, le est un déterminant. Dans je le vois, c'est un pronom.",
+   "image": "lecon-419-chaton",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "déterminant",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "déterminant",
+     "texte": "le chaton : déterminant",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "pronom",
+     "texte": "je le vois : pronom",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : le pronom remplace un nom. Je reviens en arrière, et je vérifie le sens. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-419-chaton",
+       "texte": "Le pronom",
+       "detail": "remplace un nom",
+       "au": "pronom"
+      },
+      {
+       "image": "assets/images/francais/cours-419.webp",
+       "texte": "J'enquête",
+       "detail": "je reviens en arrière",
+       "au": "arrière"
+      },
+      {
+       "image": "lecon-419-chaton",
+       "texte": "Je vérifie",
+       "detail": "le sens",
+       "au": "sens"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

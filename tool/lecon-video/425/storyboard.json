@@ -1,0 +1,235 @@
+{
+ "num": 425,
+ "titre": "Expliquer par écrit",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 425",
+   "texte": "Bonjour ! Pour expliquer ta cabane, imagine un ami qui ne l'a jamais vue ! C'est parti !",
+   "image": "assets/images/francais/cours-425.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Expliquer par écrit"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Mon plan",
+   "texte": "Pour bien expliquer, je donne un titre, le matériel, puis les étapes dans l'ordre.",
+   "image": "assets/images/francais/cours-425.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "titre",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "titre",
+     "y": 0.78,
+     "liste": [
+      [
+       "titre",
+       "titre"
+      ],
+      [
+       "matériel",
+       "matériel"
+      ],
+      [
+       "étapes",
+       "étapes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le titre et le matériel",
+   "texte": "Mon titre : construire une cabane avec un drap. Mon matériel : deux chaises, un drap, des coussins.",
+   "image": "lecon-425-materiel",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chaises",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "chaises",
+     "y": 0.05,
+     "liste": [
+      [
+       "deux chaises",
+       "chaises"
+      ],
+      [
+       "un drap",
+       "drap"
+      ],
+      [
+       "des coussins",
+       "coussins"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Une étape, une action",
+   "texte": "Une étape, une action, un verbe précis. Placer, étendre, fixer, c'est plus clair que faire ou mettre.",
+   "image": "lecon-425-chaises",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "étape",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "étape",
+     "y": 0.78,
+     "liste": [
+      [
+       "1 étape",
+       "étape"
+      ],
+      [
+       "1 action",
+       "action"
+      ],
+      [
+       "1 verbe précis",
+       "verbe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Une seule forme",
+   "texte": "Choisis une forme et garde-la partout : placer deux chaises, ou bien place deux chaises.",
+   "image": "assets/images/francais/cours-425.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "place@2",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "place@2",
+     "texte": "Placer… ou Place…",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Dis pourquoi",
+   "texte": "[curious] Dis aussi pourquoi : écarter les chaises, pour avoir assez de place. Et un dessin avec des légendes peut remplacer beaucoup de mots.",
+   "image": "lecon-425-cabane",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pourquoi",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pourquoi",
+     "texte": "Pourquoi ?",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "dessin",
+     "texte": "Un dessin légendé",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : un titre, le matériel, des étapes dans l'ordre, et je dis pourquoi. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-425-materiel",
+       "texte": "Titre",
+       "detail": "et matériel",
+       "au": "titre"
+      },
+      {
+       "image": "lecon-425-chaises",
+       "texte": "Les étapes",
+       "detail": "dans l'ordre",
+       "au": "étapes"
+      },
+      {
+       "image": "lecon-425-cabane",
+       "texte": "Pourquoi",
+       "detail": "et un dessin",
+       "au": "pourquoi"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

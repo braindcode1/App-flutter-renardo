@@ -1,0 +1,238 @@
+{
+ "num": 411,
+ "titre": "Je dis un poème",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 411",
+   "texte": "Bonjour ! Le rideau s'ouvre, la lune se lève… À toi de dire ton poème ! C'est parti !",
+   "image": "assets/images/francais/cours-411.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Je dis un poème"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Mon poème",
+   "texte": "Petite lune dans la nuit, tu veilles sur mon lit.",
+   "image": "lecon-411-lune",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nuit",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "nuit",
+     "y": 0.78,
+     "liste": [
+      [
+       "nuit",
+       "nuit"
+      ],
+      [
+       "lit",
+       "lit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La suite",
+   "texte": "Le vent se tait sans bruit, et moi, je te souris.",
+   "image": "lecon-411-vent",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bruit",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "bruit",
+     "y": 0.78,
+     "liste": [
+      [
+       "bruit",
+       "bruit"
+      ],
+      [
+       "souris",
+       "souris"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le vers et la rime",
+   "texte": "Chaque ligne s'appelle un vers. À la fin des vers, on entend le même son : nuit, lit, bruit, souris. Ce sont des rimes.",
+   "image": "assets/images/francais/cours-411.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vers",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vers",
+     "texte": "Une ligne = un vers",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "rimes",
+     "texte": "Même son = une rime",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "1 · J'apprends",
+   "texte": "Pour l'apprendre, dis le premier vers trois fois. Ajoute le deuxième, puis le troisième, puis le dernier. Ferme les yeux et imagine la lune.",
+   "image": "lecon-411-apprendre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trois",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "trois",
+     "y": 0.78,
+     "liste": [
+      [
+       "1er vers : 3 fois",
+       "trois"
+      ],
+      [
+       "puis le 2e",
+       "deuxième"
+      ],
+      [
+       "jusqu'au dernier",
+       "dernier"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Je le dis",
+   "texte": "Pour bien le dire, tiens-toi droit, regarde les gens, parle assez fort et pas trop vite. Fais une petite pause à la fin de chaque vers.",
+   "image": "assets/images/francais/cours-411.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "droit",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "droit",
+     "y": 0.78,
+     "liste": [
+      [
+       "droit",
+       "droit"
+      ],
+      [
+       "assez fort",
+       "fort"
+      ],
+      [
+       "pas trop vite",
+       "vite"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : j'apprends vers par vers, j'imagine, et je dis mon poème sans me presser. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-411-apprendre",
+       "texte": "J'apprends",
+       "detail": "vers par vers",
+       "au": "j'apprends"
+      },
+      {
+       "image": "lecon-411-lune",
+       "texte": "J'imagine",
+       "detail": "la lune, le lit",
+       "au": "j'imagine"
+      },
+      {
+       "image": "assets/images/francais/cours-411.webp",
+       "texte": "Je dis",
+       "detail": "droit, assez fort",
+       "au": "dis"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

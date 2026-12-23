@@ -1,0 +1,212 @@
+{
+ "num": 481,
+ "titre": "London, New York, Sydney",
+ "matiere": "L'anglais",
+ "couleur": "#0891B2",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 481",
+   "texte": "Bonjour ! London, New York, Sydney : trois villes, trois continents, une langue ! C'est parti !",
+   "image": "assets/images/anglais/cours-481.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "London, New York, Sydney"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "London",
+   "texte": "London is in the United Kingdom. C'est la capitale. There is a big river, the Thames. On y voit Big Ben et Tower Bridge.",
+   "image": "lecon-481-londres",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Thames",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Thames",
+     "y": 0.78,
+     "liste": [
+      [
+       "la Tamise",
+       "Thames"
+      ],
+      [
+       "Big Ben",
+       "Big"
+      ],
+      [
+       "Tower Bridge",
+       "Tower"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "New York",
+   "texte": "New York is in the United States. There are many skyscrapers : il y a beaucoup de gratte-ciel. Mais la capitale, c'est Washington.",
+   "image": "lecon-481-newyork",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "skyscrapers",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "skyscrapers",
+     "texte": "skyscrapers = gratte-ciel",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Sydney",
+   "texte": "Sydney is in Australia. There is a famous opera house, avec un toit qui ressemble à des voiles. Mais la capitale, c'est Canberra.",
+   "image": "lecon-481-sydney",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "opera",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "opera",
+     "texte": "opera house = opéra",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Il y a",
+   "texte": "[curious] Retiens bien : there is, pour une seule chose. There are, pour plusieurs.",
+   "image": "assets/images/anglais/cours-481.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seule",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "seule",
+     "y": 0.78,
+     "liste": [
+      [
+       "There is : 1 chose",
+       "seule"
+      ],
+      [
+       "There are : plusieurs",
+       "plusieurs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Une langue",
+   "texte": "On y parle anglais.",
+   "image": "assets/images/anglais/cours-481.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "anglais",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "anglais",
+     "texte": "On y parle anglais",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : London et sa Tamise, New York et ses gratte-ciel, Sydney et son opéra. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-481-londres",
+       "texte": "London",
+       "detail": "the Thames",
+       "au": "London"
+      },
+      {
+       "image": "lecon-481-newyork",
+       "texte": "New York",
+       "detail": "skyscrapers",
+       "au": "New"
+      },
+      {
+       "image": "lecon-481-sydney",
+       "texte": "Sydney",
+       "detail": "opera house",
+       "au": "Sydney"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}
