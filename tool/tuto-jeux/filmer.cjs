@@ -10,7 +10,7 @@ const esbuild = require(path.join(R, 'jeux-src', 'node_modules', 'esbuild'));
 const catalogue = [...fs.readFileSync(path.join(R, 'lib/jeux/catalogue.dart'), 'utf8').matchAll(/^ {2}Jeu\(id: '([a-z0-9-]+)'/gm)].map((m) => m[1]);
 const id = catalogue.find((x) => x === process.argv[2]);
 if (!id) { console.error('Jeu inconnu du catalogue :', process.argv[2]); process.exit(2); }
-const DUREE = Number(process.argv[3] || 18), IPS = 20, PAS = 1000 / IPS;
+const DUREE = Number(process.argv[3] || 18), IPS = 20, PAS = 1000 / IPS, AVANT = 5;
 const sortie = path.join(R, 'build', 'tuto-jeux', id), racine = path.join(R, 'assets');
 fs.rmSync(sortie, { recursive: true, force: true }); fs.mkdirSync(sortie, { recursive: true });
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), `tuto-${id}-`));
@@ -99,6 +99,7 @@ srv.listen(0, '127.0.0.1', async () => {
   }
   const enveloppeLoc = (l) => new Proxy(l, { get(o, k) {
     if (k === 'click' || k === 'tap') return async () => { let b; for (let i = 0; i < 200 && !fini; i++) { b = await o.first().boundingBox({ timeout: 300 }).catch(() => null); if (b) break; await vattendre(100); } if (!b) throw new Error('bouton absent'); await viser(b.x + b.width / 2, b.y + b.height / 2); const c = await o.first().boundingBox({ timeout: 300 }).catch(() => b) || b; await page.mouse.click(c.x + c.width / 2, c.y + c.height / 2); };
+    if (k === 'dispatchEvent') return async (type, ...a) => { if (type === 'pointerdown') { const b = await o.first().boundingBox({ timeout: 300 }).catch(() => null); if (b) await viser(b.x + b.width / 2, b.y + b.height / 2); } await o.dispatchEvent(type, ...a); };
     if (['nth', 'first', 'last', 'filter', 'locator', 'getByText'].includes(k)) return (...a) => enveloppeLoc(o[k](...a));
     const v = o[k]; return typeof v === 'function' ? v.bind(o) : v;
   } });
@@ -110,11 +111,16 @@ srv.listen(0, '127.0.0.1', async () => {
     if (k === 'up') return async () => { bas = false; await o.up(); dernier = V; };
     const v = o[k]; return typeof v === 'function' ? v.bind(o) : v;
   } });
+  const clavier = new Proxy(page.keyboard, { get(o, k) {
+    if (k === 'press' || k === 'down') return async (...a) => { gestes.push(V); await o[k](...a); };
+    const v = o[k]; return typeof v === 'function' ? v.bind(o) : v;
+  } });
   const fausse = new Proxy(page, { get(o, k) {
     if (k === 'viteTouche') return async (i) => { const b = await o.locator('#bas button').nth(i).boundingBox(); place[0] = b.x + b.width / 2; place[1] = b.y + b.height / 2; main = { de: [...place], a: [...place], t: V - 400, d: 400 }; await vattendre(80); await o.mouse.click(...place); gestes.push(V); await vattendre(260); };
     if (k === 'waitForTimeout') return (ms) => vattendre(ms);
     if (k === 'screenshot') return async () => Buffer.alloc(0);
     if (k === 'mouse') return souris;
+    if (k === 'keyboard') return clavier;
     if (k === 'locator' || k === 'getByText' || k === 'getByRole') return (...a) => enveloppeLoc(o[k](...a));
     if (k === 'click') return (s) => enveloppeLoc(o.locator(s)).click();
     if (k === 'waitForFunction') return async (f, a) => { const s = typeof f === 'string' ? f : `(${f})(${JSON.stringify(a === undefined ? null : a)})`; while (!fini) { if (await o.evaluate(s)) return { jsonValue: () => o.evaluate(s) }; await vattendre(PAS); } throw new Error('fin du film'); };
@@ -127,7 +133,9 @@ srv.listen(0, '127.0.0.1', async () => {
 
   const cdp = await page.context().newCDPSession(page);
   let fin = null;
-  while (V < DUREE * 1000) {
+  // une longue introduction : on filme jusqu'à voir jouer, puis on coupe le début
+  const limite = () => (gestes.length ? Math.max(DUREE, Math.min(75, gestes[0] / 1000 + DUREE - AVANT)) : Math.max(DUREE, 45)) * 1000;
+  while (V < limite()) {
     if (main) {
       const k = Math.min(1, (V - main.t) / main.d), e = 1 - (1 - k) ** 3, x = main.de[0] + (main.a[0] - main.de[0]) * e, y = main.de[1] + (main.a[1] - main.de[1]) * e;
       const repos = V - main.t - main.d;
@@ -149,7 +157,15 @@ srv.listen(0, '127.0.0.1', async () => {
     if (fin && V > fin + 600) break;
   }
   fini = true;
-  fs.writeFileSync(path.join(sortie, 'film.json'), JSON.stringify({ id, images: n, duree: V / 1000, fin: fin && fin / 1000, gestes: gestes.map((g) => g / 1000), sons, scenario, erreurs }, null, 1));
+  const saut = gestes.length && gestes[0] > 8000 ? Math.round(gestes[0] / PAS) - AVANT * IPS : 0, garde = Math.min(n - saut, DUREE * IPS);
+  const image = (k) => path.join(sortie, `f-${String(k).padStart(5, '0')}.jpg`);
+  for (let k = 1; k <= n; k++) { if (k <= saut || k > saut + garde) fs.rmSync(image(k)); else if (saut) fs.renameSync(image(k), image(k - saut)); }
+  const decale = (t) => t - saut * PAS, dedans = (t) => t >= 0 && t < garde * PAS;
+  sons.splice(0, sons.length, ...sons.map((s) => ({ ...s, t: decale(s.t * 1000) / 1000 })).filter((s) => dedans(s.t * 1000)));
+  gestes.splice(0, gestes.length, ...gestes.map(decale).filter(dedans));
+  if (fin) fin = decale(fin);
+  n = garde; V = garde * PAS;
+  fs.writeFileSync(path.join(sortie, 'film.json'), JSON.stringify({ id, images: n, duree: V / 1000, fin: fin && fin / 1000, gestes: gestes.map((g) => g / 1000), sons, scenario, erreurs, saut: saut / IPS }, null, 1));
   console.log(id, n, 'images,', gestes.length, 'gestes', fin ? 'FINI' : '', scenario || '', erreurs.join(' | '));
   await nav.close(); srv.close(); fs.rmSync(tmp, { recursive: true, force: true });
   process.exit(erreurs.length ? 1 : 0);
