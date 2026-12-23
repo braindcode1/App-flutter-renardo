@@ -5,7 +5,7 @@
  "couleur": "#0E7490",
  "musique": "assets/musique/aventure.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -287,7 +287,7 @@
   {
    "clip": "scene-8",
    "chapitre": "On récapitule !",
-   "texte": "[excited] On récapitule : on découpe le paysage en plans, du plus près au plus loin, puis de gauche à droite. On cherche les éléments naturels et les éléments construits. Bravo, tu as tout compris ! À toi de jouer !",
+   "texte": "[excited] On récapitule : on découpe le paysage en plans, du plus près au plus loin. On cherche les éléments naturels et les éléments construits. Et on situe les choses : à gauche, à droite, au centre, au fond. Bravo, tu as tout compris ! À toi de jouer !",
    "image": null,
    "presenter": "PresenterADroite",
    "gestes": [

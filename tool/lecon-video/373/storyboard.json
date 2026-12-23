@@ -1,0 +1,263 @@
+{
+ "num": 373,
+ "titre": "Les produits à ne pas toucher",
+ "matiere": "La sécurité",
+ "couleur": "#C2410C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 373",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à reconnaître les produits dangereux de la maison. C'est parti !",
+   "image": "assets/images/securite/cours-373.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les produits à ne pas toucher"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Les produits dangereux",
+   "texte": "[warmly] Dans la maison, certains produits sont dangereux : l'eau de Javel, la lessive, le liquide vaisselle, le déboucheur d'évier, et aussi les médicaments.",
+   "image": "lecon-373-produits-menagers",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dangereux",
+     "texte": "Produits dangereux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "Javel",
+     "y": 0.78,
+     "liste": [
+      [
+       "L'eau de Javel",
+       "Javel"
+      ],
+      [
+       "La lessive",
+       "lessive"
+      ],
+      [
+       "Le déboucheur",
+       "déboucheur"
+      ],
+      [
+       "Les médicaments",
+       "médicaments"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Attention aux pièges",
+   "texte": "[softly] Ils peuvent ressembler à du jus ou à des bonbons, mais ils peuvent rendre très malade.",
+   "image": "assets/images/securite/cours-373.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "malade",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jus",
+     "texte": "Ce n'est pas du jus",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "bonbons",
+     "texte": "Ni des bonbons",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le pictogramme",
+   "texte": "[curious] Sur l'emballage, un pictogramme de danger te prévient : un dessin noir dans un losange au bord rouge.",
+   "image": "lecon-373-pictogramme",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "prévient",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "losange",
+     "texte": "Losange au bord rouge",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · La règle",
+   "texte": "[warmly] La règle : on ne touche pas, on ne sent pas, on ne goûte pas.",
+   "image": "lecon-373-ne-pas-toucher",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "touche",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "touche",
+     "y": 0.78,
+     "liste": [
+      [
+       "Je ne touche pas",
+       "touche"
+      ],
+      [
+       "Je ne sens pas",
+       "sent"
+      ],
+      [
+       "Je ne goûte pas",
+       "goûte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les médicaments",
+   "texte": "[softly] Les médicaments, c'est seulement un adulte qui les donne. On ne verse jamais un produit dans une bouteille d'eau ou de jus.",
+   "image": "lecon-373-medicaments-adulte",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "seulement",
+     "texte": "Seulement un adulte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "verse",
+     "texte": "Jamais dans une bouteille",
+     "x": 0.35,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Au moindre doute",
+   "texte": "[warmly] Au moindre doute, tu demandes à un adulte.",
+   "image": "lecon-373-demander-adulte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demandes",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "demandes",
+     "texte": "Je demande à un adulte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : certains produits et les médicaments sont dangereux, le losange rouge prévient, on ne touche pas, et on demande à un adulte. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-373-produits-menagers",
+       "texte": "Produits dangereux",
+       "detail": "Javel, lessive, médicaments",
+       "au": "produits"
+      },
+      {
+       "image": "lecon-373-pictogramme",
+       "texte": "Le losange",
+       "detail": "au bord rouge",
+       "au": "losange"
+      },
+      {
+       "image": "lecon-373-ne-pas-toucher",
+       "texte": "On ne touche pas",
+       "detail": "ni sentir, ni goûter",
+       "au": "touche"
+      },
+      {
+       "image": "lecon-373-demander-adulte",
+       "texte": "Un adulte",
+       "detail": "au moindre doute",
+       "au": "demande"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

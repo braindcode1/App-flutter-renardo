@@ -5,7 +5,7 @@
  "couleur": "#2F6FBF",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -188,7 +188,7 @@
   {
    "clip": "scene-6",
    "chapitre": "Sous zéro",
-   "texte": "[softly] Sous 0 degré, on dit moins : -5 degrés se lit moins cinq degrés. C'est plus froid que 0 degré !",
+   "texte": "[softly] Sous 0 degré, on dit moins. On écrit un petit trait devant le 5, et on lit moins cinq degrés. C'est plus froid que 0 degré !",
    "image": "lecon-227-neige",
    "presenter": "PresenterADroite",
    "gestes": [

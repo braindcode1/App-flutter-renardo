@@ -5,7 +5,7 @@
  "couleur": "#3FA34D",
  "musique": "assets/musique/nature.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -282,11 +282,12 @@
      "y": 0.78
     },
     {
-     "type": "duree",
-     "au": "quelques",
-     "texte": "quelques mm",
-     "x": 0.75,
-     "y": 0.1
+     "type": "badge",
+     "au": "millimètres",
+     "texte": "Quelques millimètres",
+     "x": 0.4,
+     "y": 0.27,
+     "couleur": "#2B6CD4"
     }
    ]
   },

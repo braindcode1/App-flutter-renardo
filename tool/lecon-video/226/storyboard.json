@@ -5,7 +5,7 @@
  "couleur": "#2F6FBF",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -207,7 +207,7 @@
   {
    "clip": "scene-7",
    "chapitre": "Les marais salants",
-   "texte": "Dans les marais salants de Guérande, en Bretagne, le soleil et le vent font s'évaporer l'eau de mer. On récolte le sel qui reste.",
+   "texte": "Dans les marais salants de Guérande, au bord de l'océan Atlantique, le soleil et le vent font s'évaporer l'eau de mer. On récolte le sel qui reste.",
    "image": "lecon-226-guerande",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -236,7 +236,7 @@
     {
      "type": "lieu",
      "au": "Guérande",
-     "texte": "Guérande · Bretagne",
+     "texte": "Guérande · Atlantique",
      "x": 0.3,
      "y": 0.78
     }

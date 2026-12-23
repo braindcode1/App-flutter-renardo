@@ -122,7 +122,7 @@ class _EcranPresentationState extends State<EcranPresentation> {
     await Voix.instance.arreter();
     controleur.fond(couleur: Color.lerp(e.couleur, Colors.white, .78), image: e.image);
     controleur.jouer(e.geste, boucle: false);
-    final duree = await controleur.lire(e.texte, clip: e.clip, telephone: false);
+    final duree = await controleur.lire(e.texte, clip: e.clip);
     if (!mounted || tour != _tour) return;
     // le geste de l'étape, puis la parole ; on passe à la suite à la fin de la phrase
     _suite = Timer(Duration(milliseconds: (duree * 1000).round() + 1200), () {

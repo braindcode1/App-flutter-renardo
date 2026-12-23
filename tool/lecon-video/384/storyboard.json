@@ -1,0 +1,294 @@
+{
+ "num": 384,
+ "titre": "Réparer, échanger, donner",
+ "matiere": "L'argent",
+ "couleur": "#A16207",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 384",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à réparer, échanger et donner. Tu es prêt ? C'est parti !",
+   "image": "assets/images/argent/cours-384.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Réparer, échanger, donner"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Faire autrement",
+   "texte": "[curious] Avant d'acheter du neuf, un consommateur malin se pose une question : et si on faisait autrement ?",
+   "image": "assets/images/argent/cours-384.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "autrement",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "neuf",
+     "texte": "Avant d'acheter du neuf",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "autrement",
+     "texte": "Faire autrement ?",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Réparer",
+   "texte": "On peut réparer : recoudre un bouton, recoller une page de livre, regonfler un ballon. Les réparations avec des outils se font toujours avec un adulte.",
+   "image": "lecon-384-reparer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "réparer",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "adulte",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "outils",
+     "texte": "Outils : avec un adulte",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "puces",
+     "au": "recoudre",
+     "y": 0.78,
+     "liste": [
+      [
+       "Recoudre",
+       "recoudre"
+      ],
+      [
+       "Recoller",
+       "recoller"
+      ],
+      [
+       "Regonfler",
+       "regonfler"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Échanger",
+   "texte": "On peut échanger : c'est le troc. Par exemple, une bande dessinée contre un jeu de cartes, lors d'une bourse aux jouets.",
+   "image": "lecon-384-troc",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "troc",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "troc",
+     "texte": "Le troc",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "bourse",
+     "texte": "La bourse aux jouets",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Donner",
+   "texte": "[warmly] On peut donner ce qui ne nous sert plus à une association ou à un proche.",
+   "image": "lecon-384-donner",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "donner",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "donner",
+     "texte": "Donner",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "association",
+     "texte": "Association ou proche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · L'occasion",
+   "texte": "On peut aussi acheter d'occasion : un vélo à 40 euros au lieu de 120 euros neuf fait économiser 80 euros.",
+   "image": "lecon-384-velo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "économiser",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "40",
+     "texte": "Occasion : 40 euros",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "120",
+     "texte": "Neuf : 120 euros",
+     "x": 0.06,
+     "y": 0.24,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "économiser",
+     "texte": "80 euros économisés",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Pour la planète",
+   "texte": "[cheerfully] Garder les objets plus longtemps, c'est moins de déchets pour la planète et plus d'argent pour autre chose.",
+   "image": "assets/images/argent/cours-384.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "planète",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "déchets",
+     "texte": "Moins de déchets",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "d'argent",
+     "texte": "Plus d'argent",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on peut réparer, échanger, donner et acheter d'occasion. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-384-reparer",
+       "texte": "Réparer",
+       "detail": "recoudre, recoller",
+       "au": "réparer"
+      },
+      {
+       "image": "lecon-384-troc",
+       "texte": "Échanger",
+       "detail": "c'est le troc",
+       "au": "échanger"
+      },
+      {
+       "image": "lecon-384-donner",
+       "texte": "Donner",
+       "detail": "à une association",
+       "au": "donner"
+      },
+      {
+       "image": "lecon-384-velo",
+       "texte": "L'occasion",
+       "detail": "80 euros économisés",
+       "au": "d'occasion"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

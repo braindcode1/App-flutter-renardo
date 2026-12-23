@@ -5,7 +5,7 @@
  "couleur": "#0E7490",
  "musique": "assets/musique/aventure.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -209,7 +209,7 @@
   {
    "clip": "scene-6",
    "chapitre": "Les grands fleuves",
-   "texte": "[excited] Les grands fleuves français sont la Loire, la Seine, le Rhône et la Garonne. La Loire est le plus long : environ 1 000 kilomètres, sans jamais quitter le pays !",
+   "texte": "[excited] Les grands fleuves français sont la Loire, la Seine, le Rhône et la Garonne. La Loire est le plus long fleuve de France : environ 1 000 kilomètres, sans jamais quitter le pays !",
    "image": "lecon-315-loire",
    "presenter": "PresenterADroite",
    "gestes": [

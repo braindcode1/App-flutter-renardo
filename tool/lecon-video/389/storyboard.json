@@ -1,0 +1,310 @@
+{
+ "num": 389,
+ "titre": "D'où viennent les aliments ?",
+ "matiere": "La cuisine et le goût",
+ "couleur": "#B91C1C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 389",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre d'où viennent les aliments. Tu es prêt ? C'est parti !",
+   "image": "assets/images/cuisine/cours-389.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "D'où viennent les aliments ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Des plantes",
+   "texte": "[warmly] Certains aliments viennent des plantes : les fruits, les légumes, et les céréales comme le blé ou le riz.",
+   "image": "lecon-389-plantes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plantes",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plantes",
+     "texte": "Des plantes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "fruits",
+     "y": 0.78,
+     "liste": [
+      [
+       "Fruits",
+       "fruits"
+      ],
+      [
+       "Légumes",
+       "légumes"
+      ],
+      [
+       "Blé, riz",
+       "blé"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Des animaux",
+   "texte": "D'autres viennent des animaux : le lait de la vache ou de la chèvre, les œufs de la poule, le miel des abeilles, la viande et le poisson.",
+   "image": "lecon-389-animaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "animaux",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "animaux",
+     "texte": "Des animaux",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "lait",
+     "y": 0.78,
+     "liste": [
+      [
+       "Lait",
+       "lait"
+      ],
+      [
+       "Œufs",
+       "œufs"
+      ],
+      [
+       "Miel",
+       "miel"
+      ],
+      [
+       "Viande, poisson",
+       "viande"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Ni l'un ni l'autre",
+   "texte": "[curious] Quelques-uns ne viennent ni des plantes ni des animaux, comme le sel et l'eau.",
+   "image": "lecon-389-sel-eau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Quelques-uns",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ni",
+     "texte": "Ni plante ni animal",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "sel",
+     "texte": "Le sel et l'eau",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Transformé",
+   "texte": "Souvent, l'aliment est transformé avant d'arriver dans ton assiette. Le blé est moulu en farine, puis la farine devient du pain ou des pâtes.",
+   "image": "lecon-389-ble-pain",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "transformé",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "transformé",
+     "texte": "Transformé",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "pain",
+     "texte": "Blé, farine, pain",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Le lait",
+   "texte": "Le lait devient du beurre, du yaourt ou du fromage.",
+   "image": "lecon-389-laitage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lait",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lait",
+     "texte": "Le lait devient…",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "puces",
+     "au": "beurre",
+     "y": 0.78,
+     "liste": [
+      [
+       "Beurre",
+       "beurre"
+      ],
+      [
+       "Yaourt",
+       "yaourt"
+      ],
+      [
+       "Fromage",
+       "fromage"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Le cacao",
+   "texte": "[cheerfully] Les fèves de cacao, qui poussent sur un arbre, deviennent du chocolat.",
+   "image": "lecon-389-cacao",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chocolat",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fèves",
+     "texte": "Les fèves de cacao",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "chocolat",
+     "texte": "Du chocolat !",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : les aliments viennent des plantes, des animaux, ou ni de l'un ni de l'autre, et ils sont souvent transformés. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-389-plantes",
+       "texte": "Les plantes",
+       "detail": "fruits, céréales",
+       "au": "plantes"
+      },
+      {
+       "image": "lecon-389-animaux",
+       "texte": "Les animaux",
+       "detail": "lait, œufs, miel",
+       "au": "animaux"
+      },
+      {
+       "image": "lecon-389-sel-eau",
+       "texte": "Ni l'un ni l'autre",
+       "detail": "le sel, l'eau",
+       "au": "ni"
+      },
+      {
+       "image": "lecon-389-ble-pain",
+       "texte": "Transformés",
+       "detail": "blé, farine, pain",
+       "au": "transformés"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "num": 355,
+ "titre": "Échec et mat",
+ "matiere": "Logique et échecs",
+ "couleur": "#6D28D9",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 355",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend ce que veulent dire échec, et échec et mat. C'est parti !",
+   "image": "assets/images/logique/cours-355.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Échec et mat"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · L'échec",
+   "texte": "[curious] Quand une pièce menace de prendre le roi, on dit que le roi est en échec. Le joueur doit alors le sauver tout de suite !",
+   "image": "lecon-355-roi-menace",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "menace",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "échec",
+     "texte": "Le roi est en échec",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "sauver",
+     "texte": "Tout de suite !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Trois solutions",
+   "texte": "[warmly] Il a 3 solutions : déplacer le roi sur une case sûre, prendre la pièce qui attaque, ou, parfois, placer une pièce entre le roi et l'attaquant.",
+   "image": "lecon-355-roi-sauve",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "solutions",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "déplacer",
+     "y": 0.78,
+     "liste": [
+      [
+       "Déplacer le roi",
+       "déplacer"
+      ],
+      [
+       "Prendre l'attaquant",
+       "prendre"
+      ],
+      [
+       "Placer une pièce entre",
+       "placer"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "solutions",
+     "texte": "3 solutions",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Échec et mat",
+   "texte": "Si aucune solution ne marche, c'est échec et mat ! La partie est finie, et le joueur qui a fait mat a gagné.",
+   "image": "lecon-355-roi-tombe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mat",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mat",
+     "texte": "Échec et mat",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "gagné",
+     "texte": "Partie gagnée",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le roi reste",
+   "texte": "[softly] Attention : on ne prend jamais le roi.",
+   "image": "lecon-355-roi-tombe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Jamais pris",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Le pat",
+   "texte": "[curious] Et le pat ? Le roi n'est pas en échec, mais le joueur ne peut faire aucun coup permis. Alors personne ne gagne : c'est une partie nulle.",
+   "image": "lecon-355-pat",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pat",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "aucun",
+     "texte": "Aucun coup permis",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "nulle",
+     "texte": "Partie nulle",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[cheerfully] Le savais-tu ? Échec et mat vient du persan shah mat. Shah veut dire roi : on traduit souvent par le roi est vaincu.",
+   "image": "assets/images/logique/cours-355.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "persan",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Shah",
+     "texte": "Shah : roi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un roi en échec doit être sauvé, sans solution c'est échec et mat, et le pat donne une partie nulle. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-355-roi-sauve",
+       "texte": "L'échec",
+       "detail": "on sauve le roi",
+       "au": "sauvé"
+      },
+      {
+       "image": "lecon-355-roi-tombe",
+       "texte": "Échec et mat",
+       "detail": "la partie est gagnée",
+       "au": "mat"
+      },
+      {
+       "image": "lecon-355-pat",
+       "texte": "Le pat",
+       "detail": "partie nulle",
+       "au": "pat"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

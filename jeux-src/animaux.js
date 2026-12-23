@@ -1,12 +1,16 @@
-// Compagnons 3D des jeux : les 10 animaux officiels du propriétaire de l'application
-// (assets/3d/animaux/<nom>.glb, produits par outils/animaux-3d.mjs) et ses 36 objets animés
+// Compagnons 3D des jeux : les 18 animaux officiels du propriétaire de l'application
+// (assets/3d/animaux/<nom>.glb, produits par outils/animaux-3d.mjs, et les 8 animaux de la forêt par outils/animaux-3d-v3.mjs) et ses 36 objets animés
 // (assets/3d/objets-anim/<nom>.glb, produits par outils/objets-3d.mjs). Renardeau reste le personnage principal.
 // Chaque animal ou objet a 10 animations intégrées : Repos (par défaut, en boucle) et Coucou, Saut, Danse, Bravo, Oups,
 // Roulade, Gigote, ClinOeil, FouRire, toujours jouées UNE seule fois puis retour en douceur à Repos
 // (pas de récompense qui tourne sans fin).
 import { animateur } from './commun.js';
 
-export const ANIMAUX = ['souris', 'poule', 'poussin', 'mouton', 'cochon', 'canard', 'tortue', 'loup', 'lion', 'vache'];
+export const ANIMAUX = [
+  'souris', 'poule', 'poussin', 'mouton', 'cochon', 'canard', 'tortue', 'loup', 'lion', 'vache',
+  // V3 : animaux de la forêt (Lovable, animaux-3d-v3 ; écureuil repeint en gris)
+  'herisson', 'ecureuil', 'chouette', 'lapin', 'castor', 'blaireau', 'ours', 'faon',
+];
 export const OBJETS_ANIMES = [
   'pain', 'banane', 'orange', 'citron', 'fraise', 'melon', 'chocolat',
   'lit', 'tasse', 'table', 'cle', 'sac-a-dos', 'cartable', 'ciseaux', 'lampe', 'regle', 'coffre',

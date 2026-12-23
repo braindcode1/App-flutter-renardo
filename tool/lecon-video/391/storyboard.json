@@ -1,0 +1,249 @@
+{
+ "num": 391,
+ "titre": "Goûter avec les cinq sens",
+ "matiere": "La cuisine et le goût",
+ "couleur": "#B91C1C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 391",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on goûte avec nos cinq sens. Prépare tes yeux, ton nez et ta langue. C'est parti !",
+   "image": "assets/images/cuisine/cours-391.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Goûter avec les cinq sens"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La vue",
+   "texte": "[warmly] Quand on mange, on utilise ses cinq sens. Prenons une pomme. La vue : je vois qu'elle est rouge et brillante.",
+   "image": "lecon-391-pomme-vue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cinq",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "cinq",
+     "valeur": 5,
+     "legende": "sens",
+     "x": 0.5,
+     "y": 0.42,
+     "fin": "Prenons"
+    },
+    {
+     "type": "badge",
+     "au": "vue",
+     "texte": "La vue",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Le toucher et l'odorat",
+   "texte": "Le toucher : sa peau est lisse et ferme. L'odorat : je sens son parfum avec mon nez.",
+   "image": "lecon-391-toucher",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "toucher",
+     "texte": "Le toucher",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "L'odorat",
+     "texte": "L'odorat",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-391-odeur",
+    "au": "L'odorat"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · L'ouïe et le goût",
+   "texte": "[cheerfully] L'ouïe : j'entends le « crac » quand je la croque. Le goût : sur ma langue, elle est sucrée et un peu acide.",
+   "image": "lecon-391-croquer",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "crac",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "L'ouïe",
+     "texte": "L'ouïe : crac !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "goût",
+     "texte": "Le goût : sucré, acide",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le nez aide la langue",
+   "texte": "[curious] Le nez aide beaucoup la langue : une grande partie de ce qu'on appelle le goût vient en réalité de l'odeur. Quand on a le nez bouché, les aliments semblent avoir moins de goût.",
+   "image": "lecon-391-odeur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "réalité",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nez",
+     "texte": "Le nez aide la langue",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "bouché",
+     "texte": "Nez bouché : moins de goût",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Un vrai goûteur",
+   "texte": "Pour bien décrire un aliment, dis sa couleur, sa forme, son odeur, son bruit et sa saveur. Croquant, fondant, parfumé : choisis des mots précis, comme un vrai goûteur !",
+   "image": "lecon-391-gouteur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "goûteur",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "couleur",
+     "y": 0.78,
+     "liste": [
+      [
+       "Couleur et forme",
+       "couleur"
+      ],
+      [
+       "Odeur",
+       "odeur"
+      ],
+      [
+       "Bruit",
+       "bruit"
+      ],
+      [
+       "Saveur",
+       "saveur"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "précis",
+     "texte": "Des mots précis",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : on goûte avec 5 sens, le nez aide beaucoup la langue, et on décrit avec des mots précis. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-391-pomme-vue",
+       "texte": "5 sens",
+       "detail": "vue, toucher, odorat, ouïe, goût",
+       "au": "sens"
+      },
+      {
+       "image": "lecon-391-odeur",
+       "texte": "Le nez",
+       "detail": "aide la langue",
+       "au": "nez"
+      },
+      {
+       "image": "lecon-391-gouteur",
+       "texte": "Des mots précis",
+       "detail": "croquant, fondant, parfumé",
+       "au": "mots"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

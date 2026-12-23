@@ -97,7 +97,7 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
         final d = await sonde.getDuration();
         if (d != null && d.inMilliseconds > 1000) recit = d.inMilliseconds / 1000 + .6;
       } catch (_) {
-        // pas d'enregistrement : la voix du téléphone lira, durée estimée
+        // pas d'enregistrement : durée estimée
       } finally {
         await sonde?.dispose();
       }

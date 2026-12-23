@@ -7,6 +7,7 @@ import '../data/contenu.dart';
 import '../data/ecole.dart';
 import '../data/progres.dart';
 import '../widgets/carte_ecole.dart';
+import '../widgets/defi_du_jour.dart';
 import '../widgets/communs.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/scene_web.dart';
@@ -26,7 +27,7 @@ const phrasesEcole = {
 /// restent toujours accessibles.
 ///
 /// Renardeau présente son école à la première ouverture ; le petit drapeau lance la visite, classe par classe. Tout ce
-/// qu'il dit ici est enregistré ([phrasesEcole], et `salle-<id>` pour chaque classe) : jamais la voix du téléphone.
+/// qu'il dit ici est enregistré ([phrasesEcole], et `salle-<id>` pour chaque classe).
 class MonEcole extends StatefulWidget {
   const MonEcole({super.key, required this.contenu, required this.progres, this.visible = false});
   final Contenu contenu;
@@ -106,7 +107,7 @@ class _MonEcoleState extends State<MonEcole> {
     return mounted && tour == _tour;
   }
 
-  Future<double> _lire(String texte, String clip) => carte.lire(texte, clip: clip, telephone: false);
+  Future<double> _lire(String texte, String clip) => carte.lire(texte, clip: clip);
 
   /// Oublie ce qui devait suivre (la voix en cours continue).
   int _nouveauTour() {
@@ -215,6 +216,8 @@ class _MonEcoleState extends State<MonEcole> {
           basculer: SceneWeb.actif || SceneWeb.rendu != null ? () => setState(() => liste = !liste) : null,
         ),
       ),
+      if (e == null)
+        Positioned(left: 0, right: 0, bottom: 14, child: Center(child: BoutonDefi(contenu: widget.contenu, progres: widget.progres))),
       if (e != null)
         Positioned(
           left: 12,

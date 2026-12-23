@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import 'app/theme.dart';
+import 'widgets/controle_overlay.dart';
 import 'data/contenu.dart';
 import 'data/progres.dart';
 import 'ecrans/accueil.dart';
@@ -12,13 +13,18 @@ import 'ecrans/onboarding.dart';
 import 'ecrans/parents.dart';
 import 'ecrans/visite.dart';
 import 'widgets/voix.dart';
+import 'app/rappels.dart';
+
+/// Navigation de l'application (partagée avec le contrôle parental, qui s'affiche au-dessus des écrans).
+final clefNavigation = GlobalKey<NavigatorState>();
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   // tenu debout : une seule mise en page, plus simple pour un enfant
   await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
-  final contenu = await Contenu.charger();
+  final (contenu, _) = await (Contenu.charger(), Voix.instance.preparer()).wait;
   final progres = await Progres.charger();
+  Rappels.suivre(contenu, progres); // rappel du défi à 17 h, s'il est activé
   runApp(RenardeauApp(contenu: contenu, progres: progres));
 }
 
@@ -33,6 +39,9 @@ class RenardeauApp extends StatelessWidget {
         title: 'Renardeau',
         debugShowCheckedModeBanner: false,
         theme: themeRenardeau(),
+        // Contrôle parental : limite de temps au-dessus de tout l'écran (lib/widgets/controle_overlay.dart).
+        navigatorKey: clefNavigation,
+        builder: (context, child) => ControleOverlay(progres: progres, navigatorKey: clefNavigation, child: child!),
         home: Demarrage(contenu: contenu, progres: progres, ongletInitial: ongletInitial),
       );
 }
@@ -145,7 +154,7 @@ class _CoquilleState extends State<Coquille> {
       Accueil(contenu: widget.contenu, progres: widget.progres, allerA: (i) => setState(() => onglet = i)),
       MonEcole(contenu: widget.contenu, progres: widget.progres, visible: onglet == 1 && !visite),
       SalleDeJeux(contenu: widget.contenu, progres: widget.progres, versActivites: () => setState(() => onglet = 1)),
-      const Classes(),
+      Classes(contenu: widget.contenu, progres: widget.progres),
       Parents(contenu: widget.contenu, progres: widget.progres),
     ];
     return Scaffold(
@@ -181,7 +190,7 @@ class _OuvertureState extends State<Ouverture> with SingleTickerProviderStateMix
   @override
   void initState() {
     super.initState();
-    Voix.instance.direClip('intro', secours: "Coucou ! C'est moi, Renardeau. On y va ?");
+    Voix.instance.direClip('intro');
     _c.forward().whenComplete(_finir);
   }
 

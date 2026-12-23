@@ -1,0 +1,261 @@
+{
+ "num": 377,
+ "titre": "Besoin ou envie ?",
+ "matiere": "L'argent",
+ "couleur": "#A16207",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 377",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend la différence entre un besoin et une envie. C'est parti !",
+   "image": "assets/images/argent/cours-377.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Besoin ou envie ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Un besoin",
+   "texte": "[warmly] Un besoin, c'est ce qui est nécessaire pour vivre et grandir en bonne santé.",
+   "image": "lecon-377-besoins",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nécessaire",
+     "texte": "Nécessaire pour vivre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les besoins",
+   "texte": "[cheerfully] Manger, boire, avoir un logement, porter des vêtements chauds, se soigner, aller à l'école.",
+   "image": "lecon-377-besoins",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Manger",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Manger",
+     "y": 0.78,
+     "liste": [
+      [
+       "Manger, boire",
+       "Manger"
+      ],
+      [
+       "Un logement",
+       "logement"
+      ],
+      [
+       "Des vêtements chauds",
+       "vêtements"
+      ],
+      [
+       "L'école",
+       "l'école"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Une envie",
+   "texte": "[curious] Une envie, c'est ce qui fait plaisir, mais on peut vivre sans : un nouveau jouet, des bonbons, un jeu vidéo.",
+   "image": "lecon-377-envies",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plaisir",
+     "texte": "Ça fait plaisir",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "jouet",
+     "y": 0.78,
+     "liste": [
+      [
+       "Un jouet",
+       "jouet"
+      ],
+      [
+       "Des bonbons",
+       "bonbons"
+      ],
+      [
+       "Un jeu vidéo",
+       "jeu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "D'abord les besoins",
+   "texte": "[warmly] Les envies ne sont pas interdites ! Mais on s'occupe d'abord des besoins.",
+   "image": "assets/images/argent/cours-377.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "interdites",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "interdites",
+     "texte": "Pas interdites",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "d'abord",
+     "texte": "D'abord les besoins",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Bien réfléchir",
+   "texte": "[curious] Parfois, il faut bien réfléchir. Un manteau chaud est un besoin en hiver. Mais un troisième manteau, parce qu'il est joli, est plutôt une envie.",
+   "image": "lecon-377-manteau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "réfléchir",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "besoin",
+     "texte": "Besoin",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "envie",
+     "texte": "Envie",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-377-trois-manteaux",
+    "au": "troisième"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · La question magique",
+   "texte": "[warmly] Avant d'acheter, on peut se poser une question magique : « Est-ce que j'en ai vraiment besoin ? »",
+   "image": "lecon-377-question-magique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vraiment",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "magique",
+     "texte": "La question magique",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : un besoin, c'est nécessaire pour vivre, une envie fait plaisir, et avant d'acheter, je me pose la question magique. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-377-besoins",
+       "texte": "Un besoin",
+       "detail": "nécessaire pour vivre",
+       "au": "besoin"
+      },
+      {
+       "image": "lecon-377-envies",
+       "texte": "Une envie",
+       "detail": "ça fait plaisir",
+       "au": "envie"
+      },
+      {
+       "image": "lecon-377-question-magique",
+       "texte": "La question magique",
+       "detail": "j'en ai vraiment besoin ?",
+       "au": "question"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}
