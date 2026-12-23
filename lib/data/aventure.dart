@@ -137,6 +137,23 @@ List<Map<String, Object>> questionsDuMonde(List<Activite> lecons, Contenu conten
   ];
 }
 
+/// Tous les jeux de l'application, rangés par matière (`salle`) ; ceux qui ne suivent aucune leçon sont à l'Arbre-Livre.
+/// Un jeu fermé dit comment l'ouvrir : la leçon `num`, ou encore `manque` leçons.
+List<Map<String, Object?>> jeuxAventure(Contenu contenu, Progres progres) {
+  final visibles = {for (final m in mondesElements) ...m.matieres};
+  final salleDe = {for (final s in contenu.salles) if (visibles.contains(s.id)) for (final a in s.activites) a.num: s.id};
+  return [
+    for (final j in jeux)
+      {
+        'id': j.id,
+        'titre': j.titre,
+        'salle': salleDe[j.activite] ?? 'arbre',
+        'etoiles': progres.etoilesJeu(j.id),
+        if (!progres.jeuOuvert(j.seuil, activite: j.activite)) ...j.activite != null ? {'num': j.activite} : {'manque': j.seuil - progres.terminees},
+      },
+  ];
+}
+
 /// Tout ce que la scène 3D doit savoir (commande `maj` de jeux-src/scene-aventure.js).
 Map<String, Object?> donneesAventure(Contenu contenu, Progres progres) {
   final e = progres.aventure, salles = {for (final s in contenu.salles) s.id: s};
@@ -146,7 +163,8 @@ Map<String, Object?> donneesAventure(Contenu contenu, Progres progres) {
     'prenom': progres.surnom,
     'etoiles': progres.total,
     // ses propres jeux, à poser en panneaux dans le décor de son île
-    'mesJeux': [for (final j in jeux) if (ouvert(j)) {'id': j.id, 'titre': j.titre}].reversed.take(40).toList(),
+    'mesJeux': [for (final j in jeux) if (ouvert(j)) {'id': j.id, 'titre': j.titre}].reversed.toList(),
+    'jeux': jeuxAventure(contenu, progres),
     'seuil': Aventure.seuilTemple,
     'papier': [for (final m in mondesElements) if (kits.where((k) => k.id == m.kit).firstOrNull case final k? when progres.kitFabrique(k)) m.id],
     'mondes': {

@@ -81,9 +81,9 @@ export function creerJeu(S) {
   }
   function majVilains(dt, t) {
     const libre = !S.occupe() && !joueur.vehicule; joueur.choc = Math.max(0, joueur.choc - dt);
-    const j = { x: joueur.x, z: joueur.z, air: joueur.air + (joueur.saut ? 0.9 : 0), vy: joueur.saut ? -1 : joueur.vy, invincible: invincible(), kart: kart.actif, vitesse: joueur.vitesse }, ailleurs = { x: 1e4, z: 1e4 };
+    const j = { x: joueur.x, z: joueur.z, air: joueur.air + (joueur.saut ? 0.9 : 0), vy: joueur.saut ? -1 : joueur.vy, invincible: invincible(), kart: kart.actif, vitesse: joueur.vitesse }, ailleurs = { x: 1e4, z: 1e4 }, abri = S.monde.objets.some((o) => o.type === 'brume' && Math.hypot(o.x - joueur.x, o.z - joueur.z) < 3.4); // on aide un Brumeux : les vilains nous laissent tranquilles
     for (const x of vilains) {
-      const { v, g, o, T } = x, pret = joueur.choc <= 0, e = v.maj(dt, libre && pret ? j : ailleurs);
+      const { v, g, o, T } = x, pret = joueur.choc <= 0, e = v.maj(dt, libre && pret && (!abri || v.type === 'roi') ? j : ailleurs);
       if (e === 'vaincu') { gagner(x); if (!kart.actif) joueur.vy = 5.6; } else if (e === 'touche') { sons.roi(); joueur.vy = 7.6; joueur.air = Math.max(joueur.air, 0.05); S.eclabousser(v.x, joueur.y + 2.5, v.z, '#b48cff', 26); S.bandeau(T.nom, `Encore ${v.vies} saut${v.vies > 1 ? 's' : ''}`); }
       else if (e === 'choc' || e === 'pique') { joueur.choc = 1.6; sons.aie(); const d = Math.hypot(joueur.x - v.x, joueur.z - v.z) || 1, nx = joueur.x + (joueur.x - v.x) / d * 1.5, nz = joueur.z + (joueur.z - v.z) / d * 1.5; if (S.auSec(nx, nz)) { joueur.x = nx; joueur.z = nz; } joueur.vitesse = 0; joueur.vy = 4; joueur.air = Math.max(joueur.air, 0.05); if (e === 'pique') S.bandeau('Aïe, ça pique !', 'Celle-là, on la contourne'); S.perdreCoeur(); }
       if (x.envol) { x.envol += dt; g.position.y += dt * 4.2; g.rotation.y += dt * 9; g.scale.setScalar(Math.max(0.001, 1 - x.envol / 1.1)); if (x.envol > 1.1) { x.envol = 0; } g.visible = x.envol > 0; continue; }

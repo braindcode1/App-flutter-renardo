@@ -142,6 +142,19 @@ export const PLANTES = {
 };
 PLANTES.roche = () => PLANTES.rocher('#d98a6c', 1.9);
 
+/** La matière d'un arbre fait avec Blender : la même, plus le vent (attribut `_vent` : 0 au tronc, 1 au bout des branches). */
+export function auVent(m, souplesse = 0.11) {
+  m.shadowSide = THREE.DoubleSide; m.envMapIntensity = 0.5;
+  m.onBeforeCompile = (s) => {
+    s.uniforms.vent = vent;
+    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nuniform float vent; attribute float _vent;').replace('#include <begin_vertex>', `#include <begin_vertex>
+      #ifdef USE_INSTANCING
+      { vec3 o = instanceMatrix[3].xyz; float v = sin(vent * 1.6 + o.x * 0.35 + o.z * 0.27 + position.y * 0.6) + 0.5 * sin(vent * 3.7 + position.x * 2.1 + o.x); transformed.x += v * _vent * ${souplesse.toFixed(3)}; transformed.z += v * _vent * ${(souplesse * 0.6).toFixed(3)}; }
+      #endif`);
+  };
+  m.customProgramCacheKey = () => `arbre${souplesse}`; return m;
+}
+
 /** Une herbe haute et des fleurs, en petits cartons croisés semés par quartiers (instances). */
 export async function prairie(plan, combien, noms) {
   const groupe = new THREE.Group(), r = graine(43), o = new THREE.Object3D(), c = new THREE.Color();

@@ -14,6 +14,7 @@ import 'package:renardeau/data/revisions.dart';
 import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/aventure.dart';
 import 'package:renardeau/ecrans/kits.dart';
+import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/jeux/serveur.dart';
 import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/renardeau3d.dart';
@@ -106,6 +107,19 @@ void main() {
     for (final j in mesJeux.cast<Map<String, Object?>>()) {
       expect(File('assets/jeux/affiches/affiche-${j['id']}.webp').existsSync(), isTrue, reason: '${j['id']}');
     }
+  });
+
+  test('tous les jeux de l\'application sont dans l\'aventure, dans un village qui existe', () async {
+    SharedPreferences.setMockInitialValues({});
+    final d = donneesAventure(contenu, await Progres.charger()), liste = (d['jeux']! as List).cast<Map<String, Object?>>();
+    expect({for (final j in liste) j['id']}, {for (final j in jeux) j.id});
+    final villages = {'arbre', for (final m in (d['mondes']! as Map).values) for (final v in (m as Map)['villages'] as List) (v as Map)['id']};
+    for (final j in liste) {
+      expect(villages, contains(j['salle']), reason: '${j['id']}');
+      expect(j['num'] != null || j['manque'] != null || jeux.firstWhere((x) => x.id == j['id']).seuil == 0, isTrue, reason: '${j['id']}');
+      if (j['manque'] case final int n) expect(n, greaterThan(0));
+    }
+    expect(liste.where((j) => j['salle'] == 'arbre').length, lessThan(30));
   });
 
   test('les objets 3D, images et musiques demandés par la scène existent', () {

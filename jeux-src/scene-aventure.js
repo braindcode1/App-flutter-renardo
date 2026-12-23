@@ -5,6 +5,7 @@
 // Commandes (Flutter → page) : window.aventure.maj(donnees), .son(actif), .pause(oui).
 //   donnees = { monde, prenom, etoiles, cristaux: ['terre'…], eclats: ['terre-3'…], enigmes: ['terre'…], amis: ['lapin'…],
 //     papier: ['terre'…] (véhicules en papier fabriqués), seuil: 10, mesJeux: [{ id, titre }],
+//     jeux: [{ id, titre, salle, etoiles, num|manque quand il est fermé }] (tous les jeux de l'application),
 //     sac: { pieces, depense (étoiles dépensées), karts, kart, artefacts, coupes, vu, piste: { r, theme, poses } },
 //     mondes: { terre: { faites, total, villages: [{ id, nom, modele, animal, couleur, faites, total,
 //       pierres: [{ num, titre, metal|null, guide }], jeu: { id, titre } | null }], questions: [{ lecon, q, phrase, vrai }] } } }
@@ -85,6 +86,26 @@ const ROCHERS = [['rocher-1', 1.32], ['rocher-2', 1.2], ['rocher-3', 1.11], ['ro
 const TEINTES = { arbre: '#c9cfb8', terre: '#c9cfb8', feu: '#e0683c', eau: '#dfe6e2', vent: '#e8cf9c', air: '#f3dfe6', harmonie: '#dcd6cf' }, teintes = new Map();
 /** La pierre prend la lumière de son monde (rouge au Feu, sable au Vent). */
 function teinter(o, id) { o.traverse((m) => { if (!m.isMesh) return; const k = `${m.material.uuid}${id}`; if (!teintes.has(k)) { const t = m.material.clone(); t.color.set(TEINTES[id] || '#d5d5cc'); t.side = THREE.FrontSide; teintes.set(k, t); teintes.set(`${t.uuid}${id}`, t); } m.material = teintes.get(k); }); return o; }
+/** Les arbres faits avec Blender : fichiers, hauteur au naturel et hauteur dans le jeu (mètres). Le pied reste à l'origine. */
+const ARBRES = { arbre: [['feuillu-1', 'feuillu-2'], 6, 5], sapin: [['sapin'], 8, 5.8], palmier: [['palmier'], 6, 5], cerisier: [['cerisier'], 5, 4.6], buisson: [['buisson-1', 'buisson-2'], 1.2, 1.1] };
+async function arbres(nom) {
+  if (!ARBRES[nom]) return []; const [noms, naturel, haut] = ARBRES[nom];
+  return (await Promise.all(noms.map((n) => gabarit(`aventure/${n}`)))).filter(Boolean).map((g) => { const o = cloner(g.scene), t = new THREE.Group(); o.scale.multiplyScalar(haut / naturel); t.add(o); o.traverse((m) => { if (m.isMesh && !m.material.userData.vent) { M.auVent(m.material, nom === 'buisson' ? 0.04 : 0.12); m.material.userData.vent = true; } }); return t; });
+}
+/** Sous les îles volantes : la roche et ses cristaux, à la place du cône dessiné. */
+const ILES = [['ile-1', 10], ['ile-2', 7], ['ile-3', 4]];
+async function dessousDesIles(plan) {
+  const modeles = await Promise.all(ILES.map(([n]) => gabarit(`aventure/${n}`))); if (monde.plan !== plan || modeles.some((m) => !m)) return;
+  const cones = []; monde.groupe.traverse((m) => { if (m.name === 'dessous') cones.push(m); }); const lieux = [[], [], []];
+  for (const c of cones) { const R = c.userData.rayon, k = R > 8 ? 0 : R > 4.6 ? 1 : 2, e = (R + 1.1) / ILES[k][1]; lieux[k].push([c.position.x, plan.base - 0.85 + 0.3 * e, c.position.z, c.rotation.y, e]); c.removeFromParent(); }
+  modeles.forEach((g, k) => { if (!lieux[k].length) return; const o = cloner(g.scene); o.traverse((m) => { if (!m.isMesh) return; if (m.material.name === 'cristal') Object.assign(m.material, { emissive: new THREE.Color('#ffffff'), emissiveMap: m.material.map, emissiveIntensity: 0.55 }); else m.material.color.set('#e9e0f4'); }); monde.groupe.add(D.semer(o, lieux[k])); });
+}
+/** Le volcan au loin ; sa lave descend lentement. */
+async function volcan(plan) {
+  const g = await gabarit('aventure/volcan'); if (!g || monde.plan !== plan) return false; const v = cloner(g.scene); v.position.set(-6, plan.mer, -104);
+  v.traverse((m) => { if (!m.isMesh || m.material.name !== 'lave') return; const { map, emissiveMap } = m.material; m.material.emissiveIntensity = 1.3; monde.majs.push((t) => { for (const x of [map, emissiveMap]) if (x) x.offset.y = -t * 0.02 % 1; }); });
+  monde.groupe.add(v); return true;
+}
 /** Des falaises dans la mer tout autour, et une arche de pierre au-dessus de la route des karts. */
 async function falaises(plan) {
   if (plan.flottant || plan.monde === 'arbre' && !plan.ile) return; const r = graine(plan.rayon * 5 + plan.monde.length), libres = [0.42, 0.9, 1.45, 2.35, 2.8, 3.75, 4.35, 5.05, 5.75];
@@ -112,23 +133,26 @@ async function semerDecor(plan, style) {
     air: [['cerisier', 34, 0.95, 0.6], ['buisson', 22, 0.8, 0]], harmonie: [['cerisier', 26, 1.25, 1], ['arbre', 12, 1.25, 1], ['buisson', 24, 1, 0], ['fougere', 20, 0.9, 0]],
   }[plan.monde];
   await Promise.all(bois.map(async ([nom, n, taille, rayon]) => {
-    const fabrique = M.PLANTES[nom] || D.PLANTES[nom], m = fabrique ? { objet: await fabrique() } : await modele(`carte/${nom}`, taille);
+    const bois3d = await arbres(nom), fabrique = M.PLANTES[nom] || D.PLANTES[nom], m = bois3d.length ? { objet: bois3d[0] } : fabrique ? { objet: await fabrique() } : await modele(`carte/${nom}`, taille);
     if (!m || monde.plan !== plan) return;
     const lieux = [];
     for (let i = 0; i < n; i++) { const p = libre(['arbre', 'cerisier', 'sapin'].includes(nom) ? 4.6 : rayon ? 3.4 : 2.7, ['arbre', 'cerisier', 'sapin'].includes(nom) ? 3.2 : 0); if (!p) continue; const e = (0.75 + r() * 0.6) * (fabrique ? taille : 1); lieux.push([p[0], p[1] - 0.05, p[2], r() * 6.3, e]); if (rayon) mur(p[0], p[2], fabrique ? rayon * e * 0.42 : rayon * e * 0.62); if (['arbre', 'cerisier', 'sapin'].includes(nom)) monde.feuillages.push([p[0], p[2], e * (nom === 'sapin' ? 1.7 : 2.1)]); }
     if (!lieux.length) return;
+    if (bois3d.length) return bois3d.forEach((o, k) => { const l = lieux.filter((_, i) => i % bois3d.length === k); if (l.length) monde.groupe.add(D.semer(o, l)); });
     const pierres = nom === 'rocher' ? (await Promise.all(ROCHERS.map(([n, h]) => sculpte(n, h)))).filter(Boolean) : []; if (monde.plan !== plan) return;
     if (!pierres.length) return monde.groupe.add(D.semer(m.objet, lieux));
     pierres.forEach((o, k) => { const l = lieux.filter((_, i) => i % pierres.length === k).map(([x, y, z, a, e]) => [x, y - 0.12, z, a, e * 0.72]); if (l.length) monde.groupe.add(D.semer(teinter(o, plan.monde), l)); });
   }));
-  await falaises(plan);
+  await falaises(plan); if (plan.flottant) await dessousDesIles(plan); if (monde.plan !== plan) return;
   // des nuages, et ce qui fait l'âme de chaque monde
   const n = await modele('carte/nuage', 7, true);
   if (n) monde.groupe.add(D.semer(n.objet, Array.from({ length: 13 }, (_, i) => { const a = i / 13 * Math.PI * 2 + r(), d = 62 + r() * 60; return [Math.cos(a) * d, plan.base + (plan.flottant ? r() * 34 - 8 : 17 + r() * 20), Math.sin(a) * d, r() * 6, 1.4 + r() * 2]; })));
   if (plan.monde === 'feu') {
-    const v = new THREE.Group(); v.add(D.forme('cone', '#6b2c22', [0, 17, 0], [31, 46, 31], { plat: true }), D.forme('tube', '#ff7a1f', [0, 34.5, 0], [6.5, 5, 6.5], { lueur: 1.4 }));
-    for (let i = 0; i < 5; i++) v.add(D.forme('cube', '#ff6a1f', [Math.cos(i * 1.3) * 14, 18, Math.sin(i * 1.3) * 14 + 3], [1.5, 31, 0.8], { lueur: 1.1, r: [Math.sin(i * 1.3) * 0.58, 0, -Math.cos(i * 1.3) * 0.58] }));
-    v.position.set(-6, -8, -104); v.traverse((m) => { m.castShadow = false; }); monde.groupe.add(v);
+    if (!await volcan(plan)) {
+      const v = new THREE.Group(); v.add(D.forme('cone', '#6b2c22', [0, 17, 0], [31, 46, 31], { plat: true }), D.forme('tube', '#ff7a1f', [0, 34.5, 0], [6.5, 5, 6.5], { lueur: 1.4 }));
+      for (let i = 0; i < 5; i++) v.add(D.forme('cube', '#ff6a1f', [Math.cos(i * 1.3) * 14, 18, Math.sin(i * 1.3) * 14 + 3], [1.5, 31, 0.8], { lueur: 1.1, r: [Math.sin(i * 1.3) * 0.58, 0, -Math.cos(i * 1.3) * 0.58] }));
+      v.position.set(-6, -8, -104); v.traverse((m) => { m.castShadow = false; }); monde.groupe.add(v);
+    } if (monde.plan !== plan) return;
     const braises = new THREE.Points(new THREE.BufferGeometry().setAttribute('position', new THREE.Float32BufferAttribute(Array.from({ length: 360 }, (_, i) => (i % 3 === 1 ? r() * 18 : (r() - 0.5) * 100)), 3)), new THREE.PointsMaterial({ color: '#ffb35a', size: 0.22, transparent: true, opacity: 0.85 }));
     monde.groupe.add(braises); monde.majs.push((t, dt) => { const p = braises.geometry.attributes.position; for (let i = 0; i < p.count; i++) p.setY(i, (p.getY(i) + dt * (0.6 + (i % 5) * 0.2)) % 18); p.needsUpdate = true; });
   }
@@ -155,9 +179,10 @@ function village(plan, style, v, lieu) {
     const p = v.pierres[i], o = D.pierre(p.metal, p.guide, v.couleur, taille && cloner(taille)); if (!p.guide) caches(o, 48); poser(o, q.x, q.z, Math.atan2(q.x - lieu.x, q.z - lieu.z)); mur(q.x, q.z, 0.75);
     objet(q.x, q.z, 2.3, [p.metal ? 'Refaire' : 'Apprendre', p.titre], () => { geste('Agree_Gesture'); sons.eclat(); setTimeout(() => envoyer('pierre', { num: p.num }), 450); }, { icone: 'livre', type: 'pierre', guide: p.guide, metal: p.metal });
   }); }));
-  if (v.jeu) {
+  const siens = donnees.jeux.filter((j) => j.salle === v.id).length;
+  if (v.jeu || siens) {
     const x = lieu.x + (lieu.cote > 0 ? -5.6 : 5.6), z = lieu.z - 3; poser(D.porteJeu(v.couleur), x, z, lieu.cote > 0 ? 0.5 : -0.5);
-    objet(x, z, 2.3, ['Jouer', v.jeu.titre], () => { sons.turbo(); setTimeout(() => envoyer('jeu', { id: v.jeu.id }), 350); }, { icone: 'jeu', type: 'jeu' });
+    objet(x, z, 2.3, ['Jouer', siens > 1 ? `${siens} jeux : ${v.nom}` : v.jeu?.titre || v.nom], () => { if (siens > 1 || !v.jeu) return menus.jeux(v.id); sons.turbo(); setTimeout(() => envoyer('jeu', { id: v.jeu.id }), 350); }, { icone: 'jeu', type: 'jeu' });
   }
   if (v.animal && !equipe.some((a) => a.id === v.animal)) travaux.push(animal(v.animal, lieu.x + (lieu.cote > 0 ? -3.4 : 3.4), lieu.z + 0.6, v.nom));
   return Promise.all(travaux);
@@ -315,6 +340,10 @@ async function forets(plan) {
     objet(x, z, 2.2, e === 'harmonie' && !fini ? ['Regarder', "Le jardin de l'Harmonie dort"] : ['Partir', D_NOM(e)], () => (e === 'harmonie' && !fini ? dialogue("Le jardin de l'Harmonie", "Cette arche s'ouvrira quand les cinq lumières brilleront dans l'arbre.", ["D'accord"]) : aller(e)), { icone: e === 'harmonie' ? 'etoile' : e, type: 'arche', monde: e });
   });
   const kg = await modele('circuit/stand-jeu', 4.6, true); if (kg && monde.plan === plan) { poser(D.aplatir(kg.objet) || kg.objet, 6.4, 18.5, -0.9); mur(6.4, 18.5, 1.9); objet(4.6, 17.6, 2.8, ['Ouvrir', 'Le garage des karts'], garage, { icone: 'kart', type: 'garage' }); const e = texte('Le garage', 'des karts', '#d5271f'); e.position.set(6.4, plan.base + 4.6, 18.5); e.scale.multiplyScalar(0.7); monde.groupe.add(horsFilm(e)); }
+  if (donnees.jeux.length) { // la porte de tous les jeux, face au garage
+    poser(D.porteJeu('#7754bc'), -6.8, 18.5, 0.9).scale.setScalar(1.35); for (const c of [-1.3, 1.3]) mur(-6.8 + Math.cos(0.9) * c, 18.5 - Math.sin(0.9) * c, 0.35); objet(-5.9, 19.1, 2.5, ['Jouer', 'Tous les jeux'], () => menus.jeux(), { icone: 'jeu', type: 'jeu' });
+    const e = texte('Tous les jeux', `${donnees.jeux.filter((j) => !j.num && !j.manque).length} ouverts sur ${donnees.jeux.length}`, '#7754bc'); e.position.set(-6.8, plan.base + 5.5, 18.5); e.scale.multiplyScalar(0.7); monde.groupe.add(horsFilm(e));
+  }
   if (!equipe.some((a) => a.id === 'luciole')) (async () => { // Luciole invite au village de la famille
     const g = await gabarit('aventure/famille'); if (!g || monde.plan !== plan) return; const c = cloner(g.scene); c.updateMatrixWorld(true); const o = habiller(normaliser(c, 1.7), 'soeur'); poser(o, 3.4, 13.4, -0.5); mur(3.4, 13.4, 0.4); const mx = new THREE.AnimationMixer(o); mx.clipAction(g.animations.find((a) => a.name === 'Wave_One_Hand')).play(); monde.mixers.push(mx);
     objet(3.1, 13.9, 2.1, ['Suivre', 'Luciole, ta petite sœur'], async () => { sons.clic(); if (await dialogue('Luciole', 'Tout le monde est à la maison ! Tu viens ? Mémé a fait des crêpes.', ['On y va !', 'Plus tard']) === 0) aller('famille'); }, { icone: 'coeur', type: 'ami' });
@@ -721,7 +750,7 @@ let demarre = false;
 window.aventure = {
   /** Les données de l'enfant. La première fois : le monde se construit. Ensuite (retour d'une leçon) : il se met à jour. */
   async maj(d) {
-    const avant = donnees; donnees = { eclats: [], enigmes: [], amis: [], papier: [], cristaux: [], pieces: 0, depense: 0, karts: [], kart: 'renardeau', artefacts: [], coupes: [], contes: [], famille: [], moteurs: {}, baskets: 0, ressorts: 0, tuto: false, vu: false, piste: null, mesJeux: [], seuil: 10, ...d, ...d.sac };
+    const avant = donnees; donnees = { eclats: [], enigmes: [], amis: [], papier: [], cristaux: [], pieces: 0, depense: 0, karts: [], kart: 'renardeau', artefacts: [], coupes: [], contes: [], famille: [], moteurs: {}, baskets: 0, ressorts: 0, tuto: false, vu: false, piste: null, mesJeux: [], jeux: [], seuil: 10, ...d, ...d.sac };
     if (avant) for (const k of ['pieces', 'depense', 'karts', 'kart', 'artefacts', 'coupes', 'contes', 'vu', 'piste', 'famille', 'moteurs', 'baskets', 'ressorts', 'tuto']) donnees[k] = avant[k]; // la scène a toujours le sac le plus récent
     if (!demarre) { demarre = true; await construire(donnees.monde || 'arbre'); await fondu(false); $('#attente').classList.add('fini'); jeu.majBoutons(); if (donnees.contes.includes(monde.id)) bandeau(monde.plan.nom, conseil()); else await raconter(monde.id); return; }
     const id = monde.id, m = donnees.mondes[id], a = avant?.mondes[id]; donnees.monde = id;

@@ -74,7 +74,7 @@ function ilesFlottantes(plan) {
   const out = new THREE.Group(), r = graine(23);
   const ile = (x, z, rayon) => {
     const haut = maille(new THREE.CylinderGeometry(rayon + 1.5, rayon + 0.7, 1.1, 36), herbe); haut.position.set(x, plan.base - 0.55, z);
-    const bas = maille(rocheux(rayon), roche); bas.position.set(x, plan.base - 1.05 - rayon * 0.75, z); bas.rotation.y = r() * 6;
+    const bas = maille(rocheux(rayon), roche); bas.position.set(x, plan.base - 1.05 - rayon * 0.75, z); bas.rotation.y = r() * 6; bas.name = 'dessous'; bas.userData.rayon = rayon;
     const rond = maille(new THREE.CylinderGeometry(rayon * 0.62, rayon * 0.62, 0.06, 28), marbre); rond.position.set(x, plan.base + 0.01, z);
     out.add(haut, bas, rond);
   };

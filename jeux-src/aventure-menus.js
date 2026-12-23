@@ -29,7 +29,7 @@ export function creerMenus(S) {
   // ---------------------------------------------------------------- le menu
   function menu() {
     if (S.occupe()) return; ouvrir('Mon aventure', 'Que veux-tu faire ?', 'tuiles');
-    for (const [nom, mot, ic, coul, action] of [['Faire la course', 'contre tes amis', 'kart', '#d5271f', courses], ['Mon île', 'y aller', 'maison', '#2e8b57', () => { fermer(); S.aller('ile'); }], ['Construire', 'ma piste, mes décors', 'outil', '#0e8f96', () => atelier()], ['La boutique', 'les artefacts', 'coffre', '#b97a00', boutique], ['Ma famille', 'les Renardeau', 'coeur', '#c43d5e', () => { fermer(); S.aller('famille'); }], ['Le garage', 'karts et baskets', 'kart', '#7754bc', () => { fermer(); S.garage(); }], ['Les mondes', 'la carte', 'etoile', '#2864b7', () => { fermer(); S.carte(); }], ['Les contes', 'racontés par Renardeau', 'conte', '#b0416b', contes], ['Comment jouer ?', 'les règles', 'livre', '#5b6f9c', () => regles()], ['Le joystick', 'je m\'entraîne', 'jeu', '#23324a', async () => { fermer(); if (S.monde.id !== 'arbre') await S.aller('arbre'); S.tutoriel(); }]]) {
+    for (const [nom, mot, ic, coul, action] of [['Faire la course', 'contre tes amis', 'kart', '#d5271f', courses], ['Tous les jeux', `${S.donnees.jeux.length} jeux`, 'jeu', '#c2459b', () => jeux()], ['Mon île', 'y aller', 'maison', '#2e8b57', () => { fermer(); S.aller('ile'); }], ['Construire', 'ma piste, mes décors', 'outil', '#0e8f96', () => atelier()], ['La boutique', 'les artefacts', 'coffre', '#b97a00', boutique], ['Ma famille', 'les Renardeau', 'coeur', '#c43d5e', () => { fermer(); S.aller('famille'); }], ['Le garage', 'karts et baskets', 'kart', '#7754bc', () => { fermer(); S.garage(); }], ['Les mondes', 'la carte', 'etoile', '#2864b7', () => { fermer(); S.carte(); }], ['Les contes', 'racontés par Renardeau', 'conte', '#b0416b', contes], ['Comment jouer ?', 'les règles', 'livre', '#5b6f9c', () => regles()], ['Le joystick', 'je m\'entraîne', 'jeu', '#23324a', async () => { fermer(); if (S.monde.id !== 'arbre') await S.aller('arbre'); S.tutoriel(); }]]) {
       const b = el('button'); b.style.background = coul; b.innerHTML = S.svg(ic); b.append(el('b', '', nom), el('small', '', mot)); b.onclick = action; corps.append(b);
     }
   }
@@ -44,6 +44,23 @@ export function creerMenus(S) {
       for (const [id, N] of Object.entries(NIVEAUX)) { const b = el('button', r.niveau === id ? 'ici' : ''); b.dataset.n = id; b.append(el('b', '', N.nom), el('small', '', N.mot), el('em', '', S.donnees.coupes.includes(id) ? 'coupe gagnée !' : `pièces × ${String(N.prix).replace('.', ',')}`)); b.onclick = () => { r.niveau = id; sons.clic(); dessiner(); }; n.append(b); }
       corps.append(n, bouton('Une course', () => { fermer(); S.jeu.demarrerCourse({ ...r }); }), bouton('La coupe des cinq éléments', () => { fermer(); S.jeu.demarrerCourse({ ...r, enCoupe: true }); }, 'grand or'));
     }; dessiner();
+  }
+
+  // ---------------------------------------------------------------- tous les jeux de l'application, par monde ; ou ceux d'un seul village
+  function jeux(village = null) {
+    const tous = S.donnees.jeux, lieux = Object.entries(S.donnees.mondes).map(([m, d]) => [m, d.villages.map((v) => [v.id, v.nom])]); lieux.unshift(['arbre', [['arbre', 'Les jeux de la forêt']]]);
+    const nom = lieux.flatMap((l) => l[1]).find((v) => v[0] === village)?.[1], ouvert = (j) => !j.num && !j.manque; let ici = S.monde.id in S.donnees.mondes ? S.monde.id : 'arbre';
+    const siens = village ? tous.filter((j) => j.salle === village) : tous, n = siens.filter(ouvert).length;
+    ouvrir(nom || 'Tous les jeux', n < siens.length ? `${n} sur ${siens.length} ouverts. Une leçon ouvre un jeu !` : 'Ils sont tous ouverts. Bravo !', 'jeux');
+    const carte = (j) => {
+      const b = el('button', ouvert(j) ? 'jeu' : 'jeu ferme'), i = el('img'); i.src = `/affiches/affiche-${j.id}.webp`; i.alt = ''; i.loading = 'lazy'; b.dataset.j = j.id;
+      b.append(i, el('b', '', j.titre), el('small', '', ouvert(j) ? '★'.repeat(j.etoiles) + '☆'.repeat(3 - j.etoiles) : j.num ? `Leçon ${j.num} d'abord` : `Encore ${j.manque} leçon${j.manque > 1 ? 's' : ''}`));
+      b.onclick = () => { if (ouvert(j)) { fermer(); sons.turbo(); S.envoyer('jeu', { id: j.id }); } else if (j.num) { fermer(); sons.eclat(); S.envoyer('pierre', { num: j.num }); } else { sons.verrou(); $('#fsous').textContent = `Fais encore ${j.manque} leçon${j.manque > 1 ? 's' : ''} pour ouvrir « ${j.titre} »`; f.scrollTop = 0; } }; return b;
+    };
+    const grille = (id, titre) => { const l = tous.filter((j) => j.salle === id).sort((a, b) => ouvert(b) - ouvert(a)); if (!l.length) return; if (titre) corps.append(el('h2', '', titre)); const g = el('div', 'grille'); g.append(...l.map(carte)); corps.append(g); };
+    if (village) return grille(village);
+    const peindre = () => { const r = el('div', 'onglets'); r.append(...lieux.map(([m]) => { const b = el('button', m === ici ? 'ici' : '', { arbre: 'La forêt', terre: 'Terre', feu: 'Feu', eau: 'Eau', vent: 'Vent', air: 'Air' }[m] || m); b.dataset.m = m; b.onclick = () => { ici = m; sons.clic(); peindre(); }; return b; })); corps.replaceChildren(r); for (const [id, t] of lieux.find((l) => l[0] === ici)[1]) grille(id, t); };
+    peindre();
   }
 
   // ---------------------------------------------------------------- la boutique
@@ -128,5 +145,5 @@ export function creerMenus(S) {
     if (!S.donnees.vu) { S.donnees.vu = true; S.garder(); }
   }
   $('#ffermer').onclick = fermer;
-  return { menu, courses, boutique, atelier, regles, arbre, quiz, fermer, PLACES };
+  return { jeux, menu, courses, boutique, atelier, regles, arbre, quiz, fermer, PLACES };
 }
