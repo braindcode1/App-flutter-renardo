@@ -24,8 +24,8 @@
      "type": "carte",
      "recto": "c-fr",
      "verso": "v-fr",
-     "x": 0.22,
-     "h": 0.74,
+     "x": 0.185,
+     "h": 0.62,
      "au": "prêt",
      "retourne": [],
      "dos": null,
@@ -36,7 +36,7 @@
      "recto": "c-jp",
      "verso": "v-jp",
      "x": 0.5,
-     "h": 0.74,
+     "h": 0.62,
      "au": "conquérir",
      "retourne": [],
      "dos": null,
@@ -46,8 +46,8 @@
      "type": "carte",
      "recto": "c-eg",
      "verso": "v-eg",
-     "x": 0.78,
-     "h": 0.74,
+     "x": 0.815,
+     "h": 0.62,
      "au": "monde",
      "retourne": [],
      "dos": null,
@@ -76,12 +76,12 @@
      "rot": -4
     },
     {
-     "type": "compteur",
+     "type": "badge",
+     "texte": "195 pays",
      "au": "cent",
-     "valeur": 195,
-     "legende": "pays",
-     "x": 0.3,
-     "y": 0.5
+     "x": 0.1,
+     "y": 0.86,
+     "couleur": "#155A96"
     }
    ]
   },
@@ -146,8 +146,8 @@
      "type": "carte",
      "recto": "c-jp",
      "verso": "v-jp",
-     "x": 0.3,
-     "h": 0.86,
+     "x": 0.27,
+     "h": 0.84,
      "au": null,
      "retourne": [
       "Derrière"
@@ -159,8 +159,8 @@
      "type": "carte",
      "recto": "c-ma",
      "verso": "v-ma",
-     "x": 0.7,
-     "h": 0.86,
+     "x": 0.73,
+     "h": 0.84,
      "au": "drapeau",
      "retourne": [
       "histoire"
@@ -214,7 +214,7 @@
      "type": "carte",
      "recto": "c-ca",
      "verso": "v-ca",
-     "x": 0.3,
+     "x": 0.27,
      "h": 0.8,
      "au": "bataille",
      "retourne": [],
@@ -225,7 +225,7 @@
      "type": "carte",
      "recto": "c-in",
      "verso": "v-in",
-     "x": 0.7,
+     "x": 0.73,
      "h": 0.8,
      "au": "pays",
      "retourne": [],

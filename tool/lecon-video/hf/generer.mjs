@@ -188,6 +188,16 @@ function element(e, s, i) {
       entreeSortie(`#${p}`, { opacity: 0, y: 70, rotation: j % 2 ? 8 : -8, scale: 0.6 }, { opacity: 1, y: 0, rotation: 0, scale: 1 }, quand(s, c.au) - 0.15, null, 0.6);
     });
     html.push('</div>');
+  } else if (e.type === 'carte') {
+    // une carte à jouer : elle se pose, puis se retourne sur les mots de « retourne » ; « dos » la montre d'abord face cachée
+    const h = Math.round(488 * (e.h || 0.7)), l = Math.round(h * (e.ratio || 63 / 88)), face = e.dos || e.recto, autre = e.dos ? e.recto : e.verso;
+    html.push(`<div class="jeu" id="${n}" style="left:${Math.round(700 * e.x - l / 2)}px;top:${Math.round((488 - h) * (e.y ?? 0.5))}px;width:${l}px;height:${h}px"><div class="tour" id="${n}t"><div class="face" style="background-image:url('${image(face)}')"></div><div class="face dos" style="background-image:url('${image(autre)}')"></div></div></div>`);
+    entreeSortie(`#${n}`, { opacity: 0, y: 320, rotation: (e.rot || 0) + 25, scale: 0.6 }, { opacity: 1, y: 0, rotation: e.rot || 0, scale: 1 }, debut - 0.1, null, 0.8, 'back.out(1.3)');
+    tw(`tl.set("#${n}t", {rotationY:0}, 0);`);
+    (e.retourne || []).forEach((mot, j) => {
+      tw(`tl.to("#${n}t", {rotationY:${180 * (j + 1)},duration:0.95,ease:"back.inOut(1.4)"}, ${r3(quand(s, mot))});`);
+      tw(`tl.to("#${n}", {scale:1.09,duration:0.45,yoyo:true,repeat:1,ease:"sine.inOut"}, ${r3(quand(s, mot))});`);
+    });
   } else if (e.type === 'confettis') {
     html.push(`<div class="confettis" id="${n}">`);
     const couleurs = ['#E8731A', '#FFD23F', '#2F9E6E', '#2B6CD4', '#7A4FC9', '#E8486B'];
