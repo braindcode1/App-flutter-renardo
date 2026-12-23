@@ -43,7 +43,7 @@ void main() {
     expect({for (final k in kits) k.jeu}, {for (final j in jeux) j.id}, reason: 'un jeu en papier pour chaque jeu');
     for (final k in kits) {
       expect(jeux.any((j) => j.id == k.jeu), isTrue, reason: k.jeu);
-      if (kitsDessines.contains(k)) expect(File(k.image).existsSync(), isTrue, reason: k.image);
+      expect(File(k.image).existsSync(), isTrue, reason: k.image);
       expect(k.etapes.length, inInclusiveRange(4, 5));
       final feuilles = feuillesDuKit(k);
       expect(feuilles, isNotEmpty, reason: k.id);

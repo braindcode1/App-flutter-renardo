@@ -100,13 +100,26 @@ class VersoKit extends StatelessWidget {
               width: double.infinity,
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(14)),
-              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text('Il te faut', style: titreCarte.copyWith(fontSize: 17, color: c)),
-                for (final m in ['la feuille à imprimer', ...kit.materiel]) Text('• $m', style: texteCarte.copyWith(fontSize: 13, height: 1.25)),
-                const SizedBox(height: 8),
-                Text('Je joue', style: titreCarte.copyWith(fontSize: 17, color: c)),
-                Expanded(child: Align(alignment: Alignment.topLeft, child: Text(kit.regle, maxLines: 9, overflow: TextOverflow.ellipsis, style: texteCarte.copyWith(fontSize: 13, height: 1.22)))),
-              ]),
+              // tout tient sur la carte : un texte long est un peu réduit, jamais coupé
+              child: LayoutBuilder(
+                builder: (_, place) => FittedBox(
+                  fit: BoxFit.scaleDown,
+                  alignment: Alignment.topLeft,
+                  child: SizedBox(
+                    width: place.maxWidth,
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      Text('Il te faut', style: titreCarte.copyWith(fontSize: 17, color: c)),
+                      for (final m in ['la feuille à imprimer', ...kit.materiel]) Text('• $m', style: texteCarte.copyWith(fontSize: 13, height: 1.25)),
+                      const SizedBox(height: 8),
+                      Text('Je fabrique', style: titreCarte.copyWith(fontSize: 17, color: c)),
+                      for (final (i, e) in kit.etapes.indexed) Text('${i + 1}. $e', style: texteCarte.copyWith(fontSize: 13, height: 1.25)),
+                      const SizedBox(height: 8),
+                      Text('Je joue', style: titreCarte.copyWith(fontSize: 17, color: c)),
+                      Text(kit.regle, style: texteCarte.copyWith(fontSize: 13, height: 1.22)),
+                    ]),
+                  ),
+                ),
+              ),
             ),
           ),
         ]),

@@ -404,7 +404,9 @@ Scene3 _etalerMemory(double t) {
     final retourne = (dos - paire) * pi;
     m.add(Morceau(0, q, [for (final p in q) _p(p - r.center).tourY(retourne).tourZ((1 - range) * tasse * (i % 5 - 2) * .12) + _p(ou, 1 + tasse * (1 - range) * i * .9 + 26 * sin(((dos - paire) % 1) * pi))], dos: 1));
   }
-  return (morceaux: m, vue: (centre: const P3(105, 150, 0), x: .8 * _k(t, .1, .4), y: 0, z: _m(0, -.3, _k(t, .3, 1)), rayon: _m(160, 142, _k(t, .1, .6))), chutes: 1 - _k(t, .03, .14));
+  // les deux feuilles (recto et verso) d'abord, puis le jeu de près
+  final z = _k(t, .05, .2);
+  return (morceaux: m, vue: (centre: P3(_m(216, 105, z), 150, 0), x: .8 * _k(t, .1, .4), y: 0, z: _m(0, -.3, _k(t, .3, 1)), rayon: _m(262, 142, z)), chutes: 1 - _k(t, .03, .14));
 }
 
 Scene3 _alignerDominos(double t) {
