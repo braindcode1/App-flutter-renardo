@@ -3,8 +3,9 @@
 ## Déjà fabriqués, sans crédits
 `python3 tool/musique/generer.py` écrit tout dans `assets/musique/`, avec la liste dans `sons.json` :
 notes à jouer (piano, guitare, flûte, xylophone, batterie), 24 instruments à reconnaître, 12 boucles du studio,
-14 exemples pour les cours et 7 karaokés (avec et sans mélodie, syllabes minutées).
-Ces dossiers ne sont pas encore déclarés dans `pubspec.yaml` : ils n'entrent dans l'application qu'avec leurs jeux.
+14 exemples pour les cours et 18 karaokés (avec et sans mélodie, syllabes minutées).
+Une chanson de plus : l'ajouter à `ENFANTS`, puis `python3 tool/musique/generer.py karaoke <id>` (les autres sons ne sont pas refaits).
+Airs relevés sur les partitions du domaine public de Wikipédia et de Wikisource (Weckerlin, 1870).
 
 ## Faits avec ElevenLabs le 23 décembre 2026
 Une seule génération par son, sans achat de crédits. Volume aligné sur les autres musiques de l'application.
@@ -16,9 +17,12 @@ Une seule génération par son, sans achat de crédits. Volume aligné sur les a
 
 Utilisés : tous les bruitages d'animaux et d'objets dans le memory des sons, le compte à rebours au départ du karaoké,
 les applaudissements à la fin réussie des jeux de musique, `ambiance-scene` et `ambiance-monde` en fond de cinq jeux du programme.
+- `assets/musique/histoires/` : 56 phrases dites par la voix de Renardeau pour les comptines et les histoires de « La fabrique
+  à chansons » (textes dans `textes.json`). Les prénoms des cartes ne sont pas dits : ils sont écrits à l'écran.
+
 Pas encore utilisés : `faux-depart` et `ambiance-musique` (non inclus dans l'application).
 
 ## Écarté : la voix guide des karaokés
 Essai fait sur « Frère Jacques » : bonnes paroles et bon tempo, mais l'air chanté n'est pas celui de la chanson, et les
-syllabes ne tombent pas au bon moment. L'essai avec notre mélodie en modèle a échoué chez ElevenLabs. Les six autres chansons n'ont
+syllabes ne tombent pas au bon moment. L'essai avec notre mélodie en modèle a échoué chez ElevenLabs. Les autres chansons n'ont
 pas été demandées. Les karaokés gardent leur mélodie jouée ; pour une voix guide, il faut un vrai enregistrement chanté.

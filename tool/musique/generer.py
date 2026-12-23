@@ -1,4 +1,5 @@
 """Fabrique les sons des jeux et des cours de musique : notes d'instruments, karaoké, boucles et exemples.
+python3 tool/musique/generer.py karaoke une-souris-verte …   seulement ces chansons d'enfants (ENFANTS), ajoutées à sons.json
 python3 tool/musique/generer.py        (fluidsynth, fluid-soundfont-gm, ffmpeg et numpy)
 Instruments : banque FluidR3 GM de Frank Wen (licence MIT, voir assets/musique/LICENCE-SONS.txt).
 Airs : traditionnels ou du domaine public ; « La chanson de la forêt » est originale. Aucune voix.
@@ -70,6 +71,8 @@ FR = dict(zip(GAMME, ['do', 're', 'mi', 'fa', 'sol', 'la', 'si']))
 
 
 def nom_note(n):
+    if n == 'Bb4':
+        return 'la-diese4'
     return FR[n[0]] + ('-diese' if '#' in n else '') + n[-1]
 
 
@@ -119,7 +122,7 @@ AIRS = {
     'la-chanson-de-la-foret': ('La chanson de la forêt', 108, 4, 'air et paroles originaux des Ateliers de Renardeau', 'CP', [
         'Dans/G4/1 la/E4/1 fo-/G4/1 rêt,/C5/1', "j'en-/A4/1 tends/G4/1 le/F4/1 vent,/E4/1", 'Il/D4/1 chan-/E4/1 te/F4/1 dou-/G4/1 ce-/A4/1 ment,/G4/3', 'Et/G4/1 les/E4/1 oi-/G4/1 seaux,/C5/1', 'en/A4/1 vol-/G4/1 ti-/F4/1 geant,/E4/1', 'Chan-/D4/1 tent/E4/1 le/F4/1 prin-/D4/1 temps !/C4/4'], 'C F G F/C C F G C'),
 }
-TRIADES = {'C': 'C3 E3 G3', 'F': 'F3 A3 C4', 'G': 'G3 B3 D4', 'D': 'D3 F#3 A3', 'Am': 'A3 C4 E4', 'E': 'E3 G#3 B3', 'Dm': 'D3 F3 A3'}
+TRIADES = {'C': 'C3 E3 G3', 'F': 'F3 A3 C4', 'G': 'G3 B3 D4', 'D': 'D3 F#3 A3', 'Am': 'A3 C4 E4', 'E': 'E3 G#3 B3', 'Dm': 'D3 F3 A3', 'Bb': 'Bb3 D4 F4'}
 
 
 def mesures(a):
@@ -161,6 +164,138 @@ def karaoke(cle):
     ecrire(f'karaoke/{cle}.mp3', rendre(notes + base, tempo, pr, duree), .6)
     ecrire(f'karaoke/{cle}-sans-melodie.mp3', rendre([n for n in notes if n[2] != 0] + base, tempo, pr, duree), .6)
     return {'id': cle, 'titre': titre, 'origine': origine, 'classe': classe, 'tempo': tempo, 'duree': round(duree, 3), 'fichier': f'karaoke/{cle}.mp3', 'sans_melodie': f'karaoke/{cle}-sans-melodie.mp3', 'syllabes': syl}
+
+
+# --- chansons d'enfants : partitions du domaine public (Wikipédia, et recueil de Weckerlin de 1870 sur Wikisource), transposées ---
+# `syllabe/note/durée` comme plus haut, « + » relie deux notes chantées sur la même syllabe, « _ » est un silence.
+# levee : temps chantés avant la première mesure ; accords : `accord:durée`, un par appui de la mesure (1.5 : mesure à 6/8).
+R68 = lambda t: ' '.join(f'{a}:1.5' for a in t.split())
+
+
+def poser(paroles, airs):
+    """« U- ne sou- » + « G4/.5 G4/.5 G4/.5 » → syllabes et notes ensemble (« _/2 » dans l'air : silence)."""
+    mots, o = paroles.split(), []
+    for n in airs.split():
+        o.append(f'_/{n[2:]}' if n[0] == '_' else f'{mots.pop(0)}/{n}')
+    assert not mots, (paroles, airs)
+    return ' '.join(o)
+
+
+def couplets(*lignes):
+    return [poser(p, a) for p, a in lignes]
+
+
+_S = 'G4/.5 G4/.5 G4/.5 A4/.5 G4/1 D4/1'
+_S2 = 'C5/.5 B4/.5 A4/.5 B4/.5 C5/.5 B4/.5 A4/1'
+_S3 = 'G4/.5 G4/.5 G4/.5 G4/.5 G4/.5 G4/.5 A4/1'
+_M = 'F4/2 _/1 A4/1 F4/2 _/1 G4/.5 G4/.5 G4/1 G4/.5 G4/.5 G4/1'
+_V = 'A4/.5 A4/.5 A4/1 A4/.5 A4/.5 A4/1 A4/.5 A4/.5 A4/.6667 A4/.6667 A4/.6666 C5/1'
+_W = 'G4/.5 G4/.5 G4/1 G4/.5 G4/.5 G4/1 G4/.5 G4/.5 G4/.6667 C5/.6667 C5/.6666'
+_N = 'C4/.5 E4/.5 F4/.5 G4/1 C5/1 G4/.75 A4/.25 G4/.5 F4/.5 E4/1 D4/1'
+_E = 'C4/.75 C4/.25 C4/.5 D4/.5 C4/1 G3/1'
+_C = 'F4/1 G4/.5 G4/.5 C5/.5 C5/.5 A4/.5 A4/.5'
+_T = 'F4/1 G4/1 A4/1 G4/.5 F4/.5 G4/1 G4/1 C4/2'
+_H = 'C4/1 E4/.5 G4/1 C5/.5 G4/1 E4/.5 C4/1.5'
+_A = 'B4/.5 B4/.5 G4/1 B4/1 D5/1'
+_P = 'B4/.5 B4/.5 G4/1 B4/1 A4/1'
+_O1 = 'D5/1 B4/1 D5/1 C5/.75 B4/.25 A4/2'
+CHOUX = lambda v: [(f'{v}', _H), ('À la mo- de, à la mo- de,', 'B3/1 C4/.5 D4/1 D4/.5 C4/1 D4/.5 E4/1 C4/.5'), (f'{v}', _H), ('À la mo- de de chez nous.', 'B3/1 C4/.5 D4/1 F4/.5 E4/1 D4/.5 C4/1.5')]
+_K = 'C C C G G G C C C C C G G G C C'
+ENFANTS = {
+    # titre, tempo de la noire, temps par mesure, levée, classe, lignes, accords
+    'une-souris-verte': ('Une souris verte', 84, 2, 0, 'CP', couplets(
+        ('U- ne sou- ris ver- te', _S), ("Qui cou- rait dans l'her- be,", _S), ("Je l'at- tra- pe par la queue,", _S2), ('Je la mon- tre~à ces mes- sieurs.', _S2),
+        ('Ces mes- sieurs me di- sent~:', _S), ("Trem- pez= la dans l'hui- le,", _S), ("Trem- pez= la dans l'eau,", 'G4/.5 G4/.5 G4/.5 G4/.5 A4/1'), ('Ça fe- ra un es- car- got tout chaud~!', 'G4/.5 G4/.5 A4/.5 G4/.5 A4/.5 D5/.5 G4/1 D5/1 G4/1'),
+        ('Je la mets dans un ti- roir,', _S3), ("Elle me dit qu'il fait trop noir.", _S3), ('Je la mets dans mon cha- peau,', _S3), ("Elle me dit qu'il fait trop chaud~!", 'G4/.5 G4/.5 G4/.5 G4/.5 A4/.5 D5/.5 G4/1')),
+        'G:2 ' * 4 + 'D:2 ' * 4 + 'G:2 ' * 4 + 'G:2 D:2 D:2 G:1 D:1 G:2 G:2 D:2 G:2 D:2 G:2 D:2 G:1 D:1 G:2'),
+    'savez-vous-planter-les-choux': ('Savez-vous planter les choux ?', 132, 3, 1.5, 'CP', couplets(
+        *CHOUX('Sa- vez= vous plan- ter les choux,'), *CHOUX('On les plan- te~a- vec la main,'), *CHOUX('On les plan- te~a- vec le pied,')), ' '.join([R68(_K)] * 3)),
+    'ainsi-font-font-font': ('Ainsi font, font, font', 112, 2, 1, 'CP', couplets(
+        ('Ain- si font, font, font', _A), ('les pe- ti- tes ma- rion- net- tes,', 'C5/.5 B4/.5 C5/.5 A4/.5 G4/.5 F#4/.5 G4/.5 D4/.5'), ('Ain- si font, font, font', _A), ("trois p'tits tours et puis s'en vont.", 'C5/.5 B4/.5 C5/.5 A4/.5 G4/.5 F#4/.5 G4/1'),
+        ('Les mains aux cô- tés,', _P), ('sau- tez, sau- tez, ma- rion- net- tes,', 'G4/.5 F#4/.5 E4/.5 D4/.5 E4/.5 F#4/.5 G4/.5 D4/.5'), ('Les mains aux cô- tés,', _P), ('ma- rion- nettes, re- com- men- cez~!', 'G4/.5 F#4/.5 E4/.5 D4/.5 E4/.5 F#4/.5 G4/1'),
+        ('Ain- si font, font, font', _A), ('les pe- ti- tes ma- rion- net- tes,', 'C5/.5 B4/.5 C5/.5 A4/.5 G4/.5 F#4/.5 G4/.5 D4/.5'), ('Ain- si font, font, font', _A), ("trois p'tits tours et puis s'en vont.", 'C5/.5 B4/.5 C5/.5 A4/.5 G4/.5 F#4/.5 G4/1')),
+        'G:2 G:1 D:1 D:2 G:2 G:2 G:1 D:1 D:2 G:2 G:2 D:2 D:2 G:2 G:2 D:2 D:2 G:2 G:2 G:1 D:1 D:2 G:2 G:2 G:1 D:1 D:2 G:2'),
+    'il-etait-un-petit-navire': ('Il était un petit navire', 116, 3, 1.5, 'CP', couplets(
+        ('Il é- tait un pe- tit na- vi- re,', 'B4/.5 B4/.5 B4/.5 D4/1 B4/1 C5/.5 B4/.5 B4/1 A4/.5'), ('Il é- tait un pe- tit na- vi- re', 'A4/.5 A4/.5 A4/.5 D4/1 A4/1 B4/.5 A4/.5 A4/1 G4/.5'),
+        ("Qui n'a- vait ja= ja= ja- mais na- vi- gué,", 'B4/.5 B4/.5 B4/.5 B4/1 B4/1 B4/.5 D5/.5 C5/.5 B4/.5 A4/.5'), ("Qui n'a- vait ja= ja= ja- mais na- vi- gué.", 'A4/.5 A4/.5 A4/.5 A4/1 A4/1 A4/.5 C5/.5 B4/.5 A4/.5 G4/.5'),
+        ('O- hé, o- hé~!', 'D4/.5 G4/.5 B4/.5 D5/2'), ('O- hé, o- hé, ma- te- lot,', f'B4/1 {_O1}'), ('Ma- te- lot na- vi- gue sur les flots.', 'A4/.5 B4/.5 C5/.5 D5/.5 E5/1 D5/1 E5/1 D5/1 B4/3'),
+        ('O- hé, o- hé, ma- te- lot,', f'B4/1 {_O1}'), ('Ma- te- lot na- vi- gue sur les flots.', 'A4/.5 B4/.5 C5/.5 D5/.5 E5/1 D5/1 E5/1 D5/1 G4/2')),
+        'G:3 G:1 D:2 D:3 D:1 G:2 G:3 D:3 D:3 G:3 G:3 G:2 G:1 D:1 D:2 D:2 C:1 G:1 C:1 G:1 G:2 G:2 G:2 G:1 D:1 D:2 D:2 C:1 G:1 C:1 D:1 G:2'),
+    'meunier-tu-dors': ('Meunier, tu dors', 112, 4, 1, 'CP', couplets(
+        ('Meu- nier, tu dors, ton mou- lin, ton mou- lin', f'C4/1 {_M}'), ('va trop vi- te.', 'F4/.5 G4/.5 A4/2 F4/1'), ('Meu- nier, tu dors, ton mou- lin, ton mou- lin', f'C4/1 {_M}'), ('va trop fort.', 'A4/.5 G4/.5 F4/2 _/1'),
+        ('Ton mou- lin, ton mou- lin, ton mou- lin va trop vite,', _V), ('Ton mou- lin, ton mou- lin, ton mou- lin va trop fort~!', f'{_W} A4/1'),
+        ('Ton mou- lin, ton mou- lin, ton mou- lin va trop vite,', _V), ('Ton mou- lin, ton mou- lin, ton mou- lin va trop fort~!', f'{_W} F4/2')),
+        'F:4 F:2 C:2 C:4 F:4 F:4 F:2 C:2 C:4 F:4 F:4 F:3 C:1 C:4 C:2 F:2 F:4 F:3 C:1 C:4 C:2 F:2'),
+    'dansons-la-capucine': ('Dansons la capucine', 104, 2, 0, 'CP', couplets(
+        ('Dan- sons la ca- pu- ci- ne,', _C), ("Y'a pas de pain chez nous,", 'F4/1 G4/.5 G4/.5 C5/.5 C5/.5 A4/1'), ("Y'en a chez la voi- si- ne,", _C), ("Mais ce n'est pas pour nous. You~!", 'F4/1 G4/.5 G4/.5 C5/.5 C5/.5 F4/1 C5/1 _/1'),
+        ('Dan- sons la ca- pu- ci- ne,', _C), ("Y'a du plai- sir chez nous,", 'F4/1 G4/.5 G4/.5 C5/.5 C5/.5 A4/1'), ('On pleure chez la voi- si- ne,', _C), ('On rit tou- jours chez nous. You~!', 'F4/1 G4/.5 G4/.5 C5/.5 C5/.5 F4/1 C5/1 _/1')),
+        ('F:1 C:1 C:1 F:1 ' * 4 + 'F:2 ') * 2),
+    'nous-n-irons-plus-au-bois': ("Nous n'irons plus au bois", 108, 2, 1.5, 'CE1', couplets(
+        ("Nous n'i- rons plus au bois, les lau- riers sont cou- pés.", f'{_N} C4/.5'), ('La bel- le que voi- là i- ra les ra- mas- ser.', f'{_N} C4/1 _/1'),
+        ('En- trez dans la dan- se,', _E), ('Voy- ez comme on dan- se.', _E), ('Sau- tez, dan- sez,', 'G4/1 E4/1 G4/1 E4/1'), ('Em- bras- sez qui vous vou- drez.', 'D4/.75 E4/.25 F4/.5 E4/.5 D4/.5 G4/.5 C4/1')),
+        'C:2 C:2 C:1 G:1 C:2 C:2 C:2 C:1 G:1 C:2 ' + 'C:2 ' * 6 + 'G:2 G:1 C:1'),
+    'un-deux-trois-nous-irons-au-bois': ('Un, deux, trois, nous irons au bois', 104, 4, 2, 'CP', couplets(
+        ('Un, deux, trois, nous i- rons au bois,', _T), ('Quatre, cinq, six, cueil- lir des ce- rises,', _T), ('Sept, huit, neuf, dans mon pa- nier neuf,', _T), ('Dix, onze, douze, elles se- ront toutes rouges~!', 'F4/1 G4/1 A4/1 G4/.5 F4/.5 G4/1 C5/1 F4/2')),
+        'F:2 C:2 C:2 F:1 C:1 ' * 3 + 'F:2 C:2 F:4'),
+    'a-la-claire-fontaine': ('À la claire fontaine', 80, 2, 0, 'CP', couplets(
+        ('À la clai- re fon- tai- ne,', 'F4/1 F4/.5 A4/.5 A4/.5 G4/.5 A4/.5 G4/.5'), ("M'en al- lant pro- me- ner,", 'F4/1 F4/.5 A4/.5 A4/.5 G4/.5 A4/1'), ("J'ai trou- vé l'eau si bel- le", 'A4/1 A4/.5 G4/.5 F4/.5 A4/.5 C5/.5 A4/.5'), ("Que je m'y suis bai- gnée.", 'C5/1 C5/.5 A4/.5 F4/.5 A4/.5 G4/1'),
+        ("Il y~a long- temps que je t'ai- me,", 'F4/1 F4/.5 A4/.5 A4/.5 G4/.25 F4/.25 A4/.5 F4/.5'), ("Ja- mais je ne t'ou- blie- rai.", 'A4/1 A4/.5 G4/.25 F4/.25 A4/.5 G4/.5 F4/1')),
+        'F:2 F:1 C:1 F:2 F:2 F:2 F:2 F:2 F:1 C:1 F:2 F:2 F:2 C:1 F:1'),
+    'le-bon-roi-dagobert': ('Le bon roi Dagobert', 126, 3, .5, 'CE1', couplets(
+        ('Le bon roi Da- go- bert', 'B4/.5 B4/1 A4/.5 A4/1 G4/.5 G4/1.5'), ("A mis sa cu- lotte à l'en- vers.", 'A4/1.5 B4/.5 C5/.5 B4/.5 A4/.5 G4/.5 A4/.5 G4/1.5'), ('Le grand saint É- loi lui dit~:', '_/.5 G4/.5 A4/.5 B4/1 B4/.5 B4/.5 C5/.5 D5/.5'), ('Ô mon roi, vo- tre Ma- jes- té', 'A4/1 A4/.5 A4/.5 G4/.5 A4/.5 B4/1 B4/.5 B4/.5'),
+        ('Est mal cu- lot- tée.', 'C5/.5 D5/.5 A4/1 A4/.5 A4/1'), ("C'est vrai, lui dit le roi,", 'B4/.5 B4/1 A4/.5 A4/1 G4/.5 G4/1.5'), ("Je vais la re- mettre à l'en- droit.", 'A4/1.5 B4/.5 C5/.5 B4/.5 A4/.5 G4/.5 A4/.5 G4/1.5')),
+        R68('G D G D G D G G G G D D G G D D G D G D G D G')),
+    'il-pleut-bergere': ('Il pleut, il pleut, bergère', 100, 3, .5, 'CE1', couplets(
+        ('Il pleut, il pleut, ber- gè- re,', 'A4/.5 C5/1 A4/.5 C5/1 A4/.5 F4/1.5 C4/1 _/.5'), ('Pres- se tes blancs mou- tons,', 'F4/.5 E4/.5 F4/.5 G4/1 G4/.5 A4/3'), ('Al- lons sous ma chau- miè- re,', 'A4/.5 G4/.5 A4/.5 Bb4/1 Bb4/.5 C5/1.5 A4/1 _/.5'), ('Ber- gè- re, vite, al- lons~!', 'C5/.5 D5/.5 C5/.5 Bb4/1 A4/.5 A4/1.5+G4/1 _/.5'),
+        ("J'en- tends sur le feuil- la- ge", 'G4/.5 A4/.5 G4/.5 Bb4/1 Bb4/.5 A4/1.5 C5/1 _/.5'), ("L'eau qui tombe à grand bruit.", 'Bb4/.5 A4/.5 G4/.5 A4/1 F4/.5 A4/1.5+G4/1'), ("Voi- ci, voi- ci l'o- ra- ge,", 'A4/.5 C5/1 A4/.5 C5/1 A4/.5 Bb4/1.5 D5/1.5'), ("Voi- là l'é- clair qui luit.", 'C5/.5 D5/.5 C5/.5 G4/1 A4/.5 F4/1.5')),
+        R68('F F F F F C F F F Bb F F F Bb C C C C F F C F C C F F Bb Bb F C F')),
+}
+
+
+def battre(accords, debut):
+    """Basse, guitare et petites percussions sur une grille `accord:durée`."""
+    o, t = [], debut
+    for a in accords.split():
+        c, d = a.split(':')
+        d, tri = float(d), [h(n) for n in TRIADES[c].split()]
+        pas = .5 if d == 1.5 else 1
+        for i in range(round(d / pas)):
+            x = t + i * pas
+            if i == 0 or (d == 4 and i == 2):
+                o += [(x, 1.4 * pas, 2, tri[0] - 12, 80), (x, .4, 9, 36, 65)]
+            if i or d == 1:
+                v = x + (.5 if d == 1 else 0)
+                o += [(v + j * .02, .7 * pas, 1, n, 60) for j, n in enumerate(tri)] + [(v, .3, 9, 37, 45)]
+            o.append((x, .3, 9, 42, 40))
+        t += d
+    return o, t
+
+
+def enfant(cle):
+    titre, tempo, temps, levee, classe, lignes, accords = ENFANTS[cle]
+    pulse = 1.5 if temps == 3 and cle != 'il-etait-un-petit-navire' else 1
+    intro = 4 * pulse
+    t, syl, notes = intro - levee, [], [(k * pulse, .3, 9, 37, 90) for k in range(4)]
+    for i, l in enumerate(lignes):
+        for m in l.split():
+            mot, reste = m.split('/', 1)
+            if mot == '_':
+                t += float(reste)
+                continue
+            debut = t
+            for n in reste.split('+'):
+                hauteur, d = n.split('/')
+                notes.append((t, float(d) * .95, 0, h(hauteur) + 12, 78))
+                t += float(d)
+            syl.append({'debut': round(debut * 60 / tempo, 3), 'duree': round((t - debut) * 60 / tempo, 3), 'texte': mot.rstrip('-').replace('=', '-').replace('~', ' '), 'lie': mot.endswith(('-', '=')), 'note': nom_note(reste.split('/')[0]), 'ligne': i})
+    base, fin = battre(accords, intro)
+    assert -.01 < fin - t < 3.01, (cle, 'chant', t, 'accords', fin)
+    dernier = [h(n) for n in TRIADES[accords.split()[-1].split(':')[0]].split()]
+    base += [(fin, 2, 1, n, 60) for n in dernier]
+    duree, pr = (fin + 2) * 60 / tempo, {0: 74, 1: 24, 2: 32}
+    ecrire(f'karaoke/{cle}.mp3', rendre(notes + base, tempo, pr, duree), .6)
+    ecrire(f'karaoke/{cle}-sans-melodie.mp3', rendre([n for n in notes if n[2] != 0] + base, tempo, pr, duree), .6)
+    return {'id': cle, 'titre': titre, 'origine': 'traditionnel', 'classe': classe, 'tempo': tempo, 'duree': round(duree, 3), 'fichier': f'karaoke/{cle}.mp3', 'sans_melodie': f'karaoke/{cle}-sans-melodie.mp3', 'syllabes': syl}
 
 
 # --- boucles du studio : 4 mesures à 100, toutes sur do, la mineur, fa, sol : elles se superposent ------
@@ -220,6 +355,15 @@ def cours():
 
 
 if __name__ == '__main__':
+    if sys.argv[1:2] == ['karaoke']:
+        f = R / 'sons.json'
+        d, voulues = json.loads(f.read_text()), sys.argv[2:] or list(ENFANTS)
+        with ThreadPoolExecutor(4) as p:
+            neuves = {k['id']: k for k in p.map(enfant, voulues)}
+        d['karaoke'] = [neuves.pop(k['id'], k) for k in d['karaoke']] + list(neuves.values())
+        f.write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
+        sys.exit(print(len(voulues), 'chansons'))
+
     def court(x):
         nom, notes, p, d = x
         ecrire(f'{nom}.mp3', rendre(notes, 100 if nom.startswith('qui') else 60, {} if p is None else {0: p}, d), .12, mono=True, debit='64k')
@@ -234,6 +378,6 @@ if __name__ == '__main__':
         list(p.map(court, I + Q))
         list(p.map(boucle, B.items()))
         list(p.map(exemple, X))
-        K = list(p.map(karaoke, AIRS))
+        K = list(p.map(karaoke, AIRS)) + list(p.map(enfant, ENFANTS))
     (R / 'sons.json').write_text(json.dumps({'instruments': [i[0] + '.mp3' for i in I], 'qui_joue': [q[0] + '.mp3' for q in Q], 'boucles': {'tempo': 100, 'mesures': 4, 'fichiers': [f'boucles/{b}.ogg' for b in B]}, 'cours': [x[0] + '.mp3' for x in X], 'karaoke': K}, ensure_ascii=False, indent=1) + '\n')
     print(len(I), 'notes,', len(Q), 'instruments à reconnaître,', len(B), 'boucles,', len(X), 'exemples de cours,', len(K), 'karaokés')
