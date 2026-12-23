@@ -1,7 +1,7 @@
 # Rochers moussus du mode aventure, modelises par code (aucun service payant).
 # Usage : python3 -m venv bl && bl/bin/pip install bpy   (Python 3.13)
 #         bl/bin/python tool/blender/rochers_aventure.py <graine> <nom> <dossier de sortie>
-# Graines : rocher-1 = 7, rocher-2 = 14, rocher-3 = 21.
+# Graines : rocher-1 = 7, rocher-2 = 14, rocher-3 = 21, rocher-4 = 28, rocher-5 = 35 (4 et 5 passes ensuite dans alleger_decors.mjs).
 # Sortie : <nom>.glb (environ 400 triangles, couleur + normale WebP 512) et trois vues PNG a regarder.
 # Choisir un dossier de sortie hors du depot : seuls les .glb vont dans assets/3d/aventure/.
 import bpy,sys,math,random,os
