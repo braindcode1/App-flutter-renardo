@@ -3,6 +3,7 @@
   python3 tool/cartes/cartes.py donnees           -> assets/data/cartes.json (lu par l'application)
   python3 tool/cartes/cartes.py prompts [n…]      -> JSON {nom: prompt} pour Lovable (illustrations sans texte)
   python3 tool/cartes/cartes.py decouper <planche> n1 n2 …   -> assets/cartes/carte-<n>.webp (planche 5 colonnes)
+  python3 tool/cartes/cartes.py decouper-noms <planche> carte-408 vege-412 …   -> planche mélangée, noms complets
 Renardeau n'est jamais généré : les cartes des matières utilisent ses images officielles."""
 import json, os, sys
 ici = os.path.dirname(os.path.abspath(__file__)); racine = os.path.join(ici, '..', '..')
@@ -85,7 +86,7 @@ toucan=Toucan/toucan
 coq=Coq/proud colorful rooster
 lama=Lama/white llama
 cloporte=Cloporte/grey woodlouse with a cute face
-buse=Buse/buzzard bird of prey
+buse=Buse/common buzzard hawk with a feathered brown round head and a short neck
 vautour=Vautour fauve/griffon vulture
 mouche=Mouche/little fly with a cute face
 pingouin=Pingouin/razorbill auk bird
@@ -256,7 +257,7 @@ for l in open(os.path.join(racine, 'tool/monde/lecons.txt'), encoding='utf-8'):
     PAYS[int(n)] = code
 STYLE = ("Square illustration for a children's collectible card. Soft 3D animated-film style, warm golden light, rich colors, the same style as the lesson images of this project. "
          "ONE main character, large, centered, whole body visible, heroic and friendly: {a}, {s}. Simple blurred background with depth, a subtle magical glow around the character, margins kept free of important details. "
-         "Strictly no text, no letters, no digits, no logo, no card frame, no border. No human. No fox and no orange-furred animal.")
+         "Strictly no text, no letters, no digits, no logo, no card frame, no border. No human, no human hand. No fox and no orange-furred animal.")
 STYLE_V = ("Square illustration for a children's collectible card. Soft 3D animated-film style, bright pastel colors, sparkling magical garden light with tiny flowers and soft pink, lilac and mint highlights. "
            "ONE main character, large, centered, whole body visible: an adorable heroine who IS a {a} (the {a} is her head and body, clearly recognizable), with a cute smiling face, big sparkling eyes, long lashes, little arms and legs, small boots and a lovely outfit suited to the scene, {s}. "
            "Simple blurred background with depth, margins kept free of important details. Strictly no text, no letters, no digits, no logo, no card frame, no border. No human, no human skin. No fox.")
@@ -273,12 +274,12 @@ def main():
     elif cmd == 'prompts-vege':
         nums = [int(x) for x in sys.argv[2:]] or sorted(F)
         print(json.dumps({f'vege-{n}': STYLE_V.format(a=V[F[n][0]][1], s=F[n][2]) for n in nums}, ensure_ascii=False, indent=1))
-    elif cmd in ('decouper', 'decouper-vege'):
-        genre = 'vege' if cmd.endswith('vege') else 'carte'
+    elif cmd in ('decouper', 'decouper-vege', 'decouper-noms'):
+        genre = {'decouper': 'carte-', 'decouper-vege': 'vege-', 'decouper-noms': ''}[cmd]
         from PIL import Image
         im = Image.open(sys.argv[2]).convert('RGB'); c = im.width // 5
         os.makedirs(os.path.join(racine, 'assets/cartes'), exist_ok=True)
         for i, n in enumerate(sys.argv[3:]):
             x, y = i % 5 * c, i // 5 * c
-            im.crop((x, y, x + c, y + c)).resize((416, 416), Image.LANCZOS).save(os.path.join(racine, f'assets/cartes/{genre}-{n}.webp'), quality=72, method=6)
+            im.crop((x, y, x + c, y + c)).resize((416, 416), Image.LANCZOS).save(os.path.join(racine, f'assets/cartes/{genre}{n}.webp'), quality=72, method=6)
 if __name__ == '__main__': main()
