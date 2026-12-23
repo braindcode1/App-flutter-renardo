@@ -1,0 +1,77 @@
+{
+ "num": 462,
+ "titre": "La fraction est un quotient",
+ "matiere": "Les maths",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 462",
+   "texte": "Quatre gâteaux pour cinq assiettes : chacun aura quatre cinquièmes de gâteau !",
+   "image": "lecon-462-entiere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cinq",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": "pour",
+     "texte": "La fraction est un quotient"
+    },
+    {
+     "type": "badge",
+     "au": "quatre@2",
+     "texte": "4/5 de gâteau chacun",
+     "x": 0.05,
+     "y": 0.035,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Une fraction, c'est le résultat exact d'une division. Quatre cinquièmes, c'est quatre divisé par cinq.",
+   "image": "lecon-462-entiere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "exact",
+     "geste": "Idee"
+    },
+    {
+     "au": "divisé",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "résultat",
+     "fin": "quatre",
+     "texte": "Le résultat exact d'une division",
+     "x": 0.05,
+     "y": 0.035,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "divisé",
+     "texte": "4/5 = 4 ÷ 5",
+     "x": 0.05,
+     "y": 0.035,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}
