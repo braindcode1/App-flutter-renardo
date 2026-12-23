@@ -173,3 +173,5 @@
 - Crédits ElevenLabs : 39 090 / 40 000 utilisés à 22 h 55 (il en reste 910, sous la limite de 1 000). Voix arrêtées. Recharge du forfait le 22 janvier 2027. Il manque les voix de 239 à 249.
 - Pas de voix → 239 à 249 restent sans vidéo tant que les crédits ne reviennent pas. Ne rien acheter.
 - 23 h 40 : à la demande de l'utilisateur (une seule vidéo de plus avec le crédit restant), voix 248 faites (9 scènes, environ 525 crédits), leçon prête pour le rendu. Il reste 456 crédits ElevenLabs. Machine redémarrée à 23 h 35 : file des rendus relancée (222 à 238, puis 248).
+- 23 déc., 6 h 30 (Paris) : rendus terminés et livrés pour 222 à 238 et 248, après avoir regardé chaque planche. 232 : petit défaut, l'étiquette « blanc solide » s'affiche sur l'image de la cheminée. Les rendus lancés en arrière-plan s'arrêtent quand la session est inactive (la machine se met en veille) : il faut rester actif pendant les rendus.
+- Bilan 201-249 : livrées 201 à 238 et 248 (39 vidéos). Restent 239 à 247 et 249 : pas de voix, crédits ElevenLabs épuisés (456 restants), recharge le 22 janvier 2027.
