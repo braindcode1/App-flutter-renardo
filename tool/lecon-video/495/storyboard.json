@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 495",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre deux muscles de ton bras. C'est parti !",
+   "image": "assets/images/biologie/cours-495.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Biceps et triceps"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Je montre mes muscles ! Mais sais-tu qu'il en faut deux pour bouger ton bras ?",
    "image": "assets/images/biologie/cours-495.webp",
    "presenter": "PresenterADroite",
@@ -19,71 +40,184 @@
      "geste": "Compter"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Biceps et triceps"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Pour plier le bras, le biceps tire. Pour le tendre, le triceps tire à son tour.",
-   "image": "lecon-207-bras",
-   "image2": {
-    "nom": "assets/images/biologie/cours-495.webp",
-    "au": 2.931
-   },
+   "clip": "scene-3",
+   "chapitre": "1 · Le biceps et le triceps",
+   "texte": "[curious] Touche le devant de ton bras, au-dessus du coude : c'est le biceps. Derrière, il y a le triceps. Des tendons, solides comme des cordes, les attachent aux os.",
+   "image": "lecon-495-tendons",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.391,
-     "geste": "Idee"
+     "au": "devant",
+     "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.391,
-     "texte": "Biceps : il plie le bras",
-     "x": 0.235,
+     "au": "biceps",
+     "texte": "Devant : le biceps",
+     "x": 0.294,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 3.331
+     "fin": 4.38
     },
     {
      "type": "badge",
-     "au": 3.631,
-     "texte": "Triceps : il tend le bras",
-     "x": 0.225,
+     "au": "triceps",
+     "texte": "Derrière : le triceps",
+     "x": 0.264,
      "y": 0.872,
      "couleur": "#E8731A"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Un muscle tire, mais il ne pousse jamais.",
-   "image": "assets/images/emc/cours-247.webp",
+   "clip": "scene-4",
+   "chapitre": "2 · Un muscle tire",
+   "texte": "Un muscle sait faire une seule chose : se contracter. Il se raccourcit, et il tire. C'est comme une corde : on peut tirer avec, mais pas pousser !",
+   "image": "lecon-495-corde",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.024,
+     "au": "corde",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "contracter",
+     "texte": "Il se contracte",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 7.94
+    },
+    {
+     "type": "badge",
+     "au": "pousser",
+     "texte": "Il ne pousse pas",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Plier, tendre",
+   "texte": "Pour plier le bras, le biceps tire et le triceps se relâche. Pour tendre le bras, c'est le contraire : le triceps tire et le biceps se relâche.",
+   "image": "lecon-207-bras",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "contraire",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plier",
+     "texte": "Plier : biceps",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 4.1
+    },
+    {
+     "type": "badge",
+     "au": "tendre",
+     "texte": "Tendre : triceps",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/biologie/cours-495.webp",
+    "au": "tendre"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Des muscles opposés",
+   "texte": "[excited] Ces deux muscles font des mouvements opposés : on dit qu'ils sont antagonistes. Tes jambes marchent de la même façon, avec des muscles devant et derrière la cuisse !",
+   "image": "lecon-337-trottiner",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jambes",
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.644,
-     "texte": "Un muscle tire, il ne pousse pas",
-     "x": 0.156,
+     "au": "antagonistes",
+     "texte": "Antagonistes",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 4.22
+    },
+    {
+     "type": "badge",
+     "au": "jambes",
+     "texte": "Pareil pour les jambes",
+     "x": 0.254,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Pour plier le bras, le biceps tire. Pour le tendre, le triceps tire à son tour. Un muscle tire, mais il ne pousse jamais. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 9.315,
+     "geste": "Hourra"
+    },
+    {
+     "au": 11.475,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-207-bras",
+       "texte": "Biceps",
+       "detail": "il plie le bras",
+       "au": 2.458
+      },
+      {
+       "image": "assets/images/biologie/cours-495.webp",
+       "texte": "Triceps",
+       "detail": "il tend le bras",
+       "au": 4.697
+      },
+      {
+       "image": "lecon-495-corde",
+       "texte": "Un muscle tire, il ne pousse pas",
+       "detail": "",
+       "au": 6.909
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 9.315
     }
    ]
   }

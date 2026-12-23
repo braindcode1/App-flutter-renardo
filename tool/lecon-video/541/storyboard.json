@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 541",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on cherche pourquoi il y a des saisons. C'est parti !",
+   "image": "assets/images/terre/cours-541.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Pourquoi les saisons ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "En été, je joue dehors tard le soir. En hiver, il fait nuit au goûter ! Mais pourquoi ?",
    "image": "assets/images/terre/cours-541.webp",
    "presenter": "PresenterADroite",
@@ -19,71 +40,180 @@
      "geste": "Reflechir"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Pourquoi les saisons ?"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Les saisons viennent de l'axe incliné de la Terre.",
+   "clip": "scene-3",
+   "chapitre": "1 · L'axe penché",
+   "texte": "[curious] La Terre tourne autour du Soleil en un an. Son axe est incliné, et il garde la même direction pendant tout le voyage.",
    "image": "lecon-329-axe-penche",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.484,
-     "geste": "Idee"
+     "au": "voyage",
+     "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.484,
-     "texte": "L'axe de la Terre est incliné",
-     "x": 0.185,
+     "au": "an",
+     "texte": "Un tour en un an",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.1
+    },
+    {
+     "type": "badge",
+     "au": "incline",
+     "texte": "Un axe incliné",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · L'été",
+   "texte": "En juin, notre hémisphère penche vers le Soleil. En France, il monte haut dans le ciel. Ses rayons arrivent plus droit et chauffent mieux, et les journées sont longues.",
+   "image": "lecon-329-ete",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "haut",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "haut",
+     "texte": "Le Soleil est haut",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 8.1
+    },
+    {
+     "type": "badge",
+     "au": "longues",
+     "texte": "De longues journées",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · L'hiver",
+   "texte": "En décembre, c'est le contraire. Le Soleil reste bas, ses rayons s'étalent sur le sol, et les journées sont courtes : c'est l'hiver.",
+   "image": "lecon-541-hiver",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bas",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bas",
+     "texte": "Le Soleil est bas",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 5.54
+    },
+    {
+     "type": "badge",
+     "au": "courtes",
+     "texte": "De courtes journées",
+     "x": 0.284,
      "y": 0.872,
      "couleur": "#2B6CD4"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Quand notre hémisphère penche vers le Soleil, c'est l'été chez nous.",
-   "image": "assets/jeux/affiches/affiche-terre-saisons.webp",
-   "image2": {
-    "nom": "lecon-329-ete",
-    "au": 1.062
-   },
+   "clip": "scene-6",
+   "chapitre": "4 · De l'autre côté",
+   "texte": "[excited] Dans l'hémisphère sud, tout est inversé. En Australie, Noël tombe en été ! Ce n'est donc pas la distance au Soleil qui explique les saisons.",
+   "image": "lecon-541-australie",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.482,
-     "geste": "LeverLesBras"
+     "au": "noel",
+     "geste": "Rire"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.062,
-     "texte": "Penché vers le Soleil",
-     "x": 0.264,
+     "au": "inverse",
+     "texte": "Tout est inversé",
+     "x": 0.313,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": 2.182
+     "fin": 5.26
     },
     {
      "type": "badge",
-     "au": 2.482,
-     "texte": "C'est l'été chez nous !",
-     "x": 0.245,
+     "au": "distance",
+     "texte": "Pas la distance !",
+     "x": 0.304,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Les saisons viennent de l'axe incliné de la Terre. Quand notre hémisphère penche vers le Soleil, c'est l'été chez nous. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.634,
+     "geste": "Hourra"
+    },
+    {
+     "au": 9.794,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-329-axe-penche",
+       "texte": "L'axe de la Terre est incliné",
+       "detail": "",
+       "au": 2.724
+      },
+      {
+       "image": "assets/images/terre/cours-541.webp",
+       "texte": "Penché vers le Soleil",
+       "detail": "",
+       "au": 5.045
+      },
+      {
+       "image": "lecon-329-ete",
+       "texte": "C'est l'été chez nous !",
+       "detail": "",
+       "au": 6.465
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.634
     }
    ]
   }

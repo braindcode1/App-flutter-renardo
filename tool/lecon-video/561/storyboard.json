@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 561",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre deux idées de la laïcité. C'est parti !",
+   "image": "assets/images/emc/cours-561.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Liberté de conscience et neutralité de l'État"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Une balance bien droite devant la mairie : ici, aucune croyance ne pèse plus qu'une autre.",
    "image": "assets/images/emc/cours-561.webp",
    "presenter": "PresenterADroite",
@@ -19,71 +40,180 @@
      "geste": "PresenterEcran"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Liberté de conscience et neutralité de l'État"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Chacun est libre de croire ou de ne pas croire.",
-   "image": "lecon-252-liberte",
+   "clip": "scene-3",
+   "chapitre": "1 · Libre de choisir",
+   "texte": "[curious] Première idée : la liberté de conscience. Chacun choisit de croire, de ne pas croire, ou de changer d'avis. On peut aussi pratiquer sa religion, si l'on respecte la loi.",
+   "image": "lecon-561-choix",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.677,
-     "geste": "Coeur"
+     "au": "choisit",
+     "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.677,
-     "texte": "Libre de croire ou non",
-     "x": 0.254,
+     "au": "conscience",
+     "texte": "La liberté de conscience",
+     "x": 0.235,
      "y": 0.872,
-     "couleur": "#2B6CD4"
+     "couleur": "#2B6CD4",
+     "fin": 6.94
+    },
+    {
+     "type": "badge",
+     "au": "pratiquer",
+     "texte": "Pratiquer sa religion",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "L'État reste neutre et traite tout le monde de la même façon.",
+   "clip": "scene-4",
+   "chapitre": "2 · Un État neutre",
+   "texte": "Deuxième idée : la neutralité de l'État. Il ne favorise aucune religion, et il n'en rejette aucune.",
    "image": "lecon-252-separation",
-   "image2": {
-    "nom": "lecon-241-balance-droits",
-    "au": 1.426
-   },
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.706,
+     "au": "aucune",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "neutralite",
+     "texte": "La neutralité",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 5.06
+    },
+    {
+     "type": "badge",
+     "au": "rejette",
+     "texte": "Aucune préférée",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · À la mairie",
+   "texte": "À la mairie ou à l'hôpital public, l'agent sert tout le monde de la même façon. Il ne montre pas ses croyances pendant son travail. C'est l'agent qui est neutre, pas le visiteur.",
+   "image": "lecon-561-agent",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "facon",
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.706,
-     "texte": "L'État est neutre",
-     "x": 0.304,
+     "au": "l'agent",
+     "texte": "L'agent est neutre",
+     "x": 0.294,
      "y": 0.872,
-     "couleur": "#E8731A",
-     "fin": 1.126
+     "couleur": "#E0393E",
+     "fin": 7.94
     },
     {
      "type": "badge",
-     "au": 1.426,
-     "texte": "Il traite chacun pareil",
-     "x": 0.245,
+     "au": "visiteur",
+     "texte": "Pas le visiteur",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · À l'école",
+   "texte": "[warmly] À l'école publique, la règle est particulière : les élèves ne portent pas de signe qui montre clairement une religion. Le but : que chacun apprenne, libre de toute pression.",
+   "image": "lecon-252-ecole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "apprenne",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "signe",
+     "texte": "La règle à l'école",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 6.38
+    },
+    {
+     "type": "badge",
+     "au": "but",
+     "texte": "Apprendre librement",
+     "x": 0.284,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Chacun est libre de croire ou de ne pas croire. L'État reste neutre et traite tout le monde de la même façon. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.502,
+     "geste": "Hourra"
+    },
+    {
+     "au": 9.635,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-561-choix",
+       "texte": "Libre de croire ou non",
+       "detail": "",
+       "au": 1.864
+      },
+      {
+       "image": "lecon-252-separation",
+       "texte": "L'État est neutre",
+       "detail": "",
+       "au": 4.557
+      },
+      {
+       "image": "assets/images/emc/cours-561.webp",
+       "texte": "Il traite chacun pareil",
+       "detail": "",
+       "au": 5.277
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.502
     }
    ]
   }

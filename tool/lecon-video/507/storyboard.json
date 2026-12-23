@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 507",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre comment une fleur devient un fruit. C'est parti !",
+   "image": "assets/images/biologie/cours-507.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "De la fleur au fruit"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Bzzz ! L'abeille repart toute jaune de pollen. Sans le savoir, elle prépare des fruits !",
    "image": "assets/images/biologie/cours-507.webp",
    "presenter": "PresenterADroite",
@@ -19,67 +40,180 @@
      "geste": "Surpris"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "De la fleur au fruit"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "L'abeille transporte le pollen d'une fleur à l'autre : c'est la pollinisation.",
-   "image": "assets/jeux/affiches/affiche-abeille-pollen.webp",
+   "clip": "scene-3",
+   "chapitre": "1 · Dans la fleur",
+   "texte": "[curious] Regarde une fleur de cerisier. Les pétales attirent les insectes. Les étamines portent le pollen, une poudre souvent jaune. Au centre, le pistil contient des ovules.",
+   "image": "lecon-507-cerisier-coupe",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.615,
+     "au": "pollen",
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.195,
-     "texte": "L'abeille transporte le pollen",
-     "x": 0.176,
+     "au": "etamines",
+     "texte": "Étamines : le pollen",
+     "x": 0.274,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 2.715
+     "fin": 8.5
     },
     {
      "type": "badge",
-     "au": 3.015,
-     "texte": "La pollinisation",
-     "x": 0.313,
+     "au": "pistil",
+     "texte": "Pistil : les ovules",
+     "x": 0.284,
      "y": 0.872,
      "couleur": "#E8731A"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Ensuite, la fleur peut devenir un fruit.",
-   "image": "assets/jeux/affiches/affiche-paquets-de-dix.webp",
+   "clip": "scene-4",
+   "chapitre": "2 · L'abeille voyage",
+   "texte": "L'abeille vient boire le nectar, et du pollen colle à ses poils. Sur une autre fleur, elle en dépose un peu sur le pistil. Le pollen peut alors féconder un ovule.",
+   "image": "assets/jeux/affiches/affiche-abeille-pollen.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.964,
-     "geste": "PouceLeve"
+     "au": "colle",
+     "geste": "Rire"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.064,
-     "texte": "La fleur devient un fruit",
-     "x": 0.225,
+     "au": "nectar",
+     "texte": "Elle boit le nectar",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 4.82
+    },
+    {
+     "type": "badge",
+     "au": "depose",
+     "texte": "Elle dépose le pollen",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le fruit",
+   "texte": "[excited] Ensuite, les pétales tombent. L'ovule devient une graine, et l'ovaire devient le fruit. Le noyau de la cerise abrite cette graine !",
+   "image": "lecon-507-cerise",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fruit",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "graine",
+     "texte": "L'ovule : une graine",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 4.34
+    },
+    {
+     "type": "badge",
+     "au": "fruit",
+     "texte": "L'ovaire : le fruit",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Avec le vent",
+   "texte": "Toutes les fleurs n'attendent pas les abeilles. Le pollen du blé et du noisetier voyage surtout avec le vent !",
+   "image": "lecon-507-noisetier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vent",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ble",
+     "texte": "Blé et noisetier",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 4.74
+    },
+    {
+     "type": "badge",
+     "au": "vent",
+     "texte": "Avec le vent",
+     "x": 0.353,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! L'abeille transporte le pollen d'une fleur à l'autre : c'est la pollinisation. Ensuite, la fleur peut devenir un fruit. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.062,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.222,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "assets/jeux/affiches/affiche-abeille-pollen.webp",
+       "texte": "L'abeille transporte le pollen",
+       "detail": "",
+       "au": 2.261
+      },
+      {
+       "image": "lecon-507-cerisier-coupe",
+       "texte": "La pollinisation",
+       "detail": "",
+       "au": 4.082
+      },
+      {
+       "image": "lecon-507-cerise",
+       "texte": "La fleur devient un fruit",
+       "detail": "",
+       "au": 6.284
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.062
     }
    ]
   }

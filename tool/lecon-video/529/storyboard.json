@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 529",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on suit l'eau jusqu'à ton robinet. C'est parti !",
+   "image": "assets/images/geographie/cours-529.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "D'où vient l'eau du robinet ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "J'ouvre le robinet : pschitt ! Mais par où est-elle passée, cette eau ?",
    "image": "assets/images/geographie/cours-529.webp",
    "presenter": "PresenterADroite",
@@ -19,80 +40,190 @@
      "geste": "Reflechir"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "D'où vient l'eau du robinet ?"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "On pompe l'eau, on la rend potable à l'usine,",
-   "image": "assets/jeux/affiches/affiche-eau-robinet.webp",
+   "clip": "scene-3",
+   "chapitre": "1 · Le captage",
+   "texte": "[curious] D'abord, on pompe l'eau. Elle vient d'une rivière, d'un lac, ou d'une nappe : une réserve d'eau cachée dans les roches du sous-sol.",
+   "image": "lecon-529-captage",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.349,
-     "geste": "Compter"
+     "au": "cachee",
+     "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.349,
-     "texte": "1. On pompe",
-     "x": 0.363,
+     "au": "pompe",
+     "texte": "On pompe l'eau",
+     "x": 0.333,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 1.269
+     "fin": 4.1
     },
     {
      "type": "badge",
-     "au": 1.569,
-     "texte": "2. On rend l'eau potable",
-     "x": 0.235,
+     "au": "nappe",
+     "texte": "Une nappe souterraine",
+     "x": 0.264,
      "y": 0.872,
      "couleur": "#E8731A"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "on la garde dans un réservoir, puis des tuyaux l'amènent au robinet.",
-   "image": "lecon-529-reservoir",
-   "image2": {
-    "nom": "lecon-529-robinet",
-    "au": 2.829
-   },
+   "clip": "scene-4",
+   "chapitre": "2 · L'usine",
+   "texte": "À l'usine, on retire les saletés et on filtre l'eau. Puis on élimine les microbes. Maintenant, elle est potable : on peut la boire !",
+   "image": "lecon-529-usine",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 3.269,
+     "au": "boire",
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.329,
-     "texte": "3. On la garde au réservoir",
-     "x": 0.205,
+     "au": "filtre",
+     "texte": "On filtre",
+     "x": 0.382,
      "y": 0.872,
      "couleur": "#2F9E6E",
-     "fin": 2.089
+     "fin": 3.86
     },
     {
      "type": "badge",
-     "au": 2.389,
-     "texte": "4. Les tuyaux l'amènent",
+     "au": "microbes",
+     "texte": "On élimine les microbes",
      "x": 0.245,
      "y": 0.872,
      "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le château d'eau",
+   "texte": "L'eau attend ensuite dans un château d'eau. Il est en hauteur, pour qu'elle descende avec assez de force. Des tuyaux sous les rues l'amènent chez toi.",
+   "image": "lecon-529-reservoir",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "hauteur",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "hauteur",
+     "texte": "En hauteur",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 5.62
+    },
+    {
+     "type": "badge",
+     "au": "tuyaux",
+     "texte": "Des tuyaux",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-529-robinet",
+    "au": "tuyaux"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Et après l'évier ?",
+   "texte": "[warmly] Et après l'évier ? L'eau usée part dans les égouts, jusqu'à la station d'épuration. Elle y est nettoyée avant de rejoindre la rivière.",
+   "image": "lecon-529-epuration",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nettoyee",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "usee",
+     "texte": "L'eau usée",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 4.98
+    },
+    {
+     "type": "badge",
+     "au": "nettoyee",
+     "texte": "On la nettoie",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! On pompe l'eau, on la rend potable à l'usine, on la garde dans un réservoir, puis des tuyaux l'amènent au robinet. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.235,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.395,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-529-captage",
+       "texte": "1. On pompe",
+       "detail": "",
+       "au": 1.589
+      },
+      {
+       "image": "lecon-529-usine",
+       "texte": "2. On rend l'eau potable",
+       "detail": "",
+       "au": 2.809
+      },
+      {
+       "image": "lecon-529-reservoir",
+       "texte": "3. On la garde au réservoir",
+       "detail": "",
+       "au": 4.286
+      },
+      {
+       "image": "lecon-529-robinet",
+       "texte": "4. Les tuyaux l'amènent",
+       "detail": "",
+       "au": 6.346
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.235
     }
    ]
   }

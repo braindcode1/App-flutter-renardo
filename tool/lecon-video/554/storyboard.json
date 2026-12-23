@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 554",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre ce que veut dire être citoyen français. C'est parti !",
+   "image": "assets/images/emc/cours-554.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Être citoyen français"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Un jour, tu auras peut-être une carte d'électeur. Sais-tu ce qu'elle te permettra de faire ?",
    "image": "assets/images/emc/cours-554.webp",
    "presenter": "PresenterADroite",
@@ -19,70 +40,195 @@
      "geste": "Idee"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Être citoyen français"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Un citoyen français a des droits, comme voter à dix-huit ans, et des devoirs, comme respecter la loi.",
-   "image": "assets/jeux/affiches/affiche-election.webp",
-   "image2": {
-    "nom": "assets/images/securite/cours-368.webp",
-    "au": 3.901
-   },
+   "clip": "scene-3",
+   "chapitre": "1 · La nationalité",
+   "texte": "[curious] Pour être citoyen français, il faut avoir la nationalité française. On peut l'avoir dès la naissance, par exemple si l'un de ses parents est français. On peut aussi le devenir plus tard, à certaines conditions.",
+   "image": "assets/images/emc/cours-554.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.321,
-     "geste": "PresenterEcran"
-    },
-    {
-     "au": 5.421,
-     "geste": "PouceLeve"
+     "au": "nationalite",
+     "geste": "Reflechir"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.561,
-     "texte": "Des droits",
-     "x": 0.372,
-     "y": 0.872,
-     "couleur": "#2B6CD4",
-     "fin": 2.021
-    },
-    {
-     "type": "badge",
-     "au": 2.321,
-     "texte": "Voter à 18 ans",
+     "au": "nationalite",
+     "texte": "La nationalité",
      "x": 0.333,
      "y": 0.872,
-     "couleur": "#E8731A",
-     "fin": 3.601
+     "couleur": "#2B6CD4",
+     "fin": 4.66
     },
     {
      "type": "badge",
-     "au": 3.901,
-     "texte": "Des devoirs",
-     "x": 0.363,
-     "y": 0.872,
-     "couleur": "#2F9E6E",
-     "fin": 4.461
-    },
-    {
-     "type": "badge",
-     "au": 4.761,
-     "texte": "Respecter la loi",
+     "au": "naissance",
+     "texte": "Dès la naissance",
      "x": 0.313,
      "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 8.14
+    },
+    {
+     "type": "badge",
+     "au": "devenir",
+     "texte": "Ou plus tard",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Des droits",
+   "texte": "À dix-huit ans, le citoyen peut voter. Il peut aussi être candidat à des élections.",
+   "image": "lecon-554-adulte-vote",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "voter",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "voter",
+     "texte": "Voter",
+     "x": 0.422,
+     "y": 0.872,
+     "couleur": "#7A4FC9",
+     "fin": 3.02
+    },
+    {
+     "type": "badge",
+     "au": "candidat",
+     "texte": "Être candidat",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Des devoirs",
+   "texte": "Il a aussi des devoirs : respecter la loi, participer aux dépenses communes par l'impôt, et être juré dans un procès s'il est tiré au sort.",
+   "image": "lecon-554-jure",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "devoirs",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'impot",
+     "texte": "Payer l'impôt",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.3
+    },
+    {
+     "type": "badge",
+     "au": "jure",
+     "texte": "Être juré",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Les autres habitants",
+   "texte": "[warmly] Les personnes d'une autre nationalité qui vivent en France respectent aussi la loi, et la loi les protège. Les citoyens de l'Union européenne peuvent même voter aux élections municipales et européennes.",
+   "image": "lecon-241-ensemble",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "protege",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "protege",
+     "texte": "La loi les protège",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 6.06
+    },
+    {
+     "type": "badge",
+     "au": "l'union",
+     "texte": "L'Union européenne",
+     "x": 0.294,
+     "y": 0.872,
      "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Un citoyen français a des droits, comme voter à dix-huit ans, et des devoirs, comme respecter la loi. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.33,
+     "geste": "Hourra"
+    },
+    {
+     "au": 9.49,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "assets/images/emc/cours-554.webp",
+       "texte": "Des droits",
+       "detail": "",
+       "au": 2.627
+      },
+      {
+       "image": "lecon-554-adulte-vote",
+       "texte": "Voter à 18 ans",
+       "detail": "",
+       "au": 3.388
+      },
+      {
+       "image": "lecon-554-jure",
+       "texte": "Des devoirs",
+       "detail": "",
+       "au": 4.967
+      },
+      {
+       "image": "lecon-253-parlement",
+       "texte": "Respecter la loi",
+       "detail": "",
+       "au": 5.828
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.33
     }
    ]
   }

@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 531",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à se repérer sur le planisphère. C'est parti !",
+   "image": "assets/images/geographie/cours-531.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Je me repère sur le planisphère"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Ces lignes sur la carte, on ne les voit pas en vrai. Pourtant, elles m'aident à me repérer !",
    "image": "assets/images/geographie/cours-531.webp",
    "presenter": "PresenterADroite",
@@ -19,76 +40,195 @@
      "geste": "Idee"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Je me repère sur le planisphère"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "L'équateur partage la Terre en deux hémisphères, le nord et le sud.",
-   "image": "assets/images/geographie/cours-300.webp",
+   "clip": "scene-3",
+   "chapitre": "1 · L'équateur",
+   "texte": "[curious] L'équateur est une ligne imaginaire qui fait le tour de la Terre, à égale distance des deux pôles. Au nord, il y a l'Europe. Au sud, il y a l'Australie.",
+   "image": "lecon-531-equateur",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.23,
-     "geste": "PresenterEcran"
+     "au": "tour",
+     "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.23,
-     "texte": "L'équateur",
-     "x": 0.372,
+     "au": "imaginaire",
+     "texte": "Une ligne imaginaire",
+     "x": 0.274,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 1.63
+     "fin": 4.98
     },
     {
      "type": "badge",
-     "au": 1.93,
-     "texte": "Deux hémisphères",
-     "x": 0.313,
+     "au": "nord",
+     "texte": "Nord : l'Europe",
+     "x": 0.323,
      "y": 0.872,
-     "couleur": "#E8731A"
+     "couleur": "#E8731A",
+     "fin": 6.66
+    },
+    {
+     "type": "badge",
+     "au": "sud",
+     "texte": "Sud : l'Australie",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Les méridiens vont d'un pôle à l'autre.",
+   "clip": "scene-4",
+   "chapitre": "2 · Les parallèles",
+   "texte": "Les lignes parallèles à l'équateur s'appellent justement des parallèles. Elles donnent la latitude : à quelle distance on est de l'équateur, au nord ou au sud.",
+   "image": "lecon-531-grille",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "justement",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "paralleles@2",
+     "texte": "Les parallèles",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#7A4FC9",
+     "fin": 4.3
+    },
+    {
+     "type": "badge",
+     "au": "latitude",
+     "texte": "La latitude",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les méridiens",
+   "texte": "Les méridiens, eux, vont d'un pôle à l'autre. Le méridien zéro passe par Greenwich, à Londres. Ils donnent la longitude : si l'on est à l'est ou à l'ouest.",
    "image": "assets/jeux/affiches/affiche-globe.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.371,
+     "au": "londres",
      "geste": "MontrerEnHaut"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.351,
-     "texte": "Les méridiens",
-     "x": 0.343,
+     "au": "zero",
+     "texte": "Le méridien zéro",
+     "x": 0.313,
      "y": 0.872,
-     "couleur": "#2F9E6E",
-     "fin": 1.071
+     "couleur": "#2B6CD4",
+     "fin": 5.94
     },
     {
      "type": "badge",
-     "au": 1.371,
-     "texte": "D'un pôle à l'autre",
-     "x": 0.284,
+     "au": "longitude",
+     "texte": "La longitude",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Trouver un point",
+   "texte": "[excited] Avec une latitude et une longitude, on trouve n'importe quel point du globe. C'est comme une adresse pour toute la Terre !",
+   "image": "lecon-300-planisphere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "adresse",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "point",
+     "texte": "Un point du globe",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 4.14
+    },
+    {
+     "type": "badge",
+     "au": "adresse",
+     "texte": "Comme une adresse",
+     "x": 0.304,
      "y": 0.872,
      "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! L'équateur partage la Terre en deux hémisphères, le nord et le sud. Les méridiens vont d'un pôle à l'autre. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.078,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.191,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-531-equateur",
+       "texte": "L'équateur",
+       "detail": "",
+       "au": 1.404
+      },
+      {
+       "image": "assets/images/geographie/cours-531.webp",
+       "texte": "Deux hémisphères",
+       "detail": "",
+       "au": 3.104
+      },
+      {
+       "image": "lecon-531-grille",
+       "texte": "Les méridiens",
+       "detail": "",
+       "au": 5.73
+      },
+      {
+       "image": "lecon-531-grille",
+       "texte": "D'un pôle à l'autre",
+       "detail": "",
+       "au": 6.75
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.078
     }
    ]
   }

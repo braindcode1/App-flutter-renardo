@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 530",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à partager l'eau douce. C'est parti !",
+   "image": "assets/images/geographie/cours-530.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Partager et protéger l'eau douce"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Le maïs a soif, la ville a soif, le poisson aussi. Comment partager la rivière ?",
    "image": "assets/images/geographie/cours-530.webp",
    "presenter": "PresenterADroite",
@@ -19,79 +40,195 @@
      "geste": "Reflechir"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Partager et protéger l'eau douce"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "L'eau douce est rare et tout le monde en a besoin.",
-   "image": "assets/images/geographie/cours-315.webp",
+   "clip": "scene-3",
+   "chapitre": "1 · Une eau rare",
+   "texte": "[curious] Presque toute l'eau de la Terre est salée. L'eau douce est rare, et une grande partie est prise dans les glaces !",
+   "image": "lecon-320-glace",
    "presenter": "PresenterADroite",
-   "gestes": [],
+   "gestes": [
+    {
+     "au": "rare",
+     "geste": "Surpris"
+    }
+   ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.837,
-     "texte": "L'eau douce est rare",
-     "x": 0.274,
+     "au": "salee",
+     "texte": "Presque toute salée",
+     "x": 0.284,
      "y": 0.872,
-     "couleur": "#2B6CD4"
+     "couleur": "#2B6CD4",
+     "fin": 4.74
+    },
+    {
+     "type": "badge",
+     "au": "glaces",
+     "texte": "Prise dans les glaces",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Il faut la partager, avec des règles, et éviter le gaspillage.",
-   "image": "assets/images/geographie/cours-530.webp",
-   "image2": {
-    "nom": "lecon-256-robinet",
-    "au": 2.467
-   },
+   "clip": "scene-4",
+   "chapitre": "2 · Tout le monde en a besoin",
+   "texte": "Pourtant, tout le monde en a besoin. Les habitants boivent et se lavent. Les agriculteurs arrosent. Les usines fabriquent. Et la nature aussi en a besoin pour vivre !",
+   "image": "lecon-530-usages",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.547,
-     "geste": "Coeur"
+     "au": "monde",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "habitants",
+     "texte": "Les habitants",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 4.02
     },
     {
-     "au": 3.067,
+     "type": "badge",
+     "au": "agriculteurs",
+     "texte": "Les agriculteurs",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#7A4FC9",
+     "fin": 7.3
+    },
+    {
+     "type": "badge",
+     "au": "nature",
+     "texte": "La nature",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Quand elle manque",
+   "texte": "En été, quand il pleut peu, il n'y en a pas toujours assez. Alors, tous ne sont pas d'accord : c'est un conflit d'usage. Pour décider, on se réunit et on fixe des règles.",
+   "image": "lecon-530-reunion",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "assez",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "conflit",
+     "texte": "Un conflit d'usage",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.86
+    },
+    {
+     "type": "badge",
+     "au": "reunit",
+     "texte": "On se réunit",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Moins gaspiller",
+   "texte": "[warmly] En cas de sécheresse, on peut limiter l'arrosage ou le lavage des voitures. On peut aussi réparer les fuites, arroser au goutte-à-goutte et éviter de polluer.",
+   "image": "lecon-530-goutte-a-goutte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "reparer",
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.547,
-     "texte": "On la partage",
-     "x": 0.343,
-     "y": 0.872,
-     "couleur": "#E8731A",
-     "fin": 1.467
-    },
-    {
-     "type": "badge",
-     "au": 1.767,
-     "texte": "Avec des règles",
-     "x": 0.323,
+     "au": "limiter",
+     "texte": "Limiter l'arrosage",
+     "x": 0.294,
      "y": 0.872,
      "couleur": "#2F9E6E",
-     "fin": 2.767
+     "fin": 4.66
     },
     {
      "type": "badge",
-     "au": 3.067,
-     "texte": "Sans gaspiller",
-     "x": 0.333,
+     "au": "fuites",
+     "texte": "Réparer les fuites",
+     "x": 0.294,
      "y": 0.872,
      "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! L'eau douce est rare et tout le monde en a besoin. Il faut la partager, avec des règles, et éviter le gaspillage. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.405,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.565,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-320-glace",
+       "texte": "L'eau douce est rare",
+       "detail": "",
+       "au": 2.09
+      },
+      {
+       "image": "lecon-530-usages",
+       "texte": "On la partage",
+       "detail": "",
+       "au": 4.622
+      },
+      {
+       "image": "lecon-530-reunion",
+       "texte": "Avec des règles",
+       "detail": "",
+       "au": 5.842
+      },
+      {
+       "image": "lecon-530-goutte-a-goutte",
+       "texte": "Sans gaspiller",
+       "detail": "",
+       "au": 7.142
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.405
     }
    ]
   }

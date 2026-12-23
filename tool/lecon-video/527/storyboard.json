@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 527",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on visite les grandes villes de France. C'est parti !",
+   "image": "assets/images/geographie/cours-527.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Paris et les grandes villes de France"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Paris, Lyon, Marseille… En voiture, en train, en pensée : je fais le tour des villes !",
    "image": "assets/images/geographie/cours-527.webp",
    "presenter": "PresenterADroite",
@@ -19,71 +40,184 @@
      "geste": "LeverLesBras"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Paris et les grandes villes de France"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Paris est la ville la plus peuplée de France, devant Marseille et Lyon.",
+   "clip": "scene-3",
+   "chapitre": "1 · Paris",
+   "texte": "[excited] Paris est la capitale. Elle se trouve dans le nord du pays, sur la Seine. Plus de deux millions de personnes y habitent, et bien plus avec sa banlieue !",
    "image": "lecon-40-paris",
-   "image2": {
-    "nom": "lecon-527-port",
-    "au": 2.611
-   },
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.111,
-     "geste": "PresenterEcran"
+     "au": "millions",
+     "geste": "Surpris"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.111,
-     "texte": "Paris : la plus peuplée",
-     "x": 0.245,
+     "au": "capitale",
+     "texte": "La capitale",
+     "x": 0.363,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 2.311
+     "fin": 3.22
     },
     {
      "type": "badge",
-     "au": 2.611,
-     "texte": "Puis Marseille et Lyon",
-     "x": 0.254,
+     "au": "seine",
+     "texte": "Sur la Seine",
+     "x": 0.353,
      "y": 0.872,
      "couleur": "#E8731A"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Les grandes villes sont souvent près d'un fleuve ou de la mer.",
-   "image": "lecon-302-ville-fleuve",
+   "clip": "scene-4",
+   "chapitre": "2 · Marseille et Lyon",
+   "texte": "Ensuite vient Marseille, un grand port au bord de la Méditerranée. Puis Lyon, là où le Rhône rencontre la Saône.",
+   "image": "lecon-527-port",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.454,
-     "geste": "PouceLeve"
+     "au": "port",
+     "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.753,
-     "texte": "Près d'un fleuve ou de la mer",
-     "x": 0.185,
+     "au": "port",
+     "texte": "Marseille, un port",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 5.3
+    },
+    {
+     "type": "badge",
+     "au": "rhone",
+     "texte": "Lyon : deux rivières",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-527-lyon-2",
+    "au": "lyon"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · D'autres villes",
+   "texte": "Toulouse est connue pour ses avions. Nice est au bord de la mer. Nantes et Bordeaux sont vers l'ouest, Lille est au nord, et Strasbourg à l'est.",
+   "image": "lecon-527-avions",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "avions",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "avions",
+     "texte": "Toulouse : les avions",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 4.98
+    },
+    {
+     "type": "badge",
+     "au": "l'ouest",
+     "texte": "Nantes, Bordeaux",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Pourquoi ici ?",
+   "texte": "[curious] Beaucoup de grandes villes sont près d'un fleuve, de la mer ou d'une frontière. C'était pratique pour le commerce ! Aujourd'hui, elles attirent par leurs emplois et leurs universités.",
+   "image": "lecon-302-ville-fleuve",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "commerce",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fleuve",
+     "texte": "Un fleuve, la mer…",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 7.3
+    },
+    {
+     "type": "badge",
+     "au": "emplois",
+     "texte": "Des emplois",
+     "x": 0.363,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Paris est la ville la plus peuplée de France, devant Marseille et Lyon. Les grandes villes sont souvent près d'un fleuve ou de la mer. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.443,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.576,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-40-paris",
+       "texte": "Paris",
+       "detail": "la plus peuplée",
+       "au": 1.298
+      },
+      {
+       "image": "lecon-527-port",
+       "texte": "Puis Marseille et Lyon",
+       "detail": "",
+       "au": 3.798
+      },
+      {
+       "image": "lecon-302-ville-fleuve",
+       "texte": "Près d'un fleuve ou de la mer",
+       "detail": "",
+       "au": 6.884
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.443
     }
    ]
   }

@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 496",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part explorer la vie du sol. C'est parti !",
+   "image": "assets/images/biologie/cours-496.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "La vie cachée du sol"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Chut ! Sous les feuilles mortes, tout un petit monde travaille en cachette.",
    "image": "assets/images/biologie/cours-496.webp",
    "presenter": "PresenterADroite",
@@ -19,80 +40,194 @@
      "geste": "Chut"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "La vie cachée du sol"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Sous les feuilles mortes vivent des vers de terre, des cloportes et des insectes.",
-   "image": "assets/images/biologie/cours-201.webp",
-   "image2": {
-    "nom": "lecon-201-loupe",
-    "au": 2.633
-   },
+   "clip": "scene-3",
+   "chapitre": "1 · La litière",
+   "texte": "[curious] À la surface du sol, il y a une couche de feuilles mortes : c'est la litière. Dessous, la terre est sombre et humide. Beaucoup d'animaux y vivent à l'abri.",
+   "image": "lecon-212-decomposeurs",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.073,
+     "au": "sombre",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "litiere",
+     "texte": "La litière",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.98
+    },
+    {
+     "type": "badge",
+     "au": "humide",
+     "texte": "Sombre et humide",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le ver de terre",
+   "texte": "Le ver de terre n'a pas de pattes. Il creuse des galeries, et ces petits tunnels laissent passer l'air et l'eau dans la terre.",
+   "image": "lecon-496-galeries",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "creuse",
      "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.513,
-     "texte": "Vers de terre",
-     "x": 0.343,
+     "au": "pattes",
+     "texte": "Zéro patte",
+     "x": 0.372,
      "y": 0.872,
-     "couleur": "#2B6CD4",
-     "fin": 2.333
+     "couleur": "#2F9E6E",
+     "fin": 2.34
     },
     {
      "type": "badge",
-     "au": 2.633,
-     "texte": "Cloportes",
-     "x": 0.382,
+     "au": "galeries",
+     "texte": "Il creuse des galeries",
+     "x": 0.254,
      "y": 0.872,
-     "couleur": "#E8731A",
-     "fin": 3.213
-    },
-    {
-     "type": "badge",
-     "au": 3.513,
-     "texte": "Insectes",
-     "x": 0.392,
-     "y": 0.872,
-     "couleur": "#2F9E6E"
+     "couleur": "#7A4FC9"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Je compte leurs pattes pour les reconnaître.",
-   "image": "assets/jeux/affiches/affiche-enquete-foret.webp",
+   "clip": "scene-5",
+   "chapitre": "3 · Combien de pattes ?",
+   "texte": "[excited] Le carabe a six pattes : c'est un insecte. Le cloporte adulte en a quatorze ! Ce n'est pas un insecte, mais un crustacé, comme le crabe !",
+   "image": "lecon-496-carabe",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.375,
-     "geste": "Compter"
+     "au": "quatorze",
+     "geste": "Surpris"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.375,
-     "texte": "Je compte les pattes",
+     "au": "six",
+     "texte": "Carabe : 6 pattes",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 3.78
+    },
+    {
+     "type": "badge",
+     "au": "quatorze",
+     "texte": "Cloporte : 14 pattes",
      "x": 0.274,
      "y": 0.872,
-     "couleur": "#7A4FC9"
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/biologie/cours-496.webp",
+    "au": "cloporte"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Qui mange quoi ?",
+   "texte": "Le cloporte et le ver de terre mangent des feuilles mortes. Le carabe, lui, chasse souvent d'autres petites bêtes. Et après l'observation, on remet chacun chez lui.",
+   "image": "lecon-201-repas",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "remet",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "feuilles",
+     "texte": "Des feuilles mortes",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 7.54
+    },
+    {
+     "type": "badge",
+     "au": "remet",
+     "texte": "Je les remets chez eux",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-201-loupe",
+    "au": "chez"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Sous les feuilles mortes vivent des vers de terre, des cloportes et des insectes. Je compte leurs pattes pour les reconnaître. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.052,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.265,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-496-galeries",
+       "texte": "Vers de terre",
+       "detail": "",
+       "au": 2.713
+      },
+      {
+       "image": "assets/images/biologie/cours-496.webp",
+       "texte": "Cloportes",
+       "detail": "",
+       "au": 3.833
+      },
+      {
+       "image": "lecon-496-carabe",
+       "texte": "Insectes",
+       "detail": "",
+       "au": 4.713
+      },
+      {
+       "image": "lecon-201-loupe",
+       "texte": "Je compte les pattes",
+       "detail": "",
+       "au": 5.885
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.052
     }
    ]
   }

@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 557",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à dire stop aux discriminations. C'est parti !",
+   "image": "assets/images/emc/cours-557.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Stop aux discriminations"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Un mur gris de préjugés ? Prenons nos pinceaux : on le repeint, tous ensemble !",
    "image": "assets/images/emc/cours-557.webp",
    "presenter": "PresenterADroite",
@@ -19,80 +40,195 @@
      "geste": "LeverLesBras"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Stop aux discriminations"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Une discrimination, c'est traiter quelqu'un moins bien à cause de ce qu'il est.",
-   "image": "lecon-250-moqueries",
+   "clip": "scene-3",
+   "chapitre": "1 · Un préjugé",
+   "texte": "[curious] Un préjugé, c'est une idée toute faite sur un groupe de personnes, sans les connaître.",
+   "image": "lecon-241-prejuge",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.166,
+     "au": "idee",
      "geste": "Reflechir"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.346,
-     "texte": "Une discrimination",
-     "x": 0.294,
+     "au": "prejuge",
+     "texte": "Un préjugé",
+     "x": 0.372,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 1.866
+     "fin": 3.66
     },
     {
      "type": "badge",
-     "au": 2.166,
-     "texte": "Traiter quelqu'un moins bien",
-     "x": 0.195,
+     "au": "connaitre",
+     "texte": "Sans connaître",
+     "x": 0.333,
      "y": 0.872,
      "couleur": "#E8731A"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "C'est interdit : je préviens un adulte.",
-   "image": "assets/images/emc/cours-253.webp",
-   "image2": {
-    "nom": "assets/images/emc/cours-238.webp",
-    "au": 1.35
-   },
+   "clip": "scene-4",
+   "chapitre": "2 · Une discrimination",
+   "texte": "Il devient une discrimination quand on traite quelqu'un moins bien à cause de ce qu'il est : lui refuser un logement, un travail, ou une place dans une équipe. La loi l'interdit.",
+   "image": "lecon-557-equipe",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.39,
+     "au": "l'interdit",
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.39,
-     "texte": "C'est interdit",
-     "x": 0.333,
+     "au": "refuser",
+     "texte": "Refuser une place",
+     "x": 0.304,
      "y": 0.872,
      "couleur": "#2F9E6E",
-     "fin": 1.05
+     "fin": 7.98
     },
     {
      "type": "badge",
-     "au": 1.35,
-     "texte": "Je préviens un adulte",
-     "x": 0.264,
+     "au": "loi",
+     "texte": "La loi l'interdit",
+     "x": 0.304,
      "y": 0.872,
      "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Plusieurs formes",
+   "texte": "Le racisme vise l'origine ou la couleur de peau. L'antisémitisme vise les Juifs. Le sexisme vise les femmes ou les hommes. L'homophobie vise les personnes homosexuelles. On peut aussi être rejeté pour un handicap, sa religion ou son apparence.",
+   "image": "assets/images/emc/cours-557.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rejete",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "racisme",
+     "texte": "Racisme",
+     "x": 0.402,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 2.847
+    },
+    {
+     "type": "badge",
+     "au": "l'antisemitisme",
+     "texte": "Antisémitisme",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.22
+    },
+    {
+     "type": "badge",
+     "au": "sexisme",
+     "texte": "Sexisme",
+     "x": 0.402,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Que faire ?",
+   "texte": "[warmly] Que faire ? Ne pas rire, soutenir la personne, et prévenir un adulte. La victime n'est jamais responsable.",
+   "image": "lecon-557-soutien",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "soutenir",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "soutenir",
+     "texte": "Je soutiens",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 3.14
+    },
+    {
+     "type": "badge",
+     "au": "prevenir",
+     "texte": "Je préviens",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Une discrimination, c'est traiter quelqu'un moins bien à cause de ce qu'il est. C'est interdit : je préviens un adulte. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.091,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.071,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-557-equipe",
+       "texte": "Une discrimination",
+       "detail": "",
+       "au": 1.573
+      },
+      {
+       "image": "assets/images/emc/cours-557.webp",
+       "texte": "Traiter quelqu'un moins bien",
+       "detail": "",
+       "au": 3.393
+      },
+      {
+       "image": "lecon-238-confiance",
+       "texte": "C'est interdit",
+       "detail": "",
+       "au": 5.639
+      },
+      {
+       "image": "lecon-238-confiance",
+       "texte": "Je préviens un adulte",
+       "detail": "",
+       "au": 6.599
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.091
     }
    ]
   }

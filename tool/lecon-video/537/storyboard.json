@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 537",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on voit comment les humains transforment un lieu pour cultiver. C'est parti !",
+   "image": "assets/images/geographie/cours-537.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Nourrir et aménager : terrasses et irrigation"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Des escaliers géants dans la montagne ? Non, ce sont des champs de riz !",
    "image": "assets/images/geographie/cours-537.webp",
    "presenter": "PresenterADroite",
@@ -19,71 +40,184 @@
      "geste": "Surpris"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Nourrir et aménager : terrasses et irrigation"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Pour cultiver, les humains aménagent leur milieu : des terrasses sur les pentes,",
-   "image": "assets/images/geographie/cours-312.webp",
-   "image2": {
-    "nom": "assets/images/geographie/cours-537.webp",
-    "au": 3.19
-   },
+   "clip": "scene-3",
+   "chapitre": "1 · Les terrasses",
+   "texte": "[curious] Sur une pente, l'eau et la terre glissent. Alors, dans plusieurs régions d'Asie, on a construit des terrasses : des champs plats, comme des marches, tenus par de petits murs.",
+   "image": "assets/images/geographie/cours-537.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 3.19,
-     "geste": "PresenterEcran"
+     "au": "marches",
+     "geste": "MontrerEnHaut"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.63,
-     "texte": "Aménager son milieu",
-     "x": 0.284,
+     "au": "glissent",
+     "texte": "La terre glisse",
+     "x": 0.323,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 2.89
+     "fin": 6.34
     },
     {
      "type": "badge",
-     "au": 3.19,
-     "texte": "Des terrasses sur les pentes",
-     "x": 0.195,
+     "au": "plats",
+     "texte": "Des champs plats",
+     "x": 0.313,
      "y": 0.872,
      "couleur": "#E8731A"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "et de l'eau apportée par l'irrigation.",
+   "clip": "scene-4",
+   "chapitre": "2 · L'irrigation",
+   "texte": "Là où il pleut trop peu, on irrigue. On apporte l'eau par des canaux, des tuyaux, ou un arrosage au goutte-à-goutte.",
    "image": "lecon-537-canal",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.218,
-     "geste": "PouceLeve"
+     "au": "apporte",
+     "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.218,
-     "texte": "L'irrigation apporte l'eau",
-     "x": 0.215,
+     "au": "irrigue",
+     "texte": "On irrigue",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 3.22
+    },
+    {
+     "type": "badge",
+     "au": "canaux",
+     "texte": "Des canaux",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-537-goutte-champ",
+    "au": "goutteagoutte"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les polders",
+   "texte": "Ailleurs, l'eau est de trop ! Aux Pays-Bas, on a asséché des terres basses, et on les protège par des digues : ce sont les polders.",
+   "image": "lecon-537-polder",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trop",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "digues",
+     "texte": "Des digues",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 6.42
+    },
+    {
+     "type": "badge",
+     "au": "polders",
+     "texte": "Les polders",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Avec prudence",
+   "texte": "[warmly] Tout cela demande beaucoup de travail et d'entretien. Et attention : trop pomper peut assécher une nappe, l'eau cachée sous le sol.",
+   "image": "lecon-231-riviere-nappe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "d'entretien",
+     "texte": "De l'entretien",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 4.98
+    },
+    {
+     "type": "badge",
+     "au": "nappe",
+     "texte": "Protéger la nappe",
+     "x": 0.304,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Pour cultiver, les humains aménagent leur milieu : des terrasses sur les pentes, et de l'eau apportée par l'irrigation. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.012,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.172,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-537-polder",
+       "texte": "Aménager son milieu",
+       "detail": "",
+       "au": 2.804
+      },
+      {
+       "image": "assets/images/geographie/cours-537.webp",
+       "texte": "Des terrasses sur les pentes",
+       "detail": "",
+       "au": 4.364
+      },
+      {
+       "image": "lecon-537-canal",
+       "texte": "L'irrigation apporte l'eau",
+       "detail": "",
+       "au": 6.858
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.012
     }
    ]
   }

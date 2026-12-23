@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 506",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on cherche qui est parent avec qui. C'est parti !",
+   "image": "assets/images/biologie/cours-506.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Classer et lire un arbre de parenté"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Qui est le plus proche parent de la souris : le merle ou le chat ? L'arbre nous le dit !",
    "image": "assets/images/biologie/cours-506.webp",
    "presenter": "PresenterADroite",
@@ -19,62 +40,174 @@
      "geste": "Reflechir"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Classer et lire un arbre de parenté"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Dans un arbre de parenté, chaque embranchement est un ancêtre commun.",
-   "image": "lecon-506-arbre",
-   "image2": {
-    "nom": "assets/images/biologie/cours-213.webp",
-    "au": 2.854
-   },
+   "clip": "scene-3",
+   "chapitre": "1 · Les points communs",
+   "texte": "[curious] Pour classer les êtres vivants, on cherche ce qu'ils partagent. La truite, le merle, la souris et le chat ont tous un squelette à l'intérieur du corps.",
+   "image": "lecon-506-attributs-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.914,
-     "geste": "PresenterEcran"
+     "au": "partagent",
+     "geste": "Compter"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.914,
-     "texte": "Embranchement = ancêtre commun",
-     "x": 0.176,
+     "au": "partagent",
+     "texte": "Les points communs",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.54
+    },
+    {
+     "type": "badge",
+     "au": "squelette",
+     "texte": "Un squelette interne",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · On compare",
+   "texte": "Le merle, la souris et le chat ont aussi quatre membres. Et la souris et le chat ont en plus des poils !",
+   "image": "lecon-506-attributs-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "poils",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "quatre",
+     "texte": "Quatre membres",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 4.98
+    },
+    {
+     "type": "badge",
+     "au": "poils",
+     "texte": "Des poils",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Lire l'arbre",
+   "texte": "Sur un arbre de parenté, les espèces sont au bout des branches. Les branches de la souris et du chat se rejoignent en dernier. La souris est donc plus proche parente du chat que du merle !",
+   "image": "lecon-506-arbre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "proche",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bout",
+     "texte": "Les espèces",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 5.22
+    },
+    {
+     "type": "badge",
+     "au": "rejoignent",
+     "texte": "Leur ancêtre commun",
+     "x": 0.284,
      "y": 0.872,
      "couleur": "#2B6CD4"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Plus il est récent, plus les espèces sont proches.",
-   "image": "lecon-506-arbre",
+   "clip": "scene-6",
+   "chapitre": "4 · Attention !",
+   "texte": "[warmly] Attention, la souris ne descend pas du chat ! Ils ont eu un ancêtre commun, disparu depuis très longtemps.",
+   "image": "lecon-212-reseau",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.126,
-     "geste": "Idee"
+     "au": "attention",
+     "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.646,
-     "texte": "Ancêtre récent = proches parents",
-     "x": 0.156,
+     "au": "descend",
+     "texte": "Souris et chat : cousins",
+     "x": 0.235,
      "y": 0.872,
-     "couleur": "#E8731A"
+     "couleur": "#E8731A",
+     "fin": 3.22
+    },
+    {
+     "type": "badge",
+     "au": "ancetre",
+     "texte": "Un ancêtre commun",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Dans un arbre de parenté, chaque embranchement est un ancêtre commun. Plus il est récent, plus les espèces sont proches. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.261,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.374,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-506-arbre",
+       "texte": "Embranchement = ancêtre commun",
+       "detail": "",
+       "au": 3.088
+      },
+      {
+       "image": "lecon-506-attributs-2",
+       "texte": "Ancêtre récent = proches parents",
+       "detail": "",
+       "au": 5.712
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.261
     }
    ]
   }

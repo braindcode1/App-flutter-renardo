@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 580",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à rouler sans tomber. C'est parti !",
+   "image": "assets/images/sport/cours-580.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Rouler, glisser, tenir l'équilibre"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Sur ma trottinette, j'ai trouvé un secret : si je regarde loin, je tiens mieux !",
    "image": "assets/images/sport/cours-580.webp",
    "presenter": "PresenterADroite",
@@ -19,76 +40,186 @@
      "geste": "Idee"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Rouler, glisser, tenir l'équilibre"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Je mets mon casque, je plie les genoux et je regarde loin devant.",
+   "clip": "scene-3",
+   "chapitre": "1 · Trois secrets",
+   "texte": "[curious] Trois secrets t'aident à garder l'équilibre. Un : plie un peu les genoux, comme des ressorts. Deux : regarde loin devant toi, pas tes pieds. Trois : garde un peu d'élan.",
    "image": "lecon-580-trottinette",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.618,
-     "geste": "MontrerEnHaut"
+     "au": "secrets",
+     "geste": "Compter"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.618,
-     "texte": "Mon casque",
-     "x": 0.372,
+     "au": "genoux",
+     "texte": "1. Je plie les genoux",
+     "x": 0.264,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 1.458
+     "fin": 5.94
     },
     {
      "type": "badge",
-     "au": 1.758,
-     "texte": "Genoux pliés",
-     "x": 0.353,
+     "au": "regarde",
+     "texte": "2. Je regarde loin",
+     "x": 0.294,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": 2.118
+     "fin": 9.753
     },
     {
      "type": "badge",
-     "au": 2.418,
-     "texte": "Je regarde loin",
-     "x": 0.323,
+     "au": "d'elan",
+     "texte": "3. Un peu d'élan",
+     "x": 0.313,
      "y": 0.872,
      "couleur": "#2F9E6E"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Et surtout, j'apprends à freiner !",
+   "clip": "scene-4",
+   "chapitre": "2 · Freiner",
+   "texte": "Avant d'aller vite, apprends à freiner : c'est le plus important !",
    "image": "lecon-580-frein",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.519,
+     "au": "important",
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.519,
-     "texte": "J'apprends à freiner",
-     "x": 0.274,
+     "au": "freiner",
+     "texte": "Freiner d'abord",
+     "x": 0.323,
      "y": 0.872,
      "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · L'équipement",
+   "texte": "Mets ton casque, bien attaché. À vélo, il est obligatoire avant douze ans. En trottinette et en rollers, il est très conseillé, avec des genouillères, des coudières et des gants.",
+   "image": "lecon-580-equipement",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "attache",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "casque",
+     "texte": "Un casque attaché",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 3.46
+    },
+    {
+     "type": "badge",
+     "au": "douze",
+     "texte": "Obligatoire avant 12 ans",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Où rouler ?",
+   "texte": "[warmly] Entraîne-toi dans un endroit plat, sans voitures. Sur le trottoir, roule doucement, et laisse passer les piétons.",
+   "image": "lecon-580-pietons",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pietons",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plat",
+     "texte": "Un endroit plat",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 5.34
+    },
+    {
+     "type": "badge",
+     "au": "pietons",
+     "texte": "Les piétons d'abord",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Je mets mon casque, je plie les genoux et je regarde loin devant. Et surtout, j'apprends à freiner ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.356,
+     "geste": "Hourra"
+    },
+    {
+     "au": 9.516,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-580-equipement",
+       "texte": "Mon casque",
+       "detail": "",
+       "au": 1.684
+      },
+      {
+       "image": "lecon-580-trottinette",
+       "texte": "Genoux pliés",
+       "detail": "",
+       "au": 2.825
+      },
+      {
+       "image": "lecon-580-frein",
+       "texte": "Je regarde loin",
+       "detail": "",
+       "au": 3.485
+      },
+      {
+       "image": "lecon-580-frein",
+       "texte": "J'apprends à freiner",
+       "detail": "",
+       "au": 6.347
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.356
     }
    ]
   }

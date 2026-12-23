@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 524",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle des inégalités dans le monde. C'est parti !",
+   "image": "assets/images/geographie/cours-524.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Riches et pauvres : les inégalités dans le monde"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Partout, on rit et on rêve. Mais tout le monde n'a pas les mêmes chances.",
    "image": "assets/images/geographie/cours-524.webp",
    "presenter": "PresenterADroite",
@@ -19,32 +40,98 @@
      "geste": "Reflechir"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Riches et pauvres : les inégalités dans le monde"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Une inégalité, c'est quand certains ont beaucoup plus que d'autres.",
+   "clip": "scene-3",
+   "chapitre": "1 · C'est quoi ?",
+   "texte": "[softly] Une inégalité, c'est quand certaines personnes ont beaucoup plus que d'autres : plus d'argent, de confort, de soins ou de choix.",
    "image": "lecon-524-paniers",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.137,
+     "au": "plus",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "d'argent",
+     "texte": "Plus d'argent",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.02
+    },
+    {
+     "type": "badge",
+     "au": "soins",
+     "texte": "Plus de soins",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Entre les pays",
+   "texte": "Dans certains pays, la plupart des gens mangent à leur faim et ont l'électricité. Dans d'autres, beaucoup de gens en manquent.",
+   "image": "lecon-524-electricite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "manquent",
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.357,
-     "texte": "Une inégalité",
+     "au": "l'electricite",
+     "texte": "Avec l'électricité",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 5.86
+    },
+    {
+     "type": "badge",
+     "au": "manquent",
+     "texte": "D'autres en manquent",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Dans un même pays",
+   "texte": "Il y a aussi des inégalités dans une même ville. Être pauvre n'est pas une faute. Cela peut venir d'une guerre, d'une sécheresse, d'une maladie ou du manque de travail.",
+   "image": "lecon-524-meme-pays",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "faute",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ville",
+     "texte": "Dans une même ville",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 3.74
+    },
+    {
+     "type": "badge",
+     "au": "faute",
+     "texte": "Pas une faute",
      "x": 0.343,
      "y": 0.872,
      "couleur": "#2B6CD4"
@@ -52,38 +139,81 @@
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Il y en a entre les pays, et aussi dans un même pays.",
-   "image": "assets/jeux/affiches/affiche-capitales.webp",
-   "image2": {
-    "nom": "lecon-524-meme-pays",
-    "au": 1.696
-   },
+   "clip": "scene-6",
+   "chapitre": "4 · On peut agir",
+   "texte": "[warmly] Pour réduire les inégalités, des États et des associations construisent des écoles, soignent et créent du travail. Et on parle de chacun avec respect.",
+   "image": "lecon-524-solidarite",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.616,
-     "geste": "Idee"
+     "au": "respect",
+     "geste": "Coeur"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.956,
-     "texte": "Entre les pays",
-     "x": 0.333,
+     "au": "construisent",
+     "texte": "Construire, soigner",
+     "x": 0.284,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": 2.116
+     "fin": 7.78
     },
     {
      "type": "badge",
-     "au": 2.416,
-     "texte": "Et dans un même pays",
-     "x": 0.274,
+     "au": "respect",
+     "texte": "Avec respect",
+     "x": 0.353,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Une inégalité, c'est quand certains ont beaucoup plus que d'autres. Il y en a entre les pays, et aussi dans un même pays. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.26,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.42,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-524-paniers",
+       "texte": "Une inégalité",
+       "detail": "",
+       "au": 1.517
+      },
+      {
+       "image": "lecon-524-electricite",
+       "texte": "Entre les pays",
+       "detail": "",
+       "au": 5.669
+      },
+      {
+       "image": "lecon-524-meme-pays",
+       "texte": "Et dans un même pays",
+       "detail": "",
+       "au": 7.129
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.26
     }
    ]
   }

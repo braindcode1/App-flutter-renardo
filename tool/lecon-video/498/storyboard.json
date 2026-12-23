@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 498",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre comment commence la vie des animaux. C'est parti !",
+   "image": "assets/images/biologie/cours-498.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Œuf ou ventre : de la fécondation à la naissance"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Un poussin dans un œuf, un poulain dans un ventre : leur vie commence pareil !",
    "image": "assets/images/biologie/cours-498.webp",
    "presenter": "PresenterADroite",
@@ -19,67 +40,180 @@
      "geste": "Surpris"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Œuf ou ventre : de la fécondation à la naissance"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "La fécondation, c'est l'union d'un ovule et d'un spermatozoïde.",
+   "clip": "scene-3",
+   "chapitre": "1 · La rencontre",
+   "texte": "[curious] Chez beaucoup d'animaux, il faut un mâle et une femelle. La femelle fabrique des ovules, et le mâle, des spermatozoïdes. Quand ils s'unissent, c'est la fécondation.",
    "image": "assets/images/biologie/cours-204.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.383,
+     "au": "s'unissent",
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.383,
-     "texte": "Fécondation : ovule + spermatozoïde",
-     "x": 0.126,
+     "au": "ovules",
+     "texte": "Femelle : ovules",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.66
+    },
+    {
+     "type": "badge",
+     "au": "spermatozoides",
+     "texte": "Mâle : spermatozoïdes",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · L'embryon",
+   "texte": "Il se forme alors une cellule-œuf, qui devient un embryon. Chez la poule et la jument, cela se passe dans le corps de la femelle. Chez la truite, cela se passe dans l'eau !",
+   "image": "lecon-498-truite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'eau",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "embryon",
+     "texte": "Un embryon",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 6.98
+    },
+    {
+     "type": "badge",
+     "au": "truite",
+     "texte": "La truite : dans l'eau",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Dans un œuf",
+   "texte": "La poule est ovipare. Son petit grandit dans l'œuf pondu. Il se nourrit de ses réserves, surtout du jaune de l'œuf.",
+   "image": "assets/jeux/affiches/affiche-cycle-poule.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jaune",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ovipare",
+     "texte": "Ovipare",
+     "x": 0.402,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 4.34
+    },
+    {
+     "type": "badge",
+     "au": "reserves",
+     "texte": "Il mange ses réserves",
+     "x": 0.264,
      "y": 0.872,
      "couleur": "#2B6CD4"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Ensuite, l'embryon grandit dans un œuf ou dans un ventre.",
-   "image": "assets/jeux/affiches/affiche-cycle-poule.webp",
+   "clip": "scene-6",
+   "chapitre": "4 · Dans un ventre",
+   "texte": "[warmly] La jument est vivipare. Son petit grandit dans son utérus. Le cordon ombilical lui apporte la nourriture et l'oxygène. Après environ onze mois, le poulain naît !",
+   "image": "lecon-498-poulain",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.933,
-     "geste": "PouceLeve"
+     "au": "nait",
+     "geste": "Coeur"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.893,
-     "texte": "L'embryon grandit",
-     "x": 0.304,
+     "au": "vivipare",
+     "texte": "Vivipare",
+     "x": 0.392,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": 1.793
+     "fin": 7.86
     },
     {
      "type": "badge",
-     "au": 2.093,
-     "texte": "Dans un œuf ou dans un ventre",
-     "x": 0.185,
+     "au": "onze",
+     "texte": "Environ 11 mois",
+     "x": 0.323,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! La fécondation, c'est l'union d'un ovule et d'un spermatozoïde. Ensuite, l'embryon grandit dans un œuf ou dans un ventre. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.796,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.776,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "assets/images/biologie/cours-204.webp",
+       "texte": "Fécondation",
+       "detail": "ovule + spermatozoïde",
+       "au": 2.61
+      },
+      {
+       "image": "lecon-498-truite",
+       "texte": "L'embryon grandit",
+       "detail": "",
+       "au": 5.829
+      },
+      {
+       "image": "assets/images/biologie/cours-498.webp",
+       "texte": "Dans un œuf ou dans un ventre",
+       "detail": "",
+       "au": 7.029
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.796
     }
    ]
   }

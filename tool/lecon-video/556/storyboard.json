@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 556",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre nos droits et nos libertés. C'est parti !",
+   "image": "assets/images/emc/cours-556.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Mes droits et mes libertés"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "En 1789, des mots ont changé la France. En 1948, d'autres mots ont parlé au monde entier !",
    "image": "assets/images/emc/cours-556.webp",
    "presenter": "PresenterADroite",
@@ -19,67 +40,180 @@
      "geste": "LeverLesBras"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Mes droits et mes libertés"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Nos droits et nos libertés sont écrits dans de grands textes.",
-   "image": "assets/jeux/affiches/affiche-doleances.webp",
+   "clip": "scene-3",
+   "chapitre": "1 · En 1789",
+   "texte": "[curious] Le vingt-six août mille sept cent quatre-vingt-neuf, pendant la Révolution, les députés adoptent la Déclaration des droits de l'homme et du citoyen. Elle dit que les hommes naissent « libres et égaux en droits ».",
+   "image": "lecon-556-declaration-1789",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.386,
+     "au": "adoptent",
      "geste": "Lire"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.346,
-     "texte": "Droits et libertés",
-     "x": 0.294,
+     "au": "vingtsix",
+     "texte": "26 août 1789",
+     "x": 0.353,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 2.086
+     "fin": 8.5
     },
     {
      "type": "badge",
-     "au": 2.386,
-     "texte": "Écrits dans de grands textes",
-     "x": 0.195,
+     "au": "libres",
+     "texte": "Libres et égaux",
+     "x": 0.323,
      "y": 0.872,
      "couleur": "#E8731A"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Ma liberté s'arrête quand elle fait du mal.",
-   "image": "assets/images/emc/cours-242.webp",
+   "clip": "scene-4",
+   "chapitre": "2 · En 1948",
+   "texte": "Le dix décembre mille neuf cent quarante-huit, l'ONU adopte à Paris la Déclaration universelle des droits de l'homme. Elle parle à tous les êtres humains, partout.",
+   "image": "lecon-556-monde",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.923,
+     "au": "partout",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dix",
+     "texte": "10 décembre 1948",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 8.22
+    },
+    {
+     "type": "badge",
+     "au": "partout",
+     "texte": "Pour tous, partout",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Des libertés, des droits",
+   "texte": "Parmi ces droits, il y a des libertés : penser, croire ou ne pas croire, s'exprimer, se déplacer, se réunir. Il y a aussi le droit à l'éducation, à la santé et à la sécurité.",
+   "image": "lecon-242-liberte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "libertes",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "penser",
+     "texte": "Penser, s'exprimer",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 8.46
+    },
+    {
+     "type": "badge",
+     "au": "l'education",
+     "texte": "Éducation, santé",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Une limite",
+   "texte": "[warmly] Tu es libre, mais tu ne peux pas faire de mal aux autres. C'est la loi qui fixe les limites, et les juges la font respecter.",
+   "image": "lecon-253-tribunal",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "limites",
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.643,
-     "texte": "Ma liberté a une limite",
+     "au": "loi",
+     "texte": "La loi fixe les limites",
      "x": 0.245,
      "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 4.74
+    },
+    {
+     "type": "badge",
+     "au": "juges",
+     "texte": "Les juges",
+     "x": 0.382,
+     "y": 0.872,
      "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Nos droits et nos libertés sont écrits dans de grands textes. Ma liberté s'arrête quand elle fait du mal. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.189,
+     "geste": "Hourra"
+    },
+    {
+     "au": 9.349,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-242-liberte",
+       "texte": "Droits et libertés",
+       "detail": "",
+       "au": 1.506
+      },
+      {
+       "image": "lecon-556-declaration-1789",
+       "texte": "Écrits dans de grands textes",
+       "detail": "",
+       "au": 3.546
+      },
+      {
+       "image": "assets/images/emc/cours-556.webp",
+       "texte": "Ma liberté a une limite",
+       "detail": "",
+       "au": 4.964
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.189
     }
    ]
   }

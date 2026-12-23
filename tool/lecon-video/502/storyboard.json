@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 502",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on suit le voyage du sang dans ton corps. C'est parti !",
+   "image": "assets/images/biologie/cours-502.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Le cœur et le sang au travail"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Boum, boum ! Mon cœur fait le facteur : il envoie des livraisons partout !",
    "image": "assets/images/biologie/cours-502.webp",
    "presenter": "PresenterADroite",
@@ -19,71 +40,180 @@
      "geste": "Coeur"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Le cœur et le sang au travail"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Le cœur pompe le sang.",
+   "clip": "scene-3",
+   "chapitre": "1 · Une pompe",
+   "texte": "[curious] Ton cœur est un muscle creux. Il pompe le sang jour et nuit, sans jamais s'arrêter !",
    "image": "lecon-342-pompe",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.67,
+     "au": "cur",
      "geste": "Coeur"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.67,
-     "texte": "Le cœur pompe le sang",
+     "au": "muscle",
+     "texte": "Un muscle creux",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.94
+    },
+    {
+     "type": "badge",
+     "au": "nuit",
+     "texte": "Jour et nuit",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les vaisseaux",
+   "texte": "Le sang circule dans des tuyaux : les vaisseaux. Les artères partent du cœur. Les veines y reviennent. Entre les deux, il y a les capillaires, plus fins qu'un cheveu !",
+   "image": "lecon-502-capillaires",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cheveu",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "arteres",
+     "texte": "Les artères partent",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 4.9
+    },
+    {
+     "type": "badge",
+     "au": "veines",
+     "texte": "Les veines reviennent",
      "x": 0.264,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Deux boucles",
+   "texte": "Le sang fait deux boucles. La petite va aux poumons : il y prend de l'oxygène. La grande va vers tous les organes. Il livre de l'oxygène et des nutriments, et repart avec du dioxyde de carbone.",
+   "image": "lecon-502-deux-boucles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "petite",
+     "texte": "Petite : les poumons",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 4.58
+    },
+    {
+     "type": "badge",
+     "au": "grande",
+     "texte": "Grande : les organes",
+     "x": 0.274,
      "y": 0.872,
      "couleur": "#2B6CD4"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Le sang apporte aux muscles de l'oxygène et des nutriments, puis il revient au cœur.",
-   "image": "lecon-208-sang",
-   "image2": {
-    "nom": "assets/images/sport/cours-342.webp",
-    "au": 3.675
-   },
+   "clip": "scene-6",
+   "chapitre": "4 · Pendant l'effort",
+   "texte": "[excited] Quand tu cours, tes muscles réclament plus d'oxygène. Alors, ton cœur bat plus vite, pour livrer plus de sang !",
+   "image": "lecon-338-course-longue",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 3.675,
-     "geste": "PouceLeve"
+     "au": "vite",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.555,
-     "texte": "Oxygène et nutriments",
+     "au": "muscles",
+     "texte": "Les muscles réclament",
      "x": 0.264,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": 3.375
+     "fin": 4.06
     },
     {
      "type": "badge",
-     "au": 3.675,
-     "texte": "Le sang revient au cœur",
-     "x": 0.245,
+     "au": "vite",
+     "texte": "Le cœur accélère",
+     "x": 0.313,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Le cœur pompe le sang. Le sang apporte aux muscles de l'oxygène et des nutriments, puis il revient au cœur. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.92,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.053,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-342-pompe",
+       "texte": "Le cœur pompe le sang",
+       "detail": "",
+       "au": 1.857
+      },
+      {
+       "image": "lecon-208-sang",
+       "texte": "Oxygène et nutriments",
+       "detail": "",
+       "au": 4.492
+      },
+      {
+       "image": "lecon-502-deux-boucles",
+       "texte": "Le sang revient au cœur",
+       "detail": "",
+       "au": 6.612
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.92
     }
    ]
   }

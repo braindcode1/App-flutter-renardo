@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 534",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on visite une très grande ville : une métropole. C'est parti !",
+   "image": "assets/images/geographie/cours-534.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Habiter une métropole"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Vue d'en haut, la grande ville ressemble à un puzzle. Chaque pièce a son rôle !",
    "image": "assets/images/geographie/cours-534.webp",
    "presenter": "PresenterADroite",
@@ -19,80 +40,181 @@
      "geste": "Idee"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Habiter une métropole"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Une métropole a un centre, des banlieues et des villages autour.",
+   "clip": "scene-3",
+   "chapitre": "1 · Elle attire",
+   "texte": "[curious] Une métropole est une très grande ville qui attire. On y trouve des sièges d'entreprises, des universités, de grands hôpitaux, des musées et un aéroport.",
    "image": "assets/jeux/affiches/affiche-metropole-batisseur.webp",
-   "image2": {
-    "nom": "assets/jeux/affiches/affiche-ville-campagne.webp",
-    "au": 1.994
-   },
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.154,
+     "au": "attire",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "metropole",
+     "texte": "Une métropole",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.58
+    },
+    {
+     "type": "badge",
+     "au": "universites",
+     "texte": "Elle attire",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le centre et la banlieue",
+   "texte": "Au centre, il y a des monuments, des commerces et des bureaux. Autour s'étend la banlieue, avec des immeubles, des maisons, des usines et des magasins.",
+   "image": "lecon-309-centre-ville",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "centre",
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.154,
-     "texte": "Un centre",
+     "au": "centre",
+     "texte": "Le centre",
      "x": 0.382,
      "y": 0.872,
-     "couleur": "#2B6CD4",
-     "fin": 1.694
+     "couleur": "#2F9E6E",
+     "fin": 4.26
     },
     {
      "type": "badge",
-     "au": 1.994,
-     "texte": "Des banlieues",
-     "x": 0.343,
+     "au": "banlieue",
+     "texte": "La banlieue",
+     "x": 0.363,
      "y": 0.872,
-     "couleur": "#E8731A",
-     "fin": 2.514
-    },
-    {
-     "type": "badge",
-     "au": 2.814,
-     "texte": "Des villages autour",
-     "x": 0.284,
-     "y": 0.872,
-     "couleur": "#2F9E6E"
+     "couleur": "#7A4FC9"
     }
-   ]
+   ],
+   "image2": {
+    "nom": "lecon-309-residentiel",
+    "au": "banlieue"
+   }
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Beaucoup d'habitants se déplacent pour travailler.",
-   "image": "lecon-309-transports",
+   "clip": "scene-5",
+   "chapitre": "3 · Plus loin",
+   "texte": "Plus loin, il y a l'espace périurbain : des villages où habitent des gens qui travaillent en ville.",
+   "image": "lecon-534-couronnes",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.665,
-     "geste": "PouceLeve"
+     "au": "loin",
+     "geste": "MontrerEnHaut"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.065,
-     "texte": "Des trajets pour travailler",
-     "x": 0.205,
+     "au": "periurbain",
+     "texte": "L'espace périurbain",
+     "x": 0.284,
      "y": 0.872,
-     "couleur": "#7A4FC9"
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Chaque jour",
+   "texte": "[warmly] Chaque jour, des milliers de personnes font l'aller-retour : ce sont les migrations pendulaires. Il y a beaucoup de choix en ville, mais le logement est cher et les trajets sont souvent longs.",
+   "image": "lecon-534-pendulaires",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cher",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pendulaires",
+     "texte": "Migrations pendulaires",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.5
+    },
+    {
+     "type": "badge",
+     "au": "cher",
+     "texte": "Un logement cher",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Une métropole a un centre, des banlieues et des villages autour. Beaucoup d'habitants se déplacent pour travailler. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.737,
+     "geste": "Hourra"
+    },
+    {
+     "au": 9.897,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-309-centre-ville",
+       "texte": "Un centre",
+       "detail": "",
+       "au": 2.314
+      },
+      {
+       "image": "lecon-309-residentiel",
+       "texte": "Des banlieues",
+       "detail": "",
+       "au": 3.154
+      },
+      {
+       "image": "lecon-303-village",
+       "texte": "Des villages autour",
+       "detail": "",
+       "au": 3.974
+      },
+      {
+       "image": "lecon-534-pendulaires",
+       "texte": "Des trajets pour travailler",
+       "detail": "",
+       "au": 6.013
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.737
     }
    ]
   }

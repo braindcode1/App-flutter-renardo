@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 510",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre des microbes très utiles. C'est parti !",
+   "image": "assets/images/biologie/cours-510.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Pain et yaourt : des microbes utiles"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Dans le pain et le yaourt, de minuscules cuisiniers ont travaillé. Merci, les microbes !",
    "image": "assets/images/biologie/cours-510.webp",
    "presenter": "PresenterADroite",
@@ -19,71 +40,184 @@
      "geste": "Coeur"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Pain et yaourt : des microbes utiles"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Les levures font gonfler le pain.",
+   "clip": "scene-3",
+   "chapitre": "1 · La fermentation",
+   "texte": "[curious] Certains microbes transforment les sucres d'un aliment, sans avoir besoin d'air. On appelle cela la fermentation.",
    "image": "assets/images/biologie/cours-215.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.901,
+     "au": "microbes",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sucres",
+     "texte": "Ils changent les sucres",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.14
+    },
+    {
+     "type": "badge",
+     "au": "fermentation",
+     "texte": "La fermentation",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le pain",
+   "texte": "Dans la pâte à pain, des levures rejettent un gaz. Les bulles restent coincées, et la pâte gonfle ! À la cuisson, les levures meurent, mais les trous restent dans la mie.",
+   "image": "lecon-510-pate",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gonfle",
      "geste": "Surpris"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.361,
-     "texte": "Levures : le pain gonfle",
-     "x": 0.235,
+     "au": "gonfle",
+     "texte": "La pâte gonfle",
+     "x": 0.333,
      "y": 0.872,
-     "couleur": "#2B6CD4"
+     "couleur": "#2F9E6E",
+     "fin": 7.82
+    },
+    {
+     "type": "badge",
+     "au": "trous",
+     "texte": "Des trous dans la mie",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
     }
-   ]
+   ],
+   "image2": {
+    "nom": "lecon-510-mie",
+    "au": "cuisson"
+   }
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Des bactéries changent le lait en yaourt. Cela s'appelle la fermentation.",
+   "clip": "scene-5",
+   "chapitre": "3 · Le yaourt",
+   "texte": "Dans le yaourt, des bactéries changent le sucre du lait en acide. Le lait devient acide et s'épaissit. Et l'aliment se conserve plus longtemps.",
    "image": "lecon-389-laitage",
-   "image2": {
-    "nom": "assets/images/biologie/cours-510.webp",
-    "au": 2.385
-   },
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 3.125,
+     "au": "s'epaissit",
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.345,
-     "texte": "Bactéries : le lait devient yaourt",
-     "x": 0.136,
+     "au": "acide",
+     "texte": "Le lait devient acide",
+     "x": 0.264,
      "y": 0.872,
-     "couleur": "#E8731A",
-     "fin": 2.825
+     "couleur": "#E0393E",
+     "fin": 4.9
     },
     {
      "type": "badge",
-     "au": 3.125,
-     "texte": "La fermentation",
-     "x": 0.323,
+     "au": "s'epaissit",
+     "texte": "Il s'épaissit",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Au frais",
+   "texte": "[warmly] Le froid ralentit les microbes. Voilà pourquoi on garde le yaourt au réfrigérateur !",
+   "image": "lecon-510-refrigerateur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "froid",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "froid",
+     "texte": "Le froid ralentit",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.3
+    },
+    {
+     "type": "badge",
+     "au": "refrigerateur",
+     "texte": "Au réfrigérateur",
+     "x": 0.313,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Les levures font gonfler le pain. Des bactéries changent le lait en yaourt. Cela s'appelle la fermentation. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.751,
+     "geste": "Hourra"
+    },
+    {
+     "au": 9.731,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-510-pate",
+       "texte": "Levures",
+       "detail": "le pain gonfle",
+       "au": 1.588
+      },
+      {
+       "image": "lecon-389-laitage",
+       "texte": "Bactéries",
+       "detail": "le lait devient yaourt",
+       "au": 3.583
+      },
+      {
+       "image": "assets/images/biologie/cours-215.webp",
+       "texte": "La fermentation",
+       "detail": "",
+       "au": 6.363
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.751
     }
    ]
   }

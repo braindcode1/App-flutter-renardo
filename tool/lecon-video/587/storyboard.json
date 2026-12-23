@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 587",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on crée des figures à plusieurs. C'est parti !",
+   "image": "assets/images/sport/cours-587.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Créer un enchaînement"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Un départ, trois figures, une fin… et on tient tous ensemble sans bouger !",
    "image": "assets/images/sport/cours-587.webp",
    "presenter": "PresenterADroite",
@@ -19,85 +40,208 @@
      "geste": "LeverLesBras"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Créer un enchaînement"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Porteur, voltigeur ou pareur, chacun a un rôle.",
-   "image": "lecon-587-porteur",
+   "clip": "scene-3",
+   "chapitre": "1 · Trois rôles",
+   "texte": "[curious] Le porteur est en bas : il est solide et bien placé. Le voltigeur monte ou s'appuie : il est léger et précis. Le pareur se tient tout près, pour protéger.",
+   "image": "lecon-587-porteur-bassin-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 3.246,
+     "au": "porteur",
      "geste": "Compter"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.246,
-     "texte": "Porteur",
-     "x": 0.402,
+     "au": "porteur",
+     "texte": "Le porteur",
+     "x": 0.372,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 0.706
+     "fin": 3.26
     },
     {
      "type": "badge",
-     "au": 1.006,
-     "texte": "Voltigeur",
-     "x": 0.382,
+     "au": "voltigeur",
+     "texte": "Le voltigeur",
+     "x": 0.353,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": 1.506
+     "fin": 7.22
     },
     {
      "type": "badge",
-     "au": 1.806,
-     "texte": "Pareur",
-     "x": 0.412,
+     "au": "pareur",
+     "texte": "Le pareur",
+     "x": 0.382,
      "y": 0.872,
      "couleur": "#2F9E6E"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "On construit la figure doucement, et si quelqu'un dit stop, on arrête.",
+   "clip": "scene-4",
+   "chapitre": "2 · L'enchaînement",
+   "texte": "Un enchaînement a un début immobile, des figures, et des liaisons : une marche, un tour, une roulade. Et une fin, tenue trois secondes !",
+   "image": "lecon-587-contrepoids",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "secondes",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "liaisons",
+     "texte": "Des liaisons",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#7A4FC9",
+     "fin": 7.54
+    },
+    {
+     "type": "badge",
+     "au": "trois",
+     "texte": "3 secondes",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-587-fin-tenue",
+    "au": "fin"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Surprendre",
+   "texte": "[excited] Pour surprendre le public, on change les hauteurs, les directions et les vitesses.",
+   "image": "assets/images/sport/cours-587.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "surprendre",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "hauteurs",
+     "texte": "Les hauteurs",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.46
+    },
+    {
+     "type": "badge",
+     "au": "vitesses",
+     "texte": "Les vitesses",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · La sécurité",
+   "texte": "[warmly] La règle d'or, c'est la sécurité : un adulte formé et des tapis. On s'appuie sur les parties solides, jamais sur le cou, ni au milieu du dos.",
    "image": "lecon-339-securite",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.605,
+     "au": "jamais",
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.965,
-     "texte": "On construit doucement",
-     "x": 0.254,
+     "au": "adulte",
+     "texte": "Un adulte formé",
+     "x": 0.323,
      "y": 0.872,
-     "couleur": "#7A4FC9",
-     "fin": 2.305
+     "couleur": "#2F9E6E",
+     "fin": 3.58
     },
     {
      "type": "badge",
-     "au": 2.605,
-     "texte": "« Stop » ? On arrête",
-     "x": 0.274,
+     "au": "tapis",
+     "texte": "Des tapis",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#7A4FC9",
+     "fin": 6.18
+    },
+    {
+     "type": "badge",
+     "au": "jamais",
+     "texte": "Jamais le cou ni le dos",
+     "x": 0.245,
      "y": 0.872,
      "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Porteur, voltigeur ou pareur, chacun a un rôle. On construit la figure doucement, et si quelqu'un dit stop, on arrête. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 9.357,
+     "geste": "Hourra"
+    },
+    {
+     "au": 11.49,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-587-porteur-bassin-2",
+       "texte": "Porteur",
+       "detail": "",
+       "au": 1.433
+      },
+      {
+       "image": "lecon-587-contrepoids",
+       "texte": "Voltigeur",
+       "detail": "",
+       "au": 2.192
+      },
+      {
+       "image": "lecon-339-securite",
+       "texte": "Pareur",
+       "detail": "",
+       "au": 2.993
+      },
+      {
+       "image": "lecon-339-securite",
+       "texte": "On construit doucement",
+       "detail": "",
+       "au": 5.992
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 9.357
     }
    ]
   }

@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 563",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à réagir face au cyberharcèlement. C'est parti !",
+   "image": "assets/images/emc/cours-563.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Cyberharcèlement : réagir et appeler le 3018"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Un message méchant ? Je ne reste pas seul. Il y a toujours quelqu'un pour aider.",
    "image": "assets/images/emc/cours-563.webp",
    "presenter": "PresenterADroite",
@@ -19,70 +40,195 @@
      "geste": "Coeur"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Cyberharcèlement : réagir et appeler le 3018"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Face au cyberharcèlement, je ne réponds pas, je garde les preuves et j'en parle à un adulte, ou au trente dix-huit.",
-   "image": "lecon-250-ecran",
-   "image2": {
-    "nom": "lecon-255-adulte-aide",
-    "au": 4.423
-   },
+   "clip": "scene-3",
+   "chapitre": "1 · C'est quoi ?",
+   "texte": "[softly] Le cyberharcèlement, ce sont des attaques répétées en ligne : des insultes, des moqueries, des rumeurs. Même un seul message par personne, si beaucoup de gens en envoient, c'est du harcèlement.",
+   "image": "lecon-250-moqueries",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.863,
-     "geste": "LeverLaMain"
+     "au": "insultes",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "repetees",
+     "texte": "Des attaques répétées",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.78
     },
     {
-     "au": 4.423,
+     "type": "badge",
+     "au": "seul",
+     "texte": "Même un seul message",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Que faire ?",
+   "texte": "La loi le punit, et la victime n'est jamais coupable. Tu peux garder les preuves avec des captures d'écran. Puis on bloque le compte, et on le signale.",
+   "image": "lecon-563-preuves",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
      "geste": "Coeur"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.863,
-     "texte": "Je ne réponds pas",
-     "x": 0.304,
-     "y": 0.872,
-     "couleur": "#2B6CD4",
-     "fin": 2.503
-    },
-    {
-     "type": "badge",
-     "au": 2.803,
-     "texte": "Je garde les preuves",
-     "x": 0.274,
-     "y": 0.872,
-     "couleur": "#E8731A",
-     "fin": 3.703
-    },
-    {
-     "type": "badge",
-     "au": 4.003,
-     "texte": "J'en parle à un adulte",
-     "x": 0.254,
+     "au": "loi",
+     "texte": "La loi le punit",
+     "x": 0.323,
      "y": 0.872,
      "couleur": "#2F9E6E",
-     "fin": 5.123
+     "fin": 5.62
     },
     {
      "type": "badge",
-     "au": 5.423,
-     "texte": "Ou j'appelle le 3018",
-     "x": 0.274,
+     "au": "bloque",
+     "texte": "Je bloque, je signale",
+     "x": 0.264,
      "y": 0.872,
      "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le 3018",
+   "texte": "[warmly] Tu peux appeler le trente dix-huit. C'est gratuit, anonyme et confidentiel, tous les jours, de neuf heures à vingt-trois heures. Des professionnels écoutent et aident.",
+   "image": "lecon-563-ecoute",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gratuit",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "3018",
+     "texte": "Le 3018",
+     "x": 0.402,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 1.7
+    },
+    {
+     "type": "badge",
+     "au": "gratuit",
+     "texte": "Gratuit et anonyme",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.9
+    },
+    {
+     "type": "badge",
+     "au": "neuf",
+     "texte": "De 9 h à 23 h",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Si tu es témoin",
+   "texte": "Si tu es témoin, ne partage pas. Soutiens la victime et préviens un adulte. En cas de danger immédiat, on appelle le dix-sept.",
+   "image": "lecon-250-temoin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "partage",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "partage",
+     "texte": "Je ne partage pas",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 6.66
+    },
+    {
+     "type": "badge",
+     "au": "dixsept",
+     "texte": "Danger : le 17",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Face au cyberharcèlement, je ne réponds pas, je garde les preuves et j'en parle à un adulte, ou au trente dix-huit. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.869,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.029,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-563-preuves",
+       "texte": "Je ne réponds pas",
+       "detail": "",
+       "au": 3.103
+      },
+      {
+       "image": "lecon-238-confiance",
+       "texte": "Je garde les preuves",
+       "detail": "",
+       "au": 4.043
+      },
+      {
+       "image": "lecon-563-ecoute",
+       "texte": "J'en parle à un adulte",
+       "detail": "",
+       "au": 5.243
+      },
+      {
+       "image": "lecon-563-ecoute",
+       "texte": "Ou j'appelle le 3018",
+       "detail": "",
+       "au": 6.663
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.869
     }
    ]
   }

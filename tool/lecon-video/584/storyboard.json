@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 584",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à être arbitre. C'est parti !",
+   "image": "assets/images/sport/cours-584.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Arbitrer"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Un sifflet, un regard juste et une voix calme : aujourd'hui, l'arbitre, c'est moi !",
    "image": "assets/images/sport/cours-584.webp",
    "presenter": "PresenterADroite",
@@ -19,76 +40,195 @@
      "geste": "PouceLeve"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Arbitrer"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "L'arbitre connaît les règles, regarde bien et reste juste.",
-   "image": "lecon-341-arbitre",
+   "clip": "scene-3",
+   "chapitre": "1 · Pourquoi un arbitre ?",
+   "texte": "[curious] Sans arbitre, un match peut vite devenir une dispute ! L'arbitre observe le jeu et prend des décisions.",
+   "image": "assets/images/sport/cours-584.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.227,
-     "geste": "Lire"
+     "au": "dispute",
+     "geste": "Surpris"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.227,
-     "texte": "Il connaît les règles",
-     "x": 0.264,
+     "au": "dispute",
+     "texte": "Sans arbitre : la dispute",
+     "x": 0.225,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 1.587
+     "fin": 5.113
     },
     {
      "type": "badge",
-     "au": 1.887,
-     "texte": "Il regarde bien",
-     "x": 0.323,
+     "au": "decisions",
+     "texte": "Il décide",
+     "x": 0.382,
      "y": 0.872,
-     "couleur": "#E8731A",
-     "fin": 2.867
-    },
-    {
-     "type": "badge",
-     "au": 3.167,
-     "texte": "Il reste juste",
-     "x": 0.333,
-     "y": 0.872,
-     "couleur": "#2F9E6E"
+     "couleur": "#E8731A"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Les joueurs respectent ses décisions.",
-   "image": "lecon-341-fair-play",
+   "clip": "scene-4",
+   "chapitre": "2 · Trois qualités",
+   "texte": "Il est impartial : il siffle de la même façon pour les deux équipes, même si son meilleur ami joue. Il est attentif : il se déplace pour bien voir. Et il est clair : il fait un geste et il explique.",
+   "image": "lecon-584-geste",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.726,
-     "geste": "Applaudir"
+     "au": "impartial",
+     "geste": "Compter"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.726,
-     "texte": "On respecte ses décisions",
-     "x": 0.225,
+     "au": "impartial",
+     "texte": "Impartial",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 5.78
+    },
+    {
+     "type": "badge",
+     "au": "attentif",
+     "texte": "Attentif",
+     "x": 0.392,
+     "y": 0.872,
+     "couleur": "#7A4FC9",
+     "fin": 9.74
+    },
+    {
+     "type": "badge",
+     "au": "clair",
+     "texte": "Clair",
+     "x": 0.422,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · La sécurité",
+   "texte": "Il veille aussi à la sécurité. Si quelqu'un est blessé, il arrête le jeu.",
+   "image": "lecon-584-blesse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "arrete",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "securite",
+     "texte": "La sécurité",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.98
+    },
+    {
+     "type": "badge",
+     "au": "arrete",
+     "texte": "Il arrête le jeu",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · On peut se tromper",
+   "texte": "[warmly] Un arbitre peut se tromper, comme un joueur peut rater un but. Et arbitrer aide à mieux jouer : on comprend enfin à quoi sert chaque règle !",
+   "image": "lecon-341-fair-play",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "comprend",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tromper",
+     "texte": "Il peut se tromper",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 4.553
+    },
+    {
+     "type": "badge",
+     "au": "mieux",
+     "texte": "On joue mieux",
+     "x": 0.343,
      "y": 0.872,
      "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! L'arbitre connaît les règles, regarde bien et reste juste. Les joueurs respectent ses décisions. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.92,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.08,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "assets/images/sport/cours-584.webp",
+       "texte": "Il connaît les règles",
+       "detail": "",
+       "au": 2.387
+      },
+      {
+       "image": "lecon-341-arbitre",
+       "texte": "Il regarde bien",
+       "detail": "",
+       "au": 3.047
+      },
+      {
+       "image": "lecon-584-geste",
+       "texte": "Il reste juste",
+       "detail": "",
+       "au": 4.327
+      },
+      {
+       "image": "lecon-341-fair-play",
+       "texte": "On respecte ses décisions",
+       "detail": "",
+       "au": 5.909
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.92
     }
    ]
   }

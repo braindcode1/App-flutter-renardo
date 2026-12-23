@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 528",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on voyage dans la France des outre-mer. C'est parti !",
+   "image": "assets/images/geographie/cours-528.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "La France des outre-mer"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Un bout de France en Amérique, un autre dans l'océan Indien : je sors ma valise !",
    "image": "assets/images/geographie/cours-528.webp",
    "presenter": "PresenterADroite",
@@ -19,70 +40,190 @@
      "geste": "LeverLesBras"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "La France des outre-mer"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Les outre-mer sont des territoires français loin de l'Europe : en Amérique, dans l'océan Indien et le Pacifique.",
+   "clip": "scene-3",
+   "chapitre": "1 · En Amérique",
+   "texte": "[curious] En Amérique, il y a la Guadeloupe et la Martinique, des îles des Antilles. Il y a aussi la Guyane, couverte d'une immense forêt.",
    "image": "lecon-315-outre-mer",
-   "image2": {
-    "nom": "assets/jeux/affiches/affiche-globe.webp",
-    "au": 3.34
-   },
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.16,
-     "geste": "Idee"
-    },
-    {
-     "au": 5.24,
-     "geste": "PouceLeve"
+     "au": "foret",
+     "geste": "Surpris"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.16,
-     "texte": "Des territoires français",
-     "x": 0.235,
+     "au": "guadeloupe",
+     "texte": "Des îles",
+     "x": 0.392,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 3.04
+     "fin": 4.5
     },
     {
      "type": "badge",
-     "au": 3.34,
-     "texte": "En Amérique",
-     "x": 0.363,
+     "au": "guyane",
+     "texte": "La Guyane",
+     "x": 0.382,
      "y": 0.872,
-     "couleur": "#E8731A",
-     "fin": 4.24
-    },
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-528-guyane",
+    "au": "guyane"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Dans l'océan Indien",
+   "texte": "Dans l'océan Indien, on trouve La Réunion, avec son volcan très actif. On y trouve aussi une autre île : Mayotte.",
+   "image": "lecon-528-volcan",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "volcan",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
     {
      "type": "badge",
-     "au": 4.54,
-     "texte": "Dans l'océan Indien",
-     "x": 0.284,
+     "au": "reunion",
+     "texte": "La Réunion",
+     "x": 0.372,
      "y": 0.872,
      "couleur": "#2F9E6E",
-     "fin": 4.94
+     "fin": 5.94
     },
     {
      "type": "badge",
-     "au": 5.24,
-     "texte": "Dans le Pacifique",
-     "x": 0.304,
+     "au": "mayotte",
+     "texte": "Mayotte",
+     "x": 0.402,
      "y": 0.872,
      "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Dans le Pacifique",
+   "texte": "Dans le Pacifique, il y a la Polynésie française, la Nouvelle-Calédonie, et Wallis-et-Futuna. C'est très loin de l'Europe !",
+   "image": "lecon-528-lagon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "loin",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "polynesie",
+     "texte": "La Polynésie",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 5.86
+    },
+    {
+     "type": "badge",
+     "au": "loin",
+     "texte": "Très loin !",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Vivre là-bas",
+   "texte": "[warmly] Plus de deux millions et demi de personnes y vivent. On y parle français, et beaucoup d'autres langues : les créoles, le tahitien, les langues kanak.",
+   "image": "assets/images/geographie/cours-528.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "langues",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "millions",
+     "texte": "2,5 millions d'habitants",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 4.1
+    },
+    {
+     "type": "badge",
+     "au": "langues",
+     "texte": "Beaucoup de langues",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Les outre-mer sont des territoires français loin de l'Europe : en Amérique, dans l'océan Indien et le Pacifique. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.793,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.006,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-315-outre-mer",
+       "texte": "Des territoires français",
+       "detail": "",
+       "au": 2.466
+      },
+      {
+       "image": "lecon-528-guyane",
+       "texte": "En Amérique",
+       "detail": "",
+       "au": 4.646
+      },
+      {
+       "image": "lecon-528-volcan",
+       "texte": "Dans l'océan Indien",
+       "detail": "",
+       "au": 5.847
+      },
+      {
+       "image": "lecon-528-lagon",
+       "texte": "Dans le Pacifique",
+       "detail": "",
+       "au": 6.546
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.793
     }
    ]
   }

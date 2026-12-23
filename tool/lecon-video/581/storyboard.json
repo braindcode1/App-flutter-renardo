@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 581",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à attaquer et à défendre. C'est parti !",
+   "image": "assets/images/sport/cours-581.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Attaquer et défendre"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "J'ai le ballon : j'attaque ! Oups, je l'ai perdu : je défends ! Vite, on change !",
    "image": "assets/images/sport/cours-581.webp",
    "presenter": "PresenterADroite",
@@ -19,67 +40,180 @@
      "geste": "Surpris"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Attaquer et défendre"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Mon équipe a le ballon : j'attaque et je me démarque.",
-   "image": "lecon-341-passes",
+   "clip": "scene-3",
+   "chapitre": "1 · Qui a le ballon ?",
+   "texte": "[curious] Tout dépend d'une question : qui a le ballon ? Si c'est ton équipe, tu es attaquant, même si le ballon n'est pas dans tes mains !",
+   "image": "assets/images/sport/cours-581.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.436,
+     "au": "attaquant",
      "geste": "LeverLesBras"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.436,
-     "texte": "On a le ballon : j'attaque",
-     "x": 0.215,
+     "au": "ballon",
+     "texte": "Qui a le ballon ?",
+     "x": 0.304,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 2.076
+     "fin": 3.58
     },
     {
      "type": "badge",
-     "au": 2.376,
-     "texte": "Je me démarque",
-     "x": 0.333,
+     "au": "attaquant",
+     "texte": "Attaquant",
+     "x": 0.382,
      "y": 0.872,
      "couleur": "#E8731A"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "L'autre équipe l'a pris : je défends tout de suite !",
-   "image": "assets/images/sport/cours-341.webp",
+   "clip": "scene-4",
+   "chapitre": "2 · Je me démarque",
+   "texte": "Sans ballon, tu peux beaucoup aider : tu te démarques. Tu vas dans un espace libre, où l'on peut te faire une passe.",
+   "image": "lecon-581-demarque",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.598,
+     "au": "libre",
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.598,
-     "texte": "Ballon perdu : je défends",
-     "x": 0.225,
+     "au": "demarques",
+     "texte": "Je me démarque",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 3.86
+    },
+    {
+     "type": "badge",
+     "au": "libre",
+     "texte": "Un espace libre",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Je défends",
+   "texte": "Si l'autre équipe a le ballon, tu es défenseur. Tu te places entre l'attaquant et la cible, sans pousser ni tenir.",
+   "image": "lecon-581-defense",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "places",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "defenseur",
+     "texte": "Défenseur",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 4.94
+    },
+    {
+     "type": "badge",
+     "au": "pousser",
+     "texte": "Sans pousser ni tenir",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · On change vite",
+   "texte": "[excited] Le moment clé, c'est le changement ! Le ballon est perdu ? Tout le monde défend aussitôt. Et une bonne équipe parle : « Je suis libre ! »",
+   "image": "lecon-341-equipe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "aussitot",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "changement",
+     "texte": "Le changement",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 5.58
+    },
+    {
+     "type": "badge",
+     "au": "parle",
+     "texte": "On se parle",
+     "x": 0.363,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Mon équipe a le ballon : j'attaque et je me démarque. L'autre équipe l'a pris : je défends tout de suite ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.53,
+     "geste": "Hourra"
+    },
+    {
+     "au": 9.743,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "assets/images/sport/cours-581.webp",
+       "texte": "On a le ballon",
+       "detail": "j'attaque",
+       "au": 2.636
+      },
+      {
+       "image": "lecon-581-demarque",
+       "texte": "Je me démarque",
+       "detail": "",
+       "au": 3.576
+      },
+      {
+       "image": "lecon-581-defense",
+       "texte": "Ballon perdu",
+       "detail": "je défends",
+       "au": 5.959
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.53
     }
    ]
   }

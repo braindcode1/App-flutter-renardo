@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 504",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on prépare un vrai projet pour aider la nature. C'est parti !",
+   "image": "assets/images/biologie/cours-504.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Agir pour la biodiversité"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Moi, j'ai un plan pour aider les petites bêtes : observer d'abord, agir ensuite !",
    "image": "assets/images/biologie/cours-504.webp",
    "presenter": "PresenterADroite",
@@ -19,80 +40,186 @@
      "geste": "Idee"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Agir pour la biodiversité"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Pour aider la nature, j'observe, je choisis une action,",
+   "clip": "scene-3",
+   "chapitre": "1 · J'observe",
+   "texte": "[curious] D'abord, on observe. Choisis un lieu : un coin de jardin, de cour, ou même un balcon. Note les plantes et les animaux que tu vois.",
    "image": "assets/images/biologie/cours-201.webp",
-   "image2": {
-    "nom": "assets/images/emc/cours-251.webp",
-    "au": 2.288
-   },
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.368,
-     "geste": "Reflechir"
+     "au": "note",
+     "geste": "Lire"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.368,
-     "texte": "1. J'observe",
-     "x": 0.353,
+     "au": "observe",
+     "texte": "J'observe",
+     "x": 0.382,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 1.988
+     "fin": 5.94
     },
     {
      "type": "badge",
-     "au": 2.288,
-     "texte": "2. Je choisis une action",
-     "x": 0.235,
+     "au": "note",
+     "texte": "Je note tout",
+     "x": 0.353,
      "y": 0.872,
      "couleur": "#E8731A"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "je demande l'accord, puis je compare avant et après.",
-   "image": "lecon-504-accord",
+   "clip": "scene-4",
+   "chapitre": "2 · Je choisis",
+   "texte": "Ensuite, on choisit une action adaptée. Peu de fleurs ? On sème des fleurs de la région. Peu d'abris ? On laisse un tas de bois et de feuilles mortes.",
+   "image": "lecon-504-tas-de-bois",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.616,
-     "geste": "PouceLeve"
+     "au": "bois",
+     "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.216,
-     "texte": "3. Je demande l'accord",
-     "x": 0.254,
+     "au": "seme",
+     "texte": "Semer des fleurs",
+     "x": 0.313,
      "y": 0.872,
      "couleur": "#2F9E6E",
-     "fin": 1.316
+     "fin": 6.82
     },
     {
      "type": "badge",
-     "au": 1.616,
-     "texte": "4. Je compare",
-     "x": 0.343,
+     "au": "bois",
+     "texte": "Un tas de bois",
+     "x": 0.333,
      "y": 0.872,
      "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Je demande",
+   "texte": "[warmly] Avant d'agir, on demande l'accord du propriétaire ou de l'école. Puis on se partage le travail : à plusieurs, c'est plus facile !",
+   "image": "lecon-504-accord",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demande",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'accord",
+     "texte": "Je demande l'accord",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 4.06
+    },
+    {
+     "type": "badge",
+     "au": "partage",
+     "texte": "On se partage le travail",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Je compare",
+   "texte": "Enfin, on compte de nouveau, au même endroit et de la même façon. Y a-t-il plus d'animaux ? Si rien ne change, on cherche pourquoi, et on améliore !",
+   "image": "lecon-504-comptage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compte",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "compte",
+     "texte": "Je compte de nouveau",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 7.7
+    },
+    {
+     "type": "badge",
+     "au": "ameliore",
+     "texte": "J'améliore",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Pour aider la nature, j'observe, je choisis une action, je demande l'accord, puis je compare avant et après. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.235,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.395,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "assets/images/biologie/cours-201.webp",
+       "texte": "1. J'observe",
+       "detail": "",
+       "au": 2.608
+      },
+      {
+       "image": "lecon-504-tas-de-bois",
+       "texte": "2. Je choisis une action",
+       "detail": "",
+       "au": 3.528
+      },
+      {
+       "image": "lecon-504-accord",
+       "texte": "3. Je demande l'accord",
+       "detail": "",
+       "au": 4.8
+      },
+      {
+       "image": "lecon-504-comptage",
+       "texte": "4. Je compare",
+       "detail": "",
+       "au": 6.2
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.235
     }
    ]
   }

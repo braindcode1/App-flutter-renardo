@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 501",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre de quoi ton corps a besoin pour manger juste. C'est parti !",
+   "image": "assets/images/biologie/cours-501.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Manger selon ses besoins"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Un jour de match et un jour de lecture, mon ventre ne réclame pas la même chose !",
    "image": "assets/images/biologie/cours-501.webp",
    "presenter": "PresenterADroite",
@@ -19,75 +40,184 @@
      "geste": "Rire"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Manger selon ses besoins"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Mon corps a besoin d'énergie pour grandir, bouger et même dormir.",
-   "image": "assets/images/sport/cours-342.webp",
-   "image2": {
-    "nom": "assets/images/sport/cours-346.webp",
-    "au": 2.279
-   },
+   "clip": "scene-3",
+   "chapitre": "1 · De l'énergie",
+   "texte": "[curious] Ton corps dépense de l'énergie tout le temps, même quand tu dors ! Ton cœur bat, tu respires, tu restes au chaud. Cette énergie vient des aliments.",
+   "image": "lecon-211-sommeil",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.799,
+     "au": "dors",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dors",
+     "texte": "Même quand tu dors",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.22
+    },
+    {
+     "type": "badge",
+     "au": "aliments",
+     "texte": "L'énergie des aliments",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Des besoins différents",
+   "texte": "Les besoins changent d'une personne à l'autre. Ils dépendent de l'âge, de la taille et de l'activité. Un jour de sport, on boit davantage d'eau et on a souvent plus faim.",
+   "image": "lecon-501-sportifs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "faim",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'age",
+     "texte": "L'âge et la taille",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 5.46
+    },
+    {
+     "type": "badge",
+     "au": "sport",
+     "texte": "Le sport",
+     "x": 0.392,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Pour grandir",
+   "texte": "Un enfant grandit : il lui faut des protéines pour ses muscles et du calcium pour ses os. Et les féculents, comme les pâtes ou le pain, donnent une énergie qui dure.",
+   "image": "lecon-210-proteines",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "muscles",
      "geste": "LeverLesBras"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.799,
-     "texte": "De l'énergie pour vivre",
+     "au": "proteines",
+     "texte": "Protéines : les muscles",
      "x": 0.245,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 4.98
+    },
+    {
+     "type": "badge",
+     "au": "feculents",
+     "texte": "Féculents : l'énergie",
+     "x": 0.264,
      "y": 0.872,
      "couleur": "#2B6CD4"
     }
-   ]
+   ],
+   "image2": {
+    "nom": "lecon-210-feculents",
+    "au": "feculents"
+   }
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Mes besoins changent selon mon âge et mon activité.",
-   "image": "assets/images/biologie/cours-210.webp",
-   "image2": {
-    "nom": "assets/jeux/affiches/affiche-assiette-equilibree.webp",
-    "au": 1.081
-   },
+   "clip": "scene-6",
+   "chapitre": "4 · J'écoute mon corps",
+   "texte": "[warmly] Ton corps t'aide : il te dit quand tu as faim, et quand tu as assez mangé. Aucun aliment n'est interdit. Ce qui compte, c'est l'équilibre sur plusieurs jours.",
+   "image": "lecon-501-satiete",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.021,
-     "geste": "PouceLeve"
+     "au": "assez",
+     "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.641,
-     "texte": "Des besoins qui changent",
-     "x": 0.235,
+     "au": "faim",
+     "texte": "Ai-je encore faim ?",
+     "x": 0.284,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": 1.201
+     "fin": 6.553
     },
     {
      "type": "badge",
-     "au": 1.501,
-     "texte": "Selon l'âge et l'activité",
-     "x": 0.225,
+     "au": "l'equilibre",
+     "texte": "L'équilibre",
+     "x": 0.363,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Mon corps a besoin d'énergie pour grandir, bouger et même dormir. Mes besoins changent selon mon âge et mon activité. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.315,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.582,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-211-sommeil",
+       "texte": "De l'énergie pour vivre",
+       "detail": "",
+       "au": 2.052
+      },
+      {
+       "image": "lecon-501-sportifs",
+       "texte": "Des besoins qui changent",
+       "detail": "",
+       "au": 5.761
+      },
+      {
+       "image": "assets/images/biologie/cours-501.webp",
+       "texte": "Selon l'âge et l'activité",
+       "detail": "",
+       "au": 6.621
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.315
     }
    ]
   }

@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 494",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on va voir comment ton corps grandit. C'est parti !",
+   "image": "assets/images/biologie/cours-494.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Je grandis"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Mon pantalon est devenu trop court ! Ça veut dire que j'ai grandi !",
    "image": "assets/images/biologie/cours-494.webp",
    "presenter": "PresenterADroite",
@@ -19,51 +40,35 @@
      "geste": "Surpris"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Je grandis"
-    }
-   ],
-   "entree": "coucou"
-  },
-  {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Mon corps grandit un peu chaque année.",
-   "image": "assets/images/biologie/cours-210.webp",
-   "presenter": "PresenterADroite",
-   "gestes": [],
-   "elements": [
-    {
-     "type": "badge",
-     "au": 0.58,
-     "texte": "Je grandis chaque année",
-     "x": 0.245,
-     "y": 0.872,
-     "couleur": "#2B6CD4"
-    }
-   ]
+   "elements": []
   },
   {
    "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Je peux le mesurer avec une toise.",
-   "image": "assets/images/biologie/cours-494.webp",
+   "chapitre": "1 · La croissance",
+   "texte": "[curious] Un bébé qui vient de naître mesure environ cinquante centimètres. Toi, tu es bien plus grand ! Grandir, cela s'appelle la croissance.",
+   "image": "assets/images/biologie/cours-210.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.537,
-     "geste": "MontrerEnHaut"
+     "au": "grand",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.357,
-     "texte": "Je me mesure avec une toise",
-     "x": 0.205,
+     "au": "cinquante",
+     "texte": "Environ 50 cm",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.06
+    },
+    {
+     "type": "badge",
+     "au": "croissance",
+     "texte": "La croissance",
+     "x": 0.343,
      "y": 0.872,
      "couleur": "#E8731A"
     }
@@ -71,24 +76,144 @@
   },
   {
    "clip": "scene-4",
-   "chapitre": "À retenir",
-   "texte": "Chacun grandit à son rythme, et c'est normal.",
-   "image": "assets/images/securite/cours-367.webp",
+   "chapitre": "2 · La toise",
+   "texte": "Pour se mesurer, on utilise une toise. Sans chaussures, le dos bien droit contre le mur ! On note la date et la taille, puis on recommence quelques mois plus tard.",
+   "image": "lecon-494-toise",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.027,
+     "au": "note",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sans",
+     "texte": "Sans chaussures",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 5.78
+    },
+    {
+     "type": "badge",
+     "au": "date",
+     "texte": "Je note la date",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · D'autres indices",
+   "texte": "[cheerfully] D'autres indices montrent que tu grandis : tes chaussures deviennent trop petites, et tes dents de lait tombent. Pour grandir, ton corps a besoin de manger, de dormir et de bouger.",
+   "image": "lecon-494-chaussures",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "petites",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chaussures",
+     "texte": "Chaussures trop petites",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 7.193
+    },
+    {
+     "type": "badge",
+     "au": "manger",
+     "texte": "Manger, dormir, bouger",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Des grands et des petits",
+   "texte": "[warmly] Dans une classe, il y a des grands et des petits, et c'est normal. Alors, on ne se moque jamais de la taille de quelqu'un.",
+   "image": "assets/images/biologie/cours-494.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "moque",
      "geste": "Coeur"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.167,
-     "texte": "Chacun son rythme",
-     "x": 0.304,
+     "au": "normal",
+     "texte": "C'est normal",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 4.46
+    },
+    {
+     "type": "badge",
+     "au": "moque",
+     "texte": "Pas de moquerie",
+     "x": 0.323,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Mon corps grandit un peu chaque année. Je peux le mesurer avec une toise. Chacun grandit à son rythme, et c'est normal. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.418,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.531,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "assets/images/biologie/cours-210.webp",
+       "texte": "Je grandis chaque année",
+       "detail": "",
+       "au": 1.754
+      },
+      {
+       "image": "lecon-494-toise",
+       "texte": "Je me mesure avec une toise",
+       "detail": "",
+       "au": 4.568
+      },
+      {
+       "image": "assets/images/biologie/cours-494.webp",
+       "texte": "Chacun son rythme",
+       "detail": "",
+       "au": 6.468
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.418
     }
    ]
   }

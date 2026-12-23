@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 540",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on fabrique le jour et la nuit. C'est parti !",
+   "image": "assets/images/terre/cours-540.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Pourquoi le jour et la nuit ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "Une balle, une lampe, une gommette… et je fabrique le jour et la nuit sur mon bureau !",
    "image": "assets/images/terre/cours-540.webp",
    "presenter": "PresenterADroite",
@@ -19,76 +40,186 @@
      "geste": "Idee"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Pourquoi le jour et la nuit ?"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "La lampe joue le Soleil et la balle joue la Terre.",
-   "image": "assets/images/terre/cours-328.webp",
+   "clip": "scene-3",
+   "chapitre": "1 · Un modèle",
+   "texte": "[curious] Quand un phénomène est trop grand, les scientifiques fabriquent un modèle : une version simple et petite. Voilà pourquoi il nous faut une lampe et une balle !",
+   "image": "assets/images/terre/cours-540.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.006,
-     "geste": "PresenterEcran"
+     "au": "modele",
+     "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.006,
-     "texte": "La lampe = le Soleil",
-     "x": 0.274,
+     "au": "modele",
+     "texte": "Un modèle",
+     "x": 0.382,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 2.086
+     "fin": 4.42
     },
     {
      "type": "badge",
-     "au": 2.386,
-     "texte": "La balle = la Terre",
-     "x": 0.284,
+     "au": "petite",
+     "texte": "Simple et petit",
+     "x": 0.323,
      "y": 0.872,
      "couleur": "#E8731A"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Quand la balle tourne, ma ville passe du jour à la nuit.",
-   "image": "lecon-328-jour-nuit",
+   "clip": "scene-4",
+   "chapitre": "2 · La gommette",
+   "texte": "Colle une gommette sur la balle : c'est ta ville. La lampe éclaire seulement une moitié de la balle. L'autre moitié est dans l'ombre.",
+   "image": "lecon-540-gommette",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 0.779,
-     "geste": "PouceLeve"
+     "au": "ville",
+     "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.779,
-     "texte": "La Terre tourne",
-     "x": 0.323,
+     "au": "gommette",
+     "texte": "La gommette : ma ville",
+     "x": 0.254,
      "y": 0.872,
      "couleur": "#2F9E6E",
-     "fin": 2.279
+     "fin": 3.98
     },
     {
      "type": "badge",
-     "au": 2.579,
-     "texte": "Du jour à la nuit",
-     "x": 0.304,
+     "au": "moitie",
+     "texte": "Une moitié éclairée",
+     "x": 0.284,
      "y": 0.872,
      "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · La balle tourne",
+   "texte": "Fais tourner la balle, sans bouger la lampe. La gommette entre dans la lumière : c'est le lever du Soleil ! Elle passe dans l'ombre : c'est le coucher, puis la nuit.",
+   "image": "lecon-540-lever",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lever",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lumiere",
+     "texte": "Lumière : le lever",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 6.66
+    },
+    {
+     "type": "badge",
+     "au": "l'ombre",
+     "texte": "Ombre : le coucher",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Est ou ouest ?",
+   "texte": "[warmly] La Terre tourne d'ouest en est. L'est de la France voit donc le Soleil avant l'ouest. Dans notre modèle, les tailles ne sont pas les bonnes, mais il montre bien l'essentiel.",
+   "image": "lecon-328-jour-nuit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "avant",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "d'ouest",
+     "texte": "D'ouest en est",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 6.34
+    },
+    {
+     "type": "badge",
+     "au": "tailles",
+     "texte": "Les tailles sont fausses",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! La lampe joue le Soleil et la balle joue la Terre. Quand la balle tourne, ma ville passe du jour à la nuit. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.819,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.032,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "assets/images/terre/cours-540.webp",
+       "texte": "La lampe = le Soleil",
+       "detail": "",
+       "au": 2.312
+      },
+      {
+       "image": "lecon-540-gommette",
+       "texte": "La balle = la Terre",
+       "detail": "",
+       "au": 3.693
+      },
+      {
+       "image": "lecon-328-toupie",
+       "texte": "La Terre tourne",
+       "detail": "",
+       "au": 5.09
+      },
+      {
+       "image": "lecon-328-jour-nuit",
+       "texte": "Du jour à la nuit",
+       "detail": "",
+       "au": 6.89
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.819
     }
    ]
   }

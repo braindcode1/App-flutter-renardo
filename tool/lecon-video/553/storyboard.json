@@ -10,6 +10,27 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 553",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle d'égalité et de dignité. C'est parti !",
+   "image": "assets/images/emc/cours-553.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Égaux en droit, égaux en dignité"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
    "texte": "On n'a ni la même taille, ni les mêmes goûts. Mais personne ne vaut moins qu'un autre !",
    "image": "assets/images/emc/cours-553.webp",
    "presenter": "PresenterADroite",
@@ -19,80 +40,186 @@
      "geste": "Coeur"
     }
    ],
-   "elements": [
-    {
-     "type": "titre",
-     "au": -0.6,
-     "texte": "Égaux en droit, égaux en dignité"
-    }
-   ],
-   "entree": "coucou"
+   "elements": []
   },
   {
-   "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Nous sommes tous différents, avec la même valeur et les mêmes droits.",
+   "clip": "scene-3",
+   "chapitre": "1 · La dignité",
+   "texte": "[warmly] L'un porte des lunettes, une autre utilise un fauteuil roulant. Tous ont la même dignité : chaque personne mérite le respect, simplement parce qu'elle est un être humain.",
    "image": "lecon-553-fauteuil",
-   "image2": {
-    "nom": "assets/images/emc/cours-241.webp",
-    "au": 1.445
-   },
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 2.125,
+     "au": "respect",
      "geste": "Coeur"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.725,
-     "texte": "Tous différents",
+     "au": "dignite",
+     "texte": "La même dignité",
      "x": 0.323,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 1.825
+     "fin": 6.34
     },
     {
      "type": "badge",
-     "au": 2.125,
-     "texte": "La même valeur",
-     "x": 0.333,
+     "au": "respect",
+     "texte": "Le respect",
+     "x": 0.372,
      "y": 0.872,
-     "couleur": "#E8731A",
-     "fin": 2.785
-    },
-    {
-     "type": "badge",
-     "au": 3.085,
-     "texte": "Les mêmes droits",
-     "x": 0.313,
-     "y": 0.872,
-     "couleur": "#2F9E6E"
+     "couleur": "#E8731A"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "À retenir",
-   "texte": "Devant une injustice, j'en parle.",
-   "image": "assets/images/emc/cours-238.webp",
+   "clip": "scene-4",
+   "chapitre": "2 · Égal, pas pareil",
+   "texte": "La loi est la même pour tous. Mais égal ne veut pas dire pareil ! On peut être très différents et avoir les mêmes droits.",
+   "image": "lecon-241-balance-droits",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": 1.611,
+     "au": "pareil",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "loi",
+     "texte": "La même loi",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 3.14
+    },
+    {
+     "type": "badge",
+     "au": "pareil",
+     "texte": "Égal, pas pareil",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · C'est injuste",
+   "texte": "[softly] Une situation est injuste quand on traite quelqu'un moins bien sans bonne raison. Par exemple, refuser un enfant dans un jeu à cause de sa couleur de peau, ou se moquer d'un accent.",
+   "image": "lecon-553-jeu-refuse",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "refuser",
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.591,
-     "texte": "Une injustice ? J'en parle",
-     "x": 0.215,
+     "au": "injuste",
+     "texte": "C'est injuste",
+     "x": 0.343,
      "y": 0.872,
-     "couleur": "#7A4FC9"
+     "couleur": "#E0393E",
+     "fin": 8.5
+    },
+    {
+     "type": "badge",
+     "au": "moquer",
+     "texte": "Se moquer",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Une aide juste",
+   "texte": "Parfois, être juste, c'est donner une aide différente : une rampe pour un fauteuil, ou plus de temps pour lire un texte. Ce n'est pas un cadeau : cela permet à chacun de participer.",
+   "image": "lecon-553-rampe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "participer",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rampe",
+     "texte": "Une rampe",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 5.06
+    },
+    {
+     "type": "badge",
+     "au": "temps",
+     "texte": "Plus de temps",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Nous sommes tous différents, avec la même valeur et les mêmes droits. Devant une injustice, j'en parle. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.425,
+     "geste": "Hourra"
+    },
+    {
+     "au": 9.538,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-553-fauteuil",
+       "texte": "Tous différents",
+       "detail": "",
+       "au": 1.899
+      },
+      {
+       "image": "assets/images/emc/cours-553.webp",
+       "texte": "La même valeur",
+       "detail": "",
+       "au": 3.299
+      },
+      {
+       "image": "lecon-241-balance-droits",
+       "texte": "Les mêmes droits",
+       "detail": "",
+       "au": 4.258
+      },
+      {
+       "image": "lecon-238-confiance",
+       "texte": "Une injustice ? J'en parle",
+       "detail": "",
+       "au": 5.422
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.425
     }
    ]
   }
