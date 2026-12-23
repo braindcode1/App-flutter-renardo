@@ -15,7 +15,7 @@ import 'package:renardeau/widgets/renardeau3d.dart';
 import 'package:renardeau/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// Captures du store des jeux et de la page d'un jeu : captures/store-*.png
+/// Captures du store des jeux et de la page d'un jeu : build/captures/store-*.png
 /// flutter test tool/store_jeux_test.dart --update-goldens
 Future<void> _preparer(WidgetTester t) async {
   Anim.actives = false;
@@ -83,7 +83,7 @@ void main() {
         }
       });
       await t.pumpAndSettle();
-      await expectLater(find.byType(MaterialApp).first, matchesGoldenFile('../captures/store-$nom.png'));
+      await expectLater(find.byType(MaterialApp).first, matchesGoldenFile('../build/captures/store-$nom.png'));
     });
   }
 }
