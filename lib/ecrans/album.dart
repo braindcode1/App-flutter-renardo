@@ -13,6 +13,7 @@ import '../widgets/anim.dart';
 import '../widgets/carte_collection.dart';
 import '../widgets/carte_pays.dart';
 import '../widgets/communs.dart';
+import '../widgets/fete.dart';
 import '../widgets/equipe.dart';
 import '../widgets/saisie_code.dart';
 import 'equipe.dart';
@@ -494,6 +495,13 @@ class CarteGagnee extends StatelessWidget {
   /// Les étoiles de la leçon avant cette partie.
   final int avant;
   final double largeur;
+
+  /// La fête du résultat, avec la carte si elle vient d'être gagnée ou améliorée.
+  static Fete fete({required Contenu contenu, required Progres progres, required Activite activite, required int avant, required int etoiles, required Color couleur, (int, int)? score}) {
+    final a = Album(contenu, progres);
+    final mieux = progres.etoiles(activite.num) > avant;
+    return Fete(titre: etoiles == 3 ? 'Champion !' : 'Bien joué !', couleur: couleur, etoiles: etoiles, score: score, carte: mieux ? a.deLecon(activite) : null, metal: a.metalLecon(activite.num));
+  }
 
   @override
   Widget build(BuildContext context) {

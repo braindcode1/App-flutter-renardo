@@ -9,6 +9,7 @@ import '../data/revisions.dart';
 import '../widgets/anim.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
+import '../widgets/fete.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/voix.dart';
 import 'album.dart';
@@ -110,6 +111,13 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
     if (!mounted) return;
     setState(() => fini = true);
     if (widget.progres.lectureAuto) Voix.instance.direClip(etoiles == 3 ? 'bravo-3' : 'activite-finie');
+    final c = widget.contenu, score = (justes, total);
+    await Fete.montrer(
+      context,
+      revision || c == null
+          ? Fete(titre: justes == total ? 'Bravo !' : 'Bien joué !', couleur: widget.couleur, etoiles: revision ? null : etoiles, score: score)
+          : CarteGagnee.fete(contenu: c, progres: widget.progres, activite: widget.activite!, avant: avant, etoiles: etoiles, couleur: widget.couleur, score: score),
+    );
   }
 
   void _recommencer() {

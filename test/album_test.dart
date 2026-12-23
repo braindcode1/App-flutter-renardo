@@ -18,6 +18,7 @@ import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/carte_collection.dart';
 import 'package:renardeau/widgets/carte_pays.dart';
 import 'package:renardeau/widgets/cartes_a_gagner.dart';
+import 'package:renardeau/widgets/fete.dart';
 import 'package:renardeau/widgets/globe.dart';
 import 'package:renardeau/widgets/renardeau3d.dart';
 import 'package:renardeau/widgets/voix.dart';
@@ -263,6 +264,38 @@ void main() {
     await p.noter(lecon.num, 3);
     await t.pumpAndSettle();
     expect(find.text('À GAGNER'), findsNothing);
+  });
+
+  testWidgets('la fête du résultat : un toucher va à la fin, le suivant la referme ; rien si les animations sont coupées', (t) async {
+    t.view.physicalSize = const Size(1080, 1920);
+    t.view.devicePixelRatio = 3;
+    addTearDown(t.view.reset);
+    final p = await avec(['1:3']);
+    Fete fete() => CarteGagnee.fete(contenu: contenu, progres: p, activite: contenu.activites.first, avant: 0, etoiles: 3, couleur: Colors.brown, score: (5, 5));
+    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: Builder(builder: (c) => TextButton(onPressed: () => Fete.montrer(c, fete()), child: const Text('fin')))));
+    await t.tap(find.text('fin'));
+    await t.pumpAndSettle();
+    expect(find.byType(Fete), findsNothing);
+    Anim.actives = true;
+    addTearDown(() => Anim.actives = false);
+    await t.tap(find.text('fin'));
+    for (var i = 0; i < 20; i++) {
+      await t.pump(const Duration(milliseconds: 100));
+    }
+    expect(find.byType(Fete), findsOneWidget);
+    await t.tapAt(const Offset(180, 300));
+    await t.pump();
+    await t.pump(const Duration(milliseconds: 400));
+    expect(find.text('5 / 5 bonnes réponses'), findsOneWidget);
+    expect(find.text('GAGNÉE'), findsOneWidget);
+    await t.pump(const Duration(milliseconds: 50));
+    await t.tap(find.byKey(const Key('fete-suite')));
+    await t.pump();
+    await t.pump(const Duration(milliseconds: 500));
+    await t.pump(const Duration(milliseconds: 50));
+    await t.pump(const Duration(milliseconds: 50));
+    expect(find.byType(Fete), findsNothing);
+    expect(find.text('fin'), findsOneWidget);
   });
 
   testWidgets('la carte gagnée arrive face cachée, se dévoile, puis montre sa fiche', (t) async {

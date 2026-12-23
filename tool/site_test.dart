@@ -1,7 +1,9 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/app/theme.dart';
@@ -26,6 +28,7 @@ import 'package:renardeau/main.dart';
 import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/carte_collection.dart';
 import 'package:renardeau/widgets/carte_pays.dart';
+import 'package:renardeau/widgets/communs.dart';
 import 'package:renardeau/widgets/limite_temps.dart';
 import 'package:renardeau/widgets/renardeau3d.dart';
 import 'package:renardeau/widgets/saisie_code.dart';
@@ -149,6 +152,34 @@ void main() {
     await capturer(t, 'cours-a-gagner', app(EcranActivite(contenu: contenu, progres: p, activite: lecon(12))));
     await capturer(t, 'cours-gagne', app(EcranActivite(contenu: contenu, progres: p, activite: lecon(48))));
     await capturer(t, 'cours-apercu', app(EcranActivite(contenu: contenu, progres: p, activite: lecon(12))), avant: () => t.tap(find.byKey(const Key('gagner-animal'))));
+  });
+  // le film de la fête, image par image (build/site/fete/), pour la regarder
+  testWidgets('film de la fête', (t) async {
+    final p = await collection();
+    final a = contenu.activites.firstWhere((x) => x.num == 48);
+    Directory('build/site/fete').createSync(recursive: true);
+    t.view.physicalSize = const Size(540, 1170);
+    t.view.devicePixelRatio = 1.3125;
+    addTearDown(t.view.reset);
+    final cle = GlobalKey();
+    final fete = CarteGagnee.fete(contenu: contenu, progres: p, activite: a, avant: 0, etoiles: 3, couleur: couleurHex(contenu.chapitre(a.chap).couleur), score: (5, 5));
+    Widget page(Widget e) => RepaintBoundary(key: cle, child: app(e));
+    await t.pumpWidget(page(Scaffold(body: Column(children: [SizedBox(width: 200, child: RectoCarte(fete.carte!, fete.metal!)), SizedBox(width: 100, child: VersoCarte(fete.carte!.collection)), const Renardeau('eleve-trophee', hauteur: 100)]))));
+    await t.runAsync(() async {
+      for (final e in find.byType(Image).evaluate()) {
+        await precacheImage((e.widget as Image).image, e, onError: (_, _) {});
+      }
+    });
+    await t.pumpWidget(page(Scaffold(backgroundColor: Couleurs.creme, body: fete)));
+    for (var i = 0; i < 125; i++) {
+      await t.pump(const Duration(milliseconds: 50));
+      await t.runAsync(() async {
+        final image = await (cle.currentContext!.findRenderObject()! as RenderRepaintBoundary).toImage(pixelRatio: 1.3125);
+        final octets = await image.toByteData(format: ui.ImageByteFormat.png);
+        File('build/site/fete/${i.toString().padLeft(3, '0')}.png').writeAsBytesSync(octets!.buffer.asUint8List());
+      });
+    }
+    await t.pumpWidget(const SizedBox());
   });
   testWidgets('révision', (t) async {
     final p = await famille();
