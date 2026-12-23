@@ -73,18 +73,18 @@ void main() {
       for (final e in v3.entries) {
         expect(contenu.matieres.map((m) => m.id), contains(e.key));
         final m = app.matieres.firstWhere((m) => m.id == e.key);
-        expect([m.premier, m.dernier], [e.value, e.value + 1], reason: e.key);
-        expect(matiereDuChapitre(e.value), e.key);
-        expect(matiereDuChapitre(e.value + 1), e.key);
+        expect([for (final c in m.chapitres(contenu)) c.n], containsAll([e.value, e.value + 1]), reason: e.key);
+        expect(matiereDuChapitre(e.value, contenu), e.key);
+        expect(matiereDuChapitre(e.value + 1, contenu), e.key);
         expect(iles.where((i) => i.matiere == e.key), hasLength(1), reason: e.key);
       }
-      expect(matiereDuChapitre(82), 'libre');
+      expect(matiereDuChapitre(900, contenu), 'libre');
     });
 
     test('une salle par matière qui a des chapitres, dans l\'ordre des matières', () {
-      expect([for (final s in contenu.salles) s.id], ['ia', 'citoyennete', 'monde', 'temps', 'histoire', 'anglais', 'francais', 'maths', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'techno', 'geographie', 'terre', 'sport', 'logique', 'apprendre', 'securite', 'argent', 'cuisine', 'contes']);
+      expect([for (final s in contenu.salles) s.id], ['citoyennete', 'monde', 'temps', 'histoire', 'anglais', 'francais', 'maths', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'musique', 'techno', 'geographie', 'terre', 'sport', 'logique', 'apprendre', 'securite', 'argent', 'cuisine', 'contes', 'ia']);
       expect(contenu.matieres.map((m) => m.id), contains('geometrie'), reason: 'prévue, sans chapitre : pas de salle');
-      final ia = contenu.salles.first;
+      final ia = contenu.salles.last;
       expect(ia.chapitres.map((c) => c.n), [1, 2, 3, 4, 5, 6]);
       expect(ia.activites, hasLength(contenu.activites.where((a) => a.chap <= 6).length));
       expect(contenu.salleDuChapitre(12).id, 'histoire');
@@ -99,25 +99,25 @@ void main() {
     });
 
     test('repli : un chapitre sans matière connue a sa salle générique ; une matière ajoutée apparaît', () {
-      final c = avecChapitres([chapitre(90, 'geometrie'), chapitre(91, 'geometrie'), chapitre(92, null), chapitre(93, 'sciences'), chapitre(94, 'sciences')], matieres: {9: null});
+      final c = avecChapitres([chapitre(900, 'geometrie'), chapitre(901, 'geometrie'), chapitre(902, null), chapitre(903, 'sciences'), chapitre(904, 'sciences')], matieres: {9: null});
       final ids = [for (final s in c.salles) s.id];
-      expect(ids, ['ia', 'citoyennete', 'monde', 'histoire', 'anglais', 'francais', 'maths', 'geometrie', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'techno', 'geographie', 'terre', 'sport', 'logique', 'apprendre', 'securite', 'argent', 'cuisine', 'contes', 'chapitre-9', 'chapitre-92', 'chapitre-sciences']);
+      expect(ids, ['citoyennete', 'monde', 'histoire', 'anglais', 'francais', 'maths', 'geometrie', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'musique', 'techno', 'geographie', 'terre', 'sport', 'logique', 'apprendre', 'securite', 'argent', 'cuisine', 'contes', 'ia', 'chapitre-9', 'chapitre-902', 'chapitre-sciences']);
       final geo = c.salles.firstWhere((s) => s.id == 'geometrie');
       expect(geo.matiere.titre, 'La géométrie');
-      expect(geo.chapitres.map((x) => x.n), [90, 91]);
+      expect(geo.chapitres.map((x) => x.n), [900, 901]);
       final libre = c.salles.firstWhere((s) => s.id == 'chapitre-9');
       expect(libre.matiere.modele, 'salle-libre');
       expect(libre.matiere.titre, contenu.chapitre(9).titre);
       expect(libre.matiere.couleur, contenu.chapitre(9).couleur);
-      expect(c.salles.firstWhere((s) => s.id == 'chapitre-92').matiere.titre, 'Chapitre 92');
+      expect(c.salles.firstWhere((s) => s.id == 'chapitre-902').matiere.titre, 'Chapitre 902');
       // deux chapitres de la même matière inconnue partagent une salle
-      expect(c.salles.firstWhere((s) => s.id == 'chapitre-sciences').chapitres.map((x) => x.n), [93, 94]);
+      expect(c.salles.firstWhere((s) => s.id == 'chapitre-sciences').chapitres.map((x) => x.n), [903, 904]);
     });
   });
 
   group('résultats d\'une salle', () {
     test('rien de fait : à découvrir, niveau 1', () async {
-      final s = StatsSalle.de(contenu.salles.first, await progresAvec({}));
+      final s = StatsSalle.de(contenu.salles.last, await progresAvec({}), contenu);
       expect(s.faites, 0);
       expect(s.note, isNull);
       expect(s.noteTexte, 'à découvrir');
@@ -127,10 +127,10 @@ void main() {
     });
 
     test('note sur 20 d\'après les étoiles des activités faites, niveau en cours, jeux ouverts', () async {
-      final ia = contenu.salles.first;
+      final ia = contenu.salles.last;
       final chap1 = [for (final a in ia.activites) if (a.chap == 1) a.num];
       final p = await progresAvec({for (final n in chap1) n: 3, chap1.length + 1: 1});
-      final s = StatsSalle.de(ia, p);
+      final s = StatsSalle.de(ia, p, contenu);
       expect(s.faites, chap1.length + 1);
       expect(s.etoiles, chap1.length * 3 + 1);
       expect(s.niveau, 2, reason: 'chapitre 1 fini, chapitre 2 en cours');
@@ -138,16 +138,16 @@ void main() {
       expect(s.noteTexte, '18/20');
       // les jeux : ceux des activités de la salle, plus les premiers jeux du livre (sans activité)
       expect(s.jeuxTotal, jeux.where((j) => j.activite == null || ia.activites.any((a) => a.num == j.activite)).length);
-      expect(s.jeuxOuverts, jeux.where((j) => (j.activite == null || ia.activites.any((a) => a.num == j.activite)) && p.jeuOuvert(j.seuil, activite: j.activite)).length);
+      expect(s.jeuxOuverts, jeux.where((j) => (j.activite == null || ia.activites.any((a) => a.num == j.activite)) && p.ouvert(j, contenu)).length);
       // un jeu gagné ne change ni la note ni les leçons faites
       await p.noterJeu('course', etoiles: 3, score: 10);
-      expect(StatsSalle.de(ia, p).note, s.note);
-      expect(StatsSalle.de(ia, p).faites, s.faites);
+      expect(StatsSalle.de(ia, p, contenu).note, s.note);
+      expect(StatsSalle.de(ia, p, contenu).faites, s.faites);
     });
 
     test('salle terminée : fêtée, toujours positive', () async {
       final salle = contenu.salles.firstWhere((s) => s.id == 'citoyennete');
-      final s = StatsSalle.de(salle, await progresAvec({for (final a in salle.activites) a.num: 1}));
+      final s = StatsSalle.de(salle, await progresAvec({for (final a in salle.activites) a.num: 1}), contenu);
       expect(s.finie, isTrue);
       expect(s.niveau, s.niveaux);
       expect(s.noteTexte, '6,5/20');
@@ -296,7 +296,7 @@ void main() {
       await t.pumpWidget(MaterialApp(home: Scaffold(body: MonEcole(contenu: contenu, progres: p))));
       await t.pumpAndSettle();
       expect(find.text('à découvrir'), findsWidgets);
-      await t.tap(find.byKey(const Key('salle-ia')));
+      await t.tap(find.byKey(const Key('salle-citoyennete')));
       await t.pumpAndSettle();
       expect(find.text('Note : à découvrir'), findsOneWidget);
       expect(find.text('Une nouvelle classe à découvrir !'), findsOneWidget);

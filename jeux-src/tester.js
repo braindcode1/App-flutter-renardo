@@ -2,6 +2,7 @@
 //   node tester.js <id>            → capture dans captures-test/<id>.png, messages et erreurs affichés
 //   node tester.js scene           → la scène de Renardeau (scene-renardeau.js) ; scénario : scene-renardeau.test.js
 //   node tester.js circuit         → le circuit des jeux (scene-circuit.js) ; scénario : scene-circuit.test.js
+//   node tester.js aventure        → le grand monde (scene-aventure.js) ; scénario : scene-aventure.test.js
 //   node tester.js carte           → la carte « Mon école » (scene-carte.js) ; scénario : scene-carte.test.js
 // Réglages : LARGEUR, HAUTEUR, ECHELLE (écran), ADRESSE (page), SCENARIO (autre fichier de gestes : captures-store.cjs).
 // Si jeux/<id>.test.js existe, il exporte `async (page) => {…}` : les gestes d'une partie (clics, attentes).
@@ -17,13 +18,14 @@ const tmp = fs.mkdtempSync(path.join(os.tmpdir(), `jeu-${id}-`));
 const PAGES = {
   scene: { source: 'scene-renardeau.js', html: 'scene.html', adresse: '/?cadre=plein&entree', scenario: 'scene-renardeau.test.js' },
   circuit: { source: 'scene-circuit.js', html: 'circuit.html', adresse: '/', scenario: 'scene-circuit.test.js' },
+  aventure: { source: 'scene-aventure.js', html: 'aventure.html', adresse: '/', scenario: 'scene-aventure.test.js' },
   carte: { source: 'scene-carte.js', html: 'carte.html', adresse: '/?vite', scenario: 'scene-carte.test.js' },
 };
 const pageApp = PAGES[id];
 const scene = !!pageApp;
 fs.writeFileSync(path.join(tmp, 'entree.js'), scene ? `import ${JSON.stringify(path.join(__dirname, pageApp.source))};\n` : `import jeu from ${JSON.stringify(path.join(__dirname, 'jeux', id + '.js'))};\nimport { lancer } from ${JSON.stringify(path.join(__dirname, 'moteur.js'))};\nlancer([jeu]);\n`);
 esbuild.buildSync({ entryPoints: [path.join(tmp, 'entree.js')], bundle: true, format: 'iife', target: 'es2019', outfile: path.join(tmp, 'jeu.bundle.js'), nodePaths: [path.join(__dirname, 'node_modules')], logLevel: 'warning' });
-const types = { '.html': 'text/html', '.js': 'text/javascript', '.glb': 'model/gltf-binary', '.json': 'application/json', '.ttf': 'font/ttf', '.webp': 'image/webp' };
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.glb': 'model/gltf-binary', '.json': 'application/json', '.ttf': 'font/ttf', '.webp': 'image/webp', '.ogg': 'audio/ogg', '.mp3': 'audio/mpeg' };
 const srv = http.createServer((q, r) => {
   const p = decodeURIComponent(q.url.split('?')[0]);
   if (p === '/3d/carte/liste.json') { // comme le serveur de l'application : les modèles de la carte présents
@@ -31,9 +33,9 @@ const srv = http.createServer((q, r) => {
     // CARTE_VIDE=1 : aucun modèle, pour vérifier les replis dessinés en code
     return r.end(process.env.CARTE_VIDE ? '[]' : JSON.stringify(fs.readdirSync(path.join(racine, '3d', 'carte')).filter((n) => n.endsWith('.glb')).map((n) => n.slice(0, -4))));
   }
-  const f = p === '/' ? path.join(racine, 'jeux', scene ? pageApp.html : 'index.html') : /^\/(jeu|scene-renardeau|scene-circuit|scene-carte)\.bundle\.js$/.test(p) ? path.join(tmp, 'jeu.bundle.js') : p === '/config.json' ? path.join(__dirname, 'config-test.json')
-    : p.startsWith('/polices/') ? path.join(racine, 'fonts', 'Baloo2-800.ttf') : p.startsWith('/3d/') ? path.join(racine, p) : /^\/images\/[a-z0-9-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : p.startsWith('/fond/') ? path.join(racine, 'images', p.slice(6))
-    : /^\/affiches\/affiche-[a-z0-9-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : /^\/renardeau\/renardeau-[a-z-]+\.webp$/.test(p) ? path.join(racine, p) : null;
+  const f = p === '/' ? path.join(racine, 'jeux', scene ? pageApp.html : 'index.html') : /^\/(jeu|scene-renardeau|scene-circuit|scene-carte|scene-aventure)\.bundle\.js$/.test(p) ? path.join(tmp, 'jeu.bundle.js') : p === '/config.json' ? path.join(__dirname, 'config-test.json')
+    : p.startsWith('/polices/') ? path.join(racine, 'fonts', 'Baloo2-800.ttf') : scene && /^\/musique\/[a-z]+\.ogg$/.test(p) ? path.join(racine, 'musique', 'aventure', p.slice(9)) : /^\/musique\/([a-z-]+\/)?[a-z0-9-]+\.(mp3|ogg|json)$/.test(p) ? path.join(racine, p) : p === '/cartes/cartes.json' ? path.join(racine, 'data', 'cartes.json') : /^\/cartes\/(carte|vege)-\d+\.webp$/.test(p) ? path.join(racine, p) : /^\/voix\/(contes\/)?[a-z0-9-]+\.mp3$/.test(p) ? path.join(racine, p) : p.startsWith('/3d/') ? path.join(racine, p) : /^\/images\/[a-z0-9-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : p.startsWith('/fond/') ? path.join(racine, 'images', p.slice(6))
+    : /^\/affiches\/affiche-[a-z0-9-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : /^\/aventure\/(mat\/)?[a-z-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : /^\/renardeau\/renardeau-[a-z-]+\.webp$/.test(p) ? path.join(racine, p) : null;
   if (!f || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
   r.writeHead(200, { 'content-type': types[path.extname(f)] || 'application/octet-stream' });
   fs.createReadStream(f).pipe(r);
@@ -42,7 +44,7 @@ const srv = http.createServer((q, r) => {
   const nav = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
   const page = await nav.newPage({ viewport: { width: Number(process.env.LARGEUR || 412), height: Number(process.env.HAUTEUR || 870) }, deviceScaleFactor: Number(process.env.ECHELLE || 1) });
   const erreurs = [], dehors = [];
-  page.on('pageerror', (e) => erreurs.push(String(e)));
+  page.on('pageerror', (e) => erreurs.push(String(e.stack || e).slice(0, 700)));
   page.on('console', (m) => m.type() === 'error' && erreurs.push(m.text()));
   page.on('request', (q) => { if (!q.url().startsWith(base) && !q.url().startsWith('blob:') && !q.url().startsWith('data:')) dehors.push(q.url()); });
   // contrôle des boutons du bas : un texte coupé est signalé (412 × 870)

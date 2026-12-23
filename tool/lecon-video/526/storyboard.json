@@ -1,0 +1,236 @@
+{
+ "num": 526,
+ "titre": "Communes, départements, régions",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 526",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre comment la France est découpée. C'est parti !",
+   "image": "assets/images/geographie/cours-526.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Communes, départements, régions"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Ma commune, mon département, ma région : comme des boîtes, l'une dans l'autre !",
+   "image": "assets/images/geographie/cours-526.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.24,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La commune",
+   "texte": "[curious] La plus petite part, c'est la commune : une ville ou un village. Il y en a près de trente-cinq mille ! Elle est dirigée par le maire et le conseil municipal.",
+   "image": "lecon-245-mairie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mille",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "commune",
+     "texte": "La commune",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.66
+    },
+    {
+     "type": "badge",
+     "au": "maire",
+     "texte": "Le maire et le conseil",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le département, la région",
+   "texte": "Plusieurs communes forment un département : il y en a cent un. Et plusieurs départements forment une région : il y en a dix-huit.",
+   "image": "lecon-526-commune-departement-region",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "departement",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cent",
+     "texte": "101 départements",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 6.42
+    },
+    {
+     "type": "badge",
+     "au": "dixhuit",
+     "texte": "18 régions",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Chacun ses missions",
+   "texte": "La commune s'occupe des écoles maternelles et élémentaires. Le département s'occupe des collèges. Et la région s'occupe des lycées.",
+   "image": "lecon-526-college-lycee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "region",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ecoles",
+     "texte": "Commune : écoles",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 4.38
+    },
+    {
+     "type": "badge",
+     "au": "colleges",
+     "texte": "Département : collèges",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.34
+    },
+    {
+     "type": "badge",
+     "au": "lycees",
+     "texte": "Région : lycées",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Travailler ensemble",
+   "texte": "[warmly] Souvent, des communes voisines se regroupent, pour les bus ou les déchets. Et l'État garde les décisions pour tout le pays.",
+   "image": "assets/jeux/affiches/affiche-republique.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "regroupent",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "regroupent",
+     "texte": "On se regroupe",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 3.9
+    },
+    {
+     "type": "badge",
+     "au": "l'etat",
+     "texte": "L'État : tout le pays",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! En France, les communes forment des départements, et les départements forment des régions. Chacun a son rôle. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.027,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.294,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-245-mairie",
+       "texte": "La commune",
+       "detail": "",
+       "au": 2.521
+      },
+      {
+       "image": "assets/images/geographie/cours-526.webp",
+       "texte": "Le département",
+       "detail": "",
+       "au": 3.341
+      },
+      {
+       "image": "lecon-526-college-lycee",
+       "texte": "La région",
+       "detail": "",
+       "au": 5.601
+      },
+      {
+       "image": "lecon-526-college-lycee",
+       "texte": "Chacun a son rôle",
+       "detail": "",
+       "au": 7.093
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.027
+    }
+   ]
+  }
+ ]
+}

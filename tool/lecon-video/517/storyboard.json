@@ -1,0 +1,210 @@
+{
+ "num": 517,
+ "titre": "Fusion, solidification, vaporisation",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 517",
+   "texte": "Bonjour ! Glaçon, flaque, vapeur : l'eau change d'habit, mais c'est toujours de l'eau ! C'est parti !",
+   "image": "assets/images/chimie/cours-517.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.73,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.25,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Fusion, solidification, vaporisation"
+    },
+    {
+     "type": "badge",
+     "au": 4.89,
+     "texte": "C'est toujours de l'eau",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Fusion, solidification",
+   "texte": "Du solide au liquide : c'est la fusion. Un glaçon fond. Du liquide au solide : c'est la solidification. L'eau gèle.",
+   "image": "lecon-517-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.04,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.96,
+     "texte": "Un glaçon fond",
+     "x": 0.336,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 8
+    },
+    {
+     "type": "badge",
+     "au": 8,
+     "texte": "L'eau gèle",
+     "x": 0.383,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-517-2-suite",
+    "au": 6.24
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La vaporisation",
+   "texte": "Du liquide au gaz : c'est la vaporisation. Elle a deux formes : l'évaporation, lente, à la surface, comme une flaque qui sèche ; et l'ébullition, avec de grosses bulles de vapeur dans l'eau très chaude.",
+   "image": "lecon-517-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 7.19,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.33,
+     "texte": "Évaporation : lente, à la surface",
+     "x": 0.19,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 8.53
+    },
+    {
+     "type": "badge",
+     "au": 8.53,
+     "texte": "Ébullition : de grosses bulles",
+     "x": 0.216,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La liquéfaction",
+   "texte": "Du gaz au liquide : c'est la liquéfaction, comme la buée sur une vitre. On l'appelle souvent condensation.",
+   "image": "lecon-517-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 3.85,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.31,
+     "texte": "La buée sur une vitre",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.46
+    },
+    {
+     "type": "badge",
+     "au": 5.46,
+     "texte": "On dit souvent condensation",
+     "x": 0.212,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : La fusion, c'est quand un solide devient liquide. La solidification, c'est le contraire. La vaporisation donne un gaz. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/chimie/cours-517.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.25,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.37,
+     "texte": "Fusion : solide → liquide",
+     "x": 0.259,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.31
+    },
+    {
+     "type": "badge",
+     "au": 4.31,
+     "texte": "Solidification : liquide → solide",
+     "x": 0.198,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 6.69
+    },
+    {
+     "type": "badge",
+     "au": 6.69,
+     "texte": "Vaporisation : liquide → gaz",
+     "x": 0.226,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

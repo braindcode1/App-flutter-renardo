@@ -1,0 +1,216 @@
+{
+ "num": 535,
+ "titre": "Métropoles riches, métropoles en croissance",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 535",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on compare deux métropoles d'Asie. C'est parti !",
+   "image": "assets/images/geographie/cours-535.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Métropoles riches, métropoles en croissance"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Tokyo, Dacca : deux villes géantes. Se ressemblent-elles ? Je compare !",
+   "image": "assets/images/geographie/cours-535.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.08,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Deux géantes",
+   "texte": "[curious] Tokyo est au Japon. Dacca est au Bangladesh. Avec leur banlieue, elles comptent chacune plus de trente millions d'habitants !",
+   "image": "assets/images/geographie/cours-535.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trente",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "japon",
+     "texte": "Tokyo : le Japon",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.02
+    },
+    {
+     "type": "badge",
+     "au": "bangladesh",
+     "texte": "Dacca : le Bangladesh",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Tokyo",
+   "texte": "Tokyo est déjà très équipée : beaucoup de trains, de l'eau potable partout, des tours solides. Sa population n'augmente presque plus.",
+   "image": "lecon-535-tokyo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "equipee",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "trains",
+     "texte": "Trains et eau potable partout",
+     "x": 0.185,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Dacca",
+   "texte": "Dacca est la capitale d'un pays plus pauvre. Beaucoup de gens quittent la campagne pour y chercher du travail, par exemple dans les usines de vêtements.",
+   "image": "lecon-535-dacca",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "campagne",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "capitale",
+     "texte": "Une capitale",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#7A4FC9",
+     "fin": 4.66
+    },
+    {
+     "type": "badge",
+     "au": "travail",
+     "texte": "On y cherche du travail",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Des défis",
+   "texte": "[warmly] La ville manque de logements. Une partie des habitants vit dans des quartiers aux maisons fragiles, sans toujours d'eau courante. Mais Dacca change : une première ligne de métro a ouvert en deux mille vingt-deux !",
+   "image": "lecon-535-maisons-fragiles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "metro",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "logements",
+     "texte": "Il manque des logements",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 8.5
+    },
+    {
+     "type": "badge",
+     "au": "metro",
+     "texte": "Un métro en 2022",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-535-metro",
+    "au": "metro"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Tokyo et Dacca sont deux métropoles géantes. Tokyo est riche et très équipée. Dacca grandit vite et doit construire beaucoup. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 9.345,
+     "geste": "Hourra"
+    },
+    {
+     "au": 11.325,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "assets/images/geographie/cours-535.webp",
+       "texte": "Deux métropoles géantes",
+       "detail": "",
+       "au": 3.238
+      },
+      {
+       "image": "lecon-535-tokyo",
+       "texte": "Tokyo",
+       "detail": "riche et équipée",
+       "au": 4.73
+      },
+      {
+       "image": "lecon-535-dacca",
+       "texte": "Dacca",
+       "detail": "elle grandit vite",
+       "au": 6.835
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 9.345
+    }
+   ]
+  }
+ ]
+}

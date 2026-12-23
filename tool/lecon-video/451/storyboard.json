@@ -1,0 +1,182 @@
+{
+ "num": 451,
+ "titre": "Trois fois plus, trois fois moins",
+ "matiere": "Les maths",
+ "couleur": "#C0392B",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 451",
+   "texte": "Bonjour ! Ma tour a 6 cubes. La tienne est trois fois plus haute : elle en a 18 ! C'est parti !",
+   "image": "lecon-451-1",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.97,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.07,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Trois fois plus, trois fois moins"
+    },
+    {
+     "type": "badge",
+     "au": 3.31,
+     "texte": "3 fois plus : 18 cubes",
+     "x": 0.291,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "3 fois plus",
+   "texte": "Une petite tour a 6 cubes. Une grande tour en a trois fois plus. C'est comme si on empilait 3 petites tours : 3 × 6 = 18 cubes.",
+   "image": "lecon-451-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.49,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-451-2-suite",
+    "au": 5.32
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "3 fois moins",
+   "texte": "À l'envers, la petite tour a trois fois moins de cubes que la grande : 18 ÷ 3 = 6 cubes.",
+   "image": "lecon-451-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.07,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-451-3-suite",
+    "au": 4.05
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 de plus",
+   "texte": "Attention à ne pas confondre avec « 3 de plus » ! Une tour qui a 3 cubes de plus que la petite en a seulement 6 + 3 = 9.",
+   "image": "lecon-451-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.01,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.86,
+     "texte": "3 de plus : on ajoute 3",
+     "x": 0.28,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-451-4-suite",
+    "au": 5.87
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Pour « deux fois plus », on dit aussi « le double ». Pour « trois fois plus », on dit « le triple ».",
+   "image": "lecon-451-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 3.95,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Trois fois plus que six, c'est trois fois six : dix-huit. Trois de plus que six, c'est seulement neuf. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-451-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.69,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.71,
+     "texte": "3 fois plus que 6 : 18",
+     "x": 0.295,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.59
+    },
+    {
+     "type": "badge",
+     "au": 4.59,
+     "texte": "3 de plus que 6 : 9",
+     "x": 0.316,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

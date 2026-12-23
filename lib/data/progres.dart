@@ -11,6 +11,12 @@ class Progres extends ChangeNotifier {
   SharedPreferences get prefs => _prefs;
   void rafraichir() => notifyListeners();
 
+  // ---- Plusieurs enfants (lib/data/profils.dart) : chacun a sa progression. Le premier enfant garde les clés
+  // d'origine, sans préfixe : rien n'est perdu à la mise à jour. Les réglages de l'appareil restent communs.
+  String get profilActif => _prefs.getString('profil_actif_v1') ?? '';
+  static String cleDe(String profil, String c) => profil.isEmpty ? c : '$profil.$c';
+  String cle(String c) => cleDe(profilActif, c);
+
   static const _cle = 'etoiles_v1';
   static const _cleSurnom = 'surnom_v1';
   static const _cleAccueil = 'accueil_vu_v1';
@@ -20,7 +26,7 @@ class Progres extends ChangeNotifier {
   static Future<Progres> charger() async => Progres(await SharedPreferences.getInstance());
 
   Map<int, int> get _carte {
-    final brut = _prefs.getStringList(_cle) ?? const [];
+    final brut = _prefs.getStringList(cle(_cle)) ?? const [];
     return {
       for (final e in brut)
         if (e.contains(':')) int.parse(e.split(':')[0]): int.parse(e.split(':')[1]),
@@ -52,13 +58,13 @@ class Progres extends ChangeNotifier {
     final v = nb.clamp(0, 3);
     if ((c[activite] ?? 0) >= v) return;
     c[activite] = v;
-    await _prefs.setStringList(_cle, [for (final e in c.entries) '${e.key}:${e.value}']);
+    await _prefs.setStringList(cle(_cle), [for (final e in c.entries) '${e.key}:${e.value}']);
     notifyListeners();
   }
 
-  String get surnom => _prefs.getString(_cleSurnom) ?? '';
+  String get surnom => _prefs.getString(cle(_cleSurnom)) ?? '';
   Future<void> changerSurnom(String s) async {
-    await _prefs.setString(_cleSurnom, s.trim());
+    await _prefs.setString(cle(_cleSurnom), s.trim());
     notifyListeners();
   }
 
@@ -106,10 +112,11 @@ class Progres extends ChangeNotifier {
   // ---- Jeux 3D : étoiles et record par jeu. Ils ne comptent pas dans les
   // 90 étoiles des activités : gagner à un jeu n'est pas « avoir appris ».
   Map<String, (int, int)> get _jeux => {
-        for (final e in _prefs.getStringList(_cleJeux) ?? const <String>[])
+        for (final e in _prefs.getStringList(cle(_cleJeux)) ?? const <String>[])
           if (e.split(':').length == 3) e.split(':')[0]: (int.parse(e.split(':')[1]), int.parse(e.split(':')[2])),
       };
   int etoilesJeu(String id) => _jeux[id]?.$1 ?? 0;
+  int get etoilesJeux => _jeux.values.fold(0, (n, j) => n + j.$1);
   int recordJeu(String id) => _jeux[id]?.$2 ?? 0;
 
   /// Un jeu s'ouvre quand l'enfant a terminé [seuil] activités, ou, s'il est
@@ -122,7 +129,7 @@ class Progres extends ChangeNotifier {
     final j = _jeux;
     final (e0, s0) = j[id] ?? (0, 0);
     j[id] = (etoiles > e0 ? etoiles.clamp(0, 3) : e0, score > s0 ? score : s0);
-    await _prefs.setStringList(_cleJeux, [for (final x in j.entries) '${x.key}:${x.value.$1}:${x.value.$2}']);
+    await _prefs.setStringList(cle(_cleJeux), [for (final x in j.entries) '${x.key}:${x.value.$1}:${x.value.$2}']);
     notifyListeners();
     return score > s0;
   }
@@ -137,34 +144,46 @@ class Progres extends ChangeNotifier {
 
   /// Ce qui a été fait aujourd'hui (« lecon:34 », « jeu:tri ») ; la liste repart à zéro chaque jour.
   Set<String> get _duJour {
-    final l = _prefs.getStringList('faits_du_jour_v1') ?? const [];
+    final l = _prefs.getStringList(cle('faits_du_jour_v1')) ?? const [];
     return {for (final e in l) if (e.startsWith('$_aujourdhui|')) e.substring(11)};
   }
 
-  bool faitAujourdhui(String cle) => _duJour.contains(cle);
+  bool faitAujourdhui(String fait) => _duJour.contains(fait);
 
-  Future<void> _faitAujourdhui(String cle) async {
-    final d = _duJour..add(cle);
-    await _prefs.setStringList('faits_du_jour_v1', [for (final e in d) '$_aujourdhui|$e']);
+  Future<void> _faitAujourdhui(String fait) async {
+    final d = _duJour..add(fait);
+    await consigner(fait);
+    await _prefs.setStringList(cle('faits_du_jour_v1'), [for (final e in d) '$_aujourdhui|$e']);
     final defi = defiEnregistre;
     if (defi != null && d.contains('lecon:${defi.$1}') && d.contains('jeu:${defi.$2}')) {
       final jours = joursDefis..add(_aujourdhui);
-      await _prefs.setStringList('defis_reussis_v1', jours.toList()..sort());
+      await _prefs.setStringList(cle('defis_reussis_v1'), jours.toList()..sort());
     }
     notifyListeners();
   }
 
+  /// Le journal des quatre dernières semaines, pour le bilan des parents : « aaaa-mm-jj|lecon:34 », « …|jeu:tri »,
+  /// « …|revue:34-2 », « …|acquise:34-2 ».
+  List<String> get journal => _prefs.getStringList(cle('journal_v1')) ?? const [];
+
+  Future<void> consigner(String fait) async {
+    final m = maintenant();
+    final debut = cleJour(DateTime(m.year, m.month, m.day - 27));
+    final l = {for (final e in journal) if (e.compareTo(debut) >= 0) e}..add('$_aujourdhui|$fait');
+    await _prefs.setStringList(cle('journal_v1'), l.toList());
+  }
+
   /// Le défi tiré pour aujourd'hui (leçon, jeu), s'il l'a déjà été.
   (int, String)? get defiEnregistre {
-    final p = (_prefs.getString('defi_v1') ?? '').split('|');
+    final p = (_prefs.getString(cle('defi_v1')) ?? '').split('|');
     if (p.length != 3 || p[0] != _aujourdhui) return null;
     final n = int.tryParse(p[1]);
     return n == null ? null : (n, p[2]);
   }
 
-  Future<void> enregistrerDefi(int lecon, String jeu) => _prefs.setString('defi_v1', '$_aujourdhui|$lecon|$jeu');
+  Future<void> enregistrerDefi(int lecon, String jeu) => _prefs.setString(cle('defi_v1'), '$_aujourdhui|$lecon|$jeu');
 
-  Set<String> get joursDefis => {...?_prefs.getStringList('defis_reussis_v1')};
+  Set<String> get joursDefis => {...?_prefs.getStringList(cle('defis_reussis_v1'))};
   bool get defiReussi => joursDefis.contains(_aujourdhui);
 
   /// Jours de suite avec le défi réussi, en comptant hier si celui d'aujourd'hui reste à faire.
@@ -188,12 +207,12 @@ class Progres extends ChangeNotifier {
   }
 
   Future<void> toutEffacer() async {
-    for (final c in ['faits_du_jour_v1', 'defi_v1', 'defis_reussis_v1']) {
-      await _prefs.remove(c);
+    for (final c in ['faits_du_jour_v1', 'defi_v1', 'defis_reussis_v1', 'revisions_v1', 'journal_v1', 'collection_v1', 'pays_v1', 'aventure_v1']) {
+      await _prefs.remove(cle(c));
     }
-    await _prefs.remove(_cleJeux);
-    await _prefs.remove(_cle);
-    await _prefs.remove(_cleSurnom);
+    await _prefs.remove(cle(_cleJeux));
+    await _prefs.remove(cle(_cle));
+    await _prefs.remove(cle(_cleSurnom));
     notifyListeners();
   }
 }

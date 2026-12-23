@@ -40,7 +40,24 @@ void main() {
       await p.noter(d.lecon.num, 3);
       expect(Defi.duJour(contenu, p).lecon.num, d.lecon.num, reason: 'le défi ne change pas une fois la leçon faite');
       expect(d.leconFaite(p), isTrue);
-      expect(d.jeuOuvert(p), isTrue);
+      expect(d.jeuOuvert(p, contenu), isTrue);
+    });
+
+    test('les cours d\'I.A. sont seulement en sixième, et proposés après tous les autres', () async {
+      final ia = {for (final c in contenu.chapitres) if (c.matiere == 'ia') c.n};
+      for (final c in classes) {
+        final n = c.lecons(contenu).where((a) => ia.contains(a.chap)).length;
+        expect(n, c.court == '6e' ? contenu.activites.where((a) => ia.contains(a.chap)).length : 0, reason: c.court);
+      }
+      expect(contenu.parcours.toSet(), contenu.activites.toSet());
+      expect(ia.contains(contenu.parcours.first.chap), isFalse);
+      expect(ia.contains(contenu.parcours.last.chap), isTrue);
+      final p = await progres();
+      for (var j = 0; j < 30; j++) {
+        expect(ia.contains(Defi.tirer(contenu, p, DateTime(2027, 1, 1 + j)).lecon.chap), isFalse);
+      }
+      // la réponse de l'I.A. reste dans tous les cours qui ont une phrase magique
+      expect(contenu.activites.where((a) => a.reponseIa != null).length, greaterThan(ia.length * 6 + 300));
     });
 
     test('leçon et jeu faits : défi réussi, la série compte les jours de suite', () async {
@@ -77,8 +94,11 @@ void main() {
     t.view.physicalSize = const Size(1080, 2340);
     t.view.devicePixelRatio = 2.625;
     addTearDown(t.view.reset);
+    // en CP, la première leçon n'est pas un cours d'I.A. (réservés à la sixième)
+    final cp = classes.first.lecons(contenu);
+    expect(cp.first.num, greaterThan(33));
     final p = await progres({
-      'etoiles_v1': ['1:3', '2:2'],
+      'etoiles_v1': ['1:3', '${cp.first.num}:2'],
     });
     await t.pumpWidget(
       MaterialApp(
@@ -89,7 +109,7 @@ void main() {
     );
     expect(find.byKey(const Key('carte-defi')), findsOneWidget);
     expect(find.text('Total de mes devoirs'), findsOneWidget);
-    expect(find.text('/ 1218 étoiles'), findsOneWidget);
+    expect(find.text('/ ${contenu.activites.length * 3} étoiles'), findsOneWidget);
     await t.scrollUntilVisible(find.byKey(const Key('classe-6e')), 300);
     expect(find.byKey(const Key('classe-5e')), findsNothing);
     expect(find.text('Lycée'), findsNothing);
@@ -100,7 +120,8 @@ void main() {
     expect(find.text('Mes devoirs de CP'), findsOneWidget);
     await t.tap(find.byKey(const Key('filtre-2')));
     await t.pumpAndSettle();
-    expect(find.byKey(const Key('cours-1')), findsOneWidget);
-    expect(find.byKey(const Key('cours-3')), findsNothing);
+    expect(find.byKey(Key('cours-${cp.first.num}')), findsOneWidget);
+    expect(find.byKey(Key('cours-${cp[1].num}')), findsNothing);
+    expect(find.byKey(const Key('cours-1')), findsNothing);
   });
 }

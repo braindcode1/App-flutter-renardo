@@ -1,0 +1,225 @@
+{
+ "num": 493,
+ "titre": "Mes articulations",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 493",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre tes articulations. C'est parti !",
+   "image": "assets/images/biologie/cours-493.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Mes articulations"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Je plie le genou, je tourne la tête… Et toi, qu'est-ce qui bouge dans ton corps ?",
+   "image": "assets/images/biologie/cours-493.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.08,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Deux os se rejoignent",
+   "texte": "[curious] Ton corps n'est pas raide comme un bâton. Une articulation, c'est l'endroit où deux os se rejoignent. Comme sur ce pantin : il bouge seulement là où ses morceaux sont attachés.",
+   "image": "lecon-493-pantin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pantin",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "articulation",
+     "texte": "Une articulation",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.5
+    },
+    {
+     "type": "badge",
+     "au": "rejoignent",
+     "texte": "Deux os se rejoignent",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Elles plient",
+   "texte": "Certaines articulations servent surtout à plier. Ton coude plie ton bras. Ton genou plie ta jambe. Et tes doigts plient aussi, pour attraper un crayon !",
+   "image": "assets/images/biologie/cours-207.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "doigts",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "coude",
+     "texte": "Le coude, le genou",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 6.22
+    },
+    {
+     "type": "badge",
+     "au": "doigts",
+     "texte": "Les doigts aussi",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Elles tournent",
+   "texte": "[cheerfully] D'autres articulations tournent dans plusieurs sens. Avec ton épaule, tu fais de grands ronds avec le bras. Avec ta hanche, tu fais des ronds avec la jambe. Essaie !",
+   "image": "lecon-493-epaule",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "essaie",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "epaule",
+     "texte": "L'épaule tourne",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 6.18
+    },
+    {
+     "type": "badge",
+     "au": "hanche",
+     "texte": "La hanche aussi",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-493-hanche",
+    "au": "hanche"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Entre deux",
+   "texte": "Et entre deux articulations ? L'os est dur, et il ne plie pas. Heureusement : c'est lui qui te fait tenir debout !",
+   "image": "assets/jeux/affiches/affiche-squelette-puzzle.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plie",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dur",
+     "texte": "L'os est dur",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 5.78
+    },
+    {
+     "type": "badge",
+     "au": "debout",
+     "texte": "Il te tient debout",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Mon corps bouge grâce à mes articulations. Le coude et le genou plient. L'épaule et la hanche peuvent tourner. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.222,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.382,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-493-pantin",
+       "texte": "Mes articulations",
+       "detail": "",
+       "au": 2.755
+      },
+      {
+       "image": "assets/images/biologie/cours-207.webp",
+       "texte": "Coude et genou",
+       "detail": "ils plient",
+       "au": 5.095
+      },
+      {
+       "image": "lecon-493-epaule",
+       "texte": "Épaule et hanche",
+       "detail": "elles tournent",
+       "au": 7.177
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.222
+    }
+   ]
+  }
+ ]
+}

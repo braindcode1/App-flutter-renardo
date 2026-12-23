@@ -1,0 +1,230 @@
+{
+ "num": 586,
+ "titre": "Lire une carte d'orientation",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 586",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à lire une carte d'orientation. C'est parti !",
+   "image": "assets/images/sport/cours-586.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Lire une carte d'orientation"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Sur cette carte, le blanc n'est pas vide : c'est une forêt ! Il faut lire la légende.",
+   "image": "assets/images/sport/cours-586.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.7,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Les couleurs",
+   "texte": "[curious] Le bleu, c'est l'eau. Le jaune, un terrain découvert. Le vert, des plantes qui freinent. Le brun, le relief. Et le noir, les rochers, les chemins et les bâtiments.",
+   "image": "lecon-586-couleurs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bleu",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bleu",
+     "texte": "Bleu : l'eau",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 1.78
+    },
+    {
+     "type": "badge",
+     "au": "jaune",
+     "texte": "Jaune : terrain découvert",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 6.34
+    },
+    {
+     "type": "badge",
+     "au": "brun",
+     "texte": "Brun : le relief",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · L'échelle",
+   "texte": "L'échelle donne les distances. À l'échelle un dix-millième, un centimètre sur la carte représente cent mètres sur le terrain.",
+   "image": "lecon-297-legende",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "centimetre",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'echelle",
+     "texte": "L'échelle",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#7A4FC9",
+     "fin": 3.46
+    },
+    {
+     "type": "badge",
+     "au": "centimetre",
+     "texte": "1 cm = 100 m",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · La boussole",
+   "texte": "Pose la boussole bien à plat, loin des objets en métal. Tourne la carte, jusqu'à ce que son nord et celui de l'aiguille soient du même côté : ta carte est orientée !",
+   "image": "lecon-301-boussole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "orientee",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plat",
+     "texte": "Bien à plat",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 8.42
+    },
+    {
+     "type": "badge",
+     "au": "orientee",
+     "texte": "La carte est orientée",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Le bon chemin",
+   "texte": "[warmly] Ensuite, choisis ton itinéraire. Le plus court n'est pas toujours le plus rapide : un chemin évite un bois touffu !",
+   "image": "lecon-586-itineraire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rapide",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "itineraire",
+     "texte": "Mon itinéraire",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 3.54
+    },
+    {
+     "type": "badge",
+     "au": "rapide",
+     "texte": "Court ou rapide ?",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! La légende explique les couleurs, l'échelle donne les distances et la boussole montre le nord. Je peux choisir mon chemin. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.576,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.843,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-586-couleurs",
+       "texte": "La légende",
+       "detail": "les couleurs",
+       "au": 1.558
+      },
+      {
+       "image": "lecon-297-legende",
+       "texte": "L'échelle",
+       "detail": "les distances",
+       "au": 3.258
+      },
+      {
+       "image": "lecon-301-boussole",
+       "texte": "La boussole",
+       "detail": "le nord",
+       "au": 5.059
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.576
+    }
+   ]
+  }
+ ]
+}

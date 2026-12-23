@@ -1,0 +1,223 @@
+{
+ "num": 512,
+ "titre": "Le sablier",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 512",
+   "texte": "Bonjour ! Le sable coule tout doucement : quand le haut est vide, le temps est écoulé ! C'est parti !",
+   "image": "assets/images/chimie/cours-512.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.53,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.67,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le sablier"
+    },
+    {
+     "type": "badge",
+     "au": 3.53,
+     "texte": "Le haut est vide : temps écoulé",
+     "x": 0.197,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le matériel",
+   "texte": "Pour en fabriquer un, on prend deux petites bouteilles en plastique bien sèches. On met du sable fin ou du sel fin dans l'une.",
+   "image": "lecon-512-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 3.93,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.4,
+     "texte": "Du sable fin ou du sel fin",
+     "x": 0.251,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-512-2-suite",
+    "au": 4.4
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le montage",
+   "texte": "On place entre les deux goulots un carton percé d'un petit trou, puis on les attache avec du ruban adhésif. On retourne : le sable coule.",
+   "image": "lecon-512-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.75,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.83,
+     "texte": "Un petit trou au milieu",
+     "x": 0.271,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.99
+    },
+    {
+     "type": "badge",
+     "au": 4.99,
+     "texte": "Du ruban adhésif",
+     "x": 0.317,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 7.47
+    },
+    {
+     "type": "badge",
+     "au": 7.47,
+     "texte": "Le sable coule",
+     "x": 0.345,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-512-3-suite",
+    "au": 6.15
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Je règle le temps",
+   "texte": "S'il coule trop vite, on ajoute du sable ou on fait un trou plus petit. Si c'est trop long, on enlève du sable.",
+   "image": "lecon-512-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 3.47,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Autrefois, les marins utilisaient des sabliers sur les bateaux pour mesurer le temps pendant leurs voyages.",
+   "image": "lecon-512-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 3.63,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.97,
+     "texte": "Un sablier sur les bateaux",
+     "x": 0.24,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Un sablier mesure une durée. Avec plus de sable, ou un trou plus petit, le temps est plus long. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/chimie/cours-512.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.86,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.46,
+     "texte": "Il mesure une durée",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.5
+    },
+    {
+     "type": "badge",
+     "au": 3.5,
+     "texte": "Plus de sable : plus long",
+     "x": 0.259,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 5.26
+    },
+    {
+     "type": "badge",
+     "au": 5.26,
+     "texte": "Petit trou : plus long",
+     "x": 0.29,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

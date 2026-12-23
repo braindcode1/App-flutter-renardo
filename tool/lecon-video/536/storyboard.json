@@ -1,0 +1,225 @@
+{
+ "num": 536,
+ "titre": "Habiter un désert, une île, une montagne",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 536",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre comment vivre dans un désert, une île ou une montagne. C'est parti !",
+   "image": "assets/images/geographie/cours-536.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Habiter un désert, une île, une montagne"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Trop sec, trop pentu, trop loin ? Les humains ont plus d'une idée dans leur sac !",
+   "image": "assets/images/geographie/cours-536.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.7,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Dans le désert",
+   "texte": "[curious] Dans le désert, on manque d'eau. Alors, on creuse des puits. Au bord de la mer, on enlève le sel de l'eau : c'est le dessalement. Il demande beaucoup d'énergie.",
+   "image": "lecon-305-oasis",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "manque",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "puits",
+     "texte": "On creuse des puits",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.66
+    },
+    {
+     "type": "badge",
+     "au": "dessalement",
+     "texte": "Le dessalement",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Sur une île",
+   "texte": "Sur une petite île, la nourriture et les médicaments arrivent par bateau ou par avion. Une tempête peut tout bloquer ! On récupère aussi l'eau de pluie.",
+   "image": "lecon-536-bateau-ile",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bloquer",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bateau",
+     "texte": "Par bateau",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 7.34
+    },
+    {
+     "type": "badge",
+     "au": "pluie",
+     "texte": "L'eau de pluie",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-536-eau-pluie",
+    "au": "pluie"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · En montagne",
+   "texte": "[excited] En montagne, ça monte ! À La Paz, en Bolivie, à plus de trois mille cinq cents mètres d'altitude, on prend le téléphérique comme un bus !",
+   "image": "lecon-536-telepherique",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "telepherique",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "d'altitude",
+     "texte": "Plus de 3 500 m",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 5.78
+    },
+    {
+     "type": "badge",
+     "au": "telepherique",
+     "texte": "Le téléphérique",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Des atouts",
+   "texte": "Ces lieux ont aussi des atouts. Le soleil, la mer, la neige et les paysages attirent des visiteurs.",
+   "image": "lecon-304-montagne-neige",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "atouts",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "soleil",
+     "texte": "Le soleil, la mer",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 5.14
+    },
+    {
+     "type": "badge",
+     "au": "visiteurs",
+     "texte": "Des visiteurs",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Un désert, une île ou une montagne impose des contraintes. Les habitants s'adaptent, et ces lieux ont des atouts. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.26,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.42,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-305-oasis",
+       "texte": "Des contraintes",
+       "detail": "",
+       "au": 4.025
+      },
+      {
+       "image": "lecon-536-eau-pluie",
+       "texte": "On s'adapte",
+       "detail": "",
+       "au": 5.593
+      },
+      {
+       "image": "lecon-304-montagne-neige",
+       "texte": "Et des atouts !",
+       "detail": "",
+       "au": 7.273
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.26
+    }
+   ]
+  }
+ ]
+}

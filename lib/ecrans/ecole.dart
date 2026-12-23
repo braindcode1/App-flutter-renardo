@@ -360,7 +360,7 @@ class GrilleSalles extends StatelessWidget {
               crossAxisSpacing: 12,
               childAspectRatio: .72,
               children: [
-                for (final s in contenu.salles) _CarteSalle(salle: s, stats: StatsSalle.de(s, progres), onTap: () => ouvrir(s)),
+                for (final s in contenu.salles) _CarteSalle(salle: s, stats: StatsSalle.de(s, progres, contenu), onTap: () => ouvrir(s)),
               ],
             ),
           ),
@@ -427,7 +427,7 @@ class FeuilleSalle extends StatelessWidget {
   Widget build(BuildContext context) {
     final m = salle.matiere;
     final couleur = couleurHex(m.couleur);
-    final s = StatsSalle.de(salle, progres);
+    final s = StatsSalle.de(salle, progres, contenu);
     final t = Theme.of(context).textTheme;
     return Container(
       decoration: const BoxDecoration(color: Colors.white, borderRadius: BorderRadius.vertical(top: Radius.circular(28))),

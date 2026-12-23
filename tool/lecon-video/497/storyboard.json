@@ -1,0 +1,236 @@
+{
+ "num": 497,
+ "titre": "La clé de détermination",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 497",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à reconnaître un arbre avec sa feuille. C'est parti !",
+   "image": "assets/images/biologie/cours-497.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "La clé de détermination"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Quel est cet arbre mystère ? Avec les bonnes questions, je mène l'enquête !",
+   "image": "assets/images/biologie/cours-497.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.4,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Une suite de questions",
+   "texte": "[curious] Les scientifiques utilisent une clé de détermination. On observe, on répond à une question, et chaque réponse mène à une autre question. Comme un chemin qui se sépare !",
+   "image": "lecon-497-chemin",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "separe",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cle",
+     "texte": "Une clé de détermination",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.54
+    },
+    {
+     "type": "badge",
+     "au": "reponse",
+     "texte": "Une réponse, un chemin",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Première question",
+   "texte": "Essayons avec quatre arbres. La feuille est-elle une aiguille ? Oui : c'est le pin. Non : on continue !",
+   "image": "lecon-497-quatre-feuilles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "continue",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "aiguille",
+     "texte": "Une aiguille ?",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 4.34
+    },
+    {
+     "type": "badge",
+     "au": "pin",
+     "texte": "Oui : le pin",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · On continue",
+   "texte": "Est-elle découpée en petites feuilles, disposées en éventail ? C'est le marronnier. A-t-elle un bord avec des piquants ? C'est le houx. A-t-elle des vagues arrondies ? C'est le chêne !",
+   "image": "lecon-497-quatre-feuilles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chene",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "marronnier",
+     "texte": "Éventail : marronnier",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 6.5
+    },
+    {
+     "type": "badge",
+     "au": "houx",
+     "texte": "Piquants : houx",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 9.3
+    },
+    {
+     "type": "badge",
+     "au": "chene",
+     "texte": "Vagues : chêne",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · La forme, pas la couleur",
+   "texte": "[warmly] Un conseil : regarde la forme plutôt que la couleur. La couleur d'une feuille change avec les saisons, pas sa forme.",
+   "image": "lecon-216-arbres",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "conseil",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "forme",
+     "texte": "Je regarde la forme",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 3.66
+    },
+    {
+     "type": "badge",
+     "au": "couleur@2",
+     "texte": "La couleur change",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Une clé de détermination est une suite de questions. J'observe, je réponds, et je trouve peu à peu le nom de l'espèce. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.86,
+     "geste": "Hourra"
+    },
+    {
+     "au": 11.02,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-497-chemin",
+       "texte": "Une suite de questions",
+       "detail": "",
+       "au": 3.002
+      },
+      {
+       "image": "assets/images/biologie/cours-497.webp",
+       "texte": "J'observe",
+       "detail": "",
+       "au": 4.241
+      },
+      {
+       "image": "lecon-497-quatre-feuilles",
+       "texte": "Je réponds",
+       "detail": "",
+       "au": 5.321
+      },
+      {
+       "image": "lecon-497-quatre-feuilles",
+       "texte": "Je trouve l'espèce",
+       "detail": "",
+       "au": 6.341
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.86
+    }
+   ]
+  }
+ ]
+}

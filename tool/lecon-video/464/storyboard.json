@@ -1,0 +1,209 @@
+{
+ "num": 464,
+ "titre": "Diviser : quotient et reste",
+ "matiere": "Les maths",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 464",
+   "texte": "Bonjour ! 50 œufs, des boîtes de 6 : huit boîtes pleines, et encore deux œufs ! C'est parti !",
+   "image": "lecon-464-1",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.73,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.87,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Diviser : quotient et reste"
+    },
+    {
+     "type": "badge",
+     "au": 3.15,
+     "texte": "50 = 8 × 6 + 2",
+     "x": 0.362,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La division euclidienne",
+   "texte": "6 × 8 = 48, et il reste 2 œufs. J'écris : 50 = 6 × 8 + 2. C'est la division euclidienne : 8 est le quotient et 2 le reste, toujours plus petit que 6.",
+   "image": "lecon-464-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 8.0,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 10.16,
+     "texte": "8 : le quotient",
+     "x": 0.349,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 11.6
+    },
+    {
+     "type": "badge",
+     "au": 11.6,
+     "texte": "2 : le reste, plus petit que 6",
+     "x": 0.233,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-464-2-suite",
+    "au": 3.8
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Combien de boîtes ?",
+   "texte": "Combien de boîtes faut-il pour tout ranger ? Pas 8, mais 9, car il faut une boîte pour les 2 derniers œufs !",
+   "image": "lecon-464-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.39,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.0,
+     "texte": "Il faut 9 boîtes",
+     "x": 0.341,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-464-3-suite",
+    "au": 3.0
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Partager 50 euros",
+   "texte": "Maintenant, 4 amis partagent 50 €. 4 × 12 = 48, il reste 2 €. Mais des euros, on peut les couper en centimes ! Donc 50 ÷ 4 = 12,5 : chacun reçoit 12,50 €.",
+   "image": "lecon-464-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.04,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-464-4-suite",
+    "au": 8.76
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? La division « euclidienne » porte le nom d'Euclide, un mathématicien grec qui a vécu il y a environ 2 300 ans.",
+   "image": "lecon-464-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.51,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 7.27,
+     "texte": "Il y a environ 2 300 ans",
+     "x": 0.269,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Quand je divise, je regarde ce qui reste. Des œufs ne se coupent pas, mais des euros se partagent en centimes. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-464-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.27,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.95,
+     "texte": "Il reste 2 œufs",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.47
+    },
+    {
+     "type": "badge",
+     "au": 6.47,
+     "texte": "1 euro = 100 centimes",
+     "x": 0.282,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "num": 583,
+ "titre": "Savoir nager en sécurité",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 583",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre le savoir-nager en sécurité. C'est parti !",
+   "image": "assets/images/sport/cours-583.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Savoir nager en sécurité"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Sauter, passer dessous, flotter, nager : le savoir-nager, c'est tout un parcours !",
+   "image": "assets/images/sport/cours-583.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.92,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le début du parcours",
+   "texte": "[curious] C'est un parcours à faire sans lunettes et sans s'accrocher. Tu entres dans l'eau en chute arrière. Puis tu passes sous un obstacle, la tête sous l'eau.",
+   "image": "lecon-583-chute-arriere",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "arriere",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chute",
+     "texte": "La chute arrière",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.18
+    },
+    {
+     "type": "badge",
+     "au": "obstacle",
+     "texte": "Sous l'obstacle",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-583-obstacle",
+    "au": "passes"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Sur le ventre",
+   "texte": "Tu nages sur le ventre. Puis tu fais du surplace, à la verticale, pendant quinze secondes.",
+   "image": "lecon-583-surplace",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "quinze",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ventre",
+     "texte": "Sur le ventre",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 4.02
+    },
+    {
+     "type": "badge",
+     "au": "quinze",
+     "texte": "15 secondes",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Sur le dos",
+   "texte": "Ensuite, demi-tour ! Tu nages sur le dos, avec encore quinze secondes de surplace, allongé. Tu repasses l'obstacle, et tu reviens au point de départ.",
+   "image": "lecon-583-dos",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "depart",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dos",
+     "texte": "Sur le dos",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 7.62
+    },
+    {
+     "type": "badge",
+     "au": "depart",
+     "texte": "Retour au départ",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Les règles",
+   "texte": "[warmly] On passe cette attestation en CM1, en CM2 ou en sixième. Mais même avec elle, on se baigne toujours dans une zone surveillée.",
+   "image": "lecon-345-piscine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "meme",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "attestation",
+     "texte": "L'attestation",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 6.58
+    },
+    {
+     "type": "badge",
+     "au": "surveillee",
+     "texte": "Une zone surveillée",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! J'entre dans l'eau, je passe sous un obstacle, je nage et je flotte sur place. Et je ne me baigne jamais seul. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.117,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.097,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-583-chute-arriere",
+       "texte": "J'entre dans l'eau",
+       "detail": "",
+       "au": 1.247
+      },
+      {
+       "image": "lecon-583-obstacle",
+       "texte": "Je passe sous un obstacle",
+       "detail": "",
+       "au": 2.562
+      },
+      {
+       "image": "lecon-583-surplace",
+       "texte": "Je nage",
+       "detail": "",
+       "au": 4.021
+      },
+      {
+       "image": "lecon-345-piscine",
+       "texte": "Je flotte sur place",
+       "detail": "",
+       "au": 4.802
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.117
+    }
+   ]
+  }
+ ]
+}

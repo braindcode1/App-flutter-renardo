@@ -1,0 +1,219 @@
+{
+ "num": 483,
+ "titre": "¿Dónde está? Demander son chemin",
+ "matiere": "L'espagnol",
+ "couleur": "#D9472B",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 483",
+   "texte": "Bonjour ! Perdona, ¿dónde está la plaza? Je me suis trompé de rue ! C'est parti !",
+   "image": "assets/images/espagnol/cours-483.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "¿Dónde está? Demander son chemin"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Où est la place ?",
+   "texte": "¿Dónde está la plaza? Où est la place ? Pour un adulte que je ne connais pas, je dis perdone.",
+   "image": "lecon-483-place",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Dónde",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Dónde",
+     "texte": "¿Dónde está? = où est ?",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "On me répond",
+   "texte": "Sigue todo recto y gira a la derecha. Continue tout droit et tourne à droite.",
+   "image": "assets/images/espagnol/cours-483.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "todo",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "todo",
+     "y": 0.78,
+     "liste": [
+      [
+       "todo recto",
+       "todo"
+      ],
+      [
+       "a la derecha",
+       "derecha"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "À gauche",
+   "texte": "[curious] Et pour tourner à gauche ? Gira a la izquierda.",
+   "image": "lecon-483-gauche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "izquierda",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "izquierda",
+     "texte": "a la izquierda = à gauche",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Près ou loin ?",
+   "texte": "Está cerca, c'est près. Está lejos, c'est loin. Al lado del parque, à côté du parc.",
+   "image": "lecon-483-parc",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cerca",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "cerca",
+     "y": 0.78,
+     "liste": [
+      [
+       "está cerca = c'est près",
+       "cerca"
+      ],
+      [
+       "está lejos = c'est loin",
+       "lejos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Des lieux utiles",
+   "texte": "Des lieux utiles : la calle, la rue. La estación, la gare. El museo, le musée.",
+   "image": "lecon-483-gare",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "calle",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "calle",
+     "y": 0.78,
+     "liste": [
+      [
+       "la calle = la rue",
+       "calle"
+      ],
+      [
+       "la estación = la gare",
+       "estación"
+      ],
+      [
+       "el museo = le musée",
+       "museo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : dónde está, pour demander. Todo recto, derecha, izquierda, pour le chemin. Et à la fin : ¡gracias! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-483-place",
+       "texte": "¿Dónde está?",
+       "detail": "où est ?",
+       "au": "Dónde"
+      },
+      {
+       "image": "assets/images/espagnol/cours-483.webp",
+       "texte": "Todo recto",
+       "detail": "tout droit",
+       "au": "recto"
+      },
+      {
+       "image": "lecon-483-gauche",
+       "texte": "Izquierda",
+       "detail": "à gauche",
+       "au": "izquierda"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

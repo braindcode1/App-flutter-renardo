@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../data/controle_parental.dart';
 import '../data/progres.dart';
 import 'limite_temps.dart';
+import 'voix.dart';
 
 /// Compte le temps d'usage réel (application au premier plan) et pose l'écran « temps terminé » par-dessus les
 /// écrans quand la limite est atteinte. Cet écran est une route à part entière : il bloque le retour arrière, et le
@@ -22,6 +23,7 @@ class _ControleOverlayState extends State<ControleOverlay> with WidgetsBindingOb
   DateTime? _debut;
   Timer? _minuteur;
   Route<void>? _verrou;
+  bool _prevenu = false;
 
   ControleParental get _c => ControleParental(widget.progres);
 
@@ -48,10 +50,27 @@ class _ControleOverlayState extends State<ControleOverlay> with WidgetsBindingOb
     final d = _debut;
     if (d != null) {
       final maintenant = DateTime.now();
+      _debut = maintenant; // avant l'attente : si l'application passe en arrière-plan ici, _debut doit rester nul
       await _c.ajouterTemps(maintenant.difference(d).inSeconds);
-      _debut = maintenant;
     }
+    if (!mounted) return;
     _verifier();
+    _prevenir();
+  }
+
+  /// Deux minutes avant la fin, l'enfant est prévenu, une fois : il peut finir ce qu'il fait.
+  void _prevenir() {
+    final reste = _c.resteSec;
+    if (reste == null || reste > 120) {
+      _prevenu = false;
+      return;
+    }
+    final ecran = widget.navigatorKey.currentContext;
+    if (_prevenu || reste <= 0 || ecran == null) return;
+    _prevenu = true;
+    ScaffoldMessenger.maybeOf(ecran)?.showSnackBar(
+      const SnackBar(duration: Duration(seconds: 8), content: Text('Encore deux minutes avec Renardeau : finis ce que tu fais !')),
+    );
   }
 
   /// Pose ou retire l'écran « temps terminé » selon la limite.
@@ -68,11 +87,16 @@ class _ControleOverlayState extends State<ControleOverlay> with WidgetsBindingOb
         ),
       );
       _verrou = route;
+      // la vidéo, le jeu ou la leçon en cours se ferment : rien ne continue à parler derrière l'écran
+      navigateur.popUntil((r) => r.isFirst);
+      Voix.instance.arreter();
+      Musique.instance.arreter();
       navigateur.push(route);
     } else if (!bloque && _verrou != null) {
       final route = _verrou!;
       _verrou = null;
       navigateur.removeRoute(route);
+      if (widget.progres.musique) Musique.instance.jouer();
     }
   }
 
@@ -80,6 +104,7 @@ class _ControleOverlayState extends State<ControleOverlay> with WidgetsBindingOb
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed) {
       _debut ??= DateTime.now();
+      _verifier(); // le lendemain, l'écran « temps terminé » part tout de suite
     } else if (_debut != null) {
       final d = _debut!;
       _debut = null;

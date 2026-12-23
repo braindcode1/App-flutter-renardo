@@ -1,0 +1,192 @@
+{
+ "num": 452,
+ "titre": "Le nombre mystère",
+ "matiere": "Les maths",
+ "couleur": "#B27800",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 452",
+   "texte": "Bonjour ! Que cache la boîte fermée ? La balance est en équilibre : je peux le trouver ! C'est parti !",
+   "image": "lecon-452-1",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.83,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.53,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le nombre mystère"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "texte": "? + 3 = 7",
+     "x": 0.405,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La balance",
+   "texte": "Une balance est en équilibre. À gauche, il y a une boîte fermée et 17 billes. À droite, il y a 45 billes. On écrit : ? + 17 = 45.",
+   "image": "lecon-452-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.85,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-452-2-suite",
+    "au": 7.44
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "J'enlève 17 des deux côtés",
+   "texte": "Si j'enlève 17 billes de chaque côté, la balance reste en équilibre : 45 - 17 = 28. La boîte contient 28 billes.",
+   "image": "lecon-452-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.2,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 7.46,
+     "texte": "La boîte contient 28 billes",
+     "x": 0.241,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-452-3-suite",
+    "au": 3.98
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'opération inverse",
+   "texte": "L'inverse d'ajouter, c'est enlever. L'inverse de multiplier, c'est diviser.",
+   "image": "lecon-452-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.05,
+     "texte": "L'opération inverse",
+     "x": 0.298,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Le signe = est comme une balance : ce qui est à gauche doit valoir autant que ce qui est à droite.",
+   "image": "lecon-452-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 3.81,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.95,
+     "texte": "À gauche autant qu'à droite",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Pour trouver un nombre mystère, je fais l'opération inverse. Puis je vérifie en remettant le nombre dans l'égalité. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-452-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.59,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.59,
+     "texte": "7 − 3 = 4",
+     "x": 0.404,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.11
+    },
+    {
+     "type": "badge",
+     "au": 5.11,
+     "texte": "Je vérifie : 4 + 3 = 7",
+     "x": 0.307,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

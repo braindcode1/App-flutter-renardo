@@ -1,0 +1,218 @@
+{
+ "num": 457,
+ "titre": "Le diagramme circulaire",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 457",
+   "texte": "Bonjour ! La plus grosse part de tarte montre la réponse la plus fréquente ! C'est parti !",
+   "image": "assets/images/maths/cours-457.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.01,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.92,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le diagramme circulaire"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "texte": "La plus grosse part : les fraises",
+     "x": 0.196,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La moitié",
+   "texte": "Exemple : 24 élèves disent comment ils viennent à l'école. La moitié du disque est verte : à pied. 24 ÷ 2 = 12 élèves.",
+   "image": "lecon-457-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.74,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.08,
+     "texte": "La moitié du disque",
+     "x": 0.297,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-457-2-suite",
+    "au": 6.68
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les quarts",
+   "texte": "Un quart est bleu : à vélo. 24 ÷ 4 = 6 élèves. Le dernier quart est coupé en deux parts égales, le bus et la voiture : 6 ÷ 2 = 3 élèves pour chacun.",
+   "image": "lecon-457-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 7.66,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.23,
+     "texte": "24 ÷ 4 = 6",
+     "x": 0.39,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 9.83
+    },
+    {
+     "type": "badge",
+     "au": 9.83,
+     "texte": "6 ÷ 2 = 3 pour chacun",
+     "x": 0.288,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-457-3-suite",
+    "au": 6.61
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Je vérifie",
+   "texte": "Je vérifie : 12 + 6 + 3 + 3 = 24.",
+   "image": "lecon-457-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 3.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-457-4-suite",
+    "au": 4.38
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? On l'appelle aussi « camembert », comme le fromage rond ! C'est un petit surnom, le vrai nom est diagramme circulaire.",
+   "image": "lecon-457-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.32,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.15,
+     "texte": "Un surnom : le camembert",
+     "x": 0.238,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.27
+    },
+    {
+     "type": "badge",
+     "au": 5.27,
+     "texte": "Son vrai nom : diagramme circulaire",
+     "x": 0.152,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Dans un diagramme circulaire, le disque entier montre le total, et la plus grande part montre la réponse la plus fréquente. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/maths/cours-457.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.45,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.45,
+     "texte": "Le disque entier : le total",
+     "x": 0.25,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.55
+    },
+    {
+     "type": "badge",
+     "au": 5.55,
+     "texte": "La plus grande part : le plus fréquent",
+     "x": 0.143,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

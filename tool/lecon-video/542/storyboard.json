@@ -1,0 +1,231 @@
+{
+ "num": 542,
+ "titre": "Lire un paysage",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 542",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on enquête sur un paysage, comme les géologues. C'est parti !",
+   "image": "assets/images/terre/cours-542.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Lire un paysage"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Un paysage, ça se lit comme un livre ! Ici, la rivière a écrit un chapitre.",
+   "image": "assets/images/terre/cours-542.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.96,
+     "geste": "Lire"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le relief",
+   "texte": "[curious] Premier indice : le relief, la forme du terrain. Une vallée est souvent creusée par une rivière.",
+   "image": "lecon-307-vallee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "indice",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "relief",
+     "texte": "Le relief",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.62
+    },
+    {
+     "type": "badge",
+     "au": "vallee",
+     "texte": "Une vallée",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les roches",
+   "texte": "Deuxième indice : les roches. On les voit bien sur une falaise, là où le sol est à nu. Le calcaire est souvent clair. Le granite est dur et plein de petits grains.",
+   "image": "lecon-542-roches",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dur",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "calcaire",
+     "texte": "Le calcaire : clair",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 7.22
+    },
+    {
+     "type": "badge",
+     "au": "granite",
+     "texte": "Le granite : des grains",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · L'érosion",
+   "texte": "Troisième indice : l'eau et le vent. Ils usent les roches, c'est l'érosion. La rivière transporte les morceaux et les dépose plus loin.",
+   "image": "lecon-542-erosion",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "usent",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "usent",
+     "texte": "L'eau et le vent usent",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 6.98
+    },
+    {
+     "type": "badge",
+     "au": "depose",
+     "texte": "La rivière dépose",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Les humains",
+   "texte": "[warmly] Dernier indice : les humains. Ils construisent un village, un pont, des champs, ou une carrière, d'où l'on tire la pierre. Un paysage change donc sans arrêt, parfois très lentement.",
+   "image": "lecon-303-village",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lentement",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "village",
+     "texte": "Un village",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 5.22
+    },
+    {
+     "type": "badge",
+     "au": "carriere",
+     "texte": "Une carrière",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-542-carriere",
+    "au": "carriere"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Pour lire un paysage, j'observe le relief, les roches, l'eau et les traces des humains. L'érosion le transforme peu à peu. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 9.555,
+     "geste": "Hourra"
+    },
+    {
+     "au": 11.715,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-307-vallee",
+       "texte": "Le relief",
+       "detail": "",
+       "au": 3.483
+      },
+      {
+       "image": "lecon-542-roches",
+       "texte": "Les roches",
+       "detail": "",
+       "au": 4.383
+      },
+      {
+       "image": "lecon-542-erosion",
+       "texte": "L'eau",
+       "detail": "",
+       "au": 5.083
+      },
+      {
+       "image": "lecon-303-village",
+       "texte": "Les traces des humains",
+       "detail": "",
+       "au": 5.824
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 9.555
+    }
+   ]
+  }
+ ]
+}

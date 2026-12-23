@@ -1,0 +1,225 @@
+{
+ "num": 578,
+ "titre": "Je m'oriente avec un plan",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 578",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à se repérer avec un plan. C'est parti !",
+   "image": "assets/images/sport/cours-578.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Je m'oriente avec un plan"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Un plan, trois balises à trouver… Par où je commence ?",
+   "image": "assets/images/sport/cours-578.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.78,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Où suis-je ?",
+   "texte": "[curious] Un plan montre un lieu vu d'en haut. D'abord, cherche où tu es. À côté du banc ? Près de la porte ?",
+   "image": "lecon-578-banc",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cherche",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "haut",
+     "texte": "Vu d'en haut",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.58
+    },
+    {
+     "type": "badge",
+     "au": "cherche",
+     "texte": "Où suis-je ?",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Je tourne le plan",
+   "texte": "Ensuite, tourne ton plan. Ce qui est devant toi doit être en haut du plan. On dit que l'on oriente le plan.",
+   "image": "lecon-578-plan",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "devant",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tourne",
+     "texte": "Je tourne le plan",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 5.14
+    },
+    {
+     "type": "badge",
+     "au": "oriente",
+     "texte": "Le plan est orienté",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · De bons repères",
+   "texte": "Choisis des repères qui ne bougent pas : un arbre, un mur, un toboggan. Un chat ou un vélo, ça bouge : ce ne sont pas de bons repères !",
+   "image": "lecon-298-reperes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chat",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "arbre",
+     "texte": "Un arbre, un mur",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 4.74
+    },
+    {
+     "type": "badge",
+     "au": "chat",
+     "texte": "Pas le chat !",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-578-mauvais-repere",
+    "au": "chat"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · J'avance",
+   "texte": "[warmly] Garde ton pouce sur le plan, là où tu es, et déplace-le quand tu avances. Tu es perdu ? Arrête-toi, et reviens au dernier repère que tu connais.",
+   "image": "assets/images/sport/cours-578.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pouce",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pouce",
+     "texte": "Mon pouce sur le plan",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 4.02
+    },
+    {
+     "type": "badge",
+     "au": "perdu",
+     "texte": "Perdu ? Je reviens",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Je cherche où je suis, je tourne mon plan et je choisis des repères qui ne bougent pas. En route ! Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.047,
+     "geste": "Hourra"
+    },
+    {
+     "au": 9.207,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-578-banc",
+       "texte": "Je cherche où je suis",
+       "detail": "",
+       "au": 1.694
+      },
+      {
+       "image": "lecon-578-plan",
+       "texte": "Je tourne mon plan",
+       "detail": "",
+       "au": 2.914
+      },
+      {
+       "image": "lecon-298-reperes",
+       "texte": "Des repères fixes",
+       "detail": "",
+       "au": 4.534
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.047
+    }
+   ]
+  }
+ ]
+}

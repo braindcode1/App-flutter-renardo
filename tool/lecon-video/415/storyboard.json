@@ -1,0 +1,231 @@
+{
+ "num": 415,
+ "titre": "Ranger les mots : l'alphabet et le dictionnaire",
+ "matiere": "Le français",
+ "couleur": "#A21CAF",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 415",
+   "texte": "Bonjour ! A, b, c, d… Dans le dictionnaire, chaque mot a sa place bien rangée ! C'est parti !",
+   "image": "assets/images/francais/cours-415.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": null,
+     "texte": "Ranger les mots : l'alphabet et le dictionnaire"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'alphabet",
+   "texte": "L'alphabet a 26 lettres, toujours dans le même ordre. Dans le dictionnaire, les mots suivent l'ordre de l'alphabet.",
+   "image": "assets/images/francais/cours-415.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "26",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "26",
+     "texte": "26 lettres",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "l'ordre",
+     "texte": "L'ordre alphabétique",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La première lettre",
+   "texte": "Pour ranger des mots, regarde la première lettre : arbre, ballon, chat.",
+   "image": "lecon-415-arbre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "arbre",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "arbre",
+     "y": 0.05,
+     "liste": [
+      [
+       "arbre",
+       "arbre"
+      ],
+      [
+       "ballon",
+       "ballon"
+      ],
+      [
+       "chat",
+       "chat"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La deuxième lettre",
+   "texte": "Si la première lettre est la même, je regarde la deuxième. Lapin, lion, loup.",
+   "image": "lecon-415-animaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lapin",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "lapin",
+     "y": 0.78,
+     "liste": [
+      [
+       "lapin",
+       "lapin"
+      ],
+      [
+       "lion",
+       "lion"
+      ],
+      [
+       "loup",
+       "loup"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les mots-repères",
+   "texte": "En haut des pages, des mots repères montrent le premier et le dernier mot. Ils te font gagner du temps.",
+   "image": "assets/images/francais/cours-415.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "repères",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "repères",
+     "texte": "Les mots-repères",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La forme du mot",
+   "texte": "[curious] Et pour chevaux ? Cherche cheval, au singulier. Pour nous chantons, cherche chanter, à l'infinitif.",
+   "image": "lecon-415-cheval",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cheval",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "cheval",
+     "y": 0.78,
+     "liste": [
+      [
+       "chevaux → cheval",
+       "cheval"
+      ],
+      [
+       "nous chantons → chanter",
+       "chanter"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : je regarde la première lettre, puis la deuxième. Je cherche le nom au singulier, et le verbe à l'infinitif. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-415-arbre",
+       "texte": "Première lettre",
+       "detail": "arbre, ballon",
+       "au": "première"
+      },
+      {
+       "image": "lecon-415-animaux",
+       "texte": "Deuxième lettre",
+       "detail": "lapin, lion",
+       "au": "deuxième"
+      },
+      {
+       "image": "lecon-415-cheval",
+       "texte": "La forme",
+       "detail": "cheval, chanter",
+       "au": "singulier"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

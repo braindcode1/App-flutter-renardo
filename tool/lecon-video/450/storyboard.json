@@ -1,0 +1,205 @@
+{
+ "num": 450,
+ "titre": "Calculer avec des fractions",
+ "matiere": "Les maths",
+ "couleur": "#C0392B",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 450",
+   "texte": "Bonjour ! J'ai 8 carrés de chocolat. J'en mange 3, puis 2 : ça fait cinq huitièmes ! C'est parti !",
+   "image": "lecon-450-1",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.93,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.18,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Calculer avec des fractions"
+    },
+    {
+     "type": "badge",
+     "au": 4.79,
+     "texte": "5/8 de la tablette",
+     "x": 0.319,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La tablette",
+   "texte": "Une tablette de chocolat a 8 carrés égaux. Si je mange 3 carrés, puis 2 carrés, j'ai mangé 3/8 + 2/8 = 5/8.",
+   "image": "lecon-450-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.65,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-450-2-suite",
+    "au": 8.65
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "En haut, en bas",
+   "texte": "J'ajoute les numérateurs, les nombres du haut : 3 + 2 = 5. Le dénominateur, le nombre du bas, ne change pas : ce sont toujours des huitièmes !",
+   "image": "lecon-450-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.5,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.6,
+     "texte": "J'ajoute les nombres du haut",
+     "x": 0.216,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.0
+    },
+    {
+     "type": "badge",
+     "au": 7.0,
+     "texte": "Le nombre du bas ne change pas",
+     "x": 0.182,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-450-3-suite",
+    "au": 5.0
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La tablette entière",
+   "texte": "Et la tablette entière ? Ce sont les 8 carrés : 8/8 = 1.",
+   "image": "lecon-450-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-450-4-suite",
+    "au": 2.96
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Le mot « numérateur » vient de « nombre » : il compte les parts. Le dénominateur, lui, donne leur nom.",
+   "image": "lecon-450-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.36,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.91,
+     "texte": "Le numérateur compte les parts",
+     "x": 0.186,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.55
+    },
+    {
+     "type": "badge",
+     "au": 6.55,
+     "texte": "Le dénominateur donne leur nom",
+     "x": 0.174,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Trois huitièmes plus deux huitièmes font cinq huitièmes. J'ajoute les nombres du haut, et celui du bas ne change pas. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-450-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.21,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.95,
+     "texte": "3/8 + 2/8 = 5/8",
+     "x": 0.349,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.39
+    },
+    {
+     "type": "badge",
+     "au": 5.39,
+     "texte": "Le nombre du bas ne change pas",
+     "x": 0.182,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

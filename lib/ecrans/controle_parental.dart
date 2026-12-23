@@ -2,9 +2,11 @@ import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
 import '../data/controle_parental.dart';
+import '../data/profils.dart';
 import '../data/progres.dart';
 import '../widgets/communs.dart';
 import '../widgets/saisie_code.dart';
+import 'enfants.dart';
 
 /// Réglages du contrôle parental. Ouvert seulement après le code parent (créé ici la première fois).
 class ControleParentalEcran extends StatefulWidget {
@@ -16,9 +18,6 @@ class ControleParentalEcran extends StatefulWidget {
 
 class _ControleParentalEcranState extends State<ControleParentalEcran> {
   bool _ouvert = false;
-  String? _erreur;
-
-  ControleParental get _c => ControleParental(widget.progres);
 
   @override
   void initState() {
@@ -26,55 +25,18 @@ class _ControleParentalEcranState extends State<ControleParentalEcran> {
     WidgetsBinding.instance.addPostFrameCallback((_) => _porte());
   }
 
-  /// Première fois : on crée le code. Ensuite : on demande le code avant d'afficher les réglages.
+  /// Première fois : un adulte choisit le code. Ensuite : le code est demandé avant d'afficher les réglages.
   Future<void> _porte() async {
-    if (!_c.codeDefini) {
-      final premier = await saisirCode(Navigator.of(context), titre: 'Choisis un code parent', sousTitre: 'Quatre chiffres. Ne le donne pas à l\'enfant.');
-      if (premier == null || !mounted) return _quitter();
-      final confirme = await saisirCode(Navigator.of(context), titre: 'Confirme le code', sousTitre: 'Tape le même code une seconde fois.');
-      if (confirme == null || !mounted) return _quitter();
-      if (confirme != premier) {
-        setState(() => _erreur = 'Les deux codes ne correspondent pas. Recommence.');
-        return _porte();
-      }
-      await _c.definirCode(premier);
-      if (mounted) setState(() => _ouvert = true);
-      return;
-    }
-    String? erreur;
-    while (mounted) {
-      final attente = _c.attenteRestante;
-      if (attente > Duration.zero) {
-        setState(() => _erreur = 'Trop d\'erreurs. Reviens dans ${attente.inMinutes + 1} minute(s).');
-        await Future<void>.delayed(const Duration(seconds: 2));
-        return _quitter();
-      }
-      if (!mounted) return;
-      final code = await saisirCode(Navigator.of(context), titre: 'Code parent', sousTitre: 'Pour ouvrir les réglages', erreur: erreur);
-      if (code == null || !mounted) return _quitter();
-      if (await _c.verifier(code)) {
-        setState(() => _ouvert = true);
-        return;
-      }
-      erreur = 'Code incorrect.';
-    }
-  }
-
-  void _quitter() {
-    if (mounted) Navigator.of(context).pop();
+    final ok = await demanderCode(context, widget.progres, raison: 'Pour ouvrir les réglages');
+    if (!mounted) return;
+    if (ok) return setState(() => _ouvert = true);
+    // l'écran « temps terminé » a pu passer devant entre-temps : on ne ferme que cet écran-ci
+    if (ModalRoute.of(context)?.isCurrent ?? false) Navigator.of(context).pop();
   }
 
   Future<void> _changerCode() async {
-    final nouveau = await saisirCode(Navigator.of(context), titre: 'Nouveau code parent', sousTitre: 'Quatre chiffres.');
-    if (nouveau == null || !mounted) return;
-    final confirme = await saisirCode(Navigator.of(context), titre: 'Confirme le nouveau code');
-    if (confirme == null || !mounted) return;
-    if (confirme != nouveau) {
-      ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Les codes ne correspondent pas.')));
-      return;
-    }
-    await _c.definirCode(nouveau);
-    if (mounted) ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Code parent changé.')));
+    if (!await choisirCode(context, widget.progres) || !mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Code parent changé.')));
   }
 
   @override
@@ -83,7 +45,7 @@ class _ControleParentalEcranState extends State<ControleParentalEcran> {
       return Scaffold(
         backgroundColor: Couleurs.creme,
         appBar: AppBar(backgroundColor: Couleurs.creme, title: const Text('Contrôle parental')),
-        body: Center(child: Text(_erreur ?? '', textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w800))),
+        body: const SizedBox.shrink(),
       );
     }
     return ListenableBuilder(listenable: widget.progres, builder: (context, _) => _page(context));
@@ -91,84 +53,87 @@ class _ControleParentalEcranState extends State<ControleParentalEcran> {
 
   Widget _page(BuildContext context) {
     final t = Theme.of(context).textTheme;
-    final c = _c;
-    final limite = c.limiteMinutes;
-    final aujourdhui = c.tempsAujourdhuiSec ~/ 60;
-    final progression = limite == 0 ? 0.0 : (c.tempsAujourdhuiSec / (limite * 60)).clamp(0.0, 1.0);
     return Scaffold(
       backgroundColor: Couleurs.creme,
       appBar: AppBar(backgroundColor: Couleurs.creme, title: const Text('Contrôle parental')),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(18, 8, 18, 28),
         children: [
-          Carte(
-            couleur: Couleurs.sapin,
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text('Temps par jour', style: t.headlineSmall!.copyWith(color: Colors.white)),
-                const SizedBox(height: 6),
-                Text(
-                  limite == 0 ? 'Pas de limite. Renardeau reste ouvert.' : 'Aujourd\'hui : $aujourdhui min sur $limite min',
-                  style: const TextStyle(color: Color(0xFFDDF3E6), fontWeight: FontWeight.w700),
-                ),
-                if (limite > 0) ...[
-                  const SizedBox(height: 12),
-                  ClipRRect(
-                    borderRadius: BorderRadius.circular(8),
-                    child: LinearProgressIndicator(value: progression, minHeight: 10, backgroundColor: Colors.white24, color: Couleurs.or),
-                  ),
-                ],
-              ],
-            ),
+          Text(
+            'Le temps compte seulement quand Renardeau est ouvert. Il repart à zéro chaque jour, et l\'enfant est prévenu deux minutes avant la fin.',
+            style: t.bodyMedium,
           ),
-          const SizedBox(height: 16),
-          Carte(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text('Limite quotidienne', style: t.titleMedium),
-                const SizedBox(height: 4),
-                Text('Le temps compte seulement quand Renardeau est ouvert. Il repart à zéro chaque jour.', style: t.bodyMedium),
-                const SizedBox(height: 12),
-                Wrap(
-                  spacing: 8,
-                  runSpacing: 8,
-                  children: [
-                    for (final m in ControleParental.limitesMinutes)
-                      ChoiceChip(
-                        key: Key('limite-$m'),
-                        label: Text(m == 0 ? 'Libre' : '$m min', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16)),
-                        selected: limite == m,
-                        selectedColor: Couleurs.orange,
-                        labelStyle: TextStyle(color: limite == m ? Colors.white : Couleurs.encre),
-                        onSelected: (_) => c.changerLimite(m),
-                      ),
-                  ],
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(height: 16),
+          const SizedBox(height: 14),
+          for (final p in widget.progres.profils) ...[_limite(context, p), const SizedBox(height: 14)],
           Carte(
             padding: EdgeInsets.zero,
             child: ListTile(
               key: const Key('changer-code'),
               leading: const Icon(Icons.password_rounded, color: Couleurs.orange),
               title: const Text('Changer le code parent', style: TextStyle(fontWeight: FontWeight.w800)),
-              subtitle: const Text('Quatre chiffres, à retaper pour confirmer.'),
+              subtitle: const Text('Quatre chiffres, à taper deux fois.'),
               trailing: const Icon(Icons.chevron_right_rounded),
               onTap: _changerCode,
             ),
           ),
-          const SizedBox(height: 16),
-          Text(
-            'Ce contrôle bloque le bouton retour dans Renardeau. Il ne bloque pas le bouton Accueil du téléphone : '
-            'pour cela, il faudra épingler l\'écran dans les réglages Android, avec ton accord.',
-            style: t.bodyMedium,
+          const SizedBox(height: 14),
+          Carte(
+            couleur: Couleurs.papier,
+            child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              const Icon(Icons.info_rounded, color: Couleurs.orange),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Text(
+                  'Renardeau s\'arrête à la limite, mais l\'enfant peut encore quitter l\'application avec le bouton Accueil. '
+                  'Pour l\'en empêcher, utilisez « Épingler l\'application » dans les réglages de sécurité d\'Android.',
+                  style: t.bodyMedium,
+                ),
+              ),
+            ]),
           ),
         ],
       ),
+    );
+  }
+
+  /// La limite d'un enfant, et son temps du jour.
+  Widget _limite(BuildContext context, Profil p) {
+    final t = Theme.of(context).textTheme;
+    final c = ControleParental(widget.progres, profil: p.id);
+    final limite = c.limiteMinutes, minutes = c.tempsAujourdhuiSec ~/ 60;
+    return Carte(
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Row(children: [
+          Portrait(p, taille: 46),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(widget.progres.profils.length == 1 && p.surnom.isEmpty ? 'Temps par jour' : p.nom, style: t.titleLarge),
+              Text(limite == 0 ? 'Aujourd\'hui : $minutes min, sans limite' : 'Aujourd\'hui : $minutes min sur $limite min', style: t.bodyMedium),
+            ]),
+          ),
+        ]),
+        const SizedBox(height: 10),
+        if (limite > 0) ...[
+          ClipRRect(
+            borderRadius: BorderRadius.circular(8),
+            child: LinearProgressIndicator(value: (c.tempsAujourdhuiSec / (limite * 60)).clamp(0.0, 1.0), minHeight: 10, backgroundColor: Couleurs.orangeClair, color: p.couleur),
+          ),
+          const SizedBox(height: 10),
+        ],
+        Wrap(spacing: 8, runSpacing: 4, children: [
+          for (final m in ControleParental.limitesMinutes)
+            ChoiceChip(
+              key: Key('limite-${p.id}$m'),
+              showCheckmark: false,
+              label: Text(m == 0 ? 'Libre' : '$m min'),
+              labelStyle: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16, color: limite == m ? Colors.white : Couleurs.encre),
+              selected: limite == m,
+              selectedColor: Couleurs.orange,
+              onSelected: (_) => c.changerLimite(m),
+            ),
+        ]),
+      ]),
     );
   }
 }

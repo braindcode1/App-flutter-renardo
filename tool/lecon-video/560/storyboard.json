@@ -1,0 +1,234 @@
+{
+ "num": 560,
+ "titre": "L'intérêt général",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 560",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on cherche ce qui est bon pour tous. C'est parti !",
+   "image": "assets/images/emc/cours-560.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "L'intérêt général"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Moi, je voudrais un terrain de jeu. Mamie veut un banc. Et si on pensait à tout le monde ?",
+   "image": "assets/images/emc/cours-560.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.6,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Chacun son idée",
+   "texte": "[curious] Une commune a un terrain vide. Un adolescent veut un terrain de sport, une voisine veut un parking, un commerçant veut un marché. Chacun pense d'abord à lui, et c'est normal.",
+   "image": "lecon-560-terrain-vide",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "normal",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sport",
+     "texte": "Du sport ?",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.46
+    },
+    {
+     "type": "badge",
+     "au": "parking",
+     "texte": "Un parking ?",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 6.18
+    },
+    {
+     "type": "badge",
+     "au": "marche",
+     "texte": "Un marché ?",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Penser à tous",
+   "texte": "L'intérêt général, ce n'est pas toujours ce que veut la majorité. Il faut aussi penser aux plus fragiles, et aux futurs habitants.",
+   "image": "assets/images/emc/cours-560.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fragiles",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fragiles",
+     "texte": "Aux plus fragiles",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#7A4FC9",
+     "fin": 5.38
+    },
+    {
+     "type": "badge",
+     "au": "futurs",
+     "texte": "Aux futurs habitants",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Débattre, décider",
+   "texte": "Pour le trouver, on écoute, on s'informe, on débat. Puis des élus décident. Un parc avec des jeux, des bancs et des arbres peut servir à beaucoup de monde !",
+   "image": "lecon-248-debat",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parc",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "s'informe",
+     "texte": "On s'informe",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.86
+    },
+    {
+     "type": "badge",
+     "au": "elus",
+     "texte": "Des élus décident",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-560-parc",
+    "au": "parc"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Un petit effort",
+   "texte": "[warmly] Parfois, cela demande un effort. Rouler moins vite devant une école fait perdre une minute, mais protège des enfants.",
+   "image": "lecon-345-passage-pieton",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "protege",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "effort",
+     "texte": "Un effort",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 5.38
+    },
+    {
+     "type": "badge",
+     "au": "protege",
+     "texte": "Protéger des enfants",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! L'intérêt général, c'est ce qui est bon pour toute la société. On le cherche en écoutant et en débattant. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.453,
+     "geste": "Hourra"
+    },
+    {
+     "au": 9.72,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-560-parc",
+       "texte": "Ce qui est bon pour tous",
+       "detail": "",
+       "au": 2.96
+      },
+      {
+       "image": "lecon-248-ecoute",
+       "texte": "On écoute",
+       "detail": "",
+       "au": 5.407
+      },
+      {
+       "image": "lecon-248-debat",
+       "texte": "On débat",
+       "detail": "",
+       "au": 6.267
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.453
+    }
+   ]
+  }
+ ]
+}

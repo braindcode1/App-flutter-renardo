@@ -1,0 +1,187 @@
+{
+ "num": 444,
+ "titre": "Les tables de 2, 3, 4, 5 et 10",
+ "matiere": "Les maths",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 444",
+   "texte": "Bonjour ! Mes cubes sont rangés par paquets de 5 : je compte sans me tromper ! C'est parti !",
+   "image": "lecon-444-1",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.19,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.26,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les tables de 2, 3, 4, 5 et 10"
+    },
+    {
+     "type": "badge",
+     "au": 2.13,
+     "texte": "Des paquets de 5",
+     "x": 0.319,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "3 paquets de 5",
+   "texte": "3 paquets de 5 cubes, c'est 3 × 5 = 15.",
+   "image": "lecon-444-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-444-2-suite",
+    "au": 1.8
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les tables de 2 et de 10",
+   "texte": "La table de 2, ce sont les doubles : 2 × 7 = 14. La table de 10 se termine toujours par 0 : 10 × 6 = 60.",
+   "image": "lecon-444-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.56,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-444-3-suite",
+    "au": 5.07
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Dans les deux sens",
+   "texte": "Et si tu connais 3 × 4 = 12, tu connais aussi 4 × 3 = 12 : cela fait deux fois moins de calculs à retenir !",
+   "image": "lecon-444-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 4.25,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 6.0,
+     "texte": "Deux fois moins à retenir",
+     "x": 0.247,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-444-4-suite",
+    "au": 3.24
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Sur une horloge, les minutes se lisent avec la table de 5 : quand la grande aiguille est sur le 3, il est « et quart », car 3 × 5 = 15.",
+   "image": "lecon-444-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.76,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 7.64,
+     "texte": "Grande aiguille sur 3 : 15 minutes",
+     "x": 0.18,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : La table de quatre, c'est le double du double. Et la table de cinq se termine toujours par zéro ou par cinq. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-444-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.53,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.53,
+     "texte": "La table de 4 : le double du double",
+     "x": 0.168,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.35
+    },
+    {
+     "type": "badge",
+     "au": 4.35,
+     "texte": "La table de 5 : 0 ou 5 à la fin",
+     "x": 0.229,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

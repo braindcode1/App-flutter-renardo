@@ -1,0 +1,218 @@
+{
+ "num": 533,
+ "titre": "Pourquoi ici et pas ailleurs ?",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 533",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on cherche pourquoi les humains vivent ici plutôt qu'ailleurs. C'est parti !",
+   "image": "assets/images/geographie/cours-533.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Pourquoi ici et pas ailleurs ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Un delta plein de monde, un désert presque vide. Il y a sûrement plusieurs raisons !",
+   "image": "assets/images/geographie/cours-533.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.34,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La nature",
+   "texte": "[curious] D'abord, la nature. Avec de l'eau et une terre fertile, on peut cultiver. C'est le cas du delta du Nil, en Égypte : le fleuve s'y partage en plusieurs bras avant la mer.",
+   "image": "lecon-533-delta",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cultiver",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fertile",
+     "texte": "Une terre fertile",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.38
+    },
+    {
+     "type": "badge",
+     "au": "delta",
+     "texte": "Le delta du Nil",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · L'histoire",
+   "texte": "Ensuite, l'histoire. Là où l'on cultive depuis des milliers d'années, comme en Chine et en Inde, la population est souvent nombreuse.",
+   "image": "lecon-533-ville-ancienne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "milliers",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'histoire",
+     "texte": "L'histoire",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 3.06
+    },
+    {
+     "type": "badge",
+     "au": "milliers",
+     "texte": "Des milliers d'années",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le travail",
+   "texte": "Enfin, le travail. Les ports, les usines et les emplois attirent beaucoup de monde.",
+   "image": "lecon-310-usine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "attirent",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ports",
+     "texte": "Ports, usines, emplois",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Les humains choisissent",
+   "texte": "[excited] Mais la nature ne décide pas de tout ! Las Vegas est une grande ville en plein désert. Les humains choisissent, s'adaptent et se déplacent.",
+   "image": "lecon-533-ville-desert",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tout",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "desert",
+     "texte": "Une ville en plein désert",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.1
+    },
+    {
+     "type": "badge",
+     "au": "choisissent",
+     "texte": "Les humains choisissent",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Pour comprendre où vivent les humains, je regarde trois choses : la nature, l'histoire et le travail. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.582,
+     "geste": "Hourra"
+    },
+    {
+     "au": 9.795,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-533-delta",
+       "texte": "Trois raisons à chercher",
+       "detail": "",
+       "au": 3.405
+      },
+      {
+       "image": "lecon-533-ville-ancienne",
+       "texte": "1. La nature",
+       "detail": "",
+       "au": 4.693
+      },
+      {
+       "image": "lecon-310-usine",
+       "texte": "2. L'histoire",
+       "detail": "",
+       "au": 5.473
+      },
+      {
+       "image": "lecon-310-usine",
+       "texte": "3. Le travail",
+       "detail": "",
+       "au": 6.453
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.582
+    }
+   ]
+  }
+ ]
+}
