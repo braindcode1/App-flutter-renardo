@@ -81,7 +81,7 @@ const objet = (x, z, r, texte, action, plus = {}) => { const o = { x, z, r, text
 const mur = (x, z, r) => monde.murs.push([x, z, r]);
 
 /** Les rochers et les falaises faits avec Blender (tool/blender/), avec leur hauteur en mètres. */
-const ROCHERS = [['rocher-1', 1.32], ['rocher-2', 1.2], ['rocher-3', 1.11], ['rocher-4', 1.2], ['rocher-5', 1.2]], FALAISES = [['falaise-1', 6.1], ['falaise-2', 8.2], ['falaise-3', 5]];
+const ROCHERS = [['rocher-1', 1.32], ['rocher-2', 1.2], ['rocher-3', 1.11], ['rocher-4', 1.2], ['rocher-5', 1.2]], FALAISES = [['falaise-1', 6.1], ['falaise-2', 8.2], ['falaise-3', 5]], GRANDE = ['falaise-grande', 17.9];
 const TEINTES = { arbre: '#c9cfb8', terre: '#c9cfb8', feu: '#e0683c', eau: '#dfe6e2', vent: '#e8cf9c', air: '#f3dfe6', harmonie: '#dcd6cf' }, teintes = new Map();
 /** La pierre prend la lumière de son monde (rouge au Feu, sable au Vent). */
 function teinter(o, id) { o.traverse((m) => { if (!m.isMesh) return; const k = `${m.material.uuid}${id}`; if (!teintes.has(k)) { const t = m.material.clone(); t.color.set(TEINTES[id] || '#d5d5cc'); t.side = THREE.FrontSide; teintes.set(k, t); teintes.set(`${t.uuid}${id}`, t); } m.material = teintes.get(k); }); return o; }
@@ -90,6 +90,8 @@ async function falaises(plan) {
   if (plan.flottant || plan.monde === 'arbre' && !plan.ile) return; const r = graine(plan.rayon * 5 + plan.monde.length), libres = [0.42, 0.9, 1.45, 2.35, 2.8, 3.75, 4.35, 5.05, 5.75];
   const modeles = await Promise.all(FALAISES.map(([n, h]) => sculpte(n, h))), arche = plan.anneau ? await sculpte('arche-1', 10.6) : null; if (monde.plan !== plan) return;
   modeles.forEach((o, k) => { if (!o) return; const l = libres.filter((_, i) => i % 3 === k).map((a) => { const t = a + (r() - 0.5) * 0.16, d = plan.rayon + 24 + r() * 16; return [Math.sin(t) * d, plan.mer - 1.2, Math.cos(t) * d, t + (r() - 0.5) * 0.8, 1.7 + r() * 1.5]; }).filter(([x, , z]) => plan.ilots.every((i) => Math.hypot(i.x - x, i.z - z) > 22)); if (l.length) monde.groupe.add(D.semer(teinter(o, plan.monde), l)); });
+  const grande = await sculpte(...GRANDE); if (monde.plan !== plan) return; // deux grandes falaises, face à l'île
+  if (grande) monde.groupe.add(D.semer(teinter(grande, plan.monde), [0.62, 5.4].map((t) => [Math.sin(t) * (plan.rayon + 34), plan.mer - 1, Math.cos(t) * (plan.rayon + 34), t + Math.PI, 1])));
   if (arche) { const p = monde.piste.sur(monde.piste.L * 0.27), y = Math.min(...[-7, 7].map((c) => { const q = monde.piste.sur(monde.piste.L * 0.27, c); return Math.max(plan.mer - 1.3, plan.hauteur(q.x, q.z)); })); teinter(arche, plan.monde); arche.position.set(p.x, y, p.z); arche.rotation.y = p.cap; monde.groupe.add(arche); for (const c of [-7.2, 7.2]) { const q = monde.piste.sur(monde.piste.L * 0.27, c); mur(q.x, q.z, 2.6); } }
 }
 async function semerDecor(plan, style) {

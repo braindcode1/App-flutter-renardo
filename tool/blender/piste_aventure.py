@@ -1,7 +1,7 @@
 # Kit de piste du mode aventure, modelise par code (aucun service payant).
 # Usage : python3 -m venv bl && bl/bin/pip install bpy   (Python 3.13)
 #         bl/bin/python tool/blender/piste_aventure.py <piece> <dossier de sortie>
-# Pieces : piste-depart piste-turbo piste-vibreur piste-vibreur-virage piste-barriere piste-pont-bois piste-pont-pierre piste-tremplin
+# Pieces : piste-depart piste-turbo piste-vibreur piste-vibreur-virage piste-vibreur-serre piste-barriere piste-pont-bois piste-pont-pierre piste-tremplin
 # Ensuite : node tool/blender/alleger_decors.mjs <dossier de sortie> assets/3d/aventure
 # Repere du jeu dans ce fichier : x a droite, y en haut, z = sens de la course ; metres. Piste de 6 m de large, roulage a y = 0.
 # Les pieces repetees (planches, pierres...) partagent la meme zone de texture : image plus nette pour le meme poids.
@@ -11,7 +11,7 @@ from mathutils import Vector
 
 NOM, OUT = sys.argv[1], sys.argv[2]
 TAILLE = 768 if NOM == 'piste-pont-pierre' else 512
-RAYON = 12.25; ANGLE = 20            # vibreur de virage : rayon au milieu du vibreur (m), angle (degres)
+RAYON = 9.25 if NOM == 'piste-vibreur-serre' else 12.25; ANGLE = 20            # vibreur de virage : rayon au milieu du vibreur (m), angle (degres)
 SAUT_L, SAUT_H, SAUT_P = 3.5, 1.1, 1.0   # tremplin : hauteur = SAUT_H * t^SAUT_P, t de 0 a 1 sur SAUT_L metres
 rng = np.random.default_rng(sum(map(ord, NOM)))
 U = rng.uniform
@@ -170,7 +170,7 @@ def tremplin():
         for t, a in ((.72, 30), (.96, 140)): pose(cale, (s * 2.95, .1, -Lp / 2 + Lp * t), R('y', a * s))
 
 {'piste-depart': depart, 'piste-turbo': turbo, 'piste-vibreur': vibreur, 'piste-barriere': barriere, 'piste-pont-bois': pont_bois, 'piste-pont-pierre': pont_pierre, 'piste-tremplin': tremplin,
- 'piste-vibreur-virage': lambda: vibreur(8, RAYON * math.radians(ANGLE) / 8, RAYON)}[NOM]()
+ 'piste-vibreur-virage': lambda: vibreur(8, RAYON * math.radians(ANGLE) / 8, RAYON), 'piste-vibreur-serre': lambda: vibreur(6, RAYON * math.radians(ANGLE) / 6, RAYON)}[NOM]()
 
 # ---------- normales vers l'exterieur, coins arrondis lisses
 for p in protos:
