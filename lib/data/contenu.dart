@@ -131,6 +131,13 @@ class Contenu {
   final List<Regle> regles;
   final List<(String, String)> lexique;
 
+  /// Les leçons dans l'ordre où l'application les propose (« Jouer ! », défi du jour) : les cours d'I.A. sont pour la
+  /// sixième, ils viennent après tous les autres.
+  late final List<Activite> parcours = () {
+    final ia = {for (final c in chapitres) if (c.matiere == 'ia') c.n};
+    return [for (final a in activites) if (!ia.contains(a.chap)) a, for (final a in activites) if (ia.contains(a.chap)) a];
+  }();
+
   List<Activite> duChapitre(int n) => activites.where((a) => a.chap == n).toList();
 
   /// Les salles de classe de la carte « Mon école », calculées à partir des données (rien en dur) :

@@ -29,27 +29,14 @@ class Matiere {
   }
 }
 
-/// Les matières, dans l'ordre où Renardeau les présente. Les chapitres sont rangés par numéro.
+/// Les matières, dans l'ordre où Renardeau les présente (l'I.A. en dernier : ses cours sont pour la sixième). Les chapitres sont rangés par numéro.
 const matieres = <Matiere>[
-  Matiere(
-    id: 'ia',
-    court: 'I.A.',
-    titre: "L'intelligence artificielle",
-    accroche: 'Comprendre, parler, créer',
-    presentation: "D'abord, l'intelligence artificielle : ce que c'est, comment lui parler, et comment s'en servir pour apprendre et créer, toujours avec un adulte.",
-    couleur: Couleurs.orange,
-    clair: Couleurs.orangeClair,
-    pose: 'eleve-tablette',
-    icone: Icons.smart_toy_rounded,
-    premier: 1,
-    dernier: 6,
-  ),
   Matiere(
     id: 'monde',
     court: 'Monde',
     titre: 'Le monde et les élections',
     accroche: 'Voter, les pays, la Terre',
-    presentation: 'Ensuite, le monde : comment on vote, les continents, les paysages, les drapeaux et les capitales.',
+    presentation: 'Le monde : comment on vote, les continents, les paysages, les drapeaux et les capitales.',
     couleur: Couleurs.bleu,
     clair: Color(0xFFDDE8F7),
     pose: 'cartable',
@@ -303,6 +290,19 @@ const matieres = <Matiere>[
     icone: Icons.auto_stories_rounded,
     premier: 80,
     dernier: 81,
+  ),
+  Matiere(
+    id: 'ia',
+    court: 'I.A.',
+    titre: "L'intelligence artificielle",
+    accroche: 'En sixième, avec un adulte',
+    presentation: "L'intelligence artificielle : ce que c'est, comment lui parler, et comment s'en servir pour apprendre et créer, toujours avec un adulte.",
+    couleur: Couleurs.orange,
+    clair: Couleurs.orangeClair,
+    pose: 'eleve-tablette',
+    icone: Icons.smart_toy_rounded,
+    premier: 1,
+    dernier: 6,
   ),
 ];
 

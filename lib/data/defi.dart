@@ -33,9 +33,9 @@ class Defi {
   static Defi tirer(Contenu c, Progres p, DateTime jour) {
     final graine = jour.year * 372 + jour.month * 31 + jour.day;
     final aFaire = [
-      for (final a in c.activites)
+      for (final a in c.parcours)
         if (!p.faite(a.num)) a,
-    ]..sort((a, b) => a.num.compareTo(b.num));
+    ];
     final lecons = aFaire.isEmpty ? c.activites : aFaire.take(6).toList();
     final lecon = lecons[graine % lecons.length];
     final ouverts = [

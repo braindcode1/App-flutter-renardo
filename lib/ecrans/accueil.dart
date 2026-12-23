@@ -32,7 +32,7 @@ class Accueil extends StatelessWidget {
     return ListenableBuilder(
       listenable: progres,
       builder: (context, _) {
-        final suivante = contenu.activites.firstWhere((a) => progres.etoiles(a.num) == 0, orElse: () => contenu.activites.last);
+        final suivante = contenu.parcours.firstWhere((a) => progres.etoiles(a.num) == 0, orElse: () => contenu.parcours.last);
         final chap = contenu.chapitre(suivante.chap);
         final couleur = couleurHex(chap.couleur);
         final bonjour = progres.surnom.isEmpty ? 'Bonjour\u00a0!' : 'Bonjour ${progres.surnom}\u00a0!';
