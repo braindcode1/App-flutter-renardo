@@ -63,3 +63,11 @@ Mis à jour le 23/12/2026 : voix et montage 326 à 349 terminés (voir le plan �
 - Site : 285 vidéos, publié à 13 h 55 UTC avec l'accord de Mika. 24 empreintes sur 24 conformes sur le site public, lecture contrôlée à 1280 et 390 px, filtre « Le sport et le corps » (8 vidéos).
 - Application : PR #32, `videos-cours.json` 243 → 285 (42 vidéos, dont 141 à 148, 151 à 170, 299 et 300), 77 tests réussis. Fusion à faire valider par Mika.
 - Reste : rendu, contrôle et publication de 346 à 349 et 401 à 406 (345 rendue et regardée). Filtres du site à vérifier : « Logique et échecs », « Contes, mythes et métiers ».
+
+## Rendu et publication de 392 à 400 (23/12/2026)
+
+- Rendu : 9 leçons sur 9, Renardeau présent sur toutes les images, planches regardées. Le son n'a pas été écouté.
+- Site : 9 vidéos ajoutées (316 → 325, anciennes entrées identiques), publié à 15 h 18 UTC avec l'accord de Mika. 18 empreintes sur 18 conformes sur le site public, lecture de 392 et 400 contrôlée à 1280 et 390 px, filtres « La cuisine et le goût » (5) et « Contes, mythes et métiers » (4).
+- Application : pas encore. Une seule PR pour 392 à 400, 345 à 349 et 401 à 406, faite par la session 326 à 349. Fusion à faire valider par Mika.
+- Gardé tel quel, avec l'accord de Mika : 392 scène 2 (lignes ondulées dans le livre), 396 scène 4 (la voix associe le Mexique à l'Amérique centrale), 397 (poule brune, puis blanche à la fin).
+- Vu ensuite, non corrigé : 398, tête du chat coupée sur la couverture ; 393 et 396, écureuil roux sur la couverture ; 400 scène 6, étiquette « Les ennemis » sur des animaux gentils autour d'une clé.
