@@ -5,13 +5,13 @@
  "couleur": "#0E7490",
  "musique": "assets/musique/aventure.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
    "chapitre": "Leçon 299",
    "texte": "[excited] Bonjour ! Aujourd'hui, on apprend les mots de position, et aussi la gauche et la droite. Tu es prêt ? C'est parti !",
-   "image": "assets/images/geographie/cours-299.webp",
+   "image": "lecon-299-devant-derriere",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -251,7 +251,7 @@
    "clip": "scene-8",
    "chapitre": "Le savais-tu ?",
    "texte": "[excited] Le savais-tu ? Environ 9 personnes sur 10 écrivent avec la main droite.",
-   "image": "assets/images/geographie/cours-299.webp",
+   "image": "lecon-299-devant-derriere",
    "presenter": "PresenterADroite",
    "gestes": [
     {
