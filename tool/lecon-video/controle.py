@@ -12,7 +12,7 @@ from pathlib import Path
 import numpy as np
 
 L, H = 64, 72
-RACINE = os.path.realpath(Path(__file__).parents[2]) + os.sep
+BUILD = Path(__file__).resolve().parents[2] / "build"
 
 
 def absences(mp4):
@@ -44,11 +44,12 @@ def reparer(mp4, n, a):
 
 
 def video(f):
-    """Chemin complet d'une vidéo du dépôt ; refuse tout autre fichier."""
-    f = os.path.realpath(f)
-    if not f.startswith(RACINE) or not f.endswith(".mp4") or not os.path.isfile(f):
-        sys.exit(f"vidéo refusée : {f}")
-    return f
+    """La vidéo du dossier build/ qui correspond au chemin donné ; refuse tout autre fichier."""
+    demandee = Path(f).resolve()
+    for v in BUILD.rglob("*.mp4"):
+        if v.resolve() == demandee:
+            return str(v)
+    sys.exit("vidéo refusée : elle doit être un .mp4 du dossier build/")
 
 
 if __name__ == "__main__":
