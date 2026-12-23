@@ -73,16 +73,16 @@ void main() {
       for (final e in v3.entries) {
         expect(contenu.matieres.map((m) => m.id), contains(e.key));
         final m = app.matieres.firstWhere((m) => m.id == e.key);
-        expect([m.premier, m.dernier], [e.value, e.value + 1], reason: e.key);
-        expect(matiereDuChapitre(e.value), e.key);
-        expect(matiereDuChapitre(e.value + 1), e.key);
+        expect([for (final c in m.chapitres(contenu)) c.n], containsAll([e.value, e.value + 1]), reason: e.key);
+        expect(matiereDuChapitre(e.value, contenu), e.key);
+        expect(matiereDuChapitre(e.value + 1, contenu), e.key);
         expect(iles.where((i) => i.matiere == e.key), hasLength(1), reason: e.key);
       }
-      expect(matiereDuChapitre(82), 'libre');
+      expect(matiereDuChapitre(900, contenu), 'libre');
     });
 
     test('une salle par matière qui a des chapitres, dans l\'ordre des matières', () {
-      expect([for (final s in contenu.salles) s.id], ['citoyennete', 'monde', 'temps', 'histoire', 'anglais', 'francais', 'maths', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'techno', 'geographie', 'terre', 'sport', 'logique', 'apprendre', 'securite', 'argent', 'cuisine', 'contes', 'ia']);
+      expect([for (final s in contenu.salles) s.id], ['citoyennete', 'monde', 'temps', 'histoire', 'anglais', 'francais', 'maths', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'musique', 'techno', 'geographie', 'terre', 'sport', 'logique', 'apprendre', 'securite', 'argent', 'cuisine', 'contes', 'ia']);
       expect(contenu.matieres.map((m) => m.id), contains('geometrie'), reason: 'prévue, sans chapitre : pas de salle');
       final ia = contenu.salles.last;
       expect(ia.chapitres.map((c) => c.n), [1, 2, 3, 4, 5, 6]);
@@ -99,19 +99,19 @@ void main() {
     });
 
     test('repli : un chapitre sans matière connue a sa salle générique ; une matière ajoutée apparaît', () {
-      final c = avecChapitres([chapitre(90, 'geometrie'), chapitre(91, 'geometrie'), chapitre(92, null), chapitre(93, 'sciences'), chapitre(94, 'sciences')], matieres: {9: null});
+      final c = avecChapitres([chapitre(900, 'geometrie'), chapitre(901, 'geometrie'), chapitre(902, null), chapitre(903, 'sciences'), chapitre(904, 'sciences')], matieres: {9: null});
       final ids = [for (final s in c.salles) s.id];
-      expect(ids, ['citoyennete', 'monde', 'histoire', 'anglais', 'francais', 'maths', 'geometrie', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'techno', 'geographie', 'terre', 'sport', 'logique', 'apprendre', 'securite', 'argent', 'cuisine', 'contes', 'ia', 'chapitre-9', 'chapitre-92', 'chapitre-sciences']);
+      expect(ids, ['citoyennete', 'monde', 'histoire', 'anglais', 'francais', 'maths', 'geometrie', 'espagnol', 'biologie', 'chimie', 'emc', 'art', 'musique', 'techno', 'geographie', 'terre', 'sport', 'logique', 'apprendre', 'securite', 'argent', 'cuisine', 'contes', 'ia', 'chapitre-9', 'chapitre-902', 'chapitre-sciences']);
       final geo = c.salles.firstWhere((s) => s.id == 'geometrie');
       expect(geo.matiere.titre, 'La géométrie');
-      expect(geo.chapitres.map((x) => x.n), [90, 91]);
+      expect(geo.chapitres.map((x) => x.n), [900, 901]);
       final libre = c.salles.firstWhere((s) => s.id == 'chapitre-9');
       expect(libre.matiere.modele, 'salle-libre');
       expect(libre.matiere.titre, contenu.chapitre(9).titre);
       expect(libre.matiere.couleur, contenu.chapitre(9).couleur);
-      expect(c.salles.firstWhere((s) => s.id == 'chapitre-92').matiere.titre, 'Chapitre 92');
+      expect(c.salles.firstWhere((s) => s.id == 'chapitre-902').matiere.titre, 'Chapitre 902');
       // deux chapitres de la même matière inconnue partagent une salle
-      expect(c.salles.firstWhere((s) => s.id == 'chapitre-sciences').chapitres.map((x) => x.n), [93, 94]);
+      expect(c.salles.firstWhere((s) => s.id == 'chapitre-sciences').chapitres.map((x) => x.n), [903, 904]);
     });
   });
 

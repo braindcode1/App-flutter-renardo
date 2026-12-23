@@ -58,6 +58,7 @@ flutter:
     - assets/images/emc/
     - assets/images/art/
     - assets/images/techno/
+    - assets/images/musique/
     - assets/images/contes/
     - assets/images/cuisine/
     - assets/images/argent/
@@ -68,6 +69,9 @@ flutter:
     - assets/images/sport/
     - assets/images/geographie/
   fonts:
+    - family: Musique
+      fonts:
+        - asset: assets/fonts/Musique.ttf
     - family: Baloo2
       fonts:
         - asset: assets/fonts/Baloo2-600.ttf
