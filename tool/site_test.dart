@@ -41,6 +41,7 @@ import 'package:renardeau/widgets/montage.dart';
 import 'package:renardeau/widgets/ouverture_jeu.dart';
 import 'package:renardeau/widgets/renardeau3d.dart';
 import 'package:renardeau/widgets/saisie_code.dart';
+import 'package:renardeau/widgets/sons.dart';
 import 'package:renardeau/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -218,8 +219,13 @@ void main() {
         await precacheImage((i.widget as Image).image, i, onError: (_, _) {});
       }
     });
+    final sons = <List<Object>>[];
+    var instant = 0;
+    Sons.temoin = (n) => sons.add([instant, n]);
+    addTearDown(() => Sons.temoin = null);
     await t.pumpWidget(RepaintBoundary(key: cle, child: app(e)));
     for (var i = 0; i < secondes * 15; i++) {
+      instant = i;
       await t.pump(const Duration(milliseconds: 66));
       await t.runAsync(() async {
         final image = await (cle.currentContext!.findRenderObject()! as RenderRepaintBoundary).toImage(pixelRatio: 1.3125);
@@ -228,6 +234,7 @@ void main() {
         File(brut ? '${dossier.path}/film.rgba' : '${dossier.path}/${i.toString().padLeft(3, '0')}.png').writeAsBytesSync(octets!.buffer.asUint8List(), mode: brut ? FileMode.append : FileMode.write);
       });
     }
+    if (brut) File('${dossier.path}/sons.json').writeAsStringSync(jsonEncode(sons));
     await t.pumpWidget(const SizedBox());
   }
 
@@ -338,11 +345,17 @@ void main() {
       });
       await t.pumpWidget(RepaintBoundary(key: cle, child: app(TutorielKit(kit: k, papier: papier, progres: p))));
       final moments = k.etapes.length + 2;
+      // les bruitages de chaque moment, à l'image près
+      final sons = <List<Object>>[];
+      var ici = 0, image = 0;
+      Sons.temoin = (n) => sons.add([ici, image, n]);
+      addTearDown(() => Sons.temoin = null);
       File('${dossier.path}/moments.json').writeAsStringSync(jsonEncode({'voix': k.voix, 'textes': [('intro', k.intro), for (final (i, e) in k.etapes.indexed) ('${i + 1}', e), ('regle', k.regle)].map((m) => [m.$1, m.$2]).toList()}));
       for (var m = 0; m < moments; m++) {
         final de = m == 0 || m == moments - 1 ? 0.0 : (m == 1 ? 0.0 : k.tempos[m - 2]), a = m == 0 || m == moments - 1 ? 0.0 : k.tempos[m - 1];
         final images = ((.9 + (a > de ? .6 + 5.2 * (a - de) : 0)) * 15).ceil();
         for (var i = 0; i < images; i++) {
+          (ici, image) = (m, i);
           await t.pump(const Duration(milliseconds: 66));
           await t.runAsync(() async {
             final image = await (cle.currentContext!.findRenderObject()! as RenderRepaintBoundary).toImage(pixelRatio: 1.3125);
@@ -351,8 +364,10 @@ void main() {
             File('${dossier.path}/$m.rgba').writeAsBytesSync(octets!.buffer.asUint8List(), mode: FileMode.append);
           });
         }
+        (ici, image) = (m + 1, 0);
         if (m < moments - 1) await t.tap(find.byKey(const Key('tuto-suite')));
       }
+      File('${dossier.path}/sons.json').writeAsStringSync(jsonEncode(sons));
       await t.pumpWidget(const SizedBox());
     });
   }
