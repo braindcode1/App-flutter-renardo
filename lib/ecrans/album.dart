@@ -7,9 +7,11 @@ import '../app/impression.dart';
 import '../app/theme.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
+import '../data/monde.dart';
 import '../data/progres.dart';
 import '../widgets/anim.dart';
 import '../widgets/carte_collection.dart';
+import '../widgets/carte_pays.dart';
 import '../widgets/communs.dart';
 import '../widgets/equipe.dart';
 import '../widgets/saisie_code.dart';
@@ -503,6 +505,15 @@ class CarteGagnee extends StatelessWidget {
         const SizedBox(height: 8),
         Text('Équipe complète ! Ton diplôme : ${diplome.matiere.titre}', textAlign: TextAlign.center, style: Theme.of(context).textTheme.titleMedium!.copyWith(color: Couleurs.orange)),
       ],
+      if (metal == Metal.or)
+        if (TourDuMonde.paysDe(activite.num) case final code?) ...[
+          const SizedBox(height: 8),
+          Row(mainAxisSize: MainAxisSize.min, children: [
+            Drapeau(Monde.de(code), largeur: 44),
+            const SizedBox(width: 10),
+            Flexible(child: Text('Et un pays : ${Monde.de(code).nom} est à toi !', key: const Key('pays-offert'), style: Theme.of(context).textTheme.titleMedium!.copyWith(color: const Color(0xFF155A96)))),
+          ]),
+        ],
       const SizedBox(height: 6),
       const Text('Ton nouveau joueur est dans l\'album.', style: TextStyle(fontWeight: FontWeight.w700)),
     ]);

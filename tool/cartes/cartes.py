@@ -246,6 +246,14 @@ for l in open(os.path.join(ici, 'fiches.txt'), encoding='utf-8'):
     assert c[0] not in FICHES, l
     FICHES[c[0]] = c[1:]
 assert set(FICHES) == {c[0] for c in C.values()} | {'*' + f[0] for f in F.values()}, set(FICHES) ^ ({c[0] for c in C.values()} | {'*' + f[0] for f in F.values()})
+# Les pays offerts par une leçon en or (tool/monde/lecons.txt : num|code)
+PAYS = {}
+for l in open(os.path.join(racine, 'tool/monde/lecons.txt'), encoding='utf-8'):
+    if l.startswith('#') or not l.strip(): continue
+    n, code = l.split('#')[0].strip().split('|')
+    assert int(n) in C and int(n) not in PAYS and code not in PAYS.values(), l
+    assert os.path.exists(os.path.join(racine, f'assets/drapeaux/{code}.webp')), l
+    PAYS[int(n)] = code
 STYLE = ("Square illustration for a children's collectible card. Soft 3D animated-film style, warm golden light, rich colors, the same style as the lesson images of this project. "
          "ONE main character, large, centered, whole body visible, heroic and friendly: {a}, {s}. Simple blurred background with depth, a subtle magical glow around the character, margins kept free of important details. "
          "Strictly no text, no letters, no digits, no logo, no card frame, no border. No human. No fox and no orange-furred animal.")
@@ -255,7 +263,7 @@ STYLE_V = ("Square illustration for a children's collectible card. Soft 3D anima
 def main():
     cmd = sys.argv[1]
     if cmd == 'donnees':
-        d = {str(n): {'animal': A[a][0], 'nom': nom, 'pouvoir': p, 'effet': e, 'fiche': a, 'vege': {'fiche': '*' + F[n][0], 'animal': V[F[n][0]][0], 'nom': F[n][1], **({'pouvoir': POUVOIRS[n]} if n in POUVOIRS else {})}} for n, (a, nom, p, e, _) in sorted(C.items())}
+        d = {str(n): {'animal': A[a][0], 'nom': nom, 'pouvoir': p, 'effet': e, 'fiche': a, **({'pays': PAYS[n]} if n in PAYS else {}), 'vege': {'fiche': '*' + F[n][0], 'animal': V[F[n][0]][0], 'nom': F[n][1], **({'pouvoir': POUVOIRS[n]} if n in POUVOIRS else {})}} for n, (a, nom, p, e, _) in sorted(C.items())}
     
         json.dump({**d, 'fiches': FICHES}, open(os.path.join(racine, 'assets/data/cartes.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print(len(d), 'cartes')

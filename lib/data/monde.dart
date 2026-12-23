@@ -3,6 +3,7 @@ import 'dart:math';
 
 import 'package:flutter/services.dart' show rootBundle;
 
+import 'cartes.dart';
 import 'contenu.dart';
 import 'progres.dart';
 
@@ -84,14 +85,26 @@ extension TourDuMonde on Progres {
   static const _cle = 'pays_v1';
 
   int lecons3(Contenu c) => c.activites.where((a) => etoiles(a.num) == 3).length;
-  Set<String> get paysConquis => {...?prefs.getStringList(cle(_cle))};
+
+  /// Le pays offert par une leçon (tool/monde/lecons.txt) : gagné dès qu'elle est en or.
+  static String? paysDe(int lecon) => (Album.catalogue['$lecon'] as Map<String, dynamic>?)?['pays'] as String?;
+  Set<String> get _choisis => {...?prefs.getStringList(cle(_cle))};
+  Set<String> get paysConquis => {
+        ..._choisis,
+        for (final n in faites)
+          if (etoiles(n) == 3) ?paysDe(n),
+      };
   bool mondeOuvert(Contenu c) => lecons3(c) > 0 || paysConquis.isNotEmpty;
 
   /// Les pays qu'il reste à choisir : un dès la première leçon en or, puis un toutes les deux.
-  int paysAConquerir(Contenu c) => max(0, min((lecons3(c) + 1) ~/ 2, Monde.pays.length) - paysConquis.length);
+  /// Les leçons qui offrent leur pays ne comptent pas ici.
+  int paysAConquerir(Contenu c) {
+    final libres = c.activites.where((a) => etoiles(a.num) == 3 && paysDe(a.num) == null).length;
+    return max(0, min((libres + 1) ~/ 2 - _choisis.length, Monde.pays.length - paysConquis.length));
+  }
 
   Future<void> conquerir(String code) async {
-    await prefs.setStringList(cle(_cle), {...paysConquis, code}.toList());
+    await prefs.setStringList(cle(_cle), {..._choisis, code}.toList());
     rafraichir();
   }
 }

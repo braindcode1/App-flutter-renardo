@@ -189,6 +189,13 @@ void main() {
     expect(p.paysAConquerir(contenu), 1);
     final tout = await avec([for (final a in contenu.activites) '${a.num}:3']);
     expect(tout.paysAConquerir(contenu), 195);
+    // une leçon peut offrir un pays précis
+    Album.catalogue = {...Album.catalogue, '1': {...Album.catalogue['1'] as Map<String, dynamic>, 'pays': 'es'}};
+    addTearDown(() => (Album.catalogue['1'] as Map<String, dynamic>).remove('pays'));
+    final offert = await avec(['1:3', '2:3']);
+    expect(offert.paysConquis, {'es'});
+    expect(offert.paysAConquerir(contenu), 1);
+    expect((await avec(['1:2'])).paysConquis, isEmpty);
     // toucher la Terre au bon endroit
     expect([paysA(46, 2)?.code, paysA(-15, -50)?.code, paysA(36, 138)?.code, paysA(43.73, 7.42)?.code, paysA(45.3, 34.2)?.code, paysA(0, -30)?.code, paysA(66, -175)?.code, paysA(66, 175)?.code], ['fr', 'br', 'jp', 'mc', 'ua', null, 'ru', 'ru']);
   });
