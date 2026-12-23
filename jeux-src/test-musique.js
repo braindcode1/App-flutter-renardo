@@ -1,7 +1,7 @@
 // Scénario commun aux jeux de musique (voir musique.js : window.__aide). Touche le bouton attendu jusqu'à la fin de la
 // partie ; aux appuis de `rates`, touche un autre bouton pour voir l'explication. `photos` : appuis à capturer.
 const path = require('path');
-module.exports = (id, { rates = [], photos = [2, 5, 8, 14] } = {}) => async (page) => {
+module.exports = (id, { rates = [], photos = [2, 5, 8, 11, 14] } = {}) => async (page) => {
   const debut = Date.now();
   for (let n = 0; Date.now() - debut < 150000;) {
     const e = await page.evaluate(() => {

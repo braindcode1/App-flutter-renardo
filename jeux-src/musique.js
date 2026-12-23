@@ -7,7 +7,7 @@
 //   m.jouer('instruments/piano-do4')   fait entendre un son chargé par m.charger([...])
 
 const STYLE = `
-#mus { position: fixed; left: 12px; right: 12px; bottom: max(18px, env(safe-area-inset-bottom)); height: 45vh; display: flex; flex-direction: column; gap: 10px; }
+#mus { position: fixed; left: 12px; right: 12px; bottom: max(18px, env(safe-area-inset-bottom)); height: var(--haut, 45vh); display: flex; flex-direction: column; gap: 10px; }
 #mus .rang { flex: 1; min-height: 0; display: flex; gap: 8px; }
 #mus .carte { min-height: 0; background: #FFF8EC; border-radius: 22px; padding: 8px 12px; text-align: center; font-size: 20px; line-height: 1.25; box-shadow: 0 5px 0 rgba(35,50,74,.2); }
 .mb { flex: 1; min-width: 0; min-height: 0; border: 0; border-radius: 20px; padding: 2px 6px; background: var(--c, #2864B7); color: var(--t, #fff); font: inherit; font-size: 21px; line-height: 1.08; box-shadow: inset 0 -7px 0 rgba(0,0,0,.24), 0 3px 0 rgba(35,50,74,.2); transition: transform .12s, filter .12s; touch-action: none; }
@@ -21,14 +21,14 @@ const STYLE = `
 .mb.faux { opacity: .45; }
 .mb:disabled { opacity: .6; filter: grayscale(1); }
 .mb.net:disabled { opacity: 1; filter: none; }
-@media (orientation: landscape) { #mus { left: 46%; height: 58vh; } }
+@media (orientation: landscape) { #mus { left: 46%; height: max(58vh, var(--haut, 45vh)); } }
 `;
 /** Couleur de chaque note, la même dans tous les jeux de musique. */
 export const COULEUR_NOTE = { do: '#C0392B', 'ré': '#D2600F', mi: '#A97400', fa: '#2E8B57', sol: '#0E7490', la: '#2864B7', si: '#7754BC' };
 /** 'piano-re4' → 'ré' */
 export const nomNote = (n) => n.replace(/^.*-(?=[a-z]+\d)/, '').replace(/\d/, '').replace('re', 'ré');
 
-export async function creerMusique(api, { ami = null, sol = '#7754BC', cadre = null } = {}) {
+export async function creerMusique(api, { ami = null, sol = '#7754BC', cadre = null, haut = 45 } = {}) {
   const { THREE, scene, hud, etat, renard } = api;
   const vitesse = new URLSearchParams(location.search).has('vite') ? 4 : 1;
 
@@ -114,6 +114,7 @@ export async function creerMusique(api, { ami = null, sol = '#7754BC', cadre = n
   document.head.append(style);
   const zone = document.createElement('div');
   zone.id = 'mus';
+  zone.style.setProperty('--haut', `${haut}vh`);
   document.body.insertBefore(zone, document.querySelector('#chargement'));
   let surToucher = null, attente = null;
   zone.addEventListener('pointerdown', (e) => {

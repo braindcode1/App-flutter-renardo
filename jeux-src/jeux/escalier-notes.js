@@ -45,7 +45,7 @@ ${[70, 50, 30, 10, -10].map((l) => `<path d="M8 ${l}H258" stroke="#23324A" strok
       hud.question('Chaque marche est une note. Plus haut, c’est plus aigu !');
       await m.bouton1('Écouter les marches');
       m.panneau('');
-      for (let i = 0; i < 5; i++) { if (i) sauter(i - 1, i); note(i); await api.attendre(0.6); }
+      for (let i = 0; i < 5; i++) { if (i) { sauter(i - 1, i).catch(console.error); } note(i); await api.attendre(0.6); }
       await api.attendre(0.4);
       let ici = 4, justes = 0;
       for (const [j, a] of [0, 3, 1, 2, 4].entries()) {

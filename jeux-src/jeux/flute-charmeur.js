@@ -12,7 +12,7 @@ export default {
     const { hud } = api;
     const m = await creerMusique(api, { ami: ['animal', AMIS[api.hasard(AMIS.length)], 1], sol: '#2E8B57' });
     await m.charger(Object.keys(TROUS).map((n) => `instruments/flute-${n}`));
-    const bouches = Array(7).fill(false);
+    const bouches = new Array(7).fill(false);
     let modele = 0;
 
     const dessiner = () => m.panneau(`<div class="rang" style="position:relative;align-items:center;background:#c98b4b;border-radius:40px;padding:0 14px 0 62px;box-shadow:inset 0 -10px 0 rgba(0,0,0,.18)">
