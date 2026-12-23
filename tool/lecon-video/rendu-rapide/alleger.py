@@ -1,7 +1,8 @@
-"""Rend la composition directement à la taille de la vidéo du site (960x540) et remplace les flous du fond par des images."""
+"""alleger.py <leçon> : rend la composition directement à la taille de la vidéo du site (960x540) et remplace les flous du fond par des images."""
 import base64, io, re, sys
+from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageColor
-f = sys.argv[1] + "/index.html"; h = open(f, encoding="utf-8").read()
+f = Path(__file__).resolve().parents[3] / "build/lecon-video" / str(int(sys.argv[1])) / "hf/index.html"; h = f.read_text(encoding="utf-8")
 def tache(m):
     i, d, x, y, c = m[1], int(m[2]), int(m[3]), int(m[4]), m[5]
     im = Image.new("L", (d + 300, d + 300)); ImageDraw.Draw(im).ellipse((150, 150, 149 + d, 149 + d), fill=255)
@@ -19,4 +20,4 @@ un('html, body { width: 1280px; height: 720px;', '#echelle { position: absolute;
 un('#root { position: relative; width: 1280px; height: 720px;', '#root { position: relative; width: 960px; height: 540px;')
 un('content="width=1280, height=720"', 'content="width=960, height=540"')
 i = h.index('<audio'); h = h[:i] + '</div>\n' + h[i:]
-open(f, "w", encoding="utf-8").write(h)
+f.write_text(h, encoding="utf-8")
