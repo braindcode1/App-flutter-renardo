@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 447",
-   "texte": "Droite, droite, haut : mon robot suit mes flèches une par une !",
-   "image": "lecon-447-a",
+   "texte": "Bonjour ! Droite, droite, haut : mon robot suit mes flèches une par une ! C'est parti !",
+   "image": "lecon-447-1",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "robot",
+     "au": 2.79,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.11,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -39,37 +43,152 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Un code, c'est une suite de flèches. Chaque flèche fait avancer d'une case, et je les lis dans l'ordre.",
-   "image": "lecon-447-b",
+   "chapitre": "Un code",
+   "texte": "Pour guider un robot sur un tapis quadrillé, on écrit un code : une suite de flèches. Chaque flèche fait avancer d'une case.",
+   "image": "lecon-447-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "suite",
-     "geste": "PresenterEcran"
+     "au": 0.6,
+     "geste": "LeverLaMain"
     },
     {
-     "au": "l'ordre",
-     "geste": "PouceLeve"
+     "au": 4.21,
+     "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "chaque",
+     "au": 5,
+     "texte": "1 flèche = 1 case",
+     "x": 0.332,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-447-2-suite",
+    "au": 3.68
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Lire dans l'ordre",
+   "texte": "On lit les flèches de gauche à droite, comme une phrase, sans en oublier. En tout, le robot a fait 4 pas.",
+   "image": "lecon-447-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.66,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-447-3-suite",
+    "au": 4.25
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Un obstacle",
+   "texte": "S'il y a un obstacle, on le contourne : on choisit un autre chemin.",
+   "image": "lecon-447-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.0,
+     "texte": "Un autre chemin",
+     "x": 0.324,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-447-4-suite",
+    "au": 1.44
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Je vérifie",
+   "texte": "Pour vérifier son code, on déplace un jouet case par case.",
+   "image": "lecon-447-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.41,
+     "texte": "Case par case",
+     "x": 0.349,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-447-5-suite",
+    "au": 2.41
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Un code, c'est une suite de flèches. Chaque flèche fait avancer d'une case, et je les lis dans l'ordre. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-447-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.15,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.41,
      "texte": "1 flèche = 1 case",
      "x": 0.332,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "l'ordre"
+     "fin": 6.05
     },
     {
      "type": "badge",
-     "au": "l'ordre",
+     "au": 6.05,
      "texte": "Je lis dans l'ordre",
      "x": 0.317,
      "y": 0.872,
      "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

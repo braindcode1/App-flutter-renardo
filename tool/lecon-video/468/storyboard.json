@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 468",
-   "texte": "Le centre du rapporteur sur le sommet, le zéro sur un côté… et je lis !",
+   "texte": "Bonjour ! Le centre du rapporteur sur le sommet, le zéro sur un côté… et je lis ! C'est parti !",
    "image": "assets/images/maths/cours-468.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "rapporteur",
+     "au": 1.65,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.15,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": 1.9,
+     "au": 2.43,
      "texte": "Le centre sur le sommet",
      "x": 0.258,
      "y": 0.872,
@@ -39,46 +43,170 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Je pose le centre du rapporteur sur le sommet, le zéro sur un côté, et je lis la mesure sur l'autre côté.",
-   "image": "assets/images/maths/cours-468.webp",
+   "chapitre": "Le rapporteur",
+   "texte": "Le rapporteur est un demi-disque gradué de 0 à 180 degrés.",
+   "image": "lecon-468-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "pose",
+     "au": 0.6,
      "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.28,
+     "texte": "Un demi-disque, 0 à 180 degrés",
+     "x": 0.195,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-468-2-suite",
+    "au": 2.48
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Aigu ou obtus ?",
+   "texte": "Je regarde l'angle. S'il est aigu, il mesure moins de 90°. S'il est obtus, il mesure entre 90° et 180°. Je ne peux donc pas confondre 50° et 130° !",
+   "image": "lecon-468-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
     },
     {
-     "au": "lis",
+     "au": 6.79,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "centre",
+     "au": 9.64,
+     "texte": "50° est aigu, 130° est obtus",
+     "x": 0.233,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-468-3-suite",
+    "au": 4.92
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Tracer un angle de 50°",
+   "texte": "Pour tracer un angle de 50° : je trace une demi-droite, je pose le centre sur son origine et le zéro dessus, je marque un petit point en face de 50, puis je relie. Si les côtés sont trop courts, je les prolonge à la règle.",
+   "image": "lecon-468-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 8.33,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.14,
+     "texte": "Une demi-droite",
+     "x": 0.325,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.41
+    },
+    {
+     "type": "badge",
+     "au": 4.41,
+     "texte": "Le centre, puis le zéro",
+     "x": 0.278,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 7.57
+    },
+    {
+     "type": "badge",
+     "au": 7.57,
+     "texte": "Un point en face de 50",
+     "x": 0.273,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 10.29
+    },
+    {
+     "type": "badge",
+     "au": 10.29,
+     "texte": "Je relie, puis je prolonge",
+     "x": 0.255,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-468-4-suite",
+    "au": 7.57
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Je pose le centre du rapporteur sur le sommet, le zéro sur un côté, et je lis la mesure sur l'autre côté. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/maths/cours-468.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.41,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.83,
      "texte": "1. Le centre sur le sommet",
      "x": 0.241,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "zero"
+     "fin": 3.97
     },
     {
      "type": "badge",
-     "au": "zero",
+     "au": 3.97,
      "texte": "2. Le zéro sur un côté",
      "x": 0.285,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": "lis"
+     "fin": 5.55
     },
     {
      "type": "badge",
-     "au": "lis",
+     "au": 5.55,
      "texte": "3. Je lis la mesure",
      "x": 0.317,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

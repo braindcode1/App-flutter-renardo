@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 518",
-   "texte": "Assis dans le train, je ne bouge pas… et pourtant je traverse la campagne !",
+   "texte": "Bonjour ! Assis dans le train, je ne bouge pas… et pourtant je traverse la campagne ! C'est parti !",
    "image": "assets/images/chimie/cours-518.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "traverse",
+     "au": 4.07,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.97,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "pourtant",
+     "au": 3.39,
      "texte": "Immobile ou en mouvement ?",
      "x": 0.208,
      "y": 0.872,
@@ -39,46 +43,184 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Un mouvement peut être droit ou circulaire. Et pour le décrire, je dois toujours dire par rapport à qui ou à quoi.",
-   "image": "assets/images/chimie/cours-518.webp",
+   "chapitre": "En ligne droite",
+   "texte": "Un mouvement est rectiligne quand l'objet avance en ligne droite, comme un train sur une voie bien droite.",
+   "image": "lecon-518-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "circulaire",
+     "au": 0.6,
      "geste": "PresenterEcran"
     },
     {
-     "au": "rapport",
+     "au": 3.11,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "mouvement",
+     "au": 0.64,
+     "texte": "Mouvement rectiligne",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.68
+    },
+    {
+     "type": "badge",
+     "au": 3.68,
+     "texte": "En ligne droite",
+     "x": 0.341,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-518-2-suite",
+    "au": 3.68
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "En cercle",
+   "texte": "Il est circulaire quand l'objet suit un cercle, comme une cabine de grande roue autour du centre.",
+   "image": "lecon-518-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.01,
+     "texte": "Mouvement circulaire",
+     "x": 0.276,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-518-3-suite",
+    "au": 1.61
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Qui a raison ?",
+   "texte": "Pour ta voisine de siège, tu es immobile. Pour une personne sur le quai, tu avances avec le train. Qui a raison ? Les deux !",
+   "image": "lecon-518-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.35,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.33,
+     "texte": "Pour ta voisine : immobile",
+     "x": 0.24,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.41
+    },
+    {
+     "type": "badge",
+     "au": 3.41,
+     "texte": "Pour le quai : tu avances",
+     "x": 0.256,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 7.09
+    },
+    {
+     "type": "badge",
+     "au": 7.09,
+     "texte": "Les deux ont raison !",
+     "x": 0.287,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-518-4-suite",
+    "au": 3.41
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Par rapport à quoi ?",
+   "texte": "Tu es immobile par rapport au train et en mouvement par rapport au quai.",
+   "image": "lecon-518-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Un mouvement peut être droit ou circulaire. Et pour le décrire, je dois toujours dire par rapport à qui ou à quoi. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/chimie/cours-518.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.7,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.34,
      "texte": "Droit : le train",
      "x": 0.349,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "circulaire"
+     "fin": 2.7
     },
     {
      "type": "badge",
-     "au": "circulaire",
+     "au": 2.7,
      "texte": "Circulaire : la grande roue",
      "x": 0.243,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": "rapport"
+     "fin": 5.78
     },
     {
      "type": "badge",
-     "au": "rapport",
+     "au": 5.78,
      "texte": "Par rapport à quoi ?",
      "x": 0.295,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

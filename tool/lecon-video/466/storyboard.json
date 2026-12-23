@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 466",
-   "texte": "Ma jauge est remplie au quart : elle affiche 25 % !",
+   "texte": "Bonjour ! Ma jauge est remplie au quart : elle affiche 25 % ! C'est parti !",
    "image": "assets/images/maths/cours-466.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "jauge",
+     "au": 1.21,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.81,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "25",
+     "au": 3.15,
      "texte": "Un quart = 25 %",
      "x": 0.335,
      "y": 0.872,
@@ -39,46 +43,187 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Vingt-cinq pour cent, c'est un quart. Dix pour cent, c'est un dixième. Cinquante pour cent, c'est la moitié.",
-   "image": "assets/images/maths/cours-466.webp",
+   "chapitre": "25 parts sur 100",
+   "texte": "25 %, c'est 25 parts sur 100, donc 25/100 = 0,25. C'est aussi un quart !",
+   "image": "lecon-466-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "quart",
+     "au": 0.6,
      "geste": "Idee"
     },
     {
-     "au": "moitie",
+     "au": 4.61,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "quart",
+     "au": 7.36,
+     "texte": "C'est aussi un quart",
+     "x": 0.296,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-466-2-suite",
+    "au": 3.04
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La moitié, le quart",
+   "texte": "50 %, c'est la moitié : 50 % de 80, c'est 80 ÷ 2 = 40. 25 %, c'est le quart : 80 ÷ 4 = 20. 10 %, c'est le dixième : 80 ÷ 10 = 8.",
+   "image": "lecon-466-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 9.65,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.35,
+     "texte": "50 % : la moitié",
+     "x": 0.338,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.99
+    },
+    {
+     "type": "badge",
+     "au": 6.99,
+     "texte": "25 % : le quart",
+     "x": 0.348,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 11.71
+    },
+    {
+     "type": "badge",
+     "au": 11.71,
+     "texte": "10 % : le dixième",
+     "x": 0.327,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-466-3-suite",
+    "au": 6.99
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les soldes",
+   "texte": "Un manteau à 60 € est en solde à « moins 25 % ». La remise est le quart de 60 : 15 €. Je paie 60 - 15 = 45 €.",
+   "image": "lecon-466-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.71,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 7.19,
+     "texte": "Je paie 60 − 15 = 45 €",
+     "x": 0.291,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-466-4-suite",
+    "au": 4.07
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Pour 8 élèves sur 20 qui ont un vélo, on peut dire 40 % : 8 sur 20, c'est comme 40 sur 100.",
+   "image": "lecon-466-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.32,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-466-5-suite",
+    "au": 3.68
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Vingt-cinq pour cent, c'est un quart. Dix pour cent, c'est un dixième. Cinquante pour cent, c'est la moitié. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/maths/cours-466.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.69,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.69,
      "texte": "25 % = un quart",
      "x": 0.336,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "dixieme"
+     "fin": 4.61
     },
     {
      "type": "badge",
-     "au": "dixieme",
+     "au": 4.61,
      "texte": "10 % = un dixième",
      "x": 0.316,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": "moitie"
+     "fin": 6.75
     },
     {
      "type": "badge",
-     "au": "moitie",
+     "au": 6.75,
      "texte": "50 % = la moitié",
      "x": 0.333,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 445",
-   "texte": "Je dessine une grande barre et deux petites : le problème devient tout clair !",
+   "texte": "Bonjour ! Je dessine une grande barre et deux petites : le problème devient tout clair ! C'est parti !",
    "image": "assets/images/maths/cours-445.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "barre",
+     "au": 1.95,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.7,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -39,37 +43,157 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Pour comprendre un problème, je dessine une grande barre pour le tout et deux petites barres pour les parties.",
-   "image": "assets/images/maths/cours-445.webp",
+   "chapitre": "La grande barre",
+   "texte": "Exemple : « Il y a 35 billes, des rouges et des bleues. 12 sont rouges. Combien sont bleues ? » Je trace une grande barre pour le tout : 35.",
+   "image": "lecon-445-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "grande",
+     "au": 0.6,
      "geste": "PresenterEcran"
     },
     {
-     "au": "petites",
-     "geste": "PouceLeve"
+     "au": 5.4,
+     "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "tout",
+     "au": 7.76,
+     "texte": "La grande barre : le tout",
+     "x": 0.258,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-445-2-suite",
+    "au": 6.48
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les petites barres",
+   "texte": "En dessous, je trace deux petites barres pour les parties : 12 et un point d'interrogation.",
+   "image": "lecon-445-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.32,
+     "texte": "Les petites barres : les parties",
+     "x": 0.203,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le calcul",
+   "texte": "Je vois que je cherche une partie : je fais une soustraction, 35 - 12 = 23. Il y a 23 billes bleues.",
+   "image": "lecon-445-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.44,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 7.12,
+     "texte": "23 billes bleues",
+     "x": 0.334,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-445-4-suite",
+    "au": 2.31
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Pas besoin de mesurer les barres ni de dessiner chaque bille : un schéma montre seulement ce qui est important.",
+   "image": "lecon-445-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 3.9,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.33,
+     "texte": "Un schéma : seulement l'important",
+     "x": 0.16,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Pour comprendre un problème, je dessine une grande barre pour le tout et deux petites barres pour les parties. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/maths/cours-445.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.28,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.18,
      "texte": "Grande barre : le tout",
      "x": 0.281,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "parties"
+     "fin": 5.84
     },
     {
      "type": "badge",
-     "au": "parties",
+     "au": 5.84,
      "texte": "Petites barres : les parties",
      "x": 0.238,
      "y": 0.872,
      "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

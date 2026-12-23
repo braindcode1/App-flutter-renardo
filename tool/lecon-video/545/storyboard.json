@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 545",
-   "texte": "Des bottes en papier ? Mauvaise idée ! Je choisis un matériau étanche.",
+   "texte": "Bonjour ! Des bottes en papier ? Mauvaise idée ! Je choisis un matériau étanche. C'est parti !",
    "image": "assets/images/techno/cours-545.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "mauvaise",
+     "au": 2.29,
      "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.5,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "etanche",
+     "au": 4.43,
      "texte": "Étanche : l'eau ne passe pas",
      "x": 0.224,
      "y": 0.872,
@@ -39,37 +43,179 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Pour choisir un matériau, je cherche d'abord ce que l'objet doit supporter : la pluie, le poids, le froid ou la chaleur.",
-   "image": "assets/images/techno/cours-545.webp",
+   "chapitre": "Étanche",
+   "texte": "Des bottes doivent garder les pieds au sec : il faut un matériau étanche, qui ne laisse pas passer l'eau, comme le caoutchouc.",
+   "image": "lecon-545-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "cherche",
-     "geste": "Reflechir"
+     "au": 0.6,
+     "geste": "PresenterEcran"
     },
     {
-     "au": "chaleur",
+     "au": 3.64,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.32,
+     "texte": "Étanche : l'eau ne passe pas",
+     "x": 0.224,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-545-2-suite",
+    "au": 5.52
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Léger ou résistant",
+   "texte": "Une tente se porte sur le dos : il faut un tissu léger. Un pont doit porter des camions : il faut un matériau résistant, comme l'acier.",
+   "image": "lecon-545-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 4.72,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "supporter",
+     "au": 4.03,
+     "texte": "Il doit porter des camions",
+     "x": 0.242,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Isolant",
+   "texte": "Un gobelet doit garder la boisson chaude : il faut un isolant thermique, comme le liège, qui ralentit le passage de la chaleur.",
+   "image": "lecon-545-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 3.93,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.7,
+     "texte": "Garder la boisson chaude",
+     "x": 0.244,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.9
+    },
+    {
+     "type": "badge",
+     "au": 4.9,
+     "texte": "La chaleur passe lentement",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? La laine garde la chaleur surtout grâce à l'air emprisonné entre ses fibres : l'air immobile est un très bon isolant.",
+   "image": "lecon-545-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.45,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.29,
+     "texte": "De l'air entre les fibres",
+     "x": 0.269,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.05
+    },
+    {
+     "type": "badge",
+     "au": 7.05,
+     "texte": "Un très bon isolant",
+     "x": 0.301,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-545-5-suite",
+    "au": 3.53
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Pour choisir un matériau, je cherche d'abord ce que l'objet doit supporter : la pluie, le poids, le froid ou la chaleur. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/techno/cours-545.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.62,
+     "geste": "Reflechir"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.94,
      "texte": "Que doit supporter l'objet ?",
      "x": 0.226,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "pluie"
+     "fin": 5.08
     },
     {
      "type": "badge",
-     "au": "pluie",
+     "au": 5.08,
      "texte": "La pluie, le poids, le froid, la chaleur",
      "x": 0.152,
      "y": 0.872,
      "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

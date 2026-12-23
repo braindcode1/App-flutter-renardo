@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 472",
-   "texte": "Je remplis ma boîte de petits cubes de 1 cm : combien y en a-t-il ?",
+   "texte": "Bonjour ! Je remplis ma boîte de petits cubes de 1 cm : combien y en a-t-il ? C'est parti !",
    "image": "assets/images/maths/cours-472.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "cubes",
+     "au": 2.35,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.51,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "combien",
+     "au": 4.03,
      "texte": "Combien de petits cubes ?",
      "x": 0.238,
      "y": 0.872,
@@ -39,37 +43,142 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "L'aire mesure une surface plate, en centimètres carrés. Le volume mesure une place dans l'espace, en centimètres cubes.",
-   "image": "assets/images/maths/cours-472.webp",
+   "chapitre": "L'aire d'un rectangle",
+   "texte": "Pour un rectangle : longueur × largeur. Un rectangle de 8 cm sur 5 cm a une aire de 8 × 5 = 40 cm².",
+   "image": "lecon-472-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "L'aire",
-     "geste": "Idee"
+     "au": 0.6,
+     "geste": "LeverLaMain"
     },
     {
-     "au": "volume",
+     "au": 5.62,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-472-2-suite",
+    "au": 3.28
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Une couche de cubes",
+   "texte": "Je remplis une boîte de 4 cm de long, 3 cm de large et 2 cm de haut. Sur le fond, je pose 4 × 3 = 12 cubes : c'est une couche.",
+   "image": "lecon-472-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.86,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-472-3-suite",
+    "au": 6.89
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Deux couches",
+   "texte": "Il y a 2 couches : 12 × 2 = 24. Le volume est de 24 cm³.",
+   "image": "lecon-472-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 3.67,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "surface",
+     "au": 3.89,
+     "texte": "Volume : 24 cm³",
+     "x": 0.332,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-472-4-suite",
+    "au": 1.54
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Un cube de 10 cm d'arête contient 10 × 10 × 10 = 1 000 petits cubes de 1 cm³. On peut y verser exactement 1 litre d'eau.",
+   "image": "lecon-472-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 6.4,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-472-5-suite",
+    "au": 8.62
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : L'aire mesure une surface plate, en centimètres carrés. Le volume mesure une place dans l'espace, en centimètres cubes. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/maths/cours-472.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.24,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.04,
      "texte": "L'aire : en cm²",
      "x": 0.352,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "place"
+     "fin": 5.74
     },
     {
      "type": "badge",
-     "au": "place",
+     "au": 5.74,
      "texte": "Le volume : en cm³",
      "x": 0.308,
      "y": 0.872,
      "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

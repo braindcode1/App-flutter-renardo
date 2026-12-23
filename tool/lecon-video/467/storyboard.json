@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 467",
-   "texte": "Ma recette est pour 4 et nous serons 10 : je cherche d'abord pour une personne !",
+   "texte": "Bonjour ! Ma recette est pour 4 et nous serons 10 : je cherche d'abord pour une personne ! C'est parti !",
    "image": "assets/images/maths/cours-467.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "recette",
+     "au": 1.19,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.9,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "d'abord",
+     "au": 3.83,
      "texte": "D'abord pour 1 personne",
      "x": 0.254,
      "y": 0.872,
@@ -39,37 +43,166 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Pour passer de quatre personnes à dix, je cherche d'abord la quantité pour une seule personne, puis je multiplie.",
-   "image": "assets/images/maths/cours-467.webp",
+   "chapitre": "La recette",
+   "texte": "Une recette pour 4 personnes demande 200 g de farine. Nous serons 10.",
+   "image": "lecon-467-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "cherche",
-     "geste": "Idee"
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-467-2-suite",
+    "au": 4.08
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le retour à l'unité",
+   "texte": "Je cherche d'abord pour 1 personne : c'est le retour à l'unité. 200 ÷ 4 = 50 g par personne. Puis je multiplie : 10 × 50 = 500 g.",
+   "image": "lecon-467-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
     },
     {
-     "au": "multiplie",
+     "au": 6.65,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.62,
+     "texte": "200 ÷ 4 = 50 g",
+     "x": 0.351,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.38
+    },
+    {
+     "type": "badge",
+     "au": 7.38,
+     "texte": "10 × 50 = 500 g",
+     "x": 0.344,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-467-3-suite",
+    "au": 7.38
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Des pommes au kilo",
+   "texte": "Si 3 kg de pommes coûtent 6 €, un kilo coûte 2 €, donc 7 kg coûtent 14 €.",
+   "image": "lecon-467-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 3.87,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "seule",
+     "au": 1.5,
+     "texte": "6 ÷ 3 = 2 € le kilo",
+     "x": 0.33,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.54
+    },
+    {
+     "type": "badge",
+     "au": 4.54,
+     "texte": "7 × 2 = 14 €",
+     "x": 0.38,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Au magasin, l'étiquette indique souvent le prix au kilo ou au litre : il permet de comparer deux paquets de tailles différentes.",
+   "image": "lecon-467-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.46,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.11,
+     "texte": "Je compare les prix au kilo",
+     "x": 0.237,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Pour passer de quatre personnes à dix, je cherche d'abord la quantité pour une seule personne, puis je multiplie. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/maths/cours-467.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.51,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.01,
      "texte": "4 personnes → 1 personne",
      "x": 0.241,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "multiplie"
+     "fin": 6.53
     },
     {
      "type": "badge",
-     "au": "multiplie",
+     "au": 6.53,
      "texte": "1 personne → 10 personnes",
      "x": 0.233,
      "y": 0.872,
      "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

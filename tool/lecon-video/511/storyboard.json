@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 511",
-   "texte": "Ma bouteille était aux trois quarts pleine, et la glace est montée plus haut !",
+   "texte": "Bonjour ! Ma bouteille était aux trois quarts pleine, et la glace est montée plus haut ! C'est parti !",
    "image": "assets/images/chimie/cours-511.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "glace",
+     "au": 3.07,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.75,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "glace",
+     "au": 3.07,
      "texte": "La glace monte plus haut",
      "x": 0.249,
      "y": 0.872,
@@ -39,37 +43,178 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Quand l'eau gèle, elle prend plus de place. Mais sa masse ne change pas : on n'a rien ajouté et rien enlevé.",
-   "image": "assets/images/chimie/cours-511.webp",
+   "chapitre": "L'expérience",
+   "texte": "Le hérisson verse de l'eau dans une bouteille en plastique, sans la remplir jusqu'en haut. Il fait un trait au feutre pour marquer le niveau, puis il pèse la bouteille fermée.",
+   "image": "lecon-511-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "place",
-     "geste": "Surpris"
+     "au": 0.6,
+     "geste": "Idee"
     },
     {
-     "au": "change",
+     "au": 5.11,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.92,
+     "texte": "Un trait au feutre",
+     "x": 0.316,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.39
+    },
+    {
+     "type": "badge",
+     "au": 7.39,
+     "texte": "Il pèse la bouteille fermée",
+     "x": 0.239,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-511-2-suite",
+    "au": 7.39
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le lendemain",
+   "texte": "Le lendemain, l'eau est devenue de la glace, et la glace dépasse le trait ! En gelant, l'eau prend plus de place : son volume a augmenté.",
+   "image": "lecon-511-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.99,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 7.18,
+     "texte": "Son volume a augmenté",
+     "x": 0.257,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-511-3-suite",
+    "au": 1.86
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La même masse",
+   "texte": "Le hérisson pèse encore la bouteille : la balance montre le même nombre. Sa masse n'a pas changé, car on n'a rien ajouté et rien enlevé.",
+   "image": "lecon-511-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.43,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "plus",
+     "au": 4.84,
+     "texte": "La masse n'a pas changé",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-511-4-suite",
+    "au": 3.28
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Attention !",
+   "texte": "Attention : on ne met jamais une bouteille pleine ou une bouteille en verre au congélateur, elle pourrait se casser.",
+   "image": "lecon-511-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 3.37,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.1,
+     "texte": "Elle pourrait se casser",
+     "x": 0.273,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-511-5-suite",
+    "au": 5.1
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Quand l'eau gèle, elle prend plus de place. Mais sa masse ne change pas : on n'a rien ajouté et rien enlevé. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/chimie/cours-511.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.74,
+     "geste": "Surpris"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.36,
      "texte": "L'eau gelée prend plus de place",
      "x": 0.195,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "masse"
+     "fin": 3.82
     },
     {
      "type": "badge",
-     "au": "masse",
+     "au": 3.82,
      "texte": "Même masse",
      "x": 0.355,
      "y": 0.872,
      "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

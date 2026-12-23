@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 514",
-   "texte": "Départ, arrivée, top chrono ! Ma petite voiture a roulé deux mètres.",
+   "texte": "Bonjour ! Départ, arrivée, top chrono ! Ma petite voiture a roulé deux mètres. C'est parti !",
    "image": "assets/images/chimie/cours-514.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "voiture",
+     "au": 4.03,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.02,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "deux",
+     "au": 4.81,
      "texte": "Distance : 2 mètres",
      "x": 0.302,
      "y": 0.872,
@@ -39,37 +43,138 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Pour décrire un déplacement, je mesure la distance avec un mètre et la durée avec un chronomètre.",
-   "image": "assets/images/chimie/cours-514.webp",
+   "chapitre": "La distance",
+   "texte": "Le blaireau lâche une petite voiture en haut d'une planche inclinée. La distance : la longueur du chemin entre le point de départ et le point d'arrivée. Il trouve 2 m, c'est-à-dire 200 cm.",
+   "image": "lecon-514-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "metre",
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 6.83,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-514-2-suite",
+    "au": 3.76
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La durée",
+   "texte": "La durée : le temps qui passe entre l'instant du départ et celui de l'arrêt. Il la mesure avec un chronomètre.",
+   "image": "lecon-514-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
      "geste": "PresenterEcran"
     },
     {
-     "au": "chronometre",
+     "au": 3.66,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.47,
+     "texte": "Je mesure avec un chronomètre",
+     "x": 0.187,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-514-3-suite",
+    "au": 3.67
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Trois essais",
+   "texte": "Il fait trois essais : 4 s, 5 s et 4 s. Ce n'est pas tout à fait pareil, et c'est normal ! Il appuie parfois un peu trop tôt ou trop tard. En recommençant, on obtient un résultat plus fiable.",
+   "image": "lecon-514-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 7.54,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "distance",
+     "au": 5.65,
+     "texte": "Pas tout à fait pareil : normal !",
+     "x": 0.204,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 12.05
+    },
+    {
+     "type": "badge",
+     "au": 12.05,
+     "texte": "Un résultat plus fiable",
+     "x": 0.272,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-514-4-suite",
+    "au": 10.17
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Pour décrire un déplacement, je mesure la distance avec un mètre et la durée avec un chronomètre. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/chimie/cours-514.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.11,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.17,
      "texte": "Distance : le mètre",
      "x": 0.305,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "duree"
+     "fin": 4.85
     },
     {
      "type": "badge",
-     "au": "duree",
+     "au": 4.85,
      "texte": "Durée : le chronomètre",
      "x": 0.266,
      "y": 0.872,
      "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

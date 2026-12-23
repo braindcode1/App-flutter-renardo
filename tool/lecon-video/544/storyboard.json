@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 544",
-   "texte": "Les mésanges cherchent un abri : je dessine trois idées avant d'en choisir une !",
+   "texte": "Bonjour ! Les mésanges cherchent un abri : je dessine trois idées avant d'en choisir une ! C'est parti !",
    "image": "assets/images/techno/cours-544.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "dessine",
+     "au": 3.19,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.11,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "trois",
+     "au": 3.51,
      "texte": "Trois idées, puis une seule",
      "x": 0.237,
      "y": 0.872,
@@ -39,46 +43,188 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Avant de fabriquer, je cherche plusieurs idées. Je les dessine en croquis, avec des légendes, puis je les compare.",
-   "image": "assets/images/techno/cours-544.webp",
+   "chapitre": "Trois idées",
+   "texte": "Idée A : une boîte en bois au toit plat. Idée B : une boîte en bois au toit penché. Idée C : une boîte en carton.",
+   "image": "lecon-544-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "idees",
-     "geste": "Idee"
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
     },
     {
-     "au": "compare",
+     "au": 4.91,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "plusieurs",
+     "au": 2,
+     "texte": "A : bois, toit plat",
+     "x": 0.326,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.04
+    },
+    {
+     "type": "badge",
+     "au": 5.04,
+     "texte": "B : bois, toit penché",
+     "x": 0.296,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 7.68
+    },
+    {
+     "type": "badge",
+     "au": 7.68,
+     "texte": "C : une boîte en carton",
+     "x": 0.272,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un croquis",
+   "texte": "On dessine un croquis de chaque idée. C'est un dessin rapide, à main levée, mais on doit tout comprendre : on ajoute des légendes avec des flèches, les matériaux et quelques mesures.",
+   "image": "lecon-544-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.43,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.6,
+     "texte": "Un dessin rapide à main levée",
+     "x": 0.206,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.84
+    },
+    {
+     "type": "badge",
+     "au": 5.84,
+     "texte": "Des légendes avec des flèches",
+     "x": 0.2,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-544-3-suite",
+    "au": 5.48
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "On compare",
+   "texte": "Avec A, l'eau reste sur le toit. Avec C, la pluie abîme le carton. Avec B, l'eau glisse et le bois résiste : on choisit B.",
+   "image": "lecon-544-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.4,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.96,
+     "texte": "A : l'eau reste",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.56
+    },
+    {
+     "type": "badge",
+     "au": 4.56,
+     "texte": "C : la pluie abîme le carton",
+     "x": 0.239,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 8.2
+    },
+    {
+     "type": "badge",
+     "au": 8.2,
+     "texte": "On choisit B",
+     "x": 0.364,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-544-4-suite",
+    "au": 5.28
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Avant de fabriquer, je cherche plusieurs idées. Je les dessine en croquis, avec des légendes, puis je les compare. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/techno/cours-544.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.16,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.76,
      "texte": "1. Plusieurs idées",
      "x": 0.318,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "croquis"
+     "fin": 4.74
     },
     {
      "type": "badge",
-     "au": "croquis",
+     "au": 4.74,
      "texte": "2. Des croquis avec légendes",
      "x": 0.216,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": "compare"
+     "fin": 7.04
     },
     {
      "type": "badge",
-     "au": "compare",
+     "au": 7.04,
      "texte": "3. Je compare",
      "x": 0.351,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

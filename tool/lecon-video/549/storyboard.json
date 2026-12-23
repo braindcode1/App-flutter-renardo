@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 549",
-   "texte": "La porte s'ouvre sans que je la touche : qui l'a prévenue de mon arrivée ?",
+   "texte": "Bonjour ! La porte s'ouvre sans que je la touche : qui l'a prévenue de mon arrivée ? C'est parti !",
    "image": "assets/images/techno/cours-549.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "s'ouvre",
+     "au": 1.45,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.07,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "qui",
+     "au": 3.05,
      "texte": "Qui a prévenu la porte ?",
      "x": 0.259,
      "y": 0.872,
@@ -39,46 +43,183 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Le capteur informe, le programme décide et l'actionneur agit. C'est ainsi que la porte s'ouvre toute seule.",
-   "image": "assets/images/techno/cours-549.webp",
+   "chapitre": "Le capteur",
+   "texte": "D'abord, un capteur mesure ou détecte quelque chose autour de lui : ici, une présence. Il envoie une information.",
+   "image": "lecon-549-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "capteur",
-     "geste": "Idee"
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
     },
     {
-     "au": "seule",
+     "au": 4.27,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "capteur",
+     "au": 0.88,
+     "texte": "Le capteur détecte",
+     "x": 0.303,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.48
+    },
+    {
+     "type": "badge",
+     "au": 6.48,
+     "texte": "Il envoie une information",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-549-2-suite",
+    "au": 4.96
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La carte de commande",
+   "texte": "Ensuite, un petit ordinateur, la carte de commande, suit son programme : « si quelqu'un est à moins de 2 mètres, alors ouvrir ».",
+   "image": "lecon-549-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.4,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.66,
+     "texte": "Elle suit son programme",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-549-3-suite",
+    "au": 4.62
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'actionneur",
+   "texte": "Enfin, un actionneur agit : un moteur fait glisser la porte.",
+   "image": "lecon-549-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.96,
+     "texte": "Un actionneur agit",
+     "x": 0.305,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-549-4-suite",
+    "au": 3.0
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Un téléphone contient de nombreux capteurs : c'est grâce à l'un d'eux que l'image tourne quand on penche l'écran.",
+   "image": "lecon-549-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 3.74,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.68,
+     "texte": "De nombreux capteurs",
+     "x": 0.268,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-549-5-suite",
+    "au": 4.96
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Le capteur informe, le programme décide et l'actionneur agit. C'est ainsi que la porte s'ouvre toute seule. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/techno/cours-549.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.38,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.38,
      "texte": "Le capteur informe",
      "x": 0.3,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "programme"
+     "fin": 2.6
     },
     {
      "type": "badge",
-     "au": "programme",
+     "au": 2.6,
      "texte": "Le programme décide",
      "x": 0.278,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": "l'actionneur"
+     "fin": 3.78
     },
     {
      "type": "badge",
-     "au": "l'actionneur",
+     "au": 3.78,
      "texte": "L'actionneur agit",
      "x": 0.321,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

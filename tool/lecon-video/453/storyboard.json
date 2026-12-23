@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 453",
-   "texte": "Mon étoile grandit à chaque étape : combien de bâtonnets la prochaine fois ?",
-   "image": "lecon-453-a",
+   "texte": "Bonjour ! Mon étoile grandit à chaque étape : combien de bâtonnets la prochaine fois ? C'est parti !",
+   "image": "lecon-453-1",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "grandit",
+     "au": 1.51,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.05,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "combien",
+     "au": 3.03,
      "texte": "Étape 3 : combien ?",
      "x": 0.301,
      "y": 0.872,
@@ -39,28 +43,147 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Pour prévoir un motif qui grandit, je cherche ce qui change à chaque étape et ce qui ne change pas.",
-   "image": "lecon-453-b",
+   "chapitre": "Étape par étape",
+   "texte": "À l'étape 1, chaque branche a 1 bâtonnet : il y en a 5. À l'étape 2, chaque branche en a 2 : 5 × 2 = 10. À l'étape 3 : 5 × 3 = 15.",
+   "image": "lecon-453-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "cherche",
-     "geste": "Reflechir"
+     "au": 0.6,
+     "geste": "PresenterEcran"
     },
     {
-     "au": "pas",
+     "au": 6.87,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-453-2-suite",
+    "au": 8.69
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La règle",
+   "texte": "La règle : le nombre de bâtonnets, c'est 5 fois le numéro de l'étape. Je peux donc prévoir l'étape 20 sans dessiner : 5 × 20 = 100 !",
+   "image": "lecon-453-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 5.04,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "change",
+     "au": 3.19,
+     "texte": "5 fois le numéro de l'étape",
+     "x": 0.237,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-453-3-suite",
+    "au": 7.01
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Des carrés",
+   "texte": "Un carré demande 4 bâtonnets, deux carrés 7, trois carrés 10. On ajoute 3 à chaque fois, car un côté est déjà posé.",
+   "image": "lecon-453-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.85,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 6.8,
+     "texte": "Un côté est déjà posé",
+     "x": 0.281,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-453-4-suite",
+    "au": 5.04
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Beaucoup de frises et de carrelages suivent une règle : quand on connaît le motif, on peut continuer aussi loin qu'on veut.",
+   "image": "lecon-453-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.17,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.42,
+     "texte": "Je connais le motif : je continue",
+     "x": 0.191,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Pour prévoir un motif qui grandit, je cherche ce qui change à chaque étape et ce qui ne change pas. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-453-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.29,
+     "geste": "Reflechir"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.97,
      "texte": "Ce qui change, ce qui ne change pas",
      "x": 0.155,
      "y": 0.872,
      "couleur": "#2B6CD4"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

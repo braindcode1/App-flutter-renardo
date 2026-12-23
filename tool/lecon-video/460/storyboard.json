@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 460",
-   "texte": "Quatre côtés, cinq côtés, six côtés : mon carrelage est plein de polygones !",
+   "texte": "Bonjour ! Quatre côtés, cinq côtés, six côtés : mon carrelage est plein de polygones ! C'est parti !",
    "image": "assets/images/maths/cours-460.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "carrelage",
+     "au": 4.05,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.22,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -39,37 +43,156 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Pour nommer un polygone, je compte ses côtés : cinq pour un pentagone, six pour un hexagone.",
-   "image": "assets/images/maths/cours-460.webp",
+   "chapitre": "Les polygones",
+   "texte": "Un polygone est une figure fermée dont tous les côtés sont droits. Un quadrilatère en a 4, un pentagone 5 et un hexagone 6.",
+   "image": "lecon-460-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "compte",
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.99,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.04,
+     "texte": "Des côtés tous droits",
+     "x": 0.282,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le trapèze",
+   "texte": "Le trapèze est un quadrilatère qui a deux côtés parallèles, appelés les bases. Vu de côté, un abat-jour a souvent cette forme.",
+   "image": "lecon-460-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
      "geste": "Idee"
     },
     {
-     "au": "hexagone",
+     "au": 4.39,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "cinq",
+     "au": 2.21,
+     "texte": "Deux côtés parallèles",
+     "x": 0.279,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-460-3-suite",
+    "au": 2.61
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Un hexagone aussi !",
+   "texte": "Mais une figure à 6 côtés inégaux est aussi un hexagone ! Pour nommer un polygone, je compte ses côtés : il a autant de sommets que de côtés.",
+   "image": "lecon-460-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.93,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-460-4-suite",
+    "au": 5.21
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? « Penta » veut dire cinq en grec, et « hexa » veut dire six. C'est pour cela que la France, qui a à peu près six côtés, est surnommée l'Hexagone.",
+   "image": "lecon-460-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 5.92,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 8.34,
+     "texte": "La France : l'Hexagone",
+     "x": 0.273,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-460-5-suite",
+    "au": 6.02
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Pour nommer un polygone, je compte ses côtés : cinq pour un pentagone, six pour un hexagone. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/maths/cours-460.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.57,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.77,
      "texte": "Pentagone : 5 côtés",
      "x": 0.298,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "six"
+     "fin": 5.29
     },
     {
      "type": "badge",
-     "au": "six",
+     "au": 5.29,
      "texte": "Hexagone : 6 côtés",
      "x": 0.304,
      "y": 0.872,
      "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

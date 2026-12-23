@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 470",
-   "texte": "Deux petits coups de compas, un trait de règle : voilà ma médiatrice !",
-   "image": "lecon-470-a",
+   "texte": "Bonjour ! Deux petits coups de compas, un trait de règle : voilà ma médiatrice ! C'est parti !",
+   "image": "lecon-470-1",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "compas",
+     "au": 1.65,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.0,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "voila",
+     "au": 3.23,
      "texte": "Voilà la médiatrice !",
      "x": 0.295,
      "y": 0.872,
@@ -39,37 +43,165 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "La médiatrice coupe un segment en son milieu, à angle droit. La bissectrice partage un angle en deux angles égaux.",
-   "image": "lecon-470-b",
+   "chapitre": "La médiatrice",
+   "texte": "La médiatrice d'un segment [AB] le coupe en son milieu, en faisant un angle droit. Tous ses points sont à la même distance de A et de B.",
+   "image": "lecon-470-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "milieu",
+     "au": 0.6,
      "geste": "PresenterEcran"
     },
     {
-     "au": "egaux",
+     "au": 4.46,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.56,
+     "texte": "Au milieu, à angle droit",
+     "x": 0.267,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6
+    },
+    {
+     "type": "badge",
+     "au": 6,
+     "texte": "À la même distance de A et de B",
+     "x": 0.191,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-470-2-suite",
+    "au": 6
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Au compas",
+   "texte": "Pour la tracer au compas : j'ouvre plus que la moitié de [AB], je trace un arc de cercle avec la pointe en A, puis un autre avec la pointe en B, sans changer l'écartement. Les arcs se croisent en deux points : je les relie.",
+   "image": "lecon-470-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.02,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "milieu",
+     "au": 1.73,
+     "texte": "Plus que la moitié de [AB]",
+     "x": 0.246,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.73
+    },
+    {
+     "type": "badge",
+     "au": 4.73,
+     "texte": "Un arc depuis A, un arc depuis B",
+     "x": 0.189,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 13.01
+    },
+    {
+     "type": "badge",
+     "au": 13.01,
+     "texte": "Je relie les deux points",
+     "x": 0.268,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-470-3-suite",
+    "au": 11.33
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La bissectrice",
+   "texte": "La bissectrice d'un angle part du sommet et le partage en deux angles égaux : un angle de 80° donne deux angles de 40°.",
+   "image": "lecon-470-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.3,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.97,
+     "texte": "80 ÷ 2 = 40",
+     "x": 0.378,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-470-4-suite",
+    "au": 2.49
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : La médiatrice coupe un segment en son milieu, à angle droit. La bissectrice partage un angle en deux angles égaux. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-470-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.89,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.89,
      "texte": "Au milieu, à angle droit",
      "x": 0.267,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "deux"
+     "fin": 6.53
     },
     {
      "type": "badge",
-     "au": "deux",
+     "au": 6.53,
      "texte": "Deux angles égaux",
      "x": 0.304,
      "y": 0.872,
      "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

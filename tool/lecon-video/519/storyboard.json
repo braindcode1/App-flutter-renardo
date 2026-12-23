@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 519",
-   "texte": "La glace fond, mais mon thermomètre reste bloqué sur zéro. Il est cassé ?",
-   "image": "lecon-519-a",
+   "texte": "Bonjour ! La glace fond, mais mon thermomètre reste bloqué sur zéro. Il est cassé ? C'est parti !",
+   "image": "lecon-519-1",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "thermometre",
+     "au": 2.39,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.51,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "zero",
+     "au": 3.79,
      "texte": "La glace fond à 0 °C",
      "x": 0.299,
      "y": 0.872,
@@ -39,37 +43,170 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Pendant que la glace fond, la température reste à zéro degré. Sur la courbe, cette partie plate s'appelle un palier.",
-   "image": "lecon-519-b",
+   "chapitre": "L'expérience",
+   "texte": "On laisse de la glace pilée se réchauffer et on note la température toutes les 2 minutes.",
+   "image": "lecon-519-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "reste",
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.68,
+     "texte": "Je note toutes les 2 minutes",
+     "x": 0.222,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-519-2-suite",
+    "au": 2.24
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La courbe",
+   "texte": "D'abord, la courbe monte : la glace se réchauffe. Puis elle devient plate à 0 °C : c'est un palier.",
+   "image": "lecon-519-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.75,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.42,
+     "texte": "La glace se réchauffe",
+     "x": 0.281,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.86
+    },
+    {
+     "type": "badge",
+     "au": 5.86,
+     "texte": "Plat à 0 °C : un palier",
+     "x": 0.29,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-519-3-suite",
+    "au": 3.86
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Pendant le palier",
+   "texte": "Pendant ce temps, la glace fond, et la glace et l'eau sont là ensemble. Quand toute la glace a fondu, la courbe remonte.",
+   "image": "lecon-519-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
      "geste": "Idee"
     },
     {
-     "au": "palier",
+     "au": 4.0,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "zero",
+     "au": 2.11,
+     "texte": "Glace et eau ensemble",
+     "x": 0.27,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.32
+    },
+    {
+     "type": "badge",
+     "au": 4.32,
+     "texte": "Toute la glace a fondu",
+     "x": 0.275,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-519-4-suite",
+    "au": 6.15
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? L'eau très salée gèle à une température plus basse que l'eau pure. C'est pourquoi la mer gèle moins facilement qu'un lac.",
+   "image": "lecon-519-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.25,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Pendant que la glace fond, la température reste à zéro degré. Sur la courbe, cette partie plate s'appelle un palier. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-519-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.12,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.52,
      "texte": "Elle reste à 0 °C",
      "x": 0.335,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "partie"
+     "fin": 5.52
     },
     {
      "type": "badge",
-     "au": "partie",
+     "au": 5.52,
      "texte": "La partie plate : un palier",
      "x": 0.249,
      "y": 0.872,
      "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

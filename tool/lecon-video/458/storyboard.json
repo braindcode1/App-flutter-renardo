@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 458",
-   "texte": "Je veux un 5 ou un 6 avec mon dé : j'ai deux chances sur six !",
+   "texte": "Bonjour ! Je veux un 5 ou un 6 avec mon dé : j'ai deux chances sur six ! C'est parti !",
    "image": "assets/images/maths/cours-458.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "de",
+     "au": 2.69,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.08,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "deux",
+     "au": 3.41,
      "texte": "2 chances sur 6",
      "x": 0.335,
      "y": 0.872,
@@ -39,46 +43,165 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Pour dire une probabilité, je compte les résultats qui font gagner, puis tous les résultats possibles. Un dé n'a pas de mémoire.",
-   "image": "assets/images/maths/cours-458.webp",
+   "chapitre": "Avec un dé",
+   "texte": "Un dé a 6 faces, et chacune a autant de chances de sortir. Je gagne si je fais 5 ou 6. J'ai donc 2 chances sur 6 de gagner.",
+   "image": "lecon-458-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "compte",
-     "geste": "Idee"
+     "au": 0.6,
+     "geste": "PresenterEcran"
     },
     {
-     "au": "memoire",
-     "geste": "LeverLaMain"
+     "au": 5.11,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-458-2-suite",
+    "au": 5.24
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un sac de jetons",
+   "texte": "Dans un sac, il y a 3 jetons rouges et 5 jetons bleus : 3 + 5 = 8 jetons. J'ai 3 chances sur 8 de tirer un rouge et 5 chances sur 8 de tirer un bleu.",
+   "image": "lecon-458-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 6.04,
+     "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "gagner",
+     "au": 4.96,
+     "texte": "8 jetons",
+     "x": 0.399,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.24
+    },
+    {
+     "type": "badge",
+     "au": 6.24,
+     "texte": "Rouge : 3 chances sur 8",
+     "x": 0.266,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 8.32
+    },
+    {
+     "type": "badge",
+     "au": 8.32,
+     "texte": "Bleu : 5 chances sur 8",
+     "x": 0.282,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-458-3-suite",
+    "au": 6.48
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le dé n'a pas de mémoire",
+   "texte": "Après trois 6 de suite, la chance de faire un 6 est toujours 1 sur 6.",
+   "image": "lecon-458-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-458-4-suite",
+    "au": 1.71
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Deux pièces",
+   "texte": "Et si je lance deux pièces, il y a 4 résultats : pile-pile, pile-face, face-pile et face-face. J'ai 1 chance sur 4 d'avoir deux fois pile.",
+   "image": "lecon-458-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.54,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-458-5-suite",
+    "au": 7.07
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Pour dire une probabilité, je compte les résultats qui font gagner, puis tous les résultats possibles. Un dé n'a pas de mémoire. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/maths/cours-458.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.8,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.8,
      "texte": "Les résultats qui gagnent",
      "x": 0.244,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "possibles"
+     "fin": 5.36
     },
     {
      "type": "badge",
-     "au": "possibles",
+     "au": 5.36,
      "texte": "Tous les résultats possibles : 6",
      "x": 0.2,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": "memoire"
+     "fin": 7.16
     },
     {
      "type": "badge",
-     "au": "memoire",
+     "au": 7.16,
      "texte": "Un dé n'a pas de mémoire",
      "x": 0.245,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 521",
-   "texte": "Trois cubes de la même taille, et pourtant celui en fer pèse bien plus lourd !",
+   "texte": "Bonjour ! Trois cubes de la même taille, et pourtant celui en fer pèse bien plus lourd ! C'est parti !",
    "image": "assets/images/chimie/cours-521.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "cubes",
+     "au": 1.33,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.41,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "fer",
+     "au": 3.55,
      "texte": "Même taille, le fer plus lourd",
      "x": 0.217,
      "y": 0.872,
@@ -39,37 +43,156 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Des cubes de même taille n'ont pas la même masse : tout dépend du matériau. Le fer est bien plus lourd que le liège.",
-   "image": "assets/images/chimie/cours-521.webp",
+   "chapitre": "Le même volume",
+   "texte": "Voici trois cubes identiques de 2 cm d'arête. Ils ont le même volume : 2 × 2 × 2 = 8 cm³.",
+   "image": "lecon-521-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "materiau",
+     "au": 0.6,
      "geste": "Idee"
     },
     {
-     "au": "liege",
+     "au": 4.68,
      "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-521-2-suite",
+    "au": 4.12
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Pas la même masse",
+   "texte": "Le cube en fer pèse environ 63 g, celui en pin, un bois léger, environ 4 g, et celui en liège environ 2 g.",
+   "image": "lecon-521-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.9,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-521-3-suite",
+    "au": 1.47
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Deux fois plus",
+   "texte": "Autre découverte : pour un même matériau, si je prends deux fois plus de volume, j'ai deux fois plus de masse.",
+   "image": "lecon-521-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.67,
+     "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "masse",
+     "au": 3.96,
+     "texte": "2 fois plus de volume",
+     "x": 0.283,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.71
+    },
+    {
+     "type": "badge",
+     "au": 5.71,
+     "texte": "2 fois plus de masse",
+     "x": 0.292,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-521-4-suite",
+    "au": 3.27
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? « Qu'est-ce qui est le plus lourd : un kilo de plumes ou un kilo de plomb ? » Ni l'un ni l'autre ! Mais les plumes prennent beaucoup plus de place.",
+   "image": "lecon-521-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.96,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 6.38,
+     "texte": "Les plumes prennent plus de place",
+     "x": 0.163,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Des cubes de même taille n'ont pas la même masse : tout dépend du matériau. Le fer est bien plus lourd que le liège. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/chimie/cours-521.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.13,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.94,
      "texte": "Même taille, pas la même masse",
      "x": 0.186,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "fer"
+     "fin": 5.17
     },
     {
      "type": "badge",
-     "au": "fer",
+     "au": 5.17,
      "texte": "Fer : lourd. Liège : léger",
      "x": 0.265,
      "y": 0.872,
      "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

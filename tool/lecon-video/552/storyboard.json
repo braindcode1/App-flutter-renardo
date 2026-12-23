@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 552",
-   "texte": "Mon message part en petits morceaux, voyage sur le réseau et se recompose à l'arrivée !",
+   "texte": "Bonjour ! Mon message part en petits morceaux, voyage sur le réseau et se recompose à l'arrivée ! C'est parti !",
    "image": "assets/images/techno/cours-552.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "voyage",
+     "au": 2.93,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.11,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": 1.9,
+     "au": 1.95,
      "texte": "De petits morceaux",
      "x": 0.297,
      "y": 0.872,
@@ -39,37 +43,179 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Sur un réseau, un message est découpé en petits paquets numérotés. À l'arrivée, ils sont remis dans l'ordre.",
-   "image": "assets/images/techno/cours-552.webp",
+   "chapitre": "Un réseau",
+   "texte": "Un réseau, ce sont des appareils reliés pour échanger des données : textes, images, sons. Ils sont reliés par des câbles ou par des ondes, comme le wifi.",
+   "image": "lecon-552-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "decoupe",
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.11,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.28,
+     "texte": "Échanger des données",
+     "x": 0.27,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.36
+    },
+    {
+     "type": "badge",
+     "au": 7.36,
+     "texte": "Des câbles ou des ondes (wifi)",
+     "x": 0.202,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des paquets numérotés",
+   "texte": "Quand tu envoies une photo, elle est découpée en petits paquets numérotés. Chaque paquet porte l'adresse de l'appareil qui doit le recevoir, comme une enveloppe.",
+   "image": "lecon-552-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
      "geste": "PresenterEcran"
     },
     {
-     "au": "l'ordre",
+     "au": 4.5,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.69,
+     "texte": "Chaque paquet porte l'adresse",
+     "x": 0.198,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-552-3-suite",
+    "au": 1.5
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les routeurs",
+   "texte": "Des appareils appelés routeurs lisent l'adresse et choisissent le chemin. À l'arrivée, l'ordinateur les remet dans l'ordre grâce aux numéros.",
+   "image": "lecon-552-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 4.45,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "paquets",
-     "texte": "Des paquets numérotés",
-     "x": 0.258,
+     "au": 1.09,
+     "texte": "Ils lisent l'adresse",
+     "x": 0.311,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "l'ordre"
+     "fin": 5.81
     },
     {
      "type": "badge",
-     "au": "l'ordre",
+     "au": 5.81,
      "texte": "Remis dans l'ordre",
      "x": 0.307,
      "y": 0.872,
      "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-552-4-suite",
+    "au": 5.81
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Entre les continents, presque toutes les données voyagent dans des câbles posés au fond des mers, et non par satellite.",
+   "image": "lecon-552-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.05,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.89,
+     "texte": "Des câbles au fond des mers",
+     "x": 0.218,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Sur un réseau, un message est découpé en petits paquets numérotés. À l'arrivée, ils sont remis dans l'ordre. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/techno/cours-552.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.77,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.53,
+     "texte": "Des paquets numérotés",
+     "x": 0.258,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.35
+    },
+    {
+     "type": "badge",
+     "au": 6.35,
+     "texte": "Remis dans l'ordre",
+     "x": 0.307,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

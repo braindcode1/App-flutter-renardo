@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 548",
-   "texte": "Éclairer, tenir au vélo, résister à la pluie : je coche ma liste avant d'inventer !",
+   "texte": "Bonjour ! Éclairer, tenir au vélo, résister à la pluie : je coche ma liste avant d'inventer ! C'est parti !",
    "image": "assets/images/techno/cours-548.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "eclairer",
+     "au": 1.01,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.68,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "coche",
+     "au": 4.37,
      "texte": "Je coche ma liste",
      "x": 0.321,
      "y": 0.872,
@@ -39,37 +43,170 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Le cahier des charges dit ce que l'objet doit faire et respecter. Chaque ligne doit pouvoir être vérifiée.",
-   "image": "assets/images/techno/cours-548.webp",
+   "chapitre": "Les fonctions",
+   "texte": "Prenons une lampe de vélo. Les fonctions disent à quoi elle sert : éclairer la route, rendre le cycliste visible.",
+   "image": "lecon-548-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "dit",
-     "geste": "Idee"
+     "au": 0.6,
+     "geste": "PresenterEcran"
     },
     {
-     "au": "verifiee",
+     "au": 3.78,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.84,
+     "texte": "À quoi elle sert",
+     "x": 0.337,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-548-2-suite",
+    "au": 3.71
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les contraintes",
+   "texte": "Les contraintes sont les limites : résister à la pluie, tenir au guidon, ne pas coûter trop cher.",
+   "image": "lecon-548-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 3.19,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "faire",
+     "au": 1.24,
+     "texte": "Les contraintes : les limites",
+     "x": 0.228,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Un critère mesurable",
+   "texte": "Une phrase comme « être légère » est trop vague. On ajoute un critère que l'on peut mesurer : « peser moins de 100 g », « durer au moins 5 heures ».",
+   "image": "lecon-548-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.69,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.14,
+     "texte": "Trop vague !",
+     "x": 0.362,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.14
+    },
+    {
+     "type": "badge",
+     "au": 4.14,
+     "texte": "On peut le mesurer",
+     "x": 0.301,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-548-4-suite",
+    "au": 3.02
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Je vérifie",
+   "texte": "Ainsi, à la fin, on peut vérifier chaque ligne : oui ou non.",
+   "image": "lecon-548-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.63,
+     "texte": "Chaque ligne : oui ou non",
+     "x": 0.248,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-548-5-suite",
+    "au": 2.99
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Le cahier des charges dit ce que l'objet doit faire et respecter. Chaque ligne doit pouvoir être vérifiée. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/techno/cours-548.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.06,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.0,
      "texte": "Ce que l'objet doit faire",
      "x": 0.263,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "verifiee"
+     "fin": 5.96
     },
     {
      "type": "badge",
-     "au": "verifiee",
+     "au": 5.96,
      "texte": "Chaque ligne se vérifie",
      "x": 0.267,
      "y": 0.872,
      "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

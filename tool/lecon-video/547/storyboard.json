@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 547",
-   "texte": "Boum, un mur ! Je change une seule instruction et je relance mon robot.",
+   "texte": "Bonjour ! Boum, un mur ! Je change une seule instruction et je relance mon robot. C'est parti !",
    "image": "assets/images/techno/cours-547.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "mur",
+     "au": 1.85,
      "geste": "Surpris"
+    },
+    {
+     "au": 5.88,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "seule",
+     "au": 3.31,
      "texte": "Une seule instruction",
      "x": 0.279,
      "y": 0.872,
@@ -39,46 +43,156 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Pour corriger un programme, je le teste, je change une seule instruction, puis je le teste encore.",
-   "image": "assets/images/techno/cours-547.webp",
+   "chapitre": "Le programme",
+   "texte": "Voici un robot et un mur. Entre eux, il y a 3 cases libres. Le programme dit : « répéter 5 fois : avancer d'une case ».",
+   "image": "lecon-547-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "seule",
-     "geste": "Idee"
+     "au": 0.6,
+     "geste": "LeverLaMain"
     },
     {
-     "au": "encore",
+     "au": 4.8,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-547-2-suite",
+    "au": 5.68
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je teste, je corrige",
+   "texte": "On teste : au 4e pas, le robot touche le mur. On cherche l'erreur : 5 est trop grand. On change une seule chose, 5 devient 3, puis on teste encore : le robot s'arrête juste avant le mur.",
+   "image": "lecon-547-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 7.97,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.26,
+     "texte": "5, c'est trop grand",
+     "x": 0.311,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 11.75
+    },
+    {
+     "type": "badge",
+     "au": 11.75,
+     "texte": "Il s'arrête avant le mur",
+     "x": 0.271,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-547-3-suite",
+    "au": 8.79
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Une condition",
+   "texte": "Meilleure idée : une condition. « Répéter jusqu'à ce qu'un obstacle soit devant : avancer d'une case. Puis tourner à droite. » Maintenant, le robot réussit partout.",
+   "image": "lecon-547-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 6.03,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "corriger",
+     "au": 1.62,
+     "texte": "Une condition",
+     "x": 0.346,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 9.02
+    },
+    {
+     "type": "badge",
+     "au": 9.02,
+     "texte": "Il réussit partout",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-547-4-suite",
+    "au": 6.34
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Pour corriger un programme, je le teste, je change une seule instruction, puis je le teste encore. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/techno/cours-547.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.1,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.36,
      "texte": "1. Je teste",
      "x": 0.385,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "change"
+     "fin": 3.52
     },
     {
      "type": "badge",
-     "au": "change",
+     "au": 3.52,
      "texte": "2. Je change une instruction",
      "x": 0.222,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": "teste@2"
+     "fin": 5.66
     },
     {
      "type": "badge",
-     "au": "teste@2",
+     "au": 5.66,
      "texte": "3. Je teste encore",
      "x": 0.317,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

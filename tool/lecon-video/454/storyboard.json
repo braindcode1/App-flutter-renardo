@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 454",
-   "texte": "Départ à 9 h 45, arrivée à 11 h 20 : combien de temps dure mon voyage ?",
-   "image": "lecon-454-a",
+   "texte": "Bonjour ! Départ à 9 h 45, arrivée à 11 h 20 : combien de temps dure mon voyage ? C'est parti !",
+   "image": "lecon-454-1",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "arrivee",
+     "au": 2.75,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.46,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "combien",
+     "au": 4.41,
      "texte": "De 9 h 45 à 11 h 20",
      "x": 0.315,
      "y": 0.872,
@@ -39,37 +43,183 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Pour calculer une durée, j'avance par bonds. Je vais d'abord jusqu'à l'heure ronde, puis je continue.",
-   "image": "lecon-454-b",
+   "chapitre": "Par bonds",
+   "texte": "De 9 h 45 à 10 h : 15 minutes. De 10 h à 11 h : 1 heure. De 11 h à 11 h 20 : 20 minutes.",
+   "image": "lecon-454-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "bonds",
-     "geste": "Idee"
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
     },
     {
-     "au": "continue",
+     "au": 5.3,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "l'heure",
+     "au": 7.56,
+     "texte": "15 min, 1 h, 20 min",
+     "x": 0.315,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-454-2-suite",
+    "au": 5.31
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "En tout",
+   "texte": "En tout : 1 h et 15 + 20 = 35 minutes. Le voyage dure 1 h 35.",
+   "image": "lecon-454-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.66,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.79,
+     "texte": "Le voyage dure 1 h 35",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-454-3-suite",
+    "au": 4.35
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le train",
+   "texte": "Un train part à 14 h 50 et roule 35 minutes : 10 minutes pour aller à 15 h, puis encore 25 minutes. Il arrive à 15 h 25.",
+   "image": "lecon-454-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.19,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 7.07,
+     "texte": "Arrivée : 15 h 25",
+     "x": 0.334,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-454-4-suite",
+    "au": 3.55
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Attention",
+   "texte": "Attention : une heure, c'est 60 minutes, pas 100 !",
+   "image": "lecon-454-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-454-5-suite",
+    "au": 2.9
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Quand il est 14 heures, on dit aussi « deux heures de l'après-midi », car 14 - 12 = 2.",
+   "image": "lecon-454-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 3.95,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.5,
+     "texte": "14 − 12 = 2",
+     "x": 0.387,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Pour calculer une durée, j'avance par bonds. Je vais d'abord jusqu'à l'heure ronde, puis je continue. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-454-7",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.11,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.85,
      "texte": "1. Jusqu'à l'heure ronde",
      "x": 0.265,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "continue"
+     "fin": 5.97
     },
     {
      "type": "badge",
-     "au": "continue",
+     "au": 5.97,
      "texte": "2. Puis je continue",
      "x": 0.31,
      "y": 0.872,
      "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

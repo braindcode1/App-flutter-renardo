@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 474",
-   "texte": "Deux secteurs jaunes sur huit : ma chance est d'un quart, ou 0,25 !",
+   "texte": "Bonjour ! Deux secteurs jaunes sur huit : ma chance est d'un quart, ou 0,25 ! C'est parti !",
    "image": "assets/images/maths/cours-474.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "secteurs",
+     "au": 1.31,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.39,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "quart",
+     "au": 3.63,
      "texte": "2/8 = 1/4 = 0,25",
      "x": 0.344,
      "y": 0.872,
@@ -39,37 +43,151 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Une probabilité est un nombre entre zéro et un. Zéro, c'est impossible. Un, c'est certain.",
-   "image": "assets/images/maths/cours-474.webp",
+   "chapitre": "2 chances sur 8",
+   "texte": "Une roue a 8 secteurs égaux, dont 2 jaunes. J'ai 2 chances sur 8 de tomber sur du jaune.",
+   "image": "lecon-474-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "nombre",
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 3.13,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-474-2-suite",
+    "au": 3.36
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Trois écritures",
+   "texte": "C'est 2/8, ou 1/4. En nombre décimal, c'est 0,25. En pourcentage, c'est 25 %.",
+   "image": "lecon-474-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.98,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.39,
+     "texte": "2/8 = 1/4 = 0,25 = 25 %",
+     "x": 0.285,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-474-3-suite",
+    "au": 2.79
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le contraire",
+   "texte": "Ne pas tomber sur du jaune : 6 secteurs sur 8, donc 6/8 = 0,75. Et 0,25 + 0,75 = 1.",
+   "image": "lecon-474-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
      "geste": "Idee"
     },
     {
-     "au": "certain",
+     "au": 6.31,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "zero@2",
+     "au": 6.77,
+     "texte": "0,25 + 0,75 = 1",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-474-4-suite",
+    "au": 4.77
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Quand la météo annonce 20 % de risque de pluie, elle donne une probabilité : la pluie est peu probable, mais pas impossible.",
+   "image": "lecon-474-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.82,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-474-5-suite",
+    "au": 5.48
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Une probabilité est un nombre entre zéro et un. Zéro, c'est impossible. Un, c'est certain. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/maths/cours-474.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.48,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.34,
      "texte": "0 : impossible",
      "x": 0.348,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "un@4"
+     "fin": 6.74
     },
     {
      "type": "badge",
-     "au": "un@4",
+     "au": 6.74,
      "texte": "1 : certain",
      "x": 0.386,
      "y": 0.872,
      "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

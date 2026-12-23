@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 475",
-   "texte": "Deux boîtes x et 3 billes pèsent autant que 11 billes : que cache chaque boîte ?",
-   "image": "lecon-475-a",
+   "texte": "Bonjour ! Deux boîtes x et 3 billes pèsent autant que 11 billes : que cache chaque boîte ? C'est parti !",
+   "image": "lecon-475-1",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "billes",
+     "au": 2.39,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.68,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "11",
+     "au": 3.67,
      "texte": "x + x + 3 = 11",
      "x": 0.369,
      "y": 0.872,
@@ -39,37 +43,147 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Une lettre peut remplacer un nombre inconnu. Si deux boîtes pareilles valent huit, alors une boîte vaut quatre.",
-   "image": "lecon-475-b",
+   "chapitre": "J'écris une équation",
+   "texte": "J'écris : x + x + 3 = 11. J'enlève 3 billes de chaque côté : x + x = 8.",
+   "image": "lecon-475-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "inconnu",
-     "geste": "Reflechir"
+     "au": 0.6,
+     "geste": "PresenterEcran"
     },
     {
-     "au": "quatre",
+     "au": 4.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-475-2-suite",
+    "au": 3.92
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Une boîte vaut 4",
+   "texte": "Deux boîtes valent 8, donc une boîte vaut la moitié : x = 4. Je vérifie : 4 + 4 + 3 = 11, c'est juste !",
+   "image": "lecon-475-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.29,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "remplacer",
+     "au": 4.97,
+     "texte": "4 + 4 + 3 = 11",
+     "x": 0.366,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-475-3-suite",
+    "au": 1.45
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Même lettre, même nombre",
+   "texte": "Une même lettre vaut toujours le même nombre dans un problème.",
+   "image": "lecon-475-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-475-4-suite",
+    "au": 1.85
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Une formule pour tous",
+   "texte": "Le périmètre d'un carré de côté c, c'est 4 × c. Si c vaut 5 cm, je remplace la lettre : 4 × 5 = 20 cm. Une seule formule marche pour tous les carrés !",
+   "image": "lecon-475-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.65,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 9.65,
+     "texte": "Une formule pour tous les carrés",
+     "x": 0.178,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-475-5-suite",
+    "au": 5.41
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Une lettre peut remplacer un nombre inconnu. Si deux boîtes pareilles valent huit, alors une boîte vaut quatre. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-475-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.65,
+     "geste": "Reflechir"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.87,
      "texte": "x : un nombre inconnu",
      "x": 0.275,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "huit"
+     "fin": 4.91
     },
     {
      "type": "badge",
-     "au": "huit",
+     "au": 4.91,
      "texte": "x + x = 8, donc x = 4",
      "x": 0.306,
      "y": 0.872,
      "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

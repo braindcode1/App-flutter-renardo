@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 546",
-   "texte": "Je mesure, je découpe, j'assemble : mon pont en carton tient debout !",
+   "texte": "Bonjour ! Je mesure, je découpe, j'assemble : mon pont en carton tient debout ! C'est parti !",
    "image": "assets/images/techno/cours-546.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "pont",
+     "au": 3.99,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.1,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "pont",
+     "au": 3.99,
      "texte": "Mon pont tient debout",
      "x": 0.27,
      "y": 0.872,
@@ -39,55 +43,166 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Pour réussir une maquette, je prépare un plan, je mesure, je découpe, j'assemble, puis je teste et je renforce.",
-   "image": "assets/images/techno/cours-546.webp",
+   "chapitre": "Une maquette",
+   "texte": "Une maquette est un objet en petit qui sert à montrer ou à tester une idée.",
+   "image": "lecon-546-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "prepare",
+     "au": 0.6,
      "geste": "Idee"
-    },
-    {
-     "au": "renforce",
-     "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "reussir",
+     "au": 1.56,
+     "texte": "Un objet en petit",
+     "x": 0.321,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.32
+    },
+    {
+     "type": "badge",
+     "au": 3.32,
+     "texte": "Pour montrer ou tester",
+     "x": 0.265,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-546-2-suite",
+    "au": 1.56
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les étapes",
+   "texte": "On écrit les étapes dans l'ordre : mesurer, tracer, découper, assembler, laisser sécher, tester.",
+   "image": "lecon-546-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.29,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.09,
+     "texte": "Dans l'ordre",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'astuce de solidité",
+   "texte": "Une astuce de solidité : une feuille plate se plie sous une gomme, mais une feuille pliée en accordéon porte bien plus lourd ! Les triangles aussi rendent un pont rigide, car ils ne se déforment pas.",
+   "image": "lecon-546-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.5,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.99,
+     "texte": "Pliée en accordéon : solide",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.47
+    },
+    {
+     "type": "badge",
+     "au": 7.47,
+     "texte": "Les triangles rendent rigide",
+     "x": 0.224,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-546-4-suite",
+    "au": 4.99
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Pour réussir une maquette, je prépare un plan, je mesure, je découpe, j'assemble, puis je teste et je renforce. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/techno/cours-546.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.63,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.42,
      "texte": "1. Le plan",
      "x": 0.391,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "mesure"
+     "fin": 3.81
     },
     {
      "type": "badge",
-     "au": "mesure",
+     "au": 3.81,
      "texte": "2. Mesurer, découper",
      "x": 0.285,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": "j'assemble"
+     "fin": 5.42
     },
     {
      "type": "badge",
-     "au": "j'assemble",
+     "au": 5.42,
      "texte": "3. Assembler",
      "x": 0.357,
      "y": 0.872,
      "couleur": "#2F9E6E",
-     "fin": "teste"
+     "fin": 6.58
     },
     {
      "type": "badge",
-     "au": "teste",
+     "au": 6.58,
      "texte": "4. Tester, renforcer",
      "x": 0.3,
      "y": 0.872,
      "couleur": "#7A4FC9"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

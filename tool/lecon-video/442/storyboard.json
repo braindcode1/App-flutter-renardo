@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 442",
-   "texte": "La coccinelle est dans la case B1. Aide-la à trouver son chemin jusqu'à la fleur !",
-   "image": "lecon-442-a",
+   "texte": "Bonjour ! La coccinelle est dans la case B1. Aide-la à trouver son chemin jusqu'à la fleur ! C'est parti !",
+   "image": "lecon-442-1",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "case",
+     "au": 2.17,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.96,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": 1.9,
+     "au": 2.37,
      "texte": "La coccinelle est en B1",
      "x": 0.274,
      "y": 0.872,
@@ -39,28 +43,174 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Sur un quadrillage, chaque case a un nom : une lettre pour la colonne et un numéro pour la ligne.",
-   "image": "lecon-442-b",
+   "chapitre": "Lignes et colonnes",
+   "texte": "Les cases rangées de gauche à droite forment une ligne. Les cases rangées de bas en haut forment une colonne.",
+   "image": "lecon-442-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "nom",
-     "geste": "Idee"
+     "au": 0.6,
+     "geste": "LeverLaMain"
     },
     {
-     "au": "ligne",
+     "au": 3.55,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-442-2-suite",
+    "au": 5.36
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Lettres et numéros",
+   "texte": "Dans notre jardin, les colonnes portent une lettre : A, B, C, D. Les lignes portent un numéro : 1, 2, 3, 4, en partant du bas.",
+   "image": "lecon-442-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.02,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.08,
+     "texte": "Une colonne : une lettre",
+     "x": 0.259,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 9.36
+    },
+    {
+     "type": "badge",
+     "au": 9.36,
+     "texte": "Une ligne : un numéro",
+     "x": 0.278,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-442-3-suite",
+    "au": 6.24
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le chemin",
+   "texte": "La coccinelle est en B1 : colonne B, ligne 1. Elle avance de 2 cases vers la droite : la voilà en D1. Puis elle monte d'une case : elle arrive en D2, sur la fleur.",
+   "image": "lecon-442-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 6.9,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "lettre",
+     "au": 1.24,
+     "texte": "Départ : B1",
+     "x": 0.376,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.0
+    },
+    {
+     "type": "badge",
+     "au": 7.0,
+     "texte": "2 cases à droite : D1",
+     "x": 0.299,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 10.2
+    },
+    {
+     "type": "badge",
+     "au": 10.2,
+     "texte": "1 case en haut : D2",
+     "x": 0.311,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-442-4-suite",
+    "au": 4.28
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? À la bataille navale, les joueurs utilisent aussi une lettre et un numéro pour désigner une case.",
+   "image": "lecon-442-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 3.4,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.58,
+     "texte": "Bataille navale : lettre + numéro",
+     "x": 0.187,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Sur un quadrillage, chaque case a un nom : une lettre pour la colonne et un numéro pour la ligne. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-442-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.22,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.0,
      "texte": "Une lettre et un numéro : B1",
      "x": 0.225,
      "y": 0.872,
      "couleur": "#2B6CD4"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

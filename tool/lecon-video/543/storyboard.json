@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 543",
-   "texte": "Ma lampe a une pile, mon vélo a mes jambes et le moulin a le vent !",
-   "image": "lecon-543-a",
+   "texte": "Bonjour ! Ma lampe a une pile, mon vélo a mes jambes et le moulin a le vent ! C'est parti !",
+   "image": "lecon-543-1",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "velo",
+     "au": 2.47,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.57,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -39,37 +43,143 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Pour fonctionner, un objet a besoin d'énergie. Elle peut venir d'une pile, des muscles, du vent, de l'eau ou du Soleil.",
-   "image": "lecon-543-b",
+   "chapitre": "D'où vient l'énergie ?",
+   "texte": "La lampe de poche utilise l'énergie d'une pile. Le vélo avance grâce à la force de tes muscles, et ton énergie à toi vient de ce que tu manges ! Le moulin tourne grâce au vent ou à l'eau qui coule.",
+   "image": "lecon-543-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "d'énergie",
-     "geste": "Idee"
+     "au": 0.6,
+     "geste": "PresenterEcran"
     },
     {
-     "au": "soleil",
+     "au": 6.32,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-543-2-suite",
+    "au": 6.48
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Énergies renouvelables",
+   "texte": "Le vent, l'eau et le Soleil sont des énergies renouvelables : la nature les renouvelle sans cesse. Une pile, elle, finit par être vide.",
+   "image": "lecon-543-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 4.66,
      "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-543-3-suite",
+    "au": 5.98
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Économiser",
+   "texte": "Pour économiser l'énergie, on éteint la lampe quand on quitte la pièce.",
+   "image": "lecon-543-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "besoin",
+     "au": 1.77,
+     "texte": "J'éteins en quittant la pièce",
+     "x": 0.227,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-543-4-suite",
+    "au": 1.77
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Depuis très longtemps, les moulins à vent et les moulins à eau servent à écraser les grains de blé pour faire de la farine.",
+   "image": "lecon-543-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 3.95,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 6.11,
+     "texte": "Du blé à la farine",
+     "x": 0.321,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Pour fonctionner, un objet a besoin d'énergie. Elle peut venir d'une pile, des muscles, du vent, de l'eau ou du Soleil. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-543-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.94,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.72,
      "texte": "Un objet a besoin d'énergie",
      "x": 0.228,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "pile"
+     "fin": 4.8
     },
     {
      "type": "badge",
-     "au": "pile",
+     "au": 4.8,
      "texte": "Pile, muscles, vent, eau, Soleil",
      "x": 0.205,
      "y": 0.872,
      "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

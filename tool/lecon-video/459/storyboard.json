@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 459",
-   "texte": "Trois, deux, un, partez ! Mon chronomètre affiche 135 secondes : ça fait combien ?",
+   "texte": "Bonjour ! Trois, deux, un, partez ! Mon chronomètre affiche 135 secondes : ça fait combien ? C'est parti !",
    "image": "assets/images/maths/cours-459.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "chronometre",
+     "au": 3.95,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 7.13,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "135",
+     "au": 4.73,
      "texte": "135 s = 2 min 15 s",
      "x": 0.328,
      "y": 0.872,
@@ -39,28 +43,138 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "Une minute, c'est soixante secondes. Quand j'additionne des durées, soixante secondes deviennent une minute de plus.",
-   "image": "assets/images/maths/cours-459.webp",
+   "chapitre": "Une heure en secondes",
+   "texte": "Une heure, c'est 60 minutes, donc 60 × 60 = 3 600 secondes.",
+   "image": "lecon-459-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "soixante",
-     "geste": "Idee"
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
     },
     {
-     "au": "minute@2",
+     "au": 3.28,
      "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-459-2-suite",
+    "au": 2.48
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "135 secondes",
+   "texte": "Pour changer 135 secondes en minutes, je cherche combien de fois il y a 60 : 135 = 2 × 60 + 15. Cela fait 2 min 15 s.",
+   "image": "lecon-459-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.19,
+     "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "soixante",
+     "au": 8.97,
+     "texte": "135 s = 2 min 15 s",
+     "x": 0.328,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-459-3-suite",
+    "au": 5.0
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Additionner des durées",
+   "texte": "2 min 45 s + 1 min 30 s : 2 + 1 = 3 minutes et 45 + 30 = 75 secondes. Mais 75 secondes, c'est 1 min 15 s ! Le total est donc 4 min 15 s.",
+   "image": "lecon-459-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 9.0,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-459-4-suite",
+    "au": 9.2
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Compter par soixante nous vient de Mésopotamie, où l'on calculait ainsi il y a environ 4 000 ans.",
+   "image": "lecon-459-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 3.63,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.85,
+     "texte": "Il y a environ 4 000 ans",
+     "x": 0.266,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Une minute, c'est soixante secondes. Quand j'additionne des durées, soixante secondes deviennent une minute de plus. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/maths/cours-459.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.18,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.18,
      "texte": "1 minute = 60 secondes",
      "x": 0.266,
      "y": 0.872,
      "couleur": "#2B6CD4"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

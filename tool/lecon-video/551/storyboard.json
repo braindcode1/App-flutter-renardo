@@ -10,13 +10,17 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 551",
-   "texte": "Avant d'arriver dans la poche, un téléphone a déjà fait un très long voyage !",
+   "texte": "Bonjour ! Avant d'arriver dans la poche, un téléphone a déjà fait un très long voyage ! C'est parti !",
    "image": "assets/images/techno/cours-551.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "telephone",
+     "au": 2.49,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.45,
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -28,7 +32,7 @@
     },
     {
      "type": "badge",
-     "au": "voyage",
+     "au": 4.23,
      "texte": "Un très long voyage",
      "x": 0.294,
      "y": 0.872,
@@ -39,46 +43,171 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "À retenir",
-   "texte": "La vie d'un objet va de la matière première jusqu'au recyclage. Le garder longtemps, c'est protéger la nature.",
-   "image": "assets/images/techno/cours-551.webp",
+   "chapitre": "Extraire, fabriquer",
+   "texte": "L'extraction : on prend dans la nature des matières premières, comme des minerais pour les métaux ou du pétrole pour le plastique. La fabrication : des usines produisent les pièces et les assemblent.",
+   "image": "lecon-551-2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "premiere",
-     "geste": "PresenterEcran"
+     "au": 0.6,
+     "geste": "Idee"
     },
     {
-     "au": "proteger",
-     "geste": "Coeur"
+     "au": 6.28,
+     "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "matiere",
+     "au": 3.68,
+     "texte": "Des minerais, du pétrole",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 8.24
+    },
+    {
+     "type": "badge",
+     "au": 8.24,
+     "texte": "Les usines assemblent",
+     "x": 0.269,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Transporter, utiliser",
+   "texte": "Le transport, parfois sur des milliers de kilomètres. L'utilisation, qui demande de l'électricité.",
+   "image": "lecon-551-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 3.37,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.36,
+     "texte": "Des milliers de kilomètres",
+     "x": 0.238,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.48
+    },
+    {
+     "type": "badge",
+     "au": 4.48,
+     "texte": "Elle demande de l'électricité",
+     "x": 0.219,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La fin de vie",
+   "texte": "La fin de vie : l'objet est réparé, donné, recyclé ou jeté.",
+   "image": "lecon-551-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le meilleur geste",
+   "texte": "Le meilleur geste est donc de le garder longtemps et de le réparer. Le recyclage récupère une partie des matières, mais pas tout.",
+   "image": "lecon-551-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 3.97,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.89,
+     "texte": "Le garder longtemps",
+     "x": 0.286,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-551-5-suite",
+    "au": 3.69
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : La vie d'un objet va de la matière première jusqu'au recyclage. Le garder longtemps, c'est protéger la nature. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/techno/cours-551.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.62,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.34,
      "texte": "De la matière première",
      "x": 0.267,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": "recyclage"
+     "fin": 3.68
     },
     {
      "type": "badge",
-     "au": "recyclage",
+     "au": 3.68,
      "texte": "… au recyclage",
      "x": 0.34,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": "garder"
+     "fin": 4.84
     },
     {
      "type": "badge",
-     "au": "garder",
+     "au": 4.84,
      "texte": "Le garder longtemps",
      "x": 0.286,
      "y": 0.872,
      "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }
