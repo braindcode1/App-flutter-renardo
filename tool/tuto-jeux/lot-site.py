@@ -1,5 +1,5 @@
-"""Prépare un lot pour le Store du site : python3 tool/tuto-jeux/lot-site.py <numéro du lot> [--sauf id,id]
-Écrans (3 par jeu), tutoriels montés avec leur vignette, étapes « Comment jouer » et empreintes, sans ce que contiennent les lots d'avant.
+"""Prépare un lot pour le Store du site : python3 tool/tuto-jeux/lot-site.py <numéro du lot> --relus id,id…
+Écrans (3 par jeu), tutoriels relus avec leur vignette, étapes « Comment jouer » et empreintes, sans ce que contiennent les lots d'avant.
 → build/tuto-jeux/lots/<numéro>/
 """
 import argparse
@@ -13,12 +13,12 @@ from monter import R, jeux
 
 p = argparse.ArgumentParser()
 p.add_argument('lot', type=int, choices=range(1, 100), metavar='numéro')
-p.add_argument('--sauf', default='')
+p.add_argument('--relus', default='', help='tutoriels regardés, les seuls envoyés : un montage en cours est un fichier incomplet')
 o = p.parse_args()
 LOTS = R / 'build/tuto-jeux/lots'
 dossier = LOTS / str(o.lot)
 dossier.mkdir(parents=True, exist_ok=True)
-sauf = set(o.sauf.split(','))
+relus = set(o.relus.split(','))
 deja = [e for n in range(1, o.lot) for e in json.loads((LOTS / str(n) / 'donnees-jeux.json').read_text())]
 vus = {k: {e['id'] for e in deja if k in e} for k in ('ecrans', 'tuto')}
 sha = lambda f: hashlib.sha256(f.read_bytes()).hexdigest()
@@ -40,7 +40,7 @@ for i, j in jeux():
         e['ecrans'] = [{'fichier': f.name, 'sha256': sha(f)} for f in ec]
         fe += ec
     v = R / f'build/tuto-jeux/tuto-{i}.mp4'
-    if v.exists() and i not in sauf and i not in vus['tuto']:
+    if i in relus and v.exists() and i not in vus['tuto']:
         im = dossier / f'tuto-{i}.webp'
         subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', '1.6', '-i', v, '-frames:v', '1', '-vf', 'scale=640:360', '-quality', '82', im], check=True)
         d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', v], capture_output=True, text=True, check=True).stdout)
