@@ -1,0 +1,1486 @@
+{
+ "chapitres": [
+  {
+   "n": 88,
+   "titre": "Je calcule vite et je me repère",
+   "couleur": "#E8731A",
+   "clair": "#FDE7D3",
+   "pose": "eleve-tablette",
+   "accroche": "Les amis de 10, les nombres à comparer, le quadrillage et mes premiers diagrammes.",
+   "contenu": [
+    "Les doubles et les amis de 10",
+    "Plus petit, plus grand",
+    "Je me repère sur un quadrillage",
+    "Je lis un tableau et un diagramme"
+   ],
+   "classe": "CP",
+   "matiere": "maths"
+  },
+  {
+   "n": 89,
+   "titre": "Tables, schémas et déplacements",
+   "couleur": "#2864B7",
+   "clair": "#DCE8F8",
+   "pose": "reflechit",
+   "accroche": "Les premières tables, un schéma pour comprendre un problème, du calcul malin et un robot à guider.",
+   "contenu": [
+    "Les tables de 2, 3, 4, 5 et 10",
+    "Le schéma en barres",
+    "Calculer de tête : ajouter 9, ajouter 11",
+    "Je code un déplacement"
+   ],
+   "classe": "CE1",
+   "matiere": "maths"
+  },
+  {
+   "n": 90,
+   "titre": "Tables, problèmes et fractions",
+   "couleur": "#C0392B",
+   "clair": "#F8DEDB",
+   "pose": "dictee",
+   "accroche": "Les tables de 6 à 9, les problèmes en deux étapes, les fractions et les « fois plus ».",
+   "contenu": [
+    "Les tables de 6, 7, 8 et 9",
+    "Problèmes en deux étapes",
+    "Calculer avec des fractions",
+    "Trois fois plus, trois fois moins"
+   ],
+   "classe": "CE2",
+   "matiere": "maths"
+  },
+  {
+   "n": 91,
+   "titre": "Je cherche et je raisonne",
+   "couleur": "#B27800",
+   "clair": "#FBF0D3",
+   "pose": "eleve-trophee",
+   "accroche": "Un nombre caché, des motifs qui grandissent, des horaires de train et des prix à la boulangerie.",
+   "contenu": [
+    "Le nombre mystère",
+    "Les motifs qui grandissent",
+    "Heures et minutes : calculer des durées",
+    "Trois fois plus de pains, trois fois plus cher"
+   ],
+   "classe": "CM1",
+   "matiere": "maths"
+  },
+  {
+   "n": 92,
+   "titre": "Millièmes, chances et polygones",
+   "couleur": "#7754BC",
+   "clair": "#E9E2F7",
+   "pose": "lecture",
+   "accroche": "Les millièmes, les diagrammes circulaires, les probabilités, les secondes et de nouvelles figures.",
+   "contenu": [
+    "Les millièmes",
+    "Le diagramme circulaire",
+    "Deux chances sur six",
+    "Heures, minutes, secondes",
+    "Trapèze, pentagone, hexagone"
+   ],
+   "classe": "CM2",
+   "matiere": "maths"
+  },
+  {
+   "n": 93,
+   "titre": "Les maths de la sixième",
+   "couleur": "#1F5B45",
+   "clair": "#DCEDE6",
+   "pose": "eleve-livre",
+   "accroche": "Grands nombres, fractions, pourcentages, angles, cercle, volumes, hasard, algèbre et programmation.",
+   "contenu": [
+    "Milliards et grands nombres",
+    "La fraction est un quotient",
+    "Multiplier deux décimaux",
+    "Diviser : quotient et reste",
+    "Divisible par 2, 3, 5, 9 et 10",
+    "Pourcentages",
+    "Proportionnalité : le retour à l'unité",
+    "Mesurer et tracer un angle",
+    "Les angles du triangle",
+    "Médiatrice, bissectrice et cercle",
+    "Le périmètre du cercle",
+    "Aires et volumes",
+    "Je mène une enquête",
+    "La probabilité, un nombre entre 0 et 1",
+    "Lettres et égalités : premiers pas d'algèbre",
+    "Je programme avec des blocs"
+   ],
+   "classe": "6e",
+   "matiere": "maths"
+  }
+ ],
+ "lecons": [
+  {
+   "chap": 88,
+   "titre": "Les doubles et les amis de 10",
+   "pose": "reflechit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Il manque 3 œufs pour remplir ma boîte de 10. J'en ai donc 7 !",
+   "apprendre": "Connaître les paires de nombres qui font 10 et les doubles, pour calculer vite.",
+   "explication": "Deux nombres sont <b>amis de 10</b> quand ils font 10 ensemble : 1 et 9, 2 et 8, 3 et 7, 4 et 6, 5 et 5. Regarde une boîte de dix œufs. S'il y a 7 œufs, il reste 3 places vides, car 7 + 3 = 10. Le <b>double</b> d'un nombre, c'est ce nombre ajouté à lui-même. Le double de 6, c'est 6 + 6 = 12. Avec ces calculs connus, on va plus vite ! Pour faire <b>8 + 5</b>, je remplis d'abord la boîte : 8 + 2 = 10. Il reste 3 à ajouter : 10 + 3 = 13. Pour faire <b>6 + 7</b>, je pense au double : 6 + 6 = 12, et encore 1, ça fait 13. Plus tu connais ces paires <b>par cœur</b>, plus c'est facile.",
+   "savais": "Cinq est un nombre spécial : il est son propre ami de 10, car 5 + 5 = 10. C'est donc aussi un double !",
+   "etapes": [
+    "Montre des doigts à l'adulte, par exemple 4. Il dit combien de doigts restent pliés pour faire 10.",
+    "Range 8 jetons dans une boîte de 10 cases, puis ajoute 5 jetons : remplis d'abord la boîte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente cinq devinettes très courtes sur les nombres qui font 10 ensemble, pour un enfant de CP, avec les réponses à la fin.",
+   "conseil": "Jouez aux amis de 10 dans la voiture ou en mettant la table : vous dites 3, l'enfant répond 7. Deux minutes par jour suffisent.",
+   "items": [
+    "7 et 3 sont amis de 10.",
+    "Le double de 4, c'est 8.",
+    "6 et 5 sont amis de 10.",
+    "Pour 8 + 5, je peux d'abord faire 8 + 2 = 10.",
+    "Le double de 6, c'est 10."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Deux nombres amis de dix font dix ensemble, comme sept et trois. Le double de six, c'est six plus six : douze.",
+   "type": "vraifaux",
+   "num": 440,
+   "image": "assets/images/maths/cours-440.webp"
+  },
+  {
+   "chap": 88,
+   "titre": "Plus petit, plus grand",
+   "pose": "tableau",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Le crocodile a très faim : il ouvre toujours la bouche vers le plus grand tas !",
+   "apprendre": "Comparer deux nombres jusqu'à 100 avec le signe >, et ranger des nombres dans l'ordre.",
+   "explication": "Pour comparer deux nombres, on regarde d'abord les <b>dizaines</b>. 63 est plus grand que 48, car 6 dizaines, c'est plus que 4 dizaines. Si les dizaines sont pareilles, on regarde les <b>unités</b> : 57 est plus grand que 52. On écrit cela avec un <b>signe</b> : 63 > 48 se lit « 63 est plus grand que 48 ». Pour t'en souvenir, imagine un crocodile gourmand : sa bouche s'ouvre toujours vers le <b>plus grand</b> nombre. Si le plus petit est écrit en premier, le crocodile se retourne, et le signe se lit « est plus petit que ». Ranger du plus petit au plus grand, c'est l'<b>ordre croissant</b> : 25, 48, 52, 63. Du plus grand au plus petit, c'est l'<b>ordre décroissant</b>.",
+   "savais": "Le mot « croissant » veut dire « qui grandit ». C'est pour cela que l'ordre croissant va du plus petit au plus grand.",
+   "etapes": [
+    "Fais deux tas de billes ou de pâtes et compte-les. Pose un crocodile en papier, la bouche vers le plus grand tas.",
+    "L'adulte écrit cinq nombres sur des papiers : range-les du plus petit au plus grand.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente une petite histoire avec un crocodile qui choisit toujours le plus grand nombre, pour un enfant de CP. Utilise des nombres jusqu'à 100.",
+   "conseil": "L'erreur courante est de regarder d'abord les unités. Demandez toujours : combien de dizaines dans chaque nombre ?",
+   "items": [
+    "63 est plus grand que 48.",
+    "Pour comparer 57 et 52, je regarde les unités.",
+    "29 est plus grand que 31.",
+    "L'ordre croissant va du plus petit au plus grand.",
+    "70 est plus petit que 67."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Pour comparer deux nombres, je regarde d'abord les dizaines. Si elles sont pareilles, je regarde les unités.",
+   "type": "vraifaux",
+   "num": 441,
+   "image": "assets/images/maths/cours-441.webp"
+  },
+  {
+   "chap": 88,
+   "titre": "Je me repère sur un quadrillage",
+   "pose": "eleve-marche",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "La coccinelle est dans la case B1. Aide-la à trouver son chemin jusqu'à la fleur !",
+   "apprendre": "Trouver une case sur un quadrillage grâce à sa lettre et à son numéro, et décrire un chemin.",
+   "explication": "Un <b>quadrillage</b> est une grille faite de cases. Les cases rangées de gauche à droite forment une <b>ligne</b>. Les cases rangées de bas en haut forment une <b>colonne</b>. Dans notre jardin, les colonnes portent une lettre : A, B, C, D. Les lignes portent un numéro : 1, 2, 3, 4, en partant du bas. Pour nommer une case, on dit la <b>lettre</b> puis le <b>numéro</b>. La coccinelle est en <b>B1</b> : colonne B, ligne 1. Elle avance de 2 cases vers la droite : la voilà en D1. Puis elle monte d'une case : elle arrive en <b>D2</b>, sur la fleur. Il existe souvent <b>plusieurs chemins</b> pour aller au même endroit !",
+   "savais": "À la bataille navale, les joueurs utilisent aussi une lettre et un numéro pour désigner une case.",
+   "etapes": [
+    "Dessine avec l'adulte une grille de 4 cases sur 4. Écris les lettres en bas et les numéros sur le côté.",
+    "Pose un bouton sur B1 et amène-le en D2. Trouve ensuite un autre chemin.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente un jeu de chasse au trésor sur un quadrillage de 4 cases sur 4, pour un enfant de CP, avec un départ, des indices et la solution.",
+   "conseil": "Faites suivre le chemin avec le doigt avant de le dire à voix haute. Les mots droite, gauche, monter et descendre s'apprennent en bougeant.",
+   "items": [
+    "Pour nommer une case, on dit une lettre et un numéro.",
+    "De B1, si j'avance de 2 cases vers la droite, j'arrive en D1.",
+    "La case C3 est dans la colonne A.",
+    "Il y a toujours un seul chemin entre deux cases.",
+    "De D1, si je monte d'une case, j'arrive en D2."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Sur un quadrillage, chaque case a un nom : une lettre pour la colonne et un numéro pour la ligne.",
+   "type": "vraifaux",
+   "num": 442,
+   "image": "assets/images/maths/cours-442.webp"
+  },
+  {
+   "chap": 88,
+   "titre": "Je lis un tableau et un diagramme",
+   "pose": "reflechit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Quatre pommes, six poires, trois bananes : je les empile pour mieux les compter !",
+   "apprendre": "Lire un tableau et un diagramme tout simple, et répondre à des questions.",
+   "explication": "Le blaireau a compté les fruits de son panier. Il a écrit les nombres dans un <b>tableau</b> : pommes 4, poires 6, bananes 3. Un tableau range les informations dans des cases. Ensuite, il a empilé les fruits sur une feuille, une pile pour chaque sorte. C'est un <b>diagramme</b> : on voit les nombres avec les yeux ! La pile de poires est la <b>plus haute</b> : les poires sont les plus nombreuses. La pile de bananes est la <b>plus petite</b>. On peut aussi répondre à des questions. Combien de poires de plus que de pommes ? 6 - 4 = 2. Combien de fruits en tout ? 4 + 6 + 3 = 13. Pour bien comparer, toutes les piles partent de la <b>même ligne</b>, en bas.",
+   "savais": "À la météo, on montre souvent les températures dans un tableau : une case pour chaque jour.",
+   "etapes": [
+    "Trie des chaussettes ou des jouets par couleur avec l'adulte et compte chaque couleur.",
+    "Colorie une case par objet pour faire des piles bien alignées. Quelle pile est la plus haute ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi un petit tableau avec quatre animaux et un nombre pour chacun, puis pose trois questions faciles pour un enfant de CP, avec les réponses.",
+   "conseil": "Commencez par de vrais objets à empiler, comme des cubes. Le dessin du diagramme devient alors tout naturel.",
+   "items": [
+    "La pile la plus haute montre le plus grand nombre.",
+    "Avec 4 pommes, 6 poires et 3 bananes, il y a 13 fruits.",
+    "Avec 4 pommes et 6 poires, il y a plus de pommes.",
+    "Un tableau range des informations dans des cases.",
+    "Les piles peuvent partir de hauteurs différentes."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Un tableau range les nombres dans des cases. Dans un diagramme, la pile la plus haute montre le plus grand nombre.",
+   "type": "vraifaux",
+   "num": 443,
+   "image": "assets/images/maths/cours-443.webp"
+  },
+  {
+   "chap": 89,
+   "titre": "Les tables de 2, 3, 4, 5 et 10",
+   "pose": "dictee",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Mes cubes sont rangés par paquets de 5 : je compte sans me tromper !",
+   "apprendre": "Connaître les tables de 2, 3, 4, 5 et 10, avec des astuces pour les retenir.",
+   "explication": "Une <b>table de multiplication</b> dit combien font plusieurs paquets pareils. 3 paquets de 5 cubes, c'est 3 × 5 = 15. Voici des <b>astuces</b>. La table de <b>2</b>, ce sont les doubles : 2 × 7 = 14. La table de <b>4</b>, c'est le double du double : 2 × 7 = 14, donc 4 × 7 = 28. La table de <b>10</b> se termine toujours par 0 : 10 × 6 = 60. La table de <b>5</b> se termine par 0 ou par 5 : 5 × 6 = 30, la moitié de 60. La table de <b>3</b> avance de 3 en 3 : 3, 6, 9, 12, 15, 18, 21, 24, 27, 30. Et si tu connais 3 × 4 = 12, tu connais aussi 4 × 3 = 12 : cela fait <b>deux fois moins</b> de calculs à retenir !",
+   "savais": "Sur une horloge, les minutes se lisent avec la table de 5 : quand la grande aiguille est sur le 3, il est « et quart », car 3 × 5 = 15.",
+   "etapes": [
+    "Fais 4 paquets de 3 cubes, puis 3 paquets de 4 cubes : compare les deux totaux.",
+    "Dis la table de 5 avec l'adulte en tapant dans tes mains, un nombre chacun.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris une petite comptine qui rime pour retenir la table de 5, pour un enfant de CE1.",
+   "conseil": "Mieux vaut cinq minutes par jour qu'une heure le dimanche. Interrogez dans le désordre, et jouez aussi à l'envers : 20, c'est quoi fois quoi ?",
+   "items": [
+    "3 × 5 = 15.",
+    "La table de 10 se termine toujours par 0.",
+    "4 × 7 = 24.",
+    "La table de 5 se termine par 0 ou par 5.",
+    "3 × 4 est plus grand que 4 × 3."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "La table de quatre, c'est le double du double. Et la table de cinq se termine toujours par zéro ou par cinq.",
+   "type": "vraifaux",
+   "num": 444,
+   "image": "assets/images/maths/cours-444.webp"
+  },
+  {
+   "chap": 89,
+   "titre": "Le schéma en barres",
+   "pose": "reflechit",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Je dessine une grande barre et deux petites : le problème devient tout clair !",
+   "apprendre": "Dessiner un schéma en barres pour comprendre un problème et choisir le bon calcul.",
+   "explication": "Quand un problème est difficile, on peut le <b>dessiner avec des barres</b>. Exemple : « Il y a 35 billes, des rouges et des bleues. 12 sont rouges. Combien sont bleues ? » Je trace une <b>grande barre</b> pour le <b>tout</b> : 35. En dessous, je trace <b>deux petites barres</b> pour les <b>parties</b> : 12 et un point d'interrogation. Je vois que je cherche une partie : je fais une <b>soustraction</b>, 35 - 12 = 23. Il y a 23 billes bleues. Si je connais les deux parties et que je cherche le tout, je fais une <b>addition</b>. Avec 20 rouges et 9 bleues : 20 + 9 = 29. Les deux petites barres ensemble sont toujours <b>aussi longues</b> que la grande.",
+   "savais": "Pas besoin de mesurer les barres ni de dessiner chaque bille : un schéma montre seulement ce qui est important.",
+   "etapes": [
+    "Coupe une bande de papier en deux morceaux. Écris le tout sur une autre bande, aussi longue, et les parties sur les morceaux.",
+    "Dessine les barres pour ce problème : « 28 élèves, dont 15 mangent à la cantine. Combien mangent ailleurs ? »",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente deux petits problèmes de CE1 à résoudre avec un schéma en barres, un où on cherche le tout, un où on cherche une partie, avec les solutions.",
+   "conseil": "Avant tout calcul, demandez à l'enfant : est-ce qu'on cherche le tout ou une partie ? C'est la question qui débloque presque tout.",
+   "items": [
+    "La grande barre montre le tout.",
+    "Si je cherche une partie, je peux faire une soustraction.",
+    "35 - 12 = 27.",
+    "Les deux petites barres ensemble sont plus longues que la grande.",
+    "Avec 20 billes rouges et 9 bleues, le tout est 29."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Pour comprendre un problème, je dessine une grande barre pour le tout et deux petites barres pour les parties.",
+   "type": "vraifaux",
+   "num": 445,
+   "image": "assets/images/maths/cours-445.webp"
+  },
+  {
+   "chap": 89,
+   "titre": "Calculer de tête : ajouter 9, ajouter 11",
+   "pose": "eleve-marche",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Hop ! Un saut de 10 en avant, un petit pas en arrière : j'ai ajouté 9 !",
+   "apprendre": "Ajouter 9, ajouter 11 et enlever 9 de tête, en passant par la dizaine.",
+   "explication": "Ajouter 10, c'est facile : le chiffre des dizaines augmente de 1. 34 + 10 = 44. On s'en sert pour aller plus vite ! Pour <b>ajouter 9</b>, j'ajoute 10, puis j'<b>enlève 1</b> : 34 + 9, c'est 44 - 1 = 43. Pour <b>ajouter 11</b>, j'ajoute 10, puis j'<b>ajoute encore 1</b> : 34 + 11, c'est 44 + 1 = 45. Imagine une grenouille sur une ligne de nombres : elle fait un grand saut de 10, puis un petit pas pour se corriger. Pour <b>enlever 9</b>, c'est pareil, mais à l'envers. J'enlève 10, puis je <b>rends 1</b> : 52 - 9, c'est 42 + 1 = 43. Avec cette astuce, on calcule de tête, <b>sans poser</b> l'opération.",
+   "savais": "La même astuce marche avec 19 et 21 : pour ajouter 19, on ajoute 20 et on enlève 1. Ainsi, 34 + 19 = 53.",
+   "etapes": [
+    "Trace une ligne de nombres de 30 à 50 et fais sauter un bouton de 34 à 44, puis recule d'un pas.",
+    "L'adulte dit un nombre, tu ajoutes 9 de tête. Ensuite, échangez les rôles.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi dix calculs de tête pour m'entraîner à ajouter 9 et à ajouter 11, niveau CE1, avec les réponses expliquées à la fin.",
+   "conseil": "Si l'enfant se trompe de sens, revenez à la ligne de nombres : 10, c'est un pas de trop quand on voulait ajouter 9.",
+   "items": [
+    "Pour ajouter 9, j'ajoute 10 et j'enlève 1.",
+    "34 + 9 = 43.",
+    "34 + 11 = 43.",
+    "Pour enlever 9, j'enlève 10 puis j'enlève encore 1.",
+    "52 - 9 = 43."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Pour ajouter neuf, j'ajoute dix et j'enlève un. Pour ajouter onze, j'ajoute dix et j'ajoute encore un.",
+   "type": "vraifaux",
+   "num": 446,
+   "image": "assets/images/maths/cours-446.webp"
+  },
+  {
+   "chap": 89,
+   "titre": "Je code un déplacement",
+   "pose": "eleve-tablette",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Droite, droite, haut : mon robot suit mes flèches une par une !",
+   "apprendre": "Écrire une suite de flèches pour guider un robot sur un quadrillage, puis vérifier le chemin.",
+   "explication": "Pour guider un robot sur un tapis quadrillé, on écrit un <b>code</b> : une suite de flèches. Chaque flèche fait avancer d'<b>une case</b>. → veut dire « une case à droite », ← « à gauche », ↑ « en haut » et ↓ « en bas ». Exemple : → → ↑ → veut dire : deux cases à droite, une en haut, une à droite. On lit les flèches <b>de gauche à droite</b>, comme une phrase, sans en oublier. En tout, le robot a fait 4 pas. S'il y a un <b>obstacle</b>, on le contourne : on choisit un autre chemin. Pour <b>vérifier</b> son code, on déplace un jouet case par case. Pour faire le chemin du <b>retour</b>, on lit le code à l'envers et on change le sens de chaque flèche : ← ↓ ← ←.",
+   "savais": "Le même départ et la même arrivée peuvent avoir plusieurs codes : → ↑ et ↑ → mènent à la même case.",
+   "etapes": [
+    "Trace une grille de 5 cases sur 5, pose un jouet en bas à gauche et un trésor en haut à droite.",
+    "Écris les flèches pour rejoindre le trésor. L'adulte joue le robot et suit ton code sans rien deviner.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose trois codes de flèches à suivre sur un quadrillage de 5 cases sur 5, du plus facile au plus difficile, pour un enfant de CE1, avec les solutions.",
+   "conseil": "Jouez le robot pour de vrai et suivez le code à la lettre, même s'il est faux. C'est en voyant l'erreur que l'enfant la corrige.",
+   "items": [
+    "Une flèche fait avancer le robot d'une case.",
+    "Avec le code → → ↑, le robot fait 3 pas.",
+    "L'ordre de lecture des flèches n'a pas d'importance, on peut en oublier.",
+    "Pour vérifier un code, je peux déplacer un jouet case par case.",
+    "S'il y a un obstacle, le robot passe à travers."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Un code, c'est une suite de flèches. Chaque flèche fait avancer d'une case, et je les lis dans l'ordre.",
+   "type": "vraifaux",
+   "num": 447,
+   "image": "assets/images/maths/cours-447.webp"
+  },
+  {
+   "chap": 90,
+   "titre": "Les tables de 6, 7, 8 et 9",
+   "pose": "eleve-trophee",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Je grimpe la montagne des tables : encore un palier et je suis au sommet !",
+   "apprendre": "Connaître les tables de 6, 7, 8 et 9 grâce à des astuces et à ce qu'on sait déjà.",
+   "explication": "Tu connais déjà les tables de 2, 3, 4, 5 et 10. Alors, dans les tables de 6 à 9, il reste seulement <b>10 résultats</b> nouveaux ! Les voici : 6 × 6 = 36, 6 × 7 = 42, 6 × 8 = 48, 6 × 9 = 54, 7 × 7 = 49, 7 × 8 = 56, 7 × 9 = 63, 8 × 8 = 64, 8 × 9 = 72 et 9 × 9 = 81. Des <b>astuces</b> t'aident. La table de <b>8</b>, c'est le double de la table de 4 : 4 × 6 = 24, donc 8 × 6 = 48. Pour la table de <b>9</b>, multiplie par 10 et enlève une fois le nombre : 9 × 7, c'est 70 - 7 = 63. Pour <b>7 × 8</b>, compte : 5, 6, 7, 8. Car <b>56 = 7 × 8</b> ! Et si tu oublies 6 × 7, pars de 5 × 7 = 35 et ajoute 7 : tu trouves 42.",
+   "savais": "De 9 × 1 à 9 × 10, si tu additionnes les deux chiffres du résultat, tu trouves toujours 9. Pour 63 : 6 + 3 = 9.",
+   "etapes": [
+    "Écris les dix résultats nouveaux sur des cartes, le calcul devant et la réponse derrière.",
+    "Joue avec l'adulte : tu gagnes la carte quand tu réponds juste en moins de cinq secondes.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide-moi à retenir les dix multiplications les plus difficiles des tables de 6 à 9, avec une astuce courte pour chacune, niveau CE2.",
+   "conseil": "Travaillez deux ou trois résultats à la fois, pas toute la table. Rejouez chaque jour les cartes ratées la veille.",
+   "items": [
+    "7 × 8 = 56.",
+    "La table de 8 est le double de la table de 4.",
+    "9 × 7 = 72.",
+    "6 × 7 = 42.",
+    "8 × 8 = 62."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Pour la table de neuf, je multiplie par dix et j'enlève une fois le nombre. Neuf fois sept, c'est soixante-dix moins sept : soixante-trois.",
+   "type": "vraifaux",
+   "num": 448,
+   "image": "assets/images/maths/cours-448.webp"
+  },
+  {
+   "chap": 90,
+   "titre": "Problèmes en deux étapes",
+   "pose": "eleve-marche",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Deux marches à monter : je pose le pied sur la première avant la deuxième !",
+   "apprendre": "Trouver ce qu'il faut calculer en premier dans un problème à deux étapes.",
+   "explication": "Certains problèmes ressemblent à un escalier de <b>deux marches</b> : il faut monter la première pour atteindre la seconde. Exemple : « Lila achète 4 paquets de 6 images. Elle en donne 9. Combien lui en reste-t-il ? » Je ne peux pas enlever 9 tout de suite, car je ne sais pas combien elle a d'images. <b>Marche 1</b> : je cherche ce qui <b>manque</b>, le nombre d'images achetées. 4 × 6 = 24. <b>Marche 2</b> : j'enlève les images données. 24 - 9 = 15. Il lui reste 15 images. Pour trouver la première marche, je me demande : « <b>Que dois-je savoir</b> avant de répondre ? » J'écris une petite phrase après chaque calcul, pour ne pas me perdre. À la fin, je relis la question.",
+   "savais": "Parfois, un problème contient un nombre qui ne sert à rien. Il faut alors trier les informations, comme un détective !",
+   "etapes": [
+    "Dessine un escalier de deux marches. Écris un calcul sur chaque marche pour le problème de Lila.",
+    "Cherche avec l'adulte : « J'ai 30 euros. J'achète 3 livres à 7 euros. Combien me reste-t-il ? »",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente un problème en deux étapes pour un élève de CE2, avec un indice pour la première étape et la solution détaillée.",
+   "conseil": "Ne donnez pas l'opération. Demandez plutôt : que sais-tu déjà, et que te manque-t-il pour répondre ?",
+   "items": [
+    "Dans un problème à deux étapes, je cherche d'abord ce qui me manque.",
+    "4 paquets de 6 images font 24 images.",
+    "24 - 9 = 13.",
+    "Avec 30 euros, si j'achète 3 livres à 7 euros, il me reste 9 euros.",
+    "Je peux répondre sans relire la question."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Dans un problème en deux étapes, je me demande d'abord ce que je dois savoir avant de pouvoir répondre.",
+   "type": "vraifaux",
+   "num": 449,
+   "image": "assets/images/maths/cours-449.webp"
+  },
+  {
+   "chap": 90,
+   "titre": "Calculer avec des fractions",
+   "pose": "tableau",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "J'ai 8 carrés de chocolat. J'en mange 3, puis 2 : ça fait cinq huitièmes !",
+   "apprendre": "Comparer, ajouter et soustraire des fractions qui ont le même dénominateur.",
+   "explication": "Une tablette de chocolat a 8 carrés égaux. Chaque carré, c'est <b>un huitième</b> de la tablette : 1/8. Si je mange 3 carrés, puis 2 carrés, j'ai mangé 3/8 + 2/8 = <b>5/8</b>. J'ajoute les <b>numérateurs</b>, les nombres du haut : 3 + 2 = 5. Le <b>dénominateur</b>, le nombre du bas, ne change pas : ce sont toujours des huitièmes ! C'est comme 3 pommes + 2 pommes = 5 pommes. Pour enlever, c'est pareil : 7/8 - 4/8 = <b>3/8</b>. Pour <b>comparer</b> deux fractions de même dénominateur, je regarde le haut : 5/8 > 3/8. Et la tablette entière ? Ce sont les 8 carrés : <b>8/8 = 1</b>. S'il reste 3/8 de la tablette, on en a mangé 5/8, car 5/8 + 3/8 = 8/8.",
+   "savais": "Le mot « numérateur » vient de « nombre » : il compte les parts. Le dénominateur, lui, donne leur nom.",
+   "etapes": [
+    "Dessine une tablette de 8 carrés. Colorie 3/8 en rouge et 2/8 en bleu, puis compte les carrés coloriés.",
+    "Écris l'addition avec l'adulte, puis trouve quelle fraction de la tablette n'est pas coloriée.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de CE2 comment ajouter deux fractions de même dénominateur, avec une pizza coupée en 6 parts, puis donne trois exercices corrigés.",
+   "conseil": "L'erreur classique est d'ajouter aussi les nombres du bas. Dites les fractions en mots : trois huitièmes plus deux huitièmes.",
+   "items": [
+    "3/8 + 2/8 = 5/8.",
+    "3/8 + 2/8 = 5/16.",
+    "8/8, c'est la tablette entière.",
+    "3/8 est plus grand que 5/8.",
+    "7/8 - 4/8 = 3/8."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Trois huitièmes plus deux huitièmes font cinq huitièmes. J'ajoute les nombres du haut, et celui du bas ne change pas.",
+   "type": "vraifaux",
+   "num": 450,
+   "image": "assets/images/maths/cours-450.webp"
+  },
+  {
+   "chap": 90,
+   "titre": "Trois fois plus, trois fois moins",
+   "pose": "reflechit",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Ma tour a 6 cubes. La tienne est trois fois plus haute : elle en a 18 !",
+   "apprendre": "Comprendre « trois fois plus » et « trois fois moins », et choisir entre multiplier et diviser.",
+   "explication": "Une petite tour a 6 cubes. Une grande tour en a <b>trois fois plus</b>. C'est comme si on empilait 3 petites tours : 3 × 6 = <b>18 cubes</b>. À l'envers, la petite tour a <b>trois fois moins</b> de cubes que la grande : 18 ÷ 3 = <b>6 cubes</b>. Attention à ne pas confondre avec « <b>3 de plus</b> » ! Une tour qui a 3 cubes de plus que la petite en a seulement 6 + 3 = 9. Le petit mot « <b>fois</b> » change tout. Méfie-toi aussi des phrases à l'envers : « Lila a 24 images. Elle en a trois fois plus que Tom. » C'est Lila qui en a le plus. Tom en a donc trois fois moins : 24 ÷ 3 = 8. Pour ne pas te tromper, dessine une petite barre et une barre faite de <b>3 petites barres</b>.",
+   "savais": "Pour « deux fois plus », on dit aussi « le double ». Pour « trois fois plus », on dit « le triple ».",
+   "etapes": [
+    "Construis une tour de 4 cubes, puis une tour trois fois plus haute. Combien de cubes as-tu utilisés pour la grande ?",
+    "Construis ensuite une tour qui a 3 cubes de plus que la petite et compare avec l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris quatre petites questions avec « fois plus », « fois moins », « de plus » et « de moins » pour un élève de CE2, puis donne les réponses.",
+   "conseil": "Faites toujours chercher qui a le plus avant de calculer. Un dessin de deux barres évite de multiplier au mauvais endroit.",
+   "items": [
+    "Trois fois plus que 6, c'est 18.",
+    "Trois de plus que 6, c'est 18.",
+    "Trois fois moins que 18, c'est 6.",
+    "Si Lila a 24 images, trois fois plus que Tom, alors Tom en a 8.",
+    "Pour trouver trois fois moins, je multiplie par 3."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Trois fois plus que six, c'est trois fois six : dix-huit. Trois de plus que six, c'est seulement neuf.",
+   "type": "vraifaux",
+   "num": 451,
+   "image": "assets/images/maths/cours-451.webp"
+  },
+  {
+   "chap": 91,
+   "titre": "Le nombre mystère",
+   "pose": "reflechit",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Que cache la boîte fermée ? La balance est en équilibre : je peux le trouver !",
+   "apprendre": "Trouver un nombre inconnu dans une égalité, avec l'opération inverse, et vérifier.",
+   "explication": "Une balance est en <b>équilibre</b>. À gauche, il y a une boîte fermée et 17 billes. À droite, il y a 45 billes. On écrit : <b>? + 17 = 45</b>. Que contient la boîte ? Si j'enlève 17 billes de chaque côté, la balance reste en équilibre : 45 - 17 = 28. La boîte contient <b>28 billes</b>. Pour trouver un nombre mystère, on utilise l'<b>opération inverse</b>. L'inverse d'ajouter, c'est enlever. L'inverse de multiplier, c'est diviser. Dans ? × 6 = 42, le nombre mystère est 42 ÷ 6 = <b>7</b>. Dans ? - 8 = 15, on a enlevé 8 : je les rends, 15 + 8 = <b>23</b>. À la fin, je <b>vérifie</b> toujours en remettant le nombre à sa place : 28 + 17 = 45, c'est juste !",
+   "savais": "Le signe = est comme une balance : ce qui est à gauche doit valoir autant que ce qui est à droite.",
+   "etapes": [
+    "L'adulte cache des jetons sous un gobelet, en pose 5 à côté et te dit le total. Combien sont cachés ?",
+    "Écris l'égalité avec un point d'interrogation, trouve le nombre et vérifie en soulevant le gobelet.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente quatre énigmes de nombre mystère pour un élève de CM1, avec les quatre opérations, puis explique comment trouver chaque réponse.",
+   "conseil": "Demandez toujours la vérification : en remplaçant le point d'interrogation par la réponse, l'enfant se corrige tout seul.",
+   "items": [
+    "Dans ? + 17 = 45, le nombre mystère est 28.",
+    "L'inverse de multiplier, c'est diviser.",
+    "Dans ? × 6 = 42, le nombre mystère est 36.",
+    "Dans ? - 8 = 15, le nombre mystère est 7.",
+    "Je vérifie en remettant le nombre à sa place."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Pour trouver un nombre mystère, je fais l'opération inverse. Puis je vérifie en remettant le nombre dans l'égalité.",
+   "type": "vraifaux",
+   "num": 452,
+   "image": "assets/images/maths/cours-452.webp"
+  },
+  {
+   "chap": 91,
+   "titre": "Les motifs qui grandissent",
+   "pose": "eleve-livre",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Mon étoile grandit à chaque étape : combien de bâtonnets la prochaine fois ?",
+   "apprendre": "Trouver la règle d'un motif qui grandit et prévoir une étape lointaine sans tout dessiner.",
+   "explication": "Voici une étoile à <b>5 branches</b> faite avec des bâtonnets. À l'étape 1, chaque branche a 1 bâtonnet : il y en a 5. À l'étape 2, chaque branche en a 2 : 5 × 2 = 10. À l'étape 3 : 5 × 3 = 15. La <b>règle</b> : le nombre de bâtonnets, c'est 5 fois le numéro de l'étape. Je peux donc prévoir l'étape 20 <b>sans dessiner</b> : 5 × 20 = 100 ! Autre motif : des carrés collés en ligne. Un carré demande 4 bâtonnets, deux carrés 7, trois carrés 10. On ajoute <b>3</b> à chaque fois, car un côté est déjà posé. Pour 10 carrés, je compte 1 bâtonnet de départ, puis 3 par carré : 1 + 10 × 3 = <b>31</b>. Pour trouver une règle, je cherche ce qui <b>change</b> et ce qui <b>ne change pas</b>.",
+   "savais": "Beaucoup de frises et de carrelages suivent une règle : quand on connaît le motif, on peut continuer aussi loin qu'on veut.",
+   "etapes": [
+    "Construis avec des cure-dents un carré, puis deux carrés collés, puis trois. Note le nombre de cure-dents.",
+    "Prévois le nombre de cure-dents pour 5 carrés, puis construis-les avec l'adulte pour vérifier.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Décris un motif de triangles en bâtonnets qui grandit à chaque étape, donne les trois premières étapes et demande la dixième, niveau CM1, avec la solution.",
+   "conseil": "Laissez l'enfant construire les premières étapes de ses mains. Demandez ensuite : que rajoutes-tu à chaque fois ?",
+   "items": [
+    "Une étoile à 5 branches avec 3 bâtonnets par branche en demande 15.",
+    "Deux carrés collés demandent 8 bâtonnets.",
+    "Pour 10 carrés collés en ligne, il faut 31 bâtonnets.",
+    "Avec la règle, je peux prévoir l'étape 20 sans la dessiner.",
+    "Dans le motif des carrés, on ajoute 4 bâtonnets à chaque fois."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Pour prévoir un motif qui grandit, je cherche ce qui change à chaque étape et ce qui ne change pas.",
+   "type": "vraifaux",
+   "num": 453,
+   "image": "assets/images/maths/cours-453.webp"
+  },
+  {
+   "chap": 91,
+   "titre": "Heures et minutes : calculer des durées",
+   "pose": "cartable",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Départ à 9 h 45, arrivée à 11 h 20 : combien de temps dure mon voyage ?",
+   "apprendre": "Calculer une durée, une heure de fin ou une heure de début, en avançant par bonds.",
+   "explication": "Le train part à 9 h 45 et arrive à 11 h 20. Pour trouver la <b>durée</b>, j'avance par <b>bonds</b> sur une ligne du temps. De 9 h 45 à 10 h : 15 minutes. De 10 h à 11 h : 1 heure. De 11 h à 11 h 20 : 20 minutes. En tout : 1 h et 15 + 20 = 35 minutes. Le voyage dure <b>1 h 35</b>. Pour trouver l'<b>heure de fin</b>, j'ajoute la durée. Un train part à 14 h 50 et roule 35 minutes : 10 minutes pour aller à 15 h, puis encore 25 minutes. Il arrive à <b>15 h 25</b>. Pour trouver l'<b>heure de début</b>, je recule. Un film finit à 16 h 10 et dure 1 h 30 : je recule d'1 heure, 15 h 10, puis de 30 minutes, <b>14 h 40</b>. Attention : une heure, c'est <b>60</b> minutes, pas 100 !",
+   "savais": "Quand il est 14 heures, on dit aussi « deux heures de l'après-midi », car 14 - 12 = 2.",
+   "etapes": [
+    "Trace une ligne du temps et marque l'heure de ton lever et celle de ton départ pour l'école. Compte la durée par bonds.",
+    "Avec l'adulte, choisis une recette et calcule à quelle heure le plat sera prêt.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente trois problèmes d'horaires de train pour un élève de CM1 : une durée, une heure d'arrivée et une heure de départ à trouver, avec les solutions.",
+   "conseil": "Passez toujours par l'heure ronde la plus proche. Évitez la soustraction posée, qui fait croire qu'une heure compte cent minutes.",
+   "items": [
+    "De 9 h 45 à 10 h, il y a 15 minutes.",
+    "Un voyage de 9 h 45 à 11 h 20 dure 1 h 35.",
+    "Un train part à 14 h 50 et roule 35 minutes : il arrive à 14 h 85.",
+    "Pour trouver une heure de début, je recule de la durée.",
+    "Une heure et demie, c'est 150 minutes."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Pour calculer une durée, j'avance par bonds. Je vais d'abord jusqu'à l'heure ronde, puis je continue.",
+   "type": "vraifaux",
+   "num": 454,
+   "image": "assets/images/maths/cours-454.webp"
+  },
+  {
+   "chap": 91,
+   "titre": "Trois fois plus de pains, trois fois plus cher",
+   "pose": "tableau",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "4 pains coûtent 6 euros. J'en prends trois fois plus : combien vais-je payer ?",
+   "apprendre": "Reconnaître une situation de proportionnalité et raisonner avec « fois plus », « moitié » et « plus ».",
+   "explication": "À la boulangerie, tous les pains ont le même prix. 4 pains coûtent 6 €. J'en veux 12 : c'est <b>trois fois plus</b> de pains, donc c'est <b>trois fois plus cher</b>. 3 × 6 = <b>18 €</b>. On dit que le prix est <b>proportionnel</b> au nombre de pains. Je peux aussi prendre la <b>moitié</b> : 2 pains coûtent 3 €. Et je peux <b>ajouter</b> : pour 6 pains, je prends 4 pains et 2 pains, donc 6 + 3 = <b>9 €</b>. Mais attention, tout n'est pas proportionnel ! Une musicienne joue une chanson en 3 minutes. Trois musiciennes ensemble la jouent aussi en 3 minutes, pas en 9 ! Avant de calculer, je me demande : « Si j'en prends <b>deux fois plus</b>, est-ce que l'autre nombre <b>double</b> aussi ? »",
+   "savais": "Une promotion comme « 2 achetés, le 3e offert » casse la proportionnalité : trois objets coûtent alors le prix de deux.",
+   "etapes": [
+    "Joue à la boulangerie avec l'adulte : 4 pains en papier coûtent 6 euros. Calcule le prix de 8 pains, puis de 2 pains.",
+    "Cherche une situation proportionnelle et une qui ne l'est pas, puis explique pourquoi.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de CM1, avec une recette de crêpes, comment calculer pour trois fois plus de personnes, puis pour la moitié.",
+   "conseil": "Encouragez les phrases complètes : trois fois plus de pains, donc trois fois plus cher. Le raisonnement compte plus que le calcul.",
+   "items": [
+    "Si 4 pains coûtent 6 €, 12 pains coûtent 18 €.",
+    "Si 4 pains coûtent 6 €, 2 pains coûtent 3 €.",
+    "Si 4 pains coûtent 6 €, 6 pains coûtent 8 €.",
+    "Trois musiciennes ensemble mettent trois fois plus de temps à jouer une chanson.",
+    "Avec une promotion, le prix n'est pas toujours proportionnel."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Si tous les pains ont le même prix, trois fois plus de pains coûtent trois fois plus cher.",
+   "type": "vraifaux",
+   "num": 455,
+   "image": "assets/images/maths/cours-455.webp"
+  },
+  {
+   "chap": 92,
+   "titre": "Les millièmes",
+   "pose": "lecture",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Regarde ma règle à la loupe : un millimètre, c'est un millième de mètre !",
+   "apprendre": "Lire, comparer et placer des nombres décimaux qui ont des millièmes.",
+   "explication": "Partage un mètre en 1 000 parts égales : chaque part mesure <b>1 millimètre</b>. C'est <b>un millième</b> de mètre : 1/1 000 = <b>0,001</b>. Après la virgule, il y a les dixièmes, puis les centièmes, puis les <b>millièmes</b>. Dans <b>2,375</b>, il y a 2 unités, 3 dixièmes, 7 centièmes et 5 millièmes. On peut lire « 2 unités et 375 millièmes ». Pour <b>comparer</b> 2,4 et 2,375, on n'écoute pas le nombre de chiffres ! On ajoute des zéros : 2,4 = 2,<b>400</b>. Or 400 millièmes, c'est plus que 375 millièmes : <b>2,4 est plus grand</b>. Sur une droite graduée, 2,375 se place <b>entre 2,37 et 2,38</b>, juste au milieu. Il faut 10 millièmes pour faire 1 centième, et 1 000 millièmes pour faire 1 unité.",
+   "savais": "Dans les courses de luge ou de cyclisme sur piste, les temps se mesurent au millième de seconde.",
+   "etapes": [
+    "Avec l'adulte, mesure un objet au millimètre près et écris la longueur en mètres. 85 mm, c'est 0,085 m.",
+    "Range ces nombres du plus petit au plus grand : 1,3 ; 1,28 ; 1,305 ; 1,03.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi cinq comparaisons de nombres décimaux avec des millièmes, niveau CM2, avec un piège dans chacune et l'explication de la réponse.",
+   "conseil": "Le piège : croire que 2,375 est plus grand que 2,4 parce qu'il a plus de chiffres. Faites écrire les zéros pour comparer.",
+   "items": [
+    "Un millième s'écrit 0,001.",
+    "2,375 est plus grand que 2,4.",
+    "10 millièmes font 1 centième.",
+    "Dans 2,375, le chiffre 7 est celui des millièmes.",
+    "Un millimètre est un millième de mètre."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un millième, c'est une part quand on partage l'unité en mille. Pour comparer deux décimaux, j'ajoute des zéros.",
+   "type": "vraifaux",
+   "num": 456,
+   "image": "assets/images/maths/cours-456.webp"
+  },
+  {
+   "chap": 92,
+   "titre": "Le diagramme circulaire",
+   "pose": "eleve-tablette",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "La plus grosse part de tarte montre la réponse la plus fréquente !",
+   "apprendre": "Lire un diagramme circulaire et retrouver les nombres cachés derrière les parts.",
+   "explication": "Un <b>diagramme circulaire</b> ressemble à une tarte coupée en parts. Le disque entier montre le <b>total</b>. Chaque part, ou <b>secteur</b>, montre une réponse : plus la part est grande, plus la réponse est fréquente. Exemple : 24 élèves disent comment ils viennent à l'école. La <b>moitié</b> du disque est verte : à pied. 24 ÷ 2 = <b>12 élèves</b>. Un <b>quart</b> est bleu : à vélo. 24 ÷ 4 = <b>6 élèves</b>. Le dernier quart est coupé en deux parts égales, le bus et la voiture : 6 ÷ 2 = <b>3 élèves</b> pour chacun. Je vérifie : 12 + 6 + 3 + 3 = 24. La <b>légende</b> dit ce que veut dire chaque couleur. Ce diagramme montre bien les <b>parts d'un tout</b>. Pour comparer des nombres précis, les barres sont plus pratiques.",
+   "savais": "On l'appelle aussi « camembert », comme le fromage rond ! C'est un petit surnom, le vrai nom est diagramme circulaire.",
+   "etapes": [
+    "Plie un disque de papier en 2, puis en 4, puis en 8. Colorie la moitié, un quart et deux huitièmes.",
+    "Écris une légende avec l'adulte, puis calcule les nombres pour un total de 40 personnes.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Décris avec des mots un diagramme circulaire sur les fruits préférés de 20 enfants, puis pose trois questions de niveau CM2 avec leurs réponses.",
+   "conseil": "Demandez d'abord : quel est le total ? Sans lui, une part de tarte ne dit pas combien de personnes ont répondu.",
+   "items": [
+    "Le disque entier montre le total.",
+    "Pour 24 élèves, un quart du disque représente 6 élèves.",
+    "La plus petite part montre la réponse la plus fréquente.",
+    "La légende explique les couleurs.",
+    "Pour 24 élèves, la moitié du disque représente 10 élèves."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Dans un diagramme circulaire, le disque entier montre le total, et la plus grande part montre la réponse la plus fréquente.",
+   "type": "vraifaux",
+   "num": 457,
+   "image": "assets/images/maths/cours-457.webp"
+  },
+  {
+   "chap": 92,
+   "titre": "Deux chances sur six",
+   "pose": "reflechit",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Je veux un 5 ou un 6 avec mon dé : j'ai deux chances sur six !",
+   "apprendre": "Exprimer une probabilité sous la forme « a chances sur b » en comptant les résultats possibles.",
+   "explication": "Un dé a 6 faces, et chacune a <b>autant de chances</b> de sortir. Je gagne si je fais 5 ou 6. Je compte les résultats qui me font gagner : il y en a <b>2</b>. Je compte tous les résultats possibles : il y en a <b>6</b>. J'ai donc <b>2 chances sur 6</b> de gagner. Dans un sac, il y a 3 jetons rouges et 5 jetons bleus : 3 + 5 = 8 jetons. J'ai <b>3 chances sur 8</b> de tirer un rouge et 5 chances sur 8 de tirer un bleu. Attention : le dé <b>n'a pas de mémoire</b> ! Après trois 6 de suite, la chance de faire un 6 est toujours 1 sur 6. Et si je lance deux pièces, il y a 4 résultats : pile-pile, pile-face, face-pile et face-face. J'ai <b>1 chance sur 4</b> d'avoir deux fois pile.",
+   "savais": "Pour que « a chances sur b » soit juste, chaque résultat doit avoir la même chance : un dé abîmé ou truqué ne convient pas.",
+   "etapes": [
+    "Mets 3 jetons rouges et 5 bleus dans un sac. Dis tes chances de tirer un rouge, puis tire sans regarder.",
+    "Remets le jeton et recommence 16 fois avec l'adulte. Note les couleurs : est-ce proche de ce que tu pensais ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente trois petits jeux de hasard avec un dé ou un sac de jetons, et explique la chance de gagner à chacun avec « a chances sur b », niveau CM2.",
+   "conseil": "Rappelez que « 2 chances sur 6 » ne promet pas 2 réussites en 6 lancers : le hasard ne suit pas un calendrier.",
+   "items": [
+    "Avec un dé, j'ai 2 chances sur 6 de faire 5 ou 6.",
+    "Dans un sac de 3 rouges et 5 bleus, j'ai 3 chances sur 5 de tirer un rouge.",
+    "Le dé se souvient des lancers d'avant.",
+    "Avec deux pièces, j'ai 1 chance sur 4 d'avoir deux fois pile.",
+    "Avec un dé, j'ai 3 chances sur 6 de faire un nombre pair."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "voix": "Pour dire une probabilité, je compte les résultats qui font gagner, puis tous les résultats possibles. Un dé n'a pas de mémoire.",
+   "type": "vraifaux",
+   "num": 458,
+   "image": "assets/images/maths/cours-458.webp"
+  },
+  {
+   "chap": 92,
+   "titre": "Heures, minutes, secondes",
+   "pose": "eleve-marche",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Trois, deux, un, partez ! Mon chronomètre affiche 135 secondes : ça fait combien ?",
+   "apprendre": "Convertir des heures, des minutes et des secondes, et calculer avec des durées.",
+   "explication": "Une minute, c'est <b>60 secondes</b>. Une heure, c'est 60 minutes, donc 60 × 60 = <b>3 600 secondes</b>. Pour changer 135 secondes en minutes, je cherche combien de fois il y a 60 : 135 = 2 × 60 + 15. Cela fait <b>2 min 15 s</b>. À l'inverse, 3 min 40 s, c'est 3 × 60 + 40 = <b>220 secondes</b>. Pour <b>additionner</b> des durées, je compte les minutes et les secondes à part. 2 min 45 s + 1 min 30 s : 2 + 1 = 3 minutes et 45 + 30 = 75 secondes. Mais 75 secondes, c'est <b>1 min 15 s</b> ! Le total est donc <b>4 min 15 s</b>. Attention aux virgules : une demi-heure, c'est 0,5 heure, mais c'est <b>30 minutes</b>, pas 50 ! Le temps se compte par paquets de 60, pas par paquets de 100.",
+   "savais": "Compter par soixante nous vient de Mésopotamie, où l'on calculait ainsi il y a environ 4 000 ans.",
+   "etapes": [
+    "Demande à l'adulte de chronométrer ton tour de jardin ou de salon. Écris le temps en minutes et secondes.",
+    "Convertis ce temps en secondes, puis ajoute celui d'un deuxième tour.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi six exercices sur les durées, niveau CM2 : deux conversions en secondes, deux en minutes et deux additions, avec les réponses détaillées.",
+   "conseil": "Utilisez les minuteurs du quotidien : combien de secondes pour 3 minutes de brossage de dents ? Les conversions prennent tout leur sens.",
+   "items": [
+    "Une heure, c'est 3 600 secondes.",
+    "135 secondes, c'est 1 min 35 s.",
+    "3 min 40 s, c'est 220 secondes.",
+    "0,5 heure, c'est 50 minutes.",
+    "2 min 45 s + 1 min 30 s = 4 min 15 s."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Une minute, c'est soixante secondes. Quand j'additionne des durées, soixante secondes deviennent une minute de plus.",
+   "type": "vraifaux",
+   "num": 459,
+   "image": "assets/images/maths/cours-459.webp"
+  },
+  {
+   "chap": 92,
+   "titre": "Trapèze, pentagone, hexagone",
+   "pose": "tableau",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Quatre côtés, cinq côtés, six côtés : mon carrelage est plein de polygones !",
+   "apprendre": "Reconnaître, nommer et tracer un trapèze, un pentagone et un hexagone.",
+   "explication": "Un <b>polygone</b> est une figure fermée dont tous les côtés sont droits. Son nom dépend souvent du nombre de côtés. Un <b>quadrilatère</b> en a 4, un <b>pentagone</b> 5 et un <b>hexagone</b> 6. Le <b>trapèze</b> est un quadrilatère qui a deux côtés <b>parallèles</b>, appelés les <b>bases</b>. Vu de côté, un abat-jour a souvent cette forme. S'il a en plus des angles droits, c'est un <b>trapèze rectangle</b>. Un pentagone ou un hexagone est <b>régulier</b> quand tous ses côtés ont la même longueur et tous ses angles la même mesure. Mais une figure à 6 côtés inégaux est aussi un hexagone ! Pour nommer un polygone, je <b>compte ses côtés</b> : il a autant de <b>sommets</b> que de côtés. On écrit une lettre à chaque sommet, par exemple ABCDE.",
+   "savais": "« Penta » veut dire cinq en grec, et « hexa » veut dire six. C'est pour cela que la France, qui a à peu près six côtés, est surnommée l'Hexagone.",
+   "etapes": [
+    "Trace un cercle au compas. Garde le même écartement et reporte-le 6 fois sur le cercle : relie les points, tu as un hexagone régulier.",
+    "Sur papier quadrillé, trace un trapèze rectangle, puis un pentagone de ton choix. L'adulte compte les côtés.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris un programme de construction simple pour tracer un trapèze rectangle sur papier quadrillé, niveau CM2, puis trois devinettes sur les polygones.",
+   "conseil": "Montrez des polygones irréguliers : beaucoup d'enfants croient qu'un hexagone doit ressembler à une alvéole d'abeille.",
+   "items": [
+    "Un hexagone a 6 côtés.",
+    "Un pentagone a 6 sommets.",
+    "Un trapèze a deux côtés parallèles.",
+    "Une figure à 6 côtés inégaux n'est pas un hexagone.",
+    "Un trapèze rectangle a des angles droits."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pour nommer un polygone, je compte ses côtés : cinq pour un pentagone, six pour un hexagone.",
+   "type": "vraifaux",
+   "num": 460,
+   "image": "assets/images/maths/cours-460.webp"
+  },
+  {
+   "chap": 93,
+   "titre": "Milliards et grands nombres",
+   "pose": "lecture",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Tant de lumières vues du ciel ! La Terre compte plus de huit milliards d'habitants.",
+   "apprendre": "Lire et écrire des nombres jusqu'aux milliards, et les arrondir pour les comparer facilement.",
+   "explication": "Après la classe des millions vient la classe des <b>milliards</b>. Un milliard, c'est mille millions : <b>1 000 000 000</b>, un 1 suivi de 9 zéros. Pour lire un grand nombre, je sépare les chiffres <b>par paquets de trois</b> en partant de la droite. 3 472 050 000 se lit « 3 milliards 472 millions 50 mille ». Souvent, on n'a pas besoin de tous les chiffres : on <b>arrondit</b>. Pour arrondir au milliard, je regarde le chiffre des <b>centaines de millions</b>. S'il vaut 0, 1, 2, 3 ou 4, je garde le milliard : 3 472 050 000 est proche de <b>3 milliards</b>. S'il vaut 5 ou plus, je passe au milliard suivant : 7 860 000 000 est proche de <b>8 milliards</b>. Et 2 500 000 000 peut aussi s'écrire <b>2,5 milliards</b>.",
+   "savais": "Un milliard de secondes, c'est presque 32 ans ! Un million de secondes, c'est moins de 12 jours.",
+   "etapes": [
+    "Écris en chiffres : cinq milliards vingt millions. Vérifie avec l'adulte que chaque classe a bien trois chiffres.",
+    "Cherchez ensemble la population de trois pays et arrondissez chaque nombre au million.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi cinq grands nombres à lire et à arrondir au milliard, niveau sixième, puis les réponses avec une explication pour chacun.",
+   "conseil": "Les espaces entre les classes ne sont pas un détail : sans eux, même un adulte se trompe. Exigez-les à chaque écriture.",
+   "items": [
+    "Un milliard, c'est mille millions.",
+    "7 860 000 000, arrondi au milliard, donne 8 milliards.",
+    "Un milliard s'écrit avec un 1 suivi de 6 zéros.",
+    "2,5 milliards, c'est 2 500 000 000.",
+    "3 472 050 000, arrondi au milliard, donne 4 milliards."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Un milliard, c'est mille millions. Pour lire un grand nombre, je sépare les chiffres par paquets de trois.",
+   "type": "vraifaux",
+   "num": 461,
+   "image": "assets/images/maths/cours-461.webp"
+  },
+  {
+   "chap": 93,
+   "titre": "La fraction est un quotient",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Quatre gâteaux pour cinq assiettes : chacun aura quatre cinquièmes de gâteau !",
+   "apprendre": "Comprendre qu'une fraction est le résultat exact d'une division, par exemple 4/5 et 4 ÷ 5.",
+   "explication": "Comment partager <b>4 gâteaux</b> entre <b>5 personnes</b> ? Je coupe chaque gâteau en 5 parts égales. Chacun reçoit une part de chaque gâteau : 4 parts d'un cinquième, donc <b>4/5</b> de gâteau. Ainsi, <b>4 ÷ 5 = 4/5</b>. La fraction est le <b>quotient</b> : le résultat <b>exact</b> de la division du haut par le bas. C'est le nombre qui, multiplié par 5, donne 4 : 5 × 4/5 = 4. Ce quotient peut être un nombre <b>entier</b> : 10/5 = 2. Il peut être un nombre <b>décimal</b> : 4/5 = 0,8 et 3/4 = 0,75. Mais parfois, la division <b>ne s'arrête jamais</b> : 1 ÷ 3 donne 0,333… avec des 3 sans fin. Dans ce cas, seule la fraction <b>1/3</b> donne la valeur exacte. Attention à l'ordre : 4/5 n'est pas 5/4 !",
+   "savais": "La barre d'une fraction joue le même rôle que le signe de la division. Sur le signe ÷, les deux points tiennent la place des deux nombres.",
+   "etapes": [
+    "Dessine 3 rectangles pareils et partage-les entre 4 personnes. Quelle fraction reçoit chacun ?",
+    "Avec l'adulte et une calculatrice, tape 3 ÷ 4, 1 ÷ 3 et 12 ÷ 4 : quels quotients sont des nombres décimaux ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième pourquoi 3/4 est égal à 3 divisé par 4, avec un partage de pizzas, puis donne trois exemples de quotients.",
+   "conseil": "Posez la question à table : trois pizzas pour quatre, quelle part chacun ? L'enfant voit que diviser un petit nombre par un plus grand est possible.",
+   "items": [
+    "4 ÷ 5 = 4/5.",
+    "On ne peut pas partager 4 gâteaux entre 5 personnes.",
+    "10/5 = 2.",
+    "1/3 est exactement égal à 0,3.",
+    "3/4 = 0,75."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Une fraction, c'est le résultat exact d'une division. Quatre cinquièmes, c'est quatre divisé par cinq.",
+   "type": "vraifaux",
+   "num": 462,
+   "image": "assets/images/maths/cours-462.webp"
+  },
+  {
+   "chap": 93,
+   "titre": "Multiplier deux décimaux",
+   "pose": "tableau",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Un rectangle de 1,2 sur 0,3 : je compte les petites cases et je trouve 0,36 !",
+   "apprendre": "Multiplier deux nombres décimaux, comprendre où placer la virgule et contrôler le résultat.",
+   "explication": "Un rectangle mesure <b>1,2 dm</b> sur <b>0,3 dm</b>. Quelle est son aire ? En centimètres, c'est 12 cm sur 3 cm : 12 × 3 = 36 petits carrés de 1 cm². Or 100 cm² font 1 dm², donc l'aire est de 36 centièmes : <b>1,2 × 0,3 = 0,36</b>. Pourquoi des centièmes ? Parce que des <b>dixièmes × des dixièmes</b> donnent des <b>centièmes</b>. Pour calculer 2,4 × 1,5, j'oublie d'abord les virgules : 24 × 15 = 360. Ce sont des centièmes : 360 centièmes = <b>3,6</b>. Je <b>contrôle</b> avec un ordre de grandeur : 2,4 × 1,5, c'est proche de 2 × 1,5 = 3. Le résultat 3,6 est possible, mais 36 ne l'est pas ! Surprise : multiplier par un nombre plus petit que 1 donne un résultat <b>plus petit</b>.",
+   "savais": "Multiplier par 0,1, c'est prendre un dixième du nombre, donc le diviser par 10. Par exemple, 45 × 0,1 = 4,5.",
+   "etapes": [
+    "Sur papier millimétré ou quadrillé, dessine un rectangle de 12 carreaux sur 3 et compte ses cases.",
+    "Calcule 3,2 × 0,4 avec l'adulte, puis vérifie avec un ordre de grandeur et une calculatrice.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi quatre multiplications de nombres décimaux de niveau sixième, avec un ordre de grandeur avant chaque calcul et la solution expliquée.",
+   "conseil": "Faites annoncer un ordre de grandeur avant de poser le calcul : c'est lui qui place la virgule au bon endroit, plus qu'une règle récitée.",
+   "items": [
+    "1,2 × 0,3 = 0,36.",
+    "Des dixièmes multipliés par des dixièmes donnent des centièmes.",
+    "2,4 × 1,5 = 36.",
+    "Une multiplication donne toujours un résultat plus grand.",
+    "45 × 0,1 = 4,5."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Des dixièmes multipliés par des dixièmes donnent des centièmes. Je vérifie toujours avec un ordre de grandeur.",
+   "type": "vraifaux",
+   "num": 463,
+   "image": "assets/images/maths/cours-463.webp"
+  },
+  {
+   "chap": 93,
+   "titre": "Diviser : quotient et reste",
+   "pose": "dictee",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "50 œufs, des boîtes de 6 : huit boîtes pleines, et encore deux œufs !",
+   "apprendre": "Faire une division euclidienne ou une division décimale, et choisir celle qui répond au problème.",
+   "explication": "Je range <b>50 œufs</b> dans des boîtes de 6. 6 × 8 = 48, et il reste 2 œufs. J'écris : <b>50 = 6 × 8 + 2</b>. C'est la <b>division euclidienne</b> : 8 est le <b>quotient</b> et 2 le <b>reste</b>, toujours plus petit que 6. Combien de boîtes faut-il pour <b>tout</b> ranger ? Pas 8, mais <b>9</b>, car il faut une boîte pour les 2 derniers œufs ! Maintenant, 4 amis partagent <b>50 €</b>. 4 × 12 = 48, il reste 2 €. Mais des euros, on peut les <b>couper</b> en centimes ! 2 € = 20 dixièmes d'euro, et 20 ÷ 4 = 5 dixièmes. Donc <b>50 ÷ 4 = 12,5</b> : chacun reçoit 12,50 €. C'est la <b>division décimale</b>. Avant de diviser, je me demande : « Est-ce que je peux couper ce qui reste ? »",
+   "savais": "La division « euclidienne » porte le nom d'Euclide, un mathématicien grec qui a vécu il y a environ 2 300 ans.",
+   "etapes": [
+    "Range 23 objets dans des gobelets de 5. Écris l'égalité avec le quotient et le reste.",
+    "Avec l'adulte, partage 23 euros entre 5 personnes, au centime près. Compare avec les gobelets.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente quatre problèmes de division de niveau sixième : deux où l'on garde un reste et deux où le résultat est décimal, avec les solutions.",
+   "conseil": "Faites toujours interpréter le reste : on l'oublie, on ajoute une boîte ou on continue après la virgule ? Tout dépend de l'histoire.",
+   "items": [
+    "50 = 6 × 8 + 2.",
+    "Pour ranger 50 œufs dans des boîtes de 6, 8 boîtes suffisent.",
+    "50 ÷ 4 = 12,5.",
+    "Le reste peut être plus grand que le diviseur.",
+    "On peut partager des euros en utilisant des centimes."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Quand je divise, je regarde ce qui reste. Des œufs ne se coupent pas, mais des euros se partagent en centimes.",
+   "type": "vraifaux",
+   "num": 464,
+   "image": "assets/images/maths/cours-464.webp"
+  },
+  {
+   "chap": 93,
+   "titre": "Divisible par 2, 3, 5, 9 et 10",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Ma machine trie les nombres sans faire une seule division. Quel est son secret ?",
+   "apprendre": "Savoir sans poser de division si un nombre est divisible par 2, 3, 5, 9 ou 10.",
+   "explication": "Un nombre est <b>divisible</b> par 3 si la division par 3 tombe juste, avec un reste de 0. Des astuces évitent de poser l'opération. Je regarde le <b>dernier chiffre</b> : si c'est 0, 2, 4, 6 ou 8, le nombre est divisible par <b>2</b>. Si c'est 0 ou 5, il est divisible par <b>5</b>. Si c'est 0, il est divisible par <b>10</b>. Pour 3 et 9, je fais la <b>somme des chiffres</b>. Si elle est divisible par <b>3</b>, le nombre aussi. Si elle est divisible par <b>9</b>, le nombre aussi. Exemple avec <b>4 725</b> : 4 + 7 + 2 + 5 = 18. Or 18 est divisible par 3 et par 9, donc 4 725 aussi. Il finit par 5 : il est divisible par 5, mais pas par 2 ni par 10. Avec <b>132</b> : 1 + 3 + 2 = 6. Il est divisible par 3, mais <b>pas par 9</b>.",
+   "savais": "Si un nombre est divisible par 9, il l'est toujours par 3. Mais l'inverse est faux : 12 est divisible par 3, pas par 9.",
+   "etapes": [
+    "L'adulte écrit six nombres. Trie-les dans cinq paniers : divisible par 2, 3, 5, 9 ou 10. Un nombre peut aller dans plusieurs paniers !",
+    "Vérifie deux de tes réponses en posant vraiment la division.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi six nombres à trier selon qu'ils sont divisibles par 2, 3, 5, 9 et 10, niveau sixième, puis la correction expliquée.",
+   "conseil": "Jouez avec les numéros des rues ou les pages d'un livre : ce nombre est-il divisible par 3 ? Une addition suffit pour répondre.",
+   "items": [
+    "Un nombre qui finit par 0 est divisible par 2, par 5 et par 10.",
+    "4 725 est divisible par 9.",
+    "Pour savoir si un nombre est divisible par 3, je regarde son dernier chiffre.",
+    "132 est divisible par 9.",
+    "132 est divisible par 3."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Pour deux, cinq et dix, je regarde le dernier chiffre. Pour trois et neuf, j'additionne tous les chiffres.",
+   "type": "vraifaux",
+   "num": 465,
+   "image": "assets/images/maths/cours-465.webp"
+  },
+  {
+   "chap": 93,
+   "titre": "Pourcentages",
+   "pose": "eleve-tablette",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Ma jauge est remplie au quart : elle affiche 25 % !",
+   "apprendre": "Comprendre un pourcentage et calculer 10 %, 25 % ou 50 % d'une quantité.",
+   "explication": "Le signe <b>%</b> se lit « pour cent ». <b>25 %</b>, c'est 25 parts sur 100, donc 25/100 = 0,25. C'est aussi <b>un quart</b> ! Certains pourcentages se calculent très vite. <b>50 %</b>, c'est la <b>moitié</b> : 50 % de 80, c'est 80 ÷ 2 = 40. <b>25 %</b>, c'est le <b>quart</b> : 80 ÷ 4 = 20. <b>10 %</b>, c'est le <b>dixième</b> : 80 ÷ 10 = 8. Avec 10 %, je trouve les autres : 30 % de 80, c'est 3 × 8 = 24. Et <b>100 %</b>, c'est le <b>tout</b>. Un manteau à 60 € est en solde à « moins 25 % ». La remise est le quart de 60 : 15 €. Je paie 60 - 15 = <b>45 €</b>. Attention : un pourcentage est toujours un pourcentage <b>de quelque chose</b>. 50 % de 10, c'est bien moins que 10 % de 1 000 !",
+   "savais": "Pour 8 élèves sur 20 qui ont un vélo, on peut dire 40 % : 8 sur 20, c'est comme 40 sur 100.",
+   "etapes": [
+    "Dessine une jauge de 10 cases. Colorie 10 %, puis 50 %. Combien de cases as-tu coloriées à chaque fois ?",
+    "Cherche avec l'adulte un pourcentage sur une étiquette ou une affiche et explique ce qu'il veut dire.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente quatre petits problèmes de soldes avec 10 %, 25 % et 50 %, niveau sixième, avec les prix de départ et les solutions détaillées.",
+   "conseil": "Reliez toujours le pourcentage à une fraction simple : moitié, quart, dixième. La calculatrice peut attendre.",
+   "items": [
+    "25 %, c'est un quart.",
+    "10 % de 80, c'est 8.",
+    "50 % de 80, c'est 50.",
+    "Un manteau à 60 € avec 25 % de remise coûte 45 €.",
+    "100 %, c'est la moitié."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Vingt-cinq pour cent, c'est un quart. Dix pour cent, c'est un dixième. Cinquante pour cent, c'est la moitié.",
+   "type": "vraifaux",
+   "num": 466,
+   "image": "assets/images/maths/cours-466.webp"
+  },
+  {
+   "chap": 93,
+   "titre": "Proportionnalité : le retour à l'unité",
+   "pose": "tableau",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Ma recette est pour 4 et nous serons 10 : je cherche d'abord pour une personne !",
+   "apprendre": "Résoudre un problème de proportionnalité avec un tableau et en passant par l'unité.",
+   "explication": "Une recette pour <b>4 personnes</b> demande 200 g de farine. Nous serons <b>10</b>. Comment passer de 4 à 10 ? Je cherche d'abord pour <b>1 personne</b> : c'est le <b>retour à l'unité</b>. 200 ÷ 4 = <b>50 g</b> par personne. Puis je multiplie : 10 × 50 = <b>500 g</b>. Je range tout dans un <b>tableau</b> : une ligne pour les personnes (4, 1, 10), une ligne pour la farine en grammes (200, 50, 500). Même chose pour le lait : 30 cL pour 4, donc 30 ÷ 4 = 7,5 cL pour une personne et <b>75 cL</b> pour 10. Le « <b>prix au kilo</b> » est aussi un retour à l'unité. Si 3 kg de pommes coûtent 6 €, un kilo coûte 2 €, donc 7 kg coûtent 14 €. Avant tout, je vérifie que la situation est bien <b>proportionnelle</b>.",
+   "savais": "Au magasin, l'étiquette indique souvent le prix au kilo ou au litre : il permet de comparer deux paquets de tailles différentes.",
+   "etapes": [
+    "Choisis une recette avec l'adulte et calcule les quantités pour une personne, puis pour 7.",
+    "Au magasin ou sur un catalogue, compare le prix au kilo de deux paquets de pâtes.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi trois problèmes de proportionnalité à résoudre par le retour à l'unité, niveau sixième, avec un tableau écrit ligne par ligne et la solution.",
+   "conseil": "Laissez l'enfant écrire les unités à chaque étape : grammes, personnes, euros. La plupart des erreurs viennent de lignes mélangées.",
+   "items": [
+    "Si 4 personnes ont besoin de 200 g, une personne a besoin de 50 g.",
+    "Pour 10 personnes, il faut alors 500 g.",
+    "Si 3 kg de pommes coûtent 6 €, 7 kg coûtent 10 €.",
+    "Le prix au kilo est un retour à l'unité.",
+    "Le retour à l'unité marche même si la situation n'est pas proportionnelle."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Pour passer de quatre personnes à dix, je cherche d'abord la quantité pour une seule personne, puis je multiplie.",
+   "type": "vraifaux",
+   "num": 467,
+   "image": "assets/images/maths/cours-467.webp"
+  },
+  {
+   "chap": 93,
+   "titre": "Mesurer et tracer un angle",
+   "pose": "eleve-livre",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Le centre du rapporteur sur le sommet, le zéro sur un côté… et je lis !",
+   "apprendre": "Mesurer un angle avec un rapporteur et tracer un angle de mesure donnée.",
+   "explication": "Le <b>rapporteur</b> est un demi-disque gradué de 0 à 180 <b>degrés</b>. Pour <b>mesurer</b> un angle : 1. je pose le <b>centre</b> du rapporteur sur le <b>sommet</b> de l'angle ; 2. j'aligne un <b>zéro</b> sur un côté de l'angle ; 3. je lis le nombre sur l'autre côté, en partant de ce zéro. Beaucoup de rapporteurs ont <b>deux graduations</b> : laquelle choisir ? Je regarde l'angle. S'il est <b>aigu</b>, il mesure moins de 90°. S'il est <b>obtus</b>, il mesure entre 90° et 180°. Je ne peux donc pas confondre 50° et 130° ! Pour <b>tracer</b> un angle de 50° : je trace une demi-droite, je pose le centre sur son origine et le zéro dessus, je marque un petit point en face de 50, puis je relie. Si les côtés sont trop courts, je les <b>prolonge</b> à la règle.",
+   "savais": "Sur un rapporteur à deux graduations, les deux nombres placés au même endroit font toujours 180 ensemble, comme 50 et 130.",
+   "etapes": [
+    "Trace un angle au hasard. Dis d'abord s'il est aigu ou obtus, estime sa mesure, puis mesure-le.",
+    "Trace un angle de 70° et fais-le vérifier par l'adulte avec le rapporteur.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique étape par étape comment tracer un angle de 120° avec un rapporteur, niveau sixième, et donne les trois erreurs les plus fréquentes.",
+   "conseil": "Faites estimer avant de mesurer : plus petit ou plus grand qu'un coin de feuille ? Cela évite de lire la mauvaise graduation.",
+   "items": [
+    "Je pose le centre du rapporteur sur le sommet de l'angle.",
+    "Un angle aigu peut mesurer 130°.",
+    "Un angle obtus mesure plus de 90°.",
+    "Si je prolonge les côtés d'un angle, sa mesure change.",
+    "Le rapporteur mesure les angles en degrés."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Je pose le centre du rapporteur sur le sommet, le zéro sur un côté, et je lis la mesure sur l'autre côté.",
+   "type": "vraifaux",
+   "num": 468,
+   "image": "assets/images/maths/cours-468.webp"
+  },
+  {
+   "chap": 93,
+   "titre": "Les angles du triangle",
+   "pose": "applaudit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Je déchire les trois coins de mon triangle : ensemble, ils font une ligne droite !",
+   "apprendre": "Savoir que les angles d'un triangle font 180° ensemble et s'en servir pour trouver un angle.",
+   "explication": "Dessine un triangle, découpe-le, puis déchire ses trois coins. Place-les côte à côte, pointe contre pointe : ils forment un <b>angle plat</b>, comme une ligne droite. Un angle plat mesure 180°. Dans tous les triangles, la <b>somme des trois angles est 180°</b>. Je peux donc trouver un angle <b>sans le mesurer</b>. Si deux angles mesurent 70° et 60°, je calcule 70 + 60 = 130, puis 180 - 130 = <b>50°</b>. Dans un triangle <b>rectangle</b>, un angle mesure 90°, donc les deux autres font 90° ensemble. Dans un triangle <b>équilatéral</b>, les trois angles sont égaux : 180 ÷ 3 = <b>60°</b>. Dans un triangle <b>isocèle</b>, deux angles sont égaux : si l'angle du sommet mesure 40°, il reste 140°, donc <b>70°</b> pour chacun des deux autres.",
+   "savais": "Un triangle ne peut pas avoir deux angles droits : 90 + 90 = 180, il ne resterait plus rien pour le troisième angle !",
+   "etapes": [
+    "Découpe un grand triangle en papier, déchire ses trois coins et assemble-les contre une règle.",
+    "Mesure les angles d'un autre triangle avec l'adulte et additionne-les. Un petit écart vient de la mesure, c'est normal.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi quatre énigmes où il faut trouver l'angle manquant d'un triangle, niveau sixième, avec un triangle isocèle et un triangle rectangle, puis les solutions.",
+   "conseil": "Si la somme mesurée donne 178 ou 181 degrés, parlez de la précision des instruments : mesurer n'est pas démontrer.",
+   "items": [
+    "La somme des angles d'un triangle est 180°.",
+    "Avec deux angles de 70° et 60°, le troisième mesure 50°.",
+    "Un grand triangle a une somme d'angles plus grande qu'un petit.",
+    "Dans un triangle équilatéral, chaque angle mesure 60°.",
+    "Un triangle peut avoir deux angles droits."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Dans tous les triangles, les trois angles font cent quatre-vingts degrés ensemble. Je peux donc calculer l'angle qui manque.",
+   "type": "vraifaux",
+   "num": 469,
+   "image": "assets/images/maths/cours-469.webp"
+  },
+  {
+   "chap": 93,
+   "titre": "Médiatrice, bissectrice et cercle",
+   "pose": "tableau",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Deux petits coups de compas, un trait de règle : voilà ma médiatrice !",
+   "apprendre": "Comprendre et construire la médiatrice d'un segment, la bissectrice d'un angle et un cercle.",
+   "explication": "La <b>médiatrice</b> d'un segment [AB] le coupe en son <b>milieu</b>, en faisant un <b>angle droit</b>. Tous ses points sont à la <b>même distance</b> de A et de B. Pour la tracer au compas : j'ouvre plus que la moitié de [AB], je trace un arc de cercle avec la pointe en A, puis un autre avec la pointe en B, <b>sans changer l'écartement</b>. Les arcs se croisent en deux points : je les relie. La <b>bissectrice</b> d'un angle part du sommet et le partage en <b>deux angles égaux</b> : un angle de 80° donne deux angles de 40°. Le <b>cercle</b>, lui, est formé de tous les points à la même distance du <b>centre</b> : cette distance est le <b>rayon</b>. Le <b>diamètre</b> passe par le centre et vaut <b>deux rayons</b>.",
+   "savais": "Les trois médiatrices d'un triangle se coupent en un seul point : c'est le centre d'un cercle qui passe par les trois sommets.",
+   "etapes": [
+    "Trace un segment de 8 cm et sa médiatrice au compas. Vérifie le milieu à la règle et l'angle droit à l'équerre.",
+    "Découpe un angle en papier et plie-le bord contre bord : le pli est sa bissectrice. Montre-le à l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris un programme de construction, étape par étape, pour tracer le cercle qui passe par les trois sommets d'un triangle, niveau sixième.",
+   "conseil": "Un compas bien serré et un crayon taillé font la moitié du travail. L'adulte veille à la pointe, qui pique.",
+   "items": [
+    "La médiatrice d'un segment passe par son milieu.",
+    "La bissectrice partage un angle en deux angles égaux.",
+    "Le rayon vaut deux diamètres.",
+    "La médiatrice est parallèle au segment.",
+    "La bissectrice d'un angle de 80° donne deux angles de 40°."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "La médiatrice coupe un segment en son milieu, à angle droit. La bissectrice partage un angle en deux angles égaux.",
+   "type": "vraifaux",
+   "num": 470,
+   "image": "assets/images/maths/cours-470.webp"
+  },
+  {
+   "chap": 93,
+   "titre": "Le périmètre du cercle",
+   "pose": "eleve-marche",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Ma roue fait un tour complet : la trace au sol est un peu plus longue que 3 diamètres !",
+   "apprendre": "Découvrir le nombre pi et calculer la longueur d'un cercle avec son diamètre ou son rayon.",
+   "explication": "Fais rouler une roue sur le sol, juste <b>un tour</b> : la trace mesure le <b>périmètre</b> de la roue. Divise cette longueur par le <b>diamètre</b>. Petite assiette ou grande roue, tu trouves toujours un peu plus de 3 ! Ce nombre s'appelle <b>pi</b> et s'écrit <b>π</b>. Il vaut environ <b>3,14</b>, mais ses chiffres après la virgule ne s'arrêtent jamais. La formule : <b>périmètre = π × diamètre</b>. Pour un cercle de 10 cm de diamètre : 3,14 × 10 = 31,4, donc environ <b>31,4 cm</b>. Si je connais le <b>rayon</b>, je le double d'abord. Rayon 3 cm : le diamètre est 6 cm, et 3,14 × 6 = 18,84, donc environ <b>18,84 cm</b>. Si le diamètre <b>double</b>, le périmètre double aussi : ils sont proportionnels.",
+   "savais": "Le symbole π est une lettre grecque. C'est la première lettre du mot grec qui veut dire « périmètre ».",
+   "etapes": [
+    "Entoure une assiette avec une ficelle, mesure la ficelle, puis le diamètre de l'assiette.",
+    "Avec l'adulte, divise la première mesure par la seconde. Recommence avec un bol : tu dois trouver un peu plus de 3.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte à un élève de sixième comment on peut découvrir le nombre pi avec une ficelle et trois objets ronds, puis donne deux calculs de périmètre corrigés.",
+   "conseil": "Avec une ficelle, on trouve souvent entre 3 et 3,3 : c'est déjà une belle découverte. Parlez de la précision des mesures.",
+   "items": [
+    "Le nombre π vaut environ 3,14.",
+    "Périmètre du cercle = π × diamètre.",
+    "Un cercle de 10 cm de diamètre mesure environ 62,8 cm de tour.",
+    "Le diamètre est le double du rayon.",
+    "Le nombre π change selon la taille du cercle."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Quand une roue fait un tour, elle avance d'un peu plus de trois fois son diamètre. Ce nombre s'appelle pi.",
+   "type": "vraifaux",
+   "num": 471,
+   "image": "assets/images/maths/cours-471.webp"
+  },
+  {
+   "chap": 93,
+   "titre": "Aires et volumes",
+   "pose": "eleve-trophee",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Je remplis ma boîte de petits cubes de 1 cm : combien y en a-t-il ?",
+   "apprendre": "Calculer l'aire d'un rectangle et trouver le volume d'un pavé en centimètres cubes.",
+   "explication": "L'<b>aire</b> mesure une surface plate. Pour un rectangle : longueur × largeur. Un rectangle de 8 cm sur 5 cm a une aire de 8 × 5 = <b>40 cm²</b>. Le <b>volume</b> mesure la place occupée <b>dans l'espace</b>. Son unité est le <b>centimètre cube</b> : 1 cm³ est le volume d'un cube de 1 cm d'arête. Je remplis une boîte de 4 cm de long, 3 cm de large et 2 cm de haut. Sur le fond, je pose 4 × 3 = <b>12 cubes</b> : c'est une couche. Il y a <b>2 couches</b> : 12 × 2 = 24. Le volume est de <b>24 cm³</b>. Pour une forme bizarre faite de cubes, je les compte, sans oublier les <b>cubes cachés</b> derrière ! Retiens bien : une longueur s'écrit en cm, une aire en <b>cm²</b> et un volume en <b>cm³</b>.",
+   "savais": "Un cube de 10 cm d'arête contient 10 × 10 × 10 = 1 000 petits cubes de 1 cm³. On peut y verser exactement 1 litre d'eau.",
+   "etapes": [
+    "Construis avec des cubes tous pareils un pavé de 4 sur 3 sur 2. Compte par couches, puis démonte pour vérifier.",
+    "Avec l'adulte, mesure une petite boîte en centimètres entiers et calcule combien de cubes de 1 cm³ elle contient.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi deux problèmes d'aire et deux problèmes de volume avec des cubes, niveau sixième, avec les solutions et la bonne unité à chaque fois.",
+   "conseil": "Laissez l'enfant compter par couches avant toute formule. Des sucres en morceaux ou des cubes en bois font très bien l'affaire.",
+   "items": [
+    "Un rectangle de 8 cm sur 5 cm a une aire de 40 cm².",
+    "Un volume s'exprime en cm².",
+    "Un pavé de 4 cm sur 3 cm sur 2 cm a un volume de 24 cm³.",
+    "Dans un assemblage de cubes, il faut penser aux cubes cachés.",
+    "Un volume mesure une surface plate."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "L'aire mesure une surface plate, en centimètres carrés. Le volume mesure une place dans l'espace, en centimètres cubes.",
+   "type": "vraifaux",
+   "num": 472,
+   "image": "assets/images/maths/cours-472.webp"
+  },
+  {
+   "chap": 93,
+   "titre": "Je mène une enquête",
+   "pose": "eleve-livre",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Mon carnet, mon crayon et une bonne question : mon enquête peut commencer !",
+   "apprendre": "Mener une petite enquête : poser une question, noter les réponses, les ranger et conclure.",
+   "explication": "Une <b>enquête</b> suit quatre temps. 1. Je choisis une <b>question claire</b>, avec des réponses simples : « Comment viens-tu à l'école ? ». 2. Je <b>recueille</b> les réponses. Je trace un <b>bâton</b> par réponse, par paquets de 5 pour compter vite. Je ne note pas les noms : une bonne enquête respecte la vie privée. 3. Je <b>range</b> les nombres dans un tableau : à pied 11, à vélo 6, en bus 5, en voiture 3. Total : 11 + 6 + 5 + 3 = <b>25 élèves</b>. 4. Je <b>présente</b> un graphique avec un titre, puis je <b>conclus</b> : à pied, c'est la réponse la plus fréquente, avec 11 sur 25, soit 44 %. Attention à ne pas aller trop loin ! Mon résultat parle de <b>ces 25 élèves</b>, pas de tous les enfants du pays.",
+   "savais": "En France, l'Insee mène de grandes enquêtes, dont le recensement, qui sert à compter les habitants.",
+   "etapes": [
+    "Choisis une question avec 4 réponses possibles et interroge ta famille et des amis. Trace un bâton par réponse, sans écrire les noms.",
+    "Range les résultats dans un tableau, dessine le graphique et présente ta conclusion à l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide-moi à préparer une enquête sur les livres préférés de ma classe : une question claire, les réponses proposées et un tableau à remplir, niveau sixième.",
+   "conseil": "Avant de commencer, testez la question sur une personne : si elle hésite, c'est que la question n'est pas assez claire.",
+   "items": [
+    "Une bonne question d'enquête est claire.",
+    "Il faut écrire le nom de chaque personne qui répond.",
+    "Avec 11, 6, 5 et 3 réponses, on a interrogé 25 élèves.",
+    "Si 11 élèves sur 25 viennent à pied, c'est 44 %.",
+    "L'avis de 25 élèves suffit pour connaître celui de tout le pays."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Pour mener une enquête, je pose une question claire, je note les réponses, je les range, puis je conclus.",
+   "type": "vraifaux",
+   "num": 473,
+   "image": "assets/images/maths/cours-473.webp"
+  },
+  {
+   "chap": 93,
+   "titre": "La probabilité, un nombre entre 0 et 1",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Deux secteurs jaunes sur huit : ma chance est d'un quart, ou 0,25 !",
+   "apprendre": "Écrire une probabilité sous forme de fraction, de nombre décimal ou de pourcentage.",
+   "explication": "Une roue a <b>8 secteurs égaux</b>, dont 2 jaunes. J'ai 2 chances sur 8 de tomber sur du jaune. En sixième, on écrit cette chance avec <b>un seul nombre</b> : la <b>probabilité</b>. C'est 2/8, ou <b>1/4</b>. En nombre décimal, c'est <b>0,25</b>. En pourcentage, c'est <b>25 %</b>. Une probabilité est toujours <b>entre 0 et 1</b>. Si elle vaut <b>0</b>, l'évènement est impossible. Si elle vaut <b>1</b>, il est certain. Plus elle est proche de 1, plus l'évènement a de chances d'arriver. Ne pas tomber sur du jaune : 6 secteurs sur 8, donc 6/8 = <b>0,75</b>. Et 0,25 + 0,75 = 1. Si je tourne la roue 100 fois, j'aurai <b>à peu près</b> 25 fois du jaune, rarement 25 tout juste : c'est le hasard !",
+   "savais": "Quand la météo annonce 20 % de risque de pluie, elle donne une probabilité : la pluie est peu probable, mais pas impossible.",
+   "etapes": [
+    "Fabrique une roue de 8 secteurs avec un disque en carton, une attache parisienne et un trombone comme aiguille.",
+    "Tourne-la 40 fois avec l'adulte et note les couleurs. Compare avec la probabilité que tu as calculée.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose quatre situations de hasard et donne la probabilité de chacune en fraction, en nombre décimal et en pourcentage, niveau sixième.",
+   "conseil": "Insistez sur « à peu près » : une probabilité ne prédit pas le prochain tirage, elle décrit ce qui se passe sur un grand nombre d'essais.",
+   "items": [
+    "Une probabilité est toujours entre 0 et 1.",
+    "Avec 2 secteurs jaunes sur 8, la probabilité du jaune est 0,25.",
+    "Une probabilité de 0 veut dire que c'est certain.",
+    "1/4, 0,25 et 25 % sont trois écritures du même nombre.",
+    "En 100 tours, on obtient toujours exactement 25 fois du jaune."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Une probabilité est un nombre entre zéro et un. Zéro, c'est impossible. Un, c'est certain.",
+   "type": "vraifaux",
+   "num": 474,
+   "image": "assets/images/maths/cours-474.webp"
+  },
+  {
+   "chap": 93,
+   "titre": "Lettres et égalités : premiers pas d'algèbre",
+   "pose": "eleve-tablette",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Deux boîtes x et 3 billes pèsent autant que 11 billes : que cache chaque boîte ?",
+   "apprendre": "Désigner un nombre inconnu par une lettre et le trouver en raisonnant sur une balance.",
+   "explication": "En maths, une <b>lettre</b> peut remplacer un nombre qu'on ne connaît pas encore. Souvent, on choisit <b>x</b>. Sur une balance en équilibre, il y a à gauche deux boîtes pareilles et 3 billes, à droite 11 billes. J'écris : <b>x + x + 3 = 11</b>. J'enlève 3 billes de chaque côté : x + x = 8. Deux boîtes valent 8, donc une boîte vaut la moitié : <b>x = 4</b>. Je vérifie : 4 + 4 + 3 = 11, c'est juste ! Une même lettre vaut <b>toujours le même nombre</b> dans un problème. Une lettre sert aussi dans les <b>formules</b>. Le périmètre d'un carré de côté c, c'est <b>4 × c</b>. Si c vaut 5 cm, je remplace la lettre : 4 × 5 = <b>20 cm</b>. Une seule formule marche pour <b>tous</b> les carrés !",
+   "savais": "Le mot « algèbre » vient de l'arabe « al-jabr », qui figure dans le titre d'un livre du savant al-Khwârizmî, au IXe siècle.",
+   "etapes": [
+    "Mets le même nombre de jetons dans deux enveloppes, ajoute 5 jetons à côté et dis le total. L'adulte doit trouver x.",
+    "Échangez les rôles : écris l'égalité avec x, enlève les jetons seuls, puis partage en deux.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente trois énigmes de balance avec des boîtes x, du plus facile au plus difficile, niveau sixième, avec la solution expliquée sans mots compliqués.",
+   "conseil": "Ne parlez pas tout de suite d'équation. L'image de la balance suffit : on fait la même chose des deux côtés, et elle reste droite.",
+   "items": [
+    "Dans x + x + 3 = 11, x vaut 4.",
+    "Dans x + 7 = 20, x vaut 27.",
+    "Dans un même problème, la lettre x vaut toujours le même nombre.",
+    "Si c = 5, alors 4 × c = 20.",
+    "La lettre x cache toujours le nombre 10."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Une lettre peut remplacer un nombre inconnu. Si deux boîtes pareilles valent huit, alors une boîte vaut quatre.",
+   "type": "vraifaux",
+   "num": 475,
+   "image": "assets/images/maths/cours-475.webp"
+  },
+  {
+   "chap": 93,
+   "titre": "Je programme avec des blocs",
+   "pose": "eleve-tablette",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "J'emboîte mes blocs : répéter 4 fois, avancer, tourner. Et voilà un carré !",
+   "apprendre": "Lire et écrire un programme avec une séquence, une répétition, une entrée et une sortie.",
+   "explication": "Un programme est fait d'<b>instructions</b> : « avancer de 5 cm », « tourner à droite de 90° ». Placées les unes sous les autres, elles forment une <b>séquence</b>, lue de haut en bas. Pour tracer un carré, je pourrais écrire 4 fois « avancer, tourner ». Mais j'utilise plutôt un bloc de <b>répétition</b> : « <b>répéter 4 fois</b> [avancer de 5 cm, tourner de 90°] ». Le crayon fait 4 × 5 = 20 cm et 4 × 90 = 360°, un tour complet ! Un programme peut aussi demander une information : c'est une <b>entrée</b>. Ce qu'il montre à la fin est une <b>sortie</b>. Exemple : « demander un nombre ; le multiplier par 2 ; ajouter 3 ; afficher le résultat ». Avec l'entrée <b>5</b>, le calcul est 5 × 2 + 3, et la sortie est <b>13</b>.",
+   "savais": "Pour un triangle équilatéral, on répète 3 fois, mais on tourne de 120° à chaque coin, car 3 × 120 = 360.",
+   "etapes": [
+    "Écris chaque instruction sur un papier de couleur et assemble le programme du carré. Trace ce qu'il demande à la règle et à l'équerre.",
+    "Joue l'ordinateur : l'adulte donne une entrée, tu multiplies par 2, tu ajoutes 3 et tu dis la sortie.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris en français, avec des blocs, un programme qui trace un rectangle de 6 cm sur 3 cm avec une répétition, puis explique chaque ligne, niveau sixième.",
+   "conseil": "On peut apprendre à programmer sans écran : des papiers, un crayon et quelqu'un qui obéit à la lettre suffisent.",
+   "items": [
+    "Un bloc « répéter » évite d'écrire plusieurs fois la même chose.",
+    "L'information donnée au programme s'appelle une sortie.",
+    "Avec l'entrée 5, « multiplier par 2, puis ajouter 3 » donne 13.",
+    "Pour tracer un carré, on répète 3 fois « avancer, tourner de 90° ».",
+    "Une séquence est une suite d'instructions lues dans l'ordre."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un programme lit ses instructions dans l'ordre. Le bloc répéter évite d'écrire plusieurs fois la même chose.",
+   "type": "vraifaux",
+   "num": 476,
+   "image": "assets/images/maths/cours-476.webp"
+  }
+ ],
+ "reponses": {
+  "440": "Voici cinq devinettes sur les amis de 10.\n\n1. J'ai 8 œufs dans ma boîte de 10. Combien d'œufs manque-t-il ?\n2. Je suis l'ami de 6. Ensemble, nous faisons 10. Qui suis-je ?\n3. Le lapin a 9 carottes. Il en veut 10. Combien doit-il en cueillir ?\n4. Nous sommes deux nombres pareils et nous faisons 10 ensemble. Qui sommes-nous ?\n5. Sur mes 10 doigts, 3 sont levés. Combien de doigts sont pliés ?\n\nLes réponses :\n1. Il manque 2 œufs, car 8 + 2 = 10.\n2. Je suis 4, car 6 + 4 = 10.\n3. Une seule carotte, car 9 + 1 = 10.\n4. Nous sommes 5 et 5, car 5 + 5 = 10.\n5. Il y a 7 doigts pliés, car 3 + 7 = 10.\n\nBravo ! Tu peux maintenant inventer ta propre devinette. Choisis un nombre plus petit que 10 et cherche son ami.",
+  "441": "Croco le gourmand\n\nCroco est un petit crocodile très gourmand. Son plat préféré, ce sont les myrtilles. Et il veut toujours le plus gros tas !\n\nLundi, il trouve deux paniers. Dans le premier, il y a 34 myrtilles. Dans le second, il y en a 43. Croco regarde les dizaines : 3 dizaines, puis 4 dizaines. Il ouvre la bouche vers 43, car 43 est plus grand que 34.\n\nMardi, il voit un panier de 58 myrtilles et un panier de 51. Aïe, les dizaines sont pareilles ! Croco regarde alors les unités : 8, c'est plus que 1. Il ouvre la bouche vers 58.\n\nMercredi, il y a 9 grosses myrtilles et 20 toutes petites. « Les 9 sont plus grosses ! » dit la grenouille. « Oui, mais 20 est le plus grand nombre », répond Croco.\n\nÀ toi de jouer : jeudi, Croco voit 76 myrtilles et 67 myrtilles. De quel côté ouvre-t-il la bouche ?\n\nRéponse : vers 76, car 7 dizaines, c'est plus que 6 dizaines. On écrit 76 > 67. Dans l'autre sens, on écrit 67 < 76.",
+  "442": "La chasse au trésor de la coccinelle\n\nDessine une grille de 4 cases sur 4. En bas, écris les lettres A, B, C et D. Sur le côté, écris les numéros 1, 2, 3 et 4, en partant du bas.\n\nLe départ : pose un bouton sur la case A1.\n\nLes indices :\n1. Avance de 3 cases vers la droite. Tu trouves une feuille.\n2. Monte de 2 cases. Tu trouves un caillou brillant.\n3. Avance d'une case vers la gauche. Tu trouves une plume.\n4. Monte d'une case. Tu trouves le trésor !\n\nDans quelle case est le trésor ? Cherche avant de lire la solution.\n\nLa solution : de A1, on va en D1. On monte en D3. On va à gauche en C3. On monte en C4. Le trésor est donc en C4 !\n\nPour continuer, cache un trésor à ton tour. Choisis une case en secret, puis donne des indices à l'adulte.",
+  "443": "Le tableau des animaux de la mare\n\nCanards : 5\nGrenouilles : 8\nLibellules : 2\nPoissons : 7\n\nVoici trois questions :\n1. Quel animal est le plus nombreux ?\n2. Combien y a-t-il de canards et de libellules ensemble ?\n3. Combien y a-t-il de poissons de plus que de canards ?\n\nPrends ton temps. Tu peux dessiner un petit rond pour chaque animal.\n\nLes réponses :\n1. Ce sont les grenouilles : il y en a 8, c'est le plus grand nombre.\n2. Il y en a 7, car 5 + 2 = 7.\n3. Il y a 2 poissons de plus, car 7 - 5 = 2.\n\nPour aller plus loin, dessine le diagramme : une case coloriée pour chaque animal. La colonne des grenouilles aura 8 cases, et celle des libellules seulement 2.",
+  "444": "La comptine de la table de 5\n\nUne fois 5, ça fait 5,\nJe me lève et je me rince.\nDeux fois 5, ça fait 10,\nJe mange un bon pain d'épices.\nTrois fois 5, ça fait 15,\nJe saute comme un petit prince.\nQuatre fois 5, ça fait 20,\nJe cueille un brin de romarin.\nCinq fois 5, 25,\nJe recompte sur mes cinq doigts, sans que rien ne me coince.\nSix fois 5, ça fait 30,\nJe descends la grande pente.\nSept fois 5, 35,\nHuit fois 5, ça fait 40,\nLa table est presque finie, je chante !\nNeuf fois 5, 45,\nDix fois 5, 50, et je me repose, contente !\n\nL'astuce à retenir : les résultats finissent par 5, puis par 0, puis par 5, puis par 0, jusqu'au bout.\n\nRécite la comptine en montrant un doigt de plus à chaque ligne. Demande ensuite à quelqu'un de t'interroger dans le désordre.",
+  "445": "Problème 1 : on cherche le tout\nLe hérisson ramasse 24 pommes le matin et 15 pommes l'après-midi. Combien de pommes ramasse-t-il dans la journée ?\n\nLe schéma : deux petites barres, 24 et 15. Une grande barre avec un point d'interrogation.\nLe calcul : 24 + 15 = 39.\nLa réponse : il ramasse 39 pommes dans la journée.\n\nProblème 2 : on cherche une partie\nDans un bus, il y a 46 personnes. 32 personnes sont assises, les autres sont debout. Combien de personnes sont debout ?\n\nLe schéma : une grande barre, 46. Deux petites barres, 32 et un point d'interrogation.\nLe calcul : 46 - 32 = 14.\nLa réponse : 14 personnes sont debout.\n\nPour vérifier, on additionne les deux parties : 32 + 14 = 46. On retrouve bien le tout !\n\nÀ toi maintenant : dessine les barres avant de calculer. Demande-toi toujours si tu cherches le tout ou une partie.",
+  "446": "Voici dix calculs à faire de tête. Cache les réponses !\n\n1. 25 + 9\n2. 25 + 11\n3. 47 + 9\n4. 47 + 11\n5. 62 + 9\n6. 58 + 11\n7. 76 + 9\n8. 83 + 11\n9. 36 + 9\n10. 69 + 11\n\nLes réponses, avec le saut de 10 :\n1. 35 - 1 = 34\n2. 35 + 1 = 36\n3. 57 - 1 = 56\n4. 57 + 1 = 58\n5. 72 - 1 = 71\n6. 68 + 1 = 69\n7. 86 - 1 = 85\n8. 93 + 1 = 94\n9. 46 - 1 = 45\n10. 79 + 1 = 80\n\nRegarde les calculs 1 et 2 : entre + 9 et + 11, il y a toujours 2 de différence. C'est normal, car 11 - 9 = 2. Tu peux t'en servir pour vérifier !\n\nCompte tes bonnes réponses, puis recommence demain. Tu iras plus vite, sans même y penser.",
+  "447": "Trace une grille de 5 cases sur 5. Pose ton jouet dans la case tout en bas à gauche : c'est toujours le départ.\n\nCode 1, facile\n→ → ↑\nOù arrives-tu ?\n\nCode 2, moyen\n↑ ↑ → → → ↓\nOù arrives-tu ?\n\nCode 3, difficile\n→ ↑ → ↑ → ↑ ← ↑\nOù arrives-tu ?\n\nLes solutions, en comptant les cases à partir du départ :\n1. Tu es 2 cases à droite et 1 case plus haut.\n2. Tu montes de 2, tu vas 3 cases à droite, puis tu descends de 1. Tu es 3 cases à droite et 1 case plus haut.\n3. Tu vas 3 fois à droite et 1 fois à gauche : cela fait 2 cases à droite. Tu montes 4 fois : tu es tout en haut de la grille.\n\nAs-tu remarqué ? Dans le code 3, un pas à gauche annule un pas à droite.\n\nÀ toi de jouer : écris un code plus court pour arriver au même endroit que le code 3.",
+  "448": "Voici tes dix paliers, avec une astuce pour chacun.\n\n1. 6 × 6 = 36 : six fois six, trente-six, ça rime !\n2. 6 × 7 = 42 : pars de 5 × 7 = 35 et ajoute 7.\n3. 6 × 8 = 48 : six fois huit, quarante-huit, ça rime aussi.\n4. 6 × 9 = 54 : 60 - 6.\n5. 7 × 7 = 49 : juste un de moins que 50.\n6. 7 × 8 = 56 : compte 5, 6, 7, 8.\n7. 7 × 9 = 63 : 70 - 7.\n8. 8 × 8 = 64 : le double de 4 × 8 = 32.\n9. 8 × 9 = 72 : 80 - 8.\n10. 9 × 9 = 81 : 90 - 9.\n\nMon conseil : apprends deux paliers par jour. En cinq jours, tu arrives au sommet !\n\nCommence chaque séance par les paliers d'hier. Demande à quelqu'un de t'interroger dans le désordre, et aussi à l'envers : si je dis 56, tu réponds 7 × 8.",
+  "449": "Le problème\nLe blaireau prépare un goûter. Il remplit 5 paniers avec 8 noix dans chaque panier. Il avait 50 noix au départ. Combien de noix lui reste-t-il ?\n\nL'indice pour la première marche\nTu ne sais pas encore combien de noix il a mises dans les paniers. Commence par là !\n\nLa solution\nMarche 1 : je cherche le nombre de noix dans les paniers.\n5 × 8 = 40. Il a rangé 40 noix.\nMarche 2 : je cherche ce qui reste.\n50 - 40 = 10. Il lui reste 10 noix.\n\nLa vérification\n40 noix rangées et 10 noix restantes, cela fait bien 50 noix : 40 + 10 = 50.\n\nÀ toi ! Change un nombre de l'histoire, par exemple 4 paniers au lieu de 5, et recommence. Tu dois trouver 18 noix restantes, car 4 × 8 = 32 et 50 - 32 = 18.",
+  "450": "La pizza en 6 parts\n\nImagine une pizza coupée en 6 parts égales. Une part, c'est un sixième : 1/6.\n\nLe lapin mange 2 parts : 2/6 de la pizza.\nL'écureuil mange 3 parts : 3/6 de la pizza.\nEnsemble, ils ont mangé 2/6 + 3/6 = 5/6.\n\nOn ajoute les nombres du haut, 2 + 3 = 5, car on compte les parts. Le nombre du bas reste 6, car la pizza est toujours coupée en 6.\n\nTrois exercices\n1. 1/6 + 4/6\n2. 2/5 + 1/5\n3. 6/8 - 2/8\n\nLes réponses\n1. 5/6, car 1 + 4 = 5.\n2. 3/5, car 2 + 1 = 3.\n3. 4/8, car 6 - 2 = 4. C'est aussi la moitié !\n\nEt pour le reste de la pizza ? Il manque 1/6 pour faire 6/6, c'est-à-dire la pizza entière. Il reste donc une part pour toi !",
+  "451": "Voici quatre questions. Lis bien les petits mots !\n\n1. Le lapin a 8 carottes. Le blaireau en a 4 fois plus. Combien en a le blaireau ?\n2. Le lapin a 8 carottes. Le hérisson en a 4 de plus. Combien en a le hérisson ?\n3. La grenouille a 20 nénuphars. Le canard en a 5 fois moins. Combien en a le canard ?\n4. La grenouille a 20 nénuphars. Le héron en a 5 de moins. Combien en a le héron ?\n\nLes réponses\n1. 4 × 8 = 32. Le blaireau a 32 carottes.\n2. 8 + 4 = 12. Le hérisson a 12 carottes.\n3. 20 ÷ 5 = 4. Le canard a 4 nénuphars.\n4. 20 - 5 = 15. Le héron a 15 nénuphars.\n\nÀ retenir : quand tu vois « fois », tu multiplies ou tu divises. Quand tu vois « de plus » ou « de moins », tu ajoutes ou tu enlèves. Et avant de calculer, demande-toi toujours : qui en a le plus ?",
+  "452": "Énigme 1 : je pense à un nombre. J'ajoute 25 et j'obtiens 60. Quel est ce nombre ?\nOn écrit ? + 25 = 60. L'inverse d'ajouter, c'est enlever : 60 - 25 = 35.\nVérification : 35 + 25 = 60.\n\nÉnigme 2 : je pense à un nombre. J'enlève 12 et j'obtiens 30.\nOn écrit ? - 12 = 30. Je rends les 12 : 30 + 12 = 42.\nVérification : 42 - 12 = 30.\n\nÉnigme 3 : je pense à un nombre. Je le multiplie par 8 et j'obtiens 72.\nOn écrit ? × 8 = 72. L'inverse de multiplier, c'est diviser : 72 ÷ 8 = 9.\nVérification : 9 × 8 = 72.\n\nÉnigme 4 : je pense à un nombre. Je le partage en 5 et j'obtiens 6.\nOn écrit ? ÷ 5 = 6. L'inverse de diviser, c'est multiplier : 6 × 5 = 30.\nVérification : 30 ÷ 5 = 6.\n\nÀ toi d'inventer la cinquième ! Choisis un nombre en secret, fais une opération, et donne seulement le résultat.",
+  "453": "Le motif des triangles\n\nOn colle des triangles les uns à côté des autres, en ligne. Deux triangles voisins partagent un côté.\n\nÉtape 1 : un triangle. Il faut 3 bâtonnets.\nÉtape 2 : deux triangles. Il faut 5 bâtonnets.\nÉtape 3 : trois triangles. Il faut 7 bâtonnets.\n\nLa question : combien faut-il de bâtonnets à l'étape 10 ?\n\nCherche la règle avant de lire la suite.\n\nLa solution\nÀ chaque étape, on ajoute 2 bâtonnets, car un côté est déjà posé. On peut voir le motif ainsi : 1 bâtonnet de départ, puis 2 bâtonnets par triangle.\n\nÉtape 3 : 1 + 3 × 2 = 7. C'est bien ce qu'on avait trouvé !\nÉtape 10 : 1 + 10 × 2 = 21.\n\nIl faut donc 21 bâtonnets.\n\nPour vérifier, écris la suite en ajoutant 2 : 3, 5, 7, 9, 11, 13, 15, 17, 19, 21. Le dixième nombre est bien 21.",
+  "454": "Problème 1 : trouver la durée\nUn train part à 8 h 40 et arrive à 10 h 15. Combien de temps dure le voyage ?\nDe 8 h 40 à 9 h : 20 minutes. De 9 h à 10 h : 1 heure. De 10 h à 10 h 15 : 15 minutes.\n20 + 15 = 35. Le voyage dure 1 h 35.\n\nProblème 2 : trouver l'heure d'arrivée\nUn train part à 13 h 25 et roule 50 minutes. À quelle heure arrive-t-il ?\nDe 13 h 25 à 14 h : 35 minutes. Il reste 50 - 35 = 15 minutes.\nIl arrive à 14 h 15.\n\nProblème 3 : trouver l'heure de départ\nUn train arrive à 17 h 05 après 45 minutes de voyage. À quelle heure est-il parti ?\nJe recule de 5 minutes : 17 h. Il reste 45 - 5 = 40 minutes à reculer.\nIl est parti à 16 h 20.\n\nVérifie toujours en repartant du début : 16 h 20, plus 40 minutes, cela fait 17 h, plus 5 minutes, 17 h 05. C'est juste !",
+  "455": "Les crêpes du goûter\n\nVoici une recette pour 4 personnes : 250 g de farine, 3 œufs et 50 cL de lait.\n\nPour 12 personnes\n12, c'est trois fois plus que 4. Je multiplie donc chaque quantité par 3.\nFarine : 3 × 250 = 750 g.\nŒufs : 3 × 3 = 9 œufs.\nLait : 3 × 50 = 150 cL, c'est-à-dire 1 litre et demi.\n\nPour 2 personnes\n2, c'est la moitié de 4. Je prends la moitié de tout.\nFarine : 125 g.\nLait : 25 cL.\nŒufs : la moitié de 3, c'est un œuf et demi. Dans la vraie vie, on bat 3 œufs et on en garde la moitié, ou bien on met un petit œuf de plus !\n\nAttention, tout ne change pas de la même façon : une crêpe reste le même temps dans la poêle, qu'on soit 2 ou 12 à table.\n\nÀ toi : combien faut-il de farine pour 8 personnes ? C'est le double : 2 × 250 = 500 g.",
+  "456": "Cinq comparaisons à pièges. Trouve chaque fois le plus grand nombre !\n\n1. 3,5 et 3,125\n2. 0,08 et 0,075\n3. 1,209 et 1,29\n4. 4,6 et 4,600\n5. 7,01 et 7,009\n\nLes réponses\n\n1. 3,5 est le plus grand. J'écris 3,500 : 500 millièmes, c'est plus que 125 millièmes.\n2. 0,08 est le plus grand. J'écris 0,080 : 80 millièmes, c'est plus que 75 millièmes.\n3. 1,29 est le plus grand. J'écris 1,290 : 290 millièmes, c'est plus que 209 millièmes.\n4. Ils sont égaux ! Les zéros à la fin, après la virgule, ne changent rien.\n5. 7,01 est le plus grand. J'écris 7,010 : 10 millièmes, c'est plus que 9 millièmes.\n\nLa leçon à retenir : le nombre qui a le plus de chiffres n'est pas toujours le plus grand. Écris autant de chiffres après la virgule dans les deux nombres, puis compare.",
+  "457": "Les fruits préférés de 20 enfants\n\nImagine un disque coupé en parts de couleur.\nLa moitié du disque est rouge : les fraises.\nUn quart du disque est jaune : les bananes.\nLe dernier quart est orange : les abricots.\n\nLes questions\n1. Quel est le fruit préféré du plus grand nombre d'enfants ?\n2. Combien d'enfants préfèrent les bananes ?\n3. Combien d'enfants de plus ont choisi les fraises plutôt que les abricots ?\n\nLes réponses\n1. Ce sont les fraises, car leur part est la plus grande.\n2. Un quart de 20, c'est 20 ÷ 4 = 5. Cinq enfants préfèrent les bananes.\n3. La moitié de 20, c'est 10 : dix enfants ont choisi les fraises. Un quart, c'est 5 : cinq enfants ont choisi les abricots. 10 - 5 = 5. Il y a 5 enfants de plus.\n\nLa vérification : 10 + 5 + 5 = 20. On retrouve bien tous les enfants.\n\nÀ toi : si le même disque montrait 40 enfants, combien aimeraient les fraises ? La moitié de 40, c'est 20 !",
+  "458": "Jeu 1 : le petit nombre\nLance un dé. Tu gagnes si tu fais 1.\nUn seul résultat fait gagner, sur 6 possibles. Tu as 1 chance sur 6.\n\nJeu 2 : le nombre pair\nLance un dé. Tu gagnes si tu fais 2, 4 ou 6.\nTrois résultats font gagner. Tu as 3 chances sur 6. C'est la moitié des résultats, donc autant de chances de gagner que de perdre.\n\nJeu 3 : le jeton vert\nMets dans un sac 4 jetons verts, 3 jaunes et 3 rouges. Tire un jeton sans regarder. Tu gagnes s'il est vert.\nIl y a 4 + 3 + 3 = 10 jetons en tout. Tu as 4 chances sur 10.\n\nQuel jeu choisir ?\nLe meilleur est le jeu 2, car tu gagnes une fois sur deux en moyenne. Le jeu 1 est le plus difficile.\n\nAttention : même au jeu 2, tu peux perdre plusieurs fois de suite. Le dé ne se souvient pas des lancers d'avant. Joue pour t'amuser, avec des jetons, jamais avec de l'argent !",
+  "459": "Convertir en secondes\n1. 2 min 20 s : 2 × 60 + 20 = 140 secondes.\n2. 5 min 5 s : 5 × 60 + 5 = 305 secondes.\n\nConvertir en minutes et secondes\n3. 90 secondes : 90 = 1 × 60 + 30, donc 1 min 30 s.\n4. 200 secondes : 200 = 3 × 60 + 20, donc 3 min 20 s.\n\nAdditionner des durées\n5. 3 min 25 s + 2 min 10 s : 5 minutes et 35 secondes, donc 5 min 35 s.\n6. 4 min 50 s + 1 min 25 s : 5 minutes et 75 secondes. Or 75 = 60 + 15. Le total est 6 min 15 s.\n\nL'astuce : quand tu trouves 60 secondes ou plus, échange 60 secondes contre 1 minute. C'est comme échanger 10 unités contre une dizaine, mais avec 60 !\n\nPour t'entraîner, cache les réponses et refais les calculs. Ensuite, chronomètre deux actions de ta journée, comme mettre tes chaussures et te laver les mains, et additionne les deux durées.",
+  "460": "Tracer un trapèze rectangle sur papier quadrillé\n\n1. Trace un segment horizontal AB de 8 carreaux.\n2. À partir de A, trace vers le haut un segment AD de 4 carreaux, en suivant les lignes.\n3. À partir de D, trace vers la droite un segment DC de 5 carreaux.\n4. Relie C et B avec la règle.\n\nTu obtiens le trapèze ABCD. Les côtés AB et DC sont parallèles : ce sont les bases. Il y a un angle droit en A et un autre en D.\n\nTrois devinettes\n1. J'ai 5 côtés et 5 sommets. Qui suis-je ?\n2. J'ai 4 côtés et seulement deux de mes côtés sont parallèles. Qui suis-je ?\n3. J'ai un côté de plus que le pentagone. Qui suis-je ?\n\nLes réponses\n1. Un pentagone.\n2. Un trapèze.\n3. Un hexagone, car 5 + 1 = 6.\n\nPour vérifier ton trapèze, prends ton équerre : les deux angles du côté gauche doivent être bien droits.",
+  "461": "Cinq grands nombres à lire et à arrondir au milliard\n\n1. 4 210 000 000\n2. 6 750 300 000\n3. 12 080 000 000\n4. 999 000 000\n5. 1 500 000 000\n\nLes réponses\n\n1. Quatre milliards deux cent dix millions. Le chiffre des centaines de millions est 2 : on arrondit à 4 milliards.\n2. Six milliards sept cent cinquante millions trois cent mille. Le chiffre est 7 : on arrondit à 7 milliards.\n3. Douze milliards quatre-vingts millions. Le chiffre est 0 : on arrondit à 12 milliards.\n4. Neuf cent quatre-vingt-dix-neuf millions. Le chiffre est 9 : on arrondit à 1 milliard. Il ne manque qu'un million !\n5. Un milliard cinq cents millions. Le chiffre est 5 : par convention, on passe au suivant, 2 milliards.\n\nL'astuce : cache d'abord tout ce qui suit la classe des milliards, puis regarde seulement le premier chiffre caché. C'est lui qui décide.",
+  "462": "Trois pizzas pour quatre amis\n\nQuatre amis ont 3 pizzas. Il n'y a pas assez de pizzas pour en donner une entière à chacun ! Alors ils coupent chaque pizza en 4 parts égales. Chaque part est un quart.\n\nChaque ami prend un quart de la première pizza, un quart de la deuxième et un quart de la troisième. Il a donc 3 quarts : 3/4 de pizza.\n\nPartager 3 pizzas entre 4 personnes, c'est faire 3 ÷ 4. Donc 3 ÷ 4 = 3/4.\n\nOn vérifie : 4 amis qui ont chacun 3/4, cela fait 12 quarts. Et 12 quarts, ce sont bien 3 pizzas entières.\n\nTrois exemples de quotients\n1. 8/2 = 4 : c'est un nombre entier.\n2. 7/2 = 3,5 : c'est un nombre décimal.\n3. 2/3 : la division donne 0,666… sans fin. On garde la fraction, car elle est exacte.\n\nÀ retenir : le nombre du haut est ce qu'on partage, le nombre du bas dit en combien on partage.",
+  "463": "Quatre multiplications avec leur ordre de grandeur\n\n1. 3,1 × 2,2\nOrdre de grandeur : 3 × 2 = 6. Calcul : 31 × 22 = 682. Ce sont des centièmes, donc 6,82. C'est proche de 6 : bravo !\n\n2. 0,6 × 0,7\nOrdre de grandeur : le résultat doit être plus petit que 0,7. Calcul : 6 × 7 = 42 centièmes, donc 0,42.\n\n3. 4,5 × 0,2\nOrdre de grandeur : un résultat plus petit que 4,5. Calcul : 45 × 2 = 90 centièmes, donc 0,90, c'est-à-dire 0,9.\n\n4. 1,25 × 0,4\nIci, des centièmes × des dixièmes donnent des millièmes. Calcul : 125 × 4 = 500 millièmes, donc 0,500, c'est-à-dire 0,5.\n\nLa méthode en trois temps\nD'abord, je cherche un ordre de grandeur. Ensuite, je multiplie sans m'occuper des virgules. Enfin, je place la virgule et je compare avec mon ordre de grandeur.",
+  "464": "Problème 1, avec un reste\n75 élèves partent en sortie. Chaque minibus transporte 8 élèves. Combien faut-il de minibus ?\n75 = 8 × 9 + 3. Neuf minibus sont pleins et il reste 3 élèves. Il faut donc 10 minibus.\n\nProblème 2, avec un reste\nAvec 47 fleurs, combien de bouquets de 5 fleurs peut-on faire ?\n47 = 5 × 9 + 2. On peut faire 9 bouquets, et il reste 2 fleurs.\n\nProblème 3, avec un résultat décimal\nUn ruban de 7 mètres est coupé en 2 morceaux égaux. Quelle est la longueur d'un morceau ?\n7 ÷ 2 = 3,5. Chaque morceau mesure 3,5 m.\n\nProblème 4, avec un résultat décimal\n5 cahiers identiques coûtent 12 €. Quel est le prix d'un cahier ?\n12 ÷ 5 = 2,4. Un cahier coûte 2,40 €.\n\nPour choisir, demande-toi si ce qui reste peut se couper. Un élève ou une fleur, non ! Un ruban ou des euros, oui.",
+  "465": "Six nombres à trier : 84, 135, 270, 121, 333 et 1 000\n\nLa correction\n\n84 : il finit par 4, donc il est divisible par 2. 8 + 4 = 12, donc il est divisible par 3, mais pas par 9.\n\n135 : il finit par 5, donc il est divisible par 5. 1 + 3 + 5 = 9, donc il est divisible par 3 et par 9.\n\n270 : il finit par 0, donc il est divisible par 2, 5 et 10. 2 + 7 + 0 = 9, donc il l'est aussi par 3 et par 9. Il va dans les cinq paniers !\n\n121 : il finit par 1. 1 + 2 + 1 = 4. Il ne va dans aucun panier.\n\n333 : il finit par 3. 3 + 3 + 3 = 9, donc il est divisible par 3 et par 9.\n\n1 000 : il finit par 0, donc il est divisible par 2, 5 et 10. 1 + 0 + 0 + 0 = 1, donc il ne l'est ni par 3 ni par 9.\n\nMon conseil : commence toujours par le dernier chiffre, c'est le plus rapide. Puis fais la somme.",
+  "466": "Quatre problèmes de soldes\n\n1. Un livre coûte 12 €. Il est soldé à moins 50 %. Quel est son nouveau prix ?\n2. Un ballon coûte 20 €. La remise est de 10 %. Combien paies-tu ?\n3. Une lampe coûte 36 €. La remise est de 25 %. Combien paies-tu ?\n4. Un jeu coûte 40 €. La remise est de 30 %. Combien paies-tu ?\n\nLes solutions\n\n1. 50 %, c'est la moitié : 12 ÷ 2 = 6. Le livre coûte 6 €.\n2. 10 %, c'est le dixième : 20 ÷ 10 = 2. La remise est de 2 €. 20 - 2 = 18. Tu paies 18 €.\n3. 25 %, c'est le quart : 36 ÷ 4 = 9. La remise est de 9 €. 36 - 9 = 27. Tu paies 27 €.\n4. 10 % de 40, c'est 4. Donc 30 %, c'est 3 × 4 = 12. 40 - 12 = 28. Tu paies 28 €.\n\nLe piège à éviter : ne confonds pas la remise et le prix à payer. La remise, c'est ce que tu économises. Relis toujours la question avant de répondre !",
+  "467": "Problème 1\n5 stylos identiques coûtent 8 €. Combien coûtent 7 stylos ?\nLigne des stylos : 5, puis 1, puis 7.\nLigne des prix en euros : 8, puis 1,60, puis 11,20.\nPour 1 stylo : 8 ÷ 5 = 1,60 €. Pour 7 stylos : 7 × 1,60 = 11,20 €.\n\nProblème 2\nUne voiture consomme 12 L d'essence pour 200 km. Combien consomme-t-elle pour 350 km, au même rythme ?\nPour 100 km : 12 ÷ 2 = 6 L. Pour 50 km : 6 ÷ 2 = 3 L.\n350 km, c'est 3 fois 100 km et une fois 50 km : 3 × 6 + 3 = 21 L.\nIci, passer par 100 km est plus simple que passer par 1 km !\n\nProblème 3\n6 pots de peinture couvrent 90 m². Quelle surface couvrent 4 pots ?\nPour 1 pot : 90 ÷ 6 = 15 m². Pour 4 pots : 4 × 15 = 60 m².\n\nÀ retenir : le retour à l'unité marche toujours, mais regarde d'abord les nombres. Parfois, un chemin plus court existe !",
+  "468": "Tracer un angle de 120°\n\n1. Trace une demi-droite avec ta règle. Appelle son origine A et place un point B dessus.\n2. Pose le centre du rapporteur exactement sur A.\n3. Aligne le zéro du rapporteur avec la demi-droite qui passe par B.\n4. Pars de ce zéro et suis la graduation : 10, 20, 30… jusqu'à 120. Fais une petite marque au crayon.\n5. Enlève le rapporteur et relie A à ta marque. Nomme le nouveau point C.\n\nTon angle mesure 120°. Contrôle avec tes yeux : il est obtus, plus ouvert qu'un angle droit.\n\nLes trois erreurs fréquentes\n1. Lire l'autre graduation : on trace alors 60° au lieu de 120°, car 180 - 120 = 60.\n2. Poser le bord du rapporteur sur le sommet, au lieu de son centre.\n3. Laisser le rapporteur glisser. Tiens-le bien avec deux doigts.\n\nPour t'entraîner, trace des angles de 40°, 90° et 150°, puis échange ta feuille avec quelqu'un pour vérifier.",
+  "469": "Énigme 1\nUn triangle a un angle de 80° et un angle de 45°. Combien mesure le troisième ?\n80 + 45 = 125, et 180 - 125 = 55. Il mesure 55°.\n\nÉnigme 2, un triangle rectangle\nUn de ses angles aigus mesure 35°. Combien mesure l'autre ?\nLes deux angles aigus font 90° ensemble : 90 - 35 = 55. Il mesure 55°.\n\nÉnigme 3, un triangle isocèle\nL'angle du sommet principal mesure 100°. Combien mesurent les deux autres ?\nIl reste 180 - 100 = 80. Ils sont égaux : 80 ÷ 2 = 40. Chacun mesure 40°.\n\nÉnigme 4, un piège\nQuelqu'un dit : « Mon triangle a des angles de 90°, 60° et 40°. » Est-ce possible ?\n90 + 60 + 40 = 190. Ce n'est pas 180, donc ce triangle n'existe pas !\n\nLa méthode : additionne les angles connus, puis enlève le total à 180. Pour vérifier, additionne les trois angles : tu dois retrouver 180.",
+  "470": "Le cercle qui passe par les trois sommets\n\n1. Trace un triangle ABC, avec des côtés d'environ 6 à 9 cm.\n2. Construis la médiatrice du segment AB. Ouvre ton compas à plus de la moitié de AB. Trace un arc avec la pointe en A, puis un arc avec la pointe en B, sans changer l'écartement. Relie les deux points où les arcs se croisent.\n3. Fais la même chose avec le segment BC.\n4. Les deux médiatrices se coupent. Appelle ce point O.\n5. Pose la pointe du compas en O et la mine sur A. Trace le cercle.\n\nSurprise : le cercle passe aussi par B et par C !\n\nPourquoi ? Le point O est sur la médiatrice de AB, donc il est à la même distance de A et de B. Il est aussi sur la médiatrice de BC, donc il est à la même distance de B et de C. Les trois distances sont égales : c'est le rayon.\n\nSi ton cercle rate un sommet de peu, recommence avec un crayon bien taillé.",
+  "471": "À la recherche de pi\n\nPrends une ficelle, une règle et trois objets ronds : un bol, une assiette et un couvercle.\n\nPour chaque objet, entoure le bord avec la ficelle, puis mesure-la : c'est le périmètre. Mesure ensuite le diamètre, en passant bien par le centre. Enfin, divise le périmètre par le diamètre.\n\nVoici un exemple possible : un bol de 12 cm de diamètre et une ficelle de 38 cm. 38 ÷ 12, c'est environ 3,17. Avec une ficelle, on n'est jamais parfaitement précis, mais on trouve toujours un nombre proche de 3,14 : c'est pi !\n\nDeux calculs corrigés\n\n1. Un cercle a un diamètre de 20 cm. Son périmètre est d'environ 3,14 × 20 = 62,8 cm.\n\n2. Une roue de vélo a un rayon de 30 cm. Son diamètre est 2 × 30 = 60 cm. En un tour, elle avance d'environ 3,14 × 60 = 188,4 cm, c'est-à-dire presque 1,9 mètre.\n\nÀ toi : combien avance cette roue en 10 tours ? Environ 1 884 cm, soit 18,84 m.",
+  "472": "Deux problèmes d'aire\n\n1. Une affiche rectangulaire mesure 60 cm sur 40 cm. Quelle est son aire ?\n60 × 40 = 2 400. Son aire est de 2 400 cm².\n\n2. Un carré a 9 cm de côté. Quelle est son aire ?\n9 × 9 = 81. Son aire est de 81 cm².\n\nDeux problèmes de volume\n\n3. Une boîte mesure 5 cm de long, 4 cm de large et 3 cm de haut. Combien de cubes de 1 cm³ contient-elle ?\nUne couche : 5 × 4 = 20 cubes. Trois couches : 20 × 3 = 60. Son volume est de 60 cm³.\n\n4. On construit un escalier de trois marches avec des cubes de 1 cm³, sur une seule épaisseur. La première colonne a 1 cube, la deuxième 2, la troisième 3. Quel est son volume ?\n1 + 2 + 3 = 6. Son volume est de 6 cm³.\n\nL'astuce pour l'unité : si tu couvres une surface, écris cm². Si tu remplis un espace, écris cm³. Le petit chiffre t'aide à t'en souvenir.",
+  "473": "Ton enquête sur les livres préférés\n\nLa question\n« Parmi ces genres, lequel préfères-tu lire ? » Une seule réponse par personne.\n\nLes réponses proposées\nBande dessinée, roman d'aventure, livre documentaire, conte, autre.\nLa réponse « autre » est utile : tout le monde peut répondre.\n\nLe tableau à remplir\nPremière colonne : le genre. Deuxième colonne : les bâtons. Troisième colonne : le nombre.\nTrace un bâton par réponse et barre chaque groupe de 5.\n\nLes conseils\n1. Pose la question de la même façon à tout le monde.\n2. N'écris pas les noms, ce n'est pas utile.\n3. Vérifie à la fin : le total doit être égal au nombre de personnes interrogées.\n\nLa présentation\nDessine un diagramme en barres avec un titre. Puis écris deux phrases : « Le genre le plus choisi est… » et « J'ai interrogé… personnes ».\n\nMoi, je ne connais pas les goûts de ta classe : c'est toi qui vas les découvrir !",
+  "474": "Situation 1 : obtenir pile avec une pièce\nUne issue sur deux. Probabilité : 1/2, ou 0,5, ou 50 %.\n\nSituation 2 : tirer une bille verte\nDans un sac, il y a 3 billes vertes et 7 billes blanches, donc 10 billes. Probabilité : 3/10, ou 0,3, ou 30 %.\n\nSituation 3 : faire moins de 7 avec un dé à 6 faces\nC'est certain ! Probabilité : 6/6, ou 1, ou 100 %.\n\nSituation 4 : tomber sur le secteur rouge\nUne roue a 5 secteurs égaux, dont un seul rouge. Probabilité : 1/5, ou 0,2, ou 20 %.\n\nDe la moins probable à la plus probable : la roue (0,2), la bille verte (0,3), la pièce (0,5), le dé (1).\n\nEt si on faisait un 5 avec un dé ? La probabilité est 1/6. Son écriture décimale ne s'arrête pas : 0,1666… On garde donc la fraction, qui est exacte.\n\nPour comparer des chances, le nombre décimal ou le pourcentage sont très pratiques.",
+  "475": "Énigme 1, facile\nÀ gauche : une boîte x et 6 billes. À droite : 15 billes. On écrit x + 6 = 15.\nJ'enlève 6 billes de chaque côté : 15 - 6 = 9. Donc x = 9.\nVérification : 9 + 6 = 15.\n\nÉnigme 2, moyenne\nÀ gauche : trois boîtes x. À droite : 21 billes. On écrit x + x + x = 21.\nJe partage en trois : 21 ÷ 3 = 7. Donc x = 7.\nVérification : 7 + 7 + 7 = 21.\n\nÉnigme 3, difficile\nÀ gauche : trois boîtes x et 2 billes. À droite : une boîte x et 12 billes.\nJ'enlève une boîte de chaque côté : il reste deux boîtes et 2 billes à gauche, 12 billes à droite.\nJ'enlève 2 billes de chaque côté : deux boîtes valent 10 billes.\nDonc x = 5.\nVérification : à gauche, 5 + 5 + 5 + 2 = 17. À droite, 5 + 12 = 17. C'est juste !\n\nLe secret : fais toujours la même chose des deux côtés de la balance.",
+  "476": "Le programme du rectangle\n\nrépéter 2 fois :\n    avancer de 6 cm\n    tourner à droite de 90°\n    avancer de 3 cm\n    tourner à droite de 90°\n\nL'explication, ligne par ligne\n\n« Répéter 2 fois » : un rectangle a deux longs côtés et deux petits côtés. Le même morceau de dessin revient donc deux fois.\n« Avancer de 6 cm » : le crayon trace un long côté.\n« Tourner à droite de 90° » : il fait un angle droit.\n« Avancer de 3 cm » : il trace un petit côté.\n« Tourner à droite de 90° » : il se prépare pour le côté suivant.\n\nLa vérification\nLe crayon avance de 2 × 6 + 2 × 3 = 18 cm : c'est le périmètre du rectangle. Il tourne 4 fois de 90°, donc 360° : il revient dans sa position de départ.\n\nÀ toi de modifier : que faut-il changer pour un rectangle de 8 cm sur 2 cm ? Seulement les deux nombres après « avancer ». Le reste du programme ne bouge pas !"
+ }
+}
