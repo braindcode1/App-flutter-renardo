@@ -1,0 +1,277 @@
+{
+ "num": "cartes-2",
+ "titre": "Le jeu des cartes : la règle",
+ "matiere": "Les cartes",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "La règle du jeu",
+   "texte": "[excited] Bonjour ! Tu as gagné des cartes ? Je t'apprends à jouer avec. C'est parti !",
+   "image": "fond-table",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "c-48",
+     "verso": "v-48",
+     "x": 0.3,
+     "h": 0.74,
+     "au": "gagné",
+     "retourne": [],
+     "dos": null,
+     "rot": -6
+    },
+    {
+     "type": "carte",
+     "recto": "c-332",
+     "verso": "v-332",
+     "x": 0.7,
+     "h": 0.74,
+     "au": "jouer",
+     "retourne": [],
+     "dos": null,
+     "rot": 6
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Imprime avec un adulte",
+   "texte": "[warmly] D'abord, imprime tes cartes avec un adulte, en recto verso, puis découpe-les.",
+   "image": "feuilles",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "texte": "Avec un adulte",
+     "au": "adulte",
+     "x": 0.06,
+     "y": 0.05,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · On retourne une carte",
+   "texte": "[cheerfully] On joue à deux. Chacun pose ses cartes en tas, puis vous retournez votre première carte en même temps.",
+   "image": "fond-table",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "c-48",
+     "verso": "v-48",
+     "x": 0.28,
+     "h": 0.8,
+     "au": "Chacun",
+     "retourne": [
+      "retournez"
+     ],
+     "dos": "dos-foret",
+     "rot": 0
+    },
+    {
+     "type": "carte",
+     "recto": "c-vege-95",
+     "verso": "v-vege-95",
+     "x": 0.72,
+     "h": 0.8,
+     "au": "tas",
+     "retourne": [
+      "retournez"
+     ],
+     "dos": "dos-vege",
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Choisis une force",
+   "texte": "[curious] Chaque carte a trois forces : Savoir, Courage et Vitesse. À tour de rôle, choisis une force. Le plus grand nombre gagne les deux cartes !",
+   "image": "fond-table",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gagne",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "c-48",
+     "verso": "v-48",
+     "x": 0.3,
+     "h": 0.84,
+     "au": "Chaque",
+     "retourne": [],
+     "dos": null,
+     "rot": 0
+    },
+    {
+     "type": "carte",
+     "recto": "c-vege-95",
+     "verso": "v-vege-95",
+     "x": 0.7,
+     "h": 0.84,
+     "au": "carte",
+     "retourne": [],
+     "dos": null,
+     "rot": 0
+    },
+    {
+     "type": "badge",
+     "texte": "Le plus grand gagne !",
+     "au": "grand",
+     "x": 0.26,
+     "y": 0.03,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Utilise un pouvoir",
+   "texte": "[excited] À chaque manche, tu peux utiliser le pouvoir de ta carte. Par exemple, plus vingt en Courage !",
+   "image": "fond-table",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Courage",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "c-332",
+     "verso": "v-332",
+     "x": 0.5,
+     "h": 0.88,
+     "au": null,
+     "retourne": [],
+     "dos": null,
+     "rot": 0
+    },
+    {
+     "type": "badge",
+     "texte": "+ 20 en Courage",
+     "au": "vingt",
+     "x": 0.05,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · L'or est plus fort",
+   "texte": "[warmly] Une carte en or est plus forte qu'une carte en bronze. Alors refais tes leçons, et gagne des étoiles !",
+   "image": "fond-table",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "c-155",
+     "verso": "v-155",
+     "x": 0.3,
+     "h": 0.8,
+     "au": "or",
+     "retourne": [],
+     "dos": null,
+     "rot": 0
+    },
+    {
+     "type": "carte",
+     "recto": "c-155-bronze",
+     "verso": "v-155-bronze",
+     "x": 0.7,
+     "h": 0.8,
+     "au": "bronze",
+     "retourne": [],
+     "dos": null,
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Qui gagne ?",
+   "texte": "[cheerfully] Quand un joueur n'a plus de cartes, la partie est finie. Celui qui a le plus de cartes gagne. Bravo ! À toi de jouer !",
+   "image": "fond-table",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "c-48",
+     "verso": "v-48",
+     "x": 0.18,
+     "h": 0.66,
+     "au": "cartes",
+     "retourne": [],
+     "dos": null,
+     "rot": -9
+    },
+    {
+     "type": "carte",
+     "recto": "c-332",
+     "verso": "v-332",
+     "x": 0.36,
+     "h": 0.66,
+     "au": "partie",
+     "retourne": [],
+     "dos": null,
+     "rot": -3
+    },
+    {
+     "type": "carte",
+     "recto": "c-155",
+     "verso": "v-155",
+     "x": 0.54,
+     "h": 0.66,
+     "au": "finie",
+     "retourne": [],
+     "dos": null,
+     "rot": 3
+    },
+    {
+     "type": "carte",
+     "recto": "c-78",
+     "verso": "v-78",
+     "x": 0.72,
+     "h": 0.66,
+     "au": "plus@2",
+     "retourne": [],
+     "dos": null,
+     "rot": 9
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

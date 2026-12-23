@@ -1,0 +1,242 @@
+{
+ "num": "cartes-3",
+ "titre": "Le monde est à toi",
+ "matiere": "Les cartes",
+ "couleur": "#155A96",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "L'album ultime",
+   "texte": "[excited] Bonjour ! Es-tu prêt à conquérir le monde ? C'est parti !",
+   "image": "fond-monde",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "c-fr",
+     "verso": "v-fr",
+     "x": 0.22,
+     "h": 0.74,
+     "au": "prêt",
+     "retourne": [],
+     "dos": null,
+     "rot": -7
+    },
+    {
+     "type": "carte",
+     "recto": "c-jp",
+     "verso": "v-jp",
+     "x": 0.5,
+     "h": 0.74,
+     "au": "conquérir",
+     "retourne": [],
+     "dos": null,
+     "rot": 0
+    },
+    {
+     "type": "carte",
+     "recto": "c-eg",
+     "verso": "v-eg",
+     "x": 0.78,
+     "h": 0.74,
+     "au": "monde",
+     "retourne": [],
+     "dos": null,
+     "rot": 7
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Une carte en or",
+   "texte": "[warmly] Avec ta première carte en or, tu ouvres l'album ultime : la Terre entière, avec ses cent quatre-vingt-quinze pays !",
+   "image": "ecran-monde",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "c-155",
+     "verso": "v-155",
+     "x": 0.24,
+     "h": 0.74,
+     "au": "or",
+     "retourne": [],
+     "dos": null,
+     "rot": -4
+    },
+    {
+     "type": "compteur",
+     "au": "cent",
+     "valeur": 195,
+     "legende": "pays",
+     "x": 0.3,
+     "y": 0.5
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Touche un pays",
+   "texte": "[cheerfully] Fais tourner la Terre avec ton doigt, et touche un pays.",
+   "image": "ecran-monde",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "c-br",
+     "verso": "v-br",
+     "x": 0.24,
+     "h": 0.7,
+     "au": "pays",
+     "retourne": [],
+     "dos": null,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Trouve sa capitale",
+   "texte": "[curious] Trouve sa capitale, et le pays est à toi ! Si tu te trompes, je te donne la réponse, et tu réessaies.",
+   "image": "ecran-capitale",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "réessaies",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "c-ke",
+     "verso": "v-ke",
+     "x": 0.24,
+     "h": 0.74,
+     "au": "toi",
+     "retourne": [
+      "Si"
+     ],
+     "dos": "dos-monde",
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Devant et derrière",
+   "texte": "[warmly] Devant, il y a le pays et son drapeau. Derrière, sa capitale, son histoire, ses langues et un plat à goûter.",
+   "image": "fond-monde",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "c-jp",
+     "verso": "v-jp",
+     "x": 0.3,
+     "h": 0.86,
+     "au": null,
+     "retourne": [
+      "Derrière"
+     ],
+     "dos": null,
+     "rot": 0
+    },
+    {
+     "type": "carte",
+     "recto": "c-ma",
+     "verso": "v-ma",
+     "x": 0.7,
+     "h": 0.86,
+     "au": "drapeau",
+     "retourne": [
+      "histoire"
+     ],
+     "dos": null,
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · Le monde entier",
+   "texte": "[excited] Les leçons en or ouvrent de nouveaux pays. Avec toutes les leçons en or, le monde entier est à toi !",
+   "image": "fond-monde",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "monde",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "affiche",
+     "verso": "affiche",
+     "x": 0.5,
+     "h": 0.8,
+     "ratio": 1.414,
+     "au": "nouveaux",
+     "retourne": [],
+     "dos": null,
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La bataille des pays",
+   "texte": "[cheerfully] Imprime la carte du monde, et joue à la bataille des pays : le plus grand nombre gagne. Bravo ! À toi de jouer !",
+   "image": "fond-monde",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "c-ca",
+     "verso": "v-ca",
+     "x": 0.3,
+     "h": 0.8,
+     "au": "bataille",
+     "retourne": [],
+     "dos": null,
+     "rot": -4
+    },
+    {
+     "type": "carte",
+     "recto": "c-in",
+     "verso": "v-in",
+     "x": 0.7,
+     "h": 0.8,
+     "au": "pays",
+     "retourne": [],
+     "dos": null,
+     "rot": 4
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

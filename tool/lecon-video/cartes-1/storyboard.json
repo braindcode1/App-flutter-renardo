@@ -1,0 +1,311 @@
+{
+ "num": "cartes-1",
+ "titre": "Les cartes de Renardeau",
+ "matiere": "Les cartes",
+ "couleur": "#2E7D5B",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Mes cartes",
+   "texte": "[excited] Bonjour ! Aujourd'hui, je te présente mes cartes à collectionner. C'est parti !",
+   "image": "fond-foret",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "c-48",
+     "verso": "v-48",
+     "x": 0.2,
+     "h": 0.74,
+     "au": "cartes",
+     "retourne": [],
+     "dos": null,
+     "rot": -7
+    },
+    {
+     "type": "carte",
+     "recto": "c-vege-1",
+     "verso": "v-vege-1",
+     "x": 0.5,
+     "h": 0.74,
+     "au": "collectionner",
+     "retourne": [],
+     "dos": null,
+     "rot": 0
+    },
+    {
+     "type": "carte",
+     "recto": "c-fr",
+     "verso": "v-fr",
+     "x": 0.8,
+     "h": 0.74,
+     "au": "C'est",
+     "retourne": [],
+     "dos": null,
+     "rot": 7
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Une leçon, une carte",
+   "texte": "[warmly] Chaque leçon cache une carte. Termine la leçon, et la carte arrive face cachée. Hop ! Elle se retourne !",
+   "image": "fond-foret",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "retourne",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "c-332",
+     "verso": "v-332",
+     "x": 0.5,
+     "h": 0.84,
+     "au": "cache",
+     "retourne": [
+      "Hop"
+     ],
+     "dos": "dos-foret",
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Bronze, argent ou or",
+   "texte": "[curious] Regarde sa couleur : une étoile, c'est bronze. Deux étoiles, argent. Trois étoiles, or !",
+   "image": "fond-foret",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "or",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "c-155-bronze",
+     "verso": "v-155-bronze",
+     "x": 0.2,
+     "h": 0.7,
+     "au": "une",
+     "retourne": [],
+     "dos": null,
+     "rot": 0
+    },
+    {
+     "type": "carte",
+     "recto": "c-155-argent",
+     "verso": "v-155-argent",
+     "x": 0.5,
+     "h": 0.7,
+     "au": "Deux",
+     "retourne": [],
+     "dos": null,
+     "rot": 0
+    },
+    {
+     "type": "carte",
+     "recto": "c-155",
+     "verso": "v-155",
+     "x": 0.8,
+     "h": 0.7,
+     "au": "Trois",
+     "retourne": [],
+     "dos": null,
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Choisis ta collection",
+   "texte": "[cheerfully] Tu choisis ta collection : les animaux de la forêt, ou les Végéfruités du jardin. Tu peux changer quand tu veux.",
+   "image": "fond-foret",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "changer",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "c-78",
+     "verso": "v-78",
+     "x": 0.16,
+     "h": 0.62,
+     "au": "animaux",
+     "retourne": [],
+     "dos": null,
+     "rot": -5
+    },
+    {
+     "type": "carte",
+     "recto": "c-36",
+     "verso": "v-36",
+     "x": 0.37,
+     "h": 0.62,
+     "au": "forêt",
+     "retourne": [],
+     "dos": null,
+     "rot": 3
+    },
+    {
+     "type": "carte",
+     "recto": "c-vege-30",
+     "verso": "v-vege-30",
+     "x": 0.63,
+     "h": 0.62,
+     "au": "Végéfruités",
+     "retourne": [],
+     "dos": null,
+     "rot": -3
+    },
+    {
+     "type": "carte",
+     "recto": "c-vege-340",
+     "verso": "v-vege-340",
+     "x": 0.84,
+     "h": 0.62,
+     "au": "jardin",
+     "retourne": [],
+     "dos": null,
+     "rot": 5
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Retourne la carte",
+   "texte": "[warmly] Touche la carte pour la retourner. Derrière, je te raconte où vit l'animal, ce qu'il mange, ou la saison du fruit.",
+   "image": "fond-foret",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "c-48",
+     "verso": "v-48",
+     "x": 0.3,
+     "h": 0.82,
+     "au": "Touche",
+     "retourne": [
+      "Derrière"
+     ],
+     "dos": null,
+     "rot": 0
+    },
+    {
+     "type": "carte",
+     "recto": "c-vege-1",
+     "verso": "v-vege-1",
+     "x": 0.7,
+     "h": 0.82,
+     "au": "carte",
+     "retourne": [
+      "saison"
+     ],
+     "dos": null,
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "5 · Complète ton équipe",
+   "texte": "[excited] Chaque matière est une équipe, et moi, je suis le capitaine ! Quand l'équipe est complète, tu gagnes ton diplôme.",
+   "image": "ecran-equipe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "diplôme",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "diplome",
+     "verso": "diplome",
+     "x": 0.66,
+     "h": 0.56,
+     "ratio": 1.414,
+     "au": "diplôme",
+     "retourne": [],
+     "dos": null,
+     "rot": 3
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "[cheerfully] On récapitule : une leçon, une carte. Trois étoiles, une carte en or. Une équipe complète, un diplôme. Bravo ! À toi de jouer !",
+   "image": "fond-foret",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "carte",
+     "recto": "c-24",
+     "verso": "v-24",
+     "x": 0.18,
+     "h": 0.62,
+     "au": "leçon",
+     "retourne": [],
+     "dos": null,
+     "rot": -5
+    },
+    {
+     "type": "carte",
+     "recto": "c-or-capitaine",
+     "verso": "v-or-capitaine",
+     "x": 0.42,
+     "h": 0.62,
+     "au": "Trois",
+     "retourne": [],
+     "dos": null,
+     "rot": 0
+    },
+    {
+     "type": "carte",
+     "recto": "diplome",
+     "verso": "diplome",
+     "x": 0.76,
+     "h": 0.46,
+     "ratio": 1.414,
+     "au": "équipe",
+     "retourne": [],
+     "dos": null,
+     "rot": 4
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}
