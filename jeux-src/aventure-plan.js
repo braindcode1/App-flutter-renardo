@@ -13,6 +13,7 @@ export const MONDES = {
   vent: { nom: 'Le monde du Vent', rayon: 48, base: 5, relief: 3.2, mer: -6, terrasses: 1.2 },
   air: { nom: "Le monde de l'Air", rayon: 56, base: 0, relief: 0, mer: -14, flottant: true },
   harmonie: { nom: "Le jardin de l'Harmonie", rayon: 28, base: 2, relief: 0.8, mer: -8 },
+  ile: { nom: 'Mon île', rayon: 52, base: 1.7, relief: 1.6, mer: 0 },
 };
 
 const lisse = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
@@ -41,7 +42,8 @@ export function auSegment(x, z, [ax, az], [bx, bz]) {
  * Le plan d'un monde pour ces villages (identifiants des matières). Renvoie les lieux et `hauteur(x, z)`.
  * Tous les lieux sont reliés par des chemins plats : on peut toujours aller partout sans sauter.
  */
-export function planifier(monde, villages = []) {
+export function planifier(monde, villages = [], ile = null) {
+  if (monde === 'ile') return planIle(ile);
   const m = MONDES[monde];
   const n = bruit(Object.keys(MONDES).indexOf(monde) + 3);
   const depart = [0, m.rayon - 9], place = [0, monde === 'arbre' ? 9 : 14], temple = [0, -(m.rayon - 13)];
@@ -52,7 +54,10 @@ export function planifier(monde, villages = []) {
     const z = rangs === 1 ? -2 : mix(13, -(m.rayon * 0.42), rang / (rangs - 1));
     return { id, x: cote * (m.rayon * 0.5 + (rang % 2 ? -2 : 1)), z, cote };
   });
+  // la route des karts : un anneau tout autour du monde
+  const anneau = monde === 'arbre' || monde === 'harmonie' ? 0 : m.rayon - (m.flottant ? 3 : 5.5);
   const chemins = [[depart, place]];
+  if (anneau) chemins.push([depart, [0, anneau]]);
   if (monde === 'arbre' || monde === 'harmonie') chemins.push([place, [0, 0]]);
   else {
     // le grand chemin monte vers le temple ; il contourne le village du milieu, chaque village a son embranchement
@@ -80,7 +85,7 @@ export function planifier(monde, villages = []) {
   }
   const plats = [{ x: depart[0], z: depart[1], r: 5 }, { x: place[0], z: place[1], r: 7 }, ...(ilots.length ? [{ x: temple[0], z: temple[1], r: 10 }] : [{ x: 0, z: 0, r: 13 }]), ...lieux.map((l) => ({ ...l, r: 9.5 })), ...ilots.map((i) => ({ x: i.quai[0], z: i.quai[1], r: 4 }))];
 
-  const auChemin = (x, z) => { let d = Infinity; for (const [a, b] of chemins) d = Math.min(d, auSegment(x, z, a, b)[0]); return d; };
+  const auChemin = (x, z) => { let d = anneau ? Math.max(0, Math.abs(Math.hypot(x, z) - anneau) - 1.1) : Infinity; for (const [a, b] of chemins) d = Math.min(d, auSegment(x, z, a, b)[0]); return d; };
   function hauteur(x, z) {
     for (const i of ilots) { const d = Math.hypot(x - i.x, z - i.z); if (d < i.rayon + 2.5) return mix(m.base, m.mer - 3, lisse(i.rayon - 0.4, i.rayon + 2.4, d)); }
     if (m.flottant) {
@@ -99,7 +104,23 @@ export function planifier(monde, villages = []) {
     const bord = m.rayon + n(x * 1.7, z * 1.7) * 2.2;
     return mix(y, m.mer - 3, lisse(bord - 3.5, bord + 2.5, r));
   }
-  return { monde, ...m, depart, place, temple, lieux, chemins, ilots, plats, hauteur, auChemin };
+  return { monde, ...m, anneau, depart, place, temple, lieux, chemins, ilots, plats, hauteur, auChemin };
+}
+
+/** L'île de l'enfant : sa piste au milieu, et des emplacements plats pour ses décors. `ile` : { theme, piste, places }. */
+function planIle({ theme, piste, places }) {
+  const m = MONDES.ile, n = bruit(29), a = piste.sur(10), depart = [a.x, a.z], chemins = [[depart, depart]]; // on arrive sur sa piste, juste après la ligne
+  const plats = [...places.map((p) => ({ x: p.x, z: p.z, r: p.dehors ? 4.6 : 3.8 }))];
+  // la distance à la piste est lue dans une grille : le sol et les plantes la demandent des milliers de fois
+  const G = 2 * m.rayon + 9, grille = new Float32Array(G * G).fill(-1), mi = (G - 1) / 2;
+  const noeud = (i, j) => { if (i < 0 || j < 0 || i >= G || j >= G) return 40; const k = j * G + i; if (grille[k] < 0) grille[k] = Math.abs(piste.lire(i - mi, j - mi).ecart); return grille[k]; };
+  const loin = (x, z) => { const i = Math.floor(x + mi), j = Math.floor(z + mi), u = x + mi - i, v = z + mi - j; return mix(mix(noeud(i, j), noeud(i + 1, j), u), mix(noeud(i, j + 1), noeud(i + 1, j + 1), u), v); };
+  const auChemin = (x, z) => Math.min(Math.max(0, loin(x, z) - 1.3), auSegment(x, z, ...chemins[0])[0]);
+  function hauteur(x, z) {
+    let libre = lisse(2.2, 7.5, auChemin(x, z)); for (const p of plats) libre = Math.min(libre, lisse(p.r * 0.8, p.r * 1.5, Math.hypot(x - p.x, z - p.z)));
+    return mix(m.base + n(x, z) * m.relief * libre, m.mer - 3, lisse(m.rayon + n(x * 1.7, z * 1.7) * 2 - 3.5, m.rayon + n(x * 1.7, z * 1.7) * 2 + 2.5, Math.hypot(x, z)));
+  }
+  return { monde: theme, ile: true, cap: a.cap, ...m, anneau: 0, piste, depart, place: depart, temple: null, lieux: [], chemins, ilots: [], plats, hauteur, auChemin };
 }
 
 /** Les pierres d'un village : sur un demi-cercle devant le bâtiment, tournées vers le chemin. */

@@ -40,19 +40,41 @@ const _courts = {'terre': 'L\'espace', 'sport': 'Le sport', 'logique': 'La logiq
 
 /// Ce que l'enfant a gagné dans l'aventure. Les pierres, elles, viennent des étoiles des leçons : rien n'est compté deux fois.
 class EtatAventure {
-  EtatAventure({this.monde = 'arbre', Set<String>? cristaux, Set<String>? eclats, Set<String>? enigmes, Set<String>? amis}) : cristaux = cristaux ?? {}, eclats = eclats ?? {}, enigmes = enigmes ?? {}, amis = amis ?? {};
+  EtatAventure({this.monde = 'arbre', Set<String>? cristaux, Set<String>? eclats, Set<String>? enigmes, Set<String>? amis, Map<String, Object?>? sac}) : sac = sac ?? {}, cristaux = cristaux ?? {}, eclats = eclats ?? {}, enigmes = enigmes ?? {}, amis = amis ?? {};
   factory EtatAventure.lire(String? brut) {
     try {
       final j = jsonDecode(brut ?? '{}') as Map<String, dynamic>;
       Set<String> s(String c) => {...?(j[c] as List?)?.cast<String>()};
-      return EtatAventure(monde: j['monde'] as String? ?? 'arbre', cristaux: s('cristaux'), eclats: s('eclats'), enigmes: s('enigmes'), amis: s('amis'));
+      return EtatAventure(monde: j['monde'] as String? ?? 'arbre', cristaux: s('cristaux'), eclats: s('eclats'), enigmes: s('enigmes'), amis: s('amis'), sac: trierSac(j['sac']));
     } catch (_) {
       return EtatAventure();
     }
   }
   String monde;
   final Set<String> cristaux, eclats, enigmes, amis;
-  Map<String, Object> versJson() => {'monde': monde, 'cristaux': cristaux.toList(), 'eclats': eclats.toList(), 'enigmes': enigmes.toList(), 'amis': amis.toList()};
+
+  /// Le sac de Renardeau : pièces, karts, artefacts achetés, sa piste et son île (la scène 3D le remplit, voir [trierSac]).
+  Map<String, Object?> sac;
+
+  /// Ne garde du sac que ce que le jeu connaît, avec des nombres raisonnables.
+  static Map<String, Object?> trierSac(Object? brut) {
+    if (brut is! Map) return {};
+    int n(String c) => (brut[c] is num ? (brut[c] as num).toInt() : 0).clamp(0, 999999);
+    List<String> l(String c) => [if (brut[c] case final List x) for (final e in x.take(200)) if (e is String && e.length < 60) e];
+    return {
+      'pieces': n('pieces'),
+      'depense': n('depense'),
+      'karts': l('karts'),
+      'kart': brut['kart'] is String ? brut['kart'] : 'renardeau',
+      'artefacts': l('artefacts'),
+      'coupes': l('coupes'),
+      'contes': l('contes'),
+      'vu': brut['vu'] == true,
+      if (brut['piste'] case final Map p when jsonEncode(p).length < 4000) 'piste': p,
+    };
+  }
+
+  Map<String, Object> versJson() => {'sac': sac, 'monde': monde, 'cristaux': cristaux.toList(), 'eclats': eclats.toList(), 'enigmes': enigmes.toList(), 'amis': amis.toList()};
 }
 
 extension Aventure on Progres {
@@ -118,6 +140,8 @@ Map<String, Object?> donneesAventure(Contenu contenu, Progres progres) {
     ...e.versJson(),
     'prenom': progres.surnom,
     'etoiles': progres.total,
+    // ses propres jeux, à poser en panneaux dans le décor de son île
+    'mesJeux': [for (final j in jeux) if (ouvert(j)) {'id': j.id, 'titre': j.titre}].reversed.take(40).toList(),
     'seuil': Aventure.seuilTemple,
     'papier': [for (final m in mondesElements) if (kits.where((k) => k.id == m.kit).firstOrNull case final k? when progres.kitFabrique(k)) m.id],
     'mondes': {

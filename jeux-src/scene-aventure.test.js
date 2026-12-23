@@ -11,11 +11,17 @@ module.exports = async (page) => {
   const voulus = (process.env.MONDES ?? 'terre,feu,eau,vent,air').split(',').filter(Boolean);
   for (const m of voulus) {
     await page.evaluate((x) => window.aventure.aller(x), m); await calme(); await page.waitForTimeout(1500); await photo(m);
-    const e = await etat(); console.log(m, 'images/s', await page.evaluate(() => new Promise((ok) => { let n = 0; const t = performance.now(); const f = () => { n++; performance.now() - t < 2000 ? requestAnimationFrame(f) : ok(Math.round(n / 2)); }; f(); })), 'dessins', e.dessins, 'triangles', e.triangles, 'objets', e.objets.length);
+    const e = await etat(); console.log(m, 'images/s', await page.evaluate(() => new Promise((ok) => { let n = 0; const t = performance.now(); const f = () => { n++; performance.now() - t < 2000 ? requestAnimationFrame(f) : ok(Math.round(n / 2)); }; f(); })), 'dessins', e.dessins, 'triangles', e.triangles, 'objets', e.objets.length); if (process.env.POIDS) console.log((await page.evaluate(() => window.aventure.poids())).join('\n'));
     // il marche vers le nord, tout seul au clavier
     const z = e.z; await page.keyboard.down('ArrowUp'); await page.waitForTimeout(2500); await page.keyboard.up('ArrowUp'); const f = await etat(); if (!(f.z < z - 1)) throw new Error(`${m} : Renardeau n'avance pas (${z} → ${f.z})`);
     const p = e.objets.find((o) => o.type === 'pierre'); await page.evaluate((o) => window.aventure.placer(o.x, o.z + 6, Math.PI), p); await page.waitForTimeout(1200); await photo(`${m}-village`);
     const t = e.objets.find((o) => o.type === 'temple'); await page.evaluate((o) => window.aventure.placer(o.x, o.z + 7, Math.PI), t); await page.waitForTimeout(1200); await photo(`${m}-temple`);
+  }
+  if (process.env.KART) { // le kart : on le prend, on roule, on ramasse des pièces, on fait la course
+    await page.evaluate(() => window.aventure.aller(new URLSearchParams(location.search).get('m') || 'terre')); await calme(); await page.click('#kart'); await page.waitForFunction(() => window.aventure.etat().kart); await page.waitForTimeout(1200); await photo('kart');
+    await page.keyboard.down('ArrowUp'); await page.waitForTimeout(3000); await photo('kart-roule'); await page.keyboard.up('ArrowUp'); console.log('kart', JSON.stringify(await etat()).slice(0, 160));
+    await page.evaluate(() => { window.aventure.lancerCourse(); }); await page.waitForFunction(() => window.aventure.course()?.partie, null, { timeout: 60000 }); await photo('course-depart'); await page.keyboard.down('ArrowUp'); await page.waitForTimeout(5000); await photo('course'); await page.keyboard.up('ArrowUp'); console.log('course', JSON.stringify(await page.evaluate(() => window.aventure.course())));
+    await page.evaluate(() => window.aventure.quitterKart()); await page.waitForTimeout(400); await page.evaluate(() => window.aventure.garage()); await page.waitForTimeout(700); await photo('garage'); await page.click('#sortir');
   }
   if (process.env.COURT) return;
   // l'énigme : trois objets, puis le passage

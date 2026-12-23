@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { MONDES, ELEMENTS, MELANGES, EPREUVES, melanger, planifier, pierresDuVillage, auSegment } from './aventure-plan.js';
 const V = { arbre: [], harmonie: [], terre: ['biologie', 'geographie', 'histoire', 'cuisine'], feu: ['techno', 'ia', 'art', 'sport', 'securite'], eau: ['chimie', 'maths', 'argent', 'emc'], vent: ['francais', 'anglais', 'espagnol', 'contes'], air: ['terre', 'temps', 'logique', 'apprendre', 'monde', 'citoyennete'] };
-for (const id of Object.keys(MONDES)) {
+for (const id of Object.keys(MONDES).filter((x) => x !== 'ile')) {
   const p = planifier(id, V[id]);
   assert.equal(p.lieux.length, V[id].length);
   for (const [a, b] of p.chemins) {
@@ -28,4 +28,14 @@ for (const id of Object.keys(MONDES)) {
 assert.equal(Object.keys(MELANGES).length, 10);
 for (const a of ELEMENTS) for (const b of ELEMENTS) assert.equal(!!melanger(a, b), a !== b);
 for (const e of ELEMENTS) assert(MELANGES[EPREUVES[e]] && EPREUVES[e].split('+').length === 2);
+// l'anneau de course est plat et au sec partout ; la course se finit et se gagne
+const { pisteAnneau, pisteLibre, emplacements, MODELES } = await import('./aventure-piste.js');
+const { surAnneau, lireAnneau, objetsDeRoute } = await import('./aventure-kart.js');
+for (const id of ELEMENTS) {
+  const p = planifier(id, V[id]), R = p.anneau, L = Math.PI * 2 * R; let avant = null;
+  for (let s = 0; s < L; s += 0.5) for (const c of [-1.6, 0, 1.6]) { const q = surAnneau(R, s, c), y = p.hauteur(q.x, q.z); assert(y > p.mer + 0.4, `${id} : la route est sous l'eau à ${s.toFixed(0)} m`); if (!c) { if (avant !== null) assert(Math.abs(y - avant) < 0.4, `${id} : bosse sur la route`); avant = y; const l = lireAnneau(R, q.x, q.z); assert(Math.abs(l.s - s) < 0.01 || Math.abs(l.s - s) > L - 1); } }
+  for (const l of p.lieux) assert(R - Math.hypot(l.x, l.z) > 9, `${id} : ${l.id} est sur la route`);
+  const o = objetsDeRoute(p, pisteAnneau(p.anneau)); assert(o.pieces.length > 60 && o.turbos.length === 4 && o.boites.length === 9, `${id} : ${o.pieces.length} pièces`);
+}
+for (const m of MODELES) { const piste = pisteLibre(m.r), p = planifier('ile', [], { theme: 'terre', piste, places: emplacements(m.r) }); for (let s = 0; s < piste.L; s += 2) for (const c of [-2, 0, 2]) { const q = piste.sur(s, c), y = p.hauteur(q.x, q.z); assert(Math.abs(y - p.base) < 0.25, `île ${m.id} : la piste est plate (${y})`); } for (const e of emplacements(m.r)) assert(p.hauteur(e.x, e.z) > p.mer + 1, `île ${m.id} : place au sec`); }
 console.log('plan des mondes : tout est relié et au sec');

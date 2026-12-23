@@ -54,7 +54,7 @@ void main() {
       }
     }
     expect(jsonDecode(jsonEncode(d)), isA<Map<String, dynamic>>(), reason: 'la scène reçoit du JSON');
-    for (final c in ['/aventure', '/aventure/carte.webp', '/scene-aventure.bundle.js']) {
+    for (final c in ['/aventure', '/aventure/carte.webp', '/aventure/mat/ciel-terre.webp', '/aventure/regle-a.webp', '/musique/course.ogg', '/3d/aventure/grande-roue.glb', '/scene-aventure.bundle.js']) {
       expect(File(ServeurJeux.fichier(c)!).existsSync(), isTrue, reason: c);
     }
   });
@@ -89,6 +89,39 @@ void main() {
     expect(relu.aventure.cristaux, isEmpty);
   });
 
+  test('le sac du jeu (pièces, karts, artefacts, piste) est gardé, trié, et les jeux ouverts se posent sur l\'île', () async {
+    final p = await avec({'etoiles_v1': [for (final a in contenu.activites.take(60)) '${a.num}:3']});
+    await p.avancerAventure((e) => e.sac = EtatAventure.trierSac({
+          'pieces': 120.0, 'depense': 4, 'karts': ['foret', 7], 'kart': 'foret', 'artefacts': ['phare'], 'vu': true, 'intrus': 'x', //
+          'piste': {'theme': 'eau', 'r': [30, 28, 20, 27, 33, 30, 26, 30], 'poses': {'3': 'art:phare'}},
+        }));
+    final d = donneesAventure(contenu, await Progres.charger()), sac = d['sac']! as Map;
+    expect((sac['pieces'], sac['depense'], sac['karts'], sac['vu'], sac['intrus']), (120, 4, ['foret'], true, null));
+    expect((sac['piste'] as Map)['theme'], 'eau');
+    expect(EtatAventure.trierSac('n\'importe quoi'), isEmpty);
+    expect(EtatAventure.trierSac({'pieces': -5})['pieces'], 0);
+    final mesJeux = d['mesJeux']! as List;
+    expect(mesJeux, isNotEmpty);
+    for (final j in mesJeux.cast<Map<String, Object?>>()) {
+      expect(File('assets/jeux/affiches/affiche-${j['id']}.webp').existsSync(), isTrue, reason: '${j['id']}');
+    }
+  });
+
+  test('les objets 3D, images et musiques demandés par la scène existent', () {
+    final js = [for (final f in ['scene-aventure', 'aventure-jeu', 'aventure-piste', 'aventure-vilains', 'aventure-menus']) File('jeux-src/$f.js').readAsStringSync()].join();
+    for (final m in RegExp(r"\{ id: '([a-z-]+)', nom: [^\n]*pieces:").allMatches(js)) {
+      expect(File('assets/3d/aventure/${m.group(1)}.glb').existsSync(), isTrue, reason: m.group(1));
+      expect(File('assets/jeux/aventure/art-${m.group(1)}.webp').existsSync(), isTrue, reason: m.group(1));
+    }
+    for (final n in ['foret', 'monde', 'course', 'roi', 'invincible', 'victoire']) {
+      expect(File(ServeurJeux.fichier('/musique/$n.ogg')!).existsSync(), isTrue, reason: n);
+    }
+    for (final l in 'abcdefgh'.split('')) {
+      expect(File('assets/jeux/aventure/regle-$l.webp').existsSync(), isTrue, reason: l);
+    }
+    expect(ServeurJeux.fichier('/musique/../secret.ogg'), isNull);
+  });
+
   testWidgets('la scène ouvre les pages de l\'application et reçoit les progrès au retour', (t) async {
     t.view.physicalSize = const Size(1080, 2340);
     t.view.devicePixelRatio = 2.625;
@@ -113,6 +146,9 @@ void main() {
     e.recevoir({'type': 'cristal', 'id': 'eau'});
     await t.pumpAndSettle();
     expect(p.aventure.cristaux, {'eau'});
+    e.recevoir({'type': 'sac', 'sac': {'pieces': 42, 'artefacts': ['fontaine']}});
+    await t.pumpAndSettle();
+    expect(p.aventure.sac['pieces'], 42);
     e.recevoir({'type': 'maison'});
     await t.pumpAndSettle();
     expect(find.byKey(const Key('piece-Mes cartes')), findsOneWidget);

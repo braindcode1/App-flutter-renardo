@@ -95,6 +95,8 @@ class EcranAventureState extends State<EcranAventure> {
         if (k != null) unawaited(_pousser(EcranKit(kit: k, contenu: widget.contenu, progres: p)));
       case 'reponse':
         if ((m['lecon'], m['question'], m['juste']) case (final int l, final int q, final bool juste)) unawaited(p.repondreAventure(l, q, juste: juste));
+      case 'sac':
+        unawaited(p.avancerAventure((e) => e.sac = EtatAventure.trierSac(m['sac'])));
       case 'monde' || 'cristal' || 'eclat' || 'enigme' || 'ami' when id is String:
         unawaited(p.avancerAventure((e) => switch (m['type']) {
               'monde' => e.monde = id,
