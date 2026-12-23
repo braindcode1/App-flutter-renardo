@@ -1,0 +1,77 @@
+{
+ "num": 463,
+ "titre": "Multiplier deux décimaux",
+ "matiere": "Les maths",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 463",
+   "texte": "Un rectangle de 1,2 sur 0,3 : je compte les petites cases et je trouve 0,36 !",
+   "image": "lecon-463-a",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compte",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Multiplier deux décimaux"
+    },
+    {
+     "type": "badge",
+     "au": "trouve",
+     "texte": "36 petites cases",
+     "x": 0.327,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Des dixièmes multipliés par des dixièmes donnent des centièmes. Je vérifie toujours avec un ordre de grandeur.",
+   "image": "lecon-463-b",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "donnent",
+     "geste": "Idee"
+    },
+    {
+     "au": "verifie",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "centiemes",
+     "texte": "Dixièmes × dixièmes = centièmes",
+     "x": 0.179,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "verifie"
+    },
+    {
+     "type": "badge",
+     "au": "verifie",
+     "texte": "1 × 0,3 = 0,3 : 0,36 est possible",
+     "x": 0.211,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

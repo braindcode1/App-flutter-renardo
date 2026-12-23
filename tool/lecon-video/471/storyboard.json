@@ -1,0 +1,68 @@
+{
+ "num": 471,
+ "titre": "Le périmètre du cercle",
+ "matiere": "Les maths",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 471",
+   "texte": "Ma roue fait un tour complet : la trace au sol est un peu plus longue que 3 diamètres !",
+   "image": "lecon-471-a",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trace",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le périmètre du cercle"
+    },
+    {
+     "type": "badge",
+     "au": "plus",
+     "texte": "Un peu plus de 3 diamètres",
+     "x": 0.231,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Quand une roue fait un tour, elle avance d'un peu plus de trois fois son diamètre. Ce nombre s'appelle pi.",
+   "image": "lecon-471-b",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "avance",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "pi",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "trois",
+     "texte": "Un tour ≈ 3,14 × le diamètre",
+     "x": 0.232,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  }
+ ]
+}

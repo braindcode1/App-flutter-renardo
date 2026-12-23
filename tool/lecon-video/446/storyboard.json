@@ -1,0 +1,77 @@
+{
+ "num": 446,
+ "titre": "Calculer de tête : ajouter 9, ajouter 11",
+ "matiere": "Les maths",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 446",
+   "texte": "Hop ! Un saut de 10 en avant, un petit pas en arrière : j'ai ajouté 9 !",
+   "image": "lecon-446-a",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "avant",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Calculer de tête : ajouter 9, ajouter 11"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "texte": "+ 10, puis − 1",
+     "x": 0.364,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pour ajouter neuf, j'ajoute dix et j'enlève un. Pour ajouter onze, j'ajoute dix et j'ajoute encore un.",
+   "image": "lecon-446-b",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dix",
+     "geste": "Idee"
+    },
+    {
+     "au": "onze",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "neuf",
+     "texte": "Ajouter 9 : + 10, puis − 1",
+     "x": 0.269,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "onze"
+    },
+    {
+     "type": "badge",
+     "au": "onze",
+     "texte": "Ajouter 11 : + 10, puis + 1",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "num": 475,
+ "titre": "Lettres et égalités : premiers pas d'algèbre",
+ "matiere": "Les maths",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 475",
+   "texte": "Deux boîtes x et 3 billes pèsent autant que 11 billes : que cache chaque boîte ?",
+   "image": "lecon-475-a",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "billes",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Lettres et égalités : premiers pas d'algèbre"
+    },
+    {
+     "type": "badge",
+     "au": "11",
+     "texte": "x + x + 3 = 11",
+     "x": 0.369,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Une lettre peut remplacer un nombre inconnu. Si deux boîtes pareilles valent huit, alors une boîte vaut quatre.",
+   "image": "lecon-475-b",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "inconnu",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "quatre",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "remplacer",
+     "texte": "x : un nombre inconnu",
+     "x": 0.275,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "huit"
+    },
+    {
+     "type": "badge",
+     "au": "huit",
+     "texte": "x + x = 8, donc x = 4",
+     "x": 0.306,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

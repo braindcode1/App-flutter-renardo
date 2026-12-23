@@ -1,0 +1,77 @@
+{
+ "num": 552,
+ "titre": "Comment circulent les données ?",
+ "matiere": "La technologie",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 552",
+   "texte": "Mon message part en petits morceaux, voyage sur le réseau et se recompose à l'arrivée !",
+   "image": "assets/images/techno/cours-552.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "voyage",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Comment circulent les données ?"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "texte": "De petits morceaux",
+     "x": 0.297,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Sur un réseau, un message est découpé en petits paquets numérotés. À l'arrivée, ils sont remis dans l'ordre.",
+   "image": "assets/images/techno/cours-552.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "decoupe",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "l'ordre",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "paquets",
+     "texte": "Des paquets numérotés",
+     "x": 0.258,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "l'ordre"
+    },
+    {
+     "type": "badge",
+     "au": "l'ordre",
+     "texte": "Remis dans l'ordre",
+     "x": 0.307,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

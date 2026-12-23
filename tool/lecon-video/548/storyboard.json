@@ -1,0 +1,77 @@
+{
+ "num": 548,
+ "titre": "Le cahier des charges",
+ "matiere": "La technologie",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 548",
+   "texte": "Éclairer, tenir au vélo, résister à la pluie : je coche ma liste avant d'inventer !",
+   "image": "assets/images/techno/cours-548.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "eclairer",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le cahier des charges"
+    },
+    {
+     "type": "badge",
+     "au": "coche",
+     "texte": "Je coche ma liste",
+     "x": 0.321,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Le cahier des charges dit ce que l'objet doit faire et respecter. Chaque ligne doit pouvoir être vérifiée.",
+   "image": "assets/images/techno/cours-548.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dit",
+     "geste": "Idee"
+    },
+    {
+     "au": "verifiee",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "faire",
+     "texte": "Ce que l'objet doit faire",
+     "x": 0.263,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "verifiee"
+    },
+    {
+     "type": "badge",
+     "au": "verifiee",
+     "texte": "Chaque ligne se vérifie",
+     "x": 0.267,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

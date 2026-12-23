@@ -1,0 +1,95 @@
+{
+ "num": 546,
+ "titre": "Je fabrique ma maquette",
+ "matiere": "La technologie",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 546",
+   "texte": "Je mesure, je découpe, j'assemble : mon pont en carton tient debout !",
+   "image": "assets/images/techno/cours-546.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pont",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Je fabrique ma maquette"
+    },
+    {
+     "type": "badge",
+     "au": "pont",
+     "texte": "Mon pont tient debout",
+     "x": 0.27,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pour réussir une maquette, je prépare un plan, je mesure, je découpe, j'assemble, puis je teste et je renforce.",
+   "image": "assets/images/techno/cours-546.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "prepare",
+     "geste": "Idee"
+    },
+    {
+     "au": "renforce",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "reussir",
+     "texte": "1. Le plan",
+     "x": 0.391,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "mesure"
+    },
+    {
+     "type": "badge",
+     "au": "mesure",
+     "texte": "2. Mesurer, découper",
+     "x": 0.285,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": "j'assemble"
+    },
+    {
+     "type": "badge",
+     "au": "j'assemble",
+     "texte": "3. Assembler",
+     "x": 0.357,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": "teste"
+    },
+    {
+     "type": "badge",
+     "au": "teste",
+     "texte": "4. Tester, renforcer",
+     "x": 0.3,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "num": 521,
+ "titre": "Masse et volume selon le matériau",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 521",
+   "texte": "Trois cubes de la même taille, et pourtant celui en fer pèse bien plus lourd !",
+   "image": "assets/images/chimie/cours-521.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cubes",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Masse et volume selon le matériau"
+    },
+    {
+     "type": "badge",
+     "au": "fer",
+     "texte": "Même taille, le fer plus lourd",
+     "x": 0.217,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Des cubes de même taille n'ont pas la même masse : tout dépend du matériau. Le fer est bien plus lourd que le liège.",
+   "image": "assets/images/chimie/cours-521.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "materiau",
+     "geste": "Idee"
+    },
+    {
+     "au": "liege",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "masse",
+     "texte": "Même taille, pas la même masse",
+     "x": 0.186,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "fer"
+    },
+    {
+     "type": "badge",
+     "au": "fer",
+     "texte": "Fer : lourd. Liège : léger",
+     "x": 0.265,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

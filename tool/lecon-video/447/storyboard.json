@@ -1,0 +1,77 @@
+{
+ "num": 447,
+ "titre": "Je code un déplacement",
+ "matiere": "Les maths",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 447",
+   "texte": "Droite, droite, haut : mon robot suit mes flèches une par une !",
+   "image": "lecon-447-a",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "robot",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Je code un déplacement"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "texte": "Droite, droite, haut",
+     "x": 0.301,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Un code, c'est une suite de flèches. Chaque flèche fait avancer d'une case, et je les lis dans l'ordre.",
+   "image": "lecon-447-b",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "suite",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "l'ordre",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "chaque",
+     "texte": "1 flèche = 1 case",
+     "x": 0.332,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "l'ordre"
+    },
+    {
+     "type": "badge",
+     "au": "l'ordre",
+     "texte": "Je lis dans l'ordre",
+     "x": 0.317,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

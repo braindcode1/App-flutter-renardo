@@ -1,0 +1,68 @@
+{
+ "num": 453,
+ "titre": "Les motifs qui grandissent",
+ "matiere": "Les maths",
+ "couleur": "#B27800",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 453",
+   "texte": "Mon étoile grandit à chaque étape : combien de bâtonnets la prochaine fois ?",
+   "image": "lecon-453-a",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grandit",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les motifs qui grandissent"
+    },
+    {
+     "type": "badge",
+     "au": "combien",
+     "texte": "Étape 3 : combien ?",
+     "x": 0.301,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pour prévoir un motif qui grandit, je cherche ce qui change à chaque étape et ce qui ne change pas.",
+   "image": "lecon-453-b",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cherche",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "pas",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "change",
+     "texte": "Ce qui change, ce qui ne change pas",
+     "x": 0.155,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  }
+ ]
+}

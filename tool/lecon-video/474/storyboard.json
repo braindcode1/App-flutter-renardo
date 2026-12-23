@@ -1,0 +1,77 @@
+{
+ "num": 474,
+ "titre": "La probabilité, un nombre entre 0 et 1",
+ "matiere": "Les maths",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 474",
+   "texte": "Deux secteurs jaunes sur huit : ma chance est d'un quart, ou 0,25 !",
+   "image": "assets/images/maths/cours-474.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "secteurs",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "La probabilité, un nombre entre 0 et 1"
+    },
+    {
+     "type": "badge",
+     "au": "quart",
+     "texte": "2/8 = 1/4 = 0,25",
+     "x": 0.344,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Une probabilité est un nombre entre zéro et un. Zéro, c'est impossible. Un, c'est certain.",
+   "image": "assets/images/maths/cours-474.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nombre",
+     "geste": "Idee"
+    },
+    {
+     "au": "certain",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "zero@2",
+     "texte": "0 : impossible",
+     "x": 0.348,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "un@4"
+    },
+    {
+     "type": "badge",
+     "au": "un@4",
+     "texte": "1 : certain",
+     "x": 0.386,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

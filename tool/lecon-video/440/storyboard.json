@@ -1,0 +1,77 @@
+{
+ "num": 440,
+ "titre": "Les doubles et les amis de 10",
+ "matiere": "Les maths",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 440",
+   "texte": "Il manque 3 œufs pour remplir ma boîte de 10. J'en ai donc 7 !",
+   "image": "lecon-440-a",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "remplir",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les doubles et les amis de 10"
+    },
+    {
+     "type": "badge",
+     "au": "ai",
+     "texte": "7 œufs + 3 places vides = 10",
+     "x": 0.23,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Deux nombres amis de dix font dix ensemble, comme sept et trois. Le double de six, c'est six plus six : douze.",
+   "image": "lecon-440-b",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dix@2",
+     "geste": "Idee"
+    },
+    {
+     "au": "douze",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sept",
+     "texte": "7 + 3 = 10",
+     "x": 0.395,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "double"
+    },
+    {
+     "type": "badge",
+     "au": "double",
+     "texte": "Le double de 6 : 12",
+     "x": 0.311,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

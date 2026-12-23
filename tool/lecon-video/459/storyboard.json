@@ -1,0 +1,68 @@
+{
+ "num": 459,
+ "titre": "Heures, minutes, secondes",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 459",
+   "texte": "Trois, deux, un, partez ! Mon chronomètre affiche 135 secondes : ça fait combien ?",
+   "image": "assets/images/maths/cours-459.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chronometre",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Heures, minutes, secondes"
+    },
+    {
+     "type": "badge",
+     "au": "135",
+     "texte": "135 s = 2 min 15 s",
+     "x": 0.328,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Une minute, c'est soixante secondes. Quand j'additionne des durées, soixante secondes deviennent une minute de plus.",
+   "image": "assets/images/maths/cours-459.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "soixante",
+     "geste": "Idee"
+    },
+    {
+     "au": "minute@2",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "soixante",
+     "texte": "1 minute = 60 secondes",
+     "x": 0.266,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  }
+ ]
+}

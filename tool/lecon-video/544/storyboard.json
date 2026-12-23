@@ -1,0 +1,86 @@
+{
+ "num": 544,
+ "titre": "Du besoin au croquis",
+ "matiere": "La technologie",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 544",
+   "texte": "Les mésanges cherchent un abri : je dessine trois idées avant d'en choisir une !",
+   "image": "assets/images/techno/cours-544.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dessine",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Du besoin au croquis"
+    },
+    {
+     "type": "badge",
+     "au": "trois",
+     "texte": "Trois idées, puis une seule",
+     "x": 0.237,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Avant de fabriquer, je cherche plusieurs idées. Je les dessine en croquis, avec des légendes, puis je les compare.",
+   "image": "assets/images/techno/cours-544.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "idees",
+     "geste": "Idee"
+    },
+    {
+     "au": "compare",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plusieurs",
+     "texte": "1. Plusieurs idées",
+     "x": 0.318,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "croquis"
+    },
+    {
+     "type": "badge",
+     "au": "croquis",
+     "texte": "2. Des croquis avec légendes",
+     "x": 0.216,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": "compare"
+    },
+    {
+     "type": "badge",
+     "au": "compare",
+     "texte": "3. Je compare",
+     "x": 0.351,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

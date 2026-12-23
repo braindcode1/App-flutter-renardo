@@ -1,0 +1,77 @@
+{
+ "num": 465,
+ "titre": "Divisible par 2, 3, 5, 9 et 10",
+ "matiere": "Les maths",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 465",
+   "texte": "Ma machine trie les nombres sans faire une seule division. Quel est son secret ?",
+   "image": "assets/images/maths/cours-465.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trie",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Divisible par 2, 3, 5, 9 et 10"
+    },
+    {
+     "type": "badge",
+     "au": "secret",
+     "texte": "Quel est son secret ?",
+     "x": 0.286,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pour deux, cinq et dix, je regarde le dernier chiffre. Pour trois et neuf, j'additionne tous les chiffres.",
+   "image": "assets/images/maths/cours-465.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dernier",
+     "geste": "Idee"
+    },
+    {
+     "au": "tous",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dernier",
+     "texte": "2, 5 et 10 : le dernier chiffre",
+     "x": 0.23,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "trois"
+    },
+    {
+     "type": "badge",
+     "au": "trois",
+     "texte": "3 et 9 : la somme des chiffres",
+     "x": 0.213,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

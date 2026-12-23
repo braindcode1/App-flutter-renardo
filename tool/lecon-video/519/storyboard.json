@@ -1,0 +1,77 @@
+{
+ "num": 519,
+ "titre": "Le palier de température",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 519",
+   "texte": "La glace fond, mais mon thermomètre reste bloqué sur zéro. Il est cassé ?",
+   "image": "lecon-519-a",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "thermometre",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le palier de température"
+    },
+    {
+     "type": "badge",
+     "au": "zero",
+     "texte": "La glace fond à 0 °C",
+     "x": 0.299,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pendant que la glace fond, la température reste à zéro degré. Sur la courbe, cette partie plate s'appelle un palier.",
+   "image": "lecon-519-b",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "reste",
+     "geste": "Idee"
+    },
+    {
+     "au": "palier",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "zero",
+     "texte": "Elle reste à 0 °C",
+     "x": 0.335,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "partie"
+    },
+    {
+     "type": "badge",
+     "au": "partie",
+     "texte": "La partie plate : un palier",
+     "x": 0.249,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

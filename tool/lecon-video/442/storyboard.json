@@ -1,0 +1,68 @@
+{
+ "num": 442,
+ "titre": "Je me repère sur un quadrillage",
+ "matiere": "Les maths",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 442",
+   "texte": "La coccinelle est dans la case B1. Aide-la à trouver son chemin jusqu'à la fleur !",
+   "image": "lecon-442-a",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "case",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Je me repère sur un quadrillage"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "texte": "La coccinelle est en B1",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Sur un quadrillage, chaque case a un nom : une lettre pour la colonne et un numéro pour la ligne.",
+   "image": "lecon-442-b",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nom",
+     "geste": "Idee"
+    },
+    {
+     "au": "ligne",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lettre",
+     "texte": "Une lettre et un numéro : B1",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  }
+ ]
+}

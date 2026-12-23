@@ -1,0 +1,77 @@
+{
+ "num": 520,
+ "titre": "Huile et eau : des liquides qui ne se mélangent pas",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 520",
+   "texte": "J'ai beau secouer, l'huile remonte toujours au-dessus de l'eau !",
+   "image": "assets/images/chimie/cours-520.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "remonte",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Huile et eau : des liquides qui ne se mélangent pas"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "texte": "L'huile au-dessus de l'eau",
+     "x": 0.244,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "L'eau et l'huile ne se mélangent pas. Pour un même volume, l'huile est moins lourde, alors elle se place au-dessus.",
+   "image": "assets/images/chimie/cours-520.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "melangent",
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": "au-dessus",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "melangent",
+     "texte": "L'eau et l'huile ne se mélangent pas",
+     "x": 0.157,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "moins"
+    },
+    {
+     "type": "badge",
+     "au": "moins",
+     "texte": "Même volume : l'huile est moins lourde",
+     "x": 0.125,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "num": 443,
+ "titre": "Je lis un tableau et un diagramme",
+ "matiere": "Les maths",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 443",
+   "texte": "Quatre pommes, six poires, trois bananes : je les empile pour mieux les compter !",
+   "image": "lecon-443-a",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "poires",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Je lis un tableau et un diagramme"
+    },
+    {
+     "type": "badge",
+     "au": "empile",
+     "texte": "4 pommes, 6 poires, 3 bananes",
+     "x": 0.198,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Un tableau range les nombres dans des cases. Dans un diagramme, la pile la plus haute montre le plus grand nombre.",
+   "image": "lecon-443-b",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cases",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "haute",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plus",
+     "texte": "La pile la plus haute : les poires",
+     "x": 0.194,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  }
+ ]
+}

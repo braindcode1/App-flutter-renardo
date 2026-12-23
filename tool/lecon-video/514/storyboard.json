@@ -1,0 +1,77 @@
+{
+ "num": 514,
+ "titre": "Distance et durée d'un déplacement",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 514",
+   "texte": "Départ, arrivée, top chrono ! Ma petite voiture a roulé deux mètres.",
+   "image": "assets/images/chimie/cours-514.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "voiture",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Distance et durée d'un déplacement"
+    },
+    {
+     "type": "badge",
+     "au": "deux",
+     "texte": "Distance : 2 mètres",
+     "x": 0.302,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pour décrire un déplacement, je mesure la distance avec un mètre et la durée avec un chronomètre.",
+   "image": "assets/images/chimie/cours-514.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "metre",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "chronometre",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "distance",
+     "texte": "Distance : le mètre",
+     "x": 0.305,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "duree"
+    },
+    {
+     "type": "badge",
+     "au": "duree",
+     "texte": "Durée : le chronomètre",
+     "x": 0.266,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

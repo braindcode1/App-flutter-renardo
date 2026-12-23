@@ -1,0 +1,77 @@
+{
+ "num": 451,
+ "titre": "Trois fois plus, trois fois moins",
+ "matiere": "Les maths",
+ "couleur": "#C0392B",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 451",
+   "texte": "Ma tour a 6 cubes. La tienne est trois fois plus haute : elle en a 18 !",
+   "image": "lecon-451-a",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "haute",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Trois fois plus, trois fois moins"
+    },
+    {
+     "type": "badge",
+     "au": "trois",
+     "texte": "3 fois plus : 18 cubes",
+     "x": 0.291,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Trois fois plus que six, c'est trois fois six : dix-huit. Trois de plus que six, c'est seulement neuf.",
+   "image": "lecon-451-b",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dix-huit",
+     "geste": "Idee"
+    },
+    {
+     "au": "seulement",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "trois@2",
+     "texte": "3 fois plus que 6 : 18",
+     "x": 0.295,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "trois@3"
+    },
+    {
+     "type": "badge",
+     "au": "trois@3",
+     "texte": "3 de plus que 6 : 9",
+     "x": 0.316,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

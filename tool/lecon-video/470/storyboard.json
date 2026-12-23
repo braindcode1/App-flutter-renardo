@@ -1,0 +1,77 @@
+{
+ "num": 470,
+ "titre": "Médiatrice, bissectrice et cercle",
+ "matiere": "Les maths",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 470",
+   "texte": "Deux petits coups de compas, un trait de règle : voilà ma médiatrice !",
+   "image": "lecon-470-a",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compas",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Médiatrice, bissectrice et cercle"
+    },
+    {
+     "type": "badge",
+     "au": "voila",
+     "texte": "Voilà la médiatrice !",
+     "x": 0.295,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "La médiatrice coupe un segment en son milieu, à angle droit. La bissectrice partage un angle en deux angles égaux.",
+   "image": "lecon-470-b",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "milieu",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "egaux",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "milieu",
+     "texte": "Au milieu, à angle droit",
+     "x": 0.267,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "deux"
+    },
+    {
+     "type": "badge",
+     "au": "deux",
+     "texte": "Deux angles égaux",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

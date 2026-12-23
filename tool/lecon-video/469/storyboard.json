@@ -1,0 +1,68 @@
+{
+ "num": 469,
+ "titre": "Les angles du triangle",
+ "matiere": "Les maths",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 469",
+   "texte": "Je déchire les trois coins de mon triangle : ensemble, ils font une ligne droite !",
+   "image": "assets/images/maths/cours-469.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "coins",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les angles du triangle"
+    },
+    {
+     "type": "badge",
+     "au": "ligne",
+     "texte": "3 coins : une ligne droite",
+     "x": 0.255,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Dans tous les triangles, les trois angles font ensemble cent quatre-vingts degrés. Je peux calculer celui qui manque.",
+   "image": "assets/images/maths/cours-469.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cent",
+     "geste": "Idee"
+    },
+    {
+     "au": "manque",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cent",
+     "texte": "Les 3 angles font 180°",
+     "x": 0.279,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  }
+ ]
+}

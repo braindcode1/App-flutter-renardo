@@ -1,0 +1,77 @@
+{
+ "num": 516,
+ "titre": "Le volume par déplacement d'eau",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 516",
+   "texte": "Plouf ! Mon caillou fait monter l'eau : je peux mesurer son volume !",
+   "image": "assets/images/chimie/cours-516.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'eau ",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le volume par déplacement d'eau"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "texte": "Le niveau monte",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pour mesurer le volume d'un caillou, je le plonge dans l'eau et je regarde de combien le niveau monte.",
+   "image": "assets/images/chimie/cours-516.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plonge",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "monte",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "volume",
+     "texte": "Je plonge le caillou",
+     "x": 0.302,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "combien"
+    },
+    {
+     "type": "badge",
+     "au": "combien",
+     "texte": "De combien le niveau monte ?",
+     "x": 0.205,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

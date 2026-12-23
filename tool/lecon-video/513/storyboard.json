@@ -1,0 +1,77 @@
+{
+ "num": 513,
+ "titre": "La balance et la tare",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 513",
+   "texte": "Je pose le bol, j'appuie sur tare : zéro ! Maintenant, je pèse seulement le riz.",
+   "image": "lecon-513-a",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tare",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "La balance et la tare"
+    },
+    {
+     "type": "badge",
+     "au": "zero",
+     "texte": "Tare : 0 g",
+     "x": 0.391,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "La tare, c'est la masse du récipient vide. Avec la touche tare, la balance pèse seulement ce que je verse.",
+   "image": "lecon-513-b",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vide",
+     "geste": "Idee"
+    },
+    {
+     "au": "seulement",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tare",
+     "texte": "La tare : la masse du récipient vide",
+     "x": 0.164,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "touche"
+    },
+    {
+     "type": "badge",
+     "au": "touche",
+     "texte": "Je pèse seulement le riz",
+     "x": 0.259,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

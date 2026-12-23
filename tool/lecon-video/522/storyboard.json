@@ -1,0 +1,86 @@
+{
+ "num": 522,
+ "titre": "De quoi est fait l'air ?",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 522",
+   "texte": "Je suis entouré d'un mélange invisible : l'air est fait de plusieurs gaz !",
+   "image": "assets/images/chimie/cours-522.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "melange",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "De quoi est fait l'air ?"
+    },
+    {
+     "type": "badge",
+     "au": "plusieurs",
+     "texte": "L'air : plusieurs gaz",
+     "x": 0.302,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "L'air est un mélange de gaz. Sur cent parts d'air, il y a environ soixante-dix-huit parts d'azote et vingt et une d'oxygène.",
+   "image": "assets/images/chimie/cours-522.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "melange",
+     "geste": "Idee"
+    },
+    {
+     "au": "d'oxygène",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cent",
+     "texte": "Sur 100 parts d'air",
+     "x": 0.31,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "soixante"
+    },
+    {
+     "type": "badge",
+     "au": "soixante",
+     "texte": "Azote : environ 78",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": "vingt"
+    },
+    {
+     "type": "badge",
+     "au": "vingt",
+     "texte": "Oxygène : environ 21",
+     "x": 0.288,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

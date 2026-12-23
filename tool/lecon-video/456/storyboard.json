@@ -1,0 +1,77 @@
+{
+ "num": 456,
+ "titre": "Les millièmes",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 456",
+   "texte": "Regarde ma règle à la loupe : un millimètre, c'est un millième de mètre !",
+   "image": "assets/images/maths/cours-456.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "loupe",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les millièmes"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "texte": "1 mm = 1/1 000 de mètre",
+     "x": 0.261,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Un millième, c'est une part quand on partage l'unité en mille. Pour comparer deux décimaux, j'ajoute des zéros.",
+   "image": "assets/images/maths/cours-456.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "partage",
+     "geste": "Idee"
+    },
+    {
+     "au": "zeros",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "millieme",
+     "texte": "1 millième = 0,001",
+     "x": 0.316,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "zeros"
+    },
+    {
+     "type": "badge",
+     "au": "zeros",
+     "texte": "0,5 = 0,500",
+     "x": 0.376,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

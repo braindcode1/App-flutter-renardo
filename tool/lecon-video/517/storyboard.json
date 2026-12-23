@@ -1,0 +1,86 @@
+{
+ "num": 517,
+ "titre": "Fusion, solidification, vaporisation",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 517",
+   "texte": "Glaçon, flaque, vapeur : l'eau change d'habit, mais c'est toujours de l'eau !",
+   "image": "assets/images/chimie/cours-517.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "change",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Fusion, solidification, vaporisation"
+    },
+    {
+     "type": "badge",
+     "au": "toujours",
+     "texte": "C'est toujours de l'eau",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "La fusion, c'est quand un solide devient liquide. La solidification, c'est le contraire. La vaporisation donne un gaz.",
+   "image": "assets/images/chimie/cours-517.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "liquide",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "gaz",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fusion",
+     "texte": "Fusion : solide → liquide",
+     "x": 0.259,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "solidification"
+    },
+    {
+     "type": "badge",
+     "au": "solidification",
+     "texte": "Solidification : liquide → solide",
+     "x": 0.198,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": "vaporisation"
+    },
+    {
+     "type": "badge",
+     "au": "vaporisation",
+     "texte": "Vaporisation : liquide → gaz",
+     "x": 0.226,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

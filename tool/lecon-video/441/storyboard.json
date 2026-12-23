@@ -1,0 +1,77 @@
+{
+ "num": 441,
+ "titre": "Plus petit, plus grand",
+ "matiere": "Les maths",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 441",
+   "texte": "Le crocodile a très faim : il ouvre toujours la bouche vers le plus grand tas !",
+   "image": "assets/images/maths/cours-441.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bouche",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Plus petit, plus grand"
+    },
+    {
+     "type": "badge",
+     "au": "plus",
+     "texte": "La bouche vers le plus grand tas",
+     "x": 0.185,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pour comparer deux nombres, je regarde d'abord les dizaines. Si elles sont pareilles, je regarde les unités.",
+   "image": "assets/images/maths/cours-441.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dizaines",
+     "geste": "Idee"
+    },
+    {
+     "au": "unites",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dizaines",
+     "texte": "1. Les dizaines",
+     "x": 0.345,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "unites"
+    },
+    {
+     "type": "badge",
+     "au": "unites",
+     "texte": "2. Les unités",
+     "x": 0.361,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

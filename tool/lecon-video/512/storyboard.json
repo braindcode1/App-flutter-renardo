@@ -1,0 +1,86 @@
+{
+ "num": 512,
+ "titre": "Le sablier",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 512",
+   "texte": "Le sable coule tout doucement : quand le haut est vide, le temps est écoulé !",
+   "image": "assets/images/chimie/cours-512.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "coule",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le sablier"
+    },
+    {
+     "type": "badge",
+     "au": "vide",
+     "texte": "Le haut est vide : temps écoulé",
+     "x": 0.197,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Un sablier mesure une durée. Avec plus de sable, ou un trou plus petit, le temps est plus long.",
+   "image": "assets/images/chimie/cours-512.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mesure",
+     "geste": "Idee"
+    },
+    {
+     "au": "long",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "duree",
+     "texte": "Il mesure une durée",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "plus"
+    },
+    {
+     "type": "badge",
+     "au": "plus",
+     "texte": "Plus de sable : plus long",
+     "x": 0.259,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": "petit"
+    },
+    {
+     "type": "badge",
+     "au": "petit",
+     "texte": "Petit trou : plus long",
+     "x": 0.29,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

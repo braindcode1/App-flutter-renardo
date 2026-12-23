@@ -1,0 +1,86 @@
+{
+ "num": 468,
+ "titre": "Mesurer et tracer un angle",
+ "matiere": "Les maths",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 468",
+   "texte": "Le centre du rapporteur sur le sommet, le zéro sur un côté… et je lis !",
+   "image": "assets/images/maths/cours-468.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "rapporteur",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Mesurer et tracer un angle"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "texte": "Le centre sur le sommet",
+     "x": 0.258,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Je pose le centre du rapporteur sur le sommet, le zéro sur un côté, et je lis la mesure sur l'autre côté.",
+   "image": "assets/images/maths/cours-468.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pose",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "lis",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "centre",
+     "texte": "1. Le centre sur le sommet",
+     "x": 0.241,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "zero"
+    },
+    {
+     "type": "badge",
+     "au": "zero",
+     "texte": "2. Le zéro sur un côté",
+     "x": 0.285,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": "lis"
+    },
+    {
+     "type": "badge",
+     "au": "lis",
+     "texte": "3. Je lis la mesure",
+     "x": 0.317,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "num": 466,
+ "titre": "Pourcentages",
+ "matiere": "Les maths",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 466",
+   "texte": "Ma jauge est remplie au quart : elle affiche 25 % !",
+   "image": "assets/images/maths/cours-466.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jauge",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Pourcentages"
+    },
+    {
+     "type": "badge",
+     "au": "25",
+     "texte": "Un quart = 25 %",
+     "x": 0.335,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Vingt-cinq pour cent, c'est un quart. Dix pour cent, c'est un dixième. Cinquante pour cent, c'est la moitié.",
+   "image": "assets/images/maths/cours-466.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "quart",
+     "geste": "Idee"
+    },
+    {
+     "au": "moitie",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "quart",
+     "texte": "25 % = un quart",
+     "x": 0.336,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "dixieme"
+    },
+    {
+     "type": "badge",
+     "au": "dixieme",
+     "texte": "10 % = un dixième",
+     "x": 0.316,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": "moitie"
+    },
+    {
+     "type": "badge",
+     "au": "moitie",
+     "texte": "50 % = la moitié",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

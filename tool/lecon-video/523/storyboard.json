@@ -1,0 +1,86 @@
+{
+ "num": 523,
+ "titre": "Vite, lentement, de plus en plus vite",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 523",
+   "texte": "Dans la montée, je ralentis ; dans la descente, je vais de plus en plus vite !",
+   "image": "assets/images/chimie/cours-523.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ralentis",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Vite, lentement, de plus en plus vite"
+    },
+    {
+     "type": "badge",
+     "au": "descente",
+     "texte": "Descente : de plus en plus vite",
+     "x": 0.202,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Si l'objet parcourt la même distance à chaque seconde, sa vitesse est constante. Si la distance grandit, il accélère.",
+   "image": "assets/images/chimie/cours-523.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "constante",
+     "geste": "Idee"
+    },
+    {
+     "au": "accelere",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "meme",
+     "texte": "Même distance chaque seconde",
+     "x": 0.187,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "constante"
+    },
+    {
+     "type": "badge",
+     "au": "constante",
+     "texte": "Vitesse constante",
+     "x": 0.31,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": "grandit"
+    },
+    {
+     "type": "badge",
+     "au": "grandit",
+     "texte": "La distance grandit : il accélère",
+     "x": 0.196,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

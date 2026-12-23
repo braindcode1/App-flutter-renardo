@@ -1,0 +1,77 @@
+{
+ "num": 454,
+ "titre": "Heures et minutes : calculer des durées",
+ "matiere": "Les maths",
+ "couleur": "#B27800",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 454",
+   "texte": "Départ à 9 h 45, arrivée à 11 h 20 : combien de temps dure mon voyage ?",
+   "image": "lecon-454-a",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "arrivee",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Heures et minutes : calculer des durées"
+    },
+    {
+     "type": "badge",
+     "au": "combien",
+     "texte": "De 9 h 45 à 11 h 20",
+     "x": 0.315,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pour calculer une durée, j'avance par bonds. Je vais d'abord jusqu'à l'heure ronde, puis je continue.",
+   "image": "lecon-454-b",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bonds",
+     "geste": "Idee"
+    },
+    {
+     "au": "continue",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'heure",
+     "texte": "1. Jusqu'à l'heure ronde",
+     "x": 0.265,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "continue"
+    },
+    {
+     "type": "badge",
+     "au": "continue",
+     "texte": "2. Puis je continue",
+     "x": 0.31,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

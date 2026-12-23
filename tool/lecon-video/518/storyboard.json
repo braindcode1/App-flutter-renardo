@@ -1,0 +1,86 @@
+{
+ "num": 518,
+ "titre": "Mouvement droit ou circulaire ?",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 518",
+   "texte": "Assis dans le train, je ne bouge pas… et pourtant je traverse la campagne !",
+   "image": "assets/images/chimie/cours-518.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "traverse",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Mouvement droit ou circulaire ?"
+    },
+    {
+     "type": "badge",
+     "au": "pourtant",
+     "texte": "Immobile ou en mouvement ?",
+     "x": 0.208,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Un mouvement peut être droit ou circulaire. Et pour le décrire, je dois toujours dire par rapport à qui ou à quoi.",
+   "image": "assets/images/chimie/cours-518.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "circulaire",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "rapport",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mouvement",
+     "texte": "Droit : le train",
+     "x": 0.349,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "circulaire"
+    },
+    {
+     "type": "badge",
+     "au": "circulaire",
+     "texte": "Circulaire : la grande roue",
+     "x": 0.243,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": "rapport"
+    },
+    {
+     "type": "badge",
+     "au": "rapport",
+     "texte": "Par rapport à quoi ?",
+     "x": 0.295,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

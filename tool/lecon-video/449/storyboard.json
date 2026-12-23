@@ -1,0 +1,68 @@
+{
+ "num": 449,
+ "titre": "Problèmes en deux étapes",
+ "matiere": "Les maths",
+ "couleur": "#C0392B",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 449",
+   "texte": "Deux marches à monter : je pose le pied sur la première avant la deuxième !",
+   "image": "assets/images/maths/cours-449.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pied",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Problèmes en deux étapes"
+    },
+    {
+     "type": "badge",
+     "au": "premiere",
+     "texte": "Une marche après l'autre",
+     "x": 0.249,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Dans un problème en deux étapes, je me demande d'abord ce que je dois savoir avant de pouvoir répondre.",
+   "image": "assets/images/maths/cours-449.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "demande",
+     "geste": "Reflechir"
+    },
+    {
+     "au": "repondre",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "d'abord",
+     "texte": "Que dois-je savoir d'abord ?",
+     "x": 0.223,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  }
+ ]
+}

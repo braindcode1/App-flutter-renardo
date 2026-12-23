@@ -1,0 +1,86 @@
+{
+ "num": 458,
+ "titre": "Deux chances sur six",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 458",
+   "texte": "Je veux un 5 ou un 6 avec mon dé : j'ai deux chances sur six !",
+   "image": "assets/images/maths/cours-458.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "de",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Deux chances sur six"
+    },
+    {
+     "type": "badge",
+     "au": "deux",
+     "texte": "2 chances sur 6",
+     "x": 0.335,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pour dire une probabilité, je compte les résultats qui font gagner, puis tous les résultats possibles. Un dé n'a pas de mémoire.",
+   "image": "assets/images/maths/cours-458.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "compte",
+     "geste": "Idee"
+    },
+    {
+     "au": "memoire",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gagner",
+     "texte": "Les résultats qui gagnent",
+     "x": 0.244,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "possibles"
+    },
+    {
+     "type": "badge",
+     "au": "possibles",
+     "texte": "Tous les résultats possibles : 6",
+     "x": 0.2,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": "memoire"
+    },
+    {
+     "type": "badge",
+     "au": "memoire",
+     "texte": "Un dé n'a pas de mémoire",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

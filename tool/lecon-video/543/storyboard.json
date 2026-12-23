@@ -1,0 +1,77 @@
+{
+ "num": 543,
+ "titre": "Un objet qui consomme de l'énergie",
+ "matiere": "La technologie",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 543",
+   "texte": "Ma lampe a une pile, mon vélo a mes jambes et le moulin a le vent !",
+   "image": "lecon-543-a",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "velo",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Un objet qui consomme de l'énergie"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "texte": "Une pile, des jambes, du vent",
+     "x": 0.212,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pour fonctionner, un objet a besoin d'énergie. Elle peut venir d'une pile, des muscles, du vent, de l'eau ou du Soleil.",
+   "image": "lecon-543-b",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "d'énergie",
+     "geste": "Idee"
+    },
+    {
+     "au": "soleil",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "besoin",
+     "texte": "Un objet a besoin d'énergie",
+     "x": 0.228,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "pile"
+    },
+    {
+     "type": "badge",
+     "au": "pile",
+     "texte": "Pile, muscles, vent, eau, Soleil",
+     "x": 0.205,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

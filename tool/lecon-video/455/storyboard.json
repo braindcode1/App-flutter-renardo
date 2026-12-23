@@ -1,0 +1,77 @@
+{
+ "num": 455,
+ "titre": "Trois fois plus de pains, trois fois plus cher",
+ "matiere": "Les maths",
+ "couleur": "#B27800",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 455",
+   "texte": "4 pains coûtent 6 euros. J'en prends trois fois plus : combien vais-je payer ?",
+   "image": "assets/images/maths/cours-455.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pains",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Trois fois plus de pains, trois fois plus cher"
+    },
+    {
+     "type": "badge",
+     "au": "trois",
+     "texte": "12 pains : combien ?",
+     "x": 0.296,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Si tous les pains ont le même prix, trois fois plus de pains coûtent trois fois plus cher.",
+   "image": "assets/images/maths/cours-455.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "meme",
+     "geste": "Idee"
+    },
+    {
+     "au": "cher",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "trois",
+     "texte": "3 fois plus de pains",
+     "x": 0.301,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "coutent"
+    },
+    {
+     "type": "badge",
+     "au": "coutent",
+     "texte": "3 fois plus cher : 18 euros",
+     "x": 0.249,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

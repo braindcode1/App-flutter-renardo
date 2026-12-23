@@ -1,0 +1,77 @@
+{
+ "num": 452,
+ "titre": "Le nombre mystère",
+ "matiere": "Les maths",
+ "couleur": "#B27800",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 452",
+   "texte": "Que cache la boîte fermée ? La balance est en équilibre : je peux le trouver !",
+   "image": "assets/images/maths/cours-452.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "balance",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le nombre mystère"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "texte": "? + 3 = 7",
+     "x": 0.405,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pour trouver un nombre mystère, je fais l'opération inverse. Puis je vérifie en remettant le nombre dans l'égalité.",
+   "image": "assets/images/maths/cours-452.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "inverse",
+     "geste": "Idee"
+    },
+    {
+     "au": "verifie",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "inverse",
+     "texte": "7 − 3 = 4",
+     "x": 0.404,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "verifie"
+    },
+    {
+     "type": "badge",
+     "au": "verifie",
+     "texte": "Je vérifie : 4 + 3 = 7",
+     "x": 0.307,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "num": 450,
+ "titre": "Calculer avec des fractions",
+ "matiere": "Les maths",
+ "couleur": "#C0392B",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 450",
+   "texte": "J'ai 8 carrés de chocolat. J'en mange 3, puis 2 : ça fait cinq huitièmes !",
+   "image": "lecon-450-a",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mange",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Calculer avec des fractions"
+    },
+    {
+     "type": "badge",
+     "au": "cinq",
+     "texte": "5/8 de la tablette",
+     "x": 0.319,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Trois huitièmes plus deux huitièmes font cinq huitièmes. J'ajoute les nombres du haut, et celui du bas ne change pas.",
+   "image": "lecon-450-b",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cinq",
+     "geste": "Idee"
+    },
+    {
+     "au": "bas",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "font",
+     "texte": "3/8 + 2/8 = 5/8",
+     "x": 0.349,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "haut"
+    },
+    {
+     "type": "badge",
+     "au": "haut",
+     "texte": "Le nombre du bas ne change pas",
+     "x": 0.182,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

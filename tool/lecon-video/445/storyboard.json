@@ -1,0 +1,77 @@
+{
+ "num": 445,
+ "titre": "Le schéma en barres",
+ "matiere": "Les maths",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 445",
+   "texte": "Je dessine une grande barre et deux petites : le problème devient tout clair !",
+   "image": "assets/images/maths/cours-445.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "barre",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le schéma en barres"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "texte": "Une grande barre, deux petites",
+     "x": 0.195,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pour comprendre un problème, je dessine une grande barre pour le tout et deux petites barres pour les parties.",
+   "image": "assets/images/maths/cours-445.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grande",
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "petites",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tout",
+     "texte": "Grande barre : le tout",
+     "x": 0.281,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "parties"
+    },
+    {
+     "type": "badge",
+     "au": "parties",
+     "texte": "Petites barres : les parties",
+     "x": 0.238,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

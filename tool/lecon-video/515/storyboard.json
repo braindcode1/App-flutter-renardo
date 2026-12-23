@@ -1,0 +1,77 @@
+{
+ "num": 515,
+ "titre": "La masse se conserve",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 515",
+   "texte": "Le sel devient invisible, mais ma balance, elle, ne l'a pas oublié !",
+   "image": "assets/images/chimie/cours-515.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "balance",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "La masse se conserve"
+    },
+    {
+     "type": "badge",
+     "au": "balance",
+     "texte": "Le sel est toujours là",
+     "x": 0.286,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Quand le sel se dissout dans l'eau, on ne le voit plus, mais il est toujours là. La masse totale ne change pas.",
+   "image": "assets/images/chimie/cours-515.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dissout",
+     "geste": "Idee"
+    },
+    {
+     "au": "change",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "toujours",
+     "texte": "Invisible, mais toujours là",
+     "x": 0.241,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "masse"
+    },
+    {
+     "type": "badge",
+     "au": "masse",
+     "texte": "Même masse totale",
+     "x": 0.297,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "num": 464,
+ "titre": "Diviser : quotient et reste",
+ "matiere": "Les maths",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 464",
+   "texte": "50 œufs, des boîtes de 6 : huit boîtes pleines, et encore deux œufs !",
+   "image": "lecon-464-a",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pleines",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Diviser : quotient et reste"
+    },
+    {
+     "type": "badge",
+     "au": "huit",
+     "texte": "50 = 8 × 6 + 2",
+     "x": 0.362,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Quand je divise, je regarde ce qui reste. Des œufs ne se coupent pas, mais des euros se partagent en centimes.",
+   "image": "lecon-464-b",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "regarde",
+     "geste": "Idee"
+    },
+    {
+     "au": "euros",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "reste",
+     "texte": "Il reste 2 œufs",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "centimes"
+    },
+    {
+     "type": "badge",
+     "au": "centimes",
+     "texte": "1 euro = 100 centimes",
+     "x": 0.282,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

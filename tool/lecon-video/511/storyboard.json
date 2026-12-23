@@ -1,0 +1,77 @@
+{
+ "num": 511,
+ "titre": "L'eau gelée prend plus de place",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 511",
+   "texte": "Ma bouteille était aux trois quarts pleine, et la glace est montée plus haut !",
+   "image": "assets/images/chimie/cours-511.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "glace",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "L'eau gelée prend plus de place"
+    },
+    {
+     "type": "badge",
+     "au": "glace",
+     "texte": "La glace monte plus haut",
+     "x": 0.249,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Quand l'eau gèle, elle prend plus de place. Mais sa masse ne change pas : on n'a rien ajouté et rien enlevé.",
+   "image": "assets/images/chimie/cours-511.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "place",
+     "geste": "Surpris"
+    },
+    {
+     "au": "change",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plus",
+     "texte": "L'eau gelée prend plus de place",
+     "x": 0.195,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "masse"
+    },
+    {
+     "type": "badge",
+     "au": "masse",
+     "texte": "Même masse",
+     "x": 0.355,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

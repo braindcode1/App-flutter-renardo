@@ -1,0 +1,77 @@
+{
+ "num": 457,
+ "titre": "Le diagramme circulaire",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 457",
+   "texte": "La plus grosse part de tarte montre la réponse la plus fréquente !",
+   "image": "assets/images/maths/cours-457.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tarte",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le diagramme circulaire"
+    },
+    {
+     "type": "badge",
+     "au": 1.9,
+     "texte": "La plus grosse part : les fraises",
+     "x": 0.196,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Dans un diagramme circulaire, le disque entier montre le total, et la plus grande part montre la réponse la plus fréquente.",
+   "image": "assets/images/maths/cours-457.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "entier",
+     "geste": "Idee"
+    },
+    {
+     "au": "frequente",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "entier",
+     "texte": "Le disque entier : le total",
+     "x": 0.25,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "grande"
+    },
+    {
+     "type": "badge",
+     "au": "grande",
+     "texte": "La plus grande part : le plus fréquent",
+     "x": 0.143,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

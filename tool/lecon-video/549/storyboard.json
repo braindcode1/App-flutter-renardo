@@ -1,0 +1,86 @@
+{
+ "num": 549,
+ "titre": "Capteurs et actionneurs",
+ "matiere": "La technologie",
+ "couleur": "#1F5B45",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 549",
+   "texte": "La porte s'ouvre sans que je la touche : qui l'a prévenue de mon arrivée ?",
+   "image": "assets/images/techno/cours-549.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "s'ouvre",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Capteurs et actionneurs"
+    },
+    {
+     "type": "badge",
+     "au": "qui",
+     "texte": "Qui a prévenu la porte ?",
+     "x": 0.259,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Le capteur informe, le programme décide et l'actionneur agit. C'est ainsi que la porte s'ouvre toute seule.",
+   "image": "assets/images/techno/cours-549.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "capteur",
+     "geste": "Idee"
+    },
+    {
+     "au": "seule",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "capteur",
+     "texte": "Le capteur informe",
+     "x": 0.3,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": "programme"
+    },
+    {
+     "type": "badge",
+     "au": "programme",
+     "texte": "Le programme décide",
+     "x": 0.278,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": "l'actionneur"
+    },
+    {
+     "type": "badge",
+     "au": "l'actionneur",
+     "texte": "L'actionneur agit",
+     "x": 0.321,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}
