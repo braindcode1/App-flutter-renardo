@@ -1,6 +1,6 @@
 # Falaises et arches naturelles du mode aventure, modelisees par code (aucun service payant).
 # Usage : python3 -m venv bl && bl/bin/pip install bpy scikit-image   (Python 3.13)
-#         bl/bin/python tool/blender/falaises_aventure.py <falaise-1|falaise-2|falaise-3|arche-1|arche-2> <dossier de sortie>
+#         bl/bin/python tool/blender/falaises_aventure.py <falaise-1|falaise-2|falaise-3|falaise-grande|arche-1|arche-2> <dossier de sortie>
 # Sortie : <nom>.glb (couleur WebP 1024 avec lumiere douce cuite, normale WebP 512) et trois vues PNG a regarder.
 # Ensuite : node tool/blender/alleger_decors.mjs <dossier de sortie> assets/3d/aventure
 # Choisir un dossier de sortie hors du depot : seuls les .glb vont dans assets/3d/aventure/.
@@ -12,9 +12,10 @@ from mathutils.bvhtree import BVHTree
 
 NOM, OUT = sys.argv[1], sys.argv[2]
 # graine, pas de la grille (m), triangles
-CFG = {'falaise-1': (3, .05, 1800), 'falaise-2': (11, .05, 1800), 'falaise-3': (24, .06, 1900),
+CFG = {'falaise-1': (3, .05, 1800), 'falaise-2': (11, .05, 1800), 'falaise-3': (24, .06, 1900), 'falaise-grande': (31, .085, 3500),
        'arche-1': (5, .075, 2400), 'arche-2': (17, .045, 1600)}
 graine, pas, TRI = CFG[NOM]
+ECH = 1.6 if NOM == 'falaise-grande' else 1                          # la grande falaise est sculptee plus petite, puis agrandie
 rng = np.random.default_rng(graine)
 
 # ---------- outils de forme (champ de distance)
@@ -62,7 +63,7 @@ def relief(d, X, Y, Z, strate, force):
 
 ouverture = None
 if NOM.startswith('falaise'):
-    L, P, H = {'falaise-1': (8, 3.2, 6), 'falaise-2': (6.5, 3.4, 8), 'falaise-3': (12, 3.8, 5)}[NOM]
+    L, P, H = {'falaise-1': (8, 3.2, 6), 'falaise-2': (6.5, 3.4, 8), 'falaise-3': (12, 3.8, 5), 'falaise-grande': (14.2, 6.0, 11.2)}[NOM]
     lim = (L / 2 + .8, P / 2 + .9, H + .8)
 else:
     dl, dh, ep, base = {'arche-1': (4.25, 6.6, 1.35, 1.9), 'arche-2': (1.75, 3.5, .8, 1.0)}[NOM]
@@ -71,14 +72,14 @@ ax = [np.arange(-lim[0], lim[0], pas), np.arange(-lim[1], lim[1], pas), np.arang
 X, Y, Z = (a.astype(np.float32) for a in np.meshgrid(*ax, indexing='ij'))
 D = np.full(X.shape, 9., np.float32)
 if ouverture is None:
-    n = {'falaise-1': 5, 'falaise-2': 4, 'falaise-3': 7}[NOM]
+    n = {'falaise-1': 5, 'falaise-2': 4, 'falaise-3': 7, 'falaise-grande': 7}[NOM]
     for i in range(n):                                                # grands piliers serres
         x = -L / 2 + L * (i + .5) / n
         h = H * (rng.uniform(.55, 1.0) if i != n // 2 else 1.0)
         D = smin(D, bloc(X, Y, Z, (x, rng.uniform(-.45, .45), h * .42), (L / n * .82, P * .42, h * .62)), .12)
     for i in range(n - 1):                                            # gradins et eboulis devant
         x = rng.uniform(-L * .42, L * .42); h = H * rng.uniform(.16, .42)
-        D = smin(D, bloc(X, Y, Z, (x, -P * rng.uniform(.24, .34), h * .4), (rng.uniform(.8, 1.3), .95, h * .62)), .10)
+        D = smin(D, bloc(X, Y, Z, (x, -P * rng.uniform(.24, .34), h * .4), (rng.uniform(.8, 1.3) * ECH, .95 * ECH, h * .62)), .10)
     D = relief(D, X, Y, Z, H / 5.5, .20)
     for i in range(3):                                                # fissures verticales
         xf = L * (-.30 + .30 * i) + rng.uniform(-.5, .5); x = X - xf - .45 * bruit(Z * .45, Y * .3, Z * 0 + 5 * i) - .10 * bruit(Z * 1.9, Y, Z * 0 + 9 * i)
@@ -100,7 +101,7 @@ else:
     D = smax(D, -trou * dl * .8, .12)
 D[[0, -1]] = 1; D[:, [0, -1]] = 1; D[:, :, [0, -1]] = 1
 v, f, _, _ = marching_cubes(D, 0, spacing=(pas,) * 3)
-v += np.array([a[0] for a in ax]); del X, Y, Z, D
+v += np.array([a[0] for a in ax]); v *= ECH; del X, Y, Z, D
 
 # ---------- maillages
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -169,7 +170,7 @@ q = ma('ADD', q, ma('MULTIPLY', ma('SUBTRACT', tex(6), .5), .4))
 pied = ma('MULTIPLY', ma('SUBTRACT', 1, ma('MINIMUM', ma('DIVIDE', pos.outputs[2], .9), 1)), .45)   # mousse au pied
 q = ma('ADD', q, pied)
 col = mix(ramp(q, [(.44, (0, 0, 0, 1)), (.58, (1, 1, 1, 1))]), pierre, mousse)
-ao = N('ShaderNodeAmbientOcclusion'); ao.inputs['Distance'].default_value = 1.1; ao.samples = 16
+ao = N('ShaderNodeAmbientOcclusion'); ao.inputs['Distance'].default_value = 1.1 * ECH; ao.samples = 16
 col = mix(1, col, ramp(ao.outputs['AO'], [(.2, (.32, .29, .30, 1)), (.92, (1, 1, 1, 1))]), 'MULTIPLY')
 col = mix(1, col, ramp(ma('ADD', ma('MULTIPLY', sep.outputs[2], .5), .5), [(.1, (.62, .62, .70, 1)), (.9, (1.05, 1.03, .97, 1))]), 'MULTIPLY')
 em = N('ShaderNodeEmission'); K(col, em.inputs[0]); o = N('ShaderNodeOutputMaterial'); K(em.outputs[0], o.inputs[0])
@@ -182,7 +183,7 @@ ic = bpy.data.images.new(NOM + '-couleur', 1024, 1024); inn = bpy.data.images.ne
 tc = T.nodes.new('ShaderNodeTexImage'); tc.image = ic; tn = T.nodes.new('ShaderNodeTexImage'); tn.image = inn; nm = T.nodes.new('ShaderNodeNormalMap')
 lo.data.materials.clear(); lo.data.materials.append(mt)
 bpy.ops.object.select_all(action='DESELECT'); hi.select_set(True); lo.select_set(True); bpy.context.view_layer.objects.active = lo
-kw = dict(use_selected_to_active=True, cage_extrusion=.18, max_ray_distance=.5, margin=6)
+kw = dict(use_selected_to_active=True, cage_extrusion=.18 * ECH, max_ray_distance=.5 * ECH, margin=6)
 S.cycles.samples = 12; T.nodes.active = tc; bpy.ops.object.bake(type='EMIT', **kw)
 S.cycles.samples = 4; T.nodes.active = tn; bpy.ops.object.bake(type='NORMAL', **kw)
 T.links.new(tc.outputs[0], b.inputs['Base Color']); T.links.new(tn.outputs[0], nm.inputs['Color']); T.links.new(nm.outputs[0], b.inputs['Normal'])
