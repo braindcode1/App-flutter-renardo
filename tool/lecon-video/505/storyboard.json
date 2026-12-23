@@ -1,0 +1,236 @@
+{
+ "num": 505,
+ "titre": "La cellule vue au microscope",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 505",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on regarde les cellules au microscope. C'est parti !",
+   "image": "assets/images/biologie/cours-505.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "La cellule vue au microscope"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Une peau d'oignon, un microscope… et un mur de petites briques apparaît !",
+   "image": "assets/images/biologie/cours-505.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.44,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Au microscope",
+   "texte": "[curious] Observe une fine peau d'oignon au microscope. Tu vois des cases collées les unes aux autres. Chaque case est une cellule !",
+   "image": "lecon-505-oignon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cases",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "d'oignon",
+     "texte": "Peau d'oignon",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.62
+    },
+    {
+     "type": "badge",
+     "au": "cellule",
+     "texte": "Une cellule",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Dans la cellule",
+   "texte": "Une cellule a une enveloppe : la membrane. Elle est remplie d'une sorte de gelée : le cytoplasme. Celle de l'oignon contient aussi un noyau, et une paroi rigide l'entoure.",
+   "image": "lecon-505-cellule",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gelee",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "membrane",
+     "texte": "La membrane",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 4.82
+    },
+    {
+     "type": "badge",
+     "au": "cytoplasme",
+     "texte": "Le cytoplasme",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#7A4FC9",
+     "fin": 7.62
+    },
+    {
+     "type": "badge",
+     "au": "noyau",
+     "texte": "Le noyau",
+     "x": 0.392,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · L'unité du vivant",
+   "texte": "L'oignon, la fourmi, le champignon, toi : tous les êtres vivants sont faits de cellules. Mais pas un caillou ! La cellule est l'unité du vivant.",
+   "image": "assets/images/biologie/cours-197.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "caillou",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vivants",
+     "texte": "Tous les êtres vivants",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.46
+    },
+    {
+     "type": "badge",
+     "au": "l'unite",
+     "texte": "L'unité du vivant",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Une seule, ou des milliards",
+   "texte": "[excited] La levure et les bactéries ont une seule cellule : elles sont unicellulaires. Toi, tu en as des milliards : tu es pluricellulaire !",
+   "image": "lecon-505-levures",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "milliards",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "unicellulaires",
+     "texte": "Unicellulaire",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 5.1
+    },
+    {
+     "type": "badge",
+     "au": "milliards",
+     "texte": "Pluricellulaire",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Tous les êtres vivants sont faits de cellules. Une cellule a une membrane et du cytoplasme, et souvent un noyau. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.04,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.2,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "assets/images/biologie/cours-197.webp",
+       "texte": "Des êtres faits de cellules",
+       "detail": "",
+       "au": 2.886
+      },
+      {
+       "image": "lecon-505-cellule",
+       "texte": "La membrane",
+       "detail": "",
+       "au": 4.712
+      },
+      {
+       "image": "lecon-505-oignon",
+       "texte": "Le cytoplasme",
+       "detail": "",
+       "au": 5.472
+      },
+      {
+       "image": "lecon-505-oignon",
+       "texte": "Souvent un noyau",
+       "detail": "",
+       "au": 7.032
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.04
+    }
+   ]
+  }
+ ]
+}

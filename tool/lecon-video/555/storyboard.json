@@ -1,0 +1,227 @@
+{
+ "num": 555,
+ "titre": "Les impôts, à quoi ça sert ?",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 555",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre à quoi servent les impôts. C'est parti !",
+   "image": "assets/images/emc/cours-555.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Les impôts, à quoi ça sert ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Qui a payé ma table d'école et le camion des pompiers ? Nous tous, ensemble !",
+   "image": "assets/images/emc/cours-555.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.58,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Un pot commun",
+   "texte": "[curious] Une école, un hôpital, une route : tout cela coûte cher. Alors, on met de l'argent en commun : ce sont les impôts et les cotisations. Chacun participe selon ses moyens.",
+   "image": "lecon-555-pot-commun",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cher",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "commun",
+     "texte": "En commun",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 9.593
+    },
+    {
+     "type": "badge",
+     "au": "moyens",
+     "texte": "Selon ses moyens",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Plusieurs sortes",
+   "texte": "L'impôt sur le revenu dépend de ce que l'on gagne. La TVA est comprise dans le prix de presque tout ce que l'on achète. Même toi, tu en paies un peu quand tu achètes un livre !",
+   "image": "lecon-316-euro",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "livre",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "revenu",
+     "texte": "L'impôt sur le revenu",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 3.3
+    },
+    {
+     "type": "badge",
+     "au": "comprise",
+     "texte": "La TVA",
+     "x": 0.412,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Pour tous",
+   "texte": "Cet argent paie les services publics, ouverts à tous, et la solidarité : les soins, les retraites et les aides aux familles.",
+   "image": "lecon-254-vehicules",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tous",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "services",
+     "texte": "Les services publics",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 2.74
+    },
+    {
+     "type": "badge",
+     "au": "solidarite",
+     "texte": "La solidarité",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Qui décide ?",
+   "texte": "[warmly] Qui décide ? Pour l'État, le Parlement vote chaque année le budget : les recettes et les dépenses prévues. Les citoyens peuvent ne pas être d'accord. Ils en débattent, puis ils votent.",
+   "image": "lecon-555-budget",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "decide",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "budget",
+     "texte": "Le budget",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 8.5
+    },
+    {
+     "type": "badge",
+     "au": "debattent",
+     "texte": "On débat, on vote",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Les impôts sont de l'argent mis en commun. Ils servent à payer les écoles, les hôpitaux, les routes et la solidarité. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.235,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.448,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-555-pot-commun",
+       "texte": "De l'argent mis en commun",
+       "detail": "",
+       "au": 2.893
+      },
+      {
+       "image": "assets/images/emc/cours-555.webp",
+       "texte": "Les écoles",
+       "detail": "",
+       "au": 4.625
+      },
+      {
+       "image": "lecon-254-vehicules",
+       "texte": "Les hôpitaux",
+       "detail": "",
+       "au": 5.386
+      },
+      {
+       "image": "lecon-254-vehicules",
+       "texte": "Les routes",
+       "detail": "",
+       "au": 6.225
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.235
+    }
+   ]
+  }
+ ]
+}

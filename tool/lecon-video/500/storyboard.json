@@ -1,0 +1,221 @@
+{
+ "num": 500,
+ "titre": "Le corps change : la puberté",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 500",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle de la puberté, quand le corps change. C'est parti !",
+   "image": "assets/images/biologie/cours-500.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Le corps change : la puberté"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Dans un pot, une plante pousse vite, une autre prend son temps. Les deux vont bien !",
+   "image": "assets/images/biologie/cours-500.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.24,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · C'est quoi ?",
+   "texte": "[warmly] La puberté commence souvent entre huit et quatorze ans, en général un peu plus tôt chez les filles. Elle dure plusieurs années. Des messagers du corps, les hormones, la déclenchent.",
+   "image": "lecon-500-cerfs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "annees",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "huit",
+     "texte": "Entre 8 et 14 ans",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.82
+    },
+    {
+     "type": "badge",
+     "au": "hormones",
+     "texte": "Les hormones",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le corps change",
+   "texte": "On grandit plus vite. Des poils poussent, on transpire davantage, et des boutons peuvent apparaître. Chez les filles, les seins se développent et les règles arrivent. Chez les garçons, les testicules et le pénis grandissent, et la voix devient plus grave.",
+   "image": "lecon-337-gourde",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vite",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "grandit",
+     "texte": "On grandit plus vite",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 11.94
+    },
+    {
+     "type": "badge",
+     "au": "voix",
+     "texte": "La voix peut changer",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les émotions aussi",
+   "texte": "[softly] Les émotions peuvent aussi changer vite. Un moment, on est joyeux, et l'instant d'après, on a envie d'être seul. C'est normal.",
+   "image": "lecon-500-emotions",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seul",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "emotions",
+     "texte": "Des émotions qui changent",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 6.78
+    },
+    {
+     "type": "badge",
+     "au": "normal",
+     "texte": "C'est normal",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · En parler",
+   "texte": "Ni en retard, ni en avance : c'est ton corps, à ton rythme. Et si tu as des questions, tu peux les poser à un adulte de confiance.",
+   "image": "lecon-500-confiance",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "questions",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "rythme",
+     "texte": "À ton rythme",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 6.18
+    },
+    {
+     "type": "badge",
+     "au": "confiance",
+     "texte": "Un adulte de confiance",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! À la puberté, le corps d'enfant devient peu à peu un corps d'adulte. Chacun change à son rythme, et c'est normal. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.881,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.041,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-500-cerfs",
+       "texte": "La puberté",
+       "detail": "",
+       "au": 1.603
+      },
+      {
+       "image": "lecon-500-confiance",
+       "texte": "Vers un corps d'adulte",
+       "detail": "",
+       "au": 4.263
+      },
+      {
+       "image": "assets/images/biologie/cours-500.webp",
+       "texte": "Chacun son rythme",
+       "detail": "",
+       "au": 6.074
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.881
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "num": 562,
+ "titre": "Ma vie privée et mon image",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 562",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à protéger sa vie privée. C'est parti !",
+   "image": "assets/images/emc/cours-562.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Ma vie privée et mon image"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Clic, une photo ! Stop : ai-je demandé l'accord de mes amis avant de l'envoyer ?",
+   "image": "assets/images/emc/cours-562.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.48,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La vie privée",
+   "texte": "[curious] Ta vie privée, c'est ce qui n'appartient qu'à toi : ta famille, ta santé, tes messages. Ton nom, ton adresse et ta photo permettent de te reconnaître : ce sont des données personnelles.",
+   "image": "lecon-562-donnees",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "toi",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "privee",
+     "texte": "Ma vie privée",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 9.14
+    },
+    {
+     "type": "badge",
+     "au": "donnees",
+     "texte": "Mes données",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le droit à l'image",
+   "texte": "Ton visage t'appartient aussi : c'est le droit à l'image. Pour diffuser la photo d'un enfant, il faut son accord, et aussi celui de ses parents.",
+   "image": "lecon-255-photo-accord",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parents",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'image",
+     "texte": "Le droit à l'image",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 6.98
+    },
+    {
+     "type": "badge",
+     "au": "parents",
+     "texte": "L'accord des parents",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Difficile à effacer",
+   "texte": "En ligne, une image peut être copiée, et devenir très difficile à effacer. Et être d'accord pour la photo ne veut pas dire être d'accord pour la publier !",
+   "image": "lecon-562-copie",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "copiee",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "copiee",
+     "texte": "Elle peut être copiée",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 3.407
+    },
+    {
+     "type": "badge",
+     "au": "effacer",
+     "texte": "Difficile à effacer",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Trois questions",
+   "texte": "[warmly] Pose-toi trois questions. Est-ce que j'ai l'accord ? Est-ce que cela peut blesser ? Est-ce que je serais content si c'était moi ? Si une image de toi circule, parles-en vite à un adulte.",
+   "image": "assets/images/emc/cours-562.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trois",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'accord",
+     "texte": "L'accord ?",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.3
+    },
+    {
+     "type": "badge",
+     "au": "blesser",
+     "texte": "Blessant ?",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 4.86
+    },
+    {
+     "type": "badge",
+     "au": "content",
+     "texte": "Et si c'était moi ?",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Ma vie privée et mon image sont protégées. Avant de publier la photo de quelqu'un, je lui demande toujours son accord. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.08,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.293,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-562-donnees",
+       "texte": "Vie privée et image protégées",
+       "detail": "",
+       "au": 3.043
+      },
+      {
+       "image": "lecon-255-photo-accord",
+       "texte": "Avant de publier…",
+       "detail": "",
+       "au": 4.373
+      },
+      {
+       "image": "lecon-255-photo-accord",
+       "texte": "Je demande l'accord",
+       "detail": "",
+       "au": 6.093
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.08
+    }
+   ]
+  }
+ ]
+}

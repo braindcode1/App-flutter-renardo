@@ -1,0 +1,225 @@
+{
+ "num": 538,
+ "titre": "Vivre avec le risque : cyclones, inondations, séismes",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 538",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à se préparer aux risques naturels. C'est parti !",
+   "image": "assets/images/geographie/cours-538.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Vivre avec le risque : cyclones, inondations, séismes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Quand on connaît les bons gestes, on a moins peur. Alors, je m'entraîne !",
+   "image": "assets/images/geographie/cours-538.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.72,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Aléa et risque",
+   "texte": "[curious] Un séisme, un cyclone, une inondation : ce sont des aléas, des phénomènes naturels. On parle de risque quand des personnes ou des maisons peuvent être touchées.",
+   "image": "lecon-333-foyer-epicentre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "risque",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "aleas",
+     "texte": "Un aléa",
+     "x": 0.402,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.18
+    },
+    {
+     "type": "badge",
+     "au": "risque",
+     "texte": "Un risque",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Se préparer",
+   "texte": "On ne peut pas empêcher un séisme, mais on peut se préparer. On construit des bâtiments solides, on prévient la population, et on s'entraîne à l'école.",
+   "image": "lecon-538-exercice",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "preparer",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "solides",
+     "texte": "Des bâtiments solides",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 6.82
+    },
+    {
+     "type": "badge",
+     "au": "s'entraine",
+     "texte": "On s'entraîne",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Séisme, inondation",
+   "texte": "Pendant un séisme, on reste loin des fenêtres et on ne court pas dehors. Pendant une inondation, on ne va jamais dans l'eau, ni dans une cave.",
+   "image": "lecon-333-abri",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jamais",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fenetres",
+     "texte": "Loin des fenêtres",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 6.7
+    },
+    {
+     "type": "badge",
+     "au": "cave",
+     "texte": "Ni dans l'eau, ni à la cave",
+     "x": 0.205,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-335-inondation",
+    "au": "inondation"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Cyclone",
+   "texte": "[warmly] Pendant un cyclone, on reste dans un bâtiment solide jusqu'à la fin de l'alerte. À l'école, on suit la maîtresse ou le maître, qui met les élèves à l'abri.",
+   "image": "lecon-538-cyclone",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'abri",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "batiment",
+     "texte": "Dans un bâtiment solide",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 5.38
+    },
+    {
+     "type": "badge",
+     "au": "suit",
+     "texte": "Je suis la maîtresse",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Pendant un séisme, je m'abrite sous un meuble solide. Pendant une inondation, je monte. J'écoute les adultes. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.184,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.451,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-333-abri",
+       "texte": "Séisme",
+       "detail": "sous un meuble solide",
+       "au": 1.841
+      },
+      {
+       "image": "lecon-335-abri",
+       "texte": "Inondation",
+       "detail": "je monte",
+       "au": 4.809
+      },
+      {
+       "image": "lecon-538-exercice",
+       "texte": "J'écoute les adultes",
+       "detail": "",
+       "au": 6.575
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.184
+    }
+   ]
+  }
+ ]
+}

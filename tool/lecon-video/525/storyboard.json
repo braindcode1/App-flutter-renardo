@@ -1,0 +1,235 @@
+{
+ "num": 525,
+ "titre": "L'eau, l'école, la santé : pas pareil partout",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 525",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle de trois besoins : l'eau, l'école et la santé. C'est parti !",
+   "image": "assets/images/geographie/cours-525.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "L'eau, l'école, la santé : pas pareil partout"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "J'ouvre le robinet, je vais à l'école, je vois le médecin… Est-ce pareil partout ?",
+   "image": "assets/images/geographie/cours-525.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.18,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · L'eau",
+   "texte": "[curious] Dans beaucoup de pays, l'eau potable coule au robinet. Ailleurs, il faut marcher jusqu'à un puits, et l'eau n'est pas toujours propre.",
+   "image": "lecon-529-robinet",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "marcher",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "robinet",
+     "texte": "Au robinet",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.74
+    },
+    {
+     "type": "badge",
+     "au": "puits",
+     "texte": "Jusqu'au puits",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-525-puits",
+    "au": "ailleurs"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · L'école",
+   "texte": "Certains enfants ne vont pas à l'école. Elle est trop loin, il y a une guerre, ou ils doivent aider leur famille.",
+   "image": "lecon-525-classe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'ecole",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "loin",
+     "texte": "Trop loin",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 4.713
+    },
+    {
+     "type": "badge",
+     "au": "aider",
+     "texte": "Aider sa famille",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · La santé",
+   "texte": "Dans certaines régions, le médecin est à des heures de route. Souvent, à la campagne, il y a moins de centres de soins qu'en ville.",
+   "image": "lecon-525-route-longue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "heures",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "heures",
+     "texte": "Des heures de route",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 5.54
+    },
+    {
+     "type": "badge",
+     "au": "soins",
+     "texte": "Moins de soins",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-525-soin",
+    "au": "soins"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Tout est lié",
+   "texte": "[warmly] Tout est lié. Un enfant qui ne cherche plus l'eau peut aller en classe. Et une eau propre évite des maladies. L'éducation, l'eau et la santé sont des droits !",
+   "image": "assets/images/geographie/cours-525.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "droits",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "classe",
+     "texte": "Aller en classe",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 8.5
+    },
+    {
+     "type": "badge",
+     "au": "droits",
+     "texte": "Des droits",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! L'eau, l'école et la santé sont des besoins pour tous. Mais tout le monde n'y a pas accès de la même façon. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 7.646,
+     "geste": "Hourra"
+    },
+    {
+     "au": 9.806,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-525-puits",
+       "texte": "L'eau",
+       "detail": "",
+       "au": 1.413
+      },
+      {
+       "image": "lecon-525-classe",
+       "texte": "L'école",
+       "detail": "",
+       "au": 2.093
+      },
+      {
+       "image": "lecon-525-soin",
+       "texte": "La santé",
+       "detail": "",
+       "au": 2.772
+      },
+      {
+       "image": "lecon-525-soin",
+       "texte": "Des besoins pour tous",
+       "detail": "",
+       "au": 4.152
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 7.646
+    }
+   ]
+  }
+ ]
+}

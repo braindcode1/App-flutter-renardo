@@ -1,0 +1,215 @@
+{
+ "num": 503,
+ "titre": "Les organes de la reproduction et les règles",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 503",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend les mots justes pour parler du corps. C'est parti !",
+   "image": "assets/images/biologie/cours-503.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Les organes de la reproduction et les règles"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Le cœur, l'utérus, les testicules : chaque organe a un nom, et on peut le dire !",
+   "image": "assets/images/biologie/cours-503.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.76,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Chez la femme",
+   "texte": "[warmly] Chez la femme, les deux ovaires contiennent les ovules. Des trompes les relient à l'utérus, où un bébé peut grandir. Le vagin relie l'utérus à la vulve, la partie visible.",
+   "image": "lecon-503-uterus",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "visible",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ovaires",
+     "texte": "Les ovaires",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.0
+    },
+    {
+     "type": "badge",
+     "au": "l'uterus",
+     "texte": "L'utérus",
+     "x": 0.392,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Chez l'homme",
+   "texte": "Chez l'homme, les deux testicules fabriquent les spermatozoïdes à partir de la puberté. Les spermatozoïdes sortent par le pénis. Ce sont des mots de science, comme les autres.",
+   "image": "lecon-252-lecon",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "science",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "testicules",
+     "texte": "Les testicules",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 7.86
+    },
+    {
+     "type": "badge",
+     "au": "science",
+     "texte": "Des mots de science",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Les règles",
+   "texte": "À partir de la puberté, l'utérus prépare chaque mois environ une couche douce, pour accueillir un futur bébé. S'il n'y a pas de grossesse, elle s'en va avec un peu de sang : ce sont les règles.",
+   "image": "lecon-503-calendrier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "regles",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mois",
+     "texte": "Environ chaque mois",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 9.46
+    },
+    {
+     "type": "badge",
+     "au": "regles",
+     "texte": "Ce sont les règles",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · On peut en parler",
+   "texte": "[softly] Les règles durent souvent de trois à sept jours. Ce n'est pas sale. Filles et garçons peuvent en parler, et poser leurs questions à un adulte de confiance.",
+   "image": "lecon-255-adulte-aide",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parler",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "trois",
+     "texte": "De 3 à 7 jours",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 4.82
+    },
+    {
+     "type": "badge",
+     "au": "parler",
+     "texte": "On peut en parler",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Les organes de la reproduction ont des noms, et on peut les dire. Les règles sont naturelles, pas une maladie. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.054,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.267,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-503-uterus",
+       "texte": "Chaque organe a un nom",
+       "detail": "",
+       "au": 1.712
+      },
+      {
+       "image": "lecon-503-calendrier",
+       "texte": "Les règles sont naturelles",
+       "detail": "",
+       "au": 5.242
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.054
+    }
+   ]
+  }
+ ]
+}

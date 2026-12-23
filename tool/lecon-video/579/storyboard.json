@@ -1,0 +1,227 @@
+{
+ "num": 579,
+ "titre": "Dans l'eau, je flotte",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 579",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à flotter dans l'eau. C'est parti !",
+   "image": "assets/images/sport/cours-579.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Dans l'eau, je flotte"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Je gonfle mes poumons, j'écarte les bras… et je flotte comme une étoile !",
+   "image": "assets/images/sport/cours-579.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.48,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · J'entre doucement",
+   "texte": "[warmly] À la piscine, il y a toujours un adulte dans l'eau ou tout près. On entre doucement, et on s'habitue : c'est frais, ça chatouille !",
+   "image": "lecon-370-entrer-doucement",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chatouille",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "adulte",
+     "texte": "Toujours un adulte",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.74
+    },
+    {
+     "type": "badge",
+     "au": "doucement",
+     "texte": "J'entre doucement",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les bulles",
+   "texte": "Puis on met la bouche dans l'eau, et on souffle des bulles. Après, on met toute la tête sous l'eau, un petit moment.",
+   "image": "lecon-579-bulles",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bulles",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "souffle",
+     "texte": "Je souffle des bulles",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 4.26
+    },
+    {
+     "type": "badge",
+     "au": "tete",
+     "texte": "La tête sous l'eau",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · L'eau te porte",
+   "texte": "[excited] Surprise : ton corps remonte ! L'eau te pousse vers le haut. L'air dans tes poumons t'aide aussi à flotter.",
+   "image": "assets/images/sport/cours-579.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "remonte",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pousse",
+     "texte": "L'eau me pousse",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E0393E",
+     "fin": 4.207
+    },
+    {
+     "type": "badge",
+     "au": "poumons",
+     "texte": "De l'air dans mes poumons",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · L'étoile",
+   "texte": "Pour faire l'étoile, allonge-toi sur le dos, écarte les bras et les jambes, et regarde le plafond. Tu as un peu peur ? C'est normal. Dis-le : chacun avance à son rythme.",
+   "image": "lecon-579-piscine-etoile",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ecarte",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ecarte",
+     "texte": "Bras et jambes écartés",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 5.94
+    },
+    {
+     "type": "badge",
+     "au": "peur",
+     "texte": "Un peu peur ? Dis-le",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Je vais dans l'eau avec un adulte. Je souffle, je m'allonge, je reste calme, et l'eau me porte comme une étoile. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 9.489,
+     "geste": "Hourra"
+    },
+    {
+     "au": 11.602,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-370-adulte-surveille",
+       "texte": "Toujours avec un adulte",
+       "detail": "",
+       "au": 2.429
+      },
+      {
+       "image": "lecon-579-bulles",
+       "texte": "Je souffle",
+       "detail": "",
+       "au": 3.518
+      },
+      {
+       "image": "lecon-579-piscine-etoile",
+       "texte": "Je m'allonge",
+       "detail": "",
+       "au": 4.558
+      },
+      {
+       "image": "lecon-579-piscine-etoile",
+       "texte": "Je reste calme",
+       "detail": "",
+       "au": 5.938
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 9.489
+    }
+   ]
+  }
+ ]
+}

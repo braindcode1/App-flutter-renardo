@@ -1,0 +1,234 @@
+{
+ "num": 539,
+ "titre": "Le climat change : s'adapter",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 539",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on parle du climat et de nos solutions. C'est parti !",
+   "image": "assets/images/geographie/cours-539.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parti",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "aujourd'hui",
+     "texte": "Le climat change : s'adapter"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À toi de réfléchir",
+   "texte": "Un toit qui devient jardin, une rue pleine d'arbres : les villes changent de tenue !",
+   "image": "assets/images/geographie/cours-539.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.64,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Pourquoi ?",
+   "texte": "[curious] Depuis plus d'un siècle, la Terre se réchauffe. La cause principale, ce sont les gaz à effet de serre. Nous en rejetons surtout quand nous brûlons du charbon, du pétrole et du gaz.",
+   "image": "lecon-336-terre-chaude",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "brulons",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "siecle",
+     "texte": "Plus d'un siècle",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.82
+    },
+    {
+     "type": "badge",
+     "au": "serre",
+     "texte": "Les gaz à effet de serre",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les effets",
+   "texte": "Les effets se voient déjà : plus de canicules, des glaciers qui fondent, et la mer qui monte.",
+   "image": "lecon-539-glacier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "voient",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "canicules",
+     "texte": "Des canicules",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 3.14
+    },
+    {
+     "type": "badge",
+     "au": "fondent",
+     "texte": "Les glaciers fondent",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#7A4FC9",
+     "fin": 4.5
+    },
+    {
+     "type": "badge",
+     "au": "monte",
+     "texte": "La mer monte",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · En ville",
+   "texte": "[cheerfully] En ville, on plante des arbres et on crée des toits verts, car les plantes rafraîchissent l'air.",
+   "image": "lecon-539-toits-verts",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plante",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "arbres",
+     "texte": "Des arbres",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.14
+    },
+    {
+     "type": "badge",
+     "au": "toits",
+     "texte": "Des toits verts",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Chaque lieu sa solution",
+   "texte": "Au bord de la mer, on renforce les digues et on protège les dunes. À la campagne, on choisit des plantes qui résistent mieux à la sécheresse. Chaque lieu cherche sa solution !",
+   "image": "lecon-539-dune",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "solution",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "dunes",
+     "texte": "Protéger les dunes",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 5.38
+    },
+    {
+     "type": "badge",
+     "au": "resistent",
+     "texte": "Des plantes résistantes",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-378-agriculteur",
+    "au": "campagne"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule ! Le climat se réchauffe. Il faut réduire les gaz qui le réchauffent, et aussi s'adapter, avec des arbres ou des digues. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 8.521,
+     "geste": "Hourra"
+    },
+    {
+     "au": 10.654,
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "recapitule",
+     "cartes": [
+      {
+       "image": "lecon-336-terre-chaude",
+       "texte": "Le climat se réchauffe",
+       "detail": "",
+       "au": 2.062
+      },
+      {
+       "image": "lecon-256-velo",
+       "texte": "Réduire les gaz",
+       "detail": "",
+       "au": 3.231
+      },
+      {
+       "image": "lecon-539-toits-verts",
+       "texte": "Et s'adapter",
+       "detail": "",
+       "au": 5.411
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": 8.521
+    }
+   ]
+  }
+ ]
+}
