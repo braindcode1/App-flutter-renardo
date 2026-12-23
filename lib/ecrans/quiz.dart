@@ -112,12 +112,11 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
     setState(() => fini = true);
     if (widget.progres.lectureAuto) Voix.instance.direClip(etoiles == 3 ? 'bravo-3' : 'activite-finie');
     final c = widget.contenu, score = (justes, total);
-    await Fete.montrer(
-      context,
-      revision || c == null
-          ? Fete(titre: justes == total ? 'Bravo !' : 'Bien joué !', couleur: widget.couleur, etoiles: revision ? null : etoiles, score: score)
-          : CarteGagnee.fete(contenu: c, progres: widget.progres, activite: widget.activite!, avant: avant, etoiles: etoiles, couleur: widget.couleur, score: score),
-    );
+    if (revision || c == null) {
+      await Fete.montrer(context, Fete(titre: justes == total ? 'Bravo !' : 'Bien joué !', couleur: widget.couleur, etoiles: revision ? null : etoiles, score: score));
+    } else {
+      await CarteGagnee.feter(context, contenu: c, progres: widget.progres, fete: CarteGagnee.fete(contenu: c, progres: widget.progres, activite: widget.activite!, avant: avant, etoiles: etoiles, couleur: widget.couleur, score: score));
+    }
   }
 
   void _recommencer() {

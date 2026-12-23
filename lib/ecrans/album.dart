@@ -496,11 +496,26 @@ class CarteGagnee extends StatelessWidget {
   final int avant;
   final double largeur;
 
+  /// Montre la fête, puis la carte du monde si l'enfant veut choisir son pays tout de suite.
+  static Future<void> feter(BuildContext context, {required Contenu contenu, required Progres progres, required Fete fete}) async {
+    final choisir = await Fete.montrer(context, fete);
+    if (choisir && context.mounted) await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranAlbum(contenu: contenu, progres: progres, vue: Vue.monde)));
+  }
+
   /// La fête du résultat, avec la carte si elle vient d'être gagnée ou améliorée.
   static Fete fete({required Contenu contenu, required Progres progres, required Activite activite, required int avant, required int etoiles, required Color couleur, (int, int)? score}) {
     final a = Album(contenu, progres);
-    final mieux = progres.etoiles(activite.num) > avant;
-    return Fete(titre: etoiles == 3 ? 'Champion !' : 'Bien joué !', couleur: couleur, etoiles: etoiles, score: score, carte: mieux ? a.deLecon(activite) : null, metal: a.metalLecon(activite.num));
+    final num = activite.num, mieux = progres.etoiles(num) > avant, parfait = mieux && progres.etoiles(num) == 3;
+    final code = TourDuMonde.paysDe(num);
+    return Fete(
+      titre: const ['Courage !', 'Bien joué !', 'Super !', 'Champion !'][etoiles.clamp(0, 3)],
+      couleur: couleur,
+      etoiles: etoiles,
+      score: score,
+      carte: mieux ? a.deLecon(activite) : null,
+      encore: 3 - progres.etoiles(num),
+      monde: parfait && a.deLecon(activite) != null && Monde.pays.isNotEmpty ? MondeFete(conquis: progres.paysConquis, pays: code == null ? null : Monde.de(code), aChoisir: code == null ? progres.paysAConquerir(contenu) : 0) : null,
+    );
   }
 
   @override

@@ -10,7 +10,6 @@ import '../widgets/anim.dart';
 import '../widgets/cartes_a_gagner.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
-import '../widgets/fete.dart';
 import '../widgets/lecon_animee.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/video_cours.dart';
@@ -61,7 +60,7 @@ class _EcranActiviteState extends State<EcranActivite> {
     await widget.progres.noter(a.num, nb);
     if (!mounted) return;
     if (widget.progres.lectureAuto) Voix.instance.direClip(nb == 3 ? 'bravo-3' : 'activite-finie');
-    await Fete.montrer(context, CarteGagnee.fete(contenu: widget.contenu, progres: widget.progres, activite: a, avant: avant, etoiles: nb, couleur: couleur));
+    await CarteGagnee.feter(context, contenu: widget.contenu, progres: widget.progres, fete: CarteGagnee.fete(contenu: widget.contenu, progres: widget.progres, activite: a, avant: avant, etoiles: nb, couleur: couleur));
     if (!mounted) return;
     await showDialog<void>(
       context: context,

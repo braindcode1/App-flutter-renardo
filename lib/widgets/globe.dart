@@ -150,6 +150,15 @@ class _GlobeState extends State<Globe> with SingleTickerProviderStateMixin {
       });
 }
 
+/// La même Terre, sans toucher : celui qui l'affiche choisit la face à montrer (la fête du sans-faute).
+class Terre extends StatelessWidget {
+  const Terre({super.key, required this.lat, required this.lng, this.conquis = const {}});
+  final double lat, lng;
+  final Set<String> conquis;
+  @override
+  Widget build(BuildContext context) => RepaintBoundary(child: CustomPaint(size: Size.infinite, painter: _Terre(lat, lng, 1, conquis, null)));
+}
+
 class _Terre extends CustomPainter {
   const _Terre(this.lat, this.lng, this.zoom, this.conquis, this.choisi);
   final double lat, lng, zoom;

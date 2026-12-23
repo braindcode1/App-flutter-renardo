@@ -153,34 +153,44 @@ void main() {
     await capturer(t, 'cours-gagne', app(EcranActivite(contenu: contenu, progres: p, activite: lecon(48))));
     await capturer(t, 'cours-apercu', app(EcranActivite(contenu: contenu, progres: p, activite: lecon(12))), avant: () => t.tap(find.byKey(const Key('gagner-animal'))));
   });
-  // le film de la fête, image par image (build/site/fete/), pour la regarder
-  testWidgets('film de la fête', (t) async {
-    final p = await collection();
-    final a = contenu.activites.firstWhere((x) => x.num == 48);
-    Directory('build/site/fete').createSync(recursive: true);
-    t.view.physicalSize = const Size(540, 1170);
-    t.view.devicePixelRatio = 1.3125;
-    addTearDown(t.view.reset);
-    final cle = GlobalKey();
-    final fete = CarteGagnee.fete(contenu: contenu, progres: p, activite: a, avant: 0, etoiles: 3, couleur: couleurHex(contenu.chapitre(a.chap).couleur), score: (5, 5));
-    Widget page(Widget e) => RepaintBoundary(key: cle, child: app(e));
-    await t.pumpWidget(page(Scaffold(body: Column(children: [SizedBox(width: 200, child: RectoCarte(fete.carte!, fete.metal!)), SizedBox(width: 100, child: VersoCarte(fete.carte!.collection)), const Renardeau('eleve-trophee', hauteur: 100)]))));
-    await t.runAsync(() async {
-      for (final e in find.byType(Image).evaluate()) {
-        await precacheImage((e.widget as Image).image, e, onError: (_, _) {});
-      }
-    });
-    await t.pumpWidget(page(Scaffold(backgroundColor: Couleurs.creme, body: fete)));
-    for (var i = 0; i < 125; i++) {
-      await t.pump(const Duration(milliseconds: 50));
+  // les films de la fête, image par image (build/site/fete-…/), pour les regarder
+  for (final (metal, etoiles, num, images) in const [('bronze', 1, 332, 80), ('argent', 2, 155, 85), ('or', 3, 48, 135)]) {
+    testWidgets('film $metal', (t) async {
+      final p = await famille();
+      await p.noter(num, etoiles);
+      final a = contenu.activites.firstWhere((x) => x.num == num);
+      final dossier = Directory('build/site/fete-$metal')..createSync(recursive: true);
+      t.view.physicalSize = const Size(540, 1170);
+      t.view.devicePixelRatio = 1.3125;
+      addTearDown(t.view.reset);
+      final cle = GlobalKey();
+      final fete = CarteGagnee.fete(contenu: contenu, progres: p, activite: a, avant: 0, etoiles: etoiles, couleur: Couleurs.bleu, score: (etoiles + 2, 5));
+      Widget page(Widget e) => RepaintBoundary(key: cle, child: app(e));
+      await t.pumpWidget(page(Scaffold(
+        body: Wrap(children: [
+          SizedBox(width: 200, child: RectoCarte(fete.carte!, fete.metal!)),
+          SizedBox(width: 100, child: VersoCarte(fete.carte!.collection)),
+          for (final r in ['eleve-trophee', 'applaudit']) Renardeau(r, hauteur: 60),
+          for (final d in ['fr', 'jp', 'br', 'ma', 'ca', 'in', 'au', 'sn']) Drapeau(Monde.de(d), largeur: 30),
+        ]),
+      )));
       await t.runAsync(() async {
-        final image = await (cle.currentContext!.findRenderObject()! as RenderRepaintBoundary).toImage(pixelRatio: 1.3125);
-        final octets = await image.toByteData(format: ui.ImageByteFormat.png);
-        File('build/site/fete/${i.toString().padLeft(3, '0')}.png').writeAsBytesSync(octets!.buffer.asUint8List());
+        for (final e in find.byType(Image).evaluate()) {
+          await precacheImage((e.widget as Image).image, e, onError: (_, _) {});
+        }
       });
-    }
-    await t.pumpWidget(const SizedBox());
-  });
+      await t.pumpWidget(page(Scaffold(backgroundColor: Couleurs.creme, body: fete)));
+      for (var i = 0; i < images; i++) {
+        await t.pump(const Duration(milliseconds: 66));
+        await t.runAsync(() async {
+          final image = await (cle.currentContext!.findRenderObject()! as RenderRepaintBoundary).toImage(pixelRatio: 1.3125);
+          final octets = await image.toByteData(format: ui.ImageByteFormat.png);
+          File('${dossier.path}/${i.toString().padLeft(3, '0')}.png').writeAsBytesSync(octets!.buffer.asUint8List());
+        });
+      }
+      await t.pumpWidget(const SizedBox());
+    });
+  }
   testWidgets('révision', (t) async {
     final p = await famille();
     await capturer(t, 'revision', app(EcranQuiz.revision(revisions: p.questionsDuJour(contenu).take(Revisions.parSeance).toList(), progres: p)), avant: () async {
