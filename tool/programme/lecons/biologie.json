@@ -1,0 +1,764 @@
+{
+ "chapitres": [
+  {
+   "n": 97,
+   "titre": "Mon corps bouge",
+   "couleur": "#2E8B57",
+   "clair": "#E2F4E9",
+   "pose": "eleve-marche",
+   "accroche": "Trouve ce qui plie et ce qui tourne dans ton corps.",
+   "contenu": [
+    "Mes articulations"
+   ],
+   "classe": "CP",
+   "matiere": "biologie"
+  },
+  {
+   "n": 98,
+   "titre": "Grandir",
+   "couleur": "#2E8B57",
+   "clair": "#E2F4E9",
+   "pose": "famille",
+   "accroche": "Mesure ta croissance et respecte les différences.",
+   "contenu": [
+    "Je grandis"
+   ],
+   "classe": "CE1",
+   "matiere": "biologie"
+  },
+  {
+   "n": 99,
+   "titre": "Des muscles et des petites bêtes",
+   "couleur": "#2E8B57",
+   "clair": "#E2F4E9",
+   "pose": "eleve-livre",
+   "accroche": "Le secret du bras qui plie et la vie cachée du sol.",
+   "contenu": [
+    "Biceps et triceps",
+    "La vie cachée du sol"
+   ],
+   "classe": "CE2",
+   "matiere": "biologie"
+  },
+  {
+   "n": 100,
+   "titre": "Les êtres vivants et leur histoire",
+   "couleur": "#2E8B57",
+   "clair": "#E2F4E9",
+   "pose": "reflechit",
+   "accroche": "Identifier, naître, vivre ensemble et changer.",
+   "contenu": [
+    "La clé de détermination",
+    "Œuf ou ventre : de la fécondation à la naissance",
+    "L'écosystème de la mare",
+    "Le corps change : la puberté"
+   ],
+   "classe": "CM1",
+   "matiere": "biologie"
+  },
+  {
+   "n": 101,
+   "titre": "Mon corps au travail",
+   "couleur": "#2E8B57",
+   "clair": "#E2F4E9",
+   "pose": "eleve-trophee",
+   "accroche": "Se nourrir, faire un effort, grandir et protéger la nature.",
+   "contenu": [
+    "Manger selon ses besoins",
+    "Le cœur et le sang au travail",
+    "Les organes de la reproduction et les règles",
+    "Agir pour la biodiversité"
+   ],
+   "classe": "CM2",
+   "matiere": "biologie"
+  },
+  {
+   "n": 102,
+   "titre": "Le vivant à la loupe",
+   "couleur": "#2E8B57",
+   "clair": "#E2F4E9",
+   "pose": "tableau",
+   "accroche": "De la cellule au sol : comprendre comment la vie s'organise.",
+   "contenu": [
+    "La cellule vue au microscope",
+    "Classer et lire un arbre de parenté",
+    "De la fleur au fruit",
+    "Les décomposeurs du sol",
+    "Qui vit ici, et pourquoi ?",
+    "Pain et yaourt : des microbes utiles"
+   ],
+   "classe": "6e",
+   "matiere": "biologie"
+  }
+ ],
+ "lecons": [
+  {
+   "chap": 97,
+   "titre": "Mes articulations",
+   "pose": "eleve-marche",
+   "age": "dès 6 ans",
+   "duree": "15 min",
+   "bulle": "Plie, tends, tourne ! Sais-tu où ton corps peut bouger ?",
+   "apprendre": "Trouver les endroits du corps qui plient ou qui tournent : les articulations.",
+   "explication": "Touche ton coude, puis plie le bras. Entre deux <b>os</b>, il y a un endroit qui permet de bouger : c'est une <b>articulation</b>. Ton <b>genou</b> et ton <b>coude</b> plient et se tendent, un peu comme une porte qui s'ouvre et se ferme. Ton <b>épaule</b> et ta <b>hanche</b> bougent dans tous les sens : tu peux faire de grands cercles avec le bras. Ton <b>poignet</b>, ta <b>cheville</b> et ton <b>cou</b> bougent aussi. Tes doigts ont plusieurs articulations : c'est pour cela que tu peux tenir un crayon. Entre deux articulations, l'os reste droit : le milieu de ton bras ne plie pas ! Sans articulations, tu serais raide comme un bâton.",
+   "savais": "Le genou est la plus grosse articulation de ton corps.",
+   "etapes": [
+    "Joue au pantin : l'adulte dit « coude », « genou » ou « poignet », et tu fais bouger cet endroit doucement.",
+    "Marche quelques pas sans plier les genoux, en donnant la main à l'adulte. Qu'est-ce qui devient difficile ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de six ans ce qu'est une articulation, avec l'exemple d'un pantin en bois.",
+   "conseil": "Faites chercher ce qui plie et ce qui tourne, sans jamais forcer un mouvement. Dessinez ensuite un bonhomme et posez une gommette sur chaque articulation.",
+   "items": [
+    "Le coude est une articulation.",
+    "Le genou est un os qui ne bouge jamais.",
+    "Mon épaule me permet de faire des cercles avec le bras.",
+    "Mes doigts n'ont pas d'articulation.",
+    "Sans articulations, mon corps serait tout raide."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Une articulation, c'est l'endroit où deux os se rejoignent et peuvent bouger. Mon coude plie, mon genou plie, et mon épaule tourne.",
+   "type": "vraifaux",
+   "num": 493,
+   "image": "assets/images/biologie/cours-493.webp"
+  },
+  {
+   "chap": 98,
+   "titre": "Je grandis",
+   "pose": "famille",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Chaque année, je suis un peu plus grand. Et toi ?",
+   "apprendre": "Savoir mesurer sa taille et comprendre que chacun grandit à son rythme.",
+   "explication": "Depuis ta naissance, ton corps change : tu <b>grandis</b>. Tes os s'allongent, tes pieds aussi : tes chaussures deviennent trop petites ! Pour savoir combien tu mesures, on utilise une <b>toise</b>. On enlève ses chaussures, on se tient bien droit, le dos contre le mur, puis on lit le nombre de <b>centimètres</b>. À ton âge, on grandit souvent de 5 à 6 centimètres par an. Mais chacun grandit <b>à son rythme</b>. Dans une classe, il y a des petits, des grands, des minces, des ronds : tous ces corps sont différents, et c'est <b>normal</b>. On ne se moque jamais du corps de quelqu'un. Pour bien grandir, il faut manger varié, bouger et beaucoup dormir.",
+   "savais": "Tu es un tout petit peu plus grand le matin que le soir : dans la journée, ton dos se tasse légèrement.",
+   "etapes": [
+    "Mesure-toi contre un mur avec l'aide de l'adulte, et note la date et ta taille sur un papier.",
+    "Regarde une photo de toi bébé et cherche trois choses que tu sais faire maintenant et que tu ne savais pas faire avant.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de sept ans pourquoi deux enfants du même âge n'ont pas la même taille, avec des mots rassurants.",
+   "conseil": "Mesurez l'enfant deux fois dans l'année, pas chaque semaine. Évitez de le comparer aux autres. Pour une question sur sa croissance, parlez-en à son médecin.",
+   "items": [
+    "Pour me mesurer, j'enlève mes chaussures.",
+    "Tous les enfants de sept ans ont la même taille.",
+    "Dormir aide à bien grandir.",
+    "On peut se moquer de quelqu'un parce qu'il est petit.",
+    "Ma taille se mesure en centimètres."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Je grandis un peu chaque année. Chacun grandit à son rythme, et tous les corps sont différents. C'est normal, et on ne se moque pas.",
+   "type": "vraifaux",
+   "num": 494,
+   "image": "assets/images/biologie/cours-494.webp"
+  },
+  {
+   "chap": 99,
+   "titre": "Biceps et triceps",
+   "pose": "reflechit",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Montre-moi ton biceps ! Mais qui travaille quand tu tends le bras ?",
+   "apprendre": "Comprendre que deux muscles travaillent tour à tour pour plier et tendre le bras.",
+   "explication": "Un muscle sait faire une seule chose avec force : se raccourcir en <b>tirant</b>. On dit qu'il se <b>contracte</b>. Un muscle ne sait pas pousser ! Alors, pour bouger le bras dans les deux sens, il en faut deux. Devant, le <b>biceps</b> : quand il se contracte, il tire sur l'avant-bras et le bras <b>plie</b>. Pendant ce temps, le muscle de derrière se relâche. Derrière, le <b>triceps</b> : quand il se contracte à son tour, le bras se <b>tend</b> et le biceps se relâche. Les muscles sont attachés aux os par des cordons solides, les <b>tendons</b>. Ces deux muscles font équipe, chacun son tour. C'est la même chose pour ta jambe : des muscles la plient, d'autres la tendent.",
+   "savais": "Le tendon d'Achille, juste au-dessus de ton talon, est le tendon le plus gros et le plus solide du corps.",
+   "etapes": [
+    "Pose une main sur le devant de ton bras, puis plie-le lentement : sens le biceps devenir dur et rond.",
+    "Fabrique un bras avec l'adulte : deux bandes de carton, une attache parisienne et deux ficelles. Tire sur l'une, puis sur l'autre.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de huit ans pourquoi il faut deux muscles pour plier et tendre le bras, avec l'image de deux ficelles.",
+   "conseil": "Pour sentir le triceps, l'enfant pose la main derrière son bras et appuie doucement sa paume sur la table. L'adulte perce le carton lui-même.",
+   "items": [
+    "Un muscle tire sur l'os quand il se contracte.",
+    "Le biceps se trouve derrière le bras.",
+    "Quand le biceps plie le bras, le triceps se relâche.",
+    "Un muscle peut pousser un os.",
+    "Les tendons attachent les muscles aux os."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pour plier le bras, mon biceps se contracte. Pour le tendre, c'est mon triceps. Ces deux muscles font équipe, chacun son tour.",
+   "type": "vraifaux",
+   "num": 495,
+   "image": "assets/images/biologie/cours-495.webp"
+  },
+  {
+   "chap": 99,
+   "titre": "La vie cachée du sol",
+   "pose": "eleve-livre",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Chut ! Sous les feuilles mortes, tout un petit monde travaille.",
+   "apprendre": "Reconnaître les petits animaux du sol : vers, cloportes et insectes.",
+   "explication": "Sous tes pieds, le sol est plein de vie. Soulève une feuille morte : tu verras peut-être un <b>cloporte</b>. Il est gris, il a une carapace en plusieurs morceaux et <b>14 pattes</b> : ce n'est donc pas un insecte ! Les <b>insectes</b>, comme la fourmi ou le carabe, ont <b>6 pattes</b>. Le <b>ver de terre</b> n'a pas de pattes : son corps est fait d'anneaux. Il creuse des galeries qui laissent passer l'air et l'eau. Le mille-pattes, lui, a beaucoup de pattes, mais jamais mille chez nos espèces ! Ces animaux aiment les endroits <b>sombres et humides</b>. Beaucoup mangent des <b>feuilles mortes</b> et du bois pourri. Ils nettoient la forêt et rendent la terre plus fertile.",
+   "savais": "Le cloporte n'est pas un insecte : c'est un crustacé, comme le crabe et la crevette, mais il vit sur la terre.",
+   "etapes": [
+    "Avec l'adulte, soulève doucement une pierre ou un tas de feuilles, observe, puis remets tout en place.",
+    "Dessine une petite bête que tu as vue et compte ses pattes : 0, 6, 14 ou beaucoup plus ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de huit ans comment reconnaître un ver de terre, un cloporte et une fourmi trouvés sous des feuilles.",
+   "conseil": "Observez sans abîmer : pas de bocal en plein soleil, et on relâche les animaux au même endroit. Lavez-vous les mains au savon après avoir touché la terre.",
+   "items": [
+    "Le cloporte a 14 pattes.",
+    "Le ver de terre est un insecte.",
+    "Un insecte a 6 pattes.",
+    "Les cloportes aiment les endroits secs et en plein soleil.",
+    "Le ver de terre creuse des galeries dans le sol."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Le sol est plein de vie. Le ver de terre n'a pas de pattes, l'insecte en a six, et le cloporte en a quatorze.",
+   "type": "vraifaux",
+   "num": 496,
+   "image": "assets/images/biologie/cours-496.webp"
+  },
+  {
+   "chap": 100,
+   "titre": "La clé de détermination",
+   "pose": "reflechit",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Quelques questions bien choisies, et la bête mystère a un nom !",
+   "apprendre": "Utiliser une clé de détermination pour identifier un être vivant.",
+   "explication": "Tu trouves une petite bête et tu veux savoir son nom ? Utilise une <b>clé de détermination</b>. C'est une suite de questions. À chaque réponse, tu suis un chemin jusqu'au nom de l'<b>espèce</b> ou du groupe. Exemple : « A-t-elle des pattes ? » Si non : « A-t-elle une coquille ? » Oui, c'est un escargot ; non, c'est un ver de terre. Si elle a des pattes, on les compte : 6 pour la coccinelle, 8 pour l'araignée, 14 pour le cloporte. Les questions portent sur ce qu'on <b>voit</b> : pattes, ailes, coquille, forme d'une feuille. On ne demande pas « est-elle jolie ? », car chacun répondrait autrement. Il existe des clés pour les arbres, les oiseaux ou les fleurs. Une seule erreur de réponse, et on se trompe de chemin !",
+   "savais": "Des applications reconnaissent une plante sur une photo. Elles proposent des réponses probables : elles peuvent se tromper, alors on vérifie avec une clé.",
+   "etapes": [
+    "Choisis cinq objets de ta trousse et invente avec l'adulte une clé avec des questions « oui ou non ».",
+    "Ramasse une feuille d'arbre et observe-la : bord lisse ou à dents ? Une seule feuille ou plusieurs folioles ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide-moi, comme un élève de CM1, à créer une clé de détermination pour cinq animaux : escargot, ver de terre, coccinelle, araignée, cloporte.",
+   "conseil": "Les bonnes questions portent sur un détail visible, avec une réponse claire. Testez la clé en faisant deviner un objet à une autre personne de la famille.",
+   "items": [
+    "Une clé de détermination est une suite de questions.",
+    "« Est-ce une jolie bête ? » est une bonne question pour une clé.",
+    "Dans l'exemple, une bête sans pattes et avec une coquille est un escargot.",
+    "Une application de reconnaissance ne se trompe jamais.",
+    "Il existe des clés de détermination pour les arbres."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Une clé de détermination, c'est une suite de questions sur ce que j'observe. Chaque réponse me guide jusqu'au nom de l'être vivant.",
+   "type": "vraifaux",
+   "num": 497,
+   "image": "assets/images/biologie/cours-497.webp"
+  },
+  {
+   "chap": 100,
+   "titre": "Œuf ou ventre : de la fécondation à la naissance",
+   "pose": "eleve-livre",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Poussin ou chaton, tout commence par une rencontre minuscule.",
+   "apprendre": "Décrire les étapes de la fécondation à la naissance chez les ovipares et les vivipares.",
+   "explication": "Pour faire un petit, il faut le plus souvent un mâle et une femelle. Le mâle produit des <b>spermatozoïdes</b>, la femelle des <b>ovules</b>. Quand un spermatozoïde rencontre un ovule, c'est la <b>fécondation</b> : une nouvelle vie commence, l'<b>embryon</b>. Chez beaucoup de poissons et chez la grenouille, elle a lieu <b>dans l'eau</b> : on dit qu'elle est externe. Chez la poule ou la chatte, elle a lieu <b>dans le corps de la femelle</b> : elle est interne. Ensuite, l'embryon grandit. Chez les <b>ovipares</b>, il se développe dans un œuf pondu et se nourrit des réserves de l'œuf. Chez les <b>vivipares</b>, il se développe dans le ventre de sa mère, qui le nourrit. Puis viennent l'éclosion ou la naissance.",
+   "savais": "L'éléphante attend son petit très longtemps : presque deux ans, environ 22 mois !",
+   "etapes": [
+    "Range ces animaux en deux colonnes, ovipare ou vivipare : poule, chatte, grenouille, vache, truite.",
+    "Dessine les étapes pour le poussin : fécondation, œuf pondu, embryon qui grandit, éclosion.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de neuf ans la différence entre une fécondation externe et une fécondation interne, avec la grenouille et la chatte.",
+   "conseil": "Les œufs de poule vendus au magasin ne sont en général pas fécondés : ils ne donneront pas de poussin. C'est une bonne question à faire chercher à l'enfant.",
+   "items": [
+    "La fécondation est la rencontre d'un spermatozoïde et d'un ovule.",
+    "Chez la grenouille, la fécondation a lieu dans le ventre de la femelle.",
+    "L'embryon du poussin se nourrit des réserves de l'œuf.",
+    "La chatte est un animal ovipare.",
+    "Chez les vivipares, l'embryon grandit dans le ventre de sa mère."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "La fécondation, c'est la rencontre d'un spermatozoïde et d'un ovule. Ensuite, l'embryon grandit dans un œuf, ou dans le ventre de sa mère.",
+   "type": "vraifaux",
+   "num": 498,
+   "image": "assets/images/biologie/cours-498.webp"
+  },
+  {
+   "chap": 100,
+   "titre": "L'écosystème de la mare",
+   "pose": "eleve-marche",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Une mare paraît calme. Regarde mieux : tout le monde y a un rôle !",
+   "apprendre": "Décrire un écosystème : un milieu, des êtres vivants et leurs relations.",
+   "explication": "Un <b>écosystème</b>, ce sont trois choses réunies : un <b>milieu de vie</b>, les <b>êtres vivants</b> qui l'habitent et les <b>relations</b> entre eux. Prenons la mare. Le milieu : une eau douce, calme et peu profonde, que le soleil éclaire et réchauffe. Les habitants : des algues, des roseaux, des têtards, des libellules, des tritons, un héron. Les relations : certains sont <b>prédateurs</b>, comme la larve de libellule qui chasse des têtards. D'autres <b>s'entraident</b> : l'abeille se nourrit sur une fleur du bord et transporte son pollen. Tout est lié. Si la mare s'assèche ou si on y verse un produit, les plantes, les têtards et ceux qui les mangent en souffrent. Abîmer un élément, c'est toucher tout l'écosystème.",
+   "savais": "Le gerris, un insecte aux longues pattes fines, glisse sur l'eau sans couler : ses poils ne se mouillent pas.",
+   "etapes": [
+    "Dessine une mare et place cinq habitants. Trace une flèche du mangé vers le mangeur.",
+    "Avec l'adulte, observe un petit milieu proche, comme une haie ou un parc : quelle lumière, quelle humidité, quels habitants ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte à un élève de neuf ans ce qui se passerait dans une mare si toutes les plantes disparaissaient, étape par étape.",
+   "conseil": "Un enfant ne s'approche jamais seul d'une mare, même peu profonde. Restez à côté de lui, sans quitter des yeux le bord, et laissez les animaux sur place.",
+   "items": [
+    "Un écosystème comprend un milieu, des êtres vivants et leurs relations.",
+    "Dans une mare, l'eau est salée comme dans la mer.",
+    "La larve de libellule est un prédateur.",
+    "Si les plantes de la mare disparaissent, rien ne change pour les animaux.",
+    "Une abeille et une fleur peuvent s'aider l'une l'autre."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un écosystème, c'est un milieu, avec tous ses êtres vivants et les liens entre eux. Dans la mare, si un élément change, tout le reste change.",
+   "type": "vraifaux",
+   "num": 499,
+   "image": "assets/images/biologie/cours-499.webp"
+  },
+  {
+   "chap": 100,
+   "titre": "Le corps change : la puberté",
+   "pose": "famille",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Notre corps change en grandissant, chacun à son rythme. C'est normal !",
+   "apprendre": "Connaître les principaux changements de la puberté et savoir qu'ils arrivent à des âges différents.",
+   "explication": "La <b>puberté</b>, c'est le moment où un corps d'enfant commence à devenir un corps d'adulte. Elle commence en général entre 8 et 13 ans chez les filles, et entre 9 et 14 ans chez les garçons. On grandit plus vite, on prend du poids, on transpire davantage. Des <b>poils</b> poussent sous les bras et autour du sexe. Chez les filles, les seins se développent et les hanches s'élargissent. Chez les garçons, le pénis et les testicules grandissent, et la voix devient plus grave. Le corps se prépare à pouvoir, un jour, avoir des enfants. Certains commencent tôt, d'autres tard : <b>les deux sont normaux</b>. On ne se moque jamais du corps des autres. Tu te poses une question ? Parles-en à un <b>adulte de confiance</b>.",
+   "savais": "À la puberté, on peut grandir de presque un centimètre par mois pendant quelque temps : c'est la poussée de croissance.",
+   "etapes": [
+    "Avec l'adulte, regardez une courbe de croissance : à quel moment monte-t-elle plus vite ?",
+    "Écris une question que tu te poses, sans la montrer si tu préfères, puis choisis à quel adulte tu aimerais la poser.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique la puberté à un enfant de neuf ans, avec des mots simples et rassurants, en rappelant que chacun a son rythme.",
+   "conseil": "Employez les mots justes et répondez simplement, sans insister. Si les changements commencent avant 8 ans, ou si l'enfant s'inquiète, parlez-en à un médecin.",
+   "items": [
+    "La puberté n'arrive pas au même âge pour tout le monde.",
+    "Il faut se moquer de ceux qui changent plus tôt que les autres.",
+    "À la puberté, on grandit souvent plus vite.",
+    "Seules les filles ont une puberté.",
+    "Je peux poser mes questions à un adulte de confiance."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "La puberté, c'est le moment où le corps d'un enfant commence à devenir celui d'un adulte. Chacun change à son rythme, et c'est normal.",
+   "type": "vraifaux",
+   "num": 500,
+   "image": "assets/images/biologie/cours-500.webp"
+  },
+  {
+   "chap": 101,
+   "titre": "Manger selon ses besoins",
+   "pose": "eleve-trophee",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Un bébé, un sportif, une grand-mère : ont-ils tous besoin du même repas ?",
+   "apprendre": "Relier les besoins alimentaires à l'âge, à la croissance et à l'activité.",
+   "explication": "Manger sert à deux choses : apporter de la <b>matière</b> pour construire ton corps et de l'<b>énergie</b> pour le faire fonctionner. On trie les aliments en trois groupes. Les aliments <b>bâtisseurs</b> aident à construire muscles et os : œufs, poisson, lentilles, produits laitiers. Les aliments <b>énergétiques</b> donnent des forces : pain, riz, pâtes, huile. Les aliments <b>fonctionnels</b>, comme les fruits et les légumes, apportent vitamines, fibres et eau, qui aident le corps à bien marcher. Les besoins changent : pendant la <b>croissance</b>, il faut beaucoup de matière ; un jour de sport, on dépense plus d'énergie qu'un jour calme. Ta faim est un bon signal : écoute-la, sans te forcer ni te comparer aux autres.",
+   "savais": "L'Organisation mondiale de la santé conseille aux enfants de bouger en moyenne au moins une heure par jour.",
+   "etapes": [
+    "Prends le menu de la cantine et classe chaque aliment : bâtisseur, énergétique ou fonctionnel.",
+    "Compare deux journées, une calme et une très sportive : laquelle demande le plus d'énergie, et pourquoi ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de dix ans pourquoi une cycliste et une personne qui lit n'ont pas les mêmes besoins en énergie.",
+   "conseil": "Parlez de besoins, jamais de régime, de poids ou d'aliments « interdits ». En cas d'allergie ou de doute sur l'alimentation, l'avis d'un médecin passe avant tout.",
+   "items": [
+    "Les œufs et les lentilles sont des aliments bâtisseurs.",
+    "Tout le monde a besoin de la même quantité de nourriture.",
+    "Un jour de sport, on dépense plus d'énergie.",
+    "Les fruits et les légumes ne servent à rien.",
+    "Pour grandir, le corps a besoin de matière."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Je mange pour construire mon corps et pour avoir de l'énergie. Mes besoins changent selon mon âge, ma croissance et mon activité.",
+   "type": "vraifaux",
+   "num": 501,
+   "image": "assets/images/biologie/cours-501.webp"
+  },
+  {
+   "chap": 101,
+   "titre": "Le cœur et le sang au travail",
+   "pose": "eleve-trophee",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Quand je cours, mon cœur s'emballe. Que livre-t-il si vite ?",
+   "apprendre": "Comprendre comment le sang apporte aux muscles les nutriments et l'oxygène.",
+   "explication": "Pour travailler, un muscle a besoin de deux livraisons : de l'<b>oxygène</b> et des <b>nutriments</b>. L'oxygène vient de l'air et passe dans le sang au niveau des <b>poumons</b>. Les nutriments viennent des aliments digérés et passent dans le sang au niveau de l'<b>intestin grêle</b>. Le <b>sang</b> est le livreur : il circule dans des tuyaux, les <b>vaisseaux sanguins</b>. Il part du cœur par les <b>artères</b> et y revient par les <b>veines</b>. Le <b>cœur</b> est la pompe. Pendant un effort, les muscles consomment davantage : le cœur bat plus vite, donc les livraisons sont plus rapides. En repartant, le sang emporte aussi un déchet, le dioxyde de carbone, que tu rejettes en soufflant.",
+   "savais": "Une seule goutte de sang contient des millions de globules rouges : ce sont eux qui transportent l'oxygène.",
+   "etapes": [
+    "Compte ton pouls pendant 30 secondes au repos, puis après 20 sauts. Multiplie chaque nombre par deux : combien par minute ?",
+    "Trace sur une feuille le trajet d'un nutriment : bouche, estomac, intestin grêle, sang, cœur, muscle.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte à un élève de dix ans le voyage d'un nutriment venu d'un morceau de pain, de la bouche jusqu'au muscle de la jambe.",
+   "conseil": "Le pouls se sent au poignet, avec deux doigts, sans appuyer fort. L'enfant s'arrête si l'effort devient gênant, et l'on note les mesures dans un petit tableau.",
+   "items": [
+    "Le sang transporte les nutriments jusqu'aux muscles.",
+    "Les nutriments passent dans le sang au niveau des poumons.",
+    "Pendant un effort, le cœur bat plus vite.",
+    "Le sang part du cœur par les veines.",
+    "Les poumons font passer l'oxygène dans le sang."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Le sang livre aux muscles de l'oxygène et des nutriments. Quand je fais un effort, mon cœur bat plus vite pour accélérer les livraisons.",
+   "type": "vraifaux",
+   "num": 502,
+   "image": "assets/images/biologie/cours-502.webp"
+  },
+  {
+   "chap": 101,
+   "titre": "Les organes de la reproduction et les règles",
+   "pose": "eleve-livre",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Il y a des mots justes pour tout le corps. Les connaître, ça aide !",
+   "apprendre": "Nommer les organes de la reproduction et comprendre ce que sont les règles.",
+   "explication": "Certains organes servent à la <b>reproduction</b>, c'est-à-dire à pouvoir avoir un enfant quand on est adulte. Chez la femme, deux <b>ovaires</b> libèrent les ovules, et l'<b>utérus</b> est l'endroit où un bébé peut grandir. Le <b>vagin</b> relie l'utérus à l'extérieur ; la partie visible s'appelle la <b>vulve</b>. Chez l'homme, les <b>testicules</b> produisent les spermatozoïdes, qui sortent par le <b>pénis</b>. À partir de la puberté, à peu près chaque mois, l'intérieur de l'utérus s'épaissit. S'il n'y a pas de grossesse, cette couche se défait et s'écoule par le vagin avec un peu de sang : ce sont les <b>règles</b>. Elles durent quelques jours. C'est naturel, ce n'est ni sale ni honteux, et on ne s'en moque pas.",
+   "savais": "Un cycle dure souvent autour de 28 jours, mais il varie beaucoup d'une personne à l'autre, surtout les premières années.",
+   "etapes": [
+    "Avec l'adulte, lisez un schéma dans un livre documentaire pour enfants et retrouvez les mots de la leçon.",
+    "Prépare une phrase gentille à dire à une amie qui a ses règles à l'école et qui a besoin d'aide.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de dix ans ce que sont les règles, avec des mots scientifiques simples et sans aucune gêne.",
+   "conseil": "Répondez avec les mots exacts. Des règles très douloureuses ne sont pas « normales » : il faut consulter. L'infirmière ou l'infirmier scolaire peut aussi répondre.",
+   "items": [
+    "Les ovaires libèrent les ovules.",
+    "Les règles sont une maladie.",
+    "Les testicules produisent les spermatozoïdes.",
+    "Les règles commencent dès la naissance.",
+    "On ne se moque pas de quelqu'un qui a ses règles."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Les règles sont un phénomène naturel du corps des filles, à partir de la puberté. Ce n'est ni sale ni honteux. On peut en parler avec un adulte.",
+   "type": "vraifaux",
+   "num": 503,
+   "image": "assets/images/biologie/cours-503.webp"
+  },
+  {
+   "chap": 101,
+   "titre": "Agir pour la biodiversité",
+   "pose": "applaudit",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Un petit coin de nature à protéger ? Je te suis, bottes aux pieds !",
+   "apprendre": "Mener un petit projet concret pour aider la biodiversité près de chez soi.",
+   "explication": "Protéger la <b>biodiversité</b>, ce n'est pas seulement en parler : c'est agir. Un bon projet suit quatre étapes. D'abord, <b>observer</b> : quels animaux et quelles plantes vivent ici ? Ensuite, <b>choisir une action</b> simple : laisser un coin d'herbe pousser, garder un tas de feuilles mortes pour le hérisson, semer des fleurs sauvages de la région, poser un nichoir. Puis <b>agir à plusieurs</b>, avec l'accord du propriétaire du lieu. Enfin, <b>vérifier</b> : on compte de nouveau, un mois ou une saison plus tard, et on note ce qui a changé. Parfois, l'action marche mal : on corrige et on recommence. Les mairies, les parcs naturels et l'école agissent aussi. Seul, on fait un petit geste ; ensemble, on change un quartier.",
+   "savais": "En France, depuis 2019, les jardiniers amateurs n'ont plus le droit d'utiliser de pesticides chimiques de synthèse dans leur jardin.",
+   "etapes": [
+    "Observe un petit carré d'herbe avec l'adulte pendant cinq minutes et compte les plantes et les petites bêtes différentes.",
+    "Choisis une action possible chez toi ou à l'école, et écris qui fait quoi, quand et comment vous vérifierez.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un élève de dix ans à préparer un petit projet pour la biodiversité sur un balcon ou dans une cour, en quatre étapes.",
+   "conseil": "Visez petit et mesurable : un bac de fleurs suffit. Choisissez des plantes de la région, et n'introduisez jamais dans la nature une plante ou un animal acheté.",
+   "items": [
+    "On observe avant de choisir une action.",
+    "Pour aider la nature, il faut arracher toutes les herbes sauvages.",
+    "Un tas de feuilles mortes peut abriter un hérisson.",
+    "Une fois le projet lancé, il est inutile de vérifier le résultat.",
+    "Agir à plusieurs permet d'aller plus loin."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pour aider la biodiversité, j'observe, je choisis une action simple, j'agis avec les autres, puis je vérifie ce qui a changé.",
+   "type": "vraifaux",
+   "num": 504,
+   "image": "assets/images/biologie/cours-504.webp"
+  },
+  {
+   "chap": 102,
+   "titre": "La cellule vue au microscope",
+   "pose": "eleve-tablette",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Oignon, main, levure : au microscope, ils ont un point commun !",
+   "apprendre": "Savoir que tous les êtres vivants sont faits de cellules et nommer leurs parties.",
+   "explication": "Regarde un mur de loin : il semble lisse. De près, tu vois les briques. Pour les êtres vivants, c'est pareil : au <b>microscope</b>, on découvre de petites « briques », les <b>cellules</b>. Chacune est entourée d'une fine enveloppe, la <b>membrane</b>, et remplie d'une matière appelée <b>cytoplasme</b>. Chez les animaux, les plantes et les champignons, on y voit aussi un <b>noyau</b>. Les cellules des plantes ont en plus une <b>paroi</b> rigide : c'est pourquoi celles de l'oignon ressemblent à un carrelage. Certains êtres vivants, comme la levure, n'ont qu'<b>une seule cellule</b> : ils sont unicellulaires. Toi, tu en as des milliers de milliards ! La cellule est donc le point commun de <b>tous les êtres vivants</b>.",
+   "savais": "Le mot « cellule » a été choisi en 1665 par le savant anglais Robert Hooke, qui observait un morceau de liège au microscope.",
+   "etapes": [
+    "Dessine une cellule végétale et légende-la : paroi, membrane, cytoplasme, noyau.",
+    "Cherche avec l'adulte des photos de cellules d'oignon et de cellules de la bouche, puis trouve une ressemblance et une différence.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième ce qu'est une cellule, puis donne une ressemblance et une différence entre une cellule d'oignon et une cellule humaine.",
+   "conseil": "Un dessin d'observation se fait au crayon, avec un titre, des légendes et le grossissement s'il est connu. On dessine ce qu'on voit, pas ce qu'on imagine.",
+   "items": [
+    "Tous les êtres vivants sont faits de cellules.",
+    "Une cellule animale possède une paroi rigide.",
+    "La levure est un être vivant à une seule cellule.",
+    "On voit très bien le noyau d'une cellule à l'œil nu.",
+    "La membrane entoure la cellule."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Tous les êtres vivants sont faits de cellules. Certains n'en ont qu'une seule, comme la levure. Nous, nous en avons des milliers de milliards.",
+   "type": "vraifaux",
+   "num": 505,
+   "image": "assets/images/biologie/cours-505.webp"
+  },
+  {
+   "chap": 102,
+   "titre": "Classer et lire un arbre de parenté",
+   "pose": "tableau",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Qui est le plus proche cousin du chat : la grenouille ou la chauve-souris ?",
+   "apprendre": "Lire un arbre de parenté et le relier aux attributs partagés par les espèces.",
+   "explication": "Pour classer, les scientifiques cherchent des <b>attributs</b> communs. Prenons la truite, la grenouille, le chat et la chauve-souris. Toutes ces espèces ont un <b>squelette interne</b>. Trois ont <b>quatre membres</b> : la grenouille, le chat et la chauve-souris. Deux ont des <b>poils</b> : le chat et la chauve-souris. On obtient des groupes emboîtés, qu'on peut dessiner en <b>arbre de parenté</b>. Au bout des branches : les espèces. À chaque embranchement : un <b>ancêtre commun</b>, qui a transmis ses attributs. Plus cet ancêtre commun est récent, plus les espèces sont proches. Le chat est donc plus proche de la chauve-souris que de la grenouille. Attention : aucune espèce ne « descend » des autres au bout des branches. Elles sont <b>cousines</b>.",
+   "savais": "Les oiseaux sont des dinosaures ! Ils font partie du même groupe que le vélociraptor, avec qui ils partagent des ancêtres communs.",
+   "etapes": [
+    "Fais un tableau avec les quatre espèces et trois attributs, puis coche ce que chacune possède.",
+    "Dessine l'arbre qui correspond à ton tableau et montre l'ancêtre commun du chat et de la chauve-souris.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un élève de sixième à lire un arbre de parenté avec la truite, la grenouille, le chat et la chauve-souris : qui est plus proche de qui ?",
+   "conseil": "Insistez sur la question « qui est plus proche de qui ? ». L'enfant pose le doigt sur deux espèces et descend jusqu'au point où les deux branches se rejoignent.",
+   "items": [
+    "Des espèces proches ont un ancêtre commun récent.",
+    "Le chat descend de la chauve-souris.",
+    "La truite a un squelette interne.",
+    "Le chat est plus proche de la grenouille que de la chauve-souris.",
+    "Un embranchement de l'arbre représente un ancêtre commun."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un arbre de parenté montre qui est plus proche de qui. Plus l'ancêtre commun de deux espèces est récent, plus elles sont proches.",
+   "type": "vraifaux",
+   "num": 506,
+   "image": "assets/images/biologie/cours-506.webp"
+  },
+  {
+   "chap": 102,
+   "titre": "De la fleur au fruit",
+   "pose": "eleve-livre",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Une cerise a d'abord été une fleur. Suis le grain de pollen !",
+   "apprendre": "Comprendre comment la pollinisation transforme la fleur en fruit et ses ovules en graines.",
+   "explication": "Au cœur d'une fleur, il y a deux parties importantes. Les <b>étamines</b> fabriquent une poudre souvent jaune, le <b>pollen</b>. Le <b>pistil</b> contient des <b>ovules</b>, bien cachés à sa base, dans l'<b>ovaire</b>. La <b>pollinisation</b>, c'est l'arrivée du pollen sur le pistil. Le vent le transporte parfois, mais pour la plupart des fleurs, ce sont des insectes : abeilles, bourdons, papillons, mouches. C'est une <b>coopération</b> : l'insecte se nourrit de nectar ou de pollen, et la fleur est pollinisée. Ensuite vient la <b>fécondation</b>. Les pétales tombent, l'ovaire grossit et devient un <b>fruit</b> ; chaque ovule fécondé devient une <b>graine</b>. Moins de pollinisateurs, c'est donc moins de fruits. Les insecticides peuvent leur nuire.",
+   "savais": "La courgette a des fleurs mâles et des fleurs femelles séparées : derrière la fleur femelle, on voit déjà une mini-courgette !",
+   "etapes": [
+    "Ouvre une pomme ou une tomate avec l'adulte et cherche les graines : combien d'ovules ont été fécondés, au moins ?",
+    "Dessine la fleur, puis le fruit, et relie par des flèches : ovaire et fruit, ovule et graine.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte à un élève de sixième les étapes qui mènent de la fleur de cerisier à la cerise, avec les mots pollen, pistil, ovaire et ovule.",
+   "conseil": "Une fleur simple, comme la tulipe ou le lis, se prête bien à l'observation. Évitez cet atelier en cas d'allergie au pollen, et ne cueillez pas de plante protégée.",
+   "items": [
+    "Le pollen est fabriqué par les étamines.",
+    "La graine vient d'un pétale.",
+    "L'ovaire de la fleur devient le fruit.",
+    "Seules les abeilles pollinisent les fleurs.",
+    "Moins de pollinisateurs peut donner moins de fruits."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "La pollinisation, c'est l'arrivée du pollen sur le pistil. Ensuite, l'ovaire de la fleur devient un fruit, et les ovules deviennent des graines.",
+   "type": "vraifaux",
+   "num": 507,
+   "image": "assets/images/biologie/cours-507.webp"
+  },
+  {
+   "chap": 102,
+   "titre": "Les décomposeurs du sol",
+   "pose": "eleve-marche",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Où vont toutes les feuilles mortes ? Personne ne passe l'aspirateur !",
+   "apprendre": "Comprendre comment les décomposeurs recyclent la matière des êtres vivants.",
+   "explication": "Chaque automne, des tonnes de feuilles tombent en forêt. Pourtant, elles ne s'empilent pas jusqu'au ciel ! Elles sont <b>décomposées</b>. D'abord, des petits animaux comme le ver de terre et le cloporte les mangent et les découpent en miettes. Puis des êtres vivants bien plus petits prennent le relais : les <b>champignons</b> et les <b>bactéries</b>. Ce sont les <b>décomposeurs</b>. La <b>matière organique</b>, celle qui vient des êtres vivants, forme d'abord une terre sombre, l'<b>humus</b>, puis devient peu à peu des <b>sels minéraux</b>. Les racines les absorbent avec l'eau, et de nouvelles feuilles poussent. Rien n'est perdu : la matière est <b>recyclée</b>. Le compost d'un jardin fonctionne de la même façon.",
+   "savais": "Une poignée de bonne terre peut contenir des milliards de bactéries, bien trop petites pour être vues à l'œil nu.",
+   "etapes": [
+    "Au parc, cherche avec l'adulte trois feuilles mortes à des stades différents : entière, trouée, presque en dentelle.",
+    "Trace le cycle : feuille vivante, feuille morte, petits animaux, décomposeurs, sels minéraux, racines, puis retour à la feuille.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième ce que devient une feuille morte tombée en forêt, étape par étape, avec le rôle des décomposeurs.",
+   "conseil": "Pour une expérience, enterrez une feuille morte et un petit morceau de plastique dans un pot humide, puis comparez après deux mois. Mains lavées au savon ensuite.",
+   "items": [
+    "Des bactéries et des champignons décomposent les feuilles mortes.",
+    "Les feuilles mortes restent intactes pour toujours.",
+    "Les racines absorbent des sels minéraux.",
+    "Le plastique se décompose aussi vite qu'une feuille.",
+    "Le compost utilise le travail des décomposeurs."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Les décomposeurs du sol transforment les feuilles mortes en sels minéraux. Les plantes les absorbent, et la matière est ainsi recyclée.",
+   "type": "vraifaux",
+   "num": 508,
+   "image": "assets/images/biologie/cours-508.webp"
+  },
+  {
+   "chap": 102,
+   "titre": "Qui vit ici, et pourquoi ?",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Pourquoi des grenouilles ici et des lézards là-bas ? Enquêtons !",
+   "apprendre": "Relier les êtres vivants d'un lieu aux conditions du milieu et aux saisons.",
+   "explication": "L'ensemble des êtres vivants d'un lieu s'appelle le <b>peuplement</b>. Il dépend des <b>conditions du milieu</b> : température, lumière, humidité, nourriture. Sous une haie, il fait frais et humide : on y trouve des limaces et des cloportes. Sur un vieux mur au soleil, il fait chaud et sec : place aux lézards. Pour le prouver, on <b>mesure</b> et on <b>compare</b> deux milieux. Le peuplement change aussi avec les <b>saisons</b>. En hiver, il fait froid et la nourriture manque. Chaque espèce a sa solution : l'hirondelle <b>migre</b>, le hérisson <b>hiberne</b>, le coquelicot attend sous forme de <b>graine</b>, et beaucoup d'insectes passent l'hiver sous forme d'œufs ou de larves. Un animal invisible n'est donc pas forcément parti !",
+   "savais": "Le citron, un papillon jaune, passe l'hiver adulte, immobile et caché dans le lierre. C'est l'un des premiers à voler au printemps.",
+   "etapes": [
+    "Choisis deux lieux proches, l'un à l'ombre et l'un au soleil. Note la température, l'humidité et les êtres vivants que tu vois.",
+    "Reviens au même endroit à la saison suivante et complète ton tableau : qu'est-ce qui a changé ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un élève de sixième à expliquer pourquoi on ne trouve pas les mêmes animaux sous une haie humide et sur un mur en plein soleil.",
+   "conseil": "Même lieu, même heure, même durée d'observation : c'est ce qui rend la comparaison juste. Faites distinguer ce qui est observé et ce qui est supposé.",
+   "items": [
+    "Le peuplement dépend des conditions du milieu.",
+    "En hiver, tous les animaux meurent.",
+    "L'hirondelle migre quand la nourriture manque.",
+    "Les cloportes préfèrent les murs secs en plein soleil.",
+    "Une plante peut passer l'hiver sous forme de graine."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Les êtres vivants d'un lieu dépendent de la lumière, de la chaleur, de l'humidité et de la nourriture. Et tout cela change avec les saisons.",
+   "type": "vraifaux",
+   "num": 509,
+   "image": "assets/images/biologie/cours-509.webp"
+  },
+  {
+   "chap": 102,
+   "titre": "Pain et yaourt : des microbes utiles",
+   "pose": "applaudit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Dans la pâte à pain, de minuscules ouvriers font des bulles !",
+   "apprendre": "Comprendre la fermentation et les moyens de conserver les aliments.",
+   "explication": "Certains microbes travaillent pour nous. Pour le <b>pain</b>, on ajoute des <b>levures</b>, des champignons microscopiques. Elles se nourrissent des sucres de la farine et rejettent un gaz, le dioxyde de carbone : la pâte <b>gonfle</b>. Pour le <b>yaourt</b>, des <b>bactéries</b> transforment le sucre du lait en acide : le lait épaissit et prend un goût acidulé. Cette transformation s'appelle la <b>fermentation</b>. Elle dépend du temps et de la <b>température</b> : au froid, les microbes sont ralentis ; trop chaud, ils meurent. D'autres microbes, eux, rendent malade. Alors, on conserve les aliments : au <b>froid</b>, par le <b>sel</b>, par <b>séchage</b> ou par <b>stérilisation</b>. Attention : le froid ralentit les microbes, mais ne les tue pas tous.",
+   "savais": "Il y a un peu plus de deux cents ans, le Français Nicolas Appert a inventé la conserve : des aliments chauffés dans un récipient bien fermé.",
+   "etapes": [
+    "Avec l'adulte, mélange farine, eau tiède et levure de boulanger dans deux bols : un au réfrigérateur, un à température douce. Compare après une heure.",
+    "Cherche dans la cuisine un aliment conservé au froid, un par le sel, un par séchage et un en conserve.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième pourquoi la pâte à pain gonfle mieux dans une pièce tiède que dans un réfrigérateur.",
+   "conseil": "L'adulte s'occupe du four. Ne goûtez pas la pâte crue. Pour les aliments, respectez la date limite de consommation et la chaîne du froid.",
+   "items": [
+    "Les levures produisent un gaz qui fait gonfler la pâte.",
+    "Tous les microbes rendent malade.",
+    "Des bactéries transforment le lait en yaourt.",
+    "Le réfrigérateur tue tous les microbes.",
+    "Le sel et le séchage aident à conserver des aliments."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Des levures font gonfler le pain, et des bactéries transforment le lait en yaourt. C'est la fermentation, un travail de microbes utiles.",
+   "type": "vraifaux",
+   "num": 510,
+   "image": "assets/images/biologie/cours-510.webp"
+  }
+ ],
+ "reponses": {
+  "493": "Imagine un pantin en bois. Ses bras et ses jambes sont faits de morceaux durs. Entre les morceaux, il y a une petite attache. Grâce à elle, le pantin peut plier le bras ou lever la jambe.\n\nTon corps marche un peu pareil. Les morceaux durs, ce sont tes os. L'endroit où deux os se rejoignent s'appelle une articulation.\n\nEssaie avec moi. Plie le bras : c'est ton coude qui travaille. Plie la jambe : c'est ton genou. Fais un grand rond avec le bras : c'est ton épaule. Bouge les doigts : il y a plein de petites articulations dedans !\n\nIl y a une différence avec le pantin : lui, on le bouge avec des ficelles. Toi, ce sont tes muscles qui tirent sur tes os.\n\nSi le pantin n'avait pas d'attaches, il serait raide comme une planche. Toi non plus, tu ne pourrais ni courir, ni t'asseoir, ni tenir ta cuillère !",
+  "494": "Regarde deux tournesols semés le même jour. L'un est déjà grand, l'autre est encore petit. Pourtant, tous les deux vont bien : ils ne poussent pas à la même vitesse.\n\nPour les enfants, c'est pareil. Chacun a son propre rythme. Souvent, on ressemble un peu à ses parents : si ta famille est grande, tu seras peut-être grand aussi. Certains enfants grandissent beaucoup d'un coup, d'autres un peu à la fois.\n\nAlors, si ton copain est plus grand que toi, ce n'est pas une course et personne n'a gagné. Et si tu es le plus grand de la classe, c'est normal aussi.\n\nCe qui aide ton corps, c'est de bien dormir, de manger de tout et de bouger chaque jour.\n\nSi tu te poses des questions sur ta taille, parles-en à tes parents ou à ton médecin. Ils savent regarder si tout va bien.",
+  "495": "Imagine une petite barrière avec une ficelle de chaque côté. Si tu tires sur la ficelle de gauche, la barrière va à gauche. Pour la ramener, tu ne peux pas pousser avec la ficelle : elle deviendrait toute molle ! Tu dois tirer sur l'autre ficelle, à droite.\n\nTon bras fonctionne de cette façon. La première ficelle, c'est le biceps, devant. Quand il tire, ton bras plie. La deuxième ficelle, c'est le triceps, derrière. Quand il tire, ton bras se tend.\n\nUn muscle sait seulement tirer, jamais pousser. C'est pour cela qu'il en faut deux.\n\nEt ils sont bien polis : quand l'un travaille, l'autre se relâche. S'ils tiraient tous les deux en même temps, très fort, ton bras resterait bloqué.\n\nEssaie : plie le bras en touchant le devant, puis tends-le en touchant l'arrière. Tu sentiras chaque muscle durcir à son tour.",
+  "496": "Prêt pour une petite enquête ? Quand tu trouves une bête sous les feuilles, pose-toi une première question : a-t-elle des pattes ?\n\nNon, pas du tout ? Son corps est long, mou et fait de petits anneaux ? C'est un ver de terre. Il creuse des tunnels dans le sol.\n\nOui, elle a des pattes ? Alors, compte-les. S'il y en a six, c'est un insecte. La fourmi, par exemple, a six pattes et deux antennes.\n\nS'il y en a quatorze, et que la bête est grise avec une carapace en morceaux, c'est un cloporte. Certains cloportes se roulent même en boule quand ils ont peur !\n\nSi elles bougent trop vite, regarde sans les attraper : tu peux prendre une photo avec un adulte et compter ensuite.\n\nQuand tu as fini, remets les feuilles comme avant. C'est leur maison, elle doit rester sombre et humide. Et lave-toi bien les mains.",
+  "497": "Voici une clé que tu peux recopier. Pars toujours de la question 1.\n\nQuestion 1 : l'animal a-t-il des pattes ? Si non, va à la question 2. Si oui, va à la question 3.\n\nQuestion 2 : a-t-il une coquille ? Oui : c'est un escargot. Non : c'est un ver de terre.\n\nQuestion 3 : combien de pattes a-t-il ? Six : c'est une coccinelle. Huit : c'est une araignée. Quatorze : c'est un cloporte.\n\nTeste-la : pense à l'araignée. Elle a des pattes, donc on passe à la question 3. Elle en a huit : bravo, on arrive au bon nom.\n\nAttention, cette clé marche seulement pour ces cinq animaux. Une fourmi a aussi six pattes : ma clé l'appellerait « coccinelle », et ce serait faux ! Pour ajouter la fourmi, il faudrait une question de plus, par exemple : « Son dos est-il bombé et rond ? »\n\nÀ toi : quelle question ajouterais-tu ?",
+  "498": "Il faut toujours la même rencontre : une cellule du mâle, le spermatozoïde, et une cellule de la femelle, l'ovule. Ce qui change, c'est l'endroit où elles se rencontrent.\n\nChez la grenouille, cela se passe dehors, dans l'eau de la mare. La femelle pond ses ovules et, au même moment, le mâle verse ses spermatozoïdes dessus. On dit que la fécondation est externe : « externe » veut dire « à l'extérieur ».\n\nChez la chatte, les spermatozoïdes du mâle rejoignent les ovules à l'intérieur du corps de la femelle. La fécondation est interne : « à l'intérieur ». Les chatons grandissent ensuite dans son ventre pendant environ deux mois.\n\nUn piège : la poule pond des œufs, mais sa fécondation est interne ! Le coq et la poule s'accouplent avant que la coquille se forme. Donc un animal qui pond peut avoir une fécondation interne ou externe. En revanche, chez les mammifères vivipares, elle est toujours interne.",
+  "499": "Imaginons une mare où toutes les plantes et les algues disparaissent.\n\nD'abord, il n'y a presque plus rien à manger pour les têtards, qui broutent les algues, ni pour les escargots d'eau. Ils deviennent moins nombreux.\n\nEnsuite, les animaux qui mangent les têtards ont faim à leur tour : la larve de libellule, le triton. Puis c'est au tour du héron, qui part chercher une autre mare.\n\nIl y a autre chose : dans l'eau, les plantes produisent de l'oxygène quand il y a de la lumière. Sans elles, l'eau en contient moins, et certains animaux respirent mal.\n\nEnfin, les plantes servent d'abri. Les petits se cachent entre les tiges, les libellules s'y posent, des tritons y collent leurs œufs. Plus de cachette, plus de nursery !\n\nTu vois, on a retiré un seul élément, et toute la mare a changé. C'est ce qu'on veut dire quand on parle d'écosystème : tout y est relié.",
+  "500": "Tu te souviens de la chenille qui devient papillon ? Ton corps ne change pas autant, mais lui aussi se transforme un jour. Ce moment s'appelle la puberté. Il ne se passe pas en une nuit : il dure plusieurs années.\n\nC'est ton cerveau qui donne le signal. Alors tu grandis plus vite, tu transpires un peu plus, des poils apparaissent. Le corps des filles et celui des garçons prennent peu à peu leur forme d'adulte.\n\nEst-ce que tout le monde commence en même temps ? Pas du tout. Dans une même classe, un enfant peut avoir déjà changé et un autre pas encore. Aucun n'est en avance ou en retard sur une course : il n'y a pas de course.\n\nOn peut se sentir fier, gêné, ou les deux. C'est normal. Et on ne fait jamais de remarque sur le corps de quelqu'un.\n\nSi quelque chose t'inquiète, parle avec un parent, l'infirmière ou l'infirmier de l'école, ou un médecin.",
+  "501": "Compare ton corps à une maison habitée. Même quand personne ne bouge, il faut la chauffer et l'éclairer. Ton corps aussi dépense de l'énergie en permanence, pour faire battre ton cœur, respirer, réfléchir et rester chaud. Une personne qui lit a donc besoin de manger, même sans courir.\n\nLa cycliste, elle, ajoute un gros travail : ses muscles poussent sur les pédales pendant des heures. Elle dépense beaucoup plus. Alors, elle a besoin de plus d'aliments énergétiques, comme les pâtes, le riz ou le pain, et de boire davantage.\n\nEt toi ? Tu as une dépense de plus que les adultes n'ont pas : tu grandis ! Ton corps fabrique de l'os, du muscle, de la peau. Il lui faut des aliments bâtisseurs, comme les œufs, le poisson, les lentilles ou les produits laitiers.\n\nPas besoin de calculer : mange varié, écoute ta faim et ta soif. C'est ton meilleur guide.",
+  "502": "Bonjour, je suis un nutriment, et je suis caché dans un morceau de pain.\n\nPremière étape : la bouche. Les dents écrasent le pain et la salive le ramollit. Ensuite, je descends dans l'œsophage et j'arrive dans l'estomac, qui mélange tout.\n\nPuis j'entre dans l'intestin grêle. C'est là que je suis enfin libre ! Je suis devenu si petit que je traverse la paroi et je passe dans le sang.\n\nLe sang m'emporte dans de petits tuyaux, les vaisseaux. Il me fait passer par le foie, qui trie et met des réserves de côté, puis par le cœur. Boum ! Le cœur pousse le sang vers les poumons, où il se charge en oxygène, puis le sang revient au cœur, qui l'envoie dans tout le corps.\n\nJ'arrive dans un muscle de la jambe. Avec l'oxygène, je lui donne de l'énergie : la jambe peut courir !\n\nPlus tu cours, plus ton cœur bat vite, et plus mes amis arrivent nombreux.",
+  "503": "Imagine une chambre qu'on prépare pour un invité. On y met une couverture épaisse et douce. Si l'invité ne vient pas, on enlève la couverture et on en préparera une neuve la fois suivante.\n\nDans le corps d'une fille, à partir de la puberté, l'utérus fait un peu la même chose. À peu près chaque mois, sa paroi s'épaissit pour pouvoir accueillir un futur bébé. S'il n'y a pas de grossesse, cette couche ne sert pas. Elle se défait et s'écoule par le vagin, avec un peu de sang. Ce sont les règles, ou menstruations.\n\nCe n'est pas une blessure ni une maladie. Cela dure quelques jours, puis cela recommence environ un mois plus tard. Au début, c'est souvent irrégulier.\n\nOn utilise des protections, par exemple une serviette ou une culotte de règles.\n\nOn peut avoir un peu mal au ventre. Si la douleur est forte, on le dit à un adulte et on voit un médecin. Et tout le monde, filles et garçons, a le droit de poser des questions.",
+  "504": "Voici un projet pour un balcon : « La cantine des abeilles ».\n\nÉtape 1, observer. Pendant une semaine, regarde ton balcon cinq minutes par jour. Combien d'insectes viennent ? Note-le dans un tableau. Peut-être zéro, et ce n'est pas grave !\n\nÉtape 2, choisir. On va installer un pot avec des fleurs qui nourrissent les insectes, comme la lavande ou le thym. Demande à un adulte de choisir des plantes adaptées à ta région, sans pesticide.\n\nÉtape 3, agir. Avec l'adulte, remplis le pot de terre, plante, arrose. Le pot doit être posé au sol ou bien fixé, jamais en équilibre sur le bord. Partage le travail : qui arrose le lundi ? Et le jeudi ?\n\nÉtape 4, vérifier. Quand les fleurs sont ouvertes, compte de nouveau cinq minutes par jour. Compare avec ton premier tableau.\n\nSi personne ne vient, cherche pourquoi : trop d'ombre ? pas assez de fleurs ? Change une seule chose, puis recommence à compter.",
+  "505": "Une cellule, c'est la plus petite partie vivante d'un être vivant. Elle se nourrit, elle échange avec ce qui l'entoure et, le plus souvent, elle peut se diviser en deux.\n\nCompare une cellule de peau d'oignon et une cellule prise à l'intérieur de ta joue.\n\nLeur ressemblance : toutes les deux ont une membrane, qui fait la frontière, du cytoplasme, qui remplit l'intérieur, et un noyau, qui contient les informations de la cellule.\n\nLeur différence : la cellule d'oignon a une paroi rigide autour de la membrane. Elle garde une forme bien nette, presque rectangulaire. La cellule de la joue n'a pas de paroi : sa forme est plus irrégulière et plus souple.\n\nAttention à deux pièges. D'abord, les bactéries sont aussi des cellules, mais elles n'ont pas de noyau. Ensuite, un grain de sable n'a pas de cellules : ce n'est pas un être vivant.\n\nPour ton contrôle, retiens : « La cellule est l'unité commune à tous les êtres vivants. »",
+  "506": "Lis l'arbre comme un trajet. Pose un doigt sur le chat et un autre sur la chauve-souris. Fais-les reculer le long des branches jusqu'à ce qu'ils se rencontrent. Ce point est leur ancêtre commun. Il avait des poils et les a transmis aux deux.\n\nRecommence avec le chat et la grenouille. Tes doigts doivent reculer plus loin pour se rencontrer. Leur ancêtre commun est plus ancien : il avait quatre membres, mais pas de poils.\n\nAvec la truite, il faut aller encore plus loin, jusqu'à un ancêtre qui avait un squelette interne.\n\nConclusion : le plus proche parent du chat, dans cet arbre, est la chauve-souris. Ensuite vient la grenouille, puis la truite.\n\nDeux erreurs à éviter. Un : dire que le chat vient de la grenouille. Non, ils ont un ancêtre commun, comme deux cousins ont les mêmes grands-parents. Deux : classer d'après ce que l'animal fait. Voler ne compte pas ici : on regarde les attributs du corps.",
+  "507": "Au printemps, le cerisier se couvre de fleurs blanches. Voici ce qui se passe ensuite.\n\nUne abeille se pose pour boire le nectar. Son corps poilu frotte les étamines : des grains de pollen s'y accrochent. Elle repart et se pose sur la fleur d'un autre cerisier. Quelques grains tombent sur le haut du pistil : c'est la pollinisation.\n\nLe grain de pollen pousse alors un tube très fin qui descend dans le pistil, jusqu'à l'ovaire. Là, il atteint un ovule : c'est la fécondation.\n\nLa fleur n'a plus besoin d'attirer les insectes. Ses pétales sèchent et tombent. L'ovaire, lui, grossit, verdit, puis rougit : c'est la cerise ! À l'intérieur, l'ovule est devenu la graine, protégée dans le noyau.\n\nSi aucun insecte ne passe, la plupart des fleurs tombent sans donner de cerise.\n\nPour retenir : ovaire devient fruit, ovule devient graine.",
+  "508": "Suivons une feuille de chêne tombée en novembre.\n\nLes premières semaines, la pluie la ramollit. Des champignons commencent à pousser dessus : on voit parfois de fins fils blancs.\n\nEnsuite, les petits animaux s'invitent. Les cloportes y font des trous, les vers de terre emportent des morceaux dans leurs galeries. La feuille devient une dentelle, puis des miettes.\n\nCes miettes sont une aubaine pour les bactéries et les champignons du sol. Ils s'en nourrissent et transforment la matière organique en matière minérale : de l'eau, du dioxyde de carbone et des sels minéraux.\n\nAu printemps, ou bien plus tard, les racines du chêne absorbent ces sels minéraux. L'arbre s'en sert pour fabriquer de nouvelles feuilles. La boucle est bouclée !\n\nLa durée dépend de l'espèce, de la chaleur et de l'humidité : une feuille peut disparaître en quelques mois ou en quelques années. Sans décomposeurs, le sol s'épuiserait et la forêt étoufferait sous ses propres feuilles.",
+  "509": "Commence par comparer les deux milieux, comme un enquêteur.\n\nSous la haie, il y a de l'ombre, l'air est humide et le sol est couvert de feuilles mortes. Sur le mur, il y a du soleil, il fait chaud et très sec.\n\nMaintenant, regarde les besoins des animaux. Le cloporte perd facilement l'eau de son corps : au soleil, il sécherait. La haie lui offre l'humidité et des feuilles mortes à manger. Le lézard, lui, ne produit pas assez de chaleur tout seul : il se réchauffe au soleil avant de chasser. Le mur chaud lui convient, et ses fentes servent de cachettes.\n\nTa phrase pour le cahier : « Chaque espèce vit là où elle trouve les conditions et la nourriture dont elle a besoin. »\n\nTu peux vérifier. Mesure la température aux deux endroits, à la même heure. Si tu reviens en janvier, le lézard ne sera plus là : il se cache et vit au ralenti. Il n'est pas parti très loin, il attend le printemps.",
+  "510": "Les levures sont vivantes. Comme beaucoup d'êtres vivants, elles sont actives quand la température leur convient.\n\nDans une pièce tiède, elles se nourrissent vite des sucres de la farine. Elles rejettent du dioxyde de carbone, un gaz. La pâte est élastique : elle retient les bulles et gonfle comme un ballon.\n\nDans le réfrigérateur, les levures tournent au ralenti. Elles produisent très peu de gaz : au bout d'une heure, la pâte a presque la même taille.\n\nPour bien prouver l'effet de la température, il faut une expérience juste : la même quantité de farine, d'eau et de levure dans les deux bols. Une seule chose change : la température.\n\nTu peux aussi préparer un troisième bol, sans levure, à température douce. Il ne gonflera presque pas : c'est ton témoin.\n\nEt dans un four très chaud ? Les levures meurent, mais les bulles restent dans le pain. Ce sont les petits trous de la mie !"
+ }
+}
