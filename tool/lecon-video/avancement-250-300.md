@@ -4,13 +4,14 @@ Cette session ne touche que tool/lecon-video/250 à 300 et ce fichier. Les leço
 
 ## Où reprendre
 - Voix : 250 à 298 faites et poussées (toutes marquées « pret »). 272 à 298 faites le 23/12 avec un nouvel espace ElevenLabs (flow cYu0ofj5ysiNWNSDYhl1).
-- ARRÊT à la 299, scène 1 : compte ElevenLabs vide (39 948 / 40 000 à 9 h 26 UTC, compte partagé avec d'autres sessions). La scène 1 de la 299 a échoué sans être facturée. Reste à faire : 299 (9 scènes) et 300 (8 scènes), environ 1 100 crédits.
-- Rendus : 250 à 276 rendus, planches regardées et vidéos livrées dans la conversation. 277 à 298 dans la file de rendus (environ 10 min par leçon).
+- 299 et 300 : faites par une autre session et déjà sur le site (vues le 23/12 à 14 h 50 UTC). Rien à refaire ici. Le compte ElevenLabs était vide à 9 h 26 UTC (39 948 / 40 000).
+- Rendus : 250 à 298 rendus, planches regardées et vidéos livrées dans la conversation. TERMINÉ.
 
 ## Site et application
 - Site (Lovable fc86abb5…) : 250 à 271 ajoutées et publiées le 23/12 vers 8 h 30 UTC (1,5 crédit Lovable). 44 fichiers contrôlés en ligne : même empreinte. Site à 216 vidéos.
 - Application : branche claude/videos-201-300-appli, demande de fusion #24 en brouillon (la #23 a été fermée en double). videos-cours.json à 216 vidéos. Attend la compilation puis l'accord de Mika.
-- 272 à 298 : pas encore sur le site ni dans l'appli (à faire quand les rendus seront finis, même méthode, un seul message Lovable).
+- Site : 272 à 295 publiées le 23/12 vers 15 h UTC (1,8 crédit Lovable), puis 296 à 298 vers 15 h 30 UTC (1,3 crédit). 54 fichiers contrôlés en ligne : même empreinte. Site à 339 vidéos (avec les ajouts d'autres sessions).
+- Application : PR #24 et #26 fusionnées. Nouvelle PR brouillon #35 (branche claude/videos-272-295-appli, depuis main) : videos-cours.json 285 → 319 (272 à 298, plus 187 à 193 d'une autre session). Attend l'accord de Mika.
 
 ## Crédits
 - ElevenLabs (compte partagé) : environ 11 000 crédits utilisés par cette session pour 250 à 271 (environ 450 à 525 par leçon). Solde 910 / 40 000 vers 23 h 10 UTC (autres sessions). Remise à zéro du compte : 22 janvier 2027.
