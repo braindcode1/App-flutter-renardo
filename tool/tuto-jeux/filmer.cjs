@@ -18,7 +18,8 @@ fs.writeFileSync(path.join(tmp, 'e.js'), `import jeu from ${JSON.stringify(path.
 // leur état est montré à la partie filmée (parties/<id>.js ou celle de contrôle), sans toucher à leur source
 const REGARD = {
   course: ['hud.temps(1 - temps / DUREE);', 'window.__course = { couloir, choses: choses.map((c) => [COULOIRS.indexOf(c.o.position.x), c.o.position.z, c.etoile]) };'],
-  suite: ["if (!new URLSearchParams(location.search).has('vite')) return;", ''],
+  suite: ["if (!new URLSearchParams(location.search).has('vite')) return;", 'if (false) '],
+  panier: ["if (new URLSearchParams(location.search).has('vite')) window.__panier", 'window.__panier = { tombent, total, colonne: () => colonne };'],
   portes: ['api.defiler(dz);', 'window.__portes = { vrai: questions[n].vrai, z, n, couloir };'],
 };
 const regard = { name: 'regard', setup(b) { if (REGARD[id]) b.onLoad({ filter: new RegExp(`jeux/${id}\\.js$`) }, (a) => { const s = fs.readFileSync(a.path, 'utf8'); if (!s.includes(REGARD[id][0])) throw new Error('source changée'); return { contents: s.replace(REGARD[id][0], REGARD[id][1] + REGARD[id][0]), resolveDir: path.dirname(a.path) }; }); } };
