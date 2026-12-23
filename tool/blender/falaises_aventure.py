@@ -51,10 +51,11 @@ def bloc(X, Y, Z, c, t, n=9):
 def relief(d, X, Y, Z, strate, force):
     gx, gy, gz = np.gradient(d, pas); g = np.sqrt(gx * gx + gy * gy + gz * gz)
     d = d / np.clip(g, .25, None); pente = np.clip(gz / np.clip(g, .05, None), 0, 1)   # vraie distance en metres
-    w = Z + .10 * X + .35 * bruit(X * .35, Y * .35, Z * .35)
+    # etages irreguliers : epaisseur variable en hauteur, decales d'un pilier a l'autre
+    w = Z + .10 * X + strate * (.9 * bruit(X * .55, Y * .4, Z * .12) + .8 * bruit(X * .06 + 3, Y * .06, Z * .55 / strate))
     f = w / strate; f = f - np.floor(f)
     corniche = np.where(f < .8, f / .8, (1 - f) / .2)                 # corniches : la roche avance puis casse
-    ici = np.clip(.6 + 1.2 * bruit(X * .5 + 9, Y * .5, Z * .5), 0, 1)
+    ici = np.clip(.5 + 2.0 * bruit(X * .45 + 9, Y * .45, Z * .45), 0, 1.25)
     d = d - force * (corniche - .5) * ici * (1 - pente**2)          # pas de corniche sur les sommets (sinon : pointes)
     d = d - .16 * fractal(X * .7, Y * .7, Z * .7, 3) - .035 * fractal(X * 3.1, Y * 3.1, Z * 3.1, 3)
     return d
@@ -79,6 +80,10 @@ if ouverture is None:
         x = rng.uniform(-L * .42, L * .42); h = H * rng.uniform(.16, .42)
         D = smin(D, bloc(X, Y, Z, (x, -P * rng.uniform(.24, .34), h * .4), (rng.uniform(.8, 1.3), .95, h * .62)), .10)
     D = relief(D, X, Y, Z, H / 5.5, .20)
+    for i in range(3):                                                # fissures verticales
+        xf = L * (-.30 + .30 * i) + rng.uniform(-.5, .5); x = X - xf - .45 * bruit(Z * .45, Y * .3, Z * 0 + 5 * i) - .10 * bruit(Z * 1.9, Y, Z * 0 + 9 * i)
+        z0 = H * rng.uniform(0, .3)
+        D = D + .42 * np.exp(-(x / .11)**2) * np.clip((Z - z0) / .6 + (z0 < .5), 0, 1)
 else:
     n = 11
     for i in range(n):
@@ -158,7 +163,7 @@ pierre = ramp(tex(.9), [(.3, rgb('8b7d63')), (.5, rgb('b7a988')), (.7, rgb('d0c4
 bandes = ramp(tex(1.6, 4, .55, (.18, .18, 1.6)), [(.36, (.70, .66, .62, 1)), (.5, (1, 1, 1, 1)), (.66, (1.10, 1.05, .96, 1))])
 pierre = mix(1, pierre, bandes, 'MULTIPLY')
 pierre = mix(1, pierre, ramp(tex(14, 4), [(.3, (.76, .76, .76, 1)), (.7, (1.12, 1.1, 1.06, 1))]), 'MULTIPLY')
-mousse = ramp(tex(7, 6, .7), [(.32, rgb('35702d')), (.5, rgb('4f9a3c')), (.68, rgb('7cc455'))])
+mousse = mix(ramp(tex(.75, 3), [(.42, (0, 0, 0, 1)), (.60, (1, 1, 1, 1))]), ramp(tex(7, 6, .7), [(.32,rgb('3e7039')),(.5,rgb('5f9150')),(.68,rgb('88b56c'))]), ramp(tex(7, 6, .7), [(.32,rgb('56602f')),(.5,rgb('7d8747')),(.68,rgb('a3a866'))]))   # deux verts
 q = ma('ADD', sep.outputs[2], ma('MULTIPLY', ma('SUBTRACT', tex(.8), .5), 1.3))
 q = ma('ADD', q, ma('MULTIPLY', ma('SUBTRACT', tex(6), .5), .4))
 pied = ma('MULTIPLY', ma('SUBTRACT', 1, ma('MINIMUM', ma('DIVIDE', pos.outputs[2], .9), 1)), .45)   # mousse au pied

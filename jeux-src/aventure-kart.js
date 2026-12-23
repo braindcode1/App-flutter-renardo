@@ -29,15 +29,16 @@ export function lireAnneau(R, x, z) { const a = Math.atan2(x, z); return { s: (a
 
 /** Tout ce qui est posé sur la route : pièces, plaques turbo, boîtes surprises. */
 export function objetsDeRoute(plan, piste) {
-  const r = graine(plan.rayon * 13 + plan.monde.length * 7), pieces = [], turbos = [], boites = [];
+  const r = graine(plan.rayon * 13 + plan.monde.length * 7), pieces = [], turbos = [], boites = [], tremplins = [];
   const ajouter = (x, z) => { if (plan.hauteur(x, z) > plan.mer + 0.5) pieces.push([x, z]); };
   if (piste) {
     const L = piste.L, sur = piste.sur;
     // des lignes et des vagues de cinq pièces
     for (let s = 14, k = 0; s < L - 14; s += 17, k++) for (let i = 0; i < 5; i++) { const p = sur(s + i * 1.7, [0, -1.1, 1.1, Math.sin(i * 1.25) * 1.2][k % 4]); ajouter(p.x, p.z); }
     for (const f of [0.1, 0.34, 0.6, 0.85]) turbos.push(sur(L * f, 0));
+    for (const f of [0.38, 0.91]) tremplins.push(L * f);
     for (const f of [0.2, 0.46, 0.73]) for (const c of [-1.5, 0, 1.5]) boites.push(sur(L * f, c));
   }
   for (const [a, b] of plan.chemins) { const l = Math.hypot(b[0] - a[0], b[1] - a[1]); if (l < 9) continue; const d = 0.3 + r() * 0.25; for (let i = 0; i < 4; i++) { const t = d + i * 1.6 / l; ajouter(a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t); } }
-  return { pieces, turbos, boites };
+  return { pieces, turbos, boites, tremplins };
 }

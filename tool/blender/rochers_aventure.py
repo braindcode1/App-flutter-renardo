@@ -1,7 +1,7 @@
 # Rochers moussus du mode aventure, modelises par code (aucun service payant).
 # Usage : python3 -m venv bl && bl/bin/pip install bpy   (Python 3.13)
 #         bl/bin/python tool/blender/rochers_aventure.py <graine> <nom> <dossier de sortie>
-# Graines : rocher-1 = 7, rocher-2 = 14, rocher-3 = 21, rocher-4 = 28, rocher-5 = 35 (4 et 5 passes ensuite dans alleger_decors.mjs).
+# Graines : rocher-1 = 7, rocher-2 = 14, rocher-3 = 21, rocher-4 = 28, rocher-5 = 35 (puis alleger_decors.mjs).
 # Sortie : <nom>.glb (environ 400 triangles, couleur + normale WebP 512) et trois vues PNG a regarder.
 # Choisir un dossier de sortie hors du depot : seuls les .glb vont dans assets/3d/aventure/.
 import bpy,sys,math,random,os
@@ -76,7 +76,7 @@ def mix(f,a,b,mode='MIX'):
 stone=ramp(tex(2.6),[(.3,rgb('8b7d63')),(.5,rgb('b7a988')),(.7,rgb('d0c4a4'))])
 grain=ramp(tex(28,4),[(.3,(.72,.72,.72,1)),(.7,(1.12,1.1,1.06,1))])
 stone=mix(1,stone,grain,'MULTIPLY')
-moss=ramp(tex(16,6,.7),[(.32,rgb('35702d')),(.5,rgb('4f9a3c')),(.68,rgb('7cc455'))])
+moss=mix(ramp(tex(1.9,3),[(.42,(0,0,0,1)),(.60,(1,1,1,1))]),ramp(tex(16,6,.7),[(.32,rgb('3e7039')),(.5,rgb('5f9150')),(.68,rgb('88b56c'))]),ramp(tex(16,6,.7),[(.32,rgb('56602f')),(.5,rgb('7d8747')),(.68,rgb('a3a866'))]))   # deux verts
 f=math_('ADD',sep.outputs[2],math_('MULTIPLY',math_('SUBTRACT',tex(1.7),.5),1.3))
 f=math_('ADD',f,math_('MULTIPLY',math_('SUBTRACT',tex(14),.5),.3))
 mask=ramp(f,[(.42,(0,0,0,1)),(.56,(1,1,1,1))])
@@ -89,7 +89,7 @@ col=mix(1,col,sky,'MULTIPLY')
 em=N('ShaderNodeEmission'); L(col,em.inputs[0]); o=N('ShaderNodeOutputMaterial'); L(em.outputs[0],o.inputs[0])
 hi.data.materials.clear(); hi.data.materials.append(mat)
 # --- matiere finale
-mt=bpy.data.materials.new(name); mt.use_nodes=True; T=mt.node_tree
+mt=bpy.data.materials.new(name); mt.use_nodes=True; mt.use_backface_culling=True; T=mt.node_tree
 b=next(n for n in T.nodes if n.type=='BSDF_PRINCIPLED'); b.inputs['Roughness'].default_value=.92; b.inputs['Metallic'].default_value=0
 ic=bpy.data.images.new(name+'-couleur',512,512); inn=bpy.data.images.new(name+'-normale',512,512); inn.colorspace_settings.name='Non-Color'
 tc=T.nodes.new('ShaderNodeTexImage'); tc.image=ic; tn=T.nodes.new('ShaderNodeTexImage'); tn.image=inn

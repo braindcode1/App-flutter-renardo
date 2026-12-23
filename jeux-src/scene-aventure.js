@@ -483,8 +483,11 @@ async function route(plan) {
     const portee = jeu.aimant() ? 6 : kart.actif ? 1.75 : 1.15;
     let vues = 0; P.forEach((p, i) => { const d = Math.hypot(p.x - joueur.x, p.z - joueur.z), la = t - p.prise > 45; if (la && d < portee && Math.abs(p.y - joueur.y) < 2.4 && !transition) { p.prise = t; gagnerPieces(1); eclabousser(p.x, p.y, p.z, '#ffd84a', 7); } if (d > 55 || t - p.prise <= 45) return; ob.position.set(p.x, p.y + Math.sin(t * 3 + i) * 0.07, p.z); ob.rotation.y = t * 3.2 + i * 0.5; ob.updateMatrix(); m.setMatrixAt(vues++, ob.matrix); }); m.count = vues; m.instanceMatrix.needsUpdate = true;
   });
-  const [tu, bo] = await Promise.all([modele('circuit/plaque-turbo', 2.6, true), modele('aventure/boite-surprise', 1.3).then((x) => x || modele('circuit/boite-surprise', 1.2))]);
+  const [tu, bo] = await Promise.all([modele('aventure/piste-turbo', 2.6, true).then((x) => x || modele('circuit/plaque-turbo', 2.6, true)), modele('aventure/boite-surprise', 1.3).then((x) => x || modele('circuit/boite-surprise', 1.2))]);
   if (monde.plan !== plan) return;
+  // les tremplins : le kart s'envole, et retombe un peu plus loin sur la piste
+  const tr = monde.piste && await sculpte('piste-tremplin', 1.75); if (monde.plan !== plan) return;
+  if (tr) for (const f of o.tremplins) { const p = monde.piste.sur(f), x = cloner(tr); poser(x, p.x, p.z, p.cap, 0); let pret = 0; monde.majs.push((t) => { if (!kart.actif || joueur.saut || t < pret || joueur.vitesse < 5) return; const l = monde.piste.lire(joueur.x, joueur.z), d = l.s - f; if (Math.abs(d) > 1.5 || Math.abs(l.ecart) > 3.2 || Math.cos(joueur.cap - p.cap) < 0.6) return; pret = t + 2; const but = monde.piste.sur(l.s + 8 + joueur.vitesse * 0.5, l.ecart * 0.7), dist = Math.hypot(but.x - joueur.x, but.z - joueur.z); joueur.saut = { x0: joueur.x, z0: joueur.z, y0: joueur.y, x1: but.x, z1: but.z, y1: sol(but.x, but.z), t: 0, duree: dist / Math.max(9, joueur.vitesse), h: 2 + joueur.vitesse * 0.09 }; joueur.cap = but.cap; sons.turbo(); eclabousser(joueur.x, joueur.y + 0.6, joueur.z, '#fff4dc', 18); if (!jeu.enCourse()) bandeau('Quel saut !', 'Le tremplin t\'envoie dans les airs'); }); }
   if (tu) for (const p of o.turbos) { const x = cloner(tu.objet); poser(x, p.x, p.z, p.cap, 0.03); let pret = 0; monde.majs.push((t) => { if (kart.actif && t > pret && Math.hypot(p.x - joueur.x, p.z - joueur.z) < 1.9) { pret = t + 1.5; kart.turbo = 1.5; sons.turbo(); } }); }
   if (bo) for (const p of o.boites) { const x = cloner(bo.objet); poser(x, p.x, p.z, 0, 0.45); const y = x.position.y; let libre = 0; monde.majs.push((t) => { x.visible = t > libre; x.rotation.y = t * 1.3; x.position.y = y + Math.sin(t * 2 + p.x) * 0.12; if (x.visible && Math.hypot(p.x - joueur.x, p.z - joueur.z) < (kart.actif ? 1.5 : 1.2) && !transition) { libre = t + 7; jeu.surprise(p.x, y + 0.6, p.z); } }); }
 }
@@ -497,7 +500,8 @@ const etoiles = () => Math.max(0, (donnees.etoiles || 0) + donnees.eclats.length
 
 async function depart(plan) {
   if (!monde.piste) return;
-  const p = monde.piste.sur(0), m = await modele('circuit/ligne-depart', 7.4, true); if (monde.plan !== plan) return;
+  const p = monde.piste.sur(0), beau = await sculpte('piste-depart', 7.66), m = beau ? null : await modele('circuit/ligne-depart', 7.4, true); if (monde.plan !== plan) return;
+  if (beau) { poser(beau, p.x, p.z, p.cap, -0.125); for (const c of [-4.3, 4.3]) mur(p.x + Math.cos(p.cap) * c, p.z - Math.sin(p.cap) * c, 0.8); }
   if (m) { // son socle est enfoncé : la piste affleure le sol
     const u = D.aplatir(m.objet) || m.objet; u.updateMatrixWorld(true); const haut = new THREE.Raycaster(new THREE.Vector3(0, 1.6, 0), new THREE.Vector3(0, -1, 0)).intersectObject(u, true)[0]?.point.y ?? 0; poser(u, p.x, p.z, p.cap, 0.04 - haut);
   }
