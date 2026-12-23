@@ -1,0 +1,96 @@
+{
+ "num": 582,
+ "titre": "Gérer son effort",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 582",
+   "texte": "Partir comme une fusée, finir comme un escargot ? Non merci, je règle mon allure !",
+   "image": "assets/images/sport/cours-582.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.68,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Gérer son effort"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pour courir longtemps, je pars doucement et je garde la même allure.",
+   "image": "lecon-338-course-longue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.568,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.568,
+     "texte": "Je pars doucement",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.808
+    },
+    {
+     "type": "badge",
+     "au": 3.108,
+     "texte": "Je garde la même allure",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Si je peux encore parler, c'est le bon rythme.",
+   "image": "assets/images/sport/cours-342.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.676,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.756,
+     "texte": "Je peux encore parler ?",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 1.376
+    },
+    {
+     "type": "badge",
+     "au": 1.676,
+     "texte": "C'est le bon rythme",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

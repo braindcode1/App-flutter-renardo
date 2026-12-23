@@ -1,0 +1,87 @@
+{
+ "num": 581,
+ "titre": "Attaquer et défendre",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 581",
+   "texte": "J'ai le ballon : j'attaque ! Oups, je l'ai perdu : je défends ! Vite, on change !",
+   "image": "assets/images/sport/cours-581.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.84,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Attaquer et défendre"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Mon équipe a le ballon : j'attaque et je me démarque.",
+   "image": "lecon-341-passes",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.436,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.436,
+     "texte": "On a le ballon : j'attaque",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.076
+    },
+    {
+     "type": "badge",
+     "au": 2.376,
+     "texte": "Je me démarque",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "L'autre équipe l'a pris : je défends tout de suite !",
+   "image": "assets/images/sport/cours-341.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.598,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.598,
+     "texte": "Ballon perdu : je défends",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

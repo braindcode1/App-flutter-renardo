@@ -1,0 +1,87 @@
+{
+ "num": 560,
+ "titre": "L'intérêt général",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 560",
+   "texte": "Moi, je voudrais un terrain de jeu. Mamie veut un banc. Et si on pensait à tout le monde ?",
+   "image": "assets/images/emc/cours-560.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.6,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "L'intérêt général"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "L'intérêt général, c'est ce qui est bon pour toute la société.",
+   "image": "lecon-245-ecole-cantine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.487,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.707,
+     "texte": "Ce qui est bon pour tous",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "On le cherche en écoutant et en débattant.",
+   "image": "assets/images/emc/cours-248.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.774,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.914,
+     "texte": "On écoute",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.474
+    },
+    {
+     "type": "badge",
+     "au": 1.774,
+     "texte": "On débat",
+     "x": 0.392,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

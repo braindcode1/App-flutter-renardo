@@ -1,0 +1,91 @@
+{
+ "num": 493,
+ "titre": "Mes articulations",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 493",
+   "texte": "Je plie le genou, je tourne la tête… Et toi, qu'est-ce qui bouge dans ton corps ?",
+   "image": "assets/images/biologie/cours-493.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.08,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Mes articulations"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Mon corps bouge grâce à mes articulations. Le coude et le genou plient.",
+   "image": "assets/jeux/affiches/affiche-squelette-puzzle.webp",
+   "image2": {
+    "nom": "assets/images/biologie/cours-207.webp",
+    "au": 2.922
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.922,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.502,
+     "texte": "Mes articulations",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.542
+    },
+    {
+     "type": "badge",
+     "au": 3.842,
+     "texte": "Coude et genou : ils plient",
+     "x": 0.205,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "L'épaule et la hanche peuvent tourner.",
+   "image": "lecon-493-epaule",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.43,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.43,
+     "texte": "Épaule et hanche : elles tournent",
+     "x": 0.146,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "num": 585,
+ "titre": "Mon carnet de performances",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 585",
+   "texte": "Mon seul adversaire dans ce carnet, c'est moi… le mois dernier !",
+   "image": "assets/images/sport/cours-585.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.38,
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Mon carnet de performances"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Je mesure toujours de la même façon, je note mes résultats, et je me compare à moi-même.",
+   "image": "lecon-585-mesure",
+   "image2": {
+    "nom": "lecon-338-saut",
+    "au": 3.749
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.349,
+     "geste": "Lire"
+    },
+    {
+     "au": 4.189,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.409,
+     "texte": "Je mesure pareil",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.049
+    },
+    {
+     "type": "badge",
+     "au": 2.349,
+     "texte": "Je note",
+     "x": 0.402,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.449
+    },
+    {
+     "type": "badge",
+     "au": 3.749,
+     "texte": "Je me compare à moi-même",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

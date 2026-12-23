@@ -1,0 +1,91 @@
+{
+ "num": 541,
+ "titre": "Pourquoi les saisons ?",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 541",
+   "texte": "En été, je joue dehors tard le soir. En hiver, il fait nuit au goûter ! Mais pourquoi ?",
+   "image": "assets/images/terre/cours-541.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.94,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Pourquoi les saisons ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Les saisons viennent de l'axe incliné de la Terre.",
+   "image": "lecon-329-axe-penche",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.484,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.484,
+     "texte": "L'axe de la Terre est incliné",
+     "x": 0.185,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Quand notre hémisphère penche vers le Soleil, c'est l'été chez nous.",
+   "image": "assets/jeux/affiches/affiche-terre-saisons.webp",
+   "image2": {
+    "nom": "lecon-329-ete",
+    "au": 1.062
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.482,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.062,
+     "texte": "Penché vers le Soleil",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.182
+    },
+    {
+     "type": "badge",
+     "au": 2.482,
+     "texte": "C'est l'été chez nous !",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "num": 562,
+ "titre": "Ma vie privée et mon image",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 562",
+   "texte": "Clic, une photo ! Stop : ai-je demandé l'accord de mes amis avant de l'envoyer ?",
+   "image": "assets/images/emc/cours-562.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.48,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Ma vie privée et mon image"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Ma vie privée et mon image sont protégées.",
+   "image": "lecon-255-secrets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.736,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.736,
+     "texte": "Vie privée et image protégées",
+     "x": 0.185,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Avant de publier la photo de quelqu'un, je lui demande toujours son accord.",
+   "image": "lecon-255-photo-accord",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.106,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.506,
+     "texte": "Avant de publier…",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.926
+    },
+    {
+     "type": "badge",
+     "au": 2.226,
+     "texte": "Je demande l'accord",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

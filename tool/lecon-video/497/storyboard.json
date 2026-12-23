@@ -1,0 +1,100 @@
+{
+ "num": 497,
+ "titre": "La clé de détermination",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 497",
+   "texte": "Quel est cet arbre mystère ? Avec les bonnes questions, je mène l'enquête !",
+   "image": "assets/images/biologie/cours-497.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.4,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "La clé de détermination"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Une clé de détermination est une suite de questions.",
+   "image": "assets/jeux/affiches/affiche-classer-animaux.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.262,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.842,
+     "texte": "Une suite de questions",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "J'observe, je réponds, et je trouve peu à peu le nom de l'espèce.",
+   "image": "assets/images/biologie/cours-197.webp",
+   "image2": {
+    "nom": "assets/images/biologie/cours-497.webp",
+    "au": 2.229
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.229,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.129,
+     "texte": "J'observe",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 0.909
+    },
+    {
+     "type": "badge",
+     "au": 1.209,
+     "texte": "Je réponds",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 1.929
+    },
+    {
+     "type": "badge",
+     "au": 2.229,
+     "texte": "Je trouve l'espèce",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

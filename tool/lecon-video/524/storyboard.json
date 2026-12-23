@@ -1,0 +1,91 @@
+{
+ "num": 524,
+ "titre": "Riches et pauvres : les inégalités dans le monde",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 524",
+   "texte": "Partout, on rit et on rêve. Mais tout le monde n'a pas les mêmes chances.",
+   "image": "assets/images/geographie/cours-524.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.62,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Riches et pauvres : les inégalités dans le monde"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Une inégalité, c'est quand certains ont beaucoup plus que d'autres.",
+   "image": "lecon-524-paniers",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.137,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.357,
+     "texte": "Une inégalité",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Il y en a entre les pays, et aussi dans un même pays.",
+   "image": "assets/jeux/affiches/affiche-capitales.webp",
+   "image2": {
+    "nom": "lecon-524-meme-pays",
+    "au": 1.696
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.616,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.956,
+     "texte": "Entre les pays",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.116
+    },
+    {
+     "type": "badge",
+     "au": 2.416,
+     "texte": "Et dans un même pays",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

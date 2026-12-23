@@ -1,0 +1,90 @@
+{
+ "num": 554,
+ "titre": "Être citoyen français",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 554",
+   "texte": "Un jour, tu auras peut-être une carte d'électeur. Sais-tu ce qu'elle te permettra de faire ?",
+   "image": "assets/images/emc/cours-554.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.74,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Être citoyen français"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Un citoyen français a des droits, comme voter à dix-huit ans, et des devoirs, comme respecter la loi.",
+   "image": "assets/jeux/affiches/affiche-election.webp",
+   "image2": {
+    "nom": "assets/images/securite/cours-368.webp",
+    "au": 3.901
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.321,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.421,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.561,
+     "texte": "Des droits",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.021
+    },
+    {
+     "type": "badge",
+     "au": 2.321,
+     "texte": "Voter à 18 ans",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.601
+    },
+    {
+     "type": "badge",
+     "au": 3.901,
+     "texte": "Des devoirs",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 4.461
+    },
+    {
+     "type": "badge",
+     "au": 4.761,
+     "texte": "Respecter la loi",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

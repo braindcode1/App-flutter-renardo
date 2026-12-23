@@ -1,0 +1,96 @@
+{
+ "num": 494,
+ "titre": "Je grandis",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 494",
+   "texte": "Mon pantalon est devenu trop court ! Ça veut dire que j'ai grandi !",
+   "image": "assets/images/biologie/cours-494.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.82,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Je grandis"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Mon corps grandit un peu chaque année.",
+   "image": "assets/images/biologie/cours-210.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.58,
+     "texte": "Je grandis chaque année",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Je peux le mesurer avec une toise.",
+   "image": "assets/images/biologie/cours-494.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.537,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.357,
+     "texte": "Je me mesure avec une toise",
+     "x": 0.205,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "À retenir",
+   "texte": "Chacun grandit à son rythme, et c'est normal.",
+   "image": "assets/images/securite/cours-367.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.027,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.167,
+     "texte": "Chacun son rythme",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

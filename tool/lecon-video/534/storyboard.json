@@ -1,0 +1,100 @@
+{
+ "num": 534,
+ "titre": "Habiter une métropole",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 534",
+   "texte": "Vue d'en haut, la grande ville ressemble à un puzzle. Chaque pièce a son rôle !",
+   "image": "assets/images/geographie/cours-534.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.04,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Habiter une métropole"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Une métropole a un centre, des banlieues et des villages autour.",
+   "image": "assets/jeux/affiches/affiche-metropole-batisseur.webp",
+   "image2": {
+    "nom": "assets/jeux/affiches/affiche-ville-campagne.webp",
+    "au": 1.994
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.154,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.154,
+     "texte": "Un centre",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 1.694
+    },
+    {
+     "type": "badge",
+     "au": 1.994,
+     "texte": "Des banlieues",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.514
+    },
+    {
+     "type": "badge",
+     "au": 2.814,
+     "texte": "Des villages autour",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Beaucoup d'habitants se déplacent pour travailler.",
+   "image": "lecon-309-transports",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.665,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.065,
+     "texte": "Des trajets pour travailler",
+     "x": 0.205,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

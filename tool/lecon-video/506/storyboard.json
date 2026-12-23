@@ -1,0 +1,82 @@
+{
+ "num": 506,
+ "titre": "Classer et lire un arbre de parenté",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 506",
+   "texte": "Qui est le plus proche parent de la souris : le merle ou le chat ? L'arbre nous le dit !",
+   "image": "assets/images/biologie/cours-506.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.84,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Classer et lire un arbre de parenté"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Dans un arbre de parenté, chaque embranchement est un ancêtre commun.",
+   "image": "lecon-506-arbre",
+   "image2": {
+    "nom": "assets/images/biologie/cours-213.webp",
+    "au": 2.854
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.914,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.914,
+     "texte": "Embranchement = ancêtre commun",
+     "x": 0.176,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Plus il est récent, plus les espèces sont proches.",
+   "image": "lecon-506-arbre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.126,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.646,
+     "texte": "Ancêtre récent = proches parents",
+     "x": 0.156,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

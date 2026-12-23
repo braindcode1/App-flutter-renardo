@@ -1,0 +1,87 @@
+{
+ "num": 500,
+ "titre": "Le corps change : la puberté",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 500",
+   "texte": "Dans un pot, une plante pousse vite, une autre prend son temps. Les deux vont bien !",
+   "image": "assets/images/biologie/cours-500.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.24,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Le corps change : la puberté"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "À la puberté, le corps d'enfant devient peu à peu un corps d'adulte.",
+   "image": "lecon-500-cerfs",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.089,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.429,
+     "texte": "La puberté",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.789
+    },
+    {
+     "type": "badge",
+     "au": 3.089,
+     "texte": "Vers un corps d'adulte",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Chacun change à son rythme, et c'est normal.",
+   "image": "assets/jeux/affiches/affiche-graine-plante.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.86,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.06,
+     "texte": "Chacun son rythme",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

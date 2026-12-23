@@ -1,0 +1,78 @@
+{
+ "num": 503,
+ "titre": "Les organes de la reproduction et les règles",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 503",
+   "texte": "Le cœur, l'utérus, les testicules : chaque organe a un nom, et on peut le dire !",
+   "image": "assets/images/biologie/cours-503.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.76,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Les organes de la reproduction et les règles"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Les organes de la reproduction ont des noms, et on peut les dire.",
+   "image": "assets/images/emc/cours-252.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.965,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.405,
+     "texte": "Chaque organe a un nom",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Les règles sont naturelles, pas une maladie.",
+   "image": "assets/images/emc/cours-238.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.871,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.331,
+     "texte": "Les règles sont naturelles",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "num": 531,
+ "titre": "Je me repère sur le planisphère",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 531",
+   "texte": "Ces lignes sur la carte, on ne les voit pas en vrai. Pourtant, elles m'aident à me repérer !",
+   "image": "assets/images/geographie/cours-531.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.82,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Je me repère sur le planisphère"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "L'équateur partage la Terre en deux hémisphères, le nord et le sud.",
+   "image": "assets/images/geographie/cours-300.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.23,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.23,
+     "texte": "L'équateur",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 1.63
+    },
+    {
+     "type": "badge",
+     "au": 1.93,
+     "texte": "Deux hémisphères",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Les méridiens vont d'un pôle à l'autre.",
+   "image": "assets/jeux/affiches/affiche-globe.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.371,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.351,
+     "texte": "Les méridiens",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 1.071
+    },
+    {
+     "type": "badge",
+     "au": 1.371,
+     "texte": "D'un pôle à l'autre",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

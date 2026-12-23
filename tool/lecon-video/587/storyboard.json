@@ -1,0 +1,105 @@
+{
+ "num": 587,
+ "titre": "Créer un enchaînement",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 587",
+   "texte": "Un départ, trois figures, une fin… et on tient tous ensemble sans bouger !",
+   "image": "assets/images/sport/cours-587.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.02,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Créer un enchaînement"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Porteur, voltigeur ou pareur, chacun a un rôle.",
+   "image": "lecon-587-porteur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.246,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.246,
+     "texte": "Porteur",
+     "x": 0.402,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 0.706
+    },
+    {
+     "type": "badge",
+     "au": 1.006,
+     "texte": "Voltigeur",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.506
+    },
+    {
+     "type": "badge",
+     "au": 1.806,
+     "texte": "Pareur",
+     "x": 0.412,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "On construit la figure doucement, et si quelqu'un dit stop, on arrête.",
+   "image": "lecon-339-securite",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.605,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.965,
+     "texte": "On construit doucement",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#7A4FC9",
+     "fin": 2.305
+    },
+    {
+     "type": "badge",
+     "au": 2.605,
+     "texte": "« Stop » ? On arrête",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  }
+ ]
+}

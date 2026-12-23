@@ -1,0 +1,100 @@
+{
+ "num": 579,
+ "titre": "Dans l'eau, je flotte",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 579",
+   "texte": "Je gonfle mes poumons, j'écarte les bras… et je flotte comme une étoile !",
+   "image": "assets/images/sport/cours-579.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.48,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Dans l'eau, je flotte"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Je vais dans l'eau avec un adulte.",
+   "image": "assets/images/securite/cours-370.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.255,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.255,
+     "texte": "Toujours avec un adulte",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Je souffle, je m'allonge, je reste calme, et l'eau me porte comme une étoile.",
+   "image": "assets/images/chimie/cours-221.webp",
+   "image2": {
+    "nom": "lecon-579-etoile",
+    "au": 3.999
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 5.239,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.359,
+     "texte": "Je souffle",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.099
+    },
+    {
+     "type": "badge",
+     "au": 1.399,
+     "texte": "Je m'allonge",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 2.479
+    },
+    {
+     "type": "badge",
+     "au": 2.779,
+     "texte": "Je reste calme",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

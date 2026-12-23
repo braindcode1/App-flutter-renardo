@@ -1,0 +1,109 @@
+{
+ "num": 555,
+ "titre": "Les impôts, à quoi ça sert ?",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 555",
+   "texte": "Qui a payé ma table d'école et le camion des pompiers ? Nous tous, ensemble !",
+   "image": "assets/images/emc/cours-555.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.58,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Les impôts, à quoi ça sert ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Les impôts sont de l'argent mis en commun.",
+   "image": "lecon-316-euro",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.693,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.693,
+     "texte": "De l'argent mis en commun",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Ils servent à payer les écoles, les hôpitaux, les routes et la solidarité.",
+   "image": "lecon-245-ecole-cantine",
+   "image2": {
+    "nom": "lecon-254-vehicules",
+    "au": 1.861
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.38,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.1,
+     "texte": "Les écoles",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.56
+    },
+    {
+     "type": "badge",
+     "au": 1.861,
+     "texte": "Les hôpitaux",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 2.401
+    },
+    {
+     "type": "badge",
+     "au": 2.7,
+     "texte": "Les routes",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#7A4FC9",
+     "fin": 3.08
+    },
+    {
+     "type": "badge",
+     "au": 3.38,
+     "texte": "La solidarité",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  }
+ ]
+}

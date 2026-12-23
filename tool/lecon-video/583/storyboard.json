@@ -1,0 +1,100 @@
+{
+ "num": 583,
+ "titre": "Savoir nager en sécurité",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 583",
+   "texte": "Sauter, passer dessous, flotter, nager : le savoir-nager, c'est tout un parcours !",
+   "image": "assets/images/sport/cours-583.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.92,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Savoir nager en sécurité"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "J'entre dans l'eau, je passe sous un obstacle, je nage et je flotte sur place.",
+   "image": "lecon-583-obstacle",
+   "image2": {
+    "nom": "lecon-583-surplace",
+    "au": 3.575
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.575,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.335,
+     "texte": "Je passe sous un obstacle",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.495
+    },
+    {
+     "type": "badge",
+     "au": 2.795,
+     "texte": "Je nage",
+     "x": 0.402,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 3.275
+    },
+    {
+     "type": "badge",
+     "au": 3.575,
+     "texte": "Je flotte sur place",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Et je ne me baigne jamais seul.",
+   "image": "lecon-345-piscine",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.92,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.92,
+     "texte": "Jamais seul !",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  }
+ ]
+}

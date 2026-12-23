@@ -1,0 +1,95 @@
+{
+ "num": 536,
+ "titre": "Habiter un désert, une île, une montagne",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 536",
+   "texte": "Trop sec, trop pentu, trop loin ? Les humains ont plus d'une idée dans leur sac !",
+   "image": "assets/images/geographie/cours-536.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.7,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Habiter un désert, une île, une montagne"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Un désert, une île ou une montagne impose des contraintes.",
+   "image": "lecon-305-sahara",
+   "image2": {
+    "nom": "lecon-315-outre-mer",
+    "au": 1.245
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.865,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.865,
+     "texte": "Des contraintes",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Les habitants s'adaptent, et ces lieux ont des atouts.",
+   "image": "assets/images/geographie/cours-304.webp",
+   "image2": {
+    "nom": "lecon-305-oasis",
+    "au": 1.604
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.404,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.724,
+     "texte": "On s'adapte",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.104
+    },
+    {
+     "type": "badge",
+     "au": 2.404,
+     "texte": "Et des atouts !",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

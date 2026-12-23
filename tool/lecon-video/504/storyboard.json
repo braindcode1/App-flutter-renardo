@@ -1,0 +1,100 @@
+{
+ "num": 504,
+ "titre": "Agir pour la biodiversité",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 504",
+   "texte": "Moi, j'ai un plan pour aider les petites bêtes : observer d'abord, agir ensuite !",
+   "image": "assets/images/biologie/cours-504.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.72,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Agir pour la biodiversité"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pour aider la nature, j'observe, je choisis une action,",
+   "image": "assets/images/biologie/cours-201.webp",
+   "image2": {
+    "nom": "assets/images/emc/cours-251.webp",
+    "au": 2.288
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.368,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.368,
+     "texte": "1. J'observe",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 1.988
+    },
+    {
+     "type": "badge",
+     "au": 2.288,
+     "texte": "2. Je choisis une action",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "je demande l'accord, puis je compare avant et après.",
+   "image": "lecon-504-accord",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.616,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.216,
+     "texte": "3. Je demande l'accord",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 1.316
+    },
+    {
+     "type": "badge",
+     "au": 1.616,
+     "texte": "4. Je compare",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "num": 563,
+ "titre": "Cyberharcèlement : réagir et appeler le 3018",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 563",
+   "texte": "Un message méchant ? Je ne reste pas seul. Il y a toujours quelqu'un pour aider.",
+   "image": "assets/images/emc/cours-563.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.1,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Cyberharcèlement : réagir et appeler le 3018"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Face au cyberharcèlement, je ne réponds pas, je garde les preuves et j'en parle à un adulte, ou au trente dix-huit.",
+   "image": "lecon-250-ecran",
+   "image2": {
+    "nom": "lecon-255-adulte-aide",
+    "au": 4.423
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.863,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.423,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.863,
+     "texte": "Je ne réponds pas",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.503
+    },
+    {
+     "type": "badge",
+     "au": 2.803,
+     "texte": "Je garde les preuves",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.703
+    },
+    {
+     "type": "badge",
+     "au": 4.003,
+     "texte": "J'en parle à un adulte",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 5.123
+    },
+    {
+     "type": "badge",
+     "au": 5.423,
+     "texte": "Ou j'appelle le 3018",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

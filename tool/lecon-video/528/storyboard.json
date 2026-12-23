@@ -1,0 +1,90 @@
+{
+ "num": 528,
+ "titre": "La France des outre-mer",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 528",
+   "texte": "Un bout de France en Amérique, un autre dans l'océan Indien : je sors ma valise !",
+   "image": "assets/images/geographie/cours-528.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.76,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "La France des outre-mer"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Les outre-mer sont des territoires français loin de l'Europe : en Amérique, dans l'océan Indien et le Pacifique.",
+   "image": "lecon-315-outre-mer",
+   "image2": {
+    "nom": "assets/jeux/affiches/affiche-globe.webp",
+    "au": 3.34
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.16,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.24,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.16,
+     "texte": "Des territoires français",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.04
+    },
+    {
+     "type": "badge",
+     "au": 3.34,
+     "texte": "En Amérique",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 4.24
+    },
+    {
+     "type": "badge",
+     "au": 4.54,
+     "texte": "Dans l'océan Indien",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 4.94
+    },
+    {
+     "type": "badge",
+     "au": 5.24,
+     "texte": "Dans le Pacifique",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

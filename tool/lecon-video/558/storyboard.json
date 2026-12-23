@@ -1,0 +1,87 @@
+{
+ "num": 558,
+ "titre": "La Charte de la laïcité",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 558",
+   "texte": "Quinze articles, une affiche, une école pour tous. On la lit ensemble ?",
+   "image": "assets/images/emc/cours-558.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.44,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "La Charte de la laïcité"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "L'école publique est laïque pour accueillir tous les élèves.",
+   "image": "lecon-252-ecole",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.25,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.25,
+     "texte": "L'école publique est laïque",
+     "x": 0.205,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 1.59
+    },
+    {
+     "type": "badge",
+     "au": 1.89,
+     "texte": "Elle accueille tous les élèves",
+     "x": 0.176,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Chacun est libre de croire ou de ne pas croire.",
+   "image": "lecon-252-liberte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.821,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.821,
+     "texte": "Libre de croire ou non",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

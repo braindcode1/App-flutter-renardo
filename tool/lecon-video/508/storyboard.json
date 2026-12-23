@@ -1,0 +1,109 @@
+{
+ "num": 508,
+ "titre": "Les décomposeurs du sol",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 508",
+   "texte": "Chaque automne, des tonnes de feuilles tombent. Mais où passent-elles donc ?",
+   "image": "assets/images/biologie/cours-508.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.04,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Les décomposeurs du sol"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Les petits animaux du sol, les champignons et les bactéries recyclent les feuilles mortes.",
+   "image": "assets/images/biologie/cours-201.webp",
+   "image2": {
+    "nom": "assets/images/biologie/cours-212.webp",
+    "au": 1.81
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.61,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.61,
+     "texte": "Petits animaux",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 1.51
+    },
+    {
+     "type": "badge",
+     "au": 1.81,
+     "texte": "Champignons",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.31
+    },
+    {
+     "type": "badge",
+     "au": 2.61,
+     "texte": "Bactéries",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 2.77
+    },
+    {
+     "type": "badge",
+     "au": 3.07,
+     "texte": "Ils recyclent les feuilles",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Elles nourrissent alors les plantes.",
+   "image": "assets/jeux/affiches/affiche-graine-plante.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.054,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.374,
+     "texte": "Elles nourrissent les plantes",
+     "x": 0.185,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  }
+ ]
+}

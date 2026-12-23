@@ -1,0 +1,100 @@
+{
+ "num": 557,
+ "titre": "Stop aux discriminations",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 557",
+   "texte": "Un mur gris de préjugés ? Prenons nos pinceaux : on le repeint, tous ensemble !",
+   "image": "assets/images/emc/cours-557.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.7,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Stop aux discriminations"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Une discrimination, c'est traiter quelqu'un moins bien à cause de ce qu'il est.",
+   "image": "lecon-250-moqueries",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.166,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.346,
+     "texte": "Une discrimination",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 1.866
+    },
+    {
+     "type": "badge",
+     "au": 2.166,
+     "texte": "Traiter quelqu'un moins bien",
+     "x": 0.195,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "C'est interdit : je préviens un adulte.",
+   "image": "assets/images/emc/cours-253.webp",
+   "image2": {
+    "nom": "assets/images/emc/cours-238.webp",
+    "au": 1.35
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.39,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.39,
+     "texte": "C'est interdit",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 1.05
+    },
+    {
+     "type": "badge",
+     "au": 1.35,
+     "texte": "Je préviens un adulte",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

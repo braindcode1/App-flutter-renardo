@@ -1,0 +1,91 @@
+{
+ "num": 502,
+ "titre": "Le cœur et le sang au travail",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 502",
+   "texte": "Boum, boum ! Mon cœur fait le facteur : il envoie des livraisons partout !",
+   "image": "assets/images/biologie/cours-502.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.46,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Le cœur et le sang au travail"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Le cœur pompe le sang.",
+   "image": "lecon-342-pompe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.67,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.67,
+     "texte": "Le cœur pompe le sang",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Le sang apporte aux muscles de l'oxygène et des nutriments, puis il revient au cœur.",
+   "image": "lecon-208-sang",
+   "image2": {
+    "nom": "assets/images/sport/cours-342.webp",
+    "au": 3.675
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.675,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.555,
+     "texte": "Oxygène et nutriments",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.375
+    },
+    {
+     "type": "badge",
+     "au": 3.675,
+     "texte": "Le sang revient au cœur",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

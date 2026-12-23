@@ -1,0 +1,96 @@
+{
+ "num": 538,
+ "titre": "Vivre avec le risque : cyclones, inondations, séismes",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 538",
+   "texte": "Quand on connaît les bons gestes, on a moins peur. Alors, je m'entraîne !",
+   "image": "assets/images/geographie/cours-538.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.72,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Vivre avec le risque : cyclones, inondations, séismes"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pendant un séisme, je m'abrite sous un meuble solide.",
+   "image": "lecon-333-abri",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.008,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.588,
+     "texte": "Séisme : sous un meuble solide",
+     "x": 0.176,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Pendant une inondation, je monte.",
+   "image": "lecon-335-abri",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.511,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.551,
+     "texte": "Inondation : je monte",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "À retenir",
+   "texte": "J'écoute les adultes.",
+   "image": "assets/images/emc/cours-238.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.175,
+     "texte": "J'écoute les adultes",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

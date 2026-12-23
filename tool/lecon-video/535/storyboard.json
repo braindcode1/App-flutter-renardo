@@ -1,0 +1,96 @@
+{
+ "num": 535,
+ "titre": "Métropoles riches, métropoles en croissance",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 535",
+   "texte": "Tokyo, Dacca : deux villes géantes. Se ressemblent-elles ? Je compare !",
+   "image": "assets/images/geographie/cours-535.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.08,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Métropoles riches, métropoles en croissance"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Tokyo et Dacca sont deux métropoles géantes.",
+   "image": "assets/images/geographie/cours-535.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.011,
+     "texte": "Deux métropoles géantes",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Tokyo est riche et très équipée.",
+   "image": "lecon-535-tokyo",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.787,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.787,
+     "texte": "Tokyo : riche et équipée",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "À retenir",
+   "texte": "Dacca grandit vite et doit construire beaucoup.",
+   "image": "lecon-535-dacca",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.581,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.541,
+     "texte": "Dacca : elle grandit vite",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

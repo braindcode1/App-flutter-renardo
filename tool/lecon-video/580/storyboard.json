@@ -1,0 +1,96 @@
+{
+ "num": 580,
+ "titre": "Rouler, glisser, tenir l'équilibre",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 580",
+   "texte": "Sur ma trottinette, j'ai trouvé un secret : si je regarde loin, je tiens mieux !",
+   "image": "assets/images/sport/cours-580.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.72,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Rouler, glisser, tenir l'équilibre"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Je mets mon casque, je plie les genoux et je regarde loin devant.",
+   "image": "lecon-580-trottinette",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.618,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.618,
+     "texte": "Mon casque",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 1.458
+    },
+    {
+     "type": "badge",
+     "au": 1.758,
+     "texte": "Genoux pliés",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.118
+    },
+    {
+     "type": "badge",
+     "au": 2.418,
+     "texte": "Je regarde loin",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Et surtout, j'apprends à freiner !",
+   "image": "lecon-580-frein",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.519,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.519,
+     "texte": "J'apprends à freiner",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

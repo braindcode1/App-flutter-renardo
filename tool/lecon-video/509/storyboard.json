@@ -1,0 +1,100 @@
+{
+ "num": 509,
+ "titre": "Qui vit ici, et pourquoi ?",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 509",
+   "texte": "Au printemps, l'étang chante. En hiver, silence ! Où sont passés ses habitants ?",
+   "image": "assets/images/biologie/cours-509.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.18,
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Qui vit ici, et pourquoi ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Avec les saisons, les habitants d'un milieu changent.",
+   "image": "assets/jeux/affiches/affiche-saisons.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.28,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.66,
+     "texte": "Au fil des saisons",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Certains partent, d'autres se cachent ou changent de forme.",
+   "image": "lecon-216-hirondelle",
+   "image2": {
+    "nom": "lecon-216-hibernation",
+    "au": 1.721
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.721,
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.641,
+     "texte": "Certains partent",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.421
+    },
+    {
+     "type": "badge",
+     "au": 1.721,
+     "texte": "D'autres se cachent",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 2.481
+    },
+    {
+     "type": "badge",
+     "au": 2.781,
+     "texte": "Ou changent de forme",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

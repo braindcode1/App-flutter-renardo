@@ -1,0 +1,109 @@
+{
+ "num": 542,
+ "titre": "Lire un paysage",
+ "matiere": "La Terre et l'espace",
+ "couleur": "#4338CA",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 542",
+   "texte": "Un paysage, ça se lit comme un livre ! Ici, la rivière a écrit un chapitre.",
+   "image": "assets/images/terre/cours-542.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.96,
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Lire un paysage"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pour lire un paysage, j'observe le relief, les roches, l'eau et les traces des humains.",
+   "image": "assets/images/geographie/cours-306.webp",
+   "image2": {
+    "nom": "assets/images/geographie/cours-303.webp",
+    "au": 4.57
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.23,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.23,
+     "texte": "Le relief",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.83
+    },
+    {
+     "type": "badge",
+     "au": 3.13,
+     "texte": "Les roches",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.53
+    },
+    {
+     "type": "badge",
+     "au": 3.83,
+     "texte": "L'eau",
+     "x": 0.422,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 4.27
+    },
+    {
+     "type": "badge",
+     "au": 4.57,
+     "texte": "Les traces des humains",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "L'érosion le transforme peu à peu.",
+   "image": "lecon-542-erosion",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.277,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.277,
+     "texte": "L'érosion transforme",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  }
+ ]
+}

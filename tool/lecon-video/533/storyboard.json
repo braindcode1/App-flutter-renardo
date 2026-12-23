@@ -1,0 +1,96 @@
+{
+ "num": 533,
+ "titre": "Pourquoi ici et pas ailleurs ?",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 533",
+   "texte": "Un delta plein de monde, un désert presque vide. Il y a sûrement plusieurs raisons !",
+   "image": "assets/images/geographie/cours-533.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.34,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Pourquoi ici et pas ailleurs ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pour comprendre où vivent les humains, je regarde trois choses :",
+   "image": "assets/images/geographie/cours-306.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.205,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.205,
+     "texte": "Trois raisons à chercher",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "la nature, l'histoire et le travail.",
+   "image": "lecon-533-ville-ancienne",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.04,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.28,
+     "texte": "1. La nature",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 0.76
+    },
+    {
+     "type": "badge",
+     "au": 1.06,
+     "texte": "2. L'histoire",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 1.74
+    },
+    {
+     "type": "badge",
+     "au": 2.04,
+     "texte": "3. Le travail",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

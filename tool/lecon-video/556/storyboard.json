@@ -1,0 +1,87 @@
+{
+ "num": 556,
+ "titre": "Mes droits et mes libertés",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 556",
+   "texte": "En 1789, des mots ont changé la France. En 1948, d'autres mots ont parlé au monde entier !",
+   "image": "assets/images/emc/cours-556.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 6.52,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Mes droits et mes libertés"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Nos droits et nos libertés sont écrits dans de grands textes.",
+   "image": "assets/jeux/affiches/affiche-doleances.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.386,
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.346,
+     "texte": "Droits et libertés",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.086
+    },
+    {
+     "type": "badge",
+     "au": 2.386,
+     "texte": "Écrits dans de grands textes",
+     "x": 0.195,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Ma liberté s'arrête quand elle fait du mal.",
+   "image": "assets/images/emc/cours-242.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.923,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.643,
+     "texte": "Ma liberté a une limite",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

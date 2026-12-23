@@ -1,0 +1,118 @@
+{
+ "num": 559,
+ "titre": "Du délégué au Parlement européen",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 559",
+   "texte": "Du délégué de classe au député européen, il y a un point commun : parler au nom des autres !",
+   "image": "assets/images/emc/cours-559.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.78,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Du délégué au Parlement européen"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Un représentant parle au nom des autres :",
+   "image": "assets/jeux/affiches/affiche-assemblee-delegues.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.349,
+     "texte": "Parler au nom des autres",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "au collège, dans la commune, dans le pays",
+   "image": "lecon-252-ecole",
+   "image2": {
+    "nom": "assets/images/emc/cours-245.webp",
+    "au": 1.206
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.286,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.286,
+     "texte": "Au collège",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 0.906
+    },
+    {
+     "type": "badge",
+     "au": 1.206,
+     "texte": "Dans la commune",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 1.746
+    },
+    {
+     "type": "badge",
+     "au": 2.046,
+     "texte": "Dans le pays",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "À retenir",
+   "texte": "et au Parlement européen.",
+   "image": "lecon-316-parlement",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.44,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.44,
+     "texte": "Au Parlement européen",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  }
+ ]
+}

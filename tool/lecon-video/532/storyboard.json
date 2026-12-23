@@ -1,0 +1,87 @@
+{
+ "num": 532,
+ "titre": "Où sont les huit milliards d'humains ?",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 532",
+   "texte": "La nuit, vues de l'espace, les villes brillent. Mais il reste de grandes zones toutes noires !",
+   "image": "assets/images/geographie/cours-532.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.36,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Où sont les huit milliards d'humains ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Nous sommes plus de huit milliards sur la Terre.",
+   "image": "assets/images/geographie/cours-302.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.197,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.197,
+     "texte": "Plus de 8 milliards",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Les plus grands foyers de peuplement se trouvent en Asie.",
+   "image": "lecon-532-foule",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.266,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.686,
+     "texte": "Foyers de peuplement",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.966
+    },
+    {
+     "type": "badge",
+     "au": 2.266,
+     "texte": "Les plus grands : en Asie",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "num": 578,
+ "titre": "Je m'oriente avec un plan",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 578",
+   "texte": "Un plan, trois balises à trouver… Par où je commence ?",
+   "image": "assets/images/sport/cours-578.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.78,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Je m'oriente avec un plan"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Je cherche où je suis, je tourne mon plan et je choisis des repères qui ne bougent pas. En route !",
+   "image": "lecon-578-plan",
+   "image2": {
+    "nom": "assets/images/geographie/cours-298.webp",
+    "au": 3.281
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.661,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.861,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.441,
+     "texte": "Je cherche où je suis",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 1.361
+    },
+    {
+     "type": "badge",
+     "au": 1.661,
+     "texte": "Je tourne mon plan",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.981
+    },
+    {
+     "type": "badge",
+     "au": 3.281,
+     "texte": "Des repères fixes",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

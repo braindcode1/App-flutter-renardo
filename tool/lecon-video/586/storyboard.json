@@ -1,0 +1,91 @@
+{
+ "num": 586,
+ "titre": "Lire une carte d'orientation",
+ "matiere": "Le sport et le corps",
+ "couleur": "#BE185D",
+ "musique": "assets/musique/action.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 586",
+   "texte": "Sur cette carte, le blanc n'est pas vide : c'est une forêt ! Il faut lire la légende.",
+   "image": "assets/images/sport/cours-586.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.7,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Lire une carte d'orientation"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "La légende explique les couleurs, l'échelle donne les distances et la boussole montre le nord.",
+   "image": "lecon-297-legende",
+   "image2": {
+    "nom": "lecon-301-boussole",
+    "au": 3.805
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.305,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.305,
+     "texte": "La légende : les couleurs",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 1.705
+    },
+    {
+     "type": "badge",
+     "au": 2.005,
+     "texte": "L'échelle : les distances",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.505
+    },
+    {
+     "type": "badge",
+     "au": 3.805,
+     "texte": "La boussole : le nord",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Je peux choisir mon chemin.",
+   "image": "assets/images/geographie/cours-298.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.436,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": []
+  }
+ ]
+}

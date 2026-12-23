@@ -1,0 +1,90 @@
+{
+ "num": 539,
+ "titre": "Le climat change : s'adapter",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 539",
+   "texte": "Un toit qui devient jardin, une rue pleine d'arbres : les villes changent de tenue !",
+   "image": "assets/images/geographie/cours-539.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.64,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Le climat change : s'adapter"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Le climat se réchauffe.",
+   "image": "lecon-336-terre-chaude",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.875,
+     "texte": "Le climat se réchauffe",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Il faut réduire les gaz qui le réchauffent, et aussi s'adapter, avec des arbres ou des digues.",
+   "image": "assets/images/emc/cours-256.webp",
+   "image2": {
+    "nom": "assets/images/emc/cours-251.webp",
+    "au": 4.051
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.451,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.051,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.451,
+     "texte": "Réduire les gaz",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.331
+    },
+    {
+     "type": "badge",
+     "au": 2.631,
+     "texte": "Et s'adapter",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

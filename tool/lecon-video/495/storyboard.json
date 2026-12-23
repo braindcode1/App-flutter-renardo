@@ -1,0 +1,91 @@
+{
+ "num": 495,
+ "titre": "Biceps et triceps",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 495",
+   "texte": "Je montre mes muscles ! Mais sais-tu qu'il en faut deux pour bouger ton bras ?",
+   "image": "assets/images/biologie/cours-495.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.66,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Biceps et triceps"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pour plier le bras, le biceps tire. Pour le tendre, le triceps tire à son tour.",
+   "image": "lecon-207-bras",
+   "image2": {
+    "nom": "assets/images/biologie/cours-495.webp",
+    "au": 2.931
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.391,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.391,
+     "texte": "Biceps : il plie le bras",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 3.331
+    },
+    {
+     "type": "badge",
+     "au": 3.631,
+     "texte": "Triceps : il tend le bras",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Un muscle tire, mais il ne pousse jamais.",
+   "image": "assets/images/emc/cours-247.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.024,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.644,
+     "texte": "Un muscle tire, il ne pousse pas",
+     "x": 0.156,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

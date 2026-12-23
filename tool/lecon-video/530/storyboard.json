@@ -1,0 +1,99 @@
+{
+ "num": 530,
+ "titre": "Partager et protéger l'eau douce",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 530",
+   "texte": "Le maïs a soif, la ville a soif, le poisson aussi. Comment partager la rivière ?",
+   "image": "assets/images/geographie/cours-530.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.16,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Partager et protéger l'eau douce"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "L'eau douce est rare et tout le monde en a besoin.",
+   "image": "assets/images/geographie/cours-315.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.837,
+     "texte": "L'eau douce est rare",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Il faut la partager, avec des règles, et éviter le gaspillage.",
+   "image": "assets/images/geographie/cours-530.webp",
+   "image2": {
+    "nom": "lecon-256-robinet",
+    "au": 2.467
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.547,
+     "geste": "Coeur"
+    },
+    {
+     "au": 3.067,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.547,
+     "texte": "On la partage",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.467
+    },
+    {
+     "type": "badge",
+     "au": 1.767,
+     "texte": "Avec des règles",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 2.767
+    },
+    {
+     "type": "badge",
+     "au": 3.067,
+     "texte": "Sans gaspiller",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

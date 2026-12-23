@@ -1,0 +1,87 @@
+{
+ "num": 498,
+ "titre": "Œuf ou ventre : de la fécondation à la naissance",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 498",
+   "texte": "Un poussin dans un œuf, un poulain dans un ventre : leur vie commence pareil !",
+   "image": "assets/images/biologie/cours-498.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.5,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Œuf ou ventre : de la fécondation à la naissance"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "La fécondation, c'est l'union d'un ovule et d'un spermatozoïde.",
+   "image": "assets/images/biologie/cours-204.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.383,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.383,
+     "texte": "Fécondation : ovule + spermatozoïde",
+     "x": 0.126,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Ensuite, l'embryon grandit dans un œuf ou dans un ventre.",
+   "image": "assets/jeux/affiches/affiche-cycle-poule.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.933,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.893,
+     "texte": "L'embryon grandit",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.793
+    },
+    {
+     "type": "badge",
+     "au": 2.093,
+     "texte": "Dans un œuf ou dans un ventre",
+     "x": 0.185,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

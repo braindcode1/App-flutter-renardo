@@ -1,0 +1,109 @@
+{
+ "num": 525,
+ "titre": "L'eau, l'école, la santé : pas pareil partout",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 525",
+   "texte": "J'ouvre le robinet, je vais à l'école, je vois le médecin… Est-ce pareil partout ?",
+   "image": "assets/images/geographie/cours-525.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.18,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "L'eau, l'école, la santé : pas pareil partout"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "L'eau, l'école et la santé sont des besoins pour tous.",
+   "image": "lecon-525-classe",
+   "image2": {
+    "nom": "lecon-525-soin",
+    "au": 1.599
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.459,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.239,
+     "texte": "L'eau",
+     "x": 0.422,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 0.619
+    },
+    {
+     "type": "badge",
+     "au": 0.919,
+     "texte": "L'école",
+     "x": 0.402,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.299
+    },
+    {
+     "type": "badge",
+     "au": 1.599,
+     "texte": "La santé",
+     "x": 0.392,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 2.679
+    },
+    {
+     "type": "badge",
+     "au": 2.979,
+     "texte": "Des besoins pour tous",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Mais tout le monde n'y a pas accès de la même façon.",
+   "image": "assets/images/geographie/cours-525.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.2,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.2,
+     "texte": "Un accès inégal",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E0393E"
+    }
+   ]
+  }
+ ]
+}

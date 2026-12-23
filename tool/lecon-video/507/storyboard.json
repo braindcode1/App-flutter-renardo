@@ -1,0 +1,87 @@
+{
+ "num": 507,
+ "titre": "De la fleur au fruit",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 507",
+   "texte": "Bzzz ! L'abeille repart toute jaune de pollen. Sans le savoir, elle prépare des fruits !",
+   "image": "assets/images/biologie/cours-507.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.06,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "De la fleur au fruit"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "L'abeille transporte le pollen d'une fleur à l'autre : c'est la pollinisation.",
+   "image": "assets/jeux/affiches/affiche-abeille-pollen.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.615,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.195,
+     "texte": "L'abeille transporte le pollen",
+     "x": 0.176,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.715
+    },
+    {
+     "type": "badge",
+     "au": 3.015,
+     "texte": "La pollinisation",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Ensuite, la fleur peut devenir un fruit.",
+   "image": "assets/jeux/affiches/affiche-paquets-de-dix.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.964,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.064,
+     "texte": "La fleur devient un fruit",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

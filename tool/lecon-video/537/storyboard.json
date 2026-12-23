@@ -1,0 +1,91 @@
+{
+ "num": 537,
+ "titre": "Nourrir et aménager : terrasses et irrigation",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 537",
+   "texte": "Des escaliers géants dans la montagne ? Non, ce sont des champs de riz !",
+   "image": "assets/images/geographie/cours-537.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.545,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Nourrir et aménager : terrasses et irrigation"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Pour cultiver, les humains aménagent leur milieu : des terrasses sur les pentes,",
+   "image": "assets/images/geographie/cours-312.webp",
+   "image2": {
+    "nom": "assets/images/geographie/cours-537.webp",
+    "au": 3.19
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.19,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.63,
+     "texte": "Aménager son milieu",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.89
+    },
+    {
+     "type": "badge",
+     "au": 3.19,
+     "texte": "Des terrasses sur les pentes",
+     "x": 0.195,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "et de l'eau apportée par l'irrigation.",
+   "image": "lecon-537-canal",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.218,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.218,
+     "texte": "L'irrigation apporte l'eau",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

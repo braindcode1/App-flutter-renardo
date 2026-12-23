@@ -1,0 +1,100 @@
+{
+ "num": 496,
+ "titre": "La vie cachée du sol",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 496",
+   "texte": "Chut ! Sous les feuilles mortes, tout un petit monde travaille en cachette.",
+   "image": "assets/images/biologie/cours-496.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.05,
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "La vie cachée du sol"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Sous les feuilles mortes vivent des vers de terre, des cloportes et des insectes.",
+   "image": "assets/images/biologie/cours-201.webp",
+   "image2": {
+    "nom": "lecon-201-loupe",
+    "au": 2.633
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.073,
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.513,
+     "texte": "Vers de terre",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.333
+    },
+    {
+     "type": "badge",
+     "au": 2.633,
+     "texte": "Cloportes",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.213
+    },
+    {
+     "type": "badge",
+     "au": 3.513,
+     "texte": "Insectes",
+     "x": 0.392,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Je compte leurs pattes pour les reconnaître.",
+   "image": "assets/jeux/affiches/affiche-enquete-foret.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.375,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.375,
+     "texte": "Je compte les pattes",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

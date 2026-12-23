@@ -1,0 +1,95 @@
+{
+ "num": 501,
+ "titre": "Manger selon ses besoins",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 501",
+   "texte": "Un jour de match et un jour de lecture, mon ventre ne réclame pas la même chose !",
+   "image": "assets/images/biologie/cours-501.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.14,
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Manger selon ses besoins"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Mon corps a besoin d'énergie pour grandir, bouger et même dormir.",
+   "image": "assets/images/sport/cours-342.webp",
+   "image2": {
+    "nom": "assets/images/sport/cours-346.webp",
+    "au": 2.279
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.799,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.799,
+     "texte": "De l'énergie pour vivre",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Mes besoins changent selon mon âge et mon activité.",
+   "image": "assets/images/biologie/cours-210.webp",
+   "image2": {
+    "nom": "assets/jeux/affiches/affiche-assiette-equilibree.webp",
+    "au": 1.081
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.021,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.641,
+     "texte": "Des besoins qui changent",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.201
+    },
+    {
+     "type": "badge",
+     "au": 1.501,
+     "texte": "Selon l'âge et l'activité",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "num": 499,
+ "titre": "L'écosystème de la mare",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 499",
+   "texte": "Une mare, c'est petit… et pourtant, quelle foule ! Tout le monde a besoin des autres.",
+   "image": "assets/images/biologie/cours-499.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.84,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "L'écosystème de la mare"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Un écosystème, c'est un milieu, ses habitants et les liens entre eux.",
+   "image": "assets/images/biologie/cours-214.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.322,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.662,
+     "texte": "Un milieu",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 2.122
+    },
+    {
+     "type": "badge",
+     "au": 2.422,
+     "texte": "Ses habitants",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.022
+    },
+    {
+     "type": "badge",
+     "au": 3.322,
+     "texte": "Les liens entre eux",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Dans la mare, chacun a besoin des autres.",
+   "image": "assets/images/biologie/cours-212.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.132,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": []
+  }
+ ]
+}

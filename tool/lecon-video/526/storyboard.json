@@ -1,0 +1,96 @@
+{
+ "num": 526,
+ "titre": "Communes, départements, régions",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 526",
+   "texte": "Ma commune, mon département, ma région : comme des boîtes, l'une dans l'autre !",
+   "image": "assets/images/geographie/cours-526.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.24,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Communes, départements, régions"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "En France, les communes forment des départements, et les départements forment des régions.",
+   "image": "assets/images/emc/cours-245.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.668,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.268,
+     "texte": "La commune",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 1.788
+    },
+    {
+     "type": "badge",
+     "au": 2.088,
+     "texte": "Le département",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 4.048
+    },
+    {
+     "type": "badge",
+     "au": 4.348,
+     "texte": "La région",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Chacun a son rôle.",
+   "image": "assets/jeux/affiches/affiche-republique.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.85,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.85,
+     "texte": "Chacun a son rôle",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

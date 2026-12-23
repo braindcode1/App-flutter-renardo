@@ -1,0 +1,100 @@
+{
+ "num": 553,
+ "titre": "Égaux en droit, égaux en dignité",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 553",
+   "texte": "On n'a ni la même taille, ni les mêmes goûts. Mais personne ne vaut moins qu'un autre !",
+   "image": "assets/images/emc/cours-553.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.52,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Égaux en droit, égaux en dignité"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Nous sommes tous différents, avec la même valeur et les mêmes droits.",
+   "image": "lecon-553-fauteuil",
+   "image2": {
+    "nom": "assets/images/emc/cours-241.webp",
+    "au": 1.445
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.125,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.725,
+     "texte": "Tous différents",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 1.825
+    },
+    {
+     "type": "badge",
+     "au": 2.125,
+     "texte": "La même valeur",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.785
+    },
+    {
+     "type": "badge",
+     "au": 3.085,
+     "texte": "Les mêmes droits",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Devant une injustice, j'en parle.",
+   "image": "assets/images/emc/cours-238.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.611,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.591,
+     "texte": "Une injustice ? J'en parle",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

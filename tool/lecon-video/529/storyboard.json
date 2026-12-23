@@ -1,0 +1,100 @@
+{
+ "num": 529,
+ "titre": "D'où vient l'eau du robinet ?",
+ "matiere": "La géographie",
+ "couleur": "#0E7490",
+ "musique": "assets/musique/aventure.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 529",
+   "texte": "J'ouvre le robinet : pschitt ! Mais par où est-elle passée, cette eau ?",
+   "image": "assets/images/geographie/cours-529.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.98,
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "D'où vient l'eau du robinet ?"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "On pompe l'eau, on la rend potable à l'usine,",
+   "image": "assets/jeux/affiches/affiche-eau-robinet.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.349,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.349,
+     "texte": "1. On pompe",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 1.269
+    },
+    {
+     "type": "badge",
+     "au": 1.569,
+     "texte": "2. On rend l'eau potable",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "on la garde dans un réservoir, puis des tuyaux l'amènent au robinet.",
+   "image": "lecon-529-reservoir",
+   "image2": {
+    "nom": "lecon-529-robinet",
+    "au": 2.829
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.269,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.329,
+     "texte": "3. On la garde au réservoir",
+     "x": 0.205,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 2.089
+    },
+    {
+     "type": "badge",
+     "au": 2.389,
+     "texte": "4. Les tuyaux l'amènent",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

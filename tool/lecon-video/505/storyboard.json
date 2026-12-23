@@ -1,0 +1,96 @@
+{
+ "num": 505,
+ "titre": "La cellule vue au microscope",
+ "matiere": "Le vivant",
+ "couleur": "#3FA34D",
+ "musique": "assets/musique/nature.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 505",
+   "texte": "Une peau d'oignon, un microscope… et un mur de petites briques apparaît !",
+   "image": "assets/images/biologie/cours-505.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.44,
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "La cellule vue au microscope"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Tous les êtres vivants sont faits de cellules.",
+   "image": "assets/jeux/affiches/affiche-microscope-cellules.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.633,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.633,
+     "texte": "Des êtres faits de cellules",
+     "x": 0.205,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "Une cellule a une membrane et du cytoplasme, et souvent un noyau.",
+   "image": "assets/images/biologie/cours-505.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.375,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.055,
+     "texte": "La membrane",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.515
+    },
+    {
+     "type": "badge",
+     "au": 1.815,
+     "texte": "Le cytoplasme",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#2F9E6E",
+     "fin": 3.075
+    },
+    {
+     "type": "badge",
+     "au": 3.375,
+     "texte": "Souvent un noyau",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  }
+ ]
+}

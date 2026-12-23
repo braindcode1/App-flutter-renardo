@@ -1,0 +1,91 @@
+{
+ "num": 561,
+ "titre": "Liberté de conscience et neutralité de l'État",
+ "matiere": "Vivre ensemble",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 561",
+   "texte": "Une balance bien droite devant la mairie : ici, aucune croyance ne pèse plus qu'une autre.",
+   "image": "assets/images/emc/cours-561.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 4.48,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "texte": "Liberté de conscience et neutralité de l'État"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À retenir",
+   "texte": "Chacun est libre de croire ou de ne pas croire.",
+   "image": "lecon-252-liberte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.677,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.677,
+     "texte": "Libre de croire ou non",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "À retenir",
+   "texte": "L'État reste neutre et traite tout le monde de la même façon.",
+   "image": "lecon-252-separation",
+   "image2": {
+    "nom": "lecon-241-balance-droits",
+    "au": 1.426
+   },
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.706,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.706,
+     "texte": "L'État est neutre",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.126
+    },
+    {
+     "type": "badge",
+     "au": 1.426,
+     "texte": "Il traite chacun pareil",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  }
+ ]
+}
