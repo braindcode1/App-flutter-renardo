@@ -77,8 +77,8 @@
      "type": "badge",
      "au": "meurt",
      "texte": "Un jour, il meurt",
-     "x": 0.05,
-     "y": 0.27,
+     "x": 0.5,
+     "y": 0.26,
      "couleur": "#7A4FC9"
     },
     {
@@ -150,8 +150,8 @@
      "type": "badge",
      "au": "vivant",
      "texte": "Le chêne est vivant",
-     "x": 0.05,
-     "y": 0.08,
+     "x": 0.04,
+     "y": 0.46,
      "couleur": "#2F9E6E"
     },
     {
@@ -250,8 +250,8 @@
      "type": "badge",
      "au": "pas",
      "texte": "Pas vivants",
-     "x": 0.05,
-     "y": 0.27,
+     "x": 0.5,
+     "y": 0.25,
      "couleur": "#E0393E"
     }
    ]
@@ -273,8 +273,8 @@
      "type": "badge",
      "au": "vivant",
      "texte": "Immobile mais vivant",
-     "x": 0.05,
-     "y": 0.08,
+     "x": 0.04,
+     "y": 0.62,
      "couleur": "#2F9E6E",
      "fin": "Certains"
     },
