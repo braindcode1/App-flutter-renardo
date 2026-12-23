@@ -48,6 +48,7 @@ export async function creerMusique(api, { ami = null, sol = '#7754BC', cadre = n
     const donnees = await r.arrayBuffer();
     if (ac) tampons[n] = await ac.decodeAudioData(donnees);
   }));
+  await charger(['effets/applaudissements']).catch(console.error);
   /** Joue un son ; renvoie { arreter(fondu), gain }. `quand` : heure de l'horloge audio (m.heure()). */
   function jouer(nom, { gain = 1, boucle = false, quand = 0, taux = 1 } = {}) {
     if (!ac || !tampons[nom]) return { arreter() {}, regler() {} };
@@ -160,6 +161,7 @@ export async function creerMusique(api, { ami = null, sol = '#7754BC', cadre = n
       zone.innerHTML = '';
       surToucher = null;
       if (idee) hud.question(idee);
+      if (etoiles > 1) jouer('effets/applaudissements', { gain: 0.6 });
       api.jouer(etoiles > 1 ? 'Victory_Cheer' : 'Motivational_Cheer');
       copain?.jouer('Danse');
       api.terminer(etoiles, phrase);

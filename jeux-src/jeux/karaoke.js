@@ -51,7 +51,12 @@ export default {
       const fichier = chanson[await m.clic(null, 'fichier')];
       hud.question('Prépare ta voix…');
       m.panneau('');
-      await m.charger([fichier]);
+      await m.charger([fichier, 'effets/compte-a-rebours']);
+      m.jouer('effets/compte-a-rebours');
+      for (const n of [4, 3, 2, 1]) {
+        m.panneau(`<div class="carte" style="margin-top:auto;height:138px;display:grid;place-items:center;font-size:84px;color:#E8731A">${n}</div>`);
+        await api.attendre(0.6);
+      }
       texte = lignes().filter(Boolean);
       m.panneau('<div class="carte" id="vers" style="flex:none;height:138px;display:flex;flex-direction:column;justify-content:center"></div><div class="rang"><button class="mb grand" style="--c:#E8731A" data-k="tap">Touche<small>à chaque syllabe</small></button></div>');
       hud.question('Chante, et touche le bouton à chaque syllabe !');

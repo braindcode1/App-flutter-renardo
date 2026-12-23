@@ -14,8 +14,9 @@ Une seule génération par son, sans achat de crédits. Volume aligné sur les a
 - `assets/musique/effets/` : chat, chien, vache, coq, cheval, abeille, pluie, vent, porte, sonnette, train, velo,
   applaudissements, faux-depart, compte-a-rebours (quatre coups, un toutes les 0,6 s, soit 100 à la noire).
 
-Ces deux dossiers ne sont pas déclarés dans `pubspec.yaml` et aucun jeu ne les joue encore : ils n'alourdissent pas l'application.
-Pour s'en servir, déclarer le dossier puis appeler le fichier depuis le jeu.
+Utilisés : tous les bruitages d'animaux et d'objets dans le memory des sons, le compte à rebours au départ du karaoké,
+les applaudissements à la fin réussie des jeux de musique, `ambiance-scene` et `ambiance-monde` en fond de cinq jeux du programme.
+Pas encore utilisés : `faux-depart` et `ambiance-musique` (non inclus dans l'application).
 
 ## Écarté : la voix guide des karaokés
 Essai fait sur « Frère Jacques » : bonnes paroles et bon tempo, mais l'air chanté n'est pas celui de la chanson, et les

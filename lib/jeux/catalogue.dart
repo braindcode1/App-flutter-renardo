@@ -310,14 +310,16 @@ const ambiances = {
   },
   'langues': {
     'pont-anglais', 'montgolfiere-anglais', 'wagons-anglais', 'cuisine-anglais', 'hola-amigos', 'numeros-estrellas', 'colores-lampions', 'granja-espanol',
-    'casa-pieces', 'semana-train', 'tiempo-meteo', 'cuerpo-renardeau', 'mercado-comida', 'wolf-time', 'city-walk', 'ronde-des-mois',
+    'casa-pieces', 'semana-train', 'tiempo-meteo', 'cuerpo-renardeau', 'mercado-comida', 'wolf-time', 'city-walk', 'ronde-des-mois', 'mercado-pregunta',
   },
   'nature': {
-    'saisons', 'vivant-ou-pas', 'graine-plante', 'menu-animaux', 'cycle-poule', 'milieux-animaux', 'squelette-puzzle', 'assiette-equilibree', 'chaine-alimentaire', 'classer-animaux', 'jardinier-plante', 'metamorphose', 'voyage-pomme', 'tri-dechets', 'potager-aires', 'champ-assiette', 'station-meteo', 'cycle-eau', 'glacon-fond', 'thermometre',
+    'saisons', 'vivant-ou-pas', 'graine-plante', 'menu-animaux', 'cycle-poule', 'milieux-animaux', 'squelette-puzzle', 'assiette-equilibree', 'chaine-alimentaire', 'classer-animaux', 'jardinier-plante', 'metamorphose', 'voyage-pomme', 'tri-dechets', 'potager-aires', 'champ-assiette', 'station-meteo', 'cycle-eau', 'glacon-fond', 'thermometre', 'abeille-pollen', 'eau-robinet', 'microscope-cellules',
   },
   'atelier': {
-    'tri', 'robot', 'circuit-ampoule', 'trois-etats', 'flotte-coule', 'filtre-eau', 'melange-sucre', 'objet-fonction', 'matieres-objets', 'conducteur-isolant', 'levier-balance', 'engrenages', 'poulie-puits', 'robot-chemin', 'capteurs-robot', 'rampe-inclinee', 'theatre-ombres', 'oeil-machine', 'grue-phrases', 'chantier-phrase', 'primaires-melange', 'atelier-formes', 'balance-kilos', 'horloge-village',
+    'tri', 'robot', 'circuit-ampoule', 'trois-etats', 'flotte-coule', 'filtre-eau', 'melange-sucre', 'objet-fonction', 'matieres-objets', 'conducteur-isolant', 'levier-balance', 'engrenages', 'poulie-puits', 'robot-chemin', 'capteurs-robot', 'rampe-inclinee', 'theatre-ombres', 'oeil-machine', 'grue-phrases', 'chantier-phrase', 'primaires-melange', 'atelier-formes', 'balance-kilos', 'horloge-village', 'colonne-liquides',
   },
+  'ambiances/ambiance-scene': {'theatre-repliques', 'assemblee-delegues'},
+  'ambiances/ambiance-monde': {'metropole-batisseur', 'terre-saisons', 'marche-pourcentages'},
 };
 
 /// Les jeux où il faut écouter des sons : pas de musique.

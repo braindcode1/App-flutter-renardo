@@ -28,7 +28,7 @@ def jeux():
 def musique(j):
     if j in re.search(r'jeuxSansMusique = \{(.*?)\}', CAT)[1]:
         return None
-    for nom, bloc in re.findall(r"^  '(\w+)': \{(.*?)\n  \}", CAT, re.S | re.M):
+    for nom, bloc in re.findall(r"^  '([\w/-]+)': \{(.*?)\}", CAT, re.S | re.M):
         if f"'{j}'" in bloc:
             return R / f'assets/musique/{nom}.mp3'
     return R / 'assets/musique/reflexion.mp3'
