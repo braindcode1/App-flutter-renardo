@@ -1,0 +1,462 @@
+{
+ "chapitres": [
+  {
+   "n": 115,
+   "titre": "Égaux, tous différents",
+   "couleur": "#7754BC",
+   "clair": "#EDE4FA",
+   "pose": "famille",
+   "accroche": "Nous sommes tous différents, et nous avons tous la même valeur.",
+   "contenu": [
+    "Égaux en droit, égaux en dignité"
+   ],
+   "classe": "CM1",
+   "matiere": "emc"
+  },
+  {
+   "n": 116,
+   "titre": "Vivre en République",
+   "couleur": "#7754BC",
+   "clair": "#EDE4FA",
+   "pose": "cartable",
+   "accroche": "Citoyenneté, impôts, droits, refus des discriminations et laïcité : comment fonctionne notre République ?",
+   "contenu": [
+    "Être citoyen français",
+    "Les impôts, à quoi ça sert ?",
+    "Mes droits et mes libertés",
+    "Stop aux discriminations",
+    "La Charte de la laïcité"
+   ],
+   "classe": "CM2",
+   "matiere": "emc"
+  },
+  {
+   "n": 117,
+   "titre": "Vivre dans une société démocratique",
+   "couleur": "#7754BC",
+   "clair": "#EDE4FA",
+   "pose": "eleve-tablette",
+   "accroche": "Représenter les autres, chercher l'intérêt général, respecter la vie privée : prêt pour le collège !",
+   "contenu": [
+    "Du délégué au Parlement européen",
+    "L'intérêt général",
+    "Liberté de conscience et neutralité de l'État",
+    "Ma vie privée et mon image",
+    "Cyberharcèlement : réagir et appeler le 3018"
+   ],
+   "classe": "6e",
+   "matiere": "emc"
+  }
+ ],
+ "lecons": [
+  {
+   "chap": 115,
+   "titre": "Égaux en droit, égaux en dignité",
+   "pose": "famille",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "On n'a ni la même taille, ni les mêmes goûts. Mais personne ne vaut moins qu'un autre !",
+   "apprendre": "Comprendre l'égalité et la dignité, et reconnaître une situation injuste.",
+   "explication": "Regarde autour d'une table : chacun est <b>différent</b>.  L'un porte des lunettes, une autre utilise un fauteuil roulant. Pourtant, tous ont la même <b>dignité</b> : chaque personne a de la <b>valeur</b> et mérite le <b>respect</b>, simplement parce qu'elle est un être humain. Tous ont aussi les mêmes <b>droits</b> : la loi est la même pour tous. Égal ne veut pas dire <b>pareil</b> ! Une situation est <b>injuste</b> quand on traite quelqu'un moins bien sans bonne raison : refuser un enfant dans un jeu à cause de sa couleur de peau, se moquer d'un accent. Parfois, être juste, c'est donner une <b>aide différente</b> : une rampe pour un fauteuil, plus de temps pour lire un texte. Ce n'est pas un cadeau : cela permet à chacun de participer. Devant une injustice, on en <b>parle</b>.",
+   "savais": "L'alphabet braille permet de lire avec les doigts. Louis Braille, devenu aveugle enfant, l'a mis au point alors qu'il était encore adolescent.",
+   "etapes": [
+    "Avec un adulte, trouve trois différences et trois points communs entre vous deux.",
+    "Imagine un jeu de ballon où tout le monde peut jouer, même un enfant en fauteuil roulant. Quelle règle changes-tu ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne à un enfant de neuf ans quatre petites situations d'école et demande-lui si elles sont justes ou injustes, puis explique les réponses.",
+   "conseil": "Partez de situations vécues, sans juger. Demandez : « Est-ce que c'est différent, ou est-ce que c'est injuste ? » La nuance fait réfléchir.",
+   "items": [
+    "Chaque personne mérite le respect.",
+    "Être égaux, c'est être tous pareils.",
+    "Se moquer d'un accent est une façon de respecter quelqu'un.",
+    "Une rampe permet à une personne en fauteuil de participer.",
+    "Devant une injustice, on peut en parler à un adulte."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "voix": "Nous sommes tous différents, avec la même valeur et les mêmes droits. Devant une injustice, j'en parle.",
+   "type": "vraifaux",
+   "num": 553,
+   "image": "assets/images/emc/cours-553.webp"
+  },
+  {
+   "chap": 116,
+   "titre": "Être citoyen français",
+   "pose": "tableau",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Un jour, tu auras peut-être une carte d'électeur. Sais-tu ce qu'elle te permettra de faire ?",
+   "apprendre": "Comprendre ce que sont la nationalité, les droits et les devoirs d'un citoyen français.",
+   "explication": "Être <b>citoyen</b> français, c'est appartenir à la communauté politique de la France. Il faut avoir la <b>nationalité</b> française. On peut l'avoir dès la naissance, par exemple si l'un de ses parents est français. On peut aussi le <b>devenir</b> plus tard, à certaines conditions. À <b>18 ans</b>, le citoyen peut <b>voter</b> et être <b>candidat</b> à des élections. Il a aussi des <b>devoirs</b> : respecter la loi, participer aux dépenses communes par l'impôt, être <b>juré</b> dans un procès s'il est tiré au sort. Les personnes d'une autre nationalité qui vivent en France doivent aussi respecter la loi, payer leurs impôts, et la loi les <b>protège</b>. Les citoyens de l'<b>Union européenne</b> peuvent même voter en France aux élections municipales et européennes.",
+   "savais": "Sur la carte d'électeur, on peut lire que voter est un droit et que c'est aussi un devoir civique.",
+   "etapes": [
+    "Trie avec un adulte : voter, respecter la loi, être candidat, payer ses impôts. Est-ce un droit ou un devoir ?",
+    "Demande à un adulte de te raconter un vote : où est-il allé, qu'a-t-il montré, qu'a-t-il signé ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de dix ans la différence entre un droit et un devoir, avec trois exemples de la vie d'un citoyen français.",
+   "conseil": "Parlez du vote sans donner de consigne : on peut expliquer comment on choisit sans dire pour qui. Le secret du vote est un droit.",
+   "items": [
+    "On peut devenir français plus tard dans sa vie.",
+    "En France, on vote dès dix ans à l'élection présidentielle.",
+    "Respecter la loi est un devoir.",
+    "Un étranger qui vit en France est protégé par la loi.",
+    "Un citoyen a des droits, mais aucun devoir."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Un citoyen français a des droits, comme voter à dix-huit ans, et des devoirs, comme respecter la loi.",
+   "type": "vraifaux",
+   "num": 554,
+   "image": "assets/images/emc/cours-554.webp"
+  },
+  {
+   "chap": 116,
+   "titre": "Les impôts, à quoi ça sert ?",
+   "pose": "reflechit",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Qui a payé ma table d'école et le camion des pompiers ? Nous tous, ensemble !",
+   "apprendre": "Comprendre ce que sont les impôts et à quoi sert l'argent public.",
+   "explication": "Une école, un hôpital, une route, des pompiers : tout cela coûte cher. Alors, on met de l'argent <b>en commun</b> : ce sont les <b>impôts</b> et les <b>cotisations</b>. Il en existe plusieurs sortes. L'<b>impôt sur le revenu</b> dépend de ce que l'on gagne. La <b>TVA</b> est comprise dans le prix de presque tout ce que l'on achète. Même toi, tu en paies un peu quand tu achètes un livre ! Cet argent finance les <b>services publics</b>, ouverts à tous, et la <b>solidarité</b> : soins, retraites, aides aux familles. Chacun participe selon ses <b>moyens</b>. Qui décide ? Pour l'État, le <b>Parlement</b> vote chaque année le <b>budget</b>, c'est-à-dire les recettes et les dépenses prévues. Les citoyens peuvent ne pas être d'accord sur les choix : ils en débattent, puis ils votent.",
+   "savais": "En 2024, sur mille euros de dépenses publiques, environ 88 allaient à l'éducation. Plus de la moitié servait à la santé, aux retraites et aux aides.",
+   "etapes": [
+    "Pendant une promenade avec un adulte, compte tout ce qui est payé en commun : banc, école, lampadaire, bibliothèque.",
+    "Joue au budget : avec dix jetons, partage entre école, hôpital, routes et parcs. Explique tes choix.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de dix ans à quoi servent les impôts, avec l'exemple d'une ville imaginaire de cent habitants qui veut construire une école.",
+   "conseil": "Au jeu des jetons, il n'y a pas de bonne réponse. Faites comparer deux budgets différents : c'est exactement ce que font les élus.",
+   "items": [
+    "Les impôts servent seulement à payer les fêtes.",
+    "La TVA est comprise dans le prix de beaucoup d'achats.",
+    "Les impôts aident à payer les écoles et les hôpitaux.",
+    "Chaque habitant décide tout seul du budget de l'État.",
+    "Le Parlement vote le budget de l'État."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Les impôts sont de l'argent mis en commun. Ils servent à payer les écoles, les hôpitaux, les routes et la solidarité.",
+   "type": "vraifaux",
+   "num": 555,
+   "image": "assets/images/emc/cours-555.webp"
+  },
+  {
+   "chap": 116,
+   "titre": "Mes droits et mes libertés",
+   "pose": "eleve-livre",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "En 1789, des mots ont changé la France. En 1948, d'autres mots ont parlé au monde entier !",
+   "apprendre": "Découvrir deux grandes déclarations et les libertés qu'elles protègent.",
+   "explication": "Nos droits sont écrits dans de grands textes. Le <b>26 août 1789</b>, pendant la Révolution, les députés adoptent la <b>Déclaration des droits de l'homme et du citoyen</b>. Elle affirme que les hommes naissent « <b>libres et égaux en droits</b> ». Le <b>10 décembre 1948</b>, après la Seconde Guerre mondiale, l'<b>ONU</b> adopte à Paris la <b>Déclaration universelle des droits de l'homme</b>. Elle parle à <b>tous les êtres humains</b>, partout. Parmi ces droits, il y a des <b>libertés</b> : penser, croire ou ne pas croire, s'exprimer, se déplacer, se réunir. Il y a aussi des droits à l'<b>éducation</b>, à la santé, à la sécurité. Ma liberté a une <b>limite</b> : elle s'arrête quand elle fait du mal aux autres. C'est la <b>loi</b> qui fixe ces limites, et les juges la font respecter.",
+   "savais": "En 1789, les femmes n'avaient pas les mêmes droits que les hommes. En 1791, Olympe de Gouges a écrit une déclaration pour les réclamer.",
+   "etapes": [
+    "Avec un adulte, choisis trois libertés importantes pour toi et classe-les.",
+    "Trouve pour chacune une limite : par exemple, je peux chanter, mais pas à minuit sous une fenêtre.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Compare pour un élève de dix ans la Déclaration de 1789 et celle de 1948 : qui l'a écrite, pour qui, et une idée importante de chacune.",
+   "conseil": "Les limites se comprennent mieux avec des cas concrets : bruit, moquerie, secret, sécurité. Demandez toujours : « À qui cela ferait-il du mal ? »",
+   "items": [
+    "La première Déclaration date de 1789.",
+    "La Déclaration de 1948 ne concerne que les Français.",
+    "Je peux exprimer mon avis.",
+    "La liberté d'expression permet d'insulter les autres.",
+    "Croire ou ne pas croire est une liberté."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Nos droits et nos libertés sont écrits dans de grands textes. Ma liberté s'arrête quand elle fait du mal.",
+   "type": "vraifaux",
+   "num": 556,
+   "image": "assets/images/emc/cours-556.webp"
+  },
+  {
+   "chap": 116,
+   "titre": "Stop aux discriminations",
+   "pose": "applaudit",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Un mur gris de préjugés ? Prenons nos pinceaux : on le repeint, tous ensemble !",
+   "apprendre": "Reconnaître une discrimination, comprendre d'où elle vient et savoir réagir.",
+   "explication": "Un <b>préjugé</b>, c'est une idée toute faite sur un groupe de personnes, sans les connaître. Il devient une <b>discrimination</b> quand on traite quelqu'un moins bien à cause de ce qu'il est : lui refuser un logement, un travail, une place dans une équipe. La <b>loi l'interdit</b>. Elle peut prendre plusieurs formes. Le <b>racisme</b> vise l'origine ou la couleur de peau. L'<b>antisémitisme</b> vise les Juifs. Le <b>sexisme</b> vise les femmes ou les hommes, parce qu'on les croit inférieurs ou moins capables. L'<b>homophobie</b> vise les personnes homosexuelles. On peut aussi être rejeté à cause d'un <b>handicap</b>, de sa religion ou de son apparence. Que faire ? Ne pas rire, soutenir la personne, et <b>prévenir un adulte</b>. La victime n'est <b>jamais responsable</b>.",
+   "savais": "En France, une institution indépendante, le Défenseur des droits, aide gratuitement les personnes victimes de discrimination, enfants compris.",
+   "etapes": [
+    "Avec un adulte, complète la phrase « Tous les… sont… » avec un préjugé entendu, puis trouve un exemple qui le contredit.",
+    "Prépare une phrase calme à dire si tu entends une moquerie sur l'origine ou le handicap de quelqu'un.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de dix ans la différence entre un préjugé, une moquerie et une discrimination, avec un exemple d'école pour chacun.",
+   "conseil": "Si l'enfant répète un préjugé, évitez de le gronder. Demandez-lui : « Comment le sais-tu ? Connais-tu quelqu'un pour qui c'est faux ? »",
+   "items": [
+    "Un préjugé est une idée toute faite.",
+    "En France, le racisme est autorisé.",
+    "Refuser une fille dans une équipe parce qu'elle est une fille, c'est du sexisme.",
+    "La victime d'une discrimination est responsable de ce qui lui arrive.",
+    "Si je suis témoin, je dois rire avec les autres."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "voix": "Une discrimination, c'est traiter quelqu'un moins bien à cause de ce qu'il est. C'est interdit : je préviens un adulte.",
+   "type": "vraifaux",
+   "num": 557,
+   "image": "assets/images/emc/cours-557.webp"
+  },
+  {
+   "chap": 116,
+   "titre": "La Charte de la laïcité",
+   "pose": "cartable",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Quinze articles, une affiche, une école pour tous. On la lit ensemble ?",
+   "apprendre": "Lire la Charte de la laïcité et comprendre pourquoi l'école publique est laïque.",
+   "explication": "Dans ton école publique, une affiche présente la <b>Charte de la laïcité</b>. Ses <b>quinze articles</b> parlent de la République, puis de l'École. Pourquoi l'école est-elle <b>laïque</b> ? D'abord pour <b>accueillir tous les élèves</b> de la même façon, quelles que soient les croyances de leur famille. Ensuite pour les <b>protéger</b> : personne ne doit faire pression sur toi pour te faire croire, ou ne pas croire. Les <b>enseignants</b> sont <b>neutres</b> : ils ne donnent pas leur avis sur la religion. Les <b>leçons</b> sont les mêmes pour tous, et aucun sujet n'est interdit : on peut étudier l'histoire des religions, comme un savoir, sans prier. La Charte rappelle aussi l'<b>égalité</b> entre les filles et les garçons. Enfin, c'est aussi aux <b>élèves</b> de faire vivre la laïcité.",
+   "savais": "Chaque année, le 9 décembre est la journée de la laïcité. Cette date rappelle la loi de séparation des Églises et de l'État, du 9 décembre 1905.",
+   "etapes": [
+    "Cherche la Charte dans ton école, ou une version expliquée aux enfants avec un adulte, et lis deux articles.",
+    "Réécris un article avec tes mots, puis dessine-le.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de dix ans trois idées de la Charte de la laïcité avec des exemples de la vie de l'école, sans juger aucune croyance.",
+   "conseil": "Restez sur les faits : la laïcité n'est ni une religion, ni un combat contre les religions. Elle permet à chacun d'avoir ses idées et de vivre avec les autres.",
+   "items": [
+    "La Charte de la laïcité compte quinze articles.",
+    "À l'école publique, le maître choisit la religion des élèves.",
+    "L'école accueille tous les élèves, quelles que soient leurs croyances.",
+    "Il est interdit d'apprendre l'histoire des religions à l'école.",
+    "Personne ne doit faire pression sur un élève pour qu'il croie."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "L'école publique est laïque pour accueillir tous les élèves. Chacun est libre de croire ou de ne pas croire.",
+   "type": "vraifaux",
+   "num": 558,
+   "image": "assets/images/emc/cours-558.webp"
+  },
+  {
+   "chap": 117,
+   "titre": "Du délégué au Parlement européen",
+   "pose": "tableau",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Du délégué de classe au député européen, il y a un point commun : parler au nom des autres !",
+   "apprendre": "Comprendre ce qu'est la représentation, du collège jusqu'à l'Europe.",
+   "explication": "Nous sommes trop nombreux pour décider de tout tous ensemble. Alors, on <b>élit des représentants</b> : ils parlent et décident <b>en notre nom</b>, pour une <b>durée limitée</b>. Première marche, le <b>collège</b> : chaque classe élit deux <b>délégués</b>, qui participent au conseil de classe. Deuxième marche, la <b>commune</b> : les habitants élisent le <b>conseil municipal</b>. Plus haut, il y a les conseils du <b>département</b> et de la <b>région</b>. Pour tout le pays, les <b>577 députés</b> de l'Assemblée nationale discutent et votent les lois avec le <b>Sénat</b>. Tout en haut, le <b>Parlement européen</b> réunit des députés élus dans les 27 pays de l'Union. Un bon représentant <b>écoute</b>, <b>rend compte</b> de ce qu'il fait et respecte ceux qui n'ont pas voté pour lui.",
+   "savais": "Le Parlement européen compte 720 députés depuis 2024, dont 81 élus en France. Ils sont élus pour cinq ans.",
+   "etapes": [
+    "Dessine un escalier à cinq marches et écris une assemblée sur chacune, avec un adulte.",
+    "Écris trois qualités d'un bon délégué, puis compare-les avec celles que choisit l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un élève de sixième à préparer sa candidature de délégué : trois qualités à montrer, une promesse possible et une promesse à éviter.",
+   "conseil": "Restez sur le fonctionnement, sans parler pour ou contre un parti. Demandez plutôt : « Que dois-tu faire si ta classe n'est pas d'accord avec toi ? »",
+   "items": [
+    "Un délégué décide seul pour toute la classe.",
+    "Les représentants sont élus pour une durée limitée.",
+    "Les députés européens viennent de plusieurs pays.",
+    "L'Assemblée nationale s'occupe d'une seule commune.",
+    "Un bon représentant écoute ceux qu'il représente."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un représentant parle au nom des autres : au collège, dans la commune, dans le pays et au Parlement européen.",
+   "type": "vraifaux",
+   "num": 559,
+   "image": "assets/images/emc/cours-559.webp"
+  },
+  {
+   "chap": 117,
+   "titre": "L'intérêt général",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Moi, je voudrais un terrain de jeu. Mamie veut un banc. Et si on pensait à tout le monde ?",
+   "apprendre": "Distinguer son intérêt personnel et l'intérêt général.",
+   "explication": "Une commune a un terrain vide. Un adolescent veut un <b>terrain de sport</b>, une voisine veut un <b>parking</b>, un commerçant veut un <b>marché</b>. Chacun pense d'abord à son <b>intérêt personnel</b>, et c'est normal. L'<b>intérêt général</b>, c'est ce qui est bon pour <b>l'ensemble de la société</b>, aujourd'hui et demain. Ce n'est pas toujours ce que veut la <b>majorité</b> : il faut aussi penser aux plus fragiles et aux futurs habitants. Pour le trouver, on <b>écoute</b>, on <b>s'informe</b>, on <b>débat</b>, puis des élus décident. Un <b>parc</b> avec des jeux, des bancs et des arbres peut servir à beaucoup de monde. Parfois, l'intérêt général demande un <b>effort</b> : rouler moins vite devant une école fait perdre une minute, mais protège des enfants.",
+   "savais": "Les musées, les bibliothèques publiques et les hôpitaux publics sont des exemples de services créés pour l'intérêt général.",
+   "etapes": [
+    "Écris une demande pour ton quartier, puis note qui y gagne et qui pourrait être gêné.",
+    "Joue avec un adulte : chacun prend le rôle d'un habitant, et vous cherchez un projet acceptable pour tous.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Imagine pour un élève de sixième un débat entre cinq habitants sur l'usage d'un terrain vide, puis une décision qui tient compte de l'intérêt général.",
+   "conseil": "Pendant le jeu, donnez à l'enfant un rôle éloigné de ses goûts : il apprendra à défendre le point de vue d'une autre personne.",
+   "items": [
+    "L'intérêt général concerne toute la société.",
+    "L'intérêt général, c'est toujours ce que je préfère, moi.",
+    "Il faut aussi penser aux personnes les plus fragiles.",
+    "Pour trouver l'intérêt général, il ne faut écouter personne.",
+    "Limiter la vitesse devant une école protège les enfants."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "L'intérêt général, c'est ce qui est bon pour toute la société. On le cherche en écoutant et en débattant.",
+   "type": "vraifaux",
+   "num": 560,
+   "image": "assets/images/emc/cours-560.webp"
+  },
+  {
+   "chap": 117,
+   "titre": "Liberté de conscience et neutralité de l'État",
+   "pose": "lecture",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Une balance bien droite devant la mairie : ici, aucune croyance ne pèse plus qu'une autre.",
+   "apprendre": "Approfondir la laïcité : ma liberté de conscience et la neutralité de l'État.",
+   "explication": "La laïcité tient en deux idées. Première idée, la <b>liberté de conscience</b> : chacun choisit de croire, de ne pas croire ou de changer d'avis. On peut aussi <b>pratiquer</b> sa religion, seul ou avec d'autres, si l'on respecte la loi. Deuxième idée, la <b>neutralité de l'État</b> : il ne favorise et ne rejette aucune religion. À la mairie, au tribunal ou à l'hôpital public, l'<b>agent</b> sert tout le monde de la même façon et ne montre pas ses croyances pendant son travail. C'est l'agent qui est neutre, pas le <b>visiteur</b>. Dans la rue ou à la mairie, une personne peut porter un signe religieux. À l'<b>école publique</b>, la règle est particulière : les élèves ne portent pas de signe qui montre clairement une religion. Le but : que chacun apprenne libre de toute <b>pression</b>.",
+   "savais": "En Alsace et en Moselle, certaines règles sont différentes : ces territoires étaient allemands quand la loi de 1905 a été votée.",
+   "etapes": [
+    "Fais deux colonnes : « ce que je suis libre de faire » et « ce que l'État doit faire ». Remplis-les avec un adulte.",
+    "Cherche avec lui un exemple d'agent public près de chez toi : pourquoi doit-il être neutre ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième la différence entre un agent de mairie et un habitant qui vient à la mairie, quand on parle de laïcité.",
+   "conseil": "Certaines questions sont délicates. On peut répondre : « La loi dit ceci. Chacun peut avoir son avis, et on en parle avec respect. »",
+   "items": [
+    "La liberté de conscience permet de ne pas croire.",
+    "L'État français choisit une religion pour tous.",
+    "Un agent public sert tout le monde de la même façon.",
+    "On n'a pas le droit de changer d'avis sur la religion.",
+    "À l'école publique, il y a une règle particulière sur les signes religieux."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Chacun est libre de croire ou de ne pas croire. L'État reste neutre et traite tout le monde de la même façon.",
+   "type": "vraifaux",
+   "num": 561,
+   "image": "assets/images/emc/cours-561.webp"
+  },
+  {
+   "chap": 117,
+   "titre": "Ma vie privée et mon image",
+   "pose": "eleve-tablette",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Clic, une photo ! Stop : ai-je demandé l'accord de mes amis avant de l'envoyer ?",
+   "apprendre": "Protéger sa vie privée et respecter l'image des autres.",
+   "explication": "Ta <b>vie privée</b>, c'est ce qui n'appartient qu'à toi : ta famille, ta santé, tes messages, tes secrets. La loi la <b>protège</b>. Une <b>donnée personnelle</b> permet de te reconnaître : ton nom, ton adresse, ta photo. Ton visage t'appartient aussi : c'est le <b>droit à l'image</b>. Avant de diffuser une photo de quelqu'un, on demande son <b>accord</b>. Pour un enfant, il faut aussi celui de ses <b>parents</b>. Être d'accord pour la photo ne veut pas dire être d'accord pour la <b>publier</b> ! En ligne, une image peut être <b>copiée</b> et devenir très difficile à effacer. Avant d'envoyer, pose-toi trois questions : est-ce que j'ai l'accord ? Est-ce que cela peut blesser ? Est-ce que je serais content si c'était <b>moi</b> ? Si une image de toi circule, parles-en vite à un <b>adulte</b>.",
+   "savais": "Une photo prise avec un téléphone peut contenir des informations cachées, comme la date et parfois l'endroit exact où elle a été prise.",
+   "etapes": [
+    "Regarde avec un adulte les réglages d'une application : qui peut voir les photos et la position ?",
+    "Entraîne-toi à demander : « Es-tu d'accord pour la photo ? Et pour que je l'envoie ? À qui ? »",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne à un élève de sixième cinq situations sur les photos et les données personnelles, et aide-le à décider : je peux, je demande ou je ne fais pas.",
+   "conseil": "Montrez l'exemple : demandez à l'enfant son accord avant de publier une photo de lui. Selon son âge, son avis compte aussi pour la loi.",
+   "items": [
+    "Une photo publiée en ligne est toujours facile à effacer.",
+    "Mon adresse est une donnée personnelle.",
+    "Je demande l'accord avant de publier la photo d'un ami.",
+    "Accepter une photo, c'est accepter qu'elle soit publiée partout.",
+    "Si une image de moi circule, j'en parle à un adulte."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Ma vie privée et mon image sont protégées. Avant de publier la photo de quelqu'un, je lui demande toujours son accord.",
+   "type": "vraifaux",
+   "num": 562,
+   "image": "assets/images/emc/cours-562.webp"
+  },
+  {
+   "chap": 117,
+   "titre": "Cyberharcèlement : réagir et appeler le 3018",
+   "pose": "eleve-tablette",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Un message méchant ? Je ne reste pas seul. Il y a toujours quelqu'un pour aider.",
+   "apprendre": "Savoir réagir face au cyberharcèlement et à qui demander de l'aide.",
+   "explication": "Le <b>cyberharcèlement</b>, ce sont des attaques <b>répétées</b> en ligne : insultes, moqueries, rumeurs, photos humiliantes. Quand beaucoup de personnes envoient chacune un seul message contre quelqu'un, c'est <b>aussi</b> du harcèlement. La <b>loi le punit</b>, et la victime n'est <b>jamais coupable</b>. Que faire ? 1. <b>Ne pas répondre</b>. 2. <b>Garder les preuves</b>, par exemple avec des captures d'écran. 3. <b>Bloquer</b> et signaler le compte. 4. <b>En parler</b> très vite à un adulte. On peut appeler le <b>3018</b> : c'est <b>gratuit</b>, anonyme et confidentiel, tous les jours de 9 heures à 23 heures. Des professionnels écoutent et aident. Si tu es <b>témoin</b>, ne partage pas, soutiens la victime et préviens un adulte. En cas de <b>danger immédiat</b>, on appelle le 17.",
+   "savais": "Le 3018 existe aussi sous forme d'application. On peut y discuter par écrit et y garder ses preuves à l'abri.",
+   "etapes": [
+    "Avec un adulte, enregistre le 3018 dans les contacts et cherchez ensemble comment bloquer un compte.",
+    "Fais la liste de trois adultes à qui tu pourrais parler, à la maison et au collège.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième, avec des mots rassurants, quoi faire s'il reçoit des messages méchants tous les jours, étape par étape.",
+   "conseil": "Si l'enfant se confie, remerciez-le et restez calme. Ne lui retirez pas tout de suite son téléphone : il pourrait ne plus oser parler.",
+   "items": [
+    "Le 3018 est gratuit.",
+    "Il faut répondre aux insultes par d'autres insultes.",
+    "Garder des captures d'écran peut servir de preuve.",
+    "Partager une photo humiliante, ce n'est pas grave si je ne l'ai pas prise.",
+    "La victime est coupable de ce qui lui arrive."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "voix": "Face au cyberharcèlement, je ne réponds pas, je garde les preuves et j'en parle à un adulte, ou au trente dix-huit.",
+   "type": "vraifaux",
+   "num": 563,
+   "image": "assets/images/emc/cours-563.webp"
+  }
+ ],
+ "reponses": {
+  "553": "Quatre situations. Réfléchis avant de lire la réponse !\n\n1. Léo lit avec difficulté. La maîtresse lui donne plus de temps pour un exercice.\nC'est juste. Léo fait le même travail que les autres. Le temps en plus l'aide à montrer ce qu'il sait.\n\n2. Dans la cour, un groupe dit à Inès : « Tu ne joues pas, tu ne viens pas du même pays que nous. »\nC'est injuste. On la rejette à cause de son origine. C'est même une discrimination. Il faut le dire à un adulte.\n\n3. Au goûter, chacun reçoit une pomme. Tom n'aime pas les pommes et n'en veut pas.\nCe n'est pas injuste. Tom a eu la même proposition que les autres. On peut chercher une solution, mais personne ne l'a mal traité.\n\n4. Pour la photo, on met les plus petits devant et les plus grands derrière.\nC'est juste. Il y a une bonne raison : tout le monde doit être vu.\n\nPour t'aider, pose-toi deux questions. Y a-t-il une bonne raison ? La personne est-elle respectée ? Si la réponse est non, c'est sans doute injuste.\n\nÀ toi : invente une cinquième situation et fais deviner un adulte.",
+  "554": "Un droit, c'est ce que tu peux faire, ou ce que la loi te garantit. Un devoir, c'est ce que tu dois faire pour que la vie en commun soit possible.\n\nExemple 1 : le vote. À 18 ans, un citoyen français a le droit de voter. Personne ne peut l'en empêcher, ni l'obliger à dire son choix. En France, voter n'est pas obligatoire, mais on dit que c'est un devoir civique : si personne ne votait, la démocratie ne marcherait plus.\n\nExemple 2 : l'école. Chaque enfant a droit à l'instruction. Il a aussi le devoir d'être assidu et de respecter les autres. Tu vois, un droit et un devoir vont souvent ensemble !\n\nExemple 3 : l'impôt. Chacun peut profiter des routes, des hôpitaux et des pompiers. En échange, on participe à la dépense, selon ses moyens.\n\nPour t'en souvenir, pense à une pièce de monnaie. D'un côté, le droit. De l'autre, le devoir. Les deux faces font la même pièce.\n\nÀ toi : dans ta classe, tu as le droit de donner ton avis. Quel devoir va avec ?",
+  "555": "Bienvenue à Cent-Maisons, une ville imaginaire de cent habitants. Il n'y a pas d'école. Que faire ?\n\nIdée 1 : chacun paie son école. Impossible ! Un bâtiment et des professeurs coûtent bien trop cher pour une seule famille.\n\nIdée 2 : seuls les parents paient. Mais les familles qui ont peu d'argent ne pourraient pas envoyer leurs enfants en classe.\n\nIdée 3 : tous les habitants mettent de l'argent dans une caisse commune. Ceux qui gagnent plus donnent plus. Ceux qui gagnent peu donnent peu. C'est l'idée de l'impôt.\n\nMais pourquoi un habitant sans enfant paierait-il ? Parce que l'école sert à tous : elle forme les futurs médecins, maçons et boulangers. Et lui, il profite aussi des routes et des pompiers.\n\nReste une question : que faut-il acheter d'abord ? L'école, un pont ou un parc ? Les habitants élisent des représentants. Ils discutent, puis votent un budget. Tout est écrit, pour que chacun puisse vérifier.\n\nEn France, c'est la même idée, en beaucoup plus grand.\n\nÀ toi : si la caisse était trop petite, que choisirais-tu en premier, et pourquoi ?",
+  "556": "Mettons les deux textes côte à côte.\n\nLa Déclaration de 1789\n- Qui l'a écrite ? Des députés français, réunis en Assemblée, au début de la Révolution.\n- Pourquoi ? Pour en finir avec les privilèges : avant, certains avaient plus de droits que d'autres dès la naissance.\n- Une idée importante : la loi doit être la même pour tous.\n\nLa Déclaration universelle de 1948\n- Qui l'a adoptée ? L'ONU, qui réunit des pays du monde entier.\n- Pourquoi ? La Seconde Guerre mondiale avait causé des millions de morts et des crimes terribles. On voulait protéger tous les êtres humains.\n- Une idée importante : chacun a droit à l'éducation, partout dans le monde.\n\nLeur point commun : elles disent que les êtres humains naissent libres et égaux en droits. Celle de 1948 ajoute la dignité.\n\nLeur différence : la première a été écrite en France, à une époque où les femmes et les esclaves étaient privés de beaucoup de droits. La seconde parle clairement à tout le monde, femmes et hommes.\n\nUn texte ne suffit pas : il faut des lois, des juges et des citoyens attentifs pour que ces droits soient respectés.",
+  "557": "Trois mots proches, mais pas pareils.\n\nLe préjugé, c'est une idée dans la tête.\nExemple : « Les filles ne savent pas jouer au foot. » C'est faux, et on le dit sans avoir regardé. Un préjugé peut se corriger : on observe, on rencontre, on réfléchit.\n\nLa moquerie, c'est une parole qui blesse.\nExemple : imiter l'accent d'un camarade pour faire rire. Même « pour rire », cela fait mal. Si cela se répète, cela peut devenir du harcèlement.\n\nLa discrimination, c'est un traitement différent et injuste.\nExemple : « Tu ne joues pas avec nous, parce que tu es noir. » On prive quelqu'un de quelque chose à cause de ce qu'il est. La loi l'interdit.\n\nSouvent, tout commence par un préjugé. Si personne ne dit rien, il peut devenir une moquerie, puis une discrimination.\n\nQue peux-tu faire ?\n1. Si tu te sens en sécurité, dis calmement : « Arrête, c'est injuste. »\n2. Va vers la personne visée : « Tu veux venir jouer avec moi ? »\n3. Raconte à un adulte de confiance. Ce n'est pas rapporter, c'est protéger.\n\nEt si tu t'es déjà moqué ? Tu peux t'excuser et changer. On apprend tous.",
+  "558": "Voici trois idées de la Charte, avec des exemples.\n\nIdée 1 : chacun est libre de croire ou de ne pas croire.\nÀ la cantine, Nour parle d'une fête religieuse de sa famille. Jules dit que, chez lui, on n'a pas de religion. Ils s'écoutent sans se moquer. Aucun des deux ne force l'autre à penser comme lui.\n\nIdée 2 : les enseignants sont neutres.\nUn élève demande : « Maîtresse, vous croyez en Dieu ? » Elle répond : « Cela fait partie de ma vie privée. Ici, je suis là pour vous apprendre des choses, à tous, de la même façon. »\n\nIdée 3 : les leçons sont pour tout le monde.\nEn histoire, la classe étudie une cathédrale, une mosquée ou une synagogue. On apprend qui les a construites et à quoi elles servent. On étudie, on ne prie pas. Un élève ne peut pas dire : « Je refuse cette leçon. »\n\nLe point commun ? À l'école publique, tout le monde a sa place et apprend ensemble.\n\nEt toi, tu fais vivre la laïcité quand tu respectes les idées des autres et que tu refuses les moqueries. Si quelqu'un fait pression sur toi, parles-en à un adulte.",
+  "559": "Bonne idée de te présenter ! Voici comment te préparer.\n\nTrois qualités à montrer\n1. Écouter. « Je demanderai l'avis de tous, même de ceux qui parlent peu. »\n2. Parler avec respect. « Je dirai les choses clairement, sans accuser personne. »\n3. Être fiable. « Après chaque conseil, je vous raconterai ce qui a été dit, sans parler des informations personnelles. »\n\nUne promesse possible\n« Je proposerai une boîte à idées dans la classe et je porterai vos demandes. » C'est réaliste : tu peux vraiment le faire.\n\nUne promesse à éviter\n« Avec moi, il n'y aura plus de devoirs ! » Un délégué ne décide pas de cela. Une promesse impossible fait perdre la confiance.\n\nTon petit discours, en quatre phrases : qui tu es, pourquoi tu te présentes, ce que tu proposes, merci.\n\nEt si tu n'es pas élu ? Félicite les délégués et aide-les. Si tu es élu, tu représentes toute la classe, pas seulement tes amis.\n\nUn maire ou un député fait le même travail à une autre échelle : écouter, proposer, décider avec d'autres, puis rendre compte.",
+  "560": "Le terrain est vide, la salle de la mairie est pleine. Écoutons.\n\nYanis, 14 ans : « Un terrain de basket ! On n'a aucun endroit pour jouer. »\nMadame Roy, 78 ans : « Je voudrais des bancs à l'ombre. Je marche avec une canne. »\nMonsieur Ba, commerçant : « Un parking amènerait des clients. »\nClara, maman d'un bébé : « Un lieu sans voitures, pour être tranquilles. »\nPaul, voisin : « Pas de bruit la nuit, s'il vous plaît. »\n\nLa maire note tout. Elle demande aussi : combien cela coûte-t-il ? Y a-t-il déjà un parking tout près ? Réponse : oui, à moitié vide.\n\nLa décision : un parc avec un demi-terrain de basket, des bancs, des arbres et une allée facile pour les cannes, les fauteuils et les poussettes. Il ferme à vingt-deux heures. Un panneau indique le parking voisin.\n\nQui a gagné ? Personne n'a eu exactement son projet. Mais presque tout le monde peut profiter du lieu, et les arbres serviront encore dans cinquante ans.\n\nC'est cela, chercher l'intérêt général : écouter, vérifier, équilibrer, puis décider.\n\nEt toi, qu'aurais-tu ajouté ?",
+  "561": "Entrons à la mairie. Deux personnes se parlent au guichet.\n\nDerrière le guichet, il y a un agent public. Il travaille pour la commune, donc pour tout le monde. Pendant son travail, il reste neutre : il ne porte pas de signe religieux et ne parle pas de ses croyances. Pourquoi ? Pour que chaque habitant soit sûr d'être traité comme les autres.\n\nDevant le guichet, il y a une habitante. Elle vient chercher une carte d'identité. Elle est libre. Elle peut porter une croix, un foulard, une kippa ou aucun signe. L'agent la sert de la même façon que la personne suivante. Elle doit seulement respecter la loi, par exemple montrer son visage pour vérifier son identité.\n\nEn résumé :\n- l'État est neutre ;\n- les citoyens sont libres.\n\nEt l'agent, le soir, après son travail ? Il redevient un citoyen comme les autres : il peut croire et pratiquer sa religion, ou ne pas en avoir.\n\nPour l'élève d'une école publique, la règle est entre les deux. Il est libre de ses idées, mais il ne porte pas de signe qui montre clairement sa religion, pour que tous apprennent sans pression.",
+  "562": "Cinq situations. Réponds avant de lire la suite !\n\n1. Tu veux envoyer à ta grand-mère une photo de toi à la plage.\nJe demande. Un petit mot à tes parents suffit, et tu choisis une photo qui te plaît.\n\n2. Tu as une photo drôle de Max, qui dort la bouche ouverte. Tu veux la mettre dans le groupe de la classe.\nJe ne fais pas. Max n'a pas donné son accord, et il pourrait avoir honte.\n\n3. Un jeu en ligne te demande ton nom complet et ton adresse.\nJe ne fais pas. Je ferme et j'appelle un adulte.\n\n4. Ton amie est d'accord pour une photo avec toi. Tu veux la publier.\nJe demande encore. Être d'accord pour la photo, ce n'est pas être d'accord pour la publier. Il faut aussi l'accord des parents.\n\n5. Tu choisis un pseudo sans ton nom ni ton âge.\nJe peux. C'est une bonne protection. Vérifie-le quand même avec un adulte.\n\nLa règle en trois mots : accord, respect, prudence.\n\nEt si tu as déjà publié une photo sans demander ? Supprime-la, excuse-toi et parles-en à un adulte. Le plus important, c'est de réparer vite.",
+  "563": "D'abord, une chose importante : ce n'est pas ta faute. Et tu n'es pas seul. Voici quoi faire.\n\nÉtape 1 : respire et ne réponds pas. Une réponse en colère fait souvent durer les messages.\n\nÉtape 2 : garde les preuves. Fais des captures d'écran avec la date et le nom du compte. Si c'est difficile à regarder, demande à un adulte de le faire.\n\nÉtape 3 : bloque. Bloque le compte et signale-le dans l'application.\n\nÉtape 4 : parle. Choisis un adulte de confiance : un parent, un professeur, l'infirmière ou le conseiller principal d'éducation. Tu peux dire : « Je reçois des messages méchants. J'ai besoin d'aide. »\n\nÉtape 5 : appelez le 3018, seul ou avec un adulte. C'est gratuit, anonyme et confidentiel, tous les jours de 9 heures à 23 heures. Des professionnels t'écoutent et connaissent les solutions.\n\nEt si on te menace ou si tu te sens en danger tout de suite ? Appelle le 17 ou le 112, ou va vers un adulte.\n\nSi le premier adulte ne comprend pas, parle à un autre, jusqu'à ce que quelqu'un t'aide. Demander de l'aide, c'est courageux."
+ }
+}

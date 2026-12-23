@@ -149,7 +149,7 @@ List<Map<String, Object?>> jeuxAventure(Contenu contenu, Progres progres) {
         'titre': j.titre,
         'salle': salleDe[j.activite] ?? 'arbre',
         'etoiles': progres.etoilesJeu(j.id),
-        if (!progres.jeuOuvert(j.seuil, activite: j.activite)) ...j.activite != null ? {'num': j.activite} : {'manque': j.seuil - progres.terminees},
+        if (!progres.ouvert(j, contenu)) ...j.activite != null ? {'num': j.activite} : {'manque': j.seuil - progres.terminees},
       },
   ];
 }
@@ -157,7 +157,7 @@ List<Map<String, Object?>> jeuxAventure(Contenu contenu, Progres progres) {
 /// Tout ce que la scène 3D doit savoir (commande `maj` de jeux-src/scene-aventure.js).
 Map<String, Object?> donneesAventure(Contenu contenu, Progres progres) {
   final e = progres.aventure, salles = {for (final s in contenu.salles) s.id: s};
-  bool ouvert(Jeu j) => progres.jeuOuvert(j.seuil, activite: j.activite);
+  bool ouvert(Jeu j) => progres.ouvert(j, contenu);
   return {
     ...e.versJson(),
     'prenom': progres.surnom,

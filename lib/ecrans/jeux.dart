@@ -25,10 +25,13 @@ import '../widgets/ouverture_jeu.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/scene_web.dart';
 import '../widgets/voix.dart';
-import 'activite.dart';
 import 'atelier.dart';
 import 'kits.dart';
+import 'fiche_jeu.dart';
 import 'onboarding.dart';
+import 'store.dart';
+
+export 'fiche_jeu.dart' show FicheJeu;
 
 /// Pilote du circuit des jeux (jeux-src/scene-circuit.js) ; commandes gardées tant que la scène n'est pas prête.
 class ControleurCircuit extends ControleurScene {
@@ -40,7 +43,7 @@ class ControleurCircuit extends ControleurScene {
   void son(bool actif) => envoyer('son', [actif]);
 }
 
-/// La page « Jeux » : le circuit des jeux en 3D, en plein écran. Renardeau conduit son kart jusqu'au stand choisi,
+/// La page « Jeux » : le store des jeux et, d'un appui, le circuit des jeux en 3D, en plein écran. Renardeau conduit son kart jusqu'au stand choisi,
 /// une courte séquence présente le jeu, puis sa fiche s'ouvre. Si la 3D n'est pas disponible (ou dans les tests),
 /// une grille des affiches rangées par île la remplace : on peut toujours ouvrir un jeu.
 class SalleDeJeux extends StatefulWidget {
@@ -58,6 +61,9 @@ class _SalleDeJeuxState extends State<SalleDeJeux> {
   Set<String> modeles = {}, affiches = {};
   String? dernier, _envoye;
   bool _ficheOuverte = false;
+
+  /// Le circuit 3D n'est chargé qu'à sa première ouverture.
+  bool _surCircuit = false, _circuitVu = false;
 
   @override
   void initState() {
@@ -124,7 +130,12 @@ class _SalleDeJeuxState extends State<SalleDeJeux> {
   }
 
   @override
-  Widget build(BuildContext context) => Stack(children: [
+  Widget build(BuildContext context) => IndexedStack(index: _surCircuit ? 1 : 0, sizing: StackFit.expand, children: [
+        StoreJeux(contenu: widget.contenu, progres: widget.progres, versActivites: widget.versActivites, versCircuit: () => setState(() => _surCircuit = _circuitVu = true)),
+        if (_circuitVu) _circuit(context) else const SizedBox.shrink(),
+      ]);
+
+  Widget _circuit(BuildContext context) => Stack(children: [
         Positioned.fill(
           child: SceneWeb(
             controleur: circuit,
@@ -139,13 +150,15 @@ class _SalleDeJeuxState extends State<SalleDeJeux> {
           left: 12,
           right: 12,
           child: Row(children: [
+            _BoutonRond(key: const Key('vers-store'), icone: Icons.storefront_rounded, couleur: Couleurs.orange, aide: 'Le store des jeux', onTap: () => setState(() => _surCircuit = false)),
+            const SizedBox(width: 8),
             Expanded(
               child: Align(
                 alignment: Alignment.centerLeft,
                 child: Container(
                   padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
                   decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(24), boxShadow: const [BoxShadow(color: Color(0x3323324A), offset: Offset(0, 4))]),
-                  child: const FittedBox(fit: BoxFit.scaleDown, child: Text('Le circuit des jeux', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 22, color: Couleurs.encre))),
+                  child: const Text('Le circuit', maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 22, color: Couleurs.encre)),
                 ),
               ),
             ),
@@ -316,7 +329,7 @@ class GrilleJeux extends StatelessWidget {
               mainAxisSpacing: 12,
               crossAxisSpacing: 12,
               childAspectRatio: .7,
-              children: [for (final j in liste) _CarteJeu(key: Key('jeu-${j.id}'), jeu: j, progres: progres, onTap: () => onJeu(j))],
+              children: [for (final j in liste) _CarteJeu(key: Key('jeu-${j.id}'), contenu: contenu, jeu: j, progres: progres, onTap: () => onJeu(j))],
             ),
             const SizedBox(height: 10),
           ],
@@ -326,13 +339,14 @@ class GrilleJeux extends StatelessWidget {
 }
 
 class _CarteJeu extends StatelessWidget {
-  const _CarteJeu({super.key, required this.jeu, required this.progres, required this.onTap});
+  const _CarteJeu({super.key, required this.contenu, required this.jeu, required this.progres, required this.onTap});
+  final Contenu contenu;
   final Jeu jeu;
   final Progres progres;
   final VoidCallback onTap;
   @override
   Widget build(BuildContext context) {
-    final ouvert = progres.jeuOuvert(jeu.seuil, activite: jeu.activite);
+    final ouvert = progres.ouvert(jeu, contenu);
     return Semantics(
       button: true,
       label: '${jeu.titre}${ouvert ? '' : ', fermé'}',
@@ -355,153 +369,6 @@ class _CarteJeu extends StatelessWidget {
             ]),
           ),
         ),
-      ),
-    );
-  }
-}
-
-/// Fiche d'un jeu : grande affiche avec Renardeau, titre, accroche, règle à écouter, score et étoiles, et soit
-/// « Jouer », soit comment l'ouvrir (avec un bouton vers l'activité à faire).
-class FicheJeu extends StatefulWidget {
-  const FicheJeu({super.key, required this.jeu, required this.contenu, required this.progres, required this.onJouer, required this.onActivites});
-  final Jeu jeu;
-  final Contenu contenu;
-  final Progres progres;
-
-  /// « Jouer » : vrai si Renardeau a fini de dire la règle (le jeu ne la répète pas).
-  final ValueChanged<bool> onJouer;
-  final VoidCallback onActivites;
-
-  /// Renardeau présente le jeu dans une feuille du bas, d'où l'on joue. Se termine quand la feuille se ferme.
-  static Future<void> ouvrir(BuildContext page, {required Jeu jeu, required Contenu contenu, required Progres progres, required VoidCallback versActivites}) async {
-    bool? jouer;
-    await showModalBottomSheet<void>(
-      context: page,
-      isScrollControlled: true,
-      backgroundColor: Couleurs.creme,
-      shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(30))),
-      builder: (context) => FicheJeu(
-        jeu: jeu,
-        contenu: contenu,
-        progres: progres,
-        onJouer: (regleDite) {
-          jouer = regleDite;
-          Navigator.of(context).pop();
-        },
-        onActivites: () {
-          Navigator.of(context).pop();
-          versActivites();
-        },
-      ),
-    );
-    await Voix.instance.arreter();
-    if (jouer != null && page.mounted) {
-      unawaited(Navigator.of(page).push(MaterialPageRoute<void>(builder: (_) => EcranJeu(jeu: jeu, contenu: contenu, progres: progres, regleDite: jouer!))));
-    }
-  }
-
-  @override
-  State<FicheJeu> createState() => _FicheJeuState();
-}
-
-class _FicheJeuState extends State<FicheJeu> {
-  late final ouvert = widget.progres.jeuOuvert(widget.jeu.seuil, activite: widget.jeu.activite);
-  late final (String, Activite?) ouvrir = commentOuvrir(widget.jeu, widget.contenu, widget.progres);
-
-  @override
-  void initState() {
-    super.initState();
-    Voix.instance.addListener(_surVoix);
-    if (!widget.progres.lectureAuto) return;
-    // Renardeau présente le jeu, ou dit comment l'ouvrir, avec la voix enregistrée
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) unawaited(ouvert ? Voix.instance.dire(widget.jeu.regle, clip: clip) : Voix.instance.dire(ouvrir.$1, clip: 'jeu-ferme'));
-    });
-  }
-
-  late final clip = 'jeu-${widget.jeu.id}';
-  bool _enTrain = false, _dite = false;
-
-  void _surVoix() {
-    final v = Voix.instance;
-    if (_enTrain && v.enCours == null) _dite = true;
-    _enTrain = v.sonne && v.enCours == widget.jeu.regle;
-  }
-
-  @override
-  void dispose() {
-    Voix.instance.removeListener(_surVoix);
-    super.dispose();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final jeu = widget.jeu, p = widget.progres;
-    final (phrase, activite) = ouvrir;
-    return ConstrainedBox(
-      constraints: BoxConstraints(maxHeight: MediaQuery.of(context).size.height * .9),
-      child: SingleChildScrollView(
-        padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
-        child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-          Center(child: SizedBox(width: (MediaQuery.sizeOf(context).height * .22).clamp(110, 210), child: AfficheJeu(key: const Key('fiche-affiche'), jeu: jeu, ouvert: ouvert))),
-          const SizedBox(height: 12),
-          Text(jeu.titre, textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineMedium),
-          Text(jeu.accroche, textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16, color: jeu.couleur)),
-          const SizedBox(height: 10),
-          // Renardeau en 3D présente le jeu : il dit la règle avec la voix enregistrée
-          Row(children: [
-            SizedBox(width: 112, child: Renardeau3D(key: const Key('presentateur'), pose2d: jeu.pose, hauteur: 170, suitVoix: true, montre: Animations3D.presenterAGauche)),
-            const SizedBox(width: 6),
-            Expanded(child: Bulle(ouvert ? jeu.regle : phrase, clip: ouvert ? clip : 'jeu-ferme', couleur: jeu.couleur, taille: 15.5)),
-          ]),
-          const SizedBox(height: 12),
-          if (ouvert) ...[
-            Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-              Etoiles(p.etoilesJeu(jeu.id), taille: 30),
-              if (p.recordJeu(jeu.id) > 0) ...[const SizedBox(width: 12), Pastille('Record : ${p.recordJeu(jeu.id)}', couleur: jeu.couleur, plein: true)],
-            ]),
-            const SizedBox(height: 12),
-            GrosBouton(key: const Key('jouer'), texte: 'Jouer', icone: Icons.play_arrow_rounded, couleur: jeu.couleur, onTap: () => widget.onJouer(_dite)),
-          ] else ...[
-            if (activite != null)
-              GrosBouton(
-                key: const Key('vers-activite'),
-                texte: "Faire l'activité",
-                sousTexte: activite.titre,
-                icone: Icons.auto_stories_rounded,
-                couleur: jeu.couleur,
-                onTap: () {
-                  Navigator.of(context).pop();
-                  unawaited(Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranActivite(contenu: widget.contenu, progres: p, activite: activite))));
-                },
-              )
-            else
-              GrosBouton(key: const Key('vers-activites'), texte: 'Faire une activité', icone: Icons.auto_stories_rounded, couleur: jeu.couleur, onTap: widget.onActivites),
-          ],
-          if (Kit.duJeu(jeu.id) case final k?) ...[
-            const SizedBox(height: 12),
-            Carte(
-              key: const Key('fiche-kit'),
-              bord: Couleurs.or,
-              padding: const EdgeInsets.all(10),
-              onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranKit(kit: k, contenu: widget.contenu, progres: p))),
-              child: Row(children: [
-                SizedBox(width: 112, child: Stack(clipBehavior: Clip.none, children: [RectoKit(k), Positioned(right: -14, bottom: -4, child: TamponKit(k, p, taille: 54))])),
-                const SizedBox(width: 24),
-                Expanded(
-                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text(p.kitGagne(k) ? 'Ton jeu à fabriquer' : 'À gagner : un jeu à fabriquer', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13.5)),
-                    Text(k.titre, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 20, height: 1.15, color: k.couleur)),
-                    const SizedBox(height: 4),
-                    Text(p.kitGagne(k) ? 'Touche pour l\'imprimer et le fabriquer.' : 'Termine ce jeu : tu gagnes sa carte et ses feuilles à découper.', style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14, height: 1.25)),
-                  ]),
-                ),
-              ]),
-            ),
-          ],
-          const SizedBox(height: 8),
-          const Text('Les étoiles des jeux sont pour le plaisir : elles ne comptent pas dans le diplôme.', textAlign: TextAlign.center, style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700)),
-        ]),
       ),
     );
   }

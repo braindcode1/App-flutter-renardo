@@ -37,8 +37,13 @@ class ServeurJeux {
     if (chemin == '/3d/bouche.json') return 'assets/3d/bouche.json'; // la bouche mobile de Renardeau
     if (RegExp(r'^/3d/(objets/|animaux/|objets-anim/|carte/|circuit/|aventure/)?[a-z0-9-]+\.glb$').hasMatch(chemin)) return 'assets$chemin';
     if (RegExp(r'^/images/[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
+    // jeux de musique : notes, boucles et chansons, avec les paroles minutées
+    if (RegExp(r'^/musique/(sons\.json|histoires/textes\.json|(instruments|qui-joue|boucles|karaoke|effets|histoires)/[a-z0-9-]+\.(mp3|ogg))$').hasMatch(chemin)) return 'assets$chemin';
+    // les cartes à collectionner, personnages des chansons, des comptines et des histoires
+    if (chemin == '/cartes/cartes.json') return 'assets/data/cartes.json';
+    if (RegExp(r'^/cartes/(carte|vege)-[0-9]+\.webp$').hasMatch(chemin)) return 'assets$chemin';
     // fond de la scène de Renardeau : l'illustration de la leçon
-    final fond = RegExp(r'^/fond/((histoire|anglais|francais|maths|ia|espagnol|biologie|chimie|emc|art|techno|geographie|terre|sport|logique|apprendre|securite|argent|cuisine|contes)/[a-z0-9-]+\.webp)$').firstMatch(chemin);
+    final fond = RegExp(r'^/fond/((histoire|anglais|francais|maths|ia|espagnol|biologie|chimie|emc|art|musique|techno|geographie|terre|sport|logique|apprendre|securite|argent|cuisine|contes)/[a-z0-9-]+\.webp)$').firstMatch(chemin);
     if (fond != null) return 'assets/images/${fond.group(1)}';
     return null;
   }

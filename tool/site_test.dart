@@ -283,11 +283,11 @@ void main() {
     final chateau = kits.firstWhere((x) => x.id == 'chateau');
     await p.noter(54, 3);
     await capturer(t, 'kit-ma-carte', app(EcranKit(kit: chateau, contenu: contenu, progres: p)), avant: () => voir(t, 'kit-fabrique', haut: 760));
-    await capturer(t, 'jeu-fiche-kit', app(Scaffold(backgroundColor: Couleurs.creme, body: FicheJeu(jeu: jeux.firstWhere((x) => x.id == 'chateau'), contenu: contenu, progres: p, onJouer: (_) {}, onActivites: () {}))));
+    await capturer(t, 'jeu-fiche-kit', app(Scaffold(backgroundColor: Couleurs.creme, body: FicheJeu(jeu: jeux.firstWhere((x) => x.id == 'chateau'), contenu: contenu, progres: p, onActivites: () {}))));
     await capturer(t, 'jeux-accueil', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2));
     await capturer(t, 'album-jeux', app(EcranAlbum(contenu: contenu, progres: p, vue: Vue.jeux)), avant: () => voir(t, 'album-jeux-imprimer', haut: 330));
-    await capturer(t, 'cours-jeu', app(EcranActivite(contenu: contenu, progres: p, activite: contenu.activites.firstWhere((a) => a.num == 54))), avant: () => voir(t, 'jeu-du-cours', haut: 420));
-    await capturer(t, 'cours-jeu-a-gagner', app(EcranActivite(contenu: contenu, progres: p, activite: contenu.activites.firstWhere((a) => a.num == 58))), avant: () => voir(t, 'jeu-du-cours', haut: 420));
+    await capturer(t, 'cours-jeu', app(EcranActivite(contenu: contenu, progres: p, activite: contenu.activites.firstWhere((a) => a.num == 54))), avant: () => voir(t, 'cartes-du-jeu', haut: 420));
+    await capturer(t, 'cours-jeu-a-gagner', app(EcranActivite(contenu: contenu, progres: p, activite: contenu.activites.firstWhere((a) => a.num == 58))), avant: () => voir(t, 'cartes-du-jeu', haut: 420));
     await t.pumpWidget(app(Builder(builder: (x) {
       c = x;
       return const SizedBox();

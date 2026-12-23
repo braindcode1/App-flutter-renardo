@@ -40,7 +40,7 @@ class Accueil extends StatelessWidget {
     return ListenableBuilder(
       listenable: progres,
       builder: (context, _) {
-        final suivante = contenu.activites.firstWhere((a) => progres.etoiles(a.num) == 0, orElse: () => contenu.activites.last);
+        final suivante = contenu.parcours.firstWhere((a) => progres.etoiles(a.num) == 0, orElse: () => contenu.parcours.last);
         final chap = contenu.chapitre(suivante.chap);
         final couleur = couleurHex(chap.couleur);
         final bonjour = progres.surnom.isEmpty ? 'Bonjour\u00a0!' : 'Bonjour ${progres.surnom}\u00a0!';
@@ -55,7 +55,7 @@ class Accueil extends StatelessWidget {
               pageBuilder: (_, _, _) => EcranPresentation(contenu: contenu, progres: progres, versJeux: () => allerA(2)),
               transitionsBuilder: (_, a, _, child) => FadeTransition(opacity: a, child: ScaleTransition(scale: Tween(begin: .96, end: 1.0).animate(CurvedAnimation(parent: a, curve: Curves.easeOutCubic)), child: child)),
             ));
-        void ouvrirJeu(Jeu j) => progres.jeuOuvert(j.seuil, activite: j.activite)
+        void ouvrirJeu(Jeu j) => progres.ouvert(j, contenu)
             ? unawaited(FicheJeu.ouvrir(context, jeu: j, contenu: contenu, progres: progres, versActivites: () => allerA(1)))
             : allerA(2);
         // Au plus 4 bulles de chaque côté de Renardeau (sa hauteur) ; au-delà de 12 matières, les autres se rangent dessous.
@@ -160,7 +160,7 @@ class Accueil extends StatelessWidget {
             const SizedBox(height: 20),
 
             // ——— Tous les jeux ———
-            Entree(ordre: 12, child: _Titre(texte: 'Mes jeux 3D', detail: '${jeux.where((j) => progres.jeuOuvert(j.seuil, activite: j.activite)).length} / ${jeux.length} ouverts', action: 'Salle de jeux', onTap: () => allerA(2))),
+            Entree(ordre: 12, child: _Titre(texte: 'Mes jeux 3D', detail: '${jeux.where((j) => progres.ouvert(j, contenu)).length} / ${jeux.length} ouverts', action: 'Salle de jeux', onTap: () => allerA(2))),
             const SizedBox(height: 8),
             SizedBox(
               height: 150,
@@ -169,7 +169,7 @@ class Accueil extends StatelessWidget {
                 scrollDirection: Axis.horizontal,
                 itemCount: jeux.length,
                 separatorBuilder: (_, _) => const SizedBox(width: 10),
-                itemBuilder: (context, i) => _CarteJeu(jeu: jeux[i], ouvert: progres.jeuOuvert(jeux[i].seuil, activite: jeux[i].activite), onTap: () => ouvrirJeu(jeux[i])),
+                itemBuilder: (context, i) => _CarteJeu(jeu: jeux[i], ouvert: progres.ouvert(jeux[i], contenu), onTap: () => ouvrirJeu(jeux[i])),
               ),
             ),
             const SizedBox(height: 20),

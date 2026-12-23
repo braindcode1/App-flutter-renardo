@@ -201,8 +201,8 @@ class CartesAGagner extends StatelessWidget {
 }
 
 /// Sur la page d'une leçon : le jeu 3D qu'elle ouvre, et la carte du jeu en papier que ce jeu fait gagner.
-class JeuDuCours extends StatelessWidget {
-  const JeuDuCours({super.key, required this.contenu, required this.progres, required this.lecon});
+class CartesDuJeu extends StatelessWidget {
+  const CartesDuJeu({super.key, required this.contenu, required this.progres, required this.lecon});
   final Contenu contenu;
   final Progres progres;
   final Activite lecon;
@@ -214,7 +214,7 @@ class JeuDuCours extends StatelessWidget {
           final liste = [for (final j in jeux) if (j.activite == lecon.num) j];
           if (liste.isEmpty) return const SizedBox.shrink();
           final jeu = liste.firstWhere((j) => Kit.duJeu(j.id) != null, orElse: () => liste.first);
-          final kit = Kit.duJeu(jeu.id), ouvert = progres.jeuOuvert(jeu.seuil, activite: jeu.activite);
+          final kit = Kit.duJeu(jeu.id), ouvert = progres.ouvert(jeu, contenu);
           Widget place(Widget carte, String haut, String bas) => Expanded(
                 child: Column(children: [
                   carte,
@@ -226,7 +226,7 @@ class JeuDuCours extends StatelessWidget {
           return Padding(
             padding: const EdgeInsets.only(top: 10),
             child: Carte(
-              key: const Key('jeu-du-cours'),
+              key: const Key('cartes-du-jeu'),
               bord: jeu.couleur,
               padding: const EdgeInsets.fromLTRB(12, 10, 12, 12),
               child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [

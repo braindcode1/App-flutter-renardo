@@ -108,7 +108,11 @@ void main() {
   }
   testWidgets('10-jeu-presente', (t) async {
     final p = await progres();
-    await capturer(t, '10-jeu-presente', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2), avant: () => t.tap(find.byKey(const Key('jeu-course'))));
+    await capturer(t, '10-jeu-presente', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2), avant: () async {
+      await t.tap(find.byKey(const Key('vers-circuit')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('jeu-course')));
+    });
   });
   testWidgets('11-lecon-video', (t) async {
     final a = contenu.activites[6];

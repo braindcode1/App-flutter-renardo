@@ -58,7 +58,10 @@ void main() {
     test('les activités et les chapitres se suivent, 3 étapes chacune', () {
       expect(contenu.activites.length, greaterThanOrEqualTo(176));
       expect(contenu.chapitres.length, greaterThanOrEqualTo(35));
-      expect([for (final a in contenu.activites) a.num], List.generate(contenu.activites.length, (i) => i + 1));
+      // les numéros du programme sont réservés d'avance : il peut rester des trous, jamais de doublon ni de désordre
+      final nums = [for (final a in contenu.activites) a.num];
+      expect(nums, [...nums.toSet()]..sort());
+      expect(nums.take(406), List.generate(406, (i) => i + 1));
       for (final a in contenu.activites) {
         expect(a.etapes, hasLength(3), reason: a.titre);
         if (a.quiz) expect(a.reponses, hasLength(a.items.length), reason: a.titre);
@@ -234,6 +237,32 @@ void main() {
         expect(File('assets/voix/${clip.first}.mp3').existsSync(), isTrue, reason: clip.first);
       }
       expect(File('assets/voix/musique.mp3').existsSync(), isTrue);
+    });
+
+    test('les cartes, les chansons et les histoires des jeux de musique sont là', () {
+      final cartes = jsonDecode(File('assets/data/cartes.json').readAsStringSync()) as Map<String, dynamic>;
+      final nums = cartes.keys.where((n) => int.tryParse(n) != null);
+      expect(nums, hasLength(406));
+      for (final n in nums) {
+        for (final sorte in ['carte', 'vege']) {
+          expect(File(ServeurJeux.fichier('/cartes/$sorte-$n.webp')!).existsSync(), isTrue, reason: '$sorte-$n');
+        }
+      }
+      expect(ServeurJeux.fichier('/cartes/cartes.json'), 'assets/data/cartes.json');
+      expect(ServeurJeux.fichier('/cartes/../data/cartes.json'), isNull);
+      final histoires = jsonDecode(File('assets/musique/histoires/textes.json').readAsStringSync()) as Map<String, dynamic>;
+      expect(histoires, hasLength(56));
+      for (final nom in histoires.keys) {
+        expect(File(ServeurJeux.fichier('/musique/histoires/$nom.mp3')!).existsSync(), isTrue, reason: nom);
+      }
+      final sons = jsonDecode(File('assets/musique/sons.json').readAsStringSync()) as Map<String, dynamic>;
+      final chansons = (sons['karaoke'] as List).cast<Map<String, dynamic>>();
+      expect(chansons, hasLength(18));
+      for (final c in chansons) {
+        for (final f in [c['fichier'], c['sans_melodie']]) {
+          expect(File('assets/musique/$f').existsSync(), isTrue, reason: '$f');
+        }
+      }
     });
 
     test('chaque phrase fixe dite dans un jeu a son enregistrement', () {
@@ -508,14 +537,47 @@ void main() {
       expect(find.byKey(const Key('video-cours')), findsOneWidget);
     });
 
+    test('chaque leçon a son jeu, et la faire ouvre ce jeu', () async {
+      final parLecon = jeuxDesCours(contenu);
+      expect(parLecon.length, contenu.activites.length);
+      for (final j in jeux.where((j) => j.activite != null)) {
+        expect(parLecon[j.activite], j, reason: j.id);
+      }
+      final sansJeu = contenu.activites.firstWhere((a) => !jeux.any((j) => j.activite == a.num) && a.num > 40);
+      final p = await progresAvec({});
+      expect(p.ouvert(parLecon[sansJeu.num]!, contenu), isFalse);
+      await p.noter(sansJeu.num, 1);
+      expect(p.ouvert(parLecon[sansJeu.num]!, contenu), isTrue);
+    });
+
+    testWidgets('le jeu du cours est verrouillé, puis s\'ouvre une fois le quiz fait', (t) async {
+      t.view.physicalSize = const Size(1080, 7600);
+      t.view.devicePixelRatio = 2.625;
+      addTearDown(t.view.reset);
+      final p = await progresAvec({});
+      final a = contenu.activites.firstWhere((a) => a.num == 221);
+      await t.pumpWidget(MaterialApp(home: EcranActivite(contenu: contenu, progres: p, activite: a)));
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('jeu-verrouille')), findsOneWidget);
+      expect(find.byKey(const Key('jouer-cours')), findsNothing);
+      await p.noter(221, 2);
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('jeu-verrouille')), findsNothing);
+      await t.ensureVisible(find.byKey(const Key('jouer-cours')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('jouer-cours')));
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('jouer')), findsOneWidget, reason: 'la fiche du jeu');
+    });
+
     test('la liste des vidéos du site est complète et sûre', () {
       final v = VideoSite.depuisJson(File('assets/data/videos-cours.json').readAsStringSync());
       final nums = contenu.activites.map((a) => a.num).toSet();
       expect(v, isNotEmpty);
-      for (final x in v.values) {
-        expect(nums, contains(x.num));
+      for (final MapEntry(key: num, value: x) in v.entries) {
+        expect(nums, contains(num));
         expect(x.adresse.scheme, 'https');
-        expect(x.adresse.path, endsWith('/lecon-${x.num}.mp4'));
+        expect(x.adresse.path, endsWith('/lecon-$num.mp4'));
         expect(x.sha256, matches(RegExp(r'^[0-9a-f]{64}$')));
         expect(x.taille, inInclusiveRange(500000, 8000000));
       }
@@ -562,7 +624,9 @@ void main() {
       for (final MapEntry(:key, :value) in ia.entries) {
         final texte = value as String;
         expect(nums, contains(key));
-        expect(texte.split(RegExp(r'\s+')).length, lessThanOrEqualTo(180), reason: key);
+        // de vrais mots (la ponctuation isolée ne compte pas) : le format de partage des leçons permet 1 100 caractères
+        expect(texte.split(RegExp(r'\s+')).where(RegExp(r'[0-9A-Za-zÀ-ÿ]').hasMatch).length, lessThanOrEqualTo(200), reason: key);
+        expect(texte.length, lessThanOrEqualTo(1100), reason: key);
         expect(RegExp(r'\*\*|^#|https?://', multiLine: true).hasMatch(texte), isFalse, reason: key);
       }
     });
@@ -776,6 +840,8 @@ void main() {
       telephone(t);
       final p = await progresAvec({'accueil_vu_v1': true});
       await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('vers-circuit')));
       await t.pumpAndSettle();
       await t.tap(find.byKey(const Key('jeu-course')));
       await t.pumpAndSettle();
