@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 409",
-   "texte": "Ma phrase est un petit train : la grande lettre devant, le point derrière !",
+   "texte": "Bonjour ! Ma phrase est un petit train : la grande lettre devant, le point derrière ! C'est parti !",
    "image": "assets/images/francais/cours-409.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "est",
-     "geste": "PresenterEcran"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,14 +30,14 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Au début",
-   "texte": "Ma phrase commence par une majuscule.",
+   "chapitre": "La majuscule",
+   "texte": "Ma phrase commence par une majuscule. C'est la grande lettre, devant le train.",
    "image": "assets/images/francais/cours-409.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
      "au": "majuscule",
-     "geste": "MontrerEnHaut"
+     "geste": "TopLa"
     }
    ],
    "elements": [
@@ -45,43 +45,133 @@
      "type": "badge",
      "au": "majuscule",
      "texte": "Majuscule au début",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
     }
    ]
   },
   {
    "clip": "scene-3",
-   "chapitre": "À la fin",
-   "texte": "À la fin, je mets un point et je respire. Puis une autre phrase commence.",
+   "chapitre": "Tout est collé !",
+   "texte": "[curious] Écoute : le chat dort il est fatigué. C'est difficile, car tout est collé ! Il y a en fait deux phrases. Le chat dort. Il est fatigué.",
    "image": "assets/images/francais/cours-409.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "commence",
-     "geste": "PouceLeve"
+     "au": "collé",
+     "geste": "Surpris"
     }
    ],
    "elements": [
     {
-     "type": "puces",
+     "type": "badge",
+     "au": "collé",
+     "texte": "Où est le point ?",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le point",
+   "texte": "Pour trouver le point, lis à voix haute. Quand l'idée est finie, ta voix descend. À la fin, je mets un point et je respire. Puis une autre phrase commence.",
+   "image": "assets/images/francais/cours-409.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
      "au": "point",
-     "y": 0.8,
-     "liste": [
-      [
-       "un point",
-       "point"
-      ],
-      [
-       "je respire",
-       "respire"
-      ],
-      [
-       "autre phrase",
-       "autre"
-      ]
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "point",
+     "texte": "Un point à la fin",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "respire",
+     "texte": "Je respire",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les prénoms",
+   "texte": "Les prénoms aussi prennent une majuscule, même au milieu de la phrase : je joue avec Léa.",
+   "image": "assets/images/francais/cours-409.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Léa",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Léa",
+     "texte": "Je joue avec Léa.",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : une majuscule au début, un point à la fin, et une majuscule aux prénoms. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-409.webp",
+       "texte": "Majuscule",
+       "detail": "au début",
+       "au": "majuscule"
+      },
+      {
+       "image": "assets/images/francais/cours-409.webp",
+       "texte": "Point",
+       "detail": "à la fin",
+       "au": "point"
+      },
+      {
+       "image": "assets/images/francais/cours-409.webp",
+       "texte": "Prénoms",
+       "detail": "avec majuscule",
+       "au": "prénoms"
+      }
      ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

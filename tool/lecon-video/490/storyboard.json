@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 490",
-   "texte": "Lève les yeux : un lapin se cache sur la pleine lune ! Écoute sa légende.",
+   "texte": "Bonjour ! Lève les yeux : un lapin se cache sur la pleine lune ! Écoute sa légende. C'est parti !",
    "image": "lecon-490-lune",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "yeux",
-     "geste": "MontrerEnHaut"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,44 +30,98 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Au Mexique, on raconte",
-   "texte": "Au Mexique, on raconte qu'un lapin généreux vit dans la lune.",
+   "chapitre": "Une légende",
+   "texte": "Au Mexique, on raconte qu'un lapin généreux vit dans la lune. Une légende, una leyenda, est un récit ancien, transmis de bouche à oreille.",
    "image": "assets/images/espagnol/cours-490.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "lune",
+     "au": "leyenda",
      "geste": "MontrerEnHaut"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "lapin",
-     "texte": "un lapin généreux",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
+     "au": "leyenda",
+     "texte": "Una leyenda",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
     }
    ]
   },
   {
    "clip": "scene-3",
-   "chapitre": "El conejo",
-   "texte": "El conejo está en la luna. Le vois-tu, les soirs de pleine lune ?",
+   "chapitre": "Le voyageur",
+   "texte": "Un jour, le dieu Quetzalcóatl voyage sur la Terre. Il marche longtemps. Tiene hambre : il a faim.",
+   "image": "assets/images/espagnol/cours-490.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Quetzalcóatl",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Quetzalcóatl",
+     "texte": "Quetzalcóatl, dieu serpent à plumes",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "hambre",
+     "texte": "Tiene hambre = il a faim",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le petit lapin",
+   "texte": "[softly] Un petit lapin veut l'aider. Il lui propose son herbe, puis s'offre lui-même.",
+   "image": "assets/images/espagnol/cours-490.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'aider",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'aider",
+     "texte": "Il veut l'aider",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Dans la lune",
+   "texte": "Touché par sa générosité, le dieu ne lui fait aucun mal. Il le soulève très haut, jusqu'à la lune. El conejo está en la luna.",
    "image": "lecon-490-lune",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "lune",
-     "geste": "MontrerEnHaut"
+     "au": "conejo",
+     "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "conejo",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "el conejo = le lapin",
@@ -78,6 +132,76 @@
        "luna"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La leçon",
+   "texte": "El conejo es pequeño, pero generoso. Il est petit, mais généreux. Le vois-tu, les soirs de pleine lune ?",
+   "image": "assets/images/espagnol/cours-490.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "généreux",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "généreux",
+     "texte": "Petit, mais généreux",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : un dieu qui voyage, el conejo généreux, et son image sur la luna. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/espagnol/cours-490.webp",
+       "texte": "Le dieu",
+       "detail": "a faim",
+       "au": "dieu"
+      },
+      {
+       "image": "assets/images/espagnol/cours-490.webp",
+       "texte": "El conejo",
+       "detail": "généreux",
+       "au": "conejo"
+      },
+      {
+       "image": "lecon-490-lune",
+       "texte": "La luna",
+       "detail": "garde son image",
+       "au": "luna"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

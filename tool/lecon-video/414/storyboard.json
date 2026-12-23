@@ -10,12 +10,12 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 414",
-   "texte": "Je saute, tu sautes, nous sautons : à la corde, on conjugue en rythme !",
+   "texte": "Bonjour ! Je saute, tu sautes, nous sautons : à la corde, on conjugue en rythme ! C'est parti !",
    "image": "assets/images/francais/cours-414.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "tu",
+     "au": "parti",
      "geste": "LeverLesBras"
     }
    ],
@@ -30,21 +30,44 @@
   },
   {
    "clip": "scene-2",
+   "chapitre": "Le radical",
+   "texte": "Beaucoup de verbes finissent par e, r : chanter, jouer, sauter. Au présent, on enlève e, r. Il reste le radical : saut. Puis on ajoute la terminaison.",
+   "image": "assets/images/francais/cours-414.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "saut",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "saut",
+     "texte": "sauter → saut-",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
    "chapitre": "Je conjugue",
    "texte": "Je saute, tu sautes, il saute, nous sautons, vous sautez, ils sautent.",
    "image": "assets/images/francais/cours-414.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "nous",
-     "geste": "TopLa"
+     "au": "saute",
+     "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "saute",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "je saute",
@@ -75,25 +98,136 @@
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "Qui fait l'action ?",
-   "texte": "J'écoute, puis je cherche qui fait l'action.",
+   "clip": "scene-4",
+   "chapitre": "Pareil à l'oreille",
+   "texte": "J'écoute, puis je cherche qui fait l'action. Car saute, avec tu ou avec ils, se prononce pareil !",
    "image": "assets/images/francais/cours-414.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "l'action",
-     "geste": "Reflechir"
+     "au": "cherche",
+     "geste": "MontrerEnHaut"
     }
    ],
    "elements": [
     {
      "type": "badge",
      "au": "cherche",
-     "texte": "Qui fait l'action ?",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2F9E6E"
+     "texte": "Qui fait l'action ?",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les bonnes lettres",
+   "texte": "Avec tu, il y a un s à la fin. Avec ils ou elles, on écrit e, n, t.",
+   "image": "assets/images/francais/cours-414.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tu",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "tu",
+     "y": 0.78,
+     "liste": [
+      [
+       "tu : -es",
+       "tu"
+      ],
+      [
+       "ils, elles : -ent",
+       "ils"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le même modèle",
+   "texte": "Chanter et jouer suivent le même modèle : tu chantes, ils jouent. Mais le verbe aller est spécial : je vais.",
+   "image": "assets/images/francais/cours-414.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chantes",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "chantes",
+     "y": 0.78,
+     "liste": [
+      [
+       "tu chantes",
+       "chantes"
+      ],
+      [
+       "ils jouent",
+       "jouent"
+      ],
+      [
+       "je vais",
+       "vais"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : je garde le radical, je cherche qui fait l'action, et j'ajoute la bonne terminaison. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-414.webp",
+       "texte": "Le radical",
+       "detail": "saut-",
+       "au": "radical"
+      },
+      {
+       "image": "assets/images/francais/cours-414.webp",
+       "texte": "La terminaison",
+       "detail": "-e, -es, -ent",
+       "au": "terminaison"
+      },
+      {
+       "image": "assets/images/francais/cours-414.webp",
+       "texte": "Qui ?",
+       "detail": "fait l'action",
+       "au": "qui"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

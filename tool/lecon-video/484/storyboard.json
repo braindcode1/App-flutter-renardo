@@ -10,12 +10,12 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 484",
-   "texte": "Me levanto, desayuno… Raconte ta journée au rythme de l'horloge !",
+   "texte": "Bonjour ! Me levanto, desayuno… Raconte ta journée au rythme de l'horloge ! C'est parti !",
    "image": "assets/images/espagnol/cours-484.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "desayuno",
+     "au": "parti",
      "geste": "LeverLesBras"
     }
    ],
@@ -31,72 +31,214 @@
   {
    "clip": "scene-2",
    "chapitre": "Por la mañana",
-   "texte": "Me levanto a las siete. Desayuno y voy al colegio.",
+   "texte": "Por la mañana, c'est le matin. Me levanto a las siete. Je me lève à sept heures.",
    "image": "assets/images/espagnol/cours-484.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "levanto",
-     "geste": "LeverLesBras"
+     "au": "mañana",
+     "geste": "TopLa"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "siete",
-     "texte": "a las siete = à 7 h",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
+     "au": "mañana",
+     "texte": "Por la mañana = le matin",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
     },
     {
+     "type": "badge",
+     "au": "sept",
+     "texte": "Je me lève à 7 h",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je déjeune",
+   "texte": "Desayuno y voy al colegio. Je prends mon petit déjeuner et je vais à l'école.",
+   "image": "assets/images/espagnol/cours-484.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Desayuno",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
      "type": "puces",
-     "au": "levanto",
-     "y": 0.2,
+     "au": "Desayuno",
+     "y": 0.78,
      "liste": [
       [
-       "me levanto",
-       "levanto"
-      ],
-      [
-       "voy al colegio",
-       "colegio"
-      ],
-      [
-       "desayuno",
+       "desayuno : petit déjeuner",
        "Desayuno"
+      ],
+      [
+       "al colegio : à l'école",
+       "colegio"
       ]
      ]
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "Por la noche",
-   "texte": "Por la noche, ceno y me acuesto. Voilà ma journée en espagnol !",
+   "clip": "scene-4",
+   "chapitre": "Por la tarde",
+   "texte": "Por la tarde, l'après-midi : hago los deberes. Je fais mes devoirs.",
    "image": "assets/images/espagnol/cours-484.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "acuesto",
-     "geste": "Chut"
+     "au": "devoirs",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "devoirs",
+     "texte": "Je fais mes devoirs",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Por la noche",
+   "texte": "Por la noche, ceno y me acuesto. Le soir, je dîne et je me couche.",
+   "image": "assets/images/espagnol/cours-484.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ceno",
+     "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "ceno",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
-       "ceno",
+       "ceno = je dîne",
        "ceno"
       ],
       [
-       "me acuesto",
+       "me acuesto = je me couche",
        "acuesto"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le secret du -o",
+   "texte": "[curious] En espagnol, on ne dit pas yo à chaque fois : la fin en o du verbe montre déjà que c'est je !",
+   "image": "assets/images/espagnol/cours-484.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "o",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "o",
+     "texte": "-o = je",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "L'heure",
+   "texte": "Pour l'heure : a las ocho, à huit heures. Mais a la una, à une heure.",
+   "image": "assets/images/espagnol/cours-484.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ocho",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "ocho",
+     "y": 0.78,
+     "liste": [
+      [
+       "a las ocho = à 8 h",
+       "ocho"
+      ],
+      [
+       "a la una = à 1 h",
+       "una"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : la mañana, la tarde, la noche. Voilà ma journée en espagnol ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/espagnol/cours-484.webp",
+       "texte": "La mañana",
+       "detail": "le matin",
+       "au": "mañana"
+      },
+      {
+       "image": "assets/images/espagnol/cours-484.webp",
+       "texte": "La tarde",
+       "detail": "l'après-midi",
+       "au": "tarde"
+      },
+      {
+       "image": "assets/images/espagnol/cours-484.webp",
+       "texte": "La noche",
+       "detail": "le soir",
+       "au": "noche"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

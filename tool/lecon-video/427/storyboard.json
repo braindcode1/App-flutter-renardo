@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 427",
-   "texte": "Qui, quoi, où, quand, pourquoi : cinq questions pour lire le journal !",
+   "texte": "Bonjour ! Qui, quoi, où, quand, pourquoi : cinq questions pour lire le journal ! C'est parti !",
    "image": "assets/images/francais/cours-427.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "où",
-     "geste": "Lire"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,40 +30,63 @@
   },
   {
    "clip": "scene-2",
+   "chapitre": "Un fait réel",
+   "texte": "Un article de presse raconte un fait réel et récent. En haut, il y a le titre. Juste dessous, le chapô résume l'essentiel.",
+   "image": "assets/images/francais/cours-427.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "récent",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "récent",
+     "texte": "Un fait réel et récent",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
    "chapitre": "Cinq questions",
    "texte": "Pour lire un article, je pose cinq questions : qui, quoi, où, quand et pourquoi.",
    "image": "assets/images/francais/cours-427.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "cinq",
-     "geste": "Compter"
+     "au": "qui",
+     "geste": "TopLa"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "qui",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
-       "qui ?",
+       "qui ?",
        "qui"
       ],
       [
-       "quoi ?",
+       "quoi ?",
        "quoi"
       ],
       [
-       "où ?",
+       "où ?",
        "où"
       ],
       [
-       "quand ?",
+       "quand ?",
        "quand"
       ],
       [
-       "pourquoi ?",
+       "pourquoi ?",
        "pourquoi"
       ]
      ]
@@ -71,22 +94,56 @@
    ]
   },
   {
-   "clip": "scene-3",
+   "clip": "scene-4",
+   "chapitre": "Un exemple inventé",
+   "texte": "Samedi, à Belle-Rive, trente habitants ont planté des arbres, pour donner de l'ombre à la cour de l'école.",
+   "image": "assets/images/francais/cours-427.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Samedi",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Samedi",
+     "y": 0.78,
+     "liste": [
+      [
+       "samedi",
+       "Samedi"
+      ],
+      [
+       "à Belle-Rive",
+       "Belle"
+      ],
+      [
+       "des arbres",
+       "arbres"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
    "chapitre": "La date et la source",
    "texte": "Puis je regarde la date et la source.",
    "image": "assets/images/francais/cours-427.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "source",
-     "geste": "PouceLeve"
+     "au": "date",
+     "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "date",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "la date",
@@ -97,6 +154,84 @@
        "source"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Fait ou opinion ?",
+   "texte": "[curious] Sépare le fait de l'opinion. Trente habitants, c'est un fait. C'est la plus belle cour, c'est une opinion !",
+   "image": "assets/images/francais/cours-427.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fait",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fait",
+     "texte": "30 habitants : un fait",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "opinion",
+     "texte": "La plus belle ! Une opinion",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : cinq questions, la date et la source. Et je sépare le fait de l'opinion. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-427.webp",
+       "texte": "5 questions",
+       "detail": "qui, quoi, où…",
+       "au": "cinq"
+      },
+      {
+       "image": "assets/images/francais/cours-427.webp",
+       "texte": "Je vérifie",
+       "detail": "date et source",
+       "au": "date"
+      },
+      {
+       "image": "assets/images/francais/cours-427.webp",
+       "texte": "Je sépare",
+       "detail": "fait et opinion",
+       "au": "opinion"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

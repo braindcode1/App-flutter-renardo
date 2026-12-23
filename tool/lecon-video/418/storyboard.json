@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 418",
-   "texte": "Quand j'étais petit, je rampais. Quand je serai grand, je volerai… en avion !",
+   "texte": "Bonjour ! Quand j'étais petit, je rampais. Quand je serai grand, je volerai… en avion ! C'est parti !",
    "image": "assets/images/francais/cours-418.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "petit",
-     "geste": "PresenterEcran"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,29 +30,21 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Avant : l'imparfait",
-   "texte": "Avant, je jouais, tu jouais, il jouait.",
+   "chapitre": "Avant : l'imparfait",
+   "texte": "Avant, je jouais, tu jouais, il jouait. C'est l'imparfait, pour raconter avant.",
    "image": "assets/images/francais/cours-418.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "Avant",
+     "au": "jouais",
      "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
-     "type": "badge",
-     "au": "Avant",
-     "texte": "Avant",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
-    },
-    {
      "type": "puces",
      "au": "jouais",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "je jouais",
@@ -72,29 +64,21 @@
   },
   {
    "clip": "scene-3",
-   "chapitre": "Plus tard : le futur",
-   "texte": "Plus tard, je jouerai, tu joueras, il jouera. La fin du verbe dit le moment.",
+   "chapitre": "Plus tard : le futur",
+   "texte": "Plus tard, je jouerai, tu joueras, il jouera. C'est le futur, pour dire ce qui se passera.",
    "image": "assets/images/francais/cours-418.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "fin",
-     "geste": "MontrerEnHaut"
+     "au": "jouerai",
+     "geste": "TopLa"
     }
    ],
    "elements": [
     {
-     "type": "badge",
-     "au": "Plus",
-     "texte": "Plus tard",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2F9E6E"
-    },
-    {
      "type": "puces",
      "au": "jouerai",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "je jouerai",
@@ -109,6 +93,136 @@
        "jouera"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "La fin du verbe",
+   "texte": "La fin du verbe dit le moment. Au futur, avec les verbes en e, r, on garde tout l'infinitif, jouer, et on ajoute la fin.",
+   "image": "assets/images/francais/cours-418.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jouer",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "jouer",
+     "texte": "jouer + ai = jouerai",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Être et avoir",
+   "texte": "Être et avoir sont à part. Avant : j'étais, j'avais. Plus tard : je serai, j'aurai.",
+   "image": "assets/images/francais/cours-418.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "étais",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "étais",
+     "y": 0.78,
+     "liste": [
+      [
+       "j'étais, j'avais",
+       "étais"
+      ],
+      [
+       "je serai, j'aurai",
+       "serai"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les mots qui aident",
+   "texte": "[curious] Des mots t'aident à choisir : autrefois, pour l'imparfait. Demain, pour le futur.",
+   "image": "assets/images/francais/cours-418.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "autrefois",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "autrefois",
+     "y": 0.78,
+     "liste": [
+      [
+       "autrefois",
+       "autrefois"
+      ],
+      [
+       "demain",
+       "demain"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : pour avant, l'imparfait. Pour plus tard, le futur. Et des petits mots m'aident à choisir. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-418.webp",
+       "texte": "Avant",
+       "detail": "l'imparfait",
+       "au": "l'imparfait"
+      },
+      {
+       "image": "assets/images/francais/cours-418.webp",
+       "texte": "Plus tard",
+       "detail": "le futur",
+       "au": "futur"
+      },
+      {
+       "image": "assets/images/francais/cours-418.webp",
+       "texte": "Des mots",
+       "detail": "autrefois, demain",
+       "au": "mots"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

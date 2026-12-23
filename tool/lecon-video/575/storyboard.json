@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 575",
-   "texte": "Un vase, des petits cailloux, une statue sans bras : enquête antique !",
+   "texte": "Bonjour ! Un vase, des petits cailloux, une statue sans bras : enquête antique ! C'est parti !",
    "image": "assets/images/art/cours-575.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "des",
-     "geste": "Reflechir"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,54 +30,178 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Le vase et la mosaïque",
-   "texte": "Le vase grec raconte une histoire. La mosaïque assemble de petites pierres.",
+   "chapitre": "Le vase grec",
+   "texte": "Le vase grec raconte une histoire. Dans l'amphore, à deux anses, on gardait du vin ou de l'huile.",
    "image": "assets/images/art/cours-575.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "histoire",
-     "geste": "Lire"
+     "au": "vase",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vase",
+     "texte": "Un vase grec",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Noir et rouge",
+   "texte": "Sur certains vases, les personnages sont noirs sur un fond rouge orangé. Sur d'autres, plus récents, c'est l'inverse.",
+   "image": "assets/images/art/cours-575.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "noirs",
+     "geste": "TopLa"
     }
    ],
    "elements": [
     {
      "type": "puces",
-     "au": "vase",
-     "y": 0.8,
+     "au": "noirs",
+     "y": 0.78,
      "liste": [
       [
-       "un vase grec",
-       "vase"
+       "noir sur rouge",
+       "noirs"
       ],
       [
-       "une mosaïque",
-       "mosaïque"
+       "puis l'inverse",
+       "l'inverse"
       ]
      ]
     }
    ]
   },
   {
-   "clip": "scene-3",
+   "clip": "scene-4",
+   "chapitre": "La mosaïque",
+   "texte": "La mosaïque assemble de petites pierres. Ces petits morceaux s'appellent des tesselles. Les mosaïques romaines décoraient surtout les sols.",
+   "image": "assets/images/art/cours-575.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tesselles",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tesselles",
+     "texte": "Des tesselles",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
    "chapitre": "La statue",
-   "texte": "Et la statue antique était souvent peinte !",
+   "texte": "En marbre ou en bronze, elle montrait des dieux, des athlètes ou des empereurs. Et la statue antique était souvent peinte !",
    "image": "lecon-575-statue",
    "presenter": "PresenterADroite",
    "gestes": [
     {
+     "au": "marbre",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "marbre",
+     "texte": "Marbre ou bronze",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
      "au": "peinte",
+     "texte": "Souvent peinte !",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les copies",
+   "texte": "[curious] Beaucoup de statues en bronze ont disparu, car on a fondu le métal. On les connaît grâce à des copies en marbre.",
+   "image": "assets/images/art/cours-575.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "copies",
      "geste": "Surpris"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "peinte",
-     "texte": "Souvent peinte !",
-     "x": 0.04,
-     "y": 0.05,
+     "au": "copies",
+     "texte": "Des copies romaines",
+     "x": 0.05,
+     "y": 0.06,
      "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : le vase, la mosaïque et la statue. Je dis ce que je vois, puis la matière, puis à quoi cela servait. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/art/cours-575.webp",
+       "texte": "Le vase",
+       "detail": "raconte",
+       "au": "vase"
+      },
+      {
+       "image": "assets/images/art/cours-575.webp",
+       "texte": "La mosaïque",
+       "detail": "des tesselles",
+       "au": "mosaïque"
+      },
+      {
+       "image": "lecon-575-statue",
+       "texte": "La statue",
+       "detail": "souvent peinte",
+       "au": "statue"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

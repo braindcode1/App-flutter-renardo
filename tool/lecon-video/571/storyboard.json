@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 571",
-   "texte": "Regarde cette route : elle devient toute fine et disparaît à l'horizon !",
+   "texte": "Bonjour ! Regarde cette route : elle devient toute fine et disparaît à l'horizon ! C'est parti !",
    "image": "assets/images/art/cours-571.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "route",
-     "geste": "MontrerEnHaut"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,14 +30,14 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Loin, c'est petit",
-   "texte": "Plus c'est loin, plus je dessine petit.",
+   "chapitre": "1 · Plus petit",
+   "texte": "Plus c'est loin, plus je dessine petit. Ce qui est loin se place aussi plus haut sur la feuille, près de l'horizon.",
    "image": "assets/images/art/cours-571.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "petit",
-     "geste": "Compter"
+     "au": "loin",
+     "geste": "Idee"
     }
    ],
    "elements": [
@@ -45,29 +45,82 @@
      "type": "badge",
      "au": "loin",
      "texte": "Loin = petit",
-     "x": 0.04,
-     "y": 0.05,
+     "x": 0.05,
+     "y": 0.06,
      "couleur": "#2B6CD4"
     }
    ]
   },
   {
    "clip": "scene-3",
-   "chapitre": "Le point de fuite",
-   "texte": "Les bords de la route se rejoignent au point de fuite, sur la ligne d'horizon.",
+   "chapitre": "2 · Caché derrière",
+   "texte": "Deuxième secret : un objet proche cache une partie de ce qui est derrière.",
+   "image": "assets/images/art/cours-571.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cache",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cache",
+     "texte": "Le proche cache le loin",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Plus pâle",
+   "texte": "Troisième secret : au loin, les couleurs sont plus pâles, et les détails disparaissent.",
+   "image": "assets/images/art/cours-571.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pâles",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "pâles",
+     "y": 0.78,
+     "liste": [
+      [
+       "couleurs pâles",
+       "pâles"
+      ],
+      [
+       "moins de détails",
+       "détails"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Le point de fuite",
+   "texte": "Les bords de la route se rejoignent au point de fuite, sur la ligne d'horizon. C'est la perspective !",
    "image": "assets/images/art/cours-571.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
      "au": "point",
-     "geste": "Idee"
+     "geste": "Compter"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "point",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "point de fuite",
@@ -78,6 +131,82 @@
        "ligne"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Un effet de l'œil",
+   "texte": "[curious] En vrai, les bords de la route ne se touchent jamais. Mais notre œil les voit se rapprocher.",
+   "image": "assets/images/art/cours-571.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "touchent",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "touchent",
+     "texte": "Ils ne se touchent jamais",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : au loin, c'est plus petit, souvent caché, plus pâle, et tout file vers le point de fuite. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/art/cours-571.webp",
+       "texte": "Plus petit",
+       "detail": "au loin",
+       "au": "petit"
+      },
+      {
+       "image": "assets/images/art/cours-571.webp",
+       "texte": "Caché",
+       "detail": "derrière",
+       "au": "caché"
+      },
+      {
+       "image": "assets/images/art/cours-571.webp",
+       "texte": "Plus pâle",
+       "detail": "au loin",
+       "au": "pâle"
+      },
+      {
+       "image": "assets/images/art/cours-571.webp",
+       "texte": "Point de fuite",
+       "detail": "sur l'horizon",
+       "au": "fuite"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

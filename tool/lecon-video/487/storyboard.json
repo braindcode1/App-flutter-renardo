@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 487",
-   "texte": "Le sable, le soleil, une carte postale… ¡Un abrazo desde la playa!",
+   "texte": "Bonjour ! Le sable, le soleil, une carte postale… ¡Un abrazo desde la playa! C'est parti !",
    "image": "assets/images/espagnol/cours-487.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "le",
-     "geste": "LeverLaMain"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,41 +30,29 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Querida Ana",
-   "texte": "Querida Ana, ¿qué tal? Estoy en la playa. Hace sol y nado en el mar.",
+   "chapitre": "Je commence",
+   "texte": "Querida Ana, ¿qué tal? Chère Ana, comment ça va ? On écrit querido pour un garçon, querida pour une fille.",
    "image": "assets/images/espagnol/cours-487.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "sol",
-     "geste": "MontrerEnHaut"
+     "au": "querido",
+     "geste": "TopLa"
     }
    ],
    "elements": [
     {
-     "type": "badge",
-     "au": "Querida",
-     "texte": "Querida Ana,",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
-    },
-    {
      "type": "puces",
-     "au": "playa",
-     "y": 0.8,
+     "au": "querido",
+     "y": 0.78,
      "liste": [
       [
-       "la playa",
-       "playa"
+       "Querido : garçon",
+       "querido"
       ],
       [
-       "hace sol",
-       "sol"
-      ],
-      [
-       "el mar",
-       "mar"
+       "Querida : fille",
+       "querida@2"
       ]
      ]
     }
@@ -72,24 +60,167 @@
   },
   {
    "clip": "scene-3",
-   "chapitre": "Un abrazo",
-   "texte": "Un abrazo. Et voilà une jolie carte en espagnol !",
+   "chapitre": "Où je suis",
+   "texte": "Estoy en la playa. Je suis à la plage.",
    "image": "assets/images/espagnol/cours-487.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "abrazo",
-     "geste": "Coeur"
+     "au": "plage",
+     "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
+     "au": "plage",
+     "texte": "Je suis à la plage",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Ce que je fais",
+   "texte": "Hace sol y nado en el mar. Il y a du soleil, et je nage dans la mer.",
+   "image": "assets/images/espagnol/cours-487.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sol",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "sol",
+     "y": 0.78,
+     "liste": [
+      [
+       "hace sol : il y a du soleil",
+       "sol"
+      ],
+      [
+       "nado : je nage",
+       "nado"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Mon avis",
+   "texte": "Como helados : je mange des glaces. ¡Es genial! C'est génial.",
+   "image": "assets/images/espagnol/cours-487.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "helados",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "helados",
+     "y": 0.78,
+     "liste": [
+      [
+       "como helados : je mange des glaces",
+       "helados"
+      ],
+      [
+       "¡es genial! : c'est génial",
+       "genial"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Je termine",
+   "texte": "Un abrazo. Je t'embrasse. Ou bien : hasta pronto, à bientôt. Et je signe !",
+   "image": "assets/images/espagnol/cours-487.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
      "au": "abrazo",
-     "texte": "Un abrazo",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2F9E6E"
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "abrazo",
+     "y": 0.78,
+     "liste": [
+      [
+       "un abrazo : je t'embrasse",
+       "abrazo"
+      ],
+      [
+       "hasta pronto : à bientôt",
+       "pronto"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : querido ou querida, estoy en la playa, ¡es genial!, un abrazo. Et voilà une jolie carte en espagnol ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/espagnol/cours-487.webp",
+       "texte": "Querido, querida",
+       "detail": "je commence",
+       "au": "querido"
+      },
+      {
+       "image": "assets/images/espagnol/cours-487.webp",
+       "texte": "Estoy en…",
+       "detail": "où je suis",
+       "au": "estoy"
+      },
+      {
+       "image": "assets/images/espagnol/cours-487.webp",
+       "texte": "¡Es genial!",
+       "detail": "mon avis",
+       "au": "genial"
+      },
+      {
+       "image": "assets/images/espagnol/cours-487.webp",
+       "texte": "Un abrazo",
+       "detail": "je termine",
+       "au": "abrazo"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

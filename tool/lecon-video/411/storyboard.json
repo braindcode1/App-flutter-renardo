@@ -10,12 +10,12 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 411",
-   "texte": "Le rideau s'ouvre, la lune se lève… À toi de dire ton poème !",
+   "texte": "Bonjour ! Le rideau s'ouvre, la lune se lève… À toi de dire ton poème ! C'est parti !",
    "image": "assets/images/francais/cours-411.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "s'ouvre",
+     "au": "parti",
      "geste": "LeverLesBras"
     }
    ],
@@ -36,15 +36,15 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "lune",
-     "geste": "MontrerEnHaut"
+     "au": "nuit",
+     "geste": "TopLa"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "nuit",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "nuit",
@@ -60,21 +60,21 @@
   },
   {
    "clip": "scene-3",
-   "chapitre": "Mon poème",
+   "chapitre": "La suite",
    "texte": "Le vent se tait sans bruit, et moi, je te souris.",
    "image": "assets/images/francais/cours-411.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "souris",
-     "geste": "Coeur"
+     "au": "bruit",
+     "geste": "Compter"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "bruit",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "bruit",
@@ -85,6 +85,152 @@
        "souris"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le vers et la rime",
+   "texte": "Chaque ligne s'appelle un vers. À la fin des vers, on entend le même son : nuit, lit, bruit, souris. Ce sont des rimes.",
+   "image": "assets/images/francais/cours-411.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "vers",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vers",
+     "texte": "Une ligne = un vers",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "rimes",
+     "texte": "Même son = une rime",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "1 · J'apprends",
+   "texte": "Pour l'apprendre, dis le premier vers trois fois. Ajoute le deuxième, puis le troisième, puis le dernier. Ferme les yeux et imagine la lune.",
+   "image": "assets/images/francais/cours-411.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trois",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "trois",
+     "y": 0.78,
+     "liste": [
+      [
+       "1er vers : 3 fois",
+       "trois"
+      ],
+      [
+       "puis le 2e",
+       "deuxième"
+      ],
+      [
+       "jusqu'au dernier",
+       "dernier"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Je le dis",
+   "texte": "Pour bien le dire, tiens-toi droit, regarde les gens, parle assez fort et pas trop vite. Fais une petite pause à la fin de chaque vers.",
+   "image": "assets/images/francais/cours-411.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "droit",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "droit",
+     "y": 0.78,
+     "liste": [
+      [
+       "droit",
+       "droit"
+      ],
+      [
+       "assez fort",
+       "fort"
+      ],
+      [
+       "pas trop vite",
+       "vite"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : j'apprends vers par vers, j'imagine, et je dis mon poème sans me presser. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-411.webp",
+       "texte": "J'apprends",
+       "detail": "vers par vers",
+       "au": "j'apprends"
+      },
+      {
+       "image": "assets/images/francais/cours-411.webp",
+       "texte": "J'imagine",
+       "detail": "la lune, le lit",
+       "au": "j'imagine"
+      },
+      {
+       "image": "assets/images/francais/cours-411.webp",
+       "texte": "Je dis",
+       "detail": "droit, assez fort",
+       "au": "dis"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

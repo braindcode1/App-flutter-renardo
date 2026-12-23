@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 591",
-   "texte": "Quatre mains, un seul puzzle : à plusieurs, on voit plus de pièces !",
+   "texte": "Bonjour ! Quatre mains, un seul puzzle : à plusieurs, on voit plus de pièces ! C'est parti !",
    "image": "assets/images/apprendre/cours-591.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "un",
-     "geste": "TopLa"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,13 +30,43 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Chacun son rôle",
-   "texte": "Dans un groupe, chacun a un rôle : écrire, surveiller le temps, donner la parole.",
+   "chapitre": "La consigne",
+   "texte": "Commencez par relire la consigne ensemble : que faut-il rendre, et pour quand ?",
    "image": "assets/images/apprendre/cours-591.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "rôle",
+     "au": "rendre",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "rendre",
+     "y": 0.78,
+     "liste": [
+      [
+       "quoi ?",
+       "rendre"
+      ],
+      [
+       "pour quand ?",
+       "quand"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Chacun son rôle",
+   "texte": "Dans un groupe, chacun a un rôle : écrire, surveiller le temps, donner la parole. Un porte-parole présente le travail. Et la fois suivante, on change de rôle !",
+   "image": "assets/images/apprendre/cours-591.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "écrire",
      "geste": "Compter"
     }
    ],
@@ -44,7 +74,7 @@
     {
      "type": "puces",
      "au": "écrire",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "écrire",
@@ -63,15 +93,61 @@
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "Ensemble",
-   "texte": "On s'écoute, et on réussit ensemble.",
+   "clip": "scene-4",
+   "chapitre": "Des petites tâches",
+   "texte": "Partagez aussi le travail en petites tâches, avec un prénom à côté de chacune.",
    "image": "assets/images/apprendre/cours-591.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "ensemble",
-     "geste": "Hourra"
+     "au": "prénom",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "prénom",
+     "texte": "1 tâche, 1 prénom",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Pas d'accord ?",
+   "texte": "[curious] Pas d'accord ? Dites : je comprends ton idée, mais je propose autre chose. Vous pouvez mélanger deux idées, ou voter.",
+   "image": "assets/images/apprendre/cours-591.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "comprends",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "comprends",
+     "texte": "Je comprends ton idée, mais…",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Ensemble",
+   "texte": "On s'écoute, et on réussit ensemble. À la fin, chacun doit pouvoir expliquer le travail entier, pas seulement sa partie.",
+   "image": "assets/images/apprendre/cours-591.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "s'écoute",
+     "geste": "PouceLeve"
     }
    ],
    "elements": [
@@ -79,9 +155,56 @@
      "type": "badge",
      "au": "s'écoute",
      "texte": "On s'écoute",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2F9E6E"
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : on relit la consigne, on partage les rôles, et on s'écoute. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/apprendre/cours-591.webp",
+       "texte": "La consigne",
+       "detail": "relue ensemble",
+       "au": "consigne"
+      },
+      {
+       "image": "assets/images/apprendre/cours-591.webp",
+       "texte": "Des rôles",
+       "detail": "pour chacun",
+       "au": "rôles"
+      },
+      {
+       "image": "assets/images/apprendre/cours-591.webp",
+       "texte": "On s'écoute",
+       "detail": "sans se couper",
+       "au": "s'écoute"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

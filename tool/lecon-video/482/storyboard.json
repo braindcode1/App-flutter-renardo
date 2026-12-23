@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 482",
-   "texte": "Une enveloppe, un timbre, et mon ami de papier me lit à l'autre bout du monde !",
+   "texte": "Bonjour ! Une enveloppe, un timbre, et mon ami de papier me lit à l'autre bout du monde ! C'est parti !",
    "image": "assets/images/anglais/cours-482.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "un",
-     "geste": "Lire"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,45 +30,91 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Dear Emma",
-   "texte": "Dear Emma, my name is Sacha and I'm eleven. I love drawing.",
+   "chapitre": "Mon correspondant",
+   "texte": "Un correspondant se dit a pen pal : un ami de stylo.",
    "image": "assets/images/anglais/cours-482.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "love",
-     "geste": "Coeur"
+     "au": "pen",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pen",
+     "texte": "pen pal = correspondant",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je me présente",
+   "texte": "Dear Emma, my name is Sacha and I'm eleven. Chère Emma, je m'appelle Sacha et j'ai onze ans.",
+   "image": "assets/images/anglais/cours-482.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Dear",
+     "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
      "au": "Dear",
-     "texte": "Dear Emma,",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
+     "texte": "Dear Emma, = chère Emma",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
     },
     {
      "type": "badge",
      "au": "eleven",
-     "texte": "I'm eleven = j'ai onze ans",
-     "x": 0.04,
-     "y": 0.2,
+     "texte": "I'm eleven = j'ai 11 ans",
+     "x": 0.05,
+     "y": 0.21,
      "couleur": "#2F9E6E"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "Write back soon!",
-   "texte": "Do you have any pets? Write back soon!",
+   "clip": "scene-4",
+   "chapitre": "J'aime",
+   "texte": "I love drawing. J'adore dessiner.",
    "image": "assets/images/anglais/cours-482.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "soon",
-     "geste": "LeverLaMain"
+     "au": "love",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "love",
+     "texte": "I love = j'adore",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Je pose des questions",
+   "texte": "Do you have any pets? As-tu des animaux ? Sans question, ton ami ne sait pas quoi répondre !",
+   "image": "assets/images/anglais/cours-482.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pets",
+     "geste": "MontrerEnHaut"
     }
    ],
    "elements": [
@@ -76,17 +122,102 @@
      "type": "badge",
      "au": "pets",
      "texte": "pets = des animaux",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2F9E6E"
-    },
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Je conclus",
+   "texte": "Write back soon! Réponds-moi vite ! Puis on signe, avec best wishes : amitiés.",
+   "image": "assets/images/anglais/cours-482.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "soon",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
     {
      "type": "badge",
-     "au": "Write",
-     "texte": "Write back soon!",
-     "x": 0.04,
-     "y": 0.2,
-     "couleur": "#E8731A"
+     "au": "soon",
+     "texte": "Réponds-moi vite !",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Mes précautions",
+   "texte": "Écris à un correspondant choisi avec tes professeurs ou tes parents. Et ne donne pas de renseignement privé sans leur accord.",
+   "image": "assets/images/anglais/cours-482.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parents",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "parents",
+     "texte": "Avec un adulte",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : je salue, je me présente, je pose des questions, et je conclus. Et le mot I prend toujours une majuscule ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/anglais/cours-482.webp",
+       "texte": "Dear…",
+       "detail": "je salue",
+       "au": "salue"
+      },
+      {
+       "image": "assets/images/anglais/cours-482.webp",
+       "texte": "Do you…?",
+       "detail": "je questionne",
+       "au": "questions"
+      },
+      {
+       "image": "assets/images/anglais/cours-482.webp",
+       "texte": "Write back!",
+       "detail": "je conclus",
+       "au": "conclus"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

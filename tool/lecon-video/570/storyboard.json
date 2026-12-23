@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 570",
-   "texte": "Trois cases, un crayon, et voilà : mon histoire tient dans ma poche !",
+   "texte": "Bonjour ! Trois cases, un crayon, et voilà : mon histoire tient dans ma poche ! C'est parti !",
    "image": "assets/images/art/cours-570.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "un",
-     "geste": "Compter"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,21 +30,44 @@
   },
   {
    "clip": "scene-2",
+   "chapitre": "La case",
+   "texte": "Dans une bande dessinée, chaque image est une case. On la lit de gauche à droite, puis de haut en bas.",
+   "image": "assets/images/art/cours-570.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "case",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "case",
+     "texte": "Chaque image est une case",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
    "chapitre": "Trois cases",
-   "texte": "Une case pour avant, une pour pendant, une pour après.",
+   "texte": "Une case pour avant, une pour pendant, une pour après. Un chat regarde une pelote. Il saute ! Et le voilà tout emmêlé.",
    "image": "assets/images/art/cours-570.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
      "au": "avant",
-     "geste": "Compter"
+     "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "avant",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "1. avant",
@@ -63,25 +86,132 @@
    ]
   },
   {
-   "clip": "scene-3",
+   "clip": "scene-4",
    "chapitre": "Entre les images",
-   "texte": "Entre les images, c'est toi, lecteur, qui imagines la suite.",
+   "texte": "Entre les images, c'est toi, lecteur, qui imagines la suite. Ce moment qui manque s'appelle une ellipse.",
    "image": "assets/images/art/cours-570.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "suite",
+     "au": "ellipse",
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "imagines",
-     "texte": "Tu imagines la suite",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2F9E6E"
+     "au": "ellipse",
+     "texte": "Une ellipse",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le même personnage",
+   "texte": "Pour qu'on comprenne, garde le même personnage : même forme, mêmes couleurs.",
+   "image": "assets/images/art/cours-570.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "forme",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "forme",
+     "y": 0.78,
+     "liste": [
+      [
+       "même forme",
+       "forme"
+      ],
+      [
+       "mêmes couleurs",
+       "couleurs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La taille du plan",
+   "texte": "[curious] Un plan large montre le lieu. Un gros plan montre une émotion. Et tu peux ajouter une bulle, ou un grand plouf !",
+   "image": "assets/images/art/cours-570.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lieu",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "lieu",
+     "y": 0.78,
+     "liste": [
+      [
+       "plan large : le lieu",
+       "lieu"
+      ],
+      [
+       "gros plan : l'émotion",
+       "émotion"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : trois cases, un personnage qui reste le même, et des plans qui changent. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/art/cours-570.webp",
+       "texte": "3 cases",
+       "detail": "avant, pendant, après",
+       "au": "cases"
+      },
+      {
+       "image": "assets/images/art/cours-570.webp",
+       "texte": "Un personnage",
+       "detail": "toujours le même",
+       "au": "personnage"
+      },
+      {
+       "image": "assets/images/art/cours-570.webp",
+       "texte": "Des plans",
+       "detail": "large ou gros",
+       "au": "plans"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

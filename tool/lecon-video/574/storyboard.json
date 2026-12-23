@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 574",
-   "texte": "Un arbre bleu ? Pourquoi pas ! L'artiste a le droit de choisir.",
+   "texte": "Bonjour ! Un arbre bleu ? Pourquoi pas ! L'artiste a le droit de choisir. C'est parti !",
    "image": "assets/images/art/cours-574.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "bleu",
-     "geste": "Surpris"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,51 +30,124 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Deux artistes",
-   "texte": "Dürer peint un lièvre presque vrai. Franz Marc peint des chevaux bleus.",
+   "chapitre": "Ressembler",
+   "texte": "Dürer peint un lièvre presque vrai. C'est en 1502. Il y a tant de détails qu'on croit voir chaque poil !",
    "image": "lecon-574-tableaux",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "bleus",
-     "geste": "Surpris"
+     "au": "Dürer",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Dürer",
+     "texte": "Dürer, 1502",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Inventer",
+   "texte": "Franz Marc peint des chevaux bleus. C'est en 1911. Il sait bien que les chevaux ne sont pas bleus : la couleur exprime une émotion.",
+   "image": "lecon-574-tableaux",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Marc",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Marc",
+     "texte": "Franz Marc, 1911",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les deux à la fois",
+   "texte": "[curious] Arcimboldo, lui, compose des visages avec des fruits et des légumes. Chaque fruit est ressemblant, mais l'ensemble est imaginaire !",
+   "image": "assets/images/art/cours-574.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Arcimboldo",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Arcimboldo",
+     "texte": "Arcimboldo",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "S'éloigner du réel",
+   "texte": "Pour s'éloigner du réel, on peut changer la couleur, la taille, la matière, ou mélanger deux choses.",
+   "image": "assets/images/art/cours-574.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "couleur",
+     "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
      "type": "puces",
-     "au": "Dürer",
-     "y": 0.8,
+     "au": "couleur",
+     "y": 0.78,
      "liste": [
       [
-       "Dürer : un lièvre",
-       "Dürer"
+       "la couleur",
+       "couleur"
       ],
       [
-       "Franz Marc : chevaux bleus",
-       "Marc"
+       "la taille",
+       "taille"
+      ],
+      [
+       "la matière",
+       "matière"
       ]
      ]
     }
    ]
   },
   {
-   "clip": "scene-3",
+   "clip": "scene-6",
    "chapitre": "L'artiste choisit",
    "texte": "Ressembler ou inventer : c'est l'artiste qui choisit.",
-   "image": "lecon-574-tableaux",
+   "image": "assets/images/art/cours-574.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "choisit",
-     "geste": "PouceLeve"
+     "au": "Ressembler",
+     "geste": "TopLa"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "Ressembler",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "ressembler",
@@ -85,6 +158,53 @@
        "inventer"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Dürer ressemble, Marc invente, Arcimboldo mélange. Et moi, je change ce que je veux ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-574-tableaux",
+       "texte": "Dürer, Marc",
+       "detail": "vrai ou inventé",
+       "au": "Dürer"
+      },
+      {
+       "image": "assets/images/art/cours-574.webp",
+       "texte": "Arcimboldo",
+       "detail": "les deux",
+       "au": "Arcimboldo"
+      },
+      {
+       "image": "assets/images/art/cours-574.webp",
+       "texte": "Je change",
+       "detail": "couleur, taille",
+       "au": "change"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

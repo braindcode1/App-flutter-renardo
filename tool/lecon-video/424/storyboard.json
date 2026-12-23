@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 424",
-   "texte": "Une cape ? Pas besoin ! Ce sont ses choix qui font le héros.",
+   "texte": "Bonjour ! Une cape ? Pas besoin ! Ce sont ses choix qui font le héros. C'est parti !",
    "image": "assets/images/francais/cours-424.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "Pas",
-     "geste": "Surpris"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,21 +30,82 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Il fait des choix",
-   "texte": "Un héros peut avoir peur, mais il fait des choix.",
+   "chapitre": "Le héros",
+   "texte": "Le héros ou l'héroïne, c'est le personnage principal d'un récit. On suit ses aventures du début à la fin.",
    "image": "assets/images/francais/cours-424.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "choix",
-     "geste": "Coeur"
+     "au": "principal",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "principal",
+     "texte": "Le personnage principal",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ses qualités",
+   "texte": "Il a des qualités : il peut être courageux, rusé, généreux ou patient.",
+   "image": "assets/images/francais/cours-424.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "courageux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "courageux",
+     "y": 0.78,
+     "liste": [
+      [
+       "courageux",
+       "courageux"
+      ],
+      [
+       "rusé",
+       "rusé"
+      ],
+      [
+       "généreux",
+       "généreux"
+      ],
+      [
+       "patient",
+       "patient"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Il fait des choix",
+   "texte": "Un héros peut avoir peur, mais il fait des choix. Il peut douter ou se tromper : c'est ce qui nous le rend proche !",
+   "image": "assets/images/francais/cours-424.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "peur",
+     "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "peur",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "il a peur",
@@ -59,15 +120,49 @@
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "Je cherche des preuves",
-   "texte": "Je cherche dans le texte ce qui le prouve.",
+   "clip": "scene-5",
+   "chapitre": "Son portrait",
+   "texte": "Pour faire son portrait, regarde ce qu'il fait, ce qu'il dit, et ce que les autres pensent de lui.",
+   "image": "assets/images/francais/cours-424.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fait",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "fait",
+     "y": 0.78,
+     "liste": [
+      [
+       "ce qu'il fait",
+       "fait"
+      ],
+      [
+       "ce qu'il dit",
+       "dit"
+      ],
+      [
+       "l'avis des autres",
+       "autres"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "La preuve",
+   "texte": "Je cherche dans le texte ce qui le prouve. Elle est courageuse, car elle retourne chercher son ami dans la tempête.",
    "image": "assets/images/francais/cours-424.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
      "au": "prouve",
-     "geste": "Lire"
+     "geste": "MontrerEnHaut"
     }
    ],
    "elements": [
@@ -75,9 +170,56 @@
      "type": "badge",
      "au": "prouve",
      "texte": "Une preuve dans le texte",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2F9E6E"
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : un héros a des qualités et des faiblesses. Il fait des choix, et je cherche la preuve dans le texte. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-424.webp",
+       "texte": "Des qualités",
+       "detail": "et des faiblesses",
+       "au": "qualités"
+      },
+      {
+       "image": "assets/images/francais/cours-424.webp",
+       "texte": "Des choix",
+       "detail": "difficiles",
+       "au": "choix"
+      },
+      {
+       "image": "assets/images/francais/cours-424.webp",
+       "texte": "Une preuve",
+       "detail": "dans le texte",
+       "au": "preuve"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

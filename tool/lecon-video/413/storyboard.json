@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 413",
-   "texte": "Un ballon rouge, trois ballons rouges : le s aime voyager en famille !",
+   "texte": "Bonjour ! Un ballon rouge, trois ballons rouges : le s aime voyager en famille ! C'est parti !",
    "image": "assets/images/francais/cours-413.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "rouge",
-     "geste": "Compter"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,52 +30,51 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Un ou plusieurs ?",
-   "texte": "Un ballon rouge, trois ballons rouges.",
+   "chapitre": "Un ou plusieurs ?",
+   "texte": "Un ballon rouge, trois ballons rouges. Quand il y a plusieurs choses, le nom se met au pluriel.",
    "image": "assets/images/francais/cours-413.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "trois",
-     "geste": "Compter"
+     "au": "un",
+     "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
-     "type": "badge",
-     "au": "Un",
-     "texte": "un ballon rouge",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
-    },
-    {
-     "type": "badge",
-     "au": "trois",
-     "texte": "trois ballons rouges",
-     "x": 0.04,
-     "y": 0.2,
-     "couleur": "#2F9E6E"
+     "type": "puces",
+     "au": "un",
+     "y": 0.78,
+     "liste": [
+      [
+       "un ballon rouge",
+       "un"
+      ],
+      [
+       "trois ballons rouges",
+       "trois"
+      ]
+     ]
     }
    ]
   },
   {
    "clip": "scene-3",
    "chapitre": "Le s du pluriel",
-   "texte": "Le nom et l'adjectif prennent tous les deux un s, même si on ne l'entend pas.",
+   "texte": "Le nom et l'adjectif prennent tous les deux un s, même si on ne l'entend pas. Alors, il faut y penser !",
    "image": "assets/images/francais/cours-413.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "l'entend",
-     "geste": "Chut"
+     "au": "nom",
+     "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "nom",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "nom + s",
@@ -86,6 +85,144 @@
        "l'adjectif"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les mots qui aident",
+   "texte": "[curious] Regarde le petit mot devant. Les, des, mes, deux ou plusieurs annoncent le pluriel.",
+   "image": "assets/images/francais/cours-413.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "les",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "les",
+     "y": 0.78,
+     "liste": [
+      [
+       "les",
+       "les"
+      ],
+      [
+       "des",
+       "des"
+      ],
+      [
+       "mes",
+       "mes"
+      ],
+      [
+       "plusieurs",
+       "plusieurs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Il ne change pas",
+   "texte": "Si un mot finit déjà par s, x ou z, il ne change pas : une souris, des souris. Un nez, des nez.",
+   "image": "assets/images/francais/cours-413.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "souris",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "souris",
+     "y": 0.78,
+     "liste": [
+      [
+       "une souris, des souris",
+       "souris"
+      ],
+      [
+       "un nez, des nez",
+       "nez"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les mots en -eau",
+   "texte": "Et les noms en eau prennent un x : un bateau, des bateaux.",
+   "image": "assets/images/francais/cours-413.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bateau",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bateau",
+     "texte": "un bateau, des bateaux",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : le plus souvent, j'ajoute un s. Les mots en s, x ou z ne changent pas. Et les bateaux prennent un x. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-413.webp",
+       "texte": "Un s",
+       "detail": "nom et adjectif",
+       "au": "s"
+      },
+      {
+       "image": "assets/images/francais/cours-413.webp",
+       "texte": "s, x, z",
+       "detail": "ne changent pas",
+       "au": "changent"
+      },
+      {
+       "image": "assets/images/francais/cours-413.webp",
+       "texte": "-eau",
+       "detail": "prend un x",
+       "au": "bateaux"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

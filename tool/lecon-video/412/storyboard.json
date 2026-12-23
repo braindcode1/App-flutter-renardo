@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 412",
-   "texte": "Devant m, b et p, le n s'en va et le m prend sa place !",
+   "texte": "Bonjour ! Devant m, b et p, le n s'en va et le m prend sa place ! C'est parti !",
    "image": "assets/images/francais/cours-412.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "b",
-     "geste": "PresenterEcran"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,52 +30,78 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "La règle",
-   "texte": "Devant les lettres m, b et p, j'écris un m à la place du n.",
+   "chapitre": "Le plus souvent, un n",
+   "texte": "Les sons an, en, in et on s'écrivent le plus souvent avec un n : manteau, pinceau, montagne.",
    "image": "assets/images/francais/cours-412.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "place",
-     "geste": "Idee"
+     "au": "manteau",
+     "geste": "Compter"
     }
    ],
    "elements": [
     {
-     "type": "badge",
-     "au": "m",
-     "texte": "m devant m, b, p",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
+     "type": "puces",
+     "au": "manteau",
+     "y": 0.78,
+     "liste": [
+      [
+       "manteau",
+       "manteau"
+      ],
+      [
+       "pinceau",
+       "pinceau"
+      ],
+      [
+       "montagne",
+       "montagne"
+      ]
+     ]
     }
    ]
   },
   {
    "clip": "scene-3",
-   "chapitre": "Les exemples",
-   "texte": "Tambour, lampe, timbre, pompier. Mais bonbon garde son n !",
+   "chapitre": "La règle",
+   "texte": "Devant les lettres m, b et p, j'écris un m à la place du n. Le son ne change pas, c'est seulement l'écriture qui change.",
    "image": "assets/images/francais/cours-412.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "bonbon",
-     "geste": "Surpris"
+     "au": "place",
+     "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "bonbon",
-     "texte": "Exception : bonbon",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2F9E6E"
-    },
+     "au": "place",
+     "texte": "Devant m, b, p : un m",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Les exemples",
+   "texte": "Tambour, lampe, timbre, pompier.",
+   "image": "assets/images/francais/cours-412.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tambour",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
     {
      "type": "puces",
      "au": "tambour",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "tambour",
@@ -94,6 +120,99 @@
        "lampe"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Mon réflexe",
+   "texte": "[curious] Avant d'écrire, regarde la lettre qui suit. Est-ce un m, un b ou un p ? Alors, j'écris m !",
+   "image": "assets/images/francais/cours-412.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "suit",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "suit",
+     "texte": "Quelle lettre suit ?",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "L'exception",
+   "texte": "Il y a quelques exceptions. Voici la plus gourmande. Mais bonbon garde son n !",
+   "image": "assets/images/francais/cours-412.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bonbon",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bonbon",
+     "texte": "bonbon garde son n",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : j'écris m devant m, b et p. Je regarde toujours la lettre qui suit. Et je me méfie de bonbon ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-412.webp",
+       "texte": "tambour, lampe",
+       "detail": "m devant m, b, p",
+       "au": "devant"
+      },
+      {
+       "image": "assets/images/francais/cours-412.webp",
+       "texte": "Je regarde",
+       "detail": "la lettre d'après",
+       "au": "regarde"
+      },
+      {
+       "image": "assets/images/francais/cours-412.webp",
+       "texte": "bonbon",
+       "detail": "garde son n",
+       "au": "bonbon"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

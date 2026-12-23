@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 488",
-   "texte": "Matemáticas, ciencias, música… Et toi, quelle est ta matière préférée ?",
+   "texte": "Bonjour ! Matemáticas, ciencias, música… Et toi, quelle est ta matière préférée ? C'est parti !",
    "image": "assets/images/espagnol/cours-488.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "música",
-     "geste": "Lire"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,62 +30,182 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Mi colegio",
-   "texte": "En mi colegio hay un patio grande. Mi asignatura favorita es la música, porque es divertida.",
+   "chapitre": "Mon collège",
+   "texte": "En mi colegio hay un patio grande. Dans mon collège, il y a une grande cour. Hay veut dire il y a.",
    "image": "assets/images/espagnol/cours-488.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "favorita",
-     "geste": "Coeur"
-    }
-   ],
-   "elements": [
-    {
-     "type": "badge",
-     "au": "patio",
-     "texte": "un patio grande",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
-    },
-    {
-     "type": "puces",
-     "au": "música",
-     "y": 0.8,
-     "liste": [
-      [
-       "la música",
-       "música"
-      ],
-      [
-       "es divertida",
-       "divertida"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "clip": "scene-3",
-   "chapitre": "¿Y tú?",
-   "texte": "Et toi, laquelle préfères-tu ?",
-   "image": "assets/images/espagnol/cours-488.webp",
-   "presenter": "PresenterADroite",
-   "gestes": [
-    {
-     "au": "préfères-tu",
+     "au": "hay",
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "toi",
-     "texte": "¿Y tú?",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2F9E6E"
+     "au": "hay",
+     "texte": "hay = il y a",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les matières",
+   "texte": "Une matière se dit una asignatura. Voici la lengua, la langue. El inglés, l'anglais. La historia, l'histoire.",
+   "image": "assets/images/espagnol/cours-488.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lengua",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "lengua",
+     "y": 0.78,
+     "liste": [
+      [
+       "la lengua",
+       "lengua"
+      ],
+      [
+       "el inglés",
+       "inglés"
+      ],
+      [
+       "la historia",
+       "historia"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Ma préférée",
+   "texte": "Mi asignatura favorita es la música, porque es divertida. Ma matière préférée est la musique, parce qu'elle est amusante.",
+   "image": "assets/images/espagnol/cours-488.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "favorita",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "favorita",
+     "texte": "favorita = préférée",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "porque",
+     "texte": "porque = parce que",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les jours",
+   "texte": "Pour le jour : el lunes tengo inglés. Le lundi, j'ai anglais.",
+   "image": "assets/images/espagnol/cours-488.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lunes",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lunes",
+     "texte": "el lunes = le lundi",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "J'aime",
+   "texte": "[curious] Avec plusieurs choses, on dit me gustan : me gustan las ciencias. J'aime les sciences.",
+   "image": "assets/images/espagnol/cours-488.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gustan",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gustan",
+     "texte": "Me gustan las ciencias",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : hay, il y a. El lunes, le lundi. Mi asignatura favorita, ma matière préférée. Et toi, laquelle préfères-tu ? Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/espagnol/cours-488.webp",
+       "texte": "Hay",
+       "detail": "il y a",
+       "au": "hay"
+      },
+      {
+       "image": "assets/images/espagnol/cours-488.webp",
+       "texte": "El lunes",
+       "detail": "le lundi",
+       "au": "lunes"
+      },
+      {
+       "image": "assets/images/espagnol/cours-488.webp",
+       "texte": "Mi favorita",
+       "detail": "ma préférée",
+       "au": "favorita"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

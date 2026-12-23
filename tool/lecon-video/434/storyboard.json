@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 434",
-   "texte": "Un grand texte entre dans l'entonnoir… il en sort trois phrases !",
+   "texte": "Bonjour ! Un grand texte entre dans l'entonnoir… il en sort trois phrases ! C'est parti !",
    "image": "assets/images/francais/cours-434.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "texte",
-     "geste": "PresenterEcran"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,13 +30,47 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "L'essentiel",
-   "texte": "Pour résumer, je garde l'essentiel et j'enlève les détails.",
+   "chapitre": "Je lis et je questionne",
+   "texte": "Commence par lire le texte deux fois. Demande-toi : qui ? Que veut-il ? Quel est le problème ? Comment cela finit-il ?",
    "image": "assets/images/francais/cours-434.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "j'enlève",
+     "au": "qui",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "qui",
+     "y": 0.78,
+     "liste": [
+      [
+       "qui ?",
+       "qui"
+      ],
+      [
+       "quel problème ?",
+       "problème"
+      ],
+      [
+       "quelle fin ?",
+       "finit-il"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je trie",
+   "texte": "Pour résumer, je garde l'essentiel et j'enlève les détails. J'enlève aussi les descriptions, les exemples et les dialogues.",
+   "image": "assets/images/francais/cours-434.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "l'essentiel",
      "geste": "TopLa"
     }
    ],
@@ -44,7 +78,7 @@
     {
      "type": "puces",
      "au": "l'essentiel",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "je garde l'essentiel",
@@ -59,32 +93,140 @@
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "Avec mes mots",
-   "texte": "J'écris avec mes propres mots, sans donner mon avis.",
+   "clip": "scene-4",
+   "chapitre": "J'écris",
+   "texte": "J'écris avec mes propres mots, sans donner mon avis. J'ai adoré n'a pas sa place dans un résumé !",
    "image": "assets/images/francais/cours-434.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "avis",
-     "geste": "Chut"
+     "au": "mots",
+     "geste": "Compter"
     }
    ],
    "elements": [
     {
      "type": "puces",
-     "au": "propres",
-     "y": 0.8,
+     "au": "mots",
+     "y": 0.78,
      "liste": [
       [
        "mes propres mots",
-       "propres"
+       "mots"
       ],
       [
        "sans mon avis",
        "avis"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Je relie",
+   "texte": "Garde l'ordre du texte et relie tes phrases : d'abord, mais, alors, finalement.",
+   "image": "assets/images/francais/cours-434.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "d'abord",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "d'abord",
+     "y": 0.78,
+     "liste": [
+      [
+       "d'abord",
+       "d'abord"
+      ],
+      [
+       "mais",
+       "mais"
+      ],
+      [
+       "alors",
+       "alors"
+      ],
+      [
+       "finalement",
+       "finalement"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Je vérifie",
+   "texte": "[curious] Pour vérifier, demande-toi : quelqu'un qui n'a pas lu le texte comprendrait-il ?",
+   "image": "assets/images/francais/cours-434.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "comprendrait",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "comprendrait",
+     "texte": "On comprend tout ?",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : je lis deux fois, je trie, j'écris avec mes mots, et je vérifie. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-434.webp",
+       "texte": "Je lis",
+       "detail": "deux fois",
+       "au": "lis"
+      },
+      {
+       "image": "assets/images/francais/cours-434.webp",
+       "texte": "Je trie",
+       "detail": "l'essentiel",
+       "au": "trie"
+      },
+      {
+       "image": "assets/images/francais/cours-434.webp",
+       "texte": "J'écris",
+       "detail": "avec mes mots",
+       "au": "j'écris"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

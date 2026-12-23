@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 422",
-   "texte": "Avoir ou être ? Choisis la bonne clé pour ouvrir le passé composé !",
+   "texte": "Bonjour ! Avoir ou être ? Choisis la bonne clé pour ouvrir le passé composé ! C'est parti !",
    "image": "assets/images/francais/cours-422.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "être",
-     "geste": "Reflechir"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,21 +30,21 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "La recette",
+   "chapitre": "Deux morceaux",
    "texte": "Au passé composé, j'utilise avoir ou être, puis le participe passé.",
    "image": "assets/images/francais/cours-422.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "participe",
-     "geste": "Idee"
+     "au": "avoir",
+     "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "avoir",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "avoir ou être",
@@ -66,15 +66,15 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "partie",
-     "geste": "PouceLeve"
+     "au": "chanté",
+     "geste": "TopLa"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "chanté",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "j'ai chanté",
@@ -93,6 +93,141 @@
        "partie"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Avoir ou être ?",
+   "texte": "La plupart des verbes prennent avoir. Quelques verbes prennent être, comme aller, venir, naître ou rester. Les verbes avec se aussi : elle s'est lavée.",
+   "image": "assets/images/francais/cours-422.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "avoir",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "avoir",
+     "texte": "Souvent avoir",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "être",
+     "texte": "Parfois être",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le participe passé",
+   "texte": "[curious] Et le participe ? Jouer donne joué. Finir donne fini. D'autres sont à apprendre : faire, fait. Voir, vu.",
+   "image": "assets/images/francais/cours-422.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "joué",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "joué",
+     "y": 0.78,
+     "liste": [
+      [
+       "jouer, joué",
+       "joué"
+      ],
+      [
+       "finir, fini",
+       "fini"
+      ],
+      [
+       "voir, vu",
+       "vu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "L'accord",
+   "texte": "Avec être, le participe s'accorde avec le sujet. Dans elle est tombée, j'ajoute un e à la fin.",
+   "image": "assets/images/francais/cours-422.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tombée",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tombée",
+     "texte": "elle est tombée",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : je choisis avoir ou être, puis le participe passé. Et avec être, il s'accorde ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-422.webp",
+       "texte": "Avoir",
+       "detail": "j'ai chanté",
+       "au": "avoir"
+      },
+      {
+       "image": "assets/images/francais/cours-422.webp",
+       "texte": "Être",
+       "detail": "je suis tombé",
+       "au": "être"
+      },
+      {
+       "image": "assets/images/francais/cours-422.webp",
+       "texte": "L'accord",
+       "detail": "avec être",
+       "au": "s'accorde"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

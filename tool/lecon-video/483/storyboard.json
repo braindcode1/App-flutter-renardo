@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 483",
-   "texte": "Perdona, ¿dónde está la plaza? Je me suis trompé de rue !",
+   "texte": "Bonjour ! Perdona, ¿dónde está la plaza? Je me suis trompé de rue ! C'est parti !",
    "image": "assets/images/espagnol/cours-483.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "está",
-     "geste": "Surpris"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,13 +30,13 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "¿Dónde está?",
-   "texte": "¿Dónde está la plaza? Sigue todo recto y gira a la derecha.",
+   "chapitre": "Où est la place ?",
+   "texte": "¿Dónde está la plaza? Où est la place ? Pour un adulte que je ne connais pas, je dis perdone.",
    "image": "assets/images/espagnol/cours-483.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "Sigue",
+     "au": "Dónde",
      "geste": "PresenterEcran"
     }
    ],
@@ -44,15 +44,30 @@
     {
      "type": "badge",
      "au": "Dónde",
-     "texte": "¿Dónde está la plaza?",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
-    },
+     "texte": "¿Dónde está? = où est ?",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "On me répond",
+   "texte": "Sigue todo recto y gira a la derecha. Continue tout droit et tourne à droite.",
+   "image": "assets/images/espagnol/cours-483.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "todo",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
     {
      "type": "puces",
      "au": "todo",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "todo recto",
@@ -67,32 +82,136 @@
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "En français",
-   "texte": "Où est la place ? Continue tout droit et tourne à droite.",
+   "clip": "scene-4",
+   "chapitre": "À gauche",
+   "texte": "[curious] Et pour tourner à gauche ? Gira a la izquierda.",
    "image": "assets/images/espagnol/cours-483.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "droite",
-     "geste": "PouceLeve"
+     "au": "izquierda",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "izquierda",
+     "texte": "a la izquierda = à gauche",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Près ou loin ?",
+   "texte": "Está cerca, c'est près. Está lejos, c'est loin. Al lado del parque, à côté du parc.",
+   "image": "assets/images/espagnol/cours-483.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cerca",
+     "geste": "Compter"
     }
    ],
    "elements": [
     {
      "type": "puces",
-     "au": "droit",
-     "y": 0.8,
+     "au": "cerca",
+     "y": 0.78,
      "liste": [
       [
-       "tout droit",
-       "droit"
+       "está cerca = c'est près",
+       "cerca"
       ],
       [
-       "à droite",
-       "droite"
+       "está lejos = c'est loin",
+       "lejos"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Des lieux utiles",
+   "texte": "Des lieux utiles : la calle, la rue. La estación, la gare. El museo, le musée.",
+   "image": "assets/images/espagnol/cours-483.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "calle",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "calle",
+     "y": 0.78,
+     "liste": [
+      [
+       "la calle = la rue",
+       "calle"
+      ],
+      [
+       "la estación = la gare",
+       "estación"
+      ],
+      [
+       "el museo = le musée",
+       "museo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : dónde está, pour demander. Todo recto, derecha, izquierda, pour le chemin. Et à la fin : ¡gracias! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/espagnol/cours-483.webp",
+       "texte": "¿Dónde está?",
+       "detail": "où est ?",
+       "au": "Dónde"
+      },
+      {
+       "image": "assets/images/espagnol/cours-483.webp",
+       "texte": "Todo recto",
+       "detail": "tout droit",
+       "au": "recto"
+      },
+      {
+       "image": "assets/images/espagnol/cours-483.webp",
+       "texte": "Izquierda",
+       "detail": "à gauche",
+       "au": "izquierda"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

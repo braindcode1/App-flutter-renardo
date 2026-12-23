@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 437",
-   "texte": "Je ne suis pas d'accord… et je peux dire pourquoi, calmement !",
+   "texte": "Bonjour ! Je ne suis pas d'accord… et je peux dire pourquoi, calmement ! C'est parti !",
    "image": "assets/images/francais/cours-437.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "suis",
-     "geste": "LeverLaMain"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,14 +30,14 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Mes raisons",
-   "texte": "Je pense que… D'abord, voici ma première raison. Ensuite, la deuxième, avec un exemple.",
+   "chapitre": "1 · Mon avis",
+   "texte": "Je pense que. Il faut dire clairement son avis. Par exemple, je veux un jardin au collège.",
    "image": "assets/images/francais/cours-437.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "première",
-     "geste": "Compter"
+     "au": "pense",
+     "geste": "PouceLeve"
     }
    ],
    "elements": [
@@ -45,51 +45,171 @@
      "type": "badge",
      "au": "pense",
      "texte": "Je pense que…",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
-    },
-    {
-     "type": "puces",
-     "au": "première",
-     "y": 0.8,
-     "liste": [
-      [
-       "1re raison",
-       "première"
-      ],
-      [
-       "2e raison",
-       "deuxième"
-      ],
-      [
-       "un exemple",
-       "exemple"
-      ]
-     ]
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
     }
    ]
   },
   {
    "clip": "scene-3",
-   "chapitre": "J'écoute",
-   "texte": "Et j'écoute les autres avec respect.",
+   "chapitre": "2 · Une raison",
+   "texte": "D'abord, voici ma première raison. On y apprend comment poussent les plantes.",
    "image": "assets/images/francais/cours-437.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "respect",
-     "geste": "Coeur"
+     "au": "raison",
+     "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "respect",
-     "texte": "Avec respect",
-     "x": 0.04,
-     "y": 0.05,
+     "au": "raison",
+     "texte": "1re raison",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Une autre raison",
+   "texte": "Ensuite, la deuxième, avec un exemple. On travaille ensemble : chaque groupe peut arroser une semaine.",
+   "image": "assets/images/francais/cours-437.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "exemple",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "exemple",
+     "texte": "2e raison + exemple",
+     "x": 0.05,
+     "y": 0.06,
      "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "4 · Ma conclusion",
+   "texte": "Et je conclus : c'est pourquoi ce jardin serait utile à tous.",
+   "image": "assets/images/francais/cours-437.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pourquoi",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pourquoi",
+     "texte": "C'est pourquoi…",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Un vrai argument",
+   "texte": "[curious] Une raison s'appelle aussi un argument. Parce que c'est bien n'en est pas un : dis en quoi c'est bien !",
+   "image": "assets/images/francais/cours-437.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "argument",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "argument",
+     "texte": "raison = argument",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Avec respect",
+   "texte": "Et j'écoute les autres avec respect. On critique une idée, jamais une personne.",
+   "image": "assets/images/francais/cours-437.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "idée",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "idée",
+     "texte": "On critique une idée",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : mon avis, deux raisons, un exemple et une conclusion. Toujours avec respect ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-437.webp",
+       "texte": "Mon avis",
+       "detail": "clairement",
+       "au": "avis"
+      },
+      {
+       "image": "assets/images/francais/cours-437.webp",
+       "texte": "Deux raisons",
+       "detail": "et un exemple",
+       "au": "raisons"
+      },
+      {
+       "image": "assets/images/francais/cours-437.webp",
+       "texte": "Le respect",
+       "detail": "j'écoute",
+       "au": "respect"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 489",
-   "texte": "Ayer… j'ouvre ma valise à souvenirs, et je raconte en espagnol !",
+   "texte": "Bonjour ! Ayer… j'ouvre ma valise à souvenirs, et je raconte en espagnol ! C'est parti !",
    "image": "assets/images/espagnol/cours-489.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "ma",
-     "geste": "PresenterEcran"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,29 +30,21 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Ayer…",
+   "chapitre": "Ayer",
    "texte": "Ayer fui al parque, jugué con mi prima y comí un helado.",
    "image": "lecon-489-parc",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "Ayer",
-     "geste": "Reflechir"
+     "au": "fui",
+     "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
-     "type": "badge",
-     "au": "Ayer",
-     "texte": "Ayer = hier",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
-    },
-    {
      "type": "puces",
      "au": "fui",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "fui",
@@ -72,21 +64,21 @@
   },
   {
    "clip": "scene-3",
-   "chapitre": "Hier…",
+   "chapitre": "En français",
    "texte": "Hier, je suis allé au parc, j'ai joué et j'ai mangé une glace.",
    "image": "lecon-489-parc",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "glace",
-     "geste": "Rire"
+     "au": "allé",
+     "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "allé",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "je suis allé",
@@ -101,6 +93,179 @@
        "mangé"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Quand ?",
+   "texte": "Des mots annoncent le passé : ayer, hier. El sábado pasado, samedi dernier.",
+   "image": "assets/images/espagnol/cours-489.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ayer",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "ayer",
+     "y": 0.78,
+     "liste": [
+      [
+       "ayer = hier",
+       "ayer"
+      ],
+      [
+       "el sábado pasado = samedi dernier",
+       "sábado"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les verbes en -ar",
+   "texte": "Avec les verbes en a, r, je finit par é : jugar, jugué. Visitar, visité.",
+   "image": "assets/images/espagnol/cours-489.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jugué",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "jugué",
+     "y": 0.78,
+     "liste": [
+      [
+       "jugar, jugué",
+       "jugué"
+      ],
+      [
+       "visitar, visité",
+       "visité"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les autres",
+   "texte": "Avec les verbes en e, r ou i, r, je finit par í : comer, comí. Salir, salí.",
+   "image": "assets/images/espagnol/cours-489.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "comí",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "comí",
+     "y": 0.78,
+     "liste": [
+      [
+       "comer, comí",
+       "comí"
+      ],
+      [
+       "salir, salí",
+       "salí"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "L'accent compte !",
+   "texte": "[curious] L'accent compte ! Canto, je chante. Canté, j'ai chanté.",
+   "image": "assets/images/espagnol/cours-489.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "canto",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "canto",
+     "y": 0.78,
+     "liste": [
+      [
+       "canto = je chante",
+       "canto"
+      ],
+      [
+       "canté = j'ai chanté",
+       "canté"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : ayer, hier. Jugué, comí. Et le verbe spécial : fui, je suis allé. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/espagnol/cours-489.webp",
+       "texte": "Ayer",
+       "detail": "hier",
+       "au": "ayer"
+      },
+      {
+       "image": "assets/images/espagnol/cours-489.webp",
+       "texte": "-é",
+       "detail": "jugué",
+       "au": "jugué"
+      },
+      {
+       "image": "assets/images/espagnol/cours-489.webp",
+       "texte": "-í",
+       "detail": "comí",
+       "au": "comí"
+      },
+      {
+       "image": "lecon-489-parc",
+       "texte": "Fui",
+       "detail": "je suis allé",
+       "au": "fui"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

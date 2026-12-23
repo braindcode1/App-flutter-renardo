@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 435",
-   "texte": "Deux wagons, un crochet : voilà une phrase complexe prête à partir !",
+   "texte": "Bonjour ! Deux wagons, un crochet : voilà une phrase complexe prête à partir ! C'est parti !",
    "image": "assets/images/francais/cours-435.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "un",
-     "geste": "PresenterEcran"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,29 +30,44 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Les propositions",
-   "texte": "Je compte les verbes conjugués pour trouver les propositions : juxtaposées, coordonnées ou subordonnées.",
+   "chapitre": "La proposition",
+   "texte": "Une proposition est un groupe de mots autour d'un verbe conjugué. Une seule proposition : la phrase est simple. Plusieurs : elle est complexe.",
    "image": "assets/images/francais/cours-435.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "compte",
-     "geste": "Compter"
+     "au": "verbe",
+     "geste": "MontrerEnHaut"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "verbes",
-     "texte": "Je compte les verbes",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
-    },
+     "au": "verbe",
+     "texte": "1 verbe conjugué",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je compte",
+   "texte": "Je compte les verbes conjugués pour trouver les propositions : juxtaposées, coordonnées ou subordonnées.",
+   "image": "assets/images/francais/cours-435.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "juxtaposées",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
     {
      "type": "puces",
      "au": "juxtaposées",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "juxtaposées",
@@ -67,6 +82,122 @@
        "subordonnées"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Juxtaposées",
+   "texte": "Juxtaposées : une virgule les sépare. Le vent souffle, les volets claquent.",
+   "image": "assets/images/francais/cours-435.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "virgule",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "virgule",
+     "texte": "Une virgule",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Coordonnées",
+   "texte": "Coordonnées : un mot comme mais, ou, et, donc les relie. Il pleut, mais nous sortons.",
+   "image": "assets/images/francais/cours-435.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mais",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mais",
+     "texte": "mais, ou, et, donc…",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Subordonnée",
+   "texte": "Subordonnée : elle dépend d'une autre. Nous rentrons parce qu'il pleut. Toute seule, elle n'est pas complète !",
+   "image": "assets/images/francais/cours-435.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "parce",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "parce",
+     "texte": "parce que, quand, si…",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : une virgule, un mot comme mais, ou un mot comme parce que. Trois façons d'accrocher les wagons ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-435.webp",
+       "texte": "Une virgule",
+       "detail": "juxtaposées",
+       "au": "virgule"
+      },
+      {
+       "image": "assets/images/francais/cours-435.webp",
+       "texte": "Mais, ou, et",
+       "detail": "coordonnées",
+       "au": "mais"
+      },
+      {
+       "image": "assets/images/francais/cours-435.webp",
+       "texte": "Parce que",
+       "detail": "subordonnée",
+       "au": "parce"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

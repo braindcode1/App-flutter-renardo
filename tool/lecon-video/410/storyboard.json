@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 410",
-   "texte": "En attaché, les lettres se tiennent par la main sans se lâcher !",
+   "texte": "Bonjour ! En attaché, les lettres se tiennent par la main sans se lâcher ! C'est parti !",
    "image": "assets/images/francais/cours-410.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "les",
-     "geste": "PresenterEcran"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,24 +30,24 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Les lettres se tiennent",
-   "texte": "En attaché, les lettres se tiennent.",
+   "chapitre": "L'écriture cursive",
+   "texte": "En attaché, les lettres se tiennent. Cette écriture s'appelle aussi l'écriture cursive. On lève le crayon le moins possible.",
    "image": "assets/images/francais/cours-410.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "tiennent",
-     "geste": "TopLa"
+     "au": "cursive",
+     "geste": "MontrerEnHaut"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "attaché",
-     "texte": "En attaché",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
+     "au": "cursive",
+     "texte": "Attachée = cursive",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
     }
    ]
   },
@@ -59,15 +59,15 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "lentement",
-     "geste": "PouceLeve"
+     "au": "hauteur",
+     "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "hauteur",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "la hauteur",
@@ -82,6 +82,144 @@
        "lentement"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · La hauteur",
+   "texte": "Les petites lettres, comme a, e, i, m, o, restent au premier étage. Les lettres l, b et h montent très haut. Et g, j, y descendent sous la ligne.",
+   "image": "assets/images/francais/cours-410.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "a",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "a",
+     "y": 0.78,
+     "liste": [
+      [
+       "a, e, i, m, o",
+       "a"
+      ],
+      [
+       "l, b, h montent",
+       "montent"
+      ],
+      [
+       "g, j, y descendent",
+       "descendent"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Le bon sens",
+   "texte": "Pour a, o, d et g, commence le rond en haut et tourne vers la gauche.",
+   "image": "assets/images/francais/cours-410.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gauche",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gauche",
+     "texte": "Vers la gauche",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Je finis",
+   "texte": "Quand le mot est fini, ajoute les points et les accents. Puis laisse un petit espace.",
+   "image": "assets/images/francais/cours-410.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "points",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "points",
+     "y": 0.78,
+     "liste": [
+      [
+       "les points",
+       "points"
+      ],
+      [
+       "les accents",
+       "accents"
+      ],
+      [
+       "un espace",
+       "espace"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : la hauteur des lettres, le bon sens, et un espace entre les mots. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-410.webp",
+       "texte": "La hauteur",
+       "detail": "petites ou grandes",
+       "au": "hauteur"
+      },
+      {
+       "image": "assets/images/francais/cours-410.webp",
+       "texte": "Le sens",
+       "detail": "vers la gauche",
+       "au": "sens"
+      },
+      {
+       "image": "assets/images/francais/cours-410.webp",
+       "texte": "L'espace",
+       "detail": "entre les mots",
+       "au": "espace"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

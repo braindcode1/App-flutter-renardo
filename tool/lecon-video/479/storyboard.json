@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 479",
-   "texte": "J'ouvre mon album photo : last weekend, il s'est passé plein de choses !",
+   "texte": "Bonjour ! J'ouvre mon album photo : last weekend, il s'est passé plein de choses ! C'est parti !",
    "image": "assets/images/anglais/cours-479.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "album",
-     "geste": "Lire"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -31,62 +31,74 @@
   {
    "clip": "scene-2",
    "chapitre": "Last weekend",
-   "texte": "Last weekend, I went to the beach. I played with my cousins. It was great!",
+   "texte": "Last weekend, I went to the beach. Le week-end dernier, je suis allé à la plage.",
    "image": "assets/images/anglais/cours-479.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "great",
-     "geste": "Hourra"
+     "au": "weekend",
+     "geste": "TopLa"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "Last",
-     "texte": "Last weekend",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
-    },
-    {
-     "type": "puces",
-     "au": "went",
-     "y": 0.8,
-     "liste": [
-      [
-       "I went",
-       "went"
-      ],
-      [
-       "I played",
-       "played"
-      ],
-      [
-       "It was great!",
-       "great"
-      ]
-     ]
+     "au": "weekend",
+     "texte": "Le week-end dernier",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
     }
    ]
   },
   {
    "clip": "scene-3",
+   "chapitre": "I played",
+   "texte": "I played with my cousins. It was great! C'était super !",
+   "image": "assets/images/anglais/cours-479.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "played",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "played",
+     "texte": "J'ai joué",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "great",
+     "texte": "C'était super !",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
    "chapitre": "Au passé",
    "texte": "Je raconte au passé avec went, played et was.",
    "image": "assets/images/anglais/cours-479.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "was",
-     "geste": "PouceLeve"
+     "au": "went",
+     "geste": "TopLa"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "went",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "went",
@@ -101,6 +113,151 @@
        "was"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Avec -ed",
+   "texte": "Beaucoup de verbes prennent e, d : play, played. Visit, visited. I visited my grandma : j'ai rendu visite à ma grand-mère.",
+   "image": "assets/images/anglais/cours-479.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "played",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "played",
+     "y": 0.78,
+     "liste": [
+      [
+       "play, played",
+       "played"
+      ],
+      [
+       "visit, visited",
+       "visited"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les verbes surprises",
+   "texte": "[curious] D'autres changent complètement : go, went. See, saw. Eat, ate.",
+   "image": "assets/images/anglais/cours-479.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "went",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "went",
+     "y": 0.78,
+     "liste": [
+      [
+       "go, went",
+       "went"
+      ],
+      [
+       "see, saw",
+       "saw"
+      ],
+      [
+       "eat, ate",
+       "ate"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "La bonne nouvelle",
+   "texte": "La forme est la même avec toutes les personnes : I went, she went, they went.",
+   "image": "assets/images/anglais/cours-479.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "I",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "I",
+     "y": 0.78,
+     "liste": [
+      [
+       "I went",
+       "I"
+      ],
+      [
+       "she went",
+       "she"
+      ],
+      [
+       "they went",
+       "they"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : last weekend annonce le passé. Je dis played, avec e, d, et j'apprends went, saw et ate. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/anglais/cours-479.webp",
+       "texte": "Last weekend",
+       "detail": "le passé",
+       "au": "last"
+      },
+      {
+       "image": "assets/images/anglais/cours-479.webp",
+       "texte": "-ed",
+       "detail": "played, visited",
+       "au": "played"
+      },
+      {
+       "image": "assets/images/anglais/cours-479.webp",
+       "texte": "Surprises",
+       "detail": "went, saw, ate",
+       "au": "went"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

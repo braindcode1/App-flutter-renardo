@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 477",
-   "texte": "Welcome! Pousse la porte : aujourd'hui, on visite le collège en anglais !",
+   "texte": "Bonjour ! Welcome! Pousse la porte : aujourd'hui, on visite le collège en anglais ! C'est parti !",
    "image": "assets/images/anglais/cours-477.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "la",
-     "geste": "LeverLaMain"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -31,54 +31,207 @@
   {
    "clip": "scene-2",
    "chapitre": "Welcome!",
-   "texte": "Welcome to my school! I have maths on Monday.",
+   "texte": "Welcome to my school! Bienvenue dans mon école !",
    "image": "assets/images/anglais/cours-477.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "Welcome",
-     "geste": "LeverLaMain"
+     "au": "school",
+     "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "maths",
-     "texte": "I have maths",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
-    },
-    {
-     "type": "badge",
-     "au": "Monday",
-     "texte": "on Monday = lundi",
-     "x": 0.04,
-     "y": 0.2,
-     "couleur": "#2F9E6E"
+     "au": "school",
+     "texte": "Bienvenue dans mon école",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
     }
    ]
   },
   {
    "clip": "scene-3",
-   "chapitre": "My favourite subject",
-   "texte": "My favourite subject is science. Et toi, quelle est ta matière préférée ?",
+   "chapitre": "Les jours",
+   "texte": "I have maths on Monday. J'ai maths le lundi. Devant un jour, on met on.",
    "image": "assets/images/anglais/cours-477.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "toi",
+     "au": "Monday",
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "science",
-     "texte": "science = les sciences",
-     "x": 0.04,
-     "y": 0.05,
+     "au": "Monday",
+     "texte": "on Monday = le lundi",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'heure",
+   "texte": "Pour l'heure, on met at : English starts at nine o'clock. L'anglais commence à neuf heures.",
+   "image": "assets/images/anglais/cours-477.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nine",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "nine",
+     "texte": "at nine o'clock = à 9 h",
+     "x": 0.05,
+     "y": 0.06,
      "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les matières",
+   "texte": "Voici des matières : science, history, art, music. Et le sport se dit PE.",
+   "image": "assets/images/anglais/cours-477.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "science",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "science",
+     "y": 0.78,
+     "liste": [
+      [
+       "science",
+       "science"
+      ],
+      [
+       "history",
+       "history"
+      ],
+      [
+       "art",
+       "art"
+      ],
+      [
+       "music",
+       "music"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Ma matière préférée",
+   "texte": "My favourite subject is science. Ma matière préférée, c'est les sciences.",
+   "image": "assets/images/anglais/cours-477.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "favourite",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "favourite",
+     "texte": "favourite = préférée",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les lieux",
+   "texte": "[curious] La salle de classe, c'est the classroom. La bibliothèque, c'est the library.",
+   "image": "assets/images/anglais/cours-477.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "classroom",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "classroom",
+     "y": 0.78,
+     "liste": [
+      [
+       "classroom : salle de classe",
+       "classroom"
+      ],
+      [
+       "library : bibliothèque",
+       "library"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : on, pour un jour. At, pour l'heure. Et my favourite subject, pour ma matière préférée. Et toi, quelle est ta matière préférée ? Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/anglais/cours-477.webp",
+       "texte": "on",
+       "detail": "pour un jour",
+       "au": "on"
+      },
+      {
+       "image": "assets/images/anglais/cours-477.webp",
+       "texte": "at",
+       "detail": "pour l'heure",
+       "au": "at"
+      },
+      {
+       "image": "assets/images/anglais/cours-477.webp",
+       "texte": "My favourite…",
+       "detail": "ma préférée",
+       "au": "favourite"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

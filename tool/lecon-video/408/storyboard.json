@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 408",
-   "texte": "Chut ! Certaines lettres sont là, mais elles ne font aucun bruit.",
+   "texte": "Bonjour ! Chut ! Certaines lettres sont là, mais elles ne font aucun bruit. C'est parti !",
    "image": "assets/images/francais/cours-408.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "lettres",
-     "geste": "Chut"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -31,54 +31,191 @@
   {
    "clip": "scene-2",
    "chapitre": "La lettre muette",
-   "texte": "Dans petit, on écrit un t qu'on n'entend pas.",
+   "texte": "C'est une lettre muette : on l'écrit, mais on ne l'entend pas. Dans petit, on écrit un t qu'on n'entend pas.",
    "image": "assets/images/francais/cours-408.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "n'entend",
-     "geste": "Chut"
+     "au": "muette",
+     "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "petit",
-     "texte": "petit",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
+     "au": "muette",
+     "texte": "Une lettre muette",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
     },
     {
      "type": "badge",
      "au": "t",
-     "texte": "t : on ne l'entend pas",
-     "x": 0.04,
-     "y": 0.2,
+     "texte": "petit : le t est muet",
+     "x": 0.05,
+     "y": 0.21,
      "couleur": "#2F9E6E"
     }
    ]
   },
   {
    "clip": "scene-3",
-   "chapitre": "Mon astuce",
-   "texte": "Je dis petite, et je l'entends. C'est mon astuce !",
+   "chapitre": "D'autres exemples",
+   "texte": "Dans grand, on n'entend pas le d. Et dans gros, on n'entend pas le s.",
    "image": "assets/images/francais/cours-408.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "astuce",
-     "geste": "Idee"
+     "au": "grand",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "grand",
+     "y": 0.78,
+     "liste": [
+      [
+       "grand : d",
+       "grand"
+      ],
+      [
+       "gros : s",
+       "gros"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Mon astuce",
+   "texte": "[curious] Comment la deviner ? Cherche un mot de la même famille. Je dis petite, et je l'entends. C'est mon astuce !",
+   "image": "assets/images/francais/cours-408.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "petite",
+     "geste": "Reflechir"
     }
    ],
    "elements": [
     {
      "type": "badge",
      "au": "petite",
-     "texte": "petite : on l'entend !",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2F9E6E"
+     "texte": "petite : j'entends le t",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Ça marche encore",
+   "texte": "Grand, grande : j'entends le d ! Dent, dentiste : j'entends le t !",
+   "image": "assets/images/francais/cours-408.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "grande",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "grande",
+     "y": 0.78,
+     "liste": [
+      [
+       "grand, grande",
+       "grande"
+      ],
+      [
+       "dent, dentiste",
+       "dentiste"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Attention !",
+   "texte": "Mais l'astuce ne marche pas toujours. Pour souris ou toujours, il faut apprendre le mot par cœur.",
+   "image": "assets/images/francais/cours-408.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "souris",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "souris",
+     "y": 0.78,
+     "liste": [
+      [
+       "souris",
+       "souris"
+      ],
+      [
+       "toujours",
+       "toujours"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : une lettre muette ne s'entend pas. Je cherche un mot de la même famille, ou j'apprends le mot par cœur. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-408.webp",
+       "texte": "Lettre muette",
+       "detail": "on ne l'entend pas",
+       "au": "muette"
+      },
+      {
+       "image": "assets/images/francais/cours-408.webp",
+       "texte": "Même famille",
+       "detail": "dent, dentiste",
+       "au": "famille"
+      },
+      {
+       "image": "assets/images/francais/cours-408.webp",
+       "texte": "Par cœur",
+       "detail": "souris, toujours",
+       "au": "cœur"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 572",
-   "texte": "Des cadres vides et toute l'histoire du monde : à toi de les remplir !",
+   "texte": "Bonjour ! Des cadres vides et toute l'histoire du monde : à toi de les remplir ! C'est parti !",
    "image": "assets/images/art/cours-572.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "vides",
-     "geste": "PresenterEcran"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,14 +30,14 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Dans l'ordre du temps",
+   "chapitre": "Mon musée imaginaire",
    "texte": "Dans mon musée imaginaire, je range les œuvres dans le temps : Lascaux, la Vénus de Milo, La Joconde, Monet, Matisse.",
    "image": "assets/images/art/cours-572.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "range",
-     "geste": "PresenterEcran"
+     "au": "temps",
+     "geste": "PouceLeve"
     }
    ],
    "elements": [
@@ -45,36 +45,188 @@
      "type": "badge",
      "au": "temps",
      "texte": "Du plus ancien au plus récent",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
-    },
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Très ancien",
+   "texte": "Les chevaux de Lascaux datent de la Préhistoire. La Vénus de Milo est une statue grecque de l'Antiquité.",
+   "image": "assets/images/art/cours-572.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Lascaux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
     {
      "type": "puces",
      "au": "Lascaux",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
-       "Lascaux",
+       "Lascaux : Préhistoire",
        "Lascaux"
       ],
       [
-       "Vénus de Milo",
+       "Vénus de Milo : Antiquité",
        "Vénus"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Moyen Âge et Renaissance",
+   "texte": "Les vitraux des cathédrales racontent le Moyen Âge. Et Léonard de Vinci peint La Joconde à la Renaissance.",
+   "image": "assets/images/art/cours-572.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Moyen",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Moyen",
+     "y": 0.78,
+     "liste": [
+      [
+       "vitraux : Moyen Âge",
+       "Moyen"
       ],
       [
-       "La Joconde",
-       "Joconde"
-      ],
+       "La Joconde : Renaissance",
+       "Renaissance"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Plus près de nous",
+   "texte": "Claude Monet peint un soleil levant au dix-neuvième siècle. Et Matisse découpe des papiers colorés au vingtième.",
+   "image": "assets/images/art/cours-572.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Monet",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Monet",
+     "y": 0.78,
+     "liste": [
       [
-       "Monet",
+       "Monet : 19e siècle",
        "Monet"
       ],
       [
-       "Matisse",
+       "Matisse : 20e siècle",
        "Matisse"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Le cartel",
+   "texte": "Pour chaque œuvre, écris un cartel : le titre, l'artiste, la date, la technique et le lieu.",
+   "image": "assets/images/art/cours-572.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "titre",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "titre",
+     "y": 0.78,
+     "liste": [
+      [
+       "titre",
+       "titre"
+      ],
+      [
+       "artiste",
+       "l'artiste"
+      ],
+      [
+       "date",
+       "date"
+      ],
+      [
+       "technique",
+       "technique"
+      ],
+      [
+       "lieu",
+       "lieu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : de la Préhistoire au Moyen Âge, de La Joconde à Monet et Matisse, je range mes œuvres dans le temps. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/art/cours-572.webp",
+       "texte": "Préhistoire",
+       "detail": "Lascaux",
+       "au": "Préhistoire"
+      },
+      {
+       "image": "assets/images/art/cours-572.webp",
+       "texte": "Moyen Âge",
+       "detail": "les vitraux",
+       "au": "Moyen"
+      },
+      {
+       "image": "assets/images/art/cours-572.webp",
+       "texte": "19e siècle",
+       "detail": "Monet",
+       "au": "Monet"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

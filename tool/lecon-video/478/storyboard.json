@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 478",
-   "texte": "Regarde par la fenêtre : qui court, qui saute, qui lit ? Dis-le en anglais !",
+   "texte": "Bonjour ! Regarde par la fenêtre : qui court, qui saute, qui lit ? Dis-le en anglais ! C'est parti !",
    "image": "assets/images/anglais/cours-478.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "la",
-     "geste": "PresenterEcran"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,32 +30,74 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "What are you doing?",
-   "texte": "What are you doing? I'm reading. She is playing. They are running.",
+   "chapitre": "La question",
+   "texte": "What are you doing? Ça veut dire : qu'es-tu en train de faire ?",
    "image": "assets/images/anglais/cours-478.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "What",
-     "geste": "Reflechir"
+     "au": "doing",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "doing",
+     "texte": "Que fais-tu en ce moment ?",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je lis",
+   "texte": "I'm reading. Je suis en train de lire.",
+   "image": "assets/images/anglais/cours-478.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "reading",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "reading",
+     "texte": "Je suis en train de lire",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Elle joue, ils courent",
+   "texte": "She is playing. They are running. Elle joue. Ils courent.",
+   "image": "assets/images/anglais/cours-478.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "playing",
+     "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
      "type": "puces",
-     "au": "reading",
-     "y": 0.05,
+     "au": "playing",
+     "y": 0.78,
      "liste": [
       [
-       "I'm reading",
-       "reading"
-      ],
-      [
-       "She is playing",
+       "She is playing : elle joue",
        "playing"
       ],
       [
-       "They are running",
+       "They are running : ils courent",
        "running"
       ]
      ]
@@ -63,33 +105,132 @@
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "Le verbe en -ing",
-   "texte": "Pour parler de maintenant, je mets le verbe en i, n, g.",
+   "clip": "scene-5",
+   "chapitre": "La recette",
+   "texte": "Pour parler de maintenant, je mets le verbe en i, n, g. Et devant, je mets am, is ou are.",
    "image": "assets/images/anglais/cours-478.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "g",
-     "geste": "Idee"
+     "au": "am",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "am",
+     "y": 0.78,
+     "liste": [
+      [
+       "am, is, are",
+       "am"
+      ],
+      [
+       "verbe + -ing",
+       "verbe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Dire non",
+   "texte": "Pour dire non, on ajoute not : he is not sleeping. Il ne dort pas.",
+   "image": "assets/images/anglais/cours-478.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "not",
+     "geste": "MontrerEnHaut"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "maintenant",
-     "texte": "am / is / are",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2F9E6E"
+     "au": "not",
+     "texte": "not = ne… pas",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Attention au piège",
+   "texte": "[curious] Ne confonds pas ! I play tennis on Monday, c'est une habitude. I'm playing tennis, c'est maintenant.",
+   "image": "assets/images/anglais/cours-478.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "habitude",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "habitude",
+     "y": 0.78,
+     "liste": [
+      [
+       "I play : une habitude",
+       "habitude"
+      ],
+      [
+       "I'm playing : maintenant",
+       "maintenant"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : am, is ou are, puis le verbe en i, n, g. Et not, pour dire non. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
     },
     {
-     "type": "badge",
-     "au": "verbe",
-     "texte": "verbe + -ing",
-     "x": 0.04,
-     "y": 0.2,
-     "couleur": "#E8731A"
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/anglais/cours-478.webp",
+       "texte": "am, is, are",
+       "detail": "le verbe be",
+       "au": "are"
+      },
+      {
+       "image": "assets/images/anglais/cours-478.webp",
+       "texte": "-ing",
+       "detail": "reading",
+       "au": "i"
+      },
+      {
+       "image": "assets/images/anglais/cours-478.webp",
+       "texte": "not",
+       "detail": "pour dire non",
+       "au": "not"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

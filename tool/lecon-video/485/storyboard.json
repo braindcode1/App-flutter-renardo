@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 485",
-   "texte": "¡Qué colores! Des tomates, des pommes… Bienvenue au marché !",
+   "texte": "Bonjour ! ¡Qué colores! Des tomates, des pommes… Bienvenue au marché ! C'est parti !",
    "image": "assets/images/espagnol/cours-485.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "Des",
-     "geste": "LeverLaMain"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,73 +30,182 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Quisiera…",
-   "texte": "Quisiera un kilo de tomates, por favor. ¿Cuánto cuesta? Son dos euros.",
+   "chapitre": "Le vendeur",
+   "texte": "Au marché, le vendeur demande : ¿qué quieres? Que veux-tu ?",
    "image": "assets/images/espagnol/cours-485.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "Cuánto",
-     "geste": "Reflechir"
+     "au": "quieres",
+     "geste": "MontrerEnHaut"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "Quisiera",
-     "texte": "un kilo de tomates",
-     "x": 0.04,
-     "y": 0.05,
+     "au": "quieres",
+     "texte": "¿Qué quieres? = que veux-tu ?",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Quisiera…",
+   "texte": "Quisiera un kilo de tomates, por favor. Je voudrais un kilo de tomates, s'il vous plaît.",
+   "image": "assets/images/espagnol/cours-485.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "kilo",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "kilo",
+     "texte": "Je voudrais 1 kilo de tomates",
+     "x": 0.05,
+     "y": 0.06,
      "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le prix",
+   "texte": "¿Cuánto cuesta? Son dos euros. Combien ça coûte ? Ça fait deux euros.",
+   "image": "assets/images/espagnol/cours-485.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "cuesta",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cuesta",
+     "texte": "Combien ça coûte ?",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
     },
     {
+     "type": "badge",
+     "au": "dos",
+     "texte": "Ça fait 2 euros",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Des mots utiles",
+   "texte": "Des mots utiles : las naranjas, les oranges. Las fresas, les fraises. El pan, le pain.",
+   "image": "assets/images/espagnol/cours-485.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "naranjas",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
      "type": "puces",
-     "au": "Cuánto",
-     "y": 0.8,
+     "au": "naranjas",
+     "y": 0.78,
      "liste": [
       [
-       "¿Cuánto cuesta?",
-       "Cuánto"
+       "naranjas : oranges",
+       "naranjas"
       ],
       [
-       "dos euros",
-       "dos"
+       "fresas : fraises",
+       "fresas"
+      ],
+      [
+       "pan : pain",
+       "pan"
       ]
      ]
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "Les mots utiles",
-   "texte": "Je voudrais, combien, merci !",
+   "clip": "scene-6",
+   "chapitre": "Autre chose ?",
+   "texte": "[curious] ¿Algo más? Autre chose ? Nada más, gracias : rien d'autre, merci.",
    "image": "assets/images/espagnol/cours-485.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "merci",
-     "geste": "Coeur"
+     "au": "rien",
+     "geste": "Surpris"
     }
    ],
    "elements": [
     {
-     "type": "puces",
-     "au": "voudrais",
-     "y": 0.8,
-     "liste": [
-      [
-       "quisiera",
-       "voudrais"
-      ],
-      [
-       "¿cuánto?",
-       "combien"
-      ],
-      [
-       "gracias",
-       "merci"
-      ]
+     "type": "badge",
+     "au": "rien",
+     "texte": "Rien d'autre, merci",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : quisiera, ¿cuánto cuesta?, gracias. Je voudrais, combien, merci ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/espagnol/cours-485.webp",
+       "texte": "Quisiera",
+       "detail": "je voudrais",
+       "au": "quisiera"
+      },
+      {
+       "image": "assets/images/espagnol/cours-485.webp",
+       "texte": "¿Cuánto cuesta?",
+       "detail": "combien ?",
+       "au": "cuánto"
+      },
+      {
+       "image": "assets/images/espagnol/cours-485.webp",
+       "texte": "Gracias",
+       "detail": "merci",
+       "au": "gracias"
+      }
      ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

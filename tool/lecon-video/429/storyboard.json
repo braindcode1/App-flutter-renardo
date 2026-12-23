@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 429",
-   "texte": "Respire, souris, regarde ton public : c'est toi le spécialiste !",
+   "texte": "Bonjour ! Respire, souris, regarde ton public : c'est toi le spécialiste ! C'est parti !",
    "image": "assets/images/francais/cours-429.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "regarde",
-     "geste": "LeverLaMain"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,21 +30,74 @@
   },
   {
    "clip": "scene-2",
+   "chapitre": "Ma question",
+   "texte": "D'abord, choisis une question précise : comment vivent les pingouins ? C'est mieux que : les animaux.",
+   "image": "assets/images/francais/cours-429.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "précise",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "précise",
+     "texte": "Une question précise",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je cherche",
+   "texte": "Cherche dans deux ou trois sources, avec un adulte, et note-les. Puis trie tes idées en trois parties.",
+   "image": "assets/images/francais/cours-429.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sources",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "sources",
+     "y": 0.78,
+     "liste": [
+      [
+       "2 ou 3 sources",
+       "sources"
+      ],
+      [
+       "3 parties",
+       "parties"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
    "chapitre": "Je prépare",
-   "texte": "Je prépare mon plan et mes mots-clés.",
+   "texte": "Je prépare mon plan et mes mots-clés. Pas besoin de tout écrire !",
    "image": "assets/images/francais/cours-429.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
      "au": "plan",
-     "geste": "Lire"
+     "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "plan",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "mon plan",
@@ -59,22 +112,56 @@
    ]
   },
   {
-   "clip": "scene-3",
+   "clip": "scene-5",
+   "chapitre": "Mon affiche",
+   "texte": "Sur ton affiche, mets un titre, des images légendées et peu de texte, écrit gros.",
+   "image": "assets/images/francais/cours-429.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "titre",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "titre",
+     "y": 0.78,
+     "liste": [
+      [
+       "un titre",
+       "titre"
+      ],
+      [
+       "des images",
+       "images"
+      ],
+      [
+       "peu de texte",
+       "texte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
    "chapitre": "Je présente",
    "texte": "Je me tiens droit, je regarde le public et je parle lentement. Je peux le faire !",
    "image": "assets/images/francais/cours-429.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "faire",
-     "geste": "DeuxPouces"
+     "au": "droit",
+     "geste": "Compter"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "droit",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "droit",
@@ -89,6 +176,76 @@
        "lentement"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les questions",
+   "texte": "[curious] À la fin, demande : avez-vous des questions ? Si tu ne sais pas répondre, dis-le simplement : tu chercheras !",
+   "image": "assets/images/francais/cours-429.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "questions",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "questions",
+     "texte": "Des questions ?",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : une question précise, une fiche de mots-clés, et je regarde le public. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-429.webp",
+       "texte": "Une question",
+       "detail": "précise",
+       "au": "question"
+      },
+      {
+       "image": "assets/images/francais/cours-429.webp",
+       "texte": "Une fiche",
+       "detail": "de mots-clés",
+       "au": "fiche"
+      },
+      {
+       "image": "assets/images/francais/cours-429.webp",
+       "texte": "Je parle",
+       "detail": "au public",
+       "au": "public"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

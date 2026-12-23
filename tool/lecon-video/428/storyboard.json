@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 428",
-   "texte": "Ce nuage est une baleine ! Non, je ne rêve pas : je suis poète.",
+   "texte": "Bonjour ! Ce nuage est une baleine ! Non, je ne rêve pas : je suis poète. C'est parti !",
    "image": "assets/images/francais/cours-428.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "est",
-     "geste": "MontrerEnHaut"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -31,30 +31,30 @@
   {
    "clip": "scene-2",
    "chapitre": "La comparaison",
-   "texte": "Le nuage est comme une baleine : c'est une comparaison.",
+   "texte": "Le nuage est comme une baleine : c'est une comparaison. Il y a un mot-outil : comme, tel, ou pareil à.",
    "image": "assets/images/francais/cours-428.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
      "au": "comme",
-     "geste": "Idee"
+     "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
      "au": "comme",
-     "texte": "avec « comme »",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
+     "texte": "avec « comme »",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
     },
     {
      "type": "badge",
      "au": "comparaison",
      "texte": "une comparaison",
-     "x": 0.04,
-     "y": 0.2,
+     "x": 0.05,
+     "y": 0.21,
      "couleur": "#2F9E6E"
     }
    ]
@@ -62,31 +62,147 @@
   {
    "clip": "scene-3",
    "chapitre": "La métaphore",
-   "texte": "Une baleine glisse dans le ciel : c'est une métaphore.",
+   "texte": "Une baleine glisse dans le ciel : c'est une métaphore. Il n'y a pas de mot-outil.",
    "image": "assets/images/francais/cours-428.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "métaphore",
-     "geste": "Coeur"
+     "au": "glisse",
+     "geste": "TopLa"
     }
    ],
    "elements": [
     {
      "type": "badge",
      "au": "glisse",
-     "texte": "sans « comme »",
-     "x": 0.04,
-     "y": 0.05,
+     "texte": "sans « comme »",
+     "x": 0.05,
+     "y": 0.06,
      "couleur": "#2F9E6E"
     },
     {
      "type": "badge",
      "au": "métaphore",
      "texte": "une métaphore",
-     "x": 0.04,
-     "y": 0.2,
-     "couleur": "#E8731A"
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le point commun",
+   "texte": "Pour comprendre une image, cherche le point commun. Victor Hugo appelle la lune une faucille d'or. Le croissant est courbe et brillant, comme la lame d'une faucille.",
+   "image": "assets/images/francais/cours-428.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "brillant",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "brillant",
+     "texte": "Courbe et brillant",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le vent chuchote",
+   "texte": "[softly] Le vent chuchote. Ici, on donne un geste humain à une chose : c'est une personnification.",
+   "image": "assets/images/francais/cours-428.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "personnification",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "personnification",
+     "texte": "Une personnification",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Voir autrement",
+   "texte": "Le poète ne ment pas : il nous fait voir le monde autrement.",
+   "image": "assets/images/francais/cours-428.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "autrement",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "autrement",
+     "texte": "Voir autrement",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : la comparaison avec comme, la métaphore sans mot-outil, et la personnification. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-428.webp",
+       "texte": "Comparaison",
+       "detail": "avec comme",
+       "au": "comparaison"
+      },
+      {
+       "image": "assets/images/francais/cours-428.webp",
+       "texte": "Métaphore",
+       "detail": "sans mot-outil",
+       "au": "métaphore"
+      },
+      {
+       "image": "assets/images/francais/cours-428.webp",
+       "texte": "Personnification",
+       "detail": "le vent chuchote",
+       "au": "personnification"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

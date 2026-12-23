@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 433",
-   "texte": "Compte les syllabes sur tes doigts : le poème bat comme un cœur !",
+   "texte": "Bonjour ! Compte les syllabes sur tes doigts : le poème bat comme un cœur ! C'est parti !",
    "image": "assets/images/francais/cours-433.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "syllabes",
-     "geste": "Compter"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,28 +30,28 @@
   },
   {
    "clip": "scene-2",
-   "chapitre": "Le vers et la strophe",
-   "texte": "Un vers est une ligne du poème. Un groupe de vers est une strophe.",
+   "chapitre": "Vers et strophe",
+   "texte": "Un vers est une ligne du poème. Un groupe de vers est une strophe. Une strophe de quatre vers est un quatrain.",
    "image": "assets/images/francais/cours-433.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "ligne",
-     "geste": "Lire"
+     "au": "vers",
+     "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "vers",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
-       "un vers : une ligne",
+       "un vers : une ligne",
        "vers"
       ],
       [
-       "une strophe : un groupe de vers",
+       "une strophe : un groupe",
        "strophe"
       ]
      ]
@@ -60,21 +60,21 @@
   },
   {
    "clip": "scene-3",
-   "chapitre": "La musique du poème",
+   "chapitre": "La musique",
    "texte": "Les rimes et les syllabes lui donnent sa musique.",
    "image": "assets/images/francais/cours-433.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "musique",
-     "geste": "Coeur"
+     "au": "rimes",
+     "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "rimes",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "les rimes",
@@ -85,6 +85,163 @@
        "syllabes"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Je compte",
+   "texte": "[softly] Écoute Verlaine : il pleure dans mon cœur, comme il pleut sur la ville. Chaque vers a six syllabes.",
+   "image": "assets/images/francais/cours-433.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "six",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "six",
+     "texte": "6 syllabes",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Les rimes",
+   "texte": "Les rimes peuvent être plates, croisées ou embrassées.",
+   "image": "assets/images/francais/cours-433.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "plates",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "plates",
+     "y": 0.78,
+     "liste": [
+      [
+       "plates : AABB",
+       "plates"
+      ],
+      [
+       "croisées : ABAB",
+       "croisées"
+      ],
+      [
+       "embrassées : ABBA",
+       "embrassées"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Les sons",
+   "texte": "[curious] Le poète joue aussi avec les sons. Répéter une consonne, c'est une allitération. Répéter une voyelle, c'est une assonance.",
+   "image": "assets/images/francais/cours-433.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "allitération",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "allitération",
+     "y": 0.78,
+     "liste": [
+      [
+       "consonne : allitération",
+       "allitération"
+      ],
+      [
+       "voyelle : assonance",
+       "assonance"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Les vers libres",
+   "texte": "Et certains poèmes n'ont ni rime, ni vers réguliers : ce sont des vers libres.",
+   "image": "assets/images/francais/cours-433.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "libres",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "libres",
+     "texte": "Les vers libres",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : des vers, des strophes, des syllabes et des rimes. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-433.webp",
+       "texte": "Le vers",
+       "detail": "et la strophe",
+       "au": "strophe"
+      },
+      {
+       "image": "assets/images/francais/cours-433.webp",
+       "texte": "Le rythme",
+       "detail": "les syllabes",
+       "au": "syllabes"
+      },
+      {
+       "image": "assets/images/francais/cours-433.webp",
+       "texte": "Les sons",
+       "detail": "et les rimes",
+       "au": "rimes"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

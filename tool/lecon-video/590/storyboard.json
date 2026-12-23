@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 590",
-   "texte": "Écrire moins, retenir plus : le carnet secret des bons élèves !",
+   "texte": "Bonjour ! Écrire moins, retenir plus : le carnet secret des bons élèves ! C'est parti !",
    "image": "assets/images/apprendre/cours-590.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "retenir",
-     "geste": "Chut"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -31,20 +31,20 @@
   {
    "clip": "scene-2",
    "chapitre": "J'écoute et je choisis",
-   "texte": "J'écoute, je choisis, puis j'écris les mots importants.",
+   "texte": "J'écoute, je choisis, puis j'écris les mots importants. Prendre des notes, ce n'est pas tout recopier.",
    "image": "assets/images/apprendre/cours-590.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "choisis",
-     "geste": "Reflechir"
+     "au": "J'écoute",
+     "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "J'écoute",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "j'écoute",
@@ -64,31 +64,181 @@
   },
   {
    "clip": "scene-3",
-   "chapitre": "Je relis",
-   "texte": "Une idée par ligne. Le soir, je relis mes notes.",
+   "chapitre": "Un exemple",
+   "texte": "Le professeur dit : les volcans se forment là où du magma remonte vers la surface. Je note : volcan, égale, magma remonte.",
    "image": "assets/images/apprendre/cours-590.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "notes",
-     "geste": "PouceLeve"
+     "au": "magma",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "magma",
+     "texte": "volcan = magma remonte",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Des signes",
+   "texte": "Une flèche, pour une conséquence. Égale, pour c'est. Plus, pour et.",
+   "image": "assets/images/apprendre/cours-590.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "conséquence",
+     "geste": "TopLa"
     }
    ],
    "elements": [
     {
      "type": "puces",
-     "au": "idée",
-     "y": 0.8,
+     "au": "conséquence",
+     "y": 0.78,
      "liste": [
       [
-       "une idée par ligne",
-       "idée"
+       "→ conséquence",
+       "conséquence"
       ],
       [
-       "je relis le soir",
-       "relis"
+       "= c'est",
+       "égale"
+      ],
+      [
+       "+ et",
+       "plus"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Des abréviations",
+   "texte": "J'écris aussi en plus court les mots comme exemple ou beaucoup.",
+   "image": "assets/images/apprendre/cours-590.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "exemple",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "exemple",
+     "y": 0.78,
+     "liste": [
+      [
+       "ex. = exemple",
+       "exemple"
+      ],
+      [
+       "bcp = beaucoup",
+       "beaucoup"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Une idée par ligne",
+   "texte": "Une idée par ligne. Et je laisse une marge, pour ajouter une question.",
+   "image": "assets/images/apprendre/cours-590.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ligne",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ligne",
+     "texte": "1 idée = 1 ligne",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le soir",
+   "texte": "Le soir, je relis mes notes. Je les complète, car je me souviens encore !",
+   "image": "assets/images/apprendre/cours-590.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "relis",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "relis",
+     "texte": "Je relis",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : je choisis les mots-clés, j'utilise des signes, et le soir, je relis. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/apprendre/cours-590.webp",
+       "texte": "Je choisis",
+       "detail": "les mots-clés",
+       "au": "choisis"
+      },
+      {
+       "image": "assets/images/apprendre/cours-590.webp",
+       "texte": "Des signes",
+       "detail": "→ = +",
+       "au": "signes"
+      },
+      {
+       "image": "assets/images/apprendre/cours-590.webp",
+       "texte": "Le soir",
+       "detail": "je relis",
+       "au": "soir"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

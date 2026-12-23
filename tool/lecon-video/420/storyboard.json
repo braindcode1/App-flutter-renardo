@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 420",
-   "texte": "Des morceaux de mots à emboîter, comme des briques : on construit !",
+   "texte": "Bonjour ! Des morceaux de mots à emboîter, comme des briques : on construit ! C'est parti !",
    "image": "assets/images/francais/cours-420.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "de",
-     "geste": "TopLa"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -31,20 +31,20 @@
   {
    "clip": "scene-2",
    "chapitre": "Devant et derrière",
-   "texte": "Un préfixe se met devant, un suffixe se met derrière.",
+   "texte": "Le morceau principal d'un mot s'appelle le radical. Un préfixe se met devant, un suffixe se met derrière.",
    "image": "assets/images/francais/cours-420.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "devant",
-     "geste": "MontrerEnHaut"
+     "au": "préfixe",
+     "geste": "Compter"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "préfixe",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "préfixe devant",
@@ -66,15 +66,15 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "briques",
-     "geste": "PouceLeve"
+     "au": "Relire",
+     "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "Relire",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "re + lire",
@@ -89,6 +89,170 @@
        "danseur"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Devant",
+   "texte": "Au début, in veut dire pas : invisible. Pré veut dire avant : préhistoire.",
+   "image": "assets/images/francais/cours-420.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pas",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "pas",
+     "y": 0.78,
+     "liste": [
+      [
+       "in = pas",
+       "pas"
+      ],
+      [
+       "pré = avant",
+       "avant"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Derrière",
+   "texte": "À la fin, ette veut souvent dire petit : maisonnette. Et able veut dire qu'on peut : lavable.",
+   "image": "assets/images/francais/cours-420.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "maisonnette",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "maisonnette",
+     "y": 0.78,
+     "liste": [
+      [
+       "maisonnette",
+       "maisonnette"
+      ],
+      [
+       "lavable",
+       "lavable"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Trois briques",
+   "texte": "[curious] Et avec trois briques ? In, cass, able : incassable, qu'on ne peut pas casser !",
+   "image": "assets/images/francais/cours-420.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "In",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "In",
+     "y": 0.78,
+     "liste": [
+      [
+       "in",
+       "In"
+      ],
+      [
+       "cass",
+       "cass"
+      ],
+      [
+       "able",
+       "able"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le piège",
+   "texte": "Mais dans reine, re n'est pas un préfixe : ine ne veut rien dire.",
+   "image": "assets/images/francais/cours-420.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "préfixe",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "préfixe",
+     "texte": "reine : pas de préfixe",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : le préfixe devant, le radical au milieu, le suffixe derrière. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-420.webp",
+       "texte": "Préfixe",
+       "detail": "devant",
+       "au": "préfixe"
+      },
+      {
+       "image": "assets/images/francais/cours-420.webp",
+       "texte": "Radical",
+       "detail": "au milieu",
+       "au": "radical"
+      },
+      {
+       "image": "assets/images/francais/cours-420.webp",
+       "texte": "Suffixe",
+       "detail": "derrière",
+       "au": "suffixe"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

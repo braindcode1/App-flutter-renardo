@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 438",
-   "texte": "Ta carte d'identité dit qui tu es. Et ton rôle dans l'équipe, alors ?",
+   "texte": "Bonjour ! Ta carte d'identité dit qui tu es. Et ton rôle dans l'équipe, alors ? C'est parti !",
    "image": "assets/images/francais/cours-438.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "d'identité",
-     "geste": "Reflechir"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -31,28 +31,20 @@
   {
    "clip": "scene-2",
    "chapitre": "La classe",
-   "texte": "La classe dit ce qu'est le mot : un nom, un verbe, un adjectif.",
+   "texte": "La classe dit ce qu'est le mot : un nom, un verbe, un adjectif. On la trouve dans le dictionnaire.",
    "image": "assets/images/francais/cours-438.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "mot",
-     "geste": "Idee"
+     "au": "nom",
+     "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
-     "type": "badge",
-     "au": "classe",
-     "texte": "Classe : ce qu'il est",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
-    },
-    {
      "type": "puces",
      "au": "nom",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "nom",
@@ -73,28 +65,20 @@
   {
    "clip": "scene-3",
    "chapitre": "La fonction",
-   "texte": "La fonction dit ce qu'il fait : sujet, complément ou attribut.",
+   "texte": "La fonction dit ce qu'il fait : sujet, complément ou attribut. La classe reste la même, mais la fonction change !",
    "image": "assets/images/francais/cours-438.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "fait",
+     "au": "sujet",
      "geste": "TopLa"
     }
    ],
    "elements": [
     {
-     "type": "badge",
-     "au": "fonction",
-     "texte": "Fonction : ce qu'il fait",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2F9E6E"
-    },
-    {
      "type": "puces",
      "au": "sujet",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "sujet",
@@ -109,6 +93,145 @@
        "attribut"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le chat dort",
+   "texte": "Le chat dort. Ici, chat est le sujet.",
+   "image": "assets/images/francais/cours-438.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sujet",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sujet",
+     "texte": "chat : sujet",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Je caresse le chat",
+   "texte": "Je caresse le chat. Ici, c'est un complément d'objet direct.",
+   "image": "assets/images/francais/cours-438.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "complément",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "complément",
+     "texte": "chat : complément d'objet",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "C'est un chat",
+   "texte": "Cet animal est un chat. Ici, c'est un attribut. Pourtant, chat est toujours un nom !",
+   "image": "assets/images/francais/cours-438.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "attribut",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "attribut",
+     "texte": "chat : attribut",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Comme un joueur",
+   "texte": "[curious] C'est comme un joueur : il reste la même personne, qu'il soit gardien ou attaquant.",
+   "image": "assets/images/francais/cours-438.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gardien",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gardien",
+     "texte": "gardien ou attaquant",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : la classe dit ce qu'est le mot. La fonction dit son rôle dans la phrase. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-438.webp",
+       "texte": "La classe",
+       "detail": "ce qu'il est",
+       "au": "classe"
+      },
+      {
+       "image": "assets/images/francais/cours-438.webp",
+       "texte": "La fonction",
+       "detail": "ce qu'il fait",
+       "au": "fonction"
+      },
+      {
+       "image": "assets/images/francais/cours-438.webp",
+       "texte": "Le joueur",
+       "detail": "change de rôle",
+       "au": "rôle"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

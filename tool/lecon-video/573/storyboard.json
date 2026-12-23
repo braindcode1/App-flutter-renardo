@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 573",
-   "texte": "Un dessin, puis un autre, puis un autre… et mon oiseau s'envole !",
+   "texte": "Bonjour ! Un dessin, puis un autre, puis un autre… et mon oiseau s'envole ! C'est parti !",
    "image": "assets/images/art/cours-573.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "puis",
-     "geste": "Surpris"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -30,13 +30,36 @@
   },
   {
    "clip": "scene-2",
+   "chapitre": "Le secret",
+   "texte": "Dans un dessin animé, rien ne bouge vraiment ! On montre très vite des images presque pareilles, et notre cerveau voit un mouvement.",
+   "image": "assets/images/art/cours-573.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pareilles",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pareilles",
+     "texte": "Des images presque pareilles",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
    "chapitre": "Un petit peu à chaque page",
    "texte": "Je dessine un ballon, puis je le déplace un tout petit peu à chaque page.",
    "image": "lecon-573-ballon",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "dessine",
+     "au": "déplace",
      "geste": "TopLa"
     }
    ],
@@ -45,32 +68,143 @@
      "type": "badge",
      "au": "déplace",
      "texte": "Un petit déplacement",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2B6CD4"
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
     }
    ]
   },
   {
-   "clip": "scene-3",
-   "chapitre": "Ça bouge !",
-   "texte": "Quand les pages défilent, mon ballon rebondit !",
+   "clip": "scene-4",
+   "chapitre": "Ça bouge !",
+   "texte": "Quand les pages défilent, mon ballon rebondit ! Ce petit carnet s'appelle un folioscope.",
    "image": "lecon-573-ballon",
    "presenter": "PresenterADroite",
    "gestes": [
     {
      "au": "rebondit",
-     "geste": "Hourra"
+     "geste": "MontrerEnHaut"
     }
    ],
    "elements": [
     {
      "type": "badge",
      "au": "rebondit",
-     "texte": "Mon ballon rebondit !",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2F9E6E"
+     "texte": "Mon ballon rebondit !",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Lent ou rapide ?",
+   "texte": "[curious] Si le changement est petit, le geste paraît lent et doux. S'il est grand, le geste paraît rapide.",
+   "image": "assets/images/art/cours-573.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lent",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "lent",
+     "y": 0.78,
+     "liste": [
+      [
+       "petit changement : lent",
+       "lent"
+      ],
+      [
+       "grand changement : rapide",
+       "rapide"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Image par image",
+   "texte": "On peut aussi animer de la pâte à modeler. On prend une photo, on déplace un peu, on reprend une photo. Il faut de la patience !",
+   "image": "assets/images/art/cours-573.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "photo",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "photo",
+     "y": 0.78,
+     "liste": [
+      [
+       "une photo",
+       "photo"
+      ],
+      [
+       "je déplace",
+       "déplace"
+      ],
+      [
+       "une photo",
+       "photo@2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : des dessins presque pareils, un petit changement à chaque fois, ou des photos prises une par une. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-573-ballon",
+       "texte": "Des dessins",
+       "detail": "presque pareils",
+       "au": "dessins"
+      },
+      {
+       "image": "assets/images/art/cours-573.webp",
+       "texte": "Lent, rapide",
+       "detail": "selon le changement",
+       "au": "changement"
+      },
+      {
+       "image": "assets/images/art/cours-573.webp",
+       "texte": "Image par image",
+       "detail": "avec des photos",
+       "au": "photos"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

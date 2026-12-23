@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 430",
-   "texte": "Comment le monde a-t-il commencé ? Partout, on a raconté des histoires !",
+   "texte": "Bonjour ! Comment le monde a-t-il commencé ? Partout, on a raconté des histoires ! C'est parti !",
    "image": "assets/images/francais/cours-430.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "monde",
-     "geste": "Reflechir"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -37,14 +37,14 @@
    "gestes": [
     {
      "au": "vide",
-     "geste": "Surpris"
+     "geste": "MontrerEnBas"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "vide",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "vide",
@@ -67,14 +67,14 @@
    "gestes": [
     {
      "au": "ciel",
-     "geste": "MontrerEnHaut"
+     "geste": "TopLa"
     }
    ],
    "elements": [
     {
      "type": "puces",
      "au": "ciel",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "le ciel",
@@ -89,6 +89,137 @@
        "mer"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Chez les Grecs",
+   "texte": "Chez les Grecs, le poète Hésiode raconte qu'il y avait d'abord Chaos, un grand vide. Puis Gaïa, la Terre, est apparue.",
+   "image": "assets/images/francais/cours-430.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Chaos",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "Chaos",
+     "y": 0.78,
+     "liste": [
+      [
+       "Chaos, le grand vide",
+       "Chaos"
+      ],
+      [
+       "Gaïa, la Terre",
+       "Gaïa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Dans la Bible",
+   "texte": "Dans la Bible, le livre de la Genèse raconte que Dieu crée le monde en six jours, et se repose le septième.",
+   "image": "assets/images/francais/cours-430.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Genèse",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Genèse",
+     "texte": "La Genèse",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "septième",
+     "texte": "6 jours, puis le repos",
+     "x": 0.05,
+     "y": 0.21,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Chez les Mayas",
+   "texte": "Chez les Mayas, le Popol Vuh raconte que les dieux ont façonné les humains avec du maïs.",
+   "image": "assets/images/francais/cours-430.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "maïs",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "maïs",
+     "texte": "Des humains de maïs",
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : les Grecs, la Genèse, les Mayas. Ce ne sont pas des explications scientifiques. Certains récits sont sacrés pour des croyants : on les lit tous avec respect. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/francais/cours-430.webp",
+       "texte": "Les Grecs",
+       "detail": "Chaos et Gaïa",
+       "au": "Grecs"
+      },
+      {
+       "image": "assets/images/francais/cours-430.webp",
+       "texte": "La Genèse",
+       "detail": "six jours",
+       "au": "Genèse"
+      },
+      {
+       "image": "assets/images/francais/cours-430.webp",
+       "texte": "Les Mayas",
+       "detail": "le maïs",
+       "au": "Mayas"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }

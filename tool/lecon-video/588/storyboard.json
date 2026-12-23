@@ -10,13 +10,13 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 588",
-   "texte": "De l'école au collège, il y a un pont : viens, on le traverse ensemble !",
+   "texte": "Bonjour ! De l'école au collège, il y a un pont : viens, on le traverse ensemble ! C'est parti !",
    "image": "assets/images/apprendre/cours-588.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "au",
-     "geste": "LeverLaMain"
+     "au": "parti",
+     "geste": "LeverLesBras"
     }
    ],
    "elements": [
@@ -31,12 +31,12 @@
   {
    "clip": "scene-2",
    "chapitre": "Ce qui change",
-   "texte": "Au collège, j'ai plusieurs professeurs et je change de salle.",
+   "texte": "Au collège, j'ai plusieurs professeurs et je change de salle. Et mon emploi du temps n'est pas le même chaque jour.",
    "image": "assets/images/apprendre/cours-588.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "plusieurs",
+     "au": "professeurs",
      "geste": "Compter"
     }
    ],
@@ -44,7 +44,7 @@
     {
      "type": "puces",
      "au": "professeurs",
-     "y": 0.8,
+     "y": 0.78,
      "liste": [
       [
        "plusieurs professeurs",
@@ -60,14 +60,78 @@
   },
   {
    "clip": "scene-3",
+   "chapitre": "Des adultes m'aident",
+   "texte": "Le professeur principal suit ta classe. Le CPE et les surveillants veillent sur la vie des élèves. L'infirmier ou l'infirmière peut t'écouter.",
+   "image": "assets/images/apprendre/cours-588.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "principal",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "principal",
+     "y": 0.78,
+     "liste": [
+      [
+       "professeur principal",
+       "principal"
+      ],
+      [
+       "CPE",
+       "CPE"
+      ],
+      [
+       "infirmier, infirmière",
+       "infirmière"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Des lieux",
+   "texte": "Au CDI, tu peux lire et faire des recherches. Quand tu n'as pas cours, tu peux aller en permanence.",
+   "image": "assets/images/apprendre/cours-588.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "CDI",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "CDI",
+     "y": 0.78,
+     "liste": [
+      [
+       "le CDI",
+       "CDI"
+      ],
+      [
+       "la permanence",
+       "permanence"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
    "chapitre": "Si je suis perdu",
    "texte": "Si je suis perdu, je demande à un adulte.",
    "image": "assets/images/apprendre/cours-588.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "adulte",
-     "geste": "PouceLeve"
+     "au": "demande",
+     "geste": "PresenterEcran"
     }
    ],
    "elements": [
@@ -75,9 +139,90 @@
      "type": "badge",
      "au": "demande",
      "texte": "Je demande à un adulte",
-     "x": 0.04,
-     "y": 0.05,
-     "couleur": "#2F9E6E"
+     "x": 0.05,
+     "y": 0.06,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Ce qui ne change pas",
+   "texte": "[warmly] Et tu sais déjà lire, compter, réviser. Avoir un peu peur est normal : tous les sixièmes sont nouveaux en même temps !",
+   "image": "assets/images/apprendre/cours-588.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lire",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "lire",
+     "y": 0.78,
+     "liste": [
+      [
+       "lire",
+       "lire"
+      ],
+      [
+       "compter",
+       "compter"
+      ],
+      [
+       "réviser",
+       "réviser"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : plusieurs professeurs, plusieurs salles, des adultes pour m'aider. Et nous sommes tous nouveaux ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "assets/images/apprendre/cours-588.webp",
+       "texte": "Des salles",
+       "detail": "et des professeurs",
+       "au": "salles"
+      },
+      {
+       "image": "assets/images/apprendre/cours-588.webp",
+       "texte": "Des adultes",
+       "detail": "pour m'aider",
+       "au": "adultes"
+      },
+      {
+       "image": "assets/images/apprendre/cours-588.webp",
+       "texte": "Tous nouveaux",
+       "detail": "ensemble",
+       "au": "nouveaux"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
     }
    ]
   }
