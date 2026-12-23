@@ -1,0 +1,196 @@
+{
+ "num": 456,
+ "titre": "Les millièmes",
+ "matiere": "Les maths",
+ "couleur": "#7754BC",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 456",
+   "texte": "Bonjour ! Regarde ma règle à la loupe : un millimètre, c'est un millième de mètre ! C'est parti !",
+   "image": "lecon-456-1",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 1.95,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.51,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les millièmes"
+    },
+    {
+     "type": "badge",
+     "au": 2.57,
+     "texte": "1 mm = 1/1 000 de mètre",
+     "x": 0.261,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un millième",
+   "texte": "Partage un mètre en 1 000 parts égales : chaque part mesure 1 millimètre. C'est un millième de mètre : 1/1 000 = 0,001.",
+   "image": "lecon-456-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.04,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.36,
+     "texte": "1 mm : un millième de mètre",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-456-2-suite",
+    "au": 5.44
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Lire 2,375",
+   "texte": "Dans 2,375, il y a 2 unités, 3 dixièmes, 7 centièmes et 5 millièmes.",
+   "image": "lecon-456-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 3.8,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Comparer 2,4 et 2,375",
+   "texte": "Pour comparer 2,4 et 2,375, on n'écoute pas le nombre de chiffres ! On ajoute des zéros : 2,4 = 2,400. Or 400 millièmes, c'est plus que 375 millièmes : 2,4 est plus grand.",
+   "image": "lecon-456-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 9.53,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 15.68,
+     "texte": "2,4 est plus grand que 2,375",
+     "x": 0.226,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-456-4-suite",
+    "au": 6.44
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Dans les courses de luge ou de cyclisme sur piste, les temps se mesurent au millième de seconde.",
+   "image": "lecon-456-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 3.66,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.26,
+     "texte": "Au millième de seconde",
+     "x": 0.261,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Un millième, c'est une part quand on partage l'unité en mille. Pour comparer deux décimaux, j'ajoute des zéros. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/maths/cours-456.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.14,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.48,
+     "texte": "1 millième = 0,001",
+     "x": 0.316,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.08
+    },
+    {
+     "type": "badge",
+     "au": 7.08,
+     "texte": "0,5 = 0,500",
+     "x": 0.376,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

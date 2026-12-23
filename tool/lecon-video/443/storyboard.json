@@ -1,0 +1,218 @@
+{
+ "num": 443,
+ "titre": "Je lis un tableau et un diagramme",
+ "matiere": "Les maths",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 443",
+   "texte": "Bonjour ! Quatre pommes, six poires, trois bananes : je les empile pour mieux les compter ! C'est parti !",
+   "image": "lecon-443-1",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.09,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.96,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Je lis un tableau et un diagramme"
+    },
+    {
+     "type": "badge",
+     "au": 3.93,
+     "texte": "4 pommes, 6 poires, 3 bananes",
+     "x": 0.198,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le tableau",
+   "texte": "Le blaireau a compté les fruits de son panier. Il a écrit les nombres dans un tableau : pommes 4, poires 6, bananes 3. Ensuite, il a empilé les fruits sur une feuille, une pile pour chaque sorte.",
+   "image": "lecon-443-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 7.53,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.8,
+     "texte": "Un tableau : une case par fruit",
+     "x": 0.203,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-443-2-suite",
+    "au": 9.4
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Comparer les piles",
+   "texte": "La pile de poires est la plus haute : les poires sont les plus nombreuses. La pile de bananes est la plus petite.",
+   "image": "lecon-443-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 3.52,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.98,
+     "texte": "La plus haute : les poires",
+     "x": 0.252,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.34
+    },
+    {
+     "type": "badge",
+     "au": 5.34,
+     "texte": "La plus petite : les bananes",
+     "x": 0.23,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-443-3-suite",
+    "au": 2.98
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Calculer",
+   "texte": "Combien de poires de plus que de pommes ? 6 - 4 = 2. Combien de fruits en tout ? 4 + 6 + 3 = 13.",
+   "image": "lecon-443-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.31,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.87,
+     "texte": "2 poires de plus que de pommes",
+     "x": 0.187,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 8.27
+    },
+    {
+     "type": "badge",
+     "au": 8.27,
+     "texte": "13 fruits en tout",
+     "x": 0.33,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-443-4-suite",
+    "au": 5.03
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? À la météo, on montre souvent les températures dans un tableau : une case pour chaque jour.",
+   "image": "lecon-443-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 3.55,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.88,
+     "texte": "Une case pour chaque jour",
+     "x": 0.234,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Un tableau range les nombres dans des cases. Dans un diagramme, la pile la plus haute montre le plus grand nombre. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-443-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.8,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 5.3,
+     "texte": "La pile la plus haute : les poires",
+     "x": 0.194,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

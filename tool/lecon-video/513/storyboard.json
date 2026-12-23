@@ -1,0 +1,218 @@
+{
+ "num": 513,
+ "titre": "La balance et la tare",
+ "matiere": "La matière",
+ "couleur": "#2864B7",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 513",
+   "texte": "Bonjour ! Je pose le bol, j'appuie sur tare : zéro ! Maintenant, je pèse seulement le riz. C'est parti !",
+   "image": "lecon-513-1",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 2.69,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.78,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "La balance et la tare"
+    },
+    {
+     "type": "badge",
+     "au": 3.51,
+     "texte": "Tare : 0 g",
+     "x": 0.391,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La balance à plateaux",
+   "texte": "Avec une balance à plateaux, je compare deux objets : le plateau du plus lourd descend. Si les plateaux restent à la même hauteur, il y a équilibre : les masses sont égales.",
+   "image": "lecon-513-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.58,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.84,
+     "texte": "Le plus lourd descend",
+     "x": 0.277,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 8.2
+    },
+    {
+     "type": "badge",
+     "au": 8.2,
+     "texte": "Les masses sont égales",
+     "x": 0.262,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-513-2-suite",
+    "au": 7.24
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La touche tare",
+   "texte": "Avec une balance électronique, je pose le bol vide, j'appuie sur tare : elle affiche 0. Je verse le riz et je lis sa masse.",
+   "image": "lecon-513-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 4.59,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 6.05,
+     "texte": "Je verse le riz, je lis sa masse",
+     "x": 0.214,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-513-3-suite",
+    "au": 3.49
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Sans la touche tare",
+   "texte": "Sans touche tare, je fais une soustraction : bol plein 430 g, bol vide 250 g, donc 430 - 250 = 180 g de riz.",
+   "image": "lecon-513-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.54,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [],
+   "image2": {
+    "nom": "lecon-513-4-suite",
+    "au": 6.51
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? La balance à plateaux est un instrument très ancien : on en voit déjà sur des dessins de l'Égypte antique.",
+   "image": "lecon-513-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 3.64,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.94,
+     "texte": "Un instrument très ancien",
+     "x": 0.238,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 5.5
+    },
+    {
+     "type": "badge",
+     "au": 5.5,
+     "texte": "Déjà en Égypte antique",
+     "x": 0.265,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : La tare, c'est la masse du récipient vide. Avec la touche tare, la balance pèse seulement ce que je verse. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "lecon-513-6",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.05,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.41,
+     "texte": "La tare : la masse du récipient vide",
+     "x": 0.164,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.19
+    },
+    {
+     "type": "badge",
+     "au": 4.19,
+     "texte": "Je pèse seulement le riz",
+     "x": 0.259,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

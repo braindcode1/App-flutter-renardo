@@ -1,0 +1,223 @@
+{
+ "num": 441,
+ "titre": "Plus petit, plus grand",
+ "matiere": "Les maths",
+ "couleur": "#E8731A",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 441",
+   "texte": "Bonjour ! Le crocodile a très faim : il ouvre toujours la bouche vers le plus grand tas ! C'est parti !",
+   "image": "assets/images/maths/cours-441.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.77,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.89,
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Plus petit, plus grand"
+    },
+    {
+     "type": "badge",
+     "au": 4.37,
+     "texte": "La bouche vers le plus grand tas",
+     "x": 0.185,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les dizaines d'abord",
+   "texte": "63 est plus grand que 48, car 6 dizaines, c'est plus que 4 dizaines. Si les dizaines sont pareilles, on regarde les unités : 57 est plus grand que 52.",
+   "image": "lecon-441-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.64,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.96,
+     "texte": "6 dizaines, c'est plus que 4",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 7.56
+    },
+    {
+     "type": "badge",
+     "au": 7.56,
+     "texte": "Mêmes dizaines : je regarde les unités",
+     "x": 0.134,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-441-2-suite",
+    "au": 6.76
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La bouche du crocodile",
+   "texte": "Pour t'en souvenir, imagine un crocodile gourmand : sa bouche s'ouvre toujours vers le plus grand nombre. Si le plus petit est écrit en premier, le crocodile se retourne, et le signe se lit « est plus petit que ».",
+   "image": "lecon-441-3",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.95,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.02,
+     "texte": "La bouche vers le plus grand nombre",
+     "x": 0.144,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 9.98
+    },
+    {
+     "type": "badge",
+     "au": 9.98,
+     "texte": "48 est plus petit que 63",
+     "x": 0.263,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-441-3-suite",
+    "au": 6.94
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "L'ordre croissant",
+   "texte": "Ranger du plus petit au plus grand, c'est l'ordre croissant : 25, 48, 52, 63.",
+   "image": "lecon-441-4",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.14,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.34,
+     "texte": "Du plus petit au plus grand",
+     "x": 0.232,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Le mot « croissant » veut dire « qui grandit ». C'est pour cela que l'ordre croissant va du plus petit au plus grand.",
+   "image": "lecon-441-5",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Surpris"
+    },
+    {
+     "au": 4.26,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.85,
+     "texte": "Croissant : « qui grandit »",
+     "x": 0.244,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "On récapitule !",
+   "texte": "On récapitule : Pour comparer deux nombres, je regarde d'abord les dizaines. Si elles sont pareilles, je regarde les unités. Bravo, tu as tout compris ! À toi de jouer !",
+   "image": "assets/images/maths/cours-441.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 3.47,
+     "geste": "Idee"
+    },
+    {
+     "au": "Bravo",
+     "geste": "Applaudir"
+    },
+    {
+     "au": "jouer",
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 3.47,
+     "texte": "1. Les dizaines",
+     "x": 0.345,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 6.01
+    },
+    {
+     "type": "badge",
+     "au": 6.01,
+     "texte": "2. Les unités",
+     "x": 0.361,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}
