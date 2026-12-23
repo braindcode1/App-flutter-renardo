@@ -1,0 +1,271 @@
+{
+ "num": 364,
+ "titre": "Je lis bien la consigne",
+ "matiere": "Apprendre à apprendre",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 364",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas apprendre à bien lire une consigne. C'est parti !",
+   "image": "assets/images/apprendre/cours-364.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Je lis bien la consigne"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Lire en entier",
+   "texte": "[warmly] Une consigne dit ce que tu dois faire. Tu la lis en entier, parfois deux fois.",
+   "image": "lecon-364-lire-deux-fois",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lis",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "entier",
+     "texte": "Lire en entier",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "deux",
+     "texte": "Parfois deux fois",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Le verbe d'action",
+   "texte": "[curious] Cherche d'abord le verbe d'action : entoure, souligne, relie, colorie, écris, calcule. Ces verbes sont à l'impératif : ils donnent un ordre ou un conseil.",
+   "image": "lecon-364-verbes-action",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "verbe",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "verbe",
+     "texte": "Le verbe d'action",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "entoure",
+     "y": 0.78,
+     "liste": [
+      [
+       "Entoure",
+       "entoure"
+      ],
+      [
+       "Souligne",
+       "souligne"
+      ],
+      [
+       "Relie",
+       "relie"
+      ],
+      [
+       "Calcule",
+       "calcule"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Les mots importants",
+   "texte": "Puis repère les mots importants. « Entoure en rouge les noms » ne veut pas dire « Souligne tous les mots » !",
+   "image": "lecon-364-entourer-rouge",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Souligne",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "importants",
+     "texte": "Les mots importants",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "rouge",
+     "texte": "En rouge, les noms",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Deux actions",
+   "texte": "Parfois, il y a deux actions : « Lis le texte puis réponds aux questions. »",
+   "image": "assets/images/apprendre/cours-364.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "deux",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "compteur",
+     "au": "deux",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 2,
+     "legende": "actions",
+     "fin": "Lis"
+    },
+    {
+     "type": "puces",
+     "au": "Lis",
+     "y": 0.78,
+     "liste": [
+      [
+       "Je lis",
+       "Lis"
+      ],
+      [
+       "Je réponds",
+       "réponds"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Avec mes mots",
+   "texte": "[warmly] Tu peux redire la consigne avec tes mots, pour vérifier que tu as compris.",
+   "image": "lecon-364-redire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "redire",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mots",
+     "texte": "Avec mes mots",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Je contrôle",
+   "texte": "À la fin, tu relis la consigne et tu contrôles ton travail.",
+   "image": "lecon-364-controle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "travail",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "contrôles",
+     "texte": "Je contrôle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : tu lis toute la consigne, tu cherches le verbe d'action, et tu vérifies ton travail à la fin. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "lecon-364-lire-deux-fois",
+       "texte": "Lire en entier",
+       "detail": "parfois deux fois",
+       "au": "consigne"
+      },
+      {
+       "image": "lecon-364-verbes-action",
+       "texte": "Le verbe d'action",
+       "detail": "entoure, relie…",
+       "au": "verbe"
+      },
+      {
+       "image": "lecon-364-controle",
+       "texte": "Je contrôle",
+       "detail": "à la fin",
+       "au": "vérifies"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

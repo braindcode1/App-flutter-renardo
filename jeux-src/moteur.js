@@ -334,7 +334,7 @@ export const api = {
   /** glisser((sens) => …) : sens = 'gauche' | 'droite' | 'haut' | 'bas'. */
   glisser: (f) => { surGlisser = f; },
   tween, apres, attendre, etinceler,
-  /** Renardeau lit la phrase à voix haute (voix du téléphone, si la lecture est activée). */
+  /** Renardeau dit la phrase si elle est enregistrée (sinon « réussi » ou « pas tout à fait ») : toujours l'écrire aussi à l'écran. */
   dire: (texte) => envoyer('dire', { texte }),
   /**
    * Fait entendre un enregistrement en anglais (assets/voix/<nom>.mp3, par exemple 'en-cat').

@@ -5,7 +5,7 @@
  "couleur": "#0E7490",
  "musique": "assets/musique/aventure.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -270,7 +270,7 @@
   {
    "clip": "scene-8",
    "chapitre": "On récapitule !",
-   "texte": "[excited] On récapitule : dans le froid comme dans le désert, on s'adapte. Les vêtements, les maisons et les déplacements changent selon le climat. Bravo ! À toi de jouer !",
+   "texte": "[excited] On récapitule : dans le froid comme dans le désert, on s'adapte. Les maisons et les déplacements changent selon le climat. Bravo ! À toi de jouer !",
    "image": null,
    "presenter": "PresenterADroite",
    "gestes": [

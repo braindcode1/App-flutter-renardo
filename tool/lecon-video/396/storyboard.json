@@ -1,0 +1,273 @@
+{
+ "num": 396,
+ "titre": "Les plats du monde",
+ "matiere": "La cuisine et le goût",
+ "couleur": "#B91C1C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 396",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on fait le tour du monde des plats. C'est parti !",
+   "image": "assets/images/cuisine/cours-396.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les plats du monde"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Produits et traditions",
+   "texte": "[warmly] Partout dans le monde, on cuisine avec les produits qui poussent près de chez soi, et selon ses traditions.",
+   "image": "assets/images/cuisine/cours-396.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "monde",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "produits",
+     "texte": "Les produits d'ici",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "traditions",
+     "texte": "Les traditions",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · L'Asie",
+   "texte": "En Asie, on mange beaucoup de riz : les sushis viennent du Japon.",
+   "image": "lecon-396-sushis",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "riz",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Asie",
+     "texte": "Asie",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "Japon",
+     "texte": "Japon",
+     "x": 0.4,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le Mexique",
+   "texte": "En Amérique centrale, le maïs est très important : au Mexique, on prépare des tortillas pour les tacos.",
+   "image": "lecon-396-tacos",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tacos",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "maïs",
+     "texte": "Le maïs",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "Mexique",
+     "texte": "Mexique",
+     "x": 0.4,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Couscous et pizza",
+   "texte": "Au Maghreb, le couscous est fait de semoule de blé. En Italie, la pizza est née à Naples.",
+   "image": "lecon-396-couscous",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pizza",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Maghreb",
+     "texte": "Maghreb",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "lieu",
+     "au": "Naples",
+     "texte": "Naples, Italie",
+     "x": 0.4,
+     "y": 0.78
+    }
+   ],
+   "image2": {
+    "nom": "lecon-396-pizza",
+    "au": "Italie"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Paella et épices",
+   "texte": "En Espagne, la paella vient de la région de Valence. Les épices donnent du goût : en Inde, on utilise beaucoup le cumin et le curcuma.",
+   "image": "lecon-396-paella",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "épices",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "Valence",
+     "texte": "Valence, Espagne",
+     "x": 0.06,
+     "y": 0.08
+    },
+    {
+     "type": "badge",
+     "au": "cumin",
+     "texte": "Inde : cumin, curcuma",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-396-epices",
+    "au": "épices"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Découvrir",
+   "texte": "[softly] Goûter un plat d'ailleurs, c'est découvrir une autre culture. Et avant de goûter, on pense toujours aux allergies.",
+   "image": "assets/images/cuisine/cours-396.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "allergies",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "culture",
+     "texte": "Une autre culture",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "allergies",
+     "texte": "Pense aux allergies",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : chaque pays cuisine ses produits, avec ses traditions. Sushis, tacos, couscous, pizza ou paella : goûter, c'est voyager ! Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-396-sushis",
+       "texte": "Japon",
+       "detail": "les sushis",
+       "au": "Sushis"
+      },
+      {
+       "image": "lecon-396-tacos",
+       "texte": "Mexique",
+       "detail": "les tacos",
+       "au": "tacos"
+      },
+      {
+       "image": "lecon-396-couscous",
+       "texte": "Maghreb",
+       "detail": "le couscous",
+       "au": "couscous"
+      },
+      {
+       "image": "lecon-396-pizza",
+       "texte": "Italie",
+       "detail": "la pizza",
+       "au": "pizza"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

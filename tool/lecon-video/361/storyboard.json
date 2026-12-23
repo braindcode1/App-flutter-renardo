@@ -1,0 +1,270 @@
+{
+ "num": 361,
+ "titre": "Je fais une vraie pause",
+ "matiere": "Apprendre à apprendre",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 361",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à faire une vraie pause pour reposer ton cerveau. C'est parti !",
+   "image": "assets/images/apprendre/cours-361.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Je fais une vraie pause"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le signal",
+   "texte": "[curious] Après un moment de travail, ton cerveau se fatigue : tu bâilles, tu gigotes, tu relis la même ligne. C'est le signal d'une pause.",
+   "image": "lecon-361-fatigue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fatigue",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "signal",
+     "texte": "Le signal d'une pause",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "bâilles",
+     "y": 0.78,
+     "liste": [
+      [
+       "Je bâille",
+       "bâilles"
+      ],
+      [
+       "Je gigote",
+       "gigotes"
+      ],
+      [
+       "Je relis",
+       "relis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Bouger",
+   "texte": "[cheerfully] Une vraie pause, ce sont quelques minutes pour bouger : t'étirer, sauter sur place.",
+   "image": "lecon-361-etirement",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sauter",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "bouger",
+     "texte": "Je bouge",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "minutes",
+     "texte": "Quelques minutes",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Souffler",
+   "texte": "Tu peux aussi boire de l'eau, regarder par la fenêtre ou respirer lentement. Après la pause, tu reviens plus frais !",
+   "image": "lecon-361-eau-fenetre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "frais",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "boire",
+     "y": 0.78,
+     "liste": [
+      [
+       "Boire de l'eau",
+       "boire"
+      ],
+      [
+       "Regarder dehors",
+       "regarder"
+      ],
+      [
+       "Respirer",
+       "respirer"
+      ]
+     ]
+    },
+    {
+     "type": "badge",
+     "au": "frais",
+     "texte": "Plus frais !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Pas d'écran",
+   "texte": "[softly] Un écran, ce n'est pas une vraie pause : tes yeux et ton attention continuent de travailler.",
+   "image": "lecon-361-ecran",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "pas",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "écran",
+     "texte": "Écran : pas une pause",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Le sommeil",
+   "texte": "[softly] Et la nuit, le sommeil est la plus grande des pauses. Pendant que tu dors, ton cerveau range ce que tu as appris dans la journée.",
+   "image": "lecon-361-sommeil",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "range",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "grande",
+     "texte": "La plus grande pause",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "range",
+     "texte": "Le cerveau range",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Combien d'heures ?",
+   "texte": "Un enfant de ton âge a besoin d'environ 9 à 12 heures de sommeil par nuit.",
+   "image": "lecon-361-sommeil",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "heures",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "9",
+     "texte": "9 à 12 heures",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : quand tu es fatigué, fais une vraie pause sans écran, et dors bien la nuit. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "lecon-361-etirement",
+       "texte": "Une vraie pause",
+       "detail": "bouger, boire, respirer",
+       "au": "pause"
+      },
+      {
+       "image": "lecon-361-ecran",
+       "texte": "Sans écran",
+       "detail": "les yeux se reposent",
+       "au": "écran"
+      },
+      {
+       "image": "lecon-361-sommeil",
+       "texte": "Bien dormir",
+       "detail": "9 à 12 heures",
+       "au": "dors"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

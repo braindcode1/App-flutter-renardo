@@ -1,0 +1,253 @@
+{
+ "num": 399,
+ "titre": "Les fables de La Fontaine",
+ "matiere": "Contes, mythes et métiers",
+ "couleur": "#1D4ED8",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 399",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre les fables de Jean de La Fontaine. C'est parti !",
+   "image": "assets/images/contes/cours-399.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les fables de La Fontaine"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une fable",
+   "texte": "[warmly] La Fontaine a écrit des fables il y a plus de 300 ans. Une fable est une courte histoire, écrite en vers, où les animaux parlent et agissent comme des personnes.",
+   "image": "lecon-399-animaux-parlent",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "animaux",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "courte",
+     "texte": "Une courte histoire en vers",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "animaux",
+     "texte": "Les animaux parlent",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La morale",
+   "texte": "[curious] Une fable contient une morale : une leçon pour la vie.",
+   "image": "assets/images/contes/cours-399.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "morale",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "morale",
+     "texte": "La morale",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "leçon",
+     "texte": "Une leçon pour la vie",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · Le Corbeau",
+   "texte": "Dans Le Corbeau et le Renard, le renard fait des compliments au corbeau pour lui prendre son fromage. Attention aux flatteurs !",
+   "image": "lecon-399-corbeau-fromage",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fromage",
+     "texte": "Le fromage du corbeau",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "flatteurs",
+     "texte": "Attention aux flatteurs !",
+     "x": 0.25,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Le Lièvre et la Tortue",
+   "texte": "Dans Le Lièvre et la Tortue, la tortue est lente mais régulière. Elle gagne la course contre le lièvre, trop sûr de lui !",
+   "image": "lecon-399-lievre-tortue",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "gagne",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "régulière",
+     "texte": "Lente mais régulière",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-399-tortue-arrivee",
+    "au": "gagne"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Partir à point",
+   "texte": "[softly] La morale, c'est : « Rien ne sert de courir ; il faut partir à point. »",
+   "image": "lecon-399-tortue-arrivee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Rien",
+     "geste": "Chut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "partir",
+     "texte": "Partir à point",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Des histoires anciennes",
+   "texte": "La Fontaine a souvent repris des histoires très anciennes. Il s'est inspiré d'Ésope, un conteur de la Grèce antique.",
+   "image": "lecon-399-grece",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "d'Ésope",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "anciennes",
+     "texte": "Des histoires anciennes",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "lieu",
+     "au": "Grèce",
+     "texte": "Grèce antique",
+     "x": 0.4,
+     "y": 0.78
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une fable est une courte histoire en vers, avec des animaux qui parlent, et elle contient une morale. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-399-animaux-parlent",
+       "texte": "Une fable",
+       "detail": "courte, en vers",
+       "au": "fable"
+      },
+      {
+       "image": "lecon-399-corbeau-fromage",
+       "texte": "Des animaux",
+       "detail": "qui parlent",
+       "au": "animaux"
+      },
+      {
+       "image": "lecon-399-tortue-arrivee",
+       "texte": "La morale",
+       "detail": "une leçon pour la vie",
+       "au": "morale"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

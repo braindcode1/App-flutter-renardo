@@ -1,0 +1,307 @@
+{
+ "num": 381,
+ "titre": "Épargner pour un projet",
+ "matiere": "L'argent",
+ "couleur": "#A16207",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 381",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à épargner pour un projet. Tu es prêt ? C'est parti !",
+   "image": "assets/images/argent/cours-381.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Épargner pour un projet"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Épargner",
+   "texte": "[warmly] Épargner, c'est mettre de l'argent de côté au lieu de le dépenser tout de suite. On peut le garder dans une tirelire.",
+   "image": "lecon-381-tirelire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "côté",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "côté",
+     "texte": "De l'argent de côté",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "tirelire",
+     "texte": "Dans une tirelire",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Un projet",
+   "texte": "L'épargne sert à réaliser un projet : un livre, un jeu, un cadeau pour quelqu'un qu'on aime.",
+   "image": "lecon-381-projets",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "projet",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "projet",
+     "texte": "Un projet",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "livre",
+     "y": 0.78,
+     "liste": [
+      [
+       "Un livre",
+       "livre"
+      ],
+      [
+       "Un jeu",
+       "jeu"
+      ],
+      [
+       "Un cadeau",
+       "cadeau"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Le livre de l'écureuil",
+   "texte": "[curious] L'écureuil veut un livre à 12 euros. Il met 2 euros de côté chaque semaine.",
+   "image": "lecon-381-ecureuil-livre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "semaine",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "livre",
+     "texte": "Le livre : 12 euros",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "semaine",
+     "texte": "2 euros par semaine",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Semaine après semaine",
+   "texte": "Semaine 1 : 2 euros. Semaine 2 : 4 euros. Semaine 3 : 6 euros. Semaine 4 : 8 euros. Semaine 5 : 10 euros. Semaine 6 : 12 euros !",
+   "image": "lecon-381-ecureuil-tirelire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Semaine",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Semaine",
+     "texte": "+ 2 euros chaque semaine",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "12",
+     "valeur": 12,
+     "legende": "euros",
+     "x": 0.5,
+     "y": 0.42
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Le but est atteint",
+   "texte": "[excited] En 6 semaines, il peut acheter son livre !",
+   "image": "lecon-381-ecureuil-livre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "livre",
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "6",
+     "texte": "En 6 semaines",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "acheter",
+     "texte": "Le livre est à lui !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · La patience",
+   "texte": "[softly] Épargner demande de la patience. Parfois, on dit « pas maintenant » à une petite envie pour réaliser un plus grand projet.",
+   "image": "lecon-381-patience",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "patience",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "patience",
+     "texte": "De la patience",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "grand",
+     "texte": "Un plus grand projet",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "Le savais-tu ?",
+   "texte": "[curious] L'écureuil roux cache des graines et des noisettes à l'automne, pour les manger pendant l'hiver. Il fait des réserves, un peu comme une épargne !",
+   "image": "lecon-381-reserves",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "réserves",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'automne",
+     "texte": "En automne",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "réserves",
+     "texte": "Des réserves",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : épargner, c'est mettre de l'argent de côté, pour un projet, avec un peu de patience. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-381-tirelire",
+       "texte": "Épargner",
+       "detail": "de l'argent de côté",
+       "au": "côté"
+      },
+      {
+       "image": "lecon-381-ecureuil-livre",
+       "texte": "Un projet",
+       "detail": "le livre en 6 semaines",
+       "au": "projet"
+      },
+      {
+       "image": "lecon-381-patience",
+       "texte": "La patience",
+       "detail": "pas maintenant",
+       "au": "patience"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

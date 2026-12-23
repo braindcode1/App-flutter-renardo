@@ -1,0 +1,269 @@
+{
+ "num": 395,
+ "titre": "Moins gaspiller",
+ "matiere": "La cuisine et le goût",
+ "couleur": "#B91C1C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 395",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à moins gaspiller la nourriture. C'est parti !",
+   "image": "assets/images/cuisine/cours-395.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Moins gaspiller"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le gaspillage",
+   "texte": "[warmly] Le gaspillage alimentaire, c'est jeter de la nourriture qu'on aurait pu manger.",
+   "image": "lecon-395-poubelle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "jeter",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "gaspillage",
+     "texte": "Le gaspillage",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La liste de courses",
+   "texte": "Pour l'éviter, on fait une liste de courses et on achète seulement ce qu'il faut.",
+   "image": "lecon-395-liste-courses",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "liste",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "liste",
+     "texte": "Une liste de courses",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "seulement",
+     "texte": "Juste ce qu'il faut",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Une petite portion",
+   "texte": "On se sert une petite portion, et on se ressert si on a encore faim. On range les aliments au bon endroit, par exemple les yaourts au réfrigérateur.",
+   "image": "lecon-395-portion",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ressert",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "petite",
+     "texte": "Une petite portion",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "range",
+     "texte": "Les yaourts au frais",
+     "icone": "maison",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-395-refrigerateur",
+    "au": "yaourts"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Lire les dates",
+   "texte": "[curious] On lit les dates. « À consommer jusqu'au » est une date limite à respecter. « À consommer de préférence avant le » veut dire que l'aliment reste souvent bon après, s'il est bien conservé.",
+   "image": "lecon-395-refrigerateur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lit",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "limite",
+     "texte": "Jusqu'au : à respecter",
+     "icone": "loi",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "préférence",
+     "texte": "De préférence : souvent bon après",
+     "x": 0.1,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Les restes",
+   "texte": "[cheerfully] Les restes deviennent de nouveaux plats : le pain rassis devient du pain perdu, et les légumes fanés, une soupe.",
+   "image": "lecon-395-pain-perdu",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "nouveaux",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "perdu",
+     "texte": "Pain perdu",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "soupe",
+     "texte": "Une soupe",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Le compost",
+   "texte": "Et les épluchures peuvent aller au compost. En quelques mois, elles se transforment en compost, grâce aux vers de terre.",
+   "image": "lecon-395-compost",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "épluchures",
+     "geste": "MontrerEnBas"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "compost",
+     "texte": "Au compost",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "badge",
+     "au": "mois",
+     "texte": "En quelques mois",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une liste de courses, une petite portion, on lit les dates, et les restes deviennent de nouveaux plats. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-395-liste-courses",
+       "texte": "La liste",
+       "detail": "juste ce qu'il faut",
+       "au": "liste"
+      },
+      {
+       "image": "lecon-395-portion",
+       "texte": "Petite portion",
+       "detail": "on se ressert",
+       "au": "portion"
+      },
+      {
+       "image": "lecon-395-refrigerateur",
+       "texte": "Les dates",
+       "detail": "on les lit",
+       "au": "dates"
+      },
+      {
+       "image": "lecon-395-pain-perdu",
+       "texte": "Les restes",
+       "detail": "de nouveaux plats",
+       "au": "restes"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

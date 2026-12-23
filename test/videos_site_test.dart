@@ -1,0 +1,61 @@
+import 'dart:io';
+
+import 'package:crypto/crypto.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:renardeau/data/videos_site.dart';
+
+void main() {
+  late Directory dossier;
+  late HttpServer serveur;
+  late int demandes;
+  late List<int> envoi;
+  final octets = List.generate(300000, (i) => i % 251);
+
+  setUp(() async {
+    dossier = await Directory.systemTemp.createTemp('videos');
+    demandes = 0;
+    envoi = octets;
+    serveur = await HttpServer.bind(InternetAddress.loopbackIPv4, 0);
+    serveur.listen((r) async {
+      demandes++;
+      r.response.add(envoi);
+      await r.response.close();
+    });
+  });
+  tearDown(() async {
+    await serveur.close(force: true);
+    await dossier.delete(recursive: true);
+  });
+
+  VideoSite video() => VideoSite(num: 7, adresse: Uri.parse('http://127.0.0.1:${serveur.port}/lecon-7.mp4'), taille: octets.length, sha256: '${sha256.convert(octets)}');
+  VideothequeSite videotheque() => VideothequeSite(dossier: () async => dossier);
+  List<String> fichiers() => [for (final f in dossier.listSync(recursive: true).whereType<File>()) f.path];
+
+  test('téléchargée une seule fois, puis relue sans connexion', () async {
+    final avances = <double>[];
+    final f = await videotheque().obtenir(video(), avance: avances.add);
+    expect(await f.readAsBytes(), octets);
+    expect(avances.last, 1);
+    final v = video();
+    await serveur.close(force: true);
+    expect((await videotheque().obtenir(v)).path, f.path);
+    expect(demandes, 1);
+    expect(fichiers(), [f.path]);
+  });
+
+  test('un fichier abîmé, trop long ou coupé est refusé et ne laisse rien', () async {
+    for (final mauvais in [List.filled(octets.length, 1), [...octets, 1], octets.sublist(0, 1000)]) {
+      envoi = mauvais;
+      await expectLater(videotheque().obtenir(video()), throwsA(isA<HttpException>()));
+      expect(fichiers(), isEmpty);
+    }
+  });
+
+  test('page quittée ou connexion absente : une erreur, rien sur le disque', () async {
+    await expectLater(videotheque().obtenir(video(), annule: () => true), throwsA(isA<HttpException>()));
+    final v = video();
+    await serveur.close(force: true);
+    await expectLater(videotheque().obtenir(v), throwsA(isA<SocketException>()));
+    expect(fichiers(), isEmpty);
+  });
+}

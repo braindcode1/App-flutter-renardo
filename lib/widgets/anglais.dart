@@ -16,7 +16,7 @@ class ListeAnglais extends StatelessWidget {
   /// Ce que fait un appui (par défaut : Renardeau joue l'enregistrement).
   final ValueChanged<PaireAnglaise>? ecouter;
 
-  void _jouer(PaireAnglaise p) => (ecouter ?? (p) => Voix.instance.direClip(p.clip, secours: p.en))(p);
+  void _jouer(PaireAnglaise p) => (ecouter ?? (p) => Voix.instance.direClip(p.clip))(p);
 
   @override
   Widget build(BuildContext context) => Carte(

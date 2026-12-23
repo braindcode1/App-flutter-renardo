@@ -1,0 +1,288 @@
+{
+ "num": 358,
+ "titre": "Je retiens en me posant des questions",
+ "matiere": "Apprendre à apprendre",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 358",
+   "texte": "[excited] Bonjour ! Aujourd'hui, tu vas découvrir le meilleur moyen de retenir une leçon : te poser des questions. C'est parti !",
+   "image": "assets/images/apprendre/cours-358.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Je retiens en me posant des questions"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Relire ne suffit pas",
+   "texte": "[warmly] Relire une leçon plusieurs fois donne l'impression de la connaître. Mais ce n'est pas suffisant !",
+   "image": "lecon-358-relire",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "donne",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "plusieurs",
+     "texte": "Relire plusieurs fois",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "suffisant",
+     "texte": "Ça ne suffit pas",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · Se tester",
+   "texte": "[curious] Le meilleur moyen de retenir, c'est de se tester. Lis ta leçon, puis ferme ton cahier.",
+   "image": "lecon-358-cahier-ferme",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tester",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "tester",
+     "texte": "Se tester",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "puces",
+     "au": "Lis",
+     "y": 0.78,
+     "liste": [
+      [
+       "Je lis",
+       "Lis"
+      ],
+      [
+       "Je ferme",
+       "ferme"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Une question",
+   "texte": "Pose-toi une question : combien de pattes a une araignée ? Essaie de répondre dans ta tête ou à voix haute.",
+   "image": "lecon-358-araignee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Essaie",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "question",
+     "texte": "Une question",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "tête",
+     "texte": "Dans ta tête",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Je vérifie",
+   "texte": "[cheerfully] Puis rouvre ton cahier pour vérifier : une araignée a 8 pattes !",
+   "image": "lecon-358-araignee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "8",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vérifier",
+     "texte": "Je vérifie",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "compteur",
+     "au": "8",
+     "x": 0.5,
+     "y": 0.42,
+     "valeur": 8,
+     "legende": "pattes"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "4 · Le sentier",
+   "texte": "[warmly] Chaque fois que tu vas chercher une information dans ta mémoire, le chemin vers elle devient plus solide. C'est comme un sentier qu'on emprunte souvent dans la forêt.",
+   "image": "lecon-358-sentier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sentier",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mémoire",
+     "texte": "Chercher dans sa mémoire",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "solide",
+     "texte": "Un chemin plus solide",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "5 · Les cartes-questions",
+   "texte": "Tu peux fabriquer des cartes-questions : la question d'un côté, la réponse de l'autre. Un adulte peut aussi te poser les questions.",
+   "image": "lecon-358-cartes-questions",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "adulte",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cartes",
+     "texte": "Cartes-questions",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "puces",
+     "au": "question",
+     "y": 0.78,
+     "liste": [
+      [
+       "La question",
+       "question"
+      ],
+      [
+       "La réponse",
+       "réponse"
+      ],
+      [
+       "Avec un adulte",
+       "adulte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : relire ne suffit pas, il faut se tester. Pose-toi des questions, puis vérifie dans ton cahier. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "lecon-358-relire",
+       "texte": "Relire",
+       "detail": "ne suffit pas",
+       "au": "relire"
+      },
+      {
+       "image": "lecon-358-cahier-ferme",
+       "texte": "Se tester",
+       "detail": "cahier fermé",
+       "au": "tester"
+      },
+      {
+       "image": "lecon-358-araignee",
+       "texte": "Une question",
+       "detail": "dans ta tête",
+       "au": "questions"
+      },
+      {
+       "image": "lecon-358-cartes-questions",
+       "texte": "Je vérifie",
+       "detail": "dans le cahier",
+       "au": "vérifie"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

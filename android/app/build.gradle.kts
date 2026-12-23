@@ -13,10 +13,11 @@ if (cleFichier.exists()) cleFichier.inputStream().use { cleProps.load(it) }
 
 android {
     namespace = "com.braindcode.renardeau"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37 // flutter_local_notifications et androidx.core 1.19 l’exigent ; targetSdk inchangé
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
+        isCoreLibraryDesugaringEnabled = true
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
@@ -33,6 +34,20 @@ android {
         // flag during build.
         versionCode = flutter.versionCode
         versionName = flutter.versionName
+    }
+
+    // Deux versions du même code : README, « Avec ou sans Internet ».
+    flavorDimensions += "connexion"
+    productFlavors {
+        create("internet") {
+            dimension = "connexion"
+            manifestPlaceholders["nom"] = "Renardeau"
+        }
+        create("horsligne") {
+            dimension = "connexion"
+            applicationIdSuffix = ".horsligne" // les deux versions s'installent côte à côte pour les comparer
+            manifestPlaceholders["nom"] = "Renardeau sans Internet"
+        }
     }
 
     signingConfigs {
@@ -62,4 +77,8 @@ kotlin {
 
 flutter {
     source = "../.."
+}
+
+dependencies {
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.5")
 }

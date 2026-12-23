@@ -1,0 +1,252 @@
+{
+ "num": 354,
+ "titre": "La dame, le roi et le cavalier",
+ "matiere": "Logique et échecs",
+ "couleur": "#6D28D9",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 354",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à déplacer la dame, le roi et le cavalier. C'est parti !",
+   "image": "assets/images/logique/cours-354.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "La dame, le roi et le cavalier"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · La dame",
+   "texte": "[warmly] La dame est la pièce la plus puissante. Elle se déplace comme une tour et comme un fou : en ligne droite ou en diagonale, aussi loin qu'elle veut.",
+   "image": "lecon-354-dame",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "puissante",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "puissante",
+     "texte": "La plus puissante",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "ligne",
+     "texte": "Tour + fou",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Le roi",
+   "texte": "Le roi est la pièce la plus précieuse. Il avance d'une seule case, dans toutes les directions.",
+   "image": "lecon-354-roi",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "précieuse",
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "précieuse",
+     "texte": "La plus précieuse",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "badge",
+     "au": "seule",
+     "texte": "1 case, partout",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "2 · Case attaquée",
+   "texte": "[softly] Attention : le roi n'a pas le droit d'aller sur une case attaquée par l'adversaire.",
+   "image": "lecon-354-roi",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Attention",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "attaquée",
+     "texte": "Pas de case attaquée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "3 · Le cavalier",
+   "texte": "[curious] Le cavalier se déplace en L : 2 cases tout droit, puis 1 case sur le côté. C'est la seule pièce qui peut sauter par-dessus les autres !",
+   "image": "lecon-354-cavalier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sauter",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "L",
+     "texte": "En L",
+     "icone": "fleche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "badge",
+     "au": "sauter",
+     "texte": "Il saute !",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Ses couleurs",
+   "texte": "Depuis une case claire, le cavalier arrive toujours sur une case foncée, et inversement.",
+   "image": "lecon-354-cavalier-saut",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "toujours",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "claire",
+     "texte": "Claire puis foncée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "3 · Coin ou centre",
+   "texte": "Dans un coin, il n'a que 2 cases possibles. Au centre de l'échiquier, il peut en avoir 8 !",
+   "image": "lecon-354-cavalier-centre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "centre",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "coin",
+     "texte": "Dans un coin : 2",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "centre",
+     "texte": "Au centre : 8",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : la dame va en ligne droite et en diagonale, le roi d'une seule case, et le cavalier saute en L. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-354-dame",
+       "texte": "La dame",
+       "detail": "droite et diagonale",
+       "au": "dame"
+      },
+      {
+       "image": "lecon-354-roi",
+       "texte": "Le roi",
+       "detail": "une seule case",
+       "au": "roi"
+      },
+      {
+       "image": "lecon-354-cavalier",
+       "texte": "Le cavalier",
+       "detail": "saute en L",
+       "au": "cavalier"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

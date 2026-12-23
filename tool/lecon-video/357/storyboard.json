@@ -1,0 +1,260 @@
+{
+ "num": 357,
+ "titre": "Je me concentre",
+ "matiere": "Apprendre à apprendre",
+ "couleur": "#0F766E",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 357",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on apprend à bien se concentrer. Tu es prêt ? C'est parti !",
+   "image": "assets/images/apprendre/cours-357.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Je me concentre"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Se concentrer",
+   "texte": "[warmly] Se concentrer, c'est donner toute son attention à une seule chose.",
+   "image": "assets/images/apprendre/cours-357.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "seule",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "seule",
+     "texte": "Une seule chose",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "1 · La lampe de poche",
+   "texte": "[curious] Ton cerveau est comme une lampe de poche : il éclaire bien une chose à la fois.",
+   "image": "lecon-357-lampe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "lampe",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "lampe",
+     "texte": "Une lampe de poche",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "1 · La lumière saute",
+   "texte": "Si tu lis pendant que la télévision parle, la lumière saute de l'un à l'autre, et tu retiens moins.",
+   "image": "lecon-357-tele",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "saute",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "retiens",
+     "texte": "Tu retiens moins",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "2 · Mon espace",
+   "texte": "[cheerfully] Pour bien te concentrer, range ta table. Garde seulement ce qu'il faut : un crayon, ton cahier. Et éteins les écrans autour de toi.",
+   "image": "lecon-357-bureau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "range",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "au": "range",
+     "y": 0.78,
+     "liste": [
+      [
+       "Je range ma table",
+       "range"
+      ],
+      [
+       "Un crayon, un cahier",
+       "crayon"
+      ],
+      [
+       "Écrans éteints",
+       "éteins"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "3 · Mon objectif",
+   "texte": "Dis dans ta tête ce que tu vas faire : je lis la page 12.",
+   "image": "lecon-357-lecture",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "tête",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "page",
+     "texte": "Je lis la page 12",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "4 · Ma pensée s'envole",
+   "texte": "[softly] Si ta pensée s'envole vers un oiseau ou un jeu, ce n'est pas grave. Remarque-le, et ramène doucement ta lampe sur ton travail.",
+   "image": "lecon-357-oiseau",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ramène",
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "grave",
+     "texte": "Pas grave !",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "badge",
+     "au": "ramène",
+     "texte": "Je ramène ma lampe",
+     "icone": "fleche",
+     "x": 0.4,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "5 · Un muscle",
+   "texte": "L'attention, c'est comme un muscle : plus tu t'entraînes, plus elle tient longtemps.",
+   "image": "lecon-357-muscle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "muscle",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "muscle",
+     "texte": "Comme un muscle",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-9",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : une seule chose à la fois, une table rangée sans écran, et on ramène doucement sa lampe. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-357-lampe",
+       "texte": "Une seule chose",
+       "detail": "à la fois",
+       "au": "seule"
+      },
+      {
+       "image": "lecon-357-bureau",
+       "texte": "Table rangée",
+       "detail": "écrans éteints",
+       "au": "table"
+      },
+      {
+       "image": "lecon-357-oiseau",
+       "texte": "Ma pensée s'envole ?",
+       "detail": "je la ramène",
+       "au": "ramène"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

@@ -5,7 +5,7 @@
  "couleur": "#7754BC",
  "musique": "assets/musique/reflexion.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -184,7 +184,7 @@
   {
    "clip": "scene-6",
    "chapitre": "4 · J'en parle",
-   "texte": "[warmly] Si un message me fait peur ou me met mal à l'aise, j'en parle tout de suite à un adulte. Le 3018 est un numéro gratuit pour aider les victimes de cyberharcèlement.",
+   "texte": "[warmly] Si un message me fait peur ou me met mal à l'aise, j'en parle tout de suite à un adulte. Le 30 18 est un numéro gratuit pour aider les victimes de cyberharcèlement.",
    "image": "lecon-255-adulte-aide",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -193,7 +193,7 @@
      "geste": "Coeur"
     },
     {
-     "au": "3018",
+     "au": "30",
      "geste": "MontrerEnBas"
     }
    ],
@@ -208,7 +208,7 @@
     },
     {
      "type": "badge",
-     "au": "3018",
+     "au": "30",
      "texte": "3018 · gratuit",
      "x": 0.3,
      "y": 0.78,

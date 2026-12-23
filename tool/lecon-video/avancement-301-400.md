@@ -1,0 +1,26 @@
+# Avancement des vidéos 301 à 400
+
+Mis à jour le 22/12/2026 à 18 h (UTC), montage 301 à 325 terminé.
+
+- **Crédits ElevenLabs** : compte « starter » (40 000 par mois, remise MCP de 50 % jusqu'au 31/12/2026, aucun crédit ajouté). Environ 0,5 crédit par caractère, soit environ 540 crédits par leçon. Solde partagé avec la session 201-300 : environ 13 000 crédits restants à 13 h 50. Le compte se recharge le 22/01/2027. Il manque environ 30 000 crédits pour finir les 100 leçons.
+- **Flow ElevenLabs** : uiLsOQj26hT0Ev0yezqx (« Renardeau, voix 301 à 400 »).
+- **Voix faites** : 301 à 325 (une génération par scène, aucune relance). Les ids de chaque voix sont dans les commits.
+- **Scénarios relus** : 301 à 400 (tous en statut « relu »). Corrections : 305 s8 (vêtements absents de l'explication), 306 s8 (« de gauche à droite »), 314 s1, s4 et s8, 315 s6.
+- **Images réutilisées** (au lieu d'être refaites) : 302-campagne et 303-campagne ← 38-campagne ; 303-ville et 307-ville ← 38-ville ; 304-littoral ← 38-littoral ; 315-robinet ← 256-robinet ; 316-drapeau-europe ← 67-drapeau-europe (12 étoiles comptées) ; 320-sablier ← 43-sablier ; 342-course ← 209-course ; 346-dormir ← 88-dormir.
+- **Images du lot 7** : 249 images demandées à Lovable le 22/12 à 13 h 41 (message umsg_01maezrf6keqj8wpef4re0ddx9). Consignes ajoutées dans le message : leçon 317, aucun animal ne regarde le Soleil ; leçon 327, la chouette ne regarde pas le Soleil au télescope ; 8 planètes ; pour 315 et 316, un puzzle de formes simples si la carte ne peut pas être juste.
+- **Lot 7 reçu** : 249 images téléchargées, toutes regardées, 245 acceptées et placées.
+- **Images refusées (lot 7, à refaire en -v2 après le lot 8)** : 327-systeme-solaire (visages sur le Soleil et les planètes) ; 335-route-inondee (une voiture roule dans l'eau : mauvais geste) ; 335-vigilance (carte de France approximative, à remplacer par des pictogrammes météo) ; 338-saut (image coupée en deux panneaux).
+- **Lot 8** : 276 images (329 et 347 à 400) demandées à Lovable le 22/12 (message umsg_01maf1a3vsfavbzh1em94s4fzf), plafond 20 crédits. Terminé (7,3 crédits) ; pas encore téléchargé ni regardé.
+- **Voix 326** : 9 générations lancées dans l'ancien espace ElevenLabs, restées en attente puis devenues inaccessibles (le connecteur est passé à un autre espace de travail). Mika a accepté de les refaire.
+- **Blocage ElevenLabs (22/12, 17 h 55 UTC)** : nouvel espace, flow t6O3xQmYQeKzPPFAJxHi ; toute génération est refusée (« Query rejected by admin query settings », code 411), sans crédit consommé (5 668 / 40 000). Voix 326 à 350 en attente.
+- **Erreurs ou imprécisions des sources (ia-enfants.json non modifié)** :
+  - 351 : la phrase sur les bâtonnets est confuse ; le scénario dit « Avec plus de bâtonnets, c'est pareil : tu laisses 6 à l'autre, puis 3 ».
+  - 353 : la promotion du pion est imprécise ; le scénario dit « une autre pièce de ton choix, sauf un roi, et souvent une dame ».
+- **Rendus** : 301 à 325 rendus, planches regardées, versions site faites (960×540, 2,9 à 4,1 Mo). 317 refaite : l'image du lever de Soleil montrait des animaux qui le regardaient, remplacée par 301-lever-soleil. 313 scène 5 : le badge « L'aéroport » reste affiché quand l'image passe au port de marchandises (laissé tel quel). Images de couverture de 301, 303, 307, 311, 320 et 321 (illustrations existantes de l'appli) : un écureuil roux, gardées.
+- **Problèmes** :
+  - Leçon 329 : 5 images citées ne sont pas dans images-a-creer.json. Elles iront dans le lot 8.
+  - ElevenLabs renvoie 429 au-delà d'environ 5 générations en parallèle. Un 429 ne coûte rien.
+  - `voix.py importer` attend les ids séparés par des virgules.
+- **Leçons publiées** : 301 à 325, le 22/12/2026 vers 18 h 10 UTC (message Lovable umsg_01mafennp0fcks8011n0s9989r, 1,7 crédit, commit du site 71f0a3e). Vérifié : lecons.json +275 lignes, aucune retirée ; seuls de nouveaux pointeurs de médias ; les 25 MP4 publics répondent 200, video/mp4, même SHA-256 que les fichiers envoyés ; /videos affiche 123 vidéos et les filtres « La géographie » (16) et « La Terre et l'espace » (9). La publication a aussi mis en ligne les leçons 67 à 83 ajoutées juste avant par une autre session.
+- **Nouvelle tentative ElevenLabs (22/12/2026, UTC)** : une seule génération, scène 1 de 326 (flow créé automatiquement, voix Simon, eleven_v4). Refus « Query rejected by admin query settings » (code 411), à nouveau. Aucune génération lancée, aucun crédit consommé. Aucune relance faite. Arrêt : voix 326 à 350 toujours bloquées côté ElevenLabs (réglages admin du compte ou de l'espace de travail à vérifier).
+- **Reprendre à** : voix 326 à 349 (session dédiée lancée le 22/12/2026, bloquée par ElevenLabs : connecteur MCP en 404, clé API en 401). Reste à faire, dans l'ordre : 1) voix 326 à 349 ; 2) prépare, génère, lint, `pret` pour chaque leçon ; 3) lot 8 : refus -v2 envoyés (327, 335 ×2, 338, 392, 368, 352-coin-clair), à relire quand Lovable répond ; 4) application : PR #20 déjà fusionnée sur main ; reste liste-site.py, tests, PR brouillon, et ta validation avant fusion. Fusion vers main : non faite, en attente du « oui » écrit de Mika (la mission interdit tout push direct sur main).
