@@ -1,0 +1,336 @@
+{
+ "chapitres": [
+  {
+   "n": 124,
+   "titre": "Raconter, creuser, animer",
+   "couleur": "#B27800",
+   "clair": "#FFF0C2",
+   "pose": "dictee",
+   "accroche": "Un récit en images, la perspective, un musée imaginaire et des dessins qui bougent.",
+   "contenu": [
+    "Raconter avec des images",
+    "La perspective",
+    "Le musée imaginaire",
+    "L'image animée"
+   ],
+   "classe": "CM2",
+   "matiere": "art"
+  },
+  {
+   "n": 125,
+   "titre": "L'art en sixième",
+   "couleur": "#B27800",
+   "clair": "#FFF0C2",
+   "pose": "tableau",
+   "accroche": "Ressembler ou inventer, l'art de l'Antiquité, les objets détournés et l'exposition.",
+   "contenu": [
+    "Ressembler ou inventer ?",
+    "L'art de l'Antiquité",
+    "L'objet devient œuvre",
+    "Exposer une œuvre"
+   ],
+   "classe": "6e",
+   "matiere": "art"
+  }
+ ],
+ "lecons": [
+  {
+   "chap": 124,
+   "titre": "Raconter avec des images",
+   "pose": "dictee",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Trois cases, un crayon, et voilà : mon histoire tient dans ma poche !",
+   "apprendre": "Construire un petit récit en trois images qui s'enchaînent clairement.",
+   "explication": "On peut raconter sans presque écrire, avec des <b>images</b>. Dans une <b>bande dessinée</b>, chaque image est une <b>case</b>. On la lit de gauche à droite, puis de haut en bas. Pour un récit en trois cases, pense à : <b>avant</b>, <b>pendant</b>, <b>après</b>. Case 1 : un chat regarde une pelote. Case 2 : il saute ! Case 3 : il est tout emmêlé. Entre deux cases, il manque un moment : c'est une <b>ellipse</b>, et le lecteur l'<b>imagine</b>. Pour qu'on comprenne, garde le <b>même personnage</b> : même forme, mêmes couleurs. Change la <b>taille du plan</b> : un plan large montre le lieu, un gros plan montre une émotion. Tu peux ajouter une <b>bulle</b> pour les paroles ou une <b>onomatopée</b>, comme « Plouf ! ».",
+   "savais": "La tapisserie de Bayeux raconte en images la conquête de l'Angleterre en 1066. C'est une broderie de près de 70 mètres de long !",
+   "etapes": [
+    "Choisis avec l'adulte une petite scène drôle et raconte-la avec avant, pendant, après.",
+    "Dessine les trois cases, puis montre-les à quelqu'un sans rien dire : comprend-il l'histoire ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose à un enfant de CM2 trois idées de récit en trois cases, sans parole, avec ce qu'on voit dans chaque case.",
+   "conseil": "Demandez à l'enfant ce qui se passe entre deux cases : il découvrira que le lecteur invente une partie de l'histoire.",
+   "items": [
+    "Dans une bande dessinée, une image s'appelle une case.",
+    "Le personnage doit changer d'apparence à chaque case.",
+    "Un gros plan peut montrer une émotion.",
+    "Entre deux cases, le lecteur imagine ce qui manque.",
+    "On ne peut pas raconter une histoire sans texte."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Une case pour avant, une pour pendant, une pour après. Entre les images, c'est toi, lecteur, qui imagines la suite.",
+   "type": "vraifaux",
+   "num": 570,
+   "image": "assets/images/art/cours-570.webp"
+  },
+  {
+   "chap": 124,
+   "titre": "La perspective",
+   "pose": "tableau",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Regarde cette route : elle devient toute fine et disparaît à l'horizon !",
+   "apprendre": "Donner de la profondeur à un dessin avec un point de fuite et des tailles différentes.",
+   "explication": "Une feuille est <b>plate</b>. Pourtant, on peut faire croire qu'elle est <b>profonde</b> ! Premier secret : ce qui est <b>loin</b> se dessine <b>plus petit</b> et souvent <b>plus haut</b> sur la feuille, près de l'horizon. Deuxième secret : un objet proche <b>cache</b> une partie de ce qui est derrière. Troisième secret : au loin, les couleurs sont plus <b>pâles</b> et les détails disparaissent. Quatrième secret : la <b>perspective</b>. Trace la <b>ligne d'horizon</b>, puis un point dessus : c'est le <b>point de fuite</b>. Les deux bords d'une route droite se rejoignent à ce point. En vrai, ils ne se touchent jamais, mais notre <b>œil</b> les voit se rapprocher ! Les arbres au bord de la route rapetissent en suivant ces mêmes lignes.",
+   "savais": "À Florence, en Italie, au quinzième siècle, l'architecte Brunelleschi a fait des expériences célèbres sur la perspective.",
+   "etapes": [
+    "Trace avec une règle un horizon, un point de fuite et une route qui y mène.",
+    "Ajoute trois arbres de plus en plus petits, puis colorie le lointain avec des couleurs pâles.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique étape par étape comment dessiner une allée d'arbres en perspective avec un seul point de fuite, pour un enfant de CM2.",
+   "conseil": "Dans une rue droite ou un long couloir, cherchez ensemble l'endroit où les lignes semblent se rejoindre.",
+   "items": [
+    "Ce qui est loin se dessine plus petit.",
+    "Le point de fuite se trouve toujours dans un coin en bas de la feuille.",
+    "Les bords d'une route droite semblent se rejoindre à l'horizon.",
+    "Au loin, les couleurs sont plus vives et les détails plus nets.",
+    "Un objet proche peut cacher ce qui est derrière lui."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Plus c'est loin, plus je dessine petit. Les bords de la route se rejoignent au point de fuite, sur la ligne d'horizon.",
+   "type": "vraifaux",
+   "num": 571,
+   "image": "assets/images/art/cours-571.webp"
+  },
+  {
+   "chap": 124,
+   "titre": "Le musée imaginaire",
+   "pose": "eleve-livre",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Des cadres vides et toute l'histoire du monde : à toi de les remplir !",
+   "apprendre": "Classer des œuvres par grandes périodes, de la Préhistoire à notre époque.",
+   "explication": "Un <b>musée imaginaire</b>, c'est réunir des images d'œuvres du monde entier. Pour le ranger, on peut suivre le <b>temps</b>. <b>Préhistoire</b> : les chevaux de <b>Lascaux</b>. <b>Antiquité</b> : la <b>Vénus de Milo</b>, une statue grecque en marbre. <b>Moyen Âge</b> : les <b>vitraux</b> des cathédrales. <b>Temps modernes</b> : <b>La Joconde</b> de Léonard de Vinci, peinte à la Renaissance. <b>Dix-neuvième siècle</b> : <b>Impression, soleil levant</b> de Claude Monet. <b>Vingtième siècle</b> : les <b>papiers découpés</b> d'Henri Matisse. Pour chaque œuvre, écris un <b>cartel</b> : le titre, l'artiste, la date, la technique et le lieu. Parfois, l'artiste est <b>inconnu</b> : on l'écrit aussi. Tu peux aussi ranger tes œuvres par <b>thème</b> : les animaux, la mer, les visages.",
+   "savais": "L'écrivain André Malraux a rendu célèbre l'idée de musée imaginaire dans un livre publié en 1947.",
+   "etapes": [
+    "Choisis avec l'adulte six images d'œuvres dans des livres ou des dépliants de musée.",
+    "Range-les de la plus ancienne à la plus récente et écris un petit cartel pour chacune.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Prépare pour un enfant de CM2 un jeu de six œuvres célèbres décrites en une phrase, à ranger par époque, avec la solution.",
+   "conseil": "Demandez toujours « Pourquoi celle-ci ? » : dans un musée imaginaire, le choix compte autant que la date.",
+   "items": [
+    "Les peintures de Lascaux datent de la Préhistoire.",
+    "La Joconde a été peinte dans l'Antiquité.",
+    "Un cartel donne le titre et l'artiste de l'œuvre.",
+    "La Vénus de Milo est un vitrail du Moyen Âge.",
+    "On peut classer des œuvres par époque ou par thème."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Dans mon musée imaginaire, je range les œuvres dans le temps : Lascaux, la Vénus de Milo, La Joconde, Monet, Matisse.",
+   "type": "vraifaux",
+   "num": 572,
+   "image": "assets/images/art/cours-572.webp"
+  },
+  {
+   "chap": 124,
+   "titre": "L'image animée",
+   "pose": "eleve-tablette",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Un dessin, puis un autre, puis un autre… et mon oiseau s'envole !",
+   "apprendre": "Comprendre comment des images fixes donnent l'illusion du mouvement et en faire l'essai.",
+   "explication": "Dans un dessin animé, <b>rien ne bouge</b> vraiment ! On montre très vite des images presque pareilles, et notre cerveau voit un <b>mouvement</b>. Pour un ballon qui rebondit, on dessine le ballon en haut, un peu plus bas, encore plus bas, au sol, puis il remonte. Chaque dessin change <b>un tout petit peu</b>. Plus le changement est <b>petit</b>, plus le geste paraît <b>lent</b> et doux ; plus il est <b>grand</b>, plus le geste paraît <b>rapide</b>. Le <b>folioscope</b> est un petit carnet dont on fait défiler les pages avec le pouce. On peut aussi animer des <b>objets</b> ou de la pâte à modeler : on prend une photo, on déplace un peu, on reprend une photo. C'est l'animation <b>image par image</b>. Il faut beaucoup de <b>patience</b> !",
+   "savais": "En 1908, le Français Émile Cohl a créé Fantasmagorie, l'un des tout premiers dessins animés, avec des centaines de dessins.",
+   "etapes": [
+    "Prends un petit bloc de feuilles et dessine un ballon au même endroit, un peu plus bas à chaque page.",
+    "Fais défiler les pages avec le pouce, puis redessine les pages où le mouvement saute.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne à un enfant de CM2 le plan de douze dessins pour un folioscope : une graine qui devient une fleur, page par page.",
+   "conseil": "Tenez l'appareil bien fixe pendant que l'enfant déplace un jouet : dix ou douze photos suffisent pour un premier essai.",
+   "items": [
+    "Un dessin animé est une suite d'images fixes.",
+    "Un folioscope est un carnet dont on fait défiler les pages.",
+    "Pour un mouvement doux, il faut de très grands changements entre les dessins.",
+    "On ne peut animer que des dessins, jamais des objets.",
+    "En image par image, on déplace un peu l'objet entre deux photos."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Je dessine un ballon, puis je le déplace un tout petit peu à chaque page. Quand les pages défilent, mon ballon rebondit !",
+   "type": "vraifaux",
+   "num": 573,
+   "image": "assets/images/art/cours-573.webp"
+  },
+  {
+   "chap": 125,
+   "titre": "Ressembler ou inventer ?",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Un arbre bleu ? Pourquoi pas ! L'artiste a le droit de choisir.",
+   "apprendre": "Comparer une image ressemblante et une image inventée, et choisir pour son propre dessin.",
+   "explication": "Un artiste peut chercher la <b>ressemblance</b>. En 1502, l'Allemand Albrecht <b>Dürer</b> peint un lièvre avec tant de détails qu'on croit voir chaque poil. Mais ressembler n'est pas <b>obligatoire</b> ! En 1911, Franz <b>Marc</b> peint de grands <b>chevaux bleus</b>. Il sait bien que les chevaux ne sont pas bleus : il utilise la couleur pour <b>exprimer</b> une idée ou une émotion. Au seizième siècle, <b>Arcimboldo</b> compose des visages avec des fruits et des légumes : chaque fruit est ressemblant, mais l'ensemble est <b>imaginaire</b> ! Pour s'éloigner du réel, on peut changer la <b>couleur</b>, la <b>taille</b>, la <b>matière</b>, ou <b>mélanger</b> deux choses. Même une image ressemblante est un <b>choix</b> : le cadrage, la lumière, ce que l'on montre et ce que l'on cache.",
+   "savais": "Le Louvre possède quatre tableaux d'Arcimboldo sur les saisons : l'automne y a un visage fait de fruits et de légumes.",
+   "etapes": [
+    "Observe un arbre ou une plante et dessine-la le plus fidèlement possible, avec l'adulte à côté.",
+    "Redessine-la en changeant deux choses : sa couleur et sa matière, par exemple. Compare les deux.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne à un élève de sixième six façons de transformer le dessin d'un arbre pour le rendre imaginaire, avec un exemple pour chacune.",
+   "conseil": "Évitez « ça ne ressemble pas » : demandez plutôt « Qu'as-tu voulu montrer ? » Le choix devient alors volontaire.",
+   "items": [
+    "Dürer a peint un lièvre très ressemblant.",
+    "Franz Marc croyait que les chevaux étaient vraiment bleus.",
+    "Arcimboldo composait des visages avec des fruits et des légumes.",
+    "Une œuvre doit toujours ressembler à la réalité.",
+    "Changer la couleur ou la taille permet de s'éloigner du réel."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Dürer peint un lièvre presque vrai. Franz Marc peint des chevaux bleus. Ressembler ou inventer : c'est l'artiste qui choisit.",
+   "type": "vraifaux",
+   "num": 574,
+   "image": "assets/images/art/cours-574.webp"
+  },
+  {
+   "chap": 125,
+   "titre": "L'art de l'Antiquité",
+   "pose": "tableau",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Un vase, des petits cailloux, une statue sans bras : enquête antique !",
+   "apprendre": "Observer et décrire des vases grecs, des mosaïques et des statues de l'Antiquité.",
+   "explication": "Les <b>vases grecs</b> étaient des objets de tous les jours. Dans l'<b>amphore</b>, à deux anses, on gardait du vin ou de l'huile. Leur décor raconte souvent des mythes. Sur certains, les personnages sont <b>noirs</b> sur un fond rouge orangé ; sur d'autres, plus récents, c'est <b>l'inverse</b>. Les <b>mosaïques</b> romaines décoraient surtout les sols. Elles sont faites de milliers de petits morceaux de pierre ou de verre : des <b>tesselles</b>. Les <b>statues</b> montraient des dieux, des athlètes ou des empereurs, en <b>marbre</b> ou en <b>bronze</b>. Beaucoup de statues grecques en bronze ont disparu, car on a fondu le métal : on les connaît grâce à des <b>copies romaines</b> en marbre. Pour décrire, dis ce que tu <b>vois</b>, puis la <b>matière</b>, puis à quoi cela <b>servait</b>.",
+   "savais": "Les statues antiques n'étaient pas toutes blanches : beaucoup étaient peintes de couleurs vives, qui se sont effacées avec le temps.",
+   "etapes": [
+    "Dessine un grand vase et décore-le en noir avec une scène de ta vie : un match, un repas, un jeu.",
+    "Fabrique une mosaïque avec de petits carrés de papier coloré collés sans se toucher.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris pour un élève de sixième trois devinettes sur un vase grec, une mosaïque et une statue antique, avec des indices sur la matière.",
+   "conseil": "Beaucoup de villes françaises ont gardé des traces romaines : un petit musée local suffit pour voir de vraies tesselles.",
+   "items": [
+    "Une amphore a deux anses.",
+    "Une mosaïque est faite de petits morceaux appelés tesselles.",
+    "Toutes les statues antiques étaient entièrement blanches.",
+    "Les vases grecs servaient seulement à décorer.",
+    "Des copies romaines nous font connaître des statues grecques disparues."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Le vase grec raconte une histoire. La mosaïque assemble de petites pierres. Et la statue antique était souvent peinte !",
+   "type": "vraifaux",
+   "num": 575,
+   "image": "assets/images/art/cours-575.webp"
+  },
+  {
+   "chap": 125,
+   "titre": "L'objet devient œuvre",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Une passoire, deux cuillères… Et si c'était un personnage endormi ?",
+   "apprendre": "Transformer des objets de tous les jours en sculpture en les assemblant autrement.",
+   "explication": "Un artiste peut créer sans peinture ni marbre, avec des <b>objets</b> ! En 1913, Marcel <b>Duchamp</b> fixe une roue de vélo sur un tabouret. Plus tard, il appelle <b>ready-made</b>, « déjà fait », ce genre d'œuvre : l'artiste <b>choisit</b> un objet et nous le fait voir autrement. En 1942, Pablo <b>Picasso</b> réunit une <b>selle</b> et un <b>guidon</b> de vélo : on voit une <b>tête de taureau</b> ! C'est un <b>assemblage</b>. <b>Détourner</b> un objet, c'est lui donner un autre rôle : une fourchette devient une main, un bouton devient un œil. On peut le <b>retourner</b>, le <b>répéter</b>, l'<b>associer</b>. Le <b>titre</b> compte beaucoup : il guide le regard. Demande-toi : à quoi me fait penser cette forme si j'oublie à quoi elle <b>sert</b> ?",
+   "savais": "Le mot anglais ready-made se prononce à peu près « rédi-mèïd ». On l'emploie aussi en français pour parler d'art.",
+   "etapes": [
+    "Réunis avec l'adulte six objets propres et sans danger : cuillères en bois, bouchons, boîtes, boutons.",
+    "Pose-les à plat, tourne-les, assemble-les sans colle et cherche un personnage. Prends une photo et trouve un titre.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose cinq idées de personnages à assembler avec des objets de cuisine sans danger, sans colle, pour un élève de sixième.",
+   "conseil": "Laissez l'enfant chercher longtemps sans proposer de solution : c'est en tournant l'objet qu'apparaît l'idée.",
+   "items": [
+    "La Tête de taureau de Picasso est faite avec une selle et un guidon.",
+    "Un ready-made est un objet entièrement sculpté dans le marbre.",
+    "Détourner un objet, c'est lui donner un autre rôle.",
+    "Le titre d'une œuvre n'a jamais d'importance.",
+    "Duchamp a fixé une roue de vélo sur un tabouret."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Une selle, un guidon, et voilà une tête de taureau ! En oubliant à quoi sert un objet, je peux en faire une œuvre.",
+   "type": "vraifaux",
+   "num": 576,
+   "image": "assets/images/art/cours-576.webp"
+  },
+  {
+   "chap": 125,
+   "titre": "Exposer une œuvre",
+   "pose": "applaudit",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Chut, l'exposition ouvre ! Où vais-je accrocher mon chef-d'œuvre ?",
+   "apprendre": "Présenter une œuvre en choisissant le lieu, la hauteur, la lumière et le cartel.",
+   "explication": "Une œuvre ne se montre pas n'importe comment ! <b>Exposer</b>, c'est faire des choix. <b>Le lieu</b> : un mur clair et vide aide à bien voir ; un fond très décoré distrait. <b>La hauteur</b> : on place souvent le milieu du tableau à peu près au niveau des <b>yeux</b> des visiteurs. Pour une classe de petits, on l'accroche donc plus bas ! <b>La lumière</b> : elle doit éclairer l'œuvre sans faire de <b>reflet</b>. Le soleil direct abîme les couleurs avec le temps. <b>L'espace</b> : laisse du vide autour de chaque œuvre. Une <b>sculpture</b> se pose sur un <b>socle</b>, et on doit pouvoir en faire le tour. Ajoute un <b>cartel</b> : titre, artiste, date, technique. La personne qui imagine une exposition s'appelle un ou une <b>commissaire</b> d'exposition.",
+   "savais": "Dans les musées, les dessins et les aquarelles sont souvent montrés dans une lumière douce, car ils sont très fragiles.",
+   "etapes": [
+    "Choisis trois de tes dessins et essaie-les à trois endroits différents avec l'adulte. Où les voit-on le mieux ?",
+    "Écris un cartel pour chacun, puis invite ta famille à une petite visite guidée.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un élève de sixième à organiser une mini-exposition de cinq œuvres dans un couloir, avec un plan, des cartels et une visite.",
+   "conseil": "Prêtez un vrai bout de mur, même petit, et changez les œuvres régulièrement : l'enfant prendra son rôle au sérieux.",
+   "items": [
+    "Le milieu d'un tableau se place souvent à la hauteur des yeux.",
+    "Le soleil direct protège les couleurs.",
+    "Un cartel donne des informations sur l'œuvre.",
+    "On colle les tableaux les uns contre les autres pour mieux les voir.",
+    "On doit pouvoir tourner autour d'une sculpture sur un socle."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pour exposer mon œuvre, je choisis un mur clair et une lumière douce. Puis j'écris son titre sur un cartel.",
+   "type": "vraifaux",
+   "num": 577,
+   "image": "assets/images/art/cours-577.webp"
+  }
+ ],
+ "reponses": {
+  "570": "Voici trois idées de récits sans parole.\n\n1. Le parapluie\nCase 1 : une petite fille marche sous la pluie avec un grand parapluie.\nCase 2 : une grenouille mouillée la regarde.\nCase 3 : la fille marche, et la grenouille est à l'abri sur son épaule.\n\n2. Le bonhomme de neige\nCase 1 : un bonhomme de neige porte une écharpe rouge.\nCase 2 : un grand soleil brille.\nCase 3 : il reste une flaque, une carotte et l'écharpe rouge.\n\n3. Le gâteau\nCase 1 : un gâteau entier est posé sur une table.\nCase 2 : une patte de chat dépasse du bord de la table.\nCase 3 : l'assiette est vide, le chat dort avec de la crème sur les moustaches.\n\nPourquoi ça marche ? Un objet revient dans chaque histoire : le parapluie, l'écharpe, le gâteau. Il guide le lecteur.\n\nConseil : fais d'abord trois petits croquis rapides. Quand l'ordre est clair, dessine en grand et ajoute les couleurs.",
+  "571": "Matériel : une feuille, un crayon, une gomme, une règle.\n\n1. Trace une ligne horizontale au milieu de la feuille : c'est l'horizon.\n2. Place un point au centre de cette ligne : c'est le point de fuite.\n3. Trace deux lignes qui partent du bas de la feuille et vont jusqu'au point : voilà la route.\n4. À gauche, dessine un grand tronc droit, près du bas de la feuille.\n5. Trace très légèrement une ligne du haut du tronc jusqu'au point de fuite, puis une autre du pied du tronc jusqu'au point de fuite.\n6. Dessine les autres troncs entre ces deux lignes : ils rapetissent tout seuls ! Rapproche-les un peu plus à chaque fois.\n7. Fais la même chose à droite.\n8. Efface les lignes légères et ajoute les feuillages.\n\nPour finir, colorie les arbres proches avec des verts foncés, et les arbres lointains avec des verts pâles.\n\nVérifie : recule de quelques pas. Est-ce que ton œil a envie de marcher sur la route ? Alors c'est réussi !",
+  "572": "Voici six œuvres mélangées. Range-les de la plus ancienne à la plus récente !\n\nA. Une femme au sourire mystérieux, peinte par Léonard de Vinci.\nB. Des chevaux et des aurochs peints sur les parois d'une grotte de Dordogne.\nC. Un port dans la brume, avec un petit soleil orange, peint par Claude Monet.\nD. Une déesse grecque en marbre, qui a perdu ses bras.\nE. De grandes roses de verre coloré dans une cathédrale, à Chartres.\nF. Des formes découpées dans des papiers peints à la gouache, par Henri Matisse.\n\nSolution : B, D, E, A, C, F.\n- B : Lascaux, Préhistoire.\n- D : la Vénus de Milo, Antiquité.\n- E : les vitraux de Chartres, Moyen Âge.\n- A : La Joconde, Renaissance.\n- C : Impression, soleil levant, dix-neuvième siècle.\n- F : les papiers découpés, vingtième siècle.\n\nPour aller plus loin, choisis une septième œuvre que tu aimes. Cherche sa date avec un adulte dans un livre ou sur le site d'un musée, et trouve sa place dans la file.",
+  "573": "La graine qui devient une fleur, en douze pages\n\n1. La terre, avec une petite graine dessous.\n2. La graine s'ouvre un peu.\n3. Une petite racine descend.\n4. Une tige minuscule touche la surface.\n5. La tige sort de terre.\n6. La tige monte, avec une feuille à gauche.\n7. La tige monte encore, avec une feuille à droite.\n8. Un petit bouton apparaît en haut.\n9. Le bouton grossit.\n10. Le bouton s'entrouvre : on voit la couleur.\n11. Les pétales s'ouvrent à moitié.\n12. La fleur est grande ouverte.\n\nLes conseils :\n- dessine près du bord que tu feras défiler ;\n- commence par la dernière page du carnet et remonte : tu verras le dessin précédent par transparence. Pour regarder, fais défiler de la fin vers le début ;\n- garde la ligne de terre toujours à la même hauteur ;\n- ajoute deux ou trois pages identiques à la fin, pour que l'on ait le temps de voir la fleur.\n\nSi le mouvement saute, redessine une page avec un changement plus petit.",
+  "574": "Voici six façons de transformer un arbre.\n\n1. Changer la couleur : un tronc violet et des feuilles bleues, pour un arbre de nuit.\n2. Changer la taille : un arbre minuscule dans une tasse, ou si grand que des maisons tiennent dans ses branches.\n3. Changer la matière : un tronc en laine, des feuilles en papier journal.\n4. Mélanger : des racines qui deviennent des pieds, ou des branches qui deviennent des mains.\n5. Répéter : des branches qui portent toutes de petits arbres, qui portent encore des arbres.\n6. Simplifier : un triangle et un rectangle, rien de plus.\n\nPour choisir, pense à ce que tu veux exprimer. Un arbre rouge vif peut sembler en colère. Un arbre penché et gris peut sembler fatigué.\n\nEssaie d'abord trois petits croquis avec trois idées différentes. Garde celui qui te surprend le plus. Et donne-lui un titre : il aidera les autres à comprendre ton intention.",
+  "575": "Qui suis-je ?\n\n1. Je suis en argile cuite. J'ai un ventre rond, un col et deux anses. On gardait dans mon ventre de l'huile ou du vin. Sur ma peau, un héros combat un monstre.\n\n2. Je suis composée de milliers de petits cubes de pierre. On marchait sur moi dans une riche maison romaine. De loin, on voit des poissons. De tout près, on ne voit que des morceaux.\n\n3. Je suis en marbre et je représente un athlète. Celui dont je suis la copie était en bronze, mais il a disparu. Autrefois, j'avais des couleurs.\n\nRéponses :\n1. Une amphore grecque, un vase à deux anses.\n2. Une mosaïque romaine. Ses petits cubes sont des tesselles.\n3. Une statue romaine, copie d'une statue grecque.\n\nPour décrire une œuvre au musée, suis toujours le même ordre : ce que je vois, la matière, la technique, puis l'usage. Lis ensuite le cartel pour vérifier. Tu peux finir par ton avis : ce qui te plaît ou t'étonne.",
+  "576": "Voici cinq idées, à poser à plat sur une table.\n\n1. Le hibou étonné : deux couvercles pour les yeux, une petite cuillère en bois pour le bec, des serviettes en papier pliées pour les ailes.\n2. Le danseur : une spatule en bois pour le corps, quatre pailles en carton pour les bras et les jambes, un bouchon pour la tête.\n3. Le poisson rêveur : une assiette en carton pour le corps, un moule à gâteau en papier pour la queue, un bouton pour l'œil.\n4. La reine : une passoire retournée pour la couronne, un torchon plié pour la robe.\n5. L'escargot : un rouleau de ficelle pour la coquille, une cuillère en bois pour le corps.\n\nPour aller plus loin :\n- échange deux objets et regarde si le personnage change de caractère ;\n- photographie-le vu d'en haut ;\n- donne-lui un titre mystérieux, comme « Celui qui attend la soupe ».\n\nDemande à un adulte avant de prendre un objet, et laisse de côté tout ce qui coupe, casse ou appartient à quelqu'un. Après la photo, tout retourne à sa place !",
+  "577": "Mini-exposition : cinq œuvres dans un couloir\n\n1. Trouve un thème qui relie les œuvres, par exemple « Le vent ».\n2. Dessine un plan du couloir. Place l'œuvre la plus surprenante au bout : elle donnera envie d'avancer.\n3. Mesure la hauteur des yeux de tes visiteurs et accroche le milieu des dessins à ce niveau, avec un adulte. Laisse un bel espace entre deux œuvres.\n4. Vérifie la lumière : pas de reflet, pas de soleil direct.\n5. Écris les cartels, tous de la même taille.\n\nUn exemple de cartel :\nLe cerf-volant perdu\nPar Plume bleue\nPeinture et papiers collés sur carton\nAjoute l'année. « Plume bleue » est un nom d'artiste inventé : pas besoin d'écrire ton vrai nom !\n\n6. Prépare la visite : pour chaque œuvre, une phrase sur ce qu'on voit, une phrase sur ton choix.\n7. Fabrique un livre d'or : une feuille où chacun écrit un mot gentil.\n\nLe jour venu, laisse d'abord les visiteurs regarder en silence. Ensuite seulement, raconte !"
+ }
+}

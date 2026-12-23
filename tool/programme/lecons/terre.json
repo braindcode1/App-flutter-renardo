@@ -1,0 +1,134 @@
+{
+ "chapitres": [
+  {
+   "n": 111,
+   "titre": "La Terre, ses saisons et ses paysages",
+   "couleur": "#4338CA",
+   "clair": "#E4E3FB",
+   "pose": "reflechit",
+   "accroche": "Une balle, une lampe, une photo de falaise : enquête sur le jour, les saisons et les paysages !",
+   "contenu": [
+    "Pourquoi le jour et la nuit ?",
+    "Pourquoi les saisons ?",
+    "Lire un paysage"
+   ],
+   "classe": "6e",
+   "matiere": "terre"
+  }
+ ],
+ "lecons": [
+  {
+   "chap": 111,
+   "titre": "Pourquoi le jour et la nuit ?",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Une balle, une lampe, une gommette… et je fabrique le jour et la nuit sur mon bureau !",
+   "apprendre": "Construire un modèle avec une balle et une lampe pour expliquer le jour et la nuit.",
+   "explication": "Pour comprendre un phénomène trop grand, les scientifiques fabriquent un <b>modèle</b> : une version simple et petite. Ici, la <b>lampe</b> joue le Soleil et la <b>balle</b> joue la Terre. Colle une gommette sur la balle : c'est ta ville. La lampe éclaire seulement <b>une moitié</b> de la balle. Fais <b>tourner la balle sur elle-même</b>, sans bouger la lampe. Quand la gommette entre dans la lumière, c'est le <b>lever du Soleil</b>. Au milieu de la zone éclairée, il est à peu près midi. Quand elle passe dans l'ombre, c'est le <b>coucher</b>, puis la nuit. La Terre tourne d'<b>ouest en est</b> : l'est de la France voit donc le Soleil avant l'ouest. Le modèle a des <b>limites</b> : les tailles et les distances ne sont pas les bonnes. Mais il montre bien l'essentiel.",
+   "savais": "Sur l'équateur, le sol tourne avec la Terre à plus de 1 600 kilomètres à l'heure ! On ne sent rien, car tout tourne avec nous, même l'air.",
+   "etapes": [
+    "Avec un adulte, éclaire une balle avec une lampe de poche dans une pièce sombre et colle une gommette dessus.",
+    "Tourne la balle lentement et dis à voix haute : lever, midi, coucher, nuit.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un élève de sixième à faire une maquette du jour et de la nuit avec une balle et une lampe, puis à expliquer ce que le modèle montre mal.",
+   "conseil": "N'éclairez pas les yeux avec la lampe. Demandez à l'enfant de prédire avant de tourner : la gommette sera-t-elle au jour ou à la nuit ?",
+   "items": [
+    "Dans le modèle, la lampe représente le Soleil.",
+    "Pour faire la nuit, on éteint la lampe.",
+    "Une moitié de la balle est toujours éclairée.",
+    "La Terre s'arrête de tourner pendant la nuit.",
+    "Un modèle peut avoir des limites."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "La lampe joue le Soleil et la balle joue la Terre. Quand la balle tourne, ma ville passe du jour à la nuit.",
+   "type": "vraifaux",
+   "num": 540,
+   "image": "assets/images/terre/cours-540.webp"
+  },
+  {
+   "chap": 111,
+   "titre": "Pourquoi les saisons ?",
+   "pose": "tableau",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "En été, je joue dehors tard le soir. En hiver, il fait nuit au goûter ! Mais pourquoi ?",
+   "apprendre": "Relier les saisons à l'axe incliné de la Terre et à son voyage autour du Soleil.",
+   "explication": "La Terre tourne autour du Soleil en un an. Son <b>axe</b> est <b>incliné</b>, et il garde la <b>même direction</b> pendant tout le voyage. En <b>juin</b>, l'hémisphère nord penche <b>vers le Soleil</b>. En France, le Soleil monte haut dans le ciel, ses rayons arrivent plus droit et chauffent mieux, et les journées sont longues : c'est l'<b>été</b>. En <b>décembre</b>, c'est le contraire : le Soleil reste bas, ses rayons s'étalent sur le sol, les journées sont courtes : c'est l'<b>hiver</b>. Dans l'<b>hémisphère sud</b>, tout est inversé : en Australie, Noël tombe en été ! Quatre repères : les deux <b>solstices</b>, en juin et en décembre, et les deux <b>équinoxes</b>, en mars et en septembre, quand le jour et la nuit durent presque autant. La <b>distance</b> n'explique pas les saisons.",
+   "savais": "À Paris, il y a environ seize heures de jour vers le 21 juin, et seulement un peu plus de huit heures vers le 21 décembre.",
+   "etapes": [
+    "Pique avec un adulte un pic en bois dans une boule de pâte à modeler, bien penché : c'est l'axe de la Terre.",
+    "Fais le tour d'une lampe avec la boule, sans changer la direction du pic, et arrête-toi en juin, puis en décembre.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième pourquoi c'est l'été en Australie quand c'est l'hiver en France, avec une boule de pâte à modeler et une lampe.",
+   "conseil": "Le piège classique : tourner l'axe en faisant le tour. Choisissez un coin de la pièce : le pic doit toujours pointer vers ce coin.",
+   "items": [
+    "En été, la Terre est beaucoup plus près du Soleil.",
+    "L'axe de la Terre est incliné.",
+    "C'est l'été partout sur Terre au même moment.",
+    "En hiver, en France, le Soleil reste bas dans le ciel.",
+    "Aux équinoxes, le jour et la nuit durent presque autant."
+   ],
+   "reponses": [
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Les saisons viennent de l'axe incliné de la Terre. Quand notre hémisphère penche vers le Soleil, c'est l'été chez nous.",
+   "type": "vraifaux",
+   "num": 541,
+   "image": "assets/images/terre/cours-541.webp"
+  },
+  {
+   "chap": 111,
+   "titre": "Lire un paysage",
+   "pose": "eleve-marche",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Un paysage, ça se lit comme un livre ! Ici, la rivière a écrit un chapitre.",
+   "apprendre": "Décrire un paysage en cherchant son relief, ses roches et les traces des humains.",
+   "explication": "Un géologue regarde un paysage comme un <b>enquêteur</b>. Premier indice, le <b>relief</b> : la forme du terrain. Une <b>vallée</b> est souvent creusée par une rivière. Deuxième indice, les <b>roches</b>. On les voit bien là où le sol est à nu, comme sur une <b>falaise</b> : c'est un <b>affleurement</b>. Le <b>calcaire</b> est souvent clair, le <b>granite</b> est dur et plein de petits grains. Troisième indice, l'<b>eau</b> et le <b>vent</b> : ils usent les roches, c'est l'<b>érosion</b>. La rivière <b>transporte</b> les morceaux et les <b>dépose</b> plus loin. Dernier indice, les <b>humains</b> : un village, un pont, des champs, une <b>carrière</b> d'où l'on tire la pierre. Un paysage <b>change</b> donc sans arrêt, parfois très lentement.",
+   "savais": "Beaucoup de galets sont ronds parce que l'eau les a roulés et frottés les uns contre les autres pendant très longtemps.",
+   "etapes": [
+    "Choisis avec un adulte une photo de paysage et entoure en trois couleurs : le relief, les roches, les traces des humains.",
+    "Verse doucement un peu d'eau sur un tas de sable mouillé et observe : où va le sable ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Guide un élève de sixième pour décrire une photo avec une falaise, une rivière et un village : que chercher, dans quel ordre, avec quels mots ?",
+   "conseil": "En balade, observez les roches de loin : ne montez pas sur une falaise et ne restez pas dessous. Les murs des vieilles maisons sont un bon terrain d'enquête.",
+   "items": [
+    "L'érosion use les roches.",
+    "Un paysage ne change jamais.",
+    "Un village est un élément naturel du paysage.",
+    "Une rivière peut creuser une vallée.",
+    "Sur une falaise, on peut voir les roches."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "voix": "Pour lire un paysage, j'observe le relief, les roches, l'eau et les traces des humains. L'érosion le transforme peu à peu.",
+   "type": "vraifaux",
+   "num": 542,
+   "image": "assets/images/terre/cours-542.webp"
+  }
+ ],
+ "reponses": {
+  "540": "Allons-y, avec un adulte !\n\nLe matériel : une balle claire, une lampe de poche, une gommette et une pièce un peu sombre.\n\n1. Pose la lampe sur la table. C'est le Soleil : elle ne bougera pas.\n2. Colle la gommette sur la balle. C'est ta ville.\n3. Tiens la balle dans la lumière. Regarde : une moitié est éclairée, l'autre est dans l'ombre.\n4. Fais tourner la balle sur elle-même, lentement. Vue du dessus, elle tourne dans le sens contraire des aiguilles d'une montre.\n\nSuis la gommette. Elle entre dans la lumière : bonjour ! Elle est bien en face de la lampe : midi. Elle retourne vers l'ombre : bonsoir ! Un tour complet, c'est environ 24 heures.\n\nQue montre mal ce modèle ?\n- Les tailles : le vrai Soleil est environ cent fois plus large que la Terre.\n- La distance : il est à près de 150 millions de kilomètres.\n- L'air : la vraie Terre a une atmosphère, et c'est pour cela que le ciel reste un peu clair après le coucher.\n\nTa phrase de conclusion : « Il fait jour ou nuit parce que la Terre tourne sur elle-même. »",
+  "541": "Prends une boule de pâte à modeler et un pic en bois. Le pic traverse la boule : c'est l'axe de la Terre. Penche-le un peu. Pose une lampe au milieu de la table : c'est le Soleil.\n\nChoisis un coin de la pièce. Le haut du pic pointera toujours vers ce coin. C'est la règle la plus importante !\n\nPosition 1 : place la boule pour que le haut du pic penche vers la lampe. Le haut de la boule, où se trouve la France, reçoit beaucoup de lumière. Chez nous, c'est l'été. Le bas de la boule, où se trouve l'Australie, en reçoit moins : là-bas, c'est l'hiver.\n\nPosition 2 : va de l'autre côté de la lampe, sans tourner le pic. Maintenant, le haut penche à l'opposé de la lampe. La France reçoit moins de lumière : c'est l'hiver. L'Australie en reçoit plus : c'est l'été. Voilà pourquoi on peut fêter Noël à la plage, à Sydney !\n\nEntre les deux, aucun côté ne penche vers la lampe. Ce sont le printemps et l'automne.\n\nRetiens : même axe, même direction, mais une autre place autour du Soleil.",
+  "542": "Prends ta photo et joue à l'enquêteur. On avance du plus grand au plus petit.\n\n1. Le relief. Regarde la forme du terrain. « Je vois une falaise haute et raide. En bas, la vallée est large et plate. »\n\n2. Les roches. Regarde la falaise. « La roche est claire. Elle forme des couches, comme un gâteau. » Tu peux penser à du calcaire, mais une photo ne suffit pas pour en être sûr. On dit : « C'est peut-être… ».\n\n3. L'eau. « Une rivière coule au pied de la falaise. Elle a pu creuser la vallée. Je vois des blocs tombés en bas : la falaise s'use. » C'est l'érosion.\n\n4. Les humains. « Un village est construit au bord, un peu en hauteur, sans doute à l'abri des crues. Je vois un pont, une route et des champs. »\n\n5. Les liens. C'est la partie la plus intéressante ! « Les murs des maisons ont la même couleur que la falaise. La pierre vient peut-être d'ici. »\n\nTermine par un petit dessin avec quatre légendes : falaise, rivière, vallée, village.\n\nL'astuce : sépare bien ce que tu vois de ce que tu supposes."
+ }
+}

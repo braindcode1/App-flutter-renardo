@@ -35,7 +35,7 @@ NIVEAU = -18.7  # LUFS, celui des autres voix
 DEBIT = "40k"  # assez pour une voix seule : la moitié du poids
 TARIF = 0.5  # crédits par caractère, eleven_v4, jusqu'au 31/12/2026
 VERROU = threading.Lock()
-SALLES_V3 = ["logique", "apprendre", "securite", "argent", "cuisine", "contes"]
+SALLES_V3 = ["logique", "apprendre", "securite", "argent", "cuisine", "contes", "art", "musique"]
 
 
 def lire_index():
@@ -83,7 +83,7 @@ def clips_voulus(longs=False):
     d = json.loads((RACINE / "assets/data/ia-enfants.json").read_text())
     voulus = []
     for a in sorted(d["activites"], key=lambda a: a["num"]):
-        if 297 <= a["num"] <= 406:
+        if a["num"] >= 297:
             parole = f"{a.get('bulle', '')} {a.get('voix', '')}".strip()
             voulus.append((f"cours-{a['num']:02d}", parole.replace("IA", "I.A.")))
     cat = (RACINE / "lib/jeux/catalogue.dart").read_text()
@@ -93,6 +93,9 @@ def clips_voulus(longs=False):
     for s in SALLES_V3:
         if s in pres:
             voulus.append((f"salle-{s}", pres[s].replace("IA", "I.A.")))
+    accueil = (RACINE / "lib/data/matieres.dart").read_text()
+    for mid, texte in re.findall(r"id: '(\w+)',.*?presentation: (\"(?:[^\"\\]|\\.)*\"|'(?:[^'\\]|\\.)*')", accueil, re.S):
+        voulus.append((f"presente-{mid}", dart_chaine(texte)))
     voulus += json.loads((RACINE / "tool/voix/phrases.json").read_text()).items()
     voulus += clips_lecons(d["activites"])
     if longs:
@@ -106,7 +109,8 @@ def a_faire(longs=False):
     dits = {propre(t) for c, t in idx.items() if (VOIX / f"{c}.mp3").exists()}
     liste = []
     for c, t in clips_voulus(longs):
-        if not t or propre(t) in dits or (c in idx and (VOIX / f"{c}.mp3").exists()):
+        refaire = c.startswith(("salle-", "presente-")) and c in idx and propre(idx[c]) != propre(t)
+        if not t or propre(t) in dits or (not refaire and c in idx and (VOIX / f"{c}.mp3").exists()):
             continue
         dits.add(propre(t))
         liste.append((c, t))

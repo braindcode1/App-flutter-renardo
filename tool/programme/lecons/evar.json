@@ -1,0 +1,308 @@
+{
+ "chapitres": [
+  {
+   "n": 118,
+   "titre": "Mon corps est à moi",
+   "couleur": "#0F766E",
+   "clair": "#D9F2EE",
+   "pose": "tete",
+   "accroche": "Mon corps m'appartient. J'apprends à dire oui, à dire non et à demander de l'aide.",
+   "contenu": [
+    "Mon corps est à moi"
+   ],
+   "classe": "CP",
+   "matiere": "evar"
+  },
+  {
+   "n": 119,
+   "titre": "Secrets et adultes de confiance",
+   "couleur": "#0F766E",
+   "clair": "#D9F2EE",
+   "pose": "famille",
+   "accroche": "Il y a des surprises qui font sourire et des secrets trop lourds. Je sais à qui parler.",
+   "contenu": [
+    "Les secrets qu'on peut dire à un adulte"
+   ],
+   "classe": "CE1",
+   "matiere": "evar"
+  },
+  {
+   "n": 120,
+   "titre": "Filles et garçons, libres de choisir",
+   "couleur": "#0F766E",
+   "clair": "#D9F2EE",
+   "pose": "eleve-livre",
+   "accroche": "Dessin, foot, danse ou construction : chacun choisit ce qu'il aime !",
+   "contenu": [
+    "Garçons, filles : on choisit ses jeux"
+   ],
+   "classe": "CE2",
+   "matiere": "evar"
+  },
+  {
+   "n": 121,
+   "titre": "Dire oui, dire non",
+   "couleur": "#0F766E",
+   "clair": "#D9F2EE",
+   "pose": "reflechit",
+   "accroche": "Je demande, j'écoute la réponse et je la respecte. Et ma réponse compte aussi.",
+   "contenu": [
+    "Dire oui, dire non, respecter la réponse"
+   ],
+   "classe": "CM1",
+   "matiere": "evar"
+  },
+  {
+   "n": 122,
+   "titre": "Des relations de respect",
+   "couleur": "#0F766E",
+   "clair": "#D9F2EE",
+   "pose": "famille",
+   "accroche": "Une bonne relation fait du bien. J'apprends à la reconnaître et à demander de l'aide.",
+   "contenu": [
+    "Des relations de respect"
+   ],
+   "classe": "CM2",
+   "matiere": "evar"
+  },
+  {
+   "n": 123,
+   "titre": "Grandir et ressentir",
+   "couleur": "#0F766E",
+   "clair": "#D9F2EE",
+   "pose": "reflechit",
+   "accroche": "Le corps change, les sentiments aussi. On peut en parler avec des mots simples.",
+   "contenu": [
+    "Amitié, sentiments et changements"
+   ],
+   "classe": "6e",
+   "matiere": "evar"
+  }
+ ],
+ "lecons": [
+  {
+   "chap": 118,
+   "titre": "Mon corps est à moi",
+   "pose": "tete",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Mon corps est à moi. Un bisou, un câlin ? J'ai le droit de dire oui, ou de dire non.",
+   "apprendre": "Savoir que mon corps m'appartient, connaître l'intimité et oser dire non.",
+   "explication": "Ton corps est à toi, de la tête aux pieds. Il est <b>précieux</b>. Certaines parties sont <b>intimes</b> : ce sont celles que cache le maillot de bain. On ne les montre pas à tout le monde, et personne ne doit les toucher <b>pour jouer</b> ou <b>en secret</b>. Pour te laver ou te soigner, un parent ou un docteur peut t'aider. Il t'<b>explique</b> ce qu'il fait, et tu peux poser des questions. Aux toilettes, tu peux fermer la porte : c'est ton <b>intimité</b>. On frappe avant d'entrer. Tu n'as pas envie d'un bisou ? Tu peux dire : « <b>Non, je n'ai pas envie.</b> » Tu peux faire un signe de la main à la place. Les autres aussi ont le droit de dire non. Si quelqu'un ne t'écoute pas ou si tu es gêné, <b>dis-le</b> à un adulte de confiance. Ce n'est <b>jamais ta faute</b>.",
+   "savais": "Il existe plein de façons de dire bonjour sans bisou : un signe de la main, un sourire, un coucou ou un salut rigolo.",
+   "etapes": [
+    "Avec un adulte, entraîne-toi à dire « Non, je n'ai pas envie », avec une voix claire.",
+    "Inventez ensemble trois façons de dire bonjour sans se toucher.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de six ans, avec des mots très doux, qu'il a le droit de refuser un bisou et qu'il peut en parler à un adulte de confiance.",
+   "conseil": "N'obligez pas l'enfant à faire un bisou, même à la famille. S'il vous confie un souci, écoutez-le calmement, dites-lui que vous le croyez, et demandez conseil au 119.",
+   "items": [
+    "Mon corps est à moi.",
+    "Je suis obligé de faire un bisou à tout le monde.",
+    "J'ai le droit de dire non.",
+    "On frappe avant d'entrer aux toilettes.",
+    "Si je suis gêné, je dois me taire."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Mon corps est à moi. J'ai le droit de dire non. Si quelque chose me gêne, je le dis à un adulte de confiance.",
+   "type": "vraifaux",
+   "num": 564,
+   "image": "assets/images/evar/cours-564.webp"
+  },
+  {
+   "chap": 119,
+   "titre": "Les secrets qu'on peut dire à un adulte",
+   "pose": "famille",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Chut, c'est une surprise ! Mais un secret qui serre le ventre, lui, je le raconte.",
+   "apprendre": "Faire la différence entre une surprise et un secret trop lourd, et trouver un adulte de confiance.",
+   "explication": "Il y a des <b>surprises</b> : un cadeau, un gâteau d'anniversaire. On les garde un petit moment, puis tout le monde est content. Et il y a des <b>secrets trop lourds</b>. Ils rendent triste, ils font peur ou ils serrent le ventre. Un secret comme cela, tu as le droit de le <b>dire</b>, même si on t'a demandé de te taire. Même si tu as <b>promis</b>. Même si on t'a dit que ce serait ta faute : c'est <b>faux</b>. À qui le dire ? À un <b>adulte de confiance</b> : quelqu'un qui t'écoute, qui te croit et qui t'aide. Cela peut être un parent, un grand-parent, la maîtresse, le maître ou l'infirmière de l'école. Si le premier ne t'aide pas, parles-en à <b>un autre</b>. Tu peux aussi appeler le <b>119</b> : c'est gratuit, et on t'écoute le jour comme la nuit.",
+   "savais": "Le 119 aide les enfants en danger ou qui ont un gros souci. L'appel est gratuit et confidentiel, et il n'est pas écrit sur la facture du téléphone.",
+   "etapes": [
+    "Dessine ta main. Sur chaque doigt, écris ou dessine un adulte à qui tu peux parler.",
+    "Montre ta main dessinée à un adulte et accroche-la dans ta chambre, si tu veux.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de sept ans la différence entre une bonne surprise et un secret trop lourd, avec des exemples doux et sans faire peur.",
+   "conseil": "Évitez de dire « C'est notre secret » : dites plutôt « C'est une surprise ». Si l'enfant se confie, ne lui posez pas trop de questions, remerciez-le et appelez le 119.",
+   "items": [
+    "Je dois garder tous les secrets.",
+    "Un cadeau d'anniversaire peut être une surprise.",
+    "Un adulte de confiance m'écoute et m'aide.",
+    "Si le premier adulte ne m'aide pas, je ne dis plus rien.",
+    "Même si j'ai promis, je peux dire un secret trop lourd."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Une surprise fait sourire. Un secret trop lourd, je peux toujours le dire à un adulte de confiance.",
+   "type": "vraifaux",
+   "num": 565,
+   "image": "assets/images/evar/cours-565.webp"
+  },
+  {
+   "chap": 120,
+   "titre": "Garçons, filles : on choisit ses jeux",
+   "pose": "eleve-livre",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "bulle": "Le rose, la danse, le foot, les robots… Et si c'était pour tout le monde ?",
+   "apprendre": "Repérer les idées toutes faites sur les filles et les garçons, et choisir ce que j'aime.",
+   "explication": "As-tu déjà entendu : « Le foot, c'est pour les garçons » ou « Les poupées, c'est pour les filles » ? Ce sont des <b>idées toutes faites</b>. On les appelle des <b>stéréotypes</b>. On les répète souvent, mais elles sont <b>fausses</b>. D'où viennent-elles ? Des publicités, des rayons de magasins, de certaines histoires, ou des habitudes. Pour les repérer, cherche les phrases avec « <b>les filles</b> sont… » ou « <b>les garçons</b> sont… ». Puis demande-toi : « Est-ce vrai pour <b>tout le monde</b> ? » Non ! Une fille peut adorer les robots, un garçon peut adorer danser ou s'occuper d'un poupon. Pleurer, avoir peur, être courageux : cela arrive à <b>tous</b>. On choisit un jeu parce qu'il nous <b>plaît</b>. Et si quelqu'un se moque ? On peut répondre : « <b>J'aime ça, et j'ai le droit.</b> »",
+   "savais": "Il y a environ cent ans, certains magasins américains conseillaient le rose pour les garçons. Les couleurs n'appartiennent à personne !",
+   "etapes": [
+    "Regarde un catalogue de jouets avec un adulte : qui joue à quoi sur les photos ? Est-ce toujours pareil ?",
+    "Choisis un jeu que tu n'as jamais osé essayer et joue dix minutes avec un adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente une petite histoire pour un enfant de huit ans où une fille et un garçon échangent leurs jeux préférés et découvrent une idée toute faite.",
+   "conseil": "Quand vous entendez une idée toute faite, demandez gentiment : « Connais-tu quelqu'un pour qui c'est différent ? » L'exemple vrai marche mieux qu'un long discours.",
+   "items": [
+    "Une fille peut aimer les robots.",
+    "Les garçons ne doivent jamais pleurer.",
+    "Une idée toute faite peut être fausse.",
+    "Le rose est interdit aux garçons.",
+    "Je choisis un jeu parce qu'il me plaît."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Il n'y a pas de jeux de filles ou de garçons. Je choisis ce qui me plaît, et je laisse les autres choisir.",
+   "type": "vraifaux",
+   "num": 566,
+   "image": "assets/images/evar/cours-566.webp"
+  },
+  {
+   "chap": 121,
+   "titre": "Dire oui, dire non, respecter la réponse",
+   "pose": "reflechit",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "« Je peux te prendre la main ? » Je demande, j'attends la réponse, et je la respecte.",
+   "apprendre": "Exprimer mon accord ou mon refus, et respecter la réponse de l'autre.",
+   "explication": "Être d'accord librement, cela s'appelle le <b>consentement</b>. Pour prendre la main de quelqu'un, lui faire un câlin ou emprunter son vélo, on <b>demande</b> d'abord. Puis on <b>écoute</b> la réponse. Un vrai oui est <b>libre</b> : personne n'a insisté, fait peur ou promis un cadeau. « Je ne sais pas », un silence ou un visage gêné, ce <b>n'est pas un oui</b>. On peut aussi <b>changer d'avis</b> : dire oui, puis stop. Et dire oui hier ne veut pas dire oui aujourd'hui. Recevoir un non peut rendre triste, c'est normal. Mais on n'insiste pas : on dit « <b>D'accord</b> ». Il y a des choses qu'on ne choisit pas, comme mettre sa ceinture. Mais un enfant n'a <b>jamais</b> à accepter un geste qui le met mal à l'aise, même d'une personne connue. Dans ce cas, on en <b>parle</b> à un adulte.",
+   "savais": "Le mot « consentir » vient du latin. Il contient l'idée de « sentir avec » : les deux personnes doivent être d'accord.",
+   "etapes": [
+    "Joue avec un adulte à « Je peux ? » : l'un demande, l'autre répond oui, non ou « je change d'avis ».",
+    "Cherchez ensemble trois façons polies de dire non et trois façons gentilles de recevoir un non.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne à un enfant de neuf ans cinq situations entre amis et aide-le à trouver si c'est un vrai oui, un non ou une hésitation.",
+   "conseil": "Prenez au sérieux les petits non de l'enfant, comme arrêter les chatouilles dès qu'il dit stop. Il apprend ainsi que sa parole compte.",
+   "items": [
+    "J'ai le droit de changer d'avis.",
+    "Si quelqu'un se tait, cela veut dire oui.",
+    "Quand un ami dit non, j'insiste jusqu'à ce qu'il dise oui.",
+    "Un vrai oui est libre.",
+    "Un geste me met mal à l'aise : j'en parle à un adulte."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "voix": "Je demande, j'écoute et je respecte la réponse. Moi aussi, je peux dire oui, dire non ou changer d'avis.",
+   "type": "vraifaux",
+   "num": 567,
+   "image": "assets/images/evar/cours-567.webp"
+  },
+  {
+   "chap": 122,
+   "titre": "Des relations de respect",
+   "pose": "famille",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Avec cet ami, je me sens bien, je ris, je peux dire non. Voilà une belle relation !",
+   "apprendre": "Reconnaître une relation qui fait du bien et savoir réagir quand une relation fait du mal.",
+   "explication": "Une relation, c'est ce qui se passe entre deux personnes : amis, frères et sœurs, camarades, enfant et adulte. Comment savoir si elle <b>fait du bien</b> ? Tu te sens <b>en confiance</b>. Tu peux donner ton avis, dire non, avoir d'autres amis. On s'<b>écoute</b>, on s'<b>entraide</b>, on s'excuse après une <b>dispute</b>. Car se disputer arrive à tout le monde ! Une relation <b>fait du mal</b> quand l'un <b>commande</b> toujours, menace, se moque, frappe, isole ou oblige à garder des secrets lourds. Dire « c'est pour rire » ou « c'est parce que je t'aime » ne rend pas cela normal. Celui qui subit n'est <b>jamais responsable</b>. Que faire ? <b>En parler</b> à un adulte de confiance. Tu peux aussi appeler le <b>119</b>, gratuit, jour et nuit. En ligne, le <b>3018</b> peut aider.",
+   "savais": "Une dispute et du harcèlement, ce n'est pas pareil. Dans une dispute, chacun peut parler. Le harcèlement se répète et vise toujours la même personne.",
+   "etapes": [
+    "Écris cinq mots qui décrivent un bon ami, puis compare-les avec ceux d'un adulte.",
+    "Cherchez ensemble une phrase pour se réconcilier et une phrase pour demander de l'aide.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un élève de dix ans à reconnaître une amitié qui fait du bien et une amitié qui fait du mal, avec des signes simples et des conseils rassurants.",
+   "conseil": "Demandez de temps en temps : « Avec qui te sens-tu bien ? Avec qui est-ce plus difficile ? » Écoutez sans juger. En cas d'inquiétude, le 119 conseille aussi les adultes.",
+   "items": [
+    "Un ami a le droit de m'interdire d'autres amis.",
+    "Dans une bonne relation, je peux dire non.",
+    "Frapper est normal quand on aime quelqu'un.",
+    "On peut se disputer puis se réconcilier.",
+    "Celui qui subit des violences en est responsable."
+   ],
+   "reponses": [
+    false,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Une bonne relation me fait du bien : on s'écoute et on se respecte. Si une relation me fait du mal, j'en parle à un adulte.",
+   "type": "vraifaux",
+   "num": 568,
+   "image": "assets/images/evar/cours-568.webp"
+  },
+  {
+   "chap": 123,
+   "titre": "Amitié, sentiments et changements",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Un jour content, un jour bougon, et ma voix qui change… Est-ce que c'est normal ? Oui !",
+   "apprendre": "Mettre des mots sur ses sentiments et comprendre que grandir change le corps et les émotions.",
+   "explication": "Entre l'enfance et l'âge adulte, il y a la <b>puberté</b>. Le corps change : on grandit vite, des poils apparaissent, la peau et la voix peuvent changer. Chez les filles, les seins se développent et les <b>règles</b> arrivent un jour. Chacun change <b>à son rythme</b> : plus tôt ou plus tard, c'est normal. Les <b>émotions</b> bougent aussi. On peut passer du rire aux larmes, ou avoir besoin d'être seul. Les <b>sentiments</b> sont variés : <b>amitié</b>, admiration, tendresse, parfois un sentiment <b>amoureux</b>. Tout le monde n'en ressent pas, et rien ne presse. Un sentiment ne donne <b>aucun droit</b> sur l'autre : chacun est libre de sa réponse. On ne se moque pas du corps ni des sentiments. Une question ? Parles-en à un parent, à l'<b>infirmière</b> du collège ou à un médecin.",
+   "savais": "Pendant la puberté, certaines années, on peut grandir de plusieurs centimètres de plus que d'habitude. Beaucoup de vêtements deviennent vite trop petits !",
+   "etapes": [
+    "Écris dix mots de sentiments, du plus calme au plus fort : content, gêné, jaloux, fier… Un adulte peut t'aider.",
+    "Demande à un adulte de te raconter ce qui était facile ou difficile pour lui à ton âge, s'il en a envie.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième comment mettre des mots sur ce qu'il ressent quand il se fâche avec un ami, et rassure-le sur les changements de son âge.",
+   "conseil": "Répondez simplement, avec les vrais mots, sans tout dire d'un coup. « Je ne sais pas, on cherche ensemble » est une bonne réponse. Respectez son besoin d'intimité.",
+   "items": [
+    "Chacun change à son rythme.",
+    "Tout le monde grandit exactement au même âge.",
+    "Si j'aime quelqu'un, il doit m'aimer aussi.",
+    "L'infirmière du collège peut répondre à mes questions.",
+    "Être triste ou en colère, c'est interdit."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    false
+   ],
+   "voix": "En grandissant, le corps et les émotions changent, chacun à son rythme. Je peux en parler avec un adulte de confiance.",
+   "type": "vraifaux",
+   "num": 569,
+   "image": "assets/images/evar/cours-569.webp"
+  }
+ ],
+ "reponses": {
+  "564": "Coucou ! Aujourd'hui, on parle des bisous.\n\nUn bisou, c'est gentil quand on en a envie. Et si tu n'en as pas envie ? Tu as le droit de dire non. Même à quelqu'un que tu aimes beaucoup.\n\nRegarde Lila. Son oncle arrive et veut un bisou. Lila n'a pas envie. Elle dit : « Non merci, je préfère faire coucou ! » Son oncle sourit et fait coucou aussi. Tout va bien. Lila l'aime toujours, et son oncle aime toujours Lila.\n\nTu peux dire :\n- « Non, je n'ai pas envie. »\n- « Je préfère un signe de la main. »\n- « Arrête, s'il te plaît. »\n\nEt si la personne n'écoute pas ? Éloigne-toi si tu peux. Puis raconte à un adulte de confiance : un parent, une mamie, ta maîtresse ou ton maître. Tu ne seras pas grondé : tu as bien fait de parler.\n\nSi cet adulte ne comprend pas, va voir un autre adulte. Tu peux parler autant de fois qu'il le faut.\n\nEt toi aussi, demande aux autres : « Tu veux un câlin ? » S'ils disent non, tu dis : « D'accord ! »\n\nQuel est ton bonjour préféré, sans bisou ?",
+  "565": "Imagine deux boîtes.\n\nLa boîte jaune, c'est la boîte des surprises. Dedans, il y a le dessin que tu prépares pour ta mamie et le gâteau pour ton copain. Quand tu y penses, tu souris. Et bientôt, tout le monde saura. C'est joyeux !\n\nLa boîte grise, c'est la boîte des secrets trop lourds. Quand tu y penses, ton ventre se serre. Par exemple, un grand se moque de toi et te dit : « Ne le dis à personne ! » Ou quelqu'un fait une chose qui te gêne et te demande de te taire. Cette boîte, tu ne dois pas la porter tout seul.\n\nPose-toi cette question : « Est-ce que ce secret me rend content, ou est-ce qu'il me pèse ? »\n\nS'il te pèse, va voir un adulte de confiance. Tu peux dire : « J'ai un secret trop lourd. Tu peux m'aider ? » Si parler est difficile, tu peux dessiner ou écrire.\n\nTu n'as rien fait de mal. Dire un secret trop lourd, ce n'est pas trahir : c'est demander de l'aide.\n\nSi tu ne sais pas à qui parler, le 119 répond toujours, le jour et la nuit.\n\nEt maintenant, quelle belle surprise aimerais-tu préparer ?",
+  "566": "Le grand échange\n\nSamedi, Malo arrive chez Jade avec son sac. Jade construit une fusée avec des briques. Malo apprend une danse.\n\n« On échange ? » propose Jade.\n\nMalo hésite. « Les briques, d'accord. Mais toi, tu vas te moquer de ma danse ? À l'école, on m'a dit que danser, c'est pour les filles. »\n\nJade ouvre de grands yeux. « Et à moi, on m'a dit que les fusées, c'est pour les garçons ! »\n\nIls se regardent et éclatent de rire. Deux idées toutes faites, le même jour !\n\nAlors ils essaient. Malo ajoute des ailes à la fusée. Elle ne tient pas. Il recommence : ça y est ! Jade apprend les pas de danse. Elle se trompe de pied. Elle recommence : ça y est aussi !\n\nLe soir, ils inventent un spectacle : la danse de la fusée. Cinq, quatre, trois, deux, un… ils sautent !\n\nLe lundi, un camarade dit : « Un garçon qui danse, c'est bizarre. » Malo répond calmement : « J'aime ça, et j'ai le droit. Tu veux essayer ? »\n\nEt toi, quel jeu voudrais-tu échanger avec un ami ? As-tu déjà entendu une idée toute faite ? Qu'est-ce que tu pourrais répondre ?",
+  "567": "À toi de jouer ! Vrai oui, non, ou hésitation ?\n\n1. « Tu veux jouer aux cartes ? » Sami sourit : « Oh oui, j'arrive ! »\nC'est un vrai oui. Il est content et personne ne l'a forcé.\n\n2. « Je peux te faire un câlin ? » Zoé regarde par terre et ne dit rien.\nC'est une hésitation. Un silence n'est pas un oui. Tu peux dire : « Pas de souci, on fait autre chose. »\n\n3. « Prête-moi ton vélo, sinon tu n'es plus mon ami ! » Hugo répond : « Bon… d'accord. »\nCe n'est pas un vrai oui. Hugo a peur de perdre son ami. On ne menace pas pour obtenir un accord.\n\n4. Lina était d'accord pour les chatouilles. Maintenant, elle dit : « Stop ! »\nC'est un non. Elle a changé d'avis, et elle a le droit. On arrête tout de suite, même si elle rit.\n\n5. « Je peux te prendre en photo ? » Noé répond : « Non merci. »\nC'est un non. On range l'appareil, sans se fâcher.\n\nLe bon réflexe : si tu n'es pas sûr, demande encore une fois, gentiment, puis respecte la réponse.\n\nEt si quelqu'un ne respecte pas ton non ? Éloigne-toi et parles-en à un adulte de confiance. Tu n'as rien fait de mal.",
+  "568": "Pense à une amitié et regarde les signes.\n\nLes signes qui font du bien\n- Je suis content de voir cette personne.\n- Je peux dire : « Je ne suis pas d'accord. »\n- Je peux jouer avec d'autres enfants.\n- Quand on se dispute, on se parle ensuite et on s'excuse.\n- Mes secrets ne sont pas répétés pour se moquer.\n\nLes signes qui font du mal\n- J'ai souvent peur de sa réaction.\n- Il ou elle décide toujours, et je n'ai pas le choix.\n- On me dit : « Si tu joues avec eux, tu n'es plus mon ami. »\n- On se moque de moi, puis on dit : « C'est pour rire. »\n- On me pousse ou on me frappe.\n\nUn seul mauvais jour ne veut pas dire que l'amitié est fichue. Tu peux dire : « Quand tu fais ça, je suis triste. J'aimerais que tu arrêtes. » Un ami qui te respecte essaiera de changer.\n\nMais si cela continue, ou si tu as peur, ne reste pas seul. Parle à un adulte de confiance. Ce n'est pas ta faute. Les coups et les menaces ne sont jamais acceptables, à l'école comme à la maison. Le 119 t'écoute gratuitement, le jour et la nuit.\n\nEt toi, quel petit geste feras-tu demain pour être un bon ami ?",
+  "569": "Se fâcher avec un ami, cela arrive à tout le monde. Voici comment y voir plus clair.\n\n1. Nomme ce que tu ressens. Derrière « je suis énervé », il y a souvent un autre mot : déçu, jaloux, triste, mis à l'écart. Essaie : « Je me sens… parce que… »\n\n2. Écoute ton corps. Ventre serré ? Joues chaudes ? Respire lentement cinq fois avant de répondre, surtout avant d'envoyer un message.\n\n3. Parle de toi. Au lieu de « Tu es nul ! », dis : « J'ai été triste quand tu es parti sans moi. J'aurais voulu que tu me préviennes. »\n\n4. Écoute l'autre.\n\n5. Laisse du temps. Certaines amitiés repartent, d'autres changent.\n\nÀ ton âge, les émotions peuvent être plus fortes et changer vite. Tu peux être en avance ou en retard par rapport à tes amis : chacun a son rythme, et c'est normal.\n\nSi la tristesse dure ou devient trop lourde, ne reste pas seul. Parle à un parent, à l'infirmière du collège ou à un autre adulte de confiance. Demander de l'aide est une force.\n\nQuel mot décrit le mieux ta journée d'aujourd'hui ?"
+ }
+}
