@@ -2,10 +2,15 @@
 // Les gestes sont ceux de la partie de contrôle (jeux-src/jeux/<id>.test.js, ou tool/tuto-jeux/parties/<id>.js). Le temps du jeu
 // est virtuel (une image = 1/20 s) : la vidéo est fluide même sur une machine lente. Une main montre où toucher.
 // Sortie : build/tuto-jeux/<id>/f-00001.jpg… et film.json (sons à mixer, avec leur instant).
-const R = require('path').join(__dirname, '..', '..'), path = require('path'), fs = require('fs'), os = require('os'), http = require('http');
+const path = require('node:path'), fs = require('node:fs'), os = require('node:os'), http = require('node:http');
+const R = path.join(__dirname, '..', '..');
 const { chromium } = require('playwright');
 const esbuild = require(path.join(R, 'jeux-src', 'node_modules', 'esbuild'));
-const id = process.argv[2], DUREE = Number(process.argv[3] || 18), IPS = 20, PAS = 1000 / IPS;
+// seulement un jeu du catalogue : ce nom sert de dossier, effacé puis recréé
+const catalogue = [...fs.readFileSync(path.join(R, 'lib/jeux/catalogue.dart'), 'utf8').matchAll(/^ {2}Jeu\(id: '([a-z0-9-]+)'/gm)].map((m) => m[1]);
+const id = catalogue.find((x) => x === process.argv[2]);
+if (!id) { console.error('Jeu inconnu du catalogue :', process.argv[2]); process.exit(2); }
+const DUREE = Number(process.argv[3] || 18), IPS = 20, PAS = 1000 / IPS;
 const sortie = path.join(R, 'build', 'tuto-jeux', id), racine = path.join(R, 'assets');
 fs.rmSync(sortie, { recursive: true, force: true }); fs.mkdirSync(sortie, { recursive: true });
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), `tuto-${id}-`));
@@ -22,7 +27,9 @@ const srv = http.createServer((q, r) => {
   const p = decodeURIComponent(q.url.split('?')[0]);
   const f = p === '/' ? path.join(racine, 'jeux/index.html') : p === '/jeu.bundle.js' ? path.join(tmp, 'jeu.bundle.js') : p === '/config.json' ? path.join(R, 'jeux-src/config-test.json')
     : p.startsWith('/polices/') ? path.join(racine, 'fonts/Baloo2-800.ttf') : p.startsWith('/3d/') ? path.join(racine, p) : /^\/images\/[a-z0-9-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : null;
-  if (!f || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
+  // rien hors des dossiers servis, même avec des « .. » dans l'adresse
+  const permis = f && [racine, tmp, path.join(R, 'jeux-src')].some((d) => path.resolve(f).startsWith(d + path.sep));
+  if (!permis || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
   r.writeHead(200, { 'content-type': types[path.extname(f)] || 'application/octet-stream' });
   fs.createReadStream(f).pipe(r);
 });
@@ -59,7 +66,7 @@ function horloge() {
   });
 }
 
-srv.listen(0, async () => {
+srv.listen(0, '127.0.0.1', async () => {
   await pret;
   const nav = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
   const page = await nav.newPage({ viewport: { width: 412, height: 870 } });

@@ -1,5 +1,5 @@
 // La course : on va vers le couloir de l'étoile la plus proche, en évitant les champignons.
-module.exports = async (page) => {
+module.exports = async function course(page) {
   for (;;) {
     await page.waitForFunction(() => {
       const d = window.__course;

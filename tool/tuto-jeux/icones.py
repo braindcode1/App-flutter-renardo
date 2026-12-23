@@ -31,7 +31,7 @@ for i, nom in enumerate(ids):
         mauvais.append(nom + ' (vide)')
         continue
     # l'ombre au sol : gris très clair relié au fond, dans le bas du dessin seulement
-    y, x = np.where(m)
+    y, x = np.nonzero(m)
     bas = np.arange(m.shape[0])[:, None] > y.min() + (y.max() - y.min()) * .8
     pale = (im.min(2) > 200) & (im.max(2) - im.min(2) < 14) & bas & (m | fond)
     z, _ = ndimage.label(pale | (fond & bas))
@@ -40,17 +40,17 @@ for i, nom in enumerate(ids):
     morceaux, q = ndimage.label(m)
     aires = ndimage.sum(m, morceaux, range(1, q + 1))
     m = np.isin(morceaux, [i + 1 for i in range(q) if aires[i] > 150])
-    y, x = np.where(m)
+    y, x = np.nonzero(m)
     if y.max() - y.min() > pas * 1.02 or x.max() - x.min() > pas * 1.02:
         mauvais.append(nom + ' (deux icônes collées ?)')
         continue
     # bord doux : sur 2 pixels, on retire le blanc mêlé à la couleur
     dedans = ndimage.distance_transform_edt(m)
-    alpha = np.where(m, 1.0, 0.0)
+    alpha = np.nonzero(m, 1.0, 0.0)
     bande = m & (dedans <= 3)
     alpha[bande] = np.clip((255 - im.min(2)[bande]) / 60, .0, 1)
     a = alpha[..., None]
-    rgb = np.where(a > .05, np.clip((im - 255 * (1 - a)) / np.maximum(a, .05), 0, 255), 0)
+    rgb = np.nonzero(a > .05, np.clip((im - 255 * (1 - a)) / np.maximum(a, .05), 0, 255), 0)
     o = np.dstack([rgb, alpha * 255]).astype('uint8')[y.min():y.max() + 1, x.min():x.max() + 1]
     ic = Image.fromarray(o, 'RGBA')
     cote = max(ic.size)
