@@ -105,4 +105,4 @@ if __name__ == '__main__':
         for i, n in enumerate(sys.argv[3:]):
             assert n.split('-')[1] in P, n
             x, y = i % 5 * c, i // 5 * c
-            im.crop((x, y, x + c, y + c)).resize((340, 340), Image.LANCZOS).save(os.path.join(racine, f'assets/monde/{n}.webp'), quality=68, method=6)
+            im.crop((x, y, x + c, y + c)).resize((320, 320), Image.LANCZOS).save(os.path.join(racine, f'assets/monde/{n}.webp'), quality=60, method=6)

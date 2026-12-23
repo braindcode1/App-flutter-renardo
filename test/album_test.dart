@@ -245,4 +245,11 @@ void main() {
     await t.pumpAndSettle();
     expect(find.byType(VersoFiche), findsOneWidget);
   });
+
+  testWidgets('le diplôme se dessine aussi à la taille d\'un téléphone (une ombre trop complexe le figeait)', (t) async {
+    final a = Album(contenu, await avec(['1:3']));
+    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: const Scaffold()));
+    final c = t.element(find.byType(Scaffold));
+    await t.runAsync(() async => expect(await dessiner(c, a.grandDiplome, const Size(350, 247.5), echelle: 2.6), isNotEmpty));
+  }, timeout: const Timeout(Duration(seconds: 40)));
 }

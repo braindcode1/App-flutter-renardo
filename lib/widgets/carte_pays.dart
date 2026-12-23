@@ -37,7 +37,7 @@ class _Cadre extends StatelessWidget {
 }
 
 /// Une image du monde ; si elle manque, un simple ciel.
-Widget _vue(String image) => Image.asset(image, fit: BoxFit.cover, errorBuilder: (_, _, _) => const DecoratedBox(decoration: BoxDecoration(gradient: LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color(0xFF9ED8F7), _ocean])), child: Icon(Icons.public_rounded, size: 90, color: Colors.white70)));
+Widget _vue(String image, [double haut = 0]) => Image.asset(image, fit: BoxFit.cover, alignment: Alignment(0, haut), errorBuilder: (_, _, _) => const DecoratedBox(decoration: BoxDecoration(gradient: LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color(0xFF9ED8F7), _ocean])), child: Icon(Icons.public_rounded, size: 90, color: Colors.white70)));
 
 class Drapeau extends StatelessWidget {
   const Drapeau(this.pays, {super.key, this.largeur = 68});
@@ -133,9 +133,9 @@ class VersoPays extends StatelessWidget {
       fond: const Color(0xFFF1F8FD),
       child: Column(children: [
         SizedBox(
-          height: 146,
+          height: 182,
           child: Stack(children: [
-            Positioned(left: 0, right: 0, top: 0, height: 128, child: _vue(pays.ville)),
+            Positioned(left: 0, right: 0, top: 0, height: 164, child: _vue(pays.ville, -.55)),
             Positioned(right: 8, top: 8, child: Drapeau(pays, largeur: 40)),
             Positioned(left: 6, right: 6, bottom: 0, height: 38, child: Ruban(pays.capitaleCourte, couleur: _ocean, bord: Metal.or, taille: 21)),
           ]),

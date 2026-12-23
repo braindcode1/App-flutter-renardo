@@ -187,7 +187,9 @@ class _Ruban extends CustomPainter {
     }
     final corps = RRect.fromRectAndRadius(Rect.fromLTWH(bout - 6, 0, s.width - 2 * (bout - 6), h), const Radius.circular(5));
     canvas
-      ..drawShadow(Path()..addRRect(corps), Colors.black, 3, false)
+      ..drawRRect(corps.shift(const Offset(0, 3)), Paint()
+        ..color = const Color(0x59000000)
+        ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 3))
       ..drawRRect(corps, Paint()..shader = LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color.lerp(couleur, Colors.white, .16)!, couleur, Color.lerp(couleur, Colors.black, .14)!]).createShader(corps.outerRect))
       ..drawRRect(corps.deflate(1.2), Paint()
         ..style = PaintingStyle.stroke
@@ -452,9 +454,9 @@ class VersoFiche extends StatelessWidget {
                     child: FittedBox(
                       fit: BoxFit.scaleDown,
                       child: SizedBox(
-                        width: 232,
+                        width: 262,
                         child: Column(children: [
-                          for (final (i, (t, icone)) in carte.collection.rubriques.indexed) LigneFiche(t, carte.fiche[i], icone, i == 4 ? const Color(0xFFC77700) : couleur, taille: 15),
+                          for (final (i, (t, icone)) in carte.collection.rubriques.indexed) LigneFiche(t, carte.fiche[i], icone, i == 4 ? const Color(0xFFC77700) : couleur, taille: 17.5),
                         ]),
                       ),
                     ),
@@ -699,7 +701,9 @@ class _Sceau extends CustomPainter {
     bord.close();
     final zone = Rect.fromCircle(center: c, radius: r);
     canvas
-      ..drawShadow(bord, Colors.black, 4, false)
+      ..drawCircle(c + const Offset(0, 5), r * .95, Paint()
+        ..color = const Color(0x4D000000)
+        ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 5))
       ..drawPath(bord, Paint()..shader = reflet(metal).createShader(zone))
       ..drawCircle(c, r * .78, Paint()..shader = LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [metal.eclat, Color.lerp(metal.eclat, metal.couleur, .45)!]).createShader(zone))
       ..drawCircle(c, r * .78, Paint()
