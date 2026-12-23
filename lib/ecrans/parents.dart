@@ -4,9 +4,11 @@ import '../app/rappels.dart';
 import '../app/theme.dart';
 import '../app/version.dart';
 import '../data/contenu.dart';
+import '../data/controle_parental.dart';
 import '../data/progres.dart';
 import '../jeux/catalogue.dart';
 import '../widgets/communs.dart';
+import 'controle_parental.dart';
 import 'onboarding.dart';
 import '../widgets/porte_parentale.dart';
 import '../widgets/voix.dart';
@@ -148,6 +150,24 @@ class Parents extends StatelessWidget {
                 ),
               ),
             ],
+          ),
+        ),
+        _Titre('Contrôle parental', Icons.shield_rounded),
+        Carte(
+          padding: EdgeInsets.zero,
+          child: ListTile(
+            key: const Key('controle-parental'),
+            leading: const _Pastille(Icons.timer_rounded, Couleurs.sapin),
+            title: const Text('Temps et code parent', style: TextStyle(fontWeight: FontWeight.w800)),
+            subtitle: Text(
+              ControleParental(progres).limiteMinutes == 0
+                  ? 'Pas de limite. Un code parent protège les réglages.'
+                  : 'Limite : ${ControleParental(progres).limiteMinutes} min par jour. Code parent activé.',
+            ),
+            trailing: const Icon(Icons.chevron_right_rounded),
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (context) => ControleParentalEcran(progres: progres)),
+            ),
           ),
         ),
         _Titre('Réglages', Icons.tune_rounded),
