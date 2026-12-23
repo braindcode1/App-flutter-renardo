@@ -5,7 +5,7 @@
  "couleur": "#D9472B",
  "musique": "assets/musique/langues.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -96,7 +96,7 @@
   {
    "clip": "scene-4",
    "chapitre": "3 · Qué tal ?",
-   "texte": "[curious] Pour demander si ça va, on dit qué tal ? Et on répond bien : ça va bien !",
+   "texte": "[curious] Pour demander si ça va, on dit ¿Qué tal? Et on répond bien : ça va bien !",
    "image": "lecon-177-que-tal",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -113,7 +113,7 @@
     {
      "type": "badge",
      "au": "qué",
-     "texte": "Qué tal ? = Ça va ?",
+     "texte": "¿Qué tal? = Ça va ?",
      "x": 0.06,
      "y": 0.08,
      "couleur": "#2B6CD4"
@@ -253,7 +253,7 @@
   {
    "clip": "scene-9",
    "chapitre": "On récapitule !",
-   "texte": "[excited] On récapitule : hola pour dire bonjour, qué tal pour demander si ça va, adiós pour partir, et gracias pour dire merci. Bravo ! À toi de jouer !",
+   "texte": "[excited] On récapitule : hola pour dire bonjour, ¿Qué tal? pour demander si ça va, adiós pour partir, et gracias pour dire merci. Bravo ! À toi de jouer !",
    "image": null,
    "presenter": "PresenterADroite",
    "gestes": [
@@ -279,7 +279,7 @@
       },
       {
        "image": "lecon-177-que-tal",
-       "texte": "Qué tal ?",
+       "texte": "¿Qué tal?",
        "detail": "ça va ?",
        "au": "qué"
       },

@@ -5,7 +5,7 @@
  "couleur": "#D9472B",
  "musique": "assets/musique/langues.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "brouillon",
+ "statut": "relu",
  "scenes": [
   {
    "clip": "scene-1",
@@ -215,7 +215,7 @@
      "type": "badge",
      "au": "azul",
      "texte": "Ciel : azul",
-     "x": 0.06,
+     "x": 0.36,
      "y": 0.08,
      "couleur": "#2B6CD4"
     }
