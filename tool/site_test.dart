@@ -26,6 +26,7 @@ import 'package:renardeau/ecrans/equipe.dart';
 import 'package:renardeau/ecrans/jeux.dart';
 import 'package:renardeau/ecrans/kits.dart';
 import 'package:renardeau/ecrans/quiz.dart';
+import 'package:renardeau/ecrans/tutoriel_kit.dart';
 import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/main.dart';
 import 'package:renardeau/widgets/anim.dart';
@@ -267,8 +268,45 @@ void main() {
         }
       });
     }
+    for (final id in ['chateau', 'volcan', 'oie']) {
+      await p.fabriquer(kits.firstWhere((k) => k.id == id), true);
+    }
+    final chateau = kits.firstWhere((x) => x.id == 'chateau');
+    await p.noter(54, 3);
+    await capturer(t, 'kit-ma-carte', app(EcranKit(kit: chateau, contenu: contenu, progres: p)), avant: () => voir(t, 'kit-fabrique', haut: 760));
     await capturer(t, 'jeu-fiche-kit', app(Scaffold(backgroundColor: Couleurs.creme, body: FicheJeu(jeu: jeux.firstWhere((x) => x.id == 'chateau'), contenu: contenu, progres: p, onJouer: (_) {}, onActivites: () {}))));
     await capturer(t, 'jeux-accueil', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2));
+    await capturer(t, 'album-jeux', app(EcranAlbum(contenu: contenu, progres: p, vue: Vue.jeux)), avant: () => voir(t, 'album-jeux-imprimer', haut: 330));
+    await capturer(t, 'cours-jeu', app(EcranActivite(contenu: contenu, progres: p, activite: contenu.activites.firstWhere((a) => a.num == 54))), avant: () => voir(t, 'jeu-du-cours', haut: 420));
+    await capturer(t, 'cours-jeu-a-gagner', app(EcranActivite(contenu: contenu, progres: p, activite: contenu.activites.firstWhere((a) => a.num == 58))), avant: () => voir(t, 'jeu-du-cours', haut: 420));
+    await t.pumpWidget(app(Builder(builder: (x) {
+      c = x;
+      return const SizedBox();
+    })));
+    final papier = (await t.runAsync(() => papierDuKit(c, chateau)))!;
+    await capturer(t, 'tuto-1', app(TutorielKit(kit: chateau, papier: papier, progres: p)));
+    await capturer(t, 'tuto-2', app(TutorielKit(kit: chateau, papier: papier, progres: p)), avant: () async {
+      for (var i = 0; i < 4; i++) {
+        await t.tap(find.byKey(const Key('tuto-suite')));
+        await t.pumpAndSettle();
+      }
+    });
+    await capturer(t, 'tuto-3', app(TutorielKit(kit: chateau, papier: papier, progres: p)), avant: () async {
+      for (var i = 0; i < 6; i++) {
+        await t.tap(find.byKey(const Key('tuto-suite')));
+        await t.pumpAndSettle();
+      }
+    });
+    await t.pumpWidget(app(Builder(builder: (x) {
+      c = x;
+      return const SizedBox();
+    })));
+    await t.runAsync(() async {
+      for (var i = 0; i < PageAlbumKits.pages; i++) {
+        final page = PageAlbumKits(progres: p, page: i);
+        File('build/site/album-jeux-page-$i.jpg').writeAsBytesSync(await dessiner(c, page, tailleFeuille, echelle: 1.2, assets: [for (final k in page.liste) k.image, 'assets/renardeau/renardeau-tete.webp', 'assets/renardeau/renardeau-eleve-trophee.webp']));
+      }
+    });
   });
   // les films de la fête, image par image (build/site/fete-…/), pour les regarder
   for (final (metal, etoiles, num, images) in const [('bronze', 1, 332, 80), ('argent', 2, 155, 85), ('or', 3, 48, 135)]) {

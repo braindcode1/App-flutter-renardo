@@ -15,6 +15,7 @@ import 'carte_pays.dart';
 import 'communs.dart';
 import 'globe.dart';
 import 'montage.dart';
+import 'sons.dart';
 
 /// Ce que le sans-faute ouvre sur la carte du monde.
 class MondeFete {
@@ -41,7 +42,7 @@ class MontageFete {
 }
 
 class Fete extends StatefulWidget {
-  const Fete({super.key, required this.titre, required this.couleur, this.etoiles, this.score, this.phrase, this.recto, this.verso, this.nom, this.mot = 'GAGNÉE', this.monde, this.montage, this.encore = 0});
+  const Fete({super.key, required this.titre, required this.couleur, this.etoiles, this.score, this.phrase, this.recto, this.verso, this.nom, this.mot = 'GAGNÉE', this.monde, this.montage, this.encore = 0, this.sonCarte});
   final String titre;
   final Color couleur;
 
@@ -64,6 +65,9 @@ class Fete extends StatefulWidget {
 
   /// Le second acte du sans-faute.
   final MondeFete? monde;
+
+  /// Le petit son de la carte (la forêt, le jardin).
+  final String? sonCarte;
 
   /// Les étoiles qui manquent encore pour la carte en or.
   final int encore;
@@ -98,7 +102,29 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
     if (widget.monde != null) _monde + 1.5,
     if (widget.montage != null) _montage + 7.3,
   ];
-  int _vibre = 0;
+  int _vibre = 0, _joue = 0;
+
+  /// La bande-son, calée sur la même ligne de temps.
+  late final List<(double, String)> _sons = [
+    (.02, 'son-rideau'),
+    for (var i = 0; i < (widget.etoiles ?? 0); i++) (_etoiles + _pasEtoile * i + _vol - .05, 'son-etoile-${i + 1}'),
+    if (widget.recto != null) ...[
+      (_carte, 'son-carte'),
+      (_carte + 1.0, 'son-${(widget.metal ?? Metal.or).name}'),
+      if (widget.sonCarte case final s?) (_carte + 1.2, s),
+      (_tampon - .03, 'son-tampon'),
+    ],
+    if (widget.monde != null) ...[(_monde, 'son-monde'), (_monde + 1.5, 'son-or')],
+    if (widget.montage case final m?) ...[
+      (_montage, 'son-rideau'),
+      (_montage + .7, m.kit.fabrique == Fabrique.plier ? 'son-papier' : 'son-ciseaux'),
+      (_montage + 2.6, 'son-papier'),
+      (_montage + 4.6, 'son-construit'),
+      (_montage + 5.6, 'son-carte'),
+      (_montage + 6.4, 'son-or'),
+      (_montage + 7.27, 'son-tampon'),
+    ],
+  ];
 
   /// La lumière du métal gagné ; sans étoiles (révisions), la couleur de la matière, plus vive.
   late final Color _vif = () {
@@ -122,6 +148,9 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
 
   /// Une petite vibration à chaque étoile posée, une plus forte au coup de tampon.
   void _vibrer() {
+    while (_joue < _sons.length && t >= _sons[_joue].$1) {
+      Sons.jouer(_sons[_joue++].$2);
+    }
     while (_vibre < _chocs.length && t >= _chocs[_vibre]) {
       _vibre++;
       _vibre > (widget.etoiles ?? 0) ? HapticFeedback.heavyImpact() : HapticFeedback.lightImpact();
@@ -142,6 +171,8 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
     if (_sortie.isAnimating || _sortie.isCompleted) return;
     if (t < _bouton) {
       _vibre = _chocs.length;
+      // droit à la fin : seulement le dernier son
+      _joue = max(_joue, _sons.length - 1);
       await _temps.animateTo(1, duration: const Duration(milliseconds: 350));
       return;
     }
@@ -421,7 +452,7 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
         Positioned.fill(
           child: CustomPaint(
             painter: _Decor(
-              couleur: Color.lerp(kit.fabrique.couleur, Colors.white, .08)!,
+              couleur: Color.lerp(kit.couleur, Colors.white, .08)!,
               metal: null,
               eclat: const Color(0xFFFFF3C4),
               tour: _boucle.value,

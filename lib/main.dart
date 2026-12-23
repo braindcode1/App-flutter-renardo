@@ -15,6 +15,7 @@ import 'ecrans/jeux.dart';
 import 'ecrans/onboarding.dart';
 import 'ecrans/parents.dart';
 import 'ecrans/visite.dart';
+import 'widgets/sons.dart';
 import 'widgets/voix.dart';
 import 'app/rappels.dart';
 
@@ -27,6 +28,7 @@ Future<void> main() async {
   await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
   final (contenu, _) = await (Contenu.charger(), Voix.instance.preparer()).wait;
   final progres = await Progres.charger();
+  Sons.permis = () => progres.sonsCircuit;
   await Album.charger();
   await Monde.charger();
   Rappels.suivre(contenu, progres); // rappel du défi à 17 h, s'il est activé

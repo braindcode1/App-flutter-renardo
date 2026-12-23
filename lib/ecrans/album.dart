@@ -7,16 +7,20 @@ import '../app/impression.dart';
 import '../app/theme.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
+import '../data/kits.dart';
 import '../data/monde.dart';
 import '../data/progres.dart';
 import '../widgets/anim.dart';
 import '../widgets/carte_collection.dart';
+import '../widgets/carte_kit.dart';
 import '../widgets/carte_pays.dart';
 import '../widgets/communs.dart';
+import '../widgets/ecouter.dart';
 import '../widgets/fete.dart';
 import '../widgets/equipe.dart';
 import '../widgets/saisie_code.dart';
 import 'equipe.dart';
+import 'kits.dart';
 import 'monde.dart';
 import 'onboarding.dart';
 
@@ -78,7 +82,8 @@ enum Vue {
   equipes('Équipes', Icons.groups_rounded),
   cartes('Cartes', Icons.style_rounded),
   diplomes('Diplômes', Icons.workspace_premium_rounded),
-  monde('Monde', Icons.public_rounded);
+  monde('Monde', Icons.public_rounded),
+  jeux('Jeux', Icons.content_cut_rounded);
 
   const Vue(this.nom, this.icone);
   final String nom;
@@ -149,7 +154,7 @@ class _EcranAlbumState extends State<EcranAlbum> {
             ]),
           ]),
         ),
-        ...switch (vue) { Vue.equipes => _vueEquipes(context, a), Vue.cartes => _vueCartes(context, a), Vue.diplomes => _vueDiplomes(context, a), Vue.monde => [_bloc([VueMonde(contenu: widget.contenu, progres: p)])] },
+        ...switch (vue) { Vue.equipes => _vueEquipes(context, a), Vue.cartes => _vueCartes(context, a), Vue.diplomes => _vueDiplomes(context, a), Vue.monde => [_bloc([VueMonde(contenu: widget.contenu, progres: p)])], Vue.jeux => _vueJeux(context) },
       ]);
 
   SliverPadding _bloc(List<Widget> enfants) => SliverPadding(padding: const EdgeInsets.fromLTRB(18, 0, 18, 14), sliver: SliverList.list(children: enfants));
@@ -183,6 +188,38 @@ class _EcranAlbumState extends State<EcranAlbum> {
             album: a,
             onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranEquipe(salle: salles[i], contenu: widget.contenu, progres: p))),
           )),
+    ];
+  }
+
+  /// L'album des jeux en papier : à gagner, gagnés, puis fabriqués à la maison.
+  List<Widget> _vueJeux(BuildContext context) {
+    final gagnes = p.kitsGagnes, faits = kits.where(p.kitFabrique).length;
+    return [
+      _bloc([
+        Bulle('Quand tu as fabriqué un jeu, touche sa carte puis « Je l\'ai fabriqué » : je pose mon tampon !', lu: 'Voici l\'album de tes jeux en papier. Quand tu en as fabriqué un, touche le bouton : je pose mon tampon !', clip: 'kits-album', couleur: Couleurs.violet, taille: 16),
+        const SizedBox(height: 12),
+        Row(children: [
+          for (final (n, t, ic, c) in [(gagnes.length, 'gagnés', Icons.emoji_events_rounded, Couleurs.orange), (faits, 'fabriqués', Icons.content_cut_rounded, Couleurs.vert)])
+            Expanded(
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 4),
+                child: Carte(padding: const EdgeInsets.all(10), child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [Icon(ic, color: c), Text(' $n / ${kits.length} $t', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16))])),
+              ),
+            ),
+        ]),
+        const SizedBox(height: 12),
+        Sorties(cle: 'album-jeux', onTap: (i) => sortirPdf(context, p, nom: 'Album-des-jeux', imprimer: i, fabriquer: (av) => pdfAlbumKits(context, p, avance: av))),
+        const SizedBox(height: 6),
+        const Text('Mon album de jeux en papier, pour y coller mes cartes.', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w700, fontSize: 13)),
+      ]),
+      _grille(210, .69, kits.length, (context, i) {
+        final k = kits[i];
+        return GestureDetector(
+          key: Key('album-kit-${k.id}'),
+          onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranKit(kit: k, contenu: widget.contenu, progres: p))),
+          child: Stack(clipBehavior: Clip.none, children: [RectoKit(k), Positioned(right: -2, bottom: 0, child: TamponKit(k, p))]),
+        );
+      }),
     ];
   }
 
@@ -516,6 +553,7 @@ class CarteGagnee extends StatelessWidget {
       recto: carte == null ? null : RectoCarte(carte, a.metalLecon(num)!),
       verso: carte == null ? null : VersoCarte(carte.collection),
       nom: carte?.nom,
+      sonCarte: a.collection == Collection.vege ? 'son-vegefruit' : 'son-animal',
       encore: 3 - progres.etoiles(num),
       monde: parfait && carte != null && Monde.pays.isNotEmpty ? MondeFete(conquis: progres.paysConquis, pays: code == null ? null : Monde.de(code), aChoisir: code == null ? progres.paysAConquerir(contenu) : 0) : null,
     );

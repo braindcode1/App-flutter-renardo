@@ -15,7 +15,6 @@ import '../jeux/catalogue.dart';
 import '../jeux/circuit.dart';
 import '../jeux/serveur.dart';
 import '../widgets/anim.dart';
-import '../widgets/carte_collection.dart';
 import '../widgets/carte_kit.dart';
 import '../widgets/defi_du_jour.dart';
 import '../widgets/communs.dart';
@@ -487,15 +486,16 @@ class _FicheJeuState extends State<FicheJeu> {
               padding: const EdgeInsets.all(10),
               onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranKit(kit: k, contenu: widget.contenu, progres: p))),
               child: Row(children: [
-                ClipRRect(borderRadius: BorderRadius.circular(14), child: Image.asset(k.image, width: 78, height: 78, fit: BoxFit.cover, errorBuilder: (_, _, _) => Icon(k.fabrique.icone, size: 60, color: k.fabrique.couleur))),
-                const SizedBox(width: 12),
+                SizedBox(width: 112, child: Stack(clipBehavior: Clip.none, children: [RectoKit(k), Positioned(right: -14, bottom: -4, child: TamponKit(k, p, taille: 54))])),
+                const SizedBox(width: 24),
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text(p.kitGagne(k) ? 'Ton jeu à fabriquer' : 'À gagner : un jeu à fabriquer', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 13.5)),
-                    Text(k.titre, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 18, height: 1.15)),
+                    Text(k.titre, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 20, height: 1.15, color: k.couleur)),
+                    const SizedBox(height: 4),
+                    Text(p.kitGagne(k) ? 'Touche pour l\'imprimer et le fabriquer.' : 'Termine ce jeu : tu gagnes sa carte et ses feuilles à découper.', style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14, height: 1.25)),
                   ]),
                 ),
-                Tampon(p.kitGagne(k) ? Metal.or : null, taille: 58, mot: 'GAGNÉ'),
               ]),
             ),
           ],

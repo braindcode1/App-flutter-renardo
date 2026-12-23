@@ -12,6 +12,7 @@ import 'package:renardeau/data/kits.dart';
 import 'package:renardeau/data/monde.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/ecrans/kits.dart';
+import 'package:renardeau/ecrans/tutoriel_kit.dart';
 import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/feuilles_kits.dart';
@@ -98,6 +99,30 @@ void main() {
     await t.pumpAndSettle();
     expect(find.byKey(const Key('kit-imprimer')), findsNothing);
     expect(find.byKey(const Key('jouer-pour-gagner')), findsOneWidget);
+  });
+
+  testWidgets('le tutoriel : une étape après l\'autre, puis la règle ; et l\'album retient ce qui est fabriqué', (t) async {
+    t.view.physicalSize = const Size(1080, 1920);
+    t.view.devicePixelRatio = 3;
+    addTearDown(t.view.reset);
+    final p = await avec(['chateau:1:2']);
+    for (final k in kits) {
+      expect(k.tempos, hasLength(k.etapes.length), reason: k.id);
+      await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: TutorielKit(key: ValueKey(k.id), kit: k, papier: const [], progres: p)));
+      await t.pumpAndSettle();
+      String lu() => t.widget<Text>(find.byKey(const Key('tuto-texte'))).data!.replaceAll('\u00a0', ' ');
+      expect(lu(), k.intro);
+      for (final e in [...k.etapes, k.regle]) {
+        await t.tap(find.byKey(const Key('tuto-suite')));
+        await t.pumpAndSettle();
+        expect(lu(), e);
+      }
+    }
+    final k = Kit.duJeu('chateau')!;
+    expect(p.kitFabrique(k), isFalse);
+    await p.fabriquer(k, true);
+    expect((await Progres.charger()).kitFabrique(k), isTrue);
+    expect(Kit.duCours(54), k, reason: 'la leçon 54 ouvre le chantier du château');
   });
 
   testWidgets('le document : le mode d\'emploi puis les patrons', (t) async {

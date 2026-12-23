@@ -3,9 +3,11 @@ import 'package:flutter/material.dart';
 import '../app/theme.dart';
 import '../data/cartes.dart';
 import '../data/kits.dart';
+import '../data/progres.dart';
 import '../jeux/catalogue.dart';
 import 'carte_collection.dart';
 import 'communs.dart';
+import 'feuilles_kits.dart' show tailleFeuille;
 
 /// Le cadre des cartes de jeux : du bois clair, bordé de la couleur du jeu.
 class _Cadre extends StatelessWidget {
@@ -34,7 +36,7 @@ class RectoKit extends StatelessWidget {
   final Kit kit;
   @override
   Widget build(BuildContext context) {
-    final c = kit.fabrique.couleur;
+    final c = kit.couleur;
     return Semantics(
       label: 'Jeu à fabriquer : ${kit.titre}',
       child: _Cadre(
@@ -78,7 +80,7 @@ class VersoKit extends StatelessWidget {
   final Kit kit;
   @override
   Widget build(BuildContext context) {
-    final c = kit.fabrique.couleur;
+    final c = kit.couleur;
     return _Cadre(
       couleur: c,
       fond: c,
@@ -142,4 +144,119 @@ class VersoJeu extends StatelessWidget {
           Container(width: 150, height: 150, padding: const EdgeInsets.all(6), decoration: BoxDecoration(shape: BoxShape.circle, gradient: reflet(Metal.or)), child: const ClipOval(child: ColoredBox(color: Couleurs.papier, child: Renardeau('tete', hauteur: 138)))),
         ]),
       );
+}
+
+/// Le tampon d'un jeu en papier : à gagner, gagné, puis fabriqué.
+class TamponKit extends StatelessWidget {
+  const TamponKit(this.kit, this.progres, {super.key, this.taille = 66});
+  final Kit kit;
+  final Progres progres;
+  final double taille;
+  @override
+  Widget build(BuildContext context) {
+    final fait = progres.kitFabrique(kit);
+    return Tampon(fait ? Metal.or : (progres.kitGagne(kit) ? Metal.argent : null), taille: taille, mot: fait ? 'FABRIQUÉ' : 'GAGNÉ');
+  }
+}
+
+/// Le fond joyeux des pages de jeux en papier : un arc-en-ciel très doux, des étoiles, des avions et des fleurs mêlés.
+class FondAtelier extends StatelessWidget {
+  const FondAtelier({super.key, required this.child});
+  final Widget child;
+  static const _icones = [Icons.star_rounded, Icons.local_florist_rounded, Icons.rocket_launch_rounded, Icons.favorite_rounded, Icons.send_rounded, Icons.auto_awesome_rounded, Icons.castle_rounded, Icons.brush_rounded];
+  static const _teintes = [Color(0xFFFFC93C), Color(0xFFFF8FC7), Color(0xFF63B8FF), Color(0xFFFF7E79), Color(0xFF7ED9A0), Color(0xFFB79CFF)];
+  @override
+  Widget build(BuildContext context) => DecoratedBox(
+        decoration: const BoxDecoration(gradient: LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [Color(0xFFFFF1DC), Color(0xFFFFE6F1), Color(0xFFE9EDFF), Color(0xFFE2F7F1)])),
+        child: Stack(children: [
+          Positioned.fill(
+            child: LayoutBuilder(
+              builder: (context, c) => Stack(children: [
+                for (var i = 0; i < 26; i++)
+                  Positioned(
+                    left: ((i * .618 + .07) % 1) * c.maxWidth - 14,
+                    top: ((i * .3819 + .03) % 1) * c.maxHeight,
+                    child: Transform.rotate(angle: (i % 5 - 2) * .28, child: Icon(_icones[i % _icones.length], size: 24.0 + i % 3 * 9, color: _teintes[i % _teintes.length].withValues(alpha: .3))),
+                  ),
+              ]),
+            ),
+          ),
+          Positioned.fill(child: child),
+        ]),
+      );
+}
+
+/// Une page de l'album imprimé des jeux en papier.
+class PageAlbumKits extends StatelessWidget {
+  const PageAlbumKits({super.key, required this.progres, required this.page});
+  final Progres progres;
+  final int page;
+  static const parPage = 6;
+  static int get pages => (kits.length / parPage).ceil();
+  List<Kit> get liste => kits.skip(page * parPage).take(parPage).toList();
+
+  @override
+  Widget build(BuildContext context) {
+    // cartes à la taille du papier : 63 × 88 mm, quatre points par millimètre
+    const l = 236.0;
+    return SizedBox.fromSize(
+      size: tailleFeuille,
+      child: FondAtelier(
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(36, 34, 36, 26),
+          child: Column(children: [
+            Row(children: [
+              const Renardeau('eleve-trophee', hauteur: 150),
+              const SizedBox(width: 20),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  FittedBox(fit: BoxFit.scaleDown, child: Text(progres.surnom.isEmpty ? 'L\'album de mes jeux' : 'Les jeux de ${progres.surnom}', style: titreCarte.copyWith(fontSize: 50))),
+                  Text('Gagne-les, fabrique-les, joue avec tes amis !', style: texteCarte.copyWith(fontSize: 22)),
+                ]),
+              ),
+              Text('${page + 1} / $pages', style: texteCarte.copyWith(fontSize: 18)),
+            ]),
+            const SizedBox(height: 14),
+            Expanded(
+              child: Column(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [
+                for (var r = 0; r < 2; r++)
+                  Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [
+                    for (final k in liste.skip(r * 3).take(3))
+                      Column(children: [
+                        SizedBox(
+                          width: l,
+                          child: Stack(clipBehavior: Clip.none, children: [
+                            if (progres.kitGagne(k))
+                              RectoKit(k)
+                            else
+                              ALEchelle(
+                                child: Container(
+                                  padding: const EdgeInsets.all(24),
+                                  decoration: BoxDecoration(color: Colors.white70, borderRadius: BorderRadius.circular(22), border: Border.all(color: k.couleur, width: 4)),
+                                  child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+                                    Icon(k.fabrique.icone, size: 90, color: k.couleur.withValues(alpha: .55)),
+                                    const SizedBox(height: 12),
+                                    Text(k.titre, textAlign: TextAlign.center, style: titreCarte.copyWith(fontSize: 25, color: k.couleur)),
+                                    const SizedBox(height: 8),
+                                    Text('Colle ta carte ici', style: texteCarte.copyWith(fontSize: 17)),
+                                  ]),
+                                ),
+                              ),
+                            if (progres.kitGagne(k)) Positioned(right: -10, bottom: -8, child: TamponKit(k, progres, taille: 84)),
+                          ]),
+                        ),
+                        const SizedBox(height: 12),
+                        Row(children: [
+                          Icon(progres.kitFabrique(k) ? Icons.check_box_rounded : Icons.check_box_outline_blank_rounded, size: 26, color: k.couleur),
+                          Text(' Fabriqué le ___ / ___', style: texteCarte.copyWith(fontSize: 15.5)),
+                        ]),
+                      ]),
+                  ]),
+              ]),
+            ),
+          ]),
+        ),
+      ),
+    );
+  }
 }

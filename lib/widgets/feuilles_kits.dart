@@ -160,11 +160,11 @@ class ModeEmploi extends StatelessWidget {
           padding: const EdgeInsets.fromLTRB(44, 34, 44, 30),
           child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
             Row(children: [
-              ClipRRect(borderRadius: BorderRadius.circular(26), child: Image.asset(kit.image, width: 270, height: 270, fit: BoxFit.cover, errorBuilder: (_, _, _) => Container(width: 270, height: 270, color: kit.fabrique.couleur, child: Icon(kit.fabrique.icone, size: 120, color: Colors.white)))),
+              ClipRRect(borderRadius: BorderRadius.circular(26), child: Image.asset(kit.image, width: 270, height: 270, fit: BoxFit.cover, errorBuilder: (_, _, _) => Container(width: 270, height: 270, color: kit.couleur, child: Icon(kit.fabrique.icone, size: 120, color: Colors.white)))),
               const SizedBox(width: 26),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text('LES JEUX EN PAPIER DE RENARDEAU', style: texteCarte.copyWith(fontSize: 15, fontWeight: FontWeight.w800, color: kit.fabrique.couleur)),
+                  Text('LES JEUX EN PAPIER DE RENARDEAU', style: texteCarte.copyWith(fontSize: 15, fontWeight: FontWeight.w800, color: kit.couleur)),
                   Text(kit.titre, style: titreCarte.copyWith(fontSize: 44, height: 1.05)),
                   const SizedBox(height: 4),
                   Text(kit.accroche, style: texteCarte.copyWith(fontSize: 20)),
@@ -176,13 +176,13 @@ class ModeEmploi extends StatelessWidget {
               ),
             ]),
             const SizedBox(height: 22),
-            Text('Je fabrique', style: titreCarte.copyWith(fontSize: 32, color: kit.fabrique.couleur)),
+            Text('Je fabrique', style: titreCarte.copyWith(fontSize: 32, color: kit.couleur)),
             const SizedBox(height: 6),
             for (final (i, e) in kit.etapes.indexed)
               Padding(
                 padding: const EdgeInsets.only(bottom: 12),
                 child: Row(children: [
-                  Container(width: 50, height: 50, alignment: Alignment.center, decoration: BoxDecoration(color: kit.fabrique.couleur, shape: BoxShape.circle), child: Text('${i + 1}', style: titreCarte.copyWith(fontSize: 28, height: 1.1, color: Colors.white))),
+                  Container(width: 50, height: 50, alignment: Alignment.center, decoration: BoxDecoration(color: kit.couleur, shape: BoxShape.circle), child: Text('${i + 1}', style: titreCarte.copyWith(fontSize: 28, height: 1.1, color: Colors.white))),
                   const SizedBox(width: 16),
                   Expanded(child: Text(e, style: texteCarte.copyWith(fontSize: 21, height: 1.25))),
                 ]),

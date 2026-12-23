@@ -5,19 +5,20 @@ import 'package:flutter/material.dart';
 
 import '../app/impression.dart';
 import '../app/theme.dart';
-import '../data/cartes.dart';
 import '../data/contenu.dart';
 import '../data/kits.dart';
 import '../data/progres.dart';
 import '../jeux/catalogue.dart';
 import '../widgets/anim.dart';
-import '../widgets/carte_collection.dart';
 import '../widgets/carte_kit.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/montage.dart';
+import '../widgets/sons.dart';
+import '../widgets/voix.dart';
 import 'album.dart';
 import 'jeux.dart';
+import 'tutoriel_kit.dart';
 
 /// « Mes jeux à fabriquer » : les jeux en papier gagnés avec les jeux 3D, à imprimer ou à télécharger.
 class EcranKits extends StatefulWidget {
@@ -33,9 +34,23 @@ class _EcranKitsState extends State<EcranKits> {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-        backgroundColor: Couleurs.creme,
-        appBar: AppBar(backgroundColor: Couleurs.creme, title: const Text('Mes jeux à fabriquer')),
-        body: ListenableBuilder(listenable: widget.progres, builder: _page),
+        backgroundColor: const Color(0xFFFFF1DC),
+        appBar: AppBar(
+          backgroundColor: const Color(0xFFFFF1DC),
+          title: const Text('Mes jeux à fabriquer'),
+          actions: [
+            IconButton(
+              key: const Key('album-des-jeux'),
+              tooltip: 'L\'album de mes jeux',
+              iconSize: 32,
+              color: Couleurs.violet,
+              icon: const Icon(Icons.auto_stories_rounded),
+              onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranAlbum(contenu: widget.contenu, progres: widget.progres, vue: Vue.jeux))),
+            ),
+            const SizedBox(width: 8),
+          ],
+        ),
+        body: FondAtelier(child: ListenableBuilder(listenable: widget.progres, builder: _page)),
       );
 
   Widget _page(BuildContext context, Widget? _) {
@@ -48,7 +63,7 @@ class _EcranKitsState extends State<EcranKits> {
           Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
             const Flotte(amplitude: 4, child: Renardeau('eleve-marche', hauteur: 104)),
             const SizedBox(width: 8),
-            Expanded(child: Bulle(gagnes.isEmpty ? 'Termine un de ces jeux, et gagne le même en papier !' : 'Bravo ! Imprime ton jeu avec un adulte, puis fabrique-le.', couleur: Couleurs.orange, taille: 16.5)),
+            Expanded(child: Bulle(gagnes.isEmpty ? 'Termine un de ces jeux, et gagne le même en papier !' : 'Bravo ! Imprime ton jeu avec un adulte, puis fabrique-le.', lu: 'Bienvenue dans mon atelier ! Termine un jeu, et gagne le même en papier. Tu l\'imprimes, tu le fabriques, et tu joues avec tes amis !', clip: 'kits-page', couleur: Couleurs.orange, taille: 16.5)),
           ]),
           const SizedBox(height: 12),
           ClipRRect(borderRadius: BorderRadius.circular(8), child: LinearProgressIndicator(value: gagnes.length / kits.length, minHeight: 14, color: Couleurs.orange, backgroundColor: Couleurs.orangeClair)),
@@ -81,7 +96,7 @@ class _EcranKitsState extends State<EcranKits> {
           gridDelegate: const SliverGridDelegateWithMaxCrossAxisExtent(maxCrossAxisExtent: 230, mainAxisSpacing: 16, crossAxisSpacing: 14, childAspectRatio: .69),
           itemCount: vus.length,
           itemBuilder: (context, i) {
-            final k = vus[i], gagne = p.kitGagne(k);
+            final k = vus[i];
             return Entree(
               ordre: i.clamp(0, 6),
               child: GestureDetector(
@@ -89,7 +104,7 @@ class _EcranKitsState extends State<EcranKits> {
                 onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranKit(kit: k, contenu: widget.contenu, progres: p))),
                 child: Stack(clipBehavior: Clip.none, children: [
                   RectoKit(k),
-                  Positioned(right: -4, bottom: -2, child: Tampon(gagne ? Metal.or : null, taille: 66, mot: 'GAGNÉ')),
+                  Positioned(right: -4, bottom: -2, child: TamponKit(k, p)),
                 ]),
               ),
             );
@@ -146,7 +161,7 @@ class _EcranKitState extends State<EcranKit> with SingleTickerProviderStateMixin
 
   @override
   Widget build(BuildContext context) {
-    final t = Theme.of(context).textTheme, c = k.fabrique.couleur;
+    final t = Theme.of(context).textTheme, c = k.couleur;
     return Scaffold(
       backgroundColor: Couleurs.creme,
       appBar: AppBar(backgroundColor: c, foregroundColor: Colors.white, title: FittedBox(child: Text(k.titre, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, color: Colors.white)))),
@@ -173,8 +188,50 @@ class _EcranKitState extends State<EcranKit> with SingleTickerProviderStateMixin
               ),
             ),
             const SizedBox(height: 14),
+            GrosBouton(
+              key: const Key('tutoriel-kit'),
+              texte: 'Renardeau te montre',
+              sousTexte: 'pas à pas, avec sa voix',
+              icone: Icons.play_circle_fill_rounded,
+              couleur: c,
+              onTap: papier == null ? null : () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => TutorielKit(kit: k, papier: papier!, progres: widget.progres))),
+            ),
+            const SizedBox(height: 12),
             if (gagne) ...[
+              Text('Les feuilles à découper', style: t.titleLarge!.copyWith(color: c)),
+              const SizedBox(height: 6),
               Sorties(cle: 'kit', onTap: (i) => sortirPdf(context, widget.progres, nom: k.titre.replaceAll(RegExp(r'[^A-Za-zÀ-ÿ0-9]+'), '-'), imprimer: i, fabriquer: (av) => pdfKits(context, [k], avance: av))),
+              const SizedBox(height: 18),
+              Text('Ma carte', style: t.titleLarge!.copyWith(color: c)),
+              const SizedBox(height: 8),
+              Center(
+                child: SizedBox(
+                  width: 230,
+                  child: Stack(clipBehavior: Clip.none, children: [
+                    CarteARetourner(recto: RectoKit(k), verso: VersoKit(k), mystere: VersoKit(k), eclat: const Color(0xFFFFF3C4)),
+                    Positioned(right: -18, bottom: -6, child: IgnorePointer(child: TamponKit(k, widget.progres, taille: 84))),
+                  ]),
+                ),
+              ),
+              const SizedBox(height: 6),
+              const Text('Touche la carte pour la retourner', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w700)),
+              const SizedBox(height: 10),
+              Sorties(cle: 'carte-kit', onTap: (i) => sortirPdf(context, widget.progres, nom: 'Carte-${k.id}', imprimer: i, fabriquer: (av) => pdfCartes(context, [carteDeKit(k)], avance: av))),
+              const SizedBox(height: 14),
+              GrosBouton(
+                key: const Key('kit-fabrique'),
+                texte: widget.progres.kitFabrique(k) ? 'Je l\'ai fabriqué !' : 'Je l\'ai fabriqué ?',
+                sousTexte: widget.progres.kitFabrique(k) ? 'il est dans ton album' : 'touche quand ton jeu est prêt',
+                icone: widget.progres.kitFabrique(k) ? Icons.check_circle_rounded : Icons.radio_button_unchecked_rounded,
+                couleur: widget.progres.kitFabrique(k) ? Couleurs.vert : Couleurs.encre,
+                onTap: () {
+                  final fait = !widget.progres.kitFabrique(k);
+                  widget.progres.fabriquer(k, fait);
+                  if (!fait) return;
+                  Sons.jouer('son-tampon');
+                  if (widget.progres.lectureAuto) Voix.instance.direClip('kits-bravo');
+                },
+              ),
             ] else ...[
               Carte(
                 bord: Couleurs.or,
@@ -209,7 +266,7 @@ class _EcranKitState extends State<EcranKit> with SingleTickerProviderStateMixin
                     const SizedBox(width: 12),
                     Expanded(child: Text(e, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16, height: 1.3))),
                     const SizedBox(width: 10),
-                    BoutonEcouter(e, couleur: c, taille: 40),
+                    BoutonEcouter(e, clip: 'kit-${k.id}-${i + 1}', couleur: c, taille: 40),
                   ]),
                 ),
               ),
@@ -218,7 +275,7 @@ class _EcranKitState extends State<EcranKit> with SingleTickerProviderStateMixin
               couleur: Couleurs.papier,
               bord: Couleurs.or,
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Row(children: [Expanded(child: Text('Je joue', style: t.titleLarge)), BoutonEcouter(k.regle, couleur: Couleurs.orange, taille: 44)]),
+                Row(children: [Expanded(child: Text('Je joue', style: t.titleLarge)), BoutonEcouter(k.regle, clip: 'kit-${k.id}-regle', couleur: Couleurs.orange, taille: 44)]),
                 Text(k.regle, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16, height: 1.35)),
               ]),
             ),

@@ -2,11 +2,17 @@ import 'package:flutter/material.dart';
 
 import '../data/cartes.dart';
 import '../data/contenu.dart';
+import '../data/kits.dart';
 import '../data/monde.dart';
 import '../data/progres.dart';
 import '../ecrans/album.dart';
+import '../ecrans/jeux.dart';
+import '../ecrans/kits.dart';
 import '../ecrans/monde.dart';
+import '../jeux/catalogue.dart';
+import '../app/theme.dart';
 import 'carte_collection.dart';
+import 'carte_kit.dart';
 import 'carte_pays.dart';
 import 'communs.dart';
 
@@ -67,6 +73,8 @@ class LigneLecon extends StatelessWidget {
                   'Leçon ${a.num} · ${a.duree} · ${a.quiz ? 'quiz' : 'activité'}',
                   style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w600, color: Color(0xFF5B6275)),
                 ),
+                if (Kit.duCours(a.num) != null)
+                  const Row(children: [Icon(Icons.content_cut_rounded, size: 14, color: Couleurs.orange), Flexible(child: Text(' + un jeu à fabriquer', maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: Couleurs.orange)))]),
                 if (carte != null)
                   Text(
                     metal == null ? 'Gagne ${carte.nom} !' : '${carte.nom} est à toi !',
@@ -189,5 +197,82 @@ class CartesAGagner extends StatelessWidget {
             ]),
           ),
         ),
+      );
+}
+
+/// Sur la page d'une leçon : le jeu 3D qu'elle ouvre, et la carte du jeu en papier que ce jeu fait gagner.
+class JeuDuCours extends StatelessWidget {
+  const JeuDuCours({super.key, required this.contenu, required this.progres, required this.lecon});
+  final Contenu contenu;
+  final Progres progres;
+  final Activite lecon;
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+        listenable: progres,
+        builder: (context, _) {
+          final liste = [for (final j in jeux) if (j.activite == lecon.num) j];
+          if (liste.isEmpty) return const SizedBox.shrink();
+          final jeu = liste.firstWhere((j) => Kit.duJeu(j.id) != null, orElse: () => liste.first);
+          final kit = Kit.duJeu(jeu.id), ouvert = progres.jeuOuvert(jeu.seuil, activite: jeu.activite);
+          Widget place(Widget carte, String haut, String bas) => Expanded(
+                child: Column(children: [
+                  carte,
+                  const SizedBox(height: 10),
+                  Text(haut, maxLines: 2, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 15.5, height: 1.15)),
+                  Text(bas, textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12.5, height: 1.2, color: Color(0xFF5B6275))),
+                ]),
+              );
+          return Padding(
+            padding: const EdgeInsets.only(top: 10),
+            child: Carte(
+              key: const Key('jeu-du-cours'),
+              bord: jeu.couleur,
+              padding: const EdgeInsets.fromLTRB(12, 10, 12, 12),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                Row(children: [
+                  Icon(Icons.sports_esports_rounded, color: jeu.couleur),
+                  const SizedBox(width: 6),
+                  Expanded(child: Text(kit == null ? 'Le jeu à ouvrir' : 'Le jeu, et sa carte à gagner', style: Theme.of(context).textTheme.titleLarge!.copyWith(color: jeu.couleur))),
+                ]),
+                const SizedBox(height: 8),
+                Row(crossAxisAlignment: CrossAxisAlignment.start, mainAxisAlignment: MainAxisAlignment.center, children: [
+                  if (kit == null) const Spacer(),
+                  place(
+                    GestureDetector(
+                      key: const Key('voir-jeu-du-cours'),
+                      onTap: () => FicheJeu.ouvrir(context, jeu: jeu, contenu: contenu, progres: progres, versActivites: () {}),
+                      child: Stack(clipBehavior: Clip.none, children: [
+                        RectoJeu(jeu),
+                        Positioned(
+                          right: -4,
+                          bottom: -6,
+                          child: progres.etoilesJeu(jeu.id) > 0
+                              ? Tampon(Metal.desEtoiles(progres.etoilesJeu(jeu.id)), taille: 62, mot: 'RÉUSSI')
+                              : CircleAvatar(radius: 24, backgroundColor: ouvert ? Couleurs.vert : Couleurs.encre, child: Icon(ouvert ? Icons.play_arrow_rounded : Icons.lock_rounded, color: Colors.white, size: 30)),
+                        ),
+                      ]),
+                    ),
+                    jeu.titre,
+                    ouvert ? 'Le jeu est ouvert !' : 'S\'ouvre avec cette leçon',
+                  ),
+                  if (kit == null) const Spacer(),
+                  if (kit != null) ...[
+                    const Padding(padding: EdgeInsets.only(top: 78), child: Icon(Icons.arrow_forward_rounded, size: 28, color: Couleurs.orange)),
+                    place(
+                      GestureDetector(
+                        key: const Key('voir-kit-du-cours'),
+                        onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranKit(kit: kit, contenu: contenu, progres: progres))),
+                        child: Stack(clipBehavior: Clip.none, children: [RectoKit(kit), Positioned(right: -4, bottom: -8, child: TamponKit(kit, progres, taille: 62))]),
+                      ),
+                      kit.titre,
+                      progres.kitGagne(kit) ? 'À imprimer et à fabriquer' : 'À gagner en terminant le jeu',
+                    ),
+                  ],
+                ]),
+              ]),
+            ),
+          );
+        },
       );
 }

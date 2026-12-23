@@ -6,6 +6,7 @@ import '../jeux/catalogue.dart';
 import 'anim.dart';
 import 'carte_kit.dart';
 import 'communs.dart';
+import 'sons.dart';
 
 /// L'ouverture d'un jeu : sa carte arrive en tournoyant, son titre tombe mot par mot, trois, deux, un… et un rond
 /// s'ouvre sur la partie. Elle attend que le jeu soit chargé ; un toucher la raccourcit.
@@ -46,6 +47,7 @@ class _OuvertureJeuState extends State<OuvertureJeu> with TickerProviderStateMix
     }
     _temps.forward();
     _boucle.repeat();
+    Sons.jouer('son-jeu-ouvre');
   }
 
   @override

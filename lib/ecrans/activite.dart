@@ -152,6 +152,7 @@ class _EcranActiviteState extends State<EcranActivite> {
             padding: const EdgeInsets.fromLTRB(18, 14, 18, 28),
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
               CartesAGagner(contenu: widget.contenu, progres: widget.progres, lecon: a, couleur: couleur),
+              JeuDuCours(contenu: widget.contenu, progres: widget.progres, lecon: a),
               const SizedBox(height: 10),
               // Renardeau en 3D présente la leçon : il dit lui-même tout ce qui est lu sur cette page
               Renardeau3D(key: const Key('presentateur'), animation: Animations3D.coucou, pose2d: a.pose, hauteur: 230, suitVoix: true, montre: Animations3D.montrerEnBas),

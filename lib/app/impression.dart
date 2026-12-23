@@ -12,7 +12,9 @@ import '../data/cartes.dart';
 import '../data/contenu.dart';
 import '../data/kits.dart';
 import '../data/monde.dart';
+import '../data/progres.dart';
 import '../widgets/carte_collection.dart';
+import '../widgets/carte_kit.dart';
 import '../widgets/carte_pays.dart';
 import '../widgets/equipe.dart';
 import '../widgets/feuilles_kits.dart';
@@ -76,6 +78,8 @@ typedef CarteAImprimer = ({Widget recto, Widget verso, List<String> images});
 
 CarteAImprimer carteDeLecon(CarteAlbum c, Metal m) => (recto: RectoCarte(c, m), verso: VersoFiche(c), images: [c.image, 'assets/renardeau/renardeau-tete.webp']);
 CarteAImprimer carteDePays(Pays p) => (recto: RectoPays(p), verso: VersoPays(p), images: [p.paysage, p.ville, p.drapeau]);
+
+CarteAImprimer carteDeKit(Kit k) => (recto: RectoKit(k), verso: VersoKit(k), images: [k.image, 'assets/renardeau/renardeau-tete.webp']);
 
 /// Les cartes sur des feuilles A4, neuf par page (63 × 88 mm), chaque page suivie de son verso. Le verso est en miroir :
 /// imprimé en recto verso « bord long », chaque dos tombe derrière sa carte. [avance] : de 0 à 1.
@@ -171,6 +175,19 @@ Future<Uint8List> pdfKits(BuildContext context, List<Kit> liste, {void Function(
     final image = pw.MemoryImage(await dessiner(context, page, tailleFeuille, echelle: 2.4, assets: assets));
     doc.addPage(pw.Page(pageFormat: PdfPageFormat.a4, margin: pw.EdgeInsets.zero, build: (_) => pw.Image(image, fit: pw.BoxFit.fill, width: PdfPageFormat.a4.width, height: PdfPageFormat.a4.height)));
     avance?.call((i + 1) / pages.length);
+  }
+  return doc.save();
+}
+
+/// L'album des jeux en papier : six cartes par page, à coller ou déjà gagnées.
+Future<Uint8List> pdfAlbumKits(BuildContext context, Progres progres, {void Function(double)? avance}) async {
+  final doc = pw.Document(title: 'L\'album des jeux de Renardeau');
+  for (var i = 0; i < PageAlbumKits.pages; i++) {
+    if (!context.mounted) return Uint8List(0);
+    final p = PageAlbumKits(progres: progres, page: i);
+    final image = pw.MemoryImage(await dessiner(context, p, tailleFeuille, echelle: 2.2, assets: [for (final k in p.liste) k.image, 'assets/renardeau/renardeau-tete.webp', 'assets/renardeau/renardeau-eleve-trophee.webp']));
+    doc.addPage(pw.Page(pageFormat: PdfPageFormat.a4, margin: pw.EdgeInsets.zero, build: (_) => pw.Image(image, fit: pw.BoxFit.fill, width: PdfPageFormat.a4.width, height: PdfPageFormat.a4.height)));
+    avance?.call((i + 1) / PageAlbumKits.pages);
   }
   return doc.save();
 }
