@@ -174,7 +174,9 @@ void main() {
     })));
     Directory('build/site/kits').createSync(recursive: true);
     await t.runAsync(() async {
-      for (final k in kits) {
+      // KITS=id,id : seulement ceux-là
+      final voulus = Platform.environment['KITS']?.split(',');
+      for (final k in kits.where((k) => voulus?.contains(k.id) ?? true)) {
         final pages = [ModeEmploi(k), ...feuillesDuKit(k)];
         for (final (i, w) in pages.indexed) {
           final assets = w is FeuilleKit ? [...w.images, 'assets/renardeau/renardeau-tete.webp'] : [k.image, 'assets/renardeau/renardeau-eleve-marche.webp'];

@@ -40,8 +40,7 @@ void main() {
 
   test('chaque kit a son jeu, son image et ses feuilles', () {
     expect({for (final k in kits) k.id}, hasLength(kits.length));
-    // les 26 derniers jeux (la musique et le programme de 6e) n'ont pas encore de jeu en papier
-    expect({for (final j in jeux) j.id}.difference({for (final k in kits) k.jeu}), hasLength(26), reason: 'un jeu en papier pour chaque autre jeu');
+    expect({for (final k in kits) k.jeu}, {for (final j in jeux) j.id}, reason: 'un jeu en papier pour chaque jeu');
     for (final k in kits) {
       expect(jeux.any((j) => j.id == k.jeu), isTrue, reason: k.jeu);
       expect(File(k.image).existsSync(), isTrue, reason: k.image);
