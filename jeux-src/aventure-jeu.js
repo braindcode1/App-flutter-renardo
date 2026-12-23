@@ -2,10 +2,10 @@
 // et la coupe, l'île de l'enfant et ses décors. `S` (scene-aventure.js) prête le monde, Renardeau, le kart et les effets.
 import * as THREE from 'three';
 import { clone as cloner } from 'three/examples/jsm/utils/SkeletonUtils.js';
-import { creerVilain, VILAINS, PAR_MONDE } from './aventure-vilains.js';
+import { creerVilain, VILAINS, CHEFS, PAR_MONDE } from './aventure-vilains.js';
 import { creerCourse, NIVEAUX, OBJETS, tirage, classementCoupe } from './aventure-course.js';
 import { ARTEFACTS, emplacements } from './aventure-piste.js';
-import { KARTS, PRIX } from './aventure-kart.js';
+import { KARTS, PRIX, EQUIPEMENT } from './aventure-kart.js';
 import { musique } from './aventure-musique.js';
 import { sons } from './circuit-sons.js';
 
@@ -21,13 +21,13 @@ export function creerJeu(S) {
   const { joueur, kart } = S;
   Object.assign(joueur, { air: 0, vy: 0, choc: 0 }); Object.assign(kart, { objetTenu: null, bulle: 0, etourdi: 0 });
   const pouvoir = { type: null, reste: 0 };
-  let vilains = [], tirs = [], pieges = [], course = null, coupe = null, reglage = { niveau: 'doux', monde: 'terre' }, aura = null, bulle = null, mini = null, ambiance = null, roue = 0;
+  let vilains = [], tirs = [], pieges = [], course = null, coupe = null, reglage = { niveau: 'doux', monde: 'terre' }, appui = 0, aura = null, bulle = null, mini = null, ambiance = null, roue = 0;
   const invincible = () => pouvoir.type === 'etoile' || pouvoir.type === 'renardeau';
 
   // ---------------------------------------------------------------- la musique suit ce qui se passe
   function ecouter() {
     const roi = vilains.some((v) => v.v.type === 'roi' && !v.v.parti && Math.hypot(v.v.x - joueur.x, v.v.z - joueur.z) < 17) && !kart.actif;
-    const m = invincible() ? 'invincible' : course ? 'course' : roi ? 'roi' : ['arbre', 'harmonie', 'ile'].includes(S.monde.id) ? 'foret' : 'monde';
+    const m = invincible() ? 'invincible' : course ? 'course' : roi ? 'roi' : ['arbre', 'harmonie', 'ile', 'famille'].includes(S.monde.id) ? 'foret' : 'monde';
     if (document.body.classList.contains('cine')) { ambiance = null; return; } if (m !== ambiance) { ambiance = m; musique(m); }
   }
 
@@ -52,28 +52,31 @@ export function creerJeu(S) {
   }
 
   // ---------------------------------------------------------------- sauter
-  function sauter() { if (S.occupe() || kart.actif || joueur.vehicule || joueur.saut || joueur.air > 0.02) return; joueur.vy = 7.4; joueur.air = 0.03; sons.saut(); S.sauteAnime(); }
+  function sauter() { if (S.occupe() || kart.actif || joueur.vehicule || joueur.saut) return; const n = S.donnees.ressorts || 0; if (joueur.air > 0.02) { if (!n || joueur.double) return; joueur.double = true; joueur.vy = 6.4 + n * 0.5; appui = 0; S.eclabousser(joueur.x, joueur.y + joueur.air, joueur.z, '#8fdcff', 14); sons.saut(); return; } joueur.double = false; joueur.vy = 7.2 + n * EQUIPEMENT.ressorts.gain; joueur.air = 0.03; appui = 0.001; sons.saut(); S.sauteAnime(); }
+  /** Le bouton est relâché : le saut s'arrête de monter. Bouton gardé : un grand saut. */
+  const lacher = () => { if (appui > 0 && appui < 0.14) joueur.court = true; appui = 0; };
   function majSaut(dt) {
     if (joueur.air <= 0 && joueur.vy <= 0) return; if (kart.actif) { joueur.air = joueur.vy = 0; return; }
-    joueur.vy -= 19 * dt; joueur.air += joueur.vy * dt; if (joueur.air <= 0) { joueur.air = 0; joueur.vy = 0; S.eclabousser(joueur.x, joueur.y + 0.1, joueur.z, '#fff4dc', 5); }
+    if (appui > 0) appui += dt; if (appui > 0.42) appui = 0; joueur.vy -= (appui > 0.1 && joueur.vy > 0 ? 7 : 19) * dt; joueur.air += joueur.vy * dt; if (joueur.air <= 0) { joueur.air = 0; joueur.vy = 0; S.eclabousser(joueur.x, joueur.y + 0.1, joueur.z, '#fff4dc', 5); }
   }
 
   // ---------------------------------------------------------------- les petits vilains
   async function peupler(plan) {
-    vilains = []; tirs = []; pieges = []; course = null; $('#course').classList.remove('la'); const id = S.monde.id; if (!PAR_MONDE[id]) return;
-    const sorte = PAR_MONDE[id], routes = plan.chemins.map(([a, b]) => [a, b, Math.hypot(b[0] - a[0], b[1] - a[1])]).filter((r) => r[2] > 9), lieux = [];
+    vilains = []; tirs = []; pieges = []; course = null; $('#course').classList.remove('la'); const id = S.monde.id; if (!PAR_MONDE[id] && !CHEFS[id]) return;
+    const sorte = PAR_MONDE[id] || [], routes = plan.chemins.map(([a, b]) => [a, b, Math.hypot(b[0] - a[0], b[1] - a[1])]).filter((r) => r[2] > 9), lieux = [];
     const loin = (p) => Math.hypot(p[0] - plan.depart[0], p[1] - plan.depart[1]) > 11 && S.auSec(...p);
     if (plan.piste) for (const f of [0.28, 0.55, 0.8]) { const p = plan.piste.sur(plan.piste.L * f, 6.5), q = plan.piste.sur(plan.piste.L * f + 6, 6.5); lieux.push([[p.x, p.z], [q.x, q.z]]); }
-    else for (let i = 0; lieux.length < 7 && i < routes.length * 2; i++) { const [a, b, l] = routes[i % routes.length], t = i < routes.length ? 0.25 : 0.62, p = [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t], q = [p[0] + (b[0] - a[0]) / l * 4.5, p[1] + (b[1] - a[1]) / l * 4.5]; if (loin(p) && S.auSec(...q)) lieux.push([p, q]); }
+    else if (sorte.length) for (let i = 0; lieux.length < 7 && i < routes.length * 2; i++) { const [a, b, l] = routes[i % routes.length], t = i < routes.length ? 0.25 : 0.62, p = [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t], q = [p[0] + (b[0] - a[0]) / l * 4.5, p[1] + (b[1] - a[1]) / l * 4.5]; if (loin(p) && S.auSec(...q)) lieux.push([p, q]); }
     const liste = lieux.map((l, i) => [sorte[i % sorte.length], ...l]);
-    if (plan.temple && !S.donnees.eclats.includes(`${id}-roi`)) { const [x, z] = plan.temple; liste.push(['roi', [x + 1, z + 17], [x - 1, z + 13]]); }
+    if (PAR_MONDE[id] && plan.temple && !S.donnees.eclats.includes(`${id}-roi`)) { const [x, z] = plan.temple; liste.push(plan.lieux.some((l) => !l.cote) ? ['roi', [x + 8, z + 12], [x + 6, z + 9]] : ['roi', [x + 1, z + 17], [x - 1, z + 13]]); }
+    if (id === 'harmonie' && !S.donnees.eclats.includes('harmonie-roi')) liste.push(['roi', [3, 14], [-3, 14]]);
     await Promise.all(liste.map(async ([type, de, vers]) => {
-      const T = VILAINS[type], o = await S.sculpte(type === 'roi' ? 'grand-brumeux' : `vilain-${type}`, T.haut); if (S.monde.plan !== plan || !o) return;
-      const g = new THREE.Group(); g.add(o); S.monde.groupe.add(S.horsFilm(g)); vilains.push({ v: creerVilain(type, de, vers), g, o, T, parti: 0, phase: Math.random() * 6 });
+      const chef = type === 'roi' ? CHEFS[id] : null, T = chef || VILAINS[type], o = await S.sculpte(chef ? chef.modele : `vilain-${type}`, T.haut); if (S.monde.plan !== plan || !o) return;
+      const g = new THREE.Group(); g.add(o); if (chef) { if (chef.teinte) S.repeindre(o, chef.teinte); const c = S.parure(id, chef.haut); g.add(c); g.userData.parure = c; } S.monde.groupe.add(S.horsFilm(g)); vilains.push({ v: creerVilain(type, de, vers, chef), g, o, T, parti: 0, phase: Math.random() * 6 });
     }));
   }
   function gagner(x) { // un vilain est vaincu : il retrouve le sourire et s'envole
-    const { v, T } = x; x.envol = 0.001; if (v.type === 'roi') { sons.fanfare(); S.gagnerEclat(`${S.monde.id}-roi`); S.bandeau('Le Grand Brumeux sourit !', '40 pièces et une étoile'); for (const c of ARC) S.eclabousser(v.x, joueur.y + 2, v.z, c, 14); } else sons.ecraser();
+    const { v, T } = x; x.envol = 0.001; if (v.type === 'roi') { sons.fanfare(); S.gagnerEclat(`${S.monde.id}-roi`); S.bandeau(`${T.nom} sourit !`, `${T.pieces} pièces et une étoile`); for (const c of ARC) S.eclabousser(v.x, joueur.y + 2, v.z, c, 14); } else sons.ecraser();
     S.gagnerPieces(T.pieces); S.eclabousser(v.x, joueur.y + 0.7, v.z, '#e8ecff', 16);
   }
   function majVilains(dt, t) {
@@ -81,11 +84,12 @@ export function creerJeu(S) {
     const j = { x: joueur.x, z: joueur.z, air: joueur.air + (joueur.saut ? 0.9 : 0), vy: joueur.saut ? -1 : joueur.vy, invincible: invincible(), kart: kart.actif, vitesse: joueur.vitesse }, ailleurs = { x: 1e4, z: 1e4 };
     for (const x of vilains) {
       const { v, g, o, T } = x, pret = joueur.choc <= 0, e = v.maj(dt, libre && pret ? j : ailleurs);
-      if (e === 'vaincu') { gagner(x); if (!kart.actif) joueur.vy = 5.6; } else if (e === 'touche') { sons.roi(); joueur.vy = 7.6; joueur.air = Math.max(joueur.air, 0.05); S.eclabousser(v.x, joueur.y + 2.5, v.z, '#b48cff', 26); S.bandeau('Bien joué !', `Encore ${v.vies} saut${v.vies > 1 ? 's' : ''}`); }
+      if (e === 'vaincu') { gagner(x); if (!kart.actif) joueur.vy = 5.6; } else if (e === 'touche') { sons.roi(); joueur.vy = 7.6; joueur.air = Math.max(joueur.air, 0.05); S.eclabousser(v.x, joueur.y + 2.5, v.z, '#b48cff', 26); S.bandeau(T.nom, `Encore ${v.vies} saut${v.vies > 1 ? 's' : ''}`); }
       else if (e === 'choc' || e === 'pique') { joueur.choc = 1.6; sons.aie(); const d = Math.hypot(joueur.x - v.x, joueur.z - v.z) || 1, nx = joueur.x + (joueur.x - v.x) / d * 1.5, nz = joueur.z + (joueur.z - v.z) / d * 1.5; if (S.auSec(nx, nz)) { joueur.x = nx; joueur.z = nz; } joueur.vitesse = 0; joueur.vy = 4; joueur.air = Math.max(joueur.air, 0.05); if (e === 'pique') S.bandeau('Aïe, ça pique !', 'Celle-là, on la contourne'); S.perdreCoeur(); }
       if (x.envol) { x.envol += dt; g.position.y += dt * 4.2; g.rotation.y += dt * 9; g.scale.setScalar(Math.max(0.001, 1 - x.envol / 1.1)); if (x.envol > 1.1) { x.envol = 0; } g.visible = x.envol > 0; continue; }
       const vu = !v.parti && Math.hypot(v.x - joueur.x, v.z - joueur.z) < 42; g.visible = vu; if (!vu) continue; if (g.scale.x < 1) g.scale.setScalar(Math.min(1, g.scale.x + dt * 2));
       const pas = t * (v.type === 'roi' ? 4 : 8) + x.phase, h = Math.abs(Math.sin(pas)); g.position.set(v.x, S.sol(v.x, v.z) + h * T.haut * 0.1, v.z); g.rotation.y = v.cap; o.rotation.z = Math.sin(pas) * 0.1;
+      g.userData.parure?.userData.maj?.(t); if (v.elan > 0) o.rotation.x = 0.35; else o.rotation.x = 0;
       const s = v.calme > 0 ? 0.62 + 0.38 * Math.min(1, Math.abs(1.2 - v.calme)) : 1 - (1 - h) * 0.07; o.scale.set(1 + (1 - s) * 0.6, s, 1 + (1 - s) * 0.6);
     }
   }
@@ -207,7 +211,7 @@ export function creerJeu(S) {
 
   return {
     peupler, fleurs, decorer, surprise, donner, sauter, lancerBoule, utiliser, lancerCourse, demarrerCourse, finirCourse, majBoutons, ecouter, reglage: () => reglage,
-    bouton() { if (kart.actif) utiliser(); else sauter(); },
+    bouton() { if (kart.actif) utiliser(); else sauter(); }, lacher,
     enCourse: () => course, aimant: () => pouvoir.type === 'renardeau', invincible,
     etat: () => ({ air: joueur.air, pouvoir: pouvoir.type, objet: kart.objetTenu, bulle: kart.bulle, vilains: vilains.map((x) => ({ type: x.v.type, x: x.v.x, z: x.v.z, parti: x.v.parti > 0 })), course: course && { d: course.d, place: course.place, tour: course.tour, partie: course.partie, L: course.c.L, but: course.c.but }, coupe: coupe && { i: coupe.i } }),
     essai: { tenir(n) { kart.objetTenu = n; majBoutons(); }, avancerCourse(d) { if (course) course.d += d; } },

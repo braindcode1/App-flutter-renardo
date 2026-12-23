@@ -69,6 +69,11 @@ class EtatAventure {
       'artefacts': l('artefacts'),
       'coupes': l('coupes'),
       'contes': l('contes'),
+      'famille': l('famille'),
+      'baskets': n('baskets').clamp(0, 3),
+      'ressorts': n('ressorts').clamp(0, 3),
+      'moteurs': {if (brut['moteurs'] case final Map m) for (final k in m.keys.take(20)) if (k is String && m[k] is num) k: (m[k] as num).toInt().clamp(0, 3)},
+      'tuto': brut['tuto'] == true,
       'vu': brut['vu'] == true,
       if (brut['piste'] case final Map p when jsonEncode(p).length < 4000) 'piste': p,
     };

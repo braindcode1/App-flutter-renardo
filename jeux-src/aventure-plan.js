@@ -13,6 +13,7 @@ export const MONDES = {
   vent: { nom: 'Le monde du Vent', rayon: 48, base: 5, relief: 3.2, mer: -6, terrasses: 1.2 },
   air: { nom: "Le monde de l'Air", rayon: 56, base: 0, relief: 0, mer: -14, flottant: true },
   harmonie: { nom: "Le jardin de l'Harmonie", rayon: 28, base: 2, relief: 0.8, mer: -8 },
+  famille: { nom: 'Le village des Renardeau', rayon: 30, base: 1.5, relief: 1.1, mer: 0 },
   ile: { nom: 'Mon île', rayon: 52, base: 1.7, relief: 1.6, mer: 0 },
 };
 
@@ -44,9 +45,9 @@ export function auSegment(x, z, [ax, az], [bx, bz]) {
  */
 export function planifier(monde, villages = [], ile = null) {
   if (monde === 'ile') return planIle(ile);
-  const m = MONDES[monde];
+  const m = MONDES[monde], calme = ['arbre', 'harmonie', 'famille'].includes(monde);
   const n = bruit(Object.keys(MONDES).indexOf(monde) + 3);
-  const depart = [0, m.rayon - 9], place = [0, monde === 'arbre' ? 9 : 14], temple = [0, -(m.rayon - 13)];
+  const depart = [0, m.rayon - 9], place = [0, monde === 'arbre' ? 9 : monde === 'famille' ? 13 : 14], temple = [0, -(m.rayon - 13)];
   // les villages en arc autour de la place : à gauche et à droite, puis vers le temple
   const lieux = villages.map((id, i) => {
     const cote = i % 2 ? 1 : -1, rang = Math.floor(i / 2), rangs = Math.ceil(villages.length / 2);
@@ -55,10 +56,10 @@ export function planifier(monde, villages = [], ile = null) {
     return { id, x: cote * (m.rayon * 0.5 + (rang % 2 ? -2 : 1)), z, cote };
   });
   // la route des karts : un anneau tout autour du monde
-  const anneau = monde === 'arbre' || monde === 'harmonie' ? 0 : m.rayon - (m.flottant ? 3 : 5.5);
+  const anneau = calme ? 0 : m.rayon - (m.flottant ? 3 : 5.5);
   const chemins = [[depart, place]];
   if (anneau) chemins.push([depart, [0, anneau]]);
-  if (monde === 'arbre' || monde === 'harmonie') chemins.push([place, [0, 0]]);
+  if (calme) chemins.push([place, [0, 0]]);
   else {
     // le grand chemin monte vers le temple ; il contourne le village du milieu, chaque village a son embranchement
     const milieu = lieux.find((l) => l.cote === 0);
@@ -74,7 +75,7 @@ export function planifier(monde, villages = [], ile = null) {
     }
   }
   // deux îlots au trésor, hors de l'île : l'un par l'énigme de l'élément, l'autre avec un objet en papier
-  const ilots = monde === 'arbre' || monde === 'harmonie' ? [] : [-1, 1].map((c) => {
+  const ilots = calme ? [] : [-1, 1].map((c) => {
     const angle = c < 0 ? Math.PI * 1.09 : -Math.PI * 0.09, r = m.rayon + 17;
     const bord = m.rayon - 7, dir = [Math.cos(angle), -Math.sin(angle)];
     return { x: dir[0] * r, z: dir[1] * r, rayon: 5.5, quai: [dir[0] * bord, dir[1] * bord], type: c < 0 ? 'enigme' : 'papier' };
@@ -104,7 +105,7 @@ export function planifier(monde, villages = [], ile = null) {
     const bord = m.rayon + n(x * 1.7, z * 1.7) * 2.2;
     return mix(y, m.mer - 3, lisse(bord - 3.5, bord + 2.5, r));
   }
-  return { monde, ...m, anneau, depart, place, temple, lieux, chemins, ilots, plats, hauteur, auChemin };
+  return { monde: monde === 'famille' ? 'arbre' : monde, famille: monde === 'famille', ...m, anneau, depart, place, temple, lieux, chemins, ilots, plats, hauteur, auChemin };
 }
 
 /** L'île de l'enfant : sa piste au milieu, et des emplacements plats pour ses décors. `ile` : { theme, piste, places }. */

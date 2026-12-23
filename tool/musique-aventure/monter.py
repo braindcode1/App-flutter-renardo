@@ -17,7 +17,8 @@ PLAN = [(s, a, min(b, len([f for f in os.listdir(f'{F}/{s}') if f.endswith('.jpg
 def titre(texte):
     im = Image.new('RGBA', (W, 210)); d = ImageDraw.Draw(im); t = 62
     while d.textlength(texte, font=police(t)) > W - 90: t -= 2
-    if texte: d.text((W / 2, 105), texte, font=police(t), fill='#ffd23d', stroke_width=9, stroke_fill='#173a5e', anchor='mm'); return im
+    if texte: d.text((W / 2, 105), texte, font=police(t), fill='#ffd23d', stroke_width=9, stroke_fill='#173a5e', anchor='mm')
+    return im
 
 debuts, n = {}, 0
 v = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(IPS), '-i', '-', '-c:v', 'libx264', '-crf', '19', '-preset', 'medium', '-pix_fmt', 'yuv420p', SORTIE + '.muet.mp4'], stdin=subprocess.PIPE)

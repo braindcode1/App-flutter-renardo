@@ -316,6 +316,23 @@ export function etabli() {
   const f = p.children.at(-1); p.userData.maj = (h) => { f.position.y = 2.5 + Math.sin(h * 3) * 0.12; f.rotation.y = h * 2; }; return p;
 }
 
+/** Repeint les couleurs vives d'un modèle (le blanc des yeux et le noir restent). */
+export function repeindre(objet, teinte) {
+  objet.traverse((m) => { if (!m.isMesh) return; m.material = m.material.clone(); m.material.onBeforeCompile = (s) => { s.uniforms.uT = { value: new THREE.Color(teinte) }; s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nuniform vec3 uT;').replace('#include <map_fragment>', '#include <map_fragment>\n{ vec3 q = diffuseColor.rgb; float a = max(q.r, max(q.g, q.b)), b = min(q.r, min(q.g, q.b)), k = smoothstep(.12, .3, (a - b) / max(a, .001)) * smoothstep(.01, .04, a); diffuseColor.rgb = mix(q, uT * clamp(.35 + a * 1.5, 0., 1.35), k); }'); }; m.material.customProgramCacheKey = () => 'repeint'; });
+  return objet;
+}
+/** Ce qui rend chaque chef reconnaissable : pierres, flammes, vagues, hélice, étoiles, et les cinq éléments pour le Grand Brumeux. */
+export function parure(monde, h) {
+  const p = new THREE.Group(), autour = (n, f) => { for (let i = 0; i < n; i++) p.add(f(i / n * Math.PI * 2, i)); }, y = h * 0.98, R = h * 0.36;
+  if (monde === 'terre') autour(6, (a) => forme('caillou', matiere('sol-roche', '#c9b08a', 0.6), [Math.cos(a) * R * 0.75, y, Math.sin(a) * R * 0.75], [0.26, 0.55, 0.26]));
+  if (monde === 'feu') autour(9, (a, i) => forme('cone', i % 2 ? '#ffd23d' : '#ff7a1f', [Math.cos(a) * R * 0.7, y + 0.25, Math.sin(a) * R * 0.7], [0.24, 1 + (i % 3) * 0.25, 0.24], { lueur: 1.3 }));
+  if (monde === 'eau') { for (const [k, r] of [[0.35, 1.25], [0.6, 1.5]]) { const t = maille(new THREE.TorusGeometry(h * 0.46 * r * 0.8, 0.13, 8, 40), '#8fe0ff', { lueur: 0.35 }); t.rotation.x = Math.PI / 2 + 0.2; t.position.y = h * k; p.add(t); } }
+  if (monde === 'vent') { const x = new THREE.Group(); x.position.y = y + 0.35; p.add(forme('tube', '#8a5a2b', [0, y + 0.1, 0], [0.07, 0.7, 0.07]), x); for (let i = 0; i < 4; i++) { const b = forme('cube', ['#e0564a', '#ffc53d', '#3aa7a0', '#5b8def'][i], [Math.cos(i * Math.PI / 2) * 0.75, 0, Math.sin(i * Math.PI / 2) * 0.75], [1.2, 0.07, 0.34]); b.rotation.y = -i * Math.PI / 2; b.rotation.x = 0.35; x.add(b); } p.userData.helice = x; }
+  if (monde === 'air' || monde === 'harmonie') autour(monde === 'air' ? 7 : 5, (a, i) => { const e = ['terre', 'feu', 'eau', 'vent', 'air'][i % 5]; return forme('caillou', monde === 'air' ? '#ffe89a' : COULEURS[e], [Math.cos(a) * h * 0.62, h * (0.45 + (i % 2) * 0.2), Math.sin(a) * h * 0.62], monde === 'air' ? 0.17 : 0.34, { lueur: 1 }); });
+  p.userData.maj = (t) => { if (p.userData.helice) p.userData.helice.rotation.y = t * 9; else p.rotation.y = t * (monde === 'feu' ? 1.6 : monde === 'terre' ? 0.4 : 1.1); if (monde === 'feu') p.children.forEach((c, i) => { c.scale.y = 1 + Math.sin(t * 11 + i * 1.7) * 0.28; }); };
+  return p;
+}
+
 /** Un panneau en bois avec l'affiche d'un jeu de l'enfant. */
 export function panneau(affiche) {
   const bois = matiere('bois-planches', '#c98f57', 0.6), p = groupe(...[-1.45, 1.45].map((x) => forme('tube', bois, [x, 1.7, 0], [0.16, 3.4, 0.16])), forme('cube', bois, [0, 2.35, 0], [3.1, 2.75, 0.2]), forme('cone', '#d5271f', [0, 4.1, 0], [2.3, 0.8, 0.9]));

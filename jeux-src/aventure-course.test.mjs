@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { pisteAnneau, pisteLibre, MODELES, reparer, emplacements, ARTEFACTS, MAX, MIN } from './aventure-piste.js';
 import { creerCourse, tirage, OBJETS, classementCoupe } from './aventure-course.js';
-import { creerVilain, VILAINS, PAR_MONDE } from './aventure-vilains.js';
+import { creerVilain, VILAINS, CHEFS, PAR_MONDE } from './aventure-vilains.js';
 import { graine } from './aventure-plan.js';
 
 // les pistes : lire() est l'inverse de sur(), et l'intérieur est du même côté partout
@@ -35,5 +35,6 @@ for (const t of Object.keys(VILAINS)) { const v = creerVilain(t, [0, 0], [6, 0])
 const sur = (v, plus) => v.maj(1 / 30, { x: v.x, z: v.z, air: 0, vy: 0, ...plus });
 assert.equal(sur(creerVilain('nuage', [0, 0], [6, 0]), {}), 'choc'); assert.equal(sur(creerVilain('nuage', [0, 0], [6, 0]), { air: 0.8, vy: -2 }), 'vaincu'); assert.equal(sur(creerVilain('chataigne', [0, 0], [6, 0]), { air: 0.8, vy: -2 }), 'pique'); assert.equal(sur(creerVilain('chataigne', [0, 0], [6, 0]), { invincible: true }), 'vaincu');
 { const v = creerVilain('roi', [0, 0], [6, 0]); const r = []; for (let i = 0; i < 600 && r.length < 3; i++) { const e = sur(v, { air: 2, vy: -2 }); if (e) r.push(e); } assert.deepEqual(r, ['touche', 'touche', 'vaincu']); }
+for (const [id, c] of Object.entries(CHEFS)) { const v = creerVilain('roi', [0, 0], [6, 0], c), r = []; for (let i = 0; i < 900 && r.length < c.vies; i++) { const e = sur(v, { air: 2, vy: -2 }); if (e) r.push(e); } assert.equal(r.at(-1), 'vaincu', id); assert.equal(r.length, c.vies, id); }
 for (const l of Object.values(PAR_MONDE)) for (const t of l) assert(VILAINS[t]);
 console.log('pistes, courses et vilains : tout est bon');

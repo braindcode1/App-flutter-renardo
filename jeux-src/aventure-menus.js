@@ -2,6 +2,7 @@
 // l'enfant dessine sa piste et décore son île, et les règles du jeu. `S` : ce que prête scene-aventure.js.
 import { NIVEAUX } from './aventure-course.js';
 import { ARTEFACTS, MODELES, THEMES, COINS, MIN, MAX, PLACES, pisteLibre, emplacements, reparer } from './aventure-piste.js';
+import { FAMILLE, QUESTIONS, membre } from './famille.js';
 import { CONTES } from './aventure-contes.js';
 import { sons } from './circuit-sons.js';
 
@@ -28,7 +29,7 @@ export function creerMenus(S) {
   // ---------------------------------------------------------------- le menu
   function menu() {
     if (S.occupe()) return; ouvrir('Mon aventure', 'Que veux-tu faire ?', 'tuiles');
-    for (const [nom, mot, ic, coul, action] of [['Faire la course', 'contre tes amis', 'kart', '#d5271f', courses], ['Mon île', 'y aller', 'maison', '#2e8b57', () => { fermer(); S.aller('ile'); }], ['Construire', 'ma piste, mes décors', 'outil', '#0e8f96', () => atelier()], ['La boutique', 'les artefacts', 'coffre', '#b97a00', boutique], ['Le garage', 'mes karts', 'kart', '#7754bc', () => { fermer(); S.garage(); }], ['Les mondes', 'la carte', 'etoile', '#2864b7', () => { fermer(); S.carte(); }], ['Les contes', 'racontés par Renardeau', 'conte', '#b0416b', contes], ['Comment jouer ?', 'les règles', 'livre', '#5b6f9c', () => regles()]]) {
+    for (const [nom, mot, ic, coul, action] of [['Faire la course', 'contre tes amis', 'kart', '#d5271f', courses], ['Mon île', 'y aller', 'maison', '#2e8b57', () => { fermer(); S.aller('ile'); }], ['Construire', 'ma piste, mes décors', 'outil', '#0e8f96', () => atelier()], ['La boutique', 'les artefacts', 'coffre', '#b97a00', boutique], ['Ma famille', 'les Renardeau', 'coeur', '#c43d5e', () => { fermer(); S.aller('famille'); }], ['Le garage', 'karts et baskets', 'kart', '#7754bc', () => { fermer(); S.garage(); }], ['Les mondes', 'la carte', 'etoile', '#2864b7', () => { fermer(); S.carte(); }], ['Les contes', 'racontés par Renardeau', 'conte', '#b0416b', contes], ['Comment jouer ?', 'les règles', 'livre', '#5b6f9c', () => regles()], ['Le joystick', 'je m\'entraîne', 'jeu', '#23324a', async () => { fermer(); if (S.monde.id !== 'arbre') await S.aller('arbre'); S.tutoriel(); }]]) {
       const b = el('button'); b.style.background = coul; b.innerHTML = S.svg(ic); b.append(el('b', '', nom), el('small', '', mot)); b.onclick = action; corps.append(b);
     }
   }
@@ -102,6 +103,24 @@ export function creerMenus(S) {
     for (const [id, k] of Object.entries(CONTES)) { const vu = S.donnees.contes.includes(id), b = el('button', vu ? '' : 'loin'); b.append(el('b', '', vu ? k.titre : 'Un conte à découvrir'), el('small', '', vu ? k.sous : `Il t'attend : ${S.nom(id)}`), el('em', '', vu ? '▶' : '')); b.onclick = async () => { if (!vu) { sons.verrou(); return; } fermer(); if (S.monde.id !== id) await S.aller(id); S.raconter(id, true); }; corps.append(b); }
   }
 
+  // ---------------------------------------------------------------- l'arbre généalogique : chaque portrait à sa place, puis le quiz de la famille
+  function arbre() {
+    ouvrir("L'arbre de la famille", 'Touche un portrait, puis sa place dans l\'arbre', 'genealogie'); let main = null; const places = new Set(['renardeau']), a = el('div', 'arbre'), reserve = el('div', 'portraits'), rang = ['L\'arrière-grand-mère', 'Les grands-parents', 'Les parents, l\'oncle et la tante', 'Les enfants'];
+    const img = (id) => { const i = el('img'); i.src = id === 'renardeau' ? '/renardeau/renardeau-tete.webp' : `/aventure/fam-${id}.webp`; i.alt = membre(id).nom; return i; };
+    const dessiner = () => {
+      a.replaceChildren(); rang.forEach((r, g) => { a.append(el('h2', '', r)); const l = el('div', 'rang'); for (const m of FAMILLE.filter((x) => x.g === g)) { const b = el('button', places.has(m.id) ? 'mis' : ''); b.dataset.id = m.id; if (places.has(m.id)) b.append(img(m.id), el('small', '', m.nom)); else b.append(el('i', '', '?'), el('small', '', m.role.replace(/^l'|^la |^le /, ''))); b.onclick = () => poser(m.id); l.append(b); } a.append(l); });
+      reserve.replaceChildren(...FAMILLE.filter((m) => !places.has(m.id)).sort((x, y) => (x.id < y.id ? -1 : 1)).map((m) => { const b = el('button', main === m.id ? 'ici' : ''); b.dataset.p = m.id; b.append(img(m.id), el('small', '', m.nom)); b.onclick = () => { main = m.id; sons.clic(); $('#fsous').textContent = `${m.nom} : « ${m.mot} »`; dessiner(); }; return b; }));
+    };
+    const poser = (id) => { if (!main || places.has(id)) return; const m = membre(main), ok = id === main || membre(id).role === m.role; if (!ok) { sons.verrou(); $('#fsous').textContent = `Pas tout à fait. ${m.nom}, c'est ${m.role}.`; return; } places.add(main); sons.pose(); $('#fsous').textContent = `${m.nom}, c'est ${m.role} de Renardeau. Bravo !`; main = null; dessiner(); if (places.size === FAMILLE.length) { sons.fanfare(); if (!S.donnees.eclats.includes('arbre-famille')) { S.gagnerEclat('arbre-famille'); S.gagnerPieces(20); } setTimeout(() => quiz(0, 0), 1700); } };
+    dessiner(); corps.append(reserve, a, bouton('Passer au quiz de la famille', () => quiz(0, 0), 'grand gris'));
+  }
+  function quiz(k, bons) {
+    ouvrir('Le quiz de la famille', `Question ${Math.min(k + 1, QUESTIONS.length)} sur ${QUESTIONS.length}`, 'quiz');
+    if (k >= QUESTIONS.length) { $('#fsous').textContent = 'Bravo !'; corps.append(el('p', 'grandmot', `${bons} bonne${bons > 1 ? 's' : ''} réponse${bons > 1 ? 's' : ''} sur ${QUESTIONS.length}.`), el('p', '', bons >= 6 ? 'Tu connais la famille par cœur !' : 'Va parler à la famille, puis reviens essayer.'), bouton('Je recommence', () => quiz(0, 0), 'grand gris'), bouton('Terminé', fermer)); if (bons >= 6 && !S.donnees.eclats.includes('quiz-famille')) { S.gagnerEclat('quiz-famille'); S.gagnerPieces(25); sons.fanfare(); } return; }
+    const [q, ...r] = QUESTIONS[k], juste = r[0], mot = r[3], choix = r.slice(0, 3).map((t, i) => [t, (i * 7 + k * 5 + 3) % 11]).sort((x, y) => x[1] - y[1]).map((x) => x[0]); corps.append(el('p', 'grandmot', q)); let faux = false;
+    for (const t of choix) corps.append(bouton(t, (e) => { if (t !== juste) { faux = true; sons.verrou(); e.currentTarget.classList.add('non'); $('#fsous').textContent = 'Presque ! Essaie encore.'; return; } sons.piece(); corps.querySelectorAll('.grand').forEach((b) => { b.disabled = true; if (b.textContent === juste) b.classList.add('oui'); }); corps.append(el('p', 'mot', mot), bouton('Suivant', () => quiz(k + 1, bons + (faux ? 0 : 1)))); corps.lastChild.scrollIntoView({ block: 'end', behavior: 'smooth' }); }, 'grand reponse'));
+  }
+
   // ---------------------------------------------------------------- les règles, en images
   function regles(k = 0) {
     ouvrir('Comment jouer ?', `${k + 1} sur ${REGLES.length}`, 'regles'); const [t, m] = REGLES[k], i = el('img'); i.src = `/aventure/regle-${'abcdefgh'[k]}.webp`; i.alt = ''; const pts = el('div', 'points'); REGLES.forEach((_, j) => pts.append(el('i', j === k ? 'ici' : '')));
@@ -109,5 +128,5 @@ export function creerMenus(S) {
     if (!S.donnees.vu) { S.donnees.vu = true; S.garder(); }
   }
   $('#ffermer').onclick = fermer;
-  return { menu, courses, boutique, atelier, regles, fermer, PLACES };
+  return { menu, courses, boutique, atelier, regles, arbre, quiz, fermer, PLACES };
 }

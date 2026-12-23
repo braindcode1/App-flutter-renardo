@@ -92,12 +92,13 @@ void main() {
   test('le sac du jeu (pièces, karts, artefacts, piste) est gardé, trié, et les jeux ouverts se posent sur l\'île', () async {
     final p = await avec({'etoiles_v1': [for (final a in contenu.activites.take(60)) '${a.num}:3']});
     await p.avancerAventure((e) => e.sac = EtatAventure.trierSac({
-          'pieces': 120.0, 'depense': 4, 'karts': ['foret', 7], 'kart': 'foret', 'artefacts': ['phare'], 'vu': true, 'intrus': 'x', //
+          'pieces': 120.0, 'depense': 4, 'karts': ['foret', 7], 'kart': 'foret', 'artefacts': ['phare'], 'vu': true, 'intrus': 'x', 'baskets': 9, 'moteurs': {'foret': 2, 'feu': 'x'}, 'famille': ['papi'], //
           'piste': {'theme': 'eau', 'r': [30, 28, 20, 27, 33, 30, 26, 30], 'poses': {'3': 'art:phare'}},
         }));
     final d = donneesAventure(contenu, await Progres.charger()), sac = d['sac']! as Map;
     expect([sac['pieces'], sac['depense'], sac['karts'], sac['vu'], sac['intrus']], [120, 4, ['foret'], true, null]);
     expect((sac['piste'] as Map)['theme'], 'eau');
+    expect([sac['baskets'], sac['moteurs'], sac['famille'], sac['tuto']], [3, {'foret': 2}, ['papi'], false]);
     expect(EtatAventure.trierSac('n\'importe quoi'), isEmpty);
     expect(EtatAventure.trierSac({'pieces': -5})['pieces'], 0);
     final mesJeux = d['mesJeux']! as List;
@@ -113,8 +114,11 @@ void main() {
       expect(File('assets/3d/aventure/${m.group(1)}.glb').existsSync(), isTrue, reason: m.group(1));
       expect(File('assets/jeux/aventure/art-${m.group(1)}.webp').existsSync(), isTrue, reason: m.group(1));
     }
-    for (final n in ['foret', 'monde', 'course', 'roi', 'invincible', 'victoire']) {
+    for (final n in ['foret', 'monde', 'course', 'roi', 'invincible', 'victoire', 'conte']) {
       expect(File(ServeurJeux.fichier('/musique/$n.ogg')!).existsSync(), isTrue, reason: n);
+    }
+    for (final m in RegExp(r"\{ id: '([a-z]+)', nom: '[^\n]* pull:").allMatches(File('jeux-src/famille.js').readAsStringSync())) {
+      expect(File('assets/jeux/aventure/fam-${m.group(1)}.webp').existsSync(), isTrue, reason: m.group(1));
     }
     for (final l in 'abcdefgh'.split('')) {
       expect(File('assets/jeux/aventure/regle-$l.webp').existsSync(), isTrue, reason: l);
