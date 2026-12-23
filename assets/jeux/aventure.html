@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Renardeau et les cinq éléments</title>
+<style>
+@font-face { font-family: Baloo2; font-weight: 800; src: url(/polices/Baloo2-ExtraBold.ttf); }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #173a5e; touch-action: none; font: 800 17px/1.2 Baloo2, sans-serif; color: #23324a; }
+button { font: inherit; border: 0; cursor: pointer; }
+#scene { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+#coeurs { position: fixed; left: 12px; top: 14px; display: flex; align-items: center; gap: 3px; background: #0f1c2ebb; border-radius: 99px; padding: 6px 13px; color: #fff; pointer-events: none; }
+#coeurs svg { width: 24px; height: 24px; } #coeurs b { font-size: 20px; margin-left: 7px; }
+#coeurs.bouge { animation: bouge .45s; } @keyframes bouge { 30% { transform: scale(1.18); } 60% { transform: scale(.94); } }
+#cristaux { position: fixed; left: 16px; top: 58px; display: flex; gap: 6px; pointer-events: none; } #cristaux i { width: 15px; height: 21px; clip-path: polygon(50% 0, 100% 38%, 50% 100%, 0 38%); }
+#plan { position: fixed; right: 12px; top: 14px; width: 92px; height: 92px; border-radius: 50%; border: 5px solid #fff; box-shadow: 0 4px 0 #0003; background: #8ac; }
+#bandeau { position: fixed; left: 16px; right: 16px; top: 120px; margin: auto; max-width: 420px; text-align: center; color: #fff; text-shadow: 0 2px 8px #000a, 0 2px 0 #0006; opacity: 0; transform: translateY(-14px) scale(.94); transition: .35s; pointer-events: none; }
+#bandeau.la { opacity: 1; transform: none; } #titre { font-size: 32px; } #sous { font-size: 19px; margin-top: 3px; }
+#manche { position: fixed; left: 26px; bottom: 40px; width: 124px; height: 124px; border-radius: 50%; background: #ffffff38; border: 3px solid #fffa; display: grid; place-items: center; pointer-events: none; transition: opacity .2s; }
+#boule { width: 54px; height: 54px; border-radius: 50%; background: #fffffff0; box-shadow: 0 3px 0 #0003; }
+#agir { position: fixed; right: 26px; bottom: 46px; width: 100px; height: 100px; border-radius: 50%; border: 5px solid #fff; box-shadow: 0 6px 0 #0004; display: grid; place-items: center; transform: scale(0); transition: transform .22s cubic-bezier(.3, 1.5, .6, 1); }
+#agir.la { transform: scale(1); } #agir:active { transform: scale(.93); } #agir svg { width: 56px; height: 56px; }
+#aide { position: fixed; right: 16px; bottom: 160px; max-width: 62vw; background: #fffdf6; border-radius: 18px; padding: 9px 15px; text-align: right; opacity: 0; transform: translateY(8px); transition: .2s; pointer-events: none; box-shadow: 0 4px 0 #0003; }
+#aide.la { opacity: 1; transform: none; } #verbe { font-size: 21px; } #quoi { font-size: 15.5px; color: #51607a; }
+.parle #manche, .parle #agir, .parle #aide { opacity: 0; pointer-events: none; }
+#parole, #melange { position: fixed; left: 14px; right: 14px; bottom: 26px; margin: auto; max-width: 520px; background: #fffdf6; border-radius: 28px; padding: 18px; box-shadow: 0 8px 0 #0004; transform: translateY(calc(100% + 60px)); transition: transform .32s cubic-bezier(.3, 1.2, .6, 1); }
+#parole.la, #melange.la { transform: none; } #qui { color: #e8731a; font-size: 18px; } #phrase { font-size: 22px; line-height: 1.25; margin: 5px 0 15px; } .question #phrase { text-align: center; font-size: 24px; } .question #qui { text-align: center; color: #5b6f9c; }
+#choix { display: flex; gap: 11px; } #choix button { flex: 1; min-height: 60px; border-radius: 20px; background: #2e8b57; color: #fff; font-size: 21px; box-shadow: 0 5px 0 #1d5e3a; } #choix .second { background: #e7ecf4; color: #23324a; box-shadow: 0 5px 0 #c3ccda; } #choix .faux { background: #c0392b; box-shadow: 0 5px 0 #832319; } #choix button:active { transform: translateY(4px); box-shadow: none; }
+#but { font-size: 21px; text-align: center; } #roue { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 16px 0; } #roue button { width: 92px; height: 98px; border-radius: 24px; color: #fff; font-size: 17px; border: 5px solid #0000; box-shadow: 0 5px 0 #0003; } #roue svg { width: 46px; height: 46px; display: block; margin: auto; } #roue .pris { border-color: #ffc53d; transform: scale(1.07); }
+#quitter, #fermer { display: block; margin: auto; background: #e7ecf4; border-radius: 99px; padding: 12px 26px; font-size: 18px; color: #23324a; }
+#carte { position: fixed; inset: 0; background: #173a5e url(/aventure/carte.webp) center/cover; opacity: 0; pointer-events: none; transition: opacity .3s; } #carte.la { opacity: 1; pointer-events: auto; }
+#carte h1 { margin: 22px 0 0; text-align: center; color: #fff; font-size: 34px; text-shadow: 0 2px 10px #0009; }
+#lieux button { position: absolute; transform: translate(-50%, -50%); background: none; text-align: center; color: #23324a; padding: 0; } #lieux i { display: grid; place-items: center; width: 62px; height: 62px; border-radius: 50%; border: 5px solid #fff; margin: auto; box-shadow: 0 4px 0 #0004; } #lieux svg { width: 34px; height: 34px; } #lieux b, #lieux small { display: block; background: #fffdf6; padding: 2px 11px; border-radius: 99px; margin: 3px auto 0; width: max-content; } #lieux small { font-size: 13px; background: #fffdf6dd; } #lieux .ici i { border-color: #ffc53d; animation: ici 1.2s infinite alternate; } @keyframes ici { to { transform: scale(1.12); } }
+#fermer { position: absolute; left: 0; right: 0; bottom: 34px; width: max-content; }
+#voile { position: fixed; inset: 0; background: #173a5e; opacity: 0; pointer-events: none; transition: opacity .35s; } #voile.la { opacity: 1; }
+#attente { position: fixed; inset: 0; background: #173a5e url(/aventure/arbre.webp) center/cover; display: grid; align-items: end; justify-items: center; padding-bottom: 80px; transition: opacity .6s; } #attente.fini { opacity: 0; pointer-events: none; } #attente div { color: #fff; font-size: 26px; text-align: center; text-shadow: 0 2px 10px #000; } #attente span { display: block; width: 190px; height: 12px; border-radius: 9px; background: #fff5; overflow: hidden; margin: 12px auto 0; } #attente span::after { content: ""; display: block; width: 40%; height: 100%; border-radius: 9px; background: #ffc53d; animation: va 1.1s infinite alternate ease-in-out; } @keyframes va { to { transform: translateX(150%); } }
+@media (orientation: landscape) { #bandeau { top: 14px; } #parole, #melange { bottom: 10px; } #attente { background-position: center 40%; } }
+@media (prefers-reduced-motion: reduce) { #coeurs.bouge, #lieux .ici i { animation: none; } }
+</style>
+</head>
+<body>
+<canvas id="scene"></canvas>
+<div id="coeurs"></div><div id="cristaux"></div>
+<canvas id="plan" width="132" height="132" role="button" aria-label="Ouvrir la carte des mondes"></canvas>
+<div id="bandeau"><div id="titre"></div><div id="sous"></div></div>
+<div id="manche"><div id="boule"></div></div>
+<div id="aide"><div id="verbe"></div><div id="quoi"></div></div>
+<button id="agir" aria-label="Agir"></button>
+<div id="parole"><div id="qui"></div><div id="phrase"></div><div id="choix"></div></div>
+<div id="melange"><div id="but"></div><div id="roue"></div><button id="quitter">Plus tard</button></div>
+<div id="carte"><h1>Où va-t-on ?</h1><div id="lieux"></div><button id="fermer">Je reste ici</button></div>
+<div id="voile" class="la"></div>
+<div id="attente"><div>L'aventure se prépare…<span></span></div></div>
+<script src="/scene-aventure.bundle.js"></script>
+</body>
+</html>

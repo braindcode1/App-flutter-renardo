@@ -1,0 +1,273 @@
+import 'dart:async';
+
+import 'package:flutter/material.dart';
+
+import '../app/theme.dart';
+import '../data/aventure.dart';
+import '../data/contenu.dart';
+import '../data/kits.dart';
+import '../data/progres.dart';
+import '../jeux/catalogue.dart';
+import '../widgets/communs.dart';
+import '../widgets/scene_web.dart';
+import 'activite.dart';
+import 'album.dart';
+import 'jeux.dart';
+import 'kits.dart';
+
+/// Pilote du grand monde 3D (jeux-src/scene-aventure.js).
+class ControleurAventure extends ControleurScene {
+  ControleurAventure() : super('aventure');
+  void maj(Contenu contenu, Progres progres) => envoyer('maj', [donneesAventure(contenu, progres)]);
+  void son(bool actif) => envoyer('son', [actif]);
+  void pause(bool oui) => envoyer('pause', [oui]);
+}
+
+/// « Renardeau et les cinq éléments » : l'enfant dirige Renardeau dans la forêt et les cinq mondes. Une pierre ouvre sa
+/// leçon, une porte ouvre son jeu, l'arbre ouvre la maison (cartes, atelier, diplômes) : tout le reste de l'application
+/// est derrière ce monde. Sans 3D, la liste des mondes donne les mêmes leçons.
+class EcranAventure extends StatefulWidget {
+  const EcranAventure({super.key, required this.contenu, required this.progres, required this.allerA, this.controleur});
+  final Contenu contenu;
+  final Progres progres;
+
+  /// Change d'onglet dans l'application (la porte des parents, « Mes cours »).
+  final ValueChanged<int> allerA;
+
+  /// Remplacé dans les tests, pour lire les commandes envoyées.
+  final ControleurAventure? controleur;
+
+  @override
+  State<EcranAventure> createState() => EcranAventureState();
+}
+
+@visibleForTesting
+class EcranAventureState extends State<EcranAventure> {
+  late final scene = widget.controleur ?? ControleurAventure();
+  Progres get p => widget.progres;
+  bool _ailleurs = false;
+
+  @override
+  void initState() {
+    super.initState();
+    scene.son(p.sonsCircuit);
+    scene.maj(widget.contenu, p);
+  }
+
+  /// Ouvre une page de l'application ; au retour, le monde montre ce qui a changé.
+  Future<void> _partir(Future<void> Function() page) async {
+    if (_ailleurs || !mounted) return;
+    _ailleurs = true;
+    scene.pause(true);
+    await page();
+    _ailleurs = false;
+    if (!mounted) return;
+    scene.pause(false);
+    scene.maj(widget.contenu, p);
+  }
+
+  Future<void> _pousser(Widget page) => _partir(() => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => page)));
+
+  void _onglet(int i) {
+    Navigator.of(context).popUntil((r) => r.isFirst);
+    widget.allerA(i);
+  }
+
+  void _lecon(int num) {
+    final a = widget.contenu.activites.where((a) => a.num == num).firstOrNull;
+    if (a != null) unawaited(_pousser(EcranActivite(contenu: widget.contenu, progres: p, activite: a)));
+  }
+
+  @visibleForTesting
+  void recevoir(Map<String, dynamic> m) {
+    final id = m['id'];
+    switch (m['type']) {
+      case 'pierre':
+        if (m['num'] case final int n) _lecon(n);
+      case 'jeu':
+        if (jeux.where((j) => j.id == id).firstOrNull case final j?) {
+          unawaited(_partir(() => FicheJeu.ouvrir(context, jeu: j, contenu: widget.contenu, progres: p, versActivites: () => _onglet(1))));
+        }
+      case 'maison':
+        unawaited(_pousser(EcranMaison(contenu: widget.contenu, progres: p, onglet: _onglet)));
+      case 'atelier':
+        final monde = mondesElements.where((x) => x.id == m['monde']).firstOrNull, k = kits.where((k) => k.id == monde?.kit).firstOrNull;
+        if (k != null) unawaited(_pousser(EcranKit(kit: k, contenu: widget.contenu, progres: p)));
+      case 'reponse':
+        if ((m['lecon'], m['question'], m['juste']) case (final int l, final int q, final bool juste)) unawaited(p.repondreAventure(l, q, juste: juste));
+      case 'monde' || 'cristal' || 'eclat' || 'enigme' || 'ami' when id is String:
+        unawaited(p.avancerAventure((e) => switch (m['type']) {
+              'monde' => e.monde = id,
+              'cristal' => e.cristaux.add(id),
+              'eclat' => e.eclats.add(id),
+              'enigme' => e.enigmes.add(id),
+              _ => e.amis.add(id),
+            }));
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+        backgroundColor: const Color(0xFF173A5E),
+        body: SafeArea(
+          bottom: false,
+          child: Stack(fit: StackFit.expand, children: [
+            SceneWeb(
+              controleur: scene,
+              adresse: (s) => s.adresseAventure(),
+              onMessage: recevoir,
+              delai: const Duration(seconds: 40),
+              chargement: Image.asset('assets/jeux/aventure/arbre.webp', fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox()),
+              repli: ListenableBuilder(listenable: p, builder: (_, _) => _ListeMondes(contenu: widget.contenu, progres: p, onLecon: _lecon)),
+            ),
+            Positioned(
+              left: 12,
+              top: 90,
+              child: IconButton.filled(
+                key: const Key('quitter-aventure'),
+                tooltip: 'Revenir à l\'accueil',
+                iconSize: 28,
+                style: IconButton.styleFrom(backgroundColor: Colors.white, foregroundColor: Couleurs.encre, minimumSize: const Size(50, 50)),
+                onPressed: () => Navigator.of(context).maybePop(),
+                icon: const Icon(Icons.arrow_back_rounded),
+              ),
+            ),
+          ]),
+        ),
+      );
+}
+
+/// Sans 3D : les cinq mondes, et la prochaine leçon de chaque village.
+class _ListeMondes extends StatelessWidget {
+  const _ListeMondes({required this.contenu, required this.progres, required this.onLecon});
+  final Contenu contenu;
+  final Progres progres;
+  final void Function(int num) onLecon;
+
+  @override
+  Widget build(BuildContext context) {
+    final mondes = donneesAventure(contenu, progres)['mondes']! as Map<String, Object?>;
+    return ColoredBox(
+      color: Couleurs.creme,
+      child: ListView(padding: const EdgeInsets.fromLTRB(16, 20, 16, 28), children: [
+        Text('Les cinq mondes', textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineMedium),
+        const SizedBox(height: 90),
+        for (final m in mondesElements)
+          if (mondes[m.id] case {'faites': final int faites, 'total': final int total, 'villages': final List<Object?> villages})
+            Padding(
+              padding: const EdgeInsets.only(bottom: 14),
+              child: Carte(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(m.nom, style: Theme.of(context).textTheme.titleLarge),
+                  Text('$faites sur $total pierres rallumées', style: const TextStyle(fontWeight: FontWeight.w700)),
+                  const SizedBox(height: 8),
+                  for (final v in villages.cast<Map<String, Object?>>())
+                    for (final q in (v['pierres']! as List).cast<Map<String, Object?>>().where((q) => q['guide'] == true))
+                      ListTile(
+                        key: Key('pierre-${q['num']}'),
+                        contentPadding: EdgeInsets.zero,
+                        leading: CircleAvatar(backgroundColor: couleurHex(v['couleur']! as String), child: const Icon(Icons.menu_book_rounded, color: Colors.white)),
+                        title: Text('${v['nom']}', style: const TextStyle(fontWeight: FontWeight.w800)),
+                        subtitle: Text('${q['titre']}'),
+                        onTap: () => onLecon(q['num']! as int),
+                      ),
+                ]),
+              ),
+            ),
+      ]),
+    );
+  }
+}
+
+/// La maison dans l'arbre : chaque pièce est une page de l'application.
+class EcranMaison extends StatelessWidget {
+  const EcranMaison({super.key, required this.contenu, required this.progres, required this.onglet});
+  final Contenu contenu;
+  final Progres progres;
+  final ValueChanged<int> onglet;
+
+  @override
+  Widget build(BuildContext context) {
+    void ouvrir(Widget page) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => page));
+    Widget album(Vue v) => EcranAlbum(contenu: contenu, progres: progres, vue: v);
+    // (à gauche, en haut : de -1 à 1), nom, icône, couleur, page
+    final pieces = <(double, double, String, IconData, Color, VoidCallback)>[
+      (.0, -.62, 'Mes cartes', Icons.style_rounded, Couleurs.violet, () => ouvrir(album(Vue.cartes))),
+      (-.86, -.3, 'Mes cours', Icons.menu_book_rounded, Couleurs.bleu, () => onglet(1)),
+      (.86, -.24, 'Le globe', Icons.public_rounded, const Color(0xFF0E8F96), () => ouvrir(album(Vue.monde))),
+      (-.86, .1, 'L\'atelier papier', Icons.content_cut_rounded, Couleurs.orange, () => ouvrir(EcranKits(contenu: contenu, progres: progres))),
+      (.86, .14, 'Mes diplômes', Icons.workspace_premium_rounded, const Color(0xFFB97A00), () => ouvrir(album(Vue.diplomes))),
+      (.7, .5, 'Porte des parents', Icons.lock_rounded, Couleurs.encre, () => onglet(4)),
+    ];
+    return Scaffold(
+      backgroundColor: const Color(0xFF4A2B12),
+      body: Stack(fit: StackFit.expand, children: [
+        Image.asset('assets/jeux/aventure/maison.webp', fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox()),
+        SafeArea(
+          child: Stack(children: [
+            const Align(alignment: Alignment(0, -.94), child: Text('Ma maison', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 38, color: Colors.white, shadows: [Shadow(blurRadius: 10, color: Colors.black87)]))),
+            for (final (x, y, nom, icone, couleur, onTap) in pieces)
+              Align(
+                alignment: Alignment(x, y),
+                child: ElevatedButton.icon(
+                  key: Key('piece-$nom'),
+                  style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFFFFFDF6), foregroundColor: Couleurs.encre, padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12), elevation: 5, shape: const StadiumBorder(), textStyle: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 18)),
+                  onPressed: onTap,
+                  icon: Icon(icone, color: couleur, size: 27),
+                  label: Text(nom),
+                ),
+              ),
+            const Align(alignment: Alignment(-.75, .97), child: Renardeau('eleve-marche', hauteur: 210)),
+            Align(
+              alignment: const Alignment(.8, .95),
+              child: FilledButton.icon(key: const Key('sortir-maison'), style: FilledButton.styleFrom(backgroundColor: Couleurs.vert, padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 15)), onPressed: () => Navigator.of(context).pop(), icon: const Icon(Icons.park_rounded), label: const Text('Dans la forêt')),
+            ),
+          ]),
+        ),
+      ]),
+    );
+  }
+}
+
+/// La grande porte de l'aventure, sur l'accueil.
+class BoutonAventure extends StatelessWidget {
+  const BoutonAventure({super.key, required this.progres, required this.onTap});
+  final Progres progres;
+  final VoidCallback onTap;
+  @override
+  Widget build(BuildContext context) {
+    final n = progres.aventure.cristaux.length;
+    return Semantics(
+      button: true,
+      label: 'L\'aventure des cinq éléments',
+      child: GestureDetector(
+        key: const Key('aventure'),
+        onTap: onTap,
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(30),
+          child: SizedBox(
+            height: 190,
+            child: Stack(fit: StackFit.expand, children: [
+              Image.asset('assets/jeux/aventure/carte.webp', fit: BoxFit.cover, alignment: const Alignment(0, -.45), errorBuilder: (_, _, _) => const ColoredBox(color: Color(0xFF3B9BD8))),
+              const DecoratedBox(decoration: BoxDecoration(gradient: LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Colors.transparent, Color(0xD9173A5E)], stops: [.35, 1]))),
+              Positioned(
+                left: 18,
+                right: 18,
+                bottom: 14,
+                child: Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
+                  Expanded(
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
+                      const Text('Les cinq éléments', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 28, height: 1.05, color: Colors.white)),
+                      Text(n == 0 ? 'Pars à l\'aventure avec Renardeau !' : '$n lumière${n > 1 ? 's' : ''} sur 5 rallumée${n > 1 ? 's' : ''}', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16, color: Colors.white)),
+                    ]),
+                  ),
+                  const CircleAvatar(radius: 28, backgroundColor: Couleurs.orange, child: Icon(Icons.play_arrow_rounded, size: 40, color: Colors.white)),
+                ]),
+              ),
+            ]),
+          ),
+        ),
+      ),
+    );
+  }
+}

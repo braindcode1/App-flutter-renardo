@@ -21,7 +21,10 @@ class ServeurJeux {
     if (chemin == '/' || chemin == '/index.html') return 'assets/jeux/index.html';
     if (chemin == '/scene') return 'assets/jeux/scene.html';
     if (chemin == '/carte') return 'assets/jeux/carte.html';
-    if (const ['/jeu.bundle.js', '/scene-renardeau.bundle.js', '/scene-carte.bundle.js', '/scene-circuit.bundle.js'].contains(chemin)) return 'assets/jeux$chemin';
+    // le grand monde : page, image de la carte et de l'attente
+    if (chemin == '/aventure') return 'assets/jeux/aventure.html';
+    if (RegExp(r'^/aventure/[a-z]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
+    if (const ['/jeu.bundle.js', '/scene-renardeau.bundle.js', '/scene-carte.bundle.js', '/scene-circuit.bundle.js', '/scene-aventure.bundle.js'].contains(chemin)) return 'assets/jeux$chemin';
     // circuit des jeux : page, modèles assets/3d/circuit/, affiches des jeux, Renardeau 2D officiel des affiches de repli
     if (chemin == '/circuit') return 'assets/jeux/circuit.html';
     if (RegExp(r'^/affiches/affiche-[a-z0-9-]+\.webp$').hasMatch(chemin)) return 'assets/jeux$chemin';
@@ -65,6 +68,9 @@ class ServeurJeux {
     final re = RegExp(r'^assets/3d/carte/([a-z0-9-]+)\.glb$');
     return [for (final a in manifeste.listAssets()) ?re.firstMatch(a)?.group(1)]..sort();
   }
+
+  /// Adresse de l'aventure (jeux-src/scene-aventure.js).
+  Uri adresseAventure() => Uri.parse('http://127.0.0.1:${_serveur.port}/aventure');
 
   /// Adresse du circuit des jeux.
   Uri adresseCircuit() => Uri.parse('http://127.0.0.1:${_serveur.port}/circuit');

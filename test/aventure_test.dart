@@ -1,0 +1,133 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:renardeau/app/theme.dart';
+import 'package:renardeau/data/aventure.dart';
+import 'package:renardeau/data/cartes.dart';
+import 'package:renardeau/data/contenu.dart';
+import 'package:renardeau/data/kits.dart';
+import 'package:renardeau/data/monde.dart';
+import 'package:renardeau/data/progres.dart';
+import 'package:renardeau/data/revisions.dart';
+import 'package:renardeau/ecrans/activite.dart';
+import 'package:renardeau/ecrans/aventure.dart';
+import 'package:renardeau/ecrans/kits.dart';
+import 'package:renardeau/jeux/serveur.dart';
+import 'package:renardeau/widgets/anim.dart';
+import 'package:renardeau/widgets/renardeau3d.dart';
+import 'package:renardeau/widgets/scene_web.dart';
+import 'package:renardeau/widgets/voix.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+void main() {
+  late Contenu contenu;
+  setUpAll(() {
+    Anim.actives = false;
+    Voix.disponible = false;
+    Renardeau3D.actif = false;
+    SceneWeb.actif = false;
+    contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync());
+    Album.catalogue = jsonDecode(File('assets/data/cartes.json').readAsStringSync()) as Map<String, dynamic>;
+    lireKits(File('assets/data/kits.json').readAsStringSync());
+    Monde.lire(File('assets/data/monde.json').readAsStringSync(), File('assets/data/contours.json').readAsStringSync());
+  });
+  Future<Progres> avec([Map<String, Object> v = const {}]) {
+    SharedPreferences.setMockInitialValues(v);
+    return Progres.charger();
+  }
+
+  test('chaque leçon est dans un monde et un seul ; chaque bâtiment, animal et véhicule existe', () async {
+    final toutes = [for (final m in mondesElements) ...leconsDuMonde(m, contenu)];
+    expect(toutes.length, contenu.activites.length);
+    expect({for (final a in toutes) a.num}, {for (final a in contenu.activites) a.num});
+    final d = donneesAventure(contenu, await avec());
+    for (final m in mondesElements) {
+      expect(kits.any((k) => k.id == m.kit), isTrue, reason: m.kit);
+      final villages = ((d['mondes']! as Map)[m.id] as Map)['villages'] as List;
+      expect(villages, hasLength(m.matieres.length), reason: m.id);
+      for (final v in villages.cast<Map<String, Object?>>()) {
+        final b = v['modele']! as String;
+        expect(File('assets/3d/${b.startsWith('ile-') ? 'circuit' : 'carte'}/$b.glb').existsSync(), isTrue, reason: b);
+        expect(File('assets/3d/animaux/${v['animal']}.glb').existsSync(), isTrue, reason: '${v['animal']}');
+      }
+    }
+    expect(jsonDecode(jsonEncode(d)), isA<Map<String, dynamic>>(), reason: 'la scène reçoit du JSON');
+    for (final c in ['/aventure', '/aventure/carte.webp', '/scene-aventure.bundle.js']) {
+      expect(File(ServeurJeux.fichier(c)!).existsSync(), isTrue, reason: c);
+    }
+  });
+
+  test('les pierres suivent les leçons, les Brumeux posent des questions déjà apprises', () async {
+    final terre = mondesElements.first, lecons = leconsDuMonde(terre, contenu), bio = [for (final a in lecons.take(20)) a];
+    final p = await avec({'etoiles_v1': ['${bio[0].num}:3', '${bio[1].num}:1', '${bio[2].num}:2']});
+    final pierres = pierresDuVillage(bio, p);
+    expect(pierres.map((x) => x['metal']), ['bronze', 'argent', null, null, null, null]);
+    expect(pierres.where((x) => x['guide'] == true).single['num'], bio[3].num);
+    final q = questionsDuMonde(lecons, contenu, p);
+    expect(q, isNotEmpty);
+    for (final x in q) {
+      expect(p.faite(x['lecon']! as int), isTrue);
+    }
+    expect(questionsDuMonde(lecons, contenu, await avec()), isEmpty, reason: 'rien n\'est demandé avant d\'avoir appris');
+    final fini = await avec({'etoiles_v1': [for (final a in bio) '${a.num}:3']});
+    expect(pierresDuVillage(bio, fini), hasLength(6));
+  });
+
+  test('ce qui est gagné dans l\'aventure est gardé, puis effacé avec le reste', () async {
+    final p = await avec();
+    await p.avancerAventure((e) => e
+      ..cristaux.add('terre')
+      ..monde = 'eau');
+    final relu = await Progres.charger();
+    expect(relu.aventure.cristaux, {'terre'});
+    expect(relu.aventure.monde, 'eau');
+    await relu.repondreAventure(1, 0, juste: false);
+    expect(relu.revisions.single.lecon, 1, reason: 'une erreur revient dans les révisions');
+    await relu.toutEffacer();
+    expect(relu.aventure.cristaux, isEmpty);
+  });
+
+  testWidgets('la scène ouvre les pages de l\'application et reçoit les progrès au retour', (t) async {
+    t.view.physicalSize = const Size(1080, 2340);
+    t.view.devicePixelRatio = 2.625;
+    addTearDown(t.view.reset);
+    final p = await avec(), c = ControleurAventure();
+    int? onglet;
+    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranAventure(contenu: contenu, progres: p, allerA: (i) => onglet = i, controleur: c)));
+    await t.pumpAndSettle();
+    expect(c.journal.where((x) => x.startsWith('window.aventure.maj(')), hasLength(1));
+    final e = t.state<EcranAventureState>(find.byType(EcranAventure));
+    e.recevoir({'type': 'pierre', 'num': 40});
+    await t.pumpAndSettle();
+    expect(find.byType(EcranActivite), findsOneWidget);
+    await t.pageBack();
+    await t.pumpAndSettle();
+    expect(c.journal.where((x) => x.startsWith('window.aventure.maj(')), hasLength(2));
+    e.recevoir({'type': 'atelier', 'monde': 'eau'});
+    await t.pumpAndSettle();
+    expect(t.widget<EcranKit>(find.byType(EcranKit)).kit.id, 'bateau');
+    await t.pageBack();
+    await t.pumpAndSettle();
+    e.recevoir({'type': 'cristal', 'id': 'eau'});
+    await t.pumpAndSettle();
+    expect(p.aventure.cristaux, {'eau'});
+    e.recevoir({'type': 'maison'});
+    await t.pumpAndSettle();
+    expect(find.byKey(const Key('piece-Mes cartes')), findsOneWidget);
+    await t.tap(find.byKey(const Key('piece-Porte des parents')));
+    await t.pumpAndSettle();
+    expect(onglet, 4);
+  });
+
+  testWidgets('sans 3D, les mêmes leçons restent accessibles', (t) async {
+    final p = await avec();
+    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranAventure(contenu: contenu, progres: p, allerA: (_) {})));
+    await t.pumpAndSettle();
+    expect(find.text('Les cinq mondes'), findsOneWidget);
+    await t.tap(find.byType(ListTile).first);
+    await t.pumpAndSettle();
+    expect(find.byType(EcranActivite), findsOneWidget);
+  });
+}

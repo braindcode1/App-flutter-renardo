@@ -395,7 +395,9 @@ void main() {
       for (final m in matieres) {
         expect(find.byKey(Key('bulle-${m.id}'), skipOffstage: false), m.chapitres(contenu).isEmpty ? findsNothing : findsOneWidget, reason: m.id);
       }
-      expect(find.byKey(const Key('jouer')), findsOneWidget);
+      // la porte de l'aventure ouvre l'accueil ; la suite est juste dessous
+      expect(find.byKey(const Key('aventure')), findsOneWidget);
+      await t.scrollUntilVisible(find.byKey(const Key('jouer')), 200, scrollable: find.byType(Scrollable).first);
       // une matière ouvre ses seules leçons
       await t.scrollUntilVisible(find.byKey(const Key('matiere-maths')), 300, scrollable: find.byType(Scrollable).first);
       await t.ensureVisible(find.byKey(const Key('matiere-maths')));
