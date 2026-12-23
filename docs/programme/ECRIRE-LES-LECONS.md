@@ -10,6 +10,10 @@
 
 N'écris jamais une leçon d'une autre part, même si elle manque.
 
+**Déjà écrites, à ne pas refaire** : français 430 à 439, dans `tool/programme/lecons/francais.json` de cette branche. La part A garde ce fichier et y ajoute 407 à 429.
+
+**Longueur des voix** : `bulle` et `voix` ensemble, vise moins de 185 caractères. Les crédits ElevenLabs sont comptés.
+
 ## Où écrire
 Un fichier par matière : `tool/programme/lecons/<matiere>.json`, avec trois clés :
 - `chapitres` : les chapitres du plan (champ `chapitre` de `docs/programme/plan.json`), champs n, titre, couleur, clair, pose, accroche, contenu (titres exacts des leçons, dans l'ordre), classe, matiere. Reprends un couple de couleurs déjà utilisé par la matière.
