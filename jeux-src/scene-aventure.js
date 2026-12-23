@@ -78,6 +78,18 @@ const poser = (o, x, z, ry = 0, dy = 0) => { o.position.set(x, monde.plan.hauteu
 const objet = (x, z, r, texte, action, plus = {}) => { const o = { x, z, r, texte, action, ...plus }; monde.objets.push(o); return o; };
 const mur = (x, z, r) => monde.murs.push([x, z, r]);
 
+/** Les rochers et les falaises faits avec Blender (tool/blender/), avec leur hauteur en mètres. */
+const ROCHERS = [['rocher-1', 1.32], ['rocher-2', 1.2], ['rocher-3', 1.11], ['rocher-4', 1.2], ['rocher-5', 1.2]], FALAISES = [['falaise-1', 6.1], ['falaise-2', 8.2], ['falaise-3', 5]];
+const TEINTES = { arbre: '#c9cfb8', terre: '#c9cfb8', feu: '#e0683c', eau: '#dfe6e2', vent: '#e8cf9c', air: '#f3dfe6', harmonie: '#dcd6cf' }, teintes = new Map();
+/** La pierre prend la lumière de son monde (rouge au Feu, sable au Vent). */
+function teinter(o, id) { o.traverse((m) => { if (!m.isMesh) return; const k = `${m.material.uuid}${id}`; if (!teintes.has(k)) { const t = m.material.clone(); t.color.set(TEINTES[id] || '#d5d5cc'); t.side = THREE.FrontSide; teintes.set(k, t); teintes.set(`${t.uuid}${id}`, t); } m.material = teintes.get(k); }); return o; }
+/** Des falaises dans la mer tout autour, et une arche de pierre au-dessus de la route des karts. */
+async function falaises(plan) {
+  if (plan.flottant || plan.monde === 'arbre' && !plan.ile) return; const r = graine(plan.rayon * 5 + plan.monde.length), libres = [0.42, 0.9, 1.45, 2.35, 2.8, 3.75, 4.35, 5.05, 5.75];
+  const modeles = await Promise.all(FALAISES.map(([n, h]) => sculpte(n, h))), arche = plan.anneau ? await sculpte('arche-1', 10.6) : null; if (monde.plan !== plan) return;
+  modeles.forEach((o, k) => { if (!o) return; const l = libres.filter((_, i) => i % 3 === k).map((a) => { const t = a + (r() - 0.5) * 0.16, d = plan.rayon + 24 + r() * 16; return [Math.sin(t) * d, plan.mer - 1.2, Math.cos(t) * d, t + (r() - 0.5) * 0.8, 1.7 + r() * 1.5]; }).filter(([x, , z]) => plan.ilots.every((i) => Math.hypot(i.x - x, i.z - z) > 22)); if (l.length) monde.groupe.add(D.semer(teinter(o, plan.monde), l)); });
+  if (arche) { const p = monde.piste.sur(monde.piste.L * 0.27), y = Math.min(...[-7, 7].map((c) => { const q = monde.piste.sur(monde.piste.L * 0.27, c); return Math.max(plan.mer - 1.3, plan.hauteur(q.x, q.z)); })); teinter(arche, plan.monde); arche.position.set(p.x, y, p.z); arche.rotation.y = p.cap; monde.groupe.add(arche); for (const c of [-7.2, 7.2]) { const q = monde.piste.sur(monde.piste.L * 0.27, c); mur(q.x, q.z, 2.6); } }
+}
 async function semerDecor(plan, style) {
   const r = graine(plan.rayon * 31 + plan.monde.length + (plan.ile ? 7 : 0)), libre = (marge, village = 0) => {
     for (let k = 0; k < (plan.flottant ? 160 : 30); k++) {
@@ -100,8 +112,12 @@ async function semerDecor(plan, style) {
     if (!m || monde.plan !== plan) return;
     const lieux = [];
     for (let i = 0; i < n; i++) { const p = libre(['arbre', 'cerisier', 'sapin'].includes(nom) ? 4.6 : rayon ? 3.4 : 2.7, ['arbre', 'cerisier', 'sapin'].includes(nom) ? 3.2 : 0); if (!p) continue; const e = (0.75 + r() * 0.6) * (fabrique ? taille : 1); lieux.push([p[0], p[1] - 0.05, p[2], r() * 6.3, e]); if (rayon) mur(p[0], p[2], fabrique ? rayon * e * 0.42 : rayon * e * 0.62); if (['arbre', 'cerisier', 'sapin'].includes(nom)) monde.feuillages.push([p[0], p[2], e * (nom === 'sapin' ? 1.7 : 2.1)]); }
-    if (lieux.length) monde.groupe.add(D.semer(m.objet, lieux));
+    if (!lieux.length) return;
+    const pierres = nom === 'rocher' ? (await Promise.all(ROCHERS.map(([n, h]) => sculpte(n, h)))).filter(Boolean) : []; if (monde.plan !== plan) return;
+    if (!pierres.length) return monde.groupe.add(D.semer(m.objet, lieux));
+    pierres.forEach((o, k) => { const l = lieux.filter((_, i) => i % pierres.length === k).map(([x, y, z, a, e]) => [x, y - 0.12, z, a, e * 0.72]); if (l.length) monde.groupe.add(D.semer(teinter(o, plan.monde), l)); });
   }));
+  await falaises(plan);
   // des nuages, et ce qui fait l'âme de chaque monde
   const n = await modele('carte/nuage', 7, true);
   if (n) monde.groupe.add(D.semer(n.objet, Array.from({ length: 13 }, (_, i) => { const a = i / 13 * Math.PI * 2 + r(), d = 62 + r() * 60; return [Math.cos(a) * d, plan.base + (plan.flottant ? r() * 34 - 8 : 17 + r() * 20), Math.sin(a) * d, r() * 6, 1.4 + r() * 2]; })));
@@ -426,9 +442,9 @@ function asseoir() {
 let geoPiece = null;
 function pieceOr() {
   if (geoPiece) return geoPiece;
-  const e = new THREE.Shape(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, l = i % 2 ? 0.13 : 0.3; e[i ? 'lineTo' : 'moveTo'](Math.cos(a) * l, -Math.sin(a) * l); }
+  const e = new THREE.Shape(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, l = i % 2 ? 0.145 : 0.32; e[i ? 'lineTo' : 'moveTo'](Math.cos(a) * l, -Math.sin(a) * l); }
   const et = new THREE.ExtrudeGeometry(e, { depth: 0.2, bevelEnabled: false }).translate(0, 0, -0.1), t = new THREE.TorusGeometry(0.42, 0.07, 6, 20), c = new THREE.CylinderGeometry(0.42, 0.42, 0.1, 20).rotateX(Math.PI / 2);
-  geoPiece = D.fusionner([et, t, c]); return geoPiece;
+  geoPiece = D.fusionner([et, t, c]); const N = geoPiece.attributes.position.count, k = et.toNonIndexed ? (et.index ? et.toNonIndexed() : et).attributes.position.count : 0, a = new THREE.Color('#fff3a6'), b = new THREE.Color('#ffb412'), v = new Float32Array(N * 3); for (let i = 0; i < N; i++) (i < k ? a : b).toArray(v, i * 3); geoPiece.setAttribute('color', new THREE.BufferAttribute(v, 3)); return geoPiece; // l'étoile est plus claire que la pièce
 }
 /** Des lanternes le long des chemins et sur les places. */
 async function lanternes(plan) {
@@ -437,7 +453,7 @@ async function lanternes(plan) {
   for (const [a, b] of plan.chemins) { const d = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1; for (let s = 7, k = 0; s < d - 5; s += 13, k++) { const c = k % 2 ? 2.5 : -2.5, x = a[0] + (b[0] - a[0]) * s / d - (b[1] - a[1]) / d * c, z = a[1] + (b[1] - a[1]) * s / d + (b[0] - a[0]) / d * c; if (!auSec(x, z) || plan.auChemin(x, z) < 1.7 || (plan.anneau && Math.abs(Math.hypot(x, z) - plan.anneau) < 4) || monde.murs.some(([mx, mz, r]) => Math.hypot(mx - x, mz - z) < r + 1.2)) continue; caches(poser(cloner(l), x, z, 0, -0.05), 46); mur(x, z, 0.4); } }
 }
 async function route(plan) {
-  const o = K.objetsDeRoute(plan, monde.piste), n = o.pieces.length, m = new THREE.InstancedMesh(pieceOr(), new THREE.MeshStandardMaterial({ color: '#ffc62e', metalness: 0.85, roughness: 0.22, emissive: '#b86f00', emissiveIntensity: 0.35, envMapIntensity: 1.6 }), Math.max(1, n));
+  const o = K.objetsDeRoute(plan, monde.piste), n = o.pieces.length, m = new THREE.InstancedMesh(pieceOr(), new THREE.MeshStandardMaterial({ vertexColors: true, metalness: 0.55, roughness: 0.25, emissive: '#8a5200', emissiveIntensity: 0.3, envMapIntensity: 1.5 }), Math.max(1, n));
   m.frustumCulled = false; monde.groupe.add(horsFilm(m)); const P = o.pieces.map(([x, z]) => ({ x, z, y: plan.hauteur(x, z) + 0.75, prise: -99 })), ob = new THREE.Object3D();
   monde.majs.push((t) => { // seules les pièces proches tournent
     const portee = jeu.aimant() ? 6 : kart.actif ? 1.75 : 1.15;
