@@ -72,7 +72,10 @@ export default {
 
     // ---------- la scène des cartes : Renardeau raconte, au fond ; les personnages jouent devant
     let decor = [];
-    const vider = () => { for (const a of decor) api.scene.remove(a.groupe); decor = []; };
+    const vider = () => {
+      for (const a of decor) api.scene.remove(a.groupe);
+      decor = [];
+    };
     /** Pose un objet animé officiel dans la scène ; il s'en va à la ligne suivante. */
     const poser = async (nom, x = 1.2, y = 0.05, z = -0.9, taille = 0.8) => {
       const o = await api.objet(nom, { taille, position: [x, y, z] });
@@ -179,7 +182,7 @@ export default {
           }
         }
         pistes.forEach((p) => p.arreter(1));
-        return () => { for (const p of [...troupe]) p.retirer(); };
+        return () => { for (const p of troupe) p.retirer(); };
       }, `Ta comptine « ${modele.nom} » est prête, avec ${[...new Set(lignes.filter((l) => l.carte).map((l) => l.carte.nom))].join(', ')} !`, 'Dans une comptine, la fin des mots se répond : ce sont les rimes. Récite-la à quelqu’un !');
     };
 
@@ -207,12 +210,12 @@ export default {
         // 1. le lieu : le héros se promène
         await poser(LIEUX[lieu][2], 1.2, 0.05, -1.1, 1.4);
         const h = await cartes.personnage(heros, { x: -2.8, z: 0.8 });
-        h.aller(0.2, 1.8);
+        void h.aller(0.2, 1.8);
         await lire(`lieu-${lieu}`);
         // 2. la rencontre
         const a = await cartes.personnage(ami, { x: 2.8, z: 0.8 });
-        h.aller(-0.72, 0.8);
-        a.aller(0.72, 1.4).then(() => { h.mode('saute'); a.mode('saute'); });
+        void h.aller(-0.72, 0.8);
+        void a.aller(0.72, 1.4).then(() => { h.mode('saute'); a.mode('saute'); });
         await lire('rencontre');
         // 3. le souci
         vider();
@@ -239,7 +242,11 @@ export default {
         await lire(`suite-${souci}`);
         // 6. la fin
         vider();
-        if (fin === 'dodo') { for (const o of decorFixe.splice(0)) api.scene.remove(o); api.scene.background.set('#1B2547'); sol?.material.color.set(lieu === 'espace' ? SOLS.espace : '#3E7257'); etoiler(); }
+        if (fin === 'dodo') {
+          for (const o of decorFixe.splice(0)) api.scene.remove(o);
+          api.scene.background.set('#1B2547'); sol?.material.color.set(lieu === 'espace' ? SOLS.espace : '#3E7257');
+          etoiler();
+        }
         await poser(FINS[fin][2], 0, 0.05, 1.8, 0.75);
         if (fin === 'gouter') await poser('pain', 0.75, 0.05, 1.9, 0.5);
         h.mode(fin === 'dodo' ? 'dort' : 'danse'); a.mode(fin === 'dodo' ? 'dort' : 'danse');

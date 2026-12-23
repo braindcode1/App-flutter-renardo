@@ -258,13 +258,14 @@ def battre(accords, debut):
     for a in accords.split():
         c, d = a.split(':')
         d, tri = float(d), [h(n) for n in TRIADES[c].split()]
-        pas = .5 if d == 1.5 else 1
+        temps = round(d * 2)  # en croches : 2 = une noire, 3 = une noire pointée, 8 = une ronde
+        pas = .5 if temps == 3 else 1
         for i in range(round(d / pas)):
             x = t + i * pas
-            if i == 0 or (d == 4 and i == 2):
+            if i == 0 or (temps == 8 and i == 2):
                 o += [(x, 1.4 * pas, 2, tri[0] - 12, 80), (x, .4, 9, 36, 65)]
-            if i or d == 1:
-                v = x + (.5 if d == 1 else 0)
+            if i or temps == 2:
+                v = x + (.5 if temps == 2 else 0)
                 o += [(v + j * .02, .7 * pas, 1, n, 60) for j, n in enumerate(tri)] + [(v, .3, 9, 37, 45)]
             o.append((x, .3, 9, 42, 40))
         t += d
@@ -362,7 +363,8 @@ if __name__ == '__main__':
             neuves = {k['id']: k for k in p.map(enfant, voulues)}
         d['karaoke'] = [neuves.pop(k['id'], k) for k in d['karaoke']] + list(neuves.values())
         f.write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
-        sys.exit(print(len(voulues), 'chansons'))
+        print(len(voulues), 'chansons')
+        sys.exit()
 
     def court(x):
         nom, notes, p, d = x
