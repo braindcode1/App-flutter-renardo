@@ -1,0 +1,652 @@
+{
+ "chapitres": [
+  {
+   "n": 108,
+   "titre": "Des vies différentes dans le monde",
+   "couleur": "#0E7490",
+   "clair": "#DBF1F6",
+   "pose": "famille",
+   "accroche": "Partout dans le monde, on a les mêmes besoins. Mais tout le monde n'a pas les mêmes chances.",
+   "contenu": [
+    "Riches et pauvres : les inégalités dans le monde",
+    "L'eau, l'école, la santé : pas pareil partout"
+   ],
+   "classe": "CM1",
+   "matiere": "geographie"
+  },
+  {
+   "n": 109,
+   "titre": "La France, ses villes, ses îles et son eau",
+   "couleur": "#0E7490",
+   "clair": "#DBF1F6",
+   "pose": "eleve-marche",
+   "accroche": "Communes, départements, régions, grandes villes, outre-mer et voyage de l'eau : découvre la France de près !",
+   "contenu": [
+    "Communes, départements, régions",
+    "Paris et les grandes villes de France",
+    "La France des outre-mer",
+    "D'où vient l'eau du robinet ?",
+    "Partager et protéger l'eau douce"
+   ],
+   "classe": "CM2",
+   "matiere": "geographie"
+  },
+  {
+   "n": 110,
+   "titre": "Habiter le monde",
+   "couleur": "#0E7490",
+   "clair": "#DBF1F6",
+   "pose": "cartable",
+   "accroche": "Métropoles, déserts, îles et montagnes : comment les humains habitent-ils la planète ?",
+   "contenu": [
+    "Je me repère sur le planisphère",
+    "Où sont les huit milliards d'humains ?",
+    "Pourquoi ici et pas ailleurs ?",
+    "Habiter une métropole",
+    "Métropoles riches, métropoles en croissance",
+    "Habiter un désert, une île, une montagne",
+    "Nourrir et aménager : terrasses et irrigation",
+    "Vivre avec le risque : cyclones, inondations, séismes",
+    "Le climat change : s'adapter"
+   ],
+   "classe": "6e",
+   "matiere": "geographie"
+  }
+ ],
+ "lecons": [
+  {
+   "chap": 108,
+   "titre": "Riches et pauvres : les inégalités dans le monde",
+   "pose": "famille",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Partout, on rit et on rêve. Mais tout le monde n'a pas les mêmes chances.",
+   "apprendre": "Comprendre ce que sont les inégalités et en parler avec respect.",
+   "explication": "Une <b>inégalité</b>, c'est quand certaines personnes ont beaucoup plus que d'autres : plus d'argent, de confort, de soins ou de choix. Il y a des inégalités <b>entre les pays</b>. Dans certains, la plupart des gens mangent à leur faim et ont l'électricité. Dans d'autres, beaucoup en manquent. Il y a aussi des inégalités <b>dans un même pays</b>, et même dans une même ville. Dans chaque pays, on trouve des personnes riches et des personnes pauvres. Être pauvre n'est <b>pas une faute</b> : cela peut venir d'une guerre, d'une sécheresse, d'une maladie ou du manque de travail. Pour réduire les inégalités, des <b>États</b> et des <b>associations</b> agissent : ils construisent des écoles, soignent, créent du travail. On parle des gens avec <b>respect</b>, sans pitié ni moquerie.",
+   "savais": "L'extrême pauvreté a beaucoup reculé : elle touchait environ quatre personnes sur dix il y a trente ans, contre une sur dix en 2024.",
+   "etapes": [
+    "Avec un adulte, cite trois besoins que tous les enfants du monde ont en commun.",
+    "Cherche avec lui une action qui réduit les inégalités près de chez toi : une collecte, un prêt de livres, une aide aux devoirs.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de neuf ans ce que sont les inégalités dans le monde, sans se moquer de personne et en montrant ce qui peut aider.",
+   "conseil": "Évitez les images qui choquent et les phrases comme « là-bas, ils n'ont rien ». Montrez aussi des vies ordinaires et des réussites.",
+   "items": [
+    "Tous les habitants d'un pays riche sont riches.",
+    "Il existe des inégalités dans une même ville.",
+    "Être pauvre est toujours la faute de la personne.",
+    "Construire des écoles peut réduire les inégalités.",
+    "On peut parler de la pauvreté avec respect."
+   ],
+   "reponses": [
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Une inégalité, c'est quand certains ont beaucoup plus que d'autres. Il y en a entre les pays, et aussi dans un même pays.",
+   "type": "vraifaux",
+   "num": 524,
+   "image": "assets/images/geographie/cours-524.webp"
+  },
+  {
+   "chap": 108,
+   "titre": "L'eau, l'école, la santé : pas pareil partout",
+   "pose": "tableau",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "J'ouvre le robinet, je vais à l'école, je vois le médecin… Est-ce pareil partout ?",
+   "apprendre": "Comparer l'accès à l'eau, à l'école et aux soins selon les endroits du monde.",
+   "explication": "Pour bien vivre, tout le monde a besoin d'<b>eau potable</b>, d'une <b>école</b> et de <b>soins</b>. Mais l'<b>accès</b> à ces besoins n'est pas le même partout. <b>L'eau</b> : dans beaucoup de pays, elle coule au robinet. Ailleurs, il faut marcher jusqu'à un puits, et l'eau n'est pas toujours propre. <b>L'école</b> : certains enfants n'y vont pas. L'école est trop loin, il y a une guerre, ou ils doivent aider leur famille. <b>La santé</b> : dans certaines régions, le médecin ou le <b>dispensaire</b>, un petit centre de soins, est à des heures de route. Tout est lié : un enfant qui ne cherche plus l'eau peut aller en classe, et une eau propre évite des maladies. Souvent, la <b>campagne</b> est moins bien équipée que la ville. L'éducation, l'eau et la santé sont des <b>droits</b>.",
+   "savais": "En 2024, environ une personne sur quatre dans le monde n'avait pas chez elle une eau vraiment sûre. C'est trop, mais c'est moins qu'avant.",
+   "etapes": [
+    "Compte avec un adulte combien de fois tu utilises de l'eau entre le lever et le coucher.",
+    "Dessine trois images : un puits, une école, un dispensaire, et explique pourquoi chacun change la vie d'un village.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte à un enfant de neuf ans comment l'arrivée d'un puits d'eau potable peut changer la vie d'un village, pour l'école et pour la santé.",
+   "conseil": "Une carafe, un seau et un petit trajet dehors font comprendre l'effort de porter l'eau. Restez léger : un seau à moitié plein suffit.",
+   "items": [
+    "Tous les enfants du monde ont besoin d'aller à l'école.",
+    "Partout dans le monde, l'eau du robinet arrive dans chaque maison.",
+    "Une eau sale peut rendre malade.",
+    "Un dispensaire est un magasin de jouets.",
+    "La guerre peut empêcher des enfants d'aller en classe."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "L'eau, l'école et la santé sont des besoins pour tous. Mais tout le monde n'y a pas accès de la même façon.",
+   "type": "vraifaux",
+   "num": 525,
+   "image": "assets/images/geographie/cours-525.webp"
+  },
+  {
+   "chap": 109,
+   "titre": "Communes, départements, régions",
+   "pose": "tableau",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Ma commune, mon département, ma région : comme des boîtes, l'une dans l'autre !",
+   "apprendre": "Comprendre comment le territoire français est organisé et qui s'occupe de quoi.",
+   "explication": "Pour s'occuper d'un grand pays, on le découpe. La plus petite part est la <b>commune</b> : une ville ou un village. La France en compte <b>près de 35 000</b>. Elle est dirigée par le <b>maire</b> et le <b>conseil municipal</b>. Plusieurs communes forment un <b>département</b> : il y en a <b>101</b>. Plusieurs départements forment une <b>région</b> : il y en a <b>18</b>. En outre-mer, quelques régions n'ont qu'un seul département. Chacun a ses missions. La commune s'occupe des <b>écoles</b> maternelles et élémentaires. Le département s'occupe des <b>collèges</b>. La région s'occupe des <b>lycées</b>. Souvent, les communes voisines se regroupent pour les bus ou les déchets : c'est une <b>intercommunalité</b>. L'<b>État</b>, lui, garde les décisions pour tout le pays.",
+   "savais": "Dans un département, le préfet représente l'État. Il travaille à la préfecture, qui est souvent dans la plus grande ville du département.",
+   "etapes": [
+    "Écris avec un adulte le nom d'une commune, de son département et de sa région, puis emboîte-les dans trois boîtes dessinées.",
+    "Cherche sur une carte de France deux départements voisins et leurs régions.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de dix ans qui s'occupe de l'école, du collège et du lycée en France, avec un exemple pour chaque niveau.",
+   "conseil": "En promenade, cherchez les panneaux et les logos sur les bus, les bâtiments et les routes : commune, département ou région ?",
+   "items": [
+    "Le maire dirige la commune.",
+    "Une région est plus petite qu'une commune.",
+    "Le département s'occupe des collèges.",
+    "La France compte trois départements.",
+    "Plusieurs communes peuvent travailler ensemble."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "En France, les communes forment des départements, et les départements forment des régions. Chacun a son rôle.",
+   "type": "vraifaux",
+   "num": 526,
+   "image": "assets/images/geographie/cours-526.webp"
+  },
+  {
+   "chap": 109,
+   "titre": "Paris et les grandes villes de France",
+   "pose": "cartable",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Paris, Lyon, Marseille… En voiture, en train, en pensée : je fais le tour des villes !",
+   "apprendre": "Situer Paris et de grandes villes de France, et comprendre pourquoi elles attirent.",
+   "explication": "<b>Paris</b>, la capitale, se trouve dans le nord du pays, sur la <b>Seine</b>. C'est la ville la plus peuplée de France : plus de <b>deux millions</b> d'habitants, et bien plus avec sa banlieue. Ensuite viennent <b>Marseille</b>, un grand port au bord de la Méditerranée, et <b>Lyon</b>, là où le Rhône rencontre la Saône. <b>Toulouse</b>, sur la Garonne, est connue pour ses avions. <b>Nice</b> est au sud-est, au bord de la mer. <b>Nantes</b> et <b>Bordeaux</b> sont vers l'ouest, <b>Lille</b> tout au nord et <b>Strasbourg</b> à l'est, près du Rhin. Regarde bien : beaucoup de grandes villes sont près d'un <b>fleuve</b>, de la <b>mer</b> ou d'une <b>frontière</b>. C'était pratique pour le commerce. Aujourd'hui, elles attirent par leurs emplois, leurs universités et leurs hôpitaux.",
+   "savais": "Marseille est l'une des plus vieilles villes de France : des marins grecs l'ont fondée il y a environ 2 600 ans, sous le nom de Massalia.",
+   "etapes": [
+    "Sur une carte de France, pose un jeton sur Paris, Marseille, Lyon, Toulouse, Lille et Strasbourg.",
+    "Invente un voyage de trois villes et dis à un adulte dans quelle direction tu vas : nord, sud, est ou ouest.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente cinq devinettes pour un enfant de dix ans sur les grandes villes de France, avec leur place sur la carte et leur fleuve ou leur mer.",
+   "conseil": "Jouez avec une carte muette : l'un décrit la place d'une ville, l'autre la montre. Commencez par quatre villes seulement.",
+   "items": [
+    "Paris est la ville la plus peuplée de France.",
+    "Marseille se trouve à la montagne, loin de la mer.",
+    "Strasbourg est à l'ouest, près de l'Atlantique.",
+    "Lyon est traversée par le Rhône et la Saône.",
+    "Beaucoup de grandes villes sont près de l'eau."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "voix": "Paris est la ville la plus peuplée de France, devant Marseille et Lyon. Les grandes villes sont souvent près d'un fleuve ou de la mer.",
+   "type": "vraifaux",
+   "num": 527,
+   "image": "assets/images/geographie/cours-527.webp"
+  },
+  {
+   "chap": 109,
+   "titre": "La France des outre-mer",
+   "pose": "eleve-marche",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Un bout de France en Amérique, un autre dans l'océan Indien : je sors ma valise !",
+   "apprendre": "Situer les territoires français d'outre-mer et découvrir leur diversité.",
+   "explication": "La France ne se trouve pas seulement en Europe. Les <b>outre-mer</b> sont des territoires français situés loin de l'Hexagone, dans plusieurs océans. En <b>Amérique</b>, il y a la <b>Guadeloupe</b> et la <b>Martinique</b>, des îles des Antilles, et la <b>Guyane</b>, couverte d'une immense forêt. Il y a aussi Saint-Martin, Saint-Barthélemy, et Saint-Pierre-et-Miquelon, près du Canada. Dans l'<b>océan Indien</b> se trouvent <b>La Réunion</b>, avec son volcan très actif, et <b>Mayotte</b>. Dans l'<b>océan Pacifique</b>, on trouve la <b>Polynésie française</b>, la <b>Nouvelle-Calédonie</b> et Wallis-et-Futuna. Plus de <b>deux millions et demi</b> de personnes y vivent. On y parle français et beaucoup d'autres langues : créoles, tahitien, langues kanak.",
+   "savais": "La plus longue frontière terrestre de la France n'est pas en Europe : elle sépare la Guyane du Brésil, au cœur de la forêt amazonienne !",
+   "etapes": [
+    "Sur un globe ou un planisphère, trouve avec un adulte la Guyane, La Réunion et la Polynésie française.",
+    "Calcule le voyage dans ta tête : quel océan traverses-tu pour aller en Martinique ? Et à La Réunion ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Fais voyager un enfant de dix ans dans quatre territoires français d'outre-mer, avec l'océan, un paysage et une langue parlée pour chacun.",
+   "conseil": "Regardez l'heure qu'il est dans chaque territoire. Quand il est midi à Paris, c'est le début de la matinée en Guadeloupe et la nuit est tombée à Nouméa.",
+   "items": [
+    "La Guadeloupe est une île des Antilles.",
+    "La Réunion se trouve dans l'océan Atlantique.",
+    "La Guyane est une petite île du Pacifique.",
+    "En Nouvelle-Calédonie, on parle aussi des langues kanak.",
+    "Les outre-mer se trouvent dans plusieurs océans."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "voix": "Les outre-mer sont des territoires français loin de l'Europe : en Amérique, dans l'océan Indien et le Pacifique.",
+   "type": "vraifaux",
+   "num": 528,
+   "image": "assets/images/geographie/cours-528.webp"
+  },
+  {
+   "chap": 109,
+   "titre": "D'où vient l'eau du robinet ?",
+   "pose": "reflechit",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "J'ouvre le robinet : pschitt ! Mais par où est-elle passée, cette eau ?",
+   "apprendre": "Suivre l'eau étape par étape, du captage jusqu'au robinet, puis jusqu'à la rivière.",
+   "explication": "L'eau du robinet fait un long voyage. 1. Le <b>captage</b> : on la pompe dans une rivière, un lac ou une <b>nappe souterraine</b>, une réserve d'eau cachée dans les roches. En France, environ deux tiers de l'eau du robinet viennent du sous-sol. 2. L'<b>usine de potabilisation</b> : on retire les saletés, on <b>filtre</b> l'eau, puis on élimine les microbes. 3. Le <b>stockage</b> : l'eau attend dans un réservoir, comme un <b>château d'eau</b>. Il est en hauteur, pour qu'elle descende avec assez de force. 4. Le <b>réseau</b> : des tuyaux sous les rues l'amènent chez toi. Tout au long du trajet, on <b>contrôle</b> sa qualité. Et après l'évier ? L'eau usée part dans les <b>égouts</b>, puis à la <b>station d'épuration</b>. Elle y est nettoyée avant de rejoindre la rivière.",
+   "savais": "En France, une personne utilise chez elle environ 150 litres d'eau par jour : douche, toilettes, vaisselle, lessive, cuisine…",
+   "etapes": [
+    "Écris les étapes sur cinq papiers : captage, usine, réservoir, tuyaux, robinet. Mélange-les, puis remets-les dans l'ordre.",
+    "Cherche avec un adulte un château d'eau près de chez toi, ou sur une photo.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte à un enfant de dix ans le voyage d'une goutte d'eau, de la nappe souterraine jusqu'au verre, puis jusqu'à la station d'épuration.",
+   "conseil": "Ne confondez pas les deux usines : la première rend l'eau potable avant le robinet, la seconde nettoie l'eau sale après l'évier.",
+   "items": [
+    "Une nappe souterraine est une réserve d'eau dans les roches.",
+    "Le château d'eau sert à chauffer l'eau.",
+    "L'eau passe par la station d'épuration juste avant d'arriver au robinet.",
+    "L'eau du robinet est contrôlée.",
+    "À l'usine de potabilisation, on élimine les microbes."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "voix": "On pompe l'eau, on la rend potable à l'usine, on la garde dans un réservoir, puis des tuyaux l'amènent au robinet.",
+   "type": "vraifaux",
+   "num": 529,
+   "image": "assets/images/geographie/cours-529.webp"
+  },
+  {
+   "chap": 109,
+   "titre": "Partager et protéger l'eau douce",
+   "pose": "tableau",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Le maïs a soif, la ville a soif, le poisson aussi. Comment partager la rivière ?",
+   "apprendre": "Connaître les usages de l'eau douce et comprendre pourquoi il faut la partager.",
+   "explication": "Presque toute l'eau de la Terre est <b>salée</b>. L'<b>eau douce</b> est rare, et une grande partie est prise dans les glaces. Pourtant, tout le monde en a besoin : les <b>habitants</b> pour boire et se laver, les <b>agriculteurs</b> pour arroser, les <b>usines</b> pour fabriquer, les <b>centrales</b> pour produire de l'électricité. Les rivières et les zones humides en ont besoin aussi, pour que la nature vive. En <b>été</b>, quand il pleut peu, il n'y en a pas toujours assez. Alors, tous ne sont pas d'accord : c'est un <b>conflit d'usage</b>. Pour décider, on se <b>réunit</b> et on fixe des règles. En cas de <b>sécheresse</b>, le préfet peut limiter l'arrosage ou le lavage des voitures. On peut aussi réparer les <b>fuites</b>, arroser au goutte-à-goutte et éviter de <b>polluer</b>.",
+   "savais": "Dans le monde, c'est l'agriculture qui prélève le plus d'eau douce : environ sept litres sur dix.",
+   "etapes": [
+    "Remplis une bouteille d'eau : c'est la rivière. Avec un adulte, partage-la dans quatre verres : ville, champs, usine, nature.",
+    "Joue la sécheresse : recommence avec une demi-bouteille. Qui reçoit moins ? Explique ton choix.",
+    "Garde l'eau pour arroser une plante, puis réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Imagine pour un enfant de dix ans une réunion au bord d'une rivière en été, où un maire, une agricultrice, un pêcheur et une directrice d'usine partagent l'eau.",
+   "conseil": "Ne cherchez pas un coupable : chaque usage a de bonnes raisons. L'important est d'écouter, de comparer et de trouver un partage juste.",
+   "items": [
+    "L'eau de mer est de l'eau douce.",
+    "La nature a aussi besoin d'eau.",
+    "En été, il y a toujours assez d'eau pour tout le monde.",
+    "Réparer les fuites permet d'économiser l'eau.",
+    "Pendant une sécheresse, l'arrosage peut être limité."
+   ],
+   "reponses": [
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "L'eau douce est rare et tout le monde en a besoin. Il faut la partager, avec des règles, et éviter le gaspillage.",
+   "type": "vraifaux",
+   "num": 530,
+   "image": "assets/images/geographie/cours-530.webp"
+  },
+  {
+   "chap": 110,
+   "titre": "Je me repère sur le planisphère",
+   "pose": "cartable",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Ces lignes sur la carte, on ne les voit pas en vrai. Pourtant, elles m'aident à me repérer !",
+   "apprendre": "Se repérer avec l'équateur, les méridiens et les hémisphères.",
+   "explication": "Sur un planisphère, on trace des <b>lignes imaginaires</b>. L'<b>équateur</b> fait le tour de la Terre, à égale distance des deux pôles. Il la partage en deux <b>hémisphères</b> : le <b>nord</b>, où se trouve l'Europe, et le <b>sud</b>, où se trouve l'Australie. Les lignes parallèles à l'équateur s'appellent justement des <b>parallèles</b>. Elles donnent la <b>latitude</b> : à quelle distance on est de l'équateur, au nord ou au sud. Les <b>méridiens</b>, eux, vont d'un pôle à l'autre. Le méridien de départ, le <b>zéro</b>, passe par <b>Greenwich</b>, à Londres. Les méridiens donnent la <b>longitude</b> : si l'on est à l'est ou à l'ouest de Greenwich. Avec une latitude et une longitude, on trouve <b>n'importe quel point</b> du globe.",
+   "savais": "Le tour de la Terre à l'équateur mesure environ 40 000 kilomètres. Le méridien zéro traverse aussi l'ouest de la France, en Normandie par exemple.",
+   "etapes": [
+    "Sur un planisphère, suis l'équateur avec le doigt et cite trois pays qu'il traverse, avec un adulte.",
+    "Trouve un pays de l'hémisphère nord, puis un pays de l'hémisphère sud.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième la différence entre latitude et longitude, avec une astuce pour s'en souvenir et un petit jeu sur une carte.",
+   "conseil": "Dessinez un équateur et des méridiens au feutre sur une orange ou un vieux ballon. Les lignes deviennent beaucoup plus claires en relief.",
+   "items": [
+    "L'équateur partage la Terre en deux hémisphères.",
+    "Les méridiens sont parallèles à l'équateur.",
+    "L'Europe est dans l'hémisphère nord.",
+    "L'équateur est une vraie ligne peinte sur le sol, tout autour de la Terre.",
+    "Le méridien zéro passe par Greenwich."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "L'équateur partage la Terre en deux hémisphères, le nord et le sud. Les méridiens vont d'un pôle à l'autre.",
+   "type": "vraifaux",
+   "num": 531,
+   "image": "assets/images/geographie/cours-531.webp"
+  },
+  {
+   "chap": 110,
+   "titre": "Où sont les huit milliards d'humains ?",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "La nuit, vues de l'espace, les villes brillent. Mais il reste de grandes zones toutes noires !",
+   "apprendre": "Repérer sur une carte les grands foyers de peuplement et les espaces presque vides.",
+   "explication": "Nous sommes <b>plus de huit milliards</b> sur la Terre, mais très mal répartis. Un <b>foyer de peuplement</b> est une grande région où vivent énormément de gens. Les plus grands sont en <b>Asie</b> : l'<b>Asie du Sud</b>, autour de l'Inde, et l'<b>Asie de l'Est</b>, avec l'est de la Chine et le Japon. L'<b>Europe</b> est un autre grand foyer. Il y a aussi des foyers plus petits, comme le nord-est des États-Unis, le golfe de Guinée en Afrique ou le sud-est du Brésil. À l'inverse, certains espaces sont <b>presque vides</b> : le Sahara, l'Antarctique, le grand nord du Canada et de la Russie, la forêt amazonienne. Pour comparer, on calcule la <b>densité</b> : le nombre d'habitants pour un kilomètre carré. Une forte densité veut dire qu'il y a beaucoup de monde sur peu de place.",
+   "savais": "Environ six humains sur dix vivent en Asie. L'Inde et la Chine sont les deux pays les plus peuplés du monde.",
+   "etapes": [
+    "Sur un planisphère, pose avec un adulte dix haricots secs : six sur l'Asie, deux sur l'Afrique, un sur l'Europe et un sur l'Amérique.",
+    "Cherche trois grands espaces sans haricot et trouve leur nom.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième comment lire une carte de la population mondiale en points, et cite trois foyers de peuplement et trois espaces vides.",
+   "conseil": "Avec les dix haricots, chaque haricot représente un peu plus de huit cents millions de personnes. C'est une image simple, pas un calcul exact.",
+   "items": [
+    "L'Asie est le continent le plus peuplé.",
+    "Les humains sont répartis de la même façon partout.",
+    "La densité, c'est le nombre d'habitants par kilomètre carré.",
+    "Le Sahara est un grand foyer de peuplement.",
+    "L'Europe est un foyer de peuplement."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Nous sommes plus de huit milliards sur la Terre. Les plus grands foyers de peuplement se trouvent en Asie.",
+   "type": "vraifaux",
+   "num": 532,
+   "image": "assets/images/geographie/cours-532.webp"
+  },
+  {
+   "chap": 110,
+   "titre": "Pourquoi ici et pas ailleurs ?",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Un delta plein de monde, un désert presque vide. Il y a sûrement plusieurs raisons !",
+   "apprendre": "Expliquer pourquoi certains lieux sont très peuplés et d'autres non.",
+   "explication": "Pourquoi les humains se sont-ils installés ici plutôt qu'ailleurs ? Il y a plusieurs raisons. D'abord, la <b>nature</b>. Une plaine avec de l'eau et une terre fertile permet de cultiver, comme le <b>delta du Nil</b>, en Égypte. Un <b>delta</b>, c'est la zone où un fleuve se partage en plusieurs bras avant la mer. Le froid, la sécheresse ou l'altitude compliquent la vie. Ensuite, l'<b>histoire</b> : là où l'on cultive depuis des milliers d'années, comme en Chine et en Inde, la population est souvent nombreuse. Enfin, l'<b>économie</b> : les ports, les usines et les emplois attirent. Mais la nature ne décide pas de tout ! <b>Las Vegas</b> est une grande ville en plein désert, et des plaines fertiles restent peu peuplées. Les humains <b>choisissent</b>, s'adaptent et <b>se déplacent</b>.",
+   "savais": "En Égypte, presque tous les habitants vivent près du Nil. Le reste du pays est surtout un désert.",
+   "etapes": [
+    "Compare un delta et un désert : écris deux raisons d'y vivre et deux difficultés pour chacun.",
+    "Demande à un adulte pourquoi il habite ici : la famille, le travail, l'histoire, le paysage ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un élève de sixième à expliquer pourquoi le delta du Nil est très peuplé et le Sahara presque vide, avec trois sortes de raisons.",
+   "conseil": "Posez une carte du relief à côté d'une carte de la population. Cherchez ce qui se ressemble, puis les exceptions : ce sont les plus intéressantes.",
+   "items": [
+    "Une terre fertile aide à nourrir beaucoup de monde.",
+    "La nature décide de tout : aucune grande ville n'existe dans un désert.",
+    "Les emplois attirent des habitants.",
+    "Un delta se trouve au sommet d'une montagne.",
+    "L'histoire aide à expliquer le peuplement."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pour comprendre où vivent les humains, je regarde trois choses : la nature, l'histoire et le travail.",
+   "type": "vraifaux",
+   "num": 533,
+   "image": "assets/images/geographie/cours-533.webp"
+  },
+  {
+   "chap": 110,
+   "titre": "Habiter une métropole",
+   "pose": "tableau",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Vue d'en haut, la grande ville ressemble à un puzzle. Chaque pièce a son rôle !",
+   "apprendre": "Décrire les espaces d'une métropole et la vie de ses habitants.",
+   "explication": "Une <b>métropole</b> est une très grande ville qui <b>commande</b> et attire : sièges d'entreprises, universités, grands hôpitaux, musées, aéroport. Vue d'en haut, on distingue plusieurs espaces. Le <b>centre</b> concentre des monuments, des commerces et des bureaux. Dans certaines métropoles, des tours forment un <b>quartier d'affaires</b>. Autour s'étend la <b>banlieue</b> : des immeubles, des maisons, des usines, des magasins. Plus loin, dans l'<b>espace périurbain</b>, des villages accueillent des gens qui travaillent en ville. Chaque jour, des milliers de personnes font l'aller-retour entre leur maison et leur travail : ce sont les <b>migrations pendulaires</b>. Habiter une métropole offre beaucoup de choix, mais le <b>logement</b> y est cher et les trajets sont souvent longs.",
+   "savais": "Aujourd'hui, près de la moitié des humains vivent dans des villes. En 1950, c'était seulement un sur cinq.",
+   "etapes": [
+    "Dessine une métropole vue d'en haut, avec trois couleurs : centre, banlieue, espace périurbain.",
+    "Raconte à un adulte la journée d'un habitant qui vit en banlieue et travaille au centre.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte à un élève de sixième la journée de trois habitants d'une même métropole : un au centre, un en banlieue, un dans un village périurbain.",
+   "conseil": "Regardez une vue aérienne avec l'enfant. Cherchez les grandes routes, les tours, les parcs et les lotissements avant de lire les noms.",
+   "items": [
+    "Une métropole attire des habitants et des entreprises.",
+    "La banlieue se trouve au milieu du centre-ville.",
+    "Dans une métropole, tout le monde habite à côté de son travail.",
+    "Le logement est souvent cher dans une métropole.",
+    "Un quartier d'affaires regroupe beaucoup de bureaux."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "voix": "Une métropole a un centre, des banlieues et des villages autour. Beaucoup d'habitants se déplacent pour travailler.",
+   "type": "vraifaux",
+   "num": 534,
+   "image": "assets/images/geographie/cours-534.webp"
+  },
+  {
+   "chap": 110,
+   "titre": "Métropoles riches, métropoles en croissance",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Tokyo, Dacca : deux villes géantes. Se ressemblent-elles ? Je compare !",
+   "apprendre": "Comparer une métropole d'un pays riche et une métropole qui grandit très vite.",
+   "explication": "Comparons deux géantes d'Asie. <b>Tokyo</b>, au Japon, et <b>Dacca</b>, au Bangladesh, comptent chacune, avec leur banlieue, <b>plus de trente millions</b> d'habitants. Tokyo est une métropole <b>riche</b> et déjà très équipée : nombreux trains, eau potable partout, tours solides. Sa population n'augmente presque plus. Dacca est la capitale d'un pays <b>plus pauvre</b>, et elle <b>grandit très vite</b>. Beaucoup de gens quittent la campagne pour y chercher du travail, par exemple dans les usines de vêtements. La ville manque de logements : une partie des habitants vit dans des <b>bidonvilles</b>, des quartiers aux maisons fragiles, sans toujours d'eau courante. Mais Dacca <b>change</b> : une première ligne de <b>métro</b> a ouvert en 2022.",
+   "savais": "Selon l'ONU, la ville la plus peuplée du monde en 2025 est Jakarta, en Indonésie, devant Dacca et Tokyo. Avant, Tokyo était première.",
+   "etapes": [
+    "Situe le Japon et le Bangladesh sur un planisphère avec un adulte.",
+    "Fais un tableau à deux colonnes, Tokyo et Dacca, avec trois lignes : population, transports, logement.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Compare Tokyo et Dacca pour un élève de sixième : deux points communs, trois différences et une difficulté pour chaque ville, avec respect.",
+   "conseil": "Évitez l'idée d'une ville « réussie » et d'une ville « ratée ». Cherchez plutôt ce que chaque ville doit résoudre, et ses atouts.",
+   "items": [
+    "Tokyo est la capitale du Bangladesh.",
+    "Dacca grandit très vite.",
+    "Un bidonville est un quartier aux maisons fragiles et mal équipées.",
+    "Dans une métropole riche, il n'y a aucune personne pauvre.",
+    "Dacca a ouvert une ligne de métro."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Tokyo et Dacca sont deux métropoles géantes. Tokyo est riche et très équipée. Dacca grandit vite et doit construire beaucoup.",
+   "type": "vraifaux",
+   "num": 535,
+   "image": "assets/images/geographie/cours-535.webp"
+  },
+  {
+   "chap": 110,
+   "titre": "Habiter un désert, une île, une montagne",
+   "pose": "eleve-marche",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Trop sec, trop pentu, trop loin ? Les humains ont plus d'une idée dans leur sac !",
+   "apprendre": "Comprendre comment les habitants s'adaptent à des milieux difficiles.",
+   "explication": "Certains lieux imposent des <b>contraintes</b> : la sécheresse, la pente, l'isolement. Les habitants trouvent des solutions. Dans le <b>désert</b>, la contrainte est le manque d'<b>eau</b>. On creuse des puits et, au bord de la mer, on enlève le sel de l'eau : c'est le <b>dessalement</b>. Il demande beaucoup d'énergie. Sur une petite <b>île</b>, la contrainte est la <b>distance</b>. Nourriture, médicaments et matériaux arrivent par bateau ou par avion : une tempête peut tout bloquer. On récupère l'eau de pluie. En <b>montagne</b>, la contrainte est la <b>pente</b>. À <b>La Paz</b>, en Bolivie, à plus de 3 500 mètres d'altitude, des <b>téléphériques</b> servent de transport en commun ! Ces lieux ont aussi des <b>atouts</b> : le soleil, la mer, la neige ou les paysages attirent des visiteurs.",
+   "savais": "Les habitants des Andes vivent à très haute altitude, où l'air contient moins d'oxygène. Au fil des générations, leur corps s'y est adapté.",
+   "etapes": [
+    "Dessine trois maisons : au désert, sur une île, à la montagne. Ajoute à chacune une idée pour s'adapter.",
+    "Joue avec un adulte : il dit une contrainte, tu inventes une solution.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Imagine trois lettres courtes d'élèves de sixième qui vivent dans un désert, sur une petite île et en haute montagne, avec une difficulté et une solution.",
+   "conseil": "Partez de votre propre lieu de vie : quelle est sa contrainte, et comment les habitants s'y sont-ils adaptés ? Bruit, pluie, vent, distance ?",
+   "items": [
+    "Le dessalement enlève le sel de l'eau de mer.",
+    "Sur une petite île, les marchandises arrivent en train.",
+    "Personne ne peut vivre au-dessus de mille mètres d'altitude.",
+    "Une contrainte est une difficulté due au lieu.",
+    "Un désert peut aussi avoir des atouts, comme le soleil."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "voix": "Un désert, une île ou une montagne impose des contraintes. Les habitants s'adaptent, et ces lieux ont des atouts.",
+   "type": "vraifaux",
+   "num": 536,
+   "image": "assets/images/geographie/cours-536.webp"
+  },
+  {
+   "chap": 110,
+   "titre": "Nourrir et aménager : terrasses et irrigation",
+   "pose": "tableau",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Des escaliers géants dans la montagne ? Non, ce sont des champs de riz !",
+   "apprendre": "Comprendre comment les humains aménagent un lieu pour cultiver.",
+   "explication": "Pour nourrir la population, il faut parfois transformer un lieu : on dit qu'on l'<b>aménage</b>. Sur une pente, l'eau et la terre glissent. Alors, dans plusieurs régions d'Asie, on a construit des <b>terrasses</b> : des champs plats, posés comme des marches d'escalier et tenus par de petits murs. L'eau passe d'une marche à l'autre et le <b>riz</b> peut pousser. Là où il pleut trop peu, on <b>irrigue</b> : on apporte l'eau par des <b>canaux</b>, des tuyaux ou un arrosage au <b>goutte-à-goutte</b>. Ailleurs, l'eau est de trop. Aux <b>Pays-Bas</b>, on a asséché des terres basses et on les protège par des <b>digues</b> : ce sont les <b>polders</b>. Ces aménagements demandent beaucoup de travail et d'<b>entretien</b>. Attention : trop pomper peut assécher une nappe.",
+   "savais": "Environ un quart des Pays-Bas se trouve sous le niveau de la mer. Sans les digues et les pompes, une partie du pays serait sous l'eau !",
+   "etapes": [
+    "Avec un adulte, fais une pente de sable ou de terre dans un bac et verse un peu d'eau : que se passe-t-il ?",
+    "Creuse trois marches plates dans la pente, puis recommence : l'eau descend-elle aussi vite ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième comment fonctionne une rizière en terrasses, puis compare-la avec un champ irrigué dans une région sèche.",
+   "conseil": "L'expérience du bac peut aussi se faire dehors, au bac à sable. Laissez l'enfant observer et dessiner avant d'expliquer.",
+   "items": [
+    "Une terrasse transforme une pente en marches plates.",
+    "Irriguer, c'est apporter de l'eau aux cultures.",
+    "Un polder se trouve au sommet d'une montagne.",
+    "Une fois construites, les terrasses n'ont plus besoin d'entretien.",
+    "Trop pomper peut assécher une nappe d'eau."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Pour cultiver, les humains aménagent leur milieu : des terrasses sur les pentes, et de l'eau apportée par l'irrigation.",
+   "type": "vraifaux",
+   "num": 537,
+   "image": "assets/images/geographie/cours-537.webp"
+  },
+  {
+   "chap": 110,
+   "titre": "Vivre avec le risque : cyclones, inondations, séismes",
+   "pose": "erreur",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Quand on connaît les bons gestes, on a moins peur. Alors, je m'entraîne !",
+   "apprendre": "Comprendre ce qu'est un risque naturel et connaître les gestes qui protègent.",
+   "explication": "Un <b>aléa</b>, c'est un phénomène naturel qui peut se produire : un séisme, un cyclone, une inondation. Il y a un <b>risque</b> quand des personnes ou des maisons peuvent être touchées. On ne peut pas empêcher un séisme, mais on peut <b>se préparer</b> : construire des bâtiments solides, prévenir la population, s'entraîner à l'école. Les bons gestes : pendant un <b>séisme</b>, on s'abrite sous un meuble solide, <b>loin des fenêtres</b>, et on ne court pas dehors. Pendant une <b>inondation</b>, on <b>monte en hauteur</b>, on ne va jamais dans l'eau ni dans une cave. Pendant un <b>cyclone</b>, on reste dans un <b>bâtiment solide</b> jusqu'à la fin de l'alerte. À l'école, on suit la maîtresse ou le maître, qui met les élèves à l'abri. On écoute les <b>adultes</b> et les consignes officielles.",
+   "savais": "Le Japon connaît beaucoup de séismes. Les élèves y font souvent des exercices, et de nombreux immeubles sont construits pour bouger sans tomber.",
+   "etapes": [
+    "Avec un adulte, cherche dans une pièce un meuble solide où s'abriter, loin des fenêtres.",
+    "Préparez ensemble une liste pour un sac d'urgence : eau, lampe, radio à piles, vêtements chauds, papiers importants.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième, avec des mots rassurants, les bons gestes pendant un séisme, une inondation et un cyclone.",
+   "conseil": "Renseignez-vous en mairie : un document gratuit, le DICRIM, présente les risques de votre commune et les consignes à suivre.",
+   "items": [
+    "Pendant un séisme, on court vite vers l'extérieur.",
+    "Pendant une inondation, on monte en hauteur.",
+    "On peut réduire un risque en se préparant.",
+    "On sort dès que le vent d'un cyclone semble se calmer, sans attendre la fin de l'alerte.",
+    "À l'école, les adultes mettent les élèves à l'abri."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pendant un séisme, je m'abrite sous un meuble solide. Pendant une inondation, je monte. J'écoute les adultes.",
+   "type": "vraifaux",
+   "num": 538,
+   "image": "assets/images/geographie/cours-538.webp"
+  },
+  {
+   "chap": 110,
+   "titre": "Le climat change : s'adapter",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Un toit qui devient jardin, une rue pleine d'arbres : les villes changent de tenue !",
+   "apprendre": "Découvrir des façons concrètes de s'adapter au changement climatique.",
+   "explication": "Depuis plus d'un siècle, la température moyenne de la Terre <b>augmente</b>. La cause principale : les <b>gaz à effet de serre</b> rejetés par nos activités, surtout quand on brûle du charbon, du pétrole et du gaz. Les effets se voient déjà : plus de canicules, glaciers qui fondent, mer qui monte. Il faut agir de <b>deux façons</b>. La première : <b>réduire</b> ces gaz, pour limiter le changement. La seconde : <b>s'adapter</b> à ce qui change déjà. En ville, on plante des <b>arbres</b> et on crée des <b>toits verts</b>, car les plantes rafraîchissent l'air. Au bord de la mer, on renforce les <b>digues</b>, on protège les dunes, ou l'on construit <b>plus loin de l'eau</b>. À la campagne, on choisit des plantes qui résistent mieux à la <b>sécheresse</b>. Chaque lieu cherche <b>sa</b> solution.",
+   "savais": "Un arbre rafraîchit de deux façons : il fait de l'ombre, et ses feuilles rejettent de la vapeur d'eau dans l'air.",
+   "etapes": [
+    "Un jour de soleil, compare avec la main un sol à l'ombre et un sol au soleil. Lequel est le plus chaud ?",
+    "Dessine ta rue ou ta cour dans vingt ans, avec trois idées pour garder la fraîcheur.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose à un élève de sixième quatre idées pour rafraîchir une cour d'école l'été, avec les avantages et les limites de chacune.",
+   "conseil": "Parlez des solutions autant que des problèmes. Agir à son échelle aide à garder confiance. Ce sont surtout les adultes et les États qui doivent décider.",
+   "items": [
+    "Les arbres aident à rafraîchir une ville.",
+    "Le changement climatique n'a aucun effet aujourd'hui.",
+    "S'adapter et réduire les gaz, c'est exactement la même chose.",
+    "Une digue protège de la mer.",
+    "Brûler du pétrole rejette des gaz à effet de serre."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "voix": "Le climat se réchauffe. Il faut réduire les gaz qui le réchauffent, et aussi s'adapter, avec des arbres ou des digues.",
+   "type": "vraifaux",
+   "num": 539,
+   "image": "assets/images/geographie/cours-539.webp"
+  }
+ ],
+ "reponses": {
+  "524": "Imagine une grande course. Certains enfants partent avec de bonnes chaussures, un goûter et une carte. D'autres partent pieds nus, loin derrière la ligne. Ils courent aussi bien, mais ils n'ont pas les mêmes chances. C'est cela, une inégalité.\n\nDans le monde, certaines familles ont une maison solide, l'eau au robinet et un médecin tout près. D'autres doivent faire de longs trajets pour l'eau, l'école ou les soins.\n\nAttention à deux idées fausses :\n- « Dans les pays riches, tout le monde est riche. » Non : il y a des personnes pauvres partout, en France aussi.\n- « Dans les pays pauvres, il n'y a que des pauvres. » Non : on y trouve aussi de grandes villes modernes et des familles aisées.\n\nQu'est-ce qui aide ? Des écoles, des soins, un travail bien payé, la paix. Des pays, des associations et surtout les habitants eux-mêmes agissent chaque jour.\n\nEt toi ? Tu peux respecter chacun, partager, et ne jamais te moquer d'un camarade qui a moins que toi.",
+  "525": "Voici l'histoire d'un village imaginaire. Elle ressemble à celle de vrais villages.\n\nAvant. La rivière est loin. Chaque matin, des enfants et des femmes marchent longtemps avec des bidons. Au retour, ils sont fatigués, et l'école a déjà commencé. L'eau n'est pas toujours propre : parfois, elle donne mal au ventre.\n\nLe changement. Les habitants se réunissent avec une association et leur mairie. Ils choisissent l'endroit et creusent un puits profond, avec une pompe. Un petit groupe d'habitants apprend à la réparer. C'est important : un puits en panne ne sert à rien.\n\nAprès.\n- L'eau est à quelques minutes de marche.\n- Les enfants arrivent à l'heure en classe.\n- Il y a moins de maladies, car l'eau est plus propre.\n- Les parents ont plus de temps pour cultiver ou pour leur métier.\n\nTu vois, l'eau, l'école et la santé sont comme trois amis qui se tiennent la main : quand l'un va mieux, les autres vont mieux aussi.\n\nÀ ton avis, que faudrait-il encore dans ce village ?",
+  "526": "Suivons Lina, une élève imaginaire, de ses six ans à ses dix-huit ans.\n\nÀ six ans, Lina entre à l'école élémentaire. Le bâtiment, c'est l'affaire de la commune. Si le toit fuit, la mairie s'en occupe.\n\nÀ onze ans, elle entre au collège. Là, c'est le département qui entretient le bâtiment et s'occupe souvent de la cantine.\n\nÀ quinze ans, elle entre au lycée. Cette fois, c'est la région.\n\nEt les leçons ? Et les professeurs ? C'est l'État : les programmes sont les mêmes dans tout le pays.\n\nPour t'en souvenir, monte l'escalier :\n- commune : école ;\n- département : collège ;\n- région : lycée.\n\nQui décide ? Des élus, choisis par les citoyens. Ils se réunissent dans un conseil : municipal, départemental ou régional.\n\nIl y a quelques exceptions. À Paris, par exemple, une seule collectivité est à la fois commune et département.\n\nÀ toi : avec un adulte, trouve le nom du département où se trouve ton école.",
+  "527": "À toi de deviner ! Cache les réponses avec ta main.\n\n1. Je suis au bord de la Méditerranée. Mon grand port accueille des bateaux depuis l'Antiquité. Qui suis-je ?\n\n2. Deux cours d'eau se rejoignent chez moi : le Rhône et la Saône. Qui suis-je ?\n\n3. Je suis tout au nord, près de la Belgique. Qui suis-je ?\n\n4. Je suis à l'est, tout près du Rhin et de l'Allemagne. Le Parlement européen se réunit chez moi. Qui suis-je ?\n\n5. Je suis dans le sud-ouest, sur la Garonne. On y construit de grands avions, et on m'appelle la ville rose. Qui suis-je ?\n\nLes réponses :\n1. Marseille.\n2. Lyon.\n3. Lille.\n4. Strasbourg.\n5. Toulouse.\n\nTu as trouvé trois villes ou plus ? Bravo ! Prends maintenant une carte et montre-les du doigt.\n\nBonus : invente ta propre devinette sur Bordeaux, Nantes ou Nice. Donne un indice de direction, comme « à l'ouest », et un indice d'eau, comme un fleuve ou une mer. Vérifie toujours sur la carte avant de la poser.",
+  "528": "Attache ta ceinture, on fait le tour du monde sans quitter la France !\n\nPremière escale : la Martinique. Elle est entre la mer des Caraïbes et l'océan Atlantique. On y voit des plages, des champs de bananiers et un volcan, la montagne Pelée. On parle français et créole.\n\nDeuxième escale : la Guyane, en Amérique du Sud. Ce n'est pas une île ! La forêt amazonienne couvre presque tout. À Kourou, des fusées décollent vers l'espace. On y parle le français, le créole guyanais et des langues amérindiennes, comme le wayana.\n\nTroisième escale : La Réunion, dans l'océan Indien. Ses montagnes sont très hautes, et son volcan, le piton de la Fournaise, entre souvent en éruption. On parle français et créole réunionnais.\n\nDernière escale : la Polynésie française, dans l'océan Pacifique. Elle compte plus de cent îles, dont Tahiti. Autour de beaucoup d'îles, il y a un lagon bleu et des coraux. On parle français et tahitien.\n\nQuatre territoires, trois océans, et un même pays. Montre-les maintenant sur un globe : lequel est le plus loin de Paris ?",
+  "529": "Bonjour, je suis Plic, une goutte d'eau !\n\nAu début, je tombe avec la pluie. Je m'enfonce dans le sol, entre les grains de sable et les fentes des roches. Le voyage est lent : parfois des mois, parfois des années. J'arrive dans une nappe souterraine.\n\nUn jour, une pompe m'aspire. C'est le captage. Direction l'usine de potabilisation ! On me filtre, puis on élimine les microbes. Me voilà bonne à boire.\n\nEnsuite, je monte dans un château d'eau. J'attends mon tour. Quand quelqu'un ouvre un robinet, hop, je descends dans les tuyaux, sous les rues.\n\nPlouf ! Je tombe dans un verre… ou dans l'évier, avec un peu de savon.\n\nMaintenant, je suis sale. Je file dans les égouts jusqu'à la station d'épuration. Là, on retire les déchets, puis de gentilles bactéries mangent une partie de la saleté. Je suis assez propre pour rejoindre la rivière, mais pas pour être bue.\n\nDe la rivière, je vais à la mer. Le Soleil me chauffe, je m'évapore, je deviens nuage… et je retombe en pluie.\n\nQuelle étape as-tu préférée ?",
+  "530": "C'est l'été. Il n'a presque pas plu, et la rivière est basse. Autour de la table, quatre personnes discutent.\n\nLe maire dit : « Les habitants doivent pouvoir boire et se laver. C'est la priorité. »\n\nL'agricultrice répond : « Je comprends. Mais sans eau, mes légumes meurent, et je perds mon travail de l'année. »\n\nLe pêcheur ajoute : « Si la rivière baisse encore, l'eau chauffe et les poissons manquent d'oxygène. »\n\nLa directrice de l'usine explique : « Nous avons besoin d'eau pour laver nos bouteilles. Mais nous pouvons en réutiliser une partie. »\n\nAprès une longue discussion, ils trouvent un accord :\n- les fontaines et le lavage des voitures s'arrêtent ;\n- l'agricultrice arrose la nuit, au goutte-à-goutte ;\n- l'usine réutilise son eau ;\n- on laisse toujours assez d'eau dans la rivière.\n\nPersonne n'a tout obtenu, mais chacun a fait un effort. C'est cela, partager une ressource.\n\nDans la vraie vie, l'État peut aussi imposer des limites pendant une sécheresse.\n\nEt toi, quelle idée aurais-tu proposée ?",
+  "531": "La latitude dit si tu es plus ou moins loin de l'équateur, vers le nord ou vers le sud. La longitude dit si tu es à l'est ou à l'ouest du méridien de Greenwich.\n\nL'astuce de l'échelle : les lignes de latitude sont comme les barreaux d'une échelle, posées l'une au-dessus de l'autre. Plus tu montes, plus tu vas vers le nord. Les lignes de longitude sont longues : elles vont d'un pôle à l'autre.\n\nUn exemple : Paris est à environ 49 degrés nord et 2 degrés est. Donc Paris est dans l'hémisphère nord, un tout petit peu à l'est de Greenwich.\n\nLe jeu : prends un atlas ou un planisphère quadrillé.\n1. Choisis un pays en secret.\n2. Donne sa latitude et sa longitude à peu près, avec nord ou sud, est ou ouest.\n3. L'autre joueur le cherche.\n4. Échangez les rôles.\n\nEssaie avec 0 degré de latitude et 78 degrés ouest. Tu es en Amérique du Sud, près de Quito, dans un pays qui porte le nom de la ligne : l'Équateur !\n\nAttention à l'ordre : on donne toujours la latitude en premier.",
+  "532": "Imagine une carte du monde. On y place des points : chaque point représente le même nombre d'habitants, par exemple un million. Là où il y a beaucoup de monde, les points se touchent. Là où il n'y a presque personne, la carte reste blanche.\n\nPour la lire, fais trois choses.\n\n1. Lis le titre et la légende. Combien de personnes vaut un point ?\n\n2. Cherche les taches les plus sombres. Ce sont les foyers de peuplement. Tu en trouves trois très grands :\n- l'Asie du Sud, autour de l'Inde ;\n- l'Asie de l'Est, avec l'est de la Chine et le Japon ;\n- l'Europe.\n\n3. Cherche les zones presque blanches :\n- le Sahara, en Afrique ;\n- le grand nord du Canada ;\n- l'Antarctique.\n\nRegarde aussi les détails. Les points suivent souvent les côtes et les fleuves. En Égypte, par exemple, ils dessinent une ligne : c'est le Nil !\n\nAttention : un grand pays n'est pas forcément très peuplé. Le Canada est immense, mais il a moins d'habitants que la France.\n\nÀ toi : à ton avis, pourquoi les points sont-ils si serrés au bord de l'eau ?",
+  "533": "Bonne question de géographe ! Rangeons les raisons dans trois boîtes.\n\nBoîte 1 : la nature.\n- Dans le delta du Nil, il y a de l'eau, une terre fertile et un sol plat. On peut cultiver.\n- Au Sahara, il pleut très peu. Sans eau, presque rien ne pousse, sauf dans les oasis.\n\nBoîte 2 : l'histoire.\n- Des paysans cultivent les bords du Nil depuis plusieurs milliers d'années. Des villages, puis des villes, se sont formés.\n- Au Sahara, on trouve surtout des étapes sur les routes des caravanes, et des peuples nomades.\n\nBoîte 3 : l'économie.\n- Près du delta, il y a de grandes villes comme Le Caire et Alexandrie, des usines, des ports et des emplois. Elles attirent encore du monde.\n- Au Sahara, il y a peu d'emplois, sauf autour des mines, du pétrole ou du tourisme.\n\nTa conclusion pourrait être : « Le delta du Nil est très peuplé, car il a de l'eau et des terres fertiles, une longue histoire agricole et des villes qui offrent du travail. »\n\nN'oublie pas la nuance : des villes existent aussi dans le désert, quand on y apporte l'eau. Les humains s'adaptent.",
+  "534": "Trois habitants, une seule métropole.\n\nSami habite au centre. Son appartement est petit et cher, mais tout est proche. Il va au travail à pied et trouve des cinémas, des musées et des magasins dans sa rue. Le soir, il y a parfois du bruit.\n\nAwa habite en banlieue, dans un immeuble près d'un parc. Elle prend le train, puis le métro : quarante-cinq minutes le matin, autant le soir. Son logement est plus grand que celui de Sami. Elle voudrait plus de trains le soir.\n\nPaul habite dans un village périurbain. Il a une maison et un jardin. Pour aller travailler, il prend sa voiture. Quand il y a des bouchons, le trajet dure plus d'une heure. Il aime le calme, mais il dépend de sa voiture.\n\nQue remarques-tu ? Tous les trois vivent grâce à la même métropole, mais pas de la même façon. Chacun gagne quelque chose et accepte une difficulté.\n\nLe trajet d'Awa et de Paul, matin et soir, porte un nom : la migration pendulaire.\n\nÀ toi : si tu étais maire, que ferais-tu pour rendre les trajets plus faciles ?",
+  "535": "Mettons les deux villes face à face.\n\nDeux points communs :\n- Elles sont immenses : plus de trente millions d'habitants chacune, avec leur banlieue.\n- Elles attirent : on y trouve les emplois, les universités et le gouvernement du pays.\n\nTrois différences :\n- La richesse. Le Japon est un pays riche. Le Bangladesh est plus pauvre, même si son économie s'est beaucoup développée.\n- La croissance. La population de Tokyo n'augmente presque plus. Celle de Dacca grimpe vite, car beaucoup de familles viennent de la campagne.\n- Les transports. Tokyo a un énorme réseau de trains et de métros. Dacca a ouvert sa première ligne de métro en 2022 ; on y circule aussi en bus et en rickshaw, un tricycle à pédales.\n\nUne difficulté pour chacune :\n- Tokyo doit se préparer aux séismes et s'occuper de nombreux habitants âgés.\n- Dacca doit loger tout le monde, apporter l'eau partout et se protéger des inondations.\n\nConclusion : l'une n'est pas « mieux » que l'autre. Elles n'ont ni la même histoire, ni les mêmes moyens. Et dans les deux, des habitants inventent chaque jour des solutions.",
+  "536": "Trois lettres imaginaires viennent d'arriver.\n\n« Bonjour ! J'habite une ville au bord du désert. L'été, il fait si chaud que l'école commence très tôt. Ici, la pluie est rare. Notre eau vient de la mer : une usine enlève le sel. À la maison, on ne laisse jamais couler le robinet. J'aime le ciel, plein d'étoiles la nuit. »\n\n« Salut ! Moi, je vis sur une petite île. Quand la mer est trop agitée, le bateau ne vient pas, et l'épicerie se vide. Alors on prévoit des réserves et on a un potager. L'eau de pluie coule du toit dans une citerne. L'année prochaine, j'irai au collège sur la grande île. J'aime connaître tout le monde ! »\n\n« Coucou de la montagne ! Ma ville est très haute et très en pente. Je prends le téléphérique pour aller en classe : je vole au-dessus des toits ! L'hiver, il fait froid, et les visiteurs s'essoufflent dans les escaliers. Nous, on a l'habitude. J'aime voir les sommets blancs. »\n\nDans chaque lettre, cherche trois choses : une contrainte, une solution et un atout. Puis écris la tienne, sans donner ton adresse !",
+  "537": "Imagine un grand escalier dans une montagne verte. Chaque marche est un champ : c'est une rizière en terrasses.\n\nComment ça marche ?\n1. On creuse des marches plates dans la pente, bien horizontales.\n2. On construit un petit mur ou un bourrelet de terre au bord, pour garder l'eau.\n3. L'eau d'une source arrive en haut.\n4. Elle remplit la première marche, puis coule doucement vers la suivante.\n5. On plante le riz dans la boue, les pieds dans l'eau.\n\nLes avantages : la terre ne glisse pas et la même eau sert plusieurs fois. La difficulté : les marches sont étroites, les grosses machines passent mal, et il faut réparer les murs sans arrêt.\n\nEt le champ irrigué dans une région sèche ? Là, le terrain est souvent plat. L'eau vient d'un fleuve, d'un barrage ou d'une nappe. Des canaux ou des tuyaux l'apportent. Avec le goutte-à-goutte, chaque plante reçoit juste ce qu'il lui faut.\n\nLe point commun : dans les deux cas, des humains ont transformé un lieu difficile pour se nourrir. La question à se poser : reste-t-il assez d'eau pour tous, et pour la nature ?",
+  "538": "Ces événements sont rares dans la plupart des endroits. Connaître les gestes, c'est comme connaître le chemin de la sortie : on est plus tranquille.\n\nPendant un séisme.\n- À l'intérieur : reste dedans. Mets-toi sous une table solide ou près d'un mur, loin des fenêtres. Protège ta tête.\n- Dehors : éloigne-toi des bâtiments et des fils électriques.\n- Après les secousses, sors calmement avec un adulte, sans prendre l'ascenseur.\n\nPendant une inondation.\n- Monte à l'étage avec les adultes.\n- Ne descends jamais dans une cave ou un parking.\n- Ne marche pas dans l'eau, même si elle semble peu profonde. On ne prend pas la voiture non plus.\n\nPendant un cyclone.\n- Reste dans un bâtiment solide, loin des fenêtres.\n- Attention au calme trompeur au milieu du cyclone : le vent peut revenir très fort. On attend la fin officielle de l'alerte.\n\nEt si tu es à l'école ? Les adultes savent quoi faire et prennent soin de toi. Tes parents viendront te chercher quand ce sera sûr.\n\nEn cas de danger, un adulte appelle le 18 ou le 112. Tu peux aussi le faire si tu es seul.",
+  "539": "Voici quatre idées pour une cour plus fraîche.\n\n1. Planter des arbres.\nAvantage : ils donnent de l'ombre et rafraîchissent l'air.\nLimite : il faut plusieurs années avant qu'ils soient grands, et de l'eau au début.\n\n2. Remplacer une partie du goudron par de la terre, de l'herbe ou des copeaux de bois.\nAvantage : le sol chauffe moins, et la pluie s'infiltre.\nLimite : il peut y avoir de la boue en hiver.\n\n3. Installer des voiles d'ombrage.\nAvantage : l'ombre est là tout de suite.\nLimite : il faut les fixer solidement et les retirer quand le vent est fort. C'est un travail d'adulte.\n\n4. Peindre certains sols ou toits en couleur claire.\nAvantage : une surface claire renvoie mieux la lumière et chauffe moins.\nLimite : elle peut éblouir, et il faut la repeindre.\n\nLa meilleure solution ? Souvent, un mélange : de l'ombre rapide avec des voiles, et des arbres pour plus tard.\n\nPour convaincre, mesure ! Prends la température de l'air à l'ombre et au soleil, à la même heure, pendant une semaine. Avec tes résultats, ta classe peut proposer un projet à la directrice ou au directeur."
+ }
+}

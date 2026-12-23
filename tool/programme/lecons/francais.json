@@ -1,0 +1,1334 @@
+{
+ "chapitres": [
+  {
+   "n": 82,
+   "titre": "Je lis, j'écris, je récite",
+   "couleur": "#C2410C",
+   "clair": "#FDE7DA",
+   "pose": "lecture",
+   "accroche": "Des sons à plusieurs lettres, des lettres muettes, l'écriture attachée et un petit poème à dire.",
+   "contenu": [
+    "Deux lettres, un seul son : ou, on, an, in",
+    "Les lettres qu'on n'entend pas",
+    "Le point et la majuscule",
+    "J'écris en attaché",
+    "Je dis un poème"
+   ],
+   "classe": "CP",
+   "matiere": "francais"
+  },
+  {
+   "n": 83,
+   "titre": "Les secrets des mots",
+   "couleur": "#15803D",
+   "clair": "#DCF3E3",
+   "pose": "dictee",
+   "accroche": "Le m devant m, b, p, le pluriel, le présent des verbes en -er, le dictionnaire et la lecture à voix haute.",
+   "contenu": [
+    "Devant m, b, p",
+    "Le pluriel des noms et des adjectifs",
+    "Le présent des verbes en -er",
+    "Ranger les mots : l'alphabet et le dictionnaire",
+    "Lire à voix haute, sans hésiter"
+   ],
+   "classe": "CE1",
+   "matiere": "francais"
+  },
+  {
+   "n": 84,
+   "titre": "Je choisis le bon mot",
+   "couleur": "#0369A1",
+   "clair": "#DAEEF8",
+   "pose": "eleve-livre",
+   "accroche": "Les petits mots qui se ressemblent, les temps, les pronoms, les morceaux de mots et ta première histoire.",
+   "contenu": [
+    "a ou à ? et ou est ?",
+    "Le futur et l'imparfait",
+    "Il, elle, le, lui : à qui parle-t-on ?",
+    "Préfixes et suffixes",
+    "J'écris une petite histoire"
+   ],
+   "classe": "CE2",
+   "matiere": "francais"
+  },
+  {
+   "n": 85,
+   "titre": "Je raconte et j'explique",
+   "couleur": "#A21CAF",
+   "clair": "#F7E1F8",
+   "pose": "reflechit",
+   "accroche": "Le passé composé, le complément d'objet, les héros des récits et les textes qui expliquent.",
+   "contenu": [
+    "Le passé composé",
+    "Le complément d'objet",
+    "Les héros et les héroïnes",
+    "Expliquer par écrit"
+   ],
+   "classe": "CM1",
+   "matiere": "francais"
+  },
+  {
+   "n": 86,
+   "titre": "Je lis le monde et j'en parle",
+   "couleur": "#B91C1C",
+   "clair": "#FBE0E0",
+   "pose": "eleve-tablette",
+   "accroche": "L'attribut du sujet, l'article de presse, les images des poètes et l'exposé à l'oral.",
+   "contenu": [
+    "L'attribut du sujet",
+    "Lire un article de presse",
+    "Les images des poètes",
+    "Je présente un exposé"
+   ],
+   "classe": "CM2",
+   "matiere": "francais"
+  },
+  {
+   "n": 87,
+   "titre": "Le français en sixième",
+   "couleur": "#0369A1",
+   "clair": "#DAEEF8",
+   "pose": "cartable",
+   "accroche": "Récits des origines, monstres, théâtre, poésie, grammaire et histoire des mots.",
+   "contenu": [
+    "Les récits des origines",
+    "Les monstres des récits d'aventures",
+    "Le théâtre : jouer un dialogue",
+    "La poésie : jouer avec les sons et les mots",
+    "Résumer un texte",
+    "Phrase simple, phrase complexe : les propositions",
+    "Les temps du récit",
+    "Donner son avis et le défendre",
+    "Les classes et les fonctions des mots",
+    "D'où viennent nos mots ?"
+   ],
+   "classe": "6e",
+   "matiere": "francais"
+  }
+ ],
+ "lecons": [
+  {
+   "chap": 82,
+   "titre": "Deux lettres, un seul son : ou, on, an, in",
+   "pose": "lecture",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Deux lettres se donnent la main, et hop : elles font un seul son !",
+   "apprendre": "Lire et écrire les sons ou, on, an et in, faits de deux lettres.",
+   "explication": "Parfois, deux lettres se mettent ensemble pour faire <b>un seul son</b>. Les lettres o et u font <b>ou</b>, comme dans <b>hibou</b>. Les lettres o et n font <b>on</b>, comme dans <b>savon</b>. Les lettres a et n font <b>an</b>, comme dans <b>ruban</b>. Les lettres i et n font <b>in</b>, comme dans <b>lapin</b> et <b>sapin</b>. Dans <b>mouton</b>, il y a deux de ces sons : <b>mou</b> et <b>ton</b>. Pour lire, garde les deux lettres ensemble : ne dis pas « o » puis « u », dis tout de suite « ou ». Quand tu écris, dis le mot lentement, écoute le son, puis écris ses <b>deux lettres</b>.",
+   "savais": "Le son « an » peut aussi s'écrire avec les lettres e et n, comme dans le mot vent.",
+   "etapes": [
+    "Dis à voix haute hibou, mouton, sapin et lapin. Lève un doigt pour chaque son ou, on, in.",
+    "Écris ces quatre mots et entoure les deux lettres qui font un seul son.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne dix mots faciles pour un enfant de CP avec les sons ou, on, an et in, et entoure le son avec des étoiles.",
+   "conseil": "Écrivez les sons ou, on, an, in sur quatre papiers : l'enfant lève le bon papier quand il entend le son dans un mot.",
+   "items": [
+    "Les lettres o et u ensemble font le son « ou ».",
+    "On entend « in » dans lapin.",
+    "On entend « ou » dans sapin.",
+    "Dans mouton, on entend « ou » et « on ».",
+    "Pour écrire le son « an » dans ruban, une seule lettre suffit."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Deux lettres peuvent faire un seul son. J'entends ou dans hibou, on dans savon, an dans ruban et in dans lapin.",
+   "type": "vraifaux",
+   "num": 407,
+   "image": "assets/images/francais/cours-407.webp"
+  },
+  {
+   "chap": 82,
+   "titre": "Les lettres qu'on n'entend pas",
+   "pose": "reflechit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Chut ! Certaines lettres sont là, mais elles ne font aucun bruit.",
+   "apprendre": "Repérer les lettres muettes à la fin des mots et trouver une astuce pour les écrire.",
+   "explication": "À la fin de certains mots, il y a une lettre que l'on écrit mais que l'on <b>n'entend pas</b>. C'est une <b>lettre muette</b>. Dans <b>petit</b>, on n'entend pas le <b>t</b>. Dans <b>grand</b>, on n'entend pas le <b>d</b>. Dans <b>gros</b>, on n'entend pas le <b>s</b>. Comment la deviner ? Voici une astuce : cherche un mot de la <b>même famille</b>. Petit, peti<b>te</b> : j'entends le t ! Grand, gran<b>de</b> : j'entends le d ! Dent, den<b>tiste</b> : j'entends le t ! L'astuce ne marche pas toujours. Pour des mots comme <b>souris</b> ou <b>toujours</b>, il faut <b>apprendre</b> le mot par cœur et bien le regarder.",
+   "savais": "La lettre h est muette elle aussi : on l'écrit au début de hibou, mais on ne l'entend pas.",
+   "etapes": [
+    "Lis petit, grand, gros et dent avec l'adulte. Colorie en gris la lettre muette.",
+    "Dis petite, grande, grosse et dentiste : quelle lettre entends-tu maintenant ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne six mots avec une lettre muette à la fin, et pour chacun un mot de la même famille où on l'entend, pour un CP.",
+   "conseil": "Quand l'enfant hésite, demandez-lui le féminin ou un mot de la famille : gros, grosse. Il trouvera souvent la lettre seul.",
+   "items": [
+    "Une lettre muette s'écrit, mais on ne l'entend pas.",
+    "Dans grand, le d est muet.",
+    "Dans petit, on entend le t à la fin.",
+    "Le mot dentiste aide à écrire dent.",
+    "Le mot grosse aide à trouver un t à la fin de gros."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Dans petit, on écrit un t qu'on n'entend pas. Je dis petite, et je l'entends. C'est mon astuce !",
+   "type": "vraifaux",
+   "num": 408,
+   "image": "assets/images/francais/cours-408.webp"
+  },
+  {
+   "chap": 82,
+   "titre": "Le point et la majuscule",
+   "pose": "eleve-marche",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Ma phrase est un petit train : la grande lettre devant, le point derrière !",
+   "apprendre": "Trouver où commence et où finit chaque phrase d'un petit texte, et mettre la majuscule et le point.",
+   "explication": "Une phrase ressemble à un petit train. Devant, il y a une grande lettre : la <b>majuscule</b>. Derrière, il y a un <b>point</b> : le train s'arrête. Lis ces mots : « le chat dort il est fatigué ». C'est difficile, car tout est collé ! Il y a en fait <b>deux phrases</b> : « <b>L</b>e chat dort<b>.</b> <b>I</b>l est fatigué<b>.</b> » Pour les trouver, lis à voix haute : quand l'idée est finie, ta voix <b>descend</b> et tu respires. C'est là que tu mets le point. Le mot qui vient <b>après le point</b> prend une majuscule. Les <b>prénoms</b> aussi prennent une majuscule, même au milieu de la phrase : « Je joue avec <b>L</b>éa. »",
+   "savais": "Les noms de villes et de pays prennent aussi une majuscule : Paris, Lyon, la France.",
+   "etapes": [
+    "Prends un livre avec l'adulte et montre du doigt toutes les majuscules d'une page.",
+    "Compte les points de la page : combien de phrases as-tu trouvées ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris trois petits textes de deux phrases sans majuscules ni points, pour qu'un enfant de CP les corrige. Donne la correction.",
+   "conseil": "Lisez un court texte et faites une vraie pause à chaque point : l'enfant lève la main quand il entend la fin d'une phrase.",
+   "items": [
+    "La majuscule est au début de la phrase.",
+    "On met un point entre tous les mots.",
+    "Après un point, le mot suivant commence par une majuscule.",
+    "Le prénom Léa s'écrit avec une petite lettre au début.",
+    "« Le chat dort. Il est fatigué. » contient deux phrases."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Ma phrase commence par une majuscule. À la fin, je mets un point et je respire. Puis une autre phrase commence.",
+   "type": "vraifaux",
+   "num": 409,
+   "image": "assets/images/francais/cours-409.webp"
+  },
+  {
+   "chap": 82,
+   "titre": "J'écris en attaché",
+   "pose": "dictee",
+   "age": "dès 6 ans",
+   "duree": "15 min",
+   "bulle": "En attaché, les lettres se tiennent par la main sans se lâcher !",
+   "apprendre": "Tracer les lettres attachées dans le bon sens et à la bonne hauteur, entre les lignes.",
+   "explication": "L'écriture attachée s'appelle aussi l'écriture <b>cursive</b>. Les lettres d'un mot se tiennent : on lève le crayon le moins possible. D'abord, regarde la <b>hauteur</b>. Les petites lettres comme <b>a</b>, <b>e</b>, <b>i</b>, <b>m</b>, <b>o</b> restent dans le premier étage. Les lettres à grande boucle, comme <b>l</b>, <b>b</b>, <b>h</b>, montent très haut. Les lettres <b>g</b>, <b>j</b>, <b>y</b> descendent sous la ligne. Ensuite, pense au <b>sens</b>. Pour <b>a</b>, <b>o</b>, <b>d</b> et <b>g</b>, commence le rond en haut et tourne vers la <b>gauche</b>. Quand le mot est fini, ajoute les points et les accents. Laisse un petit <b>espace</b> avant le mot suivant.",
+   "savais": "Le mot cursive vient d'un mot latin qui veut dire courir : le crayon court sur la ligne !",
+   "etapes": [
+    "Trace de grands ronds dans l'air avec le doigt, en partant du haut et en tournant vers la gauche.",
+    "Écris lentement le mot lune en attaché, sur de grandes lignes, avec l'adulte à côté de toi.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne à un adulte cinq petits exercices de doigts et de traits pour aider un enfant de CP à écrire en attaché.",
+   "conseil": "Regardez le geste plus que le résultat : pieds posés, crayon tenu sans serrer, feuille un peu penchée, et cinq minutes suffisent.",
+   "items": [
+    "En attaché, les lettres d'un mot se tiennent.",
+    "La lettre l est aussi petite que la lettre a.",
+    "La lettre g descend sous la ligne.",
+    "Pour tracer un a, on commence le rond en haut.",
+    "On colle tous les mots sans laisser d'espace."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "En attaché, les lettres se tiennent. Je regarde leur hauteur, je suis le bon sens, et j'écris lentement.",
+   "type": "vraifaux",
+   "num": 410,
+   "image": "assets/images/francais/cours-410.webp"
+  },
+  {
+   "chap": 82,
+   "titre": "Je dis un poème",
+   "pose": "applaudit",
+   "age": "dès 6 ans",
+   "duree": "12 min",
+   "bulle": "Le rideau s'ouvre, la lune se lève… À toi de dire ton poème !",
+   "apprendre": "Apprendre par cœur un petit poème et le dire devant quelqu'un, avec une jolie voix.",
+   "explication": "Un <b>poème</b> joue avec les mots et les sons. En voici un tout petit : « Petite lune dans la nuit, / Tu veilles sur mon lit. / Le vent se tait sans bruit, / Et moi, je te souris. » Chaque ligne s'appelle un <b>vers</b>. À la fin des vers, on entend le même son, « i » : ce sont des <b>rimes</b>. Pour l'apprendre, dis le premier vers trois fois. Ajoute le deuxième, puis le troisième, puis le dernier. Ferme les yeux et <b>imagine</b> la lune et le lit. Pour bien le dire, tiens-toi droit, <b>regarde</b> les gens, parle assez fort et <b>pas trop vite</b>. Fais une petite pause à la fin de chaque vers.",
+   "savais": "On apprend bien un poème en le disant le soir, puis en le redisant le lendemain matin.",
+   "etapes": [
+    "Écoute l'adulte lire le poème de la lune, puis redis chaque vers après lui.",
+    "Dis le poème debout, devant ta famille ou tes peluches, avec une voix douce.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente un poème de quatre vers très simples sur un petit chat, avec des rimes, pour un enfant de six ans.",
+   "conseil": "Apprenez le poème en même temps que l'enfant, un vers à la fois, avec un geste pour chaque vers : la mémoire suit le corps.",
+   "items": [
+    "Une ligne d'un poème s'appelle un vers.",
+    "Des rimes, ce sont des sons pareils à la fin des vers.",
+    "Il faut dire un poème le plus vite possible.",
+    "Imaginer les images aide à retenir le poème.",
+    "Quand on dit un poème, on regarde toujours ses pieds."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Petite lune dans la nuit, tu veilles sur mon lit. Le vent se tait sans bruit, et moi, je te souris.",
+   "type": "vraifaux",
+   "num": 411,
+   "image": "assets/images/francais/cours-411.webp"
+  },
+  {
+   "chap": 83,
+   "titre": "Devant m, b, p",
+   "pose": "dictee",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Devant m, b et p, le n s'en va et le m prend sa place !",
+   "apprendre": "Savoir écrire am, em, im et om devant les lettres m, b et p.",
+   "explication": "Les sons an, en, in et on s'écrivent le plus souvent avec un <b>n</b> : ma<b>n</b>teau, ve<b>n</b>t, pi<b>n</b>ceau, mo<b>n</b>tagne. Mais devant trois lettres, <b>m</b>, <b>b</b> et <b>p</b>, le n devient un <b>m</b>. On écrit donc : ch<b>am</b>bre, t<b>am</b>bour, l<b>am</b>pe, <b>am</b>poule ; <b>em</b>mener, t<b>em</b>ps ; t<b>im</b>bre, gr<b>im</b>per ; n<b>om</b>bre, p<b>om</b>pier. Le son ne change pas, c'est seulement l'écriture qui change. Avant d'écrire, regarde la <b>lettre qui suit</b> : est-ce un m, un b ou un p ? Alors j'écris m. Il y a quelques exceptions. La plus gourmande est <b>bonbon</b> : elle garde son n devant le b !",
+   "savais": "Prononce b, p et m : tes lèvres se touchent à chaque fois. C'est un bon moyen de retenir ces trois lettres.",
+   "etapes": [
+    "Cherche dans un livre trois mots avec amb, omp ou imb, et lis-les à l'adulte.",
+    "Écris sous la dictée : une lampe, un pompier, un timbre, un manteau, un bonbon.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Prépare un jeu de dix mots à trous avec n ou m devant m, b, p, pour un enfant de CE1, avec les réponses à la fin.",
+   "conseil": "Laissez l'enfant toucher ses lèvres en disant b, p et m : il sentira pourquoi ces lettres vont ensemble.",
+   "items": [
+    "On écrit tambour avec un m devant le b.",
+    "On écrit lanpe avec un n.",
+    "Dans montagne, on écrit on, car la lettre suivante est un t.",
+    "Bonbon est une exception.",
+    "On écrit toujours un m devant la lettre t."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Devant les lettres m, b et p, j'écris un m à la place du n. Tambour, lampe, timbre, pompier. Mais bonbon garde son n !",
+   "type": "vraifaux",
+   "num": 412,
+   "image": "assets/images/francais/cours-412.webp"
+  },
+  {
+   "chap": 83,
+   "titre": "Le pluriel des noms et des adjectifs",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Un ballon rouge, trois ballons rouges : le s aime voyager en famille !",
+   "apprendre": "Mettre au pluriel un nom et l'adjectif qui l'accompagne, et connaître les mots qui ne changent pas.",
+   "explication": "Quand il y a <b>plusieurs</b> choses, le nom se met au <b>pluriel</b>. Le plus souvent, on ajoute un <b>s</b> : un ballon, trois ballon<b>s</b>. L'adjectif qui l'accompagne prend lui aussi la marque du pluriel : un ballon <b>rouge</b>, trois ballon<b>s</b> rouge<b>s</b>. On n'entend pas ce s, alors il faut y penser ! Regarde le petit mot devant : <b>les</b>, <b>des</b>, <b>mes</b>, <b>deux</b>, <b>plusieurs</b> annoncent le pluriel. Si un mot finit déjà par <b>s</b>, <b>x</b> ou <b>z</b>, il ne change pas : une souris, des souris ; une voix, des voix ; un nez, des nez. Les noms en <b>-eau</b> prennent un <b>x</b> : un bateau, des bateau<b>x</b>.",
+   "savais": "Le mot ciseaux est presque toujours au pluriel quand il parle de l'outil : on dit une paire de ciseaux.",
+   "etapes": [
+    "Pose un crayon, puis trois crayons. Dis et écris : un petit crayon, trois petits crayons.",
+    "Avec l'adulte, mets au pluriel : une fleur jaune, un bateau blanc, une souris grise.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne huit groupes de mots au singulier avec un adjectif, à mettre au pluriel, pour un enfant de CE1, puis la correction.",
+   "conseil": "Pendant les courses, écrivez la liste ensemble : trois tomates mûres, deux gros melons. Cherchez les lettres du pluriel.",
+   "items": [
+    "Au pluriel, on ajoute souvent un s au nom.",
+    "Dans « trois ballons rouges », l'adjectif rouge reste sans s.",
+    "Le mot nez ne change pas au pluriel.",
+    "On écrit « des bateaus ».",
+    "Le mot « des » annonce le pluriel."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un ballon rouge, trois ballons rouges. Le nom et l'adjectif prennent tous les deux un s, même si on ne l'entend pas.",
+   "type": "vraifaux",
+   "num": 413,
+   "image": "assets/images/francais/cours-413.webp"
+  },
+  {
+   "chap": 83,
+   "titre": "Le présent des verbes en -er",
+   "pose": "eleve-marche",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Je saute, tu sautes, nous sautons : à la corde, on conjugue en rythme !",
+   "apprendre": "Conjuguer au présent les verbes en -er, comme chanter, jouer et sauter.",
+   "explication": "Beaucoup de verbes finissent par <b>-er</b> : chanter, jouer, sauter. Pour les conjuguer au <b>présent</b>, on enlève -er : il reste le <b>radical</b>, saut-. Puis on ajoute la bonne <b>terminaison</b>. Je saut<b>e</b>, tu saut<b>es</b>, il ou elle saut<b>e</b>, nous saut<b>ons</b>, vous saut<b>ez</b>, ils ou elles saut<b>ent</b>. Écoute bien : saute, sautes et sautent se prononcent <b>pareil</b> ! Il faut donc chercher qui fait l'action. Avec <b>tu</b>, il y a un <b>s</b>. Avec <b>ils</b> ou <b>elles</b>, on écrit <b>-ent</b>. Chanter et jouer suivent le même modèle : tu chant<b>es</b>, ils jou<b>ent</b>. Attention : le verbe <b>aller</b> finit par -er, mais il est spécial : je vais.",
+   "savais": "Avec nous, le verbe manger garde son e : nous mangeons. Sans ce e, on lirait « mangons » !",
+   "etapes": [
+    "Saute sur place et conjugue le verbe sauter : un saut pour chaque personne.",
+    "Écris le verbe chanter avec je, tu, il, nous, vous et ils, puis entoure les terminaisons.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente une comptine à sauter à la corde qui conjugue au présent le verbe jouer, pour un enfant de sept ans.",
+   "conseil": "Tirez au sort un pronom et un verbe en -er, et faites une phrase chacun votre tour : le jeu remplace la récitation.",
+   "items": [
+    "On écrit « tu joues » avec un s à la fin.",
+    "On écrit « nous chantons ».",
+    "On écrit « ils sautes ».",
+    "Saute et sautent ne se prononcent pas de la même façon.",
+    "Le verbe aller ne suit pas le modèle de chanter."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Je saute, tu sautes, il saute, nous sautons, vous sautez, ils sautent. J'écoute, puis je cherche qui fait l'action.",
+   "type": "vraifaux",
+   "num": 414,
+   "image": "assets/images/francais/cours-414.webp"
+  },
+  {
+   "chap": 83,
+   "titre": "Ranger les mots : l'alphabet et le dictionnaire",
+   "pose": "eleve-livre",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "A, b, c, d… Dans le dictionnaire, chaque mot a sa place bien rangée !",
+   "apprendre": "Ranger des mots dans l'ordre alphabétique et trouver un mot dans le dictionnaire.",
+   "explication": "L'alphabet a <b>26 lettres</b>, toujours dans le même ordre. Le <b>dictionnaire</b> range les mots dans cet ordre : c'est l'<b>ordre alphabétique</b>. Pour ranger ballon, chat et arbre, regarde la première lettre : <b>a</b>rbre, <b>b</b>allon, <b>c</b>hat. Si la première lettre est la même, regarde la <b>deuxième</b> : l<b>a</b>pin, l<b>i</b>on, l<b>o</b>up. En haut des pages, des <b>mots-repères</b> montrent le premier et le dernier mot : ils te font gagner du temps. Attention à la forme du mot ! Pour « chevaux », cherche <b>cheval</b>, au singulier. Pour « nous chantons », cherche <b>chanter</b>, à l'infinitif. Le dictionnaire donne le <b>sens</b> du mot et sa bonne orthographe.",
+   "savais": "Dans l'alphabet français, il y a six voyelles : a, e, i, o, u et y. Toutes les autres lettres sont des consonnes.",
+   "etapes": [
+    "Range les prénoms de ta famille dans l'ordre alphabétique.",
+    "Ouvre un dictionnaire avec l'adulte et cherche le mot tortue, en regardant les mots en haut des pages.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose un jeu avec cinq listes de quatre mots à ranger dans l'ordre alphabétique, de facile à difficile, pour un CE1.",
+   "conseil": "Jouez au plus malin plutôt qu'au plus rapide : ouvrez le dictionnaire au hasard et demandez s'il faut aller avant ou après.",
+   "items": [
+    "L'alphabet a 26 lettres.",
+    "Dans le dictionnaire, arbre est avant ballon.",
+    "Loup est rangé avant lapin.",
+    "Pour trouver chevaux, je cherche cheval.",
+    "Pour trouver « nous chantons », je cherche à la lettre n."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Dans le dictionnaire, les mots suivent l'ordre de l'alphabet. Si la première lettre est la même, je regarde la deuxième.",
+   "type": "vraifaux",
+   "num": 415,
+   "image": "assets/images/francais/cours-415.webp"
+  },
+  {
+   "chap": 83,
+   "titre": "Lire à voix haute, sans hésiter",
+   "pose": "lecture",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Je lis à mon chien : il écoute sans jamais se moquer, lui !",
+   "apprendre": "Lire à voix haute par groupes de mots, sans couper la phrase n'importe où.",
+   "explication": "Quand on lit mot… après… mot…, on comprend mal. Un bon lecteur lit par <b>groupes de mots</b>. Regarde : « Le petit chat / dort / sur le canapé. » Chaque barre montre un tout petit arrêt. On ne coupe pas « le petit » de « chat », car ces mots vont <b>ensemble</b>. Pour t'entraîner, trace des barres au crayon, puis lis d'un seul souffle ce qui est entre deux barres. Pense aussi aux <b>liaisons</b> : dans « les amis », on entend un « z » entre les deux mots. Relis la même phrase <b>plusieurs fois</b> : la troisième fois, elle coule toute seule ! Lire sans hésiter, ce n'est pas lire le plus vite possible : c'est lire <b>juste</b>, et bien se faire comprendre.",
+   "savais": "Dans certaines bibliothèques, des enfants s'entraînent à lire à voix haute devant un chien calme et bien éduqué.",
+   "etapes": [
+    "Recopie une phrase d'un livre et trace des barres entre les groupes de mots, avec l'adulte.",
+    "Lis cette phrase trois fois à quelqu'un, à un animal ou à une peluche.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris une petite histoire de cinq phrases pour un enfant de CE1, avec des barres entre les groupes de mots à lire ensemble.",
+   "conseil": "Lisez une phrase, puis laissez l'enfant la relire en écho : il imite vos pauses et votre ton sans avoir peur de se tromper.",
+   "items": [
+    "On lit mieux par groupes de mots.",
+    "Bien lire, c'est lire le plus vite possible.",
+    "Relire plusieurs fois la même phrase aide à lire sans hésiter.",
+    "Il faut faire une pause entre « le petit » et « chat ».",
+    "Dans « les amis », on entend un « z » entre les deux mots."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Le petit chat, dort, sur le canapé. Je lis par groupes de mots, puis je relis. Et ma phrase coule toute seule.",
+   "type": "vraifaux",
+   "num": 416,
+   "image": "assets/images/francais/cours-416.webp"
+  },
+  {
+   "chap": 84,
+   "titre": "a ou à ? et ou est ?",
+   "pose": "reflechit",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "bulle": "Deux mots jumeaux à l'oreille, mais pas dans le cahier : ouvre l'œil !",
+   "apprendre": "Choisir entre a et à, puis entre et et est, grâce à une petite astuce.",
+   "explication": "Certains mots se prononcent pareil, ou presque, mais ne s'écrivent pas pareil : ce sont des <b>homophones</b>. <b>a</b> sans accent, c'est le verbe <b>avoir</b>. Astuce : je peux le remplacer par <b>avait</b>. « Léo <b>a</b> un vélo » : Léo avait un vélo, ça marche ! <b>à</b> avec un accent est un petit mot qui ne change jamais : « Il va <b>à</b> l'école. » On ne peut pas dire « il va avait l'école ». <b>est</b>, c'est le verbe <b>être</b>. Astuce : je le remplace par <b>était</b>. « Le chat <b>est</b> noir » : le chat était noir, ça marche ! <b>et</b> sert à <b>ajouter</b> : « une pomme <b>et</b> une poire ». Je peux le remplacer par <b>et puis</b>.",
+   "savais": "L'accent posé sur le mot à s'appelle un accent grave : il descend de la gauche vers la droite.",
+   "etapes": [
+    "Lis cette phrase et essaie avait et était : « Le chien est content, il a un os et une balle. »",
+    "Écris une phrase avec a, une avec à, une avec et, une avec est. Vérifie avec l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris dix phrases à trous pour choisir entre a, à, et, est, avec l'astuce et les réponses, pour un enfant de CE2.",
+   "conseil": "Quand l'enfant hésite, ne donnez pas la réponse : demandez-lui de dire la phrase avec avait ou était.",
+   "items": [
+    "On peut remplacer « a » par « avait ».",
+    "Dans « il va à l'école », on écrit « a » sans accent.",
+    "On peut remplacer « est » par « était ».",
+    "Dans « du pain et du fromage », « et » sert à ajouter.",
+    "On écrit « le chat et noir »."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Si je peux dire avait, j'écris a sans accent. Si je peux dire était, j'écris est, le verbe être. Sinon, je réfléchis encore !",
+   "type": "vraifaux",
+   "num": 417,
+   "image": "assets/images/francais/cours-417.webp"
+  },
+  {
+   "chap": 84,
+   "titre": "Le futur et l'imparfait",
+   "pose": "eleve-trophee",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Quand j'étais petit, je rampais. Quand je serai grand, je volerai… en avion !",
+   "apprendre": "Former l'imparfait et le futur des verbes en -er, et ceux d'être et avoir.",
+   "explication": "Pour raconter <b>avant</b>, on utilise souvent l'<b>imparfait</b>. Ses terminaisons sont toujours les mêmes : je jou<b>ais</b>, tu jou<b>ais</b>, il jou<b>ait</b>, nous jou<b>ions</b>, vous jou<b>iez</b>, ils jou<b>aient</b>. Pour dire ce qui se passera <b>plus tard</b>, on utilise le <b>futur</b>. Avec les verbes en -er, on garde tout l'infinitif et on ajoute la fin : je jouer<b>ai</b>, tu jouer<b>as</b>, il jouer<b>a</b>, nous jouer<b>ons</b>, vous jouer<b>ez</b>, ils jouer<b>ont</b>. <b>Être</b> et <b>avoir</b> sont à part. Avant : j'<b>étais</b>, j'<b>avais</b>. Plus tard : je <b>serai</b>, j'<b>aurai</b>. Des mots t'aident à choisir : <b>autrefois</b> et <b>avant</b>, ou bien <b>demain</b> et <b>plus tard</b>.",
+   "savais": "Les fins du futur ressemblent au verbe avoir : j'ai, tu as, il a, puis je jouerai, tu joueras, il jouera.",
+   "etapes": [
+    "Demande à un adulte : « Quand tu étais petit, à quoi jouais-tu ? » Écoute les verbes à l'imparfait.",
+    "Écris deux phrases : « Avant, je… » et « Plus tard, je… ». Entoure les terminaisons.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Transforme cinq phrases au présent en phrases à l'imparfait puis au futur, pour un enfant de CE2, avec la correction.",
+   "conseil": "Sortez une vieille photo de famille : l'enfant raconte à l'imparfait, puis imagine la même photo dans vingt ans, au futur.",
+   "items": [
+    "« Je jouais » est à l'imparfait.",
+    "« Nous jouerons » parle de plus tard.",
+    "« Autrefois » annonce le futur.",
+    "On écrit « ils jouait ».",
+    "Au futur, le verbe être fait « je serai »."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Avant, je jouais, tu jouais, il jouait. Plus tard, je jouerai, tu joueras, il jouera. La fin du verbe dit le moment.",
+   "type": "vraifaux",
+   "num": 418,
+   "image": "assets/images/francais/cours-418.webp"
+  },
+  {
+   "chap": 84,
+   "titre": "Il, elle, le, lui : à qui parle-t-on ?",
+   "pose": "reflechit",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "bulle": "Qui se cache derrière « il » ou « lui » ? Prends ta loupe, détective !",
+   "apprendre": "Trouver de qui ou de quoi parle un pronom dans une histoire.",
+   "explication": "Pour ne pas répéter un nom, on le remplace par un <b>pronom</b>. Lis : « Zoé trouve un chaton. <b>Elle le</b> caresse et <b>lui</b> donne de l'eau. » Qui est <b>elle</b> ? C'est Zoé. Qui est <b>le</b> ? C'est le chaton : elle caresse le chaton. Qui est <b>lui</b> ? C'est encore le chaton : elle donne de l'eau <b>au chaton</b>. Pour mener l'enquête, <b>reviens en arrière</b> et cherche un nom qui va bien. Vérifie : masculin ou féminin ? Un ou plusieurs ? Puis <b>remplace</b> le pronom par ce nom : la phrase doit garder son sens. Attention, <b>le</b> n'est pas toujours un pronom ! Dans « le chaton », il est devant un nom : c'est un <b>déterminant</b>. Dans « je le vois », il est devant un verbe : c'est un <b>pronom</b>.",
+   "savais": "Le mot pronom contient deux morceaux : pro, qui veut dire « à la place de », et nom. Il se met à la place du nom !",
+   "etapes": [
+    "Lis une page de ton livre avec l'adulte et choisis trois pronoms : il, elle, le, la ou lui.",
+    "Pour chaque pronom, dis le nom qui se cache derrière, puis relis la phrase avec ce nom.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris une petite enquête de six phrases avec des pronoms à deviner, pour un enfant de huit ans, puis donne les réponses.",
+   "conseil": "Pendant la lecture du soir, arrêtez-vous sur un « il » ou un « lui » et demandez simplement : « C'est qui ? »",
+   "items": [
+    "Un pronom remplace souvent un nom.",
+    "Dans « Zoé rit. Elle est contente », « elle » est le chaton.",
+    "Dans « je le vois », « le » est un pronom.",
+    "Dans « le chaton », « le » est un pronom.",
+    "Pour vérifier, je remets le nom à la place du pronom."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Zoé trouve un chaton. Elle le caresse et lui donne de l'eau. Elle, c'est Zoé. Le et lui, c'est le chaton.",
+   "type": "vraifaux",
+   "num": 419,
+   "image": "assets/images/francais/cours-419.webp"
+  },
+  {
+   "chap": 84,
+   "titre": "Préfixes et suffixes",
+   "pose": "tableau",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "bulle": "Des morceaux de mots à emboîter, comme des briques : on construit !",
+   "apprendre": "Construire et comprendre des mots avec un préfixe, un radical et un suffixe.",
+   "explication": "Beaucoup de mots sont faits de morceaux, comme des briques. Le morceau principal s'appelle le <b>radical</b>. Devant, on peut ajouter un <b>préfixe</b>. <b>re-</b> veut souvent dire « encore » : <b>re</b>lire. <b>dé-</b> dit souvent le contraire : <b>dé</b>monter. <b>in-</b> veut dire « pas » : <b>in</b>visible. <b>pré-</b> veut dire « avant » : <b>pré</b>histoire. Derrière, on peut ajouter un <b>suffixe</b>. <b>-eur</b> ou <b>-euse</b> désigne souvent une personne : dans<b>eur</b>, dans<b>euse</b>. <b>-ette</b> veut souvent dire « petit » : maison, maisonn<b>ette</b>. <b>-able</b> veut dire « qu'on peut » : lav<b>able</b>. Avec trois briques : <b>in</b> + cass + <b>able</b>, qu'on ne peut pas casser ! Attention, dans <b>reine</b>, « re » n'est pas un préfixe : « ine » ne veut rien dire.",
+   "savais": "Devant m, b et p, le préfixe in devient im : on dit impossible, qui veut dire « pas possible ».",
+   "etapes": [
+    "Écris sur des papiers re, dé, faire, monter, coller, puis assemble-les avec l'adulte pour former des mots.",
+    "Trouve le petit de chaque chose avec -ette : une fille, une maison, une cloche.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Fabrique une boîte à briques avec cinq préfixes, cinq radicaux et cinq suffixes, et montre des mots à construire en CE2.",
+   "conseil": "Quand un mot long fait peur, cachez-en une partie avec le doigt : l'enfant découvre les morceaux un par un.",
+   "items": [
+    "Le préfixe se place devant le radical.",
+    "Dans « relire », re- veut dire « jamais ».",
+    "Une maisonnette est une petite maison.",
+    "Lavable veut dire « qu'on peut laver ».",
+    "Dans le mot reine, « re » est un préfixe."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Un préfixe se met devant, un suffixe se met derrière. Relire, démonter, danseur : je construis des mots comme avec des briques.",
+   "type": "vraifaux",
+   "num": 420,
+   "image": "assets/images/francais/cours-420.webp"
+  },
+  {
+   "chap": 84,
+   "titre": "J'écris une petite histoire",
+   "pose": "dictee",
+   "age": "dès 8 ans",
+   "duree": "20 min",
+   "bulle": "Une carte, une croix rouge… et si on écrivait l'aventure ensemble ?",
+   "apprendre": "Écrire une petite histoire de cinq ou six phrases avec un début, un problème et une fin.",
+   "explication": "Une bonne histoire tient sur trois pieds. Le <b>début</b> répond à <b>qui</b>, <b>où</b> et <b>quand</b> : « Un matin, Lili trouve une vieille carte dans le jardin. » Ensuite arrive un <b>problème</b> : « Mais une partie de la carte est déchirée ! » C'est le moment le plus important : sans problème, il n'y a pas d'aventure. Enfin, la <b>fin</b> donne la <b>solution</b> : « Lili regarde le vieux puits, reconnaît le dessin et creuse au bon endroit. » Avant d'écrire, remplis un <b>plan</b> avec trois cases : début, problème, fin. Écris une ou deux phrases par case. Garde le <b>même temps</b> et les mêmes personnages. Puis ajoute un <b>titre</b> qui donne envie, sans raconter la fin !",
+   "savais": "Dans L'Île au trésor, un roman écrit il y a plus de cent ans, l'aventure commence aussi avec une carte.",
+   "etapes": [
+    "Dessine trois cases avec l'adulte : début, problème, fin. Mets un petit dessin dans chacune.",
+    "Écris une ou deux phrases sous chaque case, puis lis ton histoire à voix haute.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne trois débuts d'histoires de chasse au trésor à un enfant de huit ans, sans la suite, avec des questions pour l'aider.",
+   "conseil": "Écoutez d'abord l'histoire racontée, sans corriger. L'orthographe viendra à la relecture, une fois les idées posées.",
+   "items": [
+    "Le début dit souvent qui, où et quand.",
+    "Une histoire n'a jamais besoin de problème.",
+    "Un plan aide à ranger ses idées avant d'écrire.",
+    "La fin apporte une solution.",
+    "Le titre doit raconter toute la fin."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Au début, je présente mon héros. Ensuite, un problème arrive. À la fin, il trouve une solution. Et voilà mon histoire !",
+   "type": "vraifaux",
+   "num": 421,
+   "image": "assets/images/francais/cours-421.webp"
+  },
+  {
+   "chap": 85,
+   "titre": "Le passé composé",
+   "pose": "tableau",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Avoir ou être ? Choisis la bonne clé pour ouvrir le passé composé !",
+   "apprendre": "Choisir l'auxiliaire avoir ou être et trouver le bon participe passé.",
+   "explication": "Le <b>passé composé</b> a deux morceaux : un <b>auxiliaire</b> au présent et un <b>participe passé</b>. La plupart des verbes prennent <b>avoir</b> : j'<b>ai</b> chanté, nous <b>avons</b> fini. Quelques verbes prennent <b>être</b> : aller, venir, arriver, partir, entrer, naître, tomber, rester. On dit : je <b>suis</b> tombé, il <b>est</b> né. Les verbes avec <b>se</b> prennent aussi être : elle s'<b>est</b> lavée. Le participe finit en <b>-é</b> pour les verbes en -er (jouer, jou<b>é</b>) et en <b>-i</b> pour les verbes comme finir (fin<b>i</b>). D'autres sont à apprendre : faire, <b>fait</b> ; dire, <b>dit</b> ; prendre, <b>pris</b> ; voir, <b>vu</b> ; vouloir, <b>voulu</b> ; pouvoir, <b>pu</b>. Avec être, le participe s'accorde avec le sujet : elle est tomb<b>ée</b>.",
+   "savais": "Pour trouver la lettre muette d'un participe, mets-le au féminin : prise fait entendre le s de pris, dite le t de dit.",
+   "etapes": [
+    "Raconte ta journée d'hier à l'adulte en cinq phrases au passé composé.",
+    "Écris ces phrases, puis entoure l'auxiliaire en bleu et le participe passé en vert.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Prépare dix phrases à trous pour choisir entre avoir et être au passé composé, avec la correction, pour un enfant de CM1.",
+   "conseil": "Au dîner, chacun raconte trois choses faites dans la journée. Relevez ensemble les verbes qui prennent être.",
+   "items": [
+    "Le passé composé est formé de deux morceaux.",
+    "On dit « elle est tombée ».",
+    "On dit « j'ai allé au parc ».",
+    "Le participe passé de prendre est « prendu ».",
+    "Le participe passé de faire est « fait »."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Au passé composé, j'utilise avoir ou être, puis le participe passé. J'ai chanté, j'ai pris, je suis tombé, elle est partie.",
+   "type": "vraifaux",
+   "num": 422,
+   "image": "assets/images/francais/cours-422.webp"
+  },
+  {
+   "chap": 85,
+   "titre": "Le complément d'objet",
+   "pose": "reflechit",
+   "age": "dès 9 ans",
+   "duree": "12 min",
+   "bulle": "Le verbe lance sa flèche… Qui ou quoi va-t-elle toucher ?",
+   "apprendre": "Trouver le complément d'objet avec les questions qui ou quoi et le remplacer par un pronom.",
+   "explication": "Lis : « Lina regarde un film. » Le verbe est <b>regarde</b>. Pose la question <b>« quoi ? »</b> après le sujet et le verbe : Lina regarde quoi ? <b>Un film</b> : c'est le <b>complément d'objet</b>. Dans « Lina écoute sa grand-mère », on demande <b>« qui ? »</b> : Lina écoute qui ? <b>Sa grand-mère</b>. Pour vérifier, remplace-le par <b>le</b>, <b>la</b> ou <b>les</b>, juste devant le verbe : « Lina <b>le</b> regarde », « Lina <b>l'</b>écoute ». Parfois, il y a un petit mot comme <b>à</b> ou <b>de</b> : « Lina parle <b>à son frère</b>. » On demande alors <b>« à qui ? »</b>. Attention au piège ! Certains verbes n'ont pas de complément d'objet : « Le lion dort. » Et dans « Elle mange le soir », <b>le soir</b> répond à la question « quand ? ».",
+   "savais": "Un même verbe peut avoir ou non un complément d'objet : « Je lis » et « Je lis une bande dessinée » sont deux phrases correctes.",
+   "etapes": [
+    "Écris trois phrases avec les verbes regarder, manger et écouter, puis pose la question qui ou quoi.",
+    "Remplace chaque complément d'objet par le, la ou les, avec l'aide de l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne huit phrases simples à un enfant de CM1 pour chercher le complément d'objet, avec deux pièges et la correction.",
+   "conseil": "Mimez une action avec un objet : l'enfant dit la phrase, puis trouve ce que touche le verbe. On comprend mieux en bougeant.",
+   "items": [
+    "Dans « Lina regarde un film », le complément d'objet est « un film ».",
+    "Dans « Lina parle à son frère », on demande « à qui ? ».",
+    "Dans « Le lion dort », il y a un complément d'objet.",
+    "Dans « Elle mange le soir », « le soir » est le complément d'objet.",
+    "Je peux remplacer « un film » par « le » : Lina le regarde."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Lina regarde quoi ? Un film : c'est le complément d'objet. Je peux dire aussi : Lina le regarde.",
+   "type": "vraifaux",
+   "num": 423,
+   "image": "assets/images/francais/cours-423.webp"
+  },
+  {
+   "chap": 85,
+   "titre": "Les héros et les héroïnes",
+   "pose": "lecture",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Une cape ? Pas besoin ! Ce sont ses choix qui font le héros.",
+   "apprendre": "Dire ce qui fait un héros ou une héroïne dans un récit, avec des preuves tirées du texte.",
+   "explication": "Le <b>héros</b> ou l'<b>héroïne</b>, c'est d'abord le <b>personnage principal</b> d'un récit. On suit ses aventures du début à la fin. Il a des <b>qualités</b>. Certains sont courageux, d'autres rusés, généreux ou patients. Il a aussi des <b>faiblesses</b> : un héros peut avoir peur, douter ou se tromper. C'est même ce qui nous le rend proche ! Souvent, il doit faire un <b>choix difficile</b>, et à la fin il a <b>changé</b>. Pour faire son portrait, regarde ce qu'il <b>fait</b>, ce qu'il <b>dit</b>, et ce que les autres <b>pensent de lui</b>. Puis cherche une <b>preuve</b> dans le texte : « Elle est courageuse, <b>car</b> elle retourne chercher son ami dans la tempête. » Un héros peut être un roi, une navigatrice ou un enfant comme toi.",
+   "savais": "Dans la Grèce antique, le mot héros désignait souvent un être plus fort que les humains, né d'un dieu et d'un humain.",
+   "etapes": [
+    "Choisis le héros ou l'héroïne d'un livre que tu aimes et trouve deux qualités et une faiblesse.",
+    "Pour chaque qualité, montre à l'adulte un passage du livre qui la prouve.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente une fiche d'héroïne pour un récit d'exploration : ses qualités, sa peur, son choix difficile, pour un enfant de neuf ans.",
+   "conseil": "Demandez « Qu'aurais-tu fait à sa place ? » : la question fait réfléchir aux choix du personnage mieux qu'un résumé.",
+   "items": [
+    "Le héros est le personnage principal du récit.",
+    "Un héros n'a jamais peur.",
+    "Pour décrire un héros, je cherche des preuves dans le texte.",
+    "Seuls les rois peuvent être des héros de récit.",
+    "À la fin d'une histoire, le héros a souvent changé."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un héros peut avoir peur, mais il fait des choix. Je cherche dans le texte ce qui le prouve.",
+   "type": "vraifaux",
+   "num": 424,
+   "image": "assets/images/francais/cours-424.webp"
+  },
+  {
+   "chap": 85,
+   "titre": "Expliquer par écrit",
+   "pose": "tableau",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Pour expliquer ta cabane, imagine un ami qui ne l'a jamais vue !",
+   "apprendre": "Écrire un texte qui explique comment faire quelque chose, étape par étape.",
+   "explication": "Un <b>texte explicatif</b> aide le lecteur à comprendre ou à <b>faire</b>. Prenons une cabane dans le salon. Commence par un <b>titre</b> clair : « Construire une cabane avec un drap ». Donne ensuite la liste du <b>matériel</b> : deux chaises, un drap, des coussins. Puis écris les <b>étapes dans l'ordre</b> et numérote-les. Une étape, une action ! Choisis une forme et garde-la partout : l'<b>infinitif</b> (« Placer deux chaises ») ou l'<b>impératif</b> (« Place deux chaises »). Utilise des <b>verbes précis</b> : placer, étendre, fixer, au lieu de « faire » ou « mettre ». Dis aussi <b>pourquoi</b> : « Écarter les chaises <b>pour</b> avoir assez de place. » Un <b>dessin avec des légendes</b> peut remplacer beaucoup de mots.",
+   "savais": "Les plans des architectes sont des dessins qui expliquent : ils montrent aux ouvriers où placer chaque mur et chaque porte.",
+   "etapes": [
+    "Choisis une chose que tu sais bien faire : plier un avion en papier, brosser un chat, dessiner une étoile.",
+    "Écris le titre, le matériel et quatre étapes. L'adulte suit ton texte à la lettre : ça marche ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Montre à un enfant de CM1 un texte mal expliqué pour plier une feuille, puis le même texte bien expliqué, avec les changements.",
+   "conseil": "Suivez les étapes de l'enfant exactement comme elles sont écrites, sans rien deviner : il verra tout seul ce qui manque.",
+   "items": [
+    "Les étapes doivent être dans l'ordre.",
+    "On change de forme de verbe à chaque étape.",
+    "La liste du matériel aide le lecteur à se préparer.",
+    "Un dessin avec des légendes est inutile pour expliquer.",
+    "« Étendre le drap » est plus précis que « mettre le drap »."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pour bien expliquer, je donne un titre, le matériel, puis les étapes dans l'ordre. Une étape, une action, un verbe précis.",
+   "type": "vraifaux",
+   "num": 425,
+   "image": "assets/images/francais/cours-425.webp"
+  },
+  {
+   "chap": 86,
+   "titre": "L'attribut du sujet",
+   "pose": "reflechit",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Miroir, dis-moi comment est le sujet : grand, calme ou étonné ?",
+   "apprendre": "Reconnaître l'attribut du sujet après un verbe d'état et l'accorder avec le sujet.",
+   "explication": "Dans « La mer <b>est calme</b> », le mot calme dit comment est la mer. C'est un <b>attribut du sujet</b>. Il vient après un <b>verbe d'état</b> : <b>être</b>, <b>paraître</b>, <b>sembler</b>, <b>devenir</b>, <b>rester</b>, <b>avoir l'air</b>. L'attribut peut être un <b>adjectif</b> (« Elle semble <b>fatiguée</b> ») ou un <b>groupe nominal</b> (« Mon oncle est <b>un bon cuisinier</b> »). C'est comme un <b>miroir</b> du sujet : ils parlent de la même personne ou de la même chose. L'adjectif attribut <b>s'accorde</b> avec le sujet : les vagues deviennent haut<b>es</b>. Ne le confonds pas avec le <b>complément d'objet</b>. Dans « Mon oncle appelle un cuisinier », il y a deux personnes différentes. Dans « Mon oncle est un cuisinier », il n'y en a qu'une !",
+   "savais": "Pour faire le test, remplace le verbe par être : « elle reste calme » devient « elle est calme ». Le sens est proche ? C'est un attribut.",
+   "etapes": [
+    "Décris un membre de ta famille avec trois verbes : il est…, il semble…, il devient…",
+    "Mets tes trois phrases au féminin ou au pluriel et vérifie les accords avec l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne dix phrases à un enfant de CM2 pour trier attribut du sujet et complément d'objet, avec les réponses expliquées.",
+   "conseil": "Jouez au portrait : décrivez quelqu'un avec sembler, paraître ou devenir, sans jamais utiliser le verbe être.",
+   "items": [
+    "Dans « La mer est calme », calme est attribut du sujet.",
+    "Sembler et devenir sont des verbes d'état.",
+    "On écrit « les vagues deviennent haut ».",
+    "Dans « Mon oncle appelle un cuisinier », « un cuisinier » est attribut du sujet.",
+    "Un groupe nominal peut être attribut du sujet."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "L'attribut dit comment est le sujet, ou qui il est. La mer est calme. Les vagues deviennent hautes. Il s'accorde avec lui.",
+   "type": "vraifaux",
+   "num": 426,
+   "image": "assets/images/francais/cours-426.webp"
+  },
+  {
+   "chap": 86,
+   "titre": "Lire un article de presse",
+   "pose": "eleve-tablette",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Qui, quoi, où, quand, pourquoi : cinq questions pour lire le journal !",
+   "apprendre": "Trouver les informations importantes d'un article de presse avec cinq questions.",
+   "explication": "Un <b>article de presse</b> raconte un fait réel et récent. Il est écrit par un ou une <b>journaliste</b>. En haut, le <b>titre</b> annonce le sujet. Juste dessous, un petit texte, le <b>chapô</b>, résume l'essentiel. Une <b>photo</b> a souvent une <b>légende</b>. Pour comprendre, pose cinq questions : <b>qui ?</b>, <b>quoi ?</b>, <b>où ?</b>, <b>quand ?</b>, <b>pourquoi ?</b> Exemple inventé : « Samedi, à Belle-Rive, trente habitants ont planté des arbres pour donner de l'ombre à la cour de l'école. » Qui ? Des habitants. Quoi ? Ils ont planté des arbres. Où ? À Belle-Rive. Quand ? Samedi. Pourquoi ? Pour avoir de l'ombre. Regarde aussi la <b>date</b> et la <b>source</b>. Et sépare le <b>fait</b> (« trente habitants ») de l'<b>opinion</b> (« c'est la plus belle cour ! »).",
+   "savais": "L'un des premiers journaux français, La Gazette, a été créé par Théophraste Renaudot en 1631.",
+   "etapes": [
+    "Choisis avec l'adulte un article dans un journal pour enfants et montre le titre, la date et la photo.",
+    "Écris les cinq questions sur une feuille et réponds en quelques mots.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris un court article inventé sur une fête d'école, pour un enfant de CM2, puis cinq questions et leurs réponses.",
+   "conseil": "Choisissez l'article avec l'enfant et parlez-en ensemble. Une bonne nouvelle locale suffit pour s'entraîner.",
+   "items": [
+    "Le titre annonce le sujet de l'article.",
+    "Le chapô résume l'essentiel de l'article.",
+    "« C'est la plus belle cour ! » est un fait.",
+    "La date d'un article ne sert à rien.",
+    "La question « où ? » cherche un lieu."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Pour lire un article, je pose cinq questions : qui, quoi, où, quand et pourquoi. Puis je regarde la date et la source.",
+   "type": "vraifaux",
+   "num": 427,
+   "image": "assets/images/francais/cours-427.webp"
+  },
+  {
+   "chap": 86,
+   "titre": "Les images des poètes",
+   "pose": "lecture",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Ce nuage est une baleine ! Non, je ne rêve pas : je suis poète.",
+   "apprendre": "Reconnaître une comparaison et une métaphore, et comprendre l'image qu'elles créent.",
+   "explication": "Les poètes aiment rapprocher deux choses qui se ressemblent. Avec un <b>mot-outil</b> comme <b>comme</b>, <b>tel</b> ou <b>pareil à</b>, c'est une <b>comparaison</b> : « Le nuage est rond <b>comme</b> une baleine. » Sans mot-outil, c'est une <b>métaphore</b> : « Une baleine blanche glisse dans le ciel. » Le poète ne ment pas : il nous fait <b>voir</b> le nuage autrement. Pour comprendre une image, cherche le <b>point commun</b> : la forme, la couleur, le mouvement… Victor Hugo écrit que la lune est une « <b>faucille d'or dans le champ des étoiles</b> ». Point commun : le croissant de lune est courbe et brillant, comme la lame d'une faucille. On peut aussi donner des gestes humains à une chose : « Le vent <b>chuchote</b>. » C'est une <b>personnification</b>.",
+   "savais": "La faucille d'or se trouve dans Booz endormi, un poème du recueil La Légende des siècles, publié en 1859.",
+   "etapes": [
+    "Regarde les nuages avec l'adulte et dites à quoi ils ressemblent, avec le mot comme.",
+    "Transforme une de tes comparaisons en métaphore : enlève le mot comme et parle de l'image.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne six images poétiques sur la mer à un enfant de CM2, à trier entre comparaisons et métaphores, avec le point commun.",
+   "conseil": "Ne cherchez pas une seule bonne réponse : demandez plutôt « Qu'est-ce que tu vois quand tu lis cette image ? »",
+   "items": [
+    "Une comparaison utilise un mot-outil, comme le mot « comme ».",
+    "Une métaphore contient toujours le mot « comme ».",
+    "La « faucille d'or » de Victor Hugo désigne la lune.",
+    "« Le vent chuchote » donne un geste humain au vent.",
+    "Un poète qui utilise une image veut nous mentir."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Le nuage est comme une baleine : c'est une comparaison. Une baleine glisse dans le ciel : c'est une métaphore.",
+   "type": "vraifaux",
+   "num": 428,
+   "image": "assets/images/francais/cours-428.webp"
+  },
+  {
+   "chap": 86,
+   "titre": "Je présente un exposé",
+   "pose": "applaudit",
+   "age": "dès 10 ans",
+   "duree": "20 min",
+   "bulle": "Respire, souris, regarde ton public : c'est toi le spécialiste !",
+   "apprendre": "Préparer un exposé clair et le dire à l'oral sans tout lire.",
+   "explication": "Un <b>exposé</b>, c'est expliquer un sujet à un public. D'abord, choisis une <b>question précise</b> : « Comment vivent les pingouins ? » est mieux que « Les animaux ». Cherche dans <b>deux ou trois sources</b>, avec un adulte, et note-les. Trie tes idées en <b>trois parties</b>. Prévois une <b>introduction</b> qui annonce le sujet et une <b>conclusion</b> qui dit l'essentiel. Sur ton <b>affiche</b>, mets un titre, des images légendées et peu de texte, écrit gros. Pour parler, n'écris pas tout : prépare une <b>fiche de mots-clés</b>. Pendant l'exposé, tiens-toi droit, <b>regarde le public</b>, articule et ne va pas trop vite. À la fin, demande : « Avez-vous des questions ? » Si tu ne sais pas répondre, dis-le simplement : tu chercheras !",
+   "savais": "Ne confonds plus : les pingouins vivent dans le nord et savent voler, les manchots vivent surtout dans le sud et ne volent pas.",
+   "etapes": [
+    "Choisis un sujet que tu aimes et écris trois questions auxquelles tu veux répondre.",
+    "Prépare une fiche avec dix mots-clés, puis parle deux minutes devant l'adulte sans lire de phrases.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un enfant de CM2 à préparer un exposé sur les manchots : une question, un plan en trois parties et dix mots-clés.",
+   "conseil": "Écoutez l'exposé jusqu'au bout, puis donnez deux points réussis et un seul conseil : c'est plus facile à suivre.",
+   "items": [
+    "Une question précise aide à choisir ses idées.",
+    "Il faut lire toutes ses phrases sur une feuille.",
+    "On regarde le public quand on parle.",
+    "L'affiche doit avoir un titre et des images légendées.",
+    "Il faut inventer une réponse quand on ne sait pas."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Je prépare mon plan et mes mots-clés. Je me tiens droit, je regarde le public et je parle lentement. Je peux le faire !",
+   "type": "vraifaux",
+   "num": 429,
+   "image": "assets/images/francais/cours-429.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "Les récits des origines",
+   "pose": "lecture",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Comment le monde a-t-il commencé ? Partout, on a raconté des histoires !",
+   "apprendre": "Découvrir des récits de création du monde et repérer ce qu'ils ont en commun.",
+   "explication": "D'où viennent le ciel, la mer et les humains ? Depuis très longtemps, les peuples répondent avec des <b>récits des origines</b>. Chez les <b>Grecs</b>, le poète <b>Hésiode</b> raconte qu'au début il y avait <b>Chaos</b>, un grand vide, puis que <b>Gaïa</b>, la Terre, est apparue. Dans la <b>Bible</b>, le livre de la <b>Genèse</b> raconte que Dieu crée le monde en six jours et se repose le septième. En Amérique centrale, le <b>Popol Vuh</b> des Mayas raconte que les dieux ont façonné les humains avec du <b>maïs</b>. Ces récits ont des <b>points communs</b> : au début, tout est vide ou mélangé, puis le monde s'organise. Ils ne donnent pas une explication <b>scientifique</b>. Certains sont <b>sacrés</b> pour des croyants : on les lit tous avec respect.",
+   "savais": "Le mot genèse vient du grec et veut dire naissance, origine. On parle aussi de la genèse d'un livre ou d'un film.",
+   "etapes": [
+    "Demande à l'adulte de lire avec toi un récit des origines trouvé à la bibliothèque.",
+    "Note en trois colonnes : ce qu'il y a au début, qui crée le monde, comment naissent les humains.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Compare pour un élève de sixième le début du monde chez Hésiode et dans la Genèse, avec respect, et donne deux points communs.",
+   "conseil": "Abordez ces textes comme des œuvres à lire et à comparer. Chaque famille peut ensuite parler librement de ses convictions.",
+   "items": [
+    "Un récit des origines raconte comment le monde ou les humains sont apparus.",
+    "Chez Hésiode, Gaïa est la Terre.",
+    "Dans le Popol Vuh, les humains sont faits de neige.",
+    "Un récit des origines est une explication scientifique.",
+    "Beaucoup de ces récits commencent par un monde vide ou mélangé."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Dans beaucoup de récits des origines, le monde est d'abord vide ou mélangé. Puis il s'organise : le ciel, la terre, la mer.",
+   "type": "vraifaux",
+   "num": 430,
+   "image": "assets/images/francais/cours-430.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "Les monstres des récits d'aventures",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Chut, le dragon dort… Mais à quoi sert-il donc dans cette histoire ?",
+   "apprendre": "Comprendre le rôle d'un monstre dans un récit et savoir le décrire.",
+   "explication": "Dans les récits d'aventures, le <b>monstre</b> étonne et fait peur. Souvent, son corps est un <b>mélange</b> : la <b>Chimère</b> des Grecs a une tête de lion, un corps de chèvre et une queue de serpent. Il peut aussi être <b>géant</b>, ou avoir un pouvoir : le regard de <b>Méduse</b> change en pierre. À quoi sert-il ? C'est un <b>obstacle</b> : il garde un trésor ou barre un chemin. Il <b>révèle</b> le héros : Persée ne gagne pas par la force, il regarde Méduse dans le <b>reflet</b> de son bouclier. Enfin, il fait <b>réfléchir</b>. Dans <b>La Belle et la Bête</b>, la Bête a l'air effrayante, mais elle a bon cœur. Le monstre nous demande : faut-il juger sur l'<b>apparence</b> ? Pour le décrire, l'auteur utilise des comparaisons et des mots forts.",
+   "savais": "Le mot monstre vient du latin monstrum, qui désignait un signe étonnant envoyé par les dieux.",
+   "etapes": [
+    "Dessine un monstre fait de trois animaux et donne-lui un nom.",
+    "Écris quatre phrases : son apparence, son pouvoir, ce qu'il garde et ce qu'il aime en secret.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Décris en six phrases un monstre inventé, pas trop effrayant, qui garde une grotte, puis explique son rôle, pour un élève de sixième.",
+   "conseil": "Si l'enfant est sensible, proposez-lui d'inventer le secret touchant du monstre : l'histoire devient tout de suite plus douce.",
+   "items": [
+    "La Chimère mélange plusieurs animaux.",
+    "Méduse change les gens en or.",
+    "Le monstre peut être un obstacle sur le chemin du héros.",
+    "Persée regarde Méduse droit dans les yeux.",
+    "La Belle et la Bête nous invite à ne pas juger sur l'apparence."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Le monstre barre la route du héros et montre son courage. Parfois, il nous apprend à ne pas juger sur l'apparence.",
+   "type": "vraifaux",
+   "num": 431,
+   "image": "assets/images/francais/cours-431.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "Le théâtre : jouer un dialogue",
+   "pose": "applaudit",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Trois coups, le rideau se lève… et les mots deviennent des gestes !",
+   "apprendre": "Lire et jouer un dialogue de théâtre en distinguant répliques et didascalies.",
+   "explication": "Une pièce de <b>théâtre</b> est écrite pour être <b>jouée</b>. Il n'y a souvent pas de narrateur : ce sont les personnages qui parlent. Ce que dit un personnage s'appelle une <b>réplique</b> ; son nom est écrit juste avant. Les <b>didascalies</b> sont les indications de l'auteur, souvent en italique ou entre parenthèses : gestes, ton, décor. On ne les dit pas, on les <b>fait</b>. Exemple : « LÉO <b>(à voix basse)</b>. — Quelqu'un vient ! » La pièce est découpée en <b>actes</b>, puis en <b>scènes</b>. Une longue réplique est une <b>tirade</b>. Si un personnage parle seul sur scène, c'est un <b>monologue</b>. S'il parle au public sans que les autres l'entendent, c'est un <b>aparté</b> : très utile pour les ruses et les comédies !",
+   "savais": "Au théâtre, on dit côté jardin pour la gauche vue de la salle, et côté cour pour la droite.",
+   "etapes": [
+    "Lis avec l'adulte un court dialogue de théâtre, chacun son rôle, d'abord sans jouer.",
+    "Rejoue la scène trois fois : en colère, en secret, puis très joyeusement.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris une scène de théâtre drôle avec une ruse, deux personnages, huit répliques et des didascalies, pour un élève de sixième.",
+   "conseil": "Prenez un rôle vous aussi, et exagérez : l'enfant osera davantage si l'adulte accepte d'être un peu ridicule.",
+   "items": [
+    "Une réplique est ce que dit un personnage.",
+    "Les didascalies sont dites à voix haute par le personnage.",
+    "Un monologue est dit par un personnage seul sur scène.",
+    "Un acte est toujours plus court qu'une réplique.",
+    "L'aparté s'adresse au public."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Au théâtre, je dis les répliques et je joue les didascalies. Mes gestes racontent autant que les mots.",
+   "type": "vraifaux",
+   "num": 432,
+   "image": "assets/images/francais/cours-432.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "La poésie : jouer avec les sons et les mots",
+   "pose": "lecture",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Compte les syllabes sur tes doigts : le poème bat comme un cœur !",
+   "apprendre": "Repérer vers, strophes, rimes et syllabes dans un poème, et écouter son rythme.",
+   "explication": "Un poème est souvent écrit en <b>vers</b>. Un groupe de vers s'appelle une <b>strophe</b> ; une strophe de quatre vers est un <b>quatrain</b>. Le <b>rythme</b> vient du nombre de <b>syllabes</b>. Lis ces vers de Verlaine : « Il pleure dans mon cœur / Comme il pleut sur la ville ». Chacun a <b>six syllabes</b>. Le <b>e</b> compte devant une consonne (pleu-<b>re</b>-dans), mais pas devant une voyelle ni à la fin du vers (vill<b>e</b>). Les <b>rimes</b> peuvent être <b>plates</b> (AABB), <b>croisées</b> (ABAB) ou <b>embrassées</b> (ABBA). Le poète joue aussi avec les sons : répéter une consonne est une <b>allitération</b>, répéter une voyelle est une <b>assonance</b>. Certains poèmes n'ont ni rime ni vers réguliers : on parle de <b>vers libres</b>.",
+   "savais": "Un vers de douze syllabes s'appelle un alexandrin. Un sonnet est un poème de quatorze vers.",
+   "etapes": [
+    "Choisis un poème avec l'adulte et compte ses vers et ses strophes.",
+    "Compte les syllabes de deux vers en tapant sur la table, puis dis-les en suivant ce rythme.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris un quatrain aux rimes croisées sur la pluie, pour un élève de sixième, puis explique les rimes et compte les syllabes.",
+   "conseil": "Dites les vers à voix haute avant de les analyser : l'oreille entend le rythme bien avant que l'œil ne le voie.",
+   "items": [
+    "Un quatrain est une strophe de quatre vers.",
+    "Un alexandrin a six syllabes.",
+    "Les rimes ABAB sont des rimes croisées.",
+    "Répéter un même son de consonne est une allitération.",
+    "Un poème doit toujours avoir des rimes."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Un vers est une ligne du poème. Un groupe de vers est une strophe. Les rimes et les syllabes lui donnent sa musique.",
+   "type": "vraifaux",
+   "num": 433,
+   "image": "assets/images/francais/cours-433.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "Résumer un texte",
+   "pose": "dictee",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Un grand texte entre dans l'entonnoir… il en sort trois phrases !",
+   "apprendre": "Résumer un texte en gardant l'essentiel et en utilisant ses propres mots.",
+   "explication": "<b>Résumer</b>, c'est dire l'<b>essentiel</b> d'un texte en beaucoup moins de mots. Commence par lire le texte <b>deux fois</b>. Demande-toi : <b>qui</b> ? que veut-il ? quel est le <b>problème</b> ? comment cela <b>finit</b>-il ? Ensuite, <b>trie</b>. Garde les événements qui font avancer l'histoire. Enlève les <b>détails</b>, les descriptions, les exemples et les dialogues. Puis écris <b>avec tes mots</b>, sans recopier de phrases. Garde l'<b>ordre</b> du texte et relie tes phrases : d'abord, mais, alors, finalement. On utilise souvent le <b>présent</b> et la <b>troisième personne</b>. Ne donne pas ton <b>avis</b> : « J'ai adoré » n'a pas sa place dans un résumé. Pour vérifier, demande-toi si quelqu'un qui n'a <b>pas lu</b> le texte comprendrait.",
+   "savais": "Au dos d'un livre, le texte n'est pas un vrai résumé : il ne raconte pas la fin, pour donner envie de lire.",
+   "etapes": [
+    "Lis un court chapitre et souligne au crayon trois événements importants avec l'adulte.",
+    "Ferme le livre et raconte-le en trois phrases, puis écris-les.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris une histoire de dix phrases pour un élève de sixième, puis résume-la en trois phrases et explique ce que tu as enlevé.",
+   "conseil": "Après un film, demandez à l'enfant de le raconter en trois phrases, pas une de plus : c'est un excellent entraînement.",
+   "items": [
+    "Un résumé garde l'essentiel du texte.",
+    "Dans un résumé, on recopie les dialogues.",
+    "On écrit un résumé avec ses propres mots.",
+    "Un résumé doit donner mon avis sur le texte.",
+    "Un résumé suit l'ordre du texte."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pour résumer, je garde l'essentiel et j'enlève les détails. J'écris avec mes propres mots, sans donner mon avis.",
+   "type": "vraifaux",
+   "num": 434,
+   "image": "assets/images/francais/cours-434.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "Phrase simple, phrase complexe : les propositions",
+   "pose": "tableau",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Deux wagons, un crochet : voilà une phrase complexe prête à partir !",
+   "apprendre": "Repérer les propositions d'une phrase complexe et voir comment elles sont reliées.",
+   "explication": "Une <b>proposition</b> est un groupe de mots organisé autour d'un <b>verbe conjugué</b>. Une seule proposition : la phrase est <b>simple</b>. Plusieurs : elle est <b>complexe</b>. Les propositions sont comme des wagons, reliés de trois façons. <b>Juxtaposées</b> : une virgule ou un point-virgule les sépare. « Le vent souffle, les volets claquent. » <b>Coordonnées</b> : une <b>conjonction de coordination</b> les relie (mais, ou, et, donc, or, ni, car). « Il pleut, <b>mais</b> nous sortons. » <b>Subordonnée</b> : elle dépend d'une autre, la <b>principale</b>, et commence par un mot comme <b>quand</b>, <b>si</b>, <b>que</b> ou <b>parce que</b>. « Nous rentrons <b>parce qu'</b>il pleut. » Seule, « parce qu'il pleut » n'est pas complète : elle a besoin de l'autre wagon.",
+   "savais": "Pour retenir les conjonctions de coordination, on récite une petite phrase : Mais où est donc Ornicar ?",
+   "etapes": [
+    "Écris « Il pleut » et « Je lis » sur deux papiers, puis relie-les avec et, donc, car, puis quand.",
+    "Dans une page de roman, souligne les verbes conjugués d'une phrase et compte les propositions avec l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne huit phrases complexes à un élève de sixième, pour dire si les propositions sont juxtaposées, coordonnées ou subordonnées.",
+   "conseil": "Faites écrire les propositions sur des bandes de papier : déplacer les morceaux rend la grammaire visible.",
+   "items": [
+    "Une proposition s'organise autour d'un verbe conjugué.",
+    "« Il pleut, mais nous sortons » contient deux propositions.",
+    "« Parce que » est une conjonction de coordination.",
+    "Une phrase simple contient trois propositions.",
+    "« Le vent souffle, les volets claquent » : les propositions sont juxtaposées."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Je compte les verbes conjugués pour trouver les propositions : juxtaposées, coordonnées ou subordonnées.",
+   "type": "vraifaux",
+   "num": 435,
+   "image": "assets/images/francais/cours-435.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "Les temps du récit",
+   "pose": "lecture",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Un décor peint derrière, un héros qui court devant : deux temps, un récit !",
+   "apprendre": "Choisir entre l'imparfait et le passé simple quand on écrit un récit au passé.",
+   "explication": "Dans un récit au passé, deux temps travaillent ensemble. L'<b>imparfait</b> peint le <b>décor</b> : ce qui dure ou se répète. « Le vent <b>soufflait</b>, la forêt <b>dormait</b>. » Le <b>passé simple</b> fait <b>avancer l'histoire</b> : il raconte les actions qui se suivent. « Soudain, une branche <b>craqua</b>. Tom <b>courut</b> et <b>ferma</b> la porte. » Des mots t'aident : <b>chaque jour</b> et <b>pendant que</b> vont souvent avec l'imparfait ; <b>soudain</b> et <b>tout à coup</b>, avec le passé simple. Pour les verbes en -er, retiens surtout il ferm<b>a</b>, ils ferm<b>èrent</b>. À apprendre : il <b>fit</b>, il <b>dit</b>, il <b>prit</b>, il <b>vit</b>, il <b>vint</b>, il <b>put</b>, il <b>voulut</b>. Le passé simple s'écrit surtout ; à l'oral, on préfère le <b>passé composé</b>.",
+   "savais": "Le verbe être fait il fut au passé simple, et le verbe avoir fait il eut : c'est court, mais très utile dans les romans.",
+   "etapes": [
+    "Dans une page de roman, souligne en bleu les verbes à l'imparfait et en rouge ceux au passé simple.",
+    "Écris deux phrases de décor, puis deux phrases d'action qui commencent par soudain.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris un récit de huit phrases avec des verbes à mettre à l'imparfait ou au passé simple, pour un élève de sixième, avec la correction.",
+   "conseil": "Lisez un passage à voix haute et demandez : décor ou action ? L'enfant lève une main ouverte ou un poing fermé.",
+   "items": [
+    "L'imparfait sert souvent à décrire le décor.",
+    "Dans « Soudain, il ferma la porte », le verbe est au passé simple.",
+    "« Chaque jour » annonce presque toujours le passé simple.",
+    "Au passé simple, on écrit « ils fermères ».",
+    "Le passé simple fait avancer l'histoire."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "La forêt dormait, le vent soufflait : l'imparfait peint le décor. Soudain, une branche craqua : le passé simple lance l'action.",
+   "type": "vraifaux",
+   "num": 436,
+   "image": "assets/images/francais/cours-436.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "Donner son avis et le défendre",
+   "pose": "eleve-trophee",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Je ne suis pas d'accord… et je peux dire pourquoi, calmement !",
+   "apprendre": "Écrire son avis avec deux raisons et un exemple, en respectant l'avis des autres.",
+   "explication": "Donner son avis, c'est bien ; l'<b>expliquer</b>, c'est mieux ! Un bon texte d'avis a <b>quatre parties</b>. <b>1. Mon avis</b>, clairement : « Je pense qu'il faut un jardin au collège. » <b>2. Une première raison</b> : « <b>D'abord</b>, on y apprend comment poussent les plantes. » <b>3. Une deuxième raison, avec un exemple</b> : « <b>Ensuite</b>, on travaille ensemble. <b>Par exemple</b>, chaque groupe peut arroser une semaine. » <b>4. Une conclusion</b> : « <b>C'est pourquoi</b> ce jardin serait utile à tous. » Une <b>raison</b> s'appelle aussi un <b>argument</b>. « Parce que c'est bien » n'en est pas un : dis <b>en quoi</b> c'est bien. Tu peux aussi répondre à l'avis contraire : « <b>Certes</b>, cela demande du temps, <b>mais</b>… » On critique une <b>idée</b>, jamais une personne.",
+   "savais": "Dans la Grèce antique, à Athènes, des citoyens débattaient en public sur une colline appelée la Pnyx.",
+   "etapes": [
+    "Choisis une question : faut-il un animal en classe ? Écris ton avis en une phrase.",
+    "Trouve deux raisons et un exemple, puis cherche avec l'adulte une raison de penser le contraire.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne à un élève de sixième deux arguments pour et deux arguments contre la lecture obligatoire quinze minutes par jour, avec un exemple.",
+   "conseil": "Défendez exprès l'avis contraire, avec le sourire : l'enfant apprend à chercher de meilleures raisons sans se fâcher.",
+   "items": [
+    "Un argument est une raison qui explique mon avis.",
+    "« Parce que c'est bien » est un excellent argument.",
+    "« Par exemple » sert à introduire un exemple.",
+    "Pour défendre son avis, on se moque des autres.",
+    "On peut parler de l'avis contraire dans son texte."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Je pense que. D'abord, voici ma première raison. Ensuite, la deuxième, avec un exemple. Et j'écoute les autres avec respect.",
+   "type": "vraifaux",
+   "num": 437,
+   "image": "assets/images/francais/cours-437.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "Les classes et les fonctions des mots",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Ta carte d'identité dit qui tu es. Et ton rôle dans l'équipe, alors ?",
+   "apprendre": "Distinguer la classe d'un mot, ce qu'il est, et sa fonction, ce qu'il fait dans la phrase.",
+   "explication": "Un mot a deux « étiquettes ». Sa <b>classe</b> (ou nature) dit <b>ce qu'il est</b> : on la trouve dans le dictionnaire. Certaines classes <b>varient</b> : le nom, le déterminant, l'adjectif, le pronom, le verbe. D'autres sont <b>invariables</b> : l'adverbe (<b>vite</b>), la préposition (<b>dans</b>), la conjonction (<b>mais</b>). Sa <b>fonction</b> dit <b>ce qu'il fait</b> dans la phrase : sujet, complément d'objet, attribut du sujet, complément circonstanciel… La classe reste la même, la fonction change ! « <b>Le chat</b> dort » : sujet. « Je caresse <b>le chat</b> » : complément d'objet direct. « Cet animal est <b>un chat</b> » : attribut. Chat est toujours un <b>nom</b>. C'est comme un joueur : il reste la même personne, qu'il soit gardien ou attaquant.",
+   "savais": "Un même mot écrit peut avoir deux classes : ferme est un nom dans « la ferme », un verbe dans « il ferme » et un adjectif dans « un sol ferme ».",
+   "etapes": [
+    "Choisis un nom, comme vélo, et écris trois phrases où il a trois fonctions différentes.",
+    "Range les mots de ta première phrase dans des casiers dessinés : nom, déterminant, verbe, autres.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne à un élève de sixième six phrases avec un groupe de mots à analyser : sa classe, puis sa fonction, avec la correction.",
+   "conseil": "Posez toujours deux questions séparées : « Qu'est-ce que c'est ? », puis « Que fait-il dans la phrase ? »",
+   "items": [
+    "La classe d'un mot se trouve dans le dictionnaire.",
+    "Sujet est une classe de mot.",
+    "Dans « Je caresse le chat », « le chat » est complément d'objet.",
+    "Un nom est toujours sujet du verbe.",
+    "Un adverbe est un mot invariable."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "La classe dit ce qu'est le mot : un nom, un verbe, un adjectif. La fonction dit ce qu'il fait : sujet, complément ou attribut.",
+   "type": "vraifaux",
+   "num": 438,
+   "image": "assets/images/francais/cours-438.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "D'où viennent nos mots ?",
+   "pose": "eleve-livre",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Creuse sous les mots : tu trouveras du latin et du grec !",
+   "apprendre": "Reconnaître des racines latines et grecques pour comprendre des mots français.",
+   "explication": "Les mots ont une <b>histoire</b> : c'est leur <b>étymologie</b>. Le français vient surtout du <b>latin</b>, la langue des Romains, parlée en Gaule il y a environ deux mille ans. Aqua, l'eau, a donné <b>aqua</b>tique et <b>aqua</b>rium, mais aussi, en se transformant beaucoup, le mot <b>eau</b>. D'autres mots viennent du <b>grec</b>, surtout en sciences : on assemble des <b>racines</b>. <b>Bio</b> veut dire vie, <b>géo</b>, terre, <b>télé</b>, loin, <b>phone</b>, voix ou son, <b>graphie</b>, écriture, et <b>logie</b>, étude. La <b>biologie</b> étudie la vie. Le <b>téléphone</b> porte la voix au loin. La <b>géographie</b> décrit la Terre. Le français a aussi emprunté à d'autres langues : <b>sucre</b> vient de l'arabe, par l'italien, et <b>pyjama</b> de l'Inde.",
+   "savais": "Le mot école vient d'un mot grec, skholê, qui voulait d'abord dire loisir : le temps libre pour apprendre !",
+   "etapes": [
+    "Dessine un arbre. Écris télé, bio et géo dans les racines, puis ajoute des mots dans les branches.",
+    "Avec l'adulte, vérifie l'origine de trois de ces mots dans un dictionnaire.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Fabrique un jeu avec huit racines grecques ou latines et des mots français à deviner, pour un élève de sixième, avec les réponses.",
+   "conseil": "Devant un mot savant, demandez : « Quel autre mot commence pareil ? » Les racines se retiennent par familles.",
+   "items": [
+    "L'étymologie est l'histoire des mots.",
+    "Dans biologie, « bio » veut dire vie.",
+    "Télé veut dire « tout près ».",
+    "Aquarium vient du latin aqua, l'eau.",
+    "Tous les mots français viennent du grec."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Beaucoup de mots français viennent du latin ou du grec. Télé veut dire loin, phone veut dire voix : téléphone !",
+   "type": "vraifaux",
+   "num": 439,
+   "image": "assets/images/francais/cours-439.webp"
+  }
+ ],
+ "reponses": {
+  "407": "Voici dix mots à lire. Les étoiles montrent les deux lettres qui font un seul son.\n\nLe son « ou » : un hib*ou*, une r*ou*e, un l*ou*p.\nLe son « on » : un sav*on*, un p*on*t, un ball*on*.\nLe son « an » : un rub*an*, une or*an*ge.\nLe son « in » : un lap*in*, un sap*in*.\n\nComment jouer avec l'adulte ?\n1. L'adulte lit un mot. Tu dis le son que tu entends : ou, on, an ou in.\n2. Tu lis le mot à ton tour, en gardant les deux lettres bien ensemble.\n3. Tu choisis deux mots et tu les écris sans regarder.\n\nUn petit défi pour finir : dans « mouton », il y a deux sons cachés. Les as-tu trouvés ?\n\nRéponse : « ou » et « on », car mou-ton s'écrit avec m*ou* puis t*on*.",
+  "408": "Voici six mots avec une lettre muette, et le mot qui aide à la trouver.\n\n1. petit : on ne dit pas le t. On l'entend dans petite.\n2. grand : on ne dit pas le d. On l'entend dans grande.\n3. dent : on ne dit pas le t. On l'entend dans dentiste.\n4. gros : on ne dit pas le s. On l'entend dans grosse, il fait « ss ».\n5. rond : on ne dit pas le d. On l'entend dans ronde.\n6. lait : on ne dit pas le t. On l'entend dans laitier.\n\nLe jeu : cache la dernière lettre avec ton doigt. Dis le mot de la famille, puis devine la lettre cachée !\n\nAttention, l'astuce ne marche pas pour tous les mots. Pour souris, par exemple, aucun mot simple ne fait entendre le s. Celui-là, on l'apprend par cœur, en le regardant bien et en l'écrivant plusieurs fois.",
+  "409": "Voici trois textes sans majuscules ni points. Lis-les à voix haute, puis corrige-les avec un crayon.\n\n1. il pleut je prends mes bottes\n2. la poule picore elle a faim\n3. nina court elle a gagné\n\nPour t'aider : chaque texte contient deux phrases. Écoute ta voix. Quand l'idée est finie, elle descend. C'est la place du point !\n\nCorrection :\n1. Il pleut. Je prends mes bottes.\n2. La poule picore. Elle a faim.\n3. Nina court. Elle a gagné.\n\nAs-tu remarqué ? Nina prend une majuscule pour deux raisons : c'est le début de la phrase, et c'est un prénom.\n\nPour continuer, dis une phrase à l'adulte. Il l'écrit sans majuscule ni point, et c'est toi qui la répares.",
+  "410": "Voici cinq petits exercices, à faire avec l'enfant pendant quelques minutes.\n\n1. Réveiller les doigts : ouvrir et fermer les mains, puis toucher le pouce avec chaque doigt.\n2. Dessiner dans l'air : faire de grands ronds avec le doigt, en partant du haut et en tournant vers la gauche.\n3. Faire des vagues : sur une feuille sans lignes, tracer une longue vague sans lever le crayon.\n4. Faire des boucles : tracer une ligne de grandes boucles, puis une ligne de petites boucles. Elles préparent les lettres l et e.\n5. Écrire un mot court : par exemple lune. L'adulte le trace d'abord lentement, l'enfant regarde le geste, puis il essaie.\n\nPensez à vérifier que l'enfant est bien assis et qu'il ne serre pas trop le crayon. S'il est fatigué, on s'arrête : mieux vaut un peu chaque jour. Pour un gaucher, on penche la feuille de l'autre côté.",
+  "411": "Voici un petit poème sur un chat.\n\nMon petit chat gris\nDort sur le tapis.\nIl rêve d'une souris\nQui lui sourit.\n\nLes rimes : à la fin de chaque vers, on entend le son « i » : gris, tapis, souris, sourit. C'est comme une petite musique !\n\nPour l'apprendre :\n1. Lis le poème deux fois avec l'adulte.\n2. Cache le dernier mot de chaque vers et essaie de le retrouver. La rime t'aide.\n3. Ajoute des gestes : les mains sous la joue pour « dort », un grand sourire pour « sourit ».\n4. Redis tout le poème sans regarder.\n\nPour le dire devant quelqu'un, respire d'abord. Prends une voix douce, comme si tu ne voulais pas réveiller le chat. Et si tu oublies un mot, ce n'est pas grave : fais une pause et repars du vers d'avant.",
+  "412": "Complète chaque mot avec n ou m. Regarde bien la lettre qui suit le trou !\n\n1. une ja_be\n2. un pa_talon\n3. un cha_pignon\n4. une tro_pette\n5. un di_do_\n6. un no_bre\n7. une bra_che\n8. gri_per\n9. un bo_bon\n10. la te_pête\n\nRéponses :\n1. jambe, car il y a un b après.\n2. pantalon, car il y a un t après.\n3. champignon, car il y a un p après.\n4. trompette, car il y a un p après.\n5. dindon, avec deux n : le premier est devant un d, le second est à la fin.\n6. nombre, car il y a un b après.\n7. branche, car il y a un c après.\n8. grimper, car il y a un p après.\n9. bonbon : c'est l'exception, il garde son n devant le b.\n10. tempête, car il y a un p après.\n\nLe truc pour s'en souvenir : dis m, b, p. Tes lèvres se touchent à chaque fois !",
+  "413": "Mets ces groupes de mots au pluriel. Commence chaque fois par « des ».\n\n1. une fleur jaune\n2. un chat noir\n3. une maison blanche\n4. un gâteau rond\n5. une souris grise\n6. un nez rouge\n7. un oiseau bleu\n8. une voix douce\n\nCorrection :\n1. des fleurs jaunes\n2. des chats noirs\n3. des maisons blanches\n4. des gâteaux ronds\n5. des souris grises\n6. des nez rouges\n7. des oiseaux bleus\n8. des voix douces\n\nAs-tu vu les pièges ? Souris, nez et voix ne changent pas, car ils finissent déjà par s, z ou x. Mais leur adjectif, lui, prend un s ! Gâteau et oiseau finissent par -eau : ils prennent un x.\n\nPour vérifier, pose-toi deux questions : y en a-t-il plusieurs ? Quel mot accompagne le nom ?",
+  "414": "Voici une comptine pour sauter à la corde. Un saut sur chaque mot !\n\nJe joue, je joue dans la cour,\nTu joues, tu joues à ton tour,\nElle joue, elle joue du tambour,\nNous jouons, nous jouons toujours !\nVous jouez, vous jouez au loup,\nIls jouent, ils jouent avec nous !\n\nPour l'apprendre, dis d'abord les vers sans sauter. Puis ajoute la corde, lentement.\n\nMaintenant, regarde les terminaisons :\n- je joue : e\n- tu joues : es\n- elle joue : e\n- nous jouons : ons\n- vous jouez : ez\n- ils jouent : ent\n\nLe piège : joue, joues et jouent se prononcent pareil. Seul le pronom te dit comment l'écrire. Avec tu, pense au s. Avec ils, pense à -ent.\n\nEssaie ensuite avec un autre verbe en -er, comme danser ou sauter. Les terminaisons ne changent pas !",
+  "415": "Range chaque liste dans l'ordre alphabétique.\n\n1. chat, arbre, ballon, dent\n2. sac, moto, vélo, tapis\n3. lune, lapin, loup, lion\n4. pomme, poire, poule, porte\n5. chaise, cheval, chou, chien\n\nPour t'aider : regarde la première lettre. Si elle est la même partout, passe à la deuxième, puis à la troisième.\n\nRéponses :\n1. arbre, ballon, chat, dent\n2. moto, sac, tapis, vélo\n3. lapin, lion, loup, lune (on regarde la deuxième lettre : a, i, o, u)\n4. poire, pomme, porte, poule (on regarde la troisième lettre : i, m, r, u)\n5. chaise, cheval, chien, chou (on regarde la troisième lettre : a, e, i, o)\n\nBravo si tu as réussi les deux dernières listes : elles sont difficiles ! Garde un alphabet écrit à côté de toi. Même les adultes le récitent parfois dans leur tête.",
+  "416": "Voici une histoire à lire à voix haute. Les barres montrent les petites pauses.\n\nLe hérisson et la feuille\n\nCe matin, / un petit hérisson / sort de sa maison.\nIl trouve / une grande feuille jaune / sous le vieux chêne.\n« Quelle belle couverture ! » / dit-il en riant.\nIl la pose / sur son dos / et rentre chez lui.\nToute la nuit, / il dort / bien au chaud.\n\nComment t'entraîner ?\n1. Lis chaque morceau entre deux barres d'un seul souffle.\n2. Relis l'histoire sans t'arrêter aux barres, seulement aux points et aux virgules.\n3. Change de voix quand le hérisson parle.\n\nPour vérifier que tu as compris : où le hérisson trouve-t-il la feuille ? À quoi lui sert-elle ?\n\nRéponses : il la trouve sous le vieux chêne, et elle lui sert de couverture.",
+  "417": "Complète avec a, à, et ou est.\n\n1. Mina ___ un chapeau vert.\n2. Le train arrive ___ midi.\n3. Le ciel ___ bleu.\n4. J'aime le pain ___ le miel.\n5. Papa ___ préparé une soupe.\n6. La tortue ___ lente.\n7. Nous allons ___ la piscine.\n8. Tom ___ Lila jouent dehors.\n9. Le bébé ___ fatigué, il ___ sommeil.\n10. Ma sœur ___ à la maison.\n\nL'astuce : essaie « avait », puis « était ». Si aucun des deux ne marche, c'est à ou et.\n\nRéponses :\n1. a (avait)\n2. à\n3. est (était)\n4. et (et puis)\n5. a (avait)\n6. est (était)\n7. à\n8. et (et puis)\n9. est, puis a (était fatigué, avait sommeil)\n10. est (était)\n\nTu t'es trompé quelque part ? Relis la phrase à voix haute avec l'astuce. Ton oreille te dira si elle sonne bien.",
+  "418": "Voici cinq phrases au présent. Transforme-les avec « avant », puis avec « plus tard ».\n\n1. Je chante dans la cour.\n2. Tu portes un bonnet.\n3. Elle est à la maison.\n4. Nous avons un jardin.\n5. Ils regardent les étoiles.\n\nCorrection, à l'imparfait :\n1. Avant, je chantais dans la cour.\n2. Avant, tu portais un bonnet.\n3. Avant, elle était à la maison.\n4. Avant, nous avions un jardin.\n5. Avant, ils regardaient les étoiles.\n\nCorrection, au futur :\n1. Plus tard, je chanterai dans la cour.\n2. Plus tard, tu porteras un bonnet.\n3. Plus tard, elle sera à la maison.\n4. Plus tard, nous aurons un jardin.\n5. Plus tard, ils regarderont les étoiles.\n\nRegarde les verbes en -er au futur : on retrouve l'infinitif en entier, chanter, porter, regarder. Être et avoir changent davantage : apprends-les par cœur.",
+  "419": "Lis cette histoire, puis devine qui se cache derrière chaque pronom entre étoiles.\n\nCe matin, Malik range le grenier avec sa grand-mère.\n*Il* découvre une petite boîte sous un drap.\nSa grand-mère sourit : *elle* reconnaît la boîte.\nMalik *la* pose doucement sur la table.\nDans la boîte dort un vieux sifflet.\nMalik *le* prend et sa grand-mère *lui* apprend une chanson.\n\nÀ toi de jouer : qui est « il » ? « elle » ? « la » ? « le » ? « lui » ?\n\nRéponses :\n- Il : Malik.\n- Elle : la grand-mère.\n- La : la boîte. Malik pose la boîte.\n- Le : le sifflet. Malik prend le sifflet.\n- Lui : Malik. La grand-mère apprend une chanson à Malik.\n\nLe truc du détective : remplace le pronom par ta réponse et relis la phrase. Si elle a du sens et si le masculin ou le féminin convient, tu as trouvé !",
+  "420": "Voici ta boîte à briques. Assemble les morceaux !\n\nPréfixes : re- (encore), dé- (le contraire), in- (pas), pré- (avant), sur- (au-dessus ou trop).\n\nMots de base : coller, monter, visible, chauffer, laver.\n\nSuffixes : -able (qu'on peut), -eur (personne ou objet qui fait), -age (l'action), -ette (petit), -ement (de telle façon, ou l'action).\n\nDes mots à construire :\n- re + coller = recoller, coller encore.\n- dé + monter = démonter, défaire ce qui est monté.\n- in + visible = invisible, qu'on ne voit pas.\n- pré + chauffer = préchauffer, chauffer avant.\n- lav + able = lavable, qu'on peut laver.\n- coll + age = collage, l'action de coller.\n\nÀ toi : que veut dire « indécollable » ? Cherche ses quatre briques.\n\nRéponse : in + dé + coll + able, donc « qu'on ne peut pas décoller ».\n\nVérifie toujours tes inventions dans le dictionnaire : tous les assemblages n'existent pas !",
+  "421": "Voici trois débuts. Choisis celui que tu préfères et invente la suite !\n\n1. La clé bleue\nUn mercredi de pluie, Sami trouve une petite clé bleue dans la poche d'un vieux manteau.\nQuestions : quelle porte peut-elle ouvrir ? Pourquoi est-ce difficile d'y arriver ?\n\n2. La carte de l'arbre creux\nAu fond du parc, une chouette laisse tomber un papier roulé devant Inès. C'est une carte !\nQuestions : que montre la croix ? Qu'est-ce qui manque sur la carte ?\n\n3. Le coffre qui chante\nPendant les vacances, deux cousins entendent une musique sous le plancher du grenier.\nQuestions : comment vont-ils ouvrir le coffre ? Qui chante à l'intérieur ?\n\nPour continuer :\n- écris le problème avec « Mais… » ou « Soudain… » ;\n- écris la solution avec « Alors… » ou « Enfin… » ;\n- termine par un titre.\n\nJe te laisse écrire la suite : c'est ton histoire, et tes idées sont les meilleures !",
+  "422": "Complète avec avoir ou être au présent.\n\n1. Hier, nous ___ mangé des crêpes.\n2. Ma tante ___ arrivée à midi.\n3. J'___ vu un écureuil.\n4. Les enfants ___ partis tôt.\n5. Tu ___ fait un beau dessin.\n6. Elle s'___ levée la première.\n7. Vous ___ pris le bus.\n8. Mon frère ___ né en avril.\n9. Ils ___ dit merci.\n10. Le vase ___ tombé.\n\nRéponses :\n1. avons\n2. est\n3. ai\n4. sont\n5. as\n6. est\n7. avez\n8. est\n9. ont\n10. est\n\nRegarde les participes avec être : arrivée et levée prennent un e, car le sujet est féminin. Partis prend un s, car les enfants sont plusieurs. Avec avoir, dans ces phrases, le participe ne change pas.\n\nPour aller plus loin, choisis trois phrases et mets-les à la forme négative : « Hier, nous n'avons pas mangé de crêpes. »",
+  "423": "Cherche le complément d'objet dans chaque phrase. Attention, il y a deux pièges !\n\n1. Le jardinier arrose les fleurs.\n2. Nous écoutons la maîtresse.\n3. Le bébé dort.\n4. Tu ranges ta chambre.\n5. Paul téléphone à sa cousine.\n6. Elle travaille le matin.\n7. Les oiseaux construisent un nid.\n8. Je prépare une tarte.\n\nCorrection :\n1. les fleurs (arrose quoi ?)\n2. la maîtresse (écoutons qui ?)\n3. Piège ! Le verbe dormir n'a pas de complément d'objet ici.\n4. ta chambre (ranges quoi ?)\n5. à sa cousine (téléphone à qui ?)\n6. Piège ! « Le matin » répond à « quand ? ».\n7. un nid (construisent quoi ?)\n8. une tarte (prépare quoi ?)\n\nPour vérifier, remplace par un pronom : « Le jardinier les arrose », « Je la prépare ». Et pour la phrase 5 : « Paul lui téléphone. » Si le pronom se place bien devant le verbe, tu as trouvé le complément d'objet.",
+  "424": "Voici la fiche d'une héroïne inventée.\n\nNom : Alma, 12 ans, apprentie exploratrice.\nLieu : une île couverte de brume.\nSes qualités : elle est curieuse, car elle note tout dans son carnet. Elle est patiente, car elle attend trois jours que la brume se lève.\nSa faiblesse : elle a peur du noir.\nSon problème : le guide du groupe s'est perdu dans une grotte.\nSon choix difficile : rester à l'abri près du feu, ou entrer dans la grotte avec une corde et une lampe pour le retrouver avec l'équipe.\nCe qui change : à la fin, elle a toujours un peu peur du noir, mais elle sait qu'elle peut avancer quand même.\n\nPourquoi est-ce une héroïne ? Pas parce qu'elle est la plus forte, mais parce qu'elle choisit d'aider.\n\nÀ toi d'inventer la tienne ! Donne-lui un nom, deux qualités, une faiblesse et un choix difficile. Puis écris la phrase la plus importante : « Elle est…, car… »",
+  "425": "Texte mal expliqué :\n« Tu prends une feuille et tu la plies, puis tu fais pareil, et après c'est fini. »\n\nLe lecteur se demande : quelle feuille ? Plier comment ? Pareil que quoi ? Et qu'est-ce qu'on obtient ?\n\nTexte bien expliqué :\nFabriquer un petit livre en papier\nMatériel : une feuille rectangulaire.\n1. Poser la feuille devant soi, un petit côté en bas.\n2. Plier la feuille en deux, en ramenant le bas sur le haut.\n3. Appuyer sur le pli avec le doigt pour bien le marquer.\n4. Plier encore en deux, en ramenant le côté gauche sur le côté droit.\n5. Appuyer de nouveau sur le pli : le petit livre est prêt.\n\nCe qui a changé :\n- un titre dit ce qu'on va obtenir ;\n- le matériel est annoncé ;\n- chaque étape contient une seule action ;\n- les verbes sont tous à l'infinitif et précis ;\n- on dit où et comment plier.\n\nEssaie de suivre les deux textes : lequel t'aide vraiment ?",
+  "426": "Pour chaque phrase, dis si les mots entre étoiles sont un attribut (A) ou un complément d'objet (CO).\n\n1. Le lac paraît *profond*.\n2. Le pêcheur remonte *son filet*.\n3. Ma cousine est *une grande nageuse*.\n4. Les enfants restent *silencieux*.\n5. Nina dessine *une girafe*.\n6. Ces fleurs deviennent *rouges*.\n7. Le maire félicite *la championne*.\n8. Cette élève semble *étonnée*.\n9. Le vent pousse *les nuages*.\n10. Mon chat a l'air *content*.\n\nRéponses :\n1. A, 2. CO, 3. A, 4. A, 5. CO, 6. A, 7. CO, 8. A, 9. CO, 10. A.\n\nPourquoi ? Dans les phrases A, les mots entre étoiles parlent du sujet lui-même : ma cousine et la grande nageuse sont une seule personne. Dans les phrases CO, il s'agit de quelqu'un ou de quelque chose d'autre : Nina n'est pas la girafe !\n\nLe test : remplace le verbe par « être ». « Les enfants sont silencieux » garde presque le même sens. « Nina est une girafe », non !",
+  "427": "Voici un article inventé pour s'entraîner.\n\nUne fête sans déchets à l'école des Tilleuls\nVendredi soir, les élèves ont organisé une grande fête où presque rien n'a été jeté.\n\nVendredi 12 juin, les élèves de CM2 de l'école des Tilleuls ont accueilli leurs familles dans la cour. Chacun avait apporté son verre et son assiette, car la classe voulait réduire les déchets. « On a rempli un seul petit sac », raconte une élève. Quelle belle réussite !\n\nQuestions :\n1. Qui a organisé la fête ?\n2. Qu'est-ce que les familles ont apporté ?\n3. Où la fête a-t-elle eu lieu ?\n4. Quand ?\n5. Pourquoi chacun a-t-il apporté son verre ?\nBonus : quelle phrase est une opinion ?\n\nRéponses :\n1. Les élèves de CM2.\n2. Un verre et une assiette.\n3. Dans la cour de l'école des Tilleuls.\n4. Le vendredi 12 juin, le soir.\n5. Pour réduire les déchets.\nBonus : « Quelle belle réussite ! »",
+  "428": "Voici six images sur la mer. Trie-les : comparaison ou métaphore ?\n\n1. La mer brille comme un miroir.\n2. Des moutons blancs courent sur les vagues.\n3. La vague est pareille à une montagne.\n4. La mer est une couverture bleue.\n5. L'écume est légère comme de la neige.\n6. Un tapis d'argent s'étend sous la lune.\n\nRéponses :\n1. Comparaison, avec « comme ». Point commun : la lumière qui se reflète.\n2. Métaphore. Les moutons sont l'écume : point commun, la couleur blanche et la forme.\n3. Comparaison, avec « pareille à ». Point commun : la hauteur.\n4. Métaphore. Point commun : la mer recouvre tout.\n5. Comparaison, avec « comme ». Point commun : la légèreté et la couleur.\n6. Métaphore. Le tapis d'argent est la mer éclairée par la lune : point commun, la surface plate et brillante.\n\nÀ ton tour : écris une image sur la pluie. Commence par « La pluie est comme… », puis enlève « comme » et transforme ta phrase !",
+  "429": "Question de départ : comment les manchots font-ils pour vivre dans le froid ?\n\nIntroduction : « Aujourd'hui, je vais vous parler des manchots empereurs, qui vivent en Antarctique. »\n\n1. Qui sont-ils ? Des oiseaux qui ne volent pas, mais qui nagent très bien.\n2. Comment se protègent-ils du froid ? Des plumes serrées, une couche de graisse, et ils se serrent les uns contre les autres.\n3. Comment élèvent-ils leur petit ? Le père garde l'œuf sur ses pattes pendant que la mère cherche à manger en mer.\n\nConclusion : « Les manchots résistent au froid grâce à leur corps et à la vie en groupe. »\n\nDix mots-clés : Antarctique, oiseau, nager, plumes, graisse, groupe, œuf, pattes, père, mer.\n\nConseils : dis chaque partie avec tes propres mots, en regardant seulement les mots-clés. Vérifie ces informations dans un livre documentaire avec un adulte, car je peux me tromper, et note le titre du livre sur ton affiche.",
+  "430": "Voici une comparaison entre deux textes très anciens.\n\nChez Hésiode, poète grec, dans la Théogonie :\n- au début, il y a Chaos, un vide immense ;\n- puis apparaît Gaïa, la Terre ;\n- Gaïa donne naissance à Ouranos, le Ciel, aux montagnes et à la mer ;\n- le monde se construit peu à peu, avec des familles de dieux.\n\nDans la Genèse, premier livre de la Bible :\n- au début, la terre est vide et couverte de ténèbres ;\n- un seul Dieu crée le monde par sa parole ;\n- il sépare la lumière et les ténèbres, puis fait apparaître la terre, les plantes, les astres, les animaux et les humains ;\n- le septième jour, il se repose.\n\nDeux points communs : au départ, rien n'est organisé ; ensuite, le ciel, la terre et la mer trouvent leur place.\n\nUne grande différence : plusieurs dieux d'un côté, un seul de l'autre.\n\nCes récits ne remplacent pas la science, qui étudie l'histoire de l'Univers avec des observations. Vérifie avec ton professeur ou dans les textes : je peux me tromper.",
+  "431": "Voici le monstre de la grotte : le Grondelune.\n\nÀ l'entrée de la grotte dormait une créature haute comme deux maisons. Elle avait la crinière d'un lion, les ailes d'une chauve-souris et la queue d'un lézard. Ses écailles brillaient comme des cailloux mouillés. Quand elle ronflait, la montagne tremblait. Elle ne laissait passer que ceux qui lui posaient une énigme. Personne ne savait qu'elle gardait, bien au chaud, un nid d'oiseaux tombé de la falaise.\n\nÀ quoi sert ce monstre ?\n1. C'est un obstacle : il bloque l'entrée de la grotte.\n2. Il révèle le héros : il faut être malin, pas seulement fort.\n3. Il fait réfléchir : il semble terrible, mais il protège les plus petits.\n\nComment est-il décrit ? Avec un mélange d'animaux, deux comparaisons (« haute comme deux maisons », « comme des cailloux mouillés ») et un son impressionnant.\n\nÀ toi de continuer : quelle énigme ton héros va-t-il lui poser ?",
+  "432": "Le gâteau disparu\n\nUne cuisine. Une assiette vide sur la table.\n\nROSE (les mains sur les hanches). — Où est passé le gâteau ?\nBASILE (très vite). — Quel gâteau ?\nROSE (s'approchant). — Celui aux noix.\nBASILE (au public, à voix basse). — Il était au chocolat ! C'est un piège.\nROSE. — Tu n'as rien vu, alors ?\nBASILE (fièrement). — Rien du tout. Et d'abord, il n'y avait pas de noix dedans !\nROSE (en souriant). — Tiens, tiens… Comment le sais-tu ?\nBASILE (sortant une assiette de derrière son dos). — D'accord. Mais je t'ai gardé la plus grosse part.\n\nPour bien jouer :\n- les mots entre parenthèses sont des didascalies : on les joue, on ne les dit pas ;\n- la quatrième réplique est un aparté : Basile parle au public et Rose fait comme si elle n'entendait rien ;\n- la ruse de Rose est de se tromper exprès sur le gâteau.\n\nEssayez une deuxième fois en échangeant les rôles.",
+  "433": "Voici un quatrain sur la pluie.\n\nLa pluie danse sur les toits,\nElle tape à ma fenêtre ;\nElle chante avec ma voix,\nPuis le soleil va renaître.\n\nLes rimes : toits et voix riment ensemble (A), fenêtre et renaître aussi (B). L'ordre est ABAB : ce sont des rimes croisées.\n\nLes syllabes : chaque vers en a sept.\n1. La / pluie / dan / se / sur / les / toits\n2. El / le / ta / pe à / ma / fe / nêtre\n3. El / le / chan / te a / vec / ma / voix\n4. Puis / le / so / leil / va / re / naître\n\nLe e muet : dans « danse sur », il compte, car une consonne le suit. Dans « tape à » et « chante avec », il se colle à la voyelle qui suit. À la fin de « fenêtre », il ne compte pas.\n\nÀ toi : écris un quatrain sur le vent. Commence par trouver tes quatre mots de la fin, deux par deux. Et recompte toujours sur tes doigts : je peux me tromper !",
+  "434": "L'histoire :\nNoé habitait un village au bord d'une rivière. Il aimait les tartines et les longues siestes. Un matin d'orage, le petit pont de bois fut emporté. « Comment irons-nous à l'école ? » demanda sa sœur. Le ciel était gris comme une ardoise. Noé dessina une passerelle dans son cahier. Les voisins apportèrent des planches, des cordes et du chocolat chaud. Ils travaillèrent tout le week-end avec des adultes prudents. Le lundi, les enfants traversèrent, accompagnés par le boulanger. Au printemps, on construisit un nouveau pont, bien plus solide.\n\nLe résumé :\nUn orage emporte le pont du village de Noé. Le garçon a l'idée d'une passerelle, que les adultes construisent avec lui pour que les enfants aillent à l'école. Au printemps, un pont plus solide remplace l'ancien.\n\nCe que j'ai enlevé :\n- les goûts de Noé et le chocolat chaud, qui sont des détails ;\n- la description du ciel ;\n- la phrase de dialogue de la sœur.\n\nCe que j'ai gardé : le problème, l'idée, la solution et la fin. Le récit est passé au présent.",
+  "435": "Lis chaque phrase, trouve les verbes conjugués, puis dis comment les propositions sont reliées : juxtaposées (J), coordonnées (C) ou avec une subordonnée (S).\n\n1. Le jour se lève, les oiseaux chantent.\n2. Je veux venir, mais je suis malade.\n3. Elle sourit quand son frère arrive.\n4. Il a perdu sa clé, donc il attend dehors.\n5. Si tu viens, nous jouerons aux cartes.\n6. Le train ralentit ; il entre en gare.\n7. Je crois que tu as raison.\n8. Nous mangeons et nous bavardons.\n\nRéponses :\n1. J : une virgule sépare lève et chantent.\n2. C : mais.\n3. S : quand son frère arrive.\n4. C : donc.\n5. S : si tu viens.\n6. J : un point-virgule.\n7. S : que tu as raison.\n8. C : et.\n\nAttention à la phrase 2 : « venir » est à l'infinitif, il ne compte pas. Les deux verbes conjugués sont « veux » et « suis ».\n\nLe truc : une subordonnée toute seule paraît incomplète. « Quand son frère arrive »… on attend la suite !",
+  "436": "Mets chaque verbe à l'imparfait ou au passé simple.\n\n1. La nuit (tomber) lentement sur le port.\n2. Les bateaux (se balancer) sur l'eau.\n3. Comme chaque soir, Anna (regarder) les étoiles.\n4. Soudain, une lumière (briller) au loin.\n5. Anna (prendre) ses jumelles.\n6. Elle (voir) une petite barque.\n7. Elle (courir) prévenir son père.\n8. Ensemble, ils (allumer) le phare.\n\nCorrection :\n1. tombait : décor.\n2. se balançaient : décor.\n3. regardait : habitude.\n4. brilla : action soudaine.\n5. prit : action.\n6. vit : action.\n7. courut : action.\n8. allumèrent : action.\n\nPour choisir, pose-toi une question : si je filmais la scène, est-ce que ce verbe fait partie du décor, ou est-ce qu'il se passe quelque chose de nouveau ? Décor : imparfait. Quelque chose de nouveau : passé simple.\n\nRemarque l'orthographe : « se balançaient » prend une cédille, pour garder le son « ss » devant le a.",
+  "437": "Question : faut-il lire quinze minutes par jour en classe ?\n\nDeux arguments pour :\n1. Lire souvent aide à lire plus facilement. Par exemple, un élève qui bute sur les mots longs les reconnaît mieux s'il en rencontre chaque jour.\n2. C'est un moment calme. Après la récréation, tout le monde retrouve son attention.\n\nDeux arguments contre :\n1. Une lecture obligatoire peut enlever le plaisir. Par exemple, on aime moins un livre quand on ne l'a pas choisi.\n2. Ces quinze minutes manquent pour d'autres activités, comme le sport ou les sciences.\n\nUn avis complet pourrait dire : « Je pense que oui, à condition de choisir son livre. D'abord… Ensuite… Certes, cela prend du temps, mais… C'est pourquoi… »\n\nJe ne choisis pas à ta place : je suis une IA, et ton avis t'appartient. Décide ce que tu penses vraiment, puis change mes exemples pour les tiens, tirés de ta classe ou de tes lectures. Ton texte sera bien plus convaincant !",
+  "438": "Pour chaque groupe entre étoiles, donne la classe, puis la fonction.\n\n1. *La voisine* arrose ses tomates.\n2. Nous invitons *la voisine*.\n3. Cette dame est *notre voisine*.\n4. Le ciel devient *sombre*.\n5. *Hier*, le facteur est passé.\n6. *Elle* chante juste.\n\nCorrection :\n1. Groupe nominal, sujet du verbe arrose.\n2. Groupe nominal, complément d'objet direct du verbe invitons.\n3. Groupe nominal, attribut du sujet « cette dame ».\n4. Adjectif, attribut du sujet « le ciel ».\n5. Adverbe, complément circonstanciel de temps.\n6. Pronom personnel, sujet du verbe chante.\n\nRegarde les phrases 1, 2 et 3 : c'est toujours un groupe nominal avec le nom voisine, mais sa fonction change trois fois.\n\nPour ne plus confondre, prends deux couleurs : une pour la classe, une pour la fonction. Et souviens-toi : la classe dit ce que c'est, la fonction dit à quoi ça sert dans la phrase.",
+  "439": "Voici huit racines :\n- télé (grec) : loin\n- scope (grec) : regarder\n- micro (grec) : petit\n- hydro (grec) : eau\n- poly (grec) : plusieurs\n- multi (latin) : plusieurs\n- pédi (latin) : pied\n- omni (latin) : tout\n\nDevine le mot :\n1. Un instrument pour regarder ce qui est loin.\n2. Un instrument pour regarder ce qui est tout petit.\n3. Une forme géométrique qui a plusieurs côtés.\n4. Un animal qui mange de tout.\n5. Un avion qui se pose sur l'eau.\n6. De plusieurs couleurs.\n\nRéponses :\n1. télescope\n2. microscope\n3. polygone\n4. omnivore\n5. hydravion\n6. multicolore\n\nEt la racine pédi ? Elle se cache dans pédicure, la personne qui soigne les pieds.\n\nAttention : deux mots qui commencent pareil ne sont pas toujours de la même famille. Avant de conclure, vérifie l'origine dans un dictionnaire, car je peux me tromper."
+ }
+}

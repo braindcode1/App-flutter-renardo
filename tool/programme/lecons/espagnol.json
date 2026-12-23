@@ -1,0 +1,412 @@
+{
+ "chapitres": [
+  {
+   "n": 95,
+   "titre": "Une journée en Espagne",
+   "couleur": "#C0392B",
+   "clair": "#F7DEDA",
+   "pose": "eleve-marche",
+   "accroche": "Demander son chemin, raconter sa journée, acheter au marché, décrire ses vêtements et écrire une carte.",
+   "contenu": [
+    "¿Dónde está? Demander son chemin",
+    "Mi día : ma journée",
+    "En el mercado : acheter",
+    "La ropa y los colores",
+    "Una carta a un amigo"
+   ],
+   "classe": "CM2",
+   "matiere": "espagnol"
+  },
+  {
+   "n": 96,
+   "titre": "L'espagnol en sixième",
+   "couleur": "#C0392B",
+   "clair": "#F7DEDA",
+   "pose": "cartable",
+   "accroche": "Le collège, le passé, une légende du Mexique, trois capitales et mon portrait complet.",
+   "contenu": [
+    "Mi colegio",
+    "Ayer… je raconte au passé",
+    "Leyendas de América",
+    "Madrid, México, Buenos Aires",
+    "Me presento : mon portrait complet"
+   ],
+   "classe": "6e",
+   "matiere": "espagnol"
+  }
+ ],
+ "lecons": [
+  {
+   "chap": 95,
+   "titre": "¿Dónde está? Demander son chemin",
+   "pose": "eleve-marche",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Perdona, ¿dónde está la plaza? Je me suis trompé de rue !",
+   "apprendre": "Demander son chemin en espagnol et comprendre des indications simples.",
+   "explication": "Pour aborder quelqu'un, on dit <b>Perdona</b> à un enfant et <b>Perdone</b> à un adulte qu'on ne connaît pas : « excuse-moi », « excusez-moi ». Ensuite : <b>¿Dónde está la plaza?</b> (donn-dé ès-ta la pla-sa), « où est la place ? ». On te répond : <b>Sigue todo recto</b> (si-gué to-do rèk-to), « continue tout droit » ; <b>Gira a la derecha</b> (khi-ra a la dé-ré-tcha), « tourne à droite » ; <b>Gira a la izquierda</b> (is-kièr-da), « tourne à gauche ». Pour situer un lieu : <b>está cerca</b> (sèr-ka), c'est près ; <b>está lejos</b> (lé-khos), c'est loin ; <b>al lado del parque</b>, à côté du parc. Des lieux utiles : <b>la calle</b> (ka-yé), la rue ; <b>la estación</b>, la gare ; <b>el museo</b>, le musée. Et on finit par <b>¡Gracias!</b>",
+   "savais": "En français, droite et tout droit se ressemblent. En espagnol, pas de confusion possible : derecha et todo recto !",
+   "etapes": [
+    "Dessine avec l'adulte un plan avec une place, un musée et une gare.",
+    "Guide un petit jouet sur le plan : Sigue todo recto, gira a la derecha…",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris un petit dialogue en espagnol où un enfant cherche le musée, avec trois indications et la traduction, pour un CM2.",
+   "conseil": "Sur le chemin de l'école, l'enfant annonce chaque virage en espagnol : a la derecha, a la izquierda, todo recto.",
+   "items": [
+    "« A la derecha » veut dire à droite.",
+    "« Todo recto » veut dire à gauche.",
+    "« ¿Dónde está la plaza? » demande où est la place.",
+    "« Está lejos » veut dire c'est tout près.",
+    "« La calle » veut dire la rue."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "¿Dónde está la plaza? Sigue todo recto y gira a la derecha. Où est la place ? Continue tout droit et tourne à droite.",
+   "type": "vraifaux",
+   "num": 483,
+   "image": "assets/images/espagnol/cours-483.webp"
+  },
+  {
+   "chap": 95,
+   "titre": "Mi día : ma journée",
+   "pose": "tableau",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Me levanto, desayuno… Raconte ta journée au rythme de l'horloge !",
+   "apprendre": "Raconter ses habitudes en espagnol, du matin au soir, avec l'heure.",
+   "explication": "Pour raconter ta journée, commence par <b>por la mañana</b> (por la ma-gna-na), le matin. <b>Me levanto a las siete</b> (mé lé-vann-to a las sié-té) : je me lève à sept heures. <b>Me ducho</b> (dou-tcho) : je me douche. <b>Desayuno</b> (dé-sa-you-no) : je prends mon petit déjeuner. <b>Voy al colegio</b> (boï al ko-lé-khio) : je vais à l'école. <b>Por la tarde</b>, l'après-midi : <b>hago los deberes</b> (a-go los dé-bé-rès), je fais mes devoirs. <b>Por la noche</b>, le soir : <b>ceno</b> (sé-no), je dîne ; <b>me acuesto</b> (a-kouès-to), je me couche. En espagnol, on ne dit pas <b>yo</b> (je) à chaque fois : la fin <b>-o</b> du verbe le montre déjà ! Pour l'heure : <b>a las ocho</b>, à huit heures, mais <b>a la una</b>, à une heure.",
+   "savais": "En Espagne, on mange souvent plus tard qu'en France : le déjeuner se prend souvent vers deux ou trois heures de l'après-midi.",
+   "etapes": [
+    "Mime quatre moments de ta journée : l'adulte devine et tu dis la phrase en espagnol.",
+    "Dessine quatre horloges et écris sous chacune une phrase avec a las…",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte en espagnol la journée d'un enfant imaginaire en huit phrases simples avec les heures, et la traduction, pour un CM2.",
+   "conseil": "Collez des étiquettes à la maison : me levanto près du lit, desayuno dans la cuisine. L'enfant les lit en passant.",
+   "items": [
+    "« Me levanto » veut dire je me lève.",
+    "« Ceno » veut dire je prends mon petit déjeuner.",
+    "« Por la noche » veut dire le soir.",
+    "En espagnol, on peut souvent enlever le mot « yo ».",
+    "« Me acuesto » veut dire je me douche."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Me levanto a las siete. Desayuno y voy al colegio. Por la noche, ceno y me acuesto. Voilà ma journée en espagnol !",
+   "type": "vraifaux",
+   "num": 484,
+   "image": "assets/images/espagnol/cours-484.webp"
+  },
+  {
+   "chap": 95,
+   "titre": "En el mercado : acheter",
+   "pose": "famille",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "¡Qué colores! Des tomates, des pommes… Bienvenue au marché !",
+   "apprendre": "Acheter au marché en espagnol : demander poliment, comprendre et dire un prix.",
+   "explication": "Au marché, <b>en el mercado</b>, le vendeur dit : <b>¡Hola! ¿Qué quieres?</b> (ké kié-rès), « que veux-tu ? ». Tu réponds poliment : <b>Quisiera un kilo de tomates, por favor</b> (ki-sié-ra), « je voudrais un kilo de tomates, s'il vous plaît ». Pour connaître le prix : <b>¿Cuánto cuesta?</b> (kouann-to kouès-ta), « combien ça coûte ? », pour <b>une</b> chose ; <b>¿Cuánto cuestan?</b> pour <b>plusieurs</b>. Réponse : <b>Son dos euros</b> (sonn dos é-ou-ros), « ça fait deux euros ». Des mots utiles : <b>las naranjas</b>, les oranges ; <b>los plátanos</b>, les bananes ; <b>las fresas</b>, les fraises ; <b>el pan</b>, le pain. Le vendeur demande : <b>¿Algo más?</b>, « autre chose ? ». <b>Nada más, gracias</b> : rien d'autre, merci.",
+   "savais": "Le mot tomate vient du nahuatl, la langue des Aztèques, qui disaient tomatl. L'espagnol nous l'a transmis !",
+   "etapes": [
+    "Installe un petit marché avec de vrais fruits et des étiquettes de prix en euros.",
+    "Joue le client, puis le vendeur, avec l'adulte : Quisiera…, ¿Cuánto cuesta?, Son…",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris un dialogue en espagnol au marché, avec deux produits, deux prix et la traduction, puis un petit calcul du total, pour un CM2.",
+   "conseil": "Au vrai marché, demandez à l'enfant de nommer en espagnol trois fruits qu'il voit et d'annoncer un prix.",
+   "items": [
+    "« ¿Cuánto cuesta? » sert à demander le prix.",
+    "« Quisiera » veut dire je voudrais.",
+    "« Las fresas » veut dire les bananes.",
+    "« Por favor » veut dire merci.",
+    "« Son dos euros » veut dire ça fait deux euros."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Quisiera un kilo de tomates, por favor. ¿Cuánto cuesta? Son dos euros. Je voudrais, combien, merci !",
+   "type": "vraifaux",
+   "num": 485,
+   "image": "assets/images/espagnol/cours-485.webp"
+  },
+  {
+   "chap": 95,
+   "titre": "La ropa y los colores",
+   "pose": "famille",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Une chaussette verte, un pull bleu… La corde à linge parle espagnol !",
+   "apprendre": "Décrire ses vêtements en espagnol en accordant les couleurs.",
+   "explication": "Les vêtements se disent <b>la ropa</b> (ro-pa). Voici <b>la camiseta</b> (ka-mi-sé-ta), le tee-shirt ; <b>el pantalón</b>, le pantalon ; <b>la falda</b>, la jupe ; <b>el jersey</b> (khèr-séï), le pull ; <b>los zapatos</b> (sa-pa-tos), les chaussures ; <b>los calcetines</b>, les chaussettes. Pour dire ce que tu portes : <b>Llevo</b> (yé-bo), « je porte ». La couleur se met <b>après</b> le nom et <b>s'accorde</b>. Les couleurs en <b>-o</b> changent au féminin : <b>un jersey rojo</b>, <b>una camiseta roja</b>. Au pluriel, on ajoute <b>-s</b> : <b>los zapatos negros</b>. <b>Verde</b> et <b>azul</b> sont pareils au masculin et au féminin : <b>una falda azul</b>. Au pluriel, azul devient <b>azules</b>. Exemple : <b>Llevo una camiseta blanca y un pantalón azul.</b>",
+   "savais": "Ropa ressemble à robe, mais c'est un faux ami : ropa veut dire vêtements, et une robe se dit un vestido.",
+   "etapes": [
+    "Montre tes vêtements à l'adulte et dis : Llevo un…, llevo una…, avec la couleur.",
+    "Dessine une corde à linge avec cinq vêtements coloriés et écris leur nom en espagnol.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Décris en espagnol les vêtements de trois enfants, pour un jeu où l'on doit les dessiner, avec la traduction, pour un CM2.",
+   "conseil": "Au moment de plier le linge, l'enfant annonce chaque vêtement et sa couleur en espagnol. Le tri devient un jeu.",
+   "items": [
+    "« Llevo » veut dire je porte.",
+    "« La ropa » veut dire la robe.",
+    "On dit « una camiseta roja ».",
+    "En espagnol, on dit « una azul falda ».",
+    "« Los zapatos negros » veut dire les chaussures noires."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Llevo una camiseta blanca y un pantalón azul. En espagnol, la couleur se place après le vêtement et s'accorde avec lui.",
+   "type": "vraifaux",
+   "num": 486,
+   "image": "assets/images/espagnol/cours-486.webp"
+  },
+  {
+   "chap": 95,
+   "titre": "Una carta a un amigo",
+   "pose": "dictee",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Le sable, le soleil, une carte postale… ¡Un abrazo desde la playa!",
+   "apprendre": "Écrire une courte carte en espagnol à un ami, avec une salutation et une formule de fin.",
+   "explication": "Pour écrire à un ami, on commence par <b>Querido</b> (ké-ri-do) pour un garçon, <b>Querida</b> pour une fille : « cher », « chère ». En espagnol, on met ensuite <b>deux points</b> : <b>Querida Ana:</b>. Puis on demande des nouvelles : <b>¿Qué tal?</b> Dis où tu es avec <b>estoy</b> (ès-toï) : <b>Estoy en la playa</b>, « je suis à la plage ». Parle du temps : <b>Hace sol</b>, il y a du soleil. Dis ce que tu fais : <b>Nado en el mar</b>, « je nage dans la mer » ; <b>Como helados</b>, « je mange des glaces ». Donne ton avis : <b>¡Es genial!</b> Pour finir : <b>Un abrazo</b> (a-bra-so), « je t'embrasse » (mot à mot, une accolade), ou <b>Hasta pronto</b> (as-ta pronn-to), « à bientôt ». Et tu signes !",
+   "savais": "Una carta est une lettre. Une carte postale se dit una postal, et une carte à jouer peut aussi s'appeler una carta.",
+   "etapes": [
+    "Dessine un bord de mer sur une feuille cartonnée : ce sera ta carte.",
+    "Au dos, écris cinq phrases courtes en espagnol en suivant le modèle, puis lis-les à l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris une carte postale en espagnol de six phrases très simples, envoyée de la montagne, avec la traduction, pour un CM2.",
+   "conseil": "Écrivez ensemble une carte à quelqu'un de la famille : la traduction au dos permettra à tous de la lire.",
+   "items": [
+    "« Querida » s'utilise pour une fille.",
+    "« Hasta pronto » veut dire bonjour.",
+    "« Estoy en la playa » veut dire je suis à la plage.",
+    "« Un abrazo » est le nom d'une glace.",
+    "« Como helados » veut dire je mange des glaces."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Querida Ana, ¿qué tal? Estoy en la playa. Hace sol y nado en el mar. Un abrazo. Et voilà une jolie carte en espagnol !",
+   "type": "vraifaux",
+   "num": 487,
+   "image": "assets/images/espagnol/cours-487.webp"
+  },
+  {
+   "chap": 96,
+   "titre": "Mi colegio",
+   "pose": "cartable",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Matemáticas, ciencias, música… Et toi, quelle est ta matière préférée ?",
+   "apprendre": "Parler de son collège, de ses matières et de ses goûts en espagnol.",
+   "explication": "Une matière scolaire se dit <b>una asignatura</b> (a-sig-na-tou-ra). Voici <b>las matemáticas</b>, les maths ; <b>la lengua</b>, la langue (en Espagne, l'espagnol) ; <b>el inglés</b>, l'anglais ; <b>la historia</b>, l'histoire ; <b>las ciencias</b> (sièn-siass), les sciences ; <b>la educación física</b>, le sport. Pour dire le jour : <b>El lunes tengo inglés</b>, « le lundi, j'ai anglais ». Pour dire ce qu'il y a : <b>hay</b> (aï). <b>En mi colegio hay un patio grande</b> : dans mon collège, il y a une grande cour. Pour dire ce que tu préfères : <b>Mi asignatura favorita es la música</b>. Et <b>pourquoi</b> : <b>porque es divertida</b>, « parce qu'elle est amusante ». Avec plusieurs matières, on dit <b>me gustan</b> : <b>Me gustan las ciencias.</b>",
+   "savais": "En Espagne, l'école primaire dure six ans, jusqu'à douze ans environ. Ensuite, on va souvent au instituto.",
+   "etapes": [
+    "Écris les matières de ta journée de demain en espagnol, avec tengo.",
+    "Interviewe l'adulte : ¿Cuál es tu asignatura favorita? Il répond avec porque.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris l'interview en espagnol d'un élève imaginaire de sixième sur son collège, en cinq questions avec réponses et traduction.",
+   "conseil": "Demandez chaque soir une seule matière du lendemain en espagnol : Mañana tengo… Le vocabulaire revient tout seul.",
+   "items": [
+    "« Una asignatura » est une matière scolaire.",
+    "« Hay » veut dire je mange.",
+    "« El lunes tengo inglés » veut dire le lundi, j'ai anglais.",
+    "« Porque » sert à donner une raison.",
+    "On dit « me gusta las ciencias », sans n."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "En mi colegio hay un patio grande. Mi asignatura favorita es la música, porque es divertida. Et toi, laquelle préfères-tu ?",
+   "type": "vraifaux",
+   "num": 488,
+   "image": "assets/images/espagnol/cours-488.webp"
+  },
+  {
+   "chap": 96,
+   "titre": "Ayer… je raconte au passé",
+   "pose": "eleve-tablette",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Ayer… j'ouvre ma valise à souvenirs, et je raconte en espagnol !",
+   "apprendre": "Raconter en espagnol ce que l'on a fait hier avec des verbes simples au passé.",
+   "explication": "Pour raconter un fait terminé, on utilise un temps du passé : le <b>pretérito</b>, qui ressemble à notre passé simple, mais que l'on emploie aussi à l'oral. Des mots l'annoncent : <b>ayer</b> (a-yèr), hier ; <b>el sábado pasado</b>, samedi dernier. Avec les verbes en <b>-ar</b>, « je » finit par <b>-é</b> : jugar, <b>jugué</b> (khou-gué), j'ai joué ; visitar, <b>visité</b>, j'ai visité. Avec les verbes en <b>-er</b> et <b>-ir</b>, « je » finit par <b>-í</b> : comer, <b>comí</b>, j'ai mangé ; salir, <b>salí</b>, je suis sorti. Le verbe <b>ir</b>, aller, est spécial : <b>fui</b> (foui), je suis allé. <b>Ayer fui al parque y jugué con mi prima</b> : hier, je suis allé au parc et j'ai joué avec ma cousine. L'<b>accent</b> compte : <b>canto</b>, je chante ; <b>canté</b>, j'ai chanté.",
+   "savais": "Fui veut dire je suis allé, mais aussi j'ai été : les verbes ir et ser ont exactement les mêmes formes à ce temps du passé.",
+   "etapes": [
+    "Choisis une photo de vacances avec l'adulte et dis : Ayer, ou El verano pasado, fui a…",
+    "Écris trois phrases avec fui, comí et jugué, sans oublier les accents.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte en espagnol une sortie au zoo en six phrases au passé avec « je », la traduction et la liste des verbes, pour la sixième.",
+   "conseil": "Dites un moment d'hier en français, l'enfant cherche le verbe en espagnol. Deux ou trois verbes bien sus valent mieux que dix.",
+   "items": [
+    "« Ayer » veut dire hier.",
+    "« Fui al parque » veut dire je suis allé au parc.",
+    "« Comí » veut dire je mange en ce moment.",
+    "En espagnol, l'accent de « canté » ne sert à rien.",
+    "« Jugué » veut dire j'ai joué."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Ayer fui al parque, jugué con mi prima y comí un helado. Hier, je suis allé au parc, j'ai joué et j'ai mangé une glace.",
+   "type": "vraifaux",
+   "num": 489,
+   "image": "assets/images/espagnol/cours-489.webp"
+  },
+  {
+   "chap": 96,
+   "titre": "Leyendas de América",
+   "pose": "lecture",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Lève les yeux : un lapin se cache sur la pleine lune ! Écoute sa légende.",
+   "apprendre": "Découvrir une légende du Mexique et comprendre quelques phrases en espagnol.",
+   "explication": "Une <b>leyenda</b> (lé-yèn-da) est un récit ancien, transmis de bouche à oreille. Au <b>Mexique</b>, on raconte celle du <b>lapin de la lune</b>, <b>el conejo en la luna</b> (ko-né-kho). Un jour, le dieu <b>Quetzalcóatl</b>, le <b>serpent à plumes</b>, voyage sur la Terre sous l'apparence d'un homme. Il marche longtemps ; il a faim : <b>Tiene hambre</b> (amm-bré). Un petit lapin veut l'aider : il lui propose son herbe, puis s'offre lui-même. Touché par sa <b>générosité</b>, le dieu ne lui fait aucun mal. Il le soulève très haut, et l'image du lapin reste dessinée sur la lune : <b>El conejo está en la luna</b>. Cette légende <b>explique</b> les taches sombres de la lune et transmet une leçon : <b>el conejo es pequeño, pero generoso</b>, il est petit, mais généreux.",
+   "savais": "Les taches sombres de la lune sont de grandes plaines de lave refroidie. On les appelle des mers, mais elles n'ont pas d'eau !",
+   "etapes": [
+    "Un soir de pleine lune, cherche le lapin avec l'adulte, par la fenêtre ou dehors.",
+    "Dessine la légende en trois cases et écris une phrase en espagnol sous chacune.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte la légende mexicaine du lapin de la lune en six phrases très simples en espagnol, avec la traduction, pour la sixième.",
+   "conseil": "Demandez à l'enfant s'il connaît d'autres histoires sur la lune : beaucoup de peuples ont imaginé des dessins dans ses taches.",
+   "items": [
+    "« La luna » veut dire la lune.",
+    "Quetzalcóatl est représenté comme un serpent à plumes.",
+    "Dans la légende, le lapin refuse d'aider le voyageur.",
+    "« El conejo » veut dire le serpent.",
+    "La légende explique les taches sombres de la lune."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Au Mexique, on raconte qu'un lapin généreux vit dans la lune. El conejo está en la luna. Le vois-tu, les soirs de pleine lune ?",
+   "type": "vraifaux",
+   "num": 490,
+   "image": "assets/images/espagnol/cours-490.webp"
+  },
+  {
+   "chap": 96,
+   "titre": "Madrid, México, Buenos Aires",
+   "pose": "eleve-tablette",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Tres ciudades, tres plazas : prépare ton passeport imaginaire !",
+   "apprendre": "Situer et décrire trois capitales où l'on parle espagnol : Madrid, Mexico et Buenos Aires.",
+   "explication": "<b>Madrid</b> est la capitale de l'<b>Espagne</b>. On s'y promène sur la <b>Plaza Mayor</b> et dans le grand parc du <b>Retiro</b>. <b>Mexico</b>, en espagnol <b>Ciudad de México</b> (siou-dad dé mé-khi-ko), est la capitale du <b>Mexique</b>. Sa place immense s'appelle le <b>Zócalo</b>. <b>Buenos Aires</b> est la capitale de l'<b>Argentine</b>, en Amérique du Sud. Sur la <b>Plaza de Mayo</b> se trouve la <b>Casa Rosada</b>, la maison rose où travaille le président ou la présidente. Pour décrire une ville : <b>Es una ciudad grande</b>, « c'est une grande ville » ; <b>Hay muchos museos</b>, « il y a beaucoup de musées » ; <b>Está en Argentina</b>, « elle est en Argentine ». Retiens : <b>está</b> dit <b>où</b> c'est, <b>es</b> dit <b>comment</b> c'est ou ce que c'est.",
+   "savais": "La ville de Mexico est construite là où se trouvait Tenochtitlan, la capitale des Aztèques, bâtie sur une île au milieu d'un lac.",
+   "etapes": [
+    "Cherche les trois capitales sur un planisphère et dis : Madrid está en…",
+    "Choisis une ville et prépare trois phrases avec es, está et hay.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris trois devinettes en espagnol pour reconnaître Madrid, Mexico et Buenos Aires, avec la traduction et les réponses.",
+   "conseil": "Écoutez une chanson de chaque pays pendant que l'enfant le montre sur la carte : les lieux se retiennent mieux en musique.",
+   "items": [
+    "Buenos Aires est la capitale de l'Argentine.",
+    "Le Zócalo se trouve à Madrid.",
+    "« Ciudad » veut dire ville.",
+    "Madrid est en Amérique du Sud.",
+    "« Hay muchos museos » veut dire il y a beaucoup de musées."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Madrid está en España. Ciudad de México está en México. Buenos Aires está en Argentina. On y parle espagnol !",
+   "type": "vraifaux",
+   "num": 491,
+   "image": "assets/images/espagnol/cours-491.webp"
+  },
+  {
+   "chap": 96,
+   "titre": "Me presento : mon portrait complet",
+   "pose": "applaudit",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Un cadre vide t'attend : dessine ton portrait… avec des mots espagnols !",
+   "apprendre": "Se présenter en espagnol pendant une minute environ, en réunissant tout ce que l'on sait.",
+   "explication": "Pour faire ton <b>portrait complet</b>, réunis tout ce que tu sais ! <b>1.</b> Ton prénom et ton âge : <b>Me llamo Alba y tengo once años.</b> <b>2.</b> Ton pays : <b>Vivo en Francia</b>, « j'habite en France ». <b>3.</b> Ton apparence : <b>Tengo el pelo corto</b>, « j'ai les cheveux courts ». <b>4.</b> Ton caractère : <b>Soy curioso</b> ou <b>curiosa</b>, « je suis curieux, curieuse ». <b>5.</b> Ta famille : <b>Tengo un hermano.</b> <b>6.</b> Tes goûts : <b>Me gusta leer, pero no me gusta correr</b>, « j'aime lire, mais je n'aime pas courir ». Relie tes phrases avec <b>y</b> (et), <b>también</b> (aussi), <b>pero</b> (mais). Attention : pour l'âge, on dit <b>tengo</b>, jamais <b>soy</b>. Respire à chaque point, souris, et va <b>doucement</b> : une minute, c'est assez !",
+   "savais": "Beaucoup d'Espagnols portent deux noms de famille : le plus souvent, le premier de leur père et le premier de leur mère.",
+   "etapes": [
+    "Dessine un cadre et place autour six objets qui te représentent, avec leur nom en espagnol.",
+    "Présente-toi debout devant l'adulte, qui chronomètre : essaie de parler entre trente secondes et une minute.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris en espagnol le portrait d'un personnage inventé de onze ans, à dire en une minute, avec la traduction et trois conseils.",
+   "conseil": "Présentez-vous aussi en espagnol, même avec des erreurs : l'enfant osera parler et sera fier de vous aider.",
+   "items": [
+    "« Vivo en Francia » veut dire j'habite en France.",
+    "Pour l'âge, on dit « soy once años ».",
+    "« Pero » veut dire mais.",
+    "« Tengo el pelo corto » veut dire j'ai un petit chien.",
+    "Une fille dit « soy curiosa »."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Me llamo Alba y tengo once años. Vivo en Francia. Soy curiosa. Me gusta leer, pero no me gusta correr. ¿Y tú?",
+   "type": "vraifaux",
+   "num": 492,
+   "image": "assets/images/espagnol/cours-492.webp"
+  }
+ ],
+ "reponses": {
+  "483": "Un dialogue dans la rue\n\n— Perdone, ¿dónde está el museo?\n(Excusez-moi, où est le musée ?)\n— Sigue todo recto.\n(Continue tout droit.)\n— ¿Y después?\n(Et après ?)\n— Gira a la izquierda. El museo está al lado del parque.\n(Tourne à gauche. Le musée est à côté du parc.)\n— ¿Está lejos?\n(C'est loin ?)\n— No, está cerca.\n(Non, c'est tout près.)\n— ¡Muchas gracias!\n(Merci beaucoup !)\n— De nada.\n(De rien.)\n\nRemarque : l'enfant dit « Perdone » à un adulte qu'il ne connaît pas, pour être poli. À un copain, il dirait « Perdona ».\n\nÀ toi : change le lieu et la direction. Tu peux dire la plaza (la place), la estación (la gare) ou la piscina (la piscine). Avec un mot féminin, on dit « la », comme en français. Et bien sûr, on se promène toujours avec un adulte !",
+  "484": "El día de Lucas (la journée de Lucas)\n\n1. Me levanto a las siete y media. (Je me lève à sept heures et demie.)\n2. Me ducho. (Je me douche.)\n3. Desayuno a las ocho. (Je prends mon petit déjeuner à huit heures.)\n4. Voy al colegio con mi hermana. (Je vais à l'école avec ma sœur.)\n5. Por la tarde, hago los deberes. (L'après-midi, je fais mes devoirs.)\n6. Juego en el parque. (Je joue au parc.)\n7. Ceno con mi familia. (Je dîne avec ma famille.)\n8. Me acuesto a las nueve. (Je me couche à neuf heures.)\n\nRegarde la fin des verbes : levanto, ducho, desayuno, hago, juego, ceno, acuesto. Presque tous finissent par -o quand c'est « je ». Voy est une exception.\n\nÀ toi : garde les phrases et change les heures. Pour « et quart », dis y cuarto. Pour « et demie », dis y media. Puis raconte ta journée à voix haute, sans lire !",
+  "485": "En el mercado (au marché)\n\n— ¡Buenos días! ¿Qué quieres? (Bonjour ! Que veux-tu ?)\n— Quisiera un kilo de naranjas, por favor. (Je voudrais un kilo d'oranges, s'il vous plaît.)\n— Aquí tienes. ¿Algo más? (Voilà. Autre chose ?)\n— Sí, un pan. ¿Cuánto cuesta? (Oui, un pain. Combien coûte-t-il ?)\n— Las naranjas cuestan tres euros y el pan cuesta un euro. (Les oranges coûtent trois euros et le pain coûte un euro.)\n— Nada más, gracias. (Rien d'autre, merci.)\n\nLe calcul : combien faut-il payer en tout ?\n3 euros + 1 euro = 4 euros. En espagnol : Son cuatro euros.\n\nRemarque : cuesta pour une seule chose (el pan), cuestan pour plusieurs (las naranjas).\n\nÀ toi : remplace les oranges par des fraises (las fresas) ou des bananes (los plátanos), invente un prix et refais le calcul en espagnol.",
+  "486": "Lis chaque description, puis dessine l'enfant et colorie ses vêtements.\n\n1. Ana lleva una camiseta amarilla, una falda azul y unos zapatos negros.\n2. Leo lleva un jersey verde, un pantalón negro y unos calcetines rojos.\n3. Sara lleva un vestido blanco y unos zapatos azules.\n\nTraduction :\n1. Ana porte un tee-shirt jaune, une jupe bleue et des chaussures noires.\n2. Leo porte un pull vert, un pantalon noir et des chaussettes rouges.\n3. Sara porte une robe blanche et des chaussures bleues.\n\nObserve les accords :\n- camiseta est féminin : amarilla ;\n- vestido est masculin : blanco ;\n- zapatos est au pluriel : negros, azules ;\n- calcetines est masculin en espagnol : rojos.\n\nLe verbe change aussi : je porte, llevo ; il ou elle porte, lleva.\n\nÀ toi d'écrire la quatrième description. L'adulte la dessine : a-t-il choisi les bonnes couleurs ?",
+  "487": "Une carte de la montagne\n\nQuerido Pablo:\n¿Qué tal? Estoy en la montaña con mi familia.\nHace frío, pero hace sol.\nVeo árboles y vacas.\nCamino mucho y como queso.\n¡Es genial!\nUn abrazo,\nLucía\n\nTraduction : Cher Pablo, comment ça va ? Je suis à la montagne avec ma famille. Il fait froid, mais il y a du soleil. Je vois des arbres et des vaches. Je marche beaucoup et je mange du fromage. C'est génial ! Je t'embrasse, Lucía\n\nAttention au faux jumeau : como veut dire ici « je mange », du verbe comer. Mais como veut aussi dire « comme » !\n\nPour écrire ta carte, change le lieu et les activités :\n- en la playa (à la plage) ;\n- en el campo (à la campagne) ;\n- en la ciudad (en ville).\n\nN'oublie pas les points à l'envers, ¿ et ¡, au début des questions et des exclamations. Pour l'adresse sur la vraie carte, demande à un adulte.",
+  "488": "Una entrevista (une interview)\n\n— ¿Qué asignaturas tienes el lunes? (Quelles matières as-tu le lundi ?)\n— Tengo matemáticas, lengua e historia. (J'ai maths, langue et histoire.)\n— ¿Cuál es tu asignatura favorita? (Quelle est ta matière préférée ?)\n— Las ciencias, porque son interesantes. (Les sciences, parce qu'elles sont intéressantes.)\n— ¿Te gusta el inglés? (Aimes-tu l'anglais ?)\n— Sí, me gusta mucho. (Oui, j'aime beaucoup.)\n— ¿Qué hay en tu colegio? (Qu'y a-t-il dans ton collège ?)\n— Hay una biblioteca y un patio. (Il y a une bibliothèque et une cour.)\n— ¿Qué haces en el recreo? (Que fais-tu à la récréation ?)\n— Juego con mis amigos. (Je joue avec mes amis.)\n\nUne petite curiosité : dans « lengua e historia », on dit e au lieu de y. C'est parce que historia commence par le son « i » : deux « i » de suite seraient difficiles à prononcer !\n\nÀ toi : réponds aux cinq questions en parlant de ton collège.",
+  "489": "Un día en el zoo (une journée au zoo)\n\n1. El sábado pasado fui al zoo con mi familia. (Samedi dernier, je suis allé au zoo avec ma famille.)\n2. Vi una jirafa muy alta. (J'ai vu une girafe très grande.)\n3. Dibujé un tigre en mi cuaderno. (J'ai dessiné un tigre dans mon cahier.)\n4. Comí un bocadillo. (J'ai mangé un sandwich.)\n5. Compré una postal. (J'ai acheté une carte postale.)\n6. Volví a casa muy contento. (Je suis rentré à la maison très content.)\n\nLes verbes :\n- dibujar, dibujé ; comprar, compré : verbes en -ar, fin en -é ;\n- comer, comí ; volver, volví : verbes en -er, fin en -í ;\n- ir, fui ; ver, vi : à apprendre, sans accent.\n\nUne fille dirait « muy contenta ».\n\nÀ toi : remplace le zoo par la playa, la piscina ou el museo. Attention, a + el devient al : fui al museo, mais fui a la playa.",
+  "490": "El conejo en la luna (le lapin dans la lune)\n\n1. Un dios camina por la Tierra. (Un dieu marche sur la Terre.)\n2. Está cansado y tiene hambre. (Il est fatigué et il a faim.)\n3. Un conejo pequeño quiere ayudar. (Un petit lapin veut aider.)\n4. El dios dice: «¡Eres muy generoso!» (Le dieu dit : « Tu es très généreux ! »)\n5. Levanta al conejo hasta la luna. (Il soulève le lapin jusqu'à la lune.)\n6. Hoy vemos el conejo en la luna. (Aujourd'hui, nous voyons le lapin sur la lune.)\n\nLe dieu s'appelle Quetzalcóatl. Son nom vient du nahuatl, la langue des Aztèques, encore parlée aujourd'hui au Mexique.\n\nIl existe plusieurs versions de cette légende : c'est normal, car elle s'est transmise à l'oral. Celle-ci est une version courte et simple.\n\nÀ toi : invente une autre raison pour laquelle un animal se retrouve sur la lune. Commence par « Un día… », un jour, et choisis ton animal : el gato, el pájaro (l'oiseau) ou la tortuga.",
+  "491": "¿Qué ciudad es? (Quelle ville est-ce ?)\n\n1. Está en América del Sur. Hay una casa rosa muy famosa.\n(Elle est en Amérique du Sud. Il y a une maison rose très célèbre.)\n\n2. Está en Europa. Hay un parque grande: el Retiro.\n(Elle est en Europe. Il y a un grand parc : le Retiro.)\n\n3. Es una ciudad muy grande. La plaza principal es el Zócalo.\n(C'est une très grande ville. La place principale est le Zócalo.)\n\nRéponses :\n1. Buenos Aires, en Argentine. La maison rose est la Casa Rosada.\n2. Madrid, en Espagne.\n3. Ciudad de México, au Mexique.\n\nLe point de grammaire : está pour dire où c'est (está en Europa), es pour dire ce que c'est ou comment c'est (es una ciudad grande), hay pour dire ce qu'il y a (hay un parque).\n\nÀ toi d'écrire une devinette sur ta ville ou ton village : Está en Francia. Hay un río (une rivière), hay una plaza… ¿Qué ciudad es?",
+  "492": "Voici le portrait de Marco, un personnage inventé.\n\n¡Hola! Me llamo Marco y tengo once años. Vivo en Francia, en un pueblo pequeño. Tengo el pelo corto y los ojos verdes. Soy simpático y un poco tímido. Tengo una hermana y un gato negro. Me gusta dibujar y también me gusta el fútbol, pero no me gusta bailar. Mi color favorito es el azul. ¡Hasta luego!\n\nTraduction : Salut ! Je m'appelle Marco et j'ai onze ans. J'habite en France, dans un petit village. J'ai les cheveux courts et les yeux verts. Je suis sympathique et un peu timide. J'ai une sœur et un chat noir. J'aime dessiner et j'aime aussi le football, mais je n'aime pas danser. Ma couleur préférée est le bleu. À plus tard !\n\nTrois conseils :\n1. N'apprends pas tout d'un coup : ajoute une phrase à la fois.\n2. Fais une pause à chaque point.\n3. Regarde la personne qui t'écoute.\n\nPour t'entraîner, tu peux aussi inventer un personnage au lieu de parler de toi."
+ }
+}

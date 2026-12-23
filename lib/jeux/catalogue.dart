@@ -208,6 +208,20 @@ const jeux = [
   Jeu(id: 'morale-fable', titre: "La morale de la fable", accroche: "Trouve la leçon cachée !", regle: "Écoute la fable jouée par les animaux. Touche le panneau qui donne sa morale, la leçon à retenir.", pose: 'lecture', couleur: Couleurs.bleu, icone: Icons.auto_stories_rounded, seuil: 1, activite: 399),
   Jeu(id: 'labyrinthe-minotaure', titre: "Le fil d'Ariane", accroche: "Guide Thésée au labyrinthe", regle: "Touche les flèches pour guider Thésée jusqu'à l'étoile, au centre du labyrinthe. Réponds à la question, puis suis le fil rouge pour ressortir.", pose: 'reflechit', couleur: Couleurs.bleu, icone: Icons.auto_stories_rounded, seuil: 1, activite: 403),
   Jeu(id: 'grand-forum-metiers', titre: "Le forum des métiers", accroche: "Appelle le bon métier !", regle: "Un problème arrive : touche le panneau du métier qui peut aider. À la fin, trouve le bon numéro d'urgence.", pose: 'famille', couleur: Couleurs.bleu, icone: Icons.health_and_safety_rounded, seuil: 1, activite: 404),
+  Jeu(id: 'karaoke', titre: "Le karaoké de la forêt", accroche: "Chante en rythme !", regle: "Choisis une chanson, chante, et touche le bouton à chaque syllabe qui s'allume.", pose: 'applaudit', couleur: Couleurs.violet, icone: Icons.mic_external_on_rounded, seuil: 1, activite: 595),
+  Jeu(id: 'fabrique-chanson', titre: "La fabrique à chansons", accroche: "Écris ta chanson !", regle: "Choisis un thème, trouve les mots qui riment, puis écoute ta chanson en musique.", pose: 'dictee', couleur: Couleurs.orange, icone: Icons.lyrics_rounded, seuil: 1, activite: 613),
+  Jeu(id: 'studio-boucles', titre: "Le studio des boucles", accroche: "Compose un morceau !", regle: "Empile des boucles de batterie, de basse, d'accords et de mélodie pour créer ton morceau.", pose: 'eleve-tablette', couleur: Couleurs.encre, icone: Icons.equalizer_rounded, seuil: 1, activite: 627),
+  Jeu(id: 'piano-magique', titre: "Le piano magique", accroche: "Suis les notes !", regle: "Les notes descendent vers les touches. Joue celle du bas, à ton rythme.", pose: 'applaudit', couleur: Couleurs.bleu, icone: Icons.piano_rounded, seuil: 1, activite: 602),
+  Jeu(id: 'guitare-feu-camp', titre: "La guitare du feu de camp", accroche: "Gratte le bon accord !", regle: "Choisis l'accord demandé, puis gratte les cordes pour accompagner la chanson.", pose: 'applaudit', couleur: Couleurs.orange, icone: Icons.music_note_rounded, seuil: 1, activite: 606),
+  Jeu(id: 'flute-charmeur', titre: "La flûte enchantée des bois", accroche: "Bouche les bons trous !", regle: "Bouche les trous de la flûte, puis souffle pour jouer la note demandée.", pose: 'reflechit', couleur: Couleurs.vert, icone: Icons.air_rounded, seuil: 1, activite: 605),
+  Jeu(id: 'batterie-tonnerre', titre: "La batterie du tonnerre", accroche: "Refais le rythme !", regle: "Écoute les coups de la batterie, puis refais-les dans le même ordre.", pose: 'applaudit', couleur: Couleurs.rouge, icone: Icons.album_rounded, seuil: 1, activite: 604),
+  Jeu(id: 'qui-fait-ce-son', titre: "Qui fait ce son ?", accroche: "Ouvre tes oreilles !", regle: "Écoute l'instrument et trouve son nom.", pose: 'reflechit', couleur: Couleurs.bleu, icone: Icons.hearing_rounded, seuil: 1, activite: 599),
+  Jeu(id: 'memory-sons', titre: "Le memory des sons", accroche: "Trouve les paires !", regle: "Touche deux cartes. Si elles font le même son, tu as trouvé une paire.", pose: 'reflechit', couleur: Couleurs.violet, icone: Icons.grid_view_rounded, seuil: 1, activite: 594),
+  Jeu(id: 'dictee-rythmes', titre: "La dictée de rythmes", accroche: "Écris ce que tu entends !", regle: "Écoute le rythme, puis écris-le avec la noire, les deux croches et le soupir.", pose: 'dictee', couleur: Couleurs.bleu, icone: Icons.queue_music_rounded, seuil: 1, activite: 608),
+  Jeu(id: 'escalier-notes', titre: "L'escalier des notes", accroche: "Ça monte ou ça descend ?", regle: "Écoute les notes : montent-elles ou descendent-elles ? Puis pose-les sur la portée.", pose: 'eleve-marche', couleur: Couleurs.vert, icone: Icons.stairs_rounded, seuil: 1, activite: 609),
+  Jeu(id: 'xylophone-couleurs', titre: "Le xylophone des couleurs", accroche: "Répète la mélodie !", regle: "Écoute la mélodie et répète-la. Elle grandit d'une note à chaque tour.", pose: 'applaudit', couleur: Couleurs.orange, icone: Icons.view_week_rounded, seuil: 1, activite: 601),
+  Jeu(id: 'tour-monde-musiques', titre: "Le tour du monde des musiques", accroche: "D'où vient ce son ?", regle: "Écoute chaque instrument et trouve le continent d'où il vient.", pose: 'reflechit', couleur: Couleurs.bleu, icone: Icons.travel_explore_rounded, seuil: 1, activite: 611),
+  Jeu(id: 'musique-humeur', titre: "La musique et l'humeur", accroche: "Fais la musique du film !", regle: "Choisis la musique qui va avec chaque scène, puis règle sa vitesse et sa force.", pose: 'reflechit', couleur: Couleurs.rouge, icone: Icons.theater_comedy_rounded, seuil: 1, activite: 620),
 ];
 
 /// Le jeu de chaque leçon (numéro → jeu) : le sien s'il y en a un ; sinon un jeu de son chapitre, à tour de rôle ;
@@ -295,7 +309,7 @@ const ambiances = {
 };
 
 /// Les jeux où il faut écouter des sons : pas de musique.
-const jeuxSansMusique = {'rythme-tambour', 'aigu-grave', 'familles-instruments', 'orchestre-chef'};
+const jeuxSansMusique = {'rythme-tambour', 'aigu-grave', 'familles-instruments', 'orchestre-chef', 'karaoke', 'fabrique-chanson', 'studio-boucles', 'piano-magique', 'guitare-feu-camp', 'flute-charmeur', 'batterie-tonnerre', 'qui-fait-ce-son', 'memory-sons', 'dictee-rythmes', 'escalier-notes', 'xylophone-couleurs', 'tour-monde-musiques', 'musique-humeur'};
 
 /// La boucle d'un jeu, ou null s'il se joue sans musique.
 String? musiqueDuJeu(String id) {
