@@ -116,6 +116,7 @@ class Progres extends ChangeNotifier {
           if (e.split(':').length == 3) e.split(':')[0]: (int.parse(e.split(':')[1]), int.parse(e.split(':')[2])),
       };
   int etoilesJeu(String id) => _jeux[id]?.$1 ?? 0;
+  int get etoilesJeux => _jeux.values.fold(0, (n, j) => n + j.$1);
   int recordJeu(String id) => _jeux[id]?.$2 ?? 0;
 
   /// Un jeu s'ouvre quand l'enfant a terminé [seuil] activités, ou, s'il est

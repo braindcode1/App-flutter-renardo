@@ -11,6 +11,7 @@ import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/voix.dart';
+import 'album.dart';
 
 /// Étoiles d'un « vrai ou faux » : 3 sans erreur, 2 avec une erreur, 1 sinon.
 int etoilesQuiz(int justes, int total) => justes == total ? 3 : (justes == total - 1 ? 2 : 1);
@@ -19,23 +20,27 @@ int etoilesQuiz(int justes, int total) => justes == total ? 3 : (justes == total
 /// et une animation à chaque réponse (Renardeau fête la bonne réponse avec des confettis ; après une erreur, il
 /// encourage et montre la bonne réponse, sans jamais se moquer). À la fin : les étoiles, notées dans les progrès.
 class EcranQuiz extends StatefulWidget {
-  const EcranQuiz({super.key, required Activite this.activite, required this.progres, required this.couleur, required this.clair}) : revisions = const [];
+  const EcranQuiz({super.key, required Activite this.activite, required this.progres, required this.couleur, required this.clair, this.contenu}) : revisions = const [];
 
   /// Une séance de révision : des questions ratées, venues de plusieurs leçons. Elle ne change pas les étoiles.
   const EcranQuiz.revision({super.key, required this.revisions, required this.progres})
       : activite = null,
         couleur = Couleurs.violet,
-        clair = const Color(0xFFECE4FC);
+        clair = const Color(0xFFECE4FC),
+        contenu = null;
+
+  /// Pour montrer la carte gagnée à la fin.
+  final Contenu? contenu;
   final Activite? activite;
   final List<QuestionARevoir> revisions;
   final Progres progres;
   final Color couleur, clair;
 
   /// Ouvre le quiz ; renvoie le nombre d'étoiles gagnées (null si l'enfant l'a quitté avant la fin).
-  static Future<int?> ouvrir(BuildContext context, {required Activite activite, required Progres progres, required Color couleur, required Color clair}) =>
+  static Future<int?> ouvrir(BuildContext context, {required Activite activite, required Progres progres, required Color couleur, required Color clair, Contenu? contenu}) =>
       Navigator.of(context).push<int>(PageRouteBuilder(
         transitionDuration: const Duration(milliseconds: 450),
-        pageBuilder: (_, _, _) => EcranQuiz(activite: activite, progres: progres, couleur: couleur, clair: clair),
+        pageBuilder: (_, _, _) => EcranQuiz(activite: activite, progres: progres, couleur: couleur, clair: clair, contenu: contenu),
         transitionsBuilder: (_, anim, _, child) => SlideTransition(position: Tween(begin: const Offset(0, 1), end: Offset.zero).chain(CurveTween(curve: Curves.easeOutCubic)).animate(anim), child: child),
       ));
 
@@ -51,7 +56,7 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
   late List<bool?> choix = List<bool?>.filled(total, null);
   int i = 0;
   bool fini = false;
-  int etoiles = 0;
+  int etoiles = 0, avant = 0;
 
   /// Secousse douce du bouton choisi quand la réponse n'est pas la bonne.
   late final AnimationController secousse = AnimationController(vsync: this, duration: const Duration(milliseconds: 500));
@@ -100,6 +105,7 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
       return;
     }
     etoiles = etoilesQuiz(justes, total);
+    if (!revision) avant = widget.progres.etoiles(widget.activite!.num);
     if (!revision) await widget.progres.noter(widget.activite!.num, etoiles);
     if (!mounted) return;
     setState(() => fini = true);
@@ -284,6 +290,7 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
             Row(mainAxisAlignment: MainAxisAlignment.center, children: [
             for (var k = 0; k < 3; k++) Entree(ordre: 2 + k * 3, echelle: 0, dy: 0, child: Icon(k < etoiles ? Icons.star_rounded : Icons.star_outline_rounded, color: Couleurs.or, size: 64)),
           ]),
+          if (widget.contenu case final c?) Padding(padding: const EdgeInsets.only(top: 12), child: Center(child: CarteGagnee(contenu: c, progres: widget.progres, activite: widget.activite!, avant: avant))),
           const SizedBox(height: 10),
           // ce qu'il faut retenir : chaque phrase avec sa bonne réponse
           for (var k = 0; k < total; k++)

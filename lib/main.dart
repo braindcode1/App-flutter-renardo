@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 
 import 'app/theme.dart';
 import 'widgets/controle_overlay.dart';
+import 'data/cartes.dart';
 import 'data/contenu.dart';
 import 'data/controle_parental.dart';
 import 'data/progres.dart';
@@ -25,6 +26,7 @@ Future<void> main() async {
   await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
   final (contenu, _) = await (Contenu.charger(), Voix.instance.preparer()).wait;
   final progres = await Progres.charger();
+  await Album.charger();
   Rappels.suivre(contenu, progres); // rappel du défi à 17 h, s'il est activé
   runApp(RenardeauApp(contenu: contenu, progres: progres));
 }

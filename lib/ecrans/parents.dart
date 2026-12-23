@@ -9,6 +9,7 @@ import '../data/profils.dart';
 import '../data/progres.dart';
 import '../jeux/catalogue.dart';
 import '../widgets/communs.dart';
+import 'album.dart';
 import 'bilan.dart';
 import 'controle_parental.dart';
 import 'enfants.dart';
@@ -176,6 +177,15 @@ class Parents extends StatelessWidget {
             subtitle: const Text('Ce qui est fait, ce qui est retenu, et une idée à faire ensemble'),
             trailing: const Icon(Icons.chevron_right_rounded),
             onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (context) => EcranBilan(contenu: contenu, progres: progres))),
+          ),
+          const Divider(height: 1, indent: 72),
+          ListTile(
+            key: const Key('album-parents'),
+            leading: const _Pastille(Icons.print_rounded, Couleurs.orange),
+            title: const Text('Cartes et diplômes', style: TextStyle(fontWeight: FontWeight.w800)),
+            subtitle: const Text('À télécharger ou à imprimer, recto verso'),
+            trailing: const Icon(Icons.chevron_right_rounded),
+            onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (context) => EcranAlbum(contenu: contenu, progres: progres))),
           ),
           const Divider(height: 1, indent: 72),
           ListTile(

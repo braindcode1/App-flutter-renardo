@@ -1,30 +1,36 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/app/theme.dart';
+import 'package:renardeau/data/cartes.dart';
 import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/controle_parental.dart';
 import 'package:renardeau/data/profils.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/data/revisions.dart';
+import 'package:renardeau/app/impression.dart';
+import 'package:renardeau/ecrans/album.dart';
 import 'package:renardeau/ecrans/bilan.dart';
 import 'package:renardeau/ecrans/classes.dart';
 import 'package:renardeau/ecrans/controle_parental.dart';
 import 'package:renardeau/ecrans/enfants.dart';
+import 'package:renardeau/ecrans/equipe.dart';
 import 'package:renardeau/ecrans/jeux.dart';
 import 'package:renardeau/ecrans/quiz.dart';
 import 'package:renardeau/main.dart';
 import 'package:renardeau/widgets/anim.dart';
+import 'package:renardeau/widgets/carte_collection.dart';
 import 'package:renardeau/widgets/limite_temps.dart';
 import 'package:renardeau/widgets/renardeau3d.dart';
 import 'package:renardeau/widgets/saisie_code.dart';
 import 'package:renardeau/widgets/voix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// Les captures du site (build/site/, 1080 × 2340) : les vrais écrans, avec une famille d'exemple.
-/// FLUTTER_ROOT=<sdk> flutter test tool/site_test.dart --update-goldens
+/// Les captures du site (`build/site/`, 1080 × 2340) : les vrais écrans, avec une famille d'exemple.
+/// `FLUTTER_ROOT=… flutter test tool/site_test.dart --update-goldens`
 void main() {
   late Contenu contenu;
   setUpAll(() async {
@@ -33,6 +39,7 @@ void main() {
     Renardeau3D.actif = false;
     EcranJeu.actif = false;
     contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync());
+    Album.catalogue = jsonDecode(File('assets/data/cartes.json').readAsStringSync()) as Map<String, dynamic>;
     Future<void> police(String famille, List<String> fichiers) async {
       final l = FontLoader(famille);
       for (final f in fichiers) {
@@ -153,4 +160,56 @@ void main() {
       await capturer(t, nom, RenardeauApp(contenu: contenu, progres: await famille(), ongletInitial: onglet));
     });
   }
+
+  /// Un album d'exemple : les leçons dont la carte est la plus parlante, plus une matière entière.
+  Future<Progres> collection() async {
+    final p = await famille();
+    for (final (i, n) in const [48, 50, 24, 332, 282, 205, 155, 398, 330, 341, 173, 90, 65, 78, 266, 75, 97, 318, 402, 340].indexed) {
+      await p.noter(n, i % 5 == 3 ? 1 : (i % 4 == 2 ? 2 : 3));
+    }
+    for (final a in contenu.salles.firstWhere((s) => s.id == 'citoyennete').activites) {
+      await p.noter(a.num, 3);
+    }
+    return p;
+  }
+
+  testWidgets('album', (t) async {
+    final p = await collection();
+    await capturer(t, 'album', app(EcranAlbum(contenu: contenu, progres: p)));
+    await capturer(t, 'album-cartes', app(EcranAlbum(contenu: contenu, progres: p, vue: Vue.cartes)), avant: () => voir(t, 'filtre-gagnees', haut: 100));
+    await capturer(t, 'album-diplomes', app(EcranAlbum(contenu: contenu, progres: p, vue: Vue.diplomes)), avant: () => voir(t, 'vue-diplomes', haut: 80));
+    for (final id in const ['terre', 'histoire', 'citoyennete']) {
+      await capturer(t, 'equipe-$id', app(EcranEquipe(salle: contenu.salles.firstWhere((s) => s.id == id), contenu: contenu, progres: p)));
+    }
+    await capturer(t, 'accueil-album', RenardeauApp(contenu: contenu, progres: p), avant: () => voir(t, 'jouer', haut: 90));
+  });
+  testWidgets('cartes et diplôme', (t) async {
+    final p = await collection();
+    final a = Album(contenu, p);
+    CarteAlbum c(int n) => a.deLecon(contenu.activites.firstWhere((x) => x.num == n))!;
+    t.view.physicalSize = const Size(1600, 1130);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    Future<void> planche(String nom, Widget w) async {
+      await t.pumpWidget(app(Scaffold(backgroundColor: Couleurs.creme, body: Center(child: w))));
+      for (var i = 0; i < 2; i++) {
+        await t.runAsync(() async {
+          for (final e in find.byType(Image).evaluate()) {
+            await precacheImage((e.widget as Image).image, e, onError: (_, _) {});
+          }
+        });
+        await t.pumpAndSettle();
+      }
+      await expectLater(find.byType(MaterialApp), matchesGoldenFile('../build/site/$nom.png'));
+    }
+
+    await planche('cartes', Wrap(spacing: 24, runSpacing: 24, alignment: WrapAlignment.center, children: [
+      for (final w in [RectoCarte(c(48), Metal.or), RectoCarte(c(332), Metal.argent), RectoCarte(c(24), Metal.bronze), RectoCarte(a.deMatiere(contenu.salles[1]), Metal.or), RectoCarte(c(155), Metal.or), RectoCarte(c(282), Metal.argent), const VersoCarte(), CarteAGagner(c(343))]) SizedBox(width: 360, child: w),
+    ]));
+    await planche('diplome', FeuilleDiplome.matiere(a.diplome(contenu.salles.firstWhere((s) => s.id == 'citoyennete')), surnom: 'Léo', date: DateTime(2026, 12, 23)));
+    final ctx = t.element(find.byType(Scaffold));
+    await t.runAsync(() async => File('build/site/cartes.pdf').writeAsBytesSync(await pdfCartes(ctx, a.gagnees.take(14).toList())));
+    if (!ctx.mounted) return;
+    await t.runAsync(() async => File('build/site/album.pdf').writeAsBytesSync(await pdfAlbum(ctx, a, [for (final s in contenu.salles) if (const ['terre', 'histoire'].contains(s.id)) s])));
+  });
 }

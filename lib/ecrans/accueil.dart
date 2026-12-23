@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
+import '../data/cartes.dart';
 import '../data/contenu.dart';
 import '../data/matieres.dart';
 import '../data/profils.dart';
@@ -10,10 +11,12 @@ import '../data/progres.dart';
 import '../data/revisions.dart';
 import '../jeux/catalogue.dart';
 import '../widgets/anim.dart';
+import '../widgets/carte_collection.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/renardeau3d.dart';
 import 'activite.dart';
+import 'album.dart';
 import 'enfants.dart';
 import 'jeux.dart';
 import 'livre.dart';
@@ -45,6 +48,7 @@ class Accueil extends StatelessWidget {
         void matiere(Matiere m) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranMatiere(contenu: contenu, progres: progres, matiere: m)));
         final aRevoir = progres.questionsDuJour(contenu);
         void reviser() => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranQuiz.revision(revisions: aRevoir.take(Revisions.parSeance).toList(), progres: progres)));
+        void album() => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranAlbum(contenu: contenu, progres: progres)));
         void presenter() => Navigator.of(context).push(PageRouteBuilder<void>(
               transitionDuration: const Duration(milliseconds: 450),
               pageBuilder: (_, _, _) => EcranPresentation(contenu: contenu, progres: progres, versJeux: () => allerA(2)),
@@ -135,6 +139,8 @@ class Accueil extends StatelessWidget {
               const SizedBox(height: 14),
               Entree(ordre: 4, child: _CarteRevisions(nombre: aRevoir.length.clamp(1, Revisions.parSeance), onTap: reviser)),
             ],
+            const SizedBox(height: 14),
+            Entree(ordre: 4, child: _CarteAlbum(album: Album(contenu, progres), onTap: album)),
             const SizedBox(height: 18),
 
             // ——— Tous les cours ———
@@ -184,6 +190,39 @@ class Accueil extends StatelessWidget {
       },
     );
   }
+}
+
+/// L'album : le score total, et les dernières cartes en éventail.
+class _CarteAlbum extends StatelessWidget {
+  const _CarteAlbum({required this.album, required this.onTap});
+  final Album album;
+  final VoidCallback onTap;
+  @override
+  Widget build(BuildContext context) => Carte(
+        key: const Key('album'),
+        couleur: Couleurs.papier,
+        bord: Couleurs.or,
+        padding: const EdgeInsets.fromLTRB(12, 10, 10, 10),
+        onTap: onTap,
+        child: Row(children: [
+          SizedBox(
+            width: 92,
+            height: 84,
+            child: Stack(alignment: Alignment.center, children: [
+              for (final (i, g) in album.gagnees.take(3).toList().indexed) Transform.translate(offset: Offset((i - 1) * 17, (i - 1).abs() * 3), child: Transform.rotate(angle: (i - 1) * .22, child: SizedBox(width: 52, child: RectoCarte(g.$1, g.$2)))),
+              if (album.gagnees.isEmpty) const SizedBox(width: 56, child: VersoCarte()),
+            ]),
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text('Mes cartes et diplômes', style: Theme.of(context).textTheme.titleLarge),
+              Text('${album.gagnees.length} / ${album.possibles} cartes · ${album.score} points', style: const TextStyle(fontWeight: FontWeight.w700)),
+            ]),
+          ),
+          const Icon(Icons.chevron_right_rounded, color: Couleurs.orange, size: 34),
+        ]),
+      );
 }
 
 /// Les questions ratées à revoir aujourd'hui. Absente s'il n'y en a pas.
