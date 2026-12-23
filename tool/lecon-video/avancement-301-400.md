@@ -54,4 +54,11 @@ Mis à jour le 23/12/2026 : voix et montage 326 à 349 terminés (voir le plan �
 - Site : les 7 vidéos sont ajoutées à `src/data/lecons.json` (236 → 243, anciennes entrées identiques, empreintes contrôlées à l'adresse publique).
 - **Site publié** le 23/12 à 12 h 11 UTC, avec l'accord de Mika : 273 vidéos (dont 141 à 148, 151 à 170, 299 et 300 ajoutées par une autre session), page Store, application gratuite.
 - Application : PR 28 fusionnée, `videos-cours.json` 226 → 243. Les 30 vidéos de l'autre session n'y sont pas encore.
-- Reste : rendu, contrôle et publication de 333 à 349, dans une nouvelle PR. Filtres du site à ajouter à partir de 337 (« Le sport et le corps », « Logique et échecs »).
+- Suite : voir « Publication de 333 à 344 ».
+
+## Publication de 333 à 344 (23/12/2026)
+
+- Planches de 333 à 344 regardées : bonnes. Le son n'a pas été écouté.
+- Site : 285 vidéos, publié à 13 h 55 UTC avec l'accord de Mika. 24 empreintes sur 24 conformes sur le site public, lecture contrôlée à 1280 et 390 px, filtre « Le sport et le corps » (8 vidéos).
+- Application : PR #32, `videos-cours.json` 243 → 285 (42 vidéos, dont 141 à 148, 151 à 170, 299 et 300), 77 tests réussis. Fusion à faire valider par Mika.
+- Reste : rendu, contrôle et publication de 346 à 349 et 401 à 406 (345 rendue et regardée). Filtres du site à vérifier : « Logique et échecs », « Contes, mythes et métiers ».
