@@ -1,0 +1,448 @@
+{
+ "chapitres": [
+  {
+   "n": 126,
+   "titre": "Je me repère, je flotte",
+   "couleur": "#BE185D",
+   "clair": "#FBE1EC",
+   "pose": "eleve-marche",
+   "accroche": "Un plan dans la main, puis un tour à la piscine : deux aventures pour bouger en confiance !",
+   "contenu": [
+    "Je m'oriente avec un plan",
+    "Dans l'eau, je flotte"
+   ],
+   "classe": "CE1",
+   "matiere": "sport"
+  },
+  {
+   "n": 127,
+   "titre": "Rouler et glisser",
+   "couleur": "#BE185D",
+   "clair": "#FBE1EC",
+   "pose": "eleve-marche",
+   "accroche": "Un casque, une trottinette et le regard loin devant : en équilibre !",
+   "contenu": [
+    "Rouler, glisser, tenir l'équilibre"
+   ],
+   "classe": "CE2",
+   "matiere": "sport"
+  },
+  {
+   "n": 128,
+   "titre": "Jouer en équipe : attaque et défense",
+   "couleur": "#BE185D",
+   "clair": "#FBE1EC",
+   "pose": "famille",
+   "accroche": "J'ai le ballon, je l'ai perdu : je change de rôle, et toute l'équipe avec moi !",
+   "contenu": [
+    "Attaquer et défendre"
+   ],
+   "classe": "CM1",
+   "matiere": "sport"
+  },
+  {
+   "n": 129,
+   "titre": "Endurance, natation et arbitrage",
+   "couleur": "#BE185D",
+   "clair": "#FBE1EC",
+   "pose": "eleve-trophee",
+   "accroche": "Courir longtemps, nager en sécurité, siffler les fautes : trois rôles de grand sportif.",
+   "contenu": [
+    "Gérer son effort",
+    "Savoir nager en sécurité",
+    "Arbitrer"
+   ],
+   "classe": "CM2",
+   "matiere": "sport"
+  },
+  {
+   "n": 130,
+   "titre": "Progresser, s'orienter, créer",
+   "couleur": "#BE185D",
+   "clair": "#FBE1EC",
+   "pose": "tete",
+   "accroche": "Un carnet, une boussole, une pyramide à plusieurs : le sport se prépare aussi dans la tête.",
+   "contenu": [
+    "Mon carnet de performances",
+    "Lire une carte d'orientation",
+    "Créer un enchaînement"
+   ],
+   "classe": "6e",
+   "matiere": "sport"
+  }
+ ],
+ "lecons": [
+  {
+   "chap": 126,
+   "titre": "Je m'oriente avec un plan",
+   "pose": "eleve-marche",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Un plan, trois balises à trouver… Par où je commence ?",
+   "apprendre": "Suivre un parcours avec un plan, en le tournant dans le bon sens.",
+   "explication": "Un <b>plan</b> montre un lieu vu d'en haut. Pour suivre un parcours, tu fais comme un petit <b>explorateur</b>. D'abord, tu cherches <b>où tu es</b> sur le plan : à côté du banc ? près de la porte ? Ensuite, tu <b>tournes le plan</b> : ce qui est devant toi doit être en haut du plan. On dit que l'on <b>oriente</b> le plan. Puis tu choisis des <b>repères</b> qui ne bougent pas : un arbre, un mur, un toboggan. Un chat ou un vélo, ça bouge : ce ne sont pas de bons repères ! Garde ton <b>pouce</b> sur le plan, à l'endroit où tu es, et déplace-le quand tu avances. Tu trouves une <b>balise</b> ? Vérifie que c'est la bonne, puis va vers la suivante. Et si tu es perdu ? Tu t'arrêtes et tu reviens au dernier repère que tu connais.",
+   "savais": "La course d'orientation est un vrai sport : on court avec une carte, et les balises sont orange et blanches.",
+   "etapes": [
+    "Dessine avec un adulte le plan de ta chambre, vue d'en haut, avec le lit, la porte et la fenêtre.",
+    "L'adulte cache trois petits objets et les marque sur le plan. Trouve-les dans l'ordre !",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente un petit parcours d'orientation à faire dans une maison pour un enfant de sept ans, avec quatre étapes et des repères faciles.",
+   "conseil": "Dehors, choisissez un lieu fermé, sans voitures, et gardez l'enfant en vue. Laissez-lui le temps de tourner le plan tout seul.",
+   "items": [
+    "Un plan montre un lieu vu d'en haut.",
+    "Un chat est un bon repère.",
+    "Je peux tourner mon plan pour qu'il corresponde à ce que je vois.",
+    "Si je suis perdu, je reviens au dernier repère.",
+    "Je regarde mon plan une seule fois, au début."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Je cherche où je suis, je tourne mon plan et je choisis des repères qui ne bougent pas. En route !",
+   "type": "vraifaux",
+   "num": 578,
+   "image": "assets/images/sport/cours-578.webp"
+  },
+  {
+   "chap": 126,
+   "titre": "Dans l'eau, je flotte",
+   "pose": "applaudit",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Je gonfle mes poumons, j'écarte les bras… et je flotte comme une étoile !",
+   "apprendre": "Découvrir comment entrer dans l'eau, mettre la tête dessous et flotter.",
+   "explication": "À la piscine, on apprend <b>pas à pas</b>, toujours avec un <b>adulte</b> dans l'eau ou tout près. D'abord, on <b>entre</b> dans l'eau doucement. On s'habitue : c'est frais, ça chatouille ! Puis on met la <b>bouche</b> dans l'eau et on <b>souffle</b> des bulles. Après, on met toute la <b>tête</b> sous l'eau, un petit moment. Surprise : ton corps <b>remonte</b> ! L'eau te <b>pousse vers le haut</b>. L'air dans tes poumons t'aide aussi à flotter. Pour faire l'<b>étoile</b>, allonge-toi sur le dos, écarte les bras et les jambes, et regarde le plafond. Si tu es tout raide, c'est plus difficile. Si tu es <b>calme</b>, l'eau te porte. Enfin, on apprend à rejoindre le bord et à <b>sortir seul</b>. Tu as un peu peur ? C'est normal. Dis-le : chacun avance à son rythme.",
+   "savais": "On flotte un peu mieux dans la mer que dans une piscine, parce que l'eau de mer est salée.",
+   "etapes": [
+    "Fais l'étoile sur ton lit ou sur un tapis : bras écartés, corps tout mou, respiration calme.",
+    "Dans une bassine d'eau, avec un adulte, teste un bouchon, une cuillère et une balle : qui flotte ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de sept ans comment faire l'étoile de mer sur le dos à la piscine, avec des mots qui rassurent et l'adulte tout près.",
+   "conseil": "Dans l'eau, restez à portée de bras et sans téléphone. Ne forcez jamais un enfant à mettre la tête sous l'eau : la confiance vient petit à petit.",
+   "items": [
+    "L'eau me pousse vers le haut.",
+    "Pour bien flotter, il faut être tout raide.",
+    "Je peux aller dans l'eau sans adulte.",
+    "L'air dans mes poumons m'aide à flotter.",
+    "J'ai le droit de dire que j'ai peur."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "voix": "Je vais dans l'eau avec un adulte. Je souffle, je m'allonge, je reste calme, et l'eau me porte comme une étoile.",
+   "type": "vraifaux",
+   "num": 579,
+   "image": "assets/images/sport/cours-579.webp"
+  },
+  {
+   "chap": 127,
+   "titre": "Rouler, glisser, tenir l'équilibre",
+   "pose": "eleve-marche",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "bulle": "Sur ma trottinette, j'ai trouvé un secret : si je regarde loin, je tiens mieux !",
+   "apprendre": "Rouler et glisser en équilibre, savoir freiner et se protéger.",
+   "explication": "Sur une trottinette, des rollers ou un vélo, ton corps cherche toujours l'<b>équilibre</b>. Trois secrets t'aident. Un : <b>plie un peu les genoux</b>. Ils deviennent des ressorts et ton corps est plus stable. Deux : <b>regarde loin</b> devant toi, pas tes pieds. Ton corps va là où vont tes yeux ! Trois : garde un peu d'<b>élan</b>. À vélo, il est plus facile de tenir en roulant qu'à l'arrêt. Avant d'aller vite, apprends à <b>freiner</b> : c'est le plus important. Mets ton <b>casque</b>, bien attaché. À vélo, il est <b>obligatoire</b> avant 12 ans. En trottinette et en rollers, il est très conseillé, avec des genouillères, des coudières et des gants. Entraîne-toi dans un endroit <b>plat</b>, sans voitures. Sur le trottoir, roule <b>doucement</b> et laisse passer les piétons.",
+   "savais": "Dans ton oreille, tout au fond, un petit organe sent si ta tête penche. Il aide ton cerveau à garder l'équilibre.",
+   "etapes": [
+    "Tiens debout sur un pied, en regardant tes orteils, puis un point loin devant. Qu'est-ce qui est plus facile ?",
+    "Avec un adulte, sur un sol plat et sans voitures, roule jusqu'à une ligne et arrête-toi juste devant.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose à un enfant de huit ans cinq petits exercices de trottinette, du plus facile au plus difficile, dans un endroit sans voitures et avec un casque.",
+   "conseil": "Vérifiez le casque : à plat sur le front, bien attaché, un doigt doit passer sous la sangle. Regardez aussi les freins avant de partir.",
+   "items": [
+    "Pour tenir l'équilibre, je regarde mes pieds.",
+    "Plier un peu les genoux aide à être stable.",
+    "Je pourrai apprendre à freiner plus tard.",
+    "Je m'entraîne dans un endroit sans voitures.",
+    "À vélo, le casque est obligatoire à mon âge."
+   ],
+   "reponses": [
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Je mets mon casque, je plie les genoux et je regarde loin devant. Et surtout, j'apprends à freiner !",
+   "type": "vraifaux",
+   "num": 580,
+   "image": "assets/images/sport/cours-580.webp"
+  },
+  {
+   "chap": 128,
+   "titre": "Attaquer et défendre",
+   "pose": "famille",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "J'ai le ballon : j'attaque ! Oups, je l'ai perdu : je défends ! Vite, on change !",
+   "apprendre": "Comprendre ce que fait un attaquant, ce que fait un défenseur, et changer vite de rôle.",
+   "explication": "Dans un jeu de ballon, tout dépend d'une question : <b>qui a le ballon ?</b> Si c'est ton équipe, tu es <b>attaquant</b>, même si le ballon n'est pas dans tes mains. Ton but : <b>avancer</b> vers la cible et marquer. Sans ballon, tu peux beaucoup aider : tu te <b>démarques</b>, c'est-à-dire que tu vas dans un espace libre où l'on peut te faire une passe. Si l'autre équipe a le ballon, tu es <b>défenseur</b>. Ton but : <b>protéger</b> ta cible et reprendre le ballon, sans pousser ni tenir. Tu te places <b>entre l'attaquant et la cible</b>. Le moment clé, c'est le <b>changement</b> ! Quand le ballon est perdu, ne reste pas à râler : tout le monde devient défenseur aussitôt. Une bonne équipe <b>parle</b> : « Je suis libre ! », « Je reviens ! »",
+   "savais": "Au basket, un joueur peut marquer puis défendre son panier quelques secondes plus tard. Tous les joueurs font les deux.",
+   "etapes": [
+    "Avec des jetons, dessine un terrain et montre à un adulte où se place un joueur démarqué.",
+    "Joue à la passe à trois : deux attaquants se font des passes, un défenseur essaie de toucher le ballon. Change de rôle.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de neuf ans ce qu'il peut faire en attaque quand il n'a pas le ballon, avec trois exemples et un petit jeu pour s'entraîner.",
+   "conseil": "Félicitez les bonnes courses et les passes, pas seulement les buts. L'enfant comprendra que l'on aide son équipe même sans le ballon.",
+   "items": [
+    "Quand mon équipe a le ballon, je suis attaquant.",
+    "Sans ballon, je ne sers à rien.",
+    "Pour défendre, j'ai le droit de pousser.",
+    "Quand on perd le ballon, on s'arrête de jouer.",
+    "Se démarquer, c'est aller dans un espace libre."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    false,
+    true
+   ],
+   "voix": "Mon équipe a le ballon : j'attaque et je me démarque. L'autre équipe l'a pris : je défends tout de suite !",
+   "type": "vraifaux",
+   "num": 581,
+   "image": "assets/images/sport/cours-581.webp"
+  },
+  {
+   "chap": 129,
+   "titre": "Gérer son effort",
+   "pose": "reflechit",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Partir comme une fusée, finir comme un escargot ? Non merci, je règle mon allure !",
+   "apprendre": "Apprendre à courir longtemps en gardant une allure régulière.",
+   "explication": "Courir <b>vite</b> et courir <b>longtemps</b>, ce n'est pas le même effort. Si tu pars trop fort, tu es vite essoufflé et tu dois t'arrêter. Le secret, c'est l'<b>allure régulière</b> : la même vitesse du début à la fin. Comment la trouver ? Fais le <b>test de la phrase</b>. Si tu peux dire une courte phrase en courant, ton allure est bonne. Si tu n'arrives plus à parler, <b>ralentis</b>. Tu peux aussi compter le temps de chaque tour : s'ils durent presque pareil, bravo ! Pense à <b>souffler</b> bien à fond, à relâcher les épaules et à faire des pas légers. Pour progresser, on augmente <b>petit à petit</b>. Écoute ton corps : si tu as mal, si la tête te tourne ou si tu respires mal, tu t'arrêtes et tu <b>préviens un adulte</b>.",
+   "savais": "Le marathon est une course de 42 kilomètres et 195 mètres. Les coureurs s'entraînent pendant des mois pour tenir leur allure.",
+   "etapes": [
+    "Cours une minute avec un adulte et dites une phrase ensemble. Pouvez-vous encore parler ?",
+    "Fais trois petits tours identiques et note le temps de chacun. Sont-ils réguliers ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Prépare pour un élève de dix ans un petit programme de trois séances pour apprendre à courir plus longtemps, avec de la marche et sans se faire mal.",
+   "conseil": "Prévoyez de l'eau et évitez les heures chaudes. L'objectif est de finir en souriant : la durée compte plus que la vitesse. En cas de souci de santé, demandez à un médecin.",
+   "items": [
+    "Pour courir longtemps, il faut partir le plus vite possible.",
+    "Une allure régulière aide à tenir.",
+    "Si je peux dire une phrase, mon allure est bonne.",
+    "Si la tête me tourne, je dois continuer à courir.",
+    "On progresse petit à petit."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pour courir longtemps, je pars doucement et je garde la même allure. Si je peux encore parler, c'est le bon rythme.",
+   "type": "vraifaux",
+   "num": 582,
+   "image": "assets/images/sport/cours-582.webp"
+  },
+  {
+   "chap": 129,
+   "titre": "Savoir nager en sécurité",
+   "pose": "eleve-trophee",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Sauter, passer dessous, flotter, nager : le savoir-nager, c'est tout un parcours !",
+   "apprendre": "Connaître les étapes de l'attestation du savoir-nager et ce qu'elle garantit.",
+   "explication": "L'<b>attestation du savoir-nager en sécurité</b> se passe en CM1, en CM2 ou en sixième. C'est un <b>parcours</b> à faire sans lunettes, sans s'accrocher et sans temps limité. Voici les étapes. Tu <b>entres</b> dans l'eau en chute arrière. Tu passes <b>sous un obstacle</b>, la tête sous l'eau. Tu nages sur le <b>ventre</b>, puis tu fais du <b>surplace</b> à la verticale pendant 15 secondes. Tu fais <b>demi-tour</b> et tu nages sur le <b>dos</b>, avec 15 secondes de surplace allongé. Tu repasses l'obstacle, puis tu reviens t'<b>accrocher</b> au point de départ. Tu dois aussi connaître les <b>règles</b> : qui prévenir en cas de problème, et où l'on peut nager en sécurité. Attention : même avec l'attestation, on se baigne dans une zone <b>surveillée</b> et jamais seul.",
+   "savais": "Le parcours n'est pas une course. Savoir s'arrêter, flotter et se reposer dans l'eau est aussi important que nager vite.",
+   "etapes": [
+    "Dessine le parcours avec un adulte, avec une flèche pour chaque étape.",
+    "Raconte le parcours dans l'ordre, sans regarder ton dessin.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de dix ans à quoi sert chaque étape du savoir-nager si l'on tombe un jour dans l'eau par surprise.",
+   "conseil": "L'épreuve se passe avec des professionnels, jamais en famille. À la maison, aidez à mémoriser l'ordre des étapes et les règles de baignade.",
+   "items": [
+    "Le parcours se fait sans temps limité.",
+    "On garde ses lunettes de piscine pendant l'épreuve.",
+    "On doit savoir flotter sur place.",
+    "Avec l'attestation, je peux me baigner seul partout.",
+    "L'attestation est une course de vitesse."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "voix": "Pour le savoir-nager, j'entre dans l'eau, je passe sous un obstacle, je nage et je flotte sur place. Et je ne me baigne jamais seul.",
+   "type": "vraifaux",
+   "num": 583,
+   "image": "assets/images/sport/cours-583.webp"
+  },
+  {
+   "chap": 129,
+   "titre": "Arbitrer",
+   "pose": "tableau",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Un sifflet, un regard juste et une voix calme : aujourd'hui, l'arbitre, c'est moi !",
+   "apprendre": "Connaître le rôle de l'arbitre et faire respecter une règle avec calme.",
+   "explication": "Sans <b>arbitre</b>, un match peut vite devenir une dispute ! L'arbitre connaît les <b>règles</b>, observe le jeu et prend des <b>décisions</b>. Il a trois qualités. Il est <b>impartial</b> : il siffle de la même façon pour les deux équipes, même si son meilleur ami joue. Il est <b>attentif</b> : il se déplace pour bien voir. Il est <b>clair</b> : il siffle, il fait un <b>geste</b>, il explique en peu de mots. Il veille aussi à la <b>sécurité</b> : il arrête le jeu si quelqu'un est blessé. Les joueurs, eux, <b>acceptent</b> la décision, même s'ils ne sont pas d'accord. Un arbitre peut se <b>tromper</b>, comme un joueur peut rater un but. Arbitrer aide aussi à mieux jouer, car on comprend enfin à quoi sert chaque règle. En classe, chacun peut tenir ce rôle.",
+   "savais": "Au football, les cartons jaune et rouge servent depuis 1970 : les couleurs se comprennent dans toutes les langues.",
+   "etapes": [
+    "Choisis un jeu que tu connais et écris ses trois règles les plus importantes.",
+    "Joue avec ta famille : à chacun son tour d'arbitrer cinq minutes, avec un geste pour chaque règle.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un élève de dix ans à arbitrer son premier match à l'école : quoi préparer, quoi dire, et que faire si un joueur conteste sa décision.",
+   "conseil": "Laissez l'enfant arbitrer jusqu'au bout sans le corriger devant les autres. Après le jeu, demandez-lui quelle décision a été la plus difficile.",
+   "items": [
+    "L'arbitre aide l'équipe de ses amis.",
+    "L'arbitre arrête le jeu si quelqu'un est blessé.",
+    "Un arbitre ne se trompe jamais.",
+    "L'arbitre doit connaître les règles.",
+    "Si je ne suis pas d'accord, je peux crier sur l'arbitre."
+   ],
+   "reponses": [
+    false,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "L'arbitre connaît les règles, regarde bien et reste juste avec les deux équipes. Les joueurs respectent ses décisions.",
+   "type": "vraifaux",
+   "num": 584,
+   "image": "assets/images/sport/cours-584.webp"
+  },
+  {
+   "chap": 130,
+   "titre": "Mon carnet de performances",
+   "pose": "eleve-trophee",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Mon seul adversaire dans ce carnet, c'est moi… le mois dernier !",
+   "apprendre": "Mesurer ses performances de façon juste, les noter et suivre ses progrès.",
+   "explication": "Un <b>carnet de performances</b> sert à voir tes <b>progrès</b>, pas à te comparer aux autres. Pour qu'une mesure soit utile, il faut garder les <b>mêmes conditions</b> : même distance, même terrain, même façon de mesurer. Note la <b>date</b>, l'<b>activité</b>, le <b>résultat</b> avec son <b>unité</b> (secondes, mètres, tours) et ta <b>sensation</b> : facile, moyen, dur. Fais <b>plusieurs essais</b> et garde le meilleur, ou calcule la moyenne. Ensuite, fabrique un <b>graphique</b> : tu verras une courbe qui monte, qui descend et parfois qui stagne. C'est normal ! La fatigue, le sommeil ou la croissance jouent aussi. Fixe-toi un objectif <b>précis et raisonnable</b> : « gagner un tour en un mois ». Attention : à la course, un temps plus <b>petit</b> est un progrès !",
+   "savais": "Au saut en longueur, on mesure jusqu'à la trace la plus proche de la planche d'appel. Tomber en arrière coûte donc des centimètres !",
+   "etapes": [
+    "Prépare un tableau avec cinq colonnes : date, activité, résultat, unité, sensation.",
+    "Mesure avec un adulte trois sauts sans élan, à pieds joints, sur un sol souple. Note les trois et entoure le meilleur.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un élève de sixième à lire ses cinq résultats de course sur la même distance, à calculer sa moyenne et à choisir un objectif raisonnable.",
+   "conseil": "Valorisez l'effort et la régularité plutôt que le classement. Ne notez ni le poids ni le corps : ce carnet parle d'actions, pas d'apparence.",
+   "items": [
+    "Pour comparer deux mesures, je garde les mêmes conditions.",
+    "Je note l'unité à côté du résultat.",
+    "Si je ne progresse pas une semaine, tout est raté.",
+    "À la course, un temps plus grand est toujours meilleur.",
+    "Un objectif doit être précis et raisonnable."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Je mesure toujours de la même façon, je note mes résultats, et je me compare à moi-même. C'est comme ça que je vois mes progrès.",
+   "type": "vraifaux",
+   "num": 585,
+   "image": "assets/images/sport/cours-585.webp"
+  },
+  {
+   "chap": 130,
+   "titre": "Lire une carte d'orientation",
+   "pose": "eleve-marche",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Sur cette carte, le blanc n'est pas vide : c'est une forêt ! Il faut lire la légende.",
+   "apprendre": "Utiliser la légende, l'échelle et la boussole d'une carte d'orientation.",
+   "explication": "Une <b>carte d'orientation</b> est très précise. Trois outils t'aident à la lire. La <b>légende</b> explique les couleurs : bleu pour l'eau, jaune pour les terrains découverts, blanc pour la forêt où l'on court facilement, vert pour la végétation qui freine, brun pour le relief, noir pour les rochers, les chemins et les bâtiments. L'<b>échelle</b> donne les distances. À l'échelle <b>1/10 000</b>, un centimètre sur la carte représente 100 mètres sur le terrain. La <b>boussole</b> indique le nord. Pose-la bien à plat, loin des objets en métal. Tourne la carte jusqu'à ce que son <b>nord</b> et celui de l'aiguille soient du même côté : ta carte est <b>orientée</b>. Ensuite, choisis ton <b>itinéraire</b>. Le plus court n'est pas toujours le plus rapide : un chemin évite un bois touffu !",
+   "savais": "Dans une course, chaque balise porte un code. Il permet de vérifier que l'on a trouvé la bonne, et pas celle d'un autre parcours.",
+   "etapes": [
+    "Sur une carte au 1/10 000, mesure 3 centimètres. Quelle distance cela fait-il sur le terrain ? Vérifie avec un adulte.",
+    "Pose une boussole à plat, trouve le nord et oriente un plan de ton quartier.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième comment choisir entre un chemin long et un raccourci à travers un bois touffu, avec la légende et l'échelle.",
+   "conseil": "En forêt, l'enfant part avec un adulte ou un groupe encadré. Fixez avant le départ un point de rendez-vous et une heure de retour.",
+   "items": [
+    "Sur une carte d'orientation, le bleu montre les chemins.",
+    "Au 1/10 000, un centimètre représente cent mètres.",
+    "La boussole aide à trouver le nord.",
+    "Le chemin le plus court est toujours le plus rapide.",
+    "La légende explique les couleurs et les symboles."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "La légende explique les couleurs, l'échelle donne les distances et la boussole montre le nord. Je peux choisir mon chemin.",
+   "type": "vraifaux",
+   "num": 586,
+   "image": "assets/images/sport/cours-586.webp"
+  },
+  {
+   "chap": 130,
+   "titre": "Créer un enchaînement",
+   "pose": "applaudit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Un départ, trois figures, une fin… et on tient tous ensemble sans bouger !",
+   "apprendre": "Composer à plusieurs un enchaînement acrobatique simple et sûr.",
+   "explication": "En <b>acrobatie</b> à plusieurs, on crée des figures que l'on ne peut pas faire seul. Chacun a un <b>rôle</b>. Le <b>porteur</b> est en bas : il est solide et bien placé. Le <b>voltigeur</b> monte ou s'appuie : il est léger et précis. Le <b>pareur</b> ne fait pas la figure : il se tient tout près pour <b>protéger</b>. Un <b>enchaînement</b> a un <b>début</b> immobile, des figures, des <b>liaisons</b> (marche, tour, roulade) et une <b>fin</b> tenue trois secondes. Variez les hauteurs, les directions et les vitesses pour surprendre le public. La règle d'or, c'est la <b>sécurité</b> : un adulte formé, des <b>tapis</b>, des appuis sur les parties solides, <b>jamais sur le cou ni au milieu du dos</b>. On monte et on descend <b>doucement</b>. Si quelqu'un dit <b>stop</b>, on arrête.",
+   "savais": "Dans les cirques et les gymnases, les acrobates répètent d'abord leurs figures au sol, lentement, avant de les montrer.",
+   "etapes": [
+    "Dessine un enchaînement en cinq cases avec des bonshommes : début, trois figures, fin.",
+    "Avec un adulte, essaie une figure les pieds au sol : face à face, mains jointes, penchez-vous un peu en arrière.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide trois élèves de sixième à composer un enchaînement d'une minute avec des figures faciles où tout le monde garde les pieds au sol.",
+   "conseil": "Les pyramides se font en cours d'EPS ou en club, avec des tapis. À la maison, restez aux figures où chacun garde les pieds au sol.",
+   "items": [
+    "Le pareur protège ses camarades.",
+    "On peut s'appuyer sur le cou du porteur.",
+    "Si quelqu'un dit stop, on s'arrête.",
+    "Un enchaînement a un début et une fin.",
+    "Pour descendre, il faut sauter le plus vite possible."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Porteur, voltigeur ou pareur, chacun a un rôle. On construit la figure doucement, et si quelqu'un dit stop, on arrête.",
+   "type": "vraifaux",
+   "num": 587,
+   "image": "assets/images/sport/cours-587.webp"
+  }
+ ],
+ "reponses": {
+  "578": "Voici la mission « Quatre trésors à la maison ». Demande à un adulte de cacher quatre papiers avec une lettre dessus : B, R, A, V. À la fin, tu pourras écrire un mot en ajoutant un O !\n\nAvant de partir : prends le plan de la maison. Pose ton pouce sur la porte d'entrée. C'est le départ.\n\nÉtape 1 : va vers la table de la cuisine. Regarde sous une chaise. Tu as le B !\n\nÉtape 2 : tourne ton plan. Cherche le canapé. Regarde à côté du coussin. Voici le R !\n\nÉtape 3 : va jusqu'à une fenêtre du salon. Regarde par terre, juste dessous. C'est le A !\n\nÉtape 4 : trouve ton lit sur le plan. Regarde près de l'oreiller. Et voilà le V !\n\nAjoute le O : tu lis BRAVO !\n\nPour réussir, marche, ne cours pas. À chaque étape, demande-toi : « Où suis-je ? Où est mon prochain repère ? »\n\nTu veux continuer ? Maintenant, c'est toi qui caches les papiers. Dessine les croix sur le plan, et l'adulte cherche.",
+  "579": "On va devenir une étoile de mer ! D'abord, une règle : un adulte est dans l'eau, juste à côté de toi. Il ne te lâche pas sans te le dire.\n\n1. Tiens-toi debout, là où tu as pied. Respire doucement.\n\n2. Pose ta tête en arrière, comme sur un oreiller. L'eau entre un peu dans tes oreilles. Les bruits deviennent drôles. C'est normal !\n\n3. L'adulte met une main sous ton dos. Laisse monter ton ventre. Regarde le plafond.\n\n4. Écarte les bras et les jambes. Tu es une grande étoile, toute molle.\n\n5. Respire calmement. L'air dans tes poumons t'aide à flotter.\n\n6. Quand tu es prêt, dis : « Une main ! » L'adulte garde juste une main. Plus tard, tu diras : « Tout seul ! »\n\nDe l'eau sur le visage ? Ce n'est pas grave. Remets-toi debout, souffle, et recommence si tu en as envie.\n\nTu n'y arrives pas aujourd'hui ? Ce n'est pas un problème. Trois secondes, c'est déjà un début. L'étoile brillera la prochaine fois !",
+  "580": "Casque attaché ? Lacets faits ? Un adulte avec toi ? Un endroit plat et sans voitures ? Alors, c'est parti !\n\nExercice 1, la statue. Pose un pied sur la trottinette arrêtée, l'autre par terre. Plie les genoux. Tiens bien le guidon.\n\nExercice 2, le petit pas. Pousse une fois avec le pied, roule un peu, repose le pied. Regarde loin devant.\n\nExercice 3, le frein. Roule doucement et freine avant une ligne tracée à la craie. Recommence jusqu'à t'arrêter juste devant. C'est l'exercice le plus important !\n\nExercice 4, la planche magique. Pousse deux ou trois fois, puis garde les deux pieds sur la planche. Compte : un, deux, trois… jusqu'où vas-tu ?\n\nExercice 5, le serpent. Pose quatre gobelets bien espacés. Passe entre eux, lentement. Tes yeux cherchent toujours le gobelet suivant.\n\nTu tombes ? Fais une pause, dis où tu as mal et recommence plus tard, plus doucement.\n\nChange aussi de pied : pousse avec le droit, puis avec le gauche. Lequel est le plus facile ?\n\nNote ton record d'équilibre. Demain, tu essaieras de gagner une seconde !",
+  "581": "Pendant un match, tu passes presque tout ton temps sans le ballon. C'est là que tu peux faire la différence !\n\nExemple 1 : tu te démarques. Un défenseur est collé à toi ? Fais deux pas d'un côté, puis pars vite de l'autre. Tu es libre : montre tes mains pour demander la passe.\n\nExemple 2 : tu fais de la place. Si tout le monde court vers le ballon, il n'y a plus d'espace. Écarte-toi vers le côté. Les défenseurs doivent se séparer, et ton ami peut avancer.\n\nExemple 3 : tu soutiens. Ton ami est bloqué ? Place-toi un peu derrière lui. Il pourra te repasser le ballon au lieu de le perdre.\n\nLe jeu des cinq passes : fais deux équipes. Pour gagner un point, une équipe doit réussir cinq passes de suite sans perdre le ballon. On n'a pas le droit de courir avec. Tu vas vite voir que, pour réussir, il faut bouger sans ballon !\n\nAprès chaque partie, pose cette question à ton équipe : « Qui s'est bien démarqué ? » Un merci à ce joueur vaut autant qu'un bravo au buteur.",
+  "582": "Voici un programme tout simple. Garde au moins un jour de repos entre deux séances et cours avec un adulte ou là où un adulte te voit.\n\nAvant chaque séance : trois minutes de marche rapide et quelques mouvements des bras et des chevilles.\n\nSéance 1, je découvre.\nCours une minute, marche une minute. Fais-le cinq fois. À la fin de chaque course, dis : « Je me sens bien ! » Si tu n'y arrives pas, tu cours trop vite.\n\nSéance 2, je m'installe.\nCours deux minutes, marche une minute. Fais-le quatre fois. Cherche la même vitesse à chaque fois.\n\nSéance 3, je tiens.\nCours trois minutes, marche une minute. Fais-le trois fois. Souffle bien et garde les épaules souples.\n\nAprès chaque séance : marche trois minutes, bois de l'eau et note comment tu te sens, avec un visage content, moyen ou fatigué.\n\nTrop dur ? Refais la séance d'avant, ce n'est pas un échec. Trop facile ? Ajoute une répétition, pas de la vitesse.\n\nTu as une douleur, un vertige ou du mal à respirer ? Arrête-toi et préviens tout de suite un adulte.",
+  "583": "Imagine : tu glisses au bord d'un lac et tu tombes dans l'eau, tout habillé. Chaque étape du parcours te prépare à ce moment.\n\nLa chute arrière : une chute surprend. Tu apprends à te retrouver dans l'eau sans l'avoir prévu, puis à remonter.\n\nPasser sous l'obstacle : il peut y avoir quelque chose à la surface. Tu apprends à mettre la tête sous l'eau sans paniquer.\n\nLe surplace : tu restes à un endroit, la tête hors de l'eau. Tu regardes où est le bord et tu peux appeler à l'aide.\n\nNager sur le ventre : tu avances vers le bord et tu vois où tu vas.\n\nNager et flotter sur le dos : tu te reposes et tu respires. C'est très utile quand on est fatigué.\n\nS'accrocher : tu trouves un point solide, tu souffles, tu attends les secours ou tu sors.\n\nSans lunettes ? C'est normal : dans une vraie chute, tu n'en aurais pas.\n\nEt si tu vois quelqu'un en difficulté ? Ne saute pas. Préviens tout de suite un adulte ou un sauveteur, appelle le 112 et, si tu le peux sans t'approcher de l'eau, lance un objet qui flotte.",
+  "584": "Ton premier match à arbitrer ? Voici ton plan.\n\nAvant le match\n- Relis les règles et choisis les trois plus importantes.\n- Prépare tes gestes : arrêt, faute, ballon pour cette équipe.\n- Réunis les deux équipes. Dis : « Voici les règles. Je ferai de mon mieux. Bon match à tous ! »\n\nPendant le match\n- Bouge pour bien voir.\n- Siffle fort et une seule fois.\n- Montre avec le bras, puis explique en une phrase : « Tu as marché avec le ballon, il est pour les bleus. »\n- Si quelqu'un a mal, arrête tout et appelle l'adulte.\n\nUn joueur conteste ?\nReste calme. Dis : « J'ai compris, mais j'ai décidé. On continue. » S'il insiste, répète sans crier. S'il insulte ou pousse, demande l'aide de l'adulte : ce n'est pas à toi de régler cela seul.\n\nTu t'es trompé ?\nTu peux le dire : « J'ai fait une erreur, on remet le ballon au milieu. » C'est honnête, et on te fera davantage confiance.\n\nAprès le match\nRemercie les deux équipes. Puis note une chose réussie et une chose à améliorer.",
+  "585": "Prenons un exemple. Tu as couru cinq fois la même distance, sur le même terrain.\n\nSemaine 1 : 62 secondes\nSemaine 2 : 60 secondes\nSemaine 3 : 61 secondes\nSemaine 4 : 58 secondes\nSemaine 5 : 59 secondes\n\n1. Lire. Ton meilleur temps est 58 secondes, car à la course, le plus petit temps gagne. Entre la première et la dernière semaine, tu as gagné 3 secondes.\n\n2. Calculer la moyenne. On additionne : 62 + 60 + 61 + 58 + 59 = 300. On divise par 5 : 300 ÷ 5 = 60. Ta moyenne est de 60 secondes.\n\n3. Comprendre. La semaine 3 est un peu moins bonne que la semaine 2. Est-ce grave ? Non. Tu étais peut-être fatigué, ou il y avait du vent. C'est la tendance qui compte, et elle est bonne !\n\n4. Choisir un objectif. « Courir en 50 secondes la semaine prochaine » : trop difficile, tu risques d'être déçu. « Courir en 57 secondes dans un mois » : précis et possible.\n\n5. Trouver un moyen. Quel petit changement peut t'aider ? Un meilleur départ, une allure plus régulière, un bon sommeil ?\n\nÀ toi : remplace mes nombres par les tiens et recommence.",
+  "586": "Tu es à la balise 1. Tu veux aller à la balise 2. Ta carte est à l'échelle 1/10 000 : un centimètre représente 100 mètres.\n\nChoix A, le raccourci\nTout droit, tu mesures 3 centimètres, donc 300 mètres. Mais regarde la couleur : c'est du vert foncé. La légende dit : végétation dense. Tu avancerais lentement et tu pourrais perdre ta direction.\n\nChoix B, le chemin\nLe trait noir fait un détour de 5 centimètres, donc 500 mètres. Le sol est facile, et tu peux suivre le chemin sans te tromper.\n\nComment décider ? Imagine que, sur le chemin, tu fais 100 mètres en une minute. Il te faut 5 minutes. Dans le bois touffu, tu mets peut-être 3 minutes pour 100 mètres. Il te faudrait 9 minutes. Le plus long est donc le plus rapide !\n\nAvant de partir, vérifie trois choses :\n1. Ma carte est-elle orientée avec la boussole ?\n2. Quel grand repère vais-je suivre ?\n3. Quel repère me dira que je suis allé trop loin ?\n\nSi la forêt était en blanc sur la carte, on pourrait y courir. Alors, le choix A deviendrait intéressant. Tout est dans la légende !",
+  "587": "Voici un enchaînement pour trois, avec les pieds au sol. Il vous faut un espace vide, un sol non glissant et une musique calme.\n\nDébut, 5 secondes : la photo. Vous êtes en ligne, immobiles, les bras le long du corps.\n\nFigure 1, l'éventail. Celui du milieu ne bouge pas. Les deux autres lui tiennent la main et se penchent un tout petit peu vers l'extérieur. Tenez trois secondes.\n\nLiaison : lâchez-vous doucement et marchez en cercle, à la même vitesse.\n\nFigure 2, l'escalier. Un élève est assis, le deuxième à genoux, le troisième debout, les bras en l'air. Trois hauteurs, une seule image !\n\nLiaison : chacun fait un tour sur lui-même, l'un après l'autre, comme une vague.\n\nFigure 3, l'étoile. Debout, dos au centre, écartez les bras et touchez-vous du bout des doigts.\n\nFin : revenez en ligne, comptez trois secondes, saluez ensemble.\n\nPour réussir : comptez à voix haute au début, puis dans votre tête. Filmer n'est pas obligatoire : demandez plutôt à quelqu'un de regarder et de vous dire ce qui est clair.\n\nÀ vous de créer : changez une figure et inventez une nouvelle fin !"
+ }
+}
