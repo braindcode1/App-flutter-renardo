@@ -1,7 +1,7 @@
 """Voix des « Vrai ou faux » : un enregistrement ElevenLabs par leçon, découpé en phrases (quiz-NNN-K).
 
   python3 tool/voix/decouper_quiz.py textes 37 38 …      # les textes à envoyer, un par leçon (JSON, pour une liste du connecteur)
-  python3 tool/voix/decouper_quiz.py ranger statut.json …  # découpe et range les résultats de creative_get_flow_run_status
+  jq -s . statut*.json | python3 tool/voix/decouper_quiz.py ranger  # découpe et range les résultats de creative_get_flow_run_status
 
 Chaque coupe se fait au milieu du plus long silence entre deux phrases, jamais dans un mot. Une leçon dont les mots
 rendus ne sont pas ceux demandés est refusée en entier. Relancer ne refait que les phrases qui manquent, sans rien payer.
@@ -105,11 +105,10 @@ def decouper(media, lien, liste):
     return None
 
 
-def ranger(fichiers):
+def ranger(statuts):
     lecons = {prompt(l): l for l in phrases().values()}
     travail = {}
-    for f in fichiers:
-        statut = json.loads(Path(f).read_text())
+    for statut in statuts:
         liens = {x["generation_id"]: x["download_url"] for x in statut["generation_links"]}
         for m in statut["media"]:
             if m["prompt"] in lecons and m.get("words"):
@@ -124,4 +123,4 @@ if __name__ == "__main__":
         toutes = phrases()
         print(json.dumps([{"text": prompt(toutes[int(n)])} for n in sys.argv[2:]], ensure_ascii=False))
     else:
-        ranger(sys.argv[2:])
+        ranger(json.load(sys.stdin))
