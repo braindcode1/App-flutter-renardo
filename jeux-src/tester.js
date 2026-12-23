@@ -23,7 +23,7 @@ const pageApp = PAGES[id];
 const scene = !!pageApp;
 fs.writeFileSync(path.join(tmp, 'entree.js'), scene ? `import ${JSON.stringify(path.join(__dirname, pageApp.source))};\n` : `import jeu from ${JSON.stringify(path.join(__dirname, 'jeux', id + '.js'))};\nimport { lancer } from ${JSON.stringify(path.join(__dirname, 'moteur.js'))};\nlancer([jeu]);\n`);
 esbuild.buildSync({ entryPoints: [path.join(tmp, 'entree.js')], bundle: true, format: 'iife', target: 'es2019', outfile: path.join(tmp, 'jeu.bundle.js'), nodePaths: [path.join(__dirname, 'node_modules')], logLevel: 'warning' });
-const types = { '.html': 'text/html', '.js': 'text/javascript', '.glb': 'model/gltf-binary', '.json': 'application/json', '.ttf': 'font/ttf', '.webp': 'image/webp' };
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.glb': 'model/gltf-binary', '.json': 'application/json', '.ttf': 'font/ttf', '.webp': 'image/webp', '.mp3': 'audio/mpeg', '.ogg': 'audio/ogg' };
 const srv = http.createServer((q, r) => {
   const p = decodeURIComponent(q.url.split('?')[0]);
   if (p === '/3d/carte/liste.json') { // comme le serveur de l'application : les modèles de la carte présents
@@ -33,6 +33,7 @@ const srv = http.createServer((q, r) => {
   }
   const f = p === '/' ? path.join(racine, 'jeux', scene ? pageApp.html : 'index.html') : /^\/(jeu|scene-renardeau|scene-circuit|scene-carte)\.bundle\.js$/.test(p) ? path.join(tmp, 'jeu.bundle.js') : p === '/config.json' ? path.join(__dirname, 'config-test.json')
     : p.startsWith('/polices/') ? path.join(racine, 'fonts', 'Baloo2-800.ttf') : p.startsWith('/3d/') ? path.join(racine, p) : /^\/images\/[a-z0-9-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : p.startsWith('/fond/') ? path.join(racine, 'images', p.slice(6))
+    : /^\/musique\/([a-z-]+\/)?[a-z0-9-]+\.(mp3|ogg|json)$/.test(p) ? path.join(racine, p)
     : /^\/affiches\/affiche-[a-z0-9-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : /^\/renardeau\/renardeau-[a-z-]+\.webp$/.test(p) ? path.join(racine, p) : null;
   if (!f || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
   r.writeHead(200, { 'content-type': types[path.extname(f)] || 'application/octet-stream' });
