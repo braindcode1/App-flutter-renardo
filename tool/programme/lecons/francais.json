@@ -1,0 +1,400 @@
+{
+ "chapitres": [
+  {
+   "n": 87,
+   "titre": "Le français en sixième",
+   "couleur": "#C2410C",
+   "clair": "#FDE7DA",
+   "pose": "eleve-livre",
+   "accroche": "Récits, théâtre, poésie, grammaire et mots venus de très loin.",
+   "contenu": [
+    "Les récits des origines",
+    "Les monstres des récits d'aventures",
+    "Le théâtre : jouer un dialogue",
+    "La poésie : jouer avec les sons et les mots",
+    "Résumer un texte",
+    "Phrase simple, phrase complexe : les propositions",
+    "Les temps du récit",
+    "Donner son avis et le défendre",
+    "Les classes et les fonctions des mots",
+    "D'où viennent nos mots ?"
+   ],
+   "classe": "6e",
+   "matiere": "francais"
+  }
+ ],
+ "lecons": [
+  {
+   "chap": 87,
+   "titre": "Les récits des origines",
+   "pose": "lecture",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Au commencement, il n'y avait rien… Partout sur Terre, on a raconté la suite !",
+   "apprendre": "Lire des récits de création et les comparer sans les confondre avec la science.",
+   "explication": "Un <b>récit des origines</b> raconte comment le monde a commencé. Souvent, tout part du <b>chaos</b>, un grand désordre, ou d'une eau immense. Puis un <b>créateur</b> sépare, nomme et range : le ciel et la terre, le jour et la nuit. Chez les Grecs, le poète <b>Hésiode</b> raconte Chaos, puis Gaïa, la Terre. Chez les Romains, <b>Ovide</b> ouvre ainsi ses Métamorphoses. La <b>Bible</b> raconte une création en six jours, suivis d'un jour de repos. Ces textes répondent à de grandes questions : d'où venons-nous ? Pourquoi la mort, pourquoi la nuit ? Ce ne sont pas des leçons de science : ils donnent du <b>sens</b>. Pour les comparer, je cherche ce qu'il y a au début, qui agit, dans quel ordre, et la place des humains.",
+   "savais": "Dans un récit de l'Égypte ancienne, le monde commence par une colline qui sort des eaux, comme la terre après la crue du Nil.",
+   "etapes": [
+    "Lis avec un adulte deux courts récits de création venus de deux peuples différents.",
+    "Dans un tableau, note pour chacun : le début, qui crée, dans quel ordre.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Compare deux récits de création, un grec et un égyptien, avec leurs points communs et leurs différences, niveau sixième.",
+   "conseil": "Présentez ces textes comme des œuvres et des croyances à respecter, sans demander à l'enfant laquelle est « vraie ».",
+   "items": [
+    "Beaucoup de récits commencent par un chaos ou une eau immense.",
+    "Un récit de création est une expérience scientifique.",
+    "Hésiode est un poète grec.",
+    "Tous les peuples racontent exactement la même création.",
+    "Ovide a écrit Les Métamorphoses."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un récit des origines imagine comment sont nés le monde, les humains ou les animaux. Chaque peuple a le sien.",
+   "type": "vraifaux",
+   "num": 430,
+   "image": "assets/images/francais/cours-430.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "Les monstres des récits d'aventures",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Il gronde, il a trois têtes, et il garde le trésor. Mais à quoi sert un monstre ?",
+   "apprendre": "Décrire un monstre et comprendre son rôle dans une histoire.",
+   "explication": "Dans un récit d'aventures, le <b>monstre</b> n'est pas là par hasard. C'est un <b>obstacle</b> : il garde un passage, un trésor ou un prisonnier. Il fait naître la <b>peur</b> et le suspense. Surtout, il révèle le <b>héros</b> : contre le Cyclope, Ulysse gagne par la <b>ruse</b> et non par la force. Souvent, le monstre est un <b>hybride</b>, un mélange : le Minotaure a un corps d'homme et une tête de taureau, la Chimère tient du lion, de la chèvre et du serpent. Pour le décrire, l'auteur utilise des <b>comparaisons</b>, des adjectifs forts et des exagérations. Parfois, le monstre n'est pas méchant : il est seul, ou rejeté parce qu'il est différent. Le lecteur se demande alors qui est vraiment le monstre.",
+   "savais": "Le mot « monstre » vient du latin monstrum : un signe étonnant, un prodige envoyé par les dieux.",
+   "etapes": [
+    "Choisis un monstre d'un livre et dis ce qu'il garde ou ce qu'il empêche.",
+    "Décris-le en quatre phrases, avec une comparaison et deux adjectifs forts.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente un monstre hybride et décris-le en six phrases, puis dis à quoi il sert dans l'histoire, niveau sixième.",
+   "conseil": "Si une description effraie l'enfant, proposez-lui d'ajouter un détail comique : c'est lui qui a le pouvoir sur le monstre.",
+   "items": [
+    "Le Minotaure a une tête de taureau.",
+    "Un monstre ne sert jamais à rien dans l'histoire.",
+    "Un hybride mélange plusieurs êtres vivants.",
+    "Ulysse bat le Cyclope seulement grâce à sa force.",
+    "Le monstre permet de voir les qualités du héros."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Le monstre met le héros à l'épreuve. En l'affrontant, le héros montre son courage ou sa ruse, et il grandit.",
+   "type": "vraifaux",
+   "num": 431,
+   "image": "assets/images/francais/cours-431.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "Le théâtre : jouer un dialogue",
+   "pose": "applaudit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Silence… Le rideau se lève ! Au théâtre, le texte attend une voix et un corps.",
+   "apprendre": "Lire un dialogue de théâtre et le jouer avec une intention.",
+   "explication": "Une pièce de théâtre est écrite pour être <b>jouée</b>. Le nom du personnage est écrit avant ce qu'il dit : sa <b>réplique</b>. Une longue réplique s'appelle une <b>tirade</b>. Quand un personnage est seul et pense tout haut, c'est un <b>monologue</b>. Les <b>didascalies</b>, souvent en italique, donnent les gestes, le ton ou le décor : l'acteur les fait, il ne les dit pas. La pièce se divise en <b>actes</b>, puis en <b>scènes</b> : on change de scène quand un personnage entre ou sort. Pour jouer, je cherche l'<b>intention</b> : que veut mon personnage ? Convaincre, cacher, se moquer ? Puis je parle fort, lentement, tourné vers le public, et j'écoute mon partenaire avant de répondre.",
+   "savais": "On frappe parfois trois coups avant le lever du rideau, pour prévenir le public que la pièce commence.",
+   "etapes": [
+    "Dis la phrase « Vous voilà enfin » de trois façons : joyeuse, fâchée, inquiète.",
+    "Joue avec quelqu'un un dialogue de six répliques en respectant les didascalies.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris un dialogue de théâtre drôle de huit répliques, avec des didascalies, pour deux enfants, niveau sixième.",
+   "conseil": "Donnez la réplique en jouant vraiment : l'enfant osera davantage si vous osez aussi.",
+   "items": [
+    "Une didascalie peut indiquer un geste ou un ton.",
+    "L'acteur lit les didascalies à voix haute.",
+    "Dans un monologue, un personnage parle seul.",
+    "Une réplique est le décor de la scène.",
+    "On change souvent de scène quand un personnage entre ou sort."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Les paroles d'un personnage s'appellent des répliques. Les didascalies disent comment jouer, mais on ne les lit pas à voix haute.",
+   "type": "vraifaux",
+   "num": 432,
+   "image": "assets/images/francais/cours-432.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "La poésie : jouer avec les sons et les mots",
+   "pose": "dictee",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Un vers, une rime, un silence : en poésie, les mots se mettent à danser !",
+   "apprendre": "Repérer vers, strophes et rimes, puis jouer avec les sons.",
+   "explication": "Dans un poème, chaque ligne est un <b>vers</b>. Un groupe de vers est une <b>strophe</b>. Une strophe de quatre vers est un <b>quatrain</b>, de trois vers un <b>tercet</b>. La <b>rime</b> est un même son à la fin de deux vers : plates (AABB), croisées (ABAB) ou embrassées (ABBA). On compte les <b>syllabes</b> pour sentir le rythme : un vers de douze syllabes s'appelle un <b>alexandrin</b>. Le e final se prononce devant une consonne, mais pas devant une voyelle ni en fin de vers. Le poète joue aussi avec les sons : répéter une consonne, c'est une <b>allitération</b>. Il crée des <b>images</b> avec des comparaisons et des métaphores. Certains poèmes, en <b>vers libres</b>, n'ont ni rime ni longueur fixe.",
+   "savais": "Le haïku, un court poème venu du Japon, se compte en 5, 7 et 5 syllabes. En trois lignes, il saisit un instant.",
+   "etapes": [
+    "Choisis un poème et colorie les rimes : une couleur par son.",
+    "Écris quatre vers sur la pluie, avec des rimes croisées ou sans rime.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris un quatrain sur la nuit avec des rimes embrassées, puis montre-moi le schéma des rimes, niveau sixième.",
+   "conseil": "Lisez le poème à voix haute avant toute question : le rythme s'entend mieux qu'il ne s'explique.",
+   "items": [
+    "Un quatrain est une strophe de quatre vers.",
+    "Tous les poèmes ont des rimes.",
+    "L'alexandrin compte douze syllabes.",
+    "Une strophe est la dernière lettre d'un vers.",
+    "Les rimes croisées suivent le schéma ABAB."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un vers est une ligne de poème. Plusieurs vers forment une strophe. La rime répète un son à la fin des vers.",
+   "type": "vraifaux",
+   "num": 433,
+   "image": "assets/images/francais/cours-433.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "Résumer un texte",
+   "pose": "eleve-tablette",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Dix lignes à lire, trois phrases à garder : sauras-tu presser le texte comme un citron ?",
+   "apprendre": "Résumer un texte court en gardant les idées importantes, dans l'ordre.",
+   "explication": "Un <b>résumé</b> dit la même chose que le texte, en beaucoup plus court. Étape 1 : je lis <b>deux fois</b> sans écrire. Étape 2 : je me pose les questions <b>qui, quoi, où, quand, pourquoi</b>. Étape 3 : pour chaque partie, je note <b>une idée</b> en quelques mots. Étape 4 : je barre les <b>détails</b>, les exemples et les répétitions. Étape 5 : j'écris des phrases avec <b>mes mots</b>, dans l'<b>ordre</b> du texte. Je n'ajoute pas mon avis et je ne recopie pas de phrases entières. Pour un récit, je garde le début, le problème et la fin. Pour un documentaire, je garde les informations principales. Un bon test : quelqu'un qui n'a pas lu le texte doit comprendre mon résumé.",
+   "savais": "Le texte au dos d'un livre s'appelle la quatrième de couverture. Ce n'est pas un vrai résumé : il cache la fin pour donner envie de lire !",
+   "etapes": [
+    "Lis une page d'un livre et note une idée par paragraphe.",
+    "Écris un résumé de trois phrases, puis fais-le lire à quelqu'un.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi un texte de huit lignes à résumer, puis un résumé modèle de deux phrases, niveau sixième.",
+   "conseil": "Demandez « raconte-moi en trois phrases » avant de passer à l'écrit : l'oral aide à trier.",
+   "items": [
+    "Un résumé suit l'ordre du texte.",
+    "Un résumé contient tous les détails.",
+    "On écrit un résumé avec ses propres mots.",
+    "Dans un résumé, je dois dire si le texte m'a plu.",
+    "Les questions qui, quoi, où, quand aident à trouver l'essentiel."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Résumer, c'est garder l'essentiel et le redire avec ses propres mots, sans donner son avis.",
+   "type": "vraifaux",
+   "num": 434,
+   "image": "assets/images/francais/cours-434.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "Phrase simple, phrase complexe : les propositions",
+   "pose": "tableau",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Un verbe, un wagon ! Deux verbes, deux wagons… mais comment les accrocher ?",
+   "apprendre": "Compter les verbes conjugués et dire comment les propositions sont reliées.",
+   "explication": "Une <b>proposition</b> est un groupe de mots organisé autour d'un <b>verbe conjugué</b>. Je compte les verbes conjugués : un seul, la phrase est <b>simple</b> ; plusieurs, elle est <b>complexe</b>. Trois façons d'accrocher les propositions. La <b>juxtaposition</b> : une virgule, un point-virgule ou deux points. « Il pleut, je rentre. » La <b>coordination</b> : un petit mot comme <b>mais, ou, et, donc, or, ni, car</b>. « Il pleut donc je rentre. » La <b>subordination</b> : une proposition dépend de l'autre et ne peut pas vivre seule. « Je rentre <b>parce qu'</b>il pleut. » La proposition principale est « je rentre ». La subordonnée est « parce qu'il pleut ». Attention : un infinitif n'est pas un verbe conjugué. « Je veux partir » est une phrase simple.",
+   "savais": "Pour retenir les conjonctions de coordination, on dit : « Mais où est donc Ornicar ? »",
+   "etapes": [
+    "Dans cinq phrases d'un livre, souligne les verbes conjugués et compte les propositions.",
+    "Relie « Le vent se lève » et « le bateau rentre » de trois façons différentes.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi huit phrases et demande-moi si les propositions sont juxtaposées, coordonnées ou subordonnées, avec les réponses, niveau sixième.",
+   "conseil": "Faites d'abord entourer les verbes conjugués : si le compte est bon, le reste suit.",
+   "items": [
+    "Une phrase simple contient un seul verbe conjugué.",
+    "« Je veux partir » contient deux verbes conjugués.",
+    "« Mais » peut relier deux propositions coordonnées.",
+    "Une proposition subordonnée peut toujours vivre seule.",
+    "Deux propositions juxtaposées sont séparées par un signe de ponctuation."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Une proposition contient un verbe conjugué. Une phrase simple en a une seule. Une phrase complexe en a plusieurs.",
+   "type": "vraifaux",
+   "num": 435,
+   "image": "assets/images/francais/cours-435.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "Les temps du récit",
+   "pose": "lecture",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Il pleuvait… soudain, une porte claqua ! Un temps peint le décor, l'autre fait l'action.",
+   "apprendre": "Choisir entre l'imparfait et le passé simple dans un récit.",
+   "explication": "Dans un récit au passé, deux temps travaillent ensemble. L'<b>imparfait</b> pose le <b>décor</b>, décrit et raconte les habitudes : « La mer <b>était</b> calme, les mouettes <b>criaient</b>. » Ses terminaisons sont <b>-ais, -ais, -ait, -ions, -iez, -aient</b>. Le <b>passé simple</b> raconte les actions de <b>premier plan</b>, celles qui font avancer l'histoire : « Soudain, une voile <b>apparut</b>. » À la troisième personne : il <b>chanta</b>, ils <b>chantèrent</b> ; il <b>finit</b>, ils finirent ; il <b>voulut</b>, ils voulurent ; il <b>vint</b>, ils vinrent. Des mots aident : « tous les jours, souvent, pendant que » vont avec l'imparfait ; « soudain, alors, ce jour-là » annoncent souvent le passé simple. Aujourd'hui, à l'oral, on dit plutôt le passé composé : « il a chanté ».",
+   "savais": "Le verbe être change beaucoup au passé simple : je fus, il fut, ils furent. Et avoir : j'eus, il eut, ils eurent.",
+   "etapes": [
+    "Dans une page de roman, souligne en bleu les imparfaits et en rouge les passés simples.",
+    "Écris deux phrases de décor, puis une action qui commence par « Soudain ».",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi un texte de six phrases avec les verbes à l'infinitif à mettre à l'imparfait ou au passé simple, avec la correction, niveau sixième.",
+   "conseil": "L'image du film aide bien : l'imparfait est le décor filmé lentement, le passé simple est l'action.",
+   "items": [
+    "L'imparfait sert à décrire le décor.",
+    "Le passé simple de « ils chantent » est « ils chantaient ».",
+    "« Soudain » annonce souvent un passé simple.",
+    "« Il finissait » est au passé simple.",
+    "« Ils furent » est le verbe être au passé simple."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Dans un récit au passé, l'imparfait décrit le décor et les habitudes. Le passé simple raconte les actions qui avancent.",
+   "type": "vraifaux",
+   "num": 436,
+   "image": "assets/images/francais/cours-436.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "Donner son avis et le défendre",
+   "pose": "famille",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "« Parce que c'est bien ! » Hum… Un bon avis a besoin de vraies raisons.",
+   "apprendre": "Écrire un avis organisé avec deux raisons et un exemple.",
+   "explication": "Donner son avis, c'est dire ce que l'on pense. Le <b>défendre</b>, c'est expliquer <b>pourquoi</b>. Mon plan tient en quatre temps. 1. Mon <b>avis</b>, clair : « Je pense que… », « À mon avis… ». 2. Une première <b>raison</b>, ou <b>argument</b> : « D'abord… ». 3. Une deuxième raison, <b>différente</b> : « De plus… ». 4. Un <b>exemple</b> précis : « Par exemple… ». Je finis par une phrase courte : « C'est pourquoi… ». Un argument n'est pas un exemple : « lire enrichit le vocabulaire » est un argument, « j'ai appris le mot grimoire hier » est un exemple. Attention aussi à ne pas confondre un <b>fait</b>, que l'on peut vérifier, et une <b>opinion</b>. Pour aller plus loin, je réponds à l'autre : « Certains disent que… mais… ». Je critique une idée, jamais une personne.",
+   "savais": "Dans l'Antiquité, les Grecs et les Romains apprenaient l'art de bien parler pour convaincre. Il s'appelle la rhétorique.",
+   "etapes": [
+    "Choisis une question : faut-il des devoirs le week-end ? Trouve deux raisons pour et deux contre.",
+    "Écris ton avis en cinq phrases avec « d'abord, de plus, par exemple, c'est pourquoi ».",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi trois questions de débat pour enfants, avec un argument pour et un argument contre chacune, niveau sixième.",
+   "conseil": "Défendez parfois l'avis opposé, en souriant : l'enfant apprend à répondre sans se fâcher.",
+   "items": [
+    "Un argument explique pourquoi je pense quelque chose.",
+    "« Parce que c'est bien » est un argument très précis.",
+    "Un exemple rend l'argument plus clair.",
+    "Pour convaincre, on se moque de l'autre.",
+    "Un fait peut être vérifié."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pour convaincre, je donne mon avis, deux raisons différentes et un exemple. Et je respecte ceux qui pensent autrement.",
+   "type": "vraifaux",
+   "num": 437,
+   "image": "assets/images/francais/cours-437.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "Les classes et les fonctions des mots",
+   "pose": "cartable",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "« Le petit chat boit » : chaque mot a sa carte d'identité et son métier !",
+   "apprendre": "Distinguer la classe d'un mot et sa fonction dans la phrase.",
+   "explication": "Un mot a une <b>classe</b> (ou nature) : c'est sa <b>carte d'identité</b>, écrite dans le dictionnaire. Il y a le <b>nom</b>, le <b>déterminant</b>, l'<b>adjectif</b>, le <b>pronom</b>, le <b>verbe</b>, et les mots invariables : l'<b>adverbe</b>, la préposition, la conjonction. La <b>fonction</b>, elle, est son <b>métier</b> dans une phrase, et elle peut changer. « Le <b>chat</b> dort » : chat est un nom, dans le groupe <b>sujet</b>. « Je caresse le <b>chat</b> » : c'est toujours un nom, mais dans le groupe <b>complément d'objet</b>. Autres fonctions : <b>attribut du sujet</b>, après être, sembler, devenir (« Il est <b>content</b> ») ; <b>épithète</b>, juste à côté du nom (« un chat <b>content</b> ») ; complément du nom (« le chat <b>de Lou</b> ») ; complément circonstanciel (« <b>ce soir</b> »).",
+   "savais": "Certains mots ont plusieurs classes. « Ferme » est un nom (la ferme), un verbe (je ferme) ou un adjectif (une terre ferme).",
+   "etapes": [
+    "Choisis cinq mots d'une phrase et cherche leur classe dans le dictionnaire.",
+    "Écris deux phrases où le mot « lune » a deux fonctions différentes.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi une phrase et demande-moi la classe et la fonction de chaque mot important, avec la correction, niveau sixième.",
+   "conseil": "Deux questions à répéter : « Qu'est-ce que c'est ? » pour la classe, « Que fait-il ici ? » pour la fonction.",
+   "items": [
+    "La classe d'un mot se trouve dans le dictionnaire.",
+    "« Sujet » est une classe de mots.",
+    "Un même nom peut être sujet ou complément.",
+    "L'attribut du sujet se place après le verbe manger.",
+    "L'adverbe est un mot invariable."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "La classe dit ce qu'est un mot : nom, verbe, adjectif. La fonction dit ce qu'il fait dans la phrase : sujet, complément.",
+   "type": "vraifaux",
+   "num": 438,
+   "image": "assets/images/francais/cours-438.webp"
+  },
+  {
+   "chap": 87,
+   "titre": "D'où viennent nos mots ?",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Téléphone, hippopotame, aqueduc : ces mots cachent un secret vieux de deux mille ans !",
+   "apprendre": "Reconnaître quelques racines latines et grecques pour comprendre un mot.",
+   "explication": "Le français est une langue <b>romane</b> : il vient surtout du <b>latin</b> parlé en Gaule après la conquête romaine. « Aqua » a donné <b>aqu</b>arium, <b>aqu</b>atique et, en changeant beaucoup, <b>eau</b>. Les savants ont aussi créé des mots avec des racines <b>grecques</b> : <b>télé</b> (loin) et <b>phone</b> (voix, son) donnent téléphone ; <b>bio</b> (vie) et <b>logie</b> (étude, discours) donnent biologie ; <b>hippo</b> (cheval) et <b>potame</b> (fleuve) donnent hippopotame, le cheval du fleuve ! L'histoire d'un mot s'appelle l'<b>étymologie</b>. Elle explique aussi l'orthographe : les lettres <b>ph, th, ch</b> et <b>y</b> viennent souvent du grec, comme dans photo, théâtre, chronomètre, mystère. D'autres mots viennent du gaulois, de l'arabe, de l'italien ou de l'anglais.",
+   "savais": "Des mots gaulois vivent encore en français : chêne, alouette, charrue et mouton, par exemple.",
+   "etapes": [
+    "Cherche trois mots avec « télé », trois avec « bio » et trois avec « graphe ».",
+    "Invente un mot savant avec deux racines, puis écris sa définition.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi dix racines grecques ou latines avec leur sens et deux exemples pour chacune, niveau sixième.",
+   "conseil": "Ouvrez un dictionnaire qui donne l'origine des mots : une minute de curiosité par jour suffit.",
+   "items": [
+    "Le français vient surtout du latin.",
+    "« Phone » veut dire « loin » en grec.",
+    "L'étymologie est l'histoire des mots.",
+    "« Hippo » veut dire « rivière » en grec.",
+    "« Aqua » veut dire « eau » en latin."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Beaucoup de mots français viennent du latin, d'autres du grec. Connaître une racine aide à deviner un mot nouveau.",
+   "type": "vraifaux",
+   "num": 439,
+   "image": "assets/images/francais/cours-439.webp"
+  }
+ ],
+ "reponses": {
+  "430": "Je compare deux récits très anciens.\n\nEn Grèce, selon le poète Hésiode : au début, il y a Chaos, un grand vide. Puis apparaît Gaïa, la Terre. Elle fait naître Ouranos, le Ciel. De Gaïa et d'Ouranos naissent les Titans, puis plus tard les dieux de l'Olympe.\n\nEn Égypte, dans un récit d'Héliopolis : au début, il y a une eau sombre et immense, appelée Noun. Une colline en sort. Le dieu Atoum y apparaît et crée l'air et l'humidité, puis viennent la terre et le ciel.\n\nPoints communs : au début, rien n'est organisé, et le monde naît par étapes.\nDifférences : en Grèce tout commence par un vide, en Égypte par une eau. Ce n'est pas étonnant : les Égyptiens vivaient au rythme du Nil.\n\nAttention : il existe plusieurs versions de ces récits. Vérifie dans un livre de la bibliothèque.\n\nExercice : invente la première phrase d'un récit des origines. Elle doit commencer par « Au commencement, il n'y avait que… ».",
+  "431": "Je te présente le Grondelune.\n\nIl a le corps lourd d'un ours et les ailes grises d'un hibou. Sa queue traîne derrière lui comme une corde mouillée. Ses yeux brillent comme deux lanternes au fond d'un puits. Quand il respire, toute la grotte tremble. Il ne dort que les nuits sans lune. Autour de son cou pend une vieille clé rouillée.\n\nÀ quoi sert-il ? Il garde la porte du village englouti. Sans la clé, personne ne passe. L'héroïne ne peut pas gagner par la force : elle doit remarquer qu'il ne dort que les nuits sans lune. Le monstre révèle donc sa patience et son sens de l'observation.\n\nAs-tu repéré les deux comparaisons ? « comme une corde mouillée » et « comme deux lanternes ».\n\nExercice : change une seule chose. Et si le Grondelune était triste, et non méchant ? Écris deux phrases où il parle à l'héroïne. L'histoire prend tout de suite un autre chemin.",
+  "432": "LE PARAPLUIE\n\n(Un arrêt de bus. Il fait très beau. LÉO tient un parapluie ouvert. INÈS arrive.)\n\nINÈS, étonnée. Il pleut ?\nLÉO, très sérieux. Pas encore.\nINÈS, regardant le ciel. Il n'y a pas un nuage !\nLÉO. Justement. Ils se cachent.\nINÈS, baissant la voix. Depuis quand attends-tu ?\nLÉO, fièrement. Depuis mardi.\n(Un temps. On entend une goutte. INÈS lève la tête.)\nINÈS. C'était quoi, ça ?\nLÉO, lui tendant le parapluie. Mademoiselle… bienvenue sous l'orage.\n\nLes mots entre parenthèses et ceux placés juste après les noms sont des didascalies : on les joue, on ne les dit pas.\n\nQue veulent les personnages ? Léo veut avoir raison. Inès veut comprendre, puis elle se met à y croire.\n\nExercice : jouez la scène deux fois. La première fois, Léo est très fier. La deuxième fois, il a un peu peur. Le texte est le même : qu'est-ce qui change ?",
+  "433": "Voici un quatrain sur la nuit.\n\nLa lune ouvre un œil sur le toit, (A)\nLe chat s'étire et se faufile, (B)\nUn train s'éloigne de la ville, (B)\nLa nuit s'installe auprès de moi. (A)\n\nLe schéma est ABBA : les rimes en « -oi » entourent les rimes en « -ile ». Ce sont des rimes embrassées.\n\nCompte les syllabes du premier vers : La / lu / ne ou / vre un / œil / sur / le / toit : 8 syllabes. Le e de « lune » disparaît devant « ouvre », car « ouvre » commence par une voyelle.\n\nJe peux me tromper en comptant : recompte toi-même avec tes doigts, vers par vers !\n\nExercice : garde les deux vers du milieu et remplace le premier et le dernier. Tes deux nouveaux vers doivent rimer ensemble. Essaie ensuite avec des rimes croisées : quel ordre préfères-tu à l'oreille ?",
+  "434": "Le texte à résumer :\n\n« Chaque soir, Malo ramassait des morceaux de bois sur la plage. Il en trouvait des petits, des tordus, des blancs, des troués. Sa sœur se moquait de lui : à quoi bon ? Un matin d'octobre, une tempête brisa la barrière qui protégeait les moutons de Madame Le Goff. Les bêtes risquaient de se perdre dans les dunes. Malo courut chercher tout son bois et répara la barrière avant midi. Depuis, sa sœur ramasse du bois avec lui. »\n\nCherche les idées importantes avant de lire la suite.\n\nRésumé modèle : Malo ramasse du bois sur la plage, malgré les moqueries de sa sœur. Après une tempête, ce bois lui permet de réparer une barrière et de sauver des moutons ; sa sœur se met alors à l'aider.\n\nCe qui a disparu : la forme du bois, le mois d'octobre, le nom de la voisine. Ce sont des détails.\n\nExercice : résume la même histoire en une seule phrase de vingt mots au maximum. C'est plus court, mais plus difficile !",
+  "435": "Cherche d'abord les verbes conjugués, puis le lien entre les propositions.\n\n1. Le chat dort, la souris danse.\n2. Je prends mon manteau car il fait froid.\n3. Nous partirons quand tu seras prêt.\n4. Lina adore nager.\n5. Tu ranges ou tu joues ?\n6. Je crois que le train arrive.\n7. La porte grince ; personne n'entre.\n8. Il a oublié sa clé, mais il a de la chance.\n\nRéponses :\n1. Juxtaposées : une virgule.\n2. Coordonnées : « car ».\n3. Subordonnée : « quand tu seras prêt ».\n4. Phrase simple : un seul verbe conjugué, « adore ».\n5. Coordonnées : « ou ».\n6. Subordonnée : « que le train arrive ».\n7. Juxtaposées : un point-virgule.\n8. Coordonnées : « mais ».\n\nLe piège était la phrase 4 : « nager » est à l'infinitif, donc il ne compte pas.\n\nExercice : transforme la phrase 1 en phrase avec subordonnée. Commence par « Pendant que… ».",
+  "436": "Mets chaque verbe au bon temps.\n\n1. La forêt (être) silencieuse.\n2. Des gouttes (tomber) lentement des branches.\n3. Soudain, Anouk (entendre) un craquement.\n4. Elle (se retourner) d'un coup.\n5. Un cerf la (regarder) sans bouger : il (avoir) l'air tranquille.\n6. Alors, l'animal (bondir) et (disparaître).\n\nCorrection :\n1. La forêt était silencieuse. (décor)\n2. Des gouttes tombaient lentement. (décor)\n3. Soudain, Anouk entendit un craquement. (action)\n4. Elle se retourna d'un coup. (action)\n5. Un cerf la regardait sans bouger : il avait l'air tranquille. (description)\n6. Alors, l'animal bondit et disparut. (deux actions qui se suivent)\n\nAstuce : demande-toi « et ensuite, que se passe-t-il ? ». Si la phrase répond, c'est souvent un passé simple.\n\nExercice : écris la phrase 7. Que fait Anouk après le départ du cerf ? Une action au passé simple, puis un détail de décor à l'imparfait.",
+  "437": "Trois questions pour débattre.\n\n1. Faut-il porter un uniforme à l'école ?\nPour : tout le monde a la même tenue, on se compare moins.\nContre : on ne peut plus montrer ses goûts.\n\n2. Les zoos sont-ils utiles ?\nPour : certains protègent des espèces menacées.\nContre : les animaux n'ont pas l'espace de la nature.\n\n3. Vaut-il mieux lire le livre avant de voir le film ?\nPour : on imagine soi-même les personnages.\nContre : après le film, un livre difficile devient plus facile à lire.\n\nTu vois ? Une bonne question a de bonnes raisons des deux côtés. Moi, je n'ai pas d'avis personnel : c'est à toi de choisir.\n\nExercice : prends la question 3. Écris cinq phrases : ton avis, « D'abord… », « De plus… », « Par exemple… », « C'est pourquoi… ». Puis demande à ton adulte de trouver un argument contre le tien. Peux-tu lui répondre calmement ?",
+  "438": "La phrase : « Ce matin, la petite Zoé semble joyeuse et caresse doucement son chien. »\n\nCherche avant de regarder !\n\n- « Ce matin » : groupe nominal. Fonction : complément circonstanciel de temps. On peut le déplacer.\n- « petite » : adjectif. Fonction : épithète du nom Zoé.\n- « Zoé » : nom propre. Fonction : noyau du groupe sujet des verbes « semble » et « caresse ».\n- « semble » : verbe.\n- « joyeuse » : adjectif. Fonction : attribut du sujet, car il vient après « semble ».\n- « doucement » : adverbe. Fonction : complément circonstanciel de manière.\n- « son chien » : groupe nominal. Fonction : complément d'objet direct de « caresse ».\n\nRegarde « petite » et « joyeuse » : même classe, deux adjectifs, mais deux fonctions différentes !\n\nExercice : écris une phrase où « son chien » devient sujet, puis une autre où « joyeuse » est épithète.",
+  "439": "Voici dix racines très utiles.\n\nDu grec :\n- télé : loin. Télescope, télévision.\n- bio : vie. Biologie, biographie.\n- graphe : écrire. Autographe, orthographe.\n- phone : voix, son. Microphone, francophone.\n- chrono : temps. Chronomètre, chronologie.\n- hydro : eau. Hydravion, hydraulique.\n\nDu latin :\n- aqua : eau. Aquarium, aquatique.\n- pedis : pied. Pédale, pédestre.\n- manus : main. Manuel, manuscrit.\n- omnis : tout. Omnivore, omniprésent.\n\nTu as vu ? L'eau a deux racines : hydro en grec, aqua en latin.\n\nÉnigme : que veut dire « bibliophile » ? Biblio veut dire livre, et phile veut dire qui aime. C'est donc quelqu'un qui aime les livres !\n\nExercice : devine le sens de « chronophage », avec phage, manger. Vérifie ensuite dans le dictionnaire. Puis crée un mot : comment nommerais-tu quelqu'un qui étudie les biscuits ?"
+ }
+}
