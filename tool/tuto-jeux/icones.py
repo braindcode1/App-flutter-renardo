@@ -46,11 +46,11 @@ for i, nom in enumerate(ids):
         continue
     # bord doux : sur 2 pixels, on retire le blanc mêlé à la couleur
     dedans = ndimage.distance_transform_edt(m)
-    alpha = np.nonzero(m, 1.0, 0.0)
+    alpha = np.where(m, 1.0, 0.0)
     bande = m & (dedans <= 3)
     alpha[bande] = np.clip((255 - im.min(2)[bande]) / 60, .0, 1)
     a = alpha[..., None]
-    rgb = np.nonzero(a > .05, np.clip((im - 255 * (1 - a)) / np.maximum(a, .05), 0, 255), 0)
+    rgb = np.where(a > .05, np.clip((im - 255 * (1 - a)) / np.maximum(a, .05), 0, 255), 0)
     o = np.dstack([rgb, alpha * 255]).astype('uint8')[y.min():y.max() + 1, x.min():x.max() + 1]
     ic = Image.fromarray(o, 'RGBA')
     cote = max(ic.size)

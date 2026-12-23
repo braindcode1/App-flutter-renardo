@@ -13,13 +13,16 @@ import 'voix.dart';
 /// depuis le site au premier appui, puis gardée sur l'appareil. Sans connexion, ou si le téléphone ne sait pas la lire, [secours] est appelé et la
 /// page montre la leçon animée à la place.
 class VideoCours extends StatefulWidget {
-  const VideoCours({super.key, required this.video, required this.titre, this.image, this.appel = 'Regarder la vidéo', this.genre = 'Vidéo de la leçon', required this.couleur, required this.secours});
+  const VideoCours({super.key, required this.video, required this.titre, this.image, this.appel = 'Regarder la vidéo', this.genre = 'Vidéo de la leçon', required this.couleur, this.depart = false, required this.secours});
   final VideoSite video;
   final String titre, appel, genre;
 
   /// L'image montrée avant la lecture.
   final String? image;
   final Color couleur;
+
+  /// Lance la vidéo dès l'ouverture de la page.
+  final bool depart;
   final VoidCallback secours;
 
   @override
@@ -36,6 +39,7 @@ class _VideoCoursState extends State<VideoCours> with WidgetsBindingObserver {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
     Voix.instance.addListener(_voix);
+    if (widget.depart) WidgetsBinding.instance.addPostFrameCallback((_) => unawaited(_jouer()));
   }
 
   /// Une autre lecture à voix haute commence : la vidéo se met en pause, on n'entend jamais deux voix.

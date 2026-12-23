@@ -808,6 +808,8 @@ void main() {
       final p = await progresAvec({'accueil_vu_v1': true});
       await t.pumpWidget(RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2));
       await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('vers-circuit')));
+      await t.pumpAndSettle();
       await t.tap(find.byKey(const Key('jeu-course')));
       await t.pumpAndSettle();
       expect(find.textContaining('encore fermé'), findsOneWidget);

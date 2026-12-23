@@ -38,6 +38,15 @@ def duree(f):
     return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], capture_output=True, text=True, check=True).stdout)
 
 
+TYPES = {a['num']: a['type'] for a in json.loads((R / 'assets/data/ia-enfants.json').read_text())['activites']}
+
+
+def ouvrir(j):
+    if not j['activite']:
+        return 'Fais tes activités pour débloquer le jeu.'
+    return f"Fais le cours et {'le quiz' if TYPES[j['activite']] == 'vraifaux' else 'l’activité'} pour débloquer le jeu."
+
+
 def page(j, i, vue, phrases, actif):
     e = lambda x: html.escape(re.sub(r' ([?!:;»%€])', '\u00a0\\1', x).replace('« ', '«\u00a0'))
     a = lambda p: (R / 'assets' / p).as_uri()
@@ -47,7 +56,7 @@ def page(j, i, vue, phrases, actif):
     corps = {
         'debut': f'<div class=milieu>{vignette}<h2>Comment jouer ?</h2><h1>{e(j["titre"])}</h1><p>{e(j["accroche"])}</p></div>',
         'jeu': f'<div class=gauche><div class=tete>{vignette}<h1>{e(j["titre"])}</h1></div><ol class="n{len(phrases)}{" long" if len(j["regle"]) > 150 else ""}">{lignes}</ol></div>{"" if len(phrases) > 2 or len(j["regle"]) > 130 else f"<img class=ami src={a('renardeau/renardeau-' + j['pose'] + '.webp')}>"}<div class=tel></div>',
-        'fin': f'<div class=milieu>{vignette}<h1>À toi de jouer !</h1><p class=cle><span>🔓</span>Fais le cours et le quiz pour débloquer le jeu.</p></div>',
+        'fin': f'<div class=milieu>{vignette}<h1>À toi de jouer !</h1><p class=cle><span>🔓</span>{e(ouvrir(j))}</p></div>',
     }[vue]
     return f'''<meta charset=utf-8><style>
 @font-face{{font-family:B;src:url({a("fonts/Baloo2-800.ttf")})}}*{{box-sizing:border-box;margin:0}}

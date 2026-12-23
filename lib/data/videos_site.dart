@@ -8,11 +8,14 @@ import 'package:path_provider/path_provider.dart';
 /// Une vidéo rangée sur le site de Renardeau : un cours (assets/data/videos-cours.json) ou le tutoriel d'un jeu
 /// (assets/data/tutos-jeux.json).
 class VideoSite {
-  const VideoSite({required this.nom, required this.adresse, required this.taille, required this.sha256});
+  const VideoSite({required this.nom, required this.adresse, required this.taille, required this.sha256, this.duree});
 
   /// Nom du fichier, sans extension : « lecon-12 », « tuto-tri ».
   final String nom;
   final int taille;
+
+  /// En secondes, si elle est connue.
+  final int? duree;
   final Uri adresse;
   final String sha256;
 
@@ -30,7 +33,7 @@ class VideoSite {
     if (site.scheme != 'https') throw const FormatException('Le site des vidéos doit être en https');
     return {
       for (final MapEntry(:key, :value) in (j['videos'] as Map<String, dynamic>).entries)
-        cle(key): VideoSite(nom: '$genre-$key', adresse: site.resolve(value['chemin'] as String), taille: value['taille'] as int, sha256: value['sha256'] as String),
+        cle(key): VideoSite(nom: '$genre-$key', adresse: site.resolve(value['chemin'] as String), taille: value['taille'] as int, sha256: value['sha256'] as String, duree: value['duree'] as int?),
     };
   }
 }

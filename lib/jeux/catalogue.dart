@@ -27,6 +27,9 @@ class Jeu {
 
   /// Icône du jeu (objet seul, fond transparent) ; si elle manque, [icone] sur la couleur du jeu.
   String get image => 'assets/jeux/icones/icone-$id.webp';
+
+  /// Trois écrans du jeu, pris pendant une vraie partie (`tool/tuto-jeux/ecrans.py`).
+  List<String> get ecrans => [for (var i = 1; i <= 3; i++) 'assets/jeux/ecrans/ecran-$id-$i.webp'];
 }
 
 /// `assets/jeux/affiches/affiche-<id>.webp`
