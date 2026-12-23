@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/data/controle_parental.dart';
+import 'package:renardeau/data/profils.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -56,5 +57,44 @@ void main() {
   test('le temps enregistré un autre jour ne compte pas', () async {
     final c = await nouveau({'parental_temps_v1': '2001-01-01|9999'});
     expect(c.tempsAujourdhuiSec, 0);
+  });
+
+  test('quinze minutes de plus comptent à partir de maintenant', () async {
+    final c = await nouveau();
+    await c.changerLimite(30);
+    await c.ajouterTemps(31 * 60);
+    await c.prolonger(15);
+    expect(c.limiteAtteinte, isFalse);
+    expect(c.resteSec, 15 * 60);
+    await c.ajouterTemps(15 * 60);
+    expect(c.limiteAtteinte, isTrue);
+  });
+
+  test('code oublié : un nouveau code seulement 24 heures après, et l\'ancien annule la demande', () async {
+    final depart = DateTime(2026, 12, 23, 18);
+    addTearDown(() => Progres.maintenant = DateTime.now);
+    Progres.maintenant = () => depart;
+    final c = await nouveau();
+    await c.definirCode('4821');
+    await c.demanderReinitialisation();
+    Progres.maintenant = () => depart.add(const Duration(hours: 23));
+    expect(c.reinitialisationPrete, isFalse);
+    Progres.maintenant = () => depart.add(const Duration(hours: 24));
+    expect(c.reinitialisationPrete, isTrue);
+    expect(await c.verifier('4821'), isTrue);
+    expect(c.reinitialisation, isNull);
+  });
+
+  test('chaque enfant a sa limite et son temps ; le code est commun', () async {
+    final c = await nouveau();
+    await c.definirCode('4821');
+    await c.changerLimite(15);
+    await c.ajouterTemps(15 * 60);
+    expect(c.limiteAtteinte, isTrue);
+    await c.progres.ajouterProfil('Zoé');
+    await c.progres.choisirProfil('p2');
+    expect(c.limiteAtteinte, isFalse);
+    expect(c.tempsAujourdhuiSec, 0);
+    expect(c.codeDefini, isTrue);
   });
 }

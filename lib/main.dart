@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 import 'app/theme.dart';
 import 'widgets/controle_overlay.dart';
 import 'data/contenu.dart';
+import 'data/controle_parental.dart';
 import 'data/progres.dart';
 import 'ecrans/accueil.dart';
 import 'ecrans/classes.dart';
@@ -79,7 +80,7 @@ class _DemarrageState extends State<Demarrage> with WidgetsBindingObserver {
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed) {
-      if (widget.progres.musique) Musique.instance.jouer();
+      if (widget.progres.musique && !ControleParental(widget.progres).limiteAtteinte) Musique.instance.jouer();
     } else {
       Musique.instance.arreter();
       Voix.instance.arreter();

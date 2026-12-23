@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../app/theme.dart';
 import '../data/contenu.dart';
 import '../data/progres.dart';
+import '../data/revisions.dart';
 import '../widgets/anim.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
@@ -18,8 +19,15 @@ int etoilesQuiz(int justes, int total) => justes == total ? 3 : (justes == total
 /// et une animation à chaque réponse (Renardeau fête la bonne réponse avec des confettis ; après une erreur, il
 /// encourage et montre la bonne réponse, sans jamais se moquer). À la fin : les étoiles, notées dans les progrès.
 class EcranQuiz extends StatefulWidget {
-  const EcranQuiz({super.key, required this.activite, required this.progres, required this.couleur, required this.clair});
-  final Activite activite;
+  const EcranQuiz({super.key, required Activite this.activite, required this.progres, required this.couleur, required this.clair}) : revisions = const [];
+
+  /// Une séance de révision : des questions ratées, venues de plusieurs leçons. Elle ne change pas les étoiles.
+  const EcranQuiz.revision({super.key, required this.revisions, required this.progres})
+      : activite = null,
+        couleur = Couleurs.violet,
+        clair = const Color(0xFFECE4FC);
+  final Activite? activite;
+  final List<QuestionARevoir> revisions;
   final Progres progres;
   final Color couleur, clair;
 
@@ -36,8 +44,10 @@ class EcranQuiz extends StatefulWidget {
 }
 
 class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
-  late final a = widget.activite;
-  late final total = a.items.length;
+  late final revision = widget.activite == null;
+  late final items = revision ? [for (final q in widget.revisions) q.phrase] : widget.activite!.items;
+  late final reponses = revision ? [for (final q in widget.revisions) q.reponse] : widget.activite!.reponses;
+  late final total = items.length;
   late List<bool?> choix = List<bool?>.filled(total, null);
   int i = 0;
   bool fini = false;
@@ -47,8 +57,8 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
   late final AnimationController secousse = AnimationController(vsync: this, duration: const Duration(milliseconds: 500));
 
   bool? get reponse => choix[i];
-  bool get juste => reponse == a.reponses[i];
-  int get justes => [for (var k = 0; k < total; k++) choix[k] == a.reponses[k]].where((x) => x).length;
+  bool get juste => reponse == reponses[i];
+  int get justes => [for (var k = 0; k < total; k++) choix[k] == reponses[k]].where((x) => x).length;
 
   @override
   void initState() {
@@ -59,20 +69,26 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
   void _lireQuestion() {
     if (!widget.progres.lectureAuto) return;
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) Voix.instance.dire(a.items[i]);
+      if (mounted) Voix.instance.dire(items[i]);
     });
   }
 
   void _repondre(bool v) {
     if (reponse != null) return;
     setState(() => choix[i] = v);
-    final bien = v == a.reponses[i];
+    final bien = v == reponses[i];
+    if (revision) {
+      final q = widget.revisions[i];
+      widget.progres.noterRevision(q.lecon.num, q.question, juste: bien);
+    } else if (!bien) {
+      widget.progres.aRevoirDemain(widget.activite!.num, i);
+    }
     if (!bien && Anim.permises(context)) secousse.forward(from: 0);
     if (!widget.progres.lectureAuto) return;
     if (bien) {
       Voix.instance.dire('Bravo, c\'est ça !');
     } else {
-      Voix.instance.dire('Presque ! La bonne réponse est : ${a.reponses[i] ? 'vrai' : 'faux'}.');
+      Voix.instance.dire('Presque ! La bonne réponse est : ${reponses[i] ? 'vrai' : 'faux'}.');
     }
   }
 
@@ -84,7 +100,7 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
       return;
     }
     etoiles = etoilesQuiz(justes, total);
-    await widget.progres.noter(a.num, etoiles);
+    if (!revision) await widget.progres.noter(widget.activite!.num, etoiles);
     if (!mounted) return;
     setState(() => fini = true);
     if (widget.progres.lectureAuto) Voix.instance.direClip(etoiles == 3 ? 'bravo-3' : 'activite-finie');
@@ -135,11 +151,11 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
                   width: k == i && !fini ? 30 : 18,
                   height: 18,
                   decoration: BoxDecoration(
-                    color: choix[k] == null ? (k == i && !fini ? widget.couleur : Colors.white) : (choix[k] == a.reponses[k] ? Couleurs.vert : Couleurs.or),
+                    color: choix[k] == null ? (k == i && !fini ? widget.couleur : Colors.white) : (choix[k] == reponses[k] ? Couleurs.vert : Couleurs.or),
                     borderRadius: BorderRadius.circular(9),
                     border: Border.all(color: widget.couleur, width: 2),
                   ),
-                  child: choix[k] == null ? null : Icon(choix[k] == a.reponses[k] ? Icons.check_rounded : Icons.refresh_rounded, size: 13, color: Colors.white),
+                  child: choix[k] == null ? null : Icon(choix[k] == reponses[k] ? Icons.check_rounded : Icons.refresh_rounded, size: 13, color: Colors.white),
                 ),
             ]),
           ),
@@ -164,10 +180,11 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Row(children: [
                 Expanded(child: Text('Question ${i + 1} sur $total', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16, color: widget.couleur))),
-                BoutonEcouter(a.items[i], couleur: widget.couleur, taille: 48),
+                BoutonEcouter(items[i], couleur: widget.couleur, taille: 48),
               ]),
+              if (revision) Text('Leçon ${widget.revisions[i].lecon.num} · ${widget.revisions[i].lecon.titre}', style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14)),
               const SizedBox(height: 6),
-              Text(a.items[i], key: const Key('quiz-phrase'), style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 24, height: 1.2, color: Couleurs.encre)),
+              Text(items[i], key: const Key('quiz-phrase'), style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 24, height: 1.2, color: Couleurs.encre)),
             ]),
           ),
         ),
@@ -187,7 +204,7 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
     final r = reponse;
     final c = valeur ? Couleurs.vert : Couleurs.rouge;
     final choisi = r == valeur;
-    final bonne = r != null && a.reponses[i] == valeur;
+    final bonne = r != null && reponses[i] == valeur;
     final eteint = r != null && !choisi && !bonne;
     Widget b = Opacity(
       opacity: eteint ? .35 : (choisi && !bonne ? .75 : 1),
@@ -239,13 +256,13 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(bien ? (i.isEven ? 'Bravo, c\'est ça !' : 'Super, bien vu !') : 'Presque ! Ce n\'est pas grave.', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 21, color: Couleurs.encre)),
-              Text('La bonne réponse : ${a.reponses[i] ? 'VRAI' : 'FAUX'}', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15.5, color: Couleurs.encre)),
+              Text('La bonne réponse : ${reponses[i] ? 'VRAI' : 'FAUX'}', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15.5, color: Couleurs.encre)),
             ]),
           ),
         ]),
       ),
       const SizedBox(height: 14),
-      GrosBouton(key: const Key('quiz-suivant'), texte: dernier ? 'Voir mes étoiles' : 'Question suivante', icone: dernier ? Icons.star_rounded : Icons.arrow_forward_rounded, couleur: widget.couleur, hauteur: 72, onTap: _suivant),
+      GrosBouton(key: const Key('quiz-suivant'), texte: dernier ? (revision ? 'Voir mes réponses' : 'Voir mes étoiles') : 'Question suivante', icone: dernier ? (revision ? Icons.checklist_rounded : Icons.star_rounded) : Icons.arrow_forward_rounded, couleur: widget.couleur, hauteur: 72, onTap: _suivant),
     ]);
   }
 
@@ -257,7 +274,14 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
           Text(etoiles == 3 ? 'Bravo, champion !' : 'Bien joué !', key: const Key('quiz-fin'), textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineMedium),
           Text('$justes bonne${justes > 1 ? 's' : ''} réponse${justes > 1 ? 's' : ''} sur $total', textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 17)),
           const SizedBox(height: 6),
-          Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+          if (revision)
+            Text(
+              justes == total ? 'Je te les reposerai plus tard, pour bien les retenir.' : 'Les questions ratées reviennent demain.',
+              textAlign: TextAlign.center,
+              style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15),
+            )
+          else
+            Row(mainAxisAlignment: MainAxisAlignment.center, children: [
             for (var k = 0; k < 3; k++) Entree(ordre: 2 + k * 3, echelle: 0, dy: 0, child: Icon(k < etoiles ? Icons.star_rounded : Icons.star_outline_rounded, color: Couleurs.or, size: 64)),
           ]),
           const SizedBox(height: 10),
@@ -268,16 +292,16 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
               child: Padding(
                 padding: const EdgeInsets.only(bottom: 6),
                 child: Row(children: [
-                  Icon(choix[k] == a.reponses[k] ? Icons.check_circle_rounded : Icons.lightbulb_rounded, color: choix[k] == a.reponses[k] ? Couleurs.vert : const Color(0xFFB27800), size: 26),
+                  Icon(choix[k] == reponses[k] ? Icons.check_circle_rounded : Icons.lightbulb_rounded, color: choix[k] == reponses[k] ? Couleurs.vert : const Color(0xFFB27800), size: 26),
                   const SizedBox(width: 8),
-                  Expanded(child: Text(a.items[k], style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14.5))),
+                  Expanded(child: Text(items[k], style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 14.5))),
                   const SizedBox(width: 6),
-                  Pastille(a.reponses[k] ? 'vrai' : 'faux', couleur: a.reponses[k] ? Couleurs.vert : Couleurs.rouge, plein: true),
+                  Pastille(reponses[k] ? 'vrai' : 'faux', couleur: reponses[k] ? Couleurs.vert : Couleurs.rouge, plein: true),
                 ]),
               ),
             ),
           const SizedBox(height: 12),
-          if (etoiles < 3) ...[
+          if (!revision && etoiles < 3) ...[
             GrosBouton(key: const Key('quiz-rejouer'), texte: 'Refaire le quiz', sousTexte: 'pour gagner plus d\'étoiles', icone: Icons.replay_rounded, couleur: Couleurs.encre, onTap: _recommencer),
             const SizedBox(height: 10),
           ],

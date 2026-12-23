@@ -5,16 +5,20 @@ import 'package:flutter/material.dart';
 import '../app/theme.dart';
 import '../data/contenu.dart';
 import '../data/matieres.dart';
+import '../data/profils.dart';
 import '../data/progres.dart';
+import '../data/revisions.dart';
 import '../jeux/catalogue.dart';
 import '../widgets/anim.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/renardeau3d.dart';
 import 'activite.dart';
+import 'enfants.dart';
 import 'jeux.dart';
 import 'livre.dart';
 import 'presentation.dart';
+import 'quiz.dart';
 
 /// L'accueil : Renardeau au centre, entouré des matières, présente tous les cours et tous les jeux.
 /// Ce que Renardeau dit sur l'accueil (enregistré : ni surnom, ni nombre qui change).
@@ -39,6 +43,8 @@ class Accueil extends StatelessWidget {
         final presentes = matieres.where((m) => m.activites(contenu).isNotEmpty).toList();
         void jouer() => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranActivite(contenu: contenu, progres: progres, activite: suivante)));
         void matiere(Matiere m) => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranMatiere(contenu: contenu, progres: progres, matiere: m)));
+        final aRevoir = progres.questionsDuJour(contenu);
+        void reviser() => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranQuiz.revision(revisions: aRevoir.take(Revisions.parSeance).toList(), progres: progres)));
         void presenter() => Navigator.of(context).push(PageRouteBuilder<void>(
               transitionDuration: const Duration(milliseconds: 450),
               pageBuilder: (_, _, _) => EcranPresentation(contenu: contenu, progres: progres, versJeux: () => allerA(2)),
@@ -67,7 +73,17 @@ class Accueil extends StatelessWidget {
                 padding: const EdgeInsets.fromLTRB(12, 14, 12, 16),
                 child: Column(children: [
                   Row(children: [
-                    const SizedBox(width: 4),
+                    if (progres.profils.length > 1)
+                      Padding(
+                        padding: const EdgeInsets.only(right: 8),
+                        child: Semantics(
+                          button: true,
+                          label: 'Changer d\'enfant',
+                          child: GestureDetector(key: const Key('changer-enfant'), onTap: () => changerEnfant(context, progres), child: Portrait(progres.profil, taille: 54)),
+                        ),
+                      )
+                    else
+                      const SizedBox(width: 4),
                     Expanded(child: Text(bonjour, style: t.headlineMedium!.copyWith(color: Colors.white, fontSize: 30))),
                     BoutonEcouter(phraseAccueil, key: const Key('ecouter-accueil'), couleur: Couleurs.orange),
                   ]),
@@ -115,6 +131,10 @@ class Accueil extends StatelessWidget {
             ),
             const SizedBox(height: 6),
             Entree(ordre: 3, child: Center(child: Pastille('${chap.titre} · ${suivante.duree} · avec un adulte', couleur: couleur))),
+            if (aRevoir.isNotEmpty) ...[
+              const SizedBox(height: 14),
+              Entree(ordre: 4, child: _CarteRevisions(nombre: aRevoir.length.clamp(1, Revisions.parSeance), onTap: reviser)),
+            ],
             const SizedBox(height: 18),
 
             // ——— Tous les cours ———
@@ -164,6 +184,32 @@ class Accueil extends StatelessWidget {
       },
     );
   }
+}
+
+/// Les questions ratées à revoir aujourd'hui. Absente s'il n'y en a pas.
+class _CarteRevisions extends StatelessWidget {
+  const _CarteRevisions({required this.nombre, required this.onTap});
+  final int nombre;
+  final VoidCallback onTap;
+  @override
+  Widget build(BuildContext context) => Carte(
+        key: const Key('revisions'),
+        couleur: const Color(0xFFECE4FC),
+        bord: Couleurs.violet,
+        padding: const EdgeInsets.fromLTRB(12, 10, 10, 10),
+        onTap: onTap,
+        child: Row(children: [
+          const Renardeau('reflechit', hauteur: 76),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text('Les révisions de Renardeau', style: Theme.of(context).textTheme.titleLarge!.copyWith(color: Couleurs.violet)),
+              Text(nombre == 1 ? '1 question à revoir' : '$nombre questions à revoir', style: const TextStyle(fontWeight: FontWeight.w700)),
+            ]),
+          ),
+          const Icon(Icons.play_circle_fill_rounded, color: Couleurs.violet, size: 44),
+        ]),
+      );
 }
 
 /// Une matière en petite bulle flottante, autour de Renardeau.
