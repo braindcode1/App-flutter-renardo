@@ -24,10 +24,10 @@ const REGARD = {
 };
 const regard = { name: 'regard', setup(b) { if (REGARD[id]) b.onLoad({ filter: new RegExp(`jeux/${id}\\.js$`) }, (a) => { const s = fs.readFileSync(a.path, 'utf8'); if (!s.includes(REGARD[id][0])) throw new Error('source changée'); return { contents: s.replace(REGARD[id][0], REGARD[id][1] + REGARD[id][0]), resolveDir: path.dirname(a.path) }; }); } };
 const pret = esbuild.build({ plugins: [regard], entryPoints: [path.join(tmp, 'e.js')], bundle: true, format: 'iife', target: 'es2019', outfile: path.join(tmp, 'jeu.bundle.js'), nodePaths: [path.join(R, 'jeux-src/node_modules')], logLevel: 'error' });
-const types = { '.html': 'text/html', '.js': 'text/javascript', '.glb': 'model/gltf-binary', '.json': 'application/json', '.ttf': 'font/ttf', '.webp': 'image/webp' };
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.glb': 'model/gltf-binary', '.json': 'application/json', '.ttf': 'font/ttf', '.webp': 'image/webp', '.mp3': 'audio/mpeg', '.ogg': 'audio/ogg' };
 // la liste fermée des fichiers servis : l'adresse demandée y est cherchée, elle ne forme jamais un chemin
 const servis = new Map([['/', path.join(racine, 'jeux/index.html')], ['/jeu.bundle.js', path.join(tmp, 'jeu.bundle.js')], ['/config.json', path.join(R, 'jeux-src/config-test.json')]]);
-for (const [dossier, adresse] of [['3d', '/3d/'], ['jeux/images', '/images/']]) {
+for (const [dossier, adresse] of [['3d', '/3d/'], ['jeux/images', '/images/'], ['musique', '/musique/']]) {
   for (const f of fs.readdirSync(path.join(racine, dossier), { recursive: true, withFileTypes: true })) {
     if (!f.isFile()) continue;
     const complet = path.join(f.parentPath, f.name);
@@ -41,6 +41,30 @@ const srv = http.createServer((q, r) => {
   r.writeHead(200, { 'content-type': types[path.extname(f)] || 'application/octet-stream' });
   fs.createReadStream(f).pipe(r);
 });
+
+// les jeux faits avec musique.js : leurs sons sont notés (avec l'heure du film) au lieu d'être joués ; monter.py les mélange
+const source = fs.readFileSync(path.join(R, 'jeux-src/jeux', `${id}.js`), 'utf8'), enMusique = /from '\.\.\/(musique|panneau)\.js'/.test(source);
+function carnetDeSons() {
+  const noms = new WeakMap(), lire = Response.prototype.arrayBuffer, sons = (window.__sons = []);
+  Response.prototype.arrayBuffer = async function arrayBuffer() { const d = await lire.call(this); if (this.url.startsWith('http')) noms.set(d, new URL(this.url).pathname); return d; };
+  const heure = () => performance.now() / 1000;
+  const noeud = () => ({ connect(x) { this.vers = x; return x; }, disconnect() {} });
+  window.AudioContext = window.webkitAudioContext = class {
+    constructor() { this.state = 'running'; this.destination = noeud(); }
+    get currentTime() { return heure(); }
+    resume() { this.state = 'running'; return Promise.resolve(); }
+    suspend() { return Promise.resolve(); }
+    createDynamicsCompressor() { return noeud(); }
+    decodeAudioData(d) { return Promise.resolve({ nom: noms.get(d), duration: 0 }); }
+    createGain() { const points = []; return { ...noeud(), points, gain: { set value(v) { points.push([heure(), v]); }, get value() { return points.at(-1)?.[1] ?? 1; }, setTargetAtTime(v, t) { points.push([Math.max(t, heure()), v]); } } }; }
+    createBufferSource() {
+      let son = null;
+      return { ...noeud(), playbackRate: { value: 1 }, loop: false,
+        start(t = 0) { son = { nom: this.buffer.nom, t: Math.max(t, heure()), taux: this.playbackRate.value, boucle: this.loop, gains: this.vers.points }; sons.push(son); },
+        stop(t = 0) { if (son) son.arret = Math.max(t, heure()); } };
+    }
+  };
+}
 
 /** Temps virtuel de la page, à partir du message « pret ». */
 function horloge() {
@@ -81,13 +105,17 @@ srv.listen(0, '127.0.0.1', async () => {
   const erreurs = [];
   page.on('pageerror', (e) => erreurs.push(String(e)));
   await page.addInitScript(horloge);
+  if (enMusique) await page.addInitScript(carnetDeSons);
   await page.goto(`http://127.0.0.1:${srv.address().port}/?jeu=${id}`);
   await page.waitForFunction(() => (window.__messages || []).some((m) => /"type":"(pret|erreur)"/.test(m)), null, { timeout: 90000, polling: 200 });
+  const rate = await page.evaluate(() => window.__messages.find((m) => /"type":"erreur"/.test(m)));
+  if (rate) { console.error(id, rate); process.exit(1); }
   for (let i = 0; i < 400 && (await page.evaluate(() => window.__pas(60))) < 1; i++);
 
   // ---- le temps avance image par image ; les gestes attendent ce temps-là
   let V = 0, n = 0, fini = false, main = null, dernier = 0;
   const attentes = [], sons = [], gestes = [];
+  const zero = await page.evaluate(() => performance.now() / 1000);
   let vus = await page.evaluate(() => (window.__messages || []).length);
   const vattendre = (ms) => new Promise((ok) => attentes.push([V + ms, ok]));
   const LENT = 1500; // le temps de lire avant chaque geste
@@ -119,6 +147,7 @@ srv.listen(0, '127.0.0.1', async () => {
   } });
   const fausse = new Proxy(page, { get(o, k) {
     if (k === 'viteTouche') return async (i) => { const b = await o.locator('#bas button').nth(i).boundingBox(); place[0] = b.x + b.width / 2; place[1] = b.y + b.height / 2; main = { de: [...place], a: [...place], t: V - 400, d: 400 }; await vattendre(80); await o.mouse.click(...place); gestes.push(V); await vattendre(260); };
+    if (k === 'viteToucheEn') return async (x, y) => { place[0] = x; place[1] = y; main = { de: [x, y], a: [x, y], t: V - 400, d: 400 }; await o.mouse.click(x, y); gestes.push(V); dernier = V; };
     if (k === 'waitForTimeout') return (ms) => vattendre(ms);
     if (k === 'screenshot') return async () => Buffer.alloc(0);
     if (k === 'mouse') return souris;
@@ -129,7 +158,9 @@ srv.listen(0, '127.0.0.1', async () => {
     const v = o[k]; return typeof v === 'function' ? v.bind(o) : v;
   } });
   const perso = path.join(__dirname, 'parties', `${id}.js`);
-  const jouer = require(fs.existsSync(perso) ? perso : path.join(R, 'jeux-src/jeux', `${id}.test.js`));
+  const controle = path.join(R, 'jeux-src/jeux', `${id}.test.js`);
+  const aidee = fs.readFileSync(controle, 'utf8').includes('test-musique');
+  const jouer = require(fs.existsSync(perso) ? perso : aidee ? path.join(__dirname, 'parties', '_aide.js') : controle);
   let scenario = null;
   Promise.resolve().then(() => jouer(fausse)).catch((e) => { if (!fini) scenario = String(e).slice(0, 300); });
 
@@ -167,7 +198,9 @@ srv.listen(0, '127.0.0.1', async () => {
   gestes.splice(0, gestes.length, ...gestes.map(decale).filter(dedans));
   if (fin) fin = decale(fin);
   n = garde; V = garde * PAS;
-  fs.writeFileSync(path.join(sortie, 'film.json'), JSON.stringify({ id, images: n, duree: V / 1000, fin: fin && fin / 1000, gestes: gestes.map((g) => g / 1000), sons, scenario, erreurs, saut: saut / IPS }, null, 1));
+  const net = (t) => Math.round((t - zero - (saut * PAS) / 1000) * 1000) / 1000;
+  const musique = (await page.evaluate(() => window.__sons || [])).map((s) => ({ ...s, t: net(s.t), arret: s.arret === undefined ? null : net(s.arret), gains: s.gains.map(([t, g]) => [net(t), g]) }));
+  fs.writeFileSync(path.join(sortie, 'film.json'), JSON.stringify({ id, musique, images: n, duree: V / 1000, fin: fin && fin / 1000, gestes: gestes.map((g) => g / 1000), sons, scenario, erreurs, saut: saut / IPS }, null, 1));
   console.log(id, n, 'images,', gestes.length, 'gestes', fin ? 'FINI' : '', scenario || '', erreurs.join(' | '));
   await nav.close(); srv.close(); fs.rmSync(tmp, { recursive: true, force: true });
   process.exit(erreurs.length ? 1 : 0);
