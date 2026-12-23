@@ -132,7 +132,7 @@
    "clip": "scene-5",
    "chapitre": "Poséidon et Hadès",
    "texte": "Poséidon, le frère de Zeus, règne sur la mer avec son trident. Son autre frère, Hadès, règne sur le monde souterrain.",
-   "image": "lecon-402-trident",
+   "image": "lecon-402-trident-v2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -182,7 +182,7 @@
      "au": "sagesse",
      "texte": "Athéna : la sagesse",
      "x": 0.06,
-     "y": 0.08,
+     "y": 0.82,
      "couleur": "#2F9E6E",
      "fin": "Hermès"
     },
@@ -204,7 +204,7 @@
    "clip": "scene-7",
    "chapitre": "Immortels",
    "texte": "[curious] Ces dieux ressemblent aux humains : ils se fâchent, ils sont jaloux, ils aiment. Mais ils sont immortels : ils ne meurent jamais !",
-   "image": "lecon-402-temple",
+   "image": "lecon-402-temple-v2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -251,7 +251,7 @@
        "au": "Zeus"
       },
       {
-       "image": "lecon-402-trident",
+       "image": "lecon-402-trident-v2",
        "texte": "Poséidon",
        "detail": "la mer",
        "au": "Poséidon"

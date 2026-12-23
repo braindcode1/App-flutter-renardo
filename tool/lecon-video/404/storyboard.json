@@ -46,7 +46,7 @@
      "au": "examine",
      "texte": "Examiner les malades",
      "x": 0.06,
-     "y": 0.08,
+     "y": 0.82,
      "couleur": "#2B6CD4",
      "fin": "L'infirmière"
     },
@@ -163,7 +163,7 @@
    "clip": "scene-6",
    "chapitre": "Pour tout le monde",
    "texte": "[cheerfully] Tous ces métiers sont ouverts aux filles comme aux garçons !",
-   "image": "lecon-404-ensemble",
+   "image": "lecon-404-ensemble-v2",
    "presenter": "PresenterADroite",
    "gestes": [
     {

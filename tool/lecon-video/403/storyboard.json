@@ -32,7 +32,7 @@
    "clip": "scene-2",
    "chapitre": "1 · Ulysse",
    "texte": "[warmly] Ulysse est le roi rusé de l'île d'Ithaque. Après la guerre de Troie, il met dix ans à rentrer chez lui.",
-   "image": "lecon-403-ithaque",
+   "image": "lecon-403-ithaque-v2",
    "presenter": "PresenterADroite",
    "gestes": [
     {
@@ -53,7 +53,7 @@
      "type": "compteur",
      "au": "dix",
      "valeur": 10,
-     "legende": "ans pour rentrer",
+     "legende": "ans de voyage",
      "x": 0.5,
      "y": 0.42
     }
