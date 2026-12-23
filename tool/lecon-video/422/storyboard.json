@@ -135,23 +135,23 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "joué",
+     "au": "joué@2",
      "geste": "Reflechir"
     }
    ],
    "elements": [
     {
      "type": "puces",
-     "au": "joué",
+     "au": "joué@2",
      "y": 0.78,
      "liste": [
       [
        "jouer, joué",
-       "joué"
+       "joué@2"
       ],
       [
        "finir, fini",
-       "fini"
+       "fini@2"
       ],
       [
        "voir, vu",

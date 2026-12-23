@@ -36,14 +36,14 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "saut",
+     "au": "saut@2",
      "geste": "TopLa"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "saut",
+     "au": "saut@2",
      "texte": "sauter → saut-",
      "x": 0.05,
      "y": 0.06,

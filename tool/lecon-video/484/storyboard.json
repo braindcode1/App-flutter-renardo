@@ -150,14 +150,14 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "o",
+     "au": "o@2",
      "geste": "Reflechir"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "o",
+     "au": "o@2",
      "texte": "-o = je",
      "x": 0.05,
      "y": 0.06,

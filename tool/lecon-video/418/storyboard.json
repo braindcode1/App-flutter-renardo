@@ -90,7 +90,7 @@
       ],
       [
        "il jouera",
-       "jouera"
+       "jouera@3"
       ]
      ]
     }
@@ -127,19 +127,19 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "étais",
+     "au": "j'etais",
      "geste": "Compter"
     }
    ],
    "elements": [
     {
      "type": "puces",
-     "au": "étais",
+     "au": "j'etais",
      "y": 0.78,
      "liste": [
       [
        "j'étais, j'avais",
-       "étais"
+       "j'etais"
       ],
       [
        "je serai, j'aurai",

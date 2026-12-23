@@ -138,14 +138,14 @@
    "presenter": "PresenterADroite",
    "gestes": [
     {
-     "au": "place",
+     "au": "place@2",
      "geste": "MontrerEnHaut"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": "place",
+     "au": "place@2",
      "texte": "Placer… ou Place…",
      "x": 0.05,
      "y": 0.06,
