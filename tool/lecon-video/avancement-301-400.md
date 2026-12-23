@@ -79,3 +79,11 @@ Mis à jour le 23/12/2026 : voix et montage 326 à 349 terminés (voir le plan �
 - Site : 336 vidéos, publié à 15 h 21 UTC. 22 empreintes sur 22 conformes sur le site public, lecture contrôlée à 1280 et 390 px, filtre « Logique et échecs » (3 vidéos). 392 à 400 publiées juste avant par une autre session.
 - Application : PR #36, `videos-cours.json` 285 → 336 (reprend aussi les vidéos de la PR #35). Fusion à faire valider par Mika.
 - Leçons sans vidéo sur le site : 149, 150, 171 à 186, 194 à 200, 296 à 298, 350 à 391 (70).
+
+## Vidéos corrigées, bruitages et voix des jeux en papier (23/12/2026)
+
+- Site : 11 leçons remplacées par leur version corrigée (149, 171, 173, 175, 182, 184, 186, 194, 195, 197, 200), publié vers 20 h 01 UTC avec l'accord de Mika, avec « Les cartes » et les nouveautés pour les parents. Nouvelles adresses ; les anciennes vidéos restent en ligne pour l'application installée. 22 empreintes sur 22 conformes, 415 vidéos, le reste de `lecons.json` identique.
+- Application : PR #43, `videos-cours.json` 383 → 402 vidéos (149, 150, 360 à 376) et les 11 corrigées. Manquent 377 à 380.
+- Bruitages : 16 sur 16 dans `sons-appli/` (bruts). Sept sont très faibles (crête sous -19 dB : rideau, étoile 1, étoile 2, carte, monde, papier, ciseaux) : monter le volume au montage, sans les générer de nouveau.
+- Voix des jeux en papier : 71 sur 83 dans `kits-appli/` (brutes, voix Simon). Manquent les 12 « intro » : crédits insuffisants, recharge le 23/01/2027.
+- Coût : 2 589 crédits ElevenLabs, une seule génération par ligne ; reste 284. Aucun son n'a été écouté.
