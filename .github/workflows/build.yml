@@ -2,7 +2,7 @@ name: Build Android
 
 on:
   push:
-    branches: [main]
+    branches: [main, claude/version-1-7]
   pull_request:
   workflow_dispatch:
 
@@ -94,7 +94,7 @@ jobs:
 
       # ReleaseSync (MCP Google Play) lit le .aab et les visuels dans la pré-version app-latest.
       - name: Pré-version app-latest
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/claude/version-1-7')
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
