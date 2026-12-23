@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
+import '../data/cartes.dart';
 import '../data/contenu.dart';
 import '../data/progres.dart';
+import '../widgets/cartes_a_gagner.dart';
 import '../widgets/communs.dart';
 import '../widgets/defi_du_jour.dart';
 import 'activite.dart';
@@ -247,6 +249,7 @@ class _EcranClasseState extends State<EcranClasse> {
     final (couleur, clair) = couleursDe(widget.classe);
     final lecons = widget.classe.lecons(widget.contenu);
     final p = widget.progres;
+    final album = Album(widget.contenu, p);
     final visibles = lecons.where((a) => filtre == 0 || (filtre == 1) != p.faite(a.num)).toList();
     final chapitres = {for (final c in widget.contenu.chapitres) c.n: c};
     final matieres = {for (final m in widget.contenu.matieres) m.id: m};
@@ -260,7 +263,7 @@ class _EcranClasseState extends State<EcranClasse> {
         foregroundColor: Colors.white,
         title: Text(
           'Ma classe : ${widget.classe.libelle}',
-          style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800),
+          style: const TextStyle(color: Colors.white, fontFamily: 'Baloo2', fontWeight: FontWeight.w800),
         ),
       ),
       body: ListView(
@@ -286,11 +289,12 @@ class _EcranClasseState extends State<EcranClasse> {
             _EnTete(matieres[e.key], e.value, p),
             const SizedBox(height: 8),
             for (final a in e.value) ...[
-              _Lecon(
-                a,
-                p,
-                couleur,
-                () => Navigator.of(context).push(
+              LigneLecon(
+                key: Key('cours-${a.num}'),
+                lecon: a,
+                album: album,
+                couleur: couleur,
+                ouvrir: () => Navigator.of(context).push(
                   MaterialPageRoute<void>(
                     builder: (_) => EcranActivite(contenu: widget.contenu, progres: p, activite: a),
                   ),
@@ -345,52 +349,6 @@ class _EnTete extends StatelessWidget {
         const Icon(Icons.star_rounded, color: Couleurs.or, size: 20),
         Text(' $etoiles / ${lecons.length * 3}', style: const TextStyle(fontWeight: FontWeight.w800)),
       ],
-    );
-  }
-}
-
-class _Lecon extends StatelessWidget {
-  const _Lecon(this.a, this.progres, this.couleur, this.ouvrir);
-  final Activite a;
-  final Progres progres;
-  final Color couleur;
-  final VoidCallback ouvrir;
-  @override
-  Widget build(BuildContext context) {
-    final n = progres.etoiles(a.num);
-    return Carte(
-      key: Key('cours-${a.num}'),
-      padding: const EdgeInsets.fromLTRB(12, 10, 12, 10),
-      bord: n > 0 ? null : const Color(0xFFF1E4D3),
-      onTap: ouvrir,
-      child: Row(
-        children: [
-          CircleAvatar(
-            radius: 20,
-            backgroundColor: n > 0 ? couleur : Couleurs.creme,
-            child: n > 0
-                ? const Icon(Icons.check_rounded, color: Colors.white)
-                : Text(
-                    '${a.num}',
-                    style: TextStyle(fontWeight: FontWeight.w800, color: couleur, fontSize: 13),
-                  ),
-          ),
-          const SizedBox(width: 12),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(a.titre, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15.5)),
-                Text(
-                  '${a.duree} · ${a.quiz ? 'quiz' : 'activité'}',
-                  style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w600, color: Color(0xFF6B7385)),
-                ),
-              ],
-            ),
-          ),
-          if (n > 0) Etoiles(n, taille: 20) else Pastille('À faire', couleur: couleur),
-        ],
-      ),
     );
   }
 }

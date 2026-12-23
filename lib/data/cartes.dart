@@ -116,7 +116,9 @@ class Album {
   }
 
   /// La carte d'une leçon, ou null si elle n'a pas encore été écrite.
-  CarteAlbum? deLecon(Activite a) {
+  /// [dans] : la collection voulue (sinon celle que l'enfant a choisie).
+  CarteAlbum? deLecon(Activite a, {Collection? dans}) {
+    final collection = dans ?? this.collection;
     final d = catalogue['${a.num}'] as Map<String, dynamic>?;
     if (d == null) return null;
     final v = collection == Collection.vege ? d['vege'] as Map<String, dynamic> : const <String, dynamic>{};

@@ -225,7 +225,7 @@ void main() {
         if ((j.activite ?? 0) >= 127 && !index.containsKey('jeu-${j.id}')) continue; // jeux de maths : voix par lots
         expect(index.containsKey('jeu-${j.id}'), isTrue, reason: j.id);
       }
-      for (final p in [...pagesPresentation, ...pagesCreerJeu]) {
+      for (final p in [...pagesPresentation, ...pagesCreerJeu, ...pagesCartes]) {
         expect(index.containsValue(p.texte), isTrue, reason: p.titre);
       }
       for (final e in etapesVisite) {
@@ -322,7 +322,7 @@ void main() {
       expect(find.textContaining('Coucou'), findsOneWidget);
       expect(find.byType(SousTitre), findsOneWidget, reason: 'le texte est un sous-titre sous Renardeau en grand');
       expect(find.text(pagesPresentation.first.texte), findsOneWidget);
-      for (var i = 0; i < 4; i++) {
+      for (var i = 0; i < pagesPresentation.length; i++) {
         await t.tap(find.byKey(const Key('suivant')));
         await t.pumpAndSettle();
       }

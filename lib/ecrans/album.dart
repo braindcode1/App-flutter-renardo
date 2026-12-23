@@ -17,6 +17,7 @@ import '../widgets/equipe.dart';
 import '../widgets/saisie_code.dart';
 import 'equipe.dart';
 import 'monde.dart';
+import 'onboarding.dart';
 
 /// Fabrique un PDF (avec une barre d'avancement), puis l'imprime ou le télécharge. Un adulte donne son accord : cela
 /// sort de l'application et use de l'encre.
@@ -119,6 +120,13 @@ class _EcranAlbumState extends State<EcranAlbum> {
             _Score(a),
             const SizedBox(height: 14),
             _ChoixCollection(p),
+            const SizedBox(height: 10),
+            TextButton.icon(
+              key: const Key('regle-cartes'),
+              icon: const Icon(Icons.play_circle_fill_rounded, color: Couleurs.violet, size: 28),
+              label: const Text('Comment on joue ?', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 18, color: Couleurs.violet)),
+              onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (context) => Parcours(pages: pagesCartes, progres: p, etiquette: 'Les cartes', onFini: () => Navigator.of(context).pop()))),
+            ),
             const SizedBox(height: 14),
             Row(children: [
               for (final v in Vue.values)
@@ -500,7 +508,14 @@ class CarteGagnee extends StatelessWidget {
         style: Theme.of(context).textTheme.titleLarge!.copyWith(color: metal.sombre),
       ),
       const SizedBox(height: 8),
-      SizedBox(width: largeur, child: Entree(echelle: .3, child: CarteARetourner(recto: RectoCarte(carte, metal), verso: VersoFiche(carte), mystere: VersoCarte(carte.collection), eclat: metal.eclat, attente: const Duration(milliseconds: 900)))),
+      SizedBox(
+        width: largeur,
+        child: Stack(clipBehavior: Clip.none, children: [
+          Entree(echelle: .3, child: CarteARetourner(recto: RectoCarte(carte, metal), verso: VersoFiche(carte), mystere: VersoCarte(carte.collection), eclat: metal.eclat, attente: const Duration(milliseconds: 900))),
+          // le coup de tampon, une fois la carte dévoilée
+          Positioned(right: -26, bottom: -8, child: IgnorePointer(child: Entree(ordre: 24, echelle: 2.4, dy: 0, child: Tampon(metal, taille: 78)))),
+        ]),
+      ),
       if (diplome.gagne && avant == 0) ...[
         const SizedBox(height: 8),
         Text('Équipe complète ! Ton diplôme : ${diplome.matiere.titre}', textAlign: TextAlign.center, style: Theme.of(context).textTheme.titleMedium!.copyWith(color: Couleurs.orange)),

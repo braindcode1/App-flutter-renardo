@@ -13,8 +13,10 @@ import 'package:renardeau/data/profils.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/data/revisions.dart';
 import 'package:renardeau/app/impression.dart';
+import 'package:renardeau/ecrans/activite.dart';
 import 'package:renardeau/ecrans/album.dart';
 import 'package:renardeau/ecrans/bilan.dart';
+import 'package:renardeau/ecrans/classes.dart';
 import 'package:renardeau/ecrans/controle_parental.dart';
 import 'package:renardeau/ecrans/enfants.dart';
 import 'package:renardeau/ecrans/equipe.dart';
@@ -87,8 +89,8 @@ void main() {
     return p;
   }
 
-  Future<void> capturer(WidgetTester t, String nom, Widget ecran, {Future<void> Function()? avant}) async {
-    t.view.physicalSize = const Size(1080, 2340);
+  Future<void> capturer(WidgetTester t, String nom, Widget ecran, {Future<void> Function()? avant, double haut = 2340}) async {
+    t.view.physicalSize = Size(1080, haut);
     t.view.devicePixelRatio = 2.625;
     addTearDown(t.view.reset);
     Future<void> images() async {
@@ -119,9 +121,34 @@ void main() {
     await t.drag(find.byType(Scrollable).first, Offset(0, haut - t.getTopLeft(f).dy));
   }
 
+  /// Un album d'exemple : les leçons dont la carte est la plus parlante, plus une matière entière.
+  Future<Progres> collection() async {
+    final p = await famille();
+    for (final (i, n) in const [48, 50, 24, 332, 282, 205, 155, 398, 330, 341, 173, 90, 65, 78, 266, 75, 97, 318, 402, 340].indexed) {
+      await p.noter(n, i % 5 == 3 ? 1 : (i % 4 == 2 ? 2 : 3));
+    }
+    for (final a in contenu.salles.firstWhere((s) => s.id == 'citoyennete').activites) {
+      await p.noter(a.num, 3);
+    }
+    return p;
+  }
+
   testWidgets('accueil avec révisions', (t) async {
     final p = await famille();
     await capturer(t, 'accueil-revisions', RenardeauApp(contenu: contenu, progres: p), avant: () => voir(t, 'jouer', haut: 420));
+  });
+  testWidgets('accueil en haut', (t) async {
+    await capturer(t, 'accueil', RenardeauApp(contenu: contenu, progres: await collection()), haut: 2160);
+  });
+  testWidgets('cartes à gagner', (t) async {
+    final p = await collection();
+    Activite lecon(int n) => contenu.activites.firstWhere((a) => a.num == n);
+    await capturer(t, 'cours-liste', app(EcranClasse(contenu: contenu, progres: p, classe: classes.firstWhere((c) => c.lecons(contenu).any((a) => a.num == 48)))), avant: () => t.drag(find.byType(Scrollable).first, const Offset(0, -150)));
+    await capturer(t, 'cours-faits', app(EcranClasse(contenu: contenu, progres: p, classe: classes.firstWhere((c) => c.lecons(contenu).any((a) => a.num == 48)))), avant: () => t.tap(find.byKey(const Key('filtre-2'))));
+    await capturer(t, 'cours-recompense', app(Scaffold(backgroundColor: Colors.white, body: Center(child: CarteGagnee(contenu: contenu, progres: p, activite: lecon(48), avant: 0, largeur: 230)))));
+    await capturer(t, 'cours-a-gagner', app(EcranActivite(contenu: contenu, progres: p, activite: lecon(12))));
+    await capturer(t, 'cours-gagne', app(EcranActivite(contenu: contenu, progres: p, activite: lecon(48))));
+    await capturer(t, 'cours-apercu', app(EcranActivite(contenu: contenu, progres: p, activite: lecon(12))), avant: () => t.tap(find.byKey(const Key('gagner-animal'))));
   });
   testWidgets('révision', (t) async {
     final p = await famille();
@@ -161,18 +188,6 @@ void main() {
     testWidgets(nom, (t) async {
       await capturer(t, nom, RenardeauApp(contenu: contenu, progres: await famille(), ongletInitial: onglet));
     });
-  }
-
-  /// Un album d'exemple : les leçons dont la carte est la plus parlante, plus une matière entière.
-  Future<Progres> collection() async {
-    final p = await famille();
-    for (final (i, n) in const [48, 50, 24, 332, 282, 205, 155, 398, 330, 341, 173, 90, 65, 78, 266, 75, 97, 318, 402, 340].indexed) {
-      await p.noter(n, i % 5 == 3 ? 1 : (i % 4 == 2 ? 2 : 3));
-    }
-    for (final a in contenu.salles.firstWhere((s) => s.id == 'citoyennete').activites) {
-      await p.noter(a.num, 3);
-    }
-    return p;
   }
 
   testWidgets('album', (t) async {
@@ -224,6 +239,54 @@ void main() {
       for (final w in [RectoPays(Monde.de('fr')), VersoPays(Monde.de('fr')), RectoPays(Monde.de('sn')), VersoPays(Monde.de('sn')), RectoCarte(c(312), Metal.or), VersoFiche(c(312)), VersoFiche(b.deLecon(contenu.activites.firstWhere((x) => x.num == 48))!), const VersoMonde()]) SizedBox(width: 360, child: w),
     ]));
     await planche('affiche-monde', AfficheMonde(conquis: visites.toSet(), surnom: 'Léo'));
+  });
+  /// Les cartes en grand pour les vidéos : `build/cartes-video/`.
+  testWidgets('images pour les vidéos', (t) async {
+    final p = await collection();
+    await p.choisirCollection(Collection.vege);
+    final v = Album(contenu, p)..collection;
+    await p.choisirCollection(Collection.foret);
+    final f = Album(contenu, p)..collection;
+    await t.pumpWidget(app(const Scaffold()));
+    final ctx = t.element(find.byType(Scaffold));
+    Directory('build/cartes-video').createSync(recursive: true);
+    Future<void> image(String nom, Widget w, Size taille, List<String> assets) async => t.runAsync(() async {
+          if (ctx.mounted) File('build/cartes-video/$nom.jpg').writeAsBytesSync(await dessiner(ctx, w, taille, echelle: taille.width > 800 ? 1.2 : 2.4, assets: assets));
+        });
+    const tete = 'assets/renardeau/renardeau-tete.webp';
+    for (final (a, cle, n) in [for (final n in [24, 48, 78, 36, 155, 332]) (f, '$n', n), for (final n in [1, 30, 95, 340]) (v, 'vege-$n', n)]) {
+      final c = a.deLecon(contenu.activites.firstWhere((x) => x.num == n))!;
+      await image('c-$cle', RectoCarte(c, n == 332 ? Metal.argent : Metal.or), tailleCarte, [c.image]);
+      await image('v-$cle', VersoFiche(c), tailleCarte, [tete]);
+      if (n == 155) {
+        await image('c-155-bronze', RectoCarte(c, Metal.bronze), tailleCarte, [c.image]);
+        await image('c-155-argent', RectoCarte(c, Metal.argent), tailleCarte, [c.image]);
+      }
+    }
+    final capitaine = f.deMatiere(contenu.salles[1]);
+    await image('c-or-capitaine', RectoCarte(capitaine, Metal.or), tailleCarte, [capitaine.image]);
+    for (final code in ['fr', 'jp', 'eg', 'br', 'ke', 'ma', 'ca', 'in']) {
+      final x = Monde.de(code);
+      await image('c-$code', RectoPays(x), tailleCarte, [x.paysage, x.drapeau]);
+      await image('v-$code', VersoPays(x), tailleCarte, [x.ville, x.drapeau]);
+    }
+    await image('dos-foret', const VersoCarte(), tailleCarte, [tete]);
+    await image('dos-vege', const VersoCarte(Collection.vege), tailleCarte, [tete]);
+    await image('dos-monde', const VersoMonde(), tailleCarte, [tete]);
+    final d = f.feuille(f.diplome(contenu.salles.firstWhere((s) => s.id == 'citoyennete')));
+    await image('diplome', d, tailleDiplome, ['assets/renardeau/renardeau-eleve-trophee.webp', ...d.joueurs]);
+    await image('affiche', AfficheMonde(conquis: {for (final x in Monde.pays) if (x.code != 'xx') x.code}, surnom: 'Léo'), tailleDiplome, ['assets/renardeau/renardeau-eleve-trophee.webp']);
+  });
+  testWidgets('épreuve de la capitale', (t) async {
+    final p = await collection();
+    await capturer(t, 'monde-capitale', app(EcranAlbum(contenu: contenu, progres: p, vue: Vue.monde)), avant: () async {
+      await voir(t, 'continent-conquis', haut: 90);
+      await t.tap(find.byKey(const Key('continent-Afrique')));
+      await t.pumpAndSettle();
+      await t.scrollUntilVisible(find.byKey(const Key('pays-ke')), 200, scrollable: find.byType(Scrollable).first);
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('pays-ke')));
+    });
   });
   testWidgets('cartes et diplôme', (t) async {
     final p = await collection();

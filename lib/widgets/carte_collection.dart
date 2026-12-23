@@ -481,6 +481,90 @@ class FeuilleAffichee extends StatelessWidget {
   Widget build(BuildContext context) => DecoratedBox(decoration: const BoxDecoration(boxShadow: [BoxShadow(color: Colors.black26, blurRadius: 8, offset: Offset(0, 3))]), child: feuille);
 }
 
+/// Le tampon d'une leçon : un rond en pointillés tant qu'il est à gagner, puis un vrai coup de tampon à l'encre du métal.
+class Tampon extends StatelessWidget {
+  const Tampon(this.metal, {super.key, this.taille = 70, this.mot = 'GAGNÉE'});
+  final Metal? metal;
+  final double taille;
+  final String mot;
+
+  @override
+  Widget build(BuildContext context) {
+    final m = metal;
+    final encre = m == null ? const Color(0xFF7A7062) : Color.lerp(m.sombre, m.couleur, .25)!;
+    return Semantics(
+      label: m == null ? 'Tampon à gagner' : 'Tampon gagné, ${m.nom.toLowerCase()}',
+      excludeSemantics: true,
+      child: SizedBox.square(
+        dimension: taille,
+        child: Transform.rotate(
+          angle: m == null ? 0 : -.22,
+          child: CustomPaint(
+            painter: _Encre(encre, m),
+            child: FittedBox(
+              child: SizedBox(
+                width: 100,
+                height: 100,
+                child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+                  if (m == null) ...[
+                    Icon(Icons.approval_rounded, size: 34, color: encre),
+                    Text('À GAGNER', style: titreCarte.copyWith(fontSize: 15, height: 1.1, color: encre)),
+                  ] else ...[
+                    Text(m.nom.toUpperCase(), style: titreCarte.copyWith(fontSize: 13, height: 1.1, letterSpacing: 1, color: encre)),
+                    Container(
+                      width: 88,
+                      margin: const EdgeInsets.symmetric(vertical: 2),
+                      alignment: Alignment.center,
+                      decoration: BoxDecoration(color: encre, borderRadius: BorderRadius.circular(4)),
+                      child: FittedBox(fit: BoxFit.scaleDown, child: Text(mot, style: titreCarte.copyWith(fontSize: 19, height: 1.3, letterSpacing: .5, color: Colors.white))),
+                    ),
+                    Row(mainAxisSize: MainAxisSize.min, children: [for (var i = 0; i < 3; i++) Icon(i <= m.index ? Icons.star_rounded : Icons.star_outline_rounded, size: 18, color: encre)]),
+                  ],
+                ]),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _Encre extends CustomPainter {
+  const _Encre(this.encre, this.metal);
+  final Color encre;
+  final Metal? metal;
+  @override
+  void paint(Canvas canvas, Size size) {
+    final c = size.center(Offset.zero), r = size.shortestSide / 2;
+    final trait = Paint()
+      ..style = PaintingStyle.stroke
+      ..color = encre;
+    if (metal == null) {
+      canvas.drawCircle(c, r, Paint()..color = const Color(0xF2FFFFFF));
+      trait.strokeWidth = r * .07;
+      for (var i = 0; i < 18; i++) {
+        canvas.drawArc(Rect.fromCircle(center: c, radius: r * .93), i * pi / 9, pi / 15, false, trait);
+      }
+      return;
+    }
+    // le bord dentelé, puis deux cercles d'encre
+    final bord = Path();
+    for (var i = 0; i <= 48; i++) {
+      final a = i * pi / 24, d = r * (i.isEven ? 1 : .93);
+      final p = c + Offset(cos(a) * d, sin(a) * d);
+      i == 0 ? bord.moveTo(p.dx, p.dy) : bord.lineTo(p.dx, p.dy);
+    }
+    canvas.drawPath(bord, Paint()..color = encre);
+    canvas.drawCircle(c, r * .87, Paint()..color = Color.lerp(metal!.eclat, Colors.white, .45)!);
+    trait.strokeWidth = r * .03;
+    canvas.drawCircle(c, r * .79, trait);
+  }
+
+  @override
+  bool shouldRepaint(_Encre old) => old.encre != encre || old.metal != metal;
+}
+
 /// Une carte pas encore gagnée : son ombre, et la leçon qui la donne.
 class CarteAGagner extends StatelessWidget {
   const CarteAGagner(this.carte, {super.key});

@@ -17,6 +17,7 @@ import 'package:renardeau/ecrans/quiz.dart';
 import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/carte_collection.dart';
 import 'package:renardeau/widgets/carte_pays.dart';
+import 'package:renardeau/widgets/cartes_a_gagner.dart';
 import 'package:renardeau/widgets/globe.dart';
 import 'package:renardeau/widgets/renardeau3d.dart';
 import 'package:renardeau/widgets/voix.dart';
@@ -235,6 +236,33 @@ void main() {
     await t.tap(find.byKey(const Key('retourner')));
     await t.pumpAndSettle();
     expect(find.byType(VersoPays), findsOneWidget);
+  });
+
+  testWidgets('une leçon montre ses cartes en couleur et son tampon, à gagner puis gagné', (t) async {
+    t.view.physicalSize = const Size(1080, 2340);
+    t.view.devicePixelRatio = 2.625;
+    addTearDown(t.view.reset);
+    final p = await avec([]);
+    final lecon = contenu.activites.first;
+    await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: Scaffold(body: ListView(children: [
+      CartesAGagner(contenu: contenu, progres: p, lecon: lecon, couleur: Colors.blue),
+    ]))));
+    await t.pumpAndSettle();
+    expect(find.byType(RectoCarte), findsNWidgets(2), reason: 'l\'animal et le Végéfruité, en couleur');
+    expect(find.text('À GAGNER'), findsNWidgets(3));
+    await t.tap(find.byKey(const Key('gagner-animal')));
+    await t.pumpAndSettle();
+    expect(find.byKey(const Key('apercu-carte')), findsOneWidget);
+    expect(find.byKey(const Key('retourner')), findsNothing, reason: 'pas encore gagnée : on la regarde seulement');
+    await t.tap(find.byKey(const Key('apercu-carte')));
+    await t.pumpAndSettle();
+    await p.noter(lecon.num, 1);
+    await t.pumpAndSettle();
+    expect(find.text('GAGNÉE'), findsNWidgets(2));
+    expect(find.text('À GAGNER'), findsOneWidget, reason: 'le monde demande trois étoiles');
+    await p.noter(lecon.num, 3);
+    await t.pumpAndSettle();
+    expect(find.text('À GAGNER'), findsNothing);
   });
 
   testWidgets('la carte gagnée arrive face cachée, se dévoile, puis montre sa fiche', (t) async {

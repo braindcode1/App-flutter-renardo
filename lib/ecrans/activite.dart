@@ -7,6 +7,7 @@ import '../data/contenu.dart';
 import '../data/progres.dart';
 import '../widgets/anglais.dart';
 import '../widgets/anim.dart';
+import '../widgets/cartes_a_gagner.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/lecon_animee.dart';
@@ -148,6 +149,8 @@ class _EcranActiviteState extends State<EcranActivite> {
           Padding(
             padding: const EdgeInsets.fromLTRB(18, 14, 18, 28),
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+              CartesAGagner(contenu: widget.contenu, progres: widget.progres, lecon: a, couleur: couleur),
+              const SizedBox(height: 10),
               // Renardeau en 3D présente la leçon : il dit lui-même tout ce qui est lu sur cette page
               Renardeau3D(key: const Key('presentateur'), animation: Animations3D.coucou, pose2d: a.pose, hauteur: 230, suitVoix: true, montre: Animations3D.montrerEnBas),
               const SizedBox(height: 6),
