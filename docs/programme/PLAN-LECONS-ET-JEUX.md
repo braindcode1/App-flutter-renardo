@@ -109,7 +109,7 @@ Texte de référence : BO 2024 (cycle 2) et 2025 (cycle 3).
 
 ## L'anglais
 
-Texte de référence : BO n° 12 du 19 mars 2026.
+Texte de référence : BO n° 22 du 29 mai 2025, annexe 3 (6e).
 
 | N° | Classe | Leçon | Ce qu'on apprend | Image à réaliser |
 |---|---|---|---|---|
@@ -122,7 +122,7 @@ Texte de référence : BO n° 12 du 19 mars 2026.
 
 ## L'espagnol
 
-Texte de référence : BO n° 12 du 19 mars 2026.
+Texte de référence : BO n° 12 du 19 mars 2026, annexe 2 (CM2) ; BO n° 22 du 29 mai 2025, annexe 9 (6e).
 
 | N° | Classe | Leçon | Ce qu'on apprend | Image à réaliser |
 |---|---|---|---|---|
