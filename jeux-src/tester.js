@@ -34,6 +34,7 @@ const srv = http.createServer((q, r) => {
   const f = p === '/' ? path.join(racine, 'jeux', scene ? pageApp.html : 'index.html') : /^\/(jeu|scene-renardeau|scene-circuit|scene-carte)\.bundle\.js$/.test(p) ? path.join(tmp, 'jeu.bundle.js') : p === '/config.json' ? path.join(__dirname, 'config-test.json')
     : p.startsWith('/polices/') ? path.join(racine, 'fonts', 'Baloo2-800.ttf') : p.startsWith('/3d/') ? path.join(racine, p) : /^\/images\/[a-z0-9-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : p.startsWith('/fond/') ? path.join(racine, 'images', p.slice(6))
     : /^\/musique\/([a-z-]+\/)?[a-z0-9-]+\.(mp3|ogg|json)$/.test(p) ? path.join(racine, p)
+    : p === '/cartes/cartes.json' ? path.join(racine, 'data', 'cartes.json') : /^\/cartes\/(carte|vege)-\d+\.webp$/.test(p) ? path.join(racine, p)
     : /^\/affiches\/affiche-[a-z0-9-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : /^\/renardeau\/renardeau-[a-z-]+\.webp$/.test(p) ? path.join(racine, p) : null;
   if (!f || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
   r.writeHead(200, { 'content-type': types[path.extname(f)] || 'application/octet-stream' });

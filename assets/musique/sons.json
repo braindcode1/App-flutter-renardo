@@ -1963,6 +1963,5458 @@
      "ligne": 5
     }
    ]
+  },
+  {
+   "id": "une-souris-verte",
+   "titre": "Une souris verte",
+   "origine": "traditionnel",
+   "classe": "CP",
+   "tempo": 84,
+   "duree": 40.0,
+   "fichier": "karaoke/une-souris-verte.mp3",
+   "sans_melodie": "karaoke/une-souris-verte-sans-melodie.mp3",
+   "syllabes": [
+    {
+     "debut": 2.857,
+     "duree": 0.357,
+     "texte": "U",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.214,
+     "duree": 0.357,
+     "texte": "ne",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.571,
+     "duree": 0.357,
+     "texte": "sou",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.929,
+     "duree": 0.357,
+     "texte": "ris",
+     "lie": false,
+     "note": "la4",
+     "ligne": 0
+    },
+    {
+     "debut": 4.286,
+     "duree": 0.714,
+     "texte": "ver",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 5.0,
+     "duree": 0.714,
+     "texte": "te",
+     "lie": false,
+     "note": "re4",
+     "ligne": 0
+    },
+    {
+     "debut": 5.714,
+     "duree": 0.357,
+     "texte": "Qui",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.071,
+     "duree": 0.357,
+     "texte": "cou",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.429,
+     "duree": 0.357,
+     "texte": "rait",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.786,
+     "duree": 0.357,
+     "texte": "dans",
+     "lie": false,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 7.143,
+     "duree": 0.714,
+     "texte": "l'her",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 7.857,
+     "duree": 0.714,
+     "texte": "be,",
+     "lie": false,
+     "note": "re4",
+     "ligne": 1
+    },
+    {
+     "debut": 8.571,
+     "duree": 0.357,
+     "texte": "Je",
+     "lie": false,
+     "note": "do5",
+     "ligne": 2
+    },
+    {
+     "debut": 8.929,
+     "duree": 0.357,
+     "texte": "l'at",
+     "lie": true,
+     "note": "si4",
+     "ligne": 2
+    },
+    {
+     "debut": 9.286,
+     "duree": 0.357,
+     "texte": "tra",
+     "lie": true,
+     "note": "la4",
+     "ligne": 2
+    },
+    {
+     "debut": 9.643,
+     "duree": 0.357,
+     "texte": "pe",
+     "lie": false,
+     "note": "si4",
+     "ligne": 2
+    },
+    {
+     "debut": 10.0,
+     "duree": 0.357,
+     "texte": "par",
+     "lie": false,
+     "note": "do5",
+     "ligne": 2
+    },
+    {
+     "debut": 10.357,
+     "duree": 0.357,
+     "texte": "la",
+     "lie": false,
+     "note": "si4",
+     "ligne": 2
+    },
+    {
+     "debut": 10.714,
+     "duree": 0.714,
+     "texte": "queue,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 2
+    },
+    {
+     "debut": 11.429,
+     "duree": 0.357,
+     "texte": "Je",
+     "lie": false,
+     "note": "do5",
+     "ligne": 3
+    },
+    {
+     "debut": 11.786,
+     "duree": 0.357,
+     "texte": "la",
+     "lie": false,
+     "note": "si4",
+     "ligne": 3
+    },
+    {
+     "debut": 12.143,
+     "duree": 0.357,
+     "texte": "mon",
+     "lie": true,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 12.5,
+     "duree": 0.357,
+     "texte": "tre à",
+     "lie": false,
+     "note": "si4",
+     "ligne": 3
+    },
+    {
+     "debut": 12.857,
+     "duree": 0.357,
+     "texte": "ces",
+     "lie": false,
+     "note": "do5",
+     "ligne": 3
+    },
+    {
+     "debut": 13.214,
+     "duree": 0.357,
+     "texte": "mes",
+     "lie": true,
+     "note": "si4",
+     "ligne": 3
+    },
+    {
+     "debut": 13.571,
+     "duree": 0.714,
+     "texte": "sieurs.",
+     "lie": false,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 14.286,
+     "duree": 0.357,
+     "texte": "Ces",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 4
+    },
+    {
+     "debut": 14.643,
+     "duree": 0.357,
+     "texte": "mes",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 4
+    },
+    {
+     "debut": 15.0,
+     "duree": 0.357,
+     "texte": "sieurs",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 4
+    },
+    {
+     "debut": 15.357,
+     "duree": 0.357,
+     "texte": "me",
+     "lie": false,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 15.714,
+     "duree": 0.714,
+     "texte": "di",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 4
+    },
+    {
+     "debut": 16.429,
+     "duree": 0.714,
+     "texte": "sent :",
+     "lie": false,
+     "note": "re4",
+     "ligne": 4
+    },
+    {
+     "debut": 17.143,
+     "duree": 0.357,
+     "texte": "Trem",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 17.5,
+     "duree": 0.357,
+     "texte": "pez-",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 17.857,
+     "duree": 0.357,
+     "texte": "la",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 18.214,
+     "duree": 0.357,
+     "texte": "dans",
+     "lie": false,
+     "note": "la4",
+     "ligne": 5
+    },
+    {
+     "debut": 18.571,
+     "duree": 0.714,
+     "texte": "l'hui",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 19.286,
+     "duree": 0.714,
+     "texte": "le,",
+     "lie": false,
+     "note": "re4",
+     "ligne": 5
+    },
+    {
+     "debut": 20.0,
+     "duree": 0.357,
+     "texte": "Trem",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 6
+    },
+    {
+     "debut": 20.357,
+     "duree": 0.357,
+     "texte": "pez-",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 6
+    },
+    {
+     "debut": 20.714,
+     "duree": 0.357,
+     "texte": "la",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 6
+    },
+    {
+     "debut": 21.071,
+     "duree": 0.357,
+     "texte": "dans",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 6
+    },
+    {
+     "debut": 21.429,
+     "duree": 0.714,
+     "texte": "l'eau,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 22.143,
+     "duree": 0.357,
+     "texte": "Ça",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 22.5,
+     "duree": 0.357,
+     "texte": "fe",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 22.857,
+     "duree": 0.357,
+     "texte": "ra",
+     "lie": false,
+     "note": "la4",
+     "ligne": 7
+    },
+    {
+     "debut": 23.214,
+     "duree": 0.357,
+     "texte": "un",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 23.571,
+     "duree": 0.357,
+     "texte": "es",
+     "lie": true,
+     "note": "la4",
+     "ligne": 7
+    },
+    {
+     "debut": 23.929,
+     "duree": 0.357,
+     "texte": "car",
+     "lie": true,
+     "note": "re5",
+     "ligne": 7
+    },
+    {
+     "debut": 24.286,
+     "duree": 0.714,
+     "texte": "got",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 25.0,
+     "duree": 0.714,
+     "texte": "tout",
+     "lie": false,
+     "note": "re5",
+     "ligne": 7
+    },
+    {
+     "debut": 25.714,
+     "duree": 0.714,
+     "texte": "chaud !",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 26.429,
+     "duree": 0.357,
+     "texte": "Je",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 8
+    },
+    {
+     "debut": 26.786,
+     "duree": 0.357,
+     "texte": "la",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 8
+    },
+    {
+     "debut": 27.143,
+     "duree": 0.357,
+     "texte": "mets",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 8
+    },
+    {
+     "debut": 27.5,
+     "duree": 0.357,
+     "texte": "dans",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 8
+    },
+    {
+     "debut": 27.857,
+     "duree": 0.357,
+     "texte": "un",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 8
+    },
+    {
+     "debut": 28.214,
+     "duree": 0.357,
+     "texte": "ti",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 8
+    },
+    {
+     "debut": 28.571,
+     "duree": 0.714,
+     "texte": "roir,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 8
+    },
+    {
+     "debut": 29.286,
+     "duree": 0.357,
+     "texte": "Elle",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 9
+    },
+    {
+     "debut": 29.643,
+     "duree": 0.357,
+     "texte": "me",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 9
+    },
+    {
+     "debut": 30.0,
+     "duree": 0.357,
+     "texte": "dit",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 9
+    },
+    {
+     "debut": 30.357,
+     "duree": 0.357,
+     "texte": "qu'il",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 9
+    },
+    {
+     "debut": 30.714,
+     "duree": 0.357,
+     "texte": "fait",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 9
+    },
+    {
+     "debut": 31.071,
+     "duree": 0.357,
+     "texte": "trop",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 9
+    },
+    {
+     "debut": 31.429,
+     "duree": 0.714,
+     "texte": "noir.",
+     "lie": false,
+     "note": "la4",
+     "ligne": 9
+    },
+    {
+     "debut": 32.143,
+     "duree": 0.357,
+     "texte": "Je",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 10
+    },
+    {
+     "debut": 32.5,
+     "duree": 0.357,
+     "texte": "la",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 10
+    },
+    {
+     "debut": 32.857,
+     "duree": 0.357,
+     "texte": "mets",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 10
+    },
+    {
+     "debut": 33.214,
+     "duree": 0.357,
+     "texte": "dans",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 10
+    },
+    {
+     "debut": 33.571,
+     "duree": 0.357,
+     "texte": "mon",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 10
+    },
+    {
+     "debut": 33.929,
+     "duree": 0.357,
+     "texte": "cha",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 10
+    },
+    {
+     "debut": 34.286,
+     "duree": 0.714,
+     "texte": "peau,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 10
+    },
+    {
+     "debut": 35.0,
+     "duree": 0.357,
+     "texte": "Elle",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 11
+    },
+    {
+     "debut": 35.357,
+     "duree": 0.357,
+     "texte": "me",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 11
+    },
+    {
+     "debut": 35.714,
+     "duree": 0.357,
+     "texte": "dit",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 11
+    },
+    {
+     "debut": 36.071,
+     "duree": 0.357,
+     "texte": "qu'il",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 11
+    },
+    {
+     "debut": 36.429,
+     "duree": 0.357,
+     "texte": "fait",
+     "lie": false,
+     "note": "la4",
+     "ligne": 11
+    },
+    {
+     "debut": 36.786,
+     "duree": 0.357,
+     "texte": "trop",
+     "lie": false,
+     "note": "re5",
+     "ligne": 11
+    },
+    {
+     "debut": 37.143,
+     "duree": 0.714,
+     "texte": "chaud !",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 11
+    }
+   ]
+  },
+  {
+   "id": "savez-vous-planter-les-choux",
+   "titre": "Savez-vous planter les choux ?",
+   "origine": "traditionnel",
+   "classe": "CP",
+   "tempo": 132,
+   "duree": 36.364,
+   "fichier": "karaoke/savez-vous-planter-les-choux.mp3",
+   "sans_melodie": "karaoke/savez-vous-planter-les-choux-sans-melodie.mp3",
+   "syllabes": [
+    {
+     "debut": 2.045,
+     "duree": 0.455,
+     "texte": "Sa",
+     "lie": true,
+     "note": "do4",
+     "ligne": 0
+    },
+    {
+     "debut": 2.5,
+     "duree": 0.227,
+     "texte": "vez-",
+     "lie": true,
+     "note": "mi4",
+     "ligne": 0
+    },
+    {
+     "debut": 2.727,
+     "duree": 0.455,
+     "texte": "vous",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.182,
+     "duree": 0.227,
+     "texte": "plan",
+     "lie": true,
+     "note": "do5",
+     "ligne": 0
+    },
+    {
+     "debut": 3.409,
+     "duree": 0.455,
+     "texte": "ter",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.864,
+     "duree": 0.227,
+     "texte": "les",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 0
+    },
+    {
+     "debut": 4.091,
+     "duree": 0.682,
+     "texte": "choux,",
+     "lie": false,
+     "note": "do4",
+     "ligne": 0
+    },
+    {
+     "debut": 4.773,
+     "duree": 0.455,
+     "texte": "À",
+     "lie": false,
+     "note": "si3",
+     "ligne": 1
+    },
+    {
+     "debut": 5.227,
+     "duree": 0.227,
+     "texte": "la",
+     "lie": false,
+     "note": "do4",
+     "ligne": 1
+    },
+    {
+     "debut": 5.455,
+     "duree": 0.455,
+     "texte": "mo",
+     "lie": true,
+     "note": "re4",
+     "ligne": 1
+    },
+    {
+     "debut": 5.909,
+     "duree": 0.227,
+     "texte": "de,",
+     "lie": false,
+     "note": "re4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.136,
+     "duree": 0.455,
+     "texte": "à",
+     "lie": false,
+     "note": "do4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.591,
+     "duree": 0.227,
+     "texte": "la",
+     "lie": false,
+     "note": "re4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.818,
+     "duree": 0.455,
+     "texte": "mo",
+     "lie": true,
+     "note": "mi4",
+     "ligne": 1
+    },
+    {
+     "debut": 7.273,
+     "duree": 0.227,
+     "texte": "de,",
+     "lie": false,
+     "note": "do4",
+     "ligne": 1
+    },
+    {
+     "debut": 7.5,
+     "duree": 0.455,
+     "texte": "Sa",
+     "lie": true,
+     "note": "do4",
+     "ligne": 2
+    },
+    {
+     "debut": 7.955,
+     "duree": 0.227,
+     "texte": "vez-",
+     "lie": true,
+     "note": "mi4",
+     "ligne": 2
+    },
+    {
+     "debut": 8.182,
+     "duree": 0.455,
+     "texte": "vous",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 2
+    },
+    {
+     "debut": 8.636,
+     "duree": 0.227,
+     "texte": "plan",
+     "lie": true,
+     "note": "do5",
+     "ligne": 2
+    },
+    {
+     "debut": 8.864,
+     "duree": 0.455,
+     "texte": "ter",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 2
+    },
+    {
+     "debut": 9.318,
+     "duree": 0.227,
+     "texte": "les",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 2
+    },
+    {
+     "debut": 9.545,
+     "duree": 0.682,
+     "texte": "choux,",
+     "lie": false,
+     "note": "do4",
+     "ligne": 2
+    },
+    {
+     "debut": 10.227,
+     "duree": 0.455,
+     "texte": "À",
+     "lie": false,
+     "note": "si3",
+     "ligne": 3
+    },
+    {
+     "debut": 10.682,
+     "duree": 0.227,
+     "texte": "la",
+     "lie": false,
+     "note": "do4",
+     "ligne": 3
+    },
+    {
+     "debut": 10.909,
+     "duree": 0.455,
+     "texte": "mo",
+     "lie": true,
+     "note": "re4",
+     "ligne": 3
+    },
+    {
+     "debut": 11.364,
+     "duree": 0.227,
+     "texte": "de",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 3
+    },
+    {
+     "debut": 11.591,
+     "duree": 0.455,
+     "texte": "de",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 3
+    },
+    {
+     "debut": 12.045,
+     "duree": 0.227,
+     "texte": "chez",
+     "lie": false,
+     "note": "re4",
+     "ligne": 3
+    },
+    {
+     "debut": 12.273,
+     "duree": 0.682,
+     "texte": "nous.",
+     "lie": false,
+     "note": "do4",
+     "ligne": 3
+    },
+    {
+     "debut": 12.955,
+     "duree": 0.455,
+     "texte": "On",
+     "lie": false,
+     "note": "do4",
+     "ligne": 4
+    },
+    {
+     "debut": 13.409,
+     "duree": 0.227,
+     "texte": "les",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 4
+    },
+    {
+     "debut": 13.636,
+     "duree": 0.455,
+     "texte": "plan",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 4
+    },
+    {
+     "debut": 14.091,
+     "duree": 0.227,
+     "texte": "te a",
+     "lie": true,
+     "note": "do5",
+     "ligne": 4
+    },
+    {
+     "debut": 14.318,
+     "duree": 0.455,
+     "texte": "vec",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 4
+    },
+    {
+     "debut": 14.773,
+     "duree": 0.227,
+     "texte": "la",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 4
+    },
+    {
+     "debut": 15.0,
+     "duree": 0.682,
+     "texte": "main,",
+     "lie": false,
+     "note": "do4",
+     "ligne": 4
+    },
+    {
+     "debut": 15.682,
+     "duree": 0.455,
+     "texte": "À",
+     "lie": false,
+     "note": "si3",
+     "ligne": 5
+    },
+    {
+     "debut": 16.136,
+     "duree": 0.227,
+     "texte": "la",
+     "lie": false,
+     "note": "do4",
+     "ligne": 5
+    },
+    {
+     "debut": 16.364,
+     "duree": 0.455,
+     "texte": "mo",
+     "lie": true,
+     "note": "re4",
+     "ligne": 5
+    },
+    {
+     "debut": 16.818,
+     "duree": 0.227,
+     "texte": "de,",
+     "lie": false,
+     "note": "re4",
+     "ligne": 5
+    },
+    {
+     "debut": 17.045,
+     "duree": 0.455,
+     "texte": "à",
+     "lie": false,
+     "note": "do4",
+     "ligne": 5
+    },
+    {
+     "debut": 17.5,
+     "duree": 0.227,
+     "texte": "la",
+     "lie": false,
+     "note": "re4",
+     "ligne": 5
+    },
+    {
+     "debut": 17.727,
+     "duree": 0.455,
+     "texte": "mo",
+     "lie": true,
+     "note": "mi4",
+     "ligne": 5
+    },
+    {
+     "debut": 18.182,
+     "duree": 0.227,
+     "texte": "de,",
+     "lie": false,
+     "note": "do4",
+     "ligne": 5
+    },
+    {
+     "debut": 18.409,
+     "duree": 0.455,
+     "texte": "On",
+     "lie": false,
+     "note": "do4",
+     "ligne": 6
+    },
+    {
+     "debut": 18.864,
+     "duree": 0.227,
+     "texte": "les",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 6
+    },
+    {
+     "debut": 19.091,
+     "duree": 0.455,
+     "texte": "plan",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 6
+    },
+    {
+     "debut": 19.545,
+     "duree": 0.227,
+     "texte": "te a",
+     "lie": true,
+     "note": "do5",
+     "ligne": 6
+    },
+    {
+     "debut": 19.773,
+     "duree": 0.455,
+     "texte": "vec",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 6
+    },
+    {
+     "debut": 20.227,
+     "duree": 0.227,
+     "texte": "la",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 6
+    },
+    {
+     "debut": 20.455,
+     "duree": 0.682,
+     "texte": "main,",
+     "lie": false,
+     "note": "do4",
+     "ligne": 6
+    },
+    {
+     "debut": 21.136,
+     "duree": 0.455,
+     "texte": "À",
+     "lie": false,
+     "note": "si3",
+     "ligne": 7
+    },
+    {
+     "debut": 21.591,
+     "duree": 0.227,
+     "texte": "la",
+     "lie": false,
+     "note": "do4",
+     "ligne": 7
+    },
+    {
+     "debut": 21.818,
+     "duree": 0.455,
+     "texte": "mo",
+     "lie": true,
+     "note": "re4",
+     "ligne": 7
+    },
+    {
+     "debut": 22.273,
+     "duree": 0.227,
+     "texte": "de",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 7
+    },
+    {
+     "debut": 22.5,
+     "duree": 0.455,
+     "texte": "de",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 7
+    },
+    {
+     "debut": 22.955,
+     "duree": 0.227,
+     "texte": "chez",
+     "lie": false,
+     "note": "re4",
+     "ligne": 7
+    },
+    {
+     "debut": 23.182,
+     "duree": 0.682,
+     "texte": "nous.",
+     "lie": false,
+     "note": "do4",
+     "ligne": 7
+    },
+    {
+     "debut": 23.864,
+     "duree": 0.455,
+     "texte": "On",
+     "lie": false,
+     "note": "do4",
+     "ligne": 8
+    },
+    {
+     "debut": 24.318,
+     "duree": 0.227,
+     "texte": "les",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 8
+    },
+    {
+     "debut": 24.545,
+     "duree": 0.455,
+     "texte": "plan",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 8
+    },
+    {
+     "debut": 25.0,
+     "duree": 0.227,
+     "texte": "te a",
+     "lie": true,
+     "note": "do5",
+     "ligne": 8
+    },
+    {
+     "debut": 25.227,
+     "duree": 0.455,
+     "texte": "vec",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 8
+    },
+    {
+     "debut": 25.682,
+     "duree": 0.227,
+     "texte": "le",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 8
+    },
+    {
+     "debut": 25.909,
+     "duree": 0.682,
+     "texte": "pied,",
+     "lie": false,
+     "note": "do4",
+     "ligne": 8
+    },
+    {
+     "debut": 26.591,
+     "duree": 0.455,
+     "texte": "À",
+     "lie": false,
+     "note": "si3",
+     "ligne": 9
+    },
+    {
+     "debut": 27.045,
+     "duree": 0.227,
+     "texte": "la",
+     "lie": false,
+     "note": "do4",
+     "ligne": 9
+    },
+    {
+     "debut": 27.273,
+     "duree": 0.455,
+     "texte": "mo",
+     "lie": true,
+     "note": "re4",
+     "ligne": 9
+    },
+    {
+     "debut": 27.727,
+     "duree": 0.227,
+     "texte": "de,",
+     "lie": false,
+     "note": "re4",
+     "ligne": 9
+    },
+    {
+     "debut": 27.955,
+     "duree": 0.455,
+     "texte": "à",
+     "lie": false,
+     "note": "do4",
+     "ligne": 9
+    },
+    {
+     "debut": 28.409,
+     "duree": 0.227,
+     "texte": "la",
+     "lie": false,
+     "note": "re4",
+     "ligne": 9
+    },
+    {
+     "debut": 28.636,
+     "duree": 0.455,
+     "texte": "mo",
+     "lie": true,
+     "note": "mi4",
+     "ligne": 9
+    },
+    {
+     "debut": 29.091,
+     "duree": 0.227,
+     "texte": "de,",
+     "lie": false,
+     "note": "do4",
+     "ligne": 9
+    },
+    {
+     "debut": 29.318,
+     "duree": 0.455,
+     "texte": "On",
+     "lie": false,
+     "note": "do4",
+     "ligne": 10
+    },
+    {
+     "debut": 29.773,
+     "duree": 0.227,
+     "texte": "les",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 10
+    },
+    {
+     "debut": 30.0,
+     "duree": 0.455,
+     "texte": "plan",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 10
+    },
+    {
+     "debut": 30.455,
+     "duree": 0.227,
+     "texte": "te a",
+     "lie": true,
+     "note": "do5",
+     "ligne": 10
+    },
+    {
+     "debut": 30.682,
+     "duree": 0.455,
+     "texte": "vec",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 10
+    },
+    {
+     "debut": 31.136,
+     "duree": 0.227,
+     "texte": "le",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 10
+    },
+    {
+     "debut": 31.364,
+     "duree": 0.682,
+     "texte": "pied,",
+     "lie": false,
+     "note": "do4",
+     "ligne": 10
+    },
+    {
+     "debut": 32.045,
+     "duree": 0.455,
+     "texte": "À",
+     "lie": false,
+     "note": "si3",
+     "ligne": 11
+    },
+    {
+     "debut": 32.5,
+     "duree": 0.227,
+     "texte": "la",
+     "lie": false,
+     "note": "do4",
+     "ligne": 11
+    },
+    {
+     "debut": 32.727,
+     "duree": 0.455,
+     "texte": "mo",
+     "lie": true,
+     "note": "re4",
+     "ligne": 11
+    },
+    {
+     "debut": 33.182,
+     "duree": 0.227,
+     "texte": "de",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 11
+    },
+    {
+     "debut": 33.409,
+     "duree": 0.455,
+     "texte": "de",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 11
+    },
+    {
+     "debut": 33.864,
+     "duree": 0.227,
+     "texte": "chez",
+     "lie": false,
+     "note": "re4",
+     "ligne": 11
+    },
+    {
+     "debut": 34.091,
+     "duree": 0.682,
+     "texte": "nous.",
+     "lie": false,
+     "note": "do4",
+     "ligne": 11
+    }
+   ]
+  },
+  {
+   "id": "ainsi-font-font-font",
+   "titre": "Ainsi font, font, font",
+   "origine": "traditionnel",
+   "classe": "CP",
+   "tempo": 112,
+   "duree": 28.929,
+   "fichier": "karaoke/ainsi-font-font-font.mp3",
+   "sans_melodie": "karaoke/ainsi-font-font-font-sans-melodie.mp3",
+   "syllabes": [
+    {
+     "debut": 1.607,
+     "duree": 0.268,
+     "texte": "Ain",
+     "lie": true,
+     "note": "si4",
+     "ligne": 0
+    },
+    {
+     "debut": 1.875,
+     "duree": 0.268,
+     "texte": "si",
+     "lie": false,
+     "note": "si4",
+     "ligne": 0
+    },
+    {
+     "debut": 2.143,
+     "duree": 0.536,
+     "texte": "font,",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 2.679,
+     "duree": 0.536,
+     "texte": "font,",
+     "lie": false,
+     "note": "si4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.214,
+     "duree": 0.536,
+     "texte": "font",
+     "lie": false,
+     "note": "re5",
+     "ligne": 0
+    },
+    {
+     "debut": 3.75,
+     "duree": 0.268,
+     "texte": "les",
+     "lie": false,
+     "note": "do5",
+     "ligne": 1
+    },
+    {
+     "debut": 4.018,
+     "duree": 0.268,
+     "texte": "pe",
+     "lie": true,
+     "note": "si4",
+     "ligne": 1
+    },
+    {
+     "debut": 4.286,
+     "duree": 0.268,
+     "texte": "ti",
+     "lie": true,
+     "note": "do5",
+     "ligne": 1
+    },
+    {
+     "debut": 4.554,
+     "duree": 0.268,
+     "texte": "tes",
+     "lie": false,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 4.821,
+     "duree": 0.268,
+     "texte": "ma",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 5.089,
+     "duree": 0.268,
+     "texte": "rion",
+     "lie": true,
+     "note": "fa-diese4",
+     "ligne": 1
+    },
+    {
+     "debut": 5.357,
+     "duree": 0.268,
+     "texte": "net",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 5.625,
+     "duree": 0.268,
+     "texte": "tes,",
+     "lie": false,
+     "note": "re4",
+     "ligne": 1
+    },
+    {
+     "debut": 5.893,
+     "duree": 0.268,
+     "texte": "Ain",
+     "lie": true,
+     "note": "si4",
+     "ligne": 2
+    },
+    {
+     "debut": 6.161,
+     "duree": 0.268,
+     "texte": "si",
+     "lie": false,
+     "note": "si4",
+     "ligne": 2
+    },
+    {
+     "debut": 6.429,
+     "duree": 0.536,
+     "texte": "font,",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 2
+    },
+    {
+     "debut": 6.964,
+     "duree": 0.536,
+     "texte": "font,",
+     "lie": false,
+     "note": "si4",
+     "ligne": 2
+    },
+    {
+     "debut": 7.5,
+     "duree": 0.536,
+     "texte": "font",
+     "lie": false,
+     "note": "re5",
+     "ligne": 2
+    },
+    {
+     "debut": 8.036,
+     "duree": 0.268,
+     "texte": "trois",
+     "lie": false,
+     "note": "do5",
+     "ligne": 3
+    },
+    {
+     "debut": 8.304,
+     "duree": 0.268,
+     "texte": "p'tits",
+     "lie": false,
+     "note": "si4",
+     "ligne": 3
+    },
+    {
+     "debut": 8.571,
+     "duree": 0.268,
+     "texte": "tours",
+     "lie": false,
+     "note": "do5",
+     "ligne": 3
+    },
+    {
+     "debut": 8.839,
+     "duree": 0.268,
+     "texte": "et",
+     "lie": false,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 9.107,
+     "duree": 0.268,
+     "texte": "puis",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 3
+    },
+    {
+     "debut": 9.375,
+     "duree": 0.268,
+     "texte": "s'en",
+     "lie": false,
+     "note": "fa-diese4",
+     "ligne": 3
+    },
+    {
+     "debut": 9.643,
+     "duree": 0.536,
+     "texte": "vont.",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 3
+    },
+    {
+     "debut": 10.179,
+     "duree": 0.268,
+     "texte": "Les",
+     "lie": false,
+     "note": "si4",
+     "ligne": 4
+    },
+    {
+     "debut": 10.446,
+     "duree": 0.268,
+     "texte": "mains",
+     "lie": false,
+     "note": "si4",
+     "ligne": 4
+    },
+    {
+     "debut": 10.714,
+     "duree": 0.536,
+     "texte": "aux",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 4
+    },
+    {
+     "debut": 11.25,
+     "duree": 0.536,
+     "texte": "cô",
+     "lie": true,
+     "note": "si4",
+     "ligne": 4
+    },
+    {
+     "debut": 11.786,
+     "duree": 0.536,
+     "texte": "tés,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 12.321,
+     "duree": 0.268,
+     "texte": "sau",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 12.589,
+     "duree": 0.268,
+     "texte": "tez,",
+     "lie": false,
+     "note": "fa-diese4",
+     "ligne": 5
+    },
+    {
+     "debut": 12.857,
+     "duree": 0.268,
+     "texte": "sau",
+     "lie": true,
+     "note": "mi4",
+     "ligne": 5
+    },
+    {
+     "debut": 13.125,
+     "duree": 0.268,
+     "texte": "tez,",
+     "lie": false,
+     "note": "re4",
+     "ligne": 5
+    },
+    {
+     "debut": 13.393,
+     "duree": 0.268,
+     "texte": "ma",
+     "lie": true,
+     "note": "mi4",
+     "ligne": 5
+    },
+    {
+     "debut": 13.661,
+     "duree": 0.268,
+     "texte": "rion",
+     "lie": true,
+     "note": "fa-diese4",
+     "ligne": 5
+    },
+    {
+     "debut": 13.929,
+     "duree": 0.268,
+     "texte": "net",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 14.196,
+     "duree": 0.268,
+     "texte": "tes,",
+     "lie": false,
+     "note": "re4",
+     "ligne": 5
+    },
+    {
+     "debut": 14.464,
+     "duree": 0.268,
+     "texte": "Les",
+     "lie": false,
+     "note": "si4",
+     "ligne": 6
+    },
+    {
+     "debut": 14.732,
+     "duree": 0.268,
+     "texte": "mains",
+     "lie": false,
+     "note": "si4",
+     "ligne": 6
+    },
+    {
+     "debut": 15.0,
+     "duree": 0.536,
+     "texte": "aux",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 6
+    },
+    {
+     "debut": 15.536,
+     "duree": 0.536,
+     "texte": "cô",
+     "lie": true,
+     "note": "si4",
+     "ligne": 6
+    },
+    {
+     "debut": 16.071,
+     "duree": 0.536,
+     "texte": "tés,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 16.607,
+     "duree": 0.268,
+     "texte": "ma",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 16.875,
+     "duree": 0.268,
+     "texte": "rion",
+     "lie": true,
+     "note": "fa-diese4",
+     "ligne": 7
+    },
+    {
+     "debut": 17.143,
+     "duree": 0.268,
+     "texte": "nettes,",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 7
+    },
+    {
+     "debut": 17.411,
+     "duree": 0.268,
+     "texte": "re",
+     "lie": true,
+     "note": "re4",
+     "ligne": 7
+    },
+    {
+     "debut": 17.679,
+     "duree": 0.268,
+     "texte": "com",
+     "lie": true,
+     "note": "mi4",
+     "ligne": 7
+    },
+    {
+     "debut": 17.946,
+     "duree": 0.268,
+     "texte": "men",
+     "lie": true,
+     "note": "fa-diese4",
+     "ligne": 7
+    },
+    {
+     "debut": 18.214,
+     "duree": 0.536,
+     "texte": "cez !",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 18.75,
+     "duree": 0.268,
+     "texte": "Ain",
+     "lie": true,
+     "note": "si4",
+     "ligne": 8
+    },
+    {
+     "debut": 19.018,
+     "duree": 0.268,
+     "texte": "si",
+     "lie": false,
+     "note": "si4",
+     "ligne": 8
+    },
+    {
+     "debut": 19.286,
+     "duree": 0.536,
+     "texte": "font,",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 8
+    },
+    {
+     "debut": 19.821,
+     "duree": 0.536,
+     "texte": "font,",
+     "lie": false,
+     "note": "si4",
+     "ligne": 8
+    },
+    {
+     "debut": 20.357,
+     "duree": 0.536,
+     "texte": "font",
+     "lie": false,
+     "note": "re5",
+     "ligne": 8
+    },
+    {
+     "debut": 20.893,
+     "duree": 0.268,
+     "texte": "les",
+     "lie": false,
+     "note": "do5",
+     "ligne": 9
+    },
+    {
+     "debut": 21.161,
+     "duree": 0.268,
+     "texte": "pe",
+     "lie": true,
+     "note": "si4",
+     "ligne": 9
+    },
+    {
+     "debut": 21.429,
+     "duree": 0.268,
+     "texte": "ti",
+     "lie": true,
+     "note": "do5",
+     "ligne": 9
+    },
+    {
+     "debut": 21.696,
+     "duree": 0.268,
+     "texte": "tes",
+     "lie": false,
+     "note": "la4",
+     "ligne": 9
+    },
+    {
+     "debut": 21.964,
+     "duree": 0.268,
+     "texte": "ma",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 9
+    },
+    {
+     "debut": 22.232,
+     "duree": 0.268,
+     "texte": "rion",
+     "lie": true,
+     "note": "fa-diese4",
+     "ligne": 9
+    },
+    {
+     "debut": 22.5,
+     "duree": 0.268,
+     "texte": "net",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 9
+    },
+    {
+     "debut": 22.768,
+     "duree": 0.268,
+     "texte": "tes,",
+     "lie": false,
+     "note": "re4",
+     "ligne": 9
+    },
+    {
+     "debut": 23.036,
+     "duree": 0.268,
+     "texte": "Ain",
+     "lie": true,
+     "note": "si4",
+     "ligne": 10
+    },
+    {
+     "debut": 23.304,
+     "duree": 0.268,
+     "texte": "si",
+     "lie": false,
+     "note": "si4",
+     "ligne": 10
+    },
+    {
+     "debut": 23.571,
+     "duree": 0.536,
+     "texte": "font,",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 10
+    },
+    {
+     "debut": 24.107,
+     "duree": 0.536,
+     "texte": "font,",
+     "lie": false,
+     "note": "si4",
+     "ligne": 10
+    },
+    {
+     "debut": 24.643,
+     "duree": 0.536,
+     "texte": "font",
+     "lie": false,
+     "note": "re5",
+     "ligne": 10
+    },
+    {
+     "debut": 25.179,
+     "duree": 0.268,
+     "texte": "trois",
+     "lie": false,
+     "note": "do5",
+     "ligne": 11
+    },
+    {
+     "debut": 25.446,
+     "duree": 0.268,
+     "texte": "p'tits",
+     "lie": false,
+     "note": "si4",
+     "ligne": 11
+    },
+    {
+     "debut": 25.714,
+     "duree": 0.268,
+     "texte": "tours",
+     "lie": false,
+     "note": "do5",
+     "ligne": 11
+    },
+    {
+     "debut": 25.982,
+     "duree": 0.268,
+     "texte": "et",
+     "lie": false,
+     "note": "la4",
+     "ligne": 11
+    },
+    {
+     "debut": 26.25,
+     "duree": 0.268,
+     "texte": "puis",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 11
+    },
+    {
+     "debut": 26.518,
+     "duree": 0.268,
+     "texte": "s'en",
+     "lie": false,
+     "note": "fa-diese4",
+     "ligne": 11
+    },
+    {
+     "debut": 26.786,
+     "duree": 0.536,
+     "texte": "vont.",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 11
+    }
+   ]
+  },
+  {
+   "id": "il-etait-un-petit-navire",
+   "titre": "Il était un petit navire",
+   "origine": "traditionnel",
+   "classe": "CP",
+   "tempo": 116,
+   "duree": 32.586,
+   "fichier": "karaoke/il-etait-un-petit-navire.mp3",
+   "sans_melodie": "karaoke/il-etait-un-petit-navire-sans-melodie.mp3",
+   "syllabes": [
+    {
+     "debut": 1.293,
+     "duree": 0.259,
+     "texte": "Il",
+     "lie": false,
+     "note": "si4",
+     "ligne": 0
+    },
+    {
+     "debut": 1.552,
+     "duree": 0.259,
+     "texte": "é",
+     "lie": true,
+     "note": "si4",
+     "ligne": 0
+    },
+    {
+     "debut": 1.81,
+     "duree": 0.259,
+     "texte": "tait",
+     "lie": false,
+     "note": "si4",
+     "ligne": 0
+    },
+    {
+     "debut": 2.069,
+     "duree": 0.517,
+     "texte": "un",
+     "lie": false,
+     "note": "re4",
+     "ligne": 0
+    },
+    {
+     "debut": 2.586,
+     "duree": 0.517,
+     "texte": "pe",
+     "lie": true,
+     "note": "si4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.103,
+     "duree": 0.259,
+     "texte": "tit",
+     "lie": false,
+     "note": "do5",
+     "ligne": 0
+    },
+    {
+     "debut": 3.362,
+     "duree": 0.259,
+     "texte": "na",
+     "lie": true,
+     "note": "si4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.621,
+     "duree": 0.517,
+     "texte": "vi",
+     "lie": true,
+     "note": "si4",
+     "ligne": 0
+    },
+    {
+     "debut": 4.138,
+     "duree": 0.259,
+     "texte": "re,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 0
+    },
+    {
+     "debut": 4.397,
+     "duree": 0.259,
+     "texte": "Il",
+     "lie": false,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 4.655,
+     "duree": 0.259,
+     "texte": "é",
+     "lie": true,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 4.914,
+     "duree": 0.259,
+     "texte": "tait",
+     "lie": false,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 5.172,
+     "duree": 0.517,
+     "texte": "un",
+     "lie": false,
+     "note": "re4",
+     "ligne": 1
+    },
+    {
+     "debut": 5.69,
+     "duree": 0.517,
+     "texte": "pe",
+     "lie": true,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.207,
+     "duree": 0.259,
+     "texte": "tit",
+     "lie": false,
+     "note": "si4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.466,
+     "duree": 0.259,
+     "texte": "na",
+     "lie": true,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.724,
+     "duree": 0.517,
+     "texte": "vi",
+     "lie": true,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 7.241,
+     "duree": 0.259,
+     "texte": "re",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 7.5,
+     "duree": 0.259,
+     "texte": "Qui",
+     "lie": false,
+     "note": "si4",
+     "ligne": 2
+    },
+    {
+     "debut": 7.759,
+     "duree": 0.259,
+     "texte": "n'a",
+     "lie": true,
+     "note": "si4",
+     "ligne": 2
+    },
+    {
+     "debut": 8.017,
+     "duree": 0.259,
+     "texte": "vait",
+     "lie": false,
+     "note": "si4",
+     "ligne": 2
+    },
+    {
+     "debut": 8.276,
+     "duree": 0.517,
+     "texte": "ja-",
+     "lie": true,
+     "note": "si4",
+     "ligne": 2
+    },
+    {
+     "debut": 8.793,
+     "duree": 0.517,
+     "texte": "ja-",
+     "lie": true,
+     "note": "si4",
+     "ligne": 2
+    },
+    {
+     "debut": 9.31,
+     "duree": 0.259,
+     "texte": "ja",
+     "lie": true,
+     "note": "si4",
+     "ligne": 2
+    },
+    {
+     "debut": 9.569,
+     "duree": 0.259,
+     "texte": "mais",
+     "lie": false,
+     "note": "re5",
+     "ligne": 2
+    },
+    {
+     "debut": 9.828,
+     "duree": 0.259,
+     "texte": "na",
+     "lie": true,
+     "note": "do5",
+     "ligne": 2
+    },
+    {
+     "debut": 10.086,
+     "duree": 0.259,
+     "texte": "vi",
+     "lie": true,
+     "note": "si4",
+     "ligne": 2
+    },
+    {
+     "debut": 10.345,
+     "duree": 0.259,
+     "texte": "gué,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 2
+    },
+    {
+     "debut": 10.603,
+     "duree": 0.259,
+     "texte": "Qui",
+     "lie": false,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 10.862,
+     "duree": 0.259,
+     "texte": "n'a",
+     "lie": true,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 11.121,
+     "duree": 0.259,
+     "texte": "vait",
+     "lie": false,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 11.379,
+     "duree": 0.517,
+     "texte": "ja-",
+     "lie": true,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 11.897,
+     "duree": 0.517,
+     "texte": "ja-",
+     "lie": true,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 12.414,
+     "duree": 0.259,
+     "texte": "ja",
+     "lie": true,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 12.672,
+     "duree": 0.259,
+     "texte": "mais",
+     "lie": false,
+     "note": "do5",
+     "ligne": 3
+    },
+    {
+     "debut": 12.931,
+     "duree": 0.259,
+     "texte": "na",
+     "lie": true,
+     "note": "si4",
+     "ligne": 3
+    },
+    {
+     "debut": 13.19,
+     "duree": 0.259,
+     "texte": "vi",
+     "lie": true,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 13.448,
+     "duree": 0.259,
+     "texte": "gué.",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 3
+    },
+    {
+     "debut": 13.707,
+     "duree": 0.259,
+     "texte": "O",
+     "lie": true,
+     "note": "re4",
+     "ligne": 4
+    },
+    {
+     "debut": 13.966,
+     "duree": 0.259,
+     "texte": "hé,",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 4
+    },
+    {
+     "debut": 14.224,
+     "duree": 0.259,
+     "texte": "o",
+     "lie": true,
+     "note": "si4",
+     "ligne": 4
+    },
+    {
+     "debut": 14.483,
+     "duree": 1.034,
+     "texte": "hé !",
+     "lie": false,
+     "note": "re5",
+     "ligne": 4
+    },
+    {
+     "debut": 15.517,
+     "duree": 0.517,
+     "texte": "O",
+     "lie": true,
+     "note": "si4",
+     "ligne": 5
+    },
+    {
+     "debut": 16.034,
+     "duree": 0.517,
+     "texte": "hé,",
+     "lie": false,
+     "note": "re5",
+     "ligne": 5
+    },
+    {
+     "debut": 16.552,
+     "duree": 0.517,
+     "texte": "o",
+     "lie": true,
+     "note": "si4",
+     "ligne": 5
+    },
+    {
+     "debut": 17.069,
+     "duree": 0.517,
+     "texte": "hé,",
+     "lie": false,
+     "note": "re5",
+     "ligne": 5
+    },
+    {
+     "debut": 17.586,
+     "duree": 0.388,
+     "texte": "ma",
+     "lie": true,
+     "note": "do5",
+     "ligne": 5
+    },
+    {
+     "debut": 17.974,
+     "duree": 0.129,
+     "texte": "te",
+     "lie": true,
+     "note": "si4",
+     "ligne": 5
+    },
+    {
+     "debut": 18.103,
+     "duree": 1.034,
+     "texte": "lot,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 5
+    },
+    {
+     "debut": 19.138,
+     "duree": 0.259,
+     "texte": "Ma",
+     "lie": true,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 19.397,
+     "duree": 0.259,
+     "texte": "te",
+     "lie": true,
+     "note": "si4",
+     "ligne": 6
+    },
+    {
+     "debut": 19.655,
+     "duree": 0.259,
+     "texte": "lot",
+     "lie": false,
+     "note": "do5",
+     "ligne": 6
+    },
+    {
+     "debut": 19.914,
+     "duree": 0.259,
+     "texte": "na",
+     "lie": true,
+     "note": "re5",
+     "ligne": 6
+    },
+    {
+     "debut": 20.172,
+     "duree": 0.517,
+     "texte": "vi",
+     "lie": true,
+     "note": "mi5",
+     "ligne": 6
+    },
+    {
+     "debut": 20.69,
+     "duree": 0.517,
+     "texte": "gue",
+     "lie": false,
+     "note": "re5",
+     "ligne": 6
+    },
+    {
+     "debut": 21.207,
+     "duree": 0.517,
+     "texte": "sur",
+     "lie": false,
+     "note": "mi5",
+     "ligne": 6
+    },
+    {
+     "debut": 21.724,
+     "duree": 0.517,
+     "texte": "les",
+     "lie": false,
+     "note": "re5",
+     "ligne": 6
+    },
+    {
+     "debut": 22.241,
+     "duree": 1.552,
+     "texte": "flots.",
+     "lie": false,
+     "note": "si4",
+     "ligne": 6
+    },
+    {
+     "debut": 23.793,
+     "duree": 0.517,
+     "texte": "O",
+     "lie": true,
+     "note": "si4",
+     "ligne": 7
+    },
+    {
+     "debut": 24.31,
+     "duree": 0.517,
+     "texte": "hé,",
+     "lie": false,
+     "note": "re5",
+     "ligne": 7
+    },
+    {
+     "debut": 24.828,
+     "duree": 0.517,
+     "texte": "o",
+     "lie": true,
+     "note": "si4",
+     "ligne": 7
+    },
+    {
+     "debut": 25.345,
+     "duree": 0.517,
+     "texte": "hé,",
+     "lie": false,
+     "note": "re5",
+     "ligne": 7
+    },
+    {
+     "debut": 25.862,
+     "duree": 0.388,
+     "texte": "ma",
+     "lie": true,
+     "note": "do5",
+     "ligne": 7
+    },
+    {
+     "debut": 26.25,
+     "duree": 0.129,
+     "texte": "te",
+     "lie": true,
+     "note": "si4",
+     "ligne": 7
+    },
+    {
+     "debut": 26.379,
+     "duree": 1.034,
+     "texte": "lot,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 7
+    },
+    {
+     "debut": 27.414,
+     "duree": 0.259,
+     "texte": "Ma",
+     "lie": true,
+     "note": "la4",
+     "ligne": 8
+    },
+    {
+     "debut": 27.672,
+     "duree": 0.259,
+     "texte": "te",
+     "lie": true,
+     "note": "si4",
+     "ligne": 8
+    },
+    {
+     "debut": 27.931,
+     "duree": 0.259,
+     "texte": "lot",
+     "lie": false,
+     "note": "do5",
+     "ligne": 8
+    },
+    {
+     "debut": 28.19,
+     "duree": 0.259,
+     "texte": "na",
+     "lie": true,
+     "note": "re5",
+     "ligne": 8
+    },
+    {
+     "debut": 28.448,
+     "duree": 0.517,
+     "texte": "vi",
+     "lie": true,
+     "note": "mi5",
+     "ligne": 8
+    },
+    {
+     "debut": 28.966,
+     "duree": 0.517,
+     "texte": "gue",
+     "lie": false,
+     "note": "re5",
+     "ligne": 8
+    },
+    {
+     "debut": 29.483,
+     "duree": 0.517,
+     "texte": "sur",
+     "lie": false,
+     "note": "mi5",
+     "ligne": 8
+    },
+    {
+     "debut": 30.0,
+     "duree": 0.517,
+     "texte": "les",
+     "lie": false,
+     "note": "re5",
+     "ligne": 8
+    },
+    {
+     "debut": 30.517,
+     "duree": 1.034,
+     "texte": "flots.",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 8
+    }
+   ]
+  },
+  {
+   "id": "meunier-tu-dors",
+   "titre": "Meunier, tu dors",
+   "origine": "traditionnel",
+   "classe": "CP",
+   "tempo": 112,
+   "duree": 37.5,
+   "fichier": "karaoke/meunier-tu-dors.mp3",
+   "sans_melodie": "karaoke/meunier-tu-dors-sans-melodie.mp3",
+   "syllabes": [
+    {
+     "debut": 1.607,
+     "duree": 0.536,
+     "texte": "Meu",
+     "lie": true,
+     "note": "do4",
+     "ligne": 0
+    },
+    {
+     "debut": 2.143,
+     "duree": 1.071,
+     "texte": "nier,",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.75,
+     "duree": 0.536,
+     "texte": "tu",
+     "lie": false,
+     "note": "la4",
+     "ligne": 0
+    },
+    {
+     "debut": 4.286,
+     "duree": 1.071,
+     "texte": "dors,",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 0
+    },
+    {
+     "debut": 5.893,
+     "duree": 0.268,
+     "texte": "ton",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 6.161,
+     "duree": 0.268,
+     "texte": "mou",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 6.429,
+     "duree": 0.536,
+     "texte": "lin,",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 6.964,
+     "duree": 0.268,
+     "texte": "ton",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 7.232,
+     "duree": 0.268,
+     "texte": "mou",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 7.5,
+     "duree": 0.536,
+     "texte": "lin",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 8.036,
+     "duree": 0.268,
+     "texte": "va",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 1
+    },
+    {
+     "debut": 8.304,
+     "duree": 0.268,
+     "texte": "trop",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 8.571,
+     "duree": 1.071,
+     "texte": "vi",
+     "lie": true,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 9.643,
+     "duree": 0.536,
+     "texte": "te.",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 1
+    },
+    {
+     "debut": 10.179,
+     "duree": 0.536,
+     "texte": "Meu",
+     "lie": true,
+     "note": "do4",
+     "ligne": 2
+    },
+    {
+     "debut": 10.714,
+     "duree": 1.071,
+     "texte": "nier,",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 2
+    },
+    {
+     "debut": 12.321,
+     "duree": 0.536,
+     "texte": "tu",
+     "lie": false,
+     "note": "la4",
+     "ligne": 2
+    },
+    {
+     "debut": 12.857,
+     "duree": 1.071,
+     "texte": "dors,",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 2
+    },
+    {
+     "debut": 14.464,
+     "duree": 0.268,
+     "texte": "ton",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 2
+    },
+    {
+     "debut": 14.732,
+     "duree": 0.268,
+     "texte": "mou",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 2
+    },
+    {
+     "debut": 15.0,
+     "duree": 0.536,
+     "texte": "lin,",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 2
+    },
+    {
+     "debut": 15.536,
+     "duree": 0.268,
+     "texte": "ton",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 2
+    },
+    {
+     "debut": 15.804,
+     "duree": 0.268,
+     "texte": "mou",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 2
+    },
+    {
+     "debut": 16.071,
+     "duree": 0.536,
+     "texte": "lin",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 2
+    },
+    {
+     "debut": 16.607,
+     "duree": 0.268,
+     "texte": "va",
+     "lie": false,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 16.875,
+     "duree": 0.268,
+     "texte": "trop",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 3
+    },
+    {
+     "debut": 17.143,
+     "duree": 1.071,
+     "texte": "fort.",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 3
+    },
+    {
+     "debut": 18.75,
+     "duree": 0.268,
+     "texte": "Ton",
+     "lie": false,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 19.018,
+     "duree": 0.268,
+     "texte": "mou",
+     "lie": true,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 19.286,
+     "duree": 0.536,
+     "texte": "lin,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 19.821,
+     "duree": 0.268,
+     "texte": "ton",
+     "lie": false,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 20.089,
+     "duree": 0.268,
+     "texte": "mou",
+     "lie": true,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 20.357,
+     "duree": 0.536,
+     "texte": "lin,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 20.893,
+     "duree": 0.268,
+     "texte": "ton",
+     "lie": false,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 21.161,
+     "duree": 0.268,
+     "texte": "mou",
+     "lie": true,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 21.429,
+     "duree": 0.357,
+     "texte": "lin",
+     "lie": false,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 21.786,
+     "duree": 0.357,
+     "texte": "va",
+     "lie": false,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 22.143,
+     "duree": 0.357,
+     "texte": "trop",
+     "lie": false,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 22.5,
+     "duree": 0.536,
+     "texte": "vite,",
+     "lie": false,
+     "note": "do5",
+     "ligne": 4
+    },
+    {
+     "debut": 23.036,
+     "duree": 0.268,
+     "texte": "Ton",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 23.304,
+     "duree": 0.268,
+     "texte": "mou",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 23.571,
+     "duree": 0.536,
+     "texte": "lin,",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 24.107,
+     "duree": 0.268,
+     "texte": "ton",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 24.375,
+     "duree": 0.268,
+     "texte": "mou",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 24.643,
+     "duree": 0.536,
+     "texte": "lin,",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 25.179,
+     "duree": 0.268,
+     "texte": "ton",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 25.446,
+     "duree": 0.268,
+     "texte": "mou",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 25.714,
+     "duree": 0.357,
+     "texte": "lin",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 26.071,
+     "duree": 0.357,
+     "texte": "va",
+     "lie": false,
+     "note": "do5",
+     "ligne": 5
+    },
+    {
+     "debut": 26.429,
+     "duree": 0.357,
+     "texte": "trop",
+     "lie": false,
+     "note": "do5",
+     "ligne": 5
+    },
+    {
+     "debut": 26.786,
+     "duree": 0.536,
+     "texte": "fort !",
+     "lie": false,
+     "note": "la4",
+     "ligne": 5
+    },
+    {
+     "debut": 27.321,
+     "duree": 0.268,
+     "texte": "Ton",
+     "lie": false,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 27.589,
+     "duree": 0.268,
+     "texte": "mou",
+     "lie": true,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 27.857,
+     "duree": 0.536,
+     "texte": "lin,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 28.393,
+     "duree": 0.268,
+     "texte": "ton",
+     "lie": false,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 28.661,
+     "duree": 0.268,
+     "texte": "mou",
+     "lie": true,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 28.929,
+     "duree": 0.536,
+     "texte": "lin,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 29.464,
+     "duree": 0.268,
+     "texte": "ton",
+     "lie": false,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 29.732,
+     "duree": 0.268,
+     "texte": "mou",
+     "lie": true,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 30.0,
+     "duree": 0.357,
+     "texte": "lin",
+     "lie": false,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 30.357,
+     "duree": 0.357,
+     "texte": "va",
+     "lie": false,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 30.714,
+     "duree": 0.357,
+     "texte": "trop",
+     "lie": false,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 31.071,
+     "duree": 0.536,
+     "texte": "vite,",
+     "lie": false,
+     "note": "do5",
+     "ligne": 6
+    },
+    {
+     "debut": 31.607,
+     "duree": 0.268,
+     "texte": "Ton",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 31.875,
+     "duree": 0.268,
+     "texte": "mou",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 32.143,
+     "duree": 0.536,
+     "texte": "lin,",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 32.679,
+     "duree": 0.268,
+     "texte": "ton",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 32.946,
+     "duree": 0.268,
+     "texte": "mou",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 33.214,
+     "duree": 0.536,
+     "texte": "lin,",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 33.75,
+     "duree": 0.268,
+     "texte": "ton",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 34.018,
+     "duree": 0.268,
+     "texte": "mou",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 34.286,
+     "duree": 0.357,
+     "texte": "lin",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 34.643,
+     "duree": 0.357,
+     "texte": "va",
+     "lie": false,
+     "note": "do5",
+     "ligne": 7
+    },
+    {
+     "debut": 35.0,
+     "duree": 0.357,
+     "texte": "trop",
+     "lie": false,
+     "note": "do5",
+     "ligne": 7
+    },
+    {
+     "debut": 35.357,
+     "duree": 1.071,
+     "texte": "fort !",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 7
+    }
+   ]
+  },
+  {
+   "id": "dansons-la-capucine",
+   "titre": "Dansons la capucine",
+   "origine": "traditionnel",
+   "classe": "CP",
+   "tempo": 104,
+   "duree": 24.231,
+   "fichier": "karaoke/dansons-la-capucine.mp3",
+   "sans_melodie": "karaoke/dansons-la-capucine-sans-melodie.mp3",
+   "syllabes": [
+    {
+     "debut": 2.308,
+     "duree": 0.577,
+     "texte": "Dan",
+     "lie": true,
+     "note": "fa4",
+     "ligne": 0
+    },
+    {
+     "debut": 2.885,
+     "duree": 0.288,
+     "texte": "sons",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.173,
+     "duree": 0.288,
+     "texte": "la",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.462,
+     "duree": 0.288,
+     "texte": "ca",
+     "lie": true,
+     "note": "do5",
+     "ligne": 0
+    },
+    {
+     "debut": 3.75,
+     "duree": 0.288,
+     "texte": "pu",
+     "lie": true,
+     "note": "do5",
+     "ligne": 0
+    },
+    {
+     "debut": 4.038,
+     "duree": 0.288,
+     "texte": "ci",
+     "lie": true,
+     "note": "la4",
+     "ligne": 0
+    },
+    {
+     "debut": 4.327,
+     "duree": 0.288,
+     "texte": "ne,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 0
+    },
+    {
+     "debut": 4.615,
+     "duree": 0.577,
+     "texte": "Y'a",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 1
+    },
+    {
+     "debut": 5.192,
+     "duree": 0.288,
+     "texte": "pas",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 5.481,
+     "duree": 0.288,
+     "texte": "de",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 5.769,
+     "duree": 0.288,
+     "texte": "pain",
+     "lie": false,
+     "note": "do5",
+     "ligne": 1
+    },
+    {
+     "debut": 6.058,
+     "duree": 0.288,
+     "texte": "chez",
+     "lie": false,
+     "note": "do5",
+     "ligne": 1
+    },
+    {
+     "debut": 6.346,
+     "duree": 0.577,
+     "texte": "nous,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.923,
+     "duree": 0.577,
+     "texte": "Y'en",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 2
+    },
+    {
+     "debut": 7.5,
+     "duree": 0.288,
+     "texte": "a",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 2
+    },
+    {
+     "debut": 7.788,
+     "duree": 0.288,
+     "texte": "chez",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 2
+    },
+    {
+     "debut": 8.077,
+     "duree": 0.288,
+     "texte": "la",
+     "lie": false,
+     "note": "do5",
+     "ligne": 2
+    },
+    {
+     "debut": 8.365,
+     "duree": 0.288,
+     "texte": "voi",
+     "lie": true,
+     "note": "do5",
+     "ligne": 2
+    },
+    {
+     "debut": 8.654,
+     "duree": 0.288,
+     "texte": "si",
+     "lie": true,
+     "note": "la4",
+     "ligne": 2
+    },
+    {
+     "debut": 8.942,
+     "duree": 0.288,
+     "texte": "ne,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 2
+    },
+    {
+     "debut": 9.231,
+     "duree": 0.577,
+     "texte": "Mais",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 3
+    },
+    {
+     "debut": 9.808,
+     "duree": 0.288,
+     "texte": "ce",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 3
+    },
+    {
+     "debut": 10.096,
+     "duree": 0.288,
+     "texte": "n'est",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 3
+    },
+    {
+     "debut": 10.385,
+     "duree": 0.288,
+     "texte": "pas",
+     "lie": false,
+     "note": "do5",
+     "ligne": 3
+    },
+    {
+     "debut": 10.673,
+     "duree": 0.288,
+     "texte": "pour",
+     "lie": false,
+     "note": "do5",
+     "ligne": 3
+    },
+    {
+     "debut": 10.962,
+     "duree": 0.577,
+     "texte": "nous.",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 3
+    },
+    {
+     "debut": 11.538,
+     "duree": 0.577,
+     "texte": "You !",
+     "lie": false,
+     "note": "do5",
+     "ligne": 3
+    },
+    {
+     "debut": 12.692,
+     "duree": 0.577,
+     "texte": "Dan",
+     "lie": true,
+     "note": "fa4",
+     "ligne": 4
+    },
+    {
+     "debut": 13.269,
+     "duree": 0.288,
+     "texte": "sons",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 4
+    },
+    {
+     "debut": 13.558,
+     "duree": 0.288,
+     "texte": "la",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 4
+    },
+    {
+     "debut": 13.846,
+     "duree": 0.288,
+     "texte": "ca",
+     "lie": true,
+     "note": "do5",
+     "ligne": 4
+    },
+    {
+     "debut": 14.135,
+     "duree": 0.288,
+     "texte": "pu",
+     "lie": true,
+     "note": "do5",
+     "ligne": 4
+    },
+    {
+     "debut": 14.423,
+     "duree": 0.288,
+     "texte": "ci",
+     "lie": true,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 14.712,
+     "duree": 0.288,
+     "texte": "ne,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 15.0,
+     "duree": 0.577,
+     "texte": "Y'a",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 5
+    },
+    {
+     "debut": 15.577,
+     "duree": 0.288,
+     "texte": "du",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 15.865,
+     "duree": 0.288,
+     "texte": "plai",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 16.154,
+     "duree": 0.288,
+     "texte": "sir",
+     "lie": false,
+     "note": "do5",
+     "ligne": 5
+    },
+    {
+     "debut": 16.442,
+     "duree": 0.288,
+     "texte": "chez",
+     "lie": false,
+     "note": "do5",
+     "ligne": 5
+    },
+    {
+     "debut": 16.731,
+     "duree": 0.577,
+     "texte": "nous,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 5
+    },
+    {
+     "debut": 17.308,
+     "duree": 0.577,
+     "texte": "On",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 6
+    },
+    {
+     "debut": 17.885,
+     "duree": 0.288,
+     "texte": "pleure",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 6
+    },
+    {
+     "debut": 18.173,
+     "duree": 0.288,
+     "texte": "chez",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 6
+    },
+    {
+     "debut": 18.462,
+     "duree": 0.288,
+     "texte": "la",
+     "lie": false,
+     "note": "do5",
+     "ligne": 6
+    },
+    {
+     "debut": 18.75,
+     "duree": 0.288,
+     "texte": "voi",
+     "lie": true,
+     "note": "do5",
+     "ligne": 6
+    },
+    {
+     "debut": 19.038,
+     "duree": 0.288,
+     "texte": "si",
+     "lie": true,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 19.327,
+     "duree": 0.288,
+     "texte": "ne,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 19.615,
+     "duree": 0.577,
+     "texte": "On",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 7
+    },
+    {
+     "debut": 20.192,
+     "duree": 0.288,
+     "texte": "rit",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 20.481,
+     "duree": 0.288,
+     "texte": "tou",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 20.769,
+     "duree": 0.288,
+     "texte": "jours",
+     "lie": false,
+     "note": "do5",
+     "ligne": 7
+    },
+    {
+     "debut": 21.058,
+     "duree": 0.288,
+     "texte": "chez",
+     "lie": false,
+     "note": "do5",
+     "ligne": 7
+    },
+    {
+     "debut": 21.346,
+     "duree": 0.577,
+     "texte": "nous.",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 7
+    },
+    {
+     "debut": 21.923,
+     "duree": 0.577,
+     "texte": "You !",
+     "lie": false,
+     "note": "do5",
+     "ligne": 7
+    }
+   ]
+  },
+  {
+   "id": "nous-n-irons-plus-au-bois",
+   "titre": "Nous n'irons plus au bois",
+   "origine": "traditionnel",
+   "classe": "CE1",
+   "tempo": 108,
+   "duree": 21.111,
+   "fichier": "karaoke/nous-n-irons-plus-au-bois.mp3",
+   "sans_melodie": "karaoke/nous-n-irons-plus-au-bois-sans-melodie.mp3",
+   "syllabes": [
+    {
+     "debut": 1.389,
+     "duree": 0.278,
+     "texte": "Nous",
+     "lie": false,
+     "note": "do4",
+     "ligne": 0
+    },
+    {
+     "debut": 1.667,
+     "duree": 0.278,
+     "texte": "n'i",
+     "lie": true,
+     "note": "mi4",
+     "ligne": 0
+    },
+    {
+     "debut": 1.944,
+     "duree": 0.278,
+     "texte": "rons",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 0
+    },
+    {
+     "debut": 2.222,
+     "duree": 0.556,
+     "texte": "plus",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 2.778,
+     "duree": 0.556,
+     "texte": "au",
+     "lie": false,
+     "note": "do5",
+     "ligne": 0
+    },
+    {
+     "debut": 3.333,
+     "duree": 0.417,
+     "texte": "bois,",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.75,
+     "duree": 0.139,
+     "texte": "les",
+     "lie": false,
+     "note": "la4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.889,
+     "duree": 0.278,
+     "texte": "lau",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 4.167,
+     "duree": 0.278,
+     "texte": "riers",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 0
+    },
+    {
+     "debut": 4.444,
+     "duree": 0.556,
+     "texte": "sont",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 0
+    },
+    {
+     "debut": 5.0,
+     "duree": 0.556,
+     "texte": "cou",
+     "lie": true,
+     "note": "re4",
+     "ligne": 0
+    },
+    {
+     "debut": 5.556,
+     "duree": 0.278,
+     "texte": "pés.",
+     "lie": false,
+     "note": "do4",
+     "ligne": 0
+    },
+    {
+     "debut": 5.833,
+     "duree": 0.278,
+     "texte": "La",
+     "lie": false,
+     "note": "do4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.111,
+     "duree": 0.278,
+     "texte": "bel",
+     "lie": true,
+     "note": "mi4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.389,
+     "duree": 0.278,
+     "texte": "le",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.667,
+     "duree": 0.556,
+     "texte": "que",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 7.222,
+     "duree": 0.556,
+     "texte": "voi",
+     "lie": true,
+     "note": "do5",
+     "ligne": 1
+    },
+    {
+     "debut": 7.778,
+     "duree": 0.417,
+     "texte": "là",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 8.194,
+     "duree": 0.139,
+     "texte": "i",
+     "lie": true,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 8.333,
+     "duree": 0.278,
+     "texte": "ra",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 8.611,
+     "duree": 0.278,
+     "texte": "les",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 1
+    },
+    {
+     "debut": 8.889,
+     "duree": 0.556,
+     "texte": "ra",
+     "lie": true,
+     "note": "mi4",
+     "ligne": 1
+    },
+    {
+     "debut": 9.444,
+     "duree": 0.556,
+     "texte": "mas",
+     "lie": true,
+     "note": "re4",
+     "ligne": 1
+    },
+    {
+     "debut": 10.0,
+     "duree": 0.556,
+     "texte": "ser.",
+     "lie": false,
+     "note": "do4",
+     "ligne": 1
+    },
+    {
+     "debut": 11.111,
+     "duree": 0.417,
+     "texte": "En",
+     "lie": true,
+     "note": "do4",
+     "ligne": 2
+    },
+    {
+     "debut": 11.528,
+     "duree": 0.139,
+     "texte": "trez",
+     "lie": false,
+     "note": "do4",
+     "ligne": 2
+    },
+    {
+     "debut": 11.667,
+     "duree": 0.278,
+     "texte": "dans",
+     "lie": false,
+     "note": "do4",
+     "ligne": 2
+    },
+    {
+     "debut": 11.944,
+     "duree": 0.278,
+     "texte": "la",
+     "lie": false,
+     "note": "re4",
+     "ligne": 2
+    },
+    {
+     "debut": 12.222,
+     "duree": 0.556,
+     "texte": "dan",
+     "lie": true,
+     "note": "do4",
+     "ligne": 2
+    },
+    {
+     "debut": 12.778,
+     "duree": 0.556,
+     "texte": "se,",
+     "lie": false,
+     "note": "sol3",
+     "ligne": 2
+    },
+    {
+     "debut": 13.333,
+     "duree": 0.417,
+     "texte": "Voy",
+     "lie": true,
+     "note": "do4",
+     "ligne": 3
+    },
+    {
+     "debut": 13.75,
+     "duree": 0.139,
+     "texte": "ez",
+     "lie": false,
+     "note": "do4",
+     "ligne": 3
+    },
+    {
+     "debut": 13.889,
+     "duree": 0.278,
+     "texte": "comme",
+     "lie": false,
+     "note": "do4",
+     "ligne": 3
+    },
+    {
+     "debut": 14.167,
+     "duree": 0.278,
+     "texte": "on",
+     "lie": false,
+     "note": "re4",
+     "ligne": 3
+    },
+    {
+     "debut": 14.444,
+     "duree": 0.556,
+     "texte": "dan",
+     "lie": true,
+     "note": "do4",
+     "ligne": 3
+    },
+    {
+     "debut": 15.0,
+     "duree": 0.556,
+     "texte": "se.",
+     "lie": false,
+     "note": "sol3",
+     "ligne": 3
+    },
+    {
+     "debut": 15.556,
+     "duree": 0.556,
+     "texte": "Sau",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 4
+    },
+    {
+     "debut": 16.111,
+     "duree": 0.556,
+     "texte": "tez,",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 4
+    },
+    {
+     "debut": 16.667,
+     "duree": 0.556,
+     "texte": "dan",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 4
+    },
+    {
+     "debut": 17.222,
+     "duree": 0.556,
+     "texte": "sez,",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 4
+    },
+    {
+     "debut": 17.778,
+     "duree": 0.417,
+     "texte": "Em",
+     "lie": true,
+     "note": "re4",
+     "ligne": 5
+    },
+    {
+     "debut": 18.194,
+     "duree": 0.139,
+     "texte": "bras",
+     "lie": true,
+     "note": "mi4",
+     "ligne": 5
+    },
+    {
+     "debut": 18.333,
+     "duree": 0.278,
+     "texte": "sez",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 5
+    },
+    {
+     "debut": 18.611,
+     "duree": 0.278,
+     "texte": "qui",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 5
+    },
+    {
+     "debut": 18.889,
+     "duree": 0.278,
+     "texte": "vous",
+     "lie": false,
+     "note": "re4",
+     "ligne": 5
+    },
+    {
+     "debut": 19.167,
+     "duree": 0.278,
+     "texte": "vou",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 19.444,
+     "duree": 0.556,
+     "texte": "drez.",
+     "lie": false,
+     "note": "do4",
+     "ligne": 5
+    }
+   ]
+  },
+  {
+   "id": "un-deux-trois-nous-irons-au-bois",
+   "titre": "Un, deux, trois, nous irons au bois",
+   "origine": "traditionnel",
+   "classe": "CP",
+   "tempo": 104,
+   "duree": 21.923,
+   "fichier": "karaoke/un-deux-trois-nous-irons-au-bois.mp3",
+   "sans_melodie": "karaoke/un-deux-trois-nous-irons-au-bois-sans-melodie.mp3",
+   "syllabes": [
+    {
+     "debut": 1.154,
+     "duree": 0.577,
+     "texte": "Un,",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 0
+    },
+    {
+     "debut": 1.731,
+     "duree": 0.577,
+     "texte": "deux,",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 2.308,
+     "duree": 0.577,
+     "texte": "trois,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 0
+    },
+    {
+     "debut": 2.885,
+     "duree": 0.288,
+     "texte": "nous",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.173,
+     "duree": 0.288,
+     "texte": "i",
+     "lie": true,
+     "note": "fa4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.462,
+     "duree": 0.577,
+     "texte": "rons",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 4.038,
+     "duree": 0.577,
+     "texte": "au",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 4.615,
+     "duree": 1.154,
+     "texte": "bois,",
+     "lie": false,
+     "note": "do4",
+     "ligne": 0
+    },
+    {
+     "debut": 5.769,
+     "duree": 0.577,
+     "texte": "Quatre,",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.346,
+     "duree": 0.577,
+     "texte": "cinq,",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.923,
+     "duree": 0.577,
+     "texte": "six,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 7.5,
+     "duree": 0.288,
+     "texte": "cueil",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 7.788,
+     "duree": 0.288,
+     "texte": "lir",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 1
+    },
+    {
+     "debut": 8.077,
+     "duree": 0.577,
+     "texte": "des",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 8.654,
+     "duree": 0.577,
+     "texte": "ce",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 9.231,
+     "duree": 1.154,
+     "texte": "rises,",
+     "lie": false,
+     "note": "do4",
+     "ligne": 1
+    },
+    {
+     "debut": 10.385,
+     "duree": 0.577,
+     "texte": "Sept,",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 2
+    },
+    {
+     "debut": 10.962,
+     "duree": 0.577,
+     "texte": "huit,",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 2
+    },
+    {
+     "debut": 11.538,
+     "duree": 0.577,
+     "texte": "neuf,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 2
+    },
+    {
+     "debut": 12.115,
+     "duree": 0.288,
+     "texte": "dans",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 2
+    },
+    {
+     "debut": 12.404,
+     "duree": 0.288,
+     "texte": "mon",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 2
+    },
+    {
+     "debut": 12.692,
+     "duree": 0.577,
+     "texte": "pa",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 2
+    },
+    {
+     "debut": 13.269,
+     "duree": 0.577,
+     "texte": "nier",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 2
+    },
+    {
+     "debut": 13.846,
+     "duree": 1.154,
+     "texte": "neuf,",
+     "lie": false,
+     "note": "do4",
+     "ligne": 2
+    },
+    {
+     "debut": 15.0,
+     "duree": 0.577,
+     "texte": "Dix,",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 3
+    },
+    {
+     "debut": 15.577,
+     "duree": 0.577,
+     "texte": "onze,",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 3
+    },
+    {
+     "debut": 16.154,
+     "duree": 0.577,
+     "texte": "douze,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 16.731,
+     "duree": 0.288,
+     "texte": "elles",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 3
+    },
+    {
+     "debut": 17.019,
+     "duree": 0.288,
+     "texte": "se",
+     "lie": true,
+     "note": "fa4",
+     "ligne": 3
+    },
+    {
+     "debut": 17.308,
+     "duree": 0.577,
+     "texte": "ront",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 3
+    },
+    {
+     "debut": 17.885,
+     "duree": 0.577,
+     "texte": "toutes",
+     "lie": false,
+     "note": "do5",
+     "ligne": 3
+    },
+    {
+     "debut": 18.462,
+     "duree": 1.154,
+     "texte": "rouges !",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 3
+    }
+   ]
+  },
+  {
+   "id": "a-la-claire-fontaine",
+   "titre": "À la claire fontaine",
+   "origine": "traditionnel",
+   "classe": "CP",
+   "tempo": 80,
+   "duree": 22.5,
+   "fichier": "karaoke/a-la-claire-fontaine.mp3",
+   "sans_melodie": "karaoke/a-la-claire-fontaine-sans-melodie.mp3",
+   "syllabes": [
+    {
+     "debut": 3.0,
+     "duree": 0.75,
+     "texte": "À",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.75,
+     "duree": 0.375,
+     "texte": "la",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 0
+    },
+    {
+     "debut": 4.125,
+     "duree": 0.375,
+     "texte": "clai",
+     "lie": true,
+     "note": "la4",
+     "ligne": 0
+    },
+    {
+     "debut": 4.5,
+     "duree": 0.375,
+     "texte": "re",
+     "lie": false,
+     "note": "la4",
+     "ligne": 0
+    },
+    {
+     "debut": 4.875,
+     "duree": 0.375,
+     "texte": "fon",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 5.25,
+     "duree": 0.375,
+     "texte": "tai",
+     "lie": true,
+     "note": "la4",
+     "ligne": 0
+    },
+    {
+     "debut": 5.625,
+     "duree": 0.375,
+     "texte": "ne,",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 6.0,
+     "duree": 0.75,
+     "texte": "M'en",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.75,
+     "duree": 0.375,
+     "texte": "al",
+     "lie": true,
+     "note": "fa4",
+     "ligne": 1
+    },
+    {
+     "debut": 7.125,
+     "duree": 0.375,
+     "texte": "lant",
+     "lie": false,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 7.5,
+     "duree": 0.375,
+     "texte": "pro",
+     "lie": true,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 7.875,
+     "duree": 0.375,
+     "texte": "me",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 8.25,
+     "duree": 0.75,
+     "texte": "ner,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 9.0,
+     "duree": 0.75,
+     "texte": "J'ai",
+     "lie": false,
+     "note": "la4",
+     "ligne": 2
+    },
+    {
+     "debut": 9.75,
+     "duree": 0.375,
+     "texte": "trou",
+     "lie": true,
+     "note": "la4",
+     "ligne": 2
+    },
+    {
+     "debut": 10.125,
+     "duree": 0.375,
+     "texte": "vé",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 2
+    },
+    {
+     "debut": 10.5,
+     "duree": 0.375,
+     "texte": "l'eau",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 2
+    },
+    {
+     "debut": 10.875,
+     "duree": 0.375,
+     "texte": "si",
+     "lie": false,
+     "note": "la4",
+     "ligne": 2
+    },
+    {
+     "debut": 11.25,
+     "duree": 0.375,
+     "texte": "bel",
+     "lie": true,
+     "note": "do5",
+     "ligne": 2
+    },
+    {
+     "debut": 11.625,
+     "duree": 0.375,
+     "texte": "le",
+     "lie": false,
+     "note": "la4",
+     "ligne": 2
+    },
+    {
+     "debut": 12.0,
+     "duree": 0.75,
+     "texte": "Que",
+     "lie": false,
+     "note": "do5",
+     "ligne": 3
+    },
+    {
+     "debut": 12.75,
+     "duree": 0.375,
+     "texte": "je",
+     "lie": false,
+     "note": "do5",
+     "ligne": 3
+    },
+    {
+     "debut": 13.125,
+     "duree": 0.375,
+     "texte": "m'y",
+     "lie": false,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 13.5,
+     "duree": 0.375,
+     "texte": "suis",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 3
+    },
+    {
+     "debut": 13.875,
+     "duree": 0.375,
+     "texte": "bai",
+     "lie": true,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 14.25,
+     "duree": 0.75,
+     "texte": "gnée.",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 3
+    },
+    {
+     "debut": 15.0,
+     "duree": 0.75,
+     "texte": "Il",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 4
+    },
+    {
+     "debut": 15.75,
+     "duree": 0.375,
+     "texte": "y a",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 4
+    },
+    {
+     "debut": 16.125,
+     "duree": 0.375,
+     "texte": "long",
+     "lie": true,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 16.5,
+     "duree": 0.375,
+     "texte": "temps",
+     "lie": false,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 16.875,
+     "duree": 0.188,
+     "texte": "que",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 4
+    },
+    {
+     "debut": 17.062,
+     "duree": 0.188,
+     "texte": "je",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 4
+    },
+    {
+     "debut": 17.25,
+     "duree": 0.375,
+     "texte": "t'ai",
+     "lie": true,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 17.625,
+     "duree": 0.375,
+     "texte": "me,",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 4
+    },
+    {
+     "debut": 18.0,
+     "duree": 0.75,
+     "texte": "Ja",
+     "lie": true,
+     "note": "la4",
+     "ligne": 5
+    },
+    {
+     "debut": 18.75,
+     "duree": 0.375,
+     "texte": "mais",
+     "lie": false,
+     "note": "la4",
+     "ligne": 5
+    },
+    {
+     "debut": 19.125,
+     "duree": 0.188,
+     "texte": "je",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 19.312,
+     "duree": 0.188,
+     "texte": "ne",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 5
+    },
+    {
+     "debut": 19.5,
+     "duree": 0.375,
+     "texte": "t'ou",
+     "lie": true,
+     "note": "la4",
+     "ligne": 5
+    },
+    {
+     "debut": 19.875,
+     "duree": 0.375,
+     "texte": "blie",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 20.25,
+     "duree": 0.75,
+     "texte": "rai.",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 5
+    }
+   ]
+  },
+  {
+   "id": "le-bon-roi-dagobert",
+   "titre": "Le bon roi Dagobert",
+   "origine": "traditionnel",
+   "classe": "CE1",
+   "tempo": 126,
+   "duree": 20.238,
+   "fichier": "karaoke/le-bon-roi-dagobert.mp3",
+   "sans_melodie": "karaoke/le-bon-roi-dagobert-sans-melodie.mp3",
+   "syllabes": [
+    {
+     "debut": 2.619,
+     "duree": 0.238,
+     "texte": "Le",
+     "lie": false,
+     "note": "si4",
+     "ligne": 0
+    },
+    {
+     "debut": 2.857,
+     "duree": 0.476,
+     "texte": "bon",
+     "lie": false,
+     "note": "si4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.333,
+     "duree": 0.238,
+     "texte": "roi",
+     "lie": false,
+     "note": "la4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.571,
+     "duree": 0.476,
+     "texte": "Da",
+     "lie": true,
+     "note": "la4",
+     "ligne": 0
+    },
+    {
+     "debut": 4.048,
+     "duree": 0.238,
+     "texte": "go",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 4.286,
+     "duree": 0.714,
+     "texte": "bert",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 0
+    },
+    {
+     "debut": 5.0,
+     "duree": 0.714,
+     "texte": "A",
+     "lie": false,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 5.714,
+     "duree": 0.238,
+     "texte": "mis",
+     "lie": false,
+     "note": "si4",
+     "ligne": 1
+    },
+    {
+     "debut": 5.952,
+     "duree": 0.238,
+     "texte": "sa",
+     "lie": false,
+     "note": "do5",
+     "ligne": 1
+    },
+    {
+     "debut": 6.19,
+     "duree": 0.238,
+     "texte": "cu",
+     "lie": true,
+     "note": "si4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.429,
+     "duree": 0.238,
+     "texte": "lotte",
+     "lie": false,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.667,
+     "duree": 0.238,
+     "texte": "à",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 6.905,
+     "duree": 0.238,
+     "texte": "l'en",
+     "lie": true,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 7.143,
+     "duree": 0.714,
+     "texte": "vers.",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 8.095,
+     "duree": 0.238,
+     "texte": "Le",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 2
+    },
+    {
+     "debut": 8.333,
+     "duree": 0.238,
+     "texte": "grand",
+     "lie": false,
+     "note": "la4",
+     "ligne": 2
+    },
+    {
+     "debut": 8.571,
+     "duree": 0.476,
+     "texte": "saint",
+     "lie": false,
+     "note": "si4",
+     "ligne": 2
+    },
+    {
+     "debut": 9.048,
+     "duree": 0.238,
+     "texte": "É",
+     "lie": true,
+     "note": "si4",
+     "ligne": 2
+    },
+    {
+     "debut": 9.286,
+     "duree": 0.238,
+     "texte": "loi",
+     "lie": false,
+     "note": "si4",
+     "ligne": 2
+    },
+    {
+     "debut": 9.524,
+     "duree": 0.238,
+     "texte": "lui",
+     "lie": false,
+     "note": "do5",
+     "ligne": 2
+    },
+    {
+     "debut": 9.762,
+     "duree": 0.238,
+     "texte": "dit :",
+     "lie": false,
+     "note": "re5",
+     "ligne": 2
+    },
+    {
+     "debut": 10.0,
+     "duree": 0.476,
+     "texte": "Ô",
+     "lie": false,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 10.476,
+     "duree": 0.238,
+     "texte": "mon",
+     "lie": false,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 10.714,
+     "duree": 0.238,
+     "texte": "roi,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 10.952,
+     "duree": 0.238,
+     "texte": "vo",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 3
+    },
+    {
+     "debut": 11.19,
+     "duree": 0.238,
+     "texte": "tre",
+     "lie": false,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 11.429,
+     "duree": 0.476,
+     "texte": "Ma",
+     "lie": true,
+     "note": "si4",
+     "ligne": 3
+    },
+    {
+     "debut": 11.905,
+     "duree": 0.238,
+     "texte": "jes",
+     "lie": true,
+     "note": "si4",
+     "ligne": 3
+    },
+    {
+     "debut": 12.143,
+     "duree": 0.238,
+     "texte": "té",
+     "lie": false,
+     "note": "si4",
+     "ligne": 3
+    },
+    {
+     "debut": 12.381,
+     "duree": 0.238,
+     "texte": "Est",
+     "lie": false,
+     "note": "do5",
+     "ligne": 4
+    },
+    {
+     "debut": 12.619,
+     "duree": 0.238,
+     "texte": "mal",
+     "lie": false,
+     "note": "re5",
+     "ligne": 4
+    },
+    {
+     "debut": 12.857,
+     "duree": 0.476,
+     "texte": "cu",
+     "lie": true,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 13.333,
+     "duree": 0.238,
+     "texte": "lot",
+     "lie": true,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 13.571,
+     "duree": 0.476,
+     "texte": "tée.",
+     "lie": false,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 14.048,
+     "duree": 0.238,
+     "texte": "C'est",
+     "lie": false,
+     "note": "si4",
+     "ligne": 5
+    },
+    {
+     "debut": 14.286,
+     "duree": 0.476,
+     "texte": "vrai,",
+     "lie": false,
+     "note": "si4",
+     "ligne": 5
+    },
+    {
+     "debut": 14.762,
+     "duree": 0.238,
+     "texte": "lui",
+     "lie": false,
+     "note": "la4",
+     "ligne": 5
+    },
+    {
+     "debut": 15.0,
+     "duree": 0.476,
+     "texte": "dit",
+     "lie": false,
+     "note": "la4",
+     "ligne": 5
+    },
+    {
+     "debut": 15.476,
+     "duree": 0.238,
+     "texte": "le",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 15.714,
+     "duree": 0.714,
+     "texte": "roi,",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 16.429,
+     "duree": 0.714,
+     "texte": "Je",
+     "lie": false,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 17.143,
+     "duree": 0.238,
+     "texte": "vais",
+     "lie": false,
+     "note": "si4",
+     "ligne": 6
+    },
+    {
+     "debut": 17.381,
+     "duree": 0.238,
+     "texte": "la",
+     "lie": false,
+     "note": "do5",
+     "ligne": 6
+    },
+    {
+     "debut": 17.619,
+     "duree": 0.238,
+     "texte": "re",
+     "lie": true,
+     "note": "si4",
+     "ligne": 6
+    },
+    {
+     "debut": 17.857,
+     "duree": 0.238,
+     "texte": "mettre",
+     "lie": false,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 18.095,
+     "duree": 0.238,
+     "texte": "à",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 6
+    },
+    {
+     "debut": 18.333,
+     "duree": 0.238,
+     "texte": "l'en",
+     "lie": true,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 18.571,
+     "duree": 0.714,
+     "texte": "droit.",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 6
+    }
+   ]
+  },
+  {
+   "id": "il-pleut-bergere",
+   "titre": "Il pleut, il pleut, bergère",
+   "origine": "traditionnel",
+   "classe": "CE1",
+   "tempo": 100,
+   "duree": 32.7,
+   "fichier": "karaoke/il-pleut-bergere.mp3",
+   "sans_melodie": "karaoke/il-pleut-bergere-sans-melodie.mp3",
+   "syllabes": [
+    {
+     "debut": 3.3,
+     "duree": 0.3,
+     "texte": "Il",
+     "lie": false,
+     "note": "la4",
+     "ligne": 0
+    },
+    {
+     "debut": 3.6,
+     "duree": 0.6,
+     "texte": "pleut,",
+     "lie": false,
+     "note": "do5",
+     "ligne": 0
+    },
+    {
+     "debut": 4.2,
+     "duree": 0.3,
+     "texte": "il",
+     "lie": false,
+     "note": "la4",
+     "ligne": 0
+    },
+    {
+     "debut": 4.5,
+     "duree": 0.6,
+     "texte": "pleut,",
+     "lie": false,
+     "note": "do5",
+     "ligne": 0
+    },
+    {
+     "debut": 5.1,
+     "duree": 0.3,
+     "texte": "ber",
+     "lie": true,
+     "note": "la4",
+     "ligne": 0
+    },
+    {
+     "debut": 5.4,
+     "duree": 0.9,
+     "texte": "gè",
+     "lie": true,
+     "note": "fa4",
+     "ligne": 0
+    },
+    {
+     "debut": 6.3,
+     "duree": 0.6,
+     "texte": "re,",
+     "lie": false,
+     "note": "do4",
+     "ligne": 0
+    },
+    {
+     "debut": 7.2,
+     "duree": 0.3,
+     "texte": "Pres",
+     "lie": true,
+     "note": "fa4",
+     "ligne": 1
+    },
+    {
+     "debut": 7.5,
+     "duree": 0.3,
+     "texte": "se",
+     "lie": false,
+     "note": "mi4",
+     "ligne": 1
+    },
+    {
+     "debut": 7.8,
+     "duree": 0.3,
+     "texte": "tes",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 1
+    },
+    {
+     "debut": 8.1,
+     "duree": 0.6,
+     "texte": "blancs",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 8.7,
+     "duree": 0.3,
+     "texte": "mou",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 1
+    },
+    {
+     "debut": 9.0,
+     "duree": 1.8,
+     "texte": "tons,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 1
+    },
+    {
+     "debut": 10.8,
+     "duree": 0.3,
+     "texte": "Al",
+     "lie": true,
+     "note": "la4",
+     "ligne": 2
+    },
+    {
+     "debut": 11.1,
+     "duree": 0.3,
+     "texte": "lons",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 2
+    },
+    {
+     "debut": 11.4,
+     "duree": 0.3,
+     "texte": "sous",
+     "lie": false,
+     "note": "la4",
+     "ligne": 2
+    },
+    {
+     "debut": 11.7,
+     "duree": 0.6,
+     "texte": "ma",
+     "lie": false,
+     "note": "la-diese4",
+     "ligne": 2
+    },
+    {
+     "debut": 12.3,
+     "duree": 0.3,
+     "texte": "chau",
+     "lie": true,
+     "note": "la-diese4",
+     "ligne": 2
+    },
+    {
+     "debut": 12.6,
+     "duree": 0.9,
+     "texte": "miè",
+     "lie": true,
+     "note": "do5",
+     "ligne": 2
+    },
+    {
+     "debut": 13.5,
+     "duree": 0.6,
+     "texte": "re,",
+     "lie": false,
+     "note": "la4",
+     "ligne": 2
+    },
+    {
+     "debut": 14.4,
+     "duree": 0.3,
+     "texte": "Ber",
+     "lie": true,
+     "note": "do5",
+     "ligne": 3
+    },
+    {
+     "debut": 14.7,
+     "duree": 0.3,
+     "texte": "gè",
+     "lie": true,
+     "note": "re5",
+     "ligne": 3
+    },
+    {
+     "debut": 15.0,
+     "duree": 0.3,
+     "texte": "re,",
+     "lie": false,
+     "note": "do5",
+     "ligne": 3
+    },
+    {
+     "debut": 15.3,
+     "duree": 0.6,
+     "texte": "vite,",
+     "lie": false,
+     "note": "la-diese4",
+     "ligne": 3
+    },
+    {
+     "debut": 15.9,
+     "duree": 0.3,
+     "texte": "al",
+     "lie": true,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 16.2,
+     "duree": 1.5,
+     "texte": "lons !",
+     "lie": false,
+     "note": "la4",
+     "ligne": 3
+    },
+    {
+     "debut": 18.0,
+     "duree": 0.3,
+     "texte": "J'en",
+     "lie": true,
+     "note": "sol4",
+     "ligne": 4
+    },
+    {
+     "debut": 18.3,
+     "duree": 0.3,
+     "texte": "tends",
+     "lie": false,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 18.6,
+     "duree": 0.3,
+     "texte": "sur",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 4
+    },
+    {
+     "debut": 18.9,
+     "duree": 0.6,
+     "texte": "le",
+     "lie": false,
+     "note": "la-diese4",
+     "ligne": 4
+    },
+    {
+     "debut": 19.5,
+     "duree": 0.3,
+     "texte": "feuil",
+     "lie": true,
+     "note": "la-diese4",
+     "ligne": 4
+    },
+    {
+     "debut": 19.8,
+     "duree": 0.9,
+     "texte": "la",
+     "lie": true,
+     "note": "la4",
+     "ligne": 4
+    },
+    {
+     "debut": 20.7,
+     "duree": 0.6,
+     "texte": "ge",
+     "lie": false,
+     "note": "do5",
+     "ligne": 4
+    },
+    {
+     "debut": 21.6,
+     "duree": 0.3,
+     "texte": "L'eau",
+     "lie": false,
+     "note": "la-diese4",
+     "ligne": 5
+    },
+    {
+     "debut": 21.9,
+     "duree": 0.3,
+     "texte": "qui",
+     "lie": false,
+     "note": "la4",
+     "ligne": 5
+    },
+    {
+     "debut": 22.2,
+     "duree": 0.3,
+     "texte": "tombe",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 5
+    },
+    {
+     "debut": 22.5,
+     "duree": 0.6,
+     "texte": "à",
+     "lie": false,
+     "note": "la4",
+     "ligne": 5
+    },
+    {
+     "debut": 23.1,
+     "duree": 0.3,
+     "texte": "grand",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 5
+    },
+    {
+     "debut": 23.4,
+     "duree": 1.5,
+     "texte": "bruit.",
+     "lie": false,
+     "note": "la4",
+     "ligne": 5
+    },
+    {
+     "debut": 24.9,
+     "duree": 0.3,
+     "texte": "Voi",
+     "lie": true,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 25.2,
+     "duree": 0.6,
+     "texte": "ci,",
+     "lie": false,
+     "note": "do5",
+     "ligne": 6
+    },
+    {
+     "debut": 25.8,
+     "duree": 0.3,
+     "texte": "voi",
+     "lie": true,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 26.1,
+     "duree": 0.6,
+     "texte": "ci",
+     "lie": false,
+     "note": "do5",
+     "ligne": 6
+    },
+    {
+     "debut": 26.7,
+     "duree": 0.3,
+     "texte": "l'o",
+     "lie": true,
+     "note": "la4",
+     "ligne": 6
+    },
+    {
+     "debut": 27.0,
+     "duree": 0.9,
+     "texte": "ra",
+     "lie": true,
+     "note": "la-diese4",
+     "ligne": 6
+    },
+    {
+     "debut": 27.9,
+     "duree": 0.9,
+     "texte": "ge,",
+     "lie": false,
+     "note": "re5",
+     "ligne": 6
+    },
+    {
+     "debut": 28.8,
+     "duree": 0.3,
+     "texte": "Voi",
+     "lie": true,
+     "note": "do5",
+     "ligne": 7
+    },
+    {
+     "debut": 29.1,
+     "duree": 0.3,
+     "texte": "là",
+     "lie": false,
+     "note": "re5",
+     "ligne": 7
+    },
+    {
+     "debut": 29.4,
+     "duree": 0.3,
+     "texte": "l'é",
+     "lie": true,
+     "note": "do5",
+     "ligne": 7
+    },
+    {
+     "debut": 29.7,
+     "duree": 0.6,
+     "texte": "clair",
+     "lie": false,
+     "note": "sol4",
+     "ligne": 7
+    },
+    {
+     "debut": 30.3,
+     "duree": 0.3,
+     "texte": "qui",
+     "lie": false,
+     "note": "la4",
+     "ligne": 7
+    },
+    {
+     "debut": 30.6,
+     "duree": 0.9,
+     "texte": "luit.",
+     "lie": false,
+     "note": "fa4",
+     "ligne": 7
+    }
+   ]
   }
  ]
 }

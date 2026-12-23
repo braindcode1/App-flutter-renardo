@@ -138,6 +138,8 @@ export async function creerMusique(api, { ami = null, sol = '#7754BC', cadre = n
 
   const m = {
     vitesse, charger, jouer, suite, copain, bouton, zone,
+    /** Durée d'un son chargé, en secondes. */
+    duree: (n) => tampons[n]?.duration ?? 3,
     heure: () => (ac ? ac.currentTime : 0),
     panneau: (html) => { zone.innerHTML = html; },
     toucher: (fn) => { surToucher = fn; },
