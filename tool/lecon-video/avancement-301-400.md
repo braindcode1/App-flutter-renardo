@@ -33,8 +33,11 @@ Mis à jour le 23/12/2026 : voix et montage 326 à 349 terminés (voir le plan �
 - **Images -v2 relues et acceptées** : 327-systeme-solaire (8 planètes dans l'ordre, sans visage), 335-route-inondee (voiture arrêtée avant l'eau), 335-vigilance (pictogrammes), 338-saut (un seul sujet). Utiliser les fichiers `-v2` à la place des premiers.
 - **Réserves sur des images déjà acceptées (laissées telles quelles)** : 328-lever-soleil et 328-soleil-minuit montrent des animaux tournés vers le Soleil bas ; 328-france-caledonie place le pique-nique « en France » sur l'Amérique ; 335-vigilance ne montre pas les couleurs vert, jaune, orange, rouge ; 349-tableau et 349-loupe-indices montrent une grille décorative, qui ne correspond pas exactement au tableau du raisonnement.
 - **Images réutilisées** : 342-course vient de lecon-209-course ; 346-dormir vient de lecon-88-dormir.
-- **Crédits ElevenLabs** : 24 550 / 40 000 utilisés le 23/12/2026 à 10 h 33 UTC (compte partagé avec la session des voix 174 à 200). Aucun achat.
-- **Voix 350 à 369** : faites le 23/12/2026 (accord de Mika : dans l'ordre, jusqu'à épuisement des crédits, sans achat). Même flow, une génération par scène, non écoutées. Montage 350+ non fait.
+- **Crédits ElevenLabs épuisés** : 39 861 / 40 000 utilisés le 23/12/2026 à 10 h 53 UTC. Recharge le 22/01/2027. Aucun achat. Le compteur `account_get_usage` a du retard : attendre que toutes les scènes soient finies avant de calculer le reste.
+- **Voix 350 à 380** : faites le 23/12/2026 (accord de Mika : dans l'ordre, jusqu'à épuisement des crédits, sans achat). Même flow, une génération par scène, non écoutées. Montage 350+ non fait.
 - **Rendu 326 à 349** : en cours dans cette session depuis le 23/12 à 10 h 36 UTC (Mika l'a demandé), puis publication sur le site et application.
-- **Reprendre à** : voix 370 et suivantes, rendu de 326 à 349.
+- **Voix 381 incomplète** : scènes 1 à 7 payées, scènes 8 et 9 refusées faute de crédits (non facturées). Ne pas refaire 1 à 7. Quand les crédits reviennent : générer seulement 8 et 9, réinterroger `creative_get_flow_run_status` avec les 7 session_ids ci-dessous plus les 2 nouveaux, puis `voix.py importer 381` avec les 9 generation_ids dans l'ordre.
+  - session_ids 1 à 7 : kMvOCH5OTWmC1AZYuGUD, DmZcChBapXq0Av5fshlC, qdlyMHGEHpl5LMY3IQgn, MLgZk5zWejnKTArWJsof, FGpjsh5gJjqu0xAMUJ3N, 3ZPJuqL99TpFebr78n5y, UTE4W7evr00vLLoeI8qI
+  - generation_ids 1 à 7 : uRZtERxdaDX1L4xYW4j6, KlxqOrmS8OVWMNu5kO3l, OZ81H1ZVh8q4IlAg5BIC, vSKNLNQ9ZTDvuUyAatSO, Hr9ezllZn1tplmsRYcFN, fcnjWoHuJVAyUQcik1J9, Jc9W3JfEDdlf63ksrXGG
+- **Reprendre à** : voix 381 (scènes 8 et 9), puis 382 à 400 ; rendu de 326 à 349.
 - **Reste ensuite** : publication du lot 326 à 349, application (liste-site.py, tests, PR brouillon).
