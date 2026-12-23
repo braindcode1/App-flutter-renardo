@@ -2059,6 +2059,21 @@
    "matiere": "geographie"
   },
   {
+   "n": 111,
+   "titre": "La Terre, ses saisons et ses paysages",
+   "couleur": "#4338CA",
+   "clair": "#E4E3FB",
+   "pose": "reflechit",
+   "accroche": "Une balle, une lampe, une photo de falaise : enquête sur le jour, les saisons et les paysages !",
+   "contenu": [
+    "Pourquoi le jour et la nuit ?",
+    "Pourquoi les saisons ?",
+    "Lire un paysage"
+   ],
+   "classe": "6e",
+   "matiere": "terre"
+  },
+  {
    "n": 112,
    "titre": "L'énergie des objets",
    "couleur": "#1F5B45",
@@ -2105,6 +2120,53 @@
    "matiere": "techno"
   },
   {
+   "n": 115,
+   "titre": "Égaux, tous différents",
+   "couleur": "#7754BC",
+   "clair": "#EDE4FA",
+   "pose": "famille",
+   "accroche": "Nous sommes tous différents, et nous avons tous la même valeur.",
+   "contenu": [
+    "Égaux en droit, égaux en dignité"
+   ],
+   "classe": "CM1",
+   "matiere": "emc"
+  },
+  {
+   "n": 116,
+   "titre": "Vivre en République",
+   "couleur": "#7754BC",
+   "clair": "#EDE4FA",
+   "pose": "cartable",
+   "accroche": "Citoyenneté, impôts, droits, refus des discriminations et laïcité : comment fonctionne notre République ?",
+   "contenu": [
+    "Être citoyen français",
+    "Les impôts, à quoi ça sert ?",
+    "Mes droits et mes libertés",
+    "Stop aux discriminations",
+    "La Charte de la laïcité"
+   ],
+   "classe": "CM2",
+   "matiere": "emc"
+  },
+  {
+   "n": 117,
+   "titre": "Vivre dans une société démocratique",
+   "couleur": "#7754BC",
+   "clair": "#EDE4FA",
+   "pose": "eleve-tablette",
+   "accroche": "Représenter les autres, chercher l'intérêt général, respecter la vie privée : prêt pour le collège !",
+   "contenu": [
+    "Du délégué au Parlement européen",
+    "L'intérêt général",
+    "Liberté de conscience et neutralité de l'État",
+    "Ma vie privée et mon image",
+    "Cyberharcèlement : réagir et appeler le 3018"
+   ],
+   "classe": "6e",
+   "matiere": "emc"
+  },
+  {
    "n": 124,
    "titre": "Raconter, creuser, animer",
    "couleur": "#B27800",
@@ -2135,6 +2197,76 @@
    ],
    "classe": "6e",
    "matiere": "art"
+  },
+  {
+   "n": 126,
+   "titre": "Je me repère, je flotte",
+   "couleur": "#BE185D",
+   "clair": "#FBE1EC",
+   "pose": "eleve-marche",
+   "accroche": "Un plan dans la main, puis un tour à la piscine : deux aventures pour bouger en confiance !",
+   "contenu": [
+    "Je m'oriente avec un plan",
+    "Dans l'eau, je flotte"
+   ],
+   "classe": "CE1",
+   "matiere": "sport"
+  },
+  {
+   "n": 127,
+   "titre": "Rouler et glisser",
+   "couleur": "#BE185D",
+   "clair": "#FBE1EC",
+   "pose": "eleve-marche",
+   "accroche": "Un casque, une trottinette et le regard loin devant : en équilibre !",
+   "contenu": [
+    "Rouler, glisser, tenir l'équilibre"
+   ],
+   "classe": "CE2",
+   "matiere": "sport"
+  },
+  {
+   "n": 128,
+   "titre": "Jouer en équipe : attaque et défense",
+   "couleur": "#BE185D",
+   "clair": "#FBE1EC",
+   "pose": "famille",
+   "accroche": "J'ai le ballon, je l'ai perdu : je change de rôle, et toute l'équipe avec moi !",
+   "contenu": [
+    "Attaquer et défendre"
+   ],
+   "classe": "CM1",
+   "matiere": "sport"
+  },
+  {
+   "n": 129,
+   "titre": "Endurance, natation et arbitrage",
+   "couleur": "#BE185D",
+   "clair": "#FBE1EC",
+   "pose": "eleve-trophee",
+   "accroche": "Courir longtemps, nager en sécurité, siffler les fautes : trois rôles de grand sportif.",
+   "contenu": [
+    "Gérer son effort",
+    "Savoir nager en sécurité",
+    "Arbitrer"
+   ],
+   "classe": "CM2",
+   "matiere": "sport"
+  },
+  {
+   "n": 130,
+   "titre": "Progresser, s'orienter, créer",
+   "couleur": "#BE185D",
+   "clair": "#FBE1EC",
+   "pose": "tete",
+   "accroche": "Un carnet, une boussole, une pyramide à plusieurs : le sport se prépare aussi dans la tête.",
+   "contenu": [
+    "Mon carnet de performances",
+    "Lire une carte d'orientation",
+    "Créer un enchaînement"
+   ],
+   "classe": "6e",
+   "matiere": "sport"
   },
   {
    "n": 131,
@@ -17034,7 +17166,8 @@
    ],
    "voix": "Deux lettres peuvent faire un seul son. J'entends ou dans hibou, on dans savon, an dans ruban et in dans lapin.",
    "type": "vraifaux",
-   "num": 407
+   "num": 407,
+   "image": "assets/images/francais/cours-407.webp"
   },
   {
    "chap": 82,
@@ -17069,7 +17202,8 @@
    ],
    "voix": "Dans petit, on écrit un t qu'on n'entend pas. Je dis petite, et je l'entends. C'est mon astuce !",
    "type": "vraifaux",
-   "num": 408
+   "num": 408,
+   "image": "assets/images/francais/cours-408.webp"
   },
   {
    "chap": 82,
@@ -17104,7 +17238,8 @@
    ],
    "voix": "Ma phrase commence par une majuscule. À la fin, je mets un point et je respire. Puis une autre phrase commence.",
    "type": "vraifaux",
-   "num": 409
+   "num": 409,
+   "image": "assets/images/francais/cours-409.webp"
   },
   {
    "chap": 82,
@@ -17139,7 +17274,8 @@
    ],
    "voix": "En attaché, les lettres se tiennent. Je regarde leur hauteur, je suis le bon sens, et j'écris lentement.",
    "type": "vraifaux",
-   "num": 410
+   "num": 410,
+   "image": "assets/images/francais/cours-410.webp"
   },
   {
    "chap": 82,
@@ -17174,7 +17310,8 @@
    ],
    "voix": "Petite lune dans la nuit, tu veilles sur mon lit. Le vent se tait sans bruit, et moi, je te souris.",
    "type": "vraifaux",
-   "num": 411
+   "num": 411,
+   "image": "assets/images/francais/cours-411.webp"
   },
   {
    "chap": 83,
@@ -17209,7 +17346,8 @@
    ],
    "voix": "Devant les lettres m, b et p, j'écris un m à la place du n. Tambour, lampe, timbre, pompier. Mais bonbon garde son n !",
    "type": "vraifaux",
-   "num": 412
+   "num": 412,
+   "image": "assets/images/francais/cours-412.webp"
   },
   {
    "chap": 83,
@@ -17244,7 +17382,8 @@
    ],
    "voix": "Un ballon rouge, trois ballons rouges. Le nom et l'adjectif prennent tous les deux un s, même si on ne l'entend pas.",
    "type": "vraifaux",
-   "num": 413
+   "num": 413,
+   "image": "assets/images/francais/cours-413.webp"
   },
   {
    "chap": 83,
@@ -17279,7 +17418,8 @@
    ],
    "voix": "Je saute, tu sautes, il saute, nous sautons, vous sautez, ils sautent. J'écoute, puis je cherche qui fait l'action.",
    "type": "vraifaux",
-   "num": 414
+   "num": 414,
+   "image": "assets/images/francais/cours-414.webp"
   },
   {
    "chap": 83,
@@ -17312,9 +17452,10 @@
     true,
     false
    ],
-   "voix": "Dans le dictionnaire, les mots sont rangés dans l'ordre de l'alphabet. Si la première lettre est la même, je regarde la deuxième.",
+   "voix": "Dans le dictionnaire, les mots suivent l'ordre de l'alphabet. Si la première lettre est la même, je regarde la deuxième.",
    "type": "vraifaux",
-   "num": 415
+   "num": 415,
+   "image": "assets/images/francais/cours-415.webp"
   },
   {
    "chap": 83,
@@ -17347,9 +17488,10 @@
     false,
     true
    ],
-   "voix": "Le petit chat, dort, sur le canapé. Je lis par groupes de mots, puis je relis. La troisième fois, ma phrase coule toute seule.",
+   "voix": "Le petit chat, dort, sur le canapé. Je lis par groupes de mots, puis je relis. Et ma phrase coule toute seule.",
    "type": "vraifaux",
-   "num": 416
+   "num": 416,
+   "image": "assets/images/francais/cours-416.webp"
   },
   {
    "chap": 84,
@@ -17384,7 +17526,8 @@
    ],
    "voix": "Si je peux dire avait, j'écris a sans accent. Si je peux dire était, j'écris est, le verbe être. Sinon, je réfléchis encore !",
    "type": "vraifaux",
-   "num": 417
+   "num": 417,
+   "image": "assets/images/francais/cours-417.webp"
   },
   {
    "chap": 84,
@@ -17419,7 +17562,8 @@
    ],
    "voix": "Avant, je jouais, tu jouais, il jouait. Plus tard, je jouerai, tu joueras, il jouera. La fin du verbe dit le moment.",
    "type": "vraifaux",
-   "num": 418
+   "num": 418,
+   "image": "assets/images/francais/cours-418.webp"
   },
   {
    "chap": 84,
@@ -17454,7 +17598,8 @@
    ],
    "voix": "Zoé trouve un chaton. Elle le caresse et lui donne de l'eau. Elle, c'est Zoé. Le et lui, c'est le chaton.",
    "type": "vraifaux",
-   "num": 419
+   "num": 419,
+   "image": "assets/images/francais/cours-419.webp"
   },
   {
    "chap": 84,
@@ -17487,9 +17632,10 @@
     true,
     false
    ],
-   "voix": "Un préfixe se met devant, un suffixe se met derrière. Relire, démonter, danseur, maisonnette : je construis des mots comme avec des briques.",
+   "voix": "Un préfixe se met devant, un suffixe se met derrière. Relire, démonter, danseur : je construis des mots comme avec des briques.",
    "type": "vraifaux",
-   "num": 420
+   "num": 420,
+   "image": "assets/images/francais/cours-420.webp"
   },
   {
    "chap": 84,
@@ -17524,7 +17670,8 @@
    ],
    "voix": "Au début, je présente mon héros. Ensuite, un problème arrive. À la fin, il trouve une solution. Et voilà mon histoire !",
    "type": "vraifaux",
-   "num": 421
+   "num": 421,
+   "image": "assets/images/francais/cours-421.webp"
   },
   {
    "chap": 85,
@@ -17559,7 +17706,8 @@
    ],
    "voix": "Au passé composé, j'utilise avoir ou être, puis le participe passé. J'ai chanté, j'ai pris, je suis tombé, elle est partie.",
    "type": "vraifaux",
-   "num": 422
+   "num": 422,
+   "image": "assets/images/francais/cours-422.webp"
   },
   {
    "chap": 85,
@@ -17594,7 +17742,8 @@
    ],
    "voix": "Lina regarde quoi ? Un film : c'est le complément d'objet. Je peux dire aussi : Lina le regarde.",
    "type": "vraifaux",
-   "num": 423
+   "num": 423,
+   "image": "assets/images/francais/cours-423.webp"
   },
   {
    "chap": 85,
@@ -17627,9 +17776,10 @@
     false,
     true
    ],
-   "voix": "Un héros n'est pas toujours le plus fort. Il peut avoir peur, mais il fait des choix. Je cherche dans le texte ce qui le prouve.",
+   "voix": "Un héros peut avoir peur, mais il fait des choix. Je cherche dans le texte ce qui le prouve.",
    "type": "vraifaux",
-   "num": 424
+   "num": 424,
+   "image": "assets/images/francais/cours-424.webp"
   },
   {
    "chap": 85,
@@ -17664,7 +17814,8 @@
    ],
    "voix": "Pour bien expliquer, je donne un titre, le matériel, puis les étapes dans l'ordre. Une étape, une action, un verbe précis.",
    "type": "vraifaux",
-   "num": 425
+   "num": 425,
+   "image": "assets/images/francais/cours-425.webp"
   },
   {
    "chap": 86,
@@ -17699,7 +17850,8 @@
    ],
    "voix": "L'attribut dit comment est le sujet, ou qui il est. La mer est calme. Les vagues deviennent hautes. Il s'accorde avec lui.",
    "type": "vraifaux",
-   "num": 426
+   "num": 426,
+   "image": "assets/images/francais/cours-426.webp"
   },
   {
    "chap": 86,
@@ -17734,7 +17886,8 @@
    ],
    "voix": "Pour lire un article, je pose cinq questions : qui, quoi, où, quand et pourquoi. Puis je regarde la date et la source.",
    "type": "vraifaux",
-   "num": 427
+   "num": 427,
+   "image": "assets/images/francais/cours-427.webp"
   },
   {
    "chap": 86,
@@ -17769,7 +17922,8 @@
    ],
    "voix": "Le nuage est comme une baleine : c'est une comparaison. Une baleine glisse dans le ciel : c'est une métaphore.",
    "type": "vraifaux",
-   "num": 428
+   "num": 428,
+   "image": "assets/images/francais/cours-428.webp"
   },
   {
    "chap": 86,
@@ -17804,7 +17958,8 @@
    ],
    "voix": "Je prépare mon plan et mes mots-clés. Je me tiens droit, je regarde le public et je parle lentement. Je peux le faire !",
    "type": "vraifaux",
-   "num": 429
+   "num": 429,
+   "image": "assets/images/francais/cours-429.webp"
   },
   {
    "chap": 87,
@@ -17837,9 +17992,10 @@
     false,
     true
    ],
-   "voix": "Dans beaucoup de récits des origines, le monde est d'abord vide ou mélangé. Puis il s'organise : le ciel, la terre, la mer, et les humains.",
+   "voix": "Dans beaucoup de récits des origines, le monde est d'abord vide ou mélangé. Puis il s'organise : le ciel, la terre, la mer.",
    "type": "vraifaux",
-   "num": 430
+   "num": 430,
+   "image": "assets/images/francais/cours-430.webp"
   },
   {
    "chap": 87,
@@ -17872,9 +18028,10 @@
     false,
     true
    ],
-   "voix": "Le monstre barre la route du héros et montre son courage ou sa ruse. Parfois, il nous apprend à ne pas juger sur l'apparence.",
+   "voix": "Le monstre barre la route du héros et montre son courage. Parfois, il nous apprend à ne pas juger sur l'apparence.",
    "type": "vraifaux",
-   "num": 431
+   "num": 431,
+   "image": "assets/images/francais/cours-431.webp"
   },
   {
    "chap": 87,
@@ -17907,9 +18064,10 @@
     false,
     true
    ],
-   "voix": "Au théâtre, je dis les répliques et je joue les didascalies. Mon visage, ma voix et mes gestes racontent autant que les mots.",
+   "voix": "Au théâtre, je dis les répliques et je joue les didascalies. Mes gestes racontent autant que les mots.",
    "type": "vraifaux",
-   "num": 432
+   "num": 432,
+   "image": "assets/images/francais/cours-432.webp"
   },
   {
    "chap": 87,
@@ -17944,7 +18102,8 @@
    ],
    "voix": "Un vers est une ligne du poème. Un groupe de vers est une strophe. Les rimes et les syllabes lui donnent sa musique.",
    "type": "vraifaux",
-   "num": 433
+   "num": 433,
+   "image": "assets/images/francais/cours-433.webp"
   },
   {
    "chap": 87,
@@ -17977,9 +18136,10 @@
     false,
     true
    ],
-   "voix": "Pour résumer, je garde l'essentiel et j'enlève les détails. J'écris avec mes propres mots, dans l'ordre, sans donner mon avis.",
+   "voix": "Pour résumer, je garde l'essentiel et j'enlève les détails. J'écris avec mes propres mots, sans donner mon avis.",
    "type": "vraifaux",
-   "num": 434
+   "num": 434,
+   "image": "assets/images/francais/cours-434.webp"
   },
   {
    "chap": 87,
@@ -18012,9 +18172,10 @@
     false,
     true
    ],
-   "voix": "Je compte les verbes conjugués pour trouver les propositions. Elles peuvent être juxtaposées, coordonnées ou subordonnées.",
+   "voix": "Je compte les verbes conjugués pour trouver les propositions : juxtaposées, coordonnées ou subordonnées.",
    "type": "vraifaux",
-   "num": 435
+   "num": 435,
+   "image": "assets/images/francais/cours-435.webp"
   },
   {
    "chap": 87,
@@ -18049,7 +18210,8 @@
    ],
    "voix": "La forêt dormait, le vent soufflait : l'imparfait peint le décor. Soudain, une branche craqua : le passé simple lance l'action.",
    "type": "vraifaux",
-   "num": 436
+   "num": 436,
+   "image": "assets/images/francais/cours-436.webp"
   },
   {
    "chap": 87,
@@ -18084,7 +18246,8 @@
    ],
    "voix": "Je pense que. D'abord, voici ma première raison. Ensuite, la deuxième, avec un exemple. Et j'écoute les autres avec respect.",
    "type": "vraifaux",
-   "num": 437
+   "num": 437,
+   "image": "assets/images/francais/cours-437.webp"
   },
   {
    "chap": 87,
@@ -18119,7 +18282,8 @@
    ],
    "voix": "La classe dit ce qu'est le mot : un nom, un verbe, un adjectif. La fonction dit ce qu'il fait : sujet, complément ou attribut.",
    "type": "vraifaux",
-   "num": 438
+   "num": 438,
+   "image": "assets/images/francais/cours-438.webp"
   },
   {
    "chap": 87,
@@ -18152,9 +18316,10 @@
     true,
     false
    ],
-   "voix": "Beaucoup de mots français viennent du latin ou du grec. Télé veut dire loin, et phone veut dire voix. Le téléphone porte la voix au loin.",
+   "voix": "Beaucoup de mots français viennent du latin ou du grec. Télé veut dire loin, phone veut dire voix : téléphone !",
    "type": "vraifaux",
-   "num": 439
+   "num": 439,
+   "image": "assets/images/francais/cours-439.webp"
   },
   {
    "chap": 88,
@@ -18189,7 +18354,8 @@
    ],
    "voix": "Deux nombres amis de dix font dix ensemble, comme sept et trois. Le double de six, c'est six plus six : douze.",
    "type": "vraifaux",
-   "num": 440
+   "num": 440,
+   "image": "assets/images/maths/cours-440.webp"
   },
   {
    "chap": 88,
@@ -18224,7 +18390,8 @@
    ],
    "voix": "Pour comparer deux nombres, je regarde d'abord les dizaines. Si elles sont pareilles, je regarde les unités.",
    "type": "vraifaux",
-   "num": 441
+   "num": 441,
+   "image": "assets/images/maths/cours-441.webp"
   },
   {
    "chap": 88,
@@ -18259,7 +18426,8 @@
    ],
    "voix": "Sur un quadrillage, chaque case a un nom : une lettre pour la colonne et un numéro pour la ligne.",
    "type": "vraifaux",
-   "num": 442
+   "num": 442,
+   "image": "assets/images/maths/cours-442.webp"
   },
   {
    "chap": 88,
@@ -18294,7 +18462,8 @@
    ],
    "voix": "Un tableau range les nombres dans des cases. Dans un diagramme, la pile la plus haute montre le plus grand nombre.",
    "type": "vraifaux",
-   "num": 443
+   "num": 443,
+   "image": "assets/images/maths/cours-443.webp"
   },
   {
    "chap": 89,
@@ -18329,7 +18498,8 @@
    ],
    "voix": "La table de quatre, c'est le double du double. Et la table de cinq se termine toujours par zéro ou par cinq.",
    "type": "vraifaux",
-   "num": 444
+   "num": 444,
+   "image": "assets/images/maths/cours-444.webp"
   },
   {
    "chap": 89,
@@ -18364,7 +18534,8 @@
    ],
    "voix": "Pour comprendre un problème, je dessine une grande barre pour le tout et deux petites barres pour les parties.",
    "type": "vraifaux",
-   "num": 445
+   "num": 445,
+   "image": "assets/images/maths/cours-445.webp"
   },
   {
    "chap": 89,
@@ -18399,7 +18570,8 @@
    ],
    "voix": "Pour ajouter neuf, j'ajoute dix et j'enlève un. Pour ajouter onze, j'ajoute dix et j'ajoute encore un.",
    "type": "vraifaux",
-   "num": 446
+   "num": 446,
+   "image": "assets/images/maths/cours-446.webp"
   },
   {
    "chap": 89,
@@ -18434,7 +18606,8 @@
    ],
    "voix": "Un code, c'est une suite de flèches. Chaque flèche fait avancer d'une case, et je les lis dans l'ordre.",
    "type": "vraifaux",
-   "num": 447
+   "num": 447,
+   "image": "assets/images/maths/cours-447.webp"
   },
   {
    "chap": 90,
@@ -18467,9 +18640,10 @@
     true,
     false
    ],
-   "voix": "Pour la table de neuf, je multiplie par dix et j'enlève une fois le nombre. Neuf fois sept, c'est soixante-dix moins sept : soixante-trois.",
+   "voix": "Pour la table de neuf, je multiplie par dix, puis j'enlève une fois le nombre. Neuf fois sept : soixante-dix moins sept, soixante-trois.",
    "type": "vraifaux",
-   "num": 448
+   "num": 448,
+   "image": "assets/images/maths/cours-448.webp"
   },
   {
    "chap": 90,
@@ -18504,7 +18678,8 @@
    ],
    "voix": "Dans un problème en deux étapes, je me demande d'abord ce que je dois savoir avant de pouvoir répondre.",
    "type": "vraifaux",
-   "num": 449
+   "num": 449,
+   "image": "assets/images/maths/cours-449.webp"
   },
   {
    "chap": 90,
@@ -18539,7 +18714,8 @@
    ],
    "voix": "Trois huitièmes plus deux huitièmes font cinq huitièmes. J'ajoute les nombres du haut, et celui du bas ne change pas.",
    "type": "vraifaux",
-   "num": 450
+   "num": 450,
+   "image": "assets/images/maths/cours-450.webp"
   },
   {
    "chap": 90,
@@ -18574,7 +18750,8 @@
    ],
    "voix": "Trois fois plus que six, c'est trois fois six : dix-huit. Trois de plus que six, c'est seulement neuf.",
    "type": "vraifaux",
-   "num": 451
+   "num": 451,
+   "image": "assets/images/maths/cours-451.webp"
   },
   {
    "chap": 91,
@@ -18609,7 +18786,8 @@
    ],
    "voix": "Pour trouver un nombre mystère, je fais l'opération inverse. Puis je vérifie en remettant le nombre dans l'égalité.",
    "type": "vraifaux",
-   "num": 452
+   "num": 452,
+   "image": "assets/images/maths/cours-452.webp"
   },
   {
    "chap": 91,
@@ -18644,7 +18822,8 @@
    ],
    "voix": "Pour prévoir un motif qui grandit, je cherche ce qui change à chaque étape et ce qui ne change pas.",
    "type": "vraifaux",
-   "num": 453
+   "num": 453,
+   "image": "assets/images/maths/cours-453.webp"
   },
   {
    "chap": 91,
@@ -18679,7 +18858,8 @@
    ],
    "voix": "Pour calculer une durée, j'avance par bonds. Je vais d'abord jusqu'à l'heure ronde, puis je continue.",
    "type": "vraifaux",
-   "num": 454
+   "num": 454,
+   "image": "assets/images/maths/cours-454.webp"
   },
   {
    "chap": 91,
@@ -18714,7 +18894,8 @@
    ],
    "voix": "Si tous les pains ont le même prix, trois fois plus de pains coûtent trois fois plus cher.",
    "type": "vraifaux",
-   "num": 455
+   "num": 455,
+   "image": "assets/images/maths/cours-455.webp"
   },
   {
    "chap": 92,
@@ -18749,7 +18930,8 @@
    ],
    "voix": "Un millième, c'est une part quand on partage l'unité en mille. Pour comparer deux décimaux, j'ajoute des zéros.",
    "type": "vraifaux",
-   "num": 456
+   "num": 456,
+   "image": "assets/images/maths/cours-456.webp"
   },
   {
    "chap": 92,
@@ -18784,7 +18966,8 @@
    ],
    "voix": "Dans un diagramme circulaire, le disque entier montre le total, et la plus grande part montre la réponse la plus fréquente.",
    "type": "vraifaux",
-   "num": 457
+   "num": 457,
+   "image": "assets/images/maths/cours-457.webp"
   },
   {
    "chap": 92,
@@ -18819,7 +19002,8 @@
    ],
    "voix": "Pour dire une probabilité, je compte les résultats qui font gagner, puis tous les résultats possibles. Un dé n'a pas de mémoire.",
    "type": "vraifaux",
-   "num": 458
+   "num": 458,
+   "image": "assets/images/maths/cours-458.webp"
   },
   {
    "chap": 92,
@@ -18854,7 +19038,8 @@
    ],
    "voix": "Une minute, c'est soixante secondes. Quand j'additionne des durées, soixante secondes deviennent une minute de plus.",
    "type": "vraifaux",
-   "num": 459
+   "num": 459,
+   "image": "assets/images/maths/cours-459.webp"
   },
   {
    "chap": 92,
@@ -18889,7 +19074,8 @@
    ],
    "voix": "Pour nommer un polygone, je compte ses côtés : cinq pour un pentagone, six pour un hexagone.",
    "type": "vraifaux",
-   "num": 460
+   "num": 460,
+   "image": "assets/images/maths/cours-460.webp"
   },
   {
    "chap": 93,
@@ -18924,7 +19110,8 @@
    ],
    "voix": "Un milliard, c'est mille millions. Pour lire un grand nombre, je sépare les chiffres par paquets de trois.",
    "type": "vraifaux",
-   "num": 461
+   "num": 461,
+   "image": "assets/images/maths/cours-461.webp"
   },
   {
    "chap": 93,
@@ -18959,7 +19146,8 @@
    ],
    "voix": "Une fraction, c'est le résultat exact d'une division. Quatre cinquièmes, c'est quatre divisé par cinq.",
    "type": "vraifaux",
-   "num": 462
+   "num": 462,
+   "image": "assets/images/maths/cours-462.webp"
   },
   {
    "chap": 93,
@@ -18994,7 +19182,8 @@
    ],
    "voix": "Des dixièmes multipliés par des dixièmes donnent des centièmes. Je vérifie toujours avec un ordre de grandeur.",
    "type": "vraifaux",
-   "num": 463
+   "num": 463,
+   "image": "assets/images/maths/cours-463.webp"
   },
   {
    "chap": 93,
@@ -19029,7 +19218,8 @@
    ],
    "voix": "Quand je divise, je regarde ce qui reste. Des œufs ne se coupent pas, mais des euros se partagent en centimes.",
    "type": "vraifaux",
-   "num": 464
+   "num": 464,
+   "image": "assets/images/maths/cours-464.webp"
   },
   {
    "chap": 93,
@@ -19064,7 +19254,8 @@
    ],
    "voix": "Pour deux, cinq et dix, je regarde le dernier chiffre. Pour trois et neuf, j'additionne tous les chiffres.",
    "type": "vraifaux",
-   "num": 465
+   "num": 465,
+   "image": "assets/images/maths/cours-465.webp"
   },
   {
    "chap": 93,
@@ -19099,7 +19290,8 @@
    ],
    "voix": "Vingt-cinq pour cent, c'est un quart. Dix pour cent, c'est un dixième. Cinquante pour cent, c'est la moitié.",
    "type": "vraifaux",
-   "num": 466
+   "num": 466,
+   "image": "assets/images/maths/cours-466.webp"
   },
   {
    "chap": 93,
@@ -19134,7 +19326,8 @@
    ],
    "voix": "Pour passer de quatre personnes à dix, je cherche d'abord la quantité pour une seule personne, puis je multiplie.",
    "type": "vraifaux",
-   "num": 467
+   "num": 467,
+   "image": "assets/images/maths/cours-467.webp"
   },
   {
    "chap": 93,
@@ -19169,7 +19362,8 @@
    ],
    "voix": "Je pose le centre du rapporteur sur le sommet, le zéro sur un côté, et je lis la mesure sur l'autre côté.",
    "type": "vraifaux",
-   "num": 468
+   "num": 468,
+   "image": "assets/images/maths/cours-468.webp"
   },
   {
    "chap": 93,
@@ -19202,9 +19396,10 @@
     true,
     false
    ],
-   "voix": "Dans tous les triangles, les trois angles font cent quatre-vingts degrés ensemble. Je peux donc calculer l'angle qui manque.",
+   "voix": "Dans tous les triangles, les trois angles font ensemble cent quatre-vingts degrés. Je peux calculer celui qui manque.",
    "type": "vraifaux",
-   "num": 469
+   "num": 469,
+   "image": "assets/images/maths/cours-469.webp"
   },
   {
    "chap": 93,
@@ -19239,7 +19434,8 @@
    ],
    "voix": "La médiatrice coupe un segment en son milieu, à angle droit. La bissectrice partage un angle en deux angles égaux.",
    "type": "vraifaux",
-   "num": 470
+   "num": 470,
+   "image": "assets/images/maths/cours-470.webp"
   },
   {
    "chap": 93,
@@ -19274,7 +19470,8 @@
    ],
    "voix": "Quand une roue fait un tour, elle avance d'un peu plus de trois fois son diamètre. Ce nombre s'appelle pi.",
    "type": "vraifaux",
-   "num": 471
+   "num": 471,
+   "image": "assets/images/maths/cours-471.webp"
   },
   {
    "chap": 93,
@@ -19309,7 +19506,8 @@
    ],
    "voix": "L'aire mesure une surface plate, en centimètres carrés. Le volume mesure une place dans l'espace, en centimètres cubes.",
    "type": "vraifaux",
-   "num": 472
+   "num": 472,
+   "image": "assets/images/maths/cours-472.webp"
   },
   {
    "chap": 93,
@@ -19344,7 +19542,8 @@
    ],
    "voix": "Pour mener une enquête, je pose une question claire, je note les réponses, je les range, puis je conclus.",
    "type": "vraifaux",
-   "num": 473
+   "num": 473,
+   "image": "assets/images/maths/cours-473.webp"
   },
   {
    "chap": 93,
@@ -19379,7 +19578,8 @@
    ],
    "voix": "Une probabilité est un nombre entre zéro et un. Zéro, c'est impossible. Un, c'est certain.",
    "type": "vraifaux",
-   "num": 474
+   "num": 474,
+   "image": "assets/images/maths/cours-474.webp"
   },
   {
    "chap": 93,
@@ -19414,7 +19614,8 @@
    ],
    "voix": "Une lettre peut remplacer un nombre inconnu. Si deux boîtes pareilles valent huit, alors une boîte vaut quatre.",
    "type": "vraifaux",
-   "num": 475
+   "num": 475,
+   "image": "assets/images/maths/cours-475.webp"
   },
   {
    "chap": 93,
@@ -19449,7 +19650,8 @@
    ],
    "voix": "Un programme lit ses instructions dans l'ordre. Le bloc répéter évite d'écrire plusieurs fois la même chose.",
    "type": "vraifaux",
-   "num": 476
+   "num": 476,
+   "image": "assets/images/maths/cours-476.webp"
   },
   {
    "chap": 94,
@@ -19484,7 +19686,8 @@
    ],
    "voix": "Welcome to my school! I have maths on Monday. My favourite subject is science. Et toi, quelle est ta matière préférée ?",
    "type": "vraifaux",
-   "num": 477
+   "num": 477,
+   "image": "assets/images/anglais/cours-477.webp"
   },
   {
    "chap": 94,
@@ -19519,7 +19722,8 @@
    ],
    "voix": "What are you doing? I'm reading. She is playing. They are running. Pour parler de maintenant, je mets le verbe en i, n, g.",
    "type": "vraifaux",
-   "num": 478
+   "num": 478,
+   "image": "assets/images/anglais/cours-478.webp"
   },
   {
    "chap": 94,
@@ -19554,7 +19758,8 @@
    ],
    "voix": "Last weekend, I went to the beach. I played with my cousins. It was great! Je raconte au passé avec went, played et was.",
    "type": "vraifaux",
-   "num": 479
+   "num": 479,
+   "image": "assets/images/anglais/cours-479.webp"
   },
   {
    "chap": 94,
@@ -19587,9 +19792,10 @@
     false,
     true
    ],
-   "voix": "Robin Hood lives in Sherwood Forest. He has a bow and arrows. He is brave, and he helps poor people. C'est une légende anglaise.",
+   "voix": "Robin Hood lives in Sherwood Forest. He has a bow and arrows. He is brave, and he helps poor people.",
    "type": "vraifaux",
-   "num": 480
+   "num": 480,
+   "image": "assets/images/anglais/cours-480.webp"
   },
   {
    "chap": 94,
@@ -19622,9 +19828,10 @@
     true,
     true
    ],
-   "voix": "London is in the United Kingdom. New York is in the United States. Sydney is in Australia. Dans ces trois villes, on parle anglais.",
+   "voix": "London is in the United Kingdom. New York is in the United States. Sydney is in Australia. On y parle anglais.",
    "type": "vraifaux",
-   "num": 481
+   "num": 481,
+   "image": "assets/images/anglais/cours-481.webp"
   },
   {
    "chap": 94,
@@ -19657,9 +19864,10 @@
     false,
     true
    ],
-   "voix": "Dear Emma, my name is Sacha and I'm eleven. I love drawing. Do you have any pets? Write back soon! Voilà une belle lettre !",
+   "voix": "Dear Emma, my name is Sacha and I'm eleven. I love drawing. Do you have any pets? Write back soon!",
    "type": "vraifaux",
-   "num": 482
+   "num": 482,
+   "image": "assets/images/anglais/cours-482.webp"
   },
   {
    "chap": 95,
@@ -19694,7 +19902,8 @@
    ],
    "voix": "¿Dónde está la plaza? Sigue todo recto y gira a la derecha. Où est la place ? Continue tout droit et tourne à droite.",
    "type": "vraifaux",
-   "num": 483
+   "num": 483,
+   "image": "assets/images/espagnol/cours-483.webp"
   },
   {
    "chap": 95,
@@ -19729,7 +19938,8 @@
    ],
    "voix": "Me levanto a las siete. Desayuno y voy al colegio. Por la noche, ceno y me acuesto. Voilà ma journée en espagnol !",
    "type": "vraifaux",
-   "num": 484
+   "num": 484,
+   "image": "assets/images/espagnol/cours-484.webp"
   },
   {
    "chap": 95,
@@ -19762,9 +19972,10 @@
     false,
     true
    ],
-   "voix": "Quisiera un kilo de tomates, por favor. ¿Cuánto cuesta? Son dos euros. Je voudrais, combien, merci : me voilà prêt pour le marché !",
+   "voix": "Quisiera un kilo de tomates, por favor. ¿Cuánto cuesta? Son dos euros. Je voudrais, combien, merci !",
    "type": "vraifaux",
-   "num": 485
+   "num": 485,
+   "image": "assets/images/espagnol/cours-485.webp"
   },
   {
    "chap": 95,
@@ -19799,7 +20010,8 @@
    ],
    "voix": "Llevo una camiseta blanca y un pantalón azul. En espagnol, la couleur se place après le vêtement et s'accorde avec lui.",
    "type": "vraifaux",
-   "num": 486
+   "num": 486,
+   "image": "assets/images/espagnol/cours-486.webp"
   },
   {
    "chap": 95,
@@ -19834,7 +20046,8 @@
    ],
    "voix": "Querida Ana, ¿qué tal? Estoy en la playa. Hace sol y nado en el mar. Un abrazo. Et voilà une jolie carte en espagnol !",
    "type": "vraifaux",
-   "num": 487
+   "num": 487,
+   "image": "assets/images/espagnol/cours-487.webp"
   },
   {
    "chap": 96,
@@ -19869,7 +20082,8 @@
    ],
    "voix": "En mi colegio hay un patio grande. Mi asignatura favorita es la música, porque es divertida. Et toi, laquelle préfères-tu ?",
    "type": "vraifaux",
-   "num": 488
+   "num": 488,
+   "image": "assets/images/espagnol/cours-488.webp"
   },
   {
    "chap": 96,
@@ -19904,7 +20118,8 @@
    ],
    "voix": "Ayer fui al parque, jugué con mi prima y comí un helado. Hier, je suis allé au parc, j'ai joué et j'ai mangé une glace.",
    "type": "vraifaux",
-   "num": 489
+   "num": 489,
+   "image": "assets/images/espagnol/cours-489.webp"
   },
   {
    "chap": 96,
@@ -19939,7 +20154,8 @@
    ],
    "voix": "Au Mexique, on raconte qu'un lapin généreux vit dans la lune. El conejo está en la luna. Le vois-tu, les soirs de pleine lune ?",
    "type": "vraifaux",
-   "num": 490
+   "num": 490,
+   "image": "assets/images/espagnol/cours-490.webp"
   },
   {
    "chap": 96,
@@ -19972,9 +20188,10 @@
     false,
     true
    ],
-   "voix": "Madrid está en España. Ciudad de México está en México. Buenos Aires está en Argentina. Trois capitales où l'on parle espagnol !",
+   "voix": "Madrid está en España. Ciudad de México está en México. Buenos Aires está en Argentina. On y parle espagnol !",
    "type": "vraifaux",
-   "num": 491
+   "num": 491,
+   "image": "assets/images/espagnol/cours-491.webp"
   },
   {
    "chap": 96,
@@ -20009,7 +20226,8 @@
    ],
    "voix": "Me llamo Alba y tengo once años. Vivo en Francia. Soy curiosa. Me gusta leer, pero no me gusta correr. ¿Y tú?",
    "type": "vraifaux",
-   "num": 492
+   "num": 492,
+   "image": "assets/images/espagnol/cours-492.webp"
   },
   {
    "chap": 97,
@@ -20044,7 +20262,8 @@
    ],
    "voix": "Mon corps bouge grâce à mes articulations. Le coude et le genou plient. L'épaule et la hanche peuvent tourner.",
    "type": "vraifaux",
-   "num": 493
+   "num": 493,
+   "image": "assets/images/biologie/cours-493.webp"
   },
   {
    "chap": 98,
@@ -20079,7 +20298,8 @@
    ],
    "voix": "Mon corps grandit un peu chaque année. Je peux le mesurer avec une toise. Chacun grandit à son rythme, et c'est normal.",
    "type": "vraifaux",
-   "num": 494
+   "num": 494,
+   "image": "assets/images/biologie/cours-494.webp"
   },
   {
    "chap": 99,
@@ -20114,7 +20334,8 @@
    ],
    "voix": "Pour plier le bras, le biceps tire. Pour le tendre, le triceps tire à son tour. Un muscle tire, mais il ne pousse jamais.",
    "type": "vraifaux",
-   "num": 495
+   "num": 495,
+   "image": "assets/images/biologie/cours-495.webp"
   },
   {
    "chap": 99,
@@ -20147,9 +20368,10 @@
     false,
     true
    ],
-   "voix": "Sous les feuilles mortes vivent des vers de terre, des cloportes et des insectes. Pour les reconnaître, je compte leurs pattes.",
+   "voix": "Sous les feuilles mortes vivent des vers de terre, des cloportes et des insectes. Je compte leurs pattes pour les reconnaître.",
    "type": "vraifaux",
-   "num": 496
+   "num": 496,
+   "image": "assets/images/biologie/cours-496.webp"
   },
   {
    "chap": 100,
@@ -20184,7 +20406,8 @@
    ],
    "voix": "Une clé de détermination est une suite de questions. J'observe, je réponds, et je trouve peu à peu le nom de l'espèce.",
    "type": "vraifaux",
-   "num": 497
+   "num": 497,
+   "image": "assets/images/biologie/cours-497.webp"
   },
   {
    "chap": 100,
@@ -20219,7 +20442,8 @@
    ],
    "voix": "La fécondation, c'est l'union d'un ovule et d'un spermatozoïde. Ensuite, l'embryon grandit dans un œuf ou dans un ventre.",
    "type": "vraifaux",
-   "num": 498
+   "num": 498,
+   "image": "assets/images/biologie/cours-498.webp"
   },
   {
    "chap": 100,
@@ -20254,7 +20478,8 @@
    ],
    "voix": "Un écosystème, c'est un milieu, ses habitants et les liens entre eux. Dans la mare, chacun a besoin des autres.",
    "type": "vraifaux",
-   "num": 499
+   "num": 499,
+   "image": "assets/images/biologie/cours-499.webp"
   },
   {
    "chap": 100,
@@ -20287,9 +20512,10 @@
     false,
     true
    ],
-   "voix": "La puberté, c'est le moment où le corps d'enfant devient peu à peu un corps d'adulte. Chacun change à son rythme, et c'est normal.",
+   "voix": "À la puberté, le corps d'enfant devient peu à peu un corps d'adulte. Chacun change à son rythme, et c'est normal.",
    "type": "vraifaux",
-   "num": 500
+   "num": 500,
+   "image": "assets/images/biologie/cours-500.webp"
   },
   {
    "chap": 101,
@@ -20324,7 +20550,8 @@
    ],
    "voix": "Mon corps a besoin d'énergie pour grandir, bouger et même dormir. Mes besoins changent selon mon âge et mon activité.",
    "type": "vraifaux",
-   "num": 501
+   "num": 501,
+   "image": "assets/images/biologie/cours-501.webp"
   },
   {
    "chap": 101,
@@ -20359,7 +20586,8 @@
    ],
    "voix": "Le cœur pompe le sang. Le sang apporte aux muscles de l'oxygène et des nutriments, puis il revient au cœur.",
    "type": "vraifaux",
-   "num": 502
+   "num": 502,
+   "image": "assets/images/biologie/cours-502.webp"
   },
   {
    "chap": 101,
@@ -20392,9 +20620,10 @@
     false,
     true
    ],
-   "voix": "Les organes de la reproduction ont des noms, et on peut les dire. Les règles sont naturelles : ce n'est pas une maladie.",
+   "voix": "Les organes de la reproduction ont des noms, et on peut les dire. Les règles sont naturelles, pas une maladie.",
    "type": "vraifaux",
-   "num": 503
+   "num": 503,
+   "image": "assets/images/biologie/cours-503.webp"
   },
   {
    "chap": 101,
@@ -20429,7 +20658,8 @@
    ],
    "voix": "Pour aider la nature, j'observe, je choisis une action, je demande l'accord, puis je compare avant et après.",
    "type": "vraifaux",
-   "num": 504
+   "num": 504,
+   "image": "assets/images/biologie/cours-504.webp"
   },
   {
    "chap": 102,
@@ -20464,7 +20694,8 @@
    ],
    "voix": "Tous les êtres vivants sont faits de cellules. Une cellule a une membrane et du cytoplasme, et souvent un noyau.",
    "type": "vraifaux",
-   "num": 505
+   "num": 505,
+   "image": "assets/images/biologie/cours-505.webp"
   },
   {
    "chap": 102,
@@ -20497,9 +20728,10 @@
     false,
     true
    ],
-   "voix": "Dans un arbre de parenté, chaque embranchement représente un ancêtre commun. Plus il est récent, plus les espèces sont proches parentes.",
+   "voix": "Dans un arbre de parenté, chaque embranchement est un ancêtre commun. Plus il est récent, plus les espèces sont proches.",
    "type": "vraifaux",
-   "num": 506
+   "num": 506,
+   "image": "assets/images/biologie/cours-506.webp"
   },
   {
    "chap": 102,
@@ -20534,7 +20766,8 @@
    ],
    "voix": "L'abeille transporte le pollen d'une fleur à l'autre : c'est la pollinisation. Ensuite, la fleur peut devenir un fruit.",
    "type": "vraifaux",
-   "num": 507
+   "num": 507,
+   "image": "assets/images/biologie/cours-507.webp"
   },
   {
    "chap": 102,
@@ -20567,9 +20800,10 @@
     false,
     false
    ],
-   "voix": "Les petits animaux du sol, les champignons et les bactéries recyclent les feuilles mortes. Elles nourrissent alors de nouvelles plantes.",
+   "voix": "Les petits animaux du sol, les champignons et les bactéries recyclent les feuilles mortes. Elles nourrissent alors les plantes.",
    "type": "vraifaux",
-   "num": 508
+   "num": 508,
+   "image": "assets/images/biologie/cours-508.webp"
   },
   {
    "chap": 102,
@@ -20602,9 +20836,10 @@
     true,
     true
    ],
-   "voix": "Les habitants d'un milieu changent avec les saisons. Certains partent, d'autres se cachent ou passent l'hiver sous une autre forme.",
+   "voix": "Avec les saisons, les habitants d'un milieu changent. Certains partent, d'autres se cachent ou changent de forme.",
    "type": "vraifaux",
-   "num": 509
+   "num": 509,
+   "image": "assets/images/biologie/cours-509.webp"
   },
   {
    "chap": 102,
@@ -20637,9 +20872,10 @@
     false,
     true
    ],
-   "voix": "Les levures font gonfler le pain. Des bactéries transforment le lait en yaourt. Cette transformation s'appelle la fermentation.",
+   "voix": "Les levures font gonfler le pain. Des bactéries changent le lait en yaourt. Cela s'appelle la fermentation.",
    "type": "vraifaux",
-   "num": 510
+   "num": 510,
+   "image": "assets/images/biologie/cours-510.webp"
   },
   {
    "chap": 103,
@@ -20674,7 +20910,8 @@
    ],
    "voix": "Quand l'eau gèle, elle prend plus de place. Mais sa masse ne change pas : on n'a rien ajouté et rien enlevé.",
    "type": "vraifaux",
-   "num": 511
+   "num": 511,
+   "image": "assets/images/chimie/cours-511.webp"
   },
   {
    "chap": 104,
@@ -20709,7 +20946,8 @@
    ],
    "voix": "Un sablier mesure une durée. Avec plus de sable, ou un trou plus petit, le temps est plus long.",
    "type": "vraifaux",
-   "num": 512
+   "num": 512,
+   "image": "assets/images/chimie/cours-512.webp"
   },
   {
    "chap": 105,
@@ -20744,7 +20982,8 @@
    ],
    "voix": "La tare, c'est la masse du récipient vide. Avec la touche tare, la balance pèse seulement ce que je verse.",
    "type": "vraifaux",
-   "num": 513
+   "num": 513,
+   "image": "assets/images/chimie/cours-513.webp"
   },
   {
    "chap": 105,
@@ -20777,9 +21016,10 @@
     true,
     false
    ],
-   "voix": "Pour décrire un déplacement, je mesure la distance avec un mètre et la durée avec un chronomètre. Je fais plusieurs essais.",
+   "voix": "Pour décrire un déplacement, je mesure la distance avec un mètre et la durée avec un chronomètre.",
    "type": "vraifaux",
-   "num": 514
+   "num": 514,
+   "image": "assets/images/chimie/cours-514.webp"
   },
   {
    "chap": 106,
@@ -20814,7 +21054,8 @@
    ],
    "voix": "Quand le sel se dissout dans l'eau, on ne le voit plus, mais il est toujours là. La masse totale ne change pas.",
    "type": "vraifaux",
-   "num": 515
+   "num": 515,
+   "image": "assets/images/chimie/cours-515.webp"
   },
   {
    "chap": 106,
@@ -20849,7 +21090,8 @@
    ],
    "voix": "Pour mesurer le volume d'un caillou, je le plonge dans l'eau et je regarde de combien le niveau monte.",
    "type": "vraifaux",
-   "num": 516
+   "num": 516,
+   "image": "assets/images/chimie/cours-516.webp"
   },
   {
    "chap": 106,
@@ -20884,7 +21126,8 @@
    ],
    "voix": "La fusion, c'est quand un solide devient liquide. La solidification, c'est le contraire. La vaporisation donne un gaz.",
    "type": "vraifaux",
-   "num": 517
+   "num": 517,
+   "image": "assets/images/chimie/cours-517.webp"
   },
   {
    "chap": 106,
@@ -20919,7 +21162,8 @@
    ],
    "voix": "Un mouvement peut être droit ou circulaire. Et pour le décrire, je dois toujours dire par rapport à qui ou à quoi.",
    "type": "vraifaux",
-   "num": 518
+   "num": 518,
+   "image": "assets/images/chimie/cours-518.webp"
   },
   {
    "chap": 107,
@@ -20954,7 +21198,8 @@
    ],
    "voix": "Pendant que la glace fond, la température reste à zéro degré. Sur la courbe, cette partie plate s'appelle un palier.",
    "type": "vraifaux",
-   "num": 519
+   "num": 519,
+   "image": "assets/images/chimie/cours-519.webp"
   },
   {
    "chap": 107,
@@ -20989,7 +21234,8 @@
    ],
    "voix": "L'eau et l'huile ne se mélangent pas. Pour un même volume, l'huile est moins lourde, alors elle se place au-dessus.",
    "type": "vraifaux",
-   "num": 520
+   "num": 520,
+   "image": "assets/images/chimie/cours-520.webp"
   },
   {
    "chap": 107,
@@ -21024,7 +21270,8 @@
    ],
    "voix": "Des cubes de même taille n'ont pas la même masse : tout dépend du matériau. Le fer est bien plus lourd que le liège.",
    "type": "vraifaux",
-   "num": 521
+   "num": 521,
+   "image": "assets/images/chimie/cours-521.webp"
   },
   {
    "chap": 107,
@@ -21059,7 +21306,8 @@
    ],
    "voix": "L'air est un mélange de gaz. Sur cent parts d'air, il y a environ soixante-dix-huit parts d'azote et vingt et une d'oxygène.",
    "type": "vraifaux",
-   "num": 522
+   "num": 522,
+   "image": "assets/images/chimie/cours-522.webp"
   },
   {
    "chap": 107,
@@ -21094,7 +21342,8 @@
    ],
    "voix": "Si l'objet parcourt la même distance à chaque seconde, sa vitesse est constante. Si la distance grandit, il accélère.",
    "type": "vraifaux",
-   "num": 523
+   "num": 523,
+   "image": "assets/images/chimie/cours-523.webp"
   },
   {
    "chap": 108,
@@ -21129,7 +21378,8 @@
    ],
    "voix": "Une inégalité, c'est quand certains ont beaucoup plus que d'autres. Il y en a entre les pays, et aussi dans un même pays.",
    "type": "vraifaux",
-   "num": 524
+   "num": 524,
+   "image": "assets/images/geographie/cours-524.webp"
   },
   {
    "chap": 108,
@@ -21164,7 +21414,8 @@
    ],
    "voix": "L'eau, l'école et la santé sont des besoins pour tous. Mais tout le monde n'y a pas accès de la même façon.",
    "type": "vraifaux",
-   "num": 525
+   "num": 525,
+   "image": "assets/images/geographie/cours-525.webp"
   },
   {
    "chap": 109,
@@ -21199,7 +21450,8 @@
    ],
    "voix": "En France, les communes forment des départements, et les départements forment des régions. Chacun a son rôle.",
    "type": "vraifaux",
-   "num": 526
+   "num": 526,
+   "image": "assets/images/geographie/cours-526.webp"
   },
   {
    "chap": 109,
@@ -21232,9 +21484,10 @@
     true,
     true
    ],
-   "voix": "Paris est la ville la plus peuplée de France, devant Marseille et Lyon. Beaucoup de grandes villes se trouvent près d'un fleuve ou de la mer.",
+   "voix": "Paris est la ville la plus peuplée de France, devant Marseille et Lyon. Les grandes villes sont souvent près d'un fleuve ou de la mer.",
    "type": "vraifaux",
-   "num": 527
+   "num": 527,
+   "image": "assets/images/geographie/cours-527.webp"
   },
   {
    "chap": 109,
@@ -21267,9 +21520,10 @@
     true,
     true
    ],
-   "voix": "Les outre-mer sont des territoires français loin de l'Europe : en Amérique, dans l'océan Indien et dans l'océan Pacifique.",
+   "voix": "Les outre-mer sont des territoires français loin de l'Europe : en Amérique, dans l'océan Indien et le Pacifique.",
    "type": "vraifaux",
-   "num": 528
+   "num": 528,
+   "image": "assets/images/geographie/cours-528.webp"
   },
   {
    "chap": 109,
@@ -21304,7 +21558,8 @@
    ],
    "voix": "On pompe l'eau, on la rend potable à l'usine, on la garde dans un réservoir, puis des tuyaux l'amènent au robinet.",
    "type": "vraifaux",
-   "num": 529
+   "num": 529,
+   "image": "assets/images/geographie/cours-529.webp"
   },
   {
    "chap": 109,
@@ -21337,9 +21592,10 @@
     true,
     true
    ],
-   "voix": "L'eau douce est rare et tout le monde en a besoin. Pour la partager, il faut discuter, fixer des règles et éviter le gaspillage.",
+   "voix": "L'eau douce est rare et tout le monde en a besoin. Il faut la partager, avec des règles, et éviter le gaspillage.",
    "type": "vraifaux",
-   "num": 530
+   "num": 530,
+   "image": "assets/images/geographie/cours-530.webp"
   },
   {
    "chap": 110,
@@ -21374,7 +21630,8 @@
    ],
    "voix": "L'équateur partage la Terre en deux hémisphères, le nord et le sud. Les méridiens vont d'un pôle à l'autre.",
    "type": "vraifaux",
-   "num": 531
+   "num": 531,
+   "image": "assets/images/geographie/cours-531.webp"
   },
   {
    "chap": 110,
@@ -21409,7 +21666,8 @@
    ],
    "voix": "Nous sommes plus de huit milliards sur la Terre. Les plus grands foyers de peuplement se trouvent en Asie.",
    "type": "vraifaux",
-   "num": 532
+   "num": 532,
+   "image": "assets/images/geographie/cours-532.webp"
   },
   {
    "chap": 110,
@@ -21442,9 +21700,10 @@
     false,
     true
    ],
-   "voix": "Pour comprendre où vivent les humains, je regarde trois choses : la nature, l'histoire et le travail. La nature ne décide pas de tout.",
+   "voix": "Pour comprendre où vivent les humains, je regarde trois choses : la nature, l'histoire et le travail.",
    "type": "vraifaux",
-   "num": 533
+   "num": 533,
+   "image": "assets/images/geographie/cours-533.webp"
   },
   {
    "chap": 110,
@@ -21477,9 +21736,10 @@
     true,
     true
    ],
-   "voix": "Une métropole a un centre, des banlieues et des villages autour. Beaucoup d'habitants font l'aller-retour pour travailler.",
+   "voix": "Une métropole a un centre, des banlieues et des villages autour. Beaucoup d'habitants se déplacent pour travailler.",
    "type": "vraifaux",
-   "num": 534
+   "num": 534,
+   "image": "assets/images/geographie/cours-534.webp"
   },
   {
    "chap": 110,
@@ -21514,7 +21774,8 @@
    ],
    "voix": "Tokyo et Dacca sont deux métropoles géantes. Tokyo est riche et très équipée. Dacca grandit vite et doit construire beaucoup.",
    "type": "vraifaux",
-   "num": 535
+   "num": 535,
+   "image": "assets/images/geographie/cours-535.webp"
   },
   {
    "chap": 110,
@@ -21547,9 +21808,10 @@
     true,
     true
    ],
-   "voix": "Un désert, une île ou une montagne impose des contraintes. Les habitants s'adaptent, et ces lieux ont aussi des atouts.",
+   "voix": "Un désert, une île ou une montagne impose des contraintes. Les habitants s'adaptent, et ces lieux ont des atouts.",
    "type": "vraifaux",
-   "num": 536
+   "num": 536,
+   "image": "assets/images/geographie/cours-536.webp"
   },
   {
    "chap": 110,
@@ -21582,9 +21844,10 @@
     false,
     true
    ],
-   "voix": "Pour cultiver, les humains aménagent leur milieu. Ils construisent des terrasses sur les pentes et apportent de l'eau par l'irrigation.",
+   "voix": "Pour cultiver, les humains aménagent leur milieu : des terrasses sur les pentes, et de l'eau apportée par l'irrigation.",
    "type": "vraifaux",
-   "num": 537
+   "num": 537,
+   "image": "assets/images/geographie/cours-537.webp"
   },
   {
    "chap": 110,
@@ -21617,9 +21880,10 @@
     false,
     true
    ],
-   "voix": "Pendant un séisme, je m'abrite sous un meuble solide. Pendant une inondation, je monte en hauteur. J'écoute toujours les adultes.",
+   "voix": "Pendant un séisme, je m'abrite sous un meuble solide. Pendant une inondation, je monte. J'écoute les adultes.",
    "type": "vraifaux",
-   "num": 538
+   "num": 538,
+   "image": "assets/images/geographie/cours-538.webp"
   },
   {
    "chap": 110,
@@ -21654,7 +21918,116 @@
    ],
    "voix": "Le climat se réchauffe. Il faut réduire les gaz qui le réchauffent, et aussi s'adapter, avec des arbres ou des digues.",
    "type": "vraifaux",
-   "num": 539
+   "num": 539,
+   "image": "assets/images/geographie/cours-539.webp"
+  },
+  {
+   "chap": 111,
+   "titre": "Pourquoi le jour et la nuit ?",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Une balle, une lampe, une gommette… et je fabrique le jour et la nuit sur mon bureau !",
+   "apprendre": "Construire un modèle avec une balle et une lampe pour expliquer le jour et la nuit.",
+   "explication": "Pour comprendre un phénomène trop grand, les scientifiques fabriquent un <b>modèle</b> : une version simple et petite. Ici, la <b>lampe</b> joue le Soleil et la <b>balle</b> joue la Terre. Colle une gommette sur la balle : c'est ta ville. La lampe éclaire seulement <b>une moitié</b> de la balle. Fais <b>tourner la balle sur elle-même</b>, sans bouger la lampe. Quand la gommette entre dans la lumière, c'est le <b>lever du Soleil</b>. Au milieu de la zone éclairée, il est à peu près midi. Quand elle passe dans l'ombre, c'est le <b>coucher</b>, puis la nuit. La Terre tourne d'<b>ouest en est</b> : l'est de la France voit donc le Soleil avant l'ouest. Le modèle a des <b>limites</b> : les tailles et les distances ne sont pas les bonnes. Mais il montre bien l'essentiel.",
+   "savais": "Sur l'équateur, le sol tourne avec la Terre à plus de 1 600 kilomètres à l'heure ! On ne sent rien, car tout tourne avec nous, même l'air.",
+   "etapes": [
+    "Avec un adulte, éclaire une balle avec une lampe de poche dans une pièce sombre et colle une gommette dessus.",
+    "Tourne la balle lentement et dis à voix haute : lever, midi, coucher, nuit.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un élève de sixième à faire une maquette du jour et de la nuit avec une balle et une lampe, puis à expliquer ce que le modèle montre mal.",
+   "conseil": "N'éclairez pas les yeux avec la lampe. Demandez à l'enfant de prédire avant de tourner : la gommette sera-t-elle au jour ou à la nuit ?",
+   "items": [
+    "Dans le modèle, la lampe représente le Soleil.",
+    "Pour faire la nuit, on éteint la lampe.",
+    "Une moitié de la balle est toujours éclairée.",
+    "La Terre s'arrête de tourner pendant la nuit.",
+    "Un modèle peut avoir des limites."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "La lampe joue le Soleil et la balle joue la Terre. Quand la balle tourne, ma ville passe du jour à la nuit.",
+   "type": "vraifaux",
+   "num": 540,
+   "image": "assets/images/terre/cours-540.webp"
+  },
+  {
+   "chap": 111,
+   "titre": "Pourquoi les saisons ?",
+   "pose": "tableau",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "En été, je joue dehors tard le soir. En hiver, il fait nuit au goûter ! Mais pourquoi ?",
+   "apprendre": "Relier les saisons à l'axe incliné de la Terre et à son voyage autour du Soleil.",
+   "explication": "La Terre tourne autour du Soleil en un an. Son <b>axe</b> est <b>incliné</b>, et il garde la <b>même direction</b> pendant tout le voyage. En <b>juin</b>, l'hémisphère nord penche <b>vers le Soleil</b>. En France, le Soleil monte haut dans le ciel, ses rayons arrivent plus droit et chauffent mieux, et les journées sont longues : c'est l'<b>été</b>. En <b>décembre</b>, c'est le contraire : le Soleil reste bas, ses rayons s'étalent sur le sol, les journées sont courtes : c'est l'<b>hiver</b>. Dans l'<b>hémisphère sud</b>, tout est inversé : en Australie, Noël tombe en été ! Quatre repères : les deux <b>solstices</b>, en juin et en décembre, et les deux <b>équinoxes</b>, en mars et en septembre, quand le jour et la nuit durent presque autant. La <b>distance</b> n'explique pas les saisons.",
+   "savais": "À Paris, il y a environ seize heures de jour vers le 21 juin, et seulement un peu plus de huit heures vers le 21 décembre.",
+   "etapes": [
+    "Pique avec un adulte un pic en bois dans une boule de pâte à modeler, bien penché : c'est l'axe de la Terre.",
+    "Fais le tour d'une lampe avec la boule, sans changer la direction du pic, et arrête-toi en juin, puis en décembre.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième pourquoi c'est l'été en Australie quand c'est l'hiver en France, avec une boule de pâte à modeler et une lampe.",
+   "conseil": "Le piège classique : tourner l'axe en faisant le tour. Choisissez un coin de la pièce : le pic doit toujours pointer vers ce coin.",
+   "items": [
+    "En été, la Terre est beaucoup plus près du Soleil.",
+    "L'axe de la Terre est incliné.",
+    "C'est l'été partout sur Terre au même moment.",
+    "En hiver, en France, le Soleil reste bas dans le ciel.",
+    "Aux équinoxes, le jour et la nuit durent presque autant."
+   ],
+   "reponses": [
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Les saisons viennent de l'axe incliné de la Terre. Quand notre hémisphère penche vers le Soleil, c'est l'été chez nous.",
+   "type": "vraifaux",
+   "num": 541,
+   "image": "assets/images/terre/cours-541.webp"
+  },
+  {
+   "chap": 111,
+   "titre": "Lire un paysage",
+   "pose": "eleve-marche",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Un paysage, ça se lit comme un livre ! Ici, la rivière a écrit un chapitre.",
+   "apprendre": "Décrire un paysage en cherchant son relief, ses roches et les traces des humains.",
+   "explication": "Un géologue regarde un paysage comme un <b>enquêteur</b>. Premier indice, le <b>relief</b> : la forme du terrain. Une <b>vallée</b> est souvent creusée par une rivière. Deuxième indice, les <b>roches</b>. On les voit bien là où le sol est à nu, comme sur une <b>falaise</b> : c'est un <b>affleurement</b>. Le <b>calcaire</b> est souvent clair, le <b>granite</b> est dur et plein de petits grains. Troisième indice, l'<b>eau</b> et le <b>vent</b> : ils usent les roches, c'est l'<b>érosion</b>. La rivière <b>transporte</b> les morceaux et les <b>dépose</b> plus loin. Dernier indice, les <b>humains</b> : un village, un pont, des champs, une <b>carrière</b> d'où l'on tire la pierre. Un paysage <b>change</b> donc sans arrêt, parfois très lentement.",
+   "savais": "Beaucoup de galets sont ronds parce que l'eau les a roulés et frottés les uns contre les autres pendant très longtemps.",
+   "etapes": [
+    "Choisis avec un adulte une photo de paysage et entoure en trois couleurs : le relief, les roches, les traces des humains.",
+    "Verse doucement un peu d'eau sur un tas de sable mouillé et observe : où va le sable ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Guide un élève de sixième pour décrire une photo avec une falaise, une rivière et un village : que chercher, dans quel ordre, avec quels mots ?",
+   "conseil": "En balade, observez les roches de loin : ne montez pas sur une falaise et ne restez pas dessous. Les murs des vieilles maisons sont un bon terrain d'enquête.",
+   "items": [
+    "L'érosion use les roches.",
+    "Un paysage ne change jamais.",
+    "Un village est un élément naturel du paysage.",
+    "Une rivière peut creuser une vallée.",
+    "Sur une falaise, on peut voir les roches."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "voix": "Pour lire un paysage, j'observe le relief, les roches, l'eau et les traces des humains. L'érosion le transforme peu à peu.",
+   "type": "vraifaux",
+   "num": 542,
+   "image": "assets/images/terre/cours-542.webp"
   },
   {
    "chap": 112,
@@ -21689,7 +22062,8 @@
    ],
    "voix": "Pour fonctionner, un objet a besoin d'énergie. Elle peut venir d'une pile, des muscles, du vent, de l'eau ou du Soleil.",
    "type": "vraifaux",
-   "num": 543
+   "num": 543,
+   "image": "assets/images/techno/cours-543.webp"
   },
   {
    "chap": 113,
@@ -21724,7 +22098,8 @@
    ],
    "voix": "Avant de fabriquer, je cherche plusieurs idées. Je les dessine en croquis, avec des légendes, puis je les compare.",
    "type": "vraifaux",
-   "num": 544
+   "num": 544,
+   "image": "assets/images/techno/cours-544.webp"
   },
   {
    "chap": 113,
@@ -21759,7 +22134,8 @@
    ],
    "voix": "Pour choisir un matériau, je cherche d'abord ce que l'objet doit supporter : la pluie, le poids, le froid ou la chaleur.",
    "type": "vraifaux",
-   "num": 545
+   "num": 545,
+   "image": "assets/images/techno/cours-545.webp"
   },
   {
    "chap": 113,
@@ -21794,7 +22170,8 @@
    ],
    "voix": "Pour réussir une maquette, je prépare un plan, je mesure, je découpe, j'assemble, puis je teste et je renforce.",
    "type": "vraifaux",
-   "num": 546
+   "num": 546,
+   "image": "assets/images/techno/cours-546.webp"
   },
   {
    "chap": 113,
@@ -21829,7 +22206,8 @@
    ],
    "voix": "Pour corriger un programme, je le teste, je change une seule instruction, puis je le teste encore.",
    "type": "vraifaux",
-   "num": 547
+   "num": 547,
+   "image": "assets/images/techno/cours-547.webp"
   },
   {
    "chap": 114,
@@ -21862,9 +22240,10 @@
     true,
     false
    ],
-   "voix": "Le cahier des charges dit ce que l'objet doit faire et ce qu'il doit respecter. Chaque ligne doit pouvoir être vérifiée.",
+   "voix": "Le cahier des charges dit ce que l'objet doit faire et respecter. Chaque ligne doit pouvoir être vérifiée.",
    "type": "vraifaux",
-   "num": 548
+   "num": 548,
+   "image": "assets/images/techno/cours-548.webp"
   },
   {
    "chap": 114,
@@ -21899,7 +22278,8 @@
    ],
    "voix": "Le capteur informe, le programme décide et l'actionneur agit. C'est ainsi que la porte s'ouvre toute seule.",
    "type": "vraifaux",
-   "num": 549
+   "num": 549,
+   "image": "assets/images/techno/cours-549.webp"
   },
   {
    "chap": 114,
@@ -21934,7 +22314,8 @@
    ],
    "voix": "Sur un schéma électrique, la lampe est un rond avec une croix. Tout le monde utilise les mêmes symboles.",
    "type": "vraifaux",
-   "num": 550
+   "num": 550,
+   "image": "assets/images/techno/cours-550.webp"
   },
   {
    "chap": 114,
@@ -21969,7 +22350,8 @@
    ],
    "voix": "La vie d'un objet va de la matière première jusqu'au recyclage. Le garder longtemps, c'est protéger la nature.",
    "type": "vraifaux",
-   "num": 551
+   "num": 551,
+   "image": "assets/images/techno/cours-551.webp"
   },
   {
    "chap": 114,
@@ -22004,7 +22386,404 @@
    ],
    "voix": "Sur un réseau, un message est découpé en petits paquets numérotés. À l'arrivée, ils sont remis dans l'ordre.",
    "type": "vraifaux",
-   "num": 552
+   "num": 552,
+   "image": "assets/images/techno/cours-552.webp"
+  },
+  {
+   "chap": 115,
+   "titre": "Égaux en droit, égaux en dignité",
+   "pose": "famille",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "On n'a ni la même taille, ni les mêmes goûts. Mais personne ne vaut moins qu'un autre !",
+   "apprendre": "Comprendre l'égalité et la dignité, et reconnaître une situation injuste.",
+   "explication": "Regarde autour d'une table : chacun est <b>différent</b>.  L'un porte des lunettes, une autre utilise un fauteuil roulant. Pourtant, tous ont la même <b>dignité</b> : chaque personne a de la <b>valeur</b> et mérite le <b>respect</b>, simplement parce qu'elle est un être humain. Tous ont aussi les mêmes <b>droits</b> : la loi est la même pour tous. Égal ne veut pas dire <b>pareil</b> ! Une situation est <b>injuste</b> quand on traite quelqu'un moins bien sans bonne raison : refuser un enfant dans un jeu à cause de sa couleur de peau, se moquer d'un accent. Parfois, être juste, c'est donner une <b>aide différente</b> : une rampe pour un fauteuil, plus de temps pour lire un texte. Ce n'est pas un cadeau : cela permet à chacun de participer. Devant une injustice, on en <b>parle</b>.",
+   "savais": "L'alphabet braille permet de lire avec les doigts. Louis Braille, devenu aveugle enfant, l'a mis au point alors qu'il était encore adolescent.",
+   "etapes": [
+    "Avec un adulte, trouve trois différences et trois points communs entre vous deux.",
+    "Imagine un jeu de ballon où tout le monde peut jouer, même un enfant en fauteuil roulant. Quelle règle changes-tu ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne à un enfant de neuf ans quatre petites situations d'école et demande-lui si elles sont justes ou injustes, puis explique les réponses.",
+   "conseil": "Partez de situations vécues, sans juger. Demandez : « Est-ce que c'est différent, ou est-ce que c'est injuste ? » La nuance fait réfléchir.",
+   "items": [
+    "Chaque personne mérite le respect.",
+    "Être égaux, c'est être tous pareils.",
+    "Se moquer d'un accent est une façon de respecter quelqu'un.",
+    "Une rampe permet à une personne en fauteuil de participer.",
+    "Devant une injustice, on peut en parler à un adulte."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "voix": "Nous sommes tous différents, avec la même valeur et les mêmes droits. Devant une injustice, j'en parle.",
+   "type": "vraifaux",
+   "num": 553,
+   "image": "assets/images/emc/cours-553.webp"
+  },
+  {
+   "chap": 116,
+   "titre": "Être citoyen français",
+   "pose": "tableau",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Un jour, tu auras peut-être une carte d'électeur. Sais-tu ce qu'elle te permettra de faire ?",
+   "apprendre": "Comprendre ce que sont la nationalité, les droits et les devoirs d'un citoyen français.",
+   "explication": "Être <b>citoyen</b> français, c'est appartenir à la communauté politique de la France. Il faut avoir la <b>nationalité</b> française. On peut l'avoir dès la naissance, par exemple si l'un de ses parents est français. On peut aussi le <b>devenir</b> plus tard, à certaines conditions. À <b>18 ans</b>, le citoyen peut <b>voter</b> et être <b>candidat</b> à des élections. Il a aussi des <b>devoirs</b> : respecter la loi, participer aux dépenses communes par l'impôt, être <b>juré</b> dans un procès s'il est tiré au sort. Les personnes d'une autre nationalité qui vivent en France doivent aussi respecter la loi, payer leurs impôts, et la loi les <b>protège</b>. Les citoyens de l'<b>Union européenne</b> peuvent même voter en France aux élections municipales et européennes.",
+   "savais": "Sur la carte d'électeur, on peut lire que voter est un droit et que c'est aussi un devoir civique.",
+   "etapes": [
+    "Trie avec un adulte : voter, respecter la loi, être candidat, payer ses impôts. Est-ce un droit ou un devoir ?",
+    "Demande à un adulte de te raconter un vote : où est-il allé, qu'a-t-il montré, qu'a-t-il signé ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de dix ans la différence entre un droit et un devoir, avec trois exemples de la vie d'un citoyen français.",
+   "conseil": "Parlez du vote sans donner de consigne : on peut expliquer comment on choisit sans dire pour qui. Le secret du vote est un droit.",
+   "items": [
+    "On peut devenir français plus tard dans sa vie.",
+    "En France, on vote dès dix ans à l'élection présidentielle.",
+    "Respecter la loi est un devoir.",
+    "Un étranger qui vit en France est protégé par la loi.",
+    "Un citoyen a des droits, mais aucun devoir."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Un citoyen français a des droits, comme voter à dix-huit ans, et des devoirs, comme respecter la loi.",
+   "type": "vraifaux",
+   "num": 554,
+   "image": "assets/images/emc/cours-554.webp"
+  },
+  {
+   "chap": 116,
+   "titre": "Les impôts, à quoi ça sert ?",
+   "pose": "reflechit",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Qui a payé ma table d'école et le camion des pompiers ? Nous tous, ensemble !",
+   "apprendre": "Comprendre ce que sont les impôts et à quoi sert l'argent public.",
+   "explication": "Une école, un hôpital, une route, des pompiers : tout cela coûte cher. Alors, on met de l'argent <b>en commun</b> : ce sont les <b>impôts</b> et les <b>cotisations</b>. Il en existe plusieurs sortes. L'<b>impôt sur le revenu</b> dépend de ce que l'on gagne. La <b>TVA</b> est comprise dans le prix de presque tout ce que l'on achète. Même toi, tu en paies un peu quand tu achètes un livre ! Cet argent finance les <b>services publics</b>, ouverts à tous, et la <b>solidarité</b> : soins, retraites, aides aux familles. Chacun participe selon ses <b>moyens</b>. Qui décide ? Pour l'État, le <b>Parlement</b> vote chaque année le <b>budget</b>, c'est-à-dire les recettes et les dépenses prévues. Les citoyens peuvent ne pas être d'accord sur les choix : ils en débattent, puis ils votent.",
+   "savais": "En 2024, sur mille euros de dépenses publiques, environ 88 allaient à l'éducation. Plus de la moitié servait à la santé, aux retraites et aux aides.",
+   "etapes": [
+    "Pendant une promenade avec un adulte, compte tout ce qui est payé en commun : banc, école, lampadaire, bibliothèque.",
+    "Joue au budget : avec dix jetons, partage entre école, hôpital, routes et parcs. Explique tes choix.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de dix ans à quoi servent les impôts, avec l'exemple d'une ville imaginaire de cent habitants qui veut construire une école.",
+   "conseil": "Au jeu des jetons, il n'y a pas de bonne réponse. Faites comparer deux budgets différents : c'est exactement ce que font les élus.",
+   "items": [
+    "Les impôts servent seulement à payer les fêtes.",
+    "La TVA est comprise dans le prix de beaucoup d'achats.",
+    "Les impôts aident à payer les écoles et les hôpitaux.",
+    "Chaque habitant décide tout seul du budget de l'État.",
+    "Le Parlement vote le budget de l'État."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Les impôts sont de l'argent mis en commun. Ils servent à payer les écoles, les hôpitaux, les routes et la solidarité.",
+   "type": "vraifaux",
+   "num": 555,
+   "image": "assets/images/emc/cours-555.webp"
+  },
+  {
+   "chap": 116,
+   "titre": "Mes droits et mes libertés",
+   "pose": "eleve-livre",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "En 1789, des mots ont changé la France. En 1948, d'autres mots ont parlé au monde entier !",
+   "apprendre": "Découvrir deux grandes déclarations et les libertés qu'elles protègent.",
+   "explication": "Nos droits sont écrits dans de grands textes. Le <b>26 août 1789</b>, pendant la Révolution, les députés adoptent la <b>Déclaration des droits de l'homme et du citoyen</b>. Elle affirme que les hommes naissent « <b>libres et égaux en droits</b> ». Le <b>10 décembre 1948</b>, après la Seconde Guerre mondiale, l'<b>ONU</b> adopte à Paris la <b>Déclaration universelle des droits de l'homme</b>. Elle parle à <b>tous les êtres humains</b>, partout. Parmi ces droits, il y a des <b>libertés</b> : penser, croire ou ne pas croire, s'exprimer, se déplacer, se réunir. Il y a aussi des droits à l'<b>éducation</b>, à la santé, à la sécurité. Ma liberté a une <b>limite</b> : elle s'arrête quand elle fait du mal aux autres. C'est la <b>loi</b> qui fixe ces limites, et les juges la font respecter.",
+   "savais": "En 1789, les femmes n'avaient pas les mêmes droits que les hommes. En 1791, Olympe de Gouges a écrit une déclaration pour les réclamer.",
+   "etapes": [
+    "Avec un adulte, choisis trois libertés importantes pour toi et classe-les.",
+    "Trouve pour chacune une limite : par exemple, je peux chanter, mais pas à minuit sous une fenêtre.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Compare pour un élève de dix ans la Déclaration de 1789 et celle de 1948 : qui l'a écrite, pour qui, et une idée importante de chacune.",
+   "conseil": "Les limites se comprennent mieux avec des cas concrets : bruit, moquerie, secret, sécurité. Demandez toujours : « À qui cela ferait-il du mal ? »",
+   "items": [
+    "La première Déclaration date de 1789.",
+    "La Déclaration de 1948 ne concerne que les Français.",
+    "Je peux exprimer mon avis.",
+    "La liberté d'expression permet d'insulter les autres.",
+    "Croire ou ne pas croire est une liberté."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Nos droits et nos libertés sont écrits dans de grands textes. Ma liberté s'arrête quand elle fait du mal.",
+   "type": "vraifaux",
+   "num": 556,
+   "image": "assets/images/emc/cours-556.webp"
+  },
+  {
+   "chap": 116,
+   "titre": "Stop aux discriminations",
+   "pose": "applaudit",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Un mur gris de préjugés ? Prenons nos pinceaux : on le repeint, tous ensemble !",
+   "apprendre": "Reconnaître une discrimination, comprendre d'où elle vient et savoir réagir.",
+   "explication": "Un <b>préjugé</b>, c'est une idée toute faite sur un groupe de personnes, sans les connaître. Il devient une <b>discrimination</b> quand on traite quelqu'un moins bien à cause de ce qu'il est : lui refuser un logement, un travail, une place dans une équipe. La <b>loi l'interdit</b>. Elle peut prendre plusieurs formes. Le <b>racisme</b> vise l'origine ou la couleur de peau. L'<b>antisémitisme</b> vise les Juifs. Le <b>sexisme</b> vise les femmes ou les hommes, parce qu'on les croit inférieurs ou moins capables. L'<b>homophobie</b> vise les personnes homosexuelles. On peut aussi être rejeté à cause d'un <b>handicap</b>, de sa religion ou de son apparence. Que faire ? Ne pas rire, soutenir la personne, et <b>prévenir un adulte</b>. La victime n'est <b>jamais responsable</b>.",
+   "savais": "En France, une institution indépendante, le Défenseur des droits, aide gratuitement les personnes victimes de discrimination, enfants compris.",
+   "etapes": [
+    "Avec un adulte, complète la phrase « Tous les… sont… » avec un préjugé entendu, puis trouve un exemple qui le contredit.",
+    "Prépare une phrase calme à dire si tu entends une moquerie sur l'origine ou le handicap de quelqu'un.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de dix ans la différence entre un préjugé, une moquerie et une discrimination, avec un exemple d'école pour chacun.",
+   "conseil": "Si l'enfant répète un préjugé, évitez de le gronder. Demandez-lui : « Comment le sais-tu ? Connais-tu quelqu'un pour qui c'est faux ? »",
+   "items": [
+    "Un préjugé est une idée toute faite.",
+    "En France, le racisme est autorisé.",
+    "Refuser une fille dans une équipe parce qu'elle est une fille, c'est du sexisme.",
+    "La victime d'une discrimination est responsable de ce qui lui arrive.",
+    "Si je suis témoin, je dois rire avec les autres."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "voix": "Une discrimination, c'est traiter quelqu'un moins bien à cause de ce qu'il est. C'est interdit : je préviens un adulte.",
+   "type": "vraifaux",
+   "num": 557,
+   "image": "assets/images/emc/cours-557.webp"
+  },
+  {
+   "chap": 116,
+   "titre": "La Charte de la laïcité",
+   "pose": "cartable",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Quinze articles, une affiche, une école pour tous. On la lit ensemble ?",
+   "apprendre": "Lire la Charte de la laïcité et comprendre pourquoi l'école publique est laïque.",
+   "explication": "Dans ton école publique, une affiche présente la <b>Charte de la laïcité</b>. Ses <b>quinze articles</b> parlent de la République, puis de l'École. Pourquoi l'école est-elle <b>laïque</b> ? D'abord pour <b>accueillir tous les élèves</b> de la même façon, quelles que soient les croyances de leur famille. Ensuite pour les <b>protéger</b> : personne ne doit faire pression sur toi pour te faire croire, ou ne pas croire. Les <b>enseignants</b> sont <b>neutres</b> : ils ne donnent pas leur avis sur la religion. Les <b>leçons</b> sont les mêmes pour tous, et aucun sujet n'est interdit : on peut étudier l'histoire des religions, comme un savoir, sans prier. La Charte rappelle aussi l'<b>égalité</b> entre les filles et les garçons. Enfin, c'est aussi aux <b>élèves</b> de faire vivre la laïcité.",
+   "savais": "Chaque année, le 9 décembre est la journée de la laïcité. Cette date rappelle la loi de séparation des Églises et de l'État, du 9 décembre 1905.",
+   "etapes": [
+    "Cherche la Charte dans ton école, ou une version expliquée aux enfants avec un adulte, et lis deux articles.",
+    "Réécris un article avec tes mots, puis dessine-le.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de dix ans trois idées de la Charte de la laïcité avec des exemples de la vie de l'école, sans juger aucune croyance.",
+   "conseil": "Restez sur les faits : la laïcité n'est ni une religion, ni un combat contre les religions. Elle permet à chacun d'avoir ses idées et de vivre avec les autres.",
+   "items": [
+    "La Charte de la laïcité compte quinze articles.",
+    "À l'école publique, le maître choisit la religion des élèves.",
+    "L'école accueille tous les élèves, quelles que soient leurs croyances.",
+    "Il est interdit d'apprendre l'histoire des religions à l'école.",
+    "Personne ne doit faire pression sur un élève pour qu'il croie."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "L'école publique est laïque pour accueillir tous les élèves. Chacun est libre de croire ou de ne pas croire.",
+   "type": "vraifaux",
+   "num": 558,
+   "image": "assets/images/emc/cours-558.webp"
+  },
+  {
+   "chap": 117,
+   "titre": "Du délégué au Parlement européen",
+   "pose": "tableau",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Du délégué de classe au député européen, il y a un point commun : parler au nom des autres !",
+   "apprendre": "Comprendre ce qu'est la représentation, du collège jusqu'à l'Europe.",
+   "explication": "Nous sommes trop nombreux pour décider de tout tous ensemble. Alors, on <b>élit des représentants</b> : ils parlent et décident <b>en notre nom</b>, pour une <b>durée limitée</b>. Première marche, le <b>collège</b> : chaque classe élit deux <b>délégués</b>, qui participent au conseil de classe. Deuxième marche, la <b>commune</b> : les habitants élisent le <b>conseil municipal</b>. Plus haut, il y a les conseils du <b>département</b> et de la <b>région</b>. Pour tout le pays, les <b>577 députés</b> de l'Assemblée nationale discutent et votent les lois avec le <b>Sénat</b>. Tout en haut, le <b>Parlement européen</b> réunit des députés élus dans les 27 pays de l'Union. Un bon représentant <b>écoute</b>, <b>rend compte</b> de ce qu'il fait et respecte ceux qui n'ont pas voté pour lui.",
+   "savais": "Le Parlement européen compte 720 députés depuis 2024, dont 81 élus en France. Ils sont élus pour cinq ans.",
+   "etapes": [
+    "Dessine un escalier à cinq marches et écris une assemblée sur chacune, avec un adulte.",
+    "Écris trois qualités d'un bon délégué, puis compare-les avec celles que choisit l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un élève de sixième à préparer sa candidature de délégué : trois qualités à montrer, une promesse possible et une promesse à éviter.",
+   "conseil": "Restez sur le fonctionnement, sans parler pour ou contre un parti. Demandez plutôt : « Que dois-tu faire si ta classe n'est pas d'accord avec toi ? »",
+   "items": [
+    "Un délégué décide seul pour toute la classe.",
+    "Les représentants sont élus pour une durée limitée.",
+    "Les députés européens viennent de plusieurs pays.",
+    "L'Assemblée nationale s'occupe d'une seule commune.",
+    "Un bon représentant écoute ceux qu'il représente."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un représentant parle au nom des autres : au collège, dans la commune, dans le pays et au Parlement européen.",
+   "type": "vraifaux",
+   "num": 559,
+   "image": "assets/images/emc/cours-559.webp"
+  },
+  {
+   "chap": 117,
+   "titre": "L'intérêt général",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Moi, je voudrais un terrain de jeu. Mamie veut un banc. Et si on pensait à tout le monde ?",
+   "apprendre": "Distinguer son intérêt personnel et l'intérêt général.",
+   "explication": "Une commune a un terrain vide. Un adolescent veut un <b>terrain de sport</b>, une voisine veut un <b>parking</b>, un commerçant veut un <b>marché</b>. Chacun pense d'abord à son <b>intérêt personnel</b>, et c'est normal. L'<b>intérêt général</b>, c'est ce qui est bon pour <b>l'ensemble de la société</b>, aujourd'hui et demain. Ce n'est pas toujours ce que veut la <b>majorité</b> : il faut aussi penser aux plus fragiles et aux futurs habitants. Pour le trouver, on <b>écoute</b>, on <b>s'informe</b>, on <b>débat</b>, puis des élus décident. Un <b>parc</b> avec des jeux, des bancs et des arbres peut servir à beaucoup de monde. Parfois, l'intérêt général demande un <b>effort</b> : rouler moins vite devant une école fait perdre une minute, mais protège des enfants.",
+   "savais": "Les musées, les bibliothèques publiques et les hôpitaux publics sont des exemples de services créés pour l'intérêt général.",
+   "etapes": [
+    "Écris une demande pour ton quartier, puis note qui y gagne et qui pourrait être gêné.",
+    "Joue avec un adulte : chacun prend le rôle d'un habitant, et vous cherchez un projet acceptable pour tous.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Imagine pour un élève de sixième un débat entre cinq habitants sur l'usage d'un terrain vide, puis une décision qui tient compte de l'intérêt général.",
+   "conseil": "Pendant le jeu, donnez à l'enfant un rôle éloigné de ses goûts : il apprendra à défendre le point de vue d'une autre personne.",
+   "items": [
+    "L'intérêt général concerne toute la société.",
+    "L'intérêt général, c'est toujours ce que je préfère, moi.",
+    "Il faut aussi penser aux personnes les plus fragiles.",
+    "Pour trouver l'intérêt général, il ne faut écouter personne.",
+    "Limiter la vitesse devant une école protège les enfants."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "L'intérêt général, c'est ce qui est bon pour toute la société. On le cherche en écoutant et en débattant.",
+   "type": "vraifaux",
+   "num": 560,
+   "image": "assets/images/emc/cours-560.webp"
+  },
+  {
+   "chap": 117,
+   "titre": "Liberté de conscience et neutralité de l'État",
+   "pose": "lecture",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Une balance bien droite devant la mairie : ici, aucune croyance ne pèse plus qu'une autre.",
+   "apprendre": "Approfondir la laïcité : ma liberté de conscience et la neutralité de l'État.",
+   "explication": "La laïcité tient en deux idées. Première idée, la <b>liberté de conscience</b> : chacun choisit de croire, de ne pas croire ou de changer d'avis. On peut aussi <b>pratiquer</b> sa religion, seul ou avec d'autres, si l'on respecte la loi. Deuxième idée, la <b>neutralité de l'État</b> : il ne favorise et ne rejette aucune religion. À la mairie, au tribunal ou à l'hôpital public, l'<b>agent</b> sert tout le monde de la même façon et ne montre pas ses croyances pendant son travail. C'est l'agent qui est neutre, pas le <b>visiteur</b>. Dans la rue ou à la mairie, une personne peut porter un signe religieux. À l'<b>école publique</b>, la règle est particulière : les élèves ne portent pas de signe qui montre clairement une religion. Le but : que chacun apprenne libre de toute <b>pression</b>.",
+   "savais": "En Alsace et en Moselle, certaines règles sont différentes : ces territoires étaient allemands quand la loi de 1905 a été votée.",
+   "etapes": [
+    "Fais deux colonnes : « ce que je suis libre de faire » et « ce que l'État doit faire ». Remplis-les avec un adulte.",
+    "Cherche avec lui un exemple d'agent public près de chez toi : pourquoi doit-il être neutre ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième la différence entre un agent de mairie et un habitant qui vient à la mairie, quand on parle de laïcité.",
+   "conseil": "Certaines questions sont délicates. On peut répondre : « La loi dit ceci. Chacun peut avoir son avis, et on en parle avec respect. »",
+   "items": [
+    "La liberté de conscience permet de ne pas croire.",
+    "L'État français choisit une religion pour tous.",
+    "Un agent public sert tout le monde de la même façon.",
+    "On n'a pas le droit de changer d'avis sur la religion.",
+    "À l'école publique, il y a une règle particulière sur les signes religieux."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Chacun est libre de croire ou de ne pas croire. L'État reste neutre et traite tout le monde de la même façon.",
+   "type": "vraifaux",
+   "num": 561,
+   "image": "assets/images/emc/cours-561.webp"
+  },
+  {
+   "chap": 117,
+   "titre": "Ma vie privée et mon image",
+   "pose": "eleve-tablette",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Clic, une photo ! Stop : ai-je demandé l'accord de mes amis avant de l'envoyer ?",
+   "apprendre": "Protéger sa vie privée et respecter l'image des autres.",
+   "explication": "Ta <b>vie privée</b>, c'est ce qui n'appartient qu'à toi : ta famille, ta santé, tes messages, tes secrets. La loi la <b>protège</b>. Une <b>donnée personnelle</b> permet de te reconnaître : ton nom, ton adresse, ta photo. Ton visage t'appartient aussi : c'est le <b>droit à l'image</b>. Avant de diffuser une photo de quelqu'un, on demande son <b>accord</b>. Pour un enfant, il faut aussi celui de ses <b>parents</b>. Être d'accord pour la photo ne veut pas dire être d'accord pour la <b>publier</b> ! En ligne, une image peut être <b>copiée</b> et devenir très difficile à effacer. Avant d'envoyer, pose-toi trois questions : est-ce que j'ai l'accord ? Est-ce que cela peut blesser ? Est-ce que je serais content si c'était <b>moi</b> ? Si une image de toi circule, parles-en vite à un <b>adulte</b>.",
+   "savais": "Une photo prise avec un téléphone peut contenir des informations cachées, comme la date et parfois l'endroit exact où elle a été prise.",
+   "etapes": [
+    "Regarde avec un adulte les réglages d'une application : qui peut voir les photos et la position ?",
+    "Entraîne-toi à demander : « Es-tu d'accord pour la photo ? Et pour que je l'envoie ? À qui ? »",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne à un élève de sixième cinq situations sur les photos et les données personnelles, et aide-le à décider : je peux, je demande ou je ne fais pas.",
+   "conseil": "Montrez l'exemple : demandez à l'enfant son accord avant de publier une photo de lui. Selon son âge, son avis compte aussi pour la loi.",
+   "items": [
+    "Une photo publiée en ligne est toujours facile à effacer.",
+    "Mon adresse est une donnée personnelle.",
+    "Je demande l'accord avant de publier la photo d'un ami.",
+    "Accepter une photo, c'est accepter qu'elle soit publiée partout.",
+    "Si une image de moi circule, j'en parle à un adulte."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Ma vie privée et mon image sont protégées. Avant de publier la photo de quelqu'un, je lui demande toujours son accord.",
+   "type": "vraifaux",
+   "num": 562,
+   "image": "assets/images/emc/cours-562.webp"
+  },
+  {
+   "chap": 117,
+   "titre": "Cyberharcèlement : réagir et appeler le 3018",
+   "pose": "eleve-tablette",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Un message méchant ? Je ne reste pas seul. Il y a toujours quelqu'un pour aider.",
+   "apprendre": "Savoir réagir face au cyberharcèlement et à qui demander de l'aide.",
+   "explication": "Le <b>cyberharcèlement</b>, ce sont des attaques <b>répétées</b> en ligne : insultes, moqueries, rumeurs, photos humiliantes. Quand beaucoup de personnes envoient chacune un seul message contre quelqu'un, c'est <b>aussi</b> du harcèlement. La <b>loi le punit</b>, et la victime n'est <b>jamais coupable</b>. Que faire ? 1. <b>Ne pas répondre</b>. 2. <b>Garder les preuves</b>, par exemple avec des captures d'écran. 3. <b>Bloquer</b> et signaler le compte. 4. <b>En parler</b> très vite à un adulte. On peut appeler le <b>3018</b> : c'est <b>gratuit</b>, anonyme et confidentiel, tous les jours de 9 heures à 23 heures. Des professionnels écoutent et aident. Si tu es <b>témoin</b>, ne partage pas, soutiens la victime et préviens un adulte. En cas de <b>danger immédiat</b>, on appelle le 17.",
+   "savais": "Le 3018 existe aussi sous forme d'application. On peut y discuter par écrit et y garder ses preuves à l'abri.",
+   "etapes": [
+    "Avec un adulte, enregistre le 3018 dans les contacts et cherchez ensemble comment bloquer un compte.",
+    "Fais la liste de trois adultes à qui tu pourrais parler, à la maison et au collège.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième, avec des mots rassurants, quoi faire s'il reçoit des messages méchants tous les jours, étape par étape.",
+   "conseil": "Si l'enfant se confie, remerciez-le et restez calme. Ne lui retirez pas tout de suite son téléphone : il pourrait ne plus oser parler.",
+   "items": [
+    "Le 3018 est gratuit.",
+    "Il faut répondre aux insultes par d'autres insultes.",
+    "Garder des captures d'écran peut servir de preuve.",
+    "Partager une photo humiliante, ce n'est pas grave si je ne l'ai pas prise.",
+    "La victime est coupable de ce qui lui arrive."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "voix": "Face au cyberharcèlement, je ne réponds pas, je garde les preuves et j'en parle à un adulte, ou au trente dix-huit.",
+   "type": "vraifaux",
+   "num": 563,
+   "image": "assets/images/emc/cours-563.webp"
   },
   {
    "chap": 124,
@@ -22037,9 +22816,10 @@
     true,
     false
    ],
-   "voix": "Une case pour avant, une case pour pendant, une case pour après. Entre les images, c'est toi, lecteur, qui imagines la suite.",
+   "voix": "Une case pour avant, une pour pendant, une pour après. Entre les images, c'est toi, lecteur, qui imagines la suite.",
    "type": "vraifaux",
-   "num": 570
+   "num": 570,
+   "image": "assets/images/art/cours-570.webp"
   },
   {
    "chap": 124,
@@ -22074,7 +22854,8 @@
    ],
    "voix": "Plus c'est loin, plus je dessine petit. Les bords de la route se rejoignent au point de fuite, sur la ligne d'horizon.",
    "type": "vraifaux",
-   "num": 571
+   "num": 571,
+   "image": "assets/images/art/cours-571.webp"
   },
   {
    "chap": 124,
@@ -22107,9 +22888,10 @@
     false,
     true
    ],
-   "voix": "Dans mon musée imaginaire, je range les œuvres dans le temps : Lascaux, la Vénus de Milo, un vitrail, La Joconde, Monet, Matisse.",
+   "voix": "Dans mon musée imaginaire, je range les œuvres dans le temps : Lascaux, la Vénus de Milo, La Joconde, Monet, Matisse.",
    "type": "vraifaux",
-   "num": 572
+   "num": 572,
+   "image": "assets/images/art/cours-572.webp"
   },
   {
    "chap": 124,
@@ -22144,7 +22926,8 @@
    ],
    "voix": "Je dessine un ballon, puis je le déplace un tout petit peu à chaque page. Quand les pages défilent, mon ballon rebondit !",
    "type": "vraifaux",
-   "num": 573
+   "num": 573,
+   "image": "assets/images/art/cours-573.webp"
   },
   {
    "chap": 125,
@@ -22179,7 +22962,8 @@
    ],
    "voix": "Dürer peint un lièvre presque vrai. Franz Marc peint des chevaux bleus. Ressembler ou inventer : c'est l'artiste qui choisit.",
    "type": "vraifaux",
-   "num": 574
+   "num": 574,
+   "image": "assets/images/art/cours-574.webp"
   },
   {
    "chap": 125,
@@ -22212,9 +22996,10 @@
     false,
     true
    ],
-   "voix": "Le vase grec raconte une histoire. La mosaïque assemble des milliers de petites pierres. Et la statue antique était souvent peinte !",
+   "voix": "Le vase grec raconte une histoire. La mosaïque assemble de petites pierres. Et la statue antique était souvent peinte !",
    "type": "vraifaux",
-   "num": 575
+   "num": 575,
+   "image": "assets/images/art/cours-575.webp"
   },
   {
    "chap": 125,
@@ -22249,7 +23034,8 @@
    ],
    "voix": "Une selle, un guidon, et voilà une tête de taureau ! En oubliant à quoi sert un objet, je peux en faire une œuvre.",
    "type": "vraifaux",
-   "num": 576
+   "num": 576,
+   "image": "assets/images/art/cours-576.webp"
   },
   {
    "chap": 125,
@@ -22282,9 +23068,370 @@
     false,
     true
    ],
-   "voix": "Pour exposer mon œuvre, je choisis un mur clair, la bonne hauteur et une lumière douce. Puis j'écris son titre sur un cartel.",
+   "voix": "Pour exposer mon œuvre, je choisis un mur clair et une lumière douce. Puis j'écris son titre sur un cartel.",
    "type": "vraifaux",
-   "num": 577
+   "num": 577,
+   "image": "assets/images/art/cours-577.webp"
+  },
+  {
+   "chap": 126,
+   "titre": "Je m'oriente avec un plan",
+   "pose": "eleve-marche",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Un plan, trois balises à trouver… Par où je commence ?",
+   "apprendre": "Suivre un parcours avec un plan, en le tournant dans le bon sens.",
+   "explication": "Un <b>plan</b> montre un lieu vu d'en haut. Pour suivre un parcours, tu fais comme un petit <b>explorateur</b>. D'abord, tu cherches <b>où tu es</b> sur le plan : à côté du banc ? près de la porte ? Ensuite, tu <b>tournes le plan</b> : ce qui est devant toi doit être en haut du plan. On dit que l'on <b>oriente</b> le plan. Puis tu choisis des <b>repères</b> qui ne bougent pas : un arbre, un mur, un toboggan. Un chat ou un vélo, ça bouge : ce ne sont pas de bons repères ! Garde ton <b>pouce</b> sur le plan, à l'endroit où tu es, et déplace-le quand tu avances. Tu trouves une <b>balise</b> ? Vérifie que c'est la bonne, puis va vers la suivante. Et si tu es perdu ? Tu t'arrêtes et tu reviens au dernier repère que tu connais.",
+   "savais": "La course d'orientation est un vrai sport : on court avec une carte, et les balises sont orange et blanches.",
+   "etapes": [
+    "Dessine avec un adulte le plan de ta chambre, vue d'en haut, avec le lit, la porte et la fenêtre.",
+    "L'adulte cache trois petits objets et les marque sur le plan. Trouve-les dans l'ordre !",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Invente un petit parcours d'orientation à faire dans une maison pour un enfant de sept ans, avec quatre étapes et des repères faciles.",
+   "conseil": "Dehors, choisissez un lieu fermé, sans voitures, et gardez l'enfant en vue. Laissez-lui le temps de tourner le plan tout seul.",
+   "items": [
+    "Un plan montre un lieu vu d'en haut.",
+    "Un chat est un bon repère.",
+    "Je peux tourner mon plan pour qu'il corresponde à ce que je vois.",
+    "Si je suis perdu, je reviens au dernier repère.",
+    "Je regarde mon plan une seule fois, au début."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Je cherche où je suis, je tourne mon plan et je choisis des repères qui ne bougent pas. En route !",
+   "type": "vraifaux",
+   "num": 578,
+   "image": "assets/images/sport/cours-578.webp"
+  },
+  {
+   "chap": 126,
+   "titre": "Dans l'eau, je flotte",
+   "pose": "applaudit",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Je gonfle mes poumons, j'écarte les bras… et je flotte comme une étoile !",
+   "apprendre": "Découvrir comment entrer dans l'eau, mettre la tête dessous et flotter.",
+   "explication": "À la piscine, on apprend <b>pas à pas</b>, toujours avec un <b>adulte</b> dans l'eau ou tout près. D'abord, on <b>entre</b> dans l'eau doucement. On s'habitue : c'est frais, ça chatouille ! Puis on met la <b>bouche</b> dans l'eau et on <b>souffle</b> des bulles. Après, on met toute la <b>tête</b> sous l'eau, un petit moment. Surprise : ton corps <b>remonte</b> ! L'eau te <b>pousse vers le haut</b>. L'air dans tes poumons t'aide aussi à flotter. Pour faire l'<b>étoile</b>, allonge-toi sur le dos, écarte les bras et les jambes, et regarde le plafond. Si tu es tout raide, c'est plus difficile. Si tu es <b>calme</b>, l'eau te porte. Enfin, on apprend à rejoindre le bord et à <b>sortir seul</b>. Tu as un peu peur ? C'est normal. Dis-le : chacun avance à son rythme.",
+   "savais": "On flotte un peu mieux dans la mer que dans une piscine, parce que l'eau de mer est salée.",
+   "etapes": [
+    "Fais l'étoile sur ton lit ou sur un tapis : bras écartés, corps tout mou, respiration calme.",
+    "Dans une bassine d'eau, avec un adulte, teste un bouchon, une cuillère et une balle : qui flotte ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de sept ans comment faire l'étoile de mer sur le dos à la piscine, avec des mots qui rassurent et l'adulte tout près.",
+   "conseil": "Dans l'eau, restez à portée de bras et sans téléphone. Ne forcez jamais un enfant à mettre la tête sous l'eau : la confiance vient petit à petit.",
+   "items": [
+    "L'eau me pousse vers le haut.",
+    "Pour bien flotter, il faut être tout raide.",
+    "Je peux aller dans l'eau sans adulte.",
+    "L'air dans mes poumons m'aide à flotter.",
+    "J'ai le droit de dire que j'ai peur."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "voix": "Je vais dans l'eau avec un adulte. Je souffle, je m'allonge, je reste calme, et l'eau me porte comme une étoile.",
+   "type": "vraifaux",
+   "num": 579,
+   "image": "assets/images/sport/cours-579.webp"
+  },
+  {
+   "chap": 127,
+   "titre": "Rouler, glisser, tenir l'équilibre",
+   "pose": "eleve-marche",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "bulle": "Sur ma trottinette, j'ai trouvé un secret : si je regarde loin, je tiens mieux !",
+   "apprendre": "Rouler et glisser en équilibre, savoir freiner et se protéger.",
+   "explication": "Sur une trottinette, des rollers ou un vélo, ton corps cherche toujours l'<b>équilibre</b>. Trois secrets t'aident. Un : <b>plie un peu les genoux</b>. Ils deviennent des ressorts et ton corps est plus stable. Deux : <b>regarde loin</b> devant toi, pas tes pieds. Ton corps va là où vont tes yeux ! Trois : garde un peu d'<b>élan</b>. À vélo, il est plus facile de tenir en roulant qu'à l'arrêt. Avant d'aller vite, apprends à <b>freiner</b> : c'est le plus important. Mets ton <b>casque</b>, bien attaché. À vélo, il est <b>obligatoire</b> avant 12 ans. En trottinette et en rollers, il est très conseillé, avec des genouillères, des coudières et des gants. Entraîne-toi dans un endroit <b>plat</b>, sans voitures. Sur le trottoir, roule <b>doucement</b> et laisse passer les piétons.",
+   "savais": "Dans ton oreille, tout au fond, un petit organe sent si ta tête penche. Il aide ton cerveau à garder l'équilibre.",
+   "etapes": [
+    "Tiens debout sur un pied, en regardant tes orteils, puis un point loin devant. Qu'est-ce qui est plus facile ?",
+    "Avec un adulte, sur un sol plat et sans voitures, roule jusqu'à une ligne et arrête-toi juste devant.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose à un enfant de huit ans cinq petits exercices de trottinette, du plus facile au plus difficile, dans un endroit sans voitures et avec un casque.",
+   "conseil": "Vérifiez le casque : à plat sur le front, bien attaché, un doigt doit passer sous la sangle. Regardez aussi les freins avant de partir.",
+   "items": [
+    "Pour tenir l'équilibre, je regarde mes pieds.",
+    "Plier un peu les genoux aide à être stable.",
+    "Je pourrai apprendre à freiner plus tard.",
+    "Je m'entraîne dans un endroit sans voitures.",
+    "À vélo, le casque est obligatoire à mon âge."
+   ],
+   "reponses": [
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "voix": "Je mets mon casque, je plie les genoux et je regarde loin devant. Et surtout, j'apprends à freiner !",
+   "type": "vraifaux",
+   "num": 580,
+   "image": "assets/images/sport/cours-580.webp"
+  },
+  {
+   "chap": 128,
+   "titre": "Attaquer et défendre",
+   "pose": "famille",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "J'ai le ballon : j'attaque ! Oups, je l'ai perdu : je défends ! Vite, on change !",
+   "apprendre": "Comprendre ce que fait un attaquant, ce que fait un défenseur, et changer vite de rôle.",
+   "explication": "Dans un jeu de ballon, tout dépend d'une question : <b>qui a le ballon ?</b> Si c'est ton équipe, tu es <b>attaquant</b>, même si le ballon n'est pas dans tes mains. Ton but : <b>avancer</b> vers la cible et marquer. Sans ballon, tu peux beaucoup aider : tu te <b>démarques</b>, c'est-à-dire que tu vas dans un espace libre où l'on peut te faire une passe. Si l'autre équipe a le ballon, tu es <b>défenseur</b>. Ton but : <b>protéger</b> ta cible et reprendre le ballon, sans pousser ni tenir. Tu te places <b>entre l'attaquant et la cible</b>. Le moment clé, c'est le <b>changement</b> ! Quand le ballon est perdu, ne reste pas à râler : tout le monde devient défenseur aussitôt. Une bonne équipe <b>parle</b> : « Je suis libre ! », « Je reviens ! »",
+   "savais": "Au basket, un joueur peut marquer puis défendre son panier quelques secondes plus tard. Tous les joueurs font les deux.",
+   "etapes": [
+    "Avec des jetons, dessine un terrain et montre à un adulte où se place un joueur démarqué.",
+    "Joue à la passe à trois : deux attaquants se font des passes, un défenseur essaie de toucher le ballon. Change de rôle.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de neuf ans ce qu'il peut faire en attaque quand il n'a pas le ballon, avec trois exemples et un petit jeu pour s'entraîner.",
+   "conseil": "Félicitez les bonnes courses et les passes, pas seulement les buts. L'enfant comprendra que l'on aide son équipe même sans le ballon.",
+   "items": [
+    "Quand mon équipe a le ballon, je suis attaquant.",
+    "Sans ballon, je ne sers à rien.",
+    "Pour défendre, j'ai le droit de pousser.",
+    "Quand on perd le ballon, on s'arrête de jouer.",
+    "Se démarquer, c'est aller dans un espace libre."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    false,
+    true
+   ],
+   "voix": "Mon équipe a le ballon : j'attaque et je me démarque. L'autre équipe l'a pris : je défends tout de suite !",
+   "type": "vraifaux",
+   "num": 581,
+   "image": "assets/images/sport/cours-581.webp"
+  },
+  {
+   "chap": 129,
+   "titre": "Gérer son effort",
+   "pose": "reflechit",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Partir comme une fusée, finir comme un escargot ? Non merci, je règle mon allure !",
+   "apprendre": "Apprendre à courir longtemps en gardant une allure régulière.",
+   "explication": "Courir <b>vite</b> et courir <b>longtemps</b>, ce n'est pas le même effort. Si tu pars trop fort, tu es vite essoufflé et tu dois t'arrêter. Le secret, c'est l'<b>allure régulière</b> : la même vitesse du début à la fin. Comment la trouver ? Fais le <b>test de la phrase</b>. Si tu peux dire une courte phrase en courant, ton allure est bonne. Si tu n'arrives plus à parler, <b>ralentis</b>. Tu peux aussi compter le temps de chaque tour : s'ils durent presque pareil, bravo ! Pense à <b>souffler</b> bien à fond, à relâcher les épaules et à faire des pas légers. Pour progresser, on augmente <b>petit à petit</b>. Écoute ton corps : si tu as mal, si la tête te tourne ou si tu respires mal, tu t'arrêtes et tu <b>préviens un adulte</b>.",
+   "savais": "Le marathon est une course de 42 kilomètres et 195 mètres. Les coureurs s'entraînent pendant des mois pour tenir leur allure.",
+   "etapes": [
+    "Cours une minute avec un adulte et dites une phrase ensemble. Pouvez-vous encore parler ?",
+    "Fais trois petits tours identiques et note le temps de chacun. Sont-ils réguliers ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Prépare pour un élève de dix ans un petit programme de trois séances pour apprendre à courir plus longtemps, avec de la marche et sans se faire mal.",
+   "conseil": "Prévoyez de l'eau et évitez les heures chaudes. L'objectif est de finir en souriant : la durée compte plus que la vitesse. En cas de souci de santé, demandez à un médecin.",
+   "items": [
+    "Pour courir longtemps, il faut partir le plus vite possible.",
+    "Une allure régulière aide à tenir.",
+    "Si je peux dire une phrase, mon allure est bonne.",
+    "Si la tête me tourne, je dois continuer à courir.",
+    "On progresse petit à petit."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pour courir longtemps, je pars doucement et je garde la même allure. Si je peux encore parler, c'est le bon rythme.",
+   "type": "vraifaux",
+   "num": 582,
+   "image": "assets/images/sport/cours-582.webp"
+  },
+  {
+   "chap": 129,
+   "titre": "Savoir nager en sécurité",
+   "pose": "eleve-trophee",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Sauter, passer dessous, flotter, nager : le savoir-nager, c'est tout un parcours !",
+   "apprendre": "Connaître les étapes de l'attestation du savoir-nager et ce qu'elle garantit.",
+   "explication": "L'<b>attestation du savoir-nager en sécurité</b> se passe en CM1, en CM2 ou en sixième. C'est un <b>parcours</b> à faire sans lunettes, sans s'accrocher et sans temps limité. Voici les étapes. Tu <b>entres</b> dans l'eau en chute arrière. Tu passes <b>sous un obstacle</b>, la tête sous l'eau. Tu nages sur le <b>ventre</b>, puis tu fais du <b>surplace</b> à la verticale pendant 15 secondes. Tu fais <b>demi-tour</b> et tu nages sur le <b>dos</b>, avec 15 secondes de surplace allongé. Tu repasses l'obstacle, puis tu reviens t'<b>accrocher</b> au point de départ. Tu dois aussi connaître les <b>règles</b> : qui prévenir en cas de problème, et où l'on peut nager en sécurité. Attention : même avec l'attestation, on se baigne dans une zone <b>surveillée</b> et jamais seul.",
+   "savais": "Le parcours n'est pas une course. Savoir s'arrêter, flotter et se reposer dans l'eau est aussi important que nager vite.",
+   "etapes": [
+    "Dessine le parcours avec un adulte, avec une flèche pour chaque étape.",
+    "Raconte le parcours dans l'ordre, sans regarder ton dessin.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de dix ans à quoi sert chaque étape du savoir-nager si l'on tombe un jour dans l'eau par surprise.",
+   "conseil": "L'épreuve se passe avec des professionnels, jamais en famille. À la maison, aidez à mémoriser l'ordre des étapes et les règles de baignade.",
+   "items": [
+    "Le parcours se fait sans temps limité.",
+    "On garde ses lunettes de piscine pendant l'épreuve.",
+    "On doit savoir flotter sur place.",
+    "Avec l'attestation, je peux me baigner seul partout.",
+    "L'attestation est une course de vitesse."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "voix": "J'entre dans l'eau, je passe sous un obstacle, je nage et je flotte sur place. Et je ne me baigne jamais seul.",
+   "type": "vraifaux",
+   "num": 583,
+   "image": "assets/images/sport/cours-583.webp"
+  },
+  {
+   "chap": 129,
+   "titre": "Arbitrer",
+   "pose": "tableau",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Un sifflet, un regard juste et une voix calme : aujourd'hui, l'arbitre, c'est moi !",
+   "apprendre": "Connaître le rôle de l'arbitre et faire respecter une règle avec calme.",
+   "explication": "Sans <b>arbitre</b>, un match peut vite devenir une dispute ! L'arbitre connaît les <b>règles</b>, observe le jeu et prend des <b>décisions</b>. Il a trois qualités. Il est <b>impartial</b> : il siffle de la même façon pour les deux équipes, même si son meilleur ami joue. Il est <b>attentif</b> : il se déplace pour bien voir. Il est <b>clair</b> : il siffle, il fait un <b>geste</b>, il explique en peu de mots. Il veille aussi à la <b>sécurité</b> : il arrête le jeu si quelqu'un est blessé. Les joueurs, eux, <b>acceptent</b> la décision, même s'ils ne sont pas d'accord. Un arbitre peut se <b>tromper</b>, comme un joueur peut rater un but. Arbitrer aide aussi à mieux jouer, car on comprend enfin à quoi sert chaque règle. En classe, chacun peut tenir ce rôle.",
+   "savais": "Au football, les cartons jaune et rouge servent depuis 1970 : les couleurs se comprennent dans toutes les langues.",
+   "etapes": [
+    "Choisis un jeu que tu connais et écris ses trois règles les plus importantes.",
+    "Joue avec ta famille : à chacun son tour d'arbitrer cinq minutes, avec un geste pour chaque règle.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un élève de dix ans à arbitrer son premier match à l'école : quoi préparer, quoi dire, et que faire si un joueur conteste sa décision.",
+   "conseil": "Laissez l'enfant arbitrer jusqu'au bout sans le corriger devant les autres. Après le jeu, demandez-lui quelle décision a été la plus difficile.",
+   "items": [
+    "L'arbitre aide l'équipe de ses amis.",
+    "L'arbitre arrête le jeu si quelqu'un est blessé.",
+    "Un arbitre ne se trompe jamais.",
+    "L'arbitre doit connaître les règles.",
+    "Si je ne suis pas d'accord, je peux crier sur l'arbitre."
+   ],
+   "reponses": [
+    false,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "L'arbitre connaît les règles, regarde bien et reste juste. Les joueurs respectent ses décisions.",
+   "type": "vraifaux",
+   "num": 584,
+   "image": "assets/images/sport/cours-584.webp"
+  },
+  {
+   "chap": 130,
+   "titre": "Mon carnet de performances",
+   "pose": "eleve-trophee",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Mon seul adversaire dans ce carnet, c'est moi… le mois dernier !",
+   "apprendre": "Mesurer ses performances de façon juste, les noter et suivre ses progrès.",
+   "explication": "Un <b>carnet de performances</b> sert à voir tes <b>progrès</b>, pas à te comparer aux autres. Pour qu'une mesure soit utile, il faut garder les <b>mêmes conditions</b> : même distance, même terrain, même façon de mesurer. Note la <b>date</b>, l'<b>activité</b>, le <b>résultat</b> avec son <b>unité</b> (secondes, mètres, tours) et ta <b>sensation</b> : facile, moyen, dur. Fais <b>plusieurs essais</b> et garde le meilleur, ou calcule la moyenne. Ensuite, fabrique un <b>graphique</b> : tu verras une courbe qui monte, qui descend et parfois qui stagne. C'est normal ! La fatigue, le sommeil ou la croissance jouent aussi. Fixe-toi un objectif <b>précis et raisonnable</b> : « gagner un tour en un mois ». Attention : à la course, un temps plus <b>petit</b> est un progrès !",
+   "savais": "Au saut en longueur, on mesure jusqu'à la trace la plus proche de la planche d'appel. Tomber en arrière coûte donc des centimètres !",
+   "etapes": [
+    "Prépare un tableau avec cinq colonnes : date, activité, résultat, unité, sensation.",
+    "Mesure avec un adulte trois sauts sans élan, à pieds joints, sur un sol souple. Note les trois et entoure le meilleur.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un élève de sixième à lire ses cinq résultats de course sur la même distance, à calculer sa moyenne et à choisir un objectif raisonnable.",
+   "conseil": "Valorisez l'effort et la régularité plutôt que le classement. Ne notez ni le poids ni le corps : ce carnet parle d'actions, pas d'apparence.",
+   "items": [
+    "Pour comparer deux mesures, je garde les mêmes conditions.",
+    "Je note l'unité à côté du résultat.",
+    "Si je ne progresse pas une semaine, tout est raté.",
+    "À la course, un temps plus grand est toujours meilleur.",
+    "Un objectif doit être précis et raisonnable."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Je mesure toujours de la même façon, je note mes résultats, et je me compare à moi-même.",
+   "type": "vraifaux",
+   "num": 585,
+   "image": "assets/images/sport/cours-585.webp"
+  },
+  {
+   "chap": 130,
+   "titre": "Lire une carte d'orientation",
+   "pose": "eleve-marche",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Sur cette carte, le blanc n'est pas vide : c'est une forêt ! Il faut lire la légende.",
+   "apprendre": "Utiliser la légende, l'échelle et la boussole d'une carte d'orientation.",
+   "explication": "Une <b>carte d'orientation</b> est très précise. Trois outils t'aident à la lire. La <b>légende</b> explique les couleurs : bleu pour l'eau, jaune pour les terrains découverts, blanc pour la forêt où l'on court facilement, vert pour la végétation qui freine, brun pour le relief, noir pour les rochers, les chemins et les bâtiments. L'<b>échelle</b> donne les distances. À l'échelle <b>1/10 000</b>, un centimètre sur la carte représente 100 mètres sur le terrain. La <b>boussole</b> indique le nord. Pose-la bien à plat, loin des objets en métal. Tourne la carte jusqu'à ce que son <b>nord</b> et celui de l'aiguille soient du même côté : ta carte est <b>orientée</b>. Ensuite, choisis ton <b>itinéraire</b>. Le plus court n'est pas toujours le plus rapide : un chemin évite un bois touffu !",
+   "savais": "Dans une course, chaque balise porte un code. Il permet de vérifier que l'on a trouvé la bonne, et pas celle d'un autre parcours.",
+   "etapes": [
+    "Sur une carte au 1/10 000, mesure 3 centimètres. Quelle distance cela fait-il sur le terrain ? Vérifie avec un adulte.",
+    "Pose une boussole à plat, trouve le nord et oriente un plan de ton quartier.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième comment choisir entre un chemin long et un raccourci à travers un bois touffu, avec la légende et l'échelle.",
+   "conseil": "En forêt, l'enfant part avec un adulte ou un groupe encadré. Fixez avant le départ un point de rendez-vous et une heure de retour.",
+   "items": [
+    "Sur une carte d'orientation, le bleu montre les chemins.",
+    "Au 1/10 000, un centimètre représente cent mètres.",
+    "La boussole aide à trouver le nord.",
+    "Le chemin le plus court est toujours le plus rapide.",
+    "La légende explique les couleurs et les symboles."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "voix": "La légende explique les couleurs, l'échelle donne les distances et la boussole montre le nord. Je peux choisir mon chemin.",
+   "type": "vraifaux",
+   "num": 586,
+   "image": "assets/images/sport/cours-586.webp"
+  },
+  {
+   "chap": 130,
+   "titre": "Créer un enchaînement",
+   "pose": "applaudit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Un départ, trois figures, une fin… et on tient tous ensemble sans bouger !",
+   "apprendre": "Composer à plusieurs un enchaînement acrobatique simple et sûr.",
+   "explication": "En <b>acrobatie</b> à plusieurs, on crée des figures que l'on ne peut pas faire seul. Chacun a un <b>rôle</b>. Le <b>porteur</b> est en bas : il est solide et bien placé. Le <b>voltigeur</b> monte ou s'appuie : il est léger et précis. Le <b>pareur</b> ne fait pas la figure : il se tient tout près pour <b>protéger</b>. Un <b>enchaînement</b> a un <b>début</b> immobile, des figures, des <b>liaisons</b> (marche, tour, roulade) et une <b>fin</b> tenue trois secondes. Variez les hauteurs, les directions et les vitesses pour surprendre le public. La règle d'or, c'est la <b>sécurité</b> : un adulte formé, des <b>tapis</b>, des appuis sur les parties solides, <b>jamais sur le cou ni au milieu du dos</b>. On monte et on descend <b>doucement</b>. Si quelqu'un dit <b>stop</b>, on arrête.",
+   "savais": "Dans les cirques et les gymnases, les acrobates répètent d'abord leurs figures au sol, lentement, avant de les montrer.",
+   "etapes": [
+    "Dessine un enchaînement en cinq cases avec des bonshommes : début, trois figures, fin.",
+    "Avec un adulte, essaie une figure les pieds au sol : face à face, mains jointes, penchez-vous un peu en arrière.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide trois élèves de sixième à composer un enchaînement d'une minute avec des figures faciles où tout le monde garde les pieds au sol.",
+   "conseil": "Les pyramides se font en cours d'EPS ou en club, avec des tapis. À la maison, restez aux figures où chacun garde les pieds au sol.",
+   "items": [
+    "Le pareur protège ses camarades.",
+    "On peut s'appuyer sur le cou du porteur.",
+    "Si quelqu'un dit stop, on s'arrête.",
+    "Un enchaînement a un début et une fin.",
+    "Pour descendre, il faut sauter le plus vite possible."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Porteur, voltigeur ou pareur, chacun a un rôle. On construit la figure doucement, et si quelqu'un dit stop, on arrête.",
+   "type": "vraifaux",
+   "num": 587,
+   "image": "assets/images/sport/cours-587.webp"
   },
   {
    "chap": 131,
@@ -22317,9 +23464,10 @@
     false,
     true
    ],
-   "voix": "Au collège, j'ai plusieurs professeurs et je change de salle. Si je suis perdu, je demande à un adulte. Tout le monde est là pour m'aider.",
+   "voix": "Au collège, j'ai plusieurs professeurs et je change de salle. Si je suis perdu, je demande à un adulte.",
    "type": "vraifaux",
-   "num": 588
+   "num": 588,
+   "image": "assets/images/apprendre/cours-588.webp"
   },
   {
    "chap": 132,
@@ -22352,9 +23500,10 @@
     false,
     true
    ],
-   "voix": "Je note la matière, le travail et la page, au jour où il faut le rendre. Chaque soir, j'ouvre mon agenda et je regarde plus loin.",
+   "voix": "Je note la matière, le travail et la page, au jour où il faut le rendre. Chaque soir, je regarde mon agenda.",
    "type": "vraifaux",
-   "num": 589
+   "num": 589,
+   "image": "assets/images/apprendre/cours-589.webp"
   },
   {
    "chap": 132,
@@ -22387,9 +23536,10 @@
     false,
     true
    ],
-   "voix": "J'écoute, je choisis, puis j'écris les mots importants. Une flèche, un petit dessin, une idée par ligne. Le soir, je relis mes notes.",
+   "voix": "J'écoute, je choisis, puis j'écris les mots importants. Une idée par ligne. Le soir, je relis mes notes.",
    "type": "vraifaux",
-   "num": 590
+   "num": 590,
+   "image": "assets/images/apprendre/cours-590.webp"
   },
   {
    "chap": 132,
@@ -22422,9 +23572,10 @@
     false,
     true
    ],
-   "voix": "Dans un groupe, chacun a un rôle : écrire, surveiller le temps, donner la parole, présenter. On s'écoute, et on réussit ensemble.",
+   "voix": "Dans un groupe, chacun a un rôle : écrire, surveiller le temps, donner la parole. On s'écoute, et on réussit ensemble.",
    "type": "vraifaux",
-   "num": 591
+   "num": 591,
+   "image": "assets/images/apprendre/cours-591.webp"
   },
   {
    "chap": 133,
@@ -22459,7 +23610,8 @@
    "explication": "Ta voix est ton premier <b>instrument</b> ! Avec la <b>voix parlée</b>, tu racontes, tu poses des questions, tu chuchotes. Avec la <b>voix chantée</b>, tu poses ta voix sur des <b>notes</b> et tu tiens les sons plus longtemps. Avant de chanter, il faut s'<b>échauffer</b>, comme avant de courir. Tiens-toi debout, les épaules basses. Inspire par le nez, puis souffle lentement, comme sur une bougie. Fais ensuite une sirène toute douce, du grave vers l'aigu : « ouuuu ». Attention, chanter, ce n'est pas <b>crier</b> ! Crier fatigue la gorge. Si ta voix pique ou gratte, tu te reposes et tu bois un peu d'eau.",
    "savais": "Dans ta gorge, deux petits plis vibrent très vite quand tu parles ou chantes. On les appelle les cordes vocales.",
    "magique": "Propose-moi un petit échauffement de la voix en cinq étapes très douces, pour un enfant de six ans.",
-   "conseil": "Chantez à deux, sans forcer et pas trop bas : la voix d'un enfant est plus aiguë que celle d'un adulte."
+   "conseil": "Chantez à deux, sans forcer et pas trop bas : la voix d'un enfant est plus aiguë que celle d'un adulte.",
+   "image": "assets/images/musique/cours-592.webp"
   },
   {
    "chap": 133,
@@ -22494,7 +23646,8 @@
    "explication": "Un <b>son</b> naît quand quelque chose <b>vibre</b>, c'est-à-dire bouge très vite. Tape sur une cloche : elle tremble un peu, et tes oreilles entendent « ding ». On dit souvent <b>bruit</b> pour un son sans note précise : une porte qui claque, du papier qu'on froisse, des pas dans le gravier. Pour en parler, on cherche les bons mots : est-il <b>fort</b> ou <b>doux</b> ? <b>Long</b> ou <b>court</b> ? Près ou loin ? Est-ce qu'il gratte, tinte ou gronde ? Le <b>silence</b>, c'est le moment où l'on n'entend presque rien. En musique aussi, le silence est important : il laisse la musique respirer.",
    "savais": "Dans l'espace, entre les planètes, on n'entend rien : il n'y a pas d'air pour porter les sons jusqu'à nos oreilles.",
    "magique": "Invente une chasse aux sons dans la maison pour un enfant de six ans, avec cinq sons à trouver.",
-   "conseil": "Laissez l'enfant trouver ses propres mots pour décrire un son : « ça gratte », « ça roule ». Il n'y a pas de mauvaise réponse."
+   "conseil": "Laissez l'enfant trouver ses propres mots pour décrire un son : « ça gratte », « ça roule ». Il n'y a pas de mauvaise réponse.",
+   "image": "assets/images/musique/cours-593.webp"
   },
   {
    "chap": 133,
@@ -22529,7 +23682,8 @@
    "explication": "Écouter, ce n'est pas seulement <b>entendre</b>. Entendre arrive tout seul ; <b>écouter</b>, c'est faire <b>attention</b>. Pour bien écouter une musique, je prends la <b>posture de l'écoute</b> : je m'assois ou je m'allonge, mes mains sont tranquilles, je ne parle pas. Je peux fermer les yeux. Pendant la musique, je cherche : est-ce qu'elle est rapide ou lente ? Est-ce qu'on chante ? Quels instruments jouent ? Quand la musique s'arrête, je garde un petit <b>silence</b>, puis je <b>raconte</b>. Chacun a le droit de ressentir autre chose : une musique peut te rendre joyeux et donner envie de dormir à ton voisin.",
    "savais": "En 1952, John Cage a imaginé une œuvre où les musiciens ne jouent aucune note pendant 4 minutes et 33 secondes : le public écoute les sons de la salle !",
    "magique": "Donne-moi cinq questions simples à poser à un enfant de six ans après l'écoute d'une musique calme.",
-   "conseil": "Une à deux minutes de musique suffisent au début. Écoutez vous aussi en silence : l'enfant vous imite."
+   "conseil": "Une à deux minutes de musique suffisent au début. Écoutez vous aussi en silence : l'enfant vous imite.",
+   "image": "assets/images/musique/cours-594.webp"
   },
   {
    "chap": 133,
@@ -22564,7 +23718,8 @@
    "explication": "Pour apprendre une chanson, on fait comme un <b>écho</b> : l'adulte chante une <b>phrase</b>, tu l'<b>écoutes</b>, puis tu la <b>répètes</b>. Voici « Frère Jacques » : « Frère Jacques, frère Jacques, dormez-vous ? Dormez-vous ? Sonnez les <b>matines</b> ! Sonnez les matines ! Ding, daing, dong ! Ding, daing, dong ! » As-tu remarqué ? Chaque phrase est chantée <b>deux fois</b>. C'est facile à retenir ! Le frère Jacques de la chanson est un moine. Il doit sonner les cloches très tôt pour réveiller les autres, mais… il dort encore ! Les <b>matines</b>, c'est une prière que les moines disent la nuit ou au petit matin.",
    "savais": "On chante « Frère Jacques » dans beaucoup de langues. En anglais, la chanson commence par « Are you sleeping? », c'est-à-dire « Dors-tu ? ».",
    "magique": "Propose-moi des gestes simples pour accompagner chaque phrase de « Frère Jacques » avec un enfant de six ans.",
-   "conseil": "Chantez lentement et assez haut. Si une phrase est difficile, dites d'abord les paroles, puis ajoutez la mélodie."
+   "conseil": "Chantez lentement et assez haut. Si une phrase est difficile, dites d'abord les paroles, puis ajoutez la mélodie.",
+   "image": "assets/images/musique/cours-595.webp"
   },
   {
    "chap": 133,
@@ -22599,7 +23754,8 @@
    "explication": "Quand tu écoutes une chanson, ton pied a parfois envie de taper tout seul. Il suit la <b>pulsation</b> ! C'est un battement <b>régulier</b> : il y a toujours le même temps entre deux battements, comme entre les « tic » et les « tac » d'une horloge. Pour la trouver, écoute d'abord, puis <b>balance-toi</b>, marche ou tape sur tes genoux. Le plus difficile, c'est de la <b>garder</b> : on a souvent envie d'accélérer ! Quand plusieurs personnes jouent <b>ensemble</b>, elles suivent toutes la même pulsation. Pour s'entraîner, les musiciens utilisent un <b>métronome</b>, un appareil qui fait « toc, toc, toc » sans jamais se tromper.",
    "savais": "Le métronome à balancier a été breveté par Johann Maelzel en 1815. Le compositeur Beethoven a été l'un des premiers à s'en servir.",
    "magique": "Invente trois petits jeux pour garder la pulsation en marchant, pour un enfant de six ans.",
-   "conseil": "Commencez par une musique de marche, bien marquée. Tapez avec l'enfant, puis arrêtez-vous et laissez-le continuer seul."
+   "conseil": "Commencez par une musique de marche, bien marquée. Tapez avec l'enfant, puis arrêtez-vous et laissez-le continuer seul.",
+   "image": "assets/images/musique/cours-596.webp"
   },
   {
    "chap": 133,
@@ -22634,7 +23790,8 @@
    "explication": "Pas besoin d'instrument pour faire de la musique ! Beaucoup d'<b>objets</b> peuvent chanter. Il y a plusieurs gestes pour les réveiller : <b>frapper</b> une boîte avec une cuillère en bois, <b>frotter</b> deux morceaux de carton, <b>secouer</b> un pot fermé rempli de riz. Écoute bien : le <b>métal</b> tinte, le <b>bois</b> fait « toc », le <b>plastique</b> fait un son plus sourd. Avec des verres solides, on peut même obtenir des notes : plus il y a d'<b>eau</b> dans le verre, plus le son est <b>grave</b> quand on le tape doucement. Range tes objets par famille de sons, puis joue-les l'un après l'autre : tu viens d'inventer une petite musique !",
    "savais": "En 1761, Benjamin Franklin a inventé un instrument fait de bols en verre qui tournent : on les frotte avec les doigts mouillés. Il s'appelle l'harmonica de verre.",
    "magique": "Explique-moi comment fabriquer un instrument très simple avec une boîte vide, pour un enfant de six ans.",
-   "conseil": "Manipulez vous-même les verres et vérifiez que les pots sont bien fermés : les petites graines ne vont pas à la bouche."
+   "conseil": "Manipulez vous-même les verres et vérifiez que les pots sont bien fermés : les petites graines ne vont pas à la bouche.",
+   "image": "assets/images/musique/cours-597.webp"
   },
   {
    "chap": 134,
@@ -22669,7 +23826,8 @@
    "explication": "Le <b>tempo</b>, c'est la <b>vitesse</b> de la musique, donc la vitesse de sa pulsation. Une berceuse a un tempo <b>lent</b>, pour s'endormir. Une musique de course a un tempo <b>rapide</b>. Les musiciens utilisent des mots italiens : <b>adagio</b> veut dire lentement, <b>allegro</b> veut dire vif et rapide. Le tempo peut aussi changer pendant un morceau : quand la musique va de plus en plus vite, elle <b>accélère</b> ; quand elle va de moins en moins vite, elle <b>ralentit</b>. Attention à ne pas confondre : rapide ne veut pas dire fort ! Une souris qui trottine est rapide, mais toute douce.",
    "savais": "Le mot « tempo » vient de l'italien et veut dire « temps ». On mesure le tempo en battements par minute : à 60, il y a un battement par seconde.",
    "magique": "Propose-moi un jeu de déménageurs de musique, lent puis rapide, pour apprendre le tempo à un enfant de sept ans.",
-   "conseil": "Gardez le même volume quand vous accélérez : l'enfant comprend ainsi que vite et fort sont deux choses différentes."
+   "conseil": "Gardez le même volume quand vous accélérez : l'enfant comprend ainsi que vite et fort sont deux choses différentes.",
+   "image": "assets/images/musique/cours-598.webp"
   },
   {
    "chap": 134,
@@ -22704,7 +23862,8 @@
    "explication": "Quand quelqu'un que tu aimes t'appelle, tu sais qui c'est sans le voir : tu reconnais sa <b>voix</b>. Pour les instruments, c'est pareil ! Une flûte et un piano peuvent jouer la <b>même note</b>, aussi fort l'une que l'autre, et pourtant on les distingue. Cette différence s'appelle le <b>timbre</b> : c'est la « couleur » du son. Le timbre dépend de la <b>matière</b> et de la forme de l'instrument, et de la façon d'en jouer : souffler, frotter, pincer ou frapper. Pour décrire un timbre, on cherche des mots : <b>clair</b>, sombre, doux, métallique, chaud, piquant. Les voix aussi ont un timbre : le tien n'appartient qu'à toi !",
    "savais": "Dans le conte musical « Pierre et le Loup », de Sergueï Prokofiev, chaque personnage a son instrument : la flûte joue l'oiseau et la clarinette joue le chat.",
    "magique": "Donne-moi des mots imagés pour décrire le timbre de cinq instruments à un enfant de sept ans.",
-   "conseil": "Comparez deux sons à la fois, bien différents, avant de proposer des timbres proches comme le violon et l'alto."
+   "conseil": "Comparez deux sons à la fois, bien différents, avant de proposer des timbres proches comme le violon et l'alto.",
+   "image": "assets/images/musique/cours-599.webp"
   },
   {
    "chap": 134,
@@ -22739,7 +23898,8 @@
    "explication": "Certains sons s'arrêtent tout de suite : un claquement de mains, une goutte d'eau. Ce sont des sons <b>courts</b>. D'autres restent longtemps dans l'air : une grosse cloche, une sirène, une voix qui tient « aaaah ». Ce sont des sons <b>longs</b>. Le temps pendant lequel on entend un son s'appelle sa <b>durée</b>. On peut la <b>dessiner</b> : un petit point pour un son court, un long trait pour un son long. En mélangeant des sons longs et courts, on obtient un <b>rythme</b>. Certains instruments peuvent tenir un son aussi longtemps que le souffle ou l'archet : la flûte, le violon. Sur un tambour, le son s'arrête presque aussitôt.",
    "savais": "L'alphabet morse a été inventé au XIXe siècle pour envoyer des messages à distance avec seulement des signaux courts et des signaux longs.",
    "magique": "Invente trois rythmes avec des points et des traits, faciles à chanter pour un enfant de sept ans.",
-   "conseil": "Suivez le son avec le doigt dans l'air et arrêtez-le quand le son s'éteint : l'enfant voit la durée."
+   "conseil": "Suivez le son avec le doigt dans l'air et arrêtez-le quand le son s'éteint : l'enfant voit la durée.",
+   "image": "assets/images/musique/cours-600.webp"
   },
   {
    "chap": 134,
@@ -22774,7 +23934,8 @@
    "explication": "Pour ranger les sons, les musiciens leur ont donné des noms : <b>do, ré, mi, fa, sol, la, si</b>. Ce sont les sept <b>notes</b>. Imagine un <b>escalier</b> : do est la première marche, puis on monte jusqu'au si. À chaque marche, le son devient un peu plus <b>aigu</b>. Quand on arrive en haut, on retrouve un nouveau <b>do</b>, plus aigu que le premier. Cette suite de notes s'appelle une <b>gamme</b>. On peut aussi descendre : do, si, la, sol, fa, mi, ré, do. Le son devient alors de plus en plus <b>grave</b>. Avec seulement ces notes, on peut jouer des milliers de mélodies ! « Au clair de la lune » commence par do, do, do, ré, mi, ré.",
    "savais": "Au XIe siècle, le moine Guido d'Arezzo a tiré les noms des notes des premières syllabes d'un chant en latin. Au début, on disait « ut » au lieu de « do » !",
    "magique": "Invente une petite phrase pour retenir l'ordre des sept notes, pour un enfant de sept ans.",
-   "conseil": "Montrez la hauteur avec la main : elle monte quand le son devient plus aigu. Le geste aide à chanter juste."
+   "conseil": "Montrez la hauteur avec la main : elle monte quand le son devient plus aigu. Le geste aide à chanter juste.",
+   "image": "assets/images/musique/cours-601.webp"
   },
   {
    "chap": 134,
@@ -22809,7 +23970,8 @@
    "explication": "Le <b>piano</b> a un <b>clavier</b> avec des <b>touches</b> blanches et noires. À <b>gauche</b>, les sons sont graves ; à <b>droite</b>, ils sont aigus. Regarde bien les touches <b>noires</b> : elles sont rangées par groupes de <b>deux</b> et de <b>trois</b>. C'est ton repère ! La touche blanche juste à gauche d'un groupe de deux noires, c'est un <b>do</b>. Ensuite viennent ré, mi, fa, sol, la, si, sur les touches blanches. Quand tu appuies sur une touche, un petit <b>marteau</b> frappe des cordes cachées dans l'instrument. Si tu appuies doucement, le son est doux ; si tu appuies plus fort, il est plus fort. On joue avec les doigts <b>arrondis</b>, comme si on tenait une petite balle.",
    "savais": "Un grand piano moderne a 88 touches : 52 blanches et 36 noires.",
    "magique": "Explique à un enfant de sept ans comment jouer le début de « Au clair de la lune » au piano, note par note.",
-   "conseil": "Pas de piano ? Dessinez un clavier sur une bande de papier : l'enfant peut déjà repérer les notes et placer ses doigts."
+   "conseil": "Pas de piano ? Dessinez un clavier sur une bande de papier : l'enfant peut déjà repérer les notes et placer ses doigts.",
+   "image": "assets/images/musique/cours-602.webp"
   },
   {
    "chap": 134,
@@ -22844,7 +24006,8 @@
    "explication": "Beaucoup de chansons sont construites comme une ronde. Le <b>refrain</b> est la partie qui <b>revient</b> : mêmes paroles, même musique. C'est souvent le morceau qu'on retient en premier ! Entre deux refrains, il y a les <b>couplets</b>. La musique des couplets se ressemble, mais les <b>paroles changent</b> : elles racontent l'histoire petit à petit. Dans « Sur le pont d'Avignon », le refrain dit : « Sur le pont d'Avignon, l'on y danse, l'on y danse… ». Puis un couplet arrive : « Les beaux messieurs font comme ça », et un autre : « Les belles dames font comme ça ». Pour noter la forme, on peut dessiner un <b>rond</b> pour le refrain et un <b>carré</b> pour chaque couplet.",
    "savais": "Le vrai pont d'Avignon, le pont Saint-Bénézet, n'enjambe plus tout le Rhône : il ne lui reste que quatre arches.",
    "magique": "Invente deux nouveaux couplets de « Sur le pont d'Avignon » avec des métiers, pour un enfant de sept ans.",
-   "conseil": "Partagez les rôles : l'enfant chante le refrain, vous chantez les couplets. Il attend son tour et repère la forme."
+   "conseil": "Partagez les rôles : l'enfant chante le refrain, vous chantez les couplets. Il attend son tour et repère la forme.",
+   "image": "assets/images/musique/cours-603.webp"
   },
   {
    "chap": 135,
@@ -22879,7 +24042,8 @@
    "explication": "La <b>batterie</b> réunit plusieurs instruments à <b>percussion</b>, joués par une seule personne assise. La <b>grosse caisse</b>, posée au sol, fait un son grave : « poum ». On la frappe avec une <b>pédale</b>, au pied. La <b>caisse claire</b> fait un son sec, « tchac », grâce à des petits fils de métal tendus sous le tambour. Les <b>toms</b> sont des tambours plus ou moins graves. Les <b>cymbales</b> sont des disques de métal ; deux cymbales qui se ferment ensemble s'appellent le <b>charleston</b>. Le batteur ou la batteuse garde la <b>pulsation</b> pour tout le groupe. Rythme de base : poum, tchac, poum, tchac !",
    "savais": "La batterie est née vers 1900 aux États-Unis : des musiciens ont eu l'idée de jouer plusieurs percussions à la fois, grâce à une pédale pour le pied.",
    "magique": "Écris trois rythmes de batterie faciles avec les mots poum, tchac et tss, pour un enfant de CE2.",
-   "conseil": "Des coussins de tailles différentes et deux cuillères en bois font une batterie très silencieuse."
+   "conseil": "Des coussins de tailles différentes et deux cuillères en bois font une batterie très silencieuse.",
+   "image": "assets/images/musique/cours-604.webp"
   },
   {
    "chap": 135,
@@ -22914,7 +24078,8 @@
    "explication": "La <b>flûte à bec</b> est un instrument à <b>vent</b> de la famille des <b>bois</b>. Elle a un <b>bec</b> où l'on pose les lèvres, et des <b>trous</b> : sept devant et un derrière. On place la main <b>gauche en haut</b> et la main droite en bas. Le pouce gauche ferme le trou de derrière. Pour changer de note, on <b>bouche</b> ou on ouvre les trous avec la partie molle des doigts. Plus on bouche de trous depuis le haut, plus la note est <b>grave</b>. Avec le pouce et un doigt devant, on joue un <b>si</b> ; avec deux doigts, un <b>la</b> ; avec trois doigts, un <b>sol</b>. Le secret : souffler <b>doucement</b>, comme pour faire de la buée. Si on souffle trop fort, la flûte siffle !",
    "savais": "L'une des plus anciennes flûtes connues a été taillée dans un os de vautour il y a plus de 35 000 ans. On l'a trouvée dans une grotte, en Allemagne.",
    "magique": "Explique à un enfant de CE2 comment jouer les notes si, la et sol à la flûte à bec, avec un petit air.",
-   "conseil": "Une flûte se partage seulement si elle est lavée. Si elle siffle, vérifiez que les trous sont bien fermés."
+   "conseil": "Une flûte se partage seulement si elle est lavée. Si elle siffle, vérifiez que les trous sont bien fermés.",
+   "image": "assets/images/musique/cours-605.webp"
   },
   {
    "chap": 135,
@@ -22949,7 +24114,8 @@
    "explication": "La <b>guitare</b> est un instrument à <b>cordes pincées</b>. Elle a le plus souvent <b>six cordes</b>. Les plus épaisses donnent des sons <b>graves</b>, les plus fines des sons <b>aigus</b>. La <b>caisse</b> est creuse : elle fait résonner le son. Sur le <b>manche</b>, des petites barres de métal, les <b>frettes</b>, séparent les cases. Quand on joue une corde sans la toucher avec l'autre main, on joue une <b>corde à vide</b>. Si on appuie dans une case, la corde vibre sur une longueur plus courte et la note devient plus <b>aiguë</b>. De la plus grave à la plus aiguë, les cordes à vide s'appellent <b>mi, la, ré, sol, si, mi</b>. Jouer plusieurs notes ensemble, c'est faire un <b>accord</b>.",
    "savais": "Une guitare acoustique n'a pas besoin d'électricité. Une guitare électrique a une caisse souvent pleine : il lui faut un amplificateur pour être bien entendue.",
    "magique": "Invente une phrase amusante pour retenir les six cordes de la guitare : mi, la, ré, sol, si, mi.",
-   "conseil": "Pour un enfant de huit ans, choisissez une guitare plus petite que celle d'un adulte et des cordes en nylon, plus douces."
+   "conseil": "Pour un enfant de huit ans, choisissez une guitare plus petite que celle d'un adulte et des cordes en nylon, plus douces.",
+   "image": "assets/images/musique/cours-606.webp"
   },
   {
    "chap": 135,
@@ -22984,7 +24150,8 @@
    "explication": "En 1886, le compositeur français <b>Camille Saint-Saëns</b> écrit <b>Le Carnaval des animaux</b>. Chaque petit morceau fait le portrait d'un animal, sans paroles ! Le <b>lion</b> marche fièrement et on entend ses rugissements au piano. L'<b>éléphant</b> danse une valse avec la <b>contrebasse</b>, très grave. Le <b>cygne</b> glisse sur l'eau grâce au <b>violoncelle</b>, calme et doux. Pour les <b>tortues</b>, le compositeur s'amuse : il prend un air de danse très rapide, le cancan, et le fait jouer très <b>lentement</b> ! Pour reconnaître l'animal, on se demande : est-ce <b>grave</b> ou aigu ? Lent ou rapide ? Lourd ou léger ? Et toi, quelle musique inventerais-tu pour une fourmi ?",
    "savais": "Saint-Saëns a écrit ce carnaval pour s'amuser avec ses amis. Il n'a pas voulu le faire publier de son vivant, sauf « Le Cygne ».",
    "magique": "Décris une petite musique imaginaire pour une fourmi, un ours et une chouette, pour un enfant de huit ans.",
-   "conseil": "Acceptez toutes les réponses si l'enfant sait les expliquer : « c'est lourd », « ça saute », « ça glisse »."
+   "conseil": "Acceptez toutes les réponses si l'enfant sait les expliquer : « c'est lourd », « ça saute », « ça glisse ».",
+   "image": "assets/images/musique/cours-607.webp"
   },
   {
    "chap": 135,
@@ -23019,7 +24186,8 @@
    "explication": "Pour <b>écrire</b> un rythme, les musiciens utilisent des signes. La <b>noire</b> a une petite tête pleine et une queue : elle dure <b>un temps</b>, c'est-à-dire un battement de la pulsation. On peut dire « ta ». Deux <b>croches</b>, reliées par une barre, durent un temps <b>à elles deux</b> : elles vont deux fois plus vite. On dit « ti-ti ». Le <b>soupir</b> dure aussi un temps, mais c'est un <b>silence</b> : on ne joue pas, et on compte dans sa tête. On lit de <b>gauche à droite</b>, comme un texte. Exemple avec quatre temps : noire, noire, deux croches, noire se dit « ta, ta, ti-ti, ta ». Garde toujours la même pulsation, même pendant le silence !",
    "savais": "Quand il y a une seule croche, elle porte un petit crochet au bout de sa queue : c'est lui qui lui a donné son nom.",
    "magique": "Donne-moi quatre rythmes de quatre temps avec ta, ti-ti et chut, du plus facile au plus difficile.",
-   "conseil": "Frappez la pulsation avec le pied pendant que l'enfant frappe le rythme : il sent les deux en même temps."
+   "conseil": "Frappez la pulsation avec le pied pendant que l'enfant frappe le rythme : il sent les deux en même temps.",
+   "image": "assets/images/musique/cours-608.webp"
   },
   {
    "chap": 136,
@@ -23054,7 +24222,8 @@
    "explication": "La musique s'écrit sur une <b>portée</b> : <b>cinq lignes</b> et quatre <b>interlignes</b>, que l'on compte de <b>bas en haut</b>. Plus une note est placée haut, plus elle est <b>aiguë</b>. Au début, on dessine une <b>clé</b>. La <b>clé de sol</b> s'enroule autour de la <b>deuxième ligne</b> : la note posée sur cette ligne est un <b>sol</b>. À partir du sol, on trouve les autres en montant : la dans l'interligne au-dessus, si sur la troisième ligne, do dans l'interligne suivant. En descendant : fa, puis <b>mi</b> sur la première ligne, <b>ré</b> juste sous la portée. Le <b>do</b> grave est plus bas encore : il a sa propre petite ligne, la <b>ligne supplémentaire</b>.",
    "savais": "La clé de sol vient de la lettre G : au Moyen Âge, on notait les sons avec des lettres, et le sol s'appelait G. À force d'être copiée, la lettre s'est transformée.",
    "magique": "Donne-moi un moyen simple de retenir les notes sur les cinq lignes de la portée en clé de sol, niveau CM1.",
-   "conseil": "Jouez à la portée géante : cinq ficelles au sol, l'enfant saute sur la note que vous dites."
+   "conseil": "Jouez à la portée géante : cinq ficelles au sol, l'enfant saute sur la note que vous dites.",
+   "image": "assets/images/musique/cours-609.webp"
   },
   {
    "chap": 136,
@@ -23089,7 +24258,8 @@
    "explication": "Un <b>canon</b> est une façon de chanter à plusieurs. Tous les groupes chantent <b>la même mélodie</b>, mais ils ne partent pas en même temps : le deuxième groupe commence <b>un peu après</b> le premier, puis le troisième un peu après le deuxième. Les phrases se <b>superposent</b> et sonnent bien ensemble. « Frère Jacques » est un canon à <b>quatre voix</b> : chaque groupe entre quand le précédent arrive à la phrase suivante. Pour réussir, on apprend d'abord la chanson <b>par cœur</b>, tous ensemble, à l'<b>unisson</b>, c'est-à-dire en chantant la même chose au même moment. Ensuite, chacun <b>tient sa partie</b> : on écoute les autres sans se laisser entraîner, et on garde la même <b>pulsation</b>.",
    "savais": "Le mot canon vient d'un mot grec qui veut dire « règle ». En musique, la règle est simple : les autres voix imitent la première !",
    "magique": "Explique étape par étape comment réussir un canon à deux voix en famille, avec un enfant de neuf ans.",
-   "conseil": "Placez-vous un peu loin l'un de l'autre au début, et marquez la pulsation du pied pour rester ensemble."
+   "conseil": "Placez-vous un peu loin l'un de l'autre au début, et marquez la pulsation du pied pour rester ensemble.",
+   "image": "assets/images/musique/cours-610.webp"
   },
   {
    "chap": 136,
@@ -23124,7 +24294,8 @@
    "explication": "Il existe des milliers d'instruments dans le monde. En <b>Afrique de l'Ouest</b>, la <b>kora</b> a 21 cordes et une caisse faite d'une grosse calebasse. Le <b>djembé</b> est un tambour que l'on frappe à mains nues. En <b>Inde</b>, le <b>sitar</b> est un grand luth au son vibrant. Au <b>Japon</b>, le <b>koto</b>, une longue cithare, se joue assis devant l'instrument. Dans les <b>Andes</b>, en Amérique du Sud, la <b>flûte de Pan</b> est faite de tuyaux de différentes longueurs. En <b>Écosse</b> et en <b>Bretagne</b>, on joue de la <b>cornemuse</b>. Beaucoup de ces musiques s'apprennent <b>à l'oreille</b>, sans partition : on écoute, on imite, puis on transmet. Et les musiciens d'aujourd'hui aiment <b>mélanger</b> tous ces sons !",
    "savais": "Le steel drum, des îles de Trinité-et-Tobago, a d'abord été fabriqué avec des bidons de pétrole en métal, martelés pour donner des notes.",
    "magique": "Présente-moi un instrument de chaque continent en une phrase simple, pour un enfant de CM1.",
-   "conseil": "Si quelqu'un de la famille connaît une musique d'un autre pays, demandez-lui de la partager : c'est le plus beau des exposés."
+   "conseil": "Si quelqu'un de la famille connaît une musique d'un autre pays, demandez-lui de la partager : c'est le plus beau des exposés.",
+   "image": "assets/images/musique/cours-611.webp"
   },
   {
    "chap": 136,
@@ -23159,7 +24330,8 @@
    "explication": "<b>Ludwig van Beethoven</b> naît à <b>Bonn</b>, en Allemagne, en <b>1770</b>. C'est un grand pianiste et un <b>compositeur</b>. Vers 30 ans, il comprend qu'il devient <b>sourd</b>. C'est terrible pour un musicien ! Mais il continue de composer : il entend la musique <b>dans sa tête</b>. En <b>1824</b>, on joue à Vienne sa <b>Neuvième symphonie</b>. À la fin, un chœur chante l'<b>Ode à la joie</b>, sur un poème de <b>Schiller</b> qui dit que tous les humains peuvent devenir frères. Son <b>thème</b>, la mélodie principale, est simple : les notes se suivent, presque sans saut. Il commence ainsi : mi, mi, fa, sol, sol, fa, mi, ré. Beethoven meurt à Vienne en 1827.",
    "savais": "La mélodie de l'Ode à la joie est l'hymne européen. Il se joue sans paroles : l'Europe a beaucoup de langues, mais la musique parle à tous.",
    "magique": "Raconte à un enfant de CM1 comment Beethoven composait alors qu'il devenait sourd, en six phrases.",
-   "conseil": "Écoutez d'abord le thème joué seul par les cordes graves, puis avec le chœur : l'enfant le reconnaît quand il revient."
+   "conseil": "Écoutez d'abord le thème joué seul par les cordes graves, puis avec le chœur : l'enfant le reconnaît quand il revient.",
+   "image": "assets/images/musique/cours-612.webp"
   },
   {
    "chap": 136,
@@ -23194,7 +24366,8 @@
    "explication": "Pour écrire une chanson, choisis d'abord un <b>sujet</b> : la pluie, un ami, un voyage. Écris ensuite le <b>refrain</b> : deux à quatre lignes <b>courtes</b>, faciles à retenir, qui disent l'idée principale. Puis viennent les <b>couplets</b>, qui racontent les détails. À la fin des lignes, cherche des <b>rimes</b>, des mots qui finissent par le même son : « matin » et « jardin ». Compte aussi les <b>syllabes</b> : si la première ligne en a huit, la suivante en aura huit aussi. Comme cela, les mots tombent bien sur la <b>pulsation</b>. Enfin, chante ton texte sur un air ancien que tu connais, ou <b>invente</b> une mélodie. Relis, change un mot, recommence : tous les auteurs font des brouillons !",
    "savais": "Beaucoup de chansons anciennes n'ont pas d'auteur connu : elles sont passées de bouche en bouche pendant des siècles. On les appelle des chansons traditionnelles.",
    "magique": "Aide-moi à écrire un refrain de quatre lignes de sept syllabes sur la pluie, avec des rimes, niveau CM1.",
-   "conseil": "Laissez l'enfant garder ses idées, même maladroites. Proposez deux mots au choix plutôt que de corriger."
+   "conseil": "Laissez l'enfant garder ses idées, même maladroites. Proposez deux mots au choix plutôt que de corriger.",
+   "image": "assets/images/musique/cours-613.webp"
   },
   {
    "chap": 136,
@@ -23229,7 +24402,8 @@
    "explication": "Un <b>paysage sonore</b>, c'est l'ensemble des sons d'un <b>lieu</b>. Au bord de la mer, on entend les vagues, le vent et les mouettes. Dans une gare, des pas, des annonces et des trains. Tu peux <b>composer</b> le tien ! Choisis un lieu, puis cherche des sons à faire avec ta <b>voix</b>, tes <b>mains</b> ou des <b>objets</b>. Pense à trois plans : les sons <b>de fond</b>, qui durent (le vent), les sons <b>qui reviennent</b> (les vagues) et les <b>surprises</b> (un cri d'oiseau). Dessine ensuite une <b>partition</b> avec tes propres signes : une vague, un point, un zigzag, dans l'ordre du temps, de gauche à droite. Un paysage peut commencer doucement, grandir, puis revenir au <b>silence</b>.",
    "savais": "Le compositeur canadien Raymond Murray Schafer a fait connaître l'idée de paysage sonore. Il demandait à ses élèves de noter tous les sons entendus pendant une promenade.",
    "magique": "Donne-moi une liste de sons à faire avec la bouche et des objets pour créer un orage en forêt, niveau CM1.",
-   "conseil": "Jouez la partition deux fois : la première pour essayer, la seconde pour écouter les silences et les différences de volume."
+   "conseil": "Jouez la partition deux fois : la première pour essayer, la seconde pour écouter les silences et les différences de volume.",
+   "image": "assets/images/musique/cours-614.webp"
   },
   {
    "chap": 137,
@@ -23264,7 +24438,8 @@
    "explication": "Une <b>mélodie</b>, ce sont des notes jouées <b>l'une après l'autre</b>. Un <b>accord</b>, ce sont au moins <b>trois notes</b> différentes jouées <b>en même temps</b>. Pour construire un accord facile au piano, pars de <b>do</b>, saute une note, joue <b>mi</b>, saute encore une note, joue <b>sol</b> : do-mi-sol, c'est l'<b>accord de do majeur</b>. Avec la même recette, en partant de fa, tu obtiens fa-la-do, et en partant de sol, sol-si-ré. Avec ces trois accords, on peut accompagner des centaines de chansons ! La façon d'enchaîner les accords s'appelle l'<b>harmonie</b>. À la guitare, une seule main gratte les cordes et tout l'accord sonne d'un coup. Si on joue les notes d'un accord l'une après l'autre, on fait un <b>arpège</b>.",
    "savais": "Le mot « arpège » vient de l'italien « arpa », la harpe : sur cet instrument, on fait souvent sonner les notes d'un accord l'une après l'autre.",
    "magique": "Explique à un enfant de CM2 comment accompagner « Frère Jacques » au piano avec un seul accord.",
-   "conseil": "Faites comparer : trois notes l'une après l'autre, puis ensemble. L'enfant entend la différence entre mélodie et accord."
+   "conseil": "Faites comparer : trois notes l'une après l'autre, puis ensemble. L'enfant entend la différence entre mélodie et accord.",
+   "image": "assets/images/musique/cours-615.webp"
   },
   {
    "chap": 137,
@@ -23299,7 +24474,8 @@
    "explication": "Joue do-mi-sol : c'est un accord <b>majeur</b>. Remplace le mi par le <b>mi bémol</b>, la touche noire juste à sa gauche : do-mi bémol-sol est un accord <b>mineur</b>. Une seule note a baissé, et l'<b>humeur</b> change ! Dans notre culture, on associe souvent le majeur à la <b>joie</b> et le mineur à la <b>tristesse</b> ou au mystère. Mais attention : c'est une <b>habitude</b>, pas une loi. Une musique mineure et rapide peut donner envie de danser. L'émotion dépend aussi du <b>tempo</b>, des <b>nuances</b>, du <b>timbre</b> et de tes souvenirs. Lent, doux et grave : plutôt calme ou triste. Rapide, fort et aigu : plutôt gai ou agité. Deux personnes peuvent ressentir des choses différentes, et les deux ont raison.",
    "savais": "En musique, un bémol baisse une note d'un demi-ton et un dièse la monte d'un demi-ton. Sur le piano, c'est l'écart entre deux touches voisines, noires comprises.",
    "magique": "Donne-moi quatre scènes et la musique qui irait avec chacune : tempo, nuance, instrument et humeur, niveau CM2.",
-   "conseil": "Demandez « qu'est-ce qui te fait dire ça ? » : l'enfant relie son émotion à un élément précis de la musique."
+   "conseil": "Demandez « qu'est-ce qui te fait dire ça ? » : l'enfant relie son émotion à un élément précis de la musique.",
+   "image": "assets/images/musique/cours-616.webp"
   },
   {
    "chap": 137,
@@ -23334,7 +24510,8 @@
    "explication": "Au <b>Moyen Âge</b>, dans les monastères, on chante le <b>chant grégorien</b> : une seule mélodie, sans instrument. À l'époque <b>baroque</b>, aux XVIIe et XVIIIe siècles, on entend le clavecin et le violon : c'est le temps de <b>Vivaldi</b> et de <b>Bach</b>. À l'époque <b>classique</b>, à la fin du XVIIIe siècle, <b>Mozart</b> écrit des mélodies claires et équilibrées. Au XIXe siècle, les musiciens <b>romantiques</b>, comme <b>Chopin</b>, expriment des émotions fortes, et l'orchestre grandit. Au début du XXe siècle, le <b>jazz</b> naît aux États-Unis, à La Nouvelle-Orléans. Ensuite viennent le rock, puis les musiques <b>électroniques</b>. Une nouvelle musique n'efface pas les anciennes : on les joue toutes aujourd'hui.",
    "savais": "Avant l'invention de l'enregistrement, on ne pouvait entendre de la musique que si quelqu'un la jouait ou la chantait près de soi. Le phonographe d'Edison date de 1877.",
    "magique": "Présente-moi un compositeur ou une compositrice pour chaque époque, du Moyen Âge au jazz, niveau CM2.",
-   "conseil": "Deux extraits de trente secondes suffisent : faites chercher une ressemblance et une différence."
+   "conseil": "Deux extraits de trente secondes suffisent : faites chercher une ressemblance et une différence.",
+   "image": "assets/images/musique/cours-617.webp"
   },
   {
    "chap": 137,
@@ -23369,7 +24546,8 @@
    "explication": "À la fin du XIXe siècle, dans le sud des <b>États-Unis</b>, les descendants des Africains réduits en <b>esclavage</b> chantent leurs peines et leurs espoirs : c'est le <b>blues</b>. Une phrase est souvent chantée <b>deux fois</b>, puis une autre lui répond. Au début du XXe siècle, à <b>La Nouvelle-Orléans</b>, des musiciens noirs mélangent le blues, les fanfares et d'autres musiques : le <b>jazz</b> est né. On y joue de la trompette, du saxophone, du piano, de la contrebasse, de la batterie. Le <b>swing</b> est un balancement du rythme qui donne envie de bouger. Les musiciens partent d'un <b>thème</b> connu, puis <b>improvisent</b> chacun leur tour : ils inventent une mélodie sur le moment, en écoutant les autres.",
    "savais": "Le saxophone a été inventé par un Belge, Adolphe Sax, qui a déposé son brevet à Paris en 1846, bien avant la naissance du jazz.",
    "magique": "Explique à un enfant de CM2 comment improviser une petite mélodie avec seulement trois notes.",
-   "conseil": "Dites clairement que cette musique est née dans une histoire d'injustice : elle montre aussi la force de ceux qui l'ont créée."
+   "conseil": "Dites clairement que cette musique est née dans une histoire d'injustice : elle montre aussi la force de ceux qui l'ont créée.",
+   "image": "assets/images/musique/cours-618.webp"
   },
   {
    "chap": 137,
@@ -23404,7 +24582,8 @@
    "explication": "Une <b>mélodie</b> est une suite de notes que l'on peut chanter. Comme un texte, elle est faite de <b>phrases</b>, avec des respirations. Pour en inventer une, choisis <b>cinq notes</b> : do, ré, mi, fa, sol. Écris d'abord une <b>question</b> de huit temps qui finit sur ré ou sur sol : on sent que ce n'est pas terminé. Puis écris la <b>réponse</b> : reprends le début et finis sur <b>do</b>. Ça y est, on se sent arrivé ! Exemple. Question : do, ré, mi, do, mi, fa, sol. Réponse : sol, fa, mi, ré, do, ré, do. Pour que ta mélodie soit agréable, <b>répète</b> une idée, avance souvent par notes <b>voisines</b> et mets un seul grand <b>saut</b>. Note-la pour ne pas l'oublier !",
    "savais": "Le début de la Cinquième symphonie de Beethoven tient en quatre notes : trois courtes et une longue. Avec cette toute petite idée, il construit un mouvement entier.",
    "magique": "Propose-moi trois questions musicales avec do, ré, mi, fa, sol, et laisse-moi inventer les réponses, niveau CM2.",
-   "conseil": "Notez la mélodie avec le nom des notes, même sans portée : l'enfant pourra la rejouer demain."
+   "conseil": "Notez la mélodie avec le nom des notes, même sans portée : l'enfant pourra la rejouer demain.",
+   "image": "assets/images/musique/cours-619.webp"
   },
   {
    "chap": 137,
@@ -23439,7 +24618,8 @@
    "explication": "Imagine une porte qui s'ouvre lentement. Avec une musique <b>grave</b> et tenue, on a peur. Avec une mélodie <b>sautillante</b>, on s'attend à une blague ! La <b>musique de film</b> guide nos <b>émotions</b>. Elle peut aussi annoncer ce qui va arriver, donner le <b>rythme</b> d'une poursuite, ou situer l'histoire dans un pays et une époque. Certains personnages ont leur propre thème, qui revient à chaque apparition : c'est un <b>leitmotiv</b>. Parfois, les personnages entendent la musique, par exemple à la radio ; parfois, seuls les spectateurs l'entendent. La personne qui l'écrit est la <b>compositrice</b> ou le <b>compositeur</b> : elle regarde les images et compte les secondes. Et le <b>silence</b> est aussi très puissant.",
    "savais": "En 1908, le compositeur Camille Saint-Saëns a écrit une musique spécialement pour un film muet, « L'Assassinat du duc de Guise ». C'est l'une des toutes premières musiques de film.",
    "magique": "Décris une scène de film toute simple et propose trois musiques qui changent complètement son ambiance, niveau CM2.",
-   "conseil": "Coupez le son d'un dessin animé connu : l'enfant remarque aussitôt tout ce que la musique racontait."
+   "conseil": "Coupez le son d'un dessin animé connu : l'enfant remarque aussitôt tout ce que la musique racontait.",
+   "image": "assets/images/musique/cours-620.webp"
   },
   {
    "chap": 137,
@@ -23474,7 +24654,8 @@
    "explication": "En <b>avril 1792</b>, la France révolutionnaire entre en guerre. À <b>Strasbourg</b>, un officier, <b>Claude Joseph Rouget de Lisle</b>, écrit en une nuit un chant pour donner du courage aux soldats : le « Chant de guerre pour l'armée du Rhin ». Des volontaires venus de <b>Marseille</b> le chantent en arrivant à Paris pendant l'été : les Parisiens l'appellent <b>La Marseillaise</b>. Il devient chant national le <b>14 juillet 1795</b>, puis, après de longues périodes d'oubli ou d'interdiction, l'<b>hymne national</b> en <b>1879</b>. Ses paroles parlent de guerre, car elles datent d'un temps où le pays se battait. Aujourd'hui, on la chante pour montrer qu'on forme un même <b>peuple</b>, attaché à la liberté. On l'écoute avec <b>respect</b>.",
    "savais": "La Marseillaise est inscrite dans la Constitution : l'article 2 dit que l'hymne national est « La Marseillaise ».",
    "magique": "Explique le sens des mots « étendard », « tyrannie » et « sillons » dans La Marseillaise à un enfant de CM2.",
-   "conseil": "Les paroles sont violentes : expliquez qu'elles parlent d'une guerre ancienne et qu'on ne les prend plus au pied de la lettre."
+   "conseil": "Les paroles sont violentes : expliquez qu'elles parlent d'une guerre ancienne et qu'on ne les prend plus au pied de la lettre.",
+   "image": "assets/images/musique/cours-621.webp"
   },
   {
    "chap": 138,
@@ -23509,7 +24690,8 @@
    "explication": "Un son est une <b>vibration</b> qui voyage dans l'air. On le décrit avec quatre <b>paramètres</b>. La <b>hauteur</b> : grave ou aigu. Elle dépend de la <b>fréquence</b>, le nombre de vibrations par seconde, mesurée en <b>hertz</b> (Hz). Plus la fréquence est grande, plus le son est aigu. La <b>durée</b> : long ou court. L'<b>intensité</b> : fort ou doux, mesurée en <b>décibels</b> (dB). Le <b>timbre</b> : la couleur du son, qui permet de reconnaître une voix ou un instrument. Ces paramètres sont <b>indépendants</b> : on peut changer l'un sans toucher aux autres. Une même note jouée plus fort garde la même hauteur. Le même la joué au piano, puis au violon, change seulement de timbre.",
    "savais": "Les musiciens s'accordent sur le la à 440 hertz : l'air vibre alors 440 fois par seconde.",
    "magique": "Donne-moi cinq sons du quotidien et décris chacun avec hauteur, durée, intensité et timbre, niveau sixième.",
-   "conseil": "Demandez toujours « qu'est-ce qui a changé ? » : l'erreur la plus fréquente est de confondre hauteur et intensité."
+   "conseil": "Demandez toujours « qu'est-ce qui a changé ? » : l'erreur la plus fréquente est de confondre hauteur et intensité.",
+   "image": "assets/images/musique/cours-622.webp"
   },
   {
    "chap": 138,
@@ -23544,7 +24726,8 @@
    "explication": "Une <b>partition</b> se lit de gauche à droite. On regarde d'abord la <b>clé</b>, puis le <b>chiffrage</b>, par exemple <b>4/4</b> : le chiffre du haut dit qu'il y a <b>quatre temps</b> par mesure, celui du bas qu'un temps vaut une noire. Les <b>barres de mesure</b> séparent les mesures. Les <b>figures</b> donnent la durée : la <b>ronde</b> dure quatre temps, la <b>blanche</b> deux, la <b>noire</b> un, la <b>croche</b> un demi. Dans une mesure à 4/4, le total fait toujours quatre temps, silences compris. La <b>place</b> sur la portée donne la hauteur. Les nuances sont écrites dessous : <b>p</b> pour piano, <b>f</b> pour forte. Méthode : dis le rythme, nomme les notes, puis chante les deux ensemble, lentement.",
    "savais": "Les premières partitions imprimées avec des caractères mobiles datent des environs de 1500, à Venise. Avant, on copiait toute la musique à la main.",
    "magique": "Donne-moi quatre mesures à 4/4 à compléter avec la bonne figure de note, avec les solutions, niveau sixième.",
-   "conseil": "Pas besoin de savoir lire la musique : vérifiez seulement que le total de chaque mesure fait bien quatre temps."
+   "conseil": "Pas besoin de savoir lire la musique : vérifiez seulement que le total de chaque mesure fait bien quatre temps.",
+   "image": "assets/images/musique/cours-623.webp"
   },
   {
    "chap": 138,
@@ -23579,7 +24762,8 @@
    "explication": "Une œuvre musicale est <b>construite</b>, comme un bâtiment. Pour voir son plan, on donne une <b>lettre</b> à chaque partie. Quand une musique revient, on reprend la même lettre. La forme <b>ABA</b> : une première partie, une partie différente, puis le retour de la première. « Ah ! vous dirai-je, maman » est construit ainsi. Le <b>rondo</b> : un refrain A revient entre des couplets toujours nouveaux, <b>ABACA</b>. La célèbre « Lettre à Élise » de Beethoven suit ce plan. Le <b>thème et variations</b> : on entend un thème, puis il revient <b>transformé</b> : plus rapide, plus orné, en mineur. Les compositeurs jouent avec trois idées : la <b>répétition</b>, le <b>contraste</b> et la <b>variation</b>. Trop de répétition ennuie ; trop de nouveauté perd l'auditeur.",
    "savais": "Mozart avait vingt-cinq ans environ quand il a écrit ses douze variations sur « Ah ! vous dirai-je, maman », un air français déjà connu de tous.",
    "magique": "Propose-moi un rondo ABACA à jouer avec des percussions corporelles, avec les gestes de chaque partie, niveau sixième.",
-   "conseil": "Posez des objets : un cube bleu pour A, un rouge pour B. La forme devient visible pendant l'écoute."
+   "conseil": "Posez des objets : un cube bleu pour A, un rouge pour B. La forme devient visible pendant l'écoute.",
+   "image": "assets/images/musique/cours-624.webp"
   },
   {
    "chap": 138,
@@ -23614,7 +24798,8 @@
    "explication": "Quand tout le monde chante la même mélodie, à l'<b>unisson</b>, c'est une <b>monodie</b>. Quand on entend <b>plusieurs voix différentes</b> en même temps, c'est une <b>polyphonie</b>. Il existe plusieurs façons d'en faire. Le <b>bourdon</b> : une voix tient une seule note pendant que l'autre chante. L'<b>ostinato</b> : une voix répète sans cesse un petit motif. Le <b>canon</b> : les voix chantent la même mélodie en décalé. Le <b>contrepoint</b> : chaque voix a sa propre mélodie. Dans un chœur, on trouve souvent quatre pupitres, du plus aigu au plus grave : <b>soprano, alto, ténor, basse</b>. Pour réussir, connais ta partie par cœur, chante sans forcer et garde toujours une oreille sur les autres.",
    "savais": "Le cantu in paghjella, un chant polyphonique corse à trois voix transmis à l'oral, est inscrit depuis 2009 au patrimoine culturel immatériel de l'UNESCO.",
    "magique": "Explique comment transformer « Frère Jacques » en chant à deux voix, du plus facile au plus difficile, niveau sixième.",
-   "conseil": "Chantez la voix la plus stable : l'enfant pourra s'appuyer sur vous. Enregistrez-vous seulement si tout le monde est d'accord."
+   "conseil": "Chantez la voix la plus stable : l'enfant pourra s'appuyer sur vous. Enregistrez-vous seulement si tout le monde est d'accord.",
+   "image": "assets/images/musique/cours-625.webp"
   },
   {
    "chap": 138,
@@ -23649,7 +24834,8 @@
    "explication": "Dans la mythologie grecque, <b>Orphée</b> est un poète et musicien. Quand il joue de la <b>lyre</b>, les animaux s'approchent et les arbres se penchent pour l'écouter. Sa femme <b>Eurydice</b> meurt, piquée par un serpent. Orphée descend aux <b>Enfers</b> et chante si bien que le dieu <b>Hadès</b> accepte de la laisser partir, à une condition : ne pas se <b>retourner</b> avant d'être dehors. Presque arrivé, il se retourne… et la perd pour toujours. En <b>1607</b>, en Italie, <b>Claudio Monteverdi</b> en fait « <b>L'Orfeo</b> », un des premiers grands <b>opéras</b>. Un opéra est une histoire <b>chantée</b> sur scène, avec un orchestre, des décors et des costumes. Les <b>airs</b> expriment les émotions ; les <b>récitatifs</b>, presque parlés, font avancer l'histoire.",
    "savais": "Le texte d'un opéra s'appelle un livret, de l'italien « libretto », petit livre : les spectateurs pouvaient l'acheter pour suivre l'histoire.",
    "magique": "Raconte le mythe d'Orphée en quatre tableaux d'opéra, avec la musique imaginée pour chacun, niveau sixième.",
-   "conseil": "Un air de deux ou trois minutes suffit pour découvrir l'opéra. Racontez la scène avant de l'écouter."
+   "conseil": "Un air de deux ou trois minutes suffit pour découvrir l'opéra. Racontez la scène avant de l'écouter.",
+   "image": "assets/images/musique/cours-626.webp"
   },
   {
    "chap": 138,
@@ -23684,7 +24870,8 @@
    "explication": "Sur un ordinateur ou une tablette, un <b>logiciel de musique</b> montre plusieurs lignes : les <b>pistes</b>. Chaque piste contient un instrument ou une voix. Une <b>boucle</b> est un petit extrait qui se répète sans coupure. Commence par choisir le <b>tempo</b>, en battements par minute (<b>BPM</b>). Pose ensuite une boucle de batterie, puis une basse, puis une mélodie. Pense à la <b>forme</b> : une introduction, une partie A, une partie B, un retour, une fin. Enlève parfois une piste : le vide crée une <b>surprise</b>. Pour finir, fais le <b>mixage</b> : règle le volume de chaque piste pour que tout s'entende bien. Attention au <b>droit d'auteur</b> : utilise des sons fournis avec le logiciel, les tiens, ou des sons libres de droits.",
    "savais": "Dès 1948, à Paris, Pierre Schaeffer a composé une étude avec des bruits de trains enregistrés. Il a appelé cette façon de créer « musique concrète ».",
    "magique": "Aide-moi à faire le plan d'un morceau d'une minute avec trois pistes et une forme claire, niveau sixième.",
-   "conseil": "Choisissez ensemble un logiciel sans publicité et sans compte à créer. Le morceau reste à la maison, on ne le publie pas."
+   "conseil": "Choisissez ensemble un logiciel sans publicité et sans compte à créer. Le morceau reste à la maison, on ne le publie pas.",
+   "image": "assets/images/musique/cours-627.webp"
   },
   {
    "chap": 138,
@@ -23719,7 +24906,8 @@
    "explication": "L'intensité d'un son se mesure en <b>décibels</b> (dB). Une conversation fait environ <b>60 dB</b>. À partir d'environ <b>80 dB</b>, le danger dépend du <b>temps</b> : plus le son est fort, moins on peut l'écouter longtemps. Vers <b>120 dB</b>, le son fait mal et peut blesser tout de suite. Dans l'oreille interne, des milliers de <b>cellules ciliées</b> transforment les vibrations en messages pour le cerveau. Détruites, elles <b>ne repoussent pas</b>. Des signaux d'alerte : des <b>sifflements</b>, appelés <b>acouphènes</b>, ou l'impression d'avoir du coton dans les oreilles. Les bons gestes : <b>volume</b> à la moitié au casque, <b>pauses</b> régulières, distance avec les haut-parleurs et <b>protections</b> au concert. Si un sifflement dure, on en parle vite à un adulte et à un médecin.",
    "savais": "L'échelle des décibels est trompeuse : 3 décibels de plus, et l'énergie du son est déjà deux fois plus grande.",
    "magique": "Fais une affiche de six conseils pour écouter de la musique au casque sans abîmer ses oreilles, niveau sixième.",
-   "conseil": "Montrez l'exemple et réglez la limite de volume de l'appareil. Une gêne qui dure après un bruit fort demande un avis médical rapide."
+   "conseil": "Montrez l'exemple et réglez la limite de volume de l'appareil. Une gêne qui dure après un bruit fort demande un avis médical rapide.",
+   "image": "assets/images/musique/cours-628.webp"
   },
   {
    "chap": 138,
@@ -23754,7 +24942,8 @@
    "explication": "La musique fait vivre beaucoup de métiers. Certains <b>créent</b> : la compositrice ou le <b>compositeur</b> invente la musique, la parolière ou le <b>parolier</b> écrit les textes. D'autres <b>jouent</b> : musiciens, chanteuses, choristes. La <b>cheffe</b> ou le chef d'orchestre prépare les répétitions et dirige le concert. La <b>luthière</b> ou le luthier fabrique et répare les violons et les guitares ; pour le piano, on appelle l'<b>accordeur</b>. L'<b>ingénieure du son</b> ou l'ingénieur du son place les micros, enregistre et mixe. Les <b>régisseurs</b> installent la scène et veillent à la sécurité. Il y a aussi les <b>professeurs</b> de musique, les bibliothécaires et les journalistes. Tous ces métiers demandent de l'écoute, de la précision et du travail en <b>équipe</b>.",
    "savais": "Le mot « luthier » vient du luth, un instrument à cordes très joué au Moyen Âge et à la Renaissance.",
    "magique": "Raconte la journée d'un ingénieur du son le jour d'un concert, heure par heure, niveau sixième.",
-   "conseil": "Une école de musique ou un conservatoire ouvre souvent ses portes : c'est une bonne occasion de rencontrer ces professionnels."
+   "conseil": "Une école de musique ou un conservatoire ouvre souvent ses portes : c'est une bonne occasion de rencontrer ces professionnels.",
+   "image": "assets/images/musique/cours-629.webp"
   }
  ],
  "regles": [

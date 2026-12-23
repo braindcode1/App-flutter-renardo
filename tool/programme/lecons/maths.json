@@ -430,7 +430,7 @@
     true,
     false
    ],
-   "voix": "Pour la table de neuf, je multiplie par dix et j'enlève une fois le nombre. Neuf fois sept, c'est soixante-dix moins sept : soixante-trois.",
+   "voix": "Pour la table de neuf, je multiplie par dix, puis j'enlève une fois le nombre. Neuf fois sept : soixante-dix moins sept, soixante-trois.",
    "type": "vraifaux",
    "num": 448,
    "image": "assets/images/maths/cours-448.webp"
@@ -1186,7 +1186,7 @@
     true,
     false
    ],
-   "voix": "Dans tous les triangles, les trois angles font cent quatre-vingts degrés ensemble. Je peux donc calculer l'angle qui manque.",
+   "voix": "Dans tous les triangles, les trois angles font ensemble cent quatre-vingts degrés. Je peux calculer celui qui manque.",
    "type": "vraifaux",
    "num": 469,
    "image": "assets/images/maths/cours-469.webp"
