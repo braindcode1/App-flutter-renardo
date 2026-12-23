@@ -3,12 +3,14 @@
 Cette session ne touche que tool/lecon-video/250 à 300 et ce fichier. Les leçons 201 à 249 restent à l'autre session.
 
 ## Où reprendre
-- Voix : 250 à 271 faites et poussées (toutes marquées « pret »). ARRÊT à la 272 : solde ElevenLabs trop bas (1 309 crédits à 22 h 49 UTC ; une leçon coûte environ 450). Reprendre à la 272, scène 1, quand le compte aura des crédits.
-- Rendus : 250 à 271 rendus, planches regardées et vidéos livrées dans la conversation.
+- Voix : 250 à 298 faites et poussées (toutes marquées « pret »). 272 à 298 faites le 23/12 avec un nouvel espace ElevenLabs (flow cYu0ofj5ysiNWNSDYhl1).
+- ARRÊT à la 299, scène 1 : compte ElevenLabs vide (39 948 / 40 000 à 9 h 26 UTC, compte partagé avec d'autres sessions). La scène 1 de la 299 a échoué sans être facturée. Reste à faire : 299 (9 scènes) et 300 (8 scènes), environ 1 100 crédits.
+- Rendus : 250 à 276 rendus, planches regardées et vidéos livrées dans la conversation. 277 à 298 dans la file de rendus (environ 10 min par leçon).
 
 ## Site et application
 - Site (Lovable fc86abb5…) : 250 à 271 ajoutées et publiées le 23/12 vers 8 h 30 UTC (1,5 crédit Lovable). 44 fichiers contrôlés en ligne : même empreinte. Site à 216 vidéos.
-- Application : branche claude/videos-250-300-appli, demande de fusion #23 en brouillon (videos-cours.json à 216 vidéos). Attend la compilation puis l'accord de Mika.
+- Application : branche claude/videos-201-300-appli, demande de fusion #24 en brouillon (la #23 a été fermée en double). videos-cours.json à 216 vidéos. Attend la compilation puis l'accord de Mika.
+- 272 à 298 : pas encore sur le site ni dans l'appli (à faire quand les rendus seront finis, même méthode, un seul message Lovable).
 
 ## Crédits
 - ElevenLabs (compte partagé) : environ 11 000 crédits utilisés par cette session pour 250 à 271 (environ 450 à 525 par leçon). Solde 910 / 40 000 vers 23 h 10 UTC (autres sessions). Remise à zéro du compte : 22 janvier 2027.
@@ -16,6 +18,7 @@ Cette session ne touche que tool/lecon-video/250 à 300 et ce fichier. Les leço
 - Lovable : aucune génération demandée par cette session.
 
 ## Images
+- Consigne du 23/12 : ne plus remplacer les images d'écureuil roux. À partir de la 272, rien n'est remplacé (la 274 garde son image).
 - ATTENTION : la couverture de l'appli (image de secours) montre un écureuil roux pour 255, 262 et 270. Dans le dossier build (non versionné), j'ai mis à la place une image acceptée de la même leçon : 255 ecran-eteint → internet-usages ; 262 atelier-ancien → louvre ; 270 chef → orchestre. Couvertures 252, 253, 257, 260, 266 vérifiées : sans problème. Couvertures 272 et suivantes : pas encore vérifiées.
 - 274 images rangées (versions les plus récentes : -v3 pour 275-lumiere et 282-ampoule-allumee ; -v2 pour 277, 279, 282-ampoule, 282-filament, 284-circuit, 284-interrupteur-ferme, 285-ampoule-allumee, 287-bascule, 298-traverser, 299-face-a-face).
 - REFUSÉES (à redemander en -v2 ; en attendant, la vidéo montre la couverture de la leçon à leur place) :
@@ -40,4 +43,5 @@ Cette session ne touche que tool/lecon-video/250 à 300 et ce fichier. Les leço
 - Acceptées avec un petit doute : 253-avocat et 253-tribunal (marteau de juge), 261-frapper (tope-là), 256-velo (petit logo flou illisible), 299-entre (règle sans graduations).
 
 ## Problèmes
+- 23/12 9 h 26 UTC : plus de crédits ElevenLabs, arrêt des voix à la 299.
 - 18 h 25 UTC : ElevenLabs refusait les voix (erreur serveur, rien de facturé). Reparti à 22 h 07 UTC.
