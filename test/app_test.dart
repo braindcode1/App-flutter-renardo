@@ -239,6 +239,32 @@ void main() {
       expect(File('assets/voix/musique.mp3').existsSync(), isTrue);
     });
 
+    test('les cartes, les chansons et les histoires des jeux de musique sont là', () {
+      final cartes = jsonDecode(File('assets/data/cartes.json').readAsStringSync()) as Map<String, dynamic>;
+      final nums = cartes.keys.where((n) => int.tryParse(n) != null);
+      expect(nums, hasLength(406));
+      for (final n in nums) {
+        for (final sorte in ['carte', 'vege']) {
+          expect(File(ServeurJeux.fichier('/cartes/$sorte-$n.webp')!).existsSync(), isTrue, reason: '$sorte-$n');
+        }
+      }
+      expect(ServeurJeux.fichier('/cartes/cartes.json'), 'assets/data/cartes.json');
+      expect(ServeurJeux.fichier('/cartes/../data/cartes.json'), isNull);
+      final histoires = jsonDecode(File('assets/musique/histoires/textes.json').readAsStringSync()) as Map<String, dynamic>;
+      expect(histoires, hasLength(56));
+      for (final nom in histoires.keys) {
+        expect(File(ServeurJeux.fichier('/musique/histoires/$nom.mp3')!).existsSync(), isTrue, reason: nom);
+      }
+      final sons = jsonDecode(File('assets/musique/sons.json').readAsStringSync()) as Map<String, dynamic>;
+      final chansons = (sons['karaoke'] as List).cast<Map<String, dynamic>>();
+      expect(chansons, hasLength(18));
+      for (final c in chansons) {
+        for (final f in [c['fichier'], c['sans_melodie']]) {
+          expect(File('assets/musique/$f').existsSync(), isTrue, reason: '$f');
+        }
+      }
+    });
+
     test('chaque phrase fixe dite dans un jeu a son enregistrement', () {
       final index = (jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map<String, dynamic>).cast<String, String>();
       final phrases = <String, String>{};
