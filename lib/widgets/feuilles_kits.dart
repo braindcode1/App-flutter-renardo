@@ -11,6 +11,8 @@ import 'carte_pays.dart';
 import 'communs.dart';
 import 'globe.dart';
 
+part 'modeles_kits.dart';
+
 /// Une feuille A4 à l'échelle : quatre points par millimètre. Tout est dessiné en millimètres, à la taille du papier.
 const _u = 4.0;
 const tailleFeuille = Size(210 * _u, 297 * _u);
@@ -230,8 +232,10 @@ List<FeuilleKit> feuillesDuKit(Kit k) => switch (k.id) {
       'oie' => _oie(k),
       'puzzle' => [_puzzle(k)],
       'horloge' => _horloge(k),
-      _ => const [],
+      _ => _duModele(k),
     };
+
+String _majuscule(String t) => t[0].toUpperCase() + t.substring(1);
 
 /// Quatre coins de couleur, huit questions, et les réponses au centre, chacune sous son rabat.
 FeuilleKit _cocotte(Kit k) => FeuilleKit(
@@ -240,7 +244,9 @@ FeuilleKit _cocotte(Kit k) => FeuilleKit(
       dessin: (p) {
         const o = Offset(105, 158), q = 45.0;
         // une question et sa réponse, dans le sens des aiguilles d'une montre à partir du haut à gauche
-        const questions = [
+        final questions = k.contenu.isNotEmpty
+            ? [for (final (q, r) in k.paires) (q, r.split(' : ').first, _majuscule(r.split(' : ').last))]
+            : const [
           ('La Lune est une étoile.', 'FAUX', 'Elle tourne autour de la Terre.'),
           ('Les araignées ont huit pattes.', 'VRAI', 'Les insectes en ont six.'),
           ('Paris est la capitale de la France.', 'VRAI', 'Bravo !'),
@@ -268,7 +274,7 @@ FeuilleKit _cocotte(Kit k) => FeuilleKit(
             final clair = Color.lerp(g == 0 ? couleurs[n].$2 : couleurs[(n + 1) % 4].$2, Colors.white, .72)!;
             p.fond(_poly([for (final a in [const Offset(0, -90), Offset(s * q, -90), Offset(s * q, -q)]) tour(a, n)]), clair);
             p.texte('${i + 1}', tour(Offset(s * 14, -85.6), n), 7, titre: true, angle: n * pi / 2);
-            p.texte(questions[i].$1, tour(Offset(s * 34, -74), n), 3.1, largeur: 19, angle: n * pi / 2);
+            p.texte(questions[i].$1, tour(Offset(s * 34, -74), n), questions[i].$1.length > 34 ? 2.7 : 3.1, largeur: 19, angle: n * pi / 2);
             p.fond(_poly([for (final a in [Offset.zero, const Offset(0, -q), Offset(s * q, -q)]) tour(a, n)]), Color.lerp(clair, Colors.white, .45)!);
             p.texte('${i + 1} : ${questions[i].$2}', tour(Offset(s * 13.5, -38.5), n), 4.6, titre: true, angle: n * pi / 2, couleur: questions[i].$2 == 'VRAI' ? const Color(0xFF1E7A3C) : const Color(0xFFB3261E));
             p.texte(questions[i].$3, tour(Offset(s * 13, -30.5), n), 2.9, largeur: 21, angle: n * pi / 2);
@@ -744,7 +750,7 @@ List<FeuilleKit> _oie(Kit k) {
   return [
     FeuilleKit(
       titre: '${k.titre} : le plateau',
-      page: '1 / 2',
+      page: k.modele == 'parcours' ? '1 / 3' : '1 / 2',
       legende: false,
       images: const ['assets/kits/decor-parcours.webp', 'assets/renardeau/renardeau-eleve-trophee.webp'],
       dessous: [
@@ -806,7 +812,7 @@ List<FeuilleKit> _oie(Kit k) {
     ),
     FeuilleKit(
       titre: '${k.titre} : les pions et le dé',
-      page: '2 / 2',
+      page: k.modele == 'parcours' ? '2 / 3' : '2 / 2',
       images: [for (final n in pions) _carte(n)],
       dessous: [
         for (final (i, n) in pions.indexed) ...[
@@ -851,7 +857,8 @@ List<FeuilleKit> _oie(Kit k) {
 FeuilleKit _puzzle(Kit k) => FeuilleKit(
       titre: k.titre,
       page: '1 / 1',
-      dessous: [Positioned(left: 15 * _u, top: 28 * _u, width: 180 * _u, height: 256 * _u, child: RotatedBox(quarterTurns: 1, child: CustomPaint(painter: _MondeCouleurs(), foregroundPainter: _NomsOceans())))],
+      images: [if (k.contenu.isNotEmpty) _affiche(k)],
+      dessous: k.contenu.isNotEmpty ? [_image(_affiche(k), const Rect.fromLTWH(15, 28, 180, 256))] : [Positioned(left: 15 * _u, top: 28 * _u, width: 180 * _u, height: 256 * _u, child: RotatedBox(quarterTurns: 1, child: CustomPaint(painter: _MondeCouleurs(), foregroundPainter: _NomsOceans())))],
       dessin: (p) {
         const x0 = 15.0, y0 = 28.0, l = 60.0, h = 64.0;
         // le bouton d'une pièce, le long du bord de a vers b

@@ -33,7 +33,7 @@ P3 _p(Offset o, [double z = 0]) => P3(o.dx, o.dy, z);
 
 /// Un morceau de papier : ses points sur la feuille imprimée, et où ils sont dans l'espace.
 class Morceau {
-  Morceau(this.page, this.feuille, this.espace, {this.triangles, this.dos, this.ordre});
+  Morceau(this.page, this.feuille, this.espace, {this.triangles, this.dos, this.ordre, this.dosImprime = false});
   final int page;
   final List<Offset> feuille;
   final List<P3> espace;
@@ -44,6 +44,9 @@ class Morceau {
 
   /// Le rang des feuilles posées à plat l'une sur l'autre (sinon : la distance).
   final double? ordre;
+
+  /// Les deux faces montrent le dessin (l'intérieur d'une boîte, un aileron).
+  final bool dosImprime;
 }
 
 /// Coupe un contour quelconque en triangles (« oreilles »).
@@ -505,8 +508,393 @@ Scene3 _assemblerPuzzle(double t) {
   return (morceaux: m, vue: (centre: _p(milieu), x: .62 * _k(t, .1, .4), y: 0, z: -pi / 2 * _k(t, .1, .5), rayon: _m(165, 176, _k(t, .1, .3)) - 40 * _k(t, .6, .95)), chutes: 1 - _k(t, .03, .14));
 }
 
+// ===================================================================================== Les modèles
+
+/// Une boîte ouverte : quatre murs qui se relèvent autour du fond.
+List<Morceau> _bac(int page, Offset o, double u, Offset but, double v) {
+  final f = Rect.fromCenter(center: o, width: boiteL, height: boiteH), h = f.inflate(boiteMur), a = u * pi / 2;
+  // les murs montent vers nous : l'intérieur est blanc, l'extérieur est imprimé (la boîte est retournée pendant le pliage)
+  P3 place(P3 p) => p + _p(but * v - o * v) + P3(0, 0, .4 + 30 * sin(v * pi));
+  return [
+    for (final (r, c, d) in [
+      (f, null, 0.0),
+      (Rect.fromLTRB(f.left, h.top, f.right, f.top), (f.topRight, f.topLeft), 1.0),
+      (Rect.fromLTRB(f.left, f.bottom, f.right, h.bottom), (f.bottomLeft, f.bottomRight), 1.0),
+      (Rect.fromLTRB(h.left, f.top, f.left, f.bottom), (f.topLeft, f.bottomLeft), 1.0),
+      (Rect.fromLTRB(f.right, f.top, h.right, f.bottom), (f.bottomRight, f.topRight), 1.0),
+    ])
+      Morceau(page, _rectangle(r), [for (final q in _rectangle(r)) place(c == null ? _p(q) : _p(q).autour(c.$1, c.$2, d * a))], dosImprime: true),
+  ];
+}
+
+Scene3 _trier(Kit k, double t) {
+  final b = boites(k), n = b.fold(0, (s, x) => s + x.$2.length), ordre = melange(n), cases = cartesTri(n);
+  final range = [for (final (i, x) in b.indexed) for (final _ in x.$2) i];
+  final m = <Morceau>[];
+  Offset bac(int i) => b.length < 3 ? Offset(58 + i * 94.0, 190) : (b.length == 3 ? Offset(12 + i * 93.0, 190) : Offset(i.isEven ? 58 : 152, 158 + (i ~/ 2) * 84.0));
+  final monte = _k(t, .16, .4), va = _k(t, .34, .5);
+  for (var i = 0; i < b.length; i++) {
+    final o = boiteCentre(i, b.length);
+    m.addAll(_bac(1, o, monte, Offset.lerp(o + _pageDroite, bac(i), va)!, 1));
+  }
+  final compte = List<int>.filled(b.length, 0);
+  for (var i = 0; i < n; i++) {
+    final r = cases[i], c = range[ordre[i]], rang = compte[c]++;
+    final tas = _k(t, .3 + i * .002, .46 + i * .002), v = _k(t, .5 + i * .42 / n, .5 + i * .42 / n + .08, Curves.easeInOut);
+    final pile = Offset(105, 60);
+    final but = bac(c) + Offset((rang % 3 - 1) * 5.0, (rang % 2) * 4.0 - 2);
+    final q = _rectangle(r);
+    m.add(Morceau(0, q, [
+      for (final p in q)
+        _p((p - r.center) * (1 - .12 * v)).tourZ(tas * (1 - v) * ((i % 5) - 2) * .06 + v * (rang % 3 - 1) * .14) + _p(Offset.lerp(Offset.lerp(r.center, pile, tas)!, but, v)!, 1 + tas * (1 - v) * (n - i) * .5 + v * (2 + rang * 1.0) + 58 * sin(v * pi)),
+    ]));
+  }
+  return (morceaux: m, vue: (centre: P3(_m(216, 105, va), _m(148, 142, va), 0), x: _m(0, .82, _k(t, .12, .5)), y: 0, z: _m(0, -.22, _k(t, .4, 1)), rayon: _m(262, b.length == 3 ? 168 : 150, va)), chutes: 1 - _k(t, .03, .14));
+}
+
+Scene3 _deplierFrise(Kit k, double t) {
+  final n = k.lignes.length, ordre = melange(n, n + k.id.length), cases = cartesFrise(n), panneaux = panneauxFrise(n);
+  final m = <Morceau>[];
+  final u = _k(t, .2, .42), debout = _k(t, .3, .5), a = .62 * u;
+  final large = 46 * cos(a), x0 = 105 - n * large / 2;
+  // l'accordéon : un pli devant, un pli derrière
+  P3 frise(int i, double x, double y) => P3(x0 + i * large + (x) * cos(a), 0, (i.isEven ? x : 46 - x) * sin(a)) + P3(0, (y - 42) + 175, 0);
+  for (var i = 0; i < n; i++) {
+    final r = panneaux[i], q = _rectangle(r);
+    m.add(Morceau(1, q, [for (final p in q) P3.entre(_p(p + _pageDroite), frise(i, p.dx - r.left, p.dy - r.top), debout)], ordre: i.toDouble()));
+  }
+  for (var i = 0; i < n; i++) {
+    final r = cases[i], place = ordre[i];
+    final melee = _k(t, .4 + i * .008, .54 + i * .008), va = _k(t, .56 + place * .036, .68 + place * .036, Curves.easeInOutBack);
+    final q = _rectangle(r);
+    final flotte = Offset(105 + (i - (n - 1) / 2) * min(46, 300 / n), 62 + (i.isEven ? 0 : 16));
+    m.add(Morceau(0, q, [
+      for (final p in q)
+        P3.entre(
+          _p((p - r.center) * (1 - .1 * melee)).tourZ(melee * (i.isEven ? .1 : -.12)) + _p(Offset.lerp(r.center, flotte, melee)!, .8 + 40 * melee),
+          // un peu devant le panneau, à sa taille
+          frise(place, 3 + (p.dx - r.left) * .85, 20 + (p.dy - r.top) * .88) + const P3(0, 0, 1.6),
+          va,
+        ),
+    ], ordre: va > .97 ? place + .5 : 100.0 + i));
+  }
+  final z = _k(t, .3, .55);
+  return (morceaux: m, vue: (centre: P3(_m(216, 105, z), _m(148, 135, z), 0), x: -.22 * z, y: _m(0, -.35, _k(t, .3, .6)) + .6 * _k(t, .84, 1), z: 0, rayon: _m(262, max(118, n * 21.0), z)), chutes: 1 - _k(t, .03, .14));
+}
+
+Scene3 _poserQuestions(double t) {
+  final cases = grille(12, 3, 62, 62), m = <Morceau>[];
+  for (final (i, r) in cases.indexed) {
+    final tas = _k(t, .2 + i * .01, .4 + i * .01), sort = _k(t, .5 + i * .03, .64 + i * .03, Curves.easeOutCubic), voit = i % 3 == 1 ? _k(t, .8 + i * .01, .92 + i * .005, Curves.easeInOutBack) : 0.0;
+    final eventail = (i - 5.5) * .15, but = Offset(105 + sin(eventail) * 190, 330 - cos(eventail) * 190 - (voit * 26));
+    final q = _rectangle(r);
+    m.add(Morceau(0, q, [for (final p in q) _p(p - r.center).tourY(voit * pi).tourZ(eventail * sort) + _p(Offset.lerp(Offset.lerp(r.center, const Offset(105, 160), tas)!, but, sort)!, 1 + tas * (sort > 0 ? 1 : 12 - i) * .8 + i * .7 * sort + 34 * sin(voit * pi))], dos: 1));
+  }
+  return (morceaux: m, vue: (centre: P3(105, _m(158, 168, _k(t, .4, .7)), 0), x: .42 * _k(t, .1, .5), y: 0, z: 0, rayon: _m(160, 188, _k(t, .4, .7))), chutes: 1 - _k(t, .03, .14));
+}
+
+Scene3 _tournerRoue(double t) {
+  const o = Offset(105, 152), r = 88.0;
+  final pose = _k(t, .18, .5);
+  var tour = 0.0;
+  for (var i = 0; i < 5; i++) {
+    tour += _k(t, .5 + i * .095, .5 + i * .095 + .075, Curves.easeInOutBack) * pi / 4;
+  }
+  P3 dessous(Offset p) => _p(p - o).tourZ(-tour) + _p(o + const Offset(111, 0) * pose);
+  P3 dessus(Offset p) => _p(p - o, 1.5 + 60 * sin(pose * pi)) + _p(Offset.lerp(o + _pageDroite, o + const Offset(111, 0), pose)!);
+  const h = -pi / 2, b = pi / 2;
+  return (
+    morceaux: [
+      ..._anneau(0, o, 0, r, 0, 2 * pi, dessous, 48),
+      // le disque du dessus, moins ses deux fenêtres
+      ..._anneau(1, o, 0, r, h + .36, b - .5, dessus, 20, 1),
+      ..._anneau(1, o, 0, r, b + .5, h + 2 * pi - .36, dessus, 20, 1),
+      ..._anneau(1, o, 0, 47, h - .36, h + .36, dessus, 6, 1),
+      ..._anneau(1, o, 83, r, h - .36, h + .36, dessus, 6, 1),
+      ..._anneau(1, o, 0, 19, b - .5, b + .5, dessus, 6, 1),
+      ..._anneau(1, o, 42, r, b - .5, b + .5, dessus, 6, 1),
+    ],
+    vue: (centre: const P3(216, 152, 0), x: .35 * _k(t, .1, .4), y: _m(0, -.3, _k(t, .15, .5)) + .3 * _k(t, .85, 1), z: 0, rayon: _m(262, 98, _k(t, .15, .55))),
+    chutes: 1 - _k(t, .03, .16),
+  );
+}
+
+Scene3 _dresserMarionnettes(double t) {
+  final m = <Morceau>[];
+  for (var i = 0; i < 6; i++) {
+    final r = marionnette(i), u = _k(t, .18 + i * .04, .44 + i * .04), va = _k(t, .4 + i * .035, .64 + i * .035, Curves.easeInOutCubic), a = u * 1.36;
+    final saut = 16 * sin(((t - .72 - i * .035) / .1).clamp(0.0, 1.0) * pi);
+    final but = Offset(105 + (i % 3 - 1) * 74.0 + (i ~/ 3) * 18 - 9, 118 + (i ~/ 3) * 66.0);
+    final arete = r.top + 63;
+    for (final (y0, y1, s) in [(63.0, 114.0, 1.0), (12.0, 63.0, -1.0)]) {
+      final q = _rectangle(Rect.fromLTRB(r.left, r.top + y0, r.right, r.top + y1));
+      m.add(Morceau(0, q, [for (final p in q) () {
+        final d = (p.dy - arete) * s;
+        return P3(p.dx - r.center.dx, s * d * cos(a), 51 * sin(a) - d * sin(a)) + P3.entre(P3(r.center.dx, arete, 0), _p(but), va) + P3(0, 0, .8 + 40 * sin(va * pi) + saut);
+      }()]));
+    }
+  }
+  return (morceaux: m, vue: (centre: P3(105, _m(158, 150, _k(t, .4, .7)), _m(0, 14, _k(t, .4, .7))), x: 1.02 * _k(t, .12, .5), y: 0, z: -.3 * _k(t, .4, .7) + .6 * _k(t, .7, 1), rayon: _m(160, 128, _k(t, .35, .7))), chutes: 1 - _k(t, .03, .14));
+}
+
+Scene3 _batirMaison(double t) {
+  const c = maisonC, h = maisonH, o = maisonO;
+  final u = _k(t, .16, .44), leve = _k(t, .3, .54), pose = _k(t, .56, .86);
+  final m = <Morceau>[];
+  P3 mur(int i, Offset p) {
+    var r = _p(p);
+    for (var g = i; g > 0; g--) {
+      r = r.autour(Offset(o.dx + g * c, o.dy + h), Offset(o.dx + g * c, o.dy), -u * pi / 2);
+    }
+    // la maison au centre, le bas en bas
+    return r + P3(-(o.dx + c / 2), -(o.dy + h), c / 2) * leve;
+  }
+
+  for (var i = 0; i < 4; i++) {
+    final r = Rect.fromLTWH(o.dx + i * c, o.dy, c, h);
+    final q = i.isEven ? [r.bottomLeft, r.topLeft, Offset(r.center.dx, r.top - maisonP), r.topRight, r.bottomRight] : [r.bottomLeft, r.topLeft, r.topRight, r.bottomRight];
+    m.add(Morceau(0, q, [for (final p in q) mur(i, p)]));
+  }
+  // le toit : le faîte va de l'avant vers l'arrière, une pente de chaque côté
+  final toit = toitMaison, pente = atan2(maisonP, c / 2);
+  for (final s in const [-1.0, 1.0]) {
+    final q = _rectangle(s < 0 ? Rect.fromLTRB(toit.left, toit.top, toit.right, toit.center.dy) : Rect.fromLTRB(toit.left, toit.center.dy, toit.right, toit.bottom));
+    m.add(Morceau(0, q, [
+      for (final p in q)
+        () {
+          final d = (p.dy - toit.center.dy).abs(), l = p.dx - toit.center.dx;
+          final but = P3(s * d * cos(pente), -h - maisonP - 1 + d * sin(pente), -s * l * s);
+          final a = P3(p.dx, p.dy, 0) + const P3(-(11 + 22.5), -122, 22.5) * leve;
+          return P3.entre(a, but, pose) + P3(0, -26 * sin(pose * pi), 34 * sin(pose * pi));
+        }(),
+    ]));
+  }
+  return (morceaux: m, vue: (centre: P3(_m(105, 0, leve), _m(148, -36, leve), 0), x: -.42 * _k(t, .2, .5), y: _m(0, -.62, _k(t, .2, .5)) + 1.25 * _k(t, .84, 1), z: 0, rayon: _m(160, 66, _k(t, .2, .6))), chutes: 1 - _k(t, .03, .14));
+}
+
+List<Morceau> _pyramideEn(int page, double u, P3 Function(P3) place) {
+  const b = pyramideBase;
+  // l'angle pour que les quatre pointes se touchent
+  final a = u * (pi - acos((b.width / 2) / pyramidePente));
+  final faces = [
+    (b.topLeft, b.topRight, Offset(b.center.dx, b.top - pyramidePente)),
+    (b.topRight, b.bottomRight, Offset(b.right + pyramidePente, b.center.dy)),
+    (b.bottomRight, b.bottomLeft, Offset(b.center.dx, b.bottom + pyramidePente)),
+    (b.bottomLeft, b.topLeft, Offset(b.left - pyramidePente, b.center.dy)),
+  ];
+  return [
+    Morceau(page, _rectangle(b), [for (final p in _rectangle(b)) place(_p(p))]),
+    for (final (x, y, z) in faces) Morceau(page, [x, y, z], [place(_p(x)), place(_p(y)), place(_p(z).autour(x, y, a))]),
+  ];
+}
+
+Scene3 _dresserPyramide(double t) {
+  final u = _k(t, .18, .74), r = _k(t, .3, .8);
+  // on plie vers l'arrière, puis on retourne : la pointe monte
+  P3 place(P3 p) => (p - const P3(105, 157, 0)).tourX(_m(0, -pi / 2, r)).tourY(.55 * r + 1.6 * _k(t, .8, 1)) + const P3(105, 157, 0);
+  return (morceaux: _pyramideEn(0, u, place), vue: (centre: P3(105, _m(148, 138, r), 0), x: -.36 * r, y: 0, z: 0, rayon: _m(160, 66, _k(t, .2, .8))), chutes: 1 - _k(t, .03, .15));
+}
+
+Scene3 _monterSolides(double t) {
+  const haut = Offset(76, 38), c = 58.0;
+  final u = _k(t, .16, .62, Curves.easeInOut), v = _k(t, .3, .74), va = _k(t, .4, .8), spin = _k(t, .72, 1) * pi / 2;
+  final m = [
+    ..._cubeEn(0, haut, c, u, (p) => P3.entre(p, (p - const P3(105, 125, -29)).tourY(.6 * va + spin) + const P3(168, 150, 0), va)),
+    ..._pyramideEn(1, v, (p) => P3.entre(p + _p(_pageDroite), (p - const P3(105, 157, 0)).tourX(-pi / 2).tourY(.5 + spin) + const P3(272, 176, 0), va)),
+  ];
+  return (morceaux: m, vue: (centre: P3(216, _m(148, 150, va), 0), x: -.3 * va, y: 0, z: 0, rayon: _m(262, 122, va)), chutes: 1 - _k(t, .03, .15));
+}
+
+Scene3 _monterTour(Kit k, double t) {
+  final u = _k(t, .16, .46), v = _k(t, .44, .64), pose = _k(t, .62, .84), leve = _k(t, .3, .6);
+  const n = 30;
+  final m = <Morceau>[];
+  // le rectangle se roule sans s'étirer : sa courbure augmente jusqu'au tour complet
+  P3 rouler(double x, double y) {
+    final l = x - tube.center.dx;
+    if (u < .001) return P3(tube.center.dx + l, y, 0);
+    final r = tube.width / (2 * pi * u), a = l / r;
+    return P3(tube.center.dx + r * sin(a), y, r * cos(a) - r * (1 - 0) + 0) + P3(0, 0, r * (1 - 1.0));
+  }
+
+  const rayon = 180 / (2 * pi);
+  P3 place(P3 p) => p + P3(-tube.center.dx, -tube.center.dy, rayon) * leve;
+  for (var i = 0; i < n; i++) {
+    final a = tube.left + tube.width * i / n, b = tube.left + tube.width * (i + 1) / n;
+    final q = [Offset(a, tube.top), Offset(b, tube.top), Offset(b, tube.bottom), Offset(a, tube.bottom)];
+    m.add(Morceau(0, q, [for (final p in q) place(rouler(p.dx, p.dy))]));
+  }
+  // le chapeau : un demi-disque roulé en cône
+  final phi = _m(pi / 2, asin(.5), v), s = sin(phi);
+  P3 cone(double r, double th) {
+    final local = P3(r * s * sin(th / s), r * cos(phi), r * s * cos(th / s));
+    final plat = P3(coneO.dx + r * sin(th), coneO.dy + r * cos(th), 0) + P3(-tube.center.dx, -tube.center.dy, rayon) * leve;
+    final but = local + const P3(0, -59 - 60 * .866 + 4, 0);
+    final libre = P3.entre(plat, local + P3(coneO.dx - tube.center.dx, 60, 40), v);
+    return P3.entre(libre, but, pose);
+  }
+
+  for (var i = 0; i < 24; i++) {
+    final a = -pi / 2 + pi * i / 24, b = -pi / 2 + pi * (i + 1) / 24;
+    final f = [coneO, coneO + Offset(sin(a), cos(a)) * coneR, coneO + Offset(sin(b), cos(b)) * coneR];
+    m.add(Morceau(0, f, [cone(0, a), cone(coneR, a), cone(coneR, b)]));
+  }
+  if (k.modele == 'fusee') {
+    for (var i = 0; i < 4; i++) {
+      final o = Offset(146 + (i % 2) * 26, 172 + (i ~/ 2) * 44), va = _k(t, .66 + i * .03, .84 + i * .03), a = i * pi / 2 + pi / 4;
+      final f = [o, o + const Offset(20, 26), o + const Offset(20, 38), o + const Offset(0, 30)];
+      m.add(Morceau(0, f, [for (final p in f) P3.entre(_p(p) + P3(-tube.center.dx, -tube.center.dy, rayon) * leve, P3(sin(a) * (rayon + p.dx - o.dx), 30 + p.dy - o.dy, cos(a) * (rayon + p.dx - o.dx)), va)], dosImprime: true));
+    }
+  } else {
+    const o = Offset(166, 204);
+    m.addAll(_anneau(0, o, 0, 27, 0, 2 * pi, (p) => P3.entre(_p(p) + P3(-tube.center.dx, -tube.center.dy, rayon) * leve, P3((p.dx - o.dx) * 1.0, 60, (p.dy - o.dy) * 1.0), pose), 24, -1e6));
+  }
+  final decolle = k.modele == 'fusee' ? _k(t, .9, 1, Curves.easeInQuad) * 14 : 0.0;
+  return (morceaux: m, vue: (centre: P3(_m(105, 0, leve), _m(148, -24 + decolle, leve), 0), x: -.2 * leve, y: _k(t, .3, 1) * 2 * pi * _k(t, .6, .62), z: 0, rayon: _m(160, 92, _k(t, .3, .7))), chutes: 1 - _k(t, .03, .14));
+}
+
+Scene3 _monterTrain(double t) {
+  final m = <Morceau>[], va = _k(t, .5, .72), roule = _k(t, .74, 1, Curves.easeInOut) * 26;
+  for (final (i, o) in wagonsO.indexed) {
+    final u = _k(t, .16 + i * .05, .56 + i * .05, Curves.easeInOut), centre = P3(o.dx + wagonC / 2, o.dy + 1.5 * wagonC, -wagonC / 2);
+    m.addAll(_cubeEn(0, o, wagonC, u, (p) => P3.entre(p, (p - centre).tourY(0) + P3(105 + (i - 1) * 40.0 + roule - 13, 150 + (i == 1 ? 1.5 : 1.5) * sin(t * 60 + i), 0), va)));
+  }
+  return (morceaux: m, vue: (centre: P3(105, _m(148, 148, va), 0), x: -.42 * _k(t, .2, .5), y: -.5 * _k(t, .2, .6), z: 0, rayon: _m(160, 82, va)), chutes: 1 - _k(t, .03, .15));
+}
+
+Scene3 _engrener(double t) {
+  final va = _k(t, .22, .5), tour = _k(t, .52, 1, Curves.easeInOut) * 1.5 * pi;
+  const a = Offset(70, 150), b = Offset(162, 150);
+  List<Morceau> roue(Offset o, int n, double r, Offset but, double angle) {
+    P3 place(Offset p) => _p(p - o).tourZ(angle) + _p(Offset.lerp(o, but, va)!, 1);
+    final bord = roueDentee(o, n, r);
+    return [for (var i = 0; i < bord.length; i++) Morceau(0, [o, bord[i], bord[(i + 1) % bord.length]], [place(o), place(bord[i]), place(bord[(i + 1) % bord.length])], ordre: 0)];
+  }
+
+  // dix dents pour vingt : la petite tourne deux fois plus vite, et dans l'autre sens
+  return (morceaux: [...roue(grandeRoue, 20, 60, a, tour), ...roue(petiteRoue, 10, 30, b, pi / 10 * va - 2 * tour)], vue: (centre: P3(105, _m(148, 150, va), 0), x: .5 * _k(t, .1, .5), y: 0, z: 0, rayon: _m(160, 104, va)), chutes: 1 - _k(t, .03, .15));
+}
+
+Scene3 _jouerTangram(double t) {
+  final m = <Morceau>[];
+  const milieu = Offset(105, 130);
+  for (final (i, f) in piecesTangram.indexed) {
+    final q = [for (final x in f) tangramO + x * tangramC], c = q.reduce((a, b) => a + b) / q.length.toDouble();
+    final part = _k(t, .16 + i * .01, .4 + i * .01, Curves.easeOutCubic), revient = _k(t, .52 + i * .045, .66 + i * .045, Curves.easeInOutBack), v = part * (1 - revient);
+    final d = c - milieu;
+    m.add(Morceau(0, q, [for (final p in q) _p(p - c).tourZ(v * (i.isEven ? 1.4 : -1.1)) + _p(c + (d * .9 + Offset(14 * sin(i * 2.1), 12 * cos(i * 1.3))) * v, .8 + 26 * v)]));
+  }
+  return (morceaux: m, vue: (centre: _p(milieu), x: .55 * _k(t, .1, .4), y: 0, z: -.3 * _k(t, .3, .7) + .3 * _k(t, .86, 1), rayon: _m(160, 150, _k(t, .1, .4)) - 26 * _k(t, .7, 1)), chutes: 1 - _k(t, .03, .14));
+}
+
+Scene3 _plierSymetrie(double t) {
+  final m = <Morceau>[];
+  for (var i = 0; i < 4; i++) {
+    final r = casesSymetrie(i), o = r.center, plie = _k(t, .16 + i * .03, .4 + i * .03), coupe = _k(t, .5, .58), ouvre = _k(t, .64 + i * .06, .82 + i * .06, Curves.easeOutBack), a = (plie - ouvre) * (pi - .05) + ouvre * .22;
+    if (coupe < 1) {
+      for (final s in const [-1.0, 1.0]) {
+        final q = _rectangle(s < 0 ? Rect.fromLTRB(r.left, r.top, o.dx, r.bottom) : Rect.fromLTRB(o.dx, r.top, r.right, r.bottom));
+        m.add(Morceau(0, q, [for (final p in q) s < 0 ? _p(p, .5).autour(Offset(o.dx, r.top), Offset(o.dx, r.bottom), a * (1 - coupe * .0)) : _p(p)], ordre: s < 0 ? 1 : 0));
+      }
+    } else {
+      final f = [for (final x in _demi(i)) o + x], tri = enTriangles(f);
+      m.add(Morceau(0, f, [for (final p in f) _p(p)], triangles: tri, ordre: 0));
+      final g = [for (final x in _demi(i)) o + Offset(-x.dx, x.dy)];
+      m.add(Morceau(0, g, [for (final p in g) _p(p, .5).autour(Offset(o.dx, r.top), Offset(o.dx, r.bottom), a)], triangles: enTriangles(g), ordre: 1));
+    }
+  }
+  return (morceaux: m, vue: (centre: const P3(105, 152, 0), x: .4 * _k(t, .1, .4), y: _m(0, -.25, _k(t, .1, .4)) + .5 * _k(t, .7, 1), z: 0, rayon: _m(160, 132, _k(t, .1, .5))), chutes: 1 - _k(t, .03, .12));
+}
+
+List<Offset> _demi(int i) => contourDemi(i);
+
+Scene3 _ouvrirMagasin(double t) {
+  final m = <Morceau>[];
+  for (final (i, r) in grille(6, 2, 92, 76, y0: 36).indexed) {
+    final v = _k(t, .46 + i * .03, .66 + i * .03), q = _rectangle(r), but = Offset(105 + (i % 3 - 1) * 84.0, 40 + (i ~/ 3) * 70.0);
+    m.add(Morceau(1, q, [for (final p in q) _p((p - r.center) * (1 - .14 * v)).tourX(-.9 * v) + P3.entre(_p(r.center + _pageDroite), _p(but, 28), v) + P3(0, 0, 40 * sin(v * pi))]));
+  }
+  for (final (i, r) in billets().indexed) {
+    final v = _k(t, .18 + i * .006, .42 + i * .006), paie = i % 5 == 2 ? _k(t, .74 + i * .006, .9 + i * .003, Curves.easeInOut) : 0.0;
+    final but = i < 8 ? Offset(26 + (i % 4) * 26.0 - 20, 212 + (i ~/ 4) * 34.0) : Offset(148 + ((i - 8) % 6) * 17.0, 196 + ((i - 8) ~/ 6) * 19.0), vers = Offset(105 + (i % 3 - 1) * 84.0, 128);
+    final ou = Offset.lerp(Offset.lerp(r.center, but, v)!, vers, paie)!, rond = i >= 8;
+    P3 place(Offset p) => _p((p - r.center) * (1 - .1 * v)).tourZ(v * ((i % 5) - 2) * .1) + _p(ou, 1 + (i % 4) * .5 + 34 * sin(v * pi) + 34 * sin(paie * pi));
+    if (rond) {
+      final f = [for (var a = 0; a < 18; a++) r.center + Offset(cos(a * pi / 9), sin(a * pi / 9)) * 10];
+      m.add(Morceau(0, f, [for (final p in f) place(p)]));
+    } else {
+      final q = _rectangle(r);
+      m.add(Morceau(0, q, [for (final p in q) place(p)]));
+    }
+  }
+  final z = _k(t, .4, .7);
+  return (morceaux: m, vue: (centre: P3(_m(216, 105, z), _m(148, 138, z), 0), x: .74 * _k(t, .1, .5), y: 0, z: -.16 * _k(t, .5, 1), rayon: _m(262, 150, z)), chutes: 1 - _k(t, .03, .14));
+}
+
+List<Morceau> _plateau(Rect r) => [
+      for (var i = 0; i < 6; i++)
+        for (var j = 0; j < 6; j++)
+          () {
+            final q = _rectangle(Rect.fromLTWH(r.left + r.width * i / 6, r.top + r.height * j / 6, r.width / 6, r.height / 6));
+            return Morceau(0, q, [for (final p in q) _p(p)], ordre: -1e6);
+          }(),
+    ];
+
+Morceau _jeton(Offset o, double r, Offset but, double v, double k) {
+  final f = [for (var a = 0; a < 20; a++) o + Offset(cos(a * pi / 10), sin(a * pi / 10)) * r];
+  return Morceau(1, f, [for (final p in f) _p((p - o) * k) + _p(Offset.lerp(o + _pageDroite, but, v)!, 1.2 + 46 * sin(v * pi))]);
+}
+
+Scene3 _poserJetons(Kit k, double t) {
+  final etoiles = k.lignes.first == 'étoile', m = _plateau(const Rect.fromLTWH(8, 30, 194, 200)), z = _k(t, .2, .6);
+  final cases = grille(etoiles ? 21 : 16, etoiles ? 6 : 4, etoiles ? 30 : 42, etoiles ? 30 : 42, y0: 40);
+  // une grille juste : chaque fruit une fois par ligne, par colonne et par carré
+  const grillage = [0, 1, 2, 3, 2, 3, 0, 1, 1, 0, 3, 2, 3, 2, 1, 0];
+  final pris = List.filled(4, 0);
+  for (final (i, r) in cases.indexed) {
+    final Offset but;
+    if (etoiles) {
+      but = jetonEtoile(i);
+    } else {
+      final f = i % 4, n = pris[f]++, c = [for (var x = 0; x < 16; x++) if (grillage[x] == f) x][n];
+      but = Offset(45 + (c % 4) * 40, 66 + (c ~/ 4) * 40);
+    }
+    m.add(_jeton(r.center, etoiles ? 11 : 18, but, _k(t, .24 + i * .6 / cases.length, .36 + i * .6 / cases.length, Curves.easeInOut), etoiles ? 1 : .94));
+  }
+  return (morceaux: m, vue: (centre: P3(_m(216, 105, z), _m(148, 132, z), 0), x: .72 * _k(t, .1, .5), y: 0, z: -.35 * _k(t, .4, 1), rayon: _m(262, 128, z)), chutes: 1 - _k(t, .03, .16));
+}
+
+Scene3 _poserEchecs(double t) {
+  final m = _plateau(const Rect.fromLTWH(7, 34, 196, 196)), z = _k(t, .2, .6);
+  for (final (i, r) in jetons(32).indexed) {
+    final blanc = i < 16, x = i % 8, y = blanc ? (i % 16 < 8 ? 7 : 6) : (i % 16 < 8 ? 0 : 1);
+    final joue = i == 12 ? _k(t, .88, .96) * 46 : 0.0;
+    m.add(_jeton(r.center, 10, Offset(13 + 23 * (x + .5), 40 + 23 * (y + .5) - joue), _k(t, .22 + i * .018, .34 + i * .018, Curves.easeInOut), 1));
+  }
+  return (morceaux: m, vue: (centre: P3(_m(216, 105, z), _m(148, 134, z), 0), x: .8 * _k(t, .1, .5), y: 0, z: -.4 * _k(t, .4, 1), rayon: _m(262, 126, z)), chutes: 1 - _k(t, .03, .16));
+}
+
 /// La scène d'un kit à l'instant [t], de la feuille imprimée (0) à l'objet fini (1).
-Scene3 sceneDuKit(String id, double t) => switch (id) {
+Scene3 sceneDuKit(Kit k, double t) => switch (k.modele) {
+      'tri' => _trier(k, t),
+      'ordre' => _deplierFrise(k, t),
+      'paires' || 'drapeaux' => _etalerMemory(t),
+      'eclair' => _poserQuestions(t),
+      'roue' => _tournerRoue(t),
+      'boite' || 'coffre' => _plierDe(t),
+      'parcours' || 'labyrinthe' => _poserParcours(t),
+      'marionnettes' => _dresserMarionnettes(t),
+      'maison' || 'temple' => _batirMaison(t),
+      'pyramide' => _dresserPyramide(t),
+      'solides' => _monterSolides(t),
+      'fusee' || 'phare' => _monterTour(k, t),
+      'train' => _monterTrain(t),
+      'engrenages' => _engrener(t),
+      'tangram' => _jouerTangram(t),
+      'symetrie' => _plierSymetrie(t),
+      'billets' => _ouvrirMagasin(t),
+      'sudoku' => _poserJetons(k, t),
+      'echiquier' => _poserEchecs(t),
       'cocotte' => _plierCocotte(t),
       'avion' => _plierAvion(t),
       'bateau' => _plierBateau(t),
@@ -538,19 +926,19 @@ class Montage extends StatelessWidget {
   final List<ui.Image> papier;
   final double t;
   @override
-  Widget build(BuildContext context) => Semantics(label: 'La feuille devient : ${kit.titre}', child: CustomPaint(size: Size.infinite, painter: _Atelier(kit.id, papier, t)));
+  Widget build(BuildContext context) => Semantics(label: 'La feuille devient : ${kit.titre}', child: CustomPaint(size: Size.infinite, painter: _Atelier(kit, papier, t)));
 }
 
 class _Atelier extends CustomPainter {
-  const _Atelier(this.id, this.papier, this.t);
-  final String id;
+  const _Atelier(this.kit, this.papier, this.t);
+  final Kit kit;
   final List<ui.Image> papier;
   final double t;
 
   @override
   void paint(Canvas canvas, Size s) {
     if (papier.isEmpty) return;
-    final scene = sceneDuKit(id, t), vue = scene.vue;
+    final scene = sceneDuKit(kit, t), vue = scene.vue;
     final echelle = s.shortestSide / 2 / vue.rayon * .94;
     const recul = 760.0;
     P3 camera(P3 p) => (p - vue.centre).tourZ(vue.z).tourY(vue.y).tourX(vue.x);
@@ -559,11 +947,11 @@ class _Atelier extends CustomPainter {
 
     // le reste de la feuille, qui s'efface après la découpe
     if (scene.chutes > 0) {
-      for (var i = 0; i < papier.length; i++) {
+      for (var i = 0; i < min(2, papier.length); i++) {
         _morceau(canvas, Morceau(i, _page, [for (final q in _page) camera(_p(q + _sur(i), -2))]), ecran, pages, scene.chutes);
       }
     }
-    final vus = [for (final m in scene.morceaux) Morceau(m.page, m.feuille, [for (final p in m.espace) camera(p)], triangles: m.triangles, dos: m.dos, ordre: m.ordre)];
+    final vus = [for (final m in scene.morceaux) Morceau(m.page, m.feuille, [for (final p in m.espace) camera(p)], triangles: m.triangles, dos: m.dos, ordre: m.ordre, dosImprime: m.dosImprime)];
     double loin(Morceau m) => m.ordre ?? m.espace.fold(0.0, (n, p) => n + p.z) / m.espace.length;
     final ordre = [for (final m in vus) (loin(m), m)]..sort((a, b) => a.$1.compareTo(b.$1));
 
@@ -599,19 +987,19 @@ class _Atelier extends CustomPainter {
     final gris = Color.from(alpha: opacite, red: eclaire, green: eclaire, blue: eclaire);
     final t = m.triangles ?? [for (var i = 1; i < pts.length - 1; i++) ...[0, i, i + 1]];
     final xy = Float32List.fromList([for (final p in pts) ...[p.dx, p.dy]]), idx = Uint16List.fromList(t);
-    final page = face ? m.page : m.dos;
+    final page = face || m.dosImprime ? m.page : m.dos;
     final couleurs = Int32List(pts.length)..fillRange(0, pts.length, (page == null ? Color.lerp(gris, const Color(0xFFFFFDF6).withValues(alpha: opacite), .25)! : gris).toARGB32());
     if (page == null || page >= pages.length) {
       canvas.drawVertices(ui.Vertices.raw(VertexMode.triangles, xy, colors: couleurs, indices: idx), BlendMode.modulate, Paint()..color = Colors.white);
     } else {
       // le dos se lit en miroir : la feuille est imprimée recto verso
-      final tex = Float32List.fromList([for (final p in m.feuille) ...[face ? p.dx : 210 - p.dx, p.dy]]);
+      final tex = Float32List.fromList([for (final p in m.feuille) ...[face || m.dosImprime ? p.dx : 210 - p.dx, p.dy]]);
       canvas.drawVertices(ui.Vertices.raw(VertexMode.triangles, xy, textureCoordinates: tex, colors: couleurs, indices: idx), BlendMode.modulate, Paint()
         ..shader = pages[page]
         ..filterQuality = FilterQuality.medium);
     }
     // un trait fin adoucit le bord du papier (sauf sur les surfaces courbes, faites de petits morceaux)
-    if (n > 4 || m.triangles != null || !const {'volcan', 'saisons', 'horloge', 'oie'}.contains(id)) {
+    if (n > 4 || m.triangles != null || !const {'volcan', 'saisons', 'horloge', 'oie', 'roue', 'fusee', 'phare', 'parcours', 'labyrinthe', 'engrenages'}.contains(kit.modele)) {
       canvas.drawPath(Path()..addPolygon(pts, true), Paint()
         ..style = PaintingStyle.stroke
         ..strokeWidth = .8
@@ -621,5 +1009,5 @@ class _Atelier extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(_Atelier old) => old.t != t || old.id != id || old.papier != papier;
+  bool shouldRepaint(_Atelier old) => old.t != t || old.kit != kit || old.papier != papier;
 }

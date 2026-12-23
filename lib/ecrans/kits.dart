@@ -20,6 +20,8 @@ import 'album.dart';
 import 'jeux.dart';
 import 'tutoriel_kit.dart';
 
+final _jeux = {for (final j in jeux) j.id: j};
+
 /// « Mes jeux à fabriquer » : les jeux en papier gagnés avec les jeux 3D, à imprimer ou à télécharger.
 class EcranKits extends StatefulWidget {
   const EcranKits({super.key, required this.contenu, required this.progres});
@@ -31,6 +33,13 @@ class EcranKits extends StatefulWidget {
 
 class _EcranKitsState extends State<EcranKits> {
   Fabrique? filtre;
+  String cherche = '';
+
+  /// Pour chercher sans se soucier des accents ni des majuscules.
+  static String _simple(String s) {
+    const de = 'àâäéèêëîïôöùûüçœ', vers = 'aaaeeeeiioouuuco';
+    return [for (final c in s.toLowerCase().split('')) de.contains(c) ? vers[de.indexOf(c)] : c].join();
+  }
 
   @override
   Widget build(BuildContext context) => Scaffold(
@@ -54,8 +63,11 @@ class _EcranKitsState extends State<EcranKits> {
       );
 
   Widget _page(BuildContext context, Widget? _) {
-    final p = widget.progres, gagnes = p.kitsGagnes;
-    final vus = [for (final k in kits) if (filtre == null || k.fabrique == filtre) k]..sort((a, b) => (p.kitGagne(b) ? 1 : 0) - (p.kitGagne(a) ? 1 : 0));
+    final p = widget.progres, gagnes = p.kitsGagnes, mot = _simple(cherche.trim());
+    // un document de douze jeux au plus : au-delà, le téléphone et l'imprimante peinent
+    final aFaire = [for (final k in gagnes) if (!p.kitFabrique(k)) k].take(12).toList();
+    final choisis = [for (final k in kits) if ((filtre == null || k.fabrique == filtre) && (mot.isEmpty || _simple('${k.titre} ${k.accroche} ${_jeux[k.jeu]?.titre}').contains(mot))) k];
+    final vus = [...choisis.where(p.kitGagne), ...choisis.where((k) => !p.kitGagne(k))];
     return CustomScrollView(slivers: [
       SliverPadding(
         padding: const EdgeInsets.fromLTRB(18, 8, 18, 14),
@@ -69,12 +81,18 @@ class _EcranKitsState extends State<EcranKits> {
           ClipRRect(borderRadius: BorderRadius.circular(8), child: LinearProgressIndicator(value: gagnes.length / kits.length, minHeight: 14, color: Couleurs.orange, backgroundColor: Couleurs.orangeClair)),
           const SizedBox(height: 4),
           Text('${gagnes.length} jeu${gagnes.length > 1 ? 'x' : ''} gagné${gagnes.length > 1 ? 's' : ''} sur ${kits.length}', key: const Key('kits-compte'), textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w800)),
-          if (gagnes.length > 1) ...[
+          if (aFaire.length > 1) ...[
             const SizedBox(height: 10),
-            Sorties(cle: 'tous-les-kits', onTap: (i) => sortirPdf(context, p, nom: 'Mes-jeux-en-papier', imprimer: i, fabriquer: (av) => pdfKits(context, gagnes, avance: av))),
+            Sorties(cle: 'tous-les-kits', onTap: (i) => sortirPdf(context, p, nom: 'Mes-jeux-en-papier', imprimer: i, fabriquer: (av) => pdfKits(context, aFaire, avance: av))),
             const SizedBox(height: 4),
-            const Text('Tous mes jeux gagnés dans un seul document', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w700, fontSize: 13)),
+            Text('Mes ${aFaire.length} prochains jeux à fabriquer, dans un seul document', textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 13)),
           ],
+          const SizedBox(height: 12),
+          TextField(
+            key: const Key('kits-chercher'),
+            onChanged: (v) => setState(() => cherche = v),
+            decoration: InputDecoration(hintText: 'Chercher un jeu : château, animaux…', prefixIcon: const Icon(Icons.search_rounded), filled: true, fillColor: Colors.white, isDense: true, border: OutlineInputBorder(borderRadius: BorderRadius.circular(18), borderSide: BorderSide.none)),
+          ),
           const SizedBox(height: 10),
           Wrap(spacing: 8, children: [
             for (final f in [null, ...Fabrique.values])
@@ -88,6 +106,7 @@ class _EcranKitsState extends State<EcranKits> {
                 onSelected: (_) => setState(() => filtre = f),
               ),
           ]),
+          if (vus.isEmpty) const Padding(padding: EdgeInsets.only(top: 24), child: Text('Aucun jeu avec ce mot. Essaie un autre mot !', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16))),
         ]),
       ),
       SliverPadding(
@@ -266,7 +285,7 @@ class _EcranKitState extends State<EcranKit> with SingleTickerProviderStateMixin
                     const SizedBox(width: 12),
                     Expanded(child: Text(e, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16, height: 1.3))),
                     const SizedBox(width: 10),
-                    BoutonEcouter(e, clip: 'kit-${k.id}-${i + 1}', couleur: c, taille: 40),
+                    BoutonEcouter(e, clip: 'kit-${k.voix}-${i + 1}', couleur: c, taille: 40),
                   ]),
                 ),
               ),
@@ -275,7 +294,7 @@ class _EcranKitState extends State<EcranKit> with SingleTickerProviderStateMixin
               couleur: Couleurs.papier,
               bord: Couleurs.or,
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Row(children: [Expanded(child: Text('Je joue', style: t.titleLarge)), BoutonEcouter(k.regle, clip: 'kit-${k.id}-regle', couleur: Couleurs.orange, taille: 44)]),
+                Row(children: [Expanded(child: Text('Je joue', style: t.titleLarge)), BoutonEcouter(k.regle, clip: 'kit-${k.voix}-regle', couleur: Couleurs.orange, taille: 44)]),
                 Text(k.regle, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16, height: 1.35)),
               ]),
             ),

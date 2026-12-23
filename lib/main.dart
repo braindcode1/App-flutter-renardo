@@ -5,6 +5,7 @@ import 'app/theme.dart';
 import 'widgets/controle_overlay.dart';
 import 'data/cartes.dart';
 import 'data/contenu.dart';
+import 'data/kits.dart';
 import 'data/monde.dart';
 import 'data/controle_parental.dart';
 import 'data/progres.dart';
@@ -30,6 +31,7 @@ Future<void> main() async {
   final progres = await Progres.charger();
   Sons.permis = () => progres.sonsCircuit;
   await Album.charger();
+  await chargerKits();
   await Monde.charger();
   Rappels.suivre(contenu, progres); // rappel du défi à 17 h, s'il est activé
   runApp(RenardeauApp(contenu: contenu, progres: progres));

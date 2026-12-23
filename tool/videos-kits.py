@@ -1,0 +1,53 @@
+#!/usr/bin/env python3
+"""La vidéo de chaque jeu en papier : le tutoriel de Renardeau, puis l'animation finale.
+
+Usage : python3 tool/videos-kits.py <dossier de sortie> <kit> [kit ...]
+Filme les kits demandés (flutter test tool/site_test.dart), monte les vidéos, puis efface les images brutes.
+Les voix (assets/voix/kit-<voix>-intro|1..5|regle.mp3) sont calées sur chaque moment si elles existent ; sinon le texte
+reste à l'écran le temps de le lire, sur la musique de l'application. Une vidéo déjà montée n'est pas refaite.
+"""
+import json, os, shutil, subprocess, sys
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+S = R + '/build/site/'
+L, H = 540, 1170
+IMAGE = L * H * 4
+sortie, choix = sys.argv[1], sys.argv[2:]
+os.makedirs(sortie, exist_ok=True)
+choix = [k for k in choix if not os.path.exists(f'{sortie}/jeu-papier-{k}.webp')]
+if not choix: sys.exit()
+def duree(f): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
+r = subprocess.run(['flutter', 'test', 'tool/site_test.dart', '--name', '^(tutoriel filmé|jeu fini) : (' + '|'.join(choix) + ')$'], cwd=R, capture_output=True, text=True)
+if r.returncode: print(r.stdout[-3000:], flush=True)
+for k in choix:
+    tuto, fin = S + 'tuto-' + k, S + 'fin-' + k
+    if not os.path.exists(tuto + '/moments.json') or not os.path.exists(fin + '/film.rgba'):
+        print(k, 'NON FILMÉ', flush=True); continue
+    info = json.load(open(tuto + '/moments.json'))
+    plan, voix, t = [], [], 0.0
+    for m, (nom, texte) in enumerate(info['textes']):
+        f = f'{tuto}/{m}.rgba'
+        n = os.path.getsize(f) // IMAGE
+        son = f"{R}/assets/voix/kit-{info['voix']}-{nom}.mp3"
+        a_voix = os.path.exists(son)
+        total = max(n / 15 + .8, (duree(son) + 1.1) if a_voix else 1.4 + len(texte) / 15)
+        if a_voix: voix.append((son, t + .3))
+        total = round(total * 15)
+        plan.append((f, n, total - n)); t += total / 15
+    n = os.path.getsize(fin + '/film.rgba') // IMAGE
+    plan.append((fin + '/film.rgba', n, 22)); t += (n + 22) / 15
+    entrees = ['-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', f'{L}x{H}', '-r', '15', '-i', '-', '-stream_loop', '-1', '-i', R + '/assets/musique/atelier.mp3']
+    for f, _ in voix: entrees += ['-i', f]
+    filtre = f"[1:a]volume={.10 if voix else .22},afade=t=in:d=1,afade=t=out:st={t-2:.2f}:d=2[m];"
+    for i, (_, d) in enumerate(voix): filtre += f'[{i+2}:a]adelay={int(d*1000)}:all=1[v{i}];'
+    filtre += '[m]' + ''.join(f'[v{i}]' for i in range(len(voix))) + f'amix=inputs={len(voix)+1}:normalize=0:duration=first[a]'
+    video = f'{sortie}/jeu-papier-{k}.mp4'
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', *entrees, '-filter_complex', filtre, '-map', '0:v', '-map', '[a]', '-t', f'{t:.2f}', '-c:v', 'libx264', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-preset', 'veryfast', '-crf', '25', '-g', '30', '-c:a', 'aac', '-ac', '1', '-b:a', '64k', '-movflags', '+faststart', video], stdin=subprocess.PIPE)
+    for f, n, tenir in plan:
+        with open(f, 'rb') as x:
+            for _ in range(n): derniere = x.read(IMAGE); p.stdin.write(derniere)
+        for _ in range(tenir): p.stdin.write(derniere)
+    p.stdin.close()
+    assert p.wait() == 0, k
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', f'{L}x{H}', '-i', '-', '-c:v', 'libwebp', '-quality', '82', f'{sortie}/jeu-papier-{k}.webp'], input=derniere, check=True)
+    shutil.rmtree(tuto); shutil.rmtree(fin)
+    print(k, f'{t:.0f} s', os.path.getsize(video) // 1000, 'ko', len(voix), 'voix', flush=True)

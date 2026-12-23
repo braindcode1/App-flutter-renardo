@@ -30,6 +30,7 @@ void main() {
     Renardeau3D.actif = false;
     contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync());
     Album.catalogue = jsonDecode(File('assets/data/cartes.json').readAsStringSync()) as Map<String, dynamic>;
+    lireKits(File('assets/data/kits.json').readAsStringSync());
     Monde.lire(File('assets/data/monde.json').readAsStringSync(), File('assets/data/contours.json').readAsStringSync());
   });
   Future<Progres> avec(List<String> jeux) {
@@ -38,11 +39,11 @@ void main() {
   }
 
   test('chaque kit a son jeu, son image et ses feuilles', () {
-    expect({for (final k in kits) k.id}, hasLength(12));
-    expect({for (final k in kits) k.jeu}, hasLength(12));
+    expect({for (final k in kits) k.id}, hasLength(jeux.length));
+    expect({for (final k in kits) k.jeu}, {for (final j in jeux) j.id}, reason: 'un jeu en papier pour chaque jeu');
     for (final k in kits) {
       expect(jeux.any((j) => j.id == k.jeu), isTrue, reason: k.jeu);
-      expect(File(k.image).existsSync(), isTrue, reason: k.image);
+      if (kitsDessines.contains(k)) expect(File(k.image).existsSync(), isTrue, reason: k.image);
       expect(k.etapes.length, inInclusiveRange(4, 5));
       final feuilles = feuillesDuKit(k);
       expect(feuilles, isNotEmpty, reason: k.id);
@@ -56,7 +57,7 @@ void main() {
     double d(P3 a, P3 b) => (a - b).x * (a - b).x + (a - b).y * (a - b).y + (a - b).z * (a - b).z;
     for (final k in kits) {
       for (var i = 0; i <= 40; i++) {
-        for (final m in sceneDuKit(k.id, i / 40).morceaux) {
+        for (final m in sceneDuKit(k, i / 40).morceaux) {
           expect(m.espace, hasLength(m.feuille.length));
           for (final p in m.espace) {
             expect(p.x.isFinite && p.y.isFinite && p.z.isFinite, isTrue, reason: '${k.id} à ${i / 40}');
@@ -72,7 +73,7 @@ void main() {
   });
 
   test('le dé fermé est un vrai cube', () {
-    final p = [for (final m in sceneDuKit('de', 1).morceaux) ...m.espace];
+    final p = [for (final m in sceneDuKit(kits.firstWhere((k) => k.id == 'de'), 1).morceaux) ...m.espace];
     for (final (a, b) in [(p.map((q) => q.x), 58), (p.map((q) => q.y), 58), (p.map((q) => q.z), 58)]) {
       final l = a.toList()..sort();
       expect(l.last - l.first, closeTo(b, .01));
@@ -86,7 +87,7 @@ void main() {
     final p = await avec(['chateau:3:9']);
     await t.pumpWidget(MaterialApp(theme: themeRenardeau(), home: EcranKits(contenu: contenu, progres: p)));
     await t.pumpAndSettle();
-    expect(find.text('1 jeu gagné sur 12'), findsOneWidget);
+    expect(find.text('1 jeu gagné sur ${jeux.length}'), findsOneWidget);
     await t.tap(find.byKey(const Key('kit-chateau')));
     await t.pumpAndSettle();
     expect(find.byKey(const Key('kit-imprimer')), findsOneWidget);
@@ -99,6 +100,13 @@ void main() {
     await t.pumpAndSettle();
     expect(find.byKey(const Key('kit-imprimer')), findsNothing);
     expect(find.byKey(const Key('jouer-pour-gagner')), findsOneWidget);
+    await t.pageBack();
+    await t.pumpAndSettle();
+    await t.tap(find.byKey(const Key('kits-tous')));
+    await t.enterText(find.byKey(const Key('kits-chercher')), 'pyramide');
+    await t.pumpAndSettle();
+    expect(find.byKey(const Key('kit-chateau')), findsNothing);
+    expect(find.byKey(Key('kit-${kits.firstWhere((k) => k.modele == 'pyramide').id}')), findsOneWidget);
   });
 
   testWidgets('le tutoriel : une étape après l\'autre, puis la règle ; et l\'album retient ce qui est fabriqué', (t) async {

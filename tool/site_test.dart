@@ -47,6 +47,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// Les captures du site (`build/site/`, 1080 × 2340) : les vrais écrans, avec une famille d'exemple.
 /// `FLUTTER_ROOT=… flutter test tool/site_test.dart --update-goldens`
 void main() {
+  lireKits(File('assets/data/kits.json').readAsStringSync()); // avant tout : un test par jeu
   late Contenu contenu;
   setUpAll(() async {
     Anim.actives = false;
@@ -202,7 +203,7 @@ void main() {
     }
   }, timeout: const Timeout(Duration(minutes: 3)));
   /// Filme [e] image par image (15 par seconde) dans build/site/[nom]/.
-  Future<void> filmer(WidgetTester t, String nom, Widget e, {required double secondes, List<Widget> prets = const []}) async {
+  Future<void> filmer(WidgetTester t, String nom, Widget e, {required double secondes, List<Widget> prets = const [], bool brut = false}) async {
     final dossier = Directory('build/site/$nom')..createSync(recursive: true);
     for (final x in dossier.listSync()) {
       x.deleteSync();
@@ -222,8 +223,9 @@ void main() {
       await t.pump(const Duration(milliseconds: 66));
       await t.runAsync(() async {
         final image = await (cle.currentContext!.findRenderObject()! as RenderRepaintBoundary).toImage(pixelRatio: 1.3125);
-        final octets = await image.toByteData(format: ui.ImageByteFormat.png);
-        File('${dossier.path}/${i.toString().padLeft(3, '0')}.png').writeAsBytesSync(octets!.buffer.asUint8List());
+        final octets = await image.toByteData(format: brut ? ui.ImageByteFormat.rawRgba : ui.ImageByteFormat.png);
+        image.dispose();
+        File(brut ? '${dossier.path}/film.rgba' : '${dossier.path}/${i.toString().padLeft(3, '0')}.png').writeAsBytesSync(octets!.buffer.asUint8List(), mode: brut ? FileMode.append : FileMode.write);
       });
     }
     await t.pumpWidget(const SizedBox());
@@ -244,7 +246,7 @@ void main() {
       })));
       final papier = (await t.runAsync(() => papierDuKit(c, k)))!;
       final j = jeux.firstWhere((x) => x.id == k.jeu);
-      await filmer(t, 'fin-${k.id}', Scaffold(body: Fete(titre: 'Champion !', couleur: j.couleur, etoiles: 3, phrase: 'Tu as tout réussi !', montage: MontageFete(kit: k, papier: papier))), secondes: 12.2, prets: [RectoKit(k), VersoKit(k), const Renardeau('eleve-trophee', hauteur: 60)]);
+      await filmer(t, 'fin-${k.id}', Scaffold(body: Fete(titre: 'Champion !', couleur: j.couleur, etoiles: 3, phrase: 'Tu as tout réussi !', montage: MontageFete(kit: k, papier: papier))), secondes: 12.2, brut: true, prets: [RectoKit(k), VersoKit(k), const Renardeau('eleve-trophee', hauteur: 60)]);
     });
   }
   testWidgets('écrans des jeux en papier', (t) async {
@@ -302,12 +304,103 @@ void main() {
       return const SizedBox();
     })));
     await t.runAsync(() async {
-      for (var i = 0; i < PageAlbumKits.pages; i++) {
+      for (var i = 0; i < PageAlbumKits.pages(p); i++) {
         final page = PageAlbumKits(progres: p, page: i);
         File('build/site/album-jeux-page-$i.jpg').writeAsBytesSync(await dessiner(c, page, tailleFeuille, echelle: 1.2, assets: [for (final k in page.liste) k.image, 'assets/renardeau/renardeau-tete.webp', 'assets/renardeau/renardeau-eleve-trophee.webp']));
       }
     });
   });
+  // le tutoriel filmé, moment par moment (build/site/tuto-…/<moment>-<image>.png) ; tool/videos-kits.py en fait la vidéo
+  for (final k in kits) {
+    testWidgets('tutoriel filmé : ${k.id}', (t) async {
+      Anim.actives = true;
+      addTearDown(() => Anim.actives = false);
+      final p = await famille();
+      late BuildContext c;
+      await t.pumpWidget(app(Builder(builder: (x) {
+        c = x;
+        return const SizedBox();
+      })));
+      final papier = (await t.runAsync(() => papierDuKit(c, k)))!;
+      final dossier = Directory('build/site/tuto-${k.id}')..createSync(recursive: true);
+      for (final x in dossier.listSync()) {
+        x.deleteSync();
+      }
+      t.view.physicalSize = const Size(540, 1170);
+      t.view.devicePixelRatio = 1.3125;
+      addTearDown(t.view.reset);
+      final cle = GlobalKey();
+      await t.pumpWidget(RepaintBoundary(key: cle, child: app(Scaffold(body: Wrap(children: [Image.asset(k.image, width: 50), for (final r in ['eleve-marche', 'tableau', 'eleve-trophee']) Renardeau(r, hauteur: 60)])))));
+      await t.runAsync(() async {
+        for (final i in find.byType(Image).evaluate()) {
+          await precacheImage((i.widget as Image).image, i, onError: (_, _) {});
+        }
+      });
+      await t.pumpWidget(RepaintBoundary(key: cle, child: app(TutorielKit(kit: k, papier: papier, progres: p))));
+      final moments = k.etapes.length + 2;
+      File('${dossier.path}/moments.json').writeAsStringSync(jsonEncode({'voix': k.voix, 'textes': [('intro', k.intro), for (final (i, e) in k.etapes.indexed) ('${i + 1}', e), ('regle', k.regle)].map((m) => [m.$1, m.$2]).toList()}));
+      for (var m = 0; m < moments; m++) {
+        final de = m == 0 || m == moments - 1 ? 0.0 : (m == 1 ? 0.0 : k.tempos[m - 2]), a = m == 0 || m == moments - 1 ? 0.0 : k.tempos[m - 1];
+        final images = ((.9 + (a > de ? .6 + 5.2 * (a - de) : 0)) * 15).ceil();
+        for (var i = 0; i < images; i++) {
+          await t.pump(const Duration(milliseconds: 66));
+          await t.runAsync(() async {
+            final image = await (cle.currentContext!.findRenderObject()! as RenderRepaintBoundary).toImage(pixelRatio: 1.3125);
+            final octets = await image.toByteData();
+            image.dispose();
+            File('${dossier.path}/$m.rgba').writeAsBytesSync(octets!.buffer.asUint8List(), mode: FileMode.append);
+          });
+        }
+        if (m < moments - 1) await t.tap(find.byKey(const Key('tuto-suite')));
+      }
+      await t.pumpWidget(const SizedBox());
+    });
+  }
+  testWidgets('cartes des kits', (t) async {
+    late BuildContext c;
+    await t.pumpWidget(app(Builder(builder: (x) {
+      c = x;
+      return const SizedBox();
+    })));
+    Directory('build/site/cartes-kits').createSync(recursive: true);
+    await t.runAsync(() async {
+      for (final k in kits) {
+        final e = carteDeKit(k);
+        for (final (n, w) in [('recto', e.recto), ('verso', e.verso)]) {
+          File('build/site/cartes-kits/${k.id}-$n.jpg').writeAsBytesSync(await dessiner(c, w, tailleCarte, echelle: 2.4, assets: e.images));
+        }
+      }
+      // les textes, pour la page de chaque jeu du site
+      File('build/site/jeux-papier.json').writeAsStringSync(const JsonEncoder.withIndent(' ').convert([
+        for (final k in kits) {'jeu': k.jeu, 'id': k.id, 'titre': k.titre, 'accroche': k.accroche, 'fabrique': k.fabrique.nom, 'age': k.age, 'minutes': k.minutes, 'materiel': ['la feuille imprimée', ...k.materiel], 'etapes': k.etapes, 'regle': k.regle},
+      ]));
+    });
+  });
+  // un jeu par modèle : ses feuilles et son montage (build/site/modeles/), pour les relire
+  testWidgets('modèles des kits', (t) async {
+    t.view.physicalSize = const Size(1800, 200);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    late BuildContext c;
+    Future<void> vide() => t.pumpWidget(app(Builder(builder: (x) {
+          c = x;
+          return const SizedBox();
+        })));
+    await vide();
+    Directory('build/site/modeles').createSync(recursive: true);
+    final vus = <String>{};
+    for (final k in kits.where((k) => k.contenu.isNotEmpty && vus.add(k.modele))) {
+      final papier = (await t.runAsync(() => papierDuKit(c, k)))!;
+      await t.pumpWidget(app(ColoredBox(color: k.couleur, child: Row(children: [for (var i = 0; i < 9; i++) SizedBox(width: 200, height: 200, child: ClipRect(child: Montage(kit: k, papier: papier, t: i / 8)))]))));
+      await expectLater(find.byType(MaterialApp).first, matchesGoldenFile('../build/site/modeles/${k.modele}.png'));
+      await vide();
+      await t.runAsync(() async {
+        for (final (i, f) in feuillesDuKit(k).indexed) {
+          File('build/site/modeles/${k.modele}-$i.jpg').writeAsBytesSync(await dessiner(c, f, tailleFeuille, echelle: .75, assets: [...f.images, 'assets/renardeau/renardeau-tete.webp']));
+        }
+      });
+    }
+  }, timeout: const Timeout(Duration(minutes: 4)));
   // les films de la fête, image par image (build/site/fete-…/), pour les regarder
   for (final (metal, etoiles, num, images) in const [('bronze', 1, 332, 80), ('argent', 2, 155, 85), ('or', 3, 48, 135)]) {
     testWidgets('film $metal', (t) async {

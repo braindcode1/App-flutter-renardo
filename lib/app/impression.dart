@@ -182,12 +182,13 @@ Future<Uint8List> pdfKits(BuildContext context, List<Kit> liste, {void Function(
 /// L'album des jeux en papier : six cartes par page, à coller ou déjà gagnées.
 Future<Uint8List> pdfAlbumKits(BuildContext context, Progres progres, {void Function(double)? avance}) async {
   final doc = pw.Document(title: 'L\'album des jeux de Renardeau');
-  for (var i = 0; i < PageAlbumKits.pages; i++) {
+  final pages = PageAlbumKits.pages(progres);
+  for (var i = 0; i < pages; i++) {
     if (!context.mounted) return Uint8List(0);
     final p = PageAlbumKits(progres: progres, page: i);
     final image = pw.MemoryImage(await dessiner(context, p, tailleFeuille, echelle: 2.2, assets: [for (final k in p.liste) k.image, 'assets/renardeau/renardeau-tete.webp', 'assets/renardeau/renardeau-eleve-trophee.webp']));
     doc.addPage(pw.Page(pageFormat: PdfPageFormat.a4, margin: pw.EdgeInsets.zero, build: (_) => pw.Image(image, fit: pw.BoxFit.fill, width: PdfPageFormat.a4.width, height: PdfPageFormat.a4.height)));
-    avance?.call((i + 1) / PageAlbumKits.pages);
+    avance?.call((i + 1) / pages);
   }
   return doc.save();
 }

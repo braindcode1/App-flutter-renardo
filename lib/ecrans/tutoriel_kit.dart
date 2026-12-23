@@ -41,13 +41,13 @@ class _TutorielKitState extends State<TutorielKit> with TickerProviderStateMixin
   Timer? _suite;
 
   late final List<_Moment> moments = [
-    _Moment(k.titre, k.intro, 'kit-${k.id}-intro', 1, 1, Animations3D.coucou, photo: true),
+    _Moment(k.titre, k.intro, 'kit-${k.voix}-intro', 1, 1, Animations3D.coucou, photo: true),
     for (final (n, e) in k.etapes.indexed)
-      _Moment('Étape ${n + 1} sur ${k.etapes.length}', e, 'kit-${k.id}-${n + 1}', n == 0 ? 0 : k.tempos[n - 1], k.tempos[n], n.isEven ? Animations3D.montrerEnHaut : Animations3D.presenterEcran,
+      _Moment('Étape ${n + 1} sur ${k.etapes.length}', e, 'kit-${k.voix}-${n + 1}', n == 0 ? 0 : k.tempos[n - 1], k.tempos[n], n.isEven ? Animations3D.montrerEnHaut : Animations3D.presenterEcran,
           // le bateau s'ouvre dans les mains : la photo montre le résultat
           photo: k.id == 'bateau' && n == k.etapes.length - 1,
           son: e.contains('écoupe') ? 'son-ciseaux' : (RegExp('[Pp]lie|[Rr]abat|[Rr]oule|[Rr]elève').hasMatch(e) ? 'son-papier' : null)),
-    _Moment('On joue !', k.regle, 'kit-${k.id}-regle', 1, 1, Animations3D.hourra, photo: true, son: 'son-construit'),
+    _Moment('On joue !', k.regle, 'kit-${k.voix}-regle', 1, 1, Animations3D.hourra, photo: true, son: 'son-construit'),
   ];
   _Moment get m => moments[i];
 

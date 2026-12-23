@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
@@ -192,8 +194,15 @@ class PageAlbumKits extends StatelessWidget {
   final Progres progres;
   final int page;
   static const parPage = 6;
-  static int get pages => (kits.length / parPage).ceil();
-  List<Kit> get liste => kits.skip(page * parPage).take(parPage).toList();
+
+  /// Les jeux gagnés d'abord, puis assez de jeux à gagner pour finir la page (deux pages au moins).
+  static List<Kit> tous(Progres p) {
+    final gagnes = p.kitsGagnes;
+    return [...gagnes, for (final k in kits) if (!p.kitGagne(k)) k].take(max(2, (gagnes.length / parPage).ceil()) * parPage).toList();
+  }
+
+  static int pages(Progres p) => (tous(p).length / parPage).ceil();
+  List<Kit> get liste => tous(progres).skip(page * parPage).take(parPage).toList();
 
   @override
   Widget build(BuildContext context) {
@@ -214,7 +223,7 @@ class PageAlbumKits extends StatelessWidget {
                   Text('Gagne-les, fabrique-les, joue avec tes amis !', style: texteCarte.copyWith(fontSize: 22)),
                 ]),
               ),
-              Text('${page + 1} / $pages', style: texteCarte.copyWith(fontSize: 18)),
+              Text('${page + 1} / ${pages(progres)}', style: texteCarte.copyWith(fontSize: 18)),
             ]),
             const SizedBox(height: 14),
             Expanded(
