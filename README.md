@@ -7,7 +7,7 @@ enfants » des Ateliers de Renardeau.
 ## Principes
 - **Aucune IA dans l'application**, aucun compte, aucune publicité, aucun traceur. Les étoiles et le surnom
   restent sur l'appareil (`shared_preferences`).
-- **Pas de micro** : Renardeau lit (synthèse vocale du téléphone, `flutter_tts`), il n'écoute jamais. En anglais,
+- **Pas de micro** : Renardeau parle avec ses enregistrements (`assets/voix/`, jamais la voix du téléphone), il n'écoute jamais. En anglais,
   l'enfant écoute les enregistrements `assets/voix/en-*.mp3` et répète s'il le veut : rien n'est enregistré.
 - **Porte parentale** (une multiplication) avant tout lien vers l'extérieur.
 - **Mascotte officielle uniquement** : images de `assets/renardeau/` et modèle 3D `assets/3d/renardeau.glb`
@@ -48,6 +48,22 @@ node tester.js carte       # la carte « Mon école » (CARTE_VIDE=1 : sans aucu
 SCENARIO=scene-carte-cadrage.test.js node tester.js carte  # la classe présentée reste bien en vue
 ```
 
+## Avec ou sans Internet
+Le même code donne deux applications, qui s'installent côte à côte (`lib/app/version.dart`) :
+```bash
+flutter build apk --release --flavor internet    # vidéos de cours prises sur le site au premier appui, puis gardées
+python3 tool/videos-hors-ligne.py                # vidéos → assets/videos-cours/ (hors de Git, empreintes vérifiées)
+flutter build apk --release --flavor horsligne   # vidéos incluses, aucune connexion ; identifiant …renardeau.horsligne
+```
+La version sans Internet garde la permission Android INTERNET : les jeux 3D passent par un serveur interne au téléphone
+(127.0.0.1), et Android l'exige même pour cela.
+
+## Les voix
+Une phrase sans enregistrement est écrite à l'écran, en silence, et n'a pas de bouton « écouter ».
+`python3 tool/voix/generer_voix.py --simuler` compte ce qui manque et son coût ; `tool/voix/phrases.json` contient les
+phrases fixes des écrans. Les phrases qui changent à chaque partie de jeu ne sont pas enregistrables : Renardeau dit
+seulement si c'est réussi ou non (`Voix.reagir`).
+
 ## Le visage et les gestes de Renardeau
 Le modèle officiel (`assets/3d/renardeau.glb`) a la bouche fermée et n'est jamais modifié. `jeux-src/bouche.js` pose
 dessus une bouche mobile, réutilisable dans toute scène : `poserBouche(modele)` puis `animerBouche(regler)`.
@@ -59,8 +75,7 @@ Les pistes suivent les mots : les formes de bouche viennent des règles de prono
 [TalkingHead](https://github.com/met4citizen/TalkingHead) (licence MIT, outil de fabrication seulement), calées sur
 le son de chaque enregistrement. `Renardeau3D(suitVoix: true)` dit tout ce que la voix de l'application lit : il
 présente ainsi chaque leçon, chaque leçon en vidéo et chaque jeu.
-Pendant un enregistrement, les lèvres suivent sa piste ; avec la voix du téléphone, elles font des syllabes ; le reste
-du temps, l'expression va avec l'animation (grand sourire pour un bravo, petit « o » quand il cherche).
+Pendant un enregistrement, les lèvres suivent sa piste ; le reste du temps, l'expression va avec l'animation (grand sourire pour un bravo, petit « o » quand il cherche).
 
 `jeux-src/gestes.js` ajoute 33 gestes aux 15 animations d'origine : il lève les bras, applaudit, fait la grimace (deux
 façons), présente un écran (à gauche, à droite, au-dessus), compte sur ses doigts, lève le pouce, rit, dort… Chacun est
@@ -81,7 +96,7 @@ La carte est calculée à partir de `assets/data/ia-enfants.json`, rien n'est é
 - les résultats de chaque salle (leçons, étoiles, niveau, jeux ouverts via `activite` du catalogue, note sur 20
   calculée uniquement avec les étoiles des activités) sont dans `lib/data/ecole.dart` ;
 - la présentation de chaque salle est un enregistrement `salle-<id>` de `assets/voix/`, mot pour mot sa `presentation`
-  (un test le vérifie) : « Mon école » ne se sert jamais de la voix du téléphone.
+  (un test le vérifie).
 À la première ouverture, Renardeau présente son école ; le petit drapeau lance la visite, classe par classe.
 La carte s'agrandit toute seule (trois salles par rangée, six en paysage, chemin en serpentin) et la vue d'ensemble
 montre toujours toutes les classes ; elle s'approche quand Renardeau en présente une. Un modèle `salle-<id>.glb` absent est
@@ -90,7 +105,7 @@ remplacé par un bâtiment dessiné en code.
 ## Publication
 1. `./tool/creer-cle.sh` : crée la clé d'envoi et pose les secrets GitHub (`ANDROID_KEYSTORE_BASE64`,
    `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_PASSWORD`, `ANDROID_KEY_ALIAS`). La clé n'entre jamais dans le dépôt.
-2. Sur `main`, la CI (`.github/workflows/build.yml`) publie `renardeau.apk`, `renardeau.aab` et les visuels
+2. Sur `main`, la CI (`.github/workflows/build.yml`) publie `renardeau.apk` et `renardeau.aab` (avec Internet), `renardeau-sans-internet.apk` et les visuels
    dans la pré-version `app-latest`.
 3. Première publication : `docs/PROMPT-MUSE.md`. Mises à jour : MCP ReleaseSync (aperçu, accord, envoi).
 

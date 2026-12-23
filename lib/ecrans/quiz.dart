@@ -59,7 +59,7 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
   void _lireQuestion() {
     if (!widget.progres.lectureAuto) return;
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) Voix.instance.dire('Vrai ou faux ? ${a.items[i]}');
+      if (mounted) Voix.instance.dire(a.items[i]);
     });
   }
 
@@ -70,7 +70,7 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
     if (!bien && Anim.permises(context)) secousse.forward(from: 0);
     if (!widget.progres.lectureAuto) return;
     if (bien) {
-      Voix.instance.direClip(i.isEven ? 'bravo-1' : 'bravo-2', secours: 'Bravo, c\'est ça !');
+      Voix.instance.dire('Bravo, c\'est ça !');
     } else {
       Voix.instance.dire('Presque ! La bonne réponse est : ${a.reponses[i] ? 'vrai' : 'faux'}.');
     }
@@ -87,7 +87,7 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
     await widget.progres.noter(a.num, etoiles);
     if (!mounted) return;
     setState(() => fini = true);
-    if (widget.progres.lectureAuto) Voix.instance.direClip(etoiles == 3 ? 'bravo-3' : 'activite-finie', secours: etoiles == 3 ? 'Bravo, champion ! Trois étoiles !' : 'Bravo ! Quiz terminé.');
+    if (widget.progres.lectureAuto) Voix.instance.direClip(etoiles == 3 ? 'bravo-3' : 'activite-finie');
   }
 
   void _recommencer() {
@@ -164,7 +164,7 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Row(children: [
                 Expanded(child: Text('Question ${i + 1} sur $total', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 16, color: widget.couleur))),
-                BoutonEcouter('Vrai ou faux ? ${a.items[i]}', couleur: widget.couleur, taille: 48),
+                BoutonEcouter(a.items[i], couleur: widget.couleur, taille: 48),
               ]),
               const SizedBox(height: 6),
               Text(a.items[i], key: const Key('quiz-phrase'), style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 24, height: 1.2, color: Couleurs.encre)),
