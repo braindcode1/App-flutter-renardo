@@ -11,8 +11,8 @@ from mathutils import Vector
 
 NOM, OUT = sys.argv[1], sys.argv[2]
 TAILLE = 768 if NOM == 'piste-pont-pierre' else 512
-RAYON = 9.0; ANGLE = 45            # vibreur de virage : rayon au milieu du vibreur (m), angle (degres)
-SAUT_L, SAUT_H, SAUT_P = 4.4, 1.2, 1.7   # tremplin : hauteur = SAUT_H * t^SAUT_P, t de 0 a 1 sur SAUT_L metres
+RAYON = 12.25; ANGLE = 20            # vibreur de virage : rayon au milieu du vibreur (m), angle (degres)
+SAUT_L, SAUT_H, SAUT_P = 3.5, 1.1, 1.0   # tremplin : hauteur = SAUT_H * t^SAUT_P, t de 0 a 1 sur SAUT_L metres
 rng = np.random.default_rng(sum(map(ord, NOM)))
 U = rng.uniform
 protos, poses = [], []             # prototypes (geometrie + couleur + genre) et poses (indice, rotation, position)
@@ -77,56 +77,58 @@ def depart():
     for i, c in enumerate(('5cb044', 'ff7a1f', '4fb3d4', 'f2c14e', 'f3a9c9')):                          # terre, feu, eau, vent, air
         x = (i - 2) * 1.62; y = 7.02 - .06 * abs(i - 2)
         pose(cadre, (x, y, 0), LONG); pose(proto(*disque(.38, .60), c, 'email'), (x, y, 0), LONG)
-    pose(proto(*planche(6.0, .03, 1.2, .01), CREME, 'damier'), (0, .015, 0))                           # ligne au sol
+    dalle = proto(*planche(4.0, .16, 3.7, .01), CREME, 'dalle')                                       # sol a damier 8 x 7,4 m, dessus a 3,5 cm
+    for x in (-2, 2):
+        for z in (-1.85, 1.85): pose(dalle, (x, -.045, z))
 def turbo():
-    n = 1.3; pose(proto(*poly([(-1.3, -1.45), (-1.1, -1.65), (1.1, -1.65), (1.3, -1.45), (1.3, 1.45), (1.1, 1.65), (-1.1, 1.65), (-1.3, 1.45)], 0, .06), '8a4a24', 'metal'))
-    pose(proto(*poly([(-1.12, -1.4), (-1.0, -1.52), (1.0, -1.52), (1.12, -1.4), (1.12, 1.4), (1.0, 1.52), (-1.0, 1.52), (-1.12, 1.4)], .05, .085), '23405e', 'email'))
+    n = 1.3; pose(proto(*poly([(-1.3, -1.12), (-1.12, -1.3), (1.12, -1.3), (1.3, -1.12), (1.3, 1.12), (1.12, 1.3), (-1.12, 1.3), (-1.3, 1.12)], -.05, .025), '8a4a24', 'metal'))
+    pose(proto(*poly([(-1.12, -1.04), (-1.04, -1.12), (1.04, -1.12), (1.12, -1.04), (1.12, 1.04), (1.04, 1.12), (-1.04, 1.12), (-1.12, 1.04)], .0, .035), '23405e', 'email'))
     for i, c in enumerate(('ff7a1f', 'ffa62b', 'ffd84a')):
-        z = -1.2 + i * .85
-        for s in (-1, 1): pose(proto(*poly([(0, z + .55), (0, z + .98), (s * .92, z + .43), (s * .92, z)][::s], .08, .125), c, 'lueur'))
-    clou = proto(*prisme([(.07 * math.cos(math.pi * i / 3), .07 * math.sin(math.pi * i / 3)) for i in range(6)], .06, .015), OR, 'metal')
+        z = -1.02 + i * .66
+        for s in (-1, 1): pose(proto(*poly([(0, z + .37), (0, z + .74), (s * .92, z + .37), (s * .92, z)][::s], .03, .05), c, 'lueur'))
+    clou = proto(*prisme([(.07 * math.cos(math.pi * i / 3), .07 * math.sin(math.pi * i / 3)) for i in range(6)], .05, .012), OR, 'metal')
     for x in (-1.2, 1.2):
-        for z in (-1.35, 0, 1.35): pose(clou, (x, .07, z), DEBOUT)
+        for z in (-1.03, 0, 1.03): pose(clou, (x, .025, z), DEBOUT)
 def bloc_vibreur(L, courbe=None):
-    v, f = prisme([(0, -.32), (.045, -.32), (.105, -.20), (.12, .02), (.10, .22), (.04, .32), (0, .32)], L - .02, .015)
+    v, f = prisme([(0, -.25), (.03, -.25), (.07, -.16), (.08, .01), (.068, .17), (.028, .25), (0, .25)], L - .02, .015)
     v = np.array(v) @ R('y', -90).T
     if courbe: a = v[:, 2] / courbe; r = courbe + v[:, 0]; v = np.stack([r * np.cos(a) - courbe, v[:, 1], r * np.sin(a)], 1)
     return v, f
-def vibreur(n=6, L=.5, courbe=None):
+def vibreur(n=8, L=.5, courbe=None):
     P = [proto(*bloc_vibreur(L, courbe), (ROUGE, CREME)[i % 2], 'peinture') for i in range(4)]
     for i in range(n):
         s = (i - (n - 1) / 2) * L
         if courbe is None: pose(P[i % 4], (0, 0, s))
         else: a = math.degrees(s / courbe); r = R('y', -a); pose(P[i % 4], np.array([-courbe, 0, 0]) + r @ np.array([courbe, 0, 0]), r)
 def barriere():
-    pot = [proto(*rondin(1.25, .12, 8), BOIS[i], 'bois') for i in (0, 2)]
-    for i, z in enumerate((-1, 1)): pose(pot[i], (0, .60, z), DEBOUT @ R('x', 40 * i))
-    for i, y in enumerate((.48, .90)): pose(proto(*rondin(2.98, .085, 7), BOIS[1 + 2 * i], 'bois'), (.13, y + .0, 0), LONG @ R('z', (-1)**i * .8))
+    pot = [proto(*rondin(.96, .12, 8), BOIS[i], 'bois') for i in (0, 2)]
+    for i, z in enumerate((-1.35, 1.35)): pose(pot[i], (0, .42, z), DEBOUT @ R('x', 40 * i))
+    for i, y in enumerate((.34, .70)): pose(proto(*rondin(3.98, .085, 7), BOIS[1 + 2 * i], 'bois'), (.13, y + .0, 0), LONG @ R('z', (-1)**i * .5))
     corde = proto(*prisme([(.145 * math.cos(math.pi * i / 4), .145 * math.sin(math.pi * i / 4)) for i in range(8)], .10, .015), 'd9b878', 'corde')
-    for z in (-1, 1):
-        for y in (.48, .90): pose(corde, (.045, y, z), DEBOUT)
+    for z in (-1.35, 1.35):
+        for y in (.34, .70): pose(corde, (.045, y, z), DEBOUT)
     cale = proto(*pierre(.34, .2, .28, .05), PIERRE, 'pierre')
-    for z, x, a in ((-1.12, .16, 20), (.9, -.15, 80), (1.18, .1, 200)): pose(cale, (x, .06, z), R('y', a))
+    for z, x, a in ((-1.47, .16, 20), (1.25, -.15, 80), (1.53, .1, 200)): pose(cale, (x, .06, z), R('y', a))
 def pont_bois():
     P = [proto(*planche(6.9, .11, .292, .022), BOIS[i % 4], 'bois') for i in range(6)]
     n = 27; L = 8.0
     for i in range(n): pose(P[int(rng.integers(6))] if i > 5 else P[i], (U(-.05, .05), .0, -L / 2 + L * (i + .5) / n), R('y', 180 * int(rng.integers(2))) @ R('y', U(-.35, .35)))
     lon = proto(*rondin(7.9, .20, 8), BOIS[2], 'bois')
     for x in (-2.7, 0, 2.7): pose(lon, (x, -.25, 0), LONG)
-    pot = [proto(*rondin(1.75, .13, 8), BOIS[i], 'bois') for i in (0, 2)]
+    pot = [proto(*rondin(1.45, .13, 8), BOIS[i], 'bois') for i in (0, 2)]
     for s in (-1, 1):
-        for i, z in enumerate((-3.6, -1.2, 1.2, 3.6)): pose(pot[i % 2], (s * 3.32, .40, z), DEBOUT @ R('x', 70 * i))
+        for i, z in enumerate((-3.6, -1.2, 1.2, 3.6)): pose(pot[i % 2], (s * 3.32, .21, z), DEBOUT @ R('x', 70 * i))
     main = proto(*rondin(7.96, .10, 7), BOIS[3], 'bois'); mil = proto(*rondin(7.9, .07, 6), BOIS[1], 'bois')
-    for s in (-1, 1): pose(main, (s * 3.32, 1.20, 0), LONG); pose(mil, (s * 3.32, .68, 0), LONG)
+    for s in (-1, 1): pose(main, (s * 3.32, .87, 0), LONG); pose(mil, (s * 3.32, .48, 0), LONG)
     corde = proto(*prisme([(.155 * math.cos(math.pi * i / 4), .155 * math.sin(math.pi * i / 4)) for i in range(8)], .12, .015), 'd9b878', 'corde')
     for s in (-1, 1):
-        for z in (-3.6, -1.2, 1.2, 3.6): pose(corde, (s * 3.32, 1.08, z), DEBOUT)
+        for z in (-3.6, -1.2, 1.2, 3.6): pose(corde, (s * 3.32, .76, z), DEBOUT)
     pieu = proto(*rondin(3.2, .21, 8), BOIS[0], 'bois'); tra = proto(*rondin(6.6, .17, 8), BOIS[2], 'bois'); cx = proto(*rondin(5.4, .10, 6), BOIS[1], 'bois')
     for z in (-2.4, 2.4):
         for x in (-2.7, 2.7): pose(pieu, (x, -1.95, z), DEBOUT)
         pose(tra, (0, -.55, z)); entre(cx, (-2.7, -2.6, z + .18), (2.7, -.75, z + .18)); entre(cx, (2.7, -2.6, z - .18), (-2.7, -.75, z - .18))
 def pont_pierre():
-    L, l, bas, w, h, n = 10.0, 3.62, -3.4, 3.7, 2.75, 14
+    L, l, bas, w, h, n = 8.0, 3.62, -3.4, 2.95, 2.75, 12
     arc = [(-w * math.cos(math.pi * i / n), bas + h * math.sin(math.pi * i / n)) for i in range(n + 1)]
     haut = [-L / 2 + (L) * i / n for i in range(n + 1)]
     v = [(l, y, z) for z, y in arc] + [(l, .05, z) for z in haut] + [(l, bas, -L / 2), (l, bas, L / 2)]; k = n + 1
@@ -141,34 +143,34 @@ def pont_pierre():
         for i in range(n):
             a = math.pi * (i + .5) / n; z, y = -w * math.cos(a) * 1.07, bas + h * math.sin(a) * 1.09
             pose(clef[i % 3], (s * (l - .08), y, z), R('x', math.degrees(math.atan2(-math.cos(a) * h, math.sin(a) * w))))
-    par = [proto(*pierre(.56, .62, 1.23, .07), c, 'pierre') for c in ('b7a988', 'c2b594', 'a99b7c', 'b3a27e')]
-    cou = [proto(*pierre(.68, .17, 1.63, .05), c, 'pierre') for c in ('d0c4a4', 'c7b993')]
+    par = [proto(*pierre(.56, .72, 1.23, .07), c, 'pierre') for c in ('b7a988', 'c2b594', 'a99b7c', 'b3a27e')]
+    cou = [proto(*pierre(.68, .17, 1.48, .05), c, 'pierre') for c in ('d0c4a4', 'c7b993')]
     for s in (-1, 1):
-        for i in range(8): pose(par[(i + (s > 0)) % 4], (s * 3.36, .33, -L / 2 + 1.25 * (i + .5)), R('y', 180 * (i % 2)))
-        for i in range(6): pose(cou[i % 2], (s * 3.38, .72, -L / 2 + L / 6 * (i + .5)))
+        for i in range(6): pose(par[(i + (s > 0)) % 4], (s * 3.36, .38, (L - .5) * ((i + .5) / 6 - .5)), R('y', 180 * (i % 2)))
+        for i in range(5): pose(cou[i % 2], (s * 3.38, .81, (L - .5) * ((i + .5) / 5 - .5)))
     pil = [proto(*pierre(.86, 1.35, .86, .1), 'c2b594', 'pierre') for _ in range(2)]
     for s in (-1, 1):
-        for z in (-1, 1): pose(pil[s * z > 0], (s * 3.50, .58, z * (L / 2 - .30)), R('y', 180 if s > 0 else 0))
+        for z in (-1, 1): pose(pil[s * z > 0], (s * 3.50, .58, z * (L / 2 - .45)), R('y', 180 if s > 0 else 0))
 def tremplin():
-    H = lambda t: SAUT_H * max(t, 0)**SAUT_P; n = 15; Lp = SAUT_L
+    H = lambda t: SAUT_H * max(t, 0)**SAUT_P; n = 12; Lp = SAUT_L
     for i in range(n):
         a, b = i / n, (i + 1) / n; ya, yb = H(a), H(b); d = math.hypot(yb - ya, Lp / n)
-        pose(proto(*planche(5.0 + U(-.06, .06), .09, d * 1.0, .015), BOIS[i % 4], 'fleche'), (U(-.03, .03), (ya + yb) / 2 - .0 + .0, -Lp / 2 + Lp * (a + b) / 2), R('x', -math.degrees(math.atan2(yb - ya, Lp / n))))
-    for s in (-2.2, 0, 2.2):
-        lim = proto(*rondin(1.18, .10, 6), BOIS[2], 'bois') if s == -2.2 else lim
+        pose(proto(*planche(6.0 + U(-.06, .06), .09, d * 1.0, .015), BOIS[i % 4], 'fleche'), (U(-.03, .03), (ya + yb) / 2 - .0 + .0, -Lp / 2 + Lp * (a + b) / 2), R('x', -math.degrees(math.atan2(yb - ya, Lp / n))))
+    for s in (-2.7, 0, 2.7):
+        lim = proto(*rondin(.95, .10, 6), BOIS[2], 'bois') if s == -2.7 else lim
         for i in range(1, 4): a, b = i / 4, (i + 1) / 4; entre(lim, (s, H(a) - .13, -Lp / 2 + Lp * a), (s, H(b) - .13, -Lp / 2 + Lp * b))
     for t in (.72, .96):
         y = H(t) - .1; pot = proto(*rondin(y + .1, .13, 8), BOIS[0], 'bois')
-        for x in (-2.2, 0, 2.2): pose(pot, (x, (y - .1) / 2, -Lp / 2 + Lp * t), DEBOUT)
-    y = H(.96); cx = proto(*rondin(2.35, .075, 6), BOIS[3], 'bois'); z = -Lp / 2 + Lp * .96 + .12
-    for x in (-2.2, 0): entre(cx, (x, .1, z), (x + 2.2, y - .25, z)); entre(cx, (x + 2.2, .1, z - .26), (x, y - .25, z - .26))
-    bord = proto(*rondin(5.2, .11, 8), ROUGE, 'peinture'); pose(bord, (0, SAUT_H - .10, Lp / 2 + .02))
+        for x in (-2.7, 0, 2.7): pose(pot, (x, (y - .1) / 2, -Lp / 2 + Lp * t), DEBOUT)
+    y = H(.96); cx = proto(*rondin(2.85, .075, 6), BOIS[3], 'bois'); z = -Lp / 2 + Lp * .96 + .12
+    for x in (-2.7, 0): entre(cx, (x, .1, z), (x + 2.7, y - .25, z)); entre(cx, (x + 2.7, .1, z - .26), (x, y - .25, z - .26))
+    bord = proto(*rondin(6.1, .10, 8), ROUGE, 'peinture'); pose(bord, (0, SAUT_H - .16, Lp / 2 - .10))
     cale = proto(*pierre(.5, .3, .42, .07), PIERRE, 'pierre')
     for s in (-1, 1):
-        for t, a in ((.72, 30), (.96, 140)): pose(cale, (s * 2.42, .1, -Lp / 2 + Lp * t), R('y', a * s))
+        for t, a in ((.72, 30), (.96, 140)): pose(cale, (s * 2.95, .1, -Lp / 2 + Lp * t), R('y', a * s))
 
 {'piste-depart': depart, 'piste-turbo': turbo, 'piste-vibreur': vibreur, 'piste-barriere': barriere, 'piste-pont-bois': pont_bois, 'piste-pont-pierre': pont_pierre, 'piste-tremplin': tremplin,
- 'piste-vibreur-virage': lambda: vibreur(14, RAYON * math.radians(ANGLE) / 14, RAYON)}[NOM]()
+ 'piste-vibreur-virage': lambda: vibreur(8, RAYON * math.radians(ANGLE) / 8, RAYON)}[NOM]()
 
 # ---------- normales vers l'exterieur, coins arrondis lisses
 for p in protos:
@@ -249,10 +251,10 @@ def matiere(m, g):
         c = mix(1, c, ramp(tex(.9), [(.3, gris(.82)), (.7, gris(1.15))]), 'MULTIPLY')
         if g == 'fleche':                                               # chevrons peints dans le sens de la course (+z du jeu = -y de Blender)
             d = ma('ADD', ma('MULTIPLY', P.outputs[1], -1), ma('MULTIPLY', ma('ABSOLUTE', P.outputs[0]), .62)); d = ma('FRACT', ma('ADD', ma('DIVIDE', d, 1.45), 10.55))
-            k = ma('MULTIPLY', ma('LESS_THAN', d, .42), ma('LESS_THAN', ma('ABSOLUTE', P.outputs[0]), 1.55))
+            k = ma('MULTIPLY', ma('LESS_THAN', d, .42), ma('LESS_THAN', ma('ABSOLUTE', P.outputs[0]), 1.9))
             k = ma('MULTIPLY', k, ramp(tex(7), [(.34, gris(.15)), (.46, gris(1))]))
             c = mix(k, c, mix(ramp(tex(5), [(.3, gris(0)), (.7, gris(1))]), rgb('f08a1c'), rgb('ffc22e')))
-            b2 = ma('GREATER_THAN', ma('ABSOLUTE', P.outputs[0]), 2.2); c = mix(ma('MULTIPLY', b2, .88), c, rgb(ROUGE))
+            b2 = ma('GREATER_THAN', ma('ABSOLUTE', P.outputs[0]), 2.7); c = mix(ma('MULTIPLY', b2, .88), c, rgb(ROUGE))
     elif g in ('pierre', 'mur', 'pave'):
         src = geo.outputs['Position']; c = mix(1, base, ramp(tex(2.4, src=src), [(.3, (.74, .72, .70)), (.5, gris(1)), (.7, (1.16, 1.14, 1.08))]), 'MULTIPLY')
         c = mix(1, c, ramp(tex(17, src=src), [(.3, gris(.78)), (.7, gris(1.13))]), 'MULTIPLY')
@@ -267,10 +269,10 @@ def matiere(m, g):
         q = ma('ADD', ma('MULTIPLY', sep.outputs[2], .55 if g != 'pave' else 0), ma('MULTIPLY', ma('SUBTRACT', tex(1.3, src=src), .5), 1.7)); q = ma('ADD', q, ma('MULTIPLY', ma('SUBTRACT', tex(9, src=src), .5), .5))
         if g == 'mur': q = ma('ADD', q, ma('MULTIPLY', ma('ADD', P.outputs[2], 2.2), -.13))
         if g == 'pave': q = ma('ADD', q, ma('SUBTRACT', ma('MULTIPLY', ma('ABSOLUTE', P.outputs[0]), .28), .52))
-        c = mix(ramp(q, [(.46, gris(0)), (.60, gris(1))]), c, ramp(tex(12, src=src), [(.32, rgb('35702d')), (.5, rgb('4f9a3c')), (.68, rgb('7cc455'))]))
-    elif g == 'damier':
-        q = N('ShaderNodeTexChecker'); a = N('ShaderNodeVectorMath'); a.operation = 'MULTIPLY_ADD'; pas = .3 if NOM == 'piste-depart' else .3
-        a.inputs[1].default_value = (1, 0, 1); a.inputs[2].default_value = (30, .15, 30); K(loc, a.inputs[0]); K(a.outputs[0], q.inputs['Vector']); q.inputs['Scale'].default_value = 1 / pas
+        c = mix(ramp(q, [(.46, gris(0)), (.60, gris(1))]), c, mix(ramp(tex(1.6, src=src), [(.42, gris(0)), (.60, gris(1))]), ramp(tex(12, src=src), [(.32,rgb('3e7039')),(.5,rgb('5f9150')),(.68,rgb('88b56c'))]), ramp(tex(12, src=src), [(.32,rgb('56602f')),(.5,rgb('7d8747')),(.68,rgb('a3a866'))])))
+    elif g in ('damier', 'dalle'):
+        q = N('ShaderNodeTexChecker'); a = N('ShaderNodeVectorMath'); a.operation = 'MULTIPLY_ADD'; pas = 1 if g == 'dalle' else .3
+        a.inputs[1].default_value = (1, 0, 1 / .925 if g == 'dalle' else 1); a.inputs[2].default_value = (30, .5, 30) if g == 'dalle' else (30, .15, 30); K(loc, a.inputs[0]); K(a.outputs[0], q.inputs['Vector']); q.inputs['Scale'].default_value = 1 / pas
         q.inputs['Color1'].default_value = (*rgb('2b2a33'), 1); q.inputs['Color2'].default_value = (*rgb(CREME), 1)
         c = mix(1, q.outputs['Color'], ramp(tex(6), [(.3, gris(.80)), (.7, gris(1.08))]), 'MULTIPLY')
     elif g == 'corde':
@@ -281,7 +283,7 @@ def matiere(m, g):
     # aretes usees : plus claires la ou la normale arrondie s'ecarte de la vraie
     bv = N('ShaderNodeBevel'); bv.samples = 8; bv.inputs['Radius'].default_value = .035; dt = N('ShaderNodeVectorMath'); dt.operation = 'DOT_PRODUCT'
     K(bv.outputs[0], dt.inputs[0]); K(geo.outputs['True Normal'], dt.inputs[1]); us = ma('MULTIPLY', ramp(dt.outputs['Value'], [(.80, gris(1)), (.985, gris(0))]), ramp(tex(8), [(.35, gris(.2)), (.6, gris(1))]))
-    if g not in ('mur', 'pave', 'damier', 'lueur'): c = mix(ma('MULTIPLY', us, .42), c, mix(1, c, gris(1.9), 'MULTIPLY') if g != 'peinture' else rgb('b9a789'))
+    if g not in ('mur', 'pave', 'damier', 'dalle', 'lueur'): c = mix(ma('MULTIPLY', us, .42), c, mix(1, c, gris(1.9), 'MULTIPLY') if g != 'peinture' else rgb('b9a789'))
     if g != 'lueur':
         ao = N('ShaderNodeAmbientOcclusion'); ao.inputs['Distance'].default_value = .7; ao.samples = 16
         c = mix(1, c, ramp(ao.outputs['AO'], [(.15, (.34, .30, .30)), (.9, gris(1))]), 'MULTIPLY')
@@ -304,7 +306,7 @@ bpy.ops.export_scene.gltf(filepath=glb, use_selection=True, export_yup=True, exp
 lo.data.calc_loop_triangles(); co = np.array([q.co for q in lo.data.vertices]) @ JB
 print('INFO', NOM, 'tri', len(lo.data.loop_triangles), 'x %.2f..%.2f y %.2f..%.2f z %.2f..%.2f' % tuple(np.stack([co.min(0), co.max(0)], 1).ravel()), 'ko %.0f' % (os.path.getsize(glb) / 1024))
 if NOM == 'piste-depart':
-    k = (np.abs(co[:, 0]) < 3.5) & (co[:, 1] > .1) & (co[:, 1] < 5); print('INFO  sommets dans le passage 7 x 5 :', int(k.sum()), '| bas de poutre %.2f' % co[(np.abs(co[:, 0]) > 5) & (co[:, 1] > 4), 1].min(), '| bord interieur %.2f' % np.abs(co[(co[:, 1] > .1) & (co[:, 1] < 5), 0]).min())
+    k = (np.abs(co[:, 0]) < 3.5) & (co[:, 1] > .04) & (co[:, 1] < 5); print('INFO  sommets dans le passage 7 x 5 :', int(k.sum()), '| bas de poutre %.2f' % co[(np.abs(co[:, 0]) > 5) & (co[:, 1] > 4), 1].min(), '| bord interieur %.2f' % np.abs(co[(co[:, 1] > .1) & (co[:, 1] < 5), 0]).min())
 if 'pont' in NOM:
     k = (co[:, 1] > .15); print('INFO  largeur libre entre parapets : %.2f' % (2 * np.abs(co[k, 0]).min()), '| roulage y max %.2f' % co[np.abs(co[:, 0]) < 2.9, 1].max())
 
