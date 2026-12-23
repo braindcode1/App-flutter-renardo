@@ -1,0 +1,248 @@
+{
+ "chapitres": [
+  {
+   "n": 94,
+   "titre": "L'anglais en sixième",
+   "couleur": "#4F46E5",
+   "clair": "#E4E3FB",
+   "pose": "cartable",
+   "accroche": "Mon collège, ce que je fais, mon week-end, des héros de légende, trois grandes villes et une lettre.",
+   "contenu": [
+    "Welcome to my school",
+    "What are you doing ?",
+    "Last weekend : je raconte au passé",
+    "Heroes and legends",
+    "London, New York, Sydney",
+    "A letter to my pen pal"
+   ],
+   "classe": "6e",
+   "matiere": "anglais"
+  }
+ ],
+ "lecons": [
+  {
+   "chap": 94,
+   "titre": "Welcome to my school",
+   "pose": "cartable",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Welcome! Pousse la porte : aujourd'hui, on visite le collège en anglais !",
+   "apprendre": "Parler de son collège, de ses matières et de son emploi du temps en anglais.",
+   "explication": "Pour accueillir quelqu'un : <b>Welcome to my school!</b> (bienvenue dans mon école). L'emploi du temps se dit <b>timetable</b>. Les matières : <b>maths</b>, <b>science</b> (les sciences), <b>history</b> (l'histoire), <b>geography</b>, <b>art</b>, <b>music</b> et <b>PE</b> (le sport, on dit « pi-i »). Pour donner le jour, on utilise <b>on</b> : <b>I have maths on Monday.</b> (j'ai maths le lundi). Pour l'heure, on utilise <b>at</b> : <b>English starts at nine o'clock.</b> (l'anglais commence à neuf heures). Pour dire ce que tu préfères : <b>My favourite subject is science.</b> (ma matière préférée, c'est les sciences). Les jours et les langues prennent une <b>majuscule</b> : <b>Monday</b>, <b>English</b>. Les lieux : <b>the classroom</b> (la salle de classe), <b>the library</b> (la bibliothèque).",
+   "savais": "En Angleterre, on entre au collège vers onze ans, comme en France. Cette première année s'appelle Year 7.",
+   "etapes": [
+    "Recopie deux jours de ton emploi du temps et écris les matières en anglais.",
+    "Fais visiter ton collège à l'adulte avec trois phrases : Welcome to…, I have…, My favourite subject is…",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris un emploi du temps simple en anglais pour un élève de sixième, puis cinq questions en anglais avec les réponses.",
+   "conseil": "Affichez l'emploi du temps en anglais dans la cuisine et demandez chaque soir : What do you have tomorrow?",
+   "items": [
+    "Timetable veut dire emploi du temps.",
+    "Library veut dire librairie, le magasin de livres.",
+    "On dit « on Monday » pour le lundi.",
+    "En anglais, le mot Monday s'écrit avec une minuscule.",
+    "My favourite subject veut dire ma matière préférée."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Welcome to my school! I have maths on Monday. My favourite subject is science. Et toi, quelle est ta matière préférée ?",
+   "type": "vraifaux",
+   "num": 477,
+   "image": "assets/images/anglais/cours-477.webp"
+  },
+  {
+   "chap": 94,
+   "titre": "What are you doing ?",
+   "pose": "eleve-marche",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Regarde par la fenêtre : qui court, qui saute, qui lit ? Dis-le en anglais !",
+   "apprendre": "Dire ce que l'on est en train de faire avec am, is, are et un verbe en -ing.",
+   "explication": "Pour dire ce qui se passe <b>en ce moment</b>, il faut deux morceaux : le verbe <b>be</b> (<b>am</b>, <b>is</b>, <b>are</b>) et un verbe avec <b>-ing</b>. <b>I am reading.</b> (je suis en train de lire). <b>She is playing.</b> (elle joue). <b>They are running.</b> (ils courent). La question : <b>What are you doing?</b> (qu'es-tu en train de faire ?). Pour dire non, on ajoute <b>not</b> : <b>He is not sleeping.</b> (il ne dort pas). Attention à l'orthographe : ride perd son e, <b>riding</b> ; run et swim doublent leur dernière lettre, <b>running</b>, <b>swimming</b>. Ne confonds pas ! <b>I play tennis on Monday</b> parle d'une <b>habitude</b>. <b>I'm playing tennis</b> parle de <b>maintenant</b>.",
+   "savais": "Nous disons parking et camping en français, mais en anglais, ces lieux s'appellent a car park et a campsite !",
+   "etapes": [
+    "Mime une action. L'adulte demande : What are you doing? Tu réponds : I'm jumping!",
+    "Regarde une photo de parc et écris trois phrases avec he is, she is ou they are.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Décris en anglais une scène au parc avec huit actions en -ing, puis traduis chaque phrase, pour un élève de sixième.",
+   "conseil": "Posez la question à l'improviste à la maison : What are you doing? L'enfant répond avec ce qu'il fait vraiment.",
+   "items": [
+    "I am reading veut dire je suis en train de lire.",
+    "What are you doing veut dire qu'es-tu en train de faire.",
+    "On écrit « runing » avec un seul n.",
+    "Pour une habitude, on dit « I'm playing tennis every Monday ».",
+    "They are running parle de plusieurs personnes."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "What are you doing? I'm reading. She is playing. They are running. Pour parler de maintenant, je mets le verbe en i, n, g.",
+   "type": "vraifaux",
+   "num": 478,
+   "image": "assets/images/anglais/cours-478.webp"
+  },
+  {
+   "chap": 94,
+   "titre": "Last weekend : je raconte au passé",
+   "pose": "eleve-tablette",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "J'ouvre mon album photo : last weekend, il s'est passé plein de choses !",
+   "apprendre": "Raconter un week-end en anglais avec des verbes simples au passé.",
+   "explication": "Pour parler d'un moment terminé, on met le verbe au <b>passé</b>, qu'on appelle le <b>prétérit</b>. Des mots l'annoncent : <b>yesterday</b> (hier), <b>last weekend</b> (le week-end dernier). Beaucoup de verbes prennent <b>-ed</b> : play, <b>played</b> ; watch, <b>watched</b> ; visit, <b>visited</b>. <b>I visited my grandma.</b> (j'ai rendu visite à ma grand-mère). D'autres changent complètement : go, <b>went</b> ; see, <b>saw</b> ; have, <b>had</b> ; eat, <b>ate</b>. <b>We went to the beach.</b> (nous sommes allés à la plage). Pour décrire : <b>It was great!</b> (c'était super). Bonne nouvelle : la forme est la <b>même avec toutes les personnes</b> : I went, she went, they went. Seul <b>be</b> en a deux : I <b>was</b>, they <b>were</b>.",
+   "savais": "Le -ed se prononce de trois façons : « t » dans watched, « d » dans played, et « id » dans visited.",
+   "etapes": [
+    "Choisis trois photos du week-end dernier avec l'adulte et dis une phrase en anglais pour chacune.",
+    "Écris un mini-journal : On Saturday, I… On Sunday, I… It was…",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte en anglais un week-end simple en six phrases au passé, avec la traduction et la liste des verbes, pour un élève de sixième.",
+   "conseil": "Le dimanche soir, dites chacun une phrase en anglais sur le week-end. Peu importe la longueur, seul le verbe compte.",
+   "items": [
+    "Yesterday veut dire hier.",
+    "Le passé de go est went.",
+    "Au passé, on dit « I goed to the beach ».",
+    "Avec she, le verbe played prend un s.",
+    "It was great veut dire c'était super."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Last weekend, I went to the beach. I played with my cousins. It was great! Je raconte au passé avec went, played et was.",
+   "type": "vraifaux",
+   "num": 479,
+   "image": "assets/images/anglais/cours-479.webp"
+  },
+  {
+   "chap": 94,
+   "titre": "Heroes and legends",
+   "pose": "eleve-trophee",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Un arc, une épée, un château dans la brume… Who is your hero?",
+   "apprendre": "Décrire un héros du monde anglophone avec des phrases simples en anglais.",
+   "explication": "En Angleterre, on raconte la légende de <b>Robin Hood</b>, Robin des Bois. <b>He lives in Sherwood Forest.</b> (il vit dans la forêt de Sherwood). <b>He has a bow and arrows.</b> (il a un arc et des flèches). <b>He helps poor people.</b> (il aide les pauvres). Une autre légende parle de <b>King Arthur</b>, le roi Arthur, de son épée <b>Excalibur</b> et des <b>knights</b> (chevaliers) de la <b>Round Table</b>, la Table ronde. Pour décrire un héros : <b>He is brave.</b> (il est courageux), <b>She is clever.</b> (elle est intelligente), <b>He can ride a horse.</b> (il sait monter à cheval). Avec <b>he</b> et <b>she</b>, le verbe prend un <b>s</b> : he live<b>s</b>, she help<b>s</b>. Une <b>legend</b> mêle le vrai et l'imaginaire : on n'est pas sûr que ces héros aient existé.",
+   "savais": "Dans le mot knight, chevalier, on n'entend pas le k : il se prononce exactement comme night, la nuit.",
+   "etapes": [
+    "Dessine un héros ou une héroïne et écris autour : his name is, her name is, he has, she can.",
+    "Présente ton dessin à l'adulte en quatre phrases en anglais.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris une devinette en anglais en cinq phrases sur un héros de légende britannique, avec la traduction et la réponse.",
+   "conseil": "Regardez ensemble une carte du Royaume-Uni et cherchez Nottingham, la ville liée aux légendes de Robin des Bois.",
+   "items": [
+    "Robin Hood est le nom anglais de Robin des Bois.",
+    "Knight veut dire la nuit.",
+    "Excalibur est l'épée du roi Arthur.",
+    "On dit « he live in the forest », sans s.",
+    "Brave veut dire courageux en anglais."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Robin Hood lives in Sherwood Forest. He has a bow and arrows. He is brave, and he helps poor people. C'est une légende anglaise.",
+   "type": "vraifaux",
+   "num": 480,
+   "image": "assets/images/anglais/cours-480.webp"
+  },
+  {
+   "chap": 94,
+   "titre": "London, New York, Sydney",
+   "pose": "eleve-tablette",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "London, New York, Sydney : trois villes, trois continents, une langue !",
+   "apprendre": "Situer et décrire trois grandes villes anglophones avec there is et there are.",
+   "explication": "<b>London</b> (Londres) est la capitale du Royaume-Uni, en Europe. <b>There is a big river, the Thames.</b> (il y a un grand fleuve, la Tamise). On y voit <b>Big Ben</b> et <b>Tower Bridge</b>. <b>New York</b> est la plus grande ville des <b>États-Unis</b>, mais pas la capitale : c'est <b>Washington</b>. <b>There are many skyscrapers.</b> (il y a beaucoup de gratte-ciel). La <b>Statue of Liberty</b> se dresse sur une île. <b>Sydney</b> est la plus grande ville d'<b>Australie</b>, mais la capitale est <b>Canberra</b>. <b>There is a famous opera house.</b> (il y a un opéra célèbre), avec un toit qui ressemble à des voiles. Retiens : <b>There is</b> pour une seule chose, <b>There are</b> pour plusieurs. Pour situer : <b>Sydney is in Australia.</b>",
+   "savais": "La statue de la Liberté a été offerte par la France aux États-Unis. Elle a été inaugurée à New York en 1886.",
+   "etapes": [
+    "Trouve les trois villes sur un planisphère avec l'adulte et dis : London is in…, New York is in…",
+    "Choisis une ville et écris trois phrases avec there is et there are.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Fais visiter Londres, New York et Sydney en anglais, deux phrases par ville, avec la traduction, pour un élève de sixième.",
+   "conseil": "Comparez avec votre ville ou votre village : In my town, there is a park. Les phrases apprises servent tout de suite.",
+   "items": [
+    "Londres est la capitale du Royaume-Uni.",
+    "New York est la capitale des États-Unis.",
+    "Sydney se trouve en Afrique.",
+    "There are s'utilise pour plusieurs choses.",
+    "La Tamise traverse Londres."
+   ],
+   "reponses": [
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "voix": "London is in the United Kingdom. New York is in the United States. Sydney is in Australia. Dans ces trois villes, on parle anglais.",
+   "type": "vraifaux",
+   "num": 481,
+   "image": "assets/images/anglais/cours-481.webp"
+  },
+  {
+   "chap": 94,
+   "titre": "A letter to my pen pal",
+   "pose": "dictee",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Une enveloppe, un timbre, et mon ami de papier me lit à l'autre bout du monde !",
+   "apprendre": "Écrire une lettre simple en anglais à un correspondant, avec des questions.",
+   "explication": "Un correspondant se dit <b>a pen pal</b>, « un ami de stylo ». Une lettre suit un <b>plan</b>. <b>1. Saluer</b> : <b>Dear Emma,</b> (chère Emma). <b>2. Se présenter</b> : <b>My name is Sacha and I'm eleven.</b> (j'ai onze ans). <b>3. Parler de soi</b> : <b>I have a brother.</b> <b>I love drawing.</b> (j'adore dessiner). <b>4. Poser des questions</b> : <b>Do you have any pets?</b> (as-tu des animaux ?), <b>What do you like doing?</b> (qu'aimes-tu faire ?). Sans question, ton ami ne sait pas quoi répondre ! <b>5. Conclure</b> : <b>Write back soon!</b> (réponds-moi vite), <b>Best wishes,</b> (amitiés). N'oublie pas : le mot <b>I</b> prend toujours une <b>majuscule</b>. Écris à un correspondant choisi avec tes <b>professeurs</b> ou tes <b>parents</b>, et ne donne pas de renseignement privé sans leur accord.",
+   "savais": "Le premier timbre-poste du monde est anglais : le Penny Black, en 1840. Il montrait la reine Victoria.",
+   "etapes": [
+    "Écris ta lettre au brouillon avec les cinq parties, puis relis chaque I : a-t-il sa majuscule ?",
+    "Lis-la à l'adulte, qui joue le rôle du correspondant et répond à tes questions en anglais.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris en anglais une lettre courte d'un élève imaginaire de onze ans à son correspondant, avec la traduction et trois questions.",
+   "conseil": "Écrivez une vraie lettre ensemble, à un cousin ou à une classe partenaire. Relisez-la avant l'envoi pour protéger les informations privées.",
+   "items": [
+    "Pen pal veut dire correspondant.",
+    "Une lettre peut commencer par Dear et le prénom.",
+    "Write back soon veut dire au revoir pour toujours.",
+    "Le mot I s'écrit avec une minuscule au milieu d'une phrase.",
+    "Poser des questions aide le correspondant à répondre."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Dear Emma, my name is Sacha and I'm eleven. I love drawing. Do you have any pets? Write back soon! Voilà une belle lettre !",
+   "type": "vraifaux",
+   "num": 482,
+   "image": "assets/images/anglais/cours-482.webp"
+  }
+ ],
+ "reponses": {
+  "477": "Voici un petit emploi du temps.\n\nMonday\n9:00 English\n10:00 Maths\n11:00 PE\n\nTuesday\n9:00 History\n10:00 Science\n11:00 Music\n\nQuestions :\n1. What day is PE on?\n2. What time does English start?\n3. What subject is at ten o'clock on Tuesday?\n4. Do you have music on Monday?\n5. What is your favourite subject?\n\nRéponses :\n1. PE is on Monday. (Le sport est le lundi.)\n2. English starts at nine o'clock. (L'anglais commence à neuf heures.)\n3. Science. (Les sciences.)\n4. No, I don't. I have music on Tuesday. (Non, j'ai musique le mardi.)\n5. À toi de choisir : My favourite subject is…\n\nRetiens : on devant un jour, at devant une heure. Et attention au piège : library, c'est la bibliothèque, où l'on emprunte des livres. Le magasin de livres se dit bookshop.",
+  "478": "At the park (au parc)\n\n1. A girl is riding a bike. (Une fille fait du vélo.)\n2. Two boys are playing football. (Deux garçons jouent au football.)\n3. A man is reading a book. (Un homme lit un livre.)\n4. A dog is running. (Un chien court.)\n5. Some ducks are swimming. (Des canards nagent.)\n6. A woman is drinking water. (Une femme boit de l'eau.)\n7. Children are jumping. (Des enfants sautent.)\n8. I am eating an apple. (Je mange une pomme.)\n\nRegarde l'orthographe :\n- ride devient riding : le e disparaît ;\n- run devient running, et swim devient swimming : la dernière lettre double ;\n- play, read, drink, jump et eat ne changent pas : on ajoute seulement -ing.\n\nÀ toi : choisis une phrase et réponds à la question. What is the dog doing? It's running! Puis invente une neuvième phrase avec le verbe sing, chanter.",
+  "479": "My weekend (mon week-end)\n\nOn Saturday, I went to the market with my dad. (Samedi, je suis allé au marché avec mon père.)\nWe saw a funny little dog. (Nous avons vu un petit chien rigolo.)\nI ate a big pancake. (J'ai mangé une grande crêpe.)\nOn Sunday, I visited my grandma. (Dimanche, j'ai rendu visite à ma grand-mère.)\nWe played cards and watched a film. (Nous avons joué aux cartes et regardé un film.)\nIt was a lovely weekend! (C'était un très bon week-end !)\n\nLes verbes avec -ed : visit, visited ; play, played ; watch, watched.\n\nLes verbes à apprendre par cœur : go, went ; see, saw ; eat, ate ; be, was ou were.\n\nÀ toi ! Remplace les mots importants : market par park, grandma par cousin, cards par football. Tu obtiens déjà ton propre récit. Garde bien le verbe au passé dans chaque phrase.",
+  "480": "Who is he? (Qui est-il ?)\n\n1. He lives in a castle. (Il vit dans un château.)\n2. He is a king. (Il est roi.)\n3. He has a famous sword. (Il a une épée célèbre.)\n4. His friends are knights. (Ses amis sont des chevaliers.)\n5. They sit at a round table. (Ils s'assoient à une table ronde.)\n\nRéponse : King Arthur, le roi Arthur ! Son épée s'appelle Excalibur.\n\nLes mots utiles : castle (château), king (roi), queen (reine), sword (épée), knight (chevalier). Dans sword, on ne prononce pas le w. Dans knight, on ne prononce pas le k.\n\nÀ toi d'inventer une devinette sur Robin Hood. Tu peux utiliser : forest (forêt), bow and arrows (un arc et des flèches), green (vert), help (aider). Commence par « He lives in… » et termine par « Who is he? ».\n\nN'oublie pas le s avec he : he lives, he helps. Pour have, on dit he has.",
+  "481": "Welcome on board! (Bienvenue à bord !)\n\nLondon\nThere is a famous clock tower. (Il y a une tour célèbre avec une horloge.)\nYou can see red buses. (On peut voir des bus rouges.)\n\nNew York\nThere are many skyscrapers. (Il y a beaucoup de gratte-ciel.)\nCentral Park is a very big park. (Central Park est un très grand parc.)\n\nSydney\nThere is an opera house near the water. (Il y a un opéra près de l'eau.)\nYou can go to the beach. (On peut aller à la plage.)\n\nUn mot étonnant : quand c'est l'été en France, c'est l'hiver à Sydney ! L'Australie se trouve dans l'hémisphère Sud, et les saisons y sont inversées.\n\nQuiz pour l'adulte et toi : which city do you prefer? (quelle ville préfères-tu ?)\nTu peux répondre : I prefer Sydney because there are beaches. (Je préfère Sydney parce qu'il y a des plages.)",
+  "482": "Voici la lettre d'un élève imaginaire.\n\nDear Oliver,\n\nMy name is Sacha and I'm eleven. I live in France.\nI have a sister and a small cat. I love drawing and I like football.\nDo you have any pets? What is your favourite sport? What do you eat for breakfast?\nWrite back soon!\n\nBest wishes,\nSacha\n\nTraduction : Cher Oliver, je m'appelle Sacha et j'ai onze ans. J'habite en France. J'ai une sœur et un petit chat. J'adore dessiner et j'aime le football. As-tu des animaux ? Quel est ton sport préféré ? Que manges-tu au petit-déjeuner ? Réponds-moi vite ! Amitiés, Sacha\n\nPour écrire la tienne, change les animaux, les loisirs et les questions. Vérifie que chaque question finit par un point d'interrogation, collé au dernier mot en anglais.\n\nMontre toujours ta lettre à un adulte avant de l'envoyer. Inutile d'écrire ton adresse ou ton numéro de téléphone dans la lettre."
+ }
+}
