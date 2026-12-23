@@ -48,6 +48,6 @@ Mis à jour le 23/12/2026 : voix et montage 326 à 349 terminés (voir le plan �
 
 - Planches de 326 à 332 regardées : bonnes. Le son n'a pas été écouté.
 - Site : les 7 vidéos sont ajoutées à `src/data/lecons.json` (236 → 243, anciennes entrées identiques, empreintes contrôlées à l'adresse publique).
-- **Site pas encore publié** : la page Store et le passage au gratuit attendent aussi une publication, réservée à Mika. Publier met les deux en ligne.
-- Application : PR 28 en brouillon, `videos-cours.json` 226 → 243 (116 à 125 et 326 à 332).
-- Reste : rendu, contrôle et publication de 333 à 349, dans la même PR. Filtres du site à ajouter à partir de 337 (« Le sport et le corps », « Logique et échecs »).
+- **Site publié** le 23/12 à 12 h 11 UTC, avec l'accord de Mika : 273 vidéos (dont 141 à 148, 151 à 170, 299 et 300 ajoutées par une autre session), page Store, application gratuite.
+- Application : PR 28 fusionnée, `videos-cours.json` 226 → 243. Les 30 vidéos de l'autre session n'y sont pas encore.
+- Reste : rendu, contrôle et publication de 333 à 349, dans une nouvelle PR. Filtres du site à ajouter à partir de 337 (« Le sport et le corps », « Logique et échecs »).
