@@ -23,13 +23,19 @@ const REGARD = {
 const regard = { name: 'regard', setup(b) { if (REGARD[id]) b.onLoad({ filter: new RegExp(`jeux/${id}\\.js$`) }, (a) => { const s = fs.readFileSync(a.path, 'utf8'); if (!s.includes(REGARD[id][0])) throw new Error('source changée'); return { contents: s.replace(REGARD[id][0], REGARD[id][1] + REGARD[id][0]), resolveDir: path.dirname(a.path) }; }); } };
 const pret = esbuild.build({ plugins: [regard], entryPoints: [path.join(tmp, 'e.js')], bundle: true, format: 'iife', target: 'es2019', outfile: path.join(tmp, 'jeu.bundle.js'), nodePaths: [path.join(R, 'jeux-src/node_modules')], logLevel: 'error' });
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.glb': 'model/gltf-binary', '.json': 'application/json', '.ttf': 'font/ttf', '.webp': 'image/webp' };
+// la liste fermée des fichiers servis : l'adresse demandée y est cherchée, elle ne forme jamais un chemin
+const servis = new Map([['/', path.join(racine, 'jeux/index.html')], ['/jeu.bundle.js', path.join(tmp, 'jeu.bundle.js')], ['/config.json', path.join(R, 'jeux-src/config-test.json')]]);
+for (const [dossier, adresse] of [['3d', '/3d/'], ['jeux/images', '/images/']]) {
+  for (const f of fs.readdirSync(path.join(racine, dossier), { recursive: true, withFileTypes: true })) {
+    if (!f.isFile()) continue;
+    const complet = path.join(f.parentPath, f.name);
+    servis.set(adresse + path.relative(path.join(racine, dossier), complet), complet);
+  }
+}
 const srv = http.createServer((q, r) => {
   const p = decodeURIComponent(q.url.split('?')[0]);
-  const f = p === '/' ? path.join(racine, 'jeux/index.html') : p === '/jeu.bundle.js' ? path.join(tmp, 'jeu.bundle.js') : p === '/config.json' ? path.join(R, 'jeux-src/config-test.json')
-    : p.startsWith('/polices/') ? path.join(racine, 'fonts/Baloo2-800.ttf') : p.startsWith('/3d/') ? path.join(racine, p) : /^\/images\/[a-z0-9-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : null;
-  // rien hors des dossiers servis, même avec des « .. » dans l'adresse
-  const permis = f && [racine, tmp, path.join(R, 'jeux-src')].some((d) => path.resolve(f).startsWith(d + path.sep));
-  if (!permis || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
+  const f = p.startsWith('/polices/') ? path.join(racine, 'fonts/Baloo2-800.ttf') : servis.get(p);
+  if (!f || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
   r.writeHead(200, { 'content-type': types[path.extname(f)] || 'application/octet-stream' });
   fs.createReadStream(f).pipe(r);
 });
