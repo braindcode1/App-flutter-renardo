@@ -1,0 +1,562 @@
+{
+ "chapitres": [
+  {
+   "n": 103,
+   "titre": "L'eau devient glace",
+   "couleur": "#2864B7",
+   "clair": "#DDE8F7",
+   "pose": "reflechit",
+   "accroche": "Une bouteille au congélateur, une balance et une surprise : la glace prend plus de place.",
+   "contenu": [
+    "L'eau gelée prend plus de place"
+   ],
+   "classe": "CE1",
+   "matiere": "chimie"
+  },
+  {
+   "n": 104,
+   "titre": "Mesurer le temps avec du sable",
+   "couleur": "#2864B7",
+   "clair": "#DDE8F7",
+   "pose": "eleve-livre",
+   "accroche": "Fabriquer un sablier, le chronométrer et le régler.",
+   "contenu": [
+    "Le sablier"
+   ],
+   "classe": "CE2",
+   "matiere": "chimie"
+  },
+  {
+   "n": 105,
+   "titre": "Peser, mesurer, chronométrer",
+   "couleur": "#2864B7",
+   "clair": "#DDE8F7",
+   "pose": "tableau",
+   "accroche": "La balance et la tare, puis la distance et la durée d'un déplacement.",
+   "contenu": [
+    "La balance et la tare",
+    "Distance et durée d'un déplacement"
+   ],
+   "classe": "CM1",
+   "matiere": "chimie"
+  },
+  {
+   "n": 106,
+   "titre": "Masse, volume et mouvement",
+   "couleur": "#2864B7",
+   "clair": "#DDE8F7",
+   "pose": "eleve-tablette",
+   "accroche": "Ce qui se conserve dans un mélange, le volume d'un caillou, les changements d'état et les mouvements.",
+   "contenu": [
+    "La masse se conserve",
+    "Le volume par déplacement d'eau",
+    "Fusion, solidification, vaporisation",
+    "Mouvement droit ou circulaire ?"
+   ],
+   "classe": "CM2",
+   "matiere": "chimie"
+  },
+  {
+   "n": 107,
+   "titre": "Matière et mouvement en sixième",
+   "couleur": "#2864B7",
+   "clair": "#DDE8F7",
+   "pose": "eleve-trophee",
+   "accroche": "Lire une courbe, prévoir qui flotte, comparer des matériaux, connaître l'air et décrire une vitesse.",
+   "contenu": [
+    "Le palier de température",
+    "Huile et eau : des liquides qui ne se mélangent pas",
+    "Masse et volume selon le matériau",
+    "De quoi est fait l'air ?",
+    "Vite, lentement, de plus en plus vite"
+   ],
+   "classe": "6e",
+   "matiere": "chimie"
+  }
+ ],
+ "lecons": [
+  {
+   "chap": 103,
+   "titre": "L'eau gelée prend plus de place",
+   "pose": "reflechit",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "bulle": "Ma bouteille était aux trois quarts pleine, et la glace est montée plus haut !",
+   "apprendre": "Observer que l'eau qui gèle prend plus de place, mais que sa masse reste la même.",
+   "explication": "Le hérisson verse de l'eau dans une <b>bouteille en plastique</b>, sans la remplir jusqu'en haut. Il fait un trait au feutre pour marquer le niveau, puis il pèse la bouteille fermée. Une nuit au congélateur… Le lendemain, l'eau est devenue de la <b>glace</b>, et la glace dépasse le trait ! En gelant, l'eau prend <b>plus de place</b> : son <b>volume</b> a augmenté. Le hérisson pèse encore la bouteille : la balance montre <b>le même nombre</b>. Sa <b>masse</b> n'a pas changé, car on n'a rien ajouté et rien enlevé. Quand la glace fond, l'eau revient au niveau du trait. Attention : on ne met jamais une bouteille pleine ou une bouteille <b>en verre</b> au congélateur, elle pourrait se casser.",
+   "savais": "Avec 10 litres d'eau, on obtient environ 11 litres de glace. La glace prend donc un peu plus de place que l'eau.",
+   "etapes": [
+    "Avec l'adulte, remplis d'eau une petite bouteille en plastique aux trois quarts. Marque le niveau et pèse-la, bien fermée.",
+    "Mets-la au congélateur une nuit, debout. Essuie-la, regarde le niveau et pèse-la de nouveau.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte l'aventure d'une goutte d'eau qui devient de la glace dans une bouteille, pour un enfant de CE1. Explique que la glace prend plus de place.",
+   "conseil": "Essuyez bien la bouteille avant la deuxième pesée : le givre déposé dehors ajoute quelques grammes et fausse le résultat.",
+   "items": [
+    "Quand l'eau gèle, elle prend plus de place.",
+    "Quand l'eau gèle dans une bouteille fermée, sa masse reste la même.",
+    "On peut mettre une bouteille en verre pleine au congélateur.",
+    "Quand la glace fond, l'eau revient à son niveau de départ.",
+    "La glace prend moins de place que l'eau."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Quand l'eau gèle, elle prend plus de place. Mais sa masse ne change pas : on n'a rien ajouté et rien enlevé.",
+   "type": "vraifaux",
+   "num": 511,
+   "image": "assets/images/chimie/cours-511.webp"
+  },
+  {
+   "chap": 104,
+   "titre": "Le sablier",
+   "pose": "eleve-livre",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Le sable coule tout doucement : quand le haut est vide, le temps est écoulé !",
+   "apprendre": "Fabriquer un sablier et le régler pour qu'il mesure une durée choisie.",
+   "explication": "Un <b>sablier</b> mesure une <b>durée</b> : le temps qui passe entre un début et une fin. Il ne donne pas l'heure ! Pour en fabriquer un, on prend deux petites bouteilles en plastique bien sèches. On met du sable fin ou du sel fin dans l'une. On place entre les deux goulots un carton percé d'un <b>petit trou</b>, puis on les attache avec du ruban adhésif. On retourne : le sable coule. Combien de temps ? On le mesure avec un <b>chronomètre</b>. S'il coule trop vite, on <b>ajoute du sable</b> ou on fait un trou plus petit. Si c'est trop long, on enlève du sable. C'est le <b>réglage</b>. On mesure <b>plusieurs fois</b> pour être sûr : un bon sablier donne presque toujours la même durée.",
+   "savais": "Autrefois, les marins utilisaient des sabliers sur les bateaux pour mesurer le temps pendant leurs voyages.",
+   "etapes": [
+    "Avec l'adulte, qui perce le carton, fabrique ton sablier avec deux petites bouteilles sèches et du sel fin.",
+    "Chronomètre trois fois l'écoulement. Ajoute ou enlève du sel pour obtenir environ une minute.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi la liste du matériel et les étapes pour fabriquer un sablier d'une minute avec deux bouteilles en plastique, pour un enfant de CE2 aidé d'un adulte.",
+   "conseil": "Le sable ou le sel doit être très sec, sinon il se bloque. Laissez l'enfant deviner comment corriger la durée avant de lui répondre.",
+   "items": [
+    "Un sablier mesure une durée.",
+    "Un sablier donne l'heure qu'il est.",
+    "Pour qu'un sablier dure plus longtemps, on peut ajouter du sable.",
+    "On règle le sablier à l'aide d'un chronomètre.",
+    "Avec un trou plus grand, le sable coule plus lentement."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Un sablier mesure une durée. Avec plus de sable, ou un trou plus petit, le temps est plus long.",
+   "type": "vraifaux",
+   "num": 512,
+   "image": "assets/images/chimie/cours-512.webp"
+  },
+  {
+   "chap": 105,
+   "titre": "La balance et la tare",
+   "pose": "tableau",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Je pose le bol, j'appuie sur tare : zéro ! Maintenant, je pèse seulement le riz.",
+   "apprendre": "Comparer des masses avec une balance à plateaux et peser un contenu sans son récipient.",
+   "explication": "Avec une <b>balance à plateaux</b>, je compare deux objets : le plateau du plus lourd <b>descend</b>. Si les plateaux restent à la même hauteur, il y a <b>équilibre</b> : les masses sont égales. Pour connaître une masse, je pose des <b>masses marquées</b> de l'autre côté, jusqu'à l'équilibre. Avec 200 g, 50 g et 10 g, j'obtiens 200 + 50 + 10 = <b>260 g</b>. Mais comment peser du riz sans peser le bol ? Avec une balance électronique, je pose le bol vide, j'appuie sur <b>tare</b> : elle affiche 0. Je verse le riz et je lis sa masse. Sans touche tare, je fais une <b>soustraction</b> : bol plein 430 g, bol vide 250 g, donc 430 - 250 = <b>180 g</b> de riz. La « tare », c'est la masse du récipient vide.",
+   "savais": "La balance à plateaux est un instrument très ancien : on en voit déjà sur des dessins de l'Égypte antique.",
+   "etapes": [
+    "Fabrique une balance avec un cintre et deux gobelets suspendus. Compare trois petits objets.",
+    "Avec l'adulte et une balance de cuisine, pèse des pâtes de deux façons : avec la tare, puis avec une soustraction.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de CM1 à quoi sert la touche tare d'une balance, avec un exemple de cuisine, puis donne trois petits calculs de masse corrigés.",
+   "conseil": "Laissez l'enfant découvrir que les deux méthodes donnent le même résultat, à un ou deux grammes près. C'est la précision de la balance.",
+   "items": [
+    "Sur une balance à plateaux, le plateau le plus lourd descend.",
+    "La tare, c'est la masse du récipient vide.",
+    "Bol plein 430 g, bol vide 250 g : il y a 280 g de riz.",
+    "Quand j'appuie sur tare, la balance affiche 0.",
+    "L'équilibre veut dire que les masses sont différentes."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "La tare, c'est la masse du récipient vide. Avec la touche tare, la balance pèse seulement ce que je verse.",
+   "type": "vraifaux",
+   "num": 513,
+   "image": "assets/images/chimie/cours-513.webp"
+  },
+  {
+   "chap": 105,
+   "titre": "Distance et durée d'un déplacement",
+   "pose": "eleve-marche",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Départ, arrivée, top chrono ! Ma petite voiture a roulé deux mètres.",
+   "apprendre": "Mesurer la distance parcourue par un objet et la durée de son déplacement.",
+   "explication": "Le blaireau lâche une petite voiture en haut d'une planche inclinée. Pour bien décrire son <b>déplacement</b>, il lui faut deux mesures. La <b>distance</b> : la longueur du chemin entre le point de <b>départ</b> et le point d'<b>arrivée</b>. Il la mesure avec un <b>mètre ruban</b>, toujours depuis le même repère, par exemple l'avant de la voiture. Il trouve 2 m, c'est-à-dire 200 cm. La <b>durée</b> : le temps qui passe entre l'instant du départ et celui de l'arrêt. Il la mesure avec un <b>chronomètre</b>. Il fait <b>trois essais</b> : 4 s, 5 s et 4 s. Ce n'est pas tout à fait pareil, et c'est normal ! Il appuie parfois un peu trop tôt ou trop tard. En recommençant, on obtient un résultat plus <b>fiable</b>.",
+   "savais": "Lors des grandes courses d'athlétisme, une caméra spéciale filme la ligne d'arrivée pour connaître l'ordre et les temps avec précision.",
+   "etapes": [
+    "Colle un ruban pour le départ. Lâche une petite voiture sur une planche inclinée, sans la pousser.",
+    "Mesure la distance avec un mètre et la durée avec un chronomètre. Fais trois essais avec l'adulte et note tout dans un tableau.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose une expérience de CM1 avec une petite voiture et une planche pour mesurer des distances et des durées, avec un tableau à remplir.",
+   "conseil": "Changez une seule chose à la fois, par exemple la hauteur de la planche. Sinon, on ne sait plus ce qui a modifié le résultat.",
+   "items": [
+    "On mesure une distance avec un mètre ruban.",
+    "On mesure une durée avec une balance.",
+    "Il est utile de faire plusieurs essais.",
+    "Deux mètres, c'est 200 centimètres.",
+    "Si deux essais donnent 4 s et 5 s, l'expérience est forcément ratée."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Pour décrire un déplacement, je mesure la distance avec un mètre et la durée avec un chronomètre. Je fais plusieurs essais.",
+   "type": "vraifaux",
+   "num": 514,
+   "image": "assets/images/chimie/cours-514.webp"
+  },
+  {
+   "chap": 106,
+   "titre": "La masse se conserve",
+   "pose": "reflechit",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Le sel devient invisible, mais ma balance, elle, ne l'a pas oublié !",
+   "apprendre": "Vérifier que la masse totale reste la même quand on mélange un solide et un liquide.",
+   "explication": "Je pèse un verre d'eau, une cuillère et une coupelle de sel, <b>tout ensemble</b>. La balance affiche par exemple 460 g. Je verse le sel dans l'eau et je remue. Je repose <b>tout</b> sur la balance, même la coupelle vide et la cuillère : elle affiche encore <b>460 g</b> ! Le sel s'est <b>dissous</b>, on ne le voit plus, mais il est toujours là. On dit que la <b>masse se conserve</b>. C'est vrai aussi avec du sable, qui ne se dissout pas. Si je mélange 200 g d'eau et 10 g de sel, j'obtiens 200 + 10 = <b>210 g</b> d'eau salée. Attention, ce n'est pas pareil pour le <b>volume</b> : quand un solide se dissout, le volume total n'est pas forcément la somme des deux volumes.",
+   "savais": "Le savant français Antoine Lavoisier, au XVIIIe siècle, est célèbre pour ses pesées très précises avant et après ses expériences.",
+   "etapes": [
+    "Avec l'adulte, pose sur la balance un verre d'eau, une cuillère et une coupelle de sel. Note la masse totale.",
+    "Verse le sel, remue doucement sans éclabousser et repose tout sur la balance. Compare les deux nombres.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide-moi à écrire le compte rendu d'une expérience de CM2 sur la masse de l'eau et du sel avant et après le mélange : question, matériel, étapes, conclusion.",
+   "conseil": "Si la masse change de un ou deux grammes, cherchez ensemble pourquoi : une goutte tombée, du sel resté sur la table, la précision de la balance.",
+   "items": [
+    "200 g d'eau et 10 g de sel donnent 210 g d'eau salée.",
+    "Quand le sel se dissout, sa masse disparaît.",
+    "Pour comparer, il faut repeser aussi la coupelle et la cuillère.",
+    "La masse se conserve aussi si on mélange du sable et de l'eau.",
+    "L'eau salée pèse moins que l'eau et le sel pesés avant le mélange."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Quand le sel se dissout dans l'eau, on ne le voit plus, mais il est toujours là. La masse totale ne change pas.",
+   "type": "vraifaux",
+   "num": 515,
+   "image": "assets/images/chimie/cours-515.webp"
+  },
+  {
+   "chap": 106,
+   "titre": "Le volume par déplacement d'eau",
+   "pose": "eleve-tablette",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Plouf ! Mon caillou fait monter l'eau : je peux mesurer son volume !",
+   "apprendre": "Mesurer le volume d'un solide en regardant de combien l'eau monte.",
+   "explication": "Comment mesurer le <b>volume</b> d'un caillou ? Il n'a pas une forme simple. Mais il prend de la place, alors il <b>pousse l'eau</b> ! Je verse de l'eau dans un récipient gradué : <b>100 mL</b>. Je fais glisser le caillou dedans, sans éclabousser. Il est entièrement sous l'eau, et le niveau monte à <b>125 mL</b>. Je calcule la différence : 125 - 100 = <b>25 mL</b>. Le caillou a un volume de 25 mL, ou 25 cm³, car <b>1 mL = 1 cm³</b>. Pour bien lire, je pose le récipient <b>à plat</b> et je mets mes yeux <b>à la hauteur de l'eau</b>. Cette méthode ne marche pas avec un morceau de sucre, car il se dissout. Et si l'objet flotte, il faut l'enfoncer complètement sous l'eau.",
+   "savais": "On raconte qu'Archimède, un savant grec, eut une grande idée sur les volumes en voyant l'eau monter quand il entrait dans son bain.",
+   "etapes": [
+    "Avec l'adulte, verse 200 mL d'eau dans un verre doseur. Plonge un caillou propre et lis le nouveau niveau.",
+    "Calcule le volume du caillou. Recommence avec deux cailloux ensemble : que remarques-tu ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose trois petits problèmes de CM2 où l'on trouve le volume d'un objet plongé dans l'eau, avec les niveaux avant et après et les solutions.",
+   "conseil": "Un verre doseur gradué tous les 50 millilitres est peu précis : choisissez un gros caillou, ou un biberon gradué bien propre.",
+   "items": [
+    "Le caillou prend de la place, donc le niveau de l'eau monte.",
+    "Si l'eau passe de 100 mL à 125 mL, le caillou a un volume de 125 mL.",
+    "1 mL = 1 cm³.",
+    "Cette méthode marche bien avec un morceau de sucre.",
+    "Pour bien lire, je mets mes yeux à la hauteur de l'eau."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pour mesurer le volume d'un caillou, je le plonge dans l'eau et je regarde de combien le niveau monte.",
+   "type": "vraifaux",
+   "num": 516,
+   "image": "assets/images/chimie/cours-516.webp"
+  },
+  {
+   "chap": 106,
+   "titre": "Fusion, solidification, vaporisation",
+   "pose": "eleve-livre",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Glaçon, flaque, vapeur : l'eau change d'habit, mais c'est toujours de l'eau !",
+   "apprendre": "Nommer les changements d'état et savoir dans quel sens ils se font.",
+   "explication": "La matière peut être solide, liquide ou gazeuse. Quand elle passe d'un état à un autre, c'est un <b>changement d'état</b>, et chacun a un nom. Du solide au liquide : c'est la <b>fusion</b>. Un glaçon fond. Du liquide au solide : c'est la <b>solidification</b>. L'eau gèle. Du liquide au gaz : c'est la <b>vaporisation</b>. Elle a deux formes : l'<b>évaporation</b>, lente, à la surface, comme une flaque qui sèche ; et l'<b>ébullition</b>, avec de grosses bulles de vapeur dans l'eau très chaude. Du gaz au liquide : c'est la <b>liquéfaction</b>, comme la buée sur une vitre. On l'appelle souvent condensation. Ces changements vont <b>par deux</b> et sont <b>réversibles</b> : on peut revenir en arrière. L'eau reste toujours de l'eau.",
+   "savais": "La cire, le beurre et le chocolat changent aussi d'état : ils fondent quand il fait chaud et durcissent quand il fait frais.",
+   "etapes": [
+    "Dessine trois cases : solide, liquide, gaz. Relie-les par des flèches et écris le nom de chaque changement.",
+    "Avec l'adulte, laisse fondre un glaçon dans une coupelle, puis laisse l'eau s'évaporer plusieurs jours. Nomme chaque étape.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris six devinettes de CM2 sur les changements d'état de l'eau, avec des exemples de la nature ou de la maison, puis les réponses.",
+   "conseil": "Faites la chasse aux changements d'état : givre qui fond, linge qui sèche, buée dans la salle de bain. Demandez chaque fois le mot juste.",
+   "items": [
+    "La fusion, c'est le passage du solide au liquide.",
+    "La solidification, c'est le passage du liquide au gaz.",
+    "L'évaporation est une forme de vaporisation.",
+    "Quand un glaçon fond, il devient autre chose que de l'eau.",
+    "La buée sur une vitre est une liquéfaction."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "La fusion, c'est quand un solide devient liquide. La solidification, c'est le contraire. La vaporisation donne un gaz.",
+   "type": "vraifaux",
+   "num": 517,
+   "image": "assets/images/chimie/cours-517.webp"
+  },
+  {
+   "chap": 106,
+   "titre": "Mouvement droit ou circulaire ?",
+   "pose": "cartable",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Assis dans le train, je ne bouge pas… et pourtant je traverse la campagne !",
+   "apprendre": "Reconnaître un mouvement droit ou circulaire et dire par rapport à qui on le décrit.",
+   "explication": "Un mouvement est <b>rectiligne</b> quand l'objet avance <b>en ligne droite</b>, comme un train sur une voie bien droite. Il est <b>circulaire</b> quand l'objet suit <b>un cercle</b>, comme une cabine de grande roue autour du centre. Mais tout dépend de <b>celui qui regarde</b> ! Dans le train, tu es assis. Pour ta voisine de siège, tu es <b>immobile</b>. Pour une personne sur le quai, tu <b>avances</b> avec le train. Qui a raison ? <b>Les deux !</b> On dit toujours : « par rapport à ». Tu es immobile par rapport au train et en mouvement par rapport au quai. Pour décrire un mouvement, je réponds donc à deux questions : <b>quel chemin</b> suit l'objet, droit ou circulaire ? Et <b>qui observe</b> ?",
+   "savais": "Tu te crois immobile sur ta chaise ? Par rapport au Soleil, tu voyages avec la Terre, qui en fait le tour en une année.",
+   "etapes": [
+    "Fais rouler une petite voiture tout droit, puis fais tourner une balle attachée à une ficelle, posée sur la table. Nomme les deux mouvements.",
+    "Pose une figurine sur un livre et tire le livre. Bouge-t-elle par rapport au livre ? Et par rapport à la table ? Explique-le à l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi cinq scènes de la vie de tous les jours et demande si l'objet bouge, et par rapport à qui, niveau CM2, avec les réponses.",
+   "conseil": "En voiture ou en bus, demandez : est-ce que ton sac bouge ? Attendez que l'enfant réponde lui-même : par rapport à quoi ?",
+   "items": [
+    "Un mouvement rectiligne se fait en ligne droite.",
+    "Une cabine de grande roue suit un mouvement circulaire autour du centre.",
+    "Un passager assis bouge par rapport à son siège.",
+    "Le même voyageur peut être immobile pour l'un et en mouvement pour l'autre.",
+    "Pour décrire un mouvement, celui qui regarde n'a aucune importance."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Un mouvement peut être droit ou circulaire. Et pour le décrire, je dois toujours dire par rapport à qui ou à quoi.",
+   "type": "vraifaux",
+   "num": 518,
+   "image": "assets/images/chimie/cours-518.webp"
+  },
+  {
+   "chap": 107,
+   "titre": "Le palier de température",
+   "pose": "eleve-tablette",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "La glace fond, mais mon thermomètre reste bloqué sur zéro. Il est cassé ?",
+   "apprendre": "Lire une courbe de température et repérer le palier d'un changement d'état.",
+   "explication": "On laisse de la glace pilée se réchauffer et on note la <b>température</b> toutes les 2 minutes. Exemple de mesures : -6 °C, -2 °C, 0 °C, 0 °C, 0 °C, 0 °C, 3 °C, 8 °C. On trace la <b>courbe</b> : le <b>temps</b> en bas, la <b>température</b> sur le côté. D'abord, la courbe <b>monte</b> : la glace se réchauffe. Puis elle devient <b>plate</b> à 0 °C : c'est un <b>palier</b>. Le thermomètre n'est pas cassé ! Pendant ce temps, la glace <b>fond</b>, et la glace et l'eau sont là ensemble. Dans l'exemple, le palier va de 4 à 10 minutes : il dure <b>6 minutes</b>. Quand toute la glace a fondu, la courbe <b>remonte</b>. Un palier est donc un <b>indice</b> : il montre un changement d'état. Pour l'eau pure, il est à 0 °C.",
+   "savais": "L'eau très salée gèle à une température plus basse que l'eau pure. C'est pourquoi la mer gèle moins facilement qu'un lac.",
+   "etapes": [
+    "Avec l'adulte, mets des glaçons pilés et un peu d'eau dans un verre. Remue doucement et note la température toutes les 2 minutes.",
+    "Trace la courbe sur papier quadrillé et colorie le palier. Écris au-dessus ce qui se passe dans le verre.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième comment lire une courbe de température de la glace qui fond, avec un tableau de mesures inventées et trois questions corrigées.",
+   "conseil": "Prenez un thermomètre qui descend sous zéro, jamais un thermomètre médical. Remuez avant chaque lecture : le palier sera plus net.",
+   "items": [
+    "Un palier est une partie plate de la courbe.",
+    "Pendant que la glace fond, la température reste à 0 °C environ.",
+    "Quand il y a un palier, le thermomètre est cassé.",
+    "Un palier qui va de 4 à 10 minutes dure 6 minutes.",
+    "Quand toute la glace a fondu, la température reste à 0 °C pour toujours."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "voix": "Pendant que la glace fond, la température reste à zéro degré. Sur la courbe, cette partie plate s'appelle un palier.",
+   "type": "vraifaux",
+   "num": 519,
+   "image": "assets/images/chimie/cours-519.webp"
+  },
+  {
+   "chap": 107,
+   "titre": "Huile et eau : des liquides qui ne se mélangent pas",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "J'ai beau secouer, l'huile remonte toujours au-dessus de l'eau !",
+   "apprendre": "Prévoir quel liquide se place au-dessus quand deux liquides ne se mélangent pas.",
+   "explication": "L'eau et le sirop se mélangent : on dit qu'ils sont <b>miscibles</b>. L'eau et l'huile, non : elles sont <b>non miscibles</b>. Si je secoue le flacon fermé, je vois des <b>gouttes</b>. Mais si j'attends, deux <b>couches</b> se forment, l'huile toujours <b>au-dessus</b>, même si je l'ai versée en premier ! Pourquoi ? Je compare le <b>même volume</b> des deux liquides. 100 mL d'eau pèsent <b>100 g</b>. 100 mL d'huile pèsent <b>environ 92 g</b>. Pour un même volume, l'huile est <b>moins lourde</b> : elle se place au-dessus. Voilà la <b>règle</b> pour prévoir : à volume égal, le liquide qui a la plus petite masse va en haut. Attention, la <b>quantité</b> ne compte pas : un litre d'huile flotte aussi sur un petit fond d'eau.",
+   "savais": "La vinaigrette se sépare toute seule, car l'huile remonte. C'est pour cela qu'on la remue juste avant de la servir.",
+   "etapes": [
+    "Avec l'adulte, verse de l'eau colorée au sirop, puis de l'huile de cuisine dans un petit flacon. Ferme, secoue et attends.",
+    "Pèse 100 mL d'eau, puis 100 mL d'huile dans le même verre, avec la tare. La règle est-elle respectée ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième pourquoi l'huile flotte sur l'eau, sans formule, puis propose trois questions de prévision avec leurs réponses.",
+   "conseil": "Ne versez pas l'huile dans l'évier après l'expérience : gardez-la dans un flacon fermé, puis portez-la en déchèterie ou en point de collecte.",
+   "items": [
+    "L'eau et l'huile sont non miscibles.",
+    "Si on verse l'huile en premier, elle reste au fond.",
+    "À volume égal, le liquide qui a la plus petite masse va au-dessus.",
+    "100 mL d'huile pèsent plus lourd que 100 mL d'eau.",
+    "Quand on secoue, l'huile forme des gouttes, puis remonte."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "L'eau et l'huile ne se mélangent pas. Pour un même volume, l'huile est moins lourde, alors elle se place au-dessus.",
+   "type": "vraifaux",
+   "num": 520,
+   "image": "assets/images/chimie/cours-520.webp"
+  },
+  {
+   "chap": 107,
+   "titre": "Masse et volume selon le matériau",
+   "pose": "tableau",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Trois cubes de la même taille, et pourtant celui en fer pèse bien plus lourd !",
+   "apprendre": "Comparer des matériaux à volume égal et comprendre que la masse grandit avec le volume.",
+   "explication": "Voici trois cubes identiques de 2 cm d'arête. Ils ont le <b>même volume</b> : 2 × 2 × 2 = 8 cm³. Mais leur <b>masse</b> est très différente ! Le cube en <b>fer</b> pèse environ 63 g, celui en <b>pin</b>, un bois léger, environ 4 g, et celui en <b>liège</b> environ 2 g. Chaque <b>matériau</b> a donc sa façon d'être lourd ou léger pour sa taille. À l'inverse, si je veux la <b>même masse</b>, par exemple 100 g, il me faut un tout petit morceau de fer, mais un gros morceau de liège. Autre découverte : pour un même matériau, si je prends <b>deux fois plus</b> de volume, j'ai <b>deux fois plus</b> de masse. Deux cubes de fer pèsent environ 126 g. La masse et le volume sont alors <b>proportionnels</b>.",
+   "savais": "« Qu'est-ce qui est le plus lourd : un kilo de plumes ou un kilo de plomb ? » Ni l'un ni l'autre ! Mais les plumes prennent beaucoup plus de place.",
+   "etapes": [
+    "Remplis le même petit gobelet de sel, puis de riz, puis de coton. Pèse-le à chaque fois avec la tare.",
+    "Range les trois matières de la plus légère à la plus lourde. Avec l'adulte, vérifie que deux gobelets de riz pèsent le double d'un seul.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Pose-moi trois énigmes de sixième sur la masse et le volume de différents matériaux, avec un tableau simple et des solutions expliquées.",
+   "conseil": "Attention au mot « lourd » : un gros bloc de liège peut peser plus qu'un petit clou. Rappelez toujours : à volume égal.",
+   "items": [
+    "Un cube de 2 cm d'arête a un volume de 8 cm³.",
+    "Deux objets de même volume ont toujours la même masse.",
+    "À volume égal, le fer est plus lourd que le liège.",
+    "Si je double le volume de fer, je double sa masse.",
+    "100 g de liège prennent moins de place que 100 g de fer."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "Des cubes de même taille n'ont pas la même masse : tout dépend du matériau. Le fer est bien plus lourd que le liège.",
+   "type": "vraifaux",
+   "num": 521,
+   "image": "assets/images/chimie/cours-521.webp"
+  },
+  {
+   "chap": 107,
+   "titre": "De quoi est fait l'air ?",
+   "pose": "lecture",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Je suis entouré d'un mélange invisible : l'air est fait de plusieurs gaz !",
+   "apprendre": "Connaître les principaux gaz de l'air et savoir que certains retiennent la chaleur.",
+   "explication": "L'air n'est pas un seul gaz : c'est un <b>mélange</b> de gaz invisibles. Imagine 100 billes pour représenter l'air sec. <b>78</b> billes bleues : c'est le <b>diazote</b>, souvent appelé azote. <b>21</b> billes rouges : c'est le <b>dioxygène</b>, l'oxygène dont notre corps a besoin pour vivre. La <b>dernière</b> bille représente tous les autres gaz, surtout l'<b>argon</b>. On vérifie : 78 + 21 + 1 = 100. Le <b>dioxyde de carbone</b> est très rare : environ 4 parts sur 10 000 ! Il y a aussi de la <b>vapeur d'eau</b>, plus ou moins selon le temps qu'il fait. Certains de ces gaz, comme la vapeur d'eau, le dioxyde de carbone et le <b>méthane</b>, retiennent une partie de la chaleur : c'est l'<b>effet de serre</b>.",
+   "savais": "Sans aucun effet de serre naturel, la Terre serait glacée. Mais quand ces gaz augmentent trop, le climat se réchauffe.",
+   "etapes": [
+    "Dessine un carré de 10 cases sur 10. Colorie 78 cases en bleu, 21 en rouge et 1 en jaune, puis écris la légende.",
+    "Avec l'adulte, appuie sur une seringue sans aiguille ou une bouteille vide bien fermée : l'air résiste, car il prend de la place.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un élève de sixième de quoi est fait l'air, avec une image simple, et dis quels gaz participent à l'effet de serre.",
+   "conseil": "Beaucoup pensent que l'air est surtout de l'oxygène. Faites deviner la proportion avant de montrer le carré de 100 cases.",
+   "items": [
+    "L'air est un mélange de plusieurs gaz.",
+    "L'air est surtout fait de dioxygène.",
+    "Le diazote représente environ 78 % de l'air sec.",
+    "Le dioxyde de carbone est un gaz à effet de serre.",
+    "Le dioxyde de carbone représente la moitié de l'air."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "voix": "L'air est un mélange de gaz. Sur cent parts d'air, il y a environ soixante-dix-huit parts d'azote et vingt et une d'oxygène.",
+   "type": "vraifaux",
+   "num": 522,
+   "image": "assets/images/chimie/cours-522.webp"
+  },
+  {
+   "chap": 107,
+   "titre": "Vite, lentement, de plus en plus vite",
+   "pose": "eleve-marche",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "bulle": "Dans la montée, je ralentis ; dans la descente, je vais de plus en plus vite !",
+   "apprendre": "Comparer des vitesses et reconnaître une vitesse constante ou une vitesse qui change.",
+   "explication": "Deux cyclistes roulent pendant <b>la même durée</b>. Celle qui parcourt la <b>plus grande distance</b> est la plus <b>rapide</b>. S'ils font <b>la même distance</b>, le plus rapide est celui qui met <b>le moins de temps</b>. Maintenant, suivons un seul cycliste et notons sa position <b>chaque seconde</b>. Sur le plat : 0 m, 4 m, 8 m, 12 m. Il parcourt 4 m à chaque seconde : sa vitesse est <b>constante</b>. Dans la descente : 0 m, 1 m, 4 m, 9 m. Les écarts grandissent, 1 m, puis 3 m, puis 5 m : il va <b>de plus en plus vite</b>. On dit qu'il <b>accélère</b>. Dans la montée, les écarts <b>rétrécissent</b> : il <b>ralentit</b>. Quand la vitesse change, on dit qu'elle est <b>variable</b>.",
+   "savais": "Vers 1880, le savant français Étienne-Jules Marey prenait plusieurs images d'un mouvement sur une même photo : c'est la chronophotographie.",
+   "etapes": [
+    "Lâche une bille sur une planche peu inclinée. Compare avec une bille qui roule sur une table plate.",
+    "Avec l'adulte, tape dans tes mains à un rythme régulier. À chaque coup, on marque la place d'une petite voiture tirée doucement. Compare les écarts.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne-moi trois listes de positions relevées chaque seconde, niveau sixième, et demande si la vitesse est constante, augmente ou diminue, avec les réponses.",
+   "conseil": "Pas besoin de calculer des kilomètres par heure : regarder les écarts entre les positions suffit pour comprendre.",
+   "items": [
+    "Pendant la même durée, le plus rapide parcourt la plus grande distance.",
+    "Des écarts égaux chaque seconde montrent une vitesse constante.",
+    "Sur la même distance, le plus rapide met le plus de temps.",
+    "Si les écarts grandissent, l'objet ralentit.",
+    "Une vitesse qui change est une vitesse variable."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "voix": "Si l'objet parcourt la même distance à chaque seconde, sa vitesse est constante. Si la distance grandit, il accélère.",
+   "type": "vraifaux",
+   "num": 523,
+   "image": "assets/images/chimie/cours-523.webp"
+  }
+ ],
+ "reponses": {
+  "511": "Plic, la goutte qui voulait grandir\n\nPlic est une petite goutte d'eau. Elle vit dans une bouteille en plastique avec des milliers d'amies. Un feutre a tracé un trait juste au-dessus de leurs têtes.\n\nUn soir, on pose la bouteille dans le congélateur. Brrr ! « Serrons-nous ! » dit Plic. Mais il se passe une chose étonnante. En gelant, les gouttes ne se serrent pas du tout : elles s'installent en laissant des espaces entre elles.\n\nAu matin, Plic est devenue de la glace. « Regardez, nous avons dépassé le trait ! » La glace prend plus de place que l'eau.\n\n« Sommes-nous plus nombreuses ? » demande son amie Ploc. « Non, répond Plic. Personne n'est entré et personne n'est sorti. Nous pesons pareil qu'hier. »\n\nOn sort la bouteille. Tout doucement, la glace fond, et l'eau redescend juste au niveau du trait. « À la prochaine nuit de grand froid ! » dit Plic en riant.",
+  "512": "Le matériel\nDeux petites bouteilles en plastique identiques et bien sèches, du sel fin, un rond de carton, du ruban adhésif, un entonnoir en papier et un chronomètre.\n\nLes étapes\n1. Verse un peu de sel dans une bouteille avec l'entonnoir.\n2. L'adulte perce un petit trou au milieu du rond de carton.\n3. Pose le carton sur le goulot de la bouteille qui contient le sel.\n4. Place l'autre bouteille à l'envers, goulot contre goulot.\n5. L'adulte t'aide à bien entourer les deux goulots de ruban adhésif.\n6. Retourne le sablier et lance le chronomètre.\n\nLe réglage\nS'il dure moins d'une minute, ajoute du sel. S'il dure plus d'une minute, enlève un peu de sel. Recommence jusqu'à trouver environ 60 secondes.\n\nLe dernier contrôle\nMesure trois fois de suite. Les trois durées doivent être presque pareilles.\n\nJe ne peux pas te dire la quantité exacte de sel : elle dépend de la taille de ton trou. C'est ton chronomètre qui décide !",
+  "513": "À quoi sert la touche tare ?\n\nTu veux 150 g de farine pour un gâteau. Tu ne peux pas verser la farine directement sur la balance ! Tu poses donc un bol. Mais le bol a lui aussi une masse, par exemple 300 g.\n\nTu appuies sur « tare » : la balance oublie le bol et affiche 0. Tu verses la farine jusqu'à lire 150 g. Tu as exactement ce qu'il te faut.\n\nEt sans touche tare ? Tu ajoutes la masse du bol : 300 + 150 = 450. Tu verses jusqu'à lire 450 g.\n\nTrois calculs\n\n1. Un panier vide pèse 400 g. Plein de pommes, il pèse 1 900 g. Les pommes pèsent 1 900 - 400 = 1 500 g, c'est-à-dire 1 kg et 500 g.\n\n2. Un verre vide pèse 180 g. Avec de l'eau, il pèse 380 g. L'eau pèse 380 - 180 = 200 g.\n\n3. Une boîte vide pèse 90 g. Tu y mets 260 g de billes. En tout : 90 + 260 = 350 g.",
+  "514": "La question\nLa voiture roule-t-elle plus loin quand la planche est plus haute ?\n\nLe matériel\nUne petite voiture, une planche, des livres, un mètre ruban, un chronomètre et du ruban adhésif.\n\nLes étapes\n1. Pose la planche sur un livre. Marque le départ en haut de la planche.\n2. Lâche la voiture sans la pousser et lance le chronomètre.\n3. Arrête le chronomètre quand elle s'arrête. Mesure la distance depuis le départ.\n4. Fais trois essais.\n5. Recommence avec deux livres, puis trois.\n\nLe tableau à remplir\nColonnes : nombre de livres, essai, distance en cm, durée en s.\nLignes : trois essais pour chaque hauteur, donc 9 lignes.\n\nPour conclure\nCompare les distances et écris : « Quand la planche est plus haute, la voiture… »\n\nJe ne te donne pas la réponse, car elle dépend de ta voiture et de ton sol. Note bien ce que tu vois, même si c'est surprenant : un vrai scientifique ne change jamais ses mesures !",
+  "515": "Compte rendu d'expérience\n\nLa question\nLa masse change-t-elle quand on mélange du sel et de l'eau ?\n\nMon idée de départ\nÉcris ici ce que tu penses avant de commencer. Une idée fausse n'est pas grave !\n\nLe matériel\nUn verre d'eau, une coupelle avec du sel, une cuillère et une balance de cuisine.\n\nLes étapes\n1. Je pose le verre, la coupelle pleine et la cuillère sur la balance. Je note la masse totale : avant.\n2. Je verse tout le sel dans l'eau et je remue doucement.\n3. Je repose le verre, la coupelle vide et la cuillère. Je note la masse totale : après.\n\nLe résultat\nAvant : … g. Après : … g.\nRemplis avec tes vraies mesures. Je ne peux pas les deviner !\n\nLa conclusion\nSi les deux nombres sont égaux, ou presque, écris : « La masse se conserve. Le sel dissous est toujours dans l'eau. »\n\nPour aller plus loin, refais l'expérience avec du sucre ou du sable.",
+  "516": "Problème 1\nL'eau est à 150 mL. Je plonge un galet et l'eau monte à 190 mL. Quel est le volume du galet ?\n190 - 150 = 40. Son volume est de 40 mL, ou 40 cm³.\n\nProblème 2\nL'eau est à 200 mL. Je plonge 5 billes identiques et l'eau monte à 210 mL. Quel est le volume d'une bille ?\nLes 5 billes ensemble : 210 - 200 = 10 mL. Une bille : 10 ÷ 5 = 2 mL.\nL'astuce est maligne : une seule bille ferait monter l'eau trop peu pour bien lire !\n\nProblème 3\nUn petit cube mesure 3 cm de côté. L'eau est à 100 mL. À quel niveau montera-t-elle si je plonge le cube ?\nSon volume est 3 × 3 × 3 = 27 cm³, donc 27 mL. L'eau montera à 100 + 27 = 127 mL.\n\nÀ retenir : volume de l'objet = niveau après - niveau avant. L'objet doit être entièrement sous l'eau, et il ne doit pas se dissoudre.",
+  "517": "Six devinettes sur les changements d'état\n\n1. Un bonhomme de neige rétrécit au soleil. Quel changement d'état vois-tu ?\n2. Une mare gèle en hiver. Comment s'appelle ce changement ?\n3. Le linge mouillé sèche sur un fil. Où va l'eau, et comment dit-on ?\n4. Le miroir se couvre de petites gouttes pendant la douche. Quel est le nom savant ?\n5. De grosses bulles montent dans l'eau très chaude. Quel est ce changement ?\n6. Je suis le contraire de la fusion. Qui suis-je ?\n\nLes réponses\n\n1. La fusion : la neige solide devient de l'eau liquide.\n2. La solidification : l'eau liquide devient de la glace.\n3. L'évaporation : l'eau devient de la vapeur, un gaz invisible, et part dans l'air.\n4. La liquéfaction, souvent appelée condensation : la vapeur redevient liquide.\n5. L'ébullition. Comme l'évaporation, c'est une vaporisation.\n6. La solidification.\n\nL'astuce : pense à l'état du départ et à celui de l'arrivée. Le nom vient tout seul !",
+  "518": "Cinq scènes à observer\n\n1. Un sac est posé dans un bus qui roule. Bouge-t-il ?\n2. Un enfant est assis sur un cheval de manège qui tourne. Quel est son mouvement ?\n3. Une personne est debout, sans marcher, sur un escalier roulant. Bouge-t-elle ?\n4. Une bille roule tout droit sur une table. Quel est son mouvement ?\n5. Deux cyclistes roulent côte à côte, à la même vitesse. Bougent-ils l'un par rapport à l'autre ?\n\nLes réponses\n\n1. Par rapport au bus, il est immobile. Par rapport à la route, il avance.\n2. Par rapport au sol, il suit un mouvement circulaire. Par rapport au manège, il est immobile.\n3. Par rapport à la marche, elle est immobile. Par rapport au magasin, elle avance.\n4. Par rapport à la table, son mouvement est rectiligne.\n5. Non ! L'un par rapport à l'autre, ils sont immobiles. Mais par rapport à la route, ils avancent.\n\nLe secret : ajoute toujours « par rapport à » dans ta réponse.",
+  "519": "Voici un tableau avec des mesures inventées pour l'exemple.\n\nTemps en minutes : 0, 3, 6, 9, 12, 15, 18\nTempérature en °C : -5, 0, 0, 0, 0, 4, 9\n\nComment lire la courbe ?\nDe 0 à 3 minutes, elle monte : la glace se réchauffe.\nDe 3 à 12 minutes, elle est plate : c'est le palier. La glace fond.\nAprès 12 minutes, elle remonte : il n'y a plus de glace, l'eau se réchauffe.\n\nTrois questions\n1. À quelle température se trouve le palier ?\n2. Combien de temps dure-t-il ?\n3. Que trouve-t-on dans le verre à 9 minutes ?\n\nLes réponses\n1. À 0 °C, la température de fusion de la glace.\n2. 12 - 3 = 9. Il dure 9 minutes.\n3. Un mélange de glace et d'eau liquide.\n\nAvec tes propres mesures, les temps seront différents : tout dépend de la quantité de glace et de la chaleur de la pièce. Mais tu dois retrouver un palier autour de 0 °C.",
+  "520": "Pourquoi l'huile flotte-t-elle sur l'eau ?\n\nRemplis deux verres pareils, exactement au même niveau : un avec de l'eau, un avec de l'huile. Pèse-les. Le verre d'huile est un peu plus léger. Pour un même volume, l'huile a une masse plus petite que l'eau. C'est elle qui se place en haut.\n\nTrois questions de prévision\n\n1. Je verse l'huile d'abord, puis l'eau par-dessus. Qui sera en haut à la fin ?\n2. Je mets beaucoup d'huile et très peu d'eau. L'eau passe-t-elle au-dessus ?\n3. Un liquide mystère ne se mélange pas à l'eau. 100 mL de ce liquide pèsent 120 g. Où va-t-il se placer ?\n\nLes réponses\n\n1. L'huile. L'ordre dans lequel on verse ne change rien.\n2. Non. La quantité ne compte pas, il faut comparer des volumes égaux.\n3. En dessous de l'eau. 100 mL d'eau pèsent 100 g, et 120 g, c'est plus que 100 g.\n\nFais toujours ta prévision avant l'expérience. C'est ce qui rend la science amusante !",
+  "521": "Pour ces énigmes, voici la masse d'un cube de 1 cm³. Les nombres sont arrondis.\n\nAluminium : 2,7 g\nFer : 7,9 g\nEau : 1 g\n\nÉnigme 1\nDeux cubes ont le même volume, 10 cm³. L'un est en aluminium, l'autre en fer. Combien pèse chacun ?\nAluminium : 10 × 2,7 = 27 g. Fer : 10 × 7,9 = 79 g.\n\nÉnigme 2\nUn objet en aluminium pèse 54 g. Quel est son volume ?\n27 g correspondent à 10 cm³. 54 g, c'est le double de 27 g, donc 20 cm³.\n\nÉnigme 3\nJ'ai 100 g d'eau et 100 g de fer. Lequel prend le plus de place ?\nL'eau ! 1 cm³ d'eau pèse seulement 1 g, donc il en faut 100 cm³. Pour le fer, moins de 13 cm³ suffisent.\n\nÀ retenir : compare toujours à volume égal ou à masse égale. Sinon, la question « lequel est le plus lourd ? » n'a pas vraiment de sens.",
+  "522": "De quoi est fait l'air ?\n\nImagine une classe de 100 élèves qui jouent le rôle de l'air sec.\n\n78 élèves portent un tee-shirt bleu : c'est le diazote.\n21 élèves portent un tee-shirt rouge : c'est le dioxygène, celui que notre corps utilise quand nous respirons.\nLe dernier élève représente tous les autres gaz ensemble, surtout l'argon.\n\nEt le dioxyde de carbone ? Il est si rare qu'il ne remplirait même pas un élève entier. Il faudrait une école de 10 000 élèves pour en voir environ 4.\n\nL'air contient aussi de la vapeur d'eau, en quantité qui change selon le lieu et la météo.\n\nEt l'effet de serre ?\nCertains gaz retiennent une partie de la chaleur près de la Terre, un peu comme une couverture : la vapeur d'eau, le dioxyde de carbone et le méthane. C'est utile, car sans eux il ferait très froid. Mais en brûlant du pétrole, du charbon et du gaz, les humains en ajoutent trop, et le climat se réchauffe.\n\nUne petite quantité peut donc avoir un grand effet !",
+  "523": "Voici trois listes de positions, relevées chaque seconde.\n\nListe A : 0 m, 5 m, 10 m, 15 m, 20 m\nListe B : 0 m, 8 m, 14 m, 18 m, 20 m\nListe C : 0 m, 2 m, 6 m, 12 m, 20 m\n\nPour chaque liste, calcule les écarts. La vitesse est-elle constante, augmente-t-elle ou diminue-t-elle ?\n\nLes réponses\n\nListe A : les écarts sont 5, 5, 5 et 5 mètres. Ils sont égaux : la vitesse est constante.\nListe B : les écarts sont 8, 6, 4 et 2 mètres. Ils rétrécissent : la vitesse diminue, l'objet ralentit.\nListe C : les écarts sont 2, 4, 6 et 8 mètres. Ils grandissent : la vitesse augmente, l'objet accélère.\n\nAs-tu remarqué ? Les trois objets ont parcouru 20 mètres en 4 secondes. Ils sont partis et arrivés en même temps. Pourtant, leurs mouvements sont très différents !\n\nPour bien décrire un mouvement, regarde donc ce qui se passe entre le départ et l'arrivée."
+ }
+}
