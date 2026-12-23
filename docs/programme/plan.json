@@ -1,0 +1,2725 @@
+{
+ "reclasser": [
+  {
+   "num": [
+    62,
+    63,
+    64,
+    65,
+    66,
+    67
+   ],
+   "de": "L'histoire, CM1",
+   "vers": "L'histoire, CM2",
+   "pourquoi": "BO n° 22 du 28 mai 2026 : la période de 1792 à nos jours passe en CM2"
+  },
+  {
+   "num": [
+    315,
+    316
+   ],
+   "de": "La géographie, CM1",
+   "vers": "La géographie, CM2",
+   "pourquoi": "BO n° 22 du 28 mai 2026 : régions, eau douce et Union européenne passent en CM2"
+  },
+  {
+   "num": [
+    261,
+    267,
+    268,
+    269,
+    270,
+    271
+   ],
+   "de": "L'art, CP à CM1",
+   "vers": "La musique, mêmes classes",
+   "pourquoi": "ces six leçons parlent déjà de musique ; elles gardent leur numéro"
+  }
+ ],
+ "salles": [
+  {
+   "matiere": "musique",
+   "icone": "une clé de sol dans un rond",
+   "salle": "salle-musique.glb : piano, batterie, guitare sur pied, petite scène et tapis en portée",
+   "voix": "presente-musique, salle-musique"
+  },
+  {
+   "matiere": "evar",
+   "icone": "deux mains qui se tiennent dans un rond",
+   "salle": "salle-libre.glb, déjà faite",
+   "voix": "presente-evar, salle-evar"
+  }
+ ],
+ "matieres": {
+  "francais": {
+   "nom": "Le français",
+   "source": "BO 2024 (cycle 2) et 2025 (cycle 3)",
+   "priorite": 1
+  },
+  "maths": {
+   "nom": "Les maths",
+   "source": "BO 2024 (cycle 2) et 2025 (cycle 3)",
+   "priorite": 1
+  },
+  "anglais": {
+   "nom": "L'anglais",
+   "source": "BO n° 12 du 19 mars 2026",
+   "priorite": 1
+  },
+  "espagnol": {
+   "nom": "L'espagnol",
+   "source": "BO n° 12 du 19 mars 2026",
+   "priorite": 1
+  },
+  "biologie": {
+   "nom": "Le vivant",
+   "source": "BO n° 24 du 11 juin 2026",
+   "priorite": 1
+  },
+  "chimie": {
+   "nom": "La matière",
+   "source": "BO n° 24 du 11 juin 2026",
+   "priorite": 1
+  },
+  "geographie": {
+   "nom": "La géographie",
+   "source": "BO n° 22 du 28 mai 2026",
+   "priorite": 1
+  },
+  "terre": {
+   "nom": "La Terre et l'espace",
+   "source": "BO n° 24 du 11 juin 2026",
+   "priorite": 1
+  },
+  "techno": {
+   "nom": "La technologie",
+   "source": "BO n° 24 du 11 juin 2026",
+   "priorite": 1
+  },
+  "emc": {
+   "nom": "Le civisme",
+   "source": "BO n° 24 du 13 juin 2024",
+   "priorite": 1
+  },
+  "evar": {
+   "nom": "Mon corps et les autres",
+   "source": "BO n° 6 du 6 février 2025",
+   "priorite": 2
+  },
+  "art": {
+   "nom": "L'art",
+   "source": "Programme d'arts plastiques et histoire des arts",
+   "priorite": 1
+  },
+  "sport": {
+   "nom": "Le sport",
+   "source": "BO n° 22 du 28 mai 2026",
+   "priorite": 1
+  },
+  "apprendre": {
+   "nom": "Apprendre à apprendre",
+   "source": "Complément : entrée au collège",
+   "priorite": 3
+  },
+  "musique": {
+   "nom": "La musique",
+   "source": "Programme d'éducation musicale, cycles 2 et 3",
+   "priorite": 1
+  }
+ },
+ "faites": {
+  "ia": {
+   "6e": 33
+  },
+  "citoyennete": {
+   "CE1": 3
+  },
+  "monde": {
+   "CP": 2,
+   "CE1": 2,
+   "CE2": 1
+  },
+  "temps": {
+   "CP": 3
+  },
+  "histoire": {
+   "CE1": 3,
+   "CE2": 6,
+   "CM1": 14,
+   "6e": 10
+  },
+  "anglais": {
+   "CP": 4,
+   "CE1": 4,
+   "CE2": 5,
+   "CM1": 4,
+   "CM2": 5
+  },
+  "francais": {
+   "CP": 6,
+   "CE1": 5,
+   "CE2": 5,
+   "CM1": 5,
+   "CM2": 6
+  },
+  "maths": {
+   "CP": 10,
+   "CE1": 10,
+   "CE2": 10,
+   "CM1": 10,
+   "CM2": 10
+  },
+  "espagnol": {
+   "CP": 5,
+   "CE1": 4,
+   "CE2": 5,
+   "CM1": 6
+  },
+  "biologie": {
+   "CP": 5,
+   "CE1": 4,
+   "CE2": 7,
+   "CM1": 4
+  },
+  "chimie": {
+   "CP": 5,
+   "CE1": 4,
+   "CE2": 6,
+   "CM1": 5
+  },
+  "emc": {
+   "CP": 5,
+   "CE1": 5,
+   "CE2": 4,
+   "CM1": 6
+  },
+  "art": {
+   "CP": 5,
+   "CE1": 4,
+   "CE2": 4,
+   "CM1": 7
+  },
+  "techno": {
+   "CP": 4,
+   "CE1": 5,
+   "CE2": 4,
+   "CM1": 7
+  },
+  "geographie": {
+   "CP": 5,
+   "CE1": 5,
+   "CE2": 5,
+   "CM1": 5
+  },
+  "terre": {
+   "CP": 4,
+   "CE1": 1,
+   "CE2": 3,
+   "CM1": 5,
+   "CM2": 7
+  },
+  "sport": {
+   "CP": 4,
+   "CE1": 1,
+   "CE2": 4,
+   "CM1": 1
+  },
+  "logique": {
+   "CP": 2,
+   "CE1": 7,
+   "CE2": 1
+  },
+  "apprendre": {
+   "CP": 3,
+   "CE1": 2,
+   "CE2": 5
+  },
+  "securite": {
+   "CP": 5,
+   "CE1": 5
+  },
+  "argent": {
+   "CE1": 2,
+   "CE2": 3,
+   "CM1": 4,
+   "CM2": 1
+  },
+  "cuisine": {
+   "CP": 5,
+   "CE2": 5
+  },
+  "contes": {
+   "CP": 5,
+   "CE2": 4,
+   "CM1": 1
+  }
+ },
+ "lecons": [
+  {
+   "num": 407,
+   "chapitre": 82,
+   "matiere": "francais",
+   "classe": "CP",
+   "titre": "Deux lettres, un seul son : ou, on, an, in",
+   "objectif": "Lire et écrire les sons faits de plusieurs lettres",
+   "image": "Un hibou, un mouton, un sapin et un lapin sur des cartes",
+   "fichier": "cours-407.webp"
+  },
+  {
+   "num": 408,
+   "chapitre": 82,
+   "matiere": "francais",
+   "classe": "CP",
+   "titre": "Les lettres qu'on n'entend pas",
+   "objectif": "Repérer les lettres muettes à la fin des mots",
+   "image": "Un chat sur la pointe des pieds devant des lettres pâles",
+   "fichier": "cours-408.webp"
+  },
+  {
+   "num": 409,
+   "chapitre": 82,
+   "matiere": "francais",
+   "classe": "CP",
+   "titre": "Le point et la majuscule",
+   "objectif": "Commencer et finir une phrase",
+   "image": "Un petit train de mots avec une grande lettre devant",
+   "fichier": "cours-409.webp"
+  },
+  {
+   "num": 410,
+   "chapitre": 82,
+   "matiere": "francais",
+   "classe": "CP",
+   "titre": "J'écris en attaché",
+   "objectif": "Tracer les lettres cursives, sens et hauteur",
+   "image": "Une main d'enfant et un cahier à grandes lignes",
+   "fichier": "cours-410.webp"
+  },
+  {
+   "num": 411,
+   "chapitre": 82,
+   "matiere": "francais",
+   "classe": "CP",
+   "titre": "Je dis un poème",
+   "objectif": "Mémoriser et dire un court poème",
+   "image": "Une petite scène avec un rideau et une lune",
+   "fichier": "cours-411.webp"
+  },
+  {
+   "num": 412,
+   "chapitre": 83,
+   "matiere": "francais",
+   "classe": "CE1",
+   "titre": "Devant m, b, p",
+   "objectif": "Écrire am, em, im, om",
+   "image": "Un tambour et une ampoule sur un établi",
+   "fichier": "cours-412.webp"
+  },
+  {
+   "num": 413,
+   "chapitre": 83,
+   "matiere": "francais",
+   "classe": "CE1",
+   "titre": "Le pluriel des noms et des adjectifs",
+   "objectif": "Ajouter la marque du pluriel",
+   "image": "Un ballon rouge, puis trois ballons rouges",
+   "fichier": "cours-413.webp"
+  },
+  {
+   "num": 414,
+   "chapitre": 83,
+   "matiere": "francais",
+   "classe": "CE1",
+   "titre": "Le présent des verbes en -er",
+   "objectif": "Conjuguer chanter, jouer, sauter",
+   "image": "Six enfants qui sautent à la corde",
+   "fichier": "cours-414.webp"
+  },
+  {
+   "num": 415,
+   "chapitre": 83,
+   "matiere": "francais",
+   "classe": "CE1",
+   "titre": "Ranger les mots : l'alphabet et le dictionnaire",
+   "objectif": "Chercher un mot dans le dictionnaire",
+   "image": "Un dictionnaire ouvert géant avec des onglets",
+   "fichier": "cours-415.webp"
+  },
+  {
+   "num": 416,
+   "chapitre": 83,
+   "matiere": "francais",
+   "classe": "CE1",
+   "titre": "Lire à voix haute, sans hésiter",
+   "objectif": "Lire par groupes de mots",
+   "image": "Un enfant qui lit à son chien",
+   "fichier": "cours-416.webp"
+  },
+  {
+   "num": 417,
+   "chapitre": 84,
+   "matiere": "francais",
+   "classe": "CE2",
+   "titre": "a ou à ? et ou est ?",
+   "objectif": "Choisir le bon homophone",
+   "image": "Deux portes jumelles de couleurs différentes",
+   "fichier": "cours-417.webp"
+  },
+  {
+   "num": 418,
+   "chapitre": 84,
+   "matiere": "francais",
+   "classe": "CE2",
+   "titre": "Le futur et l'imparfait",
+   "objectif": "Raconter avant et plus tard",
+   "image": "Une route avec un passé à gauche et un futur à droite",
+   "fichier": "cours-418.webp"
+  },
+  {
+   "num": 419,
+   "chapitre": 84,
+   "matiere": "francais",
+   "classe": "CE2",
+   "titre": "Il, elle, le, lui : à qui parle-t-on ?",
+   "objectif": "Retrouver qui se cache derrière un pronom",
+   "image": "Une loupe sur une page d'histoire",
+   "fichier": "cours-419.webp"
+  },
+  {
+   "num": 420,
+   "chapitre": 84,
+   "matiere": "francais",
+   "classe": "CE2",
+   "titre": "Préfixes et suffixes",
+   "objectif": "Construire des mots avec des morceaux",
+   "image": "Des briques emboîtées qui forment un mot",
+   "fichier": "cours-420.webp"
+  },
+  {
+   "num": 421,
+   "chapitre": 84,
+   "matiere": "francais",
+   "classe": "CE2",
+   "titre": "J'écris une petite histoire",
+   "objectif": "Un début, un problème, une fin",
+   "image": "Un carnet, un crayon et une carte au trésor",
+   "fichier": "cours-421.webp"
+  },
+  {
+   "num": 422,
+   "chapitre": 85,
+   "matiere": "francais",
+   "classe": "CM1",
+   "titre": "Le passé composé",
+   "objectif": "Former le passé composé avec avoir et être",
+   "image": "Deux clés dorées sur un livre",
+   "fichier": "cours-422.webp"
+  },
+  {
+   "num": 423,
+   "chapitre": 85,
+   "matiere": "francais",
+   "classe": "CM1",
+   "titre": "Le complément d'objet",
+   "objectif": "Trouver qui ou quoi après le verbe",
+   "image": "Un archer qui vise une cible",
+   "fichier": "cours-423.webp"
+  },
+  {
+   "num": 424,
+   "chapitre": 85,
+   "matiere": "francais",
+   "classe": "CM1",
+   "titre": "Les héros et les héroïnes",
+   "objectif": "Dire ce qui fait un héros dans un récit",
+   "image": "Des silhouettes de chevalière, marin et exploratrice",
+   "fichier": "cours-424.webp"
+  },
+  {
+   "num": 425,
+   "chapitre": 85,
+   "matiere": "francais",
+   "classe": "CM1",
+   "titre": "Expliquer par écrit",
+   "objectif": "Écrire un texte qui explique, étape par étape",
+   "image": "Un plan de cabane annoté",
+   "fichier": "cours-425.webp"
+  },
+  {
+   "num": 426,
+   "chapitre": 86,
+   "matiere": "francais",
+   "classe": "CM2",
+   "titre": "L'attribut du sujet",
+   "objectif": "Le reconnaître et l'accorder",
+   "image": "Un miroir devant un personnage",
+   "fichier": "cours-426.webp"
+  },
+  {
+   "num": 427,
+   "chapitre": 86,
+   "matiere": "francais",
+   "classe": "CM2",
+   "titre": "Lire un article de presse",
+   "objectif": "Trouver qui, quoi, où, quand, pourquoi",
+   "image": "Un journal ouvert sur une table",
+   "fichier": "cours-427.webp"
+  },
+  {
+   "num": 428,
+   "chapitre": 86,
+   "matiere": "francais",
+   "classe": "CM2",
+   "titre": "Les images des poètes",
+   "objectif": "Comprendre comparaisons et métaphores",
+   "image": "Un nuage en forme de baleine",
+   "fichier": "cours-428.webp"
+  },
+  {
+   "num": 429,
+   "chapitre": 86,
+   "matiere": "francais",
+   "classe": "CM2",
+   "titre": "Je présente un exposé",
+   "objectif": "Préparer et dire un exposé à l'oral",
+   "image": "Une affiche et un petit pupitre",
+   "fichier": "cours-429.webp"
+  },
+  {
+   "num": 430,
+   "chapitre": 87,
+   "matiere": "francais",
+   "classe": "6e",
+   "titre": "Les récits des origines",
+   "objectif": "Lire des récits de création du monde",
+   "image": "Un ciel étoilé, une mer et une montagne naissantes",
+   "fichier": "cours-430.webp"
+  },
+  {
+   "num": 431,
+   "chapitre": 87,
+   "matiere": "francais",
+   "classe": "6e",
+   "titre": "Les monstres des récits d'aventures",
+   "objectif": "Comprendre à quoi sert un monstre dans une histoire",
+   "image": "Un dragon endormi à l'entrée d'une grotte",
+   "fichier": "cours-431.webp"
+  },
+  {
+   "num": 432,
+   "chapitre": 87,
+   "matiere": "francais",
+   "classe": "6e",
+   "titre": "Le théâtre : jouer un dialogue",
+   "objectif": "Répliques, didascalies, scène",
+   "image": "Une scène de théâtre avec deux masques",
+   "fichier": "cours-432.webp"
+  },
+  {
+   "num": 433,
+   "chapitre": 87,
+   "matiere": "francais",
+   "classe": "6e",
+   "titre": "La poésie : jouer avec les sons et les mots",
+   "objectif": "Vers, strophes, rimes, rythme",
+   "image": "Des lettres qui s'envolent d'un livre",
+   "fichier": "cours-433.webp"
+  },
+  {
+   "num": 434,
+   "chapitre": 87,
+   "matiere": "francais",
+   "classe": "6e",
+   "titre": "Résumer un texte",
+   "objectif": "Garder l'essentiel, avec ses mots",
+   "image": "Un entonnoir qui laisse passer trois phrases",
+   "fichier": "cours-434.webp"
+  },
+  {
+   "num": 435,
+   "chapitre": 87,
+   "matiere": "francais",
+   "classe": "6e",
+   "titre": "Phrase simple, phrase complexe : les propositions",
+   "objectif": "Compter les verbes, repérer les propositions",
+   "image": "Deux wagons reliés par un crochet",
+   "fichier": "cours-435.webp"
+  },
+  {
+   "num": 436,
+   "chapitre": 87,
+   "matiere": "francais",
+   "classe": "6e",
+   "titre": "Les temps du récit",
+   "objectif": "Choisir imparfait ou passé simple",
+   "image": "Un décor peint et un personnage qui court",
+   "fichier": "cours-436.webp"
+  },
+  {
+   "num": 437,
+   "chapitre": 87,
+   "matiere": "francais",
+   "classe": "6e",
+   "titre": "Donner son avis et le défendre",
+   "objectif": "Écrire un avis avec deux raisons et un exemple",
+   "image": "Deux enfants qui débattent avec des bulles vides",
+   "fichier": "cours-437.webp"
+  },
+  {
+   "num": 438,
+   "chapitre": 87,
+   "matiere": "francais",
+   "classe": "6e",
+   "titre": "Les classes et les fonctions des mots",
+   "objectif": "Distinguer ce qu'est un mot et ce qu'il fait",
+   "image": "Des casiers rangés par couleur",
+   "fichier": "cours-438.webp"
+  },
+  {
+   "num": 439,
+   "chapitre": 87,
+   "matiere": "francais",
+   "classe": "6e",
+   "titre": "D'où viennent nos mots ?",
+   "objectif": "Racines latines et grecques",
+   "image": "Un arbre dont les racines sont des lettres anciennes",
+   "fichier": "cours-439.webp"
+  },
+  {
+   "num": 440,
+   "chapitre": 88,
+   "matiere": "maths",
+   "classe": "CP",
+   "titre": "Les doubles et les amis de 10",
+   "objectif": "Calculer vite avec les compléments à 10",
+   "image": "Deux boîtes de dix œufs",
+   "fichier": "cours-440.webp"
+  },
+  {
+   "num": 441,
+   "chapitre": 88,
+   "matiere": "maths",
+   "classe": "CP",
+   "titre": "Plus petit, plus grand",
+   "objectif": "Comparer et ranger les nombres jusqu'à 100",
+   "image": "Un crocodile entre deux tas de billes",
+   "fichier": "cours-441.webp"
+  },
+  {
+   "num": 442,
+   "chapitre": 88,
+   "matiere": "maths",
+   "classe": "CP",
+   "titre": "Je me repère sur un quadrillage",
+   "objectif": "Repérer des cases et des chemins",
+   "image": "Une grille de jardin avec une coccinelle",
+   "fichier": "cours-442.webp"
+  },
+  {
+   "num": 443,
+   "chapitre": 88,
+   "matiere": "maths",
+   "classe": "CP",
+   "titre": "Je lis un tableau et un diagramme",
+   "objectif": "Lire des données simples",
+   "image": "Des barres faites de fruits empilés",
+   "fichier": "cours-443.webp"
+  },
+  {
+   "num": 444,
+   "chapitre": 89,
+   "matiere": "maths",
+   "classe": "CE1",
+   "titre": "Les tables de 2, 3, 4, 5 et 10",
+   "objectif": "Mémoriser les premières tables",
+   "image": "Des paquets de cubes bien rangés",
+   "fichier": "cours-444.webp"
+  },
+  {
+   "num": 445,
+   "chapitre": 89,
+   "matiere": "maths",
+   "classe": "CE1",
+   "titre": "Le schéma en barres",
+   "objectif": "Dessiner un problème pour le résoudre",
+   "image": "Une grande barre et deux petites barres",
+   "fichier": "cours-445.webp"
+  },
+  {
+   "num": 446,
+   "chapitre": 89,
+   "matiere": "maths",
+   "classe": "CE1",
+   "titre": "Calculer de tête : ajouter 9, ajouter 11",
+   "objectif": "Passer par la dizaine pour calculer vite",
+   "image": "Une grenouille qui saute sur une ligne de nombres",
+   "fichier": "cours-446.webp"
+  },
+  {
+   "num": 447,
+   "chapitre": 89,
+   "matiere": "maths",
+   "classe": "CE1",
+   "titre": "Je code un déplacement",
+   "objectif": "Écrire une suite de flèches",
+   "image": "Un petit robot sur un tapis quadrillé",
+   "fichier": "cours-447.webp"
+  },
+  {
+   "num": 448,
+   "chapitre": 90,
+   "matiere": "maths",
+   "classe": "CE2",
+   "titre": "Les tables de 6, 7, 8 et 9",
+   "objectif": "Terminer les tables de multiplication",
+   "image": "Une montagne à gravir, palier par palier",
+   "fichier": "cours-448.webp"
+  },
+  {
+   "num": 449,
+   "chapitre": 90,
+   "matiere": "maths",
+   "classe": "CE2",
+   "titre": "Problèmes en deux étapes",
+   "objectif": "Chercher ce qu'il faut calculer d'abord",
+   "image": "Un escalier de deux marches",
+   "fichier": "cours-449.webp"
+  },
+  {
+   "num": 450,
+   "chapitre": 90,
+   "matiere": "maths",
+   "classe": "CE2",
+   "titre": "Calculer avec des fractions",
+   "objectif": "Comparer et ajouter des fractions de même dénominateur",
+   "image": "Une tablette de chocolat partagée",
+   "fichier": "cours-450.webp"
+  },
+  {
+   "num": 451,
+   "chapitre": 90,
+   "matiere": "maths",
+   "classe": "CE2",
+   "titre": "Trois fois plus, trois fois moins",
+   "objectif": "Résoudre une comparaison multiplicative",
+   "image": "Une petite tour et une tour trois fois plus haute",
+   "fichier": "cours-451.webp"
+  },
+  {
+   "num": 452,
+   "chapitre": 91,
+   "matiere": "maths",
+   "classe": "CM1",
+   "titre": "Le nombre mystère",
+   "objectif": "Trouver un nombre inconnu dans une égalité",
+   "image": "Une balance avec une boîte fermée",
+   "fichier": "cours-452.webp"
+  },
+  {
+   "num": 453,
+   "chapitre": 91,
+   "matiere": "maths",
+   "classe": "CM1",
+   "titre": "Les motifs qui grandissent",
+   "objectif": "Trouver la règle d'une suite de motifs",
+   "image": "Des étoiles en allumettes de plus en plus grandes",
+   "fichier": "cours-453.webp"
+  },
+  {
+   "num": 454,
+   "chapitre": 91,
+   "matiere": "maths",
+   "classe": "CM1",
+   "titre": "Heures et minutes : calculer des durées",
+   "objectif": "Calculer un début, une fin, une durée",
+   "image": "Une gare avec une grande horloge",
+   "fichier": "cours-454.webp"
+  },
+  {
+   "num": 455,
+   "chapitre": 91,
+   "matiere": "maths",
+   "classe": "CM1",
+   "titre": "Trois fois plus de pains, trois fois plus cher",
+   "objectif": "Raisonner en proportionnalité",
+   "image": "Une boulangerie avec des baguettes",
+   "fichier": "cours-455.webp"
+  },
+  {
+   "num": 456,
+   "chapitre": 92,
+   "matiere": "maths",
+   "classe": "CM2",
+   "titre": "Les millièmes",
+   "objectif": "Lire, comparer et placer des décimaux",
+   "image": "Une règle vue à la loupe",
+   "fichier": "cours-456.webp"
+  },
+  {
+   "num": 457,
+   "chapitre": 92,
+   "matiere": "maths",
+   "classe": "CM2",
+   "titre": "Le diagramme circulaire",
+   "objectif": "Lire un diagramme en camembert",
+   "image": "Une tarte coupée en parts de couleurs",
+   "fichier": "cours-457.webp"
+  },
+  {
+   "num": 458,
+   "chapitre": 92,
+   "matiere": "maths",
+   "classe": "CM2",
+   "titre": "Deux chances sur six",
+   "objectif": "Dire une probabilité « a chances sur b »",
+   "image": "Un dé et un sac de jetons",
+   "fichier": "cours-458.webp"
+  },
+  {
+   "num": 459,
+   "chapitre": 92,
+   "matiere": "maths",
+   "classe": "CM2",
+   "titre": "Heures, minutes, secondes",
+   "objectif": "Convertir et calculer des durées",
+   "image": "Un chronomètre au bord d'une piste",
+   "fichier": "cours-459.webp"
+  },
+  {
+   "num": 460,
+   "chapitre": 92,
+   "matiere": "maths",
+   "classe": "CM2",
+   "titre": "Trapèze, pentagone, hexagone",
+   "objectif": "Reconnaître et tracer des polygones",
+   "image": "Des tuiles de carrelage de formes variées",
+   "fichier": "cours-460.webp"
+  },
+  {
+   "num": 461,
+   "chapitre": 93,
+   "matiere": "maths",
+   "classe": "6e",
+   "titre": "Milliards et grands nombres",
+   "objectif": "Lire, écrire et arrondir de grands nombres",
+   "image": "Une ville la nuit vue du ciel",
+   "fichier": "cours-461.webp"
+  },
+  {
+   "num": 462,
+   "chapitre": 93,
+   "matiere": "maths",
+   "classe": "6e",
+   "titre": "La fraction est un quotient",
+   "objectif": "Comprendre a/b comme une division",
+   "image": "Quatre gâteaux pour cinq assiettes",
+   "fichier": "cours-462.webp"
+  },
+  {
+   "num": 463,
+   "chapitre": 93,
+   "matiere": "maths",
+   "classe": "6e",
+   "titre": "Multiplier deux décimaux",
+   "objectif": "Relier produit et aire d'un rectangle",
+   "image": "Un rectangle découpé en petites cases",
+   "fichier": "cours-463.webp"
+  },
+  {
+   "num": 464,
+   "chapitre": 93,
+   "matiere": "maths",
+   "classe": "6e",
+   "titre": "Diviser : quotient et reste",
+   "objectif": "Division euclidienne et décimale",
+   "image": "Des œufs rangés dans des boîtes",
+   "fichier": "cours-464.webp"
+  },
+  {
+   "num": 465,
+   "chapitre": 93,
+   "matiere": "maths",
+   "classe": "6e",
+   "titre": "Divisible par 2, 3, 5, 9 et 10",
+   "objectif": "Utiliser les critères de divisibilité",
+   "image": "Une machine qui trie des boules numérotées",
+   "fichier": "cours-465.webp"
+  },
+  {
+   "num": 466,
+   "chapitre": 93,
+   "matiere": "maths",
+   "classe": "6e",
+   "titre": "Pourcentages",
+   "objectif": "Calculer 10 %, 25 %, 50 % d'une quantité",
+   "image": "Une jauge remplie au quart",
+   "fichier": "cours-466.webp"
+  },
+  {
+   "num": 467,
+   "chapitre": 93,
+   "matiere": "maths",
+   "classe": "6e",
+   "titre": "Proportionnalité : le retour à l'unité",
+   "objectif": "Tableau et retour à l'unité",
+   "image": "Une recette pour quatre et pour dix",
+   "fichier": "cours-467.webp"
+  },
+  {
+   "num": 468,
+   "chapitre": 93,
+   "matiere": "maths",
+   "classe": "6e",
+   "titre": "Mesurer et tracer un angle",
+   "objectif": "Se servir du rapporteur",
+   "image": "Un rapporteur sur un cahier",
+   "fichier": "cours-468.webp"
+  },
+  {
+   "num": 469,
+   "chapitre": 93,
+   "matiere": "maths",
+   "classe": "6e",
+   "titre": "Les angles du triangle",
+   "objectif": "Utiliser la somme de 180 degrés",
+   "image": "Un triangle déchiré dont les coins se rejoignent",
+   "fichier": "cours-469.webp"
+  },
+  {
+   "num": 470,
+   "chapitre": 93,
+   "matiere": "maths",
+   "classe": "6e",
+   "titre": "Médiatrice, bissectrice et cercle",
+   "objectif": "Construire à la règle et au compas",
+   "image": "Un compas qui trace un cercle",
+   "fichier": "cours-470.webp"
+  },
+  {
+   "num": 471,
+   "chapitre": 93,
+   "matiere": "maths",
+   "classe": "6e",
+   "titre": "Le périmètre du cercle",
+   "objectif": "Découvrir pi et la formule",
+   "image": "Une roue qui se déroule sur le sol",
+   "fichier": "cours-471.webp"
+  },
+  {
+   "num": 472,
+   "chapitre": 93,
+   "matiere": "maths",
+   "classe": "6e",
+   "titre": "Aires et volumes",
+   "objectif": "Aire du rectangle, volume en centimètres cubes",
+   "image": "Un pavé rempli de petits cubes",
+   "fichier": "cours-472.webp"
+  },
+  {
+   "num": 473,
+   "chapitre": 93,
+   "matiere": "maths",
+   "classe": "6e",
+   "titre": "Je mène une enquête",
+   "objectif": "Recueillir, ranger et présenter des données",
+   "image": "Un carnet, des bâtons et un graphique",
+   "fichier": "cours-473.webp"
+  },
+  {
+   "num": 474,
+   "chapitre": 93,
+   "matiere": "maths",
+   "classe": "6e",
+   "titre": "La probabilité, un nombre entre 0 et 1",
+   "objectif": "L'écrire en fraction, décimal ou pourcentage",
+   "image": "Une roue de loterie à secteurs",
+   "fichier": "cours-474.webp"
+  },
+  {
+   "num": 475,
+   "chapitre": 93,
+   "matiere": "maths",
+   "classe": "6e",
+   "titre": "Lettres et égalités : premiers pas d'algèbre",
+   "objectif": "Désigner un nombre inconnu par une lettre",
+   "image": "Une balance avec des boîtes x",
+   "fichier": "cours-475.webp"
+  },
+  {
+   "num": 476,
+   "chapitre": 93,
+   "matiere": "maths",
+   "classe": "6e",
+   "titre": "Je programme avec des blocs",
+   "objectif": "Séquences, répétitions, entrées et sorties",
+   "image": "Des blocs de couleur emboîtés",
+   "fichier": "cours-476.webp"
+  },
+  {
+   "num": 477,
+   "chapitre": 94,
+   "matiere": "anglais",
+   "classe": "6e",
+   "titre": "Welcome to my school",
+   "objectif": "Parler de son collège et de son emploi du temps",
+   "image": "Un couloir de collège avec des casiers",
+   "fichier": "cours-477.webp"
+  },
+  {
+   "num": 478,
+   "chapitre": 94,
+   "matiere": "anglais",
+   "classe": "6e",
+   "titre": "What are you doing ?",
+   "objectif": "Dire ce qu'on est en train de faire",
+   "image": "Un parc avec des enfants actifs",
+   "fichier": "cours-478.webp"
+  },
+  {
+   "num": 479,
+   "chapitre": 94,
+   "matiere": "anglais",
+   "classe": "6e",
+   "titre": "Last weekend : je raconte au passé",
+   "objectif": "Raconter un week-end simple",
+   "image": "Un album photo ouvert",
+   "fichier": "cours-479.webp"
+  },
+  {
+   "num": 480,
+   "chapitre": 94,
+   "matiere": "anglais",
+   "classe": "6e",
+   "titre": "Heroes and legends",
+   "objectif": "Décrire un héros du monde anglophone",
+   "image": "Un château anglais dans la brume",
+   "fichier": "cours-480.webp"
+  },
+  {
+   "num": 481,
+   "chapitre": 94,
+   "matiere": "anglais",
+   "classe": "6e",
+   "titre": "London, New York, Sydney",
+   "objectif": "Situer et décrire trois grandes villes",
+   "image": "Trois silhouettes de villes",
+   "fichier": "cours-481.webp"
+  },
+  {
+   "num": 482,
+   "chapitre": 94,
+   "matiere": "anglais",
+   "classe": "6e",
+   "titre": "A letter to my pen pal",
+   "objectif": "Écrire à un correspondant",
+   "image": "Une enveloppe et des timbres",
+   "fichier": "cours-482.webp"
+  },
+  {
+   "num": 483,
+   "chapitre": 95,
+   "matiere": "espagnol",
+   "classe": "CM2",
+   "titre": "¿Dónde está? Demander son chemin",
+   "objectif": "Demander et indiquer un chemin",
+   "image": "Un plan de ville avec une place",
+   "fichier": "cours-483.webp"
+  },
+  {
+   "num": 484,
+   "chapitre": 95,
+   "matiere": "espagnol",
+   "classe": "CM2",
+   "titre": "Mi día : ma journée",
+   "objectif": "Raconter ses habitudes",
+   "image": "Une horloge entourée de petites scènes",
+   "fichier": "cours-484.webp"
+  },
+  {
+   "num": 485,
+   "chapitre": 95,
+   "matiere": "espagnol",
+   "classe": "CM2",
+   "titre": "En el mercado : acheter",
+   "objectif": "Acheter et dire un prix",
+   "image": "Un marché coloré",
+   "fichier": "cours-485.webp"
+  },
+  {
+   "num": 486,
+   "chapitre": 95,
+   "matiere": "espagnol",
+   "classe": "CM2",
+   "titre": "La ropa y los colores",
+   "objectif": "Décrire des vêtements",
+   "image": "Une corde à linge colorée",
+   "fichier": "cours-486.webp"
+  },
+  {
+   "num": 487,
+   "chapitre": 95,
+   "matiere": "espagnol",
+   "classe": "CM2",
+   "titre": "Una carta a un amigo",
+   "objectif": "Écrire une carte courte",
+   "image": "Une carte postale de bord de mer",
+   "fichier": "cours-487.webp"
+  },
+  {
+   "num": 488,
+   "chapitre": 96,
+   "matiere": "espagnol",
+   "classe": "6e",
+   "titre": "Mi colegio",
+   "objectif": "Parler du collège et des matières",
+   "image": "Un cartable et un emploi du temps",
+   "fichier": "cours-488.webp"
+  },
+  {
+   "num": 489,
+   "chapitre": 96,
+   "matiere": "espagnol",
+   "classe": "6e",
+   "titre": "Ayer… je raconte au passé",
+   "objectif": "Raconter un fait passé simple",
+   "image": "Une photo ancienne et une valise",
+   "fichier": "cours-489.webp"
+  },
+  {
+   "num": 490,
+   "chapitre": 96,
+   "matiere": "espagnol",
+   "classe": "6e",
+   "titre": "Leyendas de América",
+   "objectif": "Découvrir une légende d'Amérique latine",
+   "image": "Un temple dans la jungle",
+   "fichier": "cours-490.webp"
+  },
+  {
+   "num": 491,
+   "chapitre": 96,
+   "matiere": "espagnol",
+   "classe": "6e",
+   "titre": "Madrid, México, Buenos Aires",
+   "objectif": "Décrire trois grandes villes",
+   "image": "Trois places célèbres",
+   "fichier": "cours-491.webp"
+  },
+  {
+   "num": 492,
+   "chapitre": 96,
+   "matiere": "espagnol",
+   "classe": "6e",
+   "titre": "Me presento : mon portrait complet",
+   "objectif": "Se présenter en une minute",
+   "image": "Un cadre vide entouré d'objets",
+   "fichier": "cours-492.webp"
+  },
+  {
+   "num": 493,
+   "chapitre": 97,
+   "matiere": "biologie",
+   "classe": "CP",
+   "titre": "Mes articulations",
+   "objectif": "Trouver ce qui plie et ce qui tourne",
+   "image": "Un pantin articulé en bois",
+   "fichier": "cours-493.webp"
+  },
+  {
+   "num": 494,
+   "chapitre": 98,
+   "matiere": "biologie",
+   "classe": "CE1",
+   "titre": "Je grandis",
+   "objectif": "Mesurer sa croissance et respecter les différences",
+   "image": "Une toise décorée sur un mur",
+   "fichier": "cours-494.webp"
+  },
+  {
+   "num": 495,
+   "chapitre": 99,
+   "matiere": "biologie",
+   "classe": "CE2",
+   "titre": "Biceps et triceps",
+   "objectif": "Comprendre comment le bras plie et se tend",
+   "image": "Une maquette de bras en carton et ficelles",
+   "fichier": "cours-495.webp"
+  },
+  {
+   "num": 496,
+   "chapitre": 99,
+   "matiere": "biologie",
+   "classe": "CE2",
+   "titre": "La vie cachée du sol",
+   "objectif": "Reconnaître vers, cloportes et insectes",
+   "image": "Une coupe de terre avec de petits animaux",
+   "fichier": "cours-496.webp"
+  },
+  {
+   "num": 497,
+   "chapitre": 100,
+   "matiere": "biologie",
+   "classe": "CM1",
+   "titre": "La clé de détermination",
+   "objectif": "Identifier une espèce avec des questions",
+   "image": "Un arbre de choix avec des feuilles",
+   "fichier": "cours-497.webp"
+  },
+  {
+   "num": 498,
+   "chapitre": 100,
+   "matiere": "biologie",
+   "classe": "CM1",
+   "titre": "Œuf ou ventre : de la fécondation à la naissance",
+   "objectif": "Comparer ovipares et vivipares",
+   "image": "Un nid avec des œufs et une jument avec son poulain",
+   "fichier": "cours-498.webp"
+  },
+  {
+   "num": 499,
+   "chapitre": 100,
+   "matiere": "biologie",
+   "classe": "CM1",
+   "titre": "L'écosystème de la mare",
+   "objectif": "Décrire un milieu et ses relations",
+   "image": "Une mare avec roseaux, grenouille et libellule",
+   "fichier": "cours-499.webp"
+  },
+  {
+   "num": 500,
+   "chapitre": 100,
+   "matiere": "biologie",
+   "classe": "CM1",
+   "titre": "Le corps change : la puberté",
+   "objectif": "Savoir que chacun change à son rythme",
+   "image": "Des plantes de tailles différentes dans des pots",
+   "fichier": "cours-500.webp"
+  },
+  {
+   "num": 501,
+   "chapitre": 101,
+   "matiere": "biologie",
+   "classe": "CM2",
+   "titre": "Manger selon ses besoins",
+   "objectif": "Relier croissance, effort et alimentation",
+   "image": "Trois assiettes à côté d'un ballon",
+   "fichier": "cours-501.webp"
+  },
+  {
+   "num": 502,
+   "chapitre": 101,
+   "matiere": "biologie",
+   "classe": "CM2",
+   "titre": "Le cœur et le sang au travail",
+   "objectif": "Relier circulation, nutriments et muscles",
+   "image": "Un circuit rouge et bleu en forme de cœur",
+   "fichier": "cours-502.webp"
+  },
+  {
+   "num": 503,
+   "chapitre": 101,
+   "matiere": "biologie",
+   "classe": "CM2",
+   "titre": "Les organes de la reproduction et les règles",
+   "objectif": "Employer les mots justes, sans gêne",
+   "image": "Une planche de sciences très simple et sobre",
+   "fichier": "cours-503.webp"
+  },
+  {
+   "num": 504,
+   "chapitre": 101,
+   "matiere": "biologie",
+   "classe": "CM2",
+   "titre": "Agir pour la biodiversité",
+   "objectif": "Mener un petit projet pour la nature",
+   "image": "Un hôtel à insectes et des fleurs",
+   "fichier": "cours-504.webp"
+  },
+  {
+   "num": 505,
+   "chapitre": 102,
+   "matiere": "biologie",
+   "classe": "6e",
+   "titre": "La cellule vue au microscope",
+   "objectif": "Reconnaître l'unité du vivant",
+   "image": "Un microscope et des cellules d'oignon",
+   "fichier": "cours-505.webp"
+  },
+  {
+   "num": 506,
+   "chapitre": 102,
+   "matiere": "biologie",
+   "classe": "6e",
+   "titre": "Classer et lire un arbre de parenté",
+   "objectif": "Relier des attributs à une parenté",
+   "image": "Un arbre à branches avec des animaux",
+   "fichier": "cours-506.webp"
+  },
+  {
+   "num": 507,
+   "chapitre": 102,
+   "matiere": "biologie",
+   "classe": "6e",
+   "titre": "De la fleur au fruit",
+   "objectif": "Comprendre la pollinisation",
+   "image": "Une abeille sur une fleur de pommier",
+   "fichier": "cours-507.webp"
+  },
+  {
+   "num": 508,
+   "chapitre": 102,
+   "matiere": "biologie",
+   "classe": "6e",
+   "titre": "Les décomposeurs du sol",
+   "objectif": "Comprendre le recyclage de la matière",
+   "image": "Une feuille morte qui devient de la terre",
+   "fichier": "cours-508.webp"
+  },
+  {
+   "num": 509,
+   "chapitre": 102,
+   "matiere": "biologie",
+   "classe": "6e",
+   "titre": "Qui vit ici, et pourquoi ?",
+   "objectif": "Relier peuplement, saison et milieu",
+   "image": "Le même étang en quatre saisons",
+   "fichier": "cours-509.webp"
+  },
+  {
+   "num": 510,
+   "chapitre": 102,
+   "matiere": "biologie",
+   "classe": "6e",
+   "titre": "Pain et yaourt : des microbes utiles",
+   "objectif": "Comprendre la fermentation et la conservation",
+   "image": "Une pâte qui lève et un pot de yaourt",
+   "fichier": "cours-510.webp"
+  },
+  {
+   "num": 511,
+   "chapitre": 103,
+   "matiere": "chimie",
+   "classe": "CE1",
+   "titre": "L'eau gelée prend plus de place",
+   "objectif": "Observer masse et volume quand l'eau gèle",
+   "image": "Une bouteille pleine de glace",
+   "fichier": "cours-511.webp"
+  },
+  {
+   "num": 512,
+   "chapitre": 104,
+   "matiere": "chimie",
+   "classe": "CE2",
+   "titre": "Le sablier",
+   "objectif": "Construire un instrument qui mesure une durée",
+   "image": "Un sablier fabriqué avec deux bouteilles",
+   "fichier": "cours-512.webp"
+  },
+  {
+   "num": 513,
+   "chapitre": 105,
+   "matiere": "chimie",
+   "classe": "CM1",
+   "titre": "La balance et la tare",
+   "objectif": "Comparer et mesurer des masses",
+   "image": "Une balance à plateaux",
+   "fichier": "cours-513.webp"
+  },
+  {
+   "num": 514,
+   "chapitre": 105,
+   "matiere": "chimie",
+   "classe": "CM1",
+   "titre": "Distance et durée d'un déplacement",
+   "objectif": "Mesurer un parcours et son temps",
+   "image": "Une petite voiture et un mètre",
+   "fichier": "cours-514.webp"
+  },
+  {
+   "num": 515,
+   "chapitre": 106,
+   "matiere": "chimie",
+   "classe": "CM2",
+   "titre": "La masse se conserve",
+   "objectif": "Vérifier avant et après le mélange",
+   "image": "Un verre d'eau et du sel sur une balance",
+   "fichier": "cours-515.webp"
+  },
+  {
+   "num": 516,
+   "chapitre": 106,
+   "matiere": "chimie",
+   "classe": "CM2",
+   "titre": "Le volume par déplacement d'eau",
+   "objectif": "Mesurer le volume d'un caillou",
+   "image": "Un caillou dans une éprouvette graduée",
+   "fichier": "cours-516.webp"
+  },
+  {
+   "num": 517,
+   "chapitre": 106,
+   "matiere": "chimie",
+   "classe": "CM2",
+   "titre": "Fusion, solidification, vaporisation",
+   "objectif": "Nommer les changements d'état",
+   "image": "Un glaçon, une flaque et de la vapeur",
+   "fichier": "cours-517.webp"
+  },
+  {
+   "num": 518,
+   "chapitre": 106,
+   "matiere": "chimie",
+   "classe": "CM2",
+   "titre": "Mouvement droit ou circulaire ?",
+   "objectif": "Décrire un mouvement selon l'observateur",
+   "image": "Un train et une grande roue",
+   "fichier": "cours-518.webp"
+  },
+  {
+   "num": 519,
+   "chapitre": 107,
+   "matiere": "chimie",
+   "classe": "6e",
+   "titre": "Le palier de température",
+   "objectif": "Lire une courbe de changement d'état",
+   "image": "Un thermomètre et une courbe avec un plat",
+   "fichier": "cours-519.webp"
+  },
+  {
+   "num": 520,
+   "chapitre": 107,
+   "matiere": "chimie",
+   "classe": "6e",
+   "titre": "Huile et eau : des liquides qui ne se mélangent pas",
+   "objectif": "Prévoir qui va au-dessus",
+   "image": "Une colonne de liquides colorés",
+   "fichier": "cours-520.webp"
+  },
+  {
+   "num": 521,
+   "chapitre": 107,
+   "matiere": "chimie",
+   "classe": "6e",
+   "titre": "Masse et volume selon le matériau",
+   "objectif": "Comparer des objets de même volume",
+   "image": "Trois cubes identiques en bois, fer et liège",
+   "fichier": "cours-521.webp"
+  },
+  {
+   "num": 522,
+   "chapitre": 107,
+   "matiere": "chimie",
+   "classe": "6e",
+   "titre": "De quoi est fait l'air ?",
+   "objectif": "Connaître les gaz principaux de l'air",
+   "image": "Un ballon et des petites billes colorées",
+   "fichier": "cours-522.webp"
+  },
+  {
+   "num": 523,
+   "chapitre": 107,
+   "matiere": "chimie",
+   "classe": "6e",
+   "titre": "Vite, lentement, de plus en plus vite",
+   "objectif": "Reconnaître une vitesse constante ou variable",
+   "image": "Un cycliste sur une route vallonnée",
+   "fichier": "cours-523.webp"
+  },
+  {
+   "num": 524,
+   "chapitre": 108,
+   "matiere": "geographie",
+   "classe": "CM1",
+   "titre": "Riches et pauvres : les inégalités dans le monde",
+   "objectif": "Décrire des inégalités avec respect",
+   "image": "Une balance avec deux maisons différentes",
+   "fichier": "cours-524.webp"
+  },
+  {
+   "num": 525,
+   "chapitre": 108,
+   "matiere": "geographie",
+   "classe": "CM1",
+   "titre": "L'eau, l'école, la santé : pas pareil partout",
+   "objectif": "Comparer l'accès aux besoins de base",
+   "image": "Un puits, une école et un dispensaire",
+   "fichier": "cours-525.webp"
+  },
+  {
+   "num": 526,
+   "chapitre": 109,
+   "matiere": "geographie",
+   "classe": "CM2",
+   "titre": "Communes, départements, régions",
+   "objectif": "Comprendre l'organisation du territoire",
+   "image": "Une carte de France en puzzle",
+   "fichier": "cours-526.webp"
+  },
+  {
+   "num": 527,
+   "chapitre": 109,
+   "matiere": "geographie",
+   "classe": "CM2",
+   "titre": "Paris et les grandes villes de France",
+   "objectif": "Situer les grandes villes",
+   "image": "Une carte avec des bâtiments miniatures",
+   "fichier": "cours-527.webp"
+  },
+  {
+   "num": 528,
+   "chapitre": 109,
+   "matiere": "geographie",
+   "classe": "CM2",
+   "titre": "La France des outre-mer",
+   "objectif": "Situer les territoires ultramarins",
+   "image": "Un globe avec des îles tropicales",
+   "fichier": "cours-528.webp"
+  },
+  {
+   "num": 529,
+   "chapitre": 109,
+   "matiere": "geographie",
+   "classe": "CM2",
+   "titre": "D'où vient l'eau du robinet ?",
+   "objectif": "Suivre l'eau, du captage au robinet",
+   "image": "Une rivière, une usine et un robinet",
+   "fichier": "cours-529.webp"
+  },
+  {
+   "num": 530,
+   "chapitre": 109,
+   "matiere": "geographie",
+   "classe": "CM2",
+   "titre": "Partager et protéger l'eau douce",
+   "objectif": "Connaître les usages et les conflits d'usage",
+   "image": "Un champ, une ville et un barrage",
+   "fichier": "cours-530.webp"
+  },
+  {
+   "num": 531,
+   "chapitre": 110,
+   "matiere": "geographie",
+   "classe": "6e",
+   "titre": "Je me repère sur le planisphère",
+   "objectif": "Équateur, méridien, hémisphères",
+   "image": "Un planisphère avec des lignes",
+   "fichier": "cours-531.webp"
+  },
+  {
+   "num": 532,
+   "chapitre": 110,
+   "matiere": "geographie",
+   "classe": "6e",
+   "titre": "Où sont les huit milliards d'humains ?",
+   "objectif": "Repérer foyers de peuplement et vides",
+   "image": "Une carte du monde en points lumineux",
+   "fichier": "cours-532.webp"
+  },
+  {
+   "num": 533,
+   "chapitre": 110,
+   "matiere": "geographie",
+   "classe": "6e",
+   "titre": "Pourquoi ici et pas ailleurs ?",
+   "objectif": "Expliquer le peuplement",
+   "image": "Un delta habité et un désert vide",
+   "fichier": "cours-533.webp"
+  },
+  {
+   "num": 534,
+   "chapitre": 110,
+   "matiere": "geographie",
+   "classe": "6e",
+   "titre": "Habiter une métropole",
+   "objectif": "Décrire centre, quartiers et banlieues",
+   "image": "Une grande ville vue d'en haut",
+   "fichier": "cours-534.webp"
+  },
+  {
+   "num": 535,
+   "chapitre": 110,
+   "matiere": "geographie",
+   "classe": "6e",
+   "titre": "Métropoles riches, métropoles en croissance",
+   "objectif": "Comparer deux métropoles",
+   "image": "Deux villes face à face",
+   "fichier": "cours-535.webp"
+  },
+  {
+   "num": 536,
+   "chapitre": 110,
+   "matiere": "geographie",
+   "classe": "6e",
+   "titre": "Habiter un désert, une île, une montagne",
+   "objectif": "S'adapter à des contraintes naturelles",
+   "image": "Trois maisons dans trois milieux",
+   "fichier": "cours-536.webp"
+  },
+  {
+   "num": 537,
+   "chapitre": 110,
+   "matiere": "geographie",
+   "classe": "6e",
+   "titre": "Nourrir et aménager : terrasses et irrigation",
+   "objectif": "Comprendre comment on aménage",
+   "image": "Des rizières en terrasses",
+   "fichier": "cours-537.webp"
+  },
+  {
+   "num": 538,
+   "chapitre": 110,
+   "matiere": "geographie",
+   "classe": "6e",
+   "titre": "Vivre avec le risque : cyclones, inondations, séismes",
+   "objectif": "Se préparer et se protéger",
+   "image": "Une maison sur pilotis",
+   "fichier": "cours-538.webp"
+  },
+  {
+   "num": 539,
+   "chapitre": 110,
+   "matiere": "geographie",
+   "classe": "6e",
+   "titre": "Le climat change : s'adapter",
+   "objectif": "Connaître des adaptations concrètes",
+   "image": "Une digue, des arbres et des toits verts",
+   "fichier": "cours-539.webp"
+  },
+  {
+   "num": 540,
+   "chapitre": 111,
+   "matiere": "terre",
+   "classe": "6e",
+   "titre": "Pourquoi le jour et la nuit ?",
+   "objectif": "Modéliser avec une balle et une lampe",
+   "image": "Une balle éclairée d'un côté",
+   "fichier": "cours-540.webp"
+  },
+  {
+   "num": 541,
+   "chapitre": 111,
+   "matiere": "terre",
+   "classe": "6e",
+   "titre": "Pourquoi les saisons ?",
+   "objectif": "Relier saisons et axe incliné",
+   "image": "La Terre à quatre positions autour du Soleil",
+   "fichier": "cours-541.webp"
+  },
+  {
+   "num": 542,
+   "chapitre": 111,
+   "matiere": "terre",
+   "classe": "6e",
+   "titre": "Lire un paysage",
+   "objectif": "Décrire relief, roches et traces de l'activité humaine",
+   "image": "Une falaise, une rivière et un village",
+   "fichier": "cours-542.webp"
+  },
+  {
+   "num": 543,
+   "chapitre": 112,
+   "matiere": "techno",
+   "classe": "CE2",
+   "titre": "Un objet qui consomme de l'énergie",
+   "objectif": "Trouver la source d'énergie d'un objet",
+   "image": "Une lampe, un vélo et un moulin",
+   "fichier": "cours-543.webp"
+  },
+  {
+   "num": 544,
+   "chapitre": 113,
+   "matiere": "techno",
+   "classe": "CM2",
+   "titre": "Du besoin au croquis",
+   "objectif": "Chercher des solutions et les dessiner",
+   "image": "Un croquis de nichoir",
+   "fichier": "cours-544.webp"
+  },
+  {
+   "num": 545,
+   "chapitre": 113,
+   "matiere": "techno",
+   "classe": "CM2",
+   "titre": "Choisir le bon matériau",
+   "objectif": "Relier contrainte et propriété",
+   "image": "Des échantillons de bois, métal et tissu",
+   "fichier": "cours-545.webp"
+  },
+  {
+   "num": 546,
+   "chapitre": 113,
+   "matiere": "techno",
+   "classe": "CM2",
+   "titre": "Je fabrique ma maquette",
+   "objectif": "Organiser et assembler",
+   "image": "Une maquette de pont en carton",
+   "fichier": "cours-546.webp"
+  },
+  {
+   "num": 547,
+   "chapitre": 113,
+   "matiere": "techno",
+   "classe": "CM2",
+   "titre": "Tester et corriger un programme",
+   "objectif": "Modifier un programme et vérifier l'effet",
+   "image": "Un robot devant un obstacle",
+   "fichier": "cours-547.webp"
+  },
+  {
+   "num": 548,
+   "chapitre": 114,
+   "matiere": "techno",
+   "classe": "6e",
+   "titre": "Le cahier des charges",
+   "objectif": "Écrire ce que l'objet doit faire",
+   "image": "Une liste cochée et une lampe de vélo",
+   "fichier": "cours-548.webp"
+  },
+  {
+   "num": 549,
+   "chapitre": 114,
+   "matiere": "techno",
+   "classe": "6e",
+   "titre": "Capteurs et actionneurs",
+   "objectif": "Comprendre comment un objet réagit",
+   "image": "Une porte automatique",
+   "fichier": "cours-549.webp"
+  },
+  {
+   "num": 550,
+   "chapitre": 114,
+   "matiere": "techno",
+   "classe": "6e",
+   "titre": "Le circuit en symboles",
+   "objectif": "Schéma normalisé, capteur et convertisseur",
+   "image": "Un schéma électrique propre",
+   "fichier": "cours-550.webp"
+  },
+  {
+   "num": 551,
+   "chapitre": 114,
+   "matiere": "techno",
+   "classe": "6e",
+   "titre": "La vie d'un objet",
+   "objectif": "De la matière première au recyclage",
+   "image": "Un téléphone et une boucle de flèches",
+   "fichier": "cours-551.webp"
+  },
+  {
+   "num": 552,
+   "chapitre": 114,
+   "matiere": "techno",
+   "classe": "6e",
+   "titre": "Comment circulent les données ?",
+   "objectif": "Comprendre un réseau simple",
+   "image": "Des ordinateurs reliés par des lignes",
+   "fichier": "cours-552.webp"
+  },
+  {
+   "num": 553,
+   "chapitre": 115,
+   "matiere": "emc",
+   "classe": "CM1",
+   "titre": "Égaux en droit, égaux en dignité",
+   "objectif": "Reconnaître une situation injuste",
+   "image": "Des enfants différents à une même table",
+   "fichier": "cours-553.webp"
+  },
+  {
+   "num": 554,
+   "chapitre": 116,
+   "matiere": "emc",
+   "classe": "CM2",
+   "titre": "Être citoyen français",
+   "objectif": "Nationalité, vote et devoirs",
+   "image": "Une carte d'électeur et une urne",
+   "fichier": "cours-554.webp"
+  },
+  {
+   "num": 555,
+   "chapitre": 116,
+   "matiere": "emc",
+   "classe": "CM2",
+   "titre": "Les impôts, à quoi ça sert ?",
+   "objectif": "Comprendre la dépense publique",
+   "image": "Une école, un hôpital et une route",
+   "fichier": "cours-555.webp"
+  },
+  {
+   "num": 556,
+   "chapitre": 116,
+   "matiere": "emc",
+   "classe": "CM2",
+   "titre": "Mes droits et mes libertés",
+   "objectif": "Déclarations de 1789 et de 1948",
+   "image": "Un grand parchemin et des mains",
+   "fichier": "cours-556.webp"
+  },
+  {
+   "num": 557,
+   "chapitre": 116,
+   "matiere": "emc",
+   "classe": "CM2",
+   "titre": "Stop aux discriminations",
+   "objectif": "Reconnaître racisme, sexisme et autres atteintes",
+   "image": "Un mur gris repeint en couleurs",
+   "fichier": "cours-557.webp"
+  },
+  {
+   "num": 558,
+   "chapitre": 116,
+   "matiere": "emc",
+   "classe": "CM2",
+   "titre": "La Charte de la laïcité",
+   "objectif": "Comprendre pourquoi l'école est laïque",
+   "image": "Une école ouverte et une affiche",
+   "fichier": "cours-558.webp"
+  },
+  {
+   "num": 559,
+   "chapitre": 117,
+   "matiere": "emc",
+   "classe": "6e",
+   "titre": "Du délégué au Parlement européen",
+   "objectif": "Comprendre la représentation",
+   "image": "Un escalier d'assemblées",
+   "fichier": "cours-559.webp"
+  },
+  {
+   "num": 560,
+   "chapitre": 117,
+   "matiere": "emc",
+   "classe": "6e",
+   "titre": "L'intérêt général",
+   "objectif": "Distinguer son intérêt et celui de tous",
+   "image": "Un parc partagé par des habitants",
+   "fichier": "cours-560.webp"
+  },
+  {
+   "num": 561,
+   "chapitre": 117,
+   "matiere": "emc",
+   "classe": "6e",
+   "titre": "Liberté de conscience et neutralité de l'État",
+   "objectif": "Approfondir la laïcité",
+   "image": "Une balance devant une mairie",
+   "fichier": "cours-561.webp"
+  },
+  {
+   "num": 562,
+   "chapitre": 117,
+   "matiere": "emc",
+   "classe": "6e",
+   "titre": "Ma vie privée et mon image",
+   "objectif": "Droit à l'image et données personnelles",
+   "image": "Un appareil photo avec un cadenas",
+   "fichier": "cours-562.webp"
+  },
+  {
+   "num": 563,
+   "chapitre": 117,
+   "matiere": "emc",
+   "classe": "6e",
+   "titre": "Cyberharcèlement : réagir et appeler le 3018",
+   "objectif": "Savoir quoi faire et à qui parler",
+   "image": "Un téléphone et une main tendue",
+   "fichier": "cours-563.webp"
+  },
+  {
+   "num": 564,
+   "chapitre": 118,
+   "matiere": "evar",
+   "classe": "CP",
+   "titre": "Mon corps est à moi",
+   "objectif": "Connaître l'intimité et savoir dire non",
+   "image": "Une bulle de protection colorée",
+   "fichier": "cours-564.webp"
+  },
+  {
+   "num": 565,
+   "chapitre": 119,
+   "matiere": "evar",
+   "classe": "CE1",
+   "titre": "Les secrets qu'on peut dire à un adulte",
+   "objectif": "Trouver un adulte de confiance",
+   "image": "Un coffre ouvert et une main d'adulte",
+   "fichier": "cours-565.webp"
+  },
+  {
+   "num": 566,
+   "chapitre": 120,
+   "matiere": "evar",
+   "classe": "CE2",
+   "titre": "Garçons, filles : on choisit ses jeux",
+   "objectif": "Repérer les idées toutes faites",
+   "image": "Des jouets mélangés sans couleur imposée",
+   "fichier": "cours-566.webp"
+  },
+  {
+   "num": 567,
+   "chapitre": 121,
+   "matiere": "evar",
+   "classe": "CM1",
+   "titre": "Dire oui, dire non, respecter la réponse",
+   "objectif": "Exprimer et respecter un choix",
+   "image": "Deux panneaux verts et rouges",
+   "fichier": "cours-567.webp"
+  },
+  {
+   "num": 568,
+   "chapitre": 122,
+   "matiere": "evar",
+   "classe": "CM2",
+   "titre": "Des relations de respect",
+   "objectif": "Reconnaître une relation qui fait du bien",
+   "image": "Deux enfants assis dos à dos, souriants",
+   "fichier": "cours-568.webp"
+  },
+  {
+   "num": 569,
+   "chapitre": 123,
+   "matiere": "evar",
+   "classe": "6e",
+   "titre": "Amitié, sentiments et changements",
+   "objectif": "Mettre des mots sur ce qu'on ressent",
+   "image": "Un nuancier d'émotions",
+   "fichier": "cours-569.webp"
+  },
+  {
+   "num": 570,
+   "chapitre": 124,
+   "matiere": "art",
+   "classe": "CM2",
+   "titre": "Raconter avec des images",
+   "objectif": "Construire un récit en trois images",
+   "image": "Trois cases de bande dessinée",
+   "fichier": "cours-570.webp"
+  },
+  {
+   "num": 571,
+   "chapitre": 124,
+   "matiere": "art",
+   "classe": "CM2",
+   "titre": "La perspective",
+   "objectif": "Donner de la profondeur à un dessin",
+   "image": "Une route qui file vers l'horizon",
+   "fichier": "cours-571.webp"
+  },
+  {
+   "num": 572,
+   "chapitre": 124,
+   "matiere": "art",
+   "classe": "CM2",
+   "titre": "Le musée imaginaire",
+   "objectif": "Classer des œuvres par époque",
+   "image": "Une galerie avec des cadres vides",
+   "fichier": "cours-572.webp"
+  },
+  {
+   "num": 573,
+   "chapitre": 124,
+   "matiere": "art",
+   "classe": "CM2",
+   "titre": "L'image animée",
+   "objectif": "Comprendre l'animation image par image",
+   "image": "Un folioscope",
+   "fichier": "cours-573.webp"
+  },
+  {
+   "num": 574,
+   "chapitre": 125,
+   "matiere": "art",
+   "classe": "6e",
+   "titre": "Ressembler ou inventer ?",
+   "objectif": "Choisir entre réel et imaginaire",
+   "image": "Un arbre réaliste et un arbre bleu",
+   "fichier": "cours-574.webp"
+  },
+  {
+   "num": 575,
+   "chapitre": 125,
+   "matiere": "art",
+   "classe": "6e",
+   "titre": "L'art de l'Antiquité",
+   "objectif": "Observer vases, mosaïques et statues",
+   "image": "Un vase grec et une mosaïque",
+   "fichier": "cours-575.webp"
+  },
+  {
+   "num": 576,
+   "chapitre": 125,
+   "matiere": "art",
+   "classe": "6e",
+   "titre": "L'objet devient œuvre",
+   "objectif": "Détourner et assembler des objets",
+   "image": "Une sculpture en objets de cuisine",
+   "fichier": "cours-576.webp"
+  },
+  {
+   "num": 577,
+   "chapitre": 125,
+   "matiere": "art",
+   "classe": "6e",
+   "titre": "Exposer une œuvre",
+   "objectif": "Choisir un lieu, une lumière, une hauteur",
+   "image": "Une petite salle d'exposition",
+   "fichier": "cours-577.webp"
+  },
+  {
+   "num": 578,
+   "chapitre": 126,
+   "matiere": "sport",
+   "classe": "CE1",
+   "titre": "Je m'oriente avec un plan",
+   "objectif": "Suivre un parcours",
+   "image": "Un plan de parc avec des balises",
+   "fichier": "cours-578.webp"
+  },
+  {
+   "num": 579,
+   "chapitre": 126,
+   "matiere": "sport",
+   "classe": "CE1",
+   "titre": "Dans l'eau, je flotte",
+   "objectif": "Les bases de l'aisance aquatique",
+   "image": "Une planche et une piscine",
+   "fichier": "cours-579.webp"
+  },
+  {
+   "num": 580,
+   "chapitre": 127,
+   "matiere": "sport",
+   "classe": "CE2",
+   "titre": "Rouler, glisser, tenir l'équilibre",
+   "objectif": "S'équilibrer sur un engin",
+   "image": "Une trottinette et un casque",
+   "fichier": "cours-580.webp"
+  },
+  {
+   "num": 581,
+   "chapitre": 128,
+   "matiere": "sport",
+   "classe": "CM1",
+   "titre": "Attaquer et défendre",
+   "objectif": "Changer de rôle dans un jeu collectif",
+   "image": "Un terrain et deux équipes",
+   "fichier": "cours-581.webp"
+  },
+  {
+   "num": 582,
+   "chapitre": 129,
+   "matiere": "sport",
+   "classe": "CM2",
+   "titre": "Gérer son effort",
+   "objectif": "Courir longtemps à bonne allure",
+   "image": "Une piste et un cœur",
+   "fichier": "cours-582.webp"
+  },
+  {
+   "num": 583,
+   "chapitre": 129,
+   "matiere": "sport",
+   "classe": "CM2",
+   "titre": "Savoir nager en sécurité",
+   "objectif": "Connaître les étapes de l'attestation",
+   "image": "Une bouée et une ligne d'eau",
+   "fichier": "cours-583.webp"
+  },
+  {
+   "num": 584,
+   "chapitre": 129,
+   "matiere": "sport",
+   "classe": "CM2",
+   "titre": "Arbitrer",
+   "objectif": "Connaître et faire respecter la règle",
+   "image": "Un sifflet et des cartons",
+   "fichier": "cours-584.webp"
+  },
+  {
+   "num": 585,
+   "chapitre": 130,
+   "matiere": "sport",
+   "classe": "6e",
+   "titre": "Mon carnet de performances",
+   "objectif": "Mesurer et suivre ses progrès",
+   "image": "Un carnet et un chronomètre",
+   "fichier": "cours-585.webp"
+  },
+  {
+   "num": 586,
+   "chapitre": 130,
+   "matiere": "sport",
+   "classe": "6e",
+   "titre": "Lire une carte d'orientation",
+   "objectif": "Légende, échelle et boussole",
+   "image": "Une carte et une boussole",
+   "fichier": "cours-586.webp"
+  },
+  {
+   "num": 587,
+   "chapitre": 130,
+   "matiere": "sport",
+   "classe": "6e",
+   "titre": "Créer un enchaînement",
+   "objectif": "Composer à plusieurs",
+   "image": "Des silhouettes acrobates",
+   "fichier": "cours-587.webp"
+  },
+  {
+   "num": 588,
+   "chapitre": 131,
+   "matiere": "apprendre",
+   "classe": "CM2",
+   "titre": "Je prépare mon entrée en 6e",
+   "objectif": "Savoir ce qui change au collège",
+   "image": "Un pont entre une école et un collège",
+   "fichier": "cours-588.webp"
+  },
+  {
+   "num": 589,
+   "chapitre": 132,
+   "matiere": "apprendre",
+   "classe": "6e",
+   "titre": "Plusieurs professeurs, un seul agenda",
+   "objectif": "Organiser devoirs et matières",
+   "image": "Un agenda coloré",
+   "fichier": "cours-589.webp"
+  },
+  {
+   "num": 590,
+   "chapitre": 132,
+   "matiere": "apprendre",
+   "classe": "6e",
+   "titre": "Prendre des notes",
+   "objectif": "Garder les idées importantes",
+   "image": "Une page de notes avec des dessins",
+   "fichier": "cours-590.webp"
+  },
+  {
+   "num": 591,
+   "chapitre": 132,
+   "matiere": "apprendre",
+   "classe": "6e",
+   "titre": "Travailler en groupe",
+   "objectif": "Partager les rôles",
+   "image": "Quatre mains sur un puzzle",
+   "fichier": "cours-591.webp"
+  },
+  {
+   "num": 592,
+   "chapitre": 133,
+   "matiere": "musique",
+   "classe": "CP",
+   "titre": "Ma voix parlée, ma voix chantée",
+   "objectif": "Explorer sa voix et s'échauffer en douceur",
+   "image": "Un micro en bois et des ondes colorées",
+   "fichier": "cours-592.webp"
+  },
+  {
+   "num": 593,
+   "chapitre": 133,
+   "matiere": "musique",
+   "classe": "CP",
+   "titre": "Le bruit, le son, le silence",
+   "objectif": "Écouter et décrire les sons autour de soi",
+   "image": "Une oreille, une cloche et une feuille",
+   "fichier": "cours-593.webp"
+  },
+  {
+   "num": 594,
+   "chapitre": 133,
+   "matiere": "musique",
+   "classe": "CP",
+   "titre": "J'écoute sans bouger",
+   "objectif": "Prendre la posture de l'écoute",
+   "image": "Un coussin et un casque",
+   "fichier": "cours-594.webp"
+  },
+  {
+   "num": 595,
+   "chapitre": 133,
+   "matiere": "musique",
+   "classe": "CP",
+   "titre": "Je chante Frère Jacques",
+   "objectif": "Apprendre un chant par imitation",
+   "image": "Des cloches et un clocher",
+   "fichier": "cours-595.webp"
+  },
+  {
+   "num": 596,
+   "chapitre": 133,
+   "matiere": "musique",
+   "classe": "CP",
+   "titre": "La pulsation",
+   "objectif": "Garder un battement régulier",
+   "image": "Un métronome et des pas dans le sable",
+   "fichier": "cours-596.webp"
+  },
+  {
+   "num": 597,
+   "chapitre": 133,
+   "matiere": "musique",
+   "classe": "CP",
+   "titre": "Des objets qui chantent",
+   "objectif": "Fabriquer des sons avec des objets",
+   "image": "Des verres, des cuillères et des boîtes",
+   "fichier": "cours-597.webp"
+  },
+  {
+   "num": 598,
+   "chapitre": 134,
+   "matiere": "musique",
+   "classe": "CE1",
+   "titre": "Vite ou lentement : le tempo",
+   "objectif": "Reconnaître et changer de tempo",
+   "image": "Une tortue et un lièvre",
+   "fichier": "cours-598.webp"
+  },
+  {
+   "num": 599,
+   "chapitre": 134,
+   "matiere": "musique",
+   "classe": "CE1",
+   "titre": "Le timbre : qui joue ?",
+   "objectif": "Reconnaître un instrument à son timbre",
+   "image": "Des ombres d'instruments",
+   "fichier": "cours-599.webp"
+  },
+  {
+   "num": 600,
+   "chapitre": 134,
+   "matiere": "musique",
+   "classe": "CE1",
+   "titre": "Long ou court : la durée",
+   "objectif": "Comparer des sons longs et courts",
+   "image": "Des rubans longs et courts",
+   "fichier": "cours-600.webp"
+  },
+  {
+   "num": 601,
+   "chapitre": 134,
+   "matiere": "musique",
+   "classe": "CE1",
+   "titre": "Do, ré, mi, fa, sol, la, si",
+   "objectif": "Connaître le nom et l'ordre des notes",
+   "image": "Un escalier de sept marches colorées",
+   "fichier": "cours-601.webp"
+  },
+  {
+   "num": 602,
+   "chapitre": 134,
+   "matiere": "musique",
+   "classe": "CE1",
+   "titre": "Je découvre le piano",
+   "objectif": "Repérer les touches et les notes",
+   "image": "Un clavier vu de près",
+   "fichier": "cours-602.webp"
+  },
+  {
+   "num": 603,
+   "chapitre": 134,
+   "matiere": "musique",
+   "classe": "CE1",
+   "titre": "Couplet et refrain",
+   "objectif": "Repérer ce qui revient",
+   "image": "Une ronde avec une boucle",
+   "fichier": "cours-603.webp"
+  },
+  {
+   "num": 604,
+   "chapitre": 135,
+   "matiere": "musique",
+   "classe": "CE2",
+   "titre": "Je découvre la batterie",
+   "objectif": "Grosse caisse, caisse claire, cymbales",
+   "image": "Une batterie complète",
+   "fichier": "cours-604.webp"
+  },
+  {
+   "num": 605,
+   "chapitre": 135,
+   "matiere": "musique",
+   "classe": "CE2",
+   "titre": "Je découvre la flûte à bec",
+   "objectif": "Souffler doucement et boucher les trous",
+   "image": "Une flûte à bec",
+   "fichier": "cours-605.webp"
+  },
+  {
+   "num": 606,
+   "chapitre": 135,
+   "matiere": "musique",
+   "classe": "CE2",
+   "titre": "Je découvre la guitare",
+   "objectif": "Cordes, frettes et cordes à vide",
+   "image": "Une guitare posée sur une chaise",
+   "fichier": "cours-606.webp"
+  },
+  {
+   "num": 607,
+   "chapitre": 135,
+   "matiere": "musique",
+   "classe": "CE2",
+   "titre": "Le carnaval des sons d'animaux",
+   "objectif": "Imaginer un animal à partir de la musique",
+   "image": "Un lion, une tortue et un cygne en papier",
+   "fichier": "cours-607.webp"
+  },
+  {
+   "num": 608,
+   "chapitre": 135,
+   "matiere": "musique",
+   "classe": "CE2",
+   "titre": "Mon premier rythme écrit",
+   "objectif": "Lire et frapper noire, croche et silence",
+   "image": "Des cartes de rythme",
+   "fichier": "cours-608.webp"
+  },
+  {
+   "num": 609,
+   "chapitre": 136,
+   "matiere": "musique",
+   "classe": "CM1",
+   "titre": "La portée et la clé de sol",
+   "objectif": "Lire les premières notes sur la portée",
+   "image": "Une portée géante et une clé de sol",
+   "fichier": "cours-609.webp"
+  },
+  {
+   "num": 610,
+   "chapitre": 136,
+   "matiere": "musique",
+   "classe": "CM1",
+   "titre": "Le canon : chanter à plusieurs",
+   "objectif": "Tenir sa partie",
+   "image": "Trois groupes d'enfants en cercle",
+   "fichier": "cours-610.webp"
+  },
+  {
+   "num": 611,
+   "chapitre": 136,
+   "matiere": "musique",
+   "classe": "CM1",
+   "titre": "Musiques du monde",
+   "objectif": "Découvrir des instruments de plusieurs pays",
+   "image": "Un tour du monde d'instruments",
+   "fichier": "cours-611.webp"
+  },
+  {
+   "num": 612,
+   "chapitre": 136,
+   "matiere": "musique",
+   "classe": "CM1",
+   "titre": "Beethoven et l'Ode à la joie",
+   "objectif": "Connaître un compositeur et un thème",
+   "image": "Un piano ancien et une partition",
+   "fichier": "cours-612.webp"
+  },
+  {
+   "num": 613,
+   "chapitre": 136,
+   "matiere": "musique",
+   "classe": "CM1",
+   "titre": "J'écris les paroles d'une chanson",
+   "objectif": "Rimes, syllabes et refrain",
+   "image": "Un carnet avec des rimes",
+   "fichier": "cours-613.webp"
+  },
+  {
+   "num": 614,
+   "chapitre": 136,
+   "matiere": "musique",
+   "classe": "CM1",
+   "titre": "Mon paysage sonore",
+   "objectif": "Organiser des sons pour raconter un lieu",
+   "image": "Une forêt avec des ondes",
+   "fichier": "cours-614.webp"
+  },
+  {
+   "num": 615,
+   "chapitre": 137,
+   "matiere": "musique",
+   "classe": "CM2",
+   "titre": "Les accords : plusieurs notes ensemble",
+   "objectif": "Entendre et jouer un accord simple",
+   "image": "Trois touches de piano enfoncées",
+   "fichier": "cours-615.webp"
+  },
+  {
+   "num": 616,
+   "chapitre": 137,
+   "matiere": "musique",
+   "classe": "CM2",
+   "titre": "Majeur ou mineur : l'humeur de la musique",
+   "objectif": "Relier musique et émotion",
+   "image": "Un paysage ensoleillé et un paysage de pluie",
+   "fichier": "cours-616.webp"
+  },
+  {
+   "num": 617,
+   "chapitre": 137,
+   "matiere": "musique",
+   "classe": "CM2",
+   "titre": "Du chant grégorien au jazz",
+   "objectif": "Ranger des musiques dans le temps",
+   "image": "Une frise d'instruments",
+   "fichier": "cours-617.webp"
+  },
+  {
+   "num": 618,
+   "chapitre": 137,
+   "matiere": "musique",
+   "classe": "CM2",
+   "titre": "Le blues et le jazz",
+   "objectif": "Découvrir le swing et l'improvisation",
+   "image": "Un saxophone dans la nuit",
+   "fichier": "cours-618.webp"
+  },
+  {
+   "num": 619,
+   "chapitre": 137,
+   "matiere": "musique",
+   "classe": "CM2",
+   "titre": "Je compose une mélodie",
+   "objectif": "Inventer une phrase et sa réponse",
+   "image": "Des notes sur un fil",
+   "fichier": "cours-619.webp"
+  },
+  {
+   "num": 620,
+   "chapitre": 137,
+   "matiere": "musique",
+   "classe": "CM2",
+   "titre": "La musique au cinéma",
+   "objectif": "Comprendre ce que la musique ajoute",
+   "image": "Un projecteur et des notes",
+   "fichier": "cours-620.webp"
+  },
+  {
+   "num": 621,
+   "chapitre": 137,
+   "matiere": "musique",
+   "classe": "CM2",
+   "titre": "La Marseillaise, histoire d'un chant",
+   "objectif": "Connaître son histoire et son sens",
+   "image": "Une partition ancienne et un tambour",
+   "fichier": "cours-621.webp"
+  },
+  {
+   "num": 622,
+   "chapitre": 138,
+   "matiere": "musique",
+   "classe": "6e",
+   "titre": "Les quatre paramètres du son",
+   "objectif": "Hauteur, durée, intensité, timbre",
+   "image": "Quatre boutons de réglage",
+   "fichier": "cours-622.webp"
+  },
+  {
+   "num": 623,
+   "chapitre": 138,
+   "matiere": "musique",
+   "classe": "6e",
+   "titre": "Lire une petite partition",
+   "objectif": "Notes, rythmes et mesures",
+   "image": "Une partition simple",
+   "fichier": "cours-623.webp"
+  },
+  {
+   "num": 624,
+   "chapitre": 138,
+   "matiere": "musique",
+   "classe": "6e",
+   "titre": "La forme : ABA, rondo, variations",
+   "objectif": "Repérer la construction d'une œuvre",
+   "image": "Des blocs A, B et A",
+   "fichier": "cours-624.webp"
+  },
+  {
+   "num": 625,
+   "chapitre": 138,
+   "matiere": "musique",
+   "classe": "6e",
+   "titre": "La polyphonie",
+   "objectif": "Chanter et entendre plusieurs voix",
+   "image": "Des rubans tressés",
+   "fichier": "cours-625.webp"
+  },
+  {
+   "num": 626,
+   "chapitre": 138,
+   "matiere": "musique",
+   "classe": "6e",
+   "titre": "Musique, mythes et opéra",
+   "objectif": "Relier Orphée et la musique",
+   "image": "Une lyre",
+   "fichier": "cours-626.webp"
+  },
+  {
+   "num": 627,
+   "chapitre": 138,
+   "matiere": "musique",
+   "classe": "6e",
+   "titre": "Créer un morceau sur ordinateur",
+   "objectif": "Pistes, boucles et mixage",
+   "image": "Un écran avec des pistes colorées",
+   "fichier": "cours-627.webp"
+  },
+  {
+   "num": 628,
+   "chapitre": 138,
+   "matiere": "musique",
+   "classe": "6e",
+   "titre": "Protéger ses oreilles",
+   "objectif": "Connaître les niveaux sonores dangereux",
+   "image": "Un casque et une jauge de bruit",
+   "fichier": "cours-628.webp"
+  },
+  {
+   "num": 629,
+   "chapitre": 138,
+   "matiere": "musique",
+   "classe": "6e",
+   "titre": "Les métiers de la musique",
+   "objectif": "Découvrir luthier, ingénieur du son, chef",
+   "image": "Un atelier de luthier",
+   "fichier": "cours-629.webp"
+  }
+ ],
+ "jeux": [
+  {
+   "id": "karaoke",
+   "titre": "Le karaoké de la forêt",
+   "matiere": "musique",
+   "vague": 1,
+   "regle": "Les paroles s'allument au rythme ; l'enfant chante et touche chaque syllabe au bon moment. Aucun micro.",
+   "icone": "un micro et des notes",
+   "icone_ecran": "mic_external_on"
+  },
+  {
+   "id": "fabrique-chanson",
+   "titre": "La fabrique à chansons",
+   "matiere": "musique",
+   "vague": 1,
+   "regle": "Choisir un thème, un rythme et des rimes, puis écouter sa chanson jouée par les instruments.",
+   "icone": "un carnet avec une clé de sol",
+   "icone_ecran": "lyrics"
+  },
+  {
+   "id": "studio-boucles",
+   "titre": "Le studio des boucles",
+   "matiere": "musique",
+   "vague": 1,
+   "regle": "Poser des boucles de batterie, basse et mélodie sur des pistes pour créer un morceau et le garder.",
+   "icone": "une table de mixage",
+   "icone_ecran": "equalizer"
+  },
+  {
+   "id": "piano-magique",
+   "titre": "Le piano magique",
+   "matiere": "musique",
+   "vague": 1,
+   "regle": "Jouer librement ou suivre les notes qui descendent, de trois touches à une octave.",
+   "icone": "un clavier de piano",
+   "icone_ecran": "piano"
+  },
+  {
+   "id": "guitare-feu-camp",
+   "titre": "La guitare du feu de camp",
+   "matiere": "musique",
+   "vague": 1,
+   "regle": "Gratter les cordes au bon moment et changer d'accord sur des chansons traditionnelles.",
+   "icone": "une guitare près d'un feu",
+   "icone_ecran": "music_note"
+  },
+  {
+   "id": "flute-charmeur",
+   "titre": "La flûte enchantée des bois",
+   "matiere": "musique",
+   "vague": 1,
+   "regle": "Boucher les bons trous de la flûte pour jouer la note demandée.",
+   "icone": "une flûte et des feuilles",
+   "icone_ecran": "air"
+  },
+  {
+   "id": "batterie-tonnerre",
+   "titre": "La batterie du tonnerre",
+   "matiere": "musique",
+   "vague": 1,
+   "regle": "Reproduire des rythmes sur la grosse caisse, la caisse claire et les cymbales.",
+   "icone": "une batterie",
+   "icone_ecran": "album"
+  },
+  {
+   "id": "qui-fait-ce-son",
+   "titre": "Qui fait ce son ?",
+   "matiere": "musique",
+   "vague": 1,
+   "regle": "Écouter un son et trouver l'instrument, l'animal ou l'objet.",
+   "icone": "une oreille et un point d'interrogation",
+   "icone_ecran": "hearing"
+  },
+  {
+   "id": "memory-sons",
+   "titre": "Le memory des sons",
+   "matiere": "musique",
+   "vague": 1,
+   "regle": "Retourner des cartes et retrouver les deux sons pareils.",
+   "icone": "deux cartes avec une cloche",
+   "icone_ecran": "grid_view"
+  },
+  {
+   "id": "dictee-rythmes",
+   "titre": "La dictée de rythmes",
+   "matiere": "musique",
+   "vague": 2,
+   "regle": "Écouter un rythme puis le remettre dans l'ordre avec des cartes noire, croche et silence.",
+   "icone": "des cartes de rythme",
+   "icone_ecran": "queue_music"
+  },
+  {
+   "id": "escalier-notes",
+   "titre": "L'escalier des notes",
+   "matiere": "musique",
+   "vague": 2,
+   "regle": "Monter ou descendre les marches selon la note entendue, puis la placer sur la portée.",
+   "icone": "un escalier coloré",
+   "icone_ecran": "stairs"
+  },
+  {
+   "id": "xylophone-couleurs",
+   "titre": "Le xylophone des couleurs",
+   "matiere": "musique",
+   "vague": 2,
+   "regle": "Répéter une mélodie de plus en plus longue.",
+   "icone": "un xylophone",
+   "icone_ecran": "view_week"
+  },
+  {
+   "id": "tour-monde-musiques",
+   "titre": "Le tour du monde des musiques",
+   "matiere": "musique",
+   "vague": 2,
+   "regle": "Écouter une musique et poser l'instrument sur le bon continent.",
+   "icone": "un globe et un tambour",
+   "icone_ecran": "travel_explore"
+  },
+  {
+   "id": "musique-humeur",
+   "titre": "La musique et l'humeur",
+   "matiere": "musique",
+   "vague": 2,
+   "regle": "Choisir la musique qui va avec la scène, puis changer tempo et volume.",
+   "icone": "deux masques et une note",
+   "icone_ecran": "theater_comedy"
+  },
+  {
+   "id": "proprietes-angles",
+   "titre": "Le rapporteur du pirate",
+   "matiere": "maths",
+   "vague": 1,
+   "regle": "Mesurer l'angle juste pour viser le trésor (6e).",
+   "icone": "un rapporteur et un trésor",
+   "icone_ecran": "architecture"
+  },
+  {
+   "id": "marche-pourcentages",
+   "titre": "Le marché des pourcentages",
+   "matiere": "maths",
+   "vague": 1,
+   "regle": "Calculer 10, 25 ou 50 % pour servir les clients (6e).",
+   "icone": "une étiquette avec un pourcentage",
+   "icone_ecran": "percent"
+  },
+  {
+   "id": "balance-inconnue",
+   "titre": "La balance du nombre mystère",
+   "matiere": "maths",
+   "vague": 1,
+   "regle": "Équilibrer la balance pour trouver le nombre caché (CM1 à 6e).",
+   "icone": "une balance et une boîte",
+   "icone_ecran": "balance"
+  },
+  {
+   "id": "theatre-repliques",
+   "titre": "Le théâtre des répliques",
+   "matiere": "francais",
+   "vague": 1,
+   "regle": "Rendre chaque réplique à son personnage et suivre les didascalies (6e).",
+   "icone": "un rideau de théâtre",
+   "icone_ecran": "theater_comedy"
+  },
+  {
+   "id": "microscope-cellules",
+   "titre": "Le microscope des cellules",
+   "matiere": "biologie",
+   "vague": 1,
+   "regle": "Faire la mise au point et reconnaître les cellules (6e).",
+   "icone": "un microscope",
+   "icone_ecran": "biotech"
+  },
+  {
+   "id": "abeille-pollen",
+   "titre": "L'abeille au travail",
+   "matiere": "biologie",
+   "vague": 2,
+   "regle": "Porter le pollen de fleur en fleur pour faire naître les fruits (6e).",
+   "icone": "une abeille et une fleur",
+   "icone_ecran": "emoji_nature"
+  },
+  {
+   "id": "colonne-liquides",
+   "titre": "La colonne des liquides",
+   "matiere": "chimie",
+   "vague": 2,
+   "regle": "Superposer les liquides dans le bon ordre (6e).",
+   "icone": "une éprouvette à étages",
+   "icone_ecran": "science"
+  },
+  {
+   "id": "metropole-batisseur",
+   "titre": "Bâtis ta métropole",
+   "matiere": "geographie",
+   "vague": 1,
+   "regle": "Placer logements, transports et parcs pour que chacun vive bien (6e).",
+   "icone": "une ville miniature",
+   "icone_ecran": "location_city"
+  },
+  {
+   "id": "eau-robinet",
+   "titre": "Le voyage de l'eau du robinet",
+   "matiere": "geographie",
+   "vague": 2,
+   "regle": "Remettre les étapes dans l'ordre et réparer les fuites (CM2).",
+   "icone": "un robinet et une rivière",
+   "icone_ecran": "water_drop"
+  },
+  {
+   "id": "assemblee-delegues",
+   "titre": "Le conseil des délégués",
+   "matiere": "emc",
+   "vague": 2,
+   "regle": "Écouter les demandes et choisir l'intérêt général (6e).",
+   "icone": "une table ronde",
+   "icone_ecran": "how_to_vote"
+  },
+  {
+   "id": "terre-saisons",
+   "titre": "La Terre et les saisons",
+   "matiere": "terre",
+   "vague": 2,
+   "regle": "Tourner la Terre autour du Soleil pour trouver la saison (6e).",
+   "icone": "la Terre penchée et le Soleil",
+   "icone_ecran": "wb_sunny"
+  },
+  {
+   "id": "mercado-pregunta",
+   "titre": "El mercado",
+   "matiere": "espagnol",
+   "vague": 2,
+   "regle": "Acheter au marché en espagnol (CM2).",
+   "icone": "un étal de fruits",
+   "icone_ecran": "storefront"
+  }
+ ]
+}
