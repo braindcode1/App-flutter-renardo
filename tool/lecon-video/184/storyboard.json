@@ -30,8 +30,8 @@
      "au": "casa",
      "texte": "mi casa = ma maison",
      "icone": "maison",
-     "x": 0.3,
-     "y": 0.78,
+     "x": 0.06,
+     "y": 0.08,
      "couleur": "#E8731A"
     }
    ],
@@ -56,7 +56,8 @@
      "texte": "la cocina",
      "x": 0.06,
      "y": 0.08,
-     "couleur": "#E8731A"
+     "couleur": "#E8731A",
+     "fin": "Le"
     },
     {
      "type": "badge",
@@ -86,7 +87,8 @@
      "texte": "el dormitorio",
      "x": 0.06,
      "y": 0.08,
-     "couleur": "#7A4FC9"
+     "couleur": "#7A4FC9",
+     "fin": "jardin"
     },
     {
      "type": "badge",

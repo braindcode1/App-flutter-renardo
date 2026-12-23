@@ -52,7 +52,7 @@
     {
      "type": "puces",
      "au": "l'eau",
-     "y": 0.78,
+     "y": 0.42,
      "liste": [
       [
        "de l'eau",
@@ -105,8 +105,8 @@
      "au": "tige",
      "texte": "La tige monte",
      "icone": "fleche",
-     "x": 0.05,
-     "y": 0.08,
+     "x": 0.6,
+     "y": 0.27,
      "couleur": "#2F9E6E"
     },
     {
@@ -171,7 +171,8 @@
      "icone": "fleche",
      "x": 0.06,
      "y": 0.08,
-     "couleur": "#E8731A"
+     "couleur": "#E8731A",
+     "fin": "fruits"
     },
     {
      "type": "equation",
