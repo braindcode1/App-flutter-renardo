@@ -9,10 +9,13 @@ import '../widgets/anglais.dart';
 import '../widgets/anim.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
+import '../widgets/jeu_du_cours.dart';
 import '../widgets/lecon_animee.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/video_cours.dart';
 import '../widgets/voix.dart';
+import '../jeux/catalogue.dart';
+import 'jeux.dart';
 import 'quiz.dart';
 import 'video_lecon.dart';
 
@@ -92,6 +95,20 @@ class _EcranActiviteState extends State<EcranActivite> {
     await Voix.instance.arreter();
   }
 
+  late final jeu = jeuxDesCours(widget.contenu)[a.num]!;
+  final _carteJeu = GlobalKey();
+
+  void _voirJeu() {
+    final c = _carteJeu.currentContext;
+    if (c != null) Scrollable.ensureVisible(c, duration: Anim.permises(context) ? const Duration(milliseconds: 600) : Duration.zero, curve: Curves.easeInOut, alignment: .1);
+  }
+
+  Future<void> _jouer() async {
+    await Voix.instance.arreter();
+    if (!mounted) return;
+    await FicheJeu.ouvrir(context, jeu: jeu, contenu: widget.contenu, progres: widget.progres, versActivites: () {});
+  }
+
   late final clipCours = 'cours-${a.num.toString().padLeft(2, '0')}';
 
   @override
@@ -147,13 +164,15 @@ class _EcranActiviteState extends State<EcranActivite> {
               // Renardeau en 3D présente la leçon : il dit lui-même tout ce qui est lu sur cette page
               Renardeau3D(key: const Key('presentateur'), animation: Animations3D.coucou, pose2d: a.pose, hauteur: 230, suitVoix: true, montre: Animations3D.montrerEnBas),
               const SizedBox(height: 6),
+              ListenableBuilder(listenable: widget.progres, builder: (_, _) => EtapesDuCours(jeu: jeu, quiz: a.quiz, faite: widget.progres.faite(a.num), ouvert: widget.progres.ouvert(jeu, widget.contenu), couleur: couleur, clair: clair, versJeu: _voirJeu)),
+              const SizedBox(height: 12),
               Entree(ordre: 1, child: Bulle(a.bulle, lu: a.parole, clip: clipCours, couleur: couleur, taille: 17.5)),
               const SizedBox(height: 10),
               // la vidéo de cours si elle est prête, sinon la leçon en dessin animé, à la place du long texte
               Entree(
                 ordre: 2,
                 child: a.video != null && !videoIllisible
-                    ? VideoCours(key: const Key('video'), activite: a, couleur: couleur, secours: () => setState(() => videoIllisible = true))
+                    ? VideoCours(key: const Key('video'), video: a.video!, titre: a.titre, image: a.image, couleur: couleur, secours: () => setState(() => videoIllisible = true))
                     : LeconAnimee(key: const Key('lecon'), activite: a, couleur: couleur, clair: clair, pleinEcran: _pleinEcran, dureeVoix: widget.dureeVoix),
               ),
               if (videoIllisible)
@@ -267,7 +286,14 @@ class _EcranActiviteState extends State<EcranActivite> {
                 ]),
               ),
               const SizedBox(height: 18),
-              if (!a.quiz) GrosBouton(key: const Key('terminer'), texte: "J'ai terminé !", icone: Icons.star_rounded, couleur: couleur, hauteur: 72, onTap: _terminer),
+              if (!a.quiz) ...[
+                GrosBouton(key: const Key('terminer'), texte: "J'ai terminé !", icone: Icons.star_rounded, couleur: couleur, hauteur: 72, onTap: _terminer),
+                const SizedBox(height: 14),
+              ],
+              ListenableBuilder(
+                listenable: widget.progres,
+                builder: (_, _) => JeuDuCours(key: _carteJeu, jeu: jeu, quiz: a.quiz, ouvert: widget.progres.ouvert(jeu, widget.contenu), etoiles: widget.progres.etoilesJeu(jeu.id), tuto: widget.contenu.tutos[jeu.id], onJouer: _jouer, versQuiz: a.quiz ? _quiz : _terminer),
+              ),
             ]),
           ),
         ],

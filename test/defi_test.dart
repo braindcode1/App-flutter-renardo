@@ -40,7 +40,7 @@ void main() {
       await p.noter(d.lecon.num, 3);
       expect(Defi.duJour(contenu, p).lecon.num, d.lecon.num, reason: 'le défi ne change pas une fois la leçon faite');
       expect(d.leconFaite(p), isTrue);
-      expect(d.jeuOuvert(p), isTrue);
+      expect(d.jeuOuvert(p, contenu), isTrue);
     });
 
     test('leçon et jeu faits : défi réussi, la série compte les jours de suite', () async {

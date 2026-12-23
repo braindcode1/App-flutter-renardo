@@ -97,7 +97,7 @@ class CarteDefi extends StatelessWidget {
             detail: d.jeu.accroche,
             vignette: _Vignette(icone: d.jeu.icone, couleur: d.jeu.couleur, image: d.jeu.affiche),
             bouton: 'Jouer',
-            verrou: d.jeuOuvert(progres) ? null : 'Après la leçon',
+            verrou: d.jeuOuvert(progres, contenu) ? null : 'Après la leçon',
             onTap: () => FicheJeu.ouvrir(context, jeu: d.jeu, contenu: contenu, progres: progres, versActivites: () => _ouvrirLecon(context, d)),
           ),
           if (lecon && jeu)

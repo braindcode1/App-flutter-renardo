@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
 import '../data/contenu.dart';
+import '../data/progres.dart';
 
 /// Un jeu 3D de l'application.
 class Jeu {
@@ -23,6 +24,9 @@ class Jeu {
   /// Affiche du jeu (image carrée, tiers inférieur gauche laissé libre pour Renardeau), déduite de l'id. Si elle
   /// manque, l'application et le circuit dessinent une affiche de repli (couleur du jeu, icône, Renardeau 2D).
   String get affiche => cheminAffiche(id);
+
+  /// Icône du jeu (objet seul, fond transparent) ; si elle manque, [icone] sur la couleur du jeu.
+  String get image => 'assets/jeux/icones/icone-$id.webp';
 }
 
 /// `assets/jeux/affiches/affiche-<id>.webp`
@@ -201,6 +205,42 @@ const jeux = [
   Jeu(id: 'labyrinthe-minotaure', titre: "Le fil d'Ariane", accroche: "Guide Thésée au labyrinthe", regle: "Touche les flèches pour guider Thésée jusqu'à l'étoile, au centre du labyrinthe. Réponds à la question, puis suis le fil rouge pour ressortir.", pose: 'reflechit', couleur: Couleurs.bleu, icone: Icons.auto_stories_rounded, seuil: 1, activite: 403),
   Jeu(id: 'grand-forum-metiers', titre: "Le forum des métiers", accroche: "Appelle le bon métier !", regle: "Un problème arrive : touche le panneau du métier qui peut aider. À la fin, trouve le bon numéro d'urgence.", pose: 'famille', couleur: Couleurs.bleu, icone: Icons.health_and_safety_rounded, seuil: 1, activite: 404),
 ];
+
+/// Le jeu de chaque leçon (numéro → jeu) : le sien s'il y en a un ; sinon un jeu de son chapitre, à tour de rôle ;
+/// sinon le jeu de la même matière dont la leçon est la plus proche. Les premiers chapitres (l'I.A.) se partagent les
+/// jeux qui s'ouvrent au fil des activités.
+Map<int, Jeu> jeuxDesCours(Contenu contenu) => _jeuxDesCours[contenu] ??= () {
+      final parLecon = {for (final j in jeux) if (j.activite != null) j.activite!: j};
+      final libres = [for (final j in jeux) if (j.activite == null) j];
+      final matiere = {for (final c in contenu.chapitres) c.n: c.matiere};
+      final r = <int, Jeu>{};
+      for (final c in contenu.chapitres) {
+        final lecons = contenu.duChapitre(c.n);
+        final siens = [for (final a in lecons) ?parLecon[a.num]];
+        final voisins = [for (final a in contenu.activites) if (matiere[a.chap] == c.matiere && parLecon.containsKey(a.num)) a];
+        var tour = 0;
+        for (final a in lecons) {
+          final Jeu j;
+          if (parLecon[a.num] != null) {
+            j = parLecon[a.num]!;
+          } else if (siens.isNotEmpty) {
+            j = siens[tour++ % siens.length];
+          } else if (c.matiere == null || c.matiere == 'ia' || voisins.isEmpty) {
+            j = libres[(a.num - 1) % libres.length];
+          } else {
+            j = parLecon[voisins.reduce((x, y) => (x.num - a.num).abs() <= (y.num - a.num).abs() ? x : y).num]!;
+          }
+          r[a.num] = j;
+        }
+      }
+      return r;
+    }();
+final _jeuxDesCours = Expando<Map<int, Jeu>>();
+
+extension JeuxOuverts on Progres {
+  /// Le jeu est ouvert : par sa leçon, par le nombre d'activités, ou par une autre leçon qui le propose.
+  bool ouvert(Jeu j, Contenu contenu) => jeuOuvert(j.seuil, activite: j.activite) || jeuxDesCours(contenu).entries.any((e) => e.value == j && faite(e.key));
+}
 
 /// Phrases en plus pour le jeu des portes, écrites à partir des cinq règles
 /// d'or et des explications du livre (rien de nouveau n'y est affirmé).

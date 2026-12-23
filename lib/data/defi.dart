@@ -15,7 +15,7 @@ class Defi {
   int etapes(Progres p) => (leconFaite(p) ? 1 : 0) + (jeuFait(p) ? 1 : 0);
 
   /// Le jeu se joue après la leçon, comme partout dans l'application (on apprend d'abord).
-  bool jeuOuvert(Progres p) => leconFaite(p) || p.jeuOuvert(jeu.seuil, activite: jeu.activite);
+  bool jeuOuvert(Progres p, Contenu c) => leconFaite(p) || p.ouvert(jeu, c);
 
   static Defi duJour(Contenu c, Progres p) {
     final garde = p.defiEnregistre;
@@ -40,7 +40,7 @@ class Defi {
     final lecon = lecons[graine % lecons.length];
     final ouverts = [
       for (final j in jeux)
-        if (p.jeuOuvert(j.seuil, activite: j.activite)) j,
+        if (p.ouvert(j, c)) j,
     ];
     final aGagner = [
       for (final j in ouverts)

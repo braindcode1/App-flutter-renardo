@@ -27,7 +27,7 @@ void main() {
     await dossier.delete(recursive: true);
   });
 
-  VideoSite video() => VideoSite(num: 7, adresse: Uri.parse('http://127.0.0.1:${serveur.port}/lecon-7.mp4'), taille: octets.length, sha256: '${sha256.convert(octets)}');
+  VideoSite video() => VideoSite(nom: 'lecon-7', adresse: Uri.parse('http://127.0.0.1:${serveur.port}/lecon-7.mp4'), taille: octets.length, sha256: '${sha256.convert(octets)}');
   VideothequeSite videotheque() => VideothequeSite(dossier: () async => dossier);
   List<String> fichiers() => [for (final f in dossier.listSync(recursive: true).whereType<File>()) f.path];
 

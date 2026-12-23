@@ -1,0 +1,143 @@
+// Filme le vrai jeu pour sa vidéo tutoriel : node tool/tuto-jeux/filmer.cjs <id> [secondes]
+// Les gestes sont ceux de la partie de contrôle (jeux-src/jeux/<id>.test.js, ou tool/tuto-jeux/parties/<id>.js). Le temps du jeu
+// est virtuel (une image = 1/20 s) : la vidéo est fluide même sur une machine lente. Une main montre où toucher.
+// Sortie : build/tuto-jeux/<id>/f-00001.jpg… et film.json (sons à mixer, avec leur instant).
+const R = require('path').join(__dirname, '..', '..'), path = require('path'), fs = require('fs'), os = require('os'), http = require('http');
+const { chromium } = require('playwright');
+const esbuild = require(path.join(R, 'jeux-src', 'node_modules', 'esbuild'));
+const id = process.argv[2], DUREE = Number(process.argv[3] || 18), IPS = 20, PAS = 1000 / IPS;
+const sortie = path.join(R, 'build', 'tuto-jeux', id), racine = path.join(R, 'assets');
+fs.rmSync(sortie, { recursive: true, force: true }); fs.mkdirSync(sortie, { recursive: true });
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), `tuto-${id}-`));
+fs.writeFileSync(path.join(tmp, 'e.js'), `import jeu from ${JSON.stringify(path.join(R, 'jeux-src/jeux', id + '.js'))};\nimport { lancer } from ${JSON.stringify(path.join(R, 'jeux-src/moteur.js'))};\nlancer([jeu]);\n`);
+// deux jeux sans partie de contrôle : leur état est montré à parties/<id>.js, sans toucher à leur source
+const REGARD = {
+  course: ['hud.temps(1 - temps / DUREE);', 'window.__course = { couloir, choses: choses.map((c) => [COULOIRS.indexOf(c.o.position.x), c.o.position.z, c.etoile]) };'],
+  portes: ['api.defiler(dz);', 'window.__portes = { vrai: questions[n].vrai, z, n, couloir };'],
+};
+const regard = { name: 'regard', setup(b) { if (REGARD[id]) b.onLoad({ filter: new RegExp(`jeux/${id}\\.js$`) }, (a) => { const s = fs.readFileSync(a.path, 'utf8'); if (!s.includes(REGARD[id][0])) throw new Error('source changée'); return { contents: s.replace(REGARD[id][0], REGARD[id][1] + REGARD[id][0]), resolveDir: path.dirname(a.path) }; }); } };
+const pret = esbuild.build({ plugins: [regard], entryPoints: [path.join(tmp, 'e.js')], bundle: true, format: 'iife', target: 'es2019', outfile: path.join(tmp, 'jeu.bundle.js'), nodePaths: [path.join(R, 'jeux-src/node_modules')], logLevel: 'error' });
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.glb': 'model/gltf-binary', '.json': 'application/json', '.ttf': 'font/ttf', '.webp': 'image/webp' };
+const srv = http.createServer((q, r) => {
+  const p = decodeURIComponent(q.url.split('?')[0]);
+  const f = p === '/' ? path.join(racine, 'jeux/index.html') : p === '/jeu.bundle.js' ? path.join(tmp, 'jeu.bundle.js') : p === '/config.json' ? path.join(R, 'jeux-src/config-test.json')
+    : p.startsWith('/polices/') ? path.join(racine, 'fonts/Baloo2-800.ttf') : p.startsWith('/3d/') ? path.join(racine, p) : /^\/images\/[a-z0-9-]+\.webp$/.test(p) ? path.join(racine, 'jeux', p) : null;
+  if (!f || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
+  r.writeHead(200, { 'content-type': types[path.extname(f)] || 'application/octet-stream' });
+  fs.createReadStream(f).pipe(r);
+});
+
+/** Temps virtuel de la page, à partir du message « pret ». */
+function horloge() {
+  const vrai = { raf: requestAnimationFrame.bind(window), st: setTimeout.bind(window), ct: clearTimeout.bind(window), si: setInterval.bind(window), now: performance.now.bind(performance), date: Date.now };
+  let on = false, t = 0, ecart = 0, n = 1e6, rafs = [];
+  const minuteries = new Map(), debut = new WeakMap();
+  const actif = () => { if (!on && (window.__messages || []).some((m) => /"type":"pret"/.test(m))) { on = true; t = vrai.now(); ecart = vrai.date() - t; } return on; };
+  performance.now = () => (on ? t : vrai.now());
+  Date.now = () => (on ? Math.round(t + ecart) : vrai.date());
+  window.requestAnimationFrame = (f) => { if (!actif()) return vrai.raf(f); rafs.push([++n, f]); return n; };
+  const cr = cancelAnimationFrame.bind(window);
+  window.cancelAnimationFrame = (i) => { rafs = rafs.filter((x) => x[0] !== i); cr(i); };
+  window.setTimeout = (f, d = 0, ...a) => { if (!actif()) return vrai.st(f, d, ...a); minuteries.set(++n, { q: t + (d || 0), f: () => f(...a) }); return n; };
+  window.setInterval = (f, d = 0, ...a) => { if (!actif()) return vrai.si(f, d, ...a); minuteries.set(++n, { q: t + d, r: Math.max(d, 1), f: () => f(...a) }); return n; };
+  window.clearTimeout = window.clearInterval = (i) => { minuteries.delete(i) || vrai.ct(i); };
+  window.__pas = (ms) => {
+    if (!actif()) return -1;
+    t += ms;
+    for (const [i, m] of [...minuteries].sort((a, b) => a[1].q - b[1].q)) if (m.q <= t && minuteries.has(i)) { if (m.r) m.q += m.r; else minuteries.delete(i); m.f(); }
+    const l = rafs; rafs = [];
+    for (const [, f] of l) f(t);
+    for (const a of document.getAnimations()) { if (!debut.has(a)) { debut.set(a, t); a.pause(); } a.currentTime = t - debut.get(a); if (a.currentTime >= (a.effect.getComputedTiming().endTime || 0)) a.finish(); }
+    return document.querySelector('#compte') ? 0 : 1;
+  };
+  addEventListener('DOMContentLoaded', () => {
+    const m = document.createElement('div');
+    m.id = 'main-tuto'; m.textContent = '👆';
+    m.style.cssText = 'position:fixed;left:0;top:0;font-size:64px;line-height:1;z-index:99;pointer-events:none;filter:drop-shadow(0 4px 4px rgba(0,0,0,.45));opacity:0';
+    document.body.appendChild(m);
+    window.__main = (x, y, o, e = 1) => { m.style.opacity = o; m.style.transformOrigin = '45% 5%'; m.style.transform = `translate(${x - 29}px, ${y - 4}px) scale(${e})`; };
+  });
+}
+
+srv.listen(0, async () => {
+  await pret;
+  const nav = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+  const page = await nav.newPage({ viewport: { width: 412, height: 870 } });
+  const erreurs = [];
+  page.on('pageerror', (e) => erreurs.push(String(e)));
+  await page.addInitScript(horloge);
+  await page.goto(`http://127.0.0.1:${srv.address().port}/?jeu=${id}`);
+  await page.waitForFunction(() => (window.__messages || []).some((m) => /"type":"(pret|erreur)"/.test(m)), null, { timeout: 90000, polling: 200 });
+  for (let i = 0; i < 400 && (await page.evaluate(() => window.__pas(60))) < 1; i++);
+
+  // ---- le temps avance image par image ; les gestes attendent ce temps-là
+  let V = 0, n = 0, fini = false, main = null, dernier = 0;
+  const attentes = [], sons = [], gestes = [];
+  let vus = await page.evaluate(() => (window.__messages || []).length);
+  const vattendre = (ms) => new Promise((ok) => attentes.push([V + ms, ok]));
+  const LENT = 1500; // le temps de lire avant chaque geste
+  const place = [206, 600];
+  async function viser(x, y, lire = LENT) {
+    if (V < dernier + lire) await vattendre(dernier + lire - V);
+    main = { de: [...place], a: [x, y], t: V, d: 450 };
+    await vattendre(500);
+    place[0] = x; place[1] = y;
+    gestes.push(V); dernier = V;
+  }
+  const enveloppeLoc = (l) => new Proxy(l, { get(o, k) {
+    if (k === 'click' || k === 'tap') return async () => { let b; for (let i = 0; i < 200 && !fini; i++) { b = await o.first().boundingBox({ timeout: 300 }).catch(() => null); if (b) break; await vattendre(100); } if (!b) throw new Error('bouton absent'); await viser(b.x + b.width / 2, b.y + b.height / 2); const c = await o.first().boundingBox({ timeout: 300 }).catch(() => b) || b; await page.mouse.click(c.x + c.width / 2, c.y + c.height / 2); };
+    if (['nth', 'first', 'last', 'filter', 'locator', 'getByText'].includes(k)) return (...a) => enveloppeLoc(o[k](...a));
+    const v = o[k]; return typeof v === 'function' ? v.bind(o) : v;
+  } });
+  let bas = false;
+  const souris = new Proxy(page.mouse, { get(o, k) {
+    if (k === 'click') return async (x, y) => { await viser(x, y); await o.click(x, y); };
+    if (k === 'move') return async (x, y) => { if (!bas) await viser(x, y, 900); else { main = { de: [...place], a: [x, y], t: V, d: 250 }; for (let i = 1; i <= 5; i++) { await vattendre(PAS); await o.move(place[0] + ((x - place[0]) * i) / 5, place[1] + ((y - place[1]) * i) / 5); } place[0] = x; place[1] = y; } await o.move(x, y); };
+    if (k === 'down') return async () => { bas = true; await o.down(); await vattendre(120); };
+    if (k === 'up') return async () => { bas = false; await o.up(); dernier = V; };
+    const v = o[k]; return typeof v === 'function' ? v.bind(o) : v;
+  } });
+  const fausse = new Proxy(page, { get(o, k) {
+    if (k === 'viteTouche') return async (i) => { const b = await o.locator('#bas button').nth(i).boundingBox(); place[0] = b.x + b.width / 2; place[1] = b.y + b.height / 2; main = { de: [...place], a: [...place], t: V - 400, d: 400 }; await vattendre(80); await o.mouse.click(...place); gestes.push(V); await vattendre(260); };
+    if (k === 'waitForTimeout') return (ms) => vattendre(ms);
+    if (k === 'screenshot') return async () => Buffer.alloc(0);
+    if (k === 'mouse') return souris;
+    if (k === 'locator' || k === 'getByText' || k === 'getByRole') return (...a) => enveloppeLoc(o[k](...a));
+    if (k === 'click') return (s) => enveloppeLoc(o.locator(s)).click();
+    if (k === 'waitForFunction') return async (f, a) => { const s = typeof f === 'string' ? f : `(${f})(${JSON.stringify(a === undefined ? null : a)})`; while (!fini) { if (await o.evaluate(s)) return { jsonValue: () => o.evaluate(s) }; await vattendre(PAS); } throw new Error('fin du film'); };
+    const v = o[k]; return typeof v === 'function' ? v.bind(o) : v;
+  } });
+  const perso = path.join(__dirname, 'parties', `${id}.js`);
+  const jouer = require(fs.existsSync(perso) ? perso : path.join(R, 'jeux-src/jeux', `${id}.test.js`));
+  let scenario = null;
+  Promise.resolve().then(() => jouer(fausse)).catch((e) => { if (!fini) scenario = String(e).slice(0, 300); });
+
+  const cdp = await page.context().newCDPSession(page);
+  let fin = null;
+  while (V < DUREE * 1000) {
+    if (main) {
+      const k = Math.min(1, (V - main.t) / main.d), e = 1 - (1 - k) ** 3, x = main.de[0] + (main.a[0] - main.de[0]) * e, y = main.de[1] + (main.a[1] - main.de[1]) * e;
+      const repos = V - main.t - main.d;
+      await page.evaluate((a) => window.__main(...a), [x, y, repos > 900 ? Math.max(0, 1 - (repos - 900) / 300) : Math.min(1, k * 3), repos > 0 && repos < 220 ? 0.82 : 1]);
+    }
+    await page.evaluate((p) => window.__pas(p), PAS);
+    const im = await cdp.send('Page.captureScreenshot', { format: 'jpeg', quality: 92, optimizeForSpeed: true });
+    fs.writeFileSync(path.join(sortie, `f-${String(++n).padStart(5, '0')}.jpg`), Buffer.from(im.data, 'base64'));
+    V += PAS;
+    const neufs = await page.evaluate((d) => window.__messages.slice(d), vus);
+    vus += neufs.length;
+    for (const m of neufs.map((x) => JSON.parse(x))) {
+      if (m.type === 'dire' || m.type === 'clip') sons.push({ t: V / 1000, type: m.type, texte: m.texte, nom: m.nom });
+      if (m.type === 'erreur') erreurs.push(m.message);
+      if (m.type === 'fin') fin = V;
+    }
+    for (let i = attentes.length - 1; i >= 0; i--) if (attentes[i][0] <= V) attentes.splice(i, 1)[0][1]();
+    await new Promise((r) => setTimeout(r, 4)); // les gestes répondent
+    if (fin && V > fin + 600) break;
+  }
+  fini = true;
+  fs.writeFileSync(path.join(sortie, 'film.json'), JSON.stringify({ id, images: n, duree: V / 1000, fin: fin && fin / 1000, gestes: gestes.map((g) => g / 1000), sons, scenario, erreurs }, null, 1));
+  console.log(id, n, 'images,', gestes.length, 'gestes', fin ? 'FINI' : '', scenario || '', erreurs.join(' | '));
+  await nav.close(); srv.close(); fs.rmSync(tmp, { recursive: true, force: true });
+  process.exit(erreurs.length ? 1 : 0);
+});

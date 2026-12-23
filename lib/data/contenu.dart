@@ -119,12 +119,15 @@ class Regle {
 }
 
 class Contenu {
-  Contenu._(this.chapitres, this.activites, this.regles, this.lexique, this.matieres);
+  Contenu._(this.chapitres, this.activites, this.regles, this.lexique, this.matieres, this.tutos);
   final List<Chapitre> chapitres;
 
   /// Les matières prévues, dans l'ordre des salles sur la carte (même celles qui n'ont pas encore de chapitre).
   final List<MatiereEcole> matieres;
   final List<Activite> activites;
+
+  /// Les vidéos « Comment jouer ? », par identifiant de jeu.
+  final Map<String, VideoSite> tutos;
   final List<Regle> regles;
   final List<(String, String)> lexique;
 
@@ -154,7 +157,7 @@ class Contenu {
   Chapitre chapitre(int n) => chapitres.firstWhere((c) => c.n == n);
 
   /// [reponsesIa] : le contenu de assets/data/reponses-ia.json (numéro de l'activité → réponse de l'I.A.).
-  static Contenu depuisJson(String texte, {String? reponsesIa, Map<int, VideoSite> videos = const {}}) {
+  static Contenu depuisJson(String texte, {String? reponsesIa, Map<int, VideoSite> videos = const {}, Map<String, VideoSite> tutos = const {}}) {
     final j = jsonDecode(texte) as Map<String, dynamic>;
     final ia = reponsesIa == null ? const <String, dynamic>{} : jsonDecode(reponsesIa) as Map<String, dynamic>;
     return Contenu._(
@@ -166,6 +169,7 @@ class Contenu {
       [for (final r in j['regles'] as List) Regle(r['titre'] as String, r['texte'] as String)],
       [for (final l in j['lexique'] as List) (l['mot'] as String, l['definition'] as String)],
       [for (final m in (j['matieres'] as List?) ?? const []) MatiereEcole.fromJson(m as Map<String, dynamic>)],
+      tutos,
     );
   }
 
@@ -183,7 +187,13 @@ class Contenu {
     } catch (_) {
       // pas de vidéo : la leçon animée
     }
-    return depuisJson(await b.loadString('assets/data/ia-enfants.json'), reponsesIa: ia, videos: videos);
+    var tutos = <String, VideoSite>{};
+    try {
+      tutos = VideoSite.tutos(await b.loadString('assets/data/tutos-jeux.json'));
+    } catch (_) {
+      // pas de tutoriel : la règle écrite et dite par Renardeau
+    }
+    return depuisJson(await b.loadString('assets/data/ia-enfants.json'), reponsesIa: ia, videos: videos, tutos: tutos);
   }
 }
 

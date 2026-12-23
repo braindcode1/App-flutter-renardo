@@ -506,14 +506,47 @@ void main() {
       expect(find.byKey(const Key('video-cours')), findsOneWidget);
     });
 
+    test('chaque leçon a son jeu, et la faire ouvre ce jeu', () async {
+      final parLecon = jeuxDesCours(contenu);
+      expect(parLecon.length, contenu.activites.length);
+      for (final j in jeux.where((j) => j.activite != null)) {
+        expect(parLecon[j.activite], j, reason: j.id);
+      }
+      final sansJeu = contenu.activites.firstWhere((a) => !jeux.any((j) => j.activite == a.num) && a.num > 40);
+      final p = await progresAvec({});
+      expect(p.ouvert(parLecon[sansJeu.num]!, contenu), isFalse);
+      await p.noter(sansJeu.num, 1);
+      expect(p.ouvert(parLecon[sansJeu.num]!, contenu), isTrue);
+    });
+
+    testWidgets('le jeu du cours est verrouillé, puis s\'ouvre une fois le quiz fait', (t) async {
+      t.view.physicalSize = const Size(1080, 7600);
+      t.view.devicePixelRatio = 2.625;
+      addTearDown(t.view.reset);
+      final p = await progresAvec({});
+      final a = contenu.activites.firstWhere((a) => a.num == 221);
+      await t.pumpWidget(MaterialApp(home: EcranActivite(contenu: contenu, progres: p, activite: a)));
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('jeu-verrouille')), findsOneWidget);
+      expect(find.byKey(const Key('jouer-cours')), findsNothing);
+      await p.noter(221, 2);
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('jeu-verrouille')), findsNothing);
+      await t.ensureVisible(find.byKey(const Key('jouer-cours')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('jouer-cours')));
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('jouer')), findsOneWidget, reason: 'la fiche du jeu');
+    });
+
     test('la liste des vidéos du site est complète et sûre', () {
       final v = VideoSite.depuisJson(File('assets/data/videos-cours.json').readAsStringSync());
       final nums = contenu.activites.map((a) => a.num).toSet();
       expect(v, isNotEmpty);
-      for (final x in v.values) {
-        expect(nums, contains(x.num));
+      for (final MapEntry(key: num, value: x) in v.entries) {
+        expect(nums, contains(num));
         expect(x.adresse.scheme, 'https');
-        expect(x.adresse.path, endsWith('/lecon-${x.num}.mp4'));
+        expect(x.adresse.path, endsWith('/lecon-$num.mp4'));
         expect(x.sha256, matches(RegExp(r'^[0-9a-f]{64}$')));
         expect(x.taille, inInclusiveRange(500000, 8000000));
       }

@@ -6,7 +6,6 @@ import 'package:video_player/video_player.dart';
 
 import '../app/theme.dart';
 import '../app/version.dart';
-import '../data/contenu.dart';
 import '../data/videos_site.dart';
 import 'voix.dart';
 
@@ -14,8 +13,12 @@ import 'voix.dart';
 /// depuis le site au premier appui, puis gardée sur l'appareil. Sans connexion, ou si le téléphone ne sait pas la lire, [secours] est appelé et la
 /// page montre la leçon animée à la place.
 class VideoCours extends StatefulWidget {
-  const VideoCours({super.key, required this.activite, required this.couleur, required this.secours});
-  final Activite activite;
+  const VideoCours({super.key, required this.video, required this.titre, this.image, this.appel = 'Regarder la vidéo', this.genre = 'Vidéo de la leçon', required this.couleur, required this.secours});
+  final VideoSite video;
+  final String titre, appel, genre;
+
+  /// L'image montrée avant la lecture.
+  final String? image;
   final Color couleur;
   final VoidCallback secours;
 
@@ -57,9 +60,9 @@ class _VideoCoursState extends State<VideoCours> with WidgetsBindingObserver {
       await Voix.instance.arreter();
       final options = VideoPlayerOptions(mixWithOthers: true);
       if (Version.horsLigne) {
-        v = VideoPlayerController.asset(widget.activite.video!.embarquee, videoPlayerOptions: options);
+        v = VideoPlayerController.asset(widget.video.embarquee, videoPlayerOptions: options);
       } else {
-        final fichier = await VideothequeSite.instance.obtenir(widget.activite.video!, annule: () => !mounted, avance: (x) {
+        final fichier = await VideothequeSite.instance.obtenir(widget.video, annule: () => !mounted, avance: (x) {
           // un pas de 2 % suffit à l'œil
           if (mounted && (x - avance > .02 || x == 1)) setState(() => avance = x);
         });
@@ -92,7 +95,7 @@ class _VideoCoursState extends State<VideoCours> with WidgetsBindingObserver {
   }
 
   Future<void> _pleinEcran() async {
-    await Navigator.of(context).push(MaterialPageRoute<void>(fullscreenDialog: true, builder: (_) => _PleinEcran(video: video!, titre: widget.activite.titre, couleur: widget.couleur)));
+    await Navigator.of(context).push(MaterialPageRoute<void>(fullscreenDialog: true, builder: (_) => _PleinEcran(video: video!, titre: widget.titre, couleur: widget.couleur)));
   }
 
   @override
@@ -107,7 +110,7 @@ class _VideoCoursState extends State<VideoCours> with WidgetsBindingObserver {
 
   @override
   Widget build(BuildContext context) => Semantics(
-        label: 'Vidéo de la leçon : ${widget.activite.titre}',
+        label: '${widget.genre} : ${widget.titre}',
         child: ClipRRect(
           borderRadius: BorderRadius.circular(20),
           child: AspectRatio(
@@ -122,7 +125,7 @@ class _VideoCoursState extends State<VideoCours> with WidgetsBindingObserver {
         onTap: _jouer,
         child: Stack(fit: StackFit.expand, children: [
           ColoredBox(color: widget.couleur),
-          if (widget.activite.image != null) Image.asset(widget.activite.image!, fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox.shrink()),
+          if (widget.image != null) Image.asset(widget.image!, fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox.shrink()),
           const ColoredBox(color: Colors.black26),
           Center(child: ouverture ? SizedBox.square(dimension: 64, child: CircularProgressIndicator(color: Colors.white, strokeWidth: 7, value: avance > 0 && avance < 1 ? avance : null)) : _BoutonRond(icone: Icons.play_arrow_rounded, couleur: widget.couleur)),
           Positioned(
@@ -133,7 +136,7 @@ class _VideoCoursState extends State<VideoCours> with WidgetsBindingObserver {
               child: Container(
                 padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 4),
                 decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(14)),
-                child: Text(ouverture ? 'La vidéo arrive…' : 'Regarder la vidéo', style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 17, color: widget.couleur)),
+                child: Text(ouverture ? 'La vidéo arrive…' : widget.appel, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 17, color: widget.couleur)),
               ),
             ),
           ),

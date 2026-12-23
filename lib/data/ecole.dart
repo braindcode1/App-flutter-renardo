@@ -16,7 +16,7 @@ class StatsSalle {
   });
 
   /// Calcule les résultats de [salle] avec la progression de l'enfant.
-  factory StatsSalle.de(Salle salle, Progres progres, {List<Jeu> jeux = jeux}) {
+  factory StatsSalle.de(Salle salle, Progres progres, Contenu contenu, {List<Jeu> jeux = jeux}) {
     final nums = {for (final a in salle.activites) a.num};
     var faites = 0, etoiles = 0;
     for (final n in nums) {
@@ -36,7 +36,7 @@ class StatsSalle {
       etoiles: etoiles,
       niveau: enCours < 0 ? niveaux : enCours + 1,
       niveaux: niveaux,
-      jeuxOuverts: siens.where((j) => progres.jeuOuvert(j.seuil, activite: j.activite)).length,
+      jeuxOuverts: siens.where((j) => progres.ouvert(j, contenu)).length,
       jeuxTotal: siens.length,
     );
   }

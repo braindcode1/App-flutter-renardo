@@ -117,7 +117,7 @@ void main() {
 
   group('résultats d\'une salle', () {
     test('rien de fait : à découvrir, niveau 1', () async {
-      final s = StatsSalle.de(contenu.salles.first, await progresAvec({}));
+      final s = StatsSalle.de(contenu.salles.first, await progresAvec({}), contenu);
       expect(s.faites, 0);
       expect(s.note, isNull);
       expect(s.noteTexte, 'à découvrir');
@@ -130,7 +130,7 @@ void main() {
       final ia = contenu.salles.first;
       final chap1 = [for (final a in ia.activites) if (a.chap == 1) a.num];
       final p = await progresAvec({for (final n in chap1) n: 3, chap1.length + 1: 1});
-      final s = StatsSalle.de(ia, p);
+      final s = StatsSalle.de(ia, p, contenu);
       expect(s.faites, chap1.length + 1);
       expect(s.etoiles, chap1.length * 3 + 1);
       expect(s.niveau, 2, reason: 'chapitre 1 fini, chapitre 2 en cours');
@@ -138,16 +138,16 @@ void main() {
       expect(s.noteTexte, '18/20');
       // les jeux : ceux des activités de la salle, plus les premiers jeux du livre (sans activité)
       expect(s.jeuxTotal, jeux.where((j) => j.activite == null || ia.activites.any((a) => a.num == j.activite)).length);
-      expect(s.jeuxOuverts, jeux.where((j) => (j.activite == null || ia.activites.any((a) => a.num == j.activite)) && p.jeuOuvert(j.seuil, activite: j.activite)).length);
+      expect(s.jeuxOuverts, jeux.where((j) => (j.activite == null || ia.activites.any((a) => a.num == j.activite)) && p.ouvert(j, contenu)).length);
       // un jeu gagné ne change ni la note ni les leçons faites
       await p.noterJeu('course', etoiles: 3, score: 10);
-      expect(StatsSalle.de(ia, p).note, s.note);
-      expect(StatsSalle.de(ia, p).faites, s.faites);
+      expect(StatsSalle.de(ia, p, contenu).note, s.note);
+      expect(StatsSalle.de(ia, p, contenu).faites, s.faites);
     });
 
     test('salle terminée : fêtée, toujours positive', () async {
       final salle = contenu.salles.firstWhere((s) => s.id == 'citoyennete');
-      final s = StatsSalle.de(salle, await progresAvec({for (final a in salle.activites) a.num: 1}));
+      final s = StatsSalle.de(salle, await progresAvec({for (final a in salle.activites) a.num: 1}), contenu);
       expect(s.finie, isTrue);
       expect(s.niveau, s.niveaux);
       expect(s.noteTexte, '6,5/20');

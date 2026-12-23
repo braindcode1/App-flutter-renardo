@@ -125,7 +125,7 @@ Map<String, Object?> donneesCircuit(Contenu contenu, Progres progres, {Set<Strin
             'titre': j.titre,
             'ile': ile.id,
             'couleur': hexa(j.couleur),
-            'ouvert': progres.jeuOuvert(j.seuil, activite: j.activite),
+            'ouvert': progres.ouvert(j, contenu),
             'etoiles': progres.etoilesJeu(j.id),
             'record': progres.recordJeu(j.id),
             'animation': animationDuJeu(j.id),

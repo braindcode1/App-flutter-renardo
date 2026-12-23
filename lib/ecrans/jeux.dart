@@ -15,6 +15,7 @@ import '../widgets/anim.dart';
 import '../widgets/defi_du_jour.dart';
 import '../widgets/communs.dart';
 import '../widgets/ecouter.dart';
+import '../widgets/jeu_du_cours.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/scene_web.dart';
 import '../widgets/voix.dart';
@@ -286,7 +287,7 @@ class GrilleJeux extends StatelessWidget {
               mainAxisSpacing: 12,
               crossAxisSpacing: 12,
               childAspectRatio: .7,
-              children: [for (final j in liste) _CarteJeu(key: Key('jeu-${j.id}'), jeu: j, progres: progres, onTap: () => onJeu(j))],
+              children: [for (final j in liste) _CarteJeu(key: Key('jeu-${j.id}'), contenu: contenu, jeu: j, progres: progres, onTap: () => onJeu(j))],
             ),
             const SizedBox(height: 10),
           ],
@@ -296,13 +297,14 @@ class GrilleJeux extends StatelessWidget {
 }
 
 class _CarteJeu extends StatelessWidget {
-  const _CarteJeu({super.key, required this.jeu, required this.progres, required this.onTap});
+  const _CarteJeu({super.key, required this.contenu, required this.jeu, required this.progres, required this.onTap});
+  final Contenu contenu;
   final Jeu jeu;
   final Progres progres;
   final VoidCallback onTap;
   @override
   Widget build(BuildContext context) {
-    final ouvert = progres.jeuOuvert(jeu.seuil, activite: jeu.activite);
+    final ouvert = progres.ouvert(jeu, contenu);
     return Semantics(
       button: true,
       label: '${jeu.titre}${ouvert ? '' : ', fermé'}',
@@ -375,7 +377,7 @@ class FicheJeu extends StatefulWidget {
 }
 
 class _FicheJeuState extends State<FicheJeu> {
-  late final ouvert = widget.progres.jeuOuvert(widget.jeu.seuil, activite: widget.jeu.activite);
+  late final ouvert = widget.progres.ouvert(widget.jeu, widget.contenu);
   late final (String, Activite?) ouvrir = commentOuvrir(widget.jeu, widget.contenu, widget.progres);
 
   @override
@@ -425,6 +427,7 @@ class _FicheJeuState extends State<FicheJeu> {
             Expanded(child: Bulle(ouvert ? jeu.regle : phrase, clip: ouvert ? clip : 'jeu-ferme', couleur: jeu.couleur, taille: 15.5)),
           ]),
           const SizedBox(height: 12),
+          if (widget.contenu.tutos[jeu.id] case final tuto?) ...[TutoJeu(jeu: jeu, video: tuto), const SizedBox(height: 12)],
           if (ouvert) ...[
             Row(mainAxisAlignment: MainAxisAlignment.center, children: [
               Etoiles(p.etoilesJeu(jeu.id), taille: 30),
