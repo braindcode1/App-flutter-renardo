@@ -68,6 +68,9 @@ flutter:
     - assets/images/sport/
     - assets/images/geographie/
   fonts:
+    - family: Musique
+      fonts:
+        - asset: assets/fonts/Musique.ttf
     - family: Baloo2
       fonts:
         - asset: assets/fonts/Baloo2-600.ttf

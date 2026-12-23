@@ -128,7 +128,17 @@
    "modele": "salle-libre",
    "pose": "lecture",
    "embleme": "Art",
-   "presentation": "À tes pinceaux ! Dans la classe d'art, on joue avec les couleurs et les formes, on rencontre des artistes, et on découvre la musique."
+   "presentation": "À tes pinceaux ! Dans la classe d'art, on joue avec les couleurs et les formes, on rencontre des artistes, et on voyage dans l'histoire des arts."
+  },
+  {
+   "id": "musique",
+   "titre": "La musique",
+   "couleur": "#9D174D",
+   "clair": "#FCE7F0",
+   "modele": "salle-libre",
+   "pose": "applaudit",
+   "embleme": "Musique",
+   "presentation": "Voici la classe de musique ! On chante, on écoute, on découvre les instruments, et on invente ses propres mélodies."
   },
   {
    "id": "techno",
@@ -1063,13 +1073,12 @@
    "couleur": "#B27800",
    "clair": "#FFF0C2",
    "pose": "applaudit",
-   "accroche": "Couleurs primaires, mélanges, formes, lignes, la musique et le rythme.",
+   "accroche": "Couleurs primaires, mélanges, formes et lignes.",
    "contenu": [
     "Les couleurs primaires",
     "Mélanger les couleurs",
     "Couleurs chaudes et froides",
-    "Lignes et formes",
-    "Le rythme : frapper dans ses mains"
+    "Lignes et formes"
    ],
    "classe": "CP-CE1",
    "matiere": "art"
@@ -1093,20 +1102,21 @@
   },
   {
    "n": 54,
-   "titre": "La musique",
-   "couleur": "#B27800",
-   "clair": "#FFF0C2",
+   "titre": "Les premiers pas en musique",
+   "couleur": "#9D174D",
+   "clair": "#FCE7F0",
    "pose": "eleve-marche",
-   "accroche": "Instruments, familles d'instruments, sons aigus et graves, compositeurs.",
+   "accroche": "Le rythme, les familles d'instruments, les sons aigus et graves, l'orchestre et Mozart.",
    "contenu": [
+    "Le rythme : frapper dans ses mains",
     "Les familles d'instruments",
     "Son aigu, son grave",
     "Fort ou doux : les nuances",
     "L'orchestre et le chef",
     "Mozart, un enfant musicien"
    ],
-   "classe": "CE2-CM1",
-   "matiere": "art"
+   "classe": "CP-CM1",
+   "matiere": "musique"
   },
   {
    "n": 55,
@@ -1566,6 +1576,116 @@
    ],
    "classe": "CE2-CM2",
    "matiere": "contes"
+  },
+  {
+   "n": 133,
+   "titre": "Ma voix et mes oreilles",
+   "couleur": "#9D174D",
+   "clair": "#FCE7F0",
+   "pose": "applaudit",
+   "accroche": "Chanter, écouter et garder la pulsation.",
+   "contenu": [
+    "Ma voix parlée, ma voix chantée",
+    "Le bruit, le son, le silence",
+    "J'écoute sans bouger",
+    "Je chante Frère Jacques",
+    "La pulsation",
+    "Des objets qui chantent"
+   ],
+   "classe": "CP",
+   "matiere": "musique"
+  },
+  {
+   "n": 134,
+   "titre": "Notes, tempo et instruments",
+   "couleur": "#9D174D",
+   "clair": "#FCE7F0",
+   "pose": "tableau",
+   "accroche": "Le tempo, les timbres et le nom des notes.",
+   "contenu": [
+    "Vite ou lentement : le tempo",
+    "Le timbre : qui joue ?",
+    "Long ou court : la durée",
+    "Do, ré, mi, fa, sol, la, si",
+    "Je découvre le piano",
+    "Couplet et refrain"
+   ],
+   "classe": "CE1",
+   "matiere": "musique"
+  },
+  {
+   "n": 135,
+   "titre": "Je découvre les instruments",
+   "couleur": "#9D174D",
+   "clair": "#FCE7F0",
+   "pose": "eleve-tablette",
+   "accroche": "Batterie, flûte à bec, guitare et premiers rythmes.",
+   "contenu": [
+    "Je découvre la batterie",
+    "Je découvre la flûte à bec",
+    "Je découvre la guitare",
+    "Le carnaval des sons d'animaux",
+    "Mon premier rythme écrit"
+   ],
+   "classe": "CE2",
+   "matiere": "musique"
+  },
+  {
+   "n": 136,
+   "titre": "Écrire, chanter, voyager",
+   "couleur": "#9D174D",
+   "clair": "#FCE7F0",
+   "pose": "lecture",
+   "accroche": "La portée, le canon, les musiques du monde et Beethoven.",
+   "contenu": [
+    "La portée et la clé de sol",
+    "Le canon : chanter à plusieurs",
+    "Musiques du monde",
+    "Beethoven et l'Ode à la joie",
+    "J'écris les paroles d'une chanson",
+    "Mon paysage sonore"
+   ],
+   "classe": "CM1",
+   "matiere": "musique"
+  },
+  {
+   "n": 137,
+   "titre": "Accords, styles et histoire",
+   "couleur": "#9D174D",
+   "clair": "#FCE7F0",
+   "pose": "eleve-tablette",
+   "accroche": "Accords, émotions, jazz, cinéma et histoire de la musique.",
+   "contenu": [
+    "Les accords : plusieurs notes ensemble",
+    "Majeur ou mineur : l'humeur de la musique",
+    "Du chant grégorien au jazz",
+    "Le blues et le jazz",
+    "Je compose une mélodie",
+    "La musique au cinéma",
+    "La Marseillaise, histoire d'un chant"
+   ],
+   "classe": "CM2",
+   "matiere": "musique"
+  },
+  {
+   "n": 138,
+   "titre": "Lire, créer et comprendre la musique",
+   "couleur": "#9D174D",
+   "clair": "#FCE7F0",
+   "pose": "eleve-livre",
+   "accroche": "Paramètres du son, partition, formes, opéra, création et métiers.",
+   "contenu": [
+    "Les quatre paramètres du son",
+    "Lire une petite partition",
+    "La forme : ABA, rondo, variations",
+    "La polyphonie",
+    "Musique, mythes et opéra",
+    "Créer un morceau sur ordinateur",
+    "Protéger ses oreilles",
+    "Les métiers de la musique"
+   ],
+   "classe": "6e",
+   "matiere": "musique"
   }
  ],
  "activites": [
@@ -3451,7 +3571,7 @@
    "chap": 13,
    "titre": "La République et l'Empire",
    "pose": "tableau",
-   "age": "dès 9 ans",
+   "age": "dès 10 ans",
    "duree": "15 min",
    "bulle": "En 1792, la France devient une République. En 1804, Napoléon devient empereur !",
    "apprendre": "Raconter la naissance de la République, le combat contre l'esclavage et l'Empire de Napoléon.",
@@ -3487,7 +3607,7 @@
    "chap": 13,
    "titre": "La France devient républicaine",
    "pose": "eleve-livre",
-   "age": "dès 9 ans",
+   "age": "dès 10 ans",
    "duree": "15 min",
    "bulle": "Vote, école gratuite, laïcité : la République installe de grandes lois !",
    "apprendre": "Connaître les grandes lois de la République et ses symboles.",
@@ -3517,7 +3637,7 @@
    "chap": 13,
    "titre": "Le temps des trains et des usines",
    "pose": "eleve-marche",
-   "age": "dès 9 ans",
+   "age": "dès 10 ans",
    "duree": "15 min",
    "bulle": "Au XIXe siècle, la machine à vapeur transforme la vie : trains, usines, mines !",
    "apprendre": "Comprendre les transformations de la vie quotidienne à l'âge industriel.",
@@ -3553,7 +3673,7 @@
    "chap": 13,
    "titre": "La Première Guerre mondiale",
    "pose": "reflechit",
-   "age": "dès 9 ans",
+   "age": "dès 10 ans",
    "duree": "20 min",
    "bulle": "De 1914 à 1918, une guerre terrible bouleverse la France. On s'en souvient chaque 11 novembre.",
    "apprendre": "Situer la Première Guerre mondiale, comprendre la vie des soldats et le bilan humain.",
@@ -3589,7 +3709,7 @@
    "chap": 13,
    "titre": "La Seconde Guerre mondiale",
    "pose": "reflechit",
-   "age": "dès 9 ans",
+   "age": "dès 10 ans",
    "duree": "20 min",
    "bulle": "De 1939 à 1945, la France est vaincue, occupée, puis libérée. Des Français ont résisté.",
    "apprendre": "Connaître les grandes étapes de la Seconde Guerre mondiale en France, la Résistance et la persécution des Juifs.",
@@ -3617,7 +3737,7 @@
    "chap": 13,
    "titre": "La France depuis 1945",
    "pose": "eleve-trophee",
-   "age": "dès 9 ans",
+   "age": "dès 10 ans",
    "duree": "15 min",
    "bulle": "Depuis 1945, la France vit en paix, change beaucoup et construit l'Europe avec ses voisins !",
    "apprendre": "Connaître quelques droits nouveaux, la Ve République et les étapes de la construction européenne.",
@@ -11039,7 +11159,7 @@
    "image": "assets/images/art/cours-260.webp"
   },
   {
-   "chap": 52,
+   "chap": 54,
    "titre": "Le rythme : frapper dans ses mains",
    "pose": "applaudit",
    "age": "dès 6 ans",
@@ -12986,7 +13106,7 @@
    "chap": 63,
    "titre": "Les régions et l'eau douce en France",
    "pose": "tableau",
-   "age": "dès 9 ans",
+   "age": "dès 10 ans",
    "duree": "15 min",
    "bulle": "Je cherche ma région sur la carte, puis je suis le fleuve jusqu'à la mer !",
    "apprendre": "Connaître les régions françaises, les grands fleuves, et comprendre d'où vient l'eau douce et comment on la protège.",
@@ -12997,7 +13117,7 @@
     "Repère avec l'adulte la Loire, la Seine, le Rhône et la Garonne sur la carte.",
     "Réponds aux phrases : vrai ou faux ?"
    ],
-   "magique": "Donne-moi cinq gestes simples pour économiser l'eau à la maison, expliqués à un enfant de CM1.",
+   "magique": "Donne-moi cinq gestes simples pour économiser l'eau à la maison, expliqués à un enfant de CM2.",
    "conseil": "Une carte des régions affichée dans la maison aide à mémoriser : cherchez-y les lieux de vacances ou de la famille.",
    "items": [
     "La France compte 18 régions.",
@@ -13022,7 +13142,7 @@
    "chap": 63,
    "titre": "L'Union européenne",
    "pose": "applaudit",
-   "age": "dès 9 ans",
+   "age": "dès 10 ans",
    "duree": "12 min",
    "bulle": "Vingt-sept pays qui travaillent ensemble, c'est comme une grande forêt d'amis !",
    "apprendre": "Savoir ce qu'est l'Union européenne, connaître ses symboles et quelques pays qui en font partie.",
@@ -16293,6 +16413,1336 @@
    "type": "vraifaux",
    "num": 406,
    "image": "assets/images/contes/cours-406.webp"
+  },
+  {
+   "chap": 133,
+   "titre": "Ma voix parlée, ma voix chantée",
+   "pose": "applaudit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "etapes": [
+    "Dis « bonjour » en parlant, en chuchotant, puis en chantant.",
+    "Échauffe ta voix : souffle doucement, puis fais la sirène avec l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Ma voix est un instrument.",
+    "Pour bien chanter, il faut crier.",
+    "Quand je chante, je peux tenir un son longtemps.",
+    "Avant de chanter, je peux échauffer ma voix.",
+    "Si ma gorge gratte, je chante encore plus fort."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 592,
+   "bulle": "Je parle, je chuchote, je chante : ma voix sait faire plein de choses !",
+   "voix": "Quand je chante, je tiens les sons plus longtemps. Avant de chanter, je réveille ma voix tout doucement.",
+   "apprendre": "Explorer sa voix parlée et sa voix chantée, et s'échauffer en douceur.",
+   "explication": "Ta voix est ton premier <b>instrument</b> ! Avec la <b>voix parlée</b>, tu racontes, tu poses des questions, tu chuchotes. Avec la <b>voix chantée</b>, tu poses ta voix sur des <b>notes</b> et tu tiens les sons plus longtemps. Avant de chanter, il faut s'<b>échauffer</b>, comme avant de courir. Tiens-toi debout, les épaules basses. Inspire par le nez, puis souffle lentement, comme sur une bougie. Fais ensuite une sirène toute douce, du grave vers l'aigu : « ouuuu ». Attention, chanter, ce n'est pas <b>crier</b> ! Crier fatigue la gorge. Si ta voix pique ou gratte, tu te reposes et tu bois un peu d'eau.",
+   "savais": "Dans ta gorge, deux petits plis vibrent très vite quand tu parles ou chantes. On les appelle les cordes vocales.",
+   "magique": "Propose-moi un petit échauffement de la voix en cinq étapes très douces, pour un enfant de six ans.",
+   "conseil": "Chantez à deux, sans forcer et pas trop bas : la voix d'un enfant est plus aiguë que celle d'un adulte."
+  },
+  {
+   "chap": 133,
+   "titre": "Le bruit, le son, le silence",
+   "pose": "reflechit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "etapes": [
+    "Ferme les yeux une minute et compte les sons que tu entends.",
+    "Choisis un son et décris-le : fort ou doux, long ou court, près ou loin.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Un son naît quand quelque chose vibre.",
+    "Dans la musique, il n'y a jamais de silence.",
+    "Une porte qui claque fait un bruit.",
+    "Un son peut être long ou court.",
+    "Tous les sons sont très forts."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 593,
+   "bulle": "Chut… Tu entends ? Même quand tout est calme, il y a des sons !",
+   "voix": "Une cloche fait un son, une feuille froissée fait un bruit. Et le silence, c'est quand rien ne sonne.",
+   "apprendre": "Écouter et décrire les sons, les bruits et le silence autour de soi.",
+   "explication": "Un <b>son</b> naît quand quelque chose <b>vibre</b>, c'est-à-dire bouge très vite. Tape sur une cloche : elle tremble un peu, et tes oreilles entendent « ding ». On dit souvent <b>bruit</b> pour un son sans note précise : une porte qui claque, du papier qu'on froisse, des pas dans le gravier. Pour en parler, on cherche les bons mots : est-il <b>fort</b> ou <b>doux</b> ? <b>Long</b> ou <b>court</b> ? Près ou loin ? Est-ce qu'il gratte, tinte ou gronde ? Le <b>silence</b>, c'est le moment où l'on n'entend presque rien. En musique aussi, le silence est important : il laisse la musique respirer.",
+   "savais": "Dans l'espace, entre les planètes, on n'entend rien : il n'y a pas d'air pour porter les sons jusqu'à nos oreilles.",
+   "magique": "Invente une chasse aux sons dans la maison pour un enfant de six ans, avec cinq sons à trouver.",
+   "conseil": "Laissez l'enfant trouver ses propres mots pour décrire un son : « ça gratte », « ça roule ». Il n'y a pas de mauvaise réponse."
+  },
+  {
+   "chap": 133,
+   "titre": "J'écoute sans bouger",
+   "pose": "lecture",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "etapes": [
+    "Installe-toi confortablement et écoute une musique courte, sans bouger ni parler.",
+    "Raconte à l'adulte ce que tu as entendu et ce que tu as ressenti.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Écouter, c'est faire attention aux sons.",
+    "Pour bien écouter, je peux fermer les yeux.",
+    "Pendant l'écoute, je parle à mon voisin.",
+    "Tout le monde ressent la même chose.",
+    "Après la musique, je peux raconter ce que j'ai entendu."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "type": "vraifaux",
+   "num": 594,
+   "bulle": "Pour bien écouter une musique, je me pose, comme un chat sur un coussin.",
+   "voix": "Je ferme les yeux et je ne parle pas. Après, je raconte ce que j'ai entendu et ce que j'ai ressenti.",
+   "apprendre": "Prendre la posture de l'écoute et dire ce qu'on a entendu et ressenti.",
+   "explication": "Écouter, ce n'est pas seulement <b>entendre</b>. Entendre arrive tout seul ; <b>écouter</b>, c'est faire <b>attention</b>. Pour bien écouter une musique, je prends la <b>posture de l'écoute</b> : je m'assois ou je m'allonge, mes mains sont tranquilles, je ne parle pas. Je peux fermer les yeux. Pendant la musique, je cherche : est-ce qu'elle est rapide ou lente ? Est-ce qu'on chante ? Quels instruments jouent ? Quand la musique s'arrête, je garde un petit <b>silence</b>, puis je <b>raconte</b>. Chacun a le droit de ressentir autre chose : une musique peut te rendre joyeux et donner envie de dormir à ton voisin.",
+   "savais": "En 1952, John Cage a imaginé une œuvre où les musiciens ne jouent aucune note pendant 4 minutes et 33 secondes : le public écoute les sons de la salle !",
+   "magique": "Donne-moi cinq questions simples à poser à un enfant de six ans après l'écoute d'une musique calme.",
+   "conseil": "Une à deux minutes de musique suffisent au début. Écoutez vous aussi en silence : l'enfant vous imite."
+  },
+  {
+   "chap": 133,
+   "titre": "Je chante Frère Jacques",
+   "pose": "applaudit",
+   "age": "dès 6 ans",
+   "duree": "12 min",
+   "etapes": [
+    "Écoute l'adulte chanter une phrase, puis répète-la. Continue jusqu'à la fin.",
+    "Chante toute la chanson en faisant les cloches avec tes bras sur « ding, daing, dong ».",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Dans « Frère Jacques », chaque phrase est chantée deux fois.",
+    "Frère Jacques est un roi.",
+    "Pour apprendre, j'écoute puis je répète.",
+    "« Ding, daing, dong » imite les cloches.",
+    "« Frère Jacques » se chante seulement en français."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 595,
+   "bulle": "Frère Jacques, dormez-vous ? Ding, daing, dong ! Chante avec moi.",
+   "voix": "J'écoute une phrase, puis je la répète. Petit bout par petit bout, je connais toute la chanson.",
+   "apprendre": "Apprendre un chant par imitation, phrase après phrase.",
+   "explication": "Pour apprendre une chanson, on fait comme un <b>écho</b> : l'adulte chante une <b>phrase</b>, tu l'<b>écoutes</b>, puis tu la <b>répètes</b>. Voici « Frère Jacques » : « Frère Jacques, frère Jacques, dormez-vous ? Dormez-vous ? Sonnez les <b>matines</b> ! Sonnez les matines ! Ding, daing, dong ! Ding, daing, dong ! » As-tu remarqué ? Chaque phrase est chantée <b>deux fois</b>. C'est facile à retenir ! Le frère Jacques de la chanson est un moine. Il doit sonner les cloches très tôt pour réveiller les autres, mais… il dort encore ! Les <b>matines</b>, c'est une prière que les moines disent la nuit ou au petit matin.",
+   "savais": "On chante « Frère Jacques » dans beaucoup de langues. En anglais, la chanson commence par « Are you sleeping? », c'est-à-dire « Dors-tu ? ».",
+   "magique": "Propose-moi des gestes simples pour accompagner chaque phrase de « Frère Jacques » avec un enfant de six ans.",
+   "conseil": "Chantez lentement et assez haut. Si une phrase est difficile, dites d'abord les paroles, puis ajoutez la mélodie."
+  },
+  {
+   "chap": 133,
+   "titre": "La pulsation",
+   "pose": "eleve-marche",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "etapes": [
+    "Écoute une chanson et tape sur tes genoux à chaque battement.",
+    "Marche sur la pulsation, puis arrête-toi quand l'adulte coupe la musique.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "La pulsation est régulière.",
+    "Pour garder la pulsation, il faut aller de plus en plus vite.",
+    "Un métronome aide les musiciens.",
+    "Je peux marcher sur la pulsation.",
+    "Quand on joue ensemble, chacun suit sa propre pulsation."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 596,
+   "bulle": "Toc, toc, toc : la musique a un petit cœur qui bat. Marche avec elle !",
+   "voix": "La pulsation est un battement régulier. Je marche, un pas à chaque battement, sans aller plus vite ni plus lentement.",
+   "apprendre": "Sentir la pulsation d'une musique et garder un battement régulier.",
+   "explication": "Quand tu écoutes une chanson, ton pied a parfois envie de taper tout seul. Il suit la <b>pulsation</b> ! C'est un battement <b>régulier</b> : il y a toujours le même temps entre deux battements, comme entre les « tic » et les « tac » d'une horloge. Pour la trouver, écoute d'abord, puis <b>balance-toi</b>, marche ou tape sur tes genoux. Le plus difficile, c'est de la <b>garder</b> : on a souvent envie d'accélérer ! Quand plusieurs personnes jouent <b>ensemble</b>, elles suivent toutes la même pulsation. Pour s'entraîner, les musiciens utilisent un <b>métronome</b>, un appareil qui fait « toc, toc, toc » sans jamais se tromper.",
+   "savais": "Le métronome à balancier a été breveté par Johann Maelzel en 1815. Le compositeur Beethoven a été l'un des premiers à s'en servir.",
+   "magique": "Invente trois petits jeux pour garder la pulsation en marchant, pour un enfant de six ans.",
+   "conseil": "Commencez par une musique de marche, bien marquée. Tapez avec l'enfant, puis arrêtez-vous et laissez-le continuer seul."
+  },
+  {
+   "chap": 133,
+   "titre": "Des objets qui chantent",
+   "pose": "eleve-tablette",
+   "age": "dès 6 ans",
+   "duree": "15 min",
+   "etapes": [
+    "Choisis avec l'adulte trois objets qui ne cassent pas.",
+    "Essaie de les frapper, de les frotter et de les secouer, puis joue une petite musique.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "On peut frapper, frotter ou secouer un objet pour faire un son.",
+    "Tous les objets font exactement le même son.",
+    "Une cuillère en métal tinte.",
+    "Plus il y a d'eau dans le verre, plus le son est grave.",
+    "Il faut un piano pour faire de la musique."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 597,
+   "bulle": "Un verre qui tinte, une boîte qui gronde : ma cuisine est un orchestre !",
+   "voix": "Je tape, je frotte ou je secoue un objet, tout doucement. Chaque objet a son propre son.",
+   "apprendre": "Fabriquer et classer des sons avec des objets de tous les jours.",
+   "explication": "Pas besoin d'instrument pour faire de la musique ! Beaucoup d'<b>objets</b> peuvent chanter. Il y a plusieurs gestes pour les réveiller : <b>frapper</b> une boîte avec une cuillère en bois, <b>frotter</b> deux morceaux de carton, <b>secouer</b> un pot fermé rempli de riz. Écoute bien : le <b>métal</b> tinte, le <b>bois</b> fait « toc », le <b>plastique</b> fait un son plus sourd. Avec des verres solides, on peut même obtenir des notes : plus il y a d'<b>eau</b> dans le verre, plus le son est <b>grave</b> quand on le tape doucement. Range tes objets par famille de sons, puis joue-les l'un après l'autre : tu viens d'inventer une petite musique !",
+   "savais": "En 1761, Benjamin Franklin a inventé un instrument fait de bols en verre qui tournent : on les frotte avec les doigts mouillés. Il s'appelle l'harmonica de verre.",
+   "magique": "Explique-moi comment fabriquer un instrument très simple avec une boîte vide, pour un enfant de six ans.",
+   "conseil": "Manipulez vous-même les verres et vérifiez que les pots sont bien fermés : les petites graines ne vont pas à la bouche."
+  },
+  {
+   "chap": 134,
+   "titre": "Vite ou lentement : le tempo",
+   "pose": "eleve-marche",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "etapes": [
+    "Chante une comptine comme une tortue, puis comme un lièvre.",
+    "Frappe dans tes mains de plus en plus vite, puis de moins en moins vite.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Le tempo est la vitesse de la musique.",
+    "Une musique rapide est toujours une musique forte.",
+    "Une berceuse a souvent un tempo lent.",
+    "Le tempo peut changer pendant un morceau.",
+    "Accélérer veut dire aller de moins en moins vite."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 598,
+   "bulle": "La tortue avance lentement, le lièvre file : la musique aussi a sa vitesse !",
+   "voix": "La vitesse de la musique s'appelle le tempo. Un tempo peut être lent ou rapide, et il peut changer.",
+   "apprendre": "Reconnaître un tempo lent ou rapide et savoir changer de tempo.",
+   "explication": "Le <b>tempo</b>, c'est la <b>vitesse</b> de la musique, donc la vitesse de sa pulsation. Une berceuse a un tempo <b>lent</b>, pour s'endormir. Une musique de course a un tempo <b>rapide</b>. Les musiciens utilisent des mots italiens : <b>adagio</b> veut dire lentement, <b>allegro</b> veut dire vif et rapide. Le tempo peut aussi changer pendant un morceau : quand la musique va de plus en plus vite, elle <b>accélère</b> ; quand elle va de moins en moins vite, elle <b>ralentit</b>. Attention à ne pas confondre : rapide ne veut pas dire fort ! Une souris qui trottine est rapide, mais toute douce.",
+   "savais": "Le mot « tempo » vient de l'italien et veut dire « temps ». On mesure le tempo en battements par minute : à 60, il y a un battement par seconde.",
+   "magique": "Propose-moi un jeu de déménageurs de musique, lent puis rapide, pour apprendre le tempo à un enfant de sept ans.",
+   "conseil": "Gardez le même volume quand vous accélérez : l'enfant comprend ainsi que vite et fort sont deux choses différentes."
+  },
+  {
+   "chap": 134,
+   "titre": "Le timbre : qui joue ?",
+   "pose": "reflechit",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "etapes": [
+    "Tourne-toi pendant que l'adulte fait sonner trois objets, puis devine lesquels.",
+    "Écoute une musique et cherche un instrument que tu reconnais.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Le timbre permet de reconnaître un instrument.",
+    "Une flûte et un piano ont le même timbre.",
+    "Chaque personne a une voix différente.",
+    "Deux instruments peuvent jouer la même note.",
+    "Le timbre, c'est la vitesse de la musique."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 599,
+   "bulle": "Je ferme les yeux et je sais qui joue ! Chaque instrument a sa voix.",
+   "voix": "Le timbre, c'est la couleur d'un son. Grâce au timbre, je reconnais un piano, une flûte ou une guitare.",
+   "apprendre": "Reconnaître un instrument à son timbre.",
+   "explication": "Quand quelqu'un que tu aimes t'appelle, tu sais qui c'est sans le voir : tu reconnais sa <b>voix</b>. Pour les instruments, c'est pareil ! Une flûte et un piano peuvent jouer la <b>même note</b>, aussi fort l'une que l'autre, et pourtant on les distingue. Cette différence s'appelle le <b>timbre</b> : c'est la « couleur » du son. Le timbre dépend de la <b>matière</b> et de la forme de l'instrument, et de la façon d'en jouer : souffler, frotter, pincer ou frapper. Pour décrire un timbre, on cherche des mots : <b>clair</b>, sombre, doux, métallique, chaud, piquant. Les voix aussi ont un timbre : le tien n'appartient qu'à toi !",
+   "savais": "Dans le conte musical « Pierre et le Loup », de Sergueï Prokofiev, chaque personnage a son instrument : la flûte joue l'oiseau et la clarinette joue le chat.",
+   "magique": "Donne-moi des mots imagés pour décrire le timbre de cinq instruments à un enfant de sept ans.",
+   "conseil": "Comparez deux sons à la fois, bien différents, avant de proposer des timbres proches comme le violon et l'alto."
+  },
+  {
+   "chap": 134,
+   "titre": "Long ou court : la durée",
+   "pose": "eleve-livre",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "etapes": [
+    "Chante un son très long, puis trois sons très courts.",
+    "Dessine un rythme avec des points et des traits, et joue-le avec ta voix.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "La durée d'un son, c'est le temps pendant lequel on l'entend.",
+    "Un claquement de mains est un son très long.",
+    "Une grosse cloche peut sonner longtemps.",
+    "On peut dessiner un son court avec un point.",
+    "Un rythme a toujours des sons de la même durée."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 600,
+   "bulle": "Ding ! C'est fini. Dooooong… ça dure encore. Un son peut être court ou long !",
+   "voix": "La durée d'un son, c'est le temps pendant lequel on l'entend. Avec des sons longs et courts, on fait un rythme.",
+   "apprendre": "Comparer des sons longs et des sons courts et les représenter.",
+   "explication": "Certains sons s'arrêtent tout de suite : un claquement de mains, une goutte d'eau. Ce sont des sons <b>courts</b>. D'autres restent longtemps dans l'air : une grosse cloche, une sirène, une voix qui tient « aaaah ». Ce sont des sons <b>longs</b>. Le temps pendant lequel on entend un son s'appelle sa <b>durée</b>. On peut la <b>dessiner</b> : un petit point pour un son court, un long trait pour un son long. En mélangeant des sons longs et courts, on obtient un <b>rythme</b>. Certains instruments peuvent tenir un son aussi longtemps que le souffle ou l'archet : la flûte, le violon. Sur un tambour, le son s'arrête presque aussitôt.",
+   "savais": "L'alphabet morse a été inventé au XIXe siècle pour envoyer des messages à distance avec seulement des signaux courts et des signaux longs.",
+   "magique": "Invente trois rythmes avec des points et des traits, faciles à chanter pour un enfant de sept ans.",
+   "conseil": "Suivez le son avec le doigt dans l'air et arrêtez-le quand le son s'éteint : l'enfant voit la durée."
+  },
+  {
+   "chap": 134,
+   "titre": "Do, ré, mi, fa, sol, la, si",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "etapes": [
+    "Monte et descends un escalier, ou fais semblant, en disant une note par marche.",
+    "Chante la gamme en montant la main, puis en la descendant.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Il y a sept noms de notes.",
+    "Après le ré vient le sol.",
+    "Quand on monte la gamme, le son devient plus aigu.",
+    "Après le si, on retrouve un do.",
+    "La première note de « Au clair de la lune » est un si."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 601,
+   "bulle": "Do, ré, mi, fa, sol, la, si : sept petites marches pour monter en musique !",
+   "voix": "Il y a sept noms de notes, toujours dans le même ordre. Après le si, on recommence : do !",
+   "apprendre": "Connaître le nom et l'ordre des sept notes de la gamme de do.",
+   "explication": "Pour ranger les sons, les musiciens leur ont donné des noms : <b>do, ré, mi, fa, sol, la, si</b>. Ce sont les sept <b>notes</b>. Imagine un <b>escalier</b> : do est la première marche, puis on monte jusqu'au si. À chaque marche, le son devient un peu plus <b>aigu</b>. Quand on arrive en haut, on retrouve un nouveau <b>do</b>, plus aigu que le premier. Cette suite de notes s'appelle une <b>gamme</b>. On peut aussi descendre : do, si, la, sol, fa, mi, ré, do. Le son devient alors de plus en plus <b>grave</b>. Avec seulement ces notes, on peut jouer des milliers de mélodies ! « Au clair de la lune » commence par do, do, do, ré, mi, ré.",
+   "savais": "Au XIe siècle, le moine Guido d'Arezzo a tiré les noms des notes des premières syllabes d'un chant en latin. Au début, on disait « ut » au lieu de « do » !",
+   "magique": "Invente une petite phrase pour retenir l'ordre des sept notes, pour un enfant de sept ans.",
+   "conseil": "Montrez la hauteur avec la main : elle monte quand le son devient plus aigu. Le geste aide à chanter juste."
+  },
+  {
+   "chap": 134,
+   "titre": "Je découvre le piano",
+   "pose": "dictee",
+   "age": "dès 7 ans",
+   "duree": "12 min",
+   "etapes": [
+    "Sur un clavier ou sur un dessin, repère les groupes de deux et de trois touches noires.",
+    "Trouve tous les do, puis joue do, ré, mi avec trois doigts.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Les sons graves sont à gauche du piano.",
+    "Les touches noires sont rangées par groupes de cinq.",
+    "Le do est juste à gauche d'un groupe de deux touches noires.",
+    "Dans le piano, des marteaux frappent des cordes.",
+    "Pour jouer doucement, il faut taper très fort sur les touches."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 602,
+   "bulle": "Des touches blanches, des touches noires : je te présente le piano !",
+   "voix": "Le do est la touche blanche juste à gauche d'un groupe de deux touches noires. Trouve-le, et tu trouves tout !",
+   "apprendre": "Repérer les touches du piano et trouver la note do.",
+   "explication": "Le <b>piano</b> a un <b>clavier</b> avec des <b>touches</b> blanches et noires. À <b>gauche</b>, les sons sont graves ; à <b>droite</b>, ils sont aigus. Regarde bien les touches <b>noires</b> : elles sont rangées par groupes de <b>deux</b> et de <b>trois</b>. C'est ton repère ! La touche blanche juste à gauche d'un groupe de deux noires, c'est un <b>do</b>. Ensuite viennent ré, mi, fa, sol, la, si, sur les touches blanches. Quand tu appuies sur une touche, un petit <b>marteau</b> frappe des cordes cachées dans l'instrument. Si tu appuies doucement, le son est doux ; si tu appuies plus fort, il est plus fort. On joue avec les doigts <b>arrondis</b>, comme si on tenait une petite balle.",
+   "savais": "Un grand piano moderne a 88 touches : 52 blanches et 36 noires.",
+   "magique": "Explique à un enfant de sept ans comment jouer le début de « Au clair de la lune » au piano, note par note.",
+   "conseil": "Pas de piano ? Dessinez un clavier sur une bande de papier : l'enfant peut déjà repérer les notes et placer ses doigts."
+  },
+  {
+   "chap": 134,
+   "titre": "Couplet et refrain",
+   "pose": "famille",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "etapes": [
+    "Chante « Sur le pont d'Avignon » et lève les bras à chaque refrain.",
+    "Dessine la chanson : un rond pour le refrain, un carré pour chaque couplet.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Le refrain revient plusieurs fois.",
+    "Dans les couplets, les paroles sont toujours les mêmes.",
+    "Les couplets racontent l'histoire.",
+    "On peut dessiner la forme d'une chanson.",
+    "Une chanson a seulement un couplet et jamais de refrain."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 603,
+   "bulle": "Tiens, ce morceau de chanson revient toujours ! C'est le refrain.",
+   "voix": "Dans une chanson, les couplets racontent l'histoire. Le refrain, lui, revient avec les mêmes paroles.",
+   "apprendre": "Repérer le couplet et le refrain dans une chanson.",
+   "explication": "Beaucoup de chansons sont construites comme une ronde. Le <b>refrain</b> est la partie qui <b>revient</b> : mêmes paroles, même musique. C'est souvent le morceau qu'on retient en premier ! Entre deux refrains, il y a les <b>couplets</b>. La musique des couplets se ressemble, mais les <b>paroles changent</b> : elles racontent l'histoire petit à petit. Dans « Sur le pont d'Avignon », le refrain dit : « Sur le pont d'Avignon, l'on y danse, l'on y danse… ». Puis un couplet arrive : « Les beaux messieurs font comme ça », et un autre : « Les belles dames font comme ça ». Pour noter la forme, on peut dessiner un <b>rond</b> pour le refrain et un <b>carré</b> pour chaque couplet.",
+   "savais": "Le vrai pont d'Avignon, le pont Saint-Bénézet, n'enjambe plus tout le Rhône : il ne lui reste que quatre arches.",
+   "magique": "Invente deux nouveaux couplets de « Sur le pont d'Avignon » avec des métiers, pour un enfant de sept ans.",
+   "conseil": "Partagez les rôles : l'enfant chante le refrain, vous chantez les couplets. Il attend son tour et repère la forme."
+  },
+  {
+   "chap": 135,
+   "titre": "Je découvre la batterie",
+   "pose": "applaudit",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "etapes": [
+    "Tape « poum » avec le pied et « tchac » dans tes mains, chacun son tour, bien régulièrement.",
+    "Écoute une chanson avec l'adulte et cherche la grosse caisse et la caisse claire.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "La grosse caisse se joue avec le pied.",
+    "Les cymbales sont en bois.",
+    "La caisse claire fait un son sec.",
+    "Une seule personne joue de la batterie.",
+    "La batterie est un instrument à vent."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 604,
+   "bulle": "Poum, tchac, tss ! Avec la batterie, une seule personne joue tout un orchestre de tambours.",
+   "voix": "La grosse caisse se joue avec le pied, la caisse claire avec une baguette. Les cymbales brillent et résonnent.",
+   "apprendre": "Reconnaître les parties d'une batterie et jouer un rythme simple.",
+   "explication": "La <b>batterie</b> réunit plusieurs instruments à <b>percussion</b>, joués par une seule personne assise. La <b>grosse caisse</b>, posée au sol, fait un son grave : « poum ». On la frappe avec une <b>pédale</b>, au pied. La <b>caisse claire</b> fait un son sec, « tchac », grâce à des petits fils de métal tendus sous le tambour. Les <b>toms</b> sont des tambours plus ou moins graves. Les <b>cymbales</b> sont des disques de métal ; deux cymbales qui se ferment ensemble s'appellent le <b>charleston</b>. Le batteur ou la batteuse garde la <b>pulsation</b> pour tout le groupe. Rythme de base : poum, tchac, poum, tchac !",
+   "savais": "La batterie est née vers 1900 aux États-Unis : des musiciens ont eu l'idée de jouer plusieurs percussions à la fois, grâce à une pédale pour le pied.",
+   "magique": "Écris trois rythmes de batterie faciles avec les mots poum, tchac et tss, pour un enfant de CE2.",
+   "conseil": "Des coussins de tailles différentes et deux cuillères en bois font une batterie très silencieuse."
+  },
+  {
+   "chap": 135,
+   "titre": "Je découvre la flûte à bec",
+   "pose": "tableau",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "etapes": [
+    "Souffle sur ta main tout doucement, comme pour faire danser une plume.",
+    "Sur une flûte ou sur un crayon, place le pouce derrière et trois doigts devant pour un sol.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "La flûte à bec est un instrument à vent.",
+    "Il faut souffler le plus fort possible.",
+    "Plus on bouche de trous depuis le haut, plus la note est grave.",
+    "La main gauche se place en haut de la flûte.",
+    "La flûte à bec se joue avec un archet."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 605,
+   "bulle": "Je souffle tout doucement dans ma flûte à bec, et une note s'envole !",
+   "voix": "Avec mes doigts, je bouche les trous. Plus je bouche de trous, plus la note est grave.",
+   "apprendre": "Savoir comment on tient, on souffle et on change de note avec une flûte à bec.",
+   "explication": "La <b>flûte à bec</b> est un instrument à <b>vent</b> de la famille des <b>bois</b>. Elle a un <b>bec</b> où l'on pose les lèvres, et des <b>trous</b> : sept devant et un derrière. On place la main <b>gauche en haut</b> et la main droite en bas. Le pouce gauche ferme le trou de derrière. Pour changer de note, on <b>bouche</b> ou on ouvre les trous avec la partie molle des doigts. Plus on bouche de trous depuis le haut, plus la note est <b>grave</b>. Avec le pouce et un doigt devant, on joue un <b>si</b> ; avec deux doigts, un <b>la</b> ; avec trois doigts, un <b>sol</b>. Le secret : souffler <b>doucement</b>, comme pour faire de la buée. Si on souffle trop fort, la flûte siffle !",
+   "savais": "L'une des plus anciennes flûtes connues a été taillée dans un os de vautour il y a plus de 35 000 ans. On l'a trouvée dans une grotte, en Allemagne.",
+   "magique": "Explique à un enfant de CE2 comment jouer les notes si, la et sol à la flûte à bec, avec un petit air.",
+   "conseil": "Une flûte se partage seulement si elle est lavée. Si elle siffle, vérifiez que les trous sont bien fermés."
+  },
+  {
+   "chap": 135,
+   "titre": "Je découvre la guitare",
+   "pose": "lecture",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "etapes": [
+    "Tends un élastique sur une boîte ouverte et pince-le. Appuie au milieu : que devient le son ?",
+    "Dessine une guitare et écris : caisse, manche, frettes, cordes.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "La guitare a le plus souvent six cordes.",
+    "Les cordes épaisses donnent des sons graves.",
+    "Les frettes sont sur la caisse de la guitare.",
+    "Une corde jouée sans appuyer s'appelle une corde à vide.",
+    "Quand on raccourcit la corde, la note devient plus grave."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 606,
+   "bulle": "Six cordes et une caisse creuse : pince une corde, et la guitare chante !",
+   "voix": "Quand j'appuie sur une corde, sa partie qui vibre devient plus courte, et la note devient plus aiguë.",
+   "apprendre": "Connaître les parties de la guitare et comprendre comment on change de note.",
+   "explication": "La <b>guitare</b> est un instrument à <b>cordes pincées</b>. Elle a le plus souvent <b>six cordes</b>. Les plus épaisses donnent des sons <b>graves</b>, les plus fines des sons <b>aigus</b>. La <b>caisse</b> est creuse : elle fait résonner le son. Sur le <b>manche</b>, des petites barres de métal, les <b>frettes</b>, séparent les cases. Quand on joue une corde sans la toucher avec l'autre main, on joue une <b>corde à vide</b>. Si on appuie dans une case, la corde vibre sur une longueur plus courte et la note devient plus <b>aiguë</b>. De la plus grave à la plus aiguë, les cordes à vide s'appellent <b>mi, la, ré, sol, si, mi</b>. Jouer plusieurs notes ensemble, c'est faire un <b>accord</b>.",
+   "savais": "Une guitare acoustique n'a pas besoin d'électricité. Une guitare électrique a une caisse souvent pleine : il lui faut un amplificateur pour être bien entendue.",
+   "magique": "Invente une phrase amusante pour retenir les six cordes de la guitare : mi, la, ré, sol, si, mi.",
+   "conseil": "Pour un enfant de huit ans, choisissez une guitare plus petite que celle d'un adulte et des cordes en nylon, plus douces."
+  },
+  {
+   "chap": 135,
+   "titre": "Le carnaval des sons d'animaux",
+   "pose": "reflechit",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "etapes": [
+    "Écoute avec l'adulte trois morceaux du Carnaval des animaux, sans regarder les titres.",
+    "Marche comme l'animal que tu imagines, puis explique ton choix.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Camille Saint-Saëns a composé Le Carnaval des animaux.",
+    "Le cygne est joué par une trompette.",
+    "L'éléphant est représenté par la contrebasse.",
+    "La musique des tortues est très rapide.",
+    "Une musique sans paroles peut faire penser à un animal."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "type": "vraifaux",
+   "num": 607,
+   "bulle": "Un lion qui rugit au piano, un cygne qui glisse au violoncelle : devine l'animal !",
+   "voix": "Une musique peut dessiner un animal sans aucune parole. J'écoute la vitesse, le timbre et les sons graves ou aigus.",
+   "apprendre": "Imaginer un animal à partir d'une musique et dire pourquoi.",
+   "explication": "En 1886, le compositeur français <b>Camille Saint-Saëns</b> écrit <b>Le Carnaval des animaux</b>. Chaque petit morceau fait le portrait d'un animal, sans paroles ! Le <b>lion</b> marche fièrement et on entend ses rugissements au piano. L'<b>éléphant</b> danse une valse avec la <b>contrebasse</b>, très grave. Le <b>cygne</b> glisse sur l'eau grâce au <b>violoncelle</b>, calme et doux. Pour les <b>tortues</b>, le compositeur s'amuse : il prend un air de danse très rapide, le cancan, et le fait jouer très <b>lentement</b> ! Pour reconnaître l'animal, on se demande : est-ce <b>grave</b> ou aigu ? Lent ou rapide ? Lourd ou léger ? Et toi, quelle musique inventerais-tu pour une fourmi ?",
+   "savais": "Saint-Saëns a écrit ce carnaval pour s'amuser avec ses amis. Il n'a pas voulu le faire publier de son vivant, sauf « Le Cygne ».",
+   "magique": "Décris une petite musique imaginaire pour une fourmi, un ours et une chouette, pour un enfant de huit ans.",
+   "conseil": "Acceptez toutes les réponses si l'enfant sait les expliquer : « c'est lourd », « ça saute », « ça glisse »."
+  },
+  {
+   "chap": 135,
+   "titre": "Mon premier rythme écrit",
+   "pose": "dictee",
+   "age": "dès 8 ans",
+   "duree": "12 min",
+   "etapes": [
+    "Frappe : ta, ta, ti-ti, ta. Recommence quatre fois sans accélérer.",
+    "Prépare des cartes « ta », « ti-ti » et « chut », puis invente un rythme de quatre temps.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "La noire dure un temps.",
+    "Deux croches durent un temps à elles deux.",
+    "Le soupir est une note très forte.",
+    "On lit un rythme de droite à gauche.",
+    "Pendant un silence, on continue de compter."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "type": "vraifaux",
+   "num": 608,
+   "bulle": "Une noire marche, deux croches courent, et le soupir se tait. Tu sais lire un rythme !",
+   "voix": "La noire dure un temps. Deux croches durent un temps à elles deux. Le soupir, c'est un temps de silence.",
+   "apprendre": "Lire et frapper un rythme avec des noires, des croches et des silences.",
+   "explication": "Pour <b>écrire</b> un rythme, les musiciens utilisent des signes. La <b>noire</b> a une petite tête pleine et une queue : elle dure <b>un temps</b>, c'est-à-dire un battement de la pulsation. On peut dire « ta ». Deux <b>croches</b>, reliées par une barre, durent un temps <b>à elles deux</b> : elles vont deux fois plus vite. On dit « ti-ti ». Le <b>soupir</b> dure aussi un temps, mais c'est un <b>silence</b> : on ne joue pas, et on compte dans sa tête. On lit de <b>gauche à droite</b>, comme un texte. Exemple avec quatre temps : noire, noire, deux croches, noire se dit « ta, ta, ti-ti, ta ». Garde toujours la même pulsation, même pendant le silence !",
+   "savais": "Quand il y a une seule croche, elle porte un petit crochet au bout de sa queue : c'est lui qui lui a donné son nom.",
+   "magique": "Donne-moi quatre rythmes de quatre temps avec ta, ti-ti et chut, du plus facile au plus difficile.",
+   "conseil": "Frappez la pulsation avec le pied pendant que l'enfant frappe le rythme : il sent les deux en même temps."
+  },
+  {
+   "chap": 136,
+   "titre": "La portée et la clé de sol",
+   "pose": "tableau",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "etapes": [
+    "Trace cinq lignes et entraîne-toi à dessiner une clé de sol, en partant de la deuxième ligne.",
+    "Place sol, la, si, puis redescends : la, sol, fa, mi.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Une portée a cinq lignes.",
+    "On compte les lignes de haut en bas.",
+    "La clé de sol s'enroule autour de la deuxième ligne.",
+    "Une note placée plus haut est plus grave.",
+    "Le mi se place sur la première ligne."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "type": "vraifaux",
+   "num": 609,
+   "bulle": "Cinq lignes, une clé qui s'enroule, et des petites boules : c'est l'écriture de la musique !",
+   "voix": "Les notes se posent sur les lignes ou entre les lignes de la portée. La clé de sol montre où se trouve le sol.",
+   "apprendre": "Lire les premières notes placées sur la portée en clé de sol.",
+   "explication": "La musique s'écrit sur une <b>portée</b> : <b>cinq lignes</b> et quatre <b>interlignes</b>, que l'on compte de <b>bas en haut</b>. Plus une note est placée haut, plus elle est <b>aiguë</b>. Au début, on dessine une <b>clé</b>. La <b>clé de sol</b> s'enroule autour de la <b>deuxième ligne</b> : la note posée sur cette ligne est un <b>sol</b>. À partir du sol, on trouve les autres en montant : la dans l'interligne au-dessus, si sur la troisième ligne, do dans l'interligne suivant. En descendant : fa, puis <b>mi</b> sur la première ligne, <b>ré</b> juste sous la portée. Le <b>do</b> grave est plus bas encore : il a sa propre petite ligne, la <b>ligne supplémentaire</b>.",
+   "savais": "La clé de sol vient de la lettre G : au Moyen Âge, on notait les sons avec des lettres, et le sol s'appelait G. À force d'être copiée, la lettre s'est transformée.",
+   "magique": "Donne-moi un moyen simple de retenir les notes sur les cinq lignes de la portée en clé de sol, niveau CM1.",
+   "conseil": "Jouez à la portée géante : cinq ficelles au sol, l'enfant saute sur la note que vous dites."
+  },
+  {
+   "chap": 136,
+   "titre": "Le canon : chanter à plusieurs",
+   "pose": "famille",
+   "age": "dès 9 ans",
+   "duree": "12 min",
+   "etapes": [
+    "Chantez « Frère Jacques » ensemble, à l'unisson.",
+    "L'adulte commence ; tu pars quand il arrive à « Dormez-vous ? ».",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Dans un canon, tous chantent la même mélodie.",
+    "Dans un canon, tout le monde commence en même temps.",
+    "« Frère Jacques » peut se chanter en canon.",
+    "Chanter à l'unisson, c'est chanter la même chose au même moment.",
+    "Pour tenir sa partie, il faut chanter plus vite que les autres."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 610,
+   "bulle": "Je commence, tu me suis, et nos voix se répondent : c'est un canon !",
+   "voix": "Dans un canon, tout le monde chante la même mélodie, mais chacun part à son tour. Il faut bien tenir sa partie.",
+   "apprendre": "Comprendre ce qu'est un canon et tenir sa partie en chantant à plusieurs.",
+   "explication": "Un <b>canon</b> est une façon de chanter à plusieurs. Tous les groupes chantent <b>la même mélodie</b>, mais ils ne partent pas en même temps : le deuxième groupe commence <b>un peu après</b> le premier, puis le troisième un peu après le deuxième. Les phrases se <b>superposent</b> et sonnent bien ensemble. « Frère Jacques » est un canon à <b>quatre voix</b> : chaque groupe entre quand le précédent arrive à la phrase suivante. Pour réussir, on apprend d'abord la chanson <b>par cœur</b>, tous ensemble, à l'<b>unisson</b>, c'est-à-dire en chantant la même chose au même moment. Ensuite, chacun <b>tient sa partie</b> : on écoute les autres sans se laisser entraîner, et on garde la même <b>pulsation</b>.",
+   "savais": "Le mot canon vient d'un mot grec qui veut dire « règle ». En musique, la règle est simple : les autres voix imitent la première !",
+   "magique": "Explique étape par étape comment réussir un canon à deux voix en famille, avec un enfant de neuf ans.",
+   "conseil": "Placez-vous un peu loin l'un de l'autre au début, et marquez la pulsation du pied pour rester ensemble."
+  },
+  {
+   "chap": 136,
+   "titre": "Musiques du monde",
+   "pose": "cartable",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "etapes": [
+    "Écoute avec l'adulte un instrument de ce cours que tu ne connais pas.",
+    "Retrouve sur une carte du monde l'Inde, le Japon, les Andes et l'Écosse.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "La kora vient d'Afrique de l'Ouest.",
+    "Le sitar vient d'Écosse.",
+    "Le djembé se joue avec les mains.",
+    "Toutes les musiques du monde s'écrivent sur une partition.",
+    "La flûte de Pan a des tuyaux de différentes longueurs."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "type": "vraifaux",
+   "num": 611,
+   "bulle": "La kora d'Afrique, le sitar d'Inde, la flûte des Andes : la musique fait le tour du monde !",
+   "voix": "Partout, les humains fabriquent des instruments avec ce qu'ils trouvent autour d'eux : du bois, des peaux, du métal ou des roseaux.",
+   "apprendre": "Découvrir des instruments de plusieurs pays et les situer sur une carte.",
+   "explication": "Il existe des milliers d'instruments dans le monde. En <b>Afrique de l'Ouest</b>, la <b>kora</b> a 21 cordes et une caisse faite d'une grosse calebasse. Le <b>djembé</b> est un tambour que l'on frappe à mains nues. En <b>Inde</b>, le <b>sitar</b> est un grand luth au son vibrant. Au <b>Japon</b>, le <b>koto</b>, une longue cithare, se joue assis devant l'instrument. Dans les <b>Andes</b>, en Amérique du Sud, la <b>flûte de Pan</b> est faite de tuyaux de différentes longueurs. En <b>Écosse</b> et en <b>Bretagne</b>, on joue de la <b>cornemuse</b>. Beaucoup de ces musiques s'apprennent <b>à l'oreille</b>, sans partition : on écoute, on imite, puis on transmet. Et les musiciens d'aujourd'hui aiment <b>mélanger</b> tous ces sons !",
+   "savais": "Le steel drum, des îles de Trinité-et-Tobago, a d'abord été fabriqué avec des bidons de pétrole en métal, martelés pour donner des notes.",
+   "magique": "Présente-moi un instrument de chaque continent en une phrase simple, pour un enfant de CM1.",
+   "conseil": "Si quelqu'un de la famille connaît une musique d'un autre pays, demandez-lui de la partager : c'est le plus beau des exposés."
+  },
+  {
+   "chap": 136,
+   "titre": "Beethoven et l'Ode à la joie",
+   "pose": "lecture",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "etapes": [
+    "Écoute avec l'adulte le thème de l'Ode à la joie, puis fredonne-le.",
+    "Joue ou chante : mi, mi, fa, sol, sol, fa, mi, ré.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Beethoven est né en Allemagne.",
+    "Beethoven est devenu sourd.",
+    "L'Ode à la joie est une musique de Mozart.",
+    "La mélodie de l'Ode à la joie est l'hymne européen.",
+    "L'hymne européen a des paroles obligatoires."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 612,
+   "bulle": "Il n'entendait presque plus, et pourtant il a écrit une des musiques les plus célèbres du monde !",
+   "voix": "Beethoven a composé l'Ode à la joie. Elle parle de fraternité, et c'est aujourd'hui l'hymne de l'Europe.",
+   "apprendre": "Connaître Beethoven et reconnaître le thème de l'Ode à la joie.",
+   "explication": "<b>Ludwig van Beethoven</b> naît à <b>Bonn</b>, en Allemagne, en <b>1770</b>. C'est un grand pianiste et un <b>compositeur</b>. Vers 30 ans, il comprend qu'il devient <b>sourd</b>. C'est terrible pour un musicien ! Mais il continue de composer : il entend la musique <b>dans sa tête</b>. En <b>1824</b>, on joue à Vienne sa <b>Neuvième symphonie</b>. À la fin, un chœur chante l'<b>Ode à la joie</b>, sur un poème de <b>Schiller</b> qui dit que tous les humains peuvent devenir frères. Son <b>thème</b>, la mélodie principale, est simple : les notes se suivent, presque sans saut. Il commence ainsi : mi, mi, fa, sol, sol, fa, mi, ré. Beethoven meurt à Vienne en 1827.",
+   "savais": "La mélodie de l'Ode à la joie est l'hymne européen. Il se joue sans paroles : l'Europe a beaucoup de langues, mais la musique parle à tous.",
+   "magique": "Raconte à un enfant de CM1 comment Beethoven composait alors qu'il devenait sourd, en six phrases.",
+   "conseil": "Écoutez d'abord le thème joué seul par les cordes graves, puis avec le chœur : l'enfant le reconnaît quand il revient."
+  },
+  {
+   "chap": 136,
+   "titre": "J'écris les paroles d'une chanson",
+   "pose": "dictee",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "etapes": [
+    "Choisis un sujet et écris cinq mots qui y font penser, avec une rime pour deux d'entre eux.",
+    "Écris un refrain de quatre lignes et frappe ses syllabes.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Le refrain est souvent court et facile à retenir.",
+    "« Matin » rime avec « soleil ».",
+    "Compter les syllabes aide à garder le rythme.",
+    "Un auteur réussit toujours sa chanson du premier coup.",
+    "Les couplets racontent les détails."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "type": "vraifaux",
+   "num": 613,
+   "bulle": "Une idée, un refrain, des rimes : et si tu écrivais ta propre chanson ?",
+   "voix": "Je choisis un sujet, j'écris un refrain court, puis des couplets. Je compte les syllabes pour que tout tombe en rythme.",
+   "apprendre": "Écrire un refrain et un couplet avec des rimes et un nombre de syllabes régulier.",
+   "explication": "Pour écrire une chanson, choisis d'abord un <b>sujet</b> : la pluie, un ami, un voyage. Écris ensuite le <b>refrain</b> : deux à quatre lignes <b>courtes</b>, faciles à retenir, qui disent l'idée principale. Puis viennent les <b>couplets</b>, qui racontent les détails. À la fin des lignes, cherche des <b>rimes</b>, des mots qui finissent par le même son : « matin » et « jardin ». Compte aussi les <b>syllabes</b> : si la première ligne en a huit, la suivante en aura huit aussi. Comme cela, les mots tombent bien sur la <b>pulsation</b>. Enfin, chante ton texte sur un air ancien que tu connais, ou <b>invente</b> une mélodie. Relis, change un mot, recommence : tous les auteurs font des brouillons !",
+   "savais": "Beaucoup de chansons anciennes n'ont pas d'auteur connu : elles sont passées de bouche en bouche pendant des siècles. On les appelle des chansons traditionnelles.",
+   "magique": "Aide-moi à écrire un refrain de quatre lignes de sept syllabes sur la pluie, avec des rimes, niveau CM1.",
+   "conseil": "Laissez l'enfant garder ses idées, même maladroites. Proposez deux mots au choix plutôt que de corriger."
+  },
+  {
+   "chap": 136,
+   "titre": "Mon paysage sonore",
+   "pose": "eleve-livre",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "etapes": [
+    "Écoute deux minutes par la fenêtre et écris tous les sons.",
+    "Choisis un lieu, dessine ta partition avec trois signes et joue-la avec l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Un paysage sonore raconte un lieu avec des sons.",
+    "Une partition doit toujours avoir cinq lignes et des notes.",
+    "Le vent peut être un son de fond.",
+    "On peut faire des sons avec la bouche et les mains.",
+    "Dans un paysage sonore, tous les sons doivent jouer en même temps."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 614,
+   "bulle": "Des feuilles qui craquent, un ruisseau, un hibou : ferme les yeux, tu es dans la forêt !",
+   "voix": "Un paysage sonore raconte un lieu avec des sons. Je les choisis, je les range dans l'ordre, puis je les joue.",
+   "apprendre": "Choisir et organiser des sons pour raconter un lieu.",
+   "explication": "Un <b>paysage sonore</b>, c'est l'ensemble des sons d'un <b>lieu</b>. Au bord de la mer, on entend les vagues, le vent et les mouettes. Dans une gare, des pas, des annonces et des trains. Tu peux <b>composer</b> le tien ! Choisis un lieu, puis cherche des sons à faire avec ta <b>voix</b>, tes <b>mains</b> ou des <b>objets</b>. Pense à trois plans : les sons <b>de fond</b>, qui durent (le vent), les sons <b>qui reviennent</b> (les vagues) et les <b>surprises</b> (un cri d'oiseau). Dessine ensuite une <b>partition</b> avec tes propres signes : une vague, un point, un zigzag, dans l'ordre du temps, de gauche à droite. Un paysage peut commencer doucement, grandir, puis revenir au <b>silence</b>.",
+   "savais": "Le compositeur canadien Raymond Murray Schafer a fait connaître l'idée de paysage sonore. Il demandait à ses élèves de noter tous les sons entendus pendant une promenade.",
+   "magique": "Donne-moi une liste de sons à faire avec la bouche et des objets pour créer un orage en forêt, niveau CM1.",
+   "conseil": "Jouez la partition deux fois : la première pour essayer, la seconde pour écouter les silences et les différences de volume."
+  },
+  {
+   "chap": 137,
+   "titre": "Les accords : plusieurs notes ensemble",
+   "pose": "tableau",
+   "age": "dès 10 ans",
+   "duree": "12 min",
+   "etapes": [
+    "Sur un piano ou un clavier dessiné, trouve do, mi et sol, puis joue-les ensemble.",
+    "Chantez l'accord à trois : l'un tient do, l'autre mi, le troisième sol.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Un accord réunit au moins trois notes différentes jouées ensemble.",
+    "Dans une mélodie, toutes les notes sont jouées en même temps.",
+    "Do, mi et sol forment l'accord de do majeur.",
+    "L'arpège est un instrument à vent.",
+    "Les accords peuvent accompagner une chanson."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "type": "vraifaux",
+   "num": 615,
+   "bulle": "Do, mi et sol jouées en même temps : trois notes, une seule couleur. C'est un accord !",
+   "voix": "Un accord, c'est au moins trois notes différentes jouées ensemble. Il accompagne la mélodie et lui donne une couleur.",
+   "apprendre": "Entendre, comprendre et jouer un accord simple de trois notes.",
+   "explication": "Une <b>mélodie</b>, ce sont des notes jouées <b>l'une après l'autre</b>. Un <b>accord</b>, ce sont au moins <b>trois notes</b> différentes jouées <b>en même temps</b>. Pour construire un accord facile au piano, pars de <b>do</b>, saute une note, joue <b>mi</b>, saute encore une note, joue <b>sol</b> : do-mi-sol, c'est l'<b>accord de do majeur</b>. Avec la même recette, en partant de fa, tu obtiens fa-la-do, et en partant de sol, sol-si-ré. Avec ces trois accords, on peut accompagner des centaines de chansons ! La façon d'enchaîner les accords s'appelle l'<b>harmonie</b>. À la guitare, une seule main gratte les cordes et tout l'accord sonne d'un coup. Si on joue les notes d'un accord l'une après l'autre, on fait un <b>arpège</b>.",
+   "savais": "Le mot « arpège » vient de l'italien « arpa », la harpe : sur cet instrument, on fait souvent sonner les notes d'un accord l'une après l'autre.",
+   "magique": "Explique à un enfant de CM2 comment accompagner « Frère Jacques » au piano avec un seul accord.",
+   "conseil": "Faites comparer : trois notes l'une après l'autre, puis ensemble. L'enfant entend la différence entre mélodie et accord."
+  },
+  {
+   "chap": 137,
+   "titre": "Majeur ou mineur : l'humeur de la musique",
+   "pose": "reflechit",
+   "age": "dès 10 ans",
+   "duree": "12 min",
+   "etapes": [
+    "Joue ou écoute do-mi-sol, puis do-mi bémol-sol, et dis ce que tu ressens.",
+    "Chante une chanson joyeuse très lentement et tout doucement : qu'est-ce qui change ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Une seule note peut transformer un accord majeur en accord mineur.",
+    "Une musique mineure est toujours triste.",
+    "Le tempo change aussi l'émotion.",
+    "Tout le monde ressent la même émotion en écoutant une musique.",
+    "Un bémol baisse une note."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "type": "vraifaux",
+   "num": 616,
+   "bulle": "Une seule petite note change, et le soleil devient pluie !",
+   "voix": "L'accord majeur sonne souvent clair et joyeux. L'accord mineur sonne souvent plus doux ou plus triste. Mais ce n'est pas une règle absolue.",
+   "apprendre": "Distinguer à l'oreille majeur et mineur et relier la musique à une émotion.",
+   "explication": "Joue do-mi-sol : c'est un accord <b>majeur</b>. Remplace le mi par le <b>mi bémol</b>, la touche noire juste à sa gauche : do-mi bémol-sol est un accord <b>mineur</b>. Une seule note a baissé, et l'<b>humeur</b> change ! Dans notre culture, on associe souvent le majeur à la <b>joie</b> et le mineur à la <b>tristesse</b> ou au mystère. Mais attention : c'est une <b>habitude</b>, pas une loi. Une musique mineure et rapide peut donner envie de danser. L'émotion dépend aussi du <b>tempo</b>, des <b>nuances</b>, du <b>timbre</b> et de tes souvenirs. Lent, doux et grave : plutôt calme ou triste. Rapide, fort et aigu : plutôt gai ou agité. Deux personnes peuvent ressentir des choses différentes, et les deux ont raison.",
+   "savais": "En musique, un bémol baisse une note d'un demi-ton et un dièse la monte d'un demi-ton. Sur le piano, c'est l'écart entre deux touches voisines, noires comprises.",
+   "magique": "Donne-moi quatre scènes et la musique qui irait avec chacune : tempo, nuance, instrument et humeur, niveau CM2.",
+   "conseil": "Demandez « qu'est-ce qui te fait dire ça ? » : l'enfant relie son émotion à un élément précis de la musique."
+  },
+  {
+   "chap": 137,
+   "titre": "Du chant grégorien au jazz",
+   "pose": "cartable",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "etapes": [
+    "Trace une frise et place : Moyen Âge, baroque, classique, romantique, jazz.",
+    "Écoute avec l'adulte un extrait de deux époques et compare les instruments.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Le chant grégorien date du Moyen Âge.",
+    "Bach a vécu après l'invention du jazz.",
+    "Chopin est un compositeur du XIXe siècle.",
+    "Le jazz est né aux États-Unis.",
+    "Quand une nouvelle musique arrive, les anciennes disparaissent toujours."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 617,
+   "bulle": "Mille ans de musique en une seule promenade : on y va ?",
+   "voix": "Au Moyen Âge, les moines chantent d'une seule voix. Des siècles plus tard, le jazz naît aux États-Unis.",
+   "apprendre": "Ranger des musiques et des compositeurs sur une frise du temps.",
+   "explication": "Au <b>Moyen Âge</b>, dans les monastères, on chante le <b>chant grégorien</b> : une seule mélodie, sans instrument. À l'époque <b>baroque</b>, aux XVIIe et XVIIIe siècles, on entend le clavecin et le violon : c'est le temps de <b>Vivaldi</b> et de <b>Bach</b>. À l'époque <b>classique</b>, à la fin du XVIIIe siècle, <b>Mozart</b> écrit des mélodies claires et équilibrées. Au XIXe siècle, les musiciens <b>romantiques</b>, comme <b>Chopin</b>, expriment des émotions fortes, et l'orchestre grandit. Au début du XXe siècle, le <b>jazz</b> naît aux États-Unis, à La Nouvelle-Orléans. Ensuite viennent le rock, puis les musiques <b>électroniques</b>. Une nouvelle musique n'efface pas les anciennes : on les joue toutes aujourd'hui.",
+   "savais": "Avant l'invention de l'enregistrement, on ne pouvait entendre de la musique que si quelqu'un la jouait ou la chantait près de soi. Le phonographe d'Edison date de 1877.",
+   "magique": "Présente-moi un compositeur ou une compositrice pour chaque époque, du Moyen Âge au jazz, niveau CM2.",
+   "conseil": "Deux extraits de trente secondes suffisent : faites chercher une ressemblance et une différence."
+  },
+  {
+   "chap": 137,
+   "titre": "Le blues et le jazz",
+   "pose": "applaudit",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "etapes": [
+    "Écoute avec l'adulte un morceau de jazz et repère le thème au début et à la fin.",
+    "Improvise avec ta voix sur « dou-bi-dou » pendant que l'adulte frappe la pulsation.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Improviser, c'est inventer la musique en la jouant.",
+    "Le jazz est né en France au Moyen Âge.",
+    "Le blues a été créé par des musiciens noirs américains.",
+    "Le swing donne envie de bouger.",
+    "Dans le jazz, un musicien n'écoute jamais les autres."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 618,
+   "bulle": "Doum, di-di doum… Le saxophone invente, et la batterie swingue !",
+   "voix": "Le blues et le jazz ont été créés par des musiciens noirs américains. Dans le jazz, on improvise : on invente en jouant.",
+   "apprendre": "Découvrir les origines du blues et du jazz, le swing et l'improvisation.",
+   "explication": "À la fin du XIXe siècle, dans le sud des <b>États-Unis</b>, les descendants des Africains réduits en <b>esclavage</b> chantent leurs peines et leurs espoirs : c'est le <b>blues</b>. Une phrase est souvent chantée <b>deux fois</b>, puis une autre lui répond. Au début du XXe siècle, à <b>La Nouvelle-Orléans</b>, des musiciens noirs mélangent le blues, les fanfares et d'autres musiques : le <b>jazz</b> est né. On y joue de la trompette, du saxophone, du piano, de la contrebasse, de la batterie. Le <b>swing</b> est un balancement du rythme qui donne envie de bouger. Les musiciens partent d'un <b>thème</b> connu, puis <b>improvisent</b> chacun leur tour : ils inventent une mélodie sur le moment, en écoutant les autres.",
+   "savais": "Le saxophone a été inventé par un Belge, Adolphe Sax, qui a déposé son brevet à Paris en 1846, bien avant la naissance du jazz.",
+   "magique": "Explique à un enfant de CM2 comment improviser une petite mélodie avec seulement trois notes.",
+   "conseil": "Dites clairement que cette musique est née dans une histoire d'injustice : elle montre aussi la force de ceux qui l'ont créée."
+  },
+  {
+   "chap": 137,
+   "titre": "Je compose une mélodie",
+   "pose": "eleve-tablette",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "etapes": [
+    "Invente une question qui finit sur sol et chante-la trois fois.",
+    "Trouve une réponse qui finit sur do, puis note les deux phrases.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Une mélodie est une suite de notes que l'on peut chanter.",
+    "Dans une mélodie, on ne doit jamais répéter une idée.",
+    "Finir sur la note de départ donne souvent l'impression d'être arrivé.",
+    "Noter sa mélodie permet de la rejouer.",
+    "Pour composer, il faut utiliser toutes les touches du piano."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 619,
+   "bulle": "Ma mélodie pose une question… puis elle trouve sa réponse !",
+   "voix": "Une phrase musicale peut rester en suspens, comme une question. La réponse, elle, se termine souvent sur la note de départ.",
+   "apprendre": "Inventer une phrase musicale et sa réponse avec quelques notes.",
+   "explication": "Une <b>mélodie</b> est une suite de notes que l'on peut chanter. Comme un texte, elle est faite de <b>phrases</b>, avec des respirations. Pour en inventer une, choisis <b>cinq notes</b> : do, ré, mi, fa, sol. Écris d'abord une <b>question</b> de huit temps qui finit sur ré ou sur sol : on sent que ce n'est pas terminé. Puis écris la <b>réponse</b> : reprends le début et finis sur <b>do</b>. Ça y est, on se sent arrivé ! Exemple. Question : do, ré, mi, do, mi, fa, sol. Réponse : sol, fa, mi, ré, do, ré, do. Pour que ta mélodie soit agréable, <b>répète</b> une idée, avance souvent par notes <b>voisines</b> et mets un seul grand <b>saut</b>. Note-la pour ne pas l'oublier !",
+   "savais": "Le début de la Cinquième symphonie de Beethoven tient en quatre notes : trois courtes et une longue. Avec cette toute petite idée, il construit un mouvement entier.",
+   "magique": "Propose-moi trois questions musicales avec do, ré, mi, fa, sol, et laisse-moi inventer les réponses, niveau CM2.",
+   "conseil": "Notez la mélodie avec le nom des notes, même sans portée : l'enfant pourra la rejouer demain."
+  },
+  {
+   "chap": 137,
+   "titre": "La musique au cinéma",
+   "pose": "lecture",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "etapes": [
+    "Regarde avec l'adulte une courte scène sans le son, puis avec le son.",
+    "Choisis deux musiques très différentes pour la même image et compare.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "La musique peut faire changer l'ambiance d'une scène.",
+    "Dans un film, il doit y avoir de la musique tout le temps.",
+    "Un leitmotiv est un thème qui revient avec un personnage.",
+    "Le silence peut créer de l'émotion.",
+    "Les personnages entendent toujours la musique du film."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 620,
+   "bulle": "Même image, autre musique : et tout le film change !",
+   "voix": "Au cinéma, la musique dit ce que les images ne montrent pas : la peur, la joie, le danger qui approche.",
+   "apprendre": "Comprendre ce que la musique ajoute à une scène de film.",
+   "explication": "Imagine une porte qui s'ouvre lentement. Avec une musique <b>grave</b> et tenue, on a peur. Avec une mélodie <b>sautillante</b>, on s'attend à une blague ! La <b>musique de film</b> guide nos <b>émotions</b>. Elle peut aussi annoncer ce qui va arriver, donner le <b>rythme</b> d'une poursuite, ou situer l'histoire dans un pays et une époque. Certains personnages ont leur propre thème, qui revient à chaque apparition : c'est un <b>leitmotiv</b>. Parfois, les personnages entendent la musique, par exemple à la radio ; parfois, seuls les spectateurs l'entendent. La personne qui l'écrit est la <b>compositrice</b> ou le <b>compositeur</b> : elle regarde les images et compte les secondes. Et le <b>silence</b> est aussi très puissant.",
+   "savais": "En 1908, le compositeur Camille Saint-Saëns a écrit une musique spécialement pour un film muet, « L'Assassinat du duc de Guise ». C'est l'une des toutes premières musiques de film.",
+   "magique": "Décris une scène de film toute simple et propose trois musiques qui changent complètement son ambiance, niveau CM2.",
+   "conseil": "Coupez le son d'un dessin animé connu : l'enfant remarque aussitôt tout ce que la musique racontait."
+  },
+  {
+   "chap": 137,
+   "titre": "La Marseillaise, histoire d'un chant",
+   "pose": "tableau",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "etapes": [
+    "Écoute le premier couplet et le refrain, puis cherche avec l'adulte le sens de deux mots difficiles.",
+    "Place 1792, 1795 et 1879 sur une frise.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "La Marseillaise a été composée à Marseille.",
+    "Rouget de Lisle a écrit La Marseillaise.",
+    "La Marseillaise date de la Révolution française.",
+    "La Marseillaise est l'hymne de toute l'Europe.",
+    "L'hymne national est cité dans la Constitution."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "type": "vraifaux",
+   "num": 621,
+   "bulle": "Écrite en une nuit à Strasbourg, elle porte pourtant le nom de Marseille !",
+   "voix": "La Marseillaise naît en avril mille sept cent quatre-vingt-douze, pendant la Révolution. C'est aujourd'hui l'hymne national de la France.",
+   "apprendre": "Connaître l'histoire de La Marseillaise et comprendre le sens d'un hymne national.",
+   "explication": "En <b>avril 1792</b>, la France révolutionnaire entre en guerre. À <b>Strasbourg</b>, un officier, <b>Claude Joseph Rouget de Lisle</b>, écrit en une nuit un chant pour donner du courage aux soldats : le « Chant de guerre pour l'armée du Rhin ». Des volontaires venus de <b>Marseille</b> le chantent en arrivant à Paris pendant l'été : les Parisiens l'appellent <b>La Marseillaise</b>. Il devient chant national le <b>14 juillet 1795</b>, puis, après de longues périodes d'oubli ou d'interdiction, l'<b>hymne national</b> en <b>1879</b>. Ses paroles parlent de guerre, car elles datent d'un temps où le pays se battait. Aujourd'hui, on la chante pour montrer qu'on forme un même <b>peuple</b>, attaché à la liberté. On l'écoute avec <b>respect</b>.",
+   "savais": "La Marseillaise est inscrite dans la Constitution : l'article 2 dit que l'hymne national est « La Marseillaise ».",
+   "magique": "Explique le sens des mots « étendard », « tyrannie » et « sillons » dans La Marseillaise à un enfant de CM2.",
+   "conseil": "Les paroles sont violentes : expliquez qu'elles parlent d'une guerre ancienne et qu'on ne les prend plus au pied de la lettre."
+  },
+  {
+   "chap": 138,
+   "titre": "Les quatre paramètres du son",
+   "pose": "tableau",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "etapes": [
+    "Chante une note, puis change un seul paramètre à la fois : plus fort, plus longue, plus aiguë.",
+    "Choisis un son autour de toi et décris-le avec les quatre paramètres.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "La fréquence d'un son se mesure en hertz.",
+    "Un son plus fort est forcément plus aigu.",
+    "Le timbre permet de distinguer deux instruments qui jouent la même note.",
+    "L'intensité d'un son se mesure en secondes.",
+    "Plus la fréquence est grande, plus le son est aigu."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "type": "vraifaux",
+   "num": 622,
+   "bulle": "Quatre boutons, et tu peux régler n'importe quel son : hauteur, durée, intensité, timbre !",
+   "voix": "La hauteur dit si le son est grave ou aigu. L'intensité dit s'il est fort ou doux. La durée et le timbre complètent son portrait.",
+   "apprendre": "Décrire un son avec ses quatre paramètres et le vocabulaire juste.",
+   "explication": "Un son est une <b>vibration</b> qui voyage dans l'air. On le décrit avec quatre <b>paramètres</b>. La <b>hauteur</b> : grave ou aigu. Elle dépend de la <b>fréquence</b>, le nombre de vibrations par seconde, mesurée en <b>hertz</b> (Hz). Plus la fréquence est grande, plus le son est aigu. La <b>durée</b> : long ou court. L'<b>intensité</b> : fort ou doux, mesurée en <b>décibels</b> (dB). Le <b>timbre</b> : la couleur du son, qui permet de reconnaître une voix ou un instrument. Ces paramètres sont <b>indépendants</b> : on peut changer l'un sans toucher aux autres. Une même note jouée plus fort garde la même hauteur. Le même la joué au piano, puis au violon, change seulement de timbre.",
+   "savais": "Les musiciens s'accordent sur le la à 440 hertz : l'air vibre alors 440 fois par seconde.",
+   "magique": "Donne-moi cinq sons du quotidien et décris chacun avec hauteur, durée, intensité et timbre, niveau sixième.",
+   "conseil": "Demandez toujours « qu'est-ce qui a changé ? » : l'erreur la plus fréquente est de confondre hauteur et intensité."
+  },
+  {
+   "chap": 138,
+   "titre": "Lire une petite partition",
+   "pose": "dictee",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "etapes": [
+    "Écris une mesure à quatre temps avec une blanche et deux noires, puis frappe-la.",
+    "Prends une partition simple et montre la clé, le chiffrage, une barre de mesure et une nuance.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "La blanche dure deux temps.",
+    "Dans une mesure à 4/4, il y a quatre temps.",
+    "La croche dure plus longtemps que la noire.",
+    "La lettre p veut dire que l'on joue très vite.",
+    "Les barres de mesure séparent les mesures."
+   ],
+   "reponses": [
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "type": "vraifaux",
+   "num": 623,
+   "bulle": "Clé de sol, quatre temps, première note : ta partition t'attend !",
+   "voix": "Une partition se lit de gauche à droite. La mesure regroupe les temps, et le chiffrage dit combien il y en a.",
+   "apprendre": "Lire une petite partition : notes, rythmes, mesures et nuances.",
+   "explication": "Une <b>partition</b> se lit de gauche à droite. On regarde d'abord la <b>clé</b>, puis le <b>chiffrage</b>, par exemple <b>4/4</b> : le chiffre du haut dit qu'il y a <b>quatre temps</b> par mesure, celui du bas qu'un temps vaut une noire. Les <b>barres de mesure</b> séparent les mesures. Les <b>figures</b> donnent la durée : la <b>ronde</b> dure quatre temps, la <b>blanche</b> deux, la <b>noire</b> un, la <b>croche</b> un demi. Dans une mesure à 4/4, le total fait toujours quatre temps, silences compris. La <b>place</b> sur la portée donne la hauteur. Les nuances sont écrites dessous : <b>p</b> pour piano, <b>f</b> pour forte. Méthode : dis le rythme, nomme les notes, puis chante les deux ensemble, lentement.",
+   "savais": "Les premières partitions imprimées avec des caractères mobiles datent des environs de 1500, à Venise. Avant, on copiait toute la musique à la main.",
+   "magique": "Donne-moi quatre mesures à 4/4 à compléter avec la bonne figure de note, avec les solutions, niveau sixième.",
+   "conseil": "Pas besoin de savoir lire la musique : vérifiez seulement que le total de chaque mesure fait bien quatre temps."
+  },
+  {
+   "chap": 138,
+   "titre": "La forme : ABA, rondo, variations",
+   "pose": "reflechit",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "etapes": [
+    "Chante « Ah ! vous dirai-je, maman » et lève la main quand la partie A revient.",
+    "Écoute avec l'adulte la « Lettre à Élise » et note les lettres au fur et à mesure.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Dans la forme ABA, la première partie revient à la fin.",
+    "Dans un rondo, le refrain n'est joué qu'une seule fois.",
+    "Dans une variation, le thème est transformé.",
+    "On utilise des lettres pour noter la forme d'une musique.",
+    "Une œuvre bien construite ne répète jamais rien."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 624,
+   "bulle": "A, B, puis encore A : les compositeurs jouent aux cubes avec la musique !",
+   "voix": "Pour comprendre la forme d'une musique, je cherche ce qui revient, ce qui change et ce qui est nouveau.",
+   "apprendre": "Repérer la construction d'une œuvre : forme ABA, rondo, thème et variations.",
+   "explication": "Une œuvre musicale est <b>construite</b>, comme un bâtiment. Pour voir son plan, on donne une <b>lettre</b> à chaque partie. Quand une musique revient, on reprend la même lettre. La forme <b>ABA</b> : une première partie, une partie différente, puis le retour de la première. « Ah ! vous dirai-je, maman » est construit ainsi. Le <b>rondo</b> : un refrain A revient entre des couplets toujours nouveaux, <b>ABACA</b>. La célèbre « Lettre à Élise » de Beethoven suit ce plan. Le <b>thème et variations</b> : on entend un thème, puis il revient <b>transformé</b> : plus rapide, plus orné, en mineur. Les compositeurs jouent avec trois idées : la <b>répétition</b>, le <b>contraste</b> et la <b>variation</b>. Trop de répétition ennuie ; trop de nouveauté perd l'auditeur.",
+   "savais": "Mozart avait vingt-cinq ans environ quand il a écrit ses douze variations sur « Ah ! vous dirai-je, maman », un air français déjà connu de tous.",
+   "magique": "Propose-moi un rondo ABACA à jouer avec des percussions corporelles, avec les gestes de chaque partie, niveau sixième.",
+   "conseil": "Posez des objets : un cube bleu pour A, un rouge pour B. La forme devient visible pendant l'écoute."
+  },
+  {
+   "chap": 138,
+   "titre": "La polyphonie",
+   "pose": "famille",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "etapes": [
+    "L'adulte tient une note sur « ou » : chante une chanson simple par-dessus.",
+    "Répète « ding, daing, dong » en ostinato pendant que l'adulte chante « Frère Jacques ».",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "La polyphonie, c'est une seule personne qui chante une seule note.",
+    "Un ostinato est un petit motif répété.",
+    "Chanter à l'unisson, c'est chanter tous la même mélodie.",
+    "La voix de basse est la plus aiguë du chœur.",
+    "Dans un canon, les voix commencent en décalé."
+   ],
+   "reponses": [
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "type": "vraifaux",
+   "num": 625,
+   "bulle": "Plusieurs mélodies en même temps, et pourtant tout s'accorde !",
+   "voix": "La polyphonie, c'est chanter ou jouer plusieurs voix différentes ensemble. Chacun tient la sienne et écoute celle des autres.",
+   "apprendre": "Distinguer monodie et polyphonie et tenir une voix dans un chant à deux.",
+   "explication": "Quand tout le monde chante la même mélodie, à l'<b>unisson</b>, c'est une <b>monodie</b>. Quand on entend <b>plusieurs voix différentes</b> en même temps, c'est une <b>polyphonie</b>. Il existe plusieurs façons d'en faire. Le <b>bourdon</b> : une voix tient une seule note pendant que l'autre chante. L'<b>ostinato</b> : une voix répète sans cesse un petit motif. Le <b>canon</b> : les voix chantent la même mélodie en décalé. Le <b>contrepoint</b> : chaque voix a sa propre mélodie. Dans un chœur, on trouve souvent quatre pupitres, du plus aigu au plus grave : <b>soprano, alto, ténor, basse</b>. Pour réussir, connais ta partie par cœur, chante sans forcer et garde toujours une oreille sur les autres.",
+   "savais": "Le cantu in paghjella, un chant polyphonique corse à trois voix transmis à l'oral, est inscrit depuis 2009 au patrimoine culturel immatériel de l'UNESCO.",
+   "magique": "Explique comment transformer « Frère Jacques » en chant à deux voix, du plus facile au plus difficile, niveau sixième.",
+   "conseil": "Chantez la voix la plus stable : l'enfant pourra s'appuyer sur vous. Enregistrez-vous seulement si tout le monde est d'accord."
+  },
+  {
+   "chap": 138,
+   "titre": "Musique, mythes et opéra",
+   "pose": "lecture",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "etapes": [
+    "Raconte à l'adulte le mythe d'Orphée en cinq phrases.",
+    "Écoute un court extrait d'opéra et cherche l'émotion du personnage.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Orphée joue de la lyre.",
+    "Eurydice est une déesse de la guerre.",
+    "Un opéra est une histoire chantée sur scène.",
+    "L'Orfeo de Monteverdi date de 1607.",
+    "Le livret est un instrument de l'orchestre."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 626,
+   "bulle": "Avec sa lyre, Orphée charme les animaux, les arbres… et même les Enfers !",
+   "voix": "Pour ramener Eurydice, Orphée ne doit pas se retourner. Ce mythe a inspiré l'un des premiers opéras, en mille six cent sept.",
+   "apprendre": "Relier le mythe d'Orphée à la naissance de l'opéra.",
+   "explication": "Dans la mythologie grecque, <b>Orphée</b> est un poète et musicien. Quand il joue de la <b>lyre</b>, les animaux s'approchent et les arbres se penchent pour l'écouter. Sa femme <b>Eurydice</b> meurt, piquée par un serpent. Orphée descend aux <b>Enfers</b> et chante si bien que le dieu <b>Hadès</b> accepte de la laisser partir, à une condition : ne pas se <b>retourner</b> avant d'être dehors. Presque arrivé, il se retourne… et la perd pour toujours. En <b>1607</b>, en Italie, <b>Claudio Monteverdi</b> en fait « <b>L'Orfeo</b> », un des premiers grands <b>opéras</b>. Un opéra est une histoire <b>chantée</b> sur scène, avec un orchestre, des décors et des costumes. Les <b>airs</b> expriment les émotions ; les <b>récitatifs</b>, presque parlés, font avancer l'histoire.",
+   "savais": "Le texte d'un opéra s'appelle un livret, de l'italien « libretto », petit livre : les spectateurs pouvaient l'acheter pour suivre l'histoire.",
+   "magique": "Raconte le mythe d'Orphée en quatre tableaux d'opéra, avec la musique imaginée pour chacun, niveau sixième.",
+   "conseil": "Un air de deux ou trois minutes suffit pour découvrir l'opéra. Racontez la scène avant de l'écouter."
+  },
+  {
+   "chap": 138,
+   "titre": "Créer un morceau sur ordinateur",
+   "pose": "eleve-tablette",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "etapes": [
+    "Imagine sur papier un morceau de trois pistes et dessine quand chacune joue.",
+    "Avec l'adulte, essaie un logiciel ou fais les trois pistes avec la voix et les mains.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Une boucle est un extrait qui se répète.",
+    "Le mixage consiste à effacer toutes les pistes.",
+    "Le tempo se compte en battements par minute.",
+    "J'ai le droit d'utiliser n'importe quelle chanson dans mon morceau et de le publier.",
+    "Une piste peut contenir un seul instrument."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "type": "vraifaux",
+   "num": 627,
+   "bulle": "Une piste pour la batterie, une pour la basse, une pour la mélodie : ton studio est prêt !",
+   "voix": "Je pose des boucles sur des pistes, puis je règle le volume de chacune. C'est le mixage.",
+   "apprendre": "Créer un petit morceau avec des pistes, des boucles et un mixage.",
+   "explication": "Sur un ordinateur ou une tablette, un <b>logiciel de musique</b> montre plusieurs lignes : les <b>pistes</b>. Chaque piste contient un instrument ou une voix. Une <b>boucle</b> est un petit extrait qui se répète sans coupure. Commence par choisir le <b>tempo</b>, en battements par minute (<b>BPM</b>). Pose ensuite une boucle de batterie, puis une basse, puis une mélodie. Pense à la <b>forme</b> : une introduction, une partie A, une partie B, un retour, une fin. Enlève parfois une piste : le vide crée une <b>surprise</b>. Pour finir, fais le <b>mixage</b> : règle le volume de chaque piste pour que tout s'entende bien. Attention au <b>droit d'auteur</b> : utilise des sons fournis avec le logiciel, les tiens, ou des sons libres de droits.",
+   "savais": "Dès 1948, à Paris, Pierre Schaeffer a composé une étude avec des bruits de trains enregistrés. Il a appelé cette façon de créer « musique concrète ».",
+   "magique": "Aide-moi à faire le plan d'un morceau d'une minute avec trois pistes et une forme claire, niveau sixième.",
+   "conseil": "Choisissez ensemble un logiciel sans publicité et sans compte à créer. Le morceau reste à la maison, on ne le publie pas."
+  },
+  {
+   "chap": 138,
+   "titre": "Protéger ses oreilles",
+   "pose": "eleve-marche",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "etapes": [
+    "Règle avec l'adulte le volume maximal de ton appareil.",
+    "Écoute ta musique : si tu n'entends plus une personne qui te parle à un mètre, baisse le son.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "L'intensité sonore se mesure en décibels.",
+    "Les cellules détruites de l'oreille repoussent toujours.",
+    "Faire des pauses protège les oreilles.",
+    "Un sifflement qui dure dans l'oreille n'a aucune importance.",
+    "Plus un son est fort, moins on doit l'écouter longtemps."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "type": "vraifaux",
+   "num": 628,
+   "bulle": "Tes oreilles ne se referment jamais, même la nuit. Prends-en soin !",
+   "voix": "Un son trop fort ou trop long abîme l'oreille, et les cellules détruites ne repoussent pas. Je baisse, je m'éloigne, je fais des pauses.",
+   "apprendre": "Connaître les niveaux sonores dangereux et les gestes qui protègent l'audition.",
+   "explication": "L'intensité d'un son se mesure en <b>décibels</b> (dB). Une conversation fait environ <b>60 dB</b>. À partir d'environ <b>80 dB</b>, le danger dépend du <b>temps</b> : plus le son est fort, moins on peut l'écouter longtemps. Vers <b>120 dB</b>, le son fait mal et peut blesser tout de suite. Dans l'oreille interne, des milliers de <b>cellules ciliées</b> transforment les vibrations en messages pour le cerveau. Détruites, elles <b>ne repoussent pas</b>. Des signaux d'alerte : des <b>sifflements</b>, appelés <b>acouphènes</b>, ou l'impression d'avoir du coton dans les oreilles. Les bons gestes : <b>volume</b> à la moitié au casque, <b>pauses</b> régulières, distance avec les haut-parleurs et <b>protections</b> au concert. Si un sifflement dure, on en parle vite à un adulte et à un médecin.",
+   "savais": "L'échelle des décibels est trompeuse : 3 décibels de plus, et l'énergie du son est déjà deux fois plus grande.",
+   "magique": "Fais une affiche de six conseils pour écouter de la musique au casque sans abîmer ses oreilles, niveau sixième.",
+   "conseil": "Montrez l'exemple et réglez la limite de volume de l'appareil. Une gêne qui dure après un bruit fort demande un avis médical rapide."
+  },
+  {
+   "chap": 138,
+   "titre": "Les métiers de la musique",
+   "pose": "cartable",
+   "age": "dès 11 ans",
+   "duree": "15 min",
+   "etapes": [
+    "Choisis un de ces métiers et écris trois questions à poser à une personne qui l'exerce.",
+    "Cherche avec l'adulte tous les métiers nécessaires pour un concert.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "items": [
+    "Un luthier fabrique et répare des instruments à cordes.",
+    "L'ingénieur du son dirige l'orchestre avec une baguette.",
+    "Le parolier écrit les textes des chansons.",
+    "Un concert demande un travail d'équipe.",
+    "Pour travailler dans la musique, il faut obligatoirement être chanteur."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "type": "vraifaux",
+   "num": 629,
+   "bulle": "Derrière une chanson, il y a des dizaines de métiers que l'on ne voit pas !",
+   "voix": "La luthière fabrique le violon, l'ingénieur du son règle les micros, la cheffe dirige l'orchestre. Tous travaillent ensemble.",
+   "apprendre": "Découvrir des métiers de la musique et les qualités qu'ils demandent.",
+   "explication": "La musique fait vivre beaucoup de métiers. Certains <b>créent</b> : la compositrice ou le <b>compositeur</b> invente la musique, la parolière ou le <b>parolier</b> écrit les textes. D'autres <b>jouent</b> : musiciens, chanteuses, choristes. La <b>cheffe</b> ou le chef d'orchestre prépare les répétitions et dirige le concert. La <b>luthière</b> ou le luthier fabrique et répare les violons et les guitares ; pour le piano, on appelle l'<b>accordeur</b>. L'<b>ingénieure du son</b> ou l'ingénieur du son place les micros, enregistre et mixe. Les <b>régisseurs</b> installent la scène et veillent à la sécurité. Il y a aussi les <b>professeurs</b> de musique, les bibliothécaires et les journalistes. Tous ces métiers demandent de l'écoute, de la précision et du travail en <b>équipe</b>.",
+   "savais": "Le mot « luthier » vient du luth, un instrument à cordes très joué au Moyen Âge et à la Renaissance.",
+   "magique": "Raconte la journée d'un ingénieur du son le jour d'un concert, heure par heure, niveau sixième.",
+   "conseil": "Une école de musique ou un conservatoire ouvre souvent ses portes : c'est une bonne occasion de rencontrer ces professionnels."
   }
  ],
  "regles": [

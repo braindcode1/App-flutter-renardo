@@ -58,7 +58,10 @@ void main() {
     test('les activités et les chapitres se suivent, 3 étapes chacune', () {
       expect(contenu.activites.length, greaterThanOrEqualTo(176));
       expect(contenu.chapitres.length, greaterThanOrEqualTo(35));
-      expect([for (final a in contenu.activites) a.num], List.generate(contenu.activites.length, (i) => i + 1));
+      // les numéros du programme sont réservés d'avance : il peut rester des trous, jamais de doublon ni de désordre
+      final nums = [for (final a in contenu.activites) a.num];
+      expect(nums, [...nums.toSet()]..sort());
+      expect(nums.take(406), List.generate(406, (i) => i + 1));
       for (final a in contenu.activites) {
         expect(a.etapes, hasLength(3), reason: a.titre);
         if (a.quiz) expect(a.reponses, hasLength(a.items.length), reason: a.titre);

@@ -23,3 +23,13 @@ Leçons rédigées par l'API Claude, relues une première fois par Claude Code. 
 
 ## Chiffres à revérifier à chaque mise à jour
 302 (population mondiale), 303 (nombre de communes), 311 (tourisme), 313 (record du TGV), 331 (Voyager 1).
+
+# À relire : cours du programme, du CP à la 6e (décembre 2026)
+
+Leçons écrites et contrôlées par un outil (longueurs, doublons exacts, format), puis relues une seule fois. Les textes officiels n'ont pas pu être ouverts : education.gouv.fr et eduscol refusent la lecture automatique. **Aucune leçon n'a donc été comparée mot à mot au Bulletin officiel** : un adulte doit le faire avec les références du plan (docs/programme/PLAN-LECONS-ET-JEUX.md).
+
+## Musique (592 à 629)
+- **Programme** : une consultation sur de nouveaux programmes d'arts des cycles 2 et 3 a eu lieu du 9 février au 20 mars 2026. Aucun texte définitif trouvé ; les projets n'ont pas pu être téléchargés. Vérifier si un nouveau programme est paru.
+- **Faits et dates à vérifier** : La Marseillaise (621, avril 1792, Strasbourg), l'opéra sur Orphée (626, 1607), l'Ode à la joie et l'hymne européen (612), les premières partitions imprimées (623), l'origine du jazz et du blues (618).
+- **Santé** : les conseils pour protéger l'oreille (628).
+- **Reclassement** : 62 à 67, 315 et 316 passent en CM2. Leurs textes parlés n'ont pas changé.
