@@ -43,3 +43,11 @@ Mis à jour le 23/12/2026 : voix et montage 326 à 349 terminés (voir le plan �
 - **Partage du travail (Mika, 23/12/2026)** : le montage de 350 à 380 est fait par un autre agent ; cette session monte et publie seulement 326 à 349. Pour 350 à 380 : vérifier le cadrage des images (voir « Cadrage corrigé ») avant le rendu.
 - **Reprendre à** : voix 381 (scènes 7 à 9), puis 382 à 400 ; rendu de 326 à 349.
 - **Reste ensuite** : publication du lot 326 à 349, application (liste-site.py, tests, PR brouillon).
+
+## Publication de 326 à 332 (23/12/2026)
+
+- Planches de 326 à 332 regardées : bonnes. Le son n'a pas été écouté.
+- Site : les 7 vidéos sont ajoutées à `src/data/lecons.json` (236 → 243, anciennes entrées identiques, empreintes contrôlées à l'adresse publique).
+- **Site pas encore publié** : la page Store et le passage au gratuit attendent aussi une publication, réservée à Mika. Publier met les deux en ligne.
+- Application : PR 28 en brouillon, `videos-cours.json` 226 → 243 (116 à 125 et 326 à 332).
+- Reste : rendu, contrôle et publication de 333 à 349, dans la même PR. Filtres du site à ajouter à partir de 337 (« Le sport et le corps », « Logique et échecs »).
