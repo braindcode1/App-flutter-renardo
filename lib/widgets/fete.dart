@@ -1,16 +1,20 @@
 import 'dart:math';
+import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import '../app/theme.dart';
 import '../data/cartes.dart';
+import '../data/kits.dart';
 import '../data/monde.dart';
 import 'anim.dart';
 import 'carte_collection.dart';
+import 'carte_kit.dart';
 import 'carte_pays.dart';
 import 'communs.dart';
 import 'globe.dart';
+import 'montage.dart';
 
 /// Ce que le sans-faute ouvre sur la carte du monde.
 class MondeFete {
@@ -29,8 +33,15 @@ class MondeFete {
 /// Le bronze, l'argent et l'or ont chacun leur lumière, leurs particules et leur élan ; le sans-faute ouvre un second
 /// acte, la carte du monde.
 /// Toucher l'écran va droit à la fin. Rien ne s'affiche si l'enfant a coupé les animations sur son appareil.
+/// Un jeu en papier et ses feuilles déjà dessinées, prêtes à se plier.
+class MontageFete {
+  const MontageFete({required this.kit, required this.papier});
+  final Kit kit;
+  final List<ui.Image> papier;
+}
+
 class Fete extends StatefulWidget {
-  const Fete({super.key, required this.titre, required this.couleur, this.etoiles, this.score, this.carte, this.monde, this.encore = 0});
+  const Fete({super.key, required this.titre, required this.couleur, this.etoiles, this.score, this.phrase, this.recto, this.verso, this.nom, this.mot = 'GAGNÉE', this.monde, this.montage, this.encore = 0});
   final String titre;
   final Color couleur;
 
@@ -40,8 +51,16 @@ class Fete extends StatefulWidget {
   /// Bonnes réponses et nombre de questions.
   final (int, int)? score;
 
-  /// La carte gagnée ou améliorée.
-  final CarteAlbum? carte;
+  /// Une phrase à la place du score (la fin d'un jeu).
+  final String? phrase;
+
+  /// La carte gagnée ou améliorée, son dos, son nom, et le mot du tampon.
+  final Widget? recto, verso;
+  final String? nom;
+  final String mot;
+
+  /// Le jeu en papier gagné : sa feuille se plie sous les yeux de l'enfant.
+  final MontageFete? montage;
 
   /// Le second acte du sans-faute.
   final MondeFete? monde;
@@ -66,7 +85,8 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
   late final double _score = widget.etoiles == null ? 1.1 : _etoiles + _pasEtoile * 2 + _vol;
   late final double _carte = _score + .25, _tampon = _carte + 1.45;
   late final double _monde = _tampon + 1.0;
-  late final double _bouton = widget.monde != null ? _monde + 2.9 : (widget.carte == null ? _score + .7 : _tampon + .55);
+  late final double _montage = _score + 1.0;
+  late final double _bouton = widget.montage != null ? _montage + 8.0 : widget.monde != null ? _monde + 2.9 : (widget.recto == null ? _score + .7 : _tampon + .55);
   late final double _total = _bouton + .7;
 
   late final _temps = AnimationController(vsync: this, duration: Duration(milliseconds: (_total * 1000).round()));
@@ -74,8 +94,9 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
   late final _boucle = AnimationController(vsync: this, duration: const Duration(seconds: 12));
   late final List<double> _chocs = [
     for (var i = 0; i < (widget.etoiles ?? 0); i++) _etoiles + _pasEtoile * i + _vol,
-    if (widget.carte != null) _tampon,
+    if (widget.recto != null) _tampon,
     if (widget.monde != null) _monde + 1.5,
+    if (widget.montage != null) _montage + 7.3,
   ];
   int _vibre = 0;
 
@@ -157,7 +178,7 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
     final marge = MediaQuery.paddingOf(context).top;
     final h = s.height, w = s.width;
     final milieu = w / 2;
-    final sansCarte = widget.carte == null;
+    final sansCarte = widget.recto == null;
     final yTitre = marge + h * (sansCarte ? .12 : .045), yEtoiles = yTitre + 112.0;
     final ecart = min(104.0, w * .26);
     Offset place(int i) => Offset(milieu + (i - 1) * ecart, yEtoiles + (i == 1 ? -8 : 10));
@@ -194,7 +215,7 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
           Positioned(top: yTitre, left: 12, right: 12, height: 66, child: FittedBox(child: _titre(widget.titre, _lettres))),
           if (widget.etoiles != null)
             for (var i = 0; i < 3; i++) _etoile(i, place(i), Offset(milieu, h + 60)),
-          if (widget.score case (final bons, final total))
+          if (widget.score != null || widget.phrase != null)
             Positioned(
               top: yScore,
               left: 0,
@@ -205,24 +226,26 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
                   child: Container(
                     padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 3),
                     decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(20)),
-                    child: Text('${(bons * k(_score, .6, Curves.easeOut)).round()} / $total bonnes réponses', style: titreCarte.copyWith(fontSize: 18)),
+                    constraints: BoxConstraints(maxWidth: w - 40),
+                    child: Text(switch (widget.score) { (final bons, final total) => '${(bons * k(_score, .6, Curves.easeOut)).round()} / $total bonnes réponses', null => widget.phrase! }, textAlign: TextAlign.center, style: titreCarte.copyWith(fontSize: 18)),
                   ),
                 ),
               ),
             ),
-          if (widget.carte case final c?) ...[
-            _carteQuiTourne(c, centreCarte, largeCarte, h),
+          if (widget.recto != null) ...[
+            _carteQuiTourne(centreCarte, largeCarte, h),
             if (t >= _tampon - .26)
               Positioned(
                 left: coin.dx - 52,
                 top: coin.dy - 52,
                 child: Opacity(
                   opacity: k(_tampon - .26, .1),
-                  child: Transform.scale(scale: 3.4 - 2.4 * k(_tampon - .26, .26, Curves.easeInQuart) - .12 * sin(choc * pi), child: Tampon(widget.metal, taille: 104)),
+                  child: Transform.scale(scale: 3.4 - 2.4 * k(_tampon - .26, .26, Curves.easeInQuart) - .12 * sin(choc * pi), child: Tampon(widget.metal, taille: 104, mot: widget.mot)),
                 ),
               ),
           ],
           _renardeau(s, sansCarte),
+          if (widget.montage case final m? when t >= _montage) Positioned.fill(child: _acteMontage(m, s, marge)),
           if (widget.monde case final m? when t >= _monde) Positioned.fill(child: _acteMonde(m, s, marge, coin)),
           Positioned(
             left: 24,
@@ -232,7 +255,7 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
               ignoring: t < _bouton,
               child: Transform.translate(
                 offset: Offset(0, 130 * (1 - k(_bouton, .6, Curves.easeOutBack))),
-                child: GrosBouton(key: const Key('fete-suite'), texte: _choisir ? 'Choisir mon pays' : (widget.carte == null ? 'Voir mon résultat' : '${widget.carte!.nom} est à toi !'), sousTexte: widget.encore > 0 ? 'Encore ${widget.encore} étoile${widget.encore > 1 ? 's' : ''} pour l\'or' : null, icone: _choisir ? Icons.public_rounded : Icons.arrow_forward_rounded, couleur: Couleurs.orange, onTap: _toucher),
+                child: GrosBouton(key: const Key('fete-suite'), texte: _choisir ? 'Choisir mon pays' : (widget.montage != null ? 'Continuer' : widget.nom == null ? 'Voir mon résultat' : '${widget.nom} est à toi !'), sousTexte: widget.encore > 0 ? 'Encore ${widget.encore} étoile${widget.encore > 1 ? 's' : ''} pour l\'or' : null, icone: _choisir ? Icons.public_rounded : Icons.arrow_forward_rounded, couleur: Couleurs.orange, onTap: _toucher),
               ),
             ),
           ),
@@ -283,7 +306,7 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
   }
 
   /// La carte arrive du fond, face cachée, tourne deux fois et demie et se dévoile.
-  Widget _carteQuiTourne(CarteAlbum c, Offset centre, double large, double h) {
+  Widget _carteQuiTourne(Offset centre, double large, double h) {
     final a = k(_carte, 1.35, Curves.easeOutCubic), zoom = k(_carte, 1.2, Curves.easeOutBack);
     if (a == 0) return const SizedBox.shrink();
     final repos = k(_carte + 1.35, .5);
@@ -303,7 +326,7 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
           ..rotateZ((1 - a) * -.5),
         child: DecoratedBox(
           decoration: BoxDecoration(borderRadius: BorderRadius.circular(16), boxShadow: const [BoxShadow(color: Colors.black45, blurRadius: 24, offset: Offset(0, 12))]),
-          child: dos ? VersoCarte(c.collection) : RectoCarte(c, widget.metal!),
+          child: dos ? widget.verso : widget.recto,
         ),
       ),
     );
@@ -361,7 +384,7 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
           ),
         ),
         // la carte gagnée reste là, en petit, tamponnée ; et le pays offert à côté
-        for (final (i, carte) in [RectoCarte(widget.carte!, Metal.or), if (but != null) RectoPays(but)].indexed)
+        for (final (i, carte) in [widget.recto!, if (but != null) RectoPays(but)].indexed)
           Positioned(
             left: 22 + i * w * .29,
             bottom: 112 + MediaQuery.paddingOf(context).bottom - h * .4 * (1 - carteP),
@@ -372,6 +395,97 @@ class _FeteState extends State<Fete> with TickerProviderStateMixin {
           right: 6,
           bottom: 100 + MediaQuery.paddingOf(context).bottom + sin(_boucle.value * 2 * pi * 8).abs() * 12,
           child: Transform.translate(offset: Offset(220 * (1 - k(_monde + 1.8, .8, Curves.elasticOut)), 0), child: Renardeau('eleve-trophee', hauteur: min(200, h * .22))),
+        ),
+      ]),
+    );
+  }
+
+  /// Le second acte d'un jeu : la feuille imprimée se découpe, se plie et devient l'objet ; puis sa carte arrive.
+  Widget _acteMontage(MontageFete m, Size s, double marge) {
+    final w = s.width, h = s.height, d = _montage, kit = m.kit;
+    const debut = .5, duree = 5.0, fin = debut + duree;
+    final p = ((t - d - debut) / duree).clamp(0.0, 1.0);
+    final cote = min(w * 1.02, h * .56), centre = Offset(w / 2, marge + h * .16 + cote / 2);
+    final large = min(w * .66, h * .56 / 1.4), fondu = k(d + fin, .35, Curves.easeInCubic);
+    final carte = k(d + fin + .1, 1.0, Curves.easeOutCubic), zoom = k(d + fin + .1, .9, Curves.easeOutBack), angle = 3 * pi * (1 - carte);
+    final pose = d + 7.3, choc = k(pose, .45);
+    final coin = centre + Offset(large * .42, large * .55);
+    final gestes = switch (kit.fabrique) {
+      Fabrique.plier => const ['J\'imprime', 'Je plie', 'Je replie', 'Je joue !'],
+      Fabrique.construire => const ['J\'imprime', 'Je découpe', 'Je monte', 'Je joue !'],
+      Fabrique.jouer => const ['J\'imprime', 'Je découpe', 'J\'installe', 'Je joue !'],
+    };
+    return ClipPath(
+      clipper: _Rideau(k(d, .6, Curves.easeInOutCubic), centre, 1.05),
+      child: Stack(clipBehavior: Clip.none, children: [
+        Positioned.fill(
+          child: CustomPaint(
+            painter: _Decor(
+              couleur: Color.lerp(kit.fabrique.couleur, Colors.white, .08)!,
+              metal: null,
+              eclat: const Color(0xFFFFF3C4),
+              tour: _boucle.value,
+              t: t - d,
+              centre: centre,
+              etoiles: const [],
+              revele: fin + .15,
+              tampon: (coin, pose - d),
+            ),
+          ),
+        ),
+        Positioned(top: marge + h * .045, left: 14, right: 14, height: 62, child: FittedBox(child: _titre(kit.titre, d + .35))),
+        if (fondu < 1)
+          Positioned(
+            left: centre.dx - cote / 2,
+            top: centre.dy - cote / 2,
+            width: cote,
+            height: cote,
+            child: Opacity(opacity: k(d + .3, .3) * (1 - fondu), child: Transform.scale(scale: 1 - .35 * fondu, child: Montage(kit: kit, papier: m.papier, t: p))),
+          ),
+        if (carte > 0)
+          Positioned(
+            left: centre.dx - large / 2,
+            top: centre.dy - large * .7,
+            width: large,
+            child: Transform(
+              alignment: Alignment.center,
+              transform: Matrix4.identity()
+                ..setEntry(3, 2, .0014)
+                ..scaleByDouble(max(.05, zoom), max(.05, zoom), 1, 1)
+                ..rotateY(cos(angle) < 0 ? angle + pi : angle + sin(_boucle.value * 6 * pi) * .1 * carte),
+              child: DecoratedBox(decoration: BoxDecoration(borderRadius: BorderRadius.circular(16), boxShadow: const [BoxShadow(color: Colors.black45, blurRadius: 24, offset: Offset(0, 12))]), child: cos(angle) < 0 ? VersoKit(kit) : RectoKit(kit)),
+            ),
+          ),
+        if (t >= pose - .26)
+          Positioned(
+            left: coin.dx - 52,
+            top: coin.dy - 52,
+            child: Opacity(opacity: k(pose - .26, .1), child: Transform.scale(scale: 3.4 - 2.4 * k(pose - .26, .26, Curves.easeInQuart) - .12 * sin(choc * pi), child: const Tampon(Metal.or, taille: 104, mot: 'GAGNÉ'))),
+          ),
+        Positioned(
+          left: -4,
+          bottom: 158 + MediaQuery.paddingOf(context).bottom + sin(_boucle.value * 16 * pi).abs() * 10,
+          child: Transform.translate(offset: Offset(-220 * (1 - k(d + fin + .7, .8, Curves.elasticOut)), 0), child: Renardeau('eleve-trophee', hauteur: min(170, h * .19))),
+        ),
+        // les quatre gestes s'allument l'un après l'autre
+        Positioned(
+          left: 12,
+          right: 12,
+          bottom: 116 + MediaQuery.paddingOf(context).bottom,
+          child: Row(children: [
+            for (final (i, g) in gestes.indexed)
+              Expanded(
+                child: Transform.scale(
+                  scale: k(d + .5 + i * .1, .5, Curves.easeOutBack) * (1 + .1 * sin(((p * 4 - i).clamp(0.0, 1.0)) * pi)),
+                  child: Container(
+                    margin: const EdgeInsets.symmetric(horizontal: 3),
+                    padding: const EdgeInsets.symmetric(vertical: 6, horizontal: 4),
+                    decoration: BoxDecoration(color: p * 4 >= i + .02 ? Colors.white : Colors.white24, borderRadius: BorderRadius.circular(16)),
+                    child: FittedBox(fit: BoxFit.scaleDown, child: Text(g, style: titreCarte.copyWith(fontSize: 15, color: p * 4 >= i + .02 ? Couleurs.encre : Colors.white))),
+                  ),
+                ),
+              ),
+          ]),
         ),
       ]),
     );

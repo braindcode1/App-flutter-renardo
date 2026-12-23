@@ -9,6 +9,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/app/theme.dart';
 import 'package:renardeau/data/cartes.dart';
 import 'package:renardeau/data/contenu.dart';
+import 'package:renardeau/data/kits.dart';
 import 'package:renardeau/data/monde.dart';
 import 'package:renardeau/data/controle_parental.dart';
 import 'package:renardeau/data/profils.dart';
@@ -23,13 +24,20 @@ import 'package:renardeau/ecrans/controle_parental.dart';
 import 'package:renardeau/ecrans/enfants.dart';
 import 'package:renardeau/ecrans/equipe.dart';
 import 'package:renardeau/ecrans/jeux.dart';
+import 'package:renardeau/ecrans/kits.dart';
 import 'package:renardeau/ecrans/quiz.dart';
+import 'package:renardeau/jeux/catalogue.dart';
 import 'package:renardeau/main.dart';
 import 'package:renardeau/widgets/anim.dart';
 import 'package:renardeau/widgets/carte_collection.dart';
+import 'package:renardeau/widgets/carte_kit.dart';
 import 'package:renardeau/widgets/carte_pays.dart';
 import 'package:renardeau/widgets/communs.dart';
+import 'package:renardeau/widgets/fete.dart';
+import 'package:renardeau/widgets/feuilles_kits.dart';
 import 'package:renardeau/widgets/limite_temps.dart';
+import 'package:renardeau/widgets/montage.dart';
+import 'package:renardeau/widgets/ouverture_jeu.dart';
 import 'package:renardeau/widgets/renardeau3d.dart';
 import 'package:renardeau/widgets/saisie_code.dart';
 import 'package:renardeau/widgets/voix.dart';
@@ -153,6 +161,115 @@ void main() {
     await capturer(t, 'cours-gagne', app(EcranActivite(contenu: contenu, progres: p, activite: lecon(48))));
     await capturer(t, 'cours-apercu', app(EcranActivite(contenu: contenu, progres: p, activite: lecon(12))), avant: () => t.tap(find.byKey(const Key('gagner-animal'))));
   });
+  // les feuilles des jeux en papier (build/site/kits/), à relire avant d'imprimer
+  testWidgets('feuilles des kits', (t) async {
+    await capturer(t, 'kits/rien', app(const SizedBox()));
+    late BuildContext c;
+    await t.pumpWidget(app(Builder(builder: (x) {
+      c = x;
+      return const SizedBox();
+    })));
+    Directory('build/site/kits').createSync(recursive: true);
+    await t.runAsync(() async {
+      for (final k in kits) {
+        final pages = [ModeEmploi(k), ...feuillesDuKit(k)];
+        for (final (i, w) in pages.indexed) {
+          final assets = w is FeuilleKit ? [...w.images, 'assets/renardeau/renardeau-tete.webp'] : [k.image, 'assets/renardeau/renardeau-eleve-marche.webp'];
+          File('build/site/kits/${k.id}-$i.jpg').writeAsBytesSync(await dessiner(c, w, tailleFeuille, echelle: 1.5, assets: assets));
+        }
+      }
+    });
+  }, timeout: const Timeout(Duration(minutes: 3)));
+  // chaque kit en neuf instants, de la feuille à l'objet (build/site/montage/)
+  testWidgets('montage des kits', (t) async {
+    t.view.physicalSize = const Size(1800, 200);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    late BuildContext c;
+    await t.pumpWidget(app(Builder(builder: (x) {
+      c = x;
+      return const SizedBox();
+    })));
+    for (final k in kits) {
+      final papier = (await t.runAsync(() => papierDuKit(c, k)))!;
+      await t.pumpWidget(app(ColoredBox(color: k.fabrique.couleur, child: Row(children: [for (var i = 0; i < 9; i++) SizedBox(width: 200, height: 200, child: ClipRect(child: Montage(kit: k, papier: papier, t: i / 8)))]))));
+      await expectLater(find.byType(MaterialApp).first, matchesGoldenFile('../build/site/montage/${k.id}.png'));
+      await t.pumpWidget(app(Builder(builder: (x) {
+        c = x;
+        return const SizedBox();
+      })));
+    }
+  }, timeout: const Timeout(Duration(minutes: 3)));
+  /// Filme [e] image par image (15 par seconde) dans build/site/[nom]/.
+  Future<void> filmer(WidgetTester t, String nom, Widget e, {required double secondes, List<Widget> prets = const []}) async {
+    final dossier = Directory('build/site/$nom')..createSync(recursive: true);
+    for (final x in dossier.listSync()) {
+      x.deleteSync();
+    }
+    t.view.physicalSize = const Size(540, 1170);
+    t.view.devicePixelRatio = 1.3125;
+    addTearDown(t.view.reset);
+    final cle = GlobalKey();
+    await t.pumpWidget(RepaintBoundary(key: cle, child: app(Scaffold(body: Wrap(children: [for (final x in prets) SizedBox(width: 60, child: x)])))));
+    await t.runAsync(() async {
+      for (final i in find.byType(Image).evaluate()) {
+        await precacheImage((i.widget as Image).image, i, onError: (_, _) {});
+      }
+    });
+    await t.pumpWidget(RepaintBoundary(key: cle, child: app(e)));
+    for (var i = 0; i < secondes * 15; i++) {
+      await t.pump(const Duration(milliseconds: 66));
+      await t.runAsync(() async {
+        final image = await (cle.currentContext!.findRenderObject()! as RenderRepaintBoundary).toImage(pixelRatio: 1.3125);
+        final octets = await image.toByteData(format: ui.ImageByteFormat.png);
+        File('${dossier.path}/${i.toString().padLeft(3, '0')}.png').writeAsBytesSync(octets!.buffer.asUint8List());
+      });
+    }
+    await t.pumpWidget(const SizedBox());
+  }
+
+  testWidgets('jeu : ouverture', (t) async {
+    Anim.actives = true;
+    addTearDown(() => Anim.actives = false);
+    final j = jeux.firstWhere((x) => x.id == 'chateau');
+    await filmer(t, 'jeu-ouverture', Scaffold(backgroundColor: const Color(0xFFBFE6FF), body: Stack(children: [Positioned.fill(child: Image.asset(j.affiche, fit: BoxFit.cover)), Positioned.fill(child: OuvertureJeu(jeu: j, pret: true))])), secondes: 3.9, prets: [RectoJeu(j), VersoJeu(j), Renardeau(j.pose, hauteur: 60)]);
+  });
+  for (final k in kits) {
+    testWidgets('jeu fini : ${k.id}', (t) async {
+      late BuildContext c;
+      await t.pumpWidget(app(Builder(builder: (x) {
+        c = x;
+        return const SizedBox();
+      })));
+      final papier = (await t.runAsync(() => papierDuKit(c, k)))!;
+      final j = jeux.firstWhere((x) => x.id == k.jeu);
+      await filmer(t, 'fin-${k.id}', Scaffold(body: Fete(titre: 'Champion !', couleur: j.couleur, etoiles: 3, phrase: 'Tu as tout réussi !', montage: MontageFete(kit: k, papier: papier))), secondes: 12.2, prets: [RectoKit(k), VersoKit(k), const Renardeau('eleve-trophee', hauteur: 60)]);
+    });
+  }
+  testWidgets('écrans des jeux en papier', (t) async {
+    final p = await collection();
+    for (final (j, e) in const [('chateau', 3), ('alerte-volcan', 2), ('roue-hasard', 3), ('portes', 1), ('course', 3)]) {
+      await p.noterJeu(j, etoiles: e, score: 9);
+    }
+    await capturer(t, 'kits-page', app(EcranKits(contenu: contenu, progres: p)));
+    late BuildContext c;
+    await t.pumpWidget(app(Builder(builder: (x) {
+      c = x;
+      return const SizedBox();
+    })));
+    expect(c.mounted, isTrue);
+    for (final id in ['chateau', 'bateau']) {
+      final k = kits.firstWhere((x) => x.id == id);
+      await capturer(t, 'kit-$id', app(EcranKit(kit: k, contenu: contenu, progres: p)), avant: () async {
+        for (var i = 0; i < 25; i++) {
+          await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 100)));
+          await t.pump(const Duration(milliseconds: 20));
+        }
+      });
+    }
+    await capturer(t, 'jeu-fiche-kit', app(Scaffold(backgroundColor: Couleurs.creme, body: FicheJeu(jeu: jeux.firstWhere((x) => x.id == 'chateau'), contenu: contenu, progres: p, onJouer: (_) {}, onActivites: () {}))));
+    await capturer(t, 'jeux-accueil', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2));
+  });
   // les films de la fête, image par image (build/site/fete-…/), pour les regarder
   for (final (metal, etoiles, num, images) in const [('bronze', 1, 332, 80), ('argent', 2, 155, 85), ('or', 3, 48, 135)]) {
     testWidgets('film $metal', (t) async {
@@ -168,8 +285,8 @@ void main() {
       Widget page(Widget e) => RepaintBoundary(key: cle, child: app(e));
       await t.pumpWidget(page(Scaffold(
         body: Wrap(children: [
-          SizedBox(width: 200, child: RectoCarte(fete.carte!, fete.metal!)),
-          SizedBox(width: 100, child: VersoCarte(fete.carte!.collection)),
+          SizedBox(width: 200, child: fete.recto),
+          SizedBox(width: 100, child: fete.verso),
           for (final r in ['eleve-trophee', 'applaudit']) Renardeau(r, hauteur: 60),
           for (final d in ['fr', 'jp', 'br', 'ma', 'ca', 'in', 'au', 'sn']) Drapeau(Monde.de(d), largeur: 30),
         ]),

@@ -273,8 +273,11 @@ class _Terre extends CustomPainter {
 
 /// La carte du monde à plat, pour l'affiche à imprimer.
 class PlanispherePeintre extends CustomPainter {
-  const PlanispherePeintre(this.conquis);
+  const PlanispherePeintre(this.conquis, {this.couleur});
   final Set<String> conquis;
+
+  /// La couleur de chaque pays (le puzzle du monde), au lieu de blanc ou or.
+  final Color? Function(String code)? couleur;
   @override
   void paint(Canvas canvas, Size s) {
     // de 84° nord à 58° sud
@@ -310,7 +313,7 @@ class PlanispherePeintre extends CustomPainter {
         }
       }
       canvas
-        ..drawPath(p, Paint()..color = e.key.isEmpty ? const Color(0xFFE6ECE9) : (conquis.contains(e.key) ? const Color(0xFFF5BE4A) : Colors.white))
+        ..drawPath(p, Paint()..color = couleur?.call(e.key) ?? (e.key.isEmpty ? const Color(0xFFE6ECE9) : (conquis.contains(e.key) ? const Color(0xFFF5BE4A) : Colors.white)))
         ..drawPath(p, bord);
     }
     for (final p in Monde.pays) {

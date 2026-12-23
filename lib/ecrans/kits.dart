@@ -1,0 +1,230 @@
+import 'dart:async';
+import 'dart:ui' as ui;
+
+import 'package:flutter/material.dart';
+
+import '../app/impression.dart';
+import '../app/theme.dart';
+import '../data/cartes.dart';
+import '../data/contenu.dart';
+import '../data/kits.dart';
+import '../data/progres.dart';
+import '../jeux/catalogue.dart';
+import '../widgets/anim.dart';
+import '../widgets/carte_collection.dart';
+import '../widgets/carte_kit.dart';
+import '../widgets/communs.dart';
+import '../widgets/ecouter.dart';
+import '../widgets/montage.dart';
+import 'album.dart';
+import 'jeux.dart';
+
+/// « Mes jeux à fabriquer » : les jeux en papier gagnés avec les jeux 3D, à imprimer ou à télécharger.
+class EcranKits extends StatefulWidget {
+  const EcranKits({super.key, required this.contenu, required this.progres});
+  final Contenu contenu;
+  final Progres progres;
+  @override
+  State<EcranKits> createState() => _EcranKitsState();
+}
+
+class _EcranKitsState extends State<EcranKits> {
+  Fabrique? filtre;
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+        backgroundColor: Couleurs.creme,
+        appBar: AppBar(backgroundColor: Couleurs.creme, title: const Text('Mes jeux à fabriquer')),
+        body: ListenableBuilder(listenable: widget.progres, builder: _page),
+      );
+
+  Widget _page(BuildContext context, Widget? _) {
+    final p = widget.progres, gagnes = p.kitsGagnes;
+    final vus = [for (final k in kits) if (filtre == null || k.fabrique == filtre) k]..sort((a, b) => (p.kitGagne(b) ? 1 : 0) - (p.kitGagne(a) ? 1 : 0));
+    return CustomScrollView(slivers: [
+      SliverPadding(
+        padding: const EdgeInsets.fromLTRB(18, 8, 18, 14),
+        sliver: SliverList.list(children: [
+          Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
+            const Flotte(amplitude: 4, child: Renardeau('eleve-marche', hauteur: 104)),
+            const SizedBox(width: 8),
+            Expanded(child: Bulle(gagnes.isEmpty ? 'Termine un de ces jeux, et gagne le même en papier !' : 'Bravo ! Imprime ton jeu avec un adulte, puis fabrique-le.', couleur: Couleurs.orange, taille: 16.5)),
+          ]),
+          const SizedBox(height: 12),
+          ClipRRect(borderRadius: BorderRadius.circular(8), child: LinearProgressIndicator(value: gagnes.length / kits.length, minHeight: 14, color: Couleurs.orange, backgroundColor: Couleurs.orangeClair)),
+          const SizedBox(height: 4),
+          Text('${gagnes.length} jeu${gagnes.length > 1 ? 'x' : ''} gagné${gagnes.length > 1 ? 's' : ''} sur ${kits.length}', key: const Key('kits-compte'), textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w800)),
+          if (gagnes.length > 1) ...[
+            const SizedBox(height: 10),
+            Sorties(cle: 'tous-les-kits', onTap: (i) => sortirPdf(context, p, nom: 'Mes-jeux-en-papier', imprimer: i, fabriquer: (av) => pdfKits(context, gagnes, avance: av))),
+            const SizedBox(height: 4),
+            const Text('Tous mes jeux gagnés dans un seul document', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w700, fontSize: 13)),
+          ],
+          const SizedBox(height: 10),
+          Wrap(spacing: 8, children: [
+            for (final f in [null, ...Fabrique.values])
+              ChoiceChip(
+                key: Key('kits-${f?.name ?? 'tous'}'),
+                avatar: f == null ? null : Icon(f.icone, size: 18, color: f.couleur),
+                showCheckmark: false,
+                label: Text(f?.nom ?? 'Tous', style: const TextStyle(fontWeight: FontWeight.w800)),
+                selected: filtre == f,
+                selectedColor: Couleurs.orangeClair,
+                onSelected: (_) => setState(() => filtre = f),
+              ),
+          ]),
+        ]),
+      ),
+      SliverPadding(
+        padding: const EdgeInsets.fromLTRB(18, 0, 18, 28),
+        sliver: SliverGrid.builder(
+          gridDelegate: const SliverGridDelegateWithMaxCrossAxisExtent(maxCrossAxisExtent: 230, mainAxisSpacing: 16, crossAxisSpacing: 14, childAspectRatio: .69),
+          itemCount: vus.length,
+          itemBuilder: (context, i) {
+            final k = vus[i], gagne = p.kitGagne(k);
+            return Entree(
+              ordre: i.clamp(0, 6),
+              child: GestureDetector(
+                key: Key('kit-${k.id}'),
+                onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranKit(kit: k, contenu: widget.contenu, progres: p))),
+                child: Stack(clipBehavior: Clip.none, children: [
+                  RectoKit(k),
+                  Positioned(right: -4, bottom: -2, child: Tampon(gagne ? Metal.or : null, taille: 66, mot: 'GAGNÉ')),
+                ]),
+              ),
+            );
+          },
+        ),
+      ),
+    ]);
+  }
+}
+
+/// Un jeu en papier : l'animation de la feuille qui devient l'objet, les étapes, et le document à imprimer s'il est gagné.
+class EcranKit extends StatefulWidget {
+  const EcranKit({super.key, required this.kit, required this.contenu, required this.progres});
+  final Kit kit;
+  final Contenu contenu;
+  final Progres progres;
+  @override
+  State<EcranKit> createState() => _EcranKitState();
+}
+
+class _EcranKitState extends State<EcranKit> with SingleTickerProviderStateMixin {
+  late final k = widget.kit;
+  late final film = AnimationController(vsync: this, duration: const Duration(milliseconds: 8500), value: 1);
+  List<ui.Image>? papier;
+  late final jeu = jeux.firstWhere((j) => j.id == k.jeu);
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) => _preparer());
+  }
+
+  Future<void> _preparer() async {
+    if (!mounted) return;
+    final p = await papierDuKit(context, k);
+    if (!mounted) {
+      for (final i in p) {
+        i.dispose();
+      }
+      return;
+    }
+    setState(() => papier = p);
+    if (Anim.permises(context)) unawaited(film.forward(from: 0));
+  }
+
+  @override
+  void dispose() {
+    film.dispose();
+    for (final i in papier ?? const <ui.Image>[]) {
+      i.dispose();
+    }
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context).textTheme, c = k.fabrique.couleur;
+    return Scaffold(
+      backgroundColor: Couleurs.creme,
+      appBar: AppBar(backgroundColor: c, foregroundColor: Colors.white, title: FittedBox(child: Text(k.titre, style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, color: Colors.white)))),
+      body: ListenableBuilder(
+        listenable: widget.progres,
+        builder: (context, _) {
+          final gagne = widget.progres.kitGagne(k);
+          return ListView(padding: const EdgeInsets.fromLTRB(18, 14, 18, 28), children: [
+            AspectRatio(
+              aspectRatio: 1.05,
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(26),
+                child: Stack(fit: StackFit.expand, children: [
+                  DecoratedBox(decoration: BoxDecoration(gradient: RadialGradient(radius: .9, colors: [Color.lerp(c, Colors.white, .55)!, c]))),
+                  if (papier case final p?) AnimatedBuilder(animation: film, builder: (_, _) => Montage(kit: k, papier: p, t: film.value)) else Center(child: Icon(k.fabrique.icone, size: 90, color: Colors.white70)),
+                  Positioned(right: 10, bottom: 10, child: IconButton.filled(key: const Key('revoir-montage'), tooltip: 'Revoir le montage', style: IconButton.styleFrom(backgroundColor: Colors.white, foregroundColor: c), iconSize: 30, onPressed: papier == null ? null : () => film.forward(from: 0), icon: const Icon(Icons.replay_rounded))),
+                  Positioned(
+                    left: 10,
+                    top: 10,
+                    width: 92,
+                    child: DecoratedBox(decoration: BoxDecoration(borderRadius: BorderRadius.circular(14), border: Border.all(color: Colors.white, width: 3)), child: ClipRRect(borderRadius: BorderRadius.circular(11), child: AspectRatio(aspectRatio: 1, child: Image.asset(k.image, fit: BoxFit.cover, errorBuilder: (_, _, _) => ColoredBox(color: c))))),
+                  ),
+                ]),
+              ),
+            ),
+            const SizedBox(height: 14),
+            if (gagne) ...[
+              Sorties(cle: 'kit', onTap: (i) => sortirPdf(context, widget.progres, nom: k.titre.replaceAll(RegExp(r'[^A-Za-zÀ-ÿ0-9]+'), '-'), imprimer: i, fabriquer: (av) => pdfKits(context, [k], avance: av))),
+            ] else ...[
+              Carte(
+                bord: Couleurs.or,
+                child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                  Text('Pour le gagner, termine le jeu « ${jeu.titre} ».', textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
+                  const SizedBox(height: 10),
+                  GrosBouton(
+                    key: const Key('jouer-pour-gagner'),
+                    texte: 'Voir le jeu',
+                    icone: Icons.sports_esports_rounded,
+                    couleur: jeu.couleur,
+                    onTap: () => FicheJeu.ouvrir(context, jeu: jeu, contenu: widget.contenu, progres: widget.progres, versActivites: () => Navigator.of(context).popUntil((r) => r.isFirst)),
+                  ),
+                ]),
+              ),
+            ],
+            const SizedBox(height: 14),
+            Wrap(alignment: WrapAlignment.center, spacing: 8, runSpacing: 6, children: [Pastille('Dès ${k.age} ans', couleur: c), Pastille('${k.minutes} minutes', couleur: c), Pastille('avec un adulte', couleur: c)]),
+            const SizedBox(height: 12),
+            Text('Il te faut', style: t.titleLarge!.copyWith(color: c)),
+            for (final m in ['la feuille imprimée', ...k.materiel]) Text('•  $m', style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16, height: 1.4)),
+            const SizedBox(height: 14),
+            Text('Je fabrique', style: t.titleLarge!.copyWith(color: c)),
+            const SizedBox(height: 6),
+            for (final (i, e) in k.etapes.indexed)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: Carte(
+                  padding: const EdgeInsets.all(12),
+                  child: Row(children: [
+                    CircleAvatar(radius: 20, backgroundColor: c, child: Text('${i + 1}', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 20, color: Colors.white))),
+                    const SizedBox(width: 12),
+                    Expanded(child: Text(e, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16, height: 1.3))),
+                    const SizedBox(width: 10),
+                    BoutonEcouter(e, couleur: c, taille: 40),
+                  ]),
+                ),
+              ),
+            const SizedBox(height: 8),
+            Carte(
+              couleur: Couleurs.papier,
+              bord: Couleurs.or,
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Row(children: [Expanded(child: Text('Je joue', style: t.titleLarge)), BoutonEcouter(k.regle, couleur: Couleurs.orange, taille: 44)]),
+                Text(k.regle, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16, height: 1.35)),
+              ]),
+            ),
+          ]);
+        },
+      ),
+    );
+  }
+}

@@ -506,15 +506,18 @@ class CarteGagnee extends StatelessWidget {
   static Fete fete({required Contenu contenu, required Progres progres, required Activite activite, required int avant, required int etoiles, required Color couleur, (int, int)? score}) {
     final a = Album(contenu, progres);
     final num = activite.num, mieux = progres.etoiles(num) > avant, parfait = mieux && progres.etoiles(num) == 3;
+    final carte = mieux ? a.deLecon(activite) : null;
     final code = TourDuMonde.paysDe(num);
     return Fete(
       titre: const ['Courage !', 'Bien joué !', 'Super !', 'Champion !'][etoiles.clamp(0, 3)],
       couleur: couleur,
       etoiles: etoiles,
       score: score,
-      carte: mieux ? a.deLecon(activite) : null,
+      recto: carte == null ? null : RectoCarte(carte, a.metalLecon(num)!),
+      verso: carte == null ? null : VersoCarte(carte.collection),
+      nom: carte?.nom,
       encore: 3 - progres.etoiles(num),
-      monde: parfait && a.deLecon(activite) != null && Monde.pays.isNotEmpty ? MondeFete(conquis: progres.paysConquis, pays: code == null ? null : Monde.de(code), aChoisir: code == null ? progres.paysAConquerir(contenu) : 0) : null,
+      monde: parfait && carte != null && Monde.pays.isNotEmpty ? MondeFete(conquis: progres.paysConquis, pays: code == null ? null : Monde.de(code), aChoisir: code == null ? progres.paysAConquerir(contenu) : 0) : null,
     );
   }
 
