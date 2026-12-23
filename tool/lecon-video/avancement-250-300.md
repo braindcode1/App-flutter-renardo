@@ -6,6 +6,10 @@ Cette session ne touche que tool/lecon-video/250 à 300 et ce fichier. Les leço
 - Voix : 250 à 271 faites et poussées (toutes marquées « pret »). ARRÊT à la 272 : solde ElevenLabs trop bas (1 309 crédits à 22 h 49 UTC ; une leçon coûte environ 450). Reprendre à la 272, scène 1, quand le compte aura des crédits.
 - Rendus : 250 à 271 rendus, planches regardées et vidéos livrées dans la conversation.
 
+## Site et application
+- Site (Lovable fc86abb5…) : 250 à 271 ajoutées et publiées le 23/12 vers 8 h 30 UTC (1,5 crédit Lovable). 44 fichiers contrôlés en ligne : même empreinte. Site à 216 vidéos.
+- Application : branche claude/videos-250-300-appli, demande de fusion #23 en brouillon (videos-cours.json à 216 vidéos). Attend la compilation puis l'accord de Mika.
+
 ## Crédits
 - ElevenLabs (compte partagé) : environ 11 000 crédits utilisés par cette session pour 250 à 271 (environ 450 à 525 par leçon). Solde 910 / 40 000 vers 23 h 10 UTC (autres sessions). Remise à zéro du compte : 22 janvier 2027.
 - Flow ElevenLabs : 87v7UTGU3bQqm3uXv6iA (partagé).
