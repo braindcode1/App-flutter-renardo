@@ -109,7 +109,7 @@ void main() {
     );
     expect(find.byKey(const Key('carte-defi')), findsOneWidget);
     expect(find.text('Total de mes devoirs'), findsOneWidget);
-    expect(find.text('/ 1218 étoiles'), findsOneWidget);
+    expect(find.text('/ ${contenu.activites.length * 3} étoiles'), findsOneWidget);
     await t.scrollUntilVisible(find.byKey(const Key('classe-6e')), 300);
     expect(find.byKey(const Key('classe-5e')), findsNothing);
     expect(find.text('Lycée'), findsNothing);
