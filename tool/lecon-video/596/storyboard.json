@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 55,
+ "statut": "relu",
+ "duree_estimee": 56,
  "deja_dit": "assets/voix/cours-596.mp3",
  "a_enregistrer": [
   "Quand tu écoutes une chanson, ton pied a parfois envie de taper tout seul. Il suit la pulsation ! C'est un battement régulier : il y a toujours le même temps entre deux battements, comme entre les « tic » et les « tac » d'une horloge.",
@@ -63,14 +63,14 @@
      "geste": "Idee"
     },
     {
-     "au": 7.86,
+     "au": 7.1,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-596-2-suite",
-    "au": 6.637,
+    "au": 6,
     "mot": "regulier"
    }
   },
@@ -100,14 +100,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 3.77,
+     "au": 4.1,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-596-4-suite",
-    "au": 3.814,
+    "au": 4.121,
     "mot": "toc"
    }
   },
@@ -123,14 +123,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 4.48,
+     "au": 5.24,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 5.244,
+     "au": 6.253,
      "mot": "beethoven",
      "texte": "Beethoven s'en est servi",
      "x": 0.253,

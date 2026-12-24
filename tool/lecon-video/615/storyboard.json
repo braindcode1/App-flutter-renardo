@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 54,
+ "statut": "relu",
+ "duree_estimee": 57,
  "deja_dit": "assets/voix/cours-615.mp3",
  "a_enregistrer": [
   "Une mélodie, ce sont des notes jouées l'une après l'autre. Un accord, ce sont au moins trois notes différentes jouées en même temps.",
@@ -63,14 +63,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 4.16,
+     "au": 4.19,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-615-2-suite",
-    "au": 3.574,
+    "au": 3.44,
     "mot": "accord"
    }
   },
@@ -86,24 +86,24 @@
      "geste": "Idee"
     },
     {
-     "au": 5.33,
+     "au": 6.32,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 3.004,
+     "au": 3.249,
      "mot": "saute",
      "texte": "Je saute une note",
      "x": 0.314,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 8.541
+     "fin": 10.009
     },
     {
      "type": "badge",
-     "au": 8.541,
+     "au": 10.009,
      "mot": "majeur",
      "texte": "L'accord de do majeur",
      "x": 0.277,
@@ -113,7 +113,7 @@
    ],
    "image2": {
     "nom": "lecon-615-3-suite",
-    "au": 4.173,
+    "au": 4.529,
     "mot": "mi"
    }
   },
@@ -129,14 +129,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 3.11,
+     "au": 3.99,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-615-4-suite",
-    "au": 4.303,
+    "au": 4.89,
     "mot": "sol@1"
    }
   },
@@ -152,14 +152,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.31,
+     "au": 5.12,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 7.156,
+     "au": 6.776,
      "mot": "notes",
      "texte": "Un arpège : note après note",
      "x": 0.225,

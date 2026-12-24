@@ -5,7 +5,7 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "statut": "relu",
  "duree_estimee": 54,
  "deja_dit": "assets/voix/cours-597.mp3",
  "a_enregistrer": [
@@ -63,7 +63,7 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 4.97,
+     "au": 4.84,
      "geste": "PresenterEcran"
     }
    ],
@@ -81,7 +81,7 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 3.21,
+     "au": 3.62,
      "geste": "Idee"
     }
    ],
@@ -99,14 +99,14 @@
      "geste": "TopLa"
     },
     {
-     "au": 4.6,
+     "au": 3.87,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.178,
+     "au": 3.529,
      "mot": "eau",
      "texte": "Plus d'eau : plus grave",
      "x": 0.275,
@@ -116,7 +116,7 @@
    ],
    "image2": {
     "nom": "lecon-597-4-suite",
-    "au": 6.139,
+    "au": 5.156,
     "mot": "grave"
    }
   },
@@ -132,24 +132,24 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.78,
+     "au": 6.29,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.955,
+     "au": 7.6,
      "mot": "doigts",
      "texte": "Les doigts mouillés frottent",
      "x": 0.222,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 8.7
+     "fin": 9.24
     },
     {
      "type": "badge",
-     "au": 8.7,
+     "au": 9.24,
      "mot": "harmonica",
      "texte": "L'harmonica de verre",
      "x": 0.284,

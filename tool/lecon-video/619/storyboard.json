@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 47,
+ "statut": "relu",
+ "duree_estimee": 48,
  "deja_dit": "assets/voix/cours-619.mp3",
  "a_enregistrer": [
   "Pour en inventer une, choisis cinq notes : do, ré, mi, fa, sol.",
@@ -61,12 +61,16 @@
     {
      "au": 0.6,
      "geste": "TopLa"
+    },
+    {
+     "au": 3.12,
+     "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.303,
+     "au": 1.2,
      "mot": "choisis",
      "texte": "Je choisis 5 notes",
      "x": 0.315,
@@ -87,14 +91,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 3.36,
+     "au": 3.2,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 5.227,
+     "au": 4.855,
      "mot": "termine",
      "texte": "Ce n'est pas terminé…",
      "x": 0.278,
@@ -115,14 +119,14 @@
      "geste": "Idee"
     },
     {
-     "au": 3.39,
+     "au": 3.15,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 5.181,
+     "au": 5.056,
      "mot": "arrive",
      "texte": "On se sent arrivé !",
      "x": 0.31,
@@ -143,14 +147,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 4.79,
+     "au": 5.27,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-619-5-suite",
-    "au": 4.298,
+    "au": 4.696,
     "mot": "reponse"
    }
   },

@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 51,
+ "statut": "relu",
+ "duree_estimee": 53,
  "deja_dit": "assets/voix/cours-623.mp3",
  "a_enregistrer": [
   "On regarde d'abord la clé, puis le chiffrage, par exemple 4/4 : le chiffre du haut dit qu'il y a quatre temps par mesure, celui du bas qu'un temps vaut une noire.",
@@ -63,14 +63,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 5.55,
+     "au": 6.2,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-623-2-suite",
-    "au": 5.093,
+    "au": 5.6,
     "mot": "haut"
    }
   },
@@ -86,14 +86,14 @@
      "geste": "TopLa"
     },
     {
-     "au": 5.18,
+     "au": 5.84,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-623-3-suite",
-    "au": 4.624,
+    "au": 4.424,
     "mot": "ronde"
    }
   },
@@ -112,7 +112,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 3.672,
+     "au": 3.674,
      "mot": "silences",
      "texte": "Les silences comptent aussi",
      "x": 0.222,
@@ -133,14 +133,14 @@
      "geste": "Idee"
     },
     {
-     "au": 3.0,
+     "au": 3.24,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.57,
+     "au": 4.752,
      "mot": "lentement",
      "texte": "Lentement !",
      "x": 0.364,

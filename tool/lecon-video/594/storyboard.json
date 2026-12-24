@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 50,
+ "statut": "relu",
+ "duree_estimee": 53,
  "deja_dit": "assets/voix/cours-594.mp3",
  "a_enregistrer": [
   "Écouter, ce n'est pas seulement entendre. Entendre arrive tout seul ; écouter, c'est faire attention.",
@@ -63,14 +63,14 @@
      "geste": "TopLa"
     },
     {
-     "au": 3.57,
+     "au": 3.6,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-594-2-suite",
-    "au": 5.514,
+    "au": 5.68,
     "mot": "attention"
    }
   },
@@ -86,14 +86,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 5.54,
+     "au": 5.38,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-594-3-suite",
-    "au": 8.465,
+    "au": 8.284,
     "mot": "fermer"
    }
   },
@@ -123,24 +123,24 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.42,
+     "au": 6.59,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.368,
+     "au": 5.498,
      "mot": "aucune",
      "texte": "Aucune note jouée",
      "x": 0.304,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 8.047
+     "fin": 10.178
     },
     {
      "type": "badge",
-     "au": 8.047,
+     "au": 10.178,
      "mot": "sons",
      "texte": "On écoute la salle !",
      "x": 0.303,

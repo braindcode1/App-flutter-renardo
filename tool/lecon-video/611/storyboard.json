@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 52,
+ "statut": "relu",
+ "duree_estimee": 54,
  "deja_dit": "assets/voix/cours-611.mp3",
  "a_enregistrer": [
   "En Afrique de l'Ouest, la kora a 21 cordes et une caisse faite d'une grosse calebasse. Le djembé est un tambour que l'on frappe à mains nues.",
@@ -63,24 +63,24 @@
      "geste": "Idee"
     },
     {
-     "au": 4.37,
+     "au": 4.68,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.863,
+     "au": 2,
      "mot": "21",
      "texte": "21 cordes",
      "x": 0.388,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 4.898
+     "fin": 5.52
     },
     {
      "type": "badge",
-     "au": 4.898,
+     "au": 5.52,
      "mot": "djembe",
      "texte": "À mains nues",
      "x": 0.353,
@@ -90,7 +90,7 @@
    ],
    "image2": {
     "nom": "lecon-611-2-suite",
-    "au": 4.898,
+    "au": 5.52,
     "mot": "djembe"
    }
   },
@@ -106,14 +106,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 4.27,
+     "au": 4.74,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-611-3-suite",
-    "au": 3.398,
+    "au": 3.75,
     "mot": "japon"
    }
   },
@@ -132,7 +132,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 3.592,
+     "au": 3.41,
      "mot": "tuyaux",
      "texte": "Des tuyaux de longueurs différentes",
      "x": 0.143,
@@ -153,14 +153,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 4.71,
+     "au": 5.11,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.185,
+     "au": 4.511,
      "mot": "fabrique",
      "texte": "Des bidons martelés",
      "x": 0.288,

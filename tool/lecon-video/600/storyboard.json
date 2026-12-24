@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 55,
+ "statut": "relu",
+ "duree_estimee": 54,
  "deja_dit": "assets/voix/cours-600.mp3",
  "a_enregistrer": [
   "Certains sons s'arrêtent tout de suite : un claquement de mains, une goutte d'eau. Ce sont des sons courts. D'autres restent longtemps dans l'air : une grosse cloche, une sirène, une voix qui tient « aaaah ». Ce sont des sons longs.",
@@ -63,14 +63,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 8.32,
+     "au": 8.16,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-600-2-suite",
-    "au": 7.04,
+    "au": 6.16,
     "mot": "restent"
    }
   },
@@ -84,16 +84,12 @@
     {
      "au": 0.6,
      "geste": "Idee"
-    },
-    {
-     "au": 3.02,
-     "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-600-3-suite",
-    "au": 3.912,
+    "au": 3.63,
     "mot": "trait"
    }
   },
@@ -112,7 +108,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 2.763,
+     "au": 2.739,
      "mot": "rythme",
      "texte": "Longs + courts = un rythme",
      "x": 0.23,
@@ -133,14 +129,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 4.52,
+     "au": 4.62,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.547,
+     "au": 1.56,
      "mot": "morse",
      "texte": "L'alphabet morse",
      "x": 0.317,

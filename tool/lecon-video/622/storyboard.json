@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 51,
+ "statut": "relu",
+ "duree_estimee": 53,
  "deja_dit": "assets/voix/cours-622.mp3",
  "a_enregistrer": [
   "La hauteur : grave ou aigu. Plus la fréquence est grande, plus le son est aigu.",
@@ -64,14 +64,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 3.03,
+     "au": 3.07,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 3.458,
+     "au": 3.56,
      "mot": "grande",
      "texte": "Plus de vibrations : plus aigu",
      "x": 0.216,
@@ -81,7 +81,7 @@
    ],
    "image2": {
     "nom": "lecon-622-2-suite",
-    "au": 4.791,
+    "au": 4.88,
     "mot": "aigu@2"
    }
   },
@@ -97,14 +97,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 3.33,
+     "au": 3.73,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-622-3-suite",
-    "au": 2.394,
+    "au": 2.639,
     "mot": "intensite"
    }
   },
@@ -123,7 +123,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.419,
+     "au": 1.276,
      "mot": "couleur",
      "texte": "La couleur du son",
      "x": 0.314,
@@ -147,7 +147,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 2.154,
+     "au": 2.324,
      "mot": "hauteur",
      "texte": "Même hauteur",
      "x": 0.341,
@@ -157,7 +157,7 @@
    ],
    "image2": {
     "nom": "lecon-622-5-suite",
-    "au": 1.26,
+    "au": 1.164,
     "mot": "fort"
    }
   },
@@ -173,7 +173,7 @@
      "geste": "Surpris"
     },
     {
-     "au": 3.47,
+     "au": 4.39,
      "geste": "Idee"
     }
    ],

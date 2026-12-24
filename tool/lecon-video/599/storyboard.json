@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 53,
+ "statut": "relu",
+ "duree_estimee": 54,
  "deja_dit": "assets/voix/cours-599.mp3",
  "a_enregistrer": [
   "Une flûte et un piano peuvent jouer la même note, aussi fort l'une que l'autre, et pourtant on les distingue. Cette différence s'appelle le timbre : c'est la « couleur » du son.",
@@ -63,24 +63,24 @@
      "geste": "TopLa"
     },
     {
-     "au": 5.83,
+     "au": 5.85,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.922,
+     "au": 1.92,
      "mot": "meme",
      "texte": "La même note…",
      "x": 0.332,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 7.239
+     "fin": 7.68
     },
     {
      "type": "badge",
-     "au": 7.239,
+     "au": 7.68,
      "mot": "timbre",
      "texte": "… mais un autre timbre",
      "x": 0.267,
@@ -101,24 +101,24 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 4.29,
+     "au": 4.46,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.192,
+     "au": 1.291,
      "mot": "matiere",
      "texte": "La matière et la forme",
      "x": 0.274,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 3.685
+     "fin": 3.571
     },
     {
      "type": "badge",
-     "au": 3.685,
+     "au": 3.571,
      "mot": "facon",
      "texte": "La façon d'en jouer",
      "x": 0.302,
@@ -142,7 +142,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 3.281,
+     "au": 3.255,
      "mot": "toi",
      "texte": "Ton timbre est unique",
      "x": 0.276,
@@ -163,14 +163,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.59,
+     "au": 5.83,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.507,
+     "au": 1.314,
      "mot": "conte",
      "texte": "« Pierre et le Loup »",
      "x": 0.295,

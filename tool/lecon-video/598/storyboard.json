@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 54,
+ "statut": "relu",
+ "duree_estimee": 57,
  "deja_dit": "assets/voix/cours-598.mp3",
  "a_enregistrer": [
   "Le tempo, c'est la vitesse de la musique, donc la vitesse de sa pulsation. Une berceuse a un tempo lent, pour s'endormir. Une musique de course a un tempo rapide.",
@@ -63,14 +63,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 5.45,
+     "au": 6.1,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-598-2-suite",
-    "au": 7.883,
+    "au": 8.8,
     "mot": "course"
    }
   },
@@ -86,14 +86,14 @@
      "geste": "TopLa"
     },
     {
-     "au": 3.3,
+     "au": 3.93,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-598-3-suite",
-    "au": 3.998,
+    "au": 4.548,
     "mot": "allegro"
    }
   },
@@ -109,14 +109,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 4.01,
+     "au": 3.98,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.387,
+     "au": 6.189,
      "mot": "douce",
      "texte": "Rapide, mais toute douce",
      "x": 0.246,
@@ -126,7 +126,7 @@
    ],
    "image2": {
     "nom": "lecon-598-4-suite",
-    "au": 6.387,
+    "au": 6.189,
     "mot": "douce"
    }
   },
@@ -142,14 +142,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.64,
+     "au": 5.73,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-598-5-suite",
-    "au": 7.445,
+    "au": 7.184,
     "mot": "60"
    }
   },

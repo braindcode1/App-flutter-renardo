@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 48,
+ "statut": "relu",
+ "duree_estimee": 49,
  "deja_dit": "assets/voix/cours-606.mp3",
  "a_enregistrer": [
   "Elle a le plus souvent six cordes. Les plus épaisses donnent des sons graves, les plus fines des sons aigus.",
@@ -63,24 +63,24 @@
      "geste": "Idee"
     },
     {
-     "au": 3.44,
+     "au": 3.31,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.39,
+     "au": 1.2,
      "mot": "cordes",
      "texte": "6 cordes",
      "x": 0.395,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 4.734
+     "fin": 4.32
     },
     {
      "type": "badge",
-     "au": 4.734,
+     "au": 4.32,
      "mot": "fines",
      "texte": "Fine : son aigu",
      "x": 0.344,
@@ -90,7 +90,7 @@
    ],
    "image2": {
     "nom": "lecon-606-2-suite",
-    "au": 2.631,
+    "au": 2.32,
     "mot": "epaisses"
    }
   },
@@ -104,26 +104,22 @@
     {
      "au": 0.6,
      "geste": "LeverLaMain"
-    },
-    {
-     "au": 3.03,
-     "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 3.323,
+     "au": 3.15,
      "mot": "courte",
      "texte": "Plus courte",
      "x": 0.37,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 4.749
+     "fin": 4.67
     },
     {
      "type": "badge",
-     "au": 4.749,
+     "au": 4.67,
      "mot": "aigue",
      "texte": "Plus aiguë",
      "x": 0.379,
@@ -133,7 +129,7 @@
    ],
    "image2": {
     "nom": "lecon-606-3-suite",
-    "au": 3.323,
+    "au": 3.15,
     "mot": "courte"
    }
   },
@@ -149,14 +145,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 3.33,
+     "au": 4.22,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.66,
+     "au": 0.479,
      "mot": "grave",
      "texte": "De la plus grave à la plus aiguë",
      "x": 0.199,
@@ -177,14 +173,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.48,
+     "au": 5.45,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-606-5-suite",
-    "au": 4.356,
+    "au": 4.481,
     "mot": "electrique"
    }
   },

@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 52,
+ "statut": "relu",
+ "duree_estimee": 53,
  "deja_dit": "assets/voix/cours-592.mp3",
  "a_enregistrer": [
   "Avec la voix parlée, tu racontes, tu poses des questions, tu chuchotes. Avec la voix chantée, tu poses ta voix sur des notes et tu tiens les sons plus longtemps.",
@@ -63,14 +63,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 5.26,
+     "au": 5.39,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-592-2-suite",
-    "au": 5.018,
+    "au": 5.28,
     "mot": "chantee"
    }
   },
@@ -86,24 +86,24 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 4.82,
+     "au": 5.18,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.796,
+     "au": 0.788,
      "mot": "nez",
      "texte": "Doucement, par le nez",
      "x": 0.273,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 4.681
+     "fin": 4.868
     },
     {
      "type": "badge",
-     "au": 4.681,
+     "au": 4.868,
      "mot": "sirene",
      "texte": "La sirène toute douce",
      "x": 0.278,
@@ -113,7 +113,7 @@
    ],
    "image2": {
     "nom": "lecon-592-3-suite",
-    "au": 4.681,
+    "au": 4.868,
     "mot": "sirene"
    }
   },
@@ -132,7 +132,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 3.119,
+     "au": 3.252,
      "mot": "fatigue",
      "texte": "Crier fatigue la gorge",
      "x": 0.281,
@@ -153,24 +153,24 @@
      "geste": "Surpris"
     },
     {
-     "au": 4.13,
+     "au": 4.08,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.778,
+     "au": 2.716,
      "mot": "vibrent",
      "texte": "Ils vibrent très vite",
      "x": 0.301,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.677
+     "fin": 5.196
     },
     {
      "type": "badge",
-     "au": 5.677,
+     "au": 5.196,
      "mot": "appelle",
      "texte": "Les cordes vocales",
      "x": 0.303,
@@ -180,7 +180,7 @@
    ],
    "image2": {
     "nom": "lecon-592-5-suite",
-    "au": 2.778,
+    "au": 2.716,
     "mot": "vibrent"
    }
   },

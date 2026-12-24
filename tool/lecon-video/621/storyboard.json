@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 52,
+ "statut": "relu",
+ "duree_estimee": 55,
  "deja_dit": "assets/voix/cours-621.mp3",
  "a_enregistrer": [
   "À Strasbourg, un officier, Claude Joseph Rouget de Lisle, écrit en une nuit un chant pour donner du courage aux soldats : le « Chant de guerre pour l'armée du Rhin ».",
@@ -63,14 +63,14 @@
      "geste": "Idee"
     },
     {
-     "au": 5.41,
+     "au": 5.28,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.958,
+     "au": 7.36,
      "mot": "chant@2",
      "texte": "Pour l'armée du Rhin",
      "x": 0.287,
@@ -91,14 +91,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 3.67,
+     "au": 3.76,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.951,
+     "au": 4.605,
      "mot": "appellent",
      "texte": "« La Marseillaise »",
      "x": 0.307,
@@ -108,7 +108,7 @@
    ],
    "image2": {
     "nom": "lecon-621-3-suite",
-    "au": 2.296,
+    "au": 2.205,
     "mot": "arrivant"
    }
   },
@@ -124,14 +124,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 3.85,
+     "au": 5.52,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-621-4-suite",
-    "au": 5.283,
+    "au": 6.723,
     "mot": "hymne"
    }
   },
@@ -147,14 +147,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 4.08,
+     "au": 4.15,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.864,
+     "au": 4.712,
      "mot": "hymne",
      "texte": "C'est écrit dans la Constitution",
      "x": 0.197,

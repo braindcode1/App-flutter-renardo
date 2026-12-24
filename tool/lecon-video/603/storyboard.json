@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 43,
+ "statut": "relu",
+ "duree_estimee": 42,
  "deja_dit": "assets/voix/cours-603.mp3",
  "a_enregistrer": [
   "Le refrain est la partie qui revient : mêmes paroles, même musique.",
@@ -66,7 +66,7 @@
    "elements": [],
    "image2": {
     "nom": "lecon-603-2-suite",
-    "au": 2.749,
+    "au": 2.28,
     "mot": "paroles"
    }
   },
@@ -80,26 +80,22 @@
     {
      "au": 0.6,
      "geste": "TopLa"
-    },
-    {
-     "au": 3.36,
-     "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.328,
+     "au": 1.006,
      "mot": "ressemble",
      "texte": "La même musique",
      "x": 0.31,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 2.735
+     "fin": 2.206
     },
     {
      "type": "badge",
-     "au": 2.735,
+     "au": 2.206,
      "mot": "changent",
      "texte": "… mais d'autres paroles",
      "x": 0.262,
@@ -123,7 +119,7 @@
    "elements": [],
    "image2": {
     "nom": "lecon-603-4-suite",
-    "au": 3.487,
+    "au": 3.354,
     "mot": "carre"
    }
   },
@@ -139,14 +135,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 4.3,
+     "au": 4.37,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.534,
+     "au": 6.4,
      "mot": "quatre",
      "texte": "4 arches seulement",
      "x": 0.296,

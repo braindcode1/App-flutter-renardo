@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 56,
+ "statut": "relu",
+ "duree_estimee": 58,
  "deja_dit": "assets/voix/cours-625.mp3",
  "a_enregistrer": [
   "Quand on entend plusieurs voix différentes en même temps, c'est une polyphonie.",
@@ -78,24 +78,24 @@
      "geste": "Idee"
     },
     {
-     "au": 4.47,
+     "au": 4.62,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.719,
+     "au": 1.64,
      "mot": "tient",
      "texte": "Une seule note, tenue",
      "x": 0.277,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 7.143
+     "fin": 7.2
     },
     {
      "type": "badge",
-     "au": 7.143,
+     "au": 7.2,
      "mot": "motif",
      "texte": "Un petit motif répété",
      "x": 0.282,
@@ -105,7 +105,7 @@
    ],
    "image2": {
     "nom": "lecon-625-3-suite",
-    "au": 4.358,
+    "au": 4.28,
     "mot": "ostinato"
    }
   },
@@ -121,14 +121,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 3.93,
+     "au": 3.98,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-625-4-suite",
-    "au": 3.888,
+    "au": 3.907,
     "mot": "contrepoint"
    }
   },
@@ -144,7 +144,7 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 3.93,
+     "au": 4.45,
      "geste": "Idee"
     }
    ],
@@ -162,14 +162,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 4.95,
+     "au": 6.04,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 5.413,
+     "au": 6.146,
      "mot": "inscrit",
      "texte": "Un trésor de l'UNESCO",
      "x": 0.273,

@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 46,
+ "statut": "relu",
+ "duree_estimee": 45,
  "deja_dit": "assets/voix/cours-627.mp3",
  "a_enregistrer": [
   "Chaque piste contient un instrument ou une voix. Une boucle est un petit extrait qui se répète sans coupure.",
@@ -63,24 +63,24 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 3.28,
+     "au": 3.45,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.4,
+     "au": 0.32,
      "mot": "piste",
      "texte": "Une piste",
      "x": 0.386,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 2.937
+     "fin": 3.04
     },
     {
      "type": "badge",
-     "au": 2.937,
+     "au": 3.04,
      "mot": "boucle",
      "texte": "Une boucle qui se répète",
      "x": 0.251,
@@ -101,14 +101,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 4.27,
+     "au": 4.04,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.75,
+     "au": 6.178,
      "mot": "melodie",
      "texte": "Batterie, basse, mélodie",
      "x": 0.255,
@@ -118,7 +118,7 @@
    ],
    "image2": {
     "nom": "lecon-627-3-suite",
-    "au": 4.774,
+    "au": 4.218,
     "mot": "batterie"
    }
   },
@@ -132,10 +132,6 @@
     {
      "au": 0.6,
      "geste": "TopLa"
-    },
-    {
-     "au": 3.01,
-     "geste": "PouceLeve"
     }
    ],
    "elements": []
@@ -152,7 +148,7 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 3.71,
+     "au": 3.53,
      "geste": "LeverLaMain"
     }
    ],

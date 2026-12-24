@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 53,
+ "statut": "relu",
+ "duree_estimee": 51,
  "deja_dit": "assets/voix/cours-610.mp3",
  "a_enregistrer": [
   "Tous les groupes chantent la même mélodie, mais ils ne partent pas en même temps : le deuxième groupe commence un peu après le premier, puis le troisième un peu après le deuxième.",
@@ -63,14 +63,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 5.54,
+     "au": 4.9,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-610-2-suite",
-    "au": 4.846,
+    "au": 3.76,
     "mot": "deuxieme"
    }
   },
@@ -86,24 +86,24 @@
      "geste": "Idee"
     },
     {
-     "au": 3.6,
+     "au": 3.39,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.786,
+     "au": 1.575,
      "mot": "quatre",
      "texte": "4 voix",
      "x": 0.417,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.301
+     "fin": 4.815
     },
     {
      "type": "badge",
-     "au": 5.301,
+     "au": 4.815,
      "mot": "phrase",
      "texte": "J'entre à la phrase suivante",
      "x": 0.228,
@@ -124,7 +124,7 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 3.69,
+     "au": 3.68,
      "geste": "PresenterEcran"
     }
    ],
@@ -142,14 +142,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.13,
+     "au": 4.82,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 7.522,
+     "au": 7.267,
      "mot": "imitent",
      "texte": "Les autres voix imitent la première",
      "x": 0.161,

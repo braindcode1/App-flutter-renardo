@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 58,
+ "statut": "relu",
+ "duree_estimee": 57,
  "deja_dit": "assets/voix/cours-617.mp3",
  "a_enregistrer": [
   "Au Moyen Âge, dans les monastères, on chante le chant grégorien : une seule mélodie, sans instrument. À l'époque baroque, aux XVIIe et XVIIIe siècles, on entend le clavecin et le violon : c'est le temps de Vivaldi et de Bach.",
@@ -62,14 +62,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 8.04,
+     "au": 7.99,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-617-2-suite",
-    "au": 6.779,
+    "au": 6.679,
     "mot": "baroque"
    }
   },
@@ -85,14 +85,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 6.83,
+     "au": 7.29,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-617-3-suite",
-    "au": 7.362,
+    "au": 7.685,
     "mot": "romantiques"
    }
   },
@@ -108,34 +108,34 @@
      "geste": "TopLa"
     },
     {
-     "au": 7.16,
+     "au": 6.57,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.033,
+     "au": 1.994,
      "mot": "nait",
      "texte": "Le jazz naît aux États-Unis",
      "x": 0.238,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.451
+     "fin": 5.034
     },
     {
      "type": "badge",
-     "au": 5.451,
+     "au": 5.034,
      "mot": "rock",
      "texte": "Rock, musiques électroniques",
      "x": 0.203,
      "y": 0.872,
      "couleur": "#E8731A",
-     "fin": 9.435
+     "fin": 8.914
     },
     {
      "type": "badge",
-     "au": 9.435,
+     "au": 8.914,
      "mot": "anciennes",
      "texte": "On les joue toutes aujourd'hui",
      "x": 0.202,

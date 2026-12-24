@@ -5,7 +5,7 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "statut": "relu",
  "duree_estimee": 44,
  "deja_dit": "assets/voix/cours-602.mp3",
  "a_enregistrer": [
@@ -66,7 +66,7 @@
    "elements": [],
    "image2": {
     "nom": "lecon-602-2-suite",
-    "au": 2.554,
+    "au": 2.32,
     "mot": "droite"
    }
   },
@@ -82,24 +82,24 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 5.19,
+     "au": 4.77,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 3.219,
+     "au": 2.627,
      "mot": "groupes",
      "texte": "Les noires : mon repère",
      "x": 0.264,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 6.248
+     "fin": 5.787
     },
     {
      "type": "badge",
-     "au": 6.248,
+     "au": 5.787,
      "mot": "gauche",
      "texte": "Le do est ici",
      "x": 0.366,
@@ -109,7 +109,7 @@
    ],
    "image2": {
     "nom": "lecon-602-3-suite",
-    "au": 6.248,
+    "au": 5.787,
     "mot": "gauche"
    }
   },
@@ -128,7 +128,7 @@
    "elements": [],
    "image2": {
     "nom": "lecon-602-4-suite",
-    "au": 2.565,
+    "au": 2.337,
     "mot": "frappe"
    }
   },
@@ -142,12 +142,16 @@
     {
      "au": 0.3,
      "geste": "Surpris"
+    },
+    {
+     "au": 3.55,
+     "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-602-5-suite",
-    "au": 3.46,
+    "au": 3.842,
     "mot": "52"
    }
   },

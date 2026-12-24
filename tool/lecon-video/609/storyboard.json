@@ -5,7 +5,7 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "statut": "relu",
  "duree_estimee": 60,
  "deja_dit": "assets/voix/cours-609.mp3",
  "a_enregistrer": [
@@ -63,24 +63,24 @@
      "geste": "TopLa"
     },
     {
-     "au": 5.17,
+     "au": 4.91,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.551,
+     "au": 2.36,
      "mot": "lignes",
      "texte": "5 lignes, comptées de bas en haut",
      "x": 0.172,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 6.025
+     "fin": 5.84
     },
     {
      "type": "badge",
-     "au": 6.025,
+     "au": 5.84,
      "mot": "plus",
      "texte": "Plus haut : plus aigu",
      "x": 0.293,
@@ -90,7 +90,7 @@
    ],
    "image2": {
     "nom": "lecon-609-2-suite",
-    "au": 6.025,
+    "au": 5.84,
     "mot": "plus"
    }
   },
@@ -106,14 +106,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 3.1,
+     "au": 3.01,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.854,
+     "au": 1.745,
      "mot": "deuxieme",
      "texte": "Sur la deuxième ligne",
      "x": 0.28,
@@ -123,7 +123,7 @@
    ],
    "image2": {
     "nom": "lecon-609-3-suite",
-    "au": 3.343,
+    "au": 3.025,
     "mot": "note"
    }
   },
@@ -139,24 +139,24 @@
      "geste": "Idee"
     },
     {
-     "au": 7.5,
+     "au": 7.85,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.259,
+     "au": 2.214,
      "mot": "montant",
      "texte": "En montant : la, si, do",
      "x": 0.282,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 9.298
+     "fin": 9.294
     },
     {
      "type": "badge",
-     "au": 9.298,
+     "au": 9.294,
      "mot": "fa",
      "texte": "En descendant : fa, mi, ré",
      "x": 0.25,
@@ -166,7 +166,7 @@
    ],
    "image2": {
     "nom": "lecon-609-4-suite",
-    "au": 3.284,
+    "au": 2.974,
     "mot": "la"
    }
   },
@@ -182,14 +182,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 6.24,
+     "au": 6.07,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.835,
+     "au": 1.876,
      "mot": "vient",
      "texte": "Le sol s'appelait G",
      "x": 0.311,

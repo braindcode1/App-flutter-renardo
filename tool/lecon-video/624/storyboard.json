@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 52,
+ "statut": "relu",
+ "duree_estimee": 53,
  "deja_dit": "assets/voix/cours-624.mp3",
  "a_enregistrer": [
   "Quand une musique revient, on reprend la même lettre. La forme ABA : une première partie, une partie différente, puis le retour de la première.",
@@ -63,24 +63,24 @@
      "geste": "TopLa"
     },
     {
-     "au": 5.12,
+     "au": 5.3,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.637,
+     "au": 1.52,
      "mot": "reprend",
      "texte": "Même musique : même lettre",
      "x": 0.214,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 7.503
+     "fin": 7.76
     },
     {
      "type": "badge",
-     "au": 7.503,
+     "au": 7.76,
      "mot": "retour",
      "texte": "La première revient",
      "x": 0.296,
@@ -99,12 +99,16 @@
     {
      "au": 0.6,
      "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.67,
+     "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.385,
+     "au": 1.313,
      "mot": "refrain",
      "texte": "A : le refrain",
      "x": 0.363,
@@ -125,14 +129,14 @@
      "geste": "Idee"
     },
     {
-     "au": 4.07,
+     "au": 3.99,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-624-4-suite",
-    "au": 3.686,
+    "au": 3.706,
     "mot": "transforme"
    }
   },
@@ -148,14 +152,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.22,
+     "au": 4.86,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 3.669,
+     "au": 3.618,
      "mot": "douze",
      "texte": "12 variations",
      "x": 0.357,

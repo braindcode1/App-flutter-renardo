@@ -5,7 +5,7 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "statut": "relu",
  "duree_estimee": 52,
  "deja_dit": "assets/voix/cours-605.mp3",
  "a_enregistrer": [
@@ -63,14 +63,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 4.98,
+     "au": 4.73,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-605-2-suite",
-    "au": 7.031,
+    "au": 6.213,
     "mot": "sept"
    }
   },
@@ -86,24 +86,24 @@
      "geste": "Idee"
     },
     {
-     "au": 6.26,
+     "au": 6.03,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.989,
+     "au": 2.645,
      "mot": "grave",
      "texte": "Plus de trous : plus grave",
      "x": 0.248,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 4.162
+     "fin": 3.805
     },
     {
      "type": "badge",
-     "au": 4.162,
+     "au": 3.805,
      "mot": "pouce",
      "texte": "Le pouce, derrière",
      "x": 0.31,
@@ -138,14 +138,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.23,
+     "au": 5.24,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 7.58,
+     "au": 7.568,
      "mot": "grotte",
      "texte": "Trouvée dans une grotte",
      "x": 0.252,

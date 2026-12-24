@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 58,
+ "statut": "relu",
+ "duree_estimee": 59,
  "deja_dit": "assets/voix/cours-616.mp3",
  "a_enregistrer": [
   "Joue do-mi-sol : c'est un accord majeur. Remplace le mi par le mi bémol, la touche noire juste à sa gauche : do-mi bémol-sol est un accord mineur.",
@@ -63,14 +63,14 @@
      "geste": "Idee"
     },
     {
-     "au": 5.18,
+     "au": 6.08,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-616-2-suite",
-    "au": 4.188,
+    "au": 4.88,
     "mot": "bemol"
    }
   },
@@ -86,24 +86,24 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 6.81,
+     "au": 6.57,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.177,
+     "au": 3.907,
      "mot": "associe",
      "texte": "Souvent joyeux, souvent triste",
      "x": 0.196,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 10.121
+     "fin": 9.667
     },
     {
      "type": "badge",
-     "au": 10.121,
+     "au": 9.667,
      "mot": "habitude",
      "texte": "Une habitude, pas une loi",
      "x": 0.246,
@@ -138,14 +138,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.63,
+     "au": 5.81,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-616-5-suite",
-    "au": 3.938,
+    "au": 4.239,
     "mot": "diese"
    }
   },

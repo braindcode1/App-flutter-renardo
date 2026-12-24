@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 49,
+ "statut": "relu",
+ "duree_estimee": 47,
  "deja_dit": "assets/voix/cours-595.mp3",
  "a_enregistrer": [
   "Pour apprendre une chanson, on fait comme un écho : l'adulte chante une phrase, tu l'écoutes, puis tu la répètes.",
@@ -63,24 +63,24 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 3.84,
+     "au": 3.57,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.827,
+     "au": 4.32,
      "mot": "ecoutes",
      "texte": "J'écoute",
      "x": 0.397,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 6.03
+     "fin": 5.44
     },
     {
      "type": "badge",
-     "au": 6.03,
+     "au": 5.44,
      "mot": "repetes",
      "texte": "Je répète",
      "x": 0.389,
@@ -90,7 +90,7 @@
    ],
    "image2": {
     "nom": "lecon-595-2-suite",
-    "au": 6.03,
+    "au": 5.44,
     "mot": "repetes"
    }
   },
@@ -109,7 +109,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.232,
+     "au": 1.224,
      "mot": "deux",
      "texte": "2 fois chaque phrase",
      "x": 0.286,
@@ -130,14 +130,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 4.38,
+     "au": 4.06,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.555,
+     "au": 4.282,
      "mot": "reveiller",
      "texte": "Il doit réveiller les autres",
      "x": 0.247,
@@ -158,14 +158,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.35,
+     "au": 4.97,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-595-5-suite",
-    "au": 8.056,
+    "au": 7.944,
     "mot": "dors"
    }
   },

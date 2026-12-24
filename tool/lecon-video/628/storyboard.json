@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 51,
+ "statut": "relu",
+ "duree_estimee": 52,
  "deja_dit": "assets/voix/cours-628.mp3",
  "a_enregistrer": [
   "Une conversation fait environ 60 dB. À partir d'environ 80 dB, le danger dépend du temps : plus le son est fort, moins on peut l'écouter longtemps.",
@@ -63,14 +63,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 4.95,
+     "au": 5.58,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 7.822,
+     "au": 8.92,
      "mot": "longtemps",
      "texte": "Plus fort = moins longtemps",
      "x": 0.22,
@@ -80,7 +80,7 @@
    ],
    "image2": {
     "nom": "lecon-628-2-suite",
-    "au": 3.039,
+    "au": 3.92,
     "mot": "80"
    }
   },
@@ -96,14 +96,14 @@
      "geste": "TopLa"
     },
     {
-     "au": 4.44,
+     "au": 4.27,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.725,
+     "au": 6.535,
      "mot": "repoussent",
      "texte": "Elles ne repoussent pas",
      "x": 0.26,
@@ -113,7 +113,7 @@
    ],
    "image2": {
     "nom": "lecon-628-3-suite",
-    "au": 6.725,
+    "au": 6.535,
     "mot": "repoussent"
    }
   },
@@ -129,7 +129,7 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 3.96,
+     "au": 4.03,
      "geste": "LeverLaMain"
     }
    ],
@@ -150,7 +150,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 2.457,
+     "au": 2.324,
      "mot": "adulte",
      "texte": "À un adulte et à un médecin",
      "x": 0.225,

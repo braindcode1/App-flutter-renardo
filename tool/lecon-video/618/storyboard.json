@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 60,
+ "statut": "relu",
+ "duree_estimee": 61,
  "deja_dit": "assets/voix/cours-618.mp3",
  "a_enregistrer": [
   "À la fin du XIXe siècle, dans le sud des États-Unis, les descendants des Africains réduits en esclavage chantent leurs peines et leurs espoirs : c'est le blues. Une phrase est souvent chantée deux fois, puis une autre lui répond.",
@@ -63,14 +63,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 7.4,
+     "au": 7.24,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.072,
+     "au": 6.04,
      "mot": "peines",
      "texte": "Des peines et des espoirs",
      "x": 0.244,
@@ -80,7 +80,7 @@
    ],
    "image2": {
     "nom": "lecon-618-2-suite",
-    "au": 9.232,
+    "au": 9.2,
     "mot": "phrase"
    }
   },
@@ -103,7 +103,7 @@
    "elements": [],
    "image2": {
     "nom": "lecon-618-3-suite",
-    "au": 7.072,
+    "au": 6.742,
     "mot": "jazz"
    }
   },
@@ -119,14 +119,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 4.38,
+     "au": 4.05,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.394,
+     "au": 4.125,
      "mot": "inventent",
      "texte": "Ils inventent en jouant",
      "x": 0.269,
@@ -136,7 +136,7 @@
    ],
    "image2": {
     "nom": "lecon-618-4-suite",
-    "au": 2.271,
+    "au": 2.205,
     "mot": "improvisent"
    }
   },
@@ -152,14 +152,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 4.58,
+     "au": 5.49,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 4.309,
+     "au": 4.748,
      "mot": "depose",
      "texte": "Son brevet : 1846",
      "x": 0.319,

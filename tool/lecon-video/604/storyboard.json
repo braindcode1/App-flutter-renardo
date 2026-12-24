@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 52,
+ "statut": "relu",
+ "duree_estimee": 51,
  "deja_dit": "assets/voix/cours-604.mp3",
  "a_enregistrer": [
   "La grosse caisse, posée au sol, fait un son grave : « poum ». On la frappe avec une pédale, au pied.",
@@ -63,24 +63,24 @@
      "geste": "TopLa"
     },
     {
-     "au": 3.97,
+     "au": 3.71,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.568,
+     "au": 2.48,
      "mot": "grave",
      "texte": "Son grave : « poum »",
      "x": 0.288,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.654
+     "fin": 5.173
     },
     {
      "type": "badge",
-     "au": 5.654,
+     "au": 5.173,
      "mot": "pedale",
      "texte": "Avec le pied",
      "x": 0.364,
@@ -90,7 +90,7 @@
    ],
    "image2": {
     "nom": "lecon-604-2-suite",
-    "au": 5.654,
+    "au": 5.173,
     "mot": "pedale"
    }
   },
@@ -106,14 +106,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 3.21,
+     "au": 3.14,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.458,
+     "au": 1.249,
      "mot": "sec",
      "texte": "Un son sec : « tchac »",
      "x": 0.283,
@@ -134,14 +134,14 @@
      "geste": "Idee"
     },
     {
-     "au": 4.1,
+     "au": 3.88,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-604-4-suite",
-    "au": 3.565,
+    "au": 3.794,
     "mot": "rythme"
    }
   },
@@ -157,14 +157,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.23,
+     "au": 5.07,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 7.753,
+     "au": 7.462,
      "mot": "pedale",
      "texte": "Grâce à la pédale",
      "x": 0.319,

@@ -5,7 +5,7 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
+ "statut": "relu",
  "duree_estimee": 59,
  "deja_dit": "assets/voix/cours-612.mp3",
  "a_enregistrer": [
@@ -63,14 +63,14 @@
      "geste": "LeverLaMain"
     },
     {
-     "au": 3.87,
+     "au": 3.73,
      "geste": "PresenterEcran"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.189,
+     "au": 5.8,
      "mot": "tete",
      "texte": "La musique est dans sa tête",
      "x": 0.224,
@@ -80,7 +80,7 @@
    ],
    "image2": {
     "nom": "lecon-612-2-suite",
-    "au": 6.189,
+    "au": 5.8,
     "mot": "tete"
    }
   },
@@ -96,14 +96,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 5.41,
+     "au": 5.74,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 5.866,
+     "au": 6.531,
      "mot": "poeme",
      "texte": "Un poème de Schiller",
      "x": 0.283,
@@ -113,7 +113,7 @@
    ],
    "image2": {
     "nom": "lecon-612-3-suite",
-    "au": 4.171,
+    "au": 4.771,
     "mot": "chante"
    }
   },
@@ -129,14 +129,14 @@
      "geste": "TopLa"
     },
     {
-     "au": 6.16,
+     "au": 6.3,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 5.845,
+     "au": 5.433,
      "mot": "commence",
      "texte": "Des notes voisines",
      "x": 0.303,
@@ -146,7 +146,7 @@
    ],
    "image2": {
     "nom": "lecon-612-4-suite",
-    "au": 7.17,
+    "au": 6.633,
     "mot": "mi@1"
    }
   },
@@ -162,24 +162,24 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.27,
+     "au": 5.05,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 3.097,
+     "au": 3.089,
      "mot": "europeen",
      "texte": "L'hymne européen",
      "x": 0.306,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 4.768
+     "fin": 4.569
     },
     {
      "type": "badge",
-     "au": 4.768,
+     "au": 4.569,
      "mot": "paroles",
      "texte": "Sans paroles",
      "x": 0.356,

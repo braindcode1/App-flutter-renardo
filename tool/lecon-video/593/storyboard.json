@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 53,
+ "statut": "relu",
+ "duree_estimee": 51,
  "deja_dit": "assets/voix/cours-593.mp3",
  "a_enregistrer": [
   "Un son naît quand quelque chose vibre, c'est-à-dire bouge très vite. Tape sur une cloche : elle tremble un peu, et tes oreilles entendent « ding ».",
@@ -63,24 +63,24 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 5.0,
+     "au": 4.9,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.56,
+     "au": 1.6,
      "mot": "vibre",
      "texte": "Vibrer : bouger très vite",
      "x": 0.259,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 5.663
+     "fin": 5.56
     },
     {
      "type": "badge",
-     "au": 5.663,
+     "au": 5.56,
      "mot": "tremble",
      "texte": "« Ding »",
      "x": 0.399,
@@ -90,7 +90,7 @@
    ],
    "image2": {
     "nom": "lecon-593-2-suite",
-    "au": 5.663,
+    "au": 5.56,
     "mot": "tremble"
    }
   },
@@ -106,7 +106,7 @@
      "geste": "TopLa"
     },
     {
-     "au": 4.09,
+     "au": 4.0,
      "geste": "PouceLeve"
     }
    ],
@@ -124,14 +124,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 4.54,
+     "au": 4.44,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 7.166,
+     "au": 6.704,
      "mot": "respirer",
      "texte": "Le silence fait partie de la musique",
      "x": 0.161,
@@ -141,7 +141,7 @@
    ],
    "image2": {
     "nom": "lecon-593-4-suite",
-    "au": 3.574,
+    "au": 3.664,
     "mot": "musique"
    }
   },
@@ -157,14 +157,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 4.4,
+     "au": 3.91,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 5.17,
+     "au": 4.526,
      "mot": "air",
      "texte": "Pas d'air, pas de son",
      "x": 0.293,

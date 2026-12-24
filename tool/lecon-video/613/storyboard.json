@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 56,
+ "statut": "relu",
+ "duree_estimee": 53,
  "deja_dit": "assets/voix/cours-613.mp3",
  "a_enregistrer": [
   "Écris ensuite le refrain : deux à quatre lignes courtes, faciles à retenir, qui disent l'idée principale. Puis viennent les couplets, qui racontent les détails.",
@@ -63,14 +63,14 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 5.27,
+     "au": 5.06,
      "geste": "Idee"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-613-2-suite",
-    "au": 7.008,
+    "au": 6.72,
     "mot": "couplets"
    }
   },
@@ -86,14 +86,14 @@
      "geste": "TopLa"
     },
     {
-     "au": 3.78,
+     "au": 3.29,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.863,
+     "au": 1.516,
      "mot": "rimes",
      "texte": "Le même son à la fin",
      "x": 0.29,
@@ -114,24 +114,24 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 4.87,
+     "au": 4.32,
      "geste": "LeverLaMain"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 3.816,
+     "au": 3.119,
      "mot": "suivante",
      "texte": "8 syllabes, puis 8 syllabes",
      "x": 0.242,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 6.758
+     "fin": 5.959
     },
     {
      "type": "badge",
-     "au": 6.758,
+     "au": 5.959,
      "mot": "tombent",
      "texte": "Bien sur la pulsation",
      "x": 0.288,
@@ -152,24 +152,24 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.54,
+     "au": 5.09,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 5.198,
+     "au": 4.199,
      "mot": "bouche",
      "texte": "De bouche en bouche",
      "x": 0.28,
      "y": 0.872,
      "couleur": "#2B6CD4",
-     "fin": 8.601
+     "fin": 7.639
     },
     {
      "type": "badge",
-     "au": 8.601,
+     "au": 7.639,
      "mot": "traditionnelles",
      "texte": "Chansons traditionnelles",
      "x": 0.246,

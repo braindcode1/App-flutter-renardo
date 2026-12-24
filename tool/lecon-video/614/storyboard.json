@@ -5,8 +5,8 @@
  "couleur": "#9D174D",
  "musique": "assets/musique/atelier.mp3",
  "voix": "Simon (ElevenLabs, eleven_v4)",
- "statut": "scénario à relire ; milieu du cours à enregistrer ; temps prévus au débit de Simon",
- "duree_estimee": 55,
+ "statut": "relu",
+ "duree_estimee": 57,
  "deja_dit": "assets/voix/cours-614.mp3",
  "a_enregistrer": [
   "Un paysage sonore, c'est l'ensemble des sons d'un lieu. Au bord de la mer, on entend les vagues, le vent et les mouettes.",
@@ -63,14 +63,14 @@
      "geste": "TopLa"
     },
     {
-     "au": 4.06,
+     "au": 4.08,
      "geste": "PouceLeve"
     }
    ],
    "elements": [],
    "image2": {
     "nom": "lecon-614-2-suite",
-    "au": 5.071,
+    "au": 4.92,
     "mot": "vagues"
    }
   },
@@ -86,7 +86,7 @@
      "geste": "PresenterEcran"
     },
     {
-     "au": 4.33,
+     "au": 4.82,
      "geste": "LeverLaMain"
     }
    ],
@@ -104,14 +104,14 @@
      "geste": "Idee"
     },
     {
-     "au": 4.42,
+     "au": 4.53,
      "geste": "PouceLeve"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 5.934,
+     "au": 6.27,
      "mot": "temps",
      "texte": "De gauche à droite",
      "x": 0.304,
@@ -121,7 +121,7 @@
    ],
    "image2": {
     "nom": "lecon-614-4-suite",
-    "au": 3.321,
+    "au": 3.23,
     "mot": "vague"
    }
   },
@@ -137,14 +137,14 @@
      "geste": "Surpris"
     },
     {
-     "au": 5.45,
+     "au": 5.91,
      "geste": "Idee"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 6.348,
+     "au": 6.962,
      "mot": "eleves",
      "texte": "Une promenade à écouter",
      "x": 0.24,
