@@ -1,6 +1,6 @@
 import sys,numpy as np,colorsys
 from PIL import Image,ImageDraw,ImageFont
-F='/tmp/claude-0/s/853853883817/scratchpad/payant/assets/fonts/Baloo2-800.ttf'
+import os; F=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../assets/fonts/Baloo2-800.ttf')
 hx=lambda h:np.array([int(h[i:i+2],16) for i in (1,3,5)])/255
 def peindre(src,dst,poil,pull,texte=None):
     a=np.array(Image.open(src).convert('RGB')).astype(float)/255
