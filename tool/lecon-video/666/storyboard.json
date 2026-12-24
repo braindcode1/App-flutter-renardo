@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 666",
-   "texte": "Nǐ hǎo ! Deux petits mots, et te voilà en Chine !",
+   "texte": "Bonjour ! Nǐ hǎo ! Deux petits mots, et te voilà en Chine ! C'est parti !",
    "image": "assets/images/langues/cours-666.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.5,
      "texte": "Nǐ hǎo ! Bonjour en chinois"
     },
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 2.85,
      "mot": "hǎo",
      "texte": "Nǐ hǎo !",
      "x": 0.392,
@@ -37,7 +37,7 @@
   {
    "clip": "scene-2",
    "chapitre": "Bonjour et merci",
-   "texte": "En chinois, bonjour se dit ni hao, et merci se dit sié-sié.",
+   "texte": "En chinois, bonjour se dit nǐ hǎo, et merci se dit xièxie.",
    "image": "assets/images/cultures/cours-720.webp",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -53,17 +53,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 2.155,
+     "au": 2.025,
      "mot": "hǎo",
      "texte": "Nǐ hǎo (你好) : bonjour",
      "x": 0.264,
      "y": 0.872,
      "couleur": "#6741B8",
-     "fin": 3.525
+     "fin": 3.395
     },
     {
      "type": "badge",
-     "au": 3.725,
+     "au": 3.595,
      "mot": "xièxie",
      "texte": "Xièxie (谢谢) : merci",
      "x": 0.284,
@@ -82,27 +82,210 @@
     {
      "au": 0.6,
      "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.53,
+     "mot": "monte",
+     "texte": "Elle monte, elle descend",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "✍️",
+     "texte": "你好"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? En chinois, bonjour s'écrit avec deux caractères : 你 好."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
     },
     {
-     "au": 1.8,
+     "au": 8.4,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.56,
+     "fin": 4.31,
+     "emoji": "👋",
+     "texte": "你好",
+     "dit": "nǐ hǎo",
+     "sens": "bonjour"
+    },
+    {
+     "type": "mot",
+     "au": 4.61,
+     "repete": 5.54,
+     "fin": 7.32,
+     "emoji": "🙏",
+     "texte": "谢谢",
+     "dit": "xièxie",
+     "sens": "merci"
+    },
+    {
+     "type": "mot",
+     "au": 7.62,
+     "repete": 8.51,
+     "fin": 10.25,
+     "emoji": "🚪",
+     "texte": "再见",
+     "dit": "zàijiàn",
+     "sens": "au revoir"
+    },
+    {
+     "type": "mot",
+     "au": 10.55,
+     "repete": 11.46,
+     "fin": 13.22,
+     "emoji": "😊",
+     "texte": "你好吗？",
+     "dit": "Nǐ hǎo ma?",
+     "sens": "comment vas-tu ?"
+    },
+    {
+     "type": "mot",
+     "au": 13.52,
+     "repete": 14.51,
+     "emoji": "🌏",
+     "texte": "中国",
+     "dit": "Zhōngguó",
+     "sens": "la Chine"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! nǐ hǎo. nǐ hǎo. xièxie. xièxie. zàijiàn. zàijiàn. Nǐ hǎo ma? Nǐ hǎo ma? Zhōngguó. Zhōngguó."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Xièxie veut dire au revoir.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.53,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-720.webp",
+       "texte": "Bonjour et merci",
+       "detail": "Nǐ hǎo (你好) : bonjour",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-666.webp",
+       "texte": "La musique de la voix",
+       "detail": "Elle monte, elle descend",
+       "au": 6.35
+      },
+      {
+       "emoji": "✍️",
+       "texte": "Le savais-tu ?",
+       "detail": "你好",
+       "au": 6.638
+      },
+      {
+       "emoji": "👋",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 7.929
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! En chinois, bonjour se dit nǐ hǎo, et merci se dit xièxie. La voix monte et descend, comme une petite musique."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-666.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Applaudir"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.73,
-     "mot": "monte",
-     "texte": "Elle monte, elle descend",
-     "x": 0.235,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
-     "couleur": "#6741B8"
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 2.29
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

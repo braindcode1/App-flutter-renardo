@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 647",
-   "texte": "Luna, lua, lună, lune : tiens, ces mots ont un air de famille !",
+   "texte": "Bonjour ! Luna, lua, lună, lune : tiens, ces mots ont un air de famille ! C'est parti !",
    "image": "assets/images/cultures/cours-647.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,7 +19,7 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.48,
      "texte": "Les familles de langues"
     },
     {
@@ -28,22 +28,22 @@
      "liste": [
       [
        "Luna",
-       1.85
+       2.83
       ],
       [
        "Lua",
-       1.9700000000000002
+       2.95
       ],
       [
        "Lună",
-       2.09
+       3.07
       ],
       [
        "Lune",
-       2.59
+       3.57
       ]
      ],
-     "au": 1.85
+     "au": 2.83
     }
    ],
    "entree": "coucou"
@@ -58,10 +58,6 @@
     {
      "au": 0.6,
      "geste": "PresenterEcran"
-    },
-    {
-     "au": 4.76,
-     "geste": "Hourra"
     }
    ],
    "elements": [
@@ -71,38 +67,226 @@
      "liste": [
       [
        "Français",
-       0.405
+       0.215
       ],
       [
        "Espagnol",
-       1.072
+       0.882
       ],
       [
        "Italien",
-       1.898
+       1.708
       ],
       [
        "Portugais",
-       2.565
+       2.375
       ]
      ],
-     "au": 0.405,
-     "fin": 4.365
+     "au": 0.215,
+     "fin": 4.175
     },
     {
      "type": "badge",
-     "au": 4.565,
+     "au": 4.375,
      "mot": "latin",
      "texte": "Leur ancêtre : le latin",
      "x": 0.245,
      "y": 0.872,
      "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "❓",
+     "texte": "Le basque, un mystère"
+    }
+   ],
+   "clip": "scene-3",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Le basque, parlé en France et en Espagne, n'a aucune langue cousine connue : c'est un mystère."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.83,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🏛️",
+     "texte": "Le latin des Romains",
+     "image": "assets/images/francais/cours-439.webp",
+     "fin": 2.02
+    },
+    {
+     "type": "fait",
+     "au": 2.17,
+     "emoji": "📚",
+     "texte": "Latin et grec",
+     "image": "assets/images/francais/cours-439.webp",
+     "fin": 5.06
+    },
+    {
+     "type": "fait",
+     "au": 5.21,
+     "emoji": "🌍",
+     "texte": "Mots empruntés",
+     "image": "assets/images/francais/cours-439.webp"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le latin était la langue des Romains. Beaucoup de mots français viennent du latin ou du grec. Le français a aussi emprunté à d'autres langues."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 7.82,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Lua veut dire lune en portugais.",
+     "vrai": true,
+     "reponse": 7.82
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.86,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Toutes les langues du monde ont la même origine connue.",
+     "vrai": false,
+     "reponse": 5.86
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.28,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-636.webp",
+       "texte": "Des langues cousines",
+       "detail": "Français",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-647.webp",
+       "texte": "Espagnol",
+       "detail": "",
+       "au": 3.213
+      },
+      {
+       "emoji": "❓",
+       "texte": "Le savais-tu ?",
+       "detail": "Le basque, un mystère",
+       "au": 5.141
+      },
+      {
+       "emoji": "🏛️",
+       "texte": "Et aussi",
+       "detail": "Le latin des Romains",
+       "au": 6.14
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Le français, l'espagnol, l'italien et le portugais sont des langues cousines : elles viennent toutes du latin."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-647.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 5.26
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

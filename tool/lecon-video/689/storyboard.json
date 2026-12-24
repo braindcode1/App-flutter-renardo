@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 689",
-   "texte": "Mi chiamo… Ho undici anni… Andiamo !",
+   "texte": "Bonjour ! Mi chiamo… Ho undici anni… Andiamo ! C'est parti !",
    "image": "assets/images/langues/cours-689.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.48,
      "texte": "Je me présente en italien"
     },
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 2.83,
      "mot": "chiamo",
      "texte": "Mi chiamo… : je m'appelle",
      "x": 0.225,
@@ -37,7 +37,7 @@
   {
    "clip": "scene-2",
    "chapitre": "Mon nom, mon âge",
-   "texte": "Mi kiamo : je m'appelle. O oundici anni : j'ai onze ans.",
+   "texte": "Mi chiamo : je m'appelle. Ho undici anni : j'ai onze ans.",
    "image": "assets/images/langues/cours-689.webp",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -53,17 +53,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.435,
+     "au": 0.235,
      "mot": "chiamo",
      "texte": "Mi chiamo : je m'appelle",
      "x": 0.235,
      "y": 0.872,
      "couleur": "#6741B8",
-     "fin": 2.315
+     "fin": 2.115
     },
     {
      "type": "badge",
-     "au": 2.515,
+     "au": 2.315,
      "mot": "undici",
      "texte": "Ho undici anni : j'ai onze ans",
      "x": 0.176,
@@ -82,27 +82,200 @@
     {
      "au": 0.6,
      "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.97,
+     "mot": "fin",
+     "texte": "Abito : j'habite",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "📣",
+     "texte": "Andiamo !"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Andiamo veut dire « allons-y » : c'est aussi ce qu'on crie pour encourager."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
     },
     {
-     "au": 2.01,
+     "au": 9.43,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.9,
+     "fin": 5.229,
+     "emoji": "🙋",
+     "texte": "Mi chiamo Luca.",
+     "dit": "",
+     "sens": "Je m'appelle Luca."
+    },
+    {
+     "type": "mot",
+     "au": 5.529,
+     "repete": 6.909,
+     "fin": 9.538,
+     "emoji": "🎂",
+     "texte": "Ho undici anni.",
+     "dit": "",
+     "sens": "J'ai onze ans."
+    },
+    {
+     "type": "mot",
+     "au": 9.838,
+     "repete": 11.238,
+     "fin": 13.911,
+     "emoji": "🏠",
+     "texte": "Abito in Francia.",
+     "dit": "",
+     "sens": "J'habite en France."
+    },
+    {
+     "type": "mot",
+     "au": 14.211,
+     "repete": 15.651,
+     "emoji": "🎵",
+     "texte": "Mi piace la musica.",
+     "dit": "",
+     "sens": "J'aime la musique."
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! Mi chiamo Luca. Mi chiamo Luca. Ho undici anni. Ho undici anni. Abito in Francia. Abito in Francia. Mi piace la musica. Mi piace la musica."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "On peut souvent ne pas dire « io ».",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.32,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-689.webp",
+       "texte": "Mon nom, mon âge",
+       "detail": "Mi chiamo : je m'appelle",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-687.webp",
+       "texte": "Le verbe suffit",
+       "detail": "Abito : j'habite",
+       "au": 5.81
+      },
+      {
+       "emoji": "📣",
+       "texte": "Le savais-tu ?",
+       "detail": "Andiamo !",
+       "au": 6.386
+      },
+      {
+       "emoji": "🙋",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 7.628
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Mi chiamo : je m'appelle. Ho undici anni : j'ai onze ans. En italien, la fin du verbe dit déjà qui parle."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-689.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Hourra"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.17,
-     "mot": "fin",
-     "texte": "Abito : j'habite",
-     "x": 0.313,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
-     "couleur": "#6741B8"
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 2.51
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

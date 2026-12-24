@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 708",
-   "texte": "Cinq, quatre, trois, deux, un… Bonne année !",
+   "texte": "Bonjour ! Cinq, quatre, trois, deux, un… Bonne année ! C'est parti !",
    "image": "assets/images/cultures/cours-708.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,7 +19,7 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.5,
      "texte": "Le jour de l'An"
     },
     {
@@ -28,26 +28,26 @@
      "liste": [
       [
        "5",
-       1.85
+       2.85
       ],
       [
        "4",
-       1.9700000000000002
+       2.97
       ],
       [
        "3",
-       2.09
+       3.09
       ],
       [
        "2",
-       2.6
+       3.6
       ],
       [
        "1",
-       3.36
+       4.36
       ]
      ],
-     "au": 1.85
+     "au": 2.85
     }
    ],
    "entree": "coucou"
@@ -67,7 +67,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.22,
+     "au": 0.97,
      "mot": "nouvelle",
      "texte": "Une nouvelle année",
      "x": 0.294,
@@ -86,27 +86,208 @@
     {
      "au": 0.6,
      "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.925,
+     "mot": "heure",
+     "texte": "Chaque pays à son heure",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🎭",
+     "texte": "Janus aux deux visages"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Janvier vient de Janus, un dieu romain à deux visages : un vers le passé, un vers l'avenir."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
     },
     {
-     "au": 2.3,
+     "au": 7.72,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🍇",
+     "texte": "12 grains de raisin",
+     "fin": 6.91
+    },
+    {
+     "type": "fait",
+     "au": 7.06,
+     "emoji": "✉️",
+     "texte": "Happy New Year!",
+     "fin": 10.54
+    },
+    {
+     "type": "fait",
+     "au": 10.69,
+     "emoji": "🎆",
+     "texte": "Bonne année !"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "En Espagne, le soir du 31 décembre, on mange 12 grains de raisin, un à chaque coup de minuit, pour porter chance ! Sur une carte de vœux, on écrit : Happy New Year! Ça veut dire : bonne année !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Il est minuit partout au même moment.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Le jour de l'An est le 1er janvier en France.",
+     "vrai": true,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.3,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-708.webp",
+       "texte": "Le jour de l'An",
+       "detail": "Une nouvelle année",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-723.webp",
+       "texte": "De belles choses",
+       "detail": "Chaque pays à son heure",
+       "au": 3.76
+      },
+      {
+       "emoji": "🎭",
+       "texte": "Le savais-tu ?",
+       "detail": "Janus aux deux visages",
+       "au": 5.162
+      },
+      {
+       "emoji": "🍇",
+       "texte": "Et aussi",
+       "detail": "12 grains de raisin",
+       "au": 6.166
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Au jour de l'An, une nouvelle année commence. On se souhaite de belles choses, et chaque pays la fête à son heure."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-708.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Applaudir"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.095,
-     "mot": "heure",
-     "texte": "Chaque pays à son heure",
-     "x": 0.245,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
-     "couleur": "#C2255C"
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 2.8
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

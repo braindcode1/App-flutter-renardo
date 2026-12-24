@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 699",
-   "texte": "Des lettres suspendues à une ligne, comme sur un fil à linge !",
+   "texte": "Bonjour ! Des lettres suspendues à une ligne, comme sur un fil à linge ! C'est parti !",
    "image": "assets/images/langues/cours-699.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.49,
      "texte": "L'écriture du hindi : la devanagari"
     },
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 2.84,
      "mot": "ligne",
      "texte": "Suspendues à une ligne",
      "x": 0.254,
@@ -49,7 +49,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.455,
+     "au": 0.245,
      "mot": "dévanagari",
      "texte": "La devanagari",
      "x": 0.343,
@@ -68,37 +68,220 @@
     {
      "au": 0.6,
      "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.305,
+     "mot": "lettres",
+     "texte": "कमल  (kamal) : le lotus",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.105
     },
     {
-     "au": 3.46,
+     "type": "badge",
+     "au": 2.305,
+     "mot": "consonne",
+     "texte": "क  se lit « ka »",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "👄",
+     "texte": "Rangées selon la bouche"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Dans l'ordre de la devanagari, les consonnes sont rangées selon l'endroit de la bouche où on les prononce."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 7.53,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.33,
+     "fin": 3.85,
+     "emoji": "👄",
+     "texte": "क",
+     "dit": "ka",
+     "sens": "le son ka"
+    },
+    {
+     "type": "mot",
+     "au": 4.15,
+     "repete": 4.96,
+     "fin": 6.62,
+     "emoji": "👄",
+     "texte": "म",
+     "dit": "ma",
+     "sens": "le son ma"
+    },
+    {
+     "type": "mot",
+     "au": 6.92,
+     "repete": 7.64,
+     "fin": 9.21,
+     "emoji": "👄",
+     "texte": "कि",
+     "dit": "ki",
+     "sens": "le son ki"
+    },
+    {
+     "type": "mot",
+     "au": 9.51,
+     "repete": 10.25,
+     "fin": 11.84,
+     "emoji": "👄",
+     "texte": "कु",
+     "dit": "kou",
+     "sens": "le son kou"
+    },
+    {
+     "type": "mot",
+     "au": 12.14,
+     "repete": 12.95,
+     "emoji": "🪷",
+     "texte": "कमल",
+     "dit": "kamal",
+     "sens": "le lotus"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! ka. ka. ma. ma. ki. ki. kou. kou. kamal. kamal."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.29,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "La devanagari se lit de gauche à droite.",
+     "vrai": true,
+     "reponse": 8.29
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.03,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-699.webp",
+       "texte": "L'écriture du hindi",
+       "detail": "La devanagari",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-657.webp",
+       "texte": "Le secret",
+       "detail": "कमल  (kamal) : le lotus",
+       "au": 3.91
+      },
+      {
+       "emoji": "👄",
+       "texte": "Le savais-tu ?",
+       "detail": "Rangées selon la bouche",
+       "au": 6.041
+      },
+      {
+       "emoji": "👄",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 7.215
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! La dévanagari est l'écriture du hindi. Ses lettres pendent sous une ligne, et chaque consonne porte déjà un petit a."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-699.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Hourra"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.465,
-     "mot": "lettres",
-     "texte": "कमल  (kamal) : le lotus",
-     "x": 0.245,
-     "y": 0.872,
-     "couleur": "#6741B8",
-     "fin": 2.265
-    },
-    {
-     "type": "badge",
-     "au": 2.465,
-     "mot": "consonne",
-     "texte": "क  se lit « ka »",
-     "x": 0.313,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
      "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 3.96
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 715",
-   "texte": "Des petits gâteaux pour les voisins : on sonne à toutes les portes !",
+   "texte": "Bonjour ! Des petits gâteaux pour les voisins : on sonne à toutes les portes ! C'est parti !",
    "image": "assets/images/cultures/cours-715.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.48,
      "texte": "Les deux fêtes de l'Aïd"
     },
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 2.83,
      "mot": "voisins",
      "texte": "Des gâteaux pour les voisins",
      "x": 0.195,
@@ -53,17 +53,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.585,
+     "au": 0.355,
      "mot": "el-Fitr",
      "texte": "L'Aïd el-Fitr : fin du ramadan",
      "x": 0.176,
      "y": 0.872,
      "couleur": "#C2255C",
-     "fin": 2.945
+     "fin": 2.715
     },
     {
      "type": "badge",
-     "au": 3.145,
+     "au": 2.915,
      "mot": "al-Adha",
      "texte": "L'Aïd al-Adha : récit d'Abraham",
      "x": 0.166,
@@ -82,16 +82,12 @@
     {
      "au": 0.6,
      "geste": "LeverLaMain"
-    },
-    {
-     "au": 1.8,
-     "geste": "Coeur"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.1,
+     "au": 0.95,
      "mot": "chacun",
      "texte": "On pense à chacun",
      "x": 0.304,
@@ -99,6 +95,185 @@
      "couleur": "#C2255C"
     }
    ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🍪",
+     "texte": "Mille gâteaux"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Au Maroc, en Turquie, au Sénégal ou en Indonésie, les gâteaux de l'Aïd ne sont pas du tout les mêmes."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.57,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🌙",
+     "texte": "11 jours plus tôt",
+     "fin": 4.56
+    },
+    {
+     "type": "fait",
+     "au": 4.71,
+     "emoji": "💭",
+     "texte": "Chacun est libre",
+     "image": "assets/images/emc/cours-561.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Le Ramadan suit la Lune : chaque année, il commence environ onze jours plus tôt. Chacun est libre de croire ou de ne pas croire."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.98,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "On partage avec ceux qui ont peu.",
+     "vrai": true,
+     "reponse": 6.975
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.02,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Il n'y a des musulmans que dans un seul pays.",
+     "vrai": false,
+     "reponse": 5.015
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.38,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-714.webp",
+       "texte": "Deux fêtes",
+       "detail": "L'Aïd el-Fitr : fin du…",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-715.webp",
+       "texte": "Partager",
+       "detail": "On pense à chacun",
+       "au": 6.65
+      },
+      {
+       "emoji": "🍪",
+       "texte": "Le savais-tu ?",
+       "detail": "Mille gâteaux",
+       "au": 6.458
+      },
+      {
+       "emoji": "🌙",
+       "texte": "Et aussi",
+       "detail": "11 jours plus tôt",
+       "au": 7.714
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! L'Aïd el-Fitr fête la fin du ramadan. L'Aïd al-Adha rappelle l'histoire d'Abraham. On partage, et on pense à chacun."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-715.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

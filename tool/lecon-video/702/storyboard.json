@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 702",
-   "texte": "Un collier de pâtes ? C'est un vrai trésor quand il vient du cœur !",
+   "texte": "Bonjour ! Un collier de pâtes ? C'est un vrai trésor quand il vient du cœur ! C'est parti !",
    "image": "assets/images/cultures/cours-702.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.48,
      "texte": "La fête des mères"
     },
     {
      "type": "badge",
-     "au": 2.0,
+     "au": 2.98,
      "mot": "trésor",
      "texte": "Un trésor du cœur",
      "x": 0.304,
@@ -49,7 +49,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 2.405,
+     "au": 2.235,
      "mot": "soin",
      "texte": "Celle ou celui qui prend soin de nous",
      "x": 0.107,
@@ -68,10 +68,6 @@
     {
      "au": 0.6,
      "geste": "MontrerEnHaut"
-    },
-    {
-     "au": 1.8,
-     "geste": "Applaudir"
     }
    ],
    "elements": [
@@ -81,20 +77,198 @@
      "liste": [
       [
        "Un dessin",
-       0.475
+       0.285
       ],
       [
        "Un mot gentil",
-       1.035
+       0.845
       ]
      ],
-     "au": 0.475
+     "au": 0.285
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "💐",
+     "texte": "2e dimanche de mai, ailleurs"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Dans beaucoup de pays, comme la Belgique ou l'Italie, la fête des mères tombe le deuxième dimanche de mai."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.94,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "jour:dim. fête",
+     "texte": "Un dimanche",
+     "fin": 3.95
+    },
+    {
+     "type": "fait",
+     "au": 4.1,
+     "emoji": "🔄",
+     "texte": "La date change"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "En France, la fête des Mères est un dimanche, fin mai ou début juin. La fête des Mères est toujours un dimanche, mais la date change chaque année."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.45,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "La fête des mères a lieu le même jour dans tous les pays.",
+     "vrai": false,
+     "reponse": 8.445
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "On peut offrir un dessin pour la fête des mères.",
+     "vrai": true,
+     "reponse": 6.485
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.39,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-704.webp",
+       "texte": "Dire merci",
+       "detail": "Celle ou celui qui pren…",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-702.webp",
+       "texte": "Un petit geste",
+       "detail": "Un dessin",
+       "au": 5.0
+      },
+      {
+       "emoji": "💐",
+       "texte": "Le savais-tu ?",
+       "detail": "2e dimanche de mai, ail…",
+       "au": 5.263
+      },
+      {
+       "emoji": "jour:dim. fête",
+       "texte": "Et aussi",
+       "detail": "Un dimanche",
+       "au": 6.287
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! La fête des mères sert à dire merci à une personne qui prend soin de nous. Un dessin et un mot gentil suffisent."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-702.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 1.71
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

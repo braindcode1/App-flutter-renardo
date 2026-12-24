@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 632",
-   "texte": "Qui habite au-dessus ? Qui fait le pain ? Partons saluer le quartier !",
+   "texte": "Bonjour ! Qui habite au-dessus ? Qui fait le pain ? Partons saluer le quartier ! C'est parti !",
    "image": "assets/images/cultures/cours-632.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.5,
      "texte": "Mon quartier et mes voisins"
     },
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 2.85,
      "mot": "pain",
      "texte": "Le boulanger du quartier",
      "x": 0.235,
@@ -49,7 +49,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.27,
+     "au": 0.03,
      "mot": "Autour",
      "texte": "Autour de moi",
      "x": 0.343,
@@ -68,10 +68,6 @@
     {
      "au": 0.6,
      "geste": "PouceLeve"
-    },
-    {
-     "au": 3.98,
-     "geste": "Applaudir"
     }
    ],
    "elements": [
@@ -81,24 +77,197 @@
      "liste": [
       [
        "Bonjour !",
-       0.485
+       0.355
       ],
       [
        "Du calme",
-       1.845
+       1.715
       ],
       [
        "On s'aide",
-       2.565
+       2.435
       ]
      ],
-     "au": 0.485
+     "au": 0.355
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🥧",
+     "texte": "La Fête des voisins"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? En France, on organise au printemps une Fête des voisins : on partage un repas en bas de chez soi."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 7.92,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "On peut faire beaucoup de bruit la nuit.",
+     "vrai": false,
+     "reponse": 7.92
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.96,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Dire bonjour aide à bien vivre ensemble.",
+     "vrai": true,
+     "reponse": 5.96
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.96,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Les voisins sont les gens qui habitent près de chez nous.",
+     "vrai": true,
+     "reponse": 5.96
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.02,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-630.webp",
+       "texte": "Mes voisins",
+       "detail": "Autour de moi",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-637.webp",
+       "texte": "Bien vivre ensemble",
+       "detail": "Bonjour !",
+       "au": 3.24
+      },
+      {
+       "emoji": "🥧",
+       "texte": "Le savais-tu ?",
+       "detail": "La Fête des voisins",
+       "au": 6.026
+      },
+      {
+       "emoji": "✅",
+       "texte": "Le défi",
+       "detail": "vrai ou faux",
+       "au": 7.198
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Autour de moi, il y a des voisins. On se dit bonjour, on respecte le calme et on s'aide, toujours avec un adulte de ma famille."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-632.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 4.48
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

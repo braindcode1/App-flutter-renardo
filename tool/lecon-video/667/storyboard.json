@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 667",
-   "texte": "Un trait, deux traits, trois traits : tu sais déjà lire le chinois !",
+   "texte": "Bonjour ! Un trait, deux traits, trois traits : tu sais déjà lire le chinois ! C'est parti !",
    "image": "assets/images/langues/cours-667.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,7 +19,7 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.49,
      "texte": "Compter jusqu'à dix en chinois"
     },
     {
@@ -28,18 +28,18 @@
      "liste": [
       [
        "一",
-       1.85
+       2.84
       ],
       [
        "二",
-       1.9700000000000002
+       2.96
       ],
       [
        "三",
-       2.09
+       3.08
       ]
      ],
-     "au": 1.85
+     "au": 2.84
     }
    ],
    "entree": "coucou"
@@ -47,7 +47,7 @@
   {
    "clip": "scene-2",
    "chapitre": "Un, deux, trois",
-   "texte": "Un trait, deux traits, trois traits : i, ar, sane.",
+   "texte": "Un trait, deux traits, trois traits : yī, èr, sān.",
    "image": "assets/images/langues/cours-667.webp",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -63,18 +63,18 @@
      "liste": [
       [
        "一  yī",
-       2.61
+       2.47
       ],
       [
        "二  èr",
-       3.09
+       2.95
       ],
       [
        "三  sān",
-       3.53
+       3.39
       ]
      ],
-     "au": 2.61
+     "au": 2.47
     }
    ]
   },
@@ -88,37 +88,220 @@
     {
      "au": 0.6,
      "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.775,
+     "mot": "dix-un",
+     "texte": "十一 : dix-un",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 3.575
     },
     {
-     "au": 4.51,
+     "type": "badge",
+     "au": 3.775,
+     "mot": "dix-deux",
+     "texte": "十二 : dix-deux",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "8️⃣",
+     "texte": "Le 8 porte chance"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Beaucoup de Chinois aiment le nombre huit : bā ressemble à un mot qui évoque la richesse."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 7.96,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.4,
+     "fin": 3.99,
+     "emoji": "1️⃣",
+     "texte": "一",
+     "dit": "yī",
+     "sens": "un"
+    },
+    {
+     "type": "mot",
+     "au": 4.29,
+     "repete": 5.07,
+     "fin": 6.7,
+     "emoji": "2️⃣",
+     "texte": "二",
+     "dit": "èr",
+     "sens": "deux"
+    },
+    {
+     "type": "mot",
+     "au": 7.0,
+     "repete": 7.88,
+     "fin": 9.61,
+     "emoji": "3️⃣",
+     "texte": "三",
+     "dit": "sān",
+     "sens": "trois"
+    },
+    {
+     "type": "mot",
+     "au": 9.91,
+     "repete": 10.83,
+     "fin": 12.6,
+     "emoji": "4️⃣",
+     "texte": "四",
+     "dit": "sì",
+     "sens": "quatre"
+    },
+    {
+     "type": "mot",
+     "au": 12.9,
+     "repete": 13.76,
+     "emoji": "5️⃣",
+     "texte": "五",
+     "dit": "wǔ",
+     "sens": "cinq"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! yī. yī. èr. èr. sān. sān. sì. sì. wǔ. wǔ."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Onze se dit « dix-un » en chinois.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.58,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-667.webp",
+       "texte": "Un, deux, trois",
+       "detail": "一  yī",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-670.webp",
+       "texte": "Onze et douze",
+       "detail": "十一 : dix-un",
+       "au": 5.46
+      },
+      {
+       "emoji": "8️⃣",
+       "texte": "Le savais-tu ?",
+       "detail": "Le 8 porte chance",
+       "au": 7.891
+      },
+      {
+       "emoji": "1️⃣",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 9.426
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Un trait, deux traits, trois traits : yī, èr, sān. En chinois, onze se dit dix-un, et douze se dit dix-deux. C'est logique !"
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-667.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Hourra"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.985,
-     "mot": "dix-un",
-     "texte": "十一 : dix-un",
-     "x": 0.363,
-     "y": 0.872,
-     "couleur": "#6741B8",
-     "fin": 3.785
-    },
-    {
-     "type": "badge",
-     "au": 3.985,
-     "mot": "dix-deux",
-     "texte": "十二 : dix-deux",
-     "x": 0.343,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
      "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 5.01
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

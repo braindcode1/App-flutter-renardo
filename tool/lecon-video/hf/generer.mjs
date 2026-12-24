@@ -34,6 +34,9 @@ function quand(s, au) {
   return s.debut;
 }
 const echap = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+// « jour:29 février » : une page de calendrier à la bonne date (l'emoji calendrier montre toujours le 17 juillet)
+const dessin = (x) => { const j = /^jour:(\S+) (.+)$/.exec(x); return j ? `<span class="jour"><small>${echap(j[2])}</small><q${j[1].length > 2 ? ` style="font-size:${j[1].length > 3 ? 0.46 : 0.62}em"` : ''}>${echap(j[1])}</q></span>` : echap(x); };
+const insecable = (x) => x.replace(/« /g, '«\u00a0').replace(/ ([»?!:;])/g, '\u00a0$1').replace(/(\p{L})-(?=\p{L})/gu, '$1\u2011');
 
 // ---------- fichiers
 for (const d of ['assets/3d', 'assets/fonts', 'assets/images', 'assets/objets', 'assets/vendor', 'assets/audio']) mkdirSync(join(projet, d), { recursive: true });
@@ -123,6 +126,7 @@ S.forEach((s, i) => {
   const photos = [];
   if (s.image) photos.push({ url: image(s.image), de: debut, entiere: SCHEMA(s.image) || ENTIERES.has(s.image) });
   if (s.image2) photos.push({ url: image(s.image2.nom), de: quand(s, s.image2.au) - 0.3, entiere: SCHEMA(s.image2.nom) || ENTIERES.has(s.image2.nom) });
+  for (const x of s.images || []) photos.push({ url: image(x.nom), de: quand(s, x.au) - 0.3, entiere: SCHEMA(x.nom) || ENTIERES.has(x.nom) });
   photos.forEach((p, j) => {
     const pid = `photo${i}-${j}`;
     if (p.entiere) { // image à compter : montrée entière, sur un fond flou de la même image
@@ -190,11 +194,27 @@ function element(e, s, i) {
       entreeSortie(`#${p}`, { opacity: 0, scale: 0 }, { opacity: 1, scale: 1 }, debut + j * 0.32, fin);
     });
     html.push('</div>');
+  } else if (e.type === 'fait') { // grande carte dessinée : un emoji (ou une écriture) et quelques mots
+    html.push(`<div class="fait" id="${n}">${e.image ? `<div class="tableau" style="background-image:url('${image(e.image)}')"></div>` : ''}<div class="${e.image ? 'rond petit' : 'rond'}"><em id="${n}e" class="${[...e.emoji].length > 3 && !e.emoji.startsWith('jour:') && /\p{L}/u.test(e.emoji) ? 'lettres' : ''}">${dessin(e.emoji)}</em></div><b style="font-size:${corps(e.texte, 54, 580)}px">${echap(e.texte)}</b></div>`);
+    entreeSortie(`#${n}`, { opacity: 0, y: 50, scale: 0.7 }, { opacity: 1, y: 0, scale: 1 }, debut, fin, 0.6);
+    tw(`tl.fromTo("#${n}e", {rotation:-5}, {rotation:5,duration:0.9,ease:"sine.inOut",repeat:${Math.max(1, Math.ceil((fin - debut) / 0.9))},yoyo:true}, ${r3(debut)});`);
+  } else if (e.type === 'mot') { // carte de vocabulaire : l'image, le mot, comment il se dit, son sens ; « à toi » pendant la pause
+    const large = [...e.texte].length;
+    html.push(`<div class="mot" id="${n}"><i>${echap(e.emoji)}</i><b dir="auto" style="font-size:${Math.min(76, Math.round(560 / (0.56 * large)))}px">${echap(e.texte)}</b>${e.dit ? `<u>${echap(e.dit)}</u>` : ''}<span>${echap(e.sens)}</span><s id="${n}r">À toi, répète !</s></div>`);
+    entreeSortie(`#${n}`, { opacity: 0, x: 90, scale: 0.8 }, { opacity: 1, x: 0, scale: 1 }, debut, fin, 0.45);
+    entreeSortie(`#${n}r`, { opacity: 0, scale: 0 }, { opacity: 1, scale: 1 }, quand(s, e.repete), fin, 0.35);
+  } else if (e.type === 'quiz') { // vrai ou faux : la phrase, le temps qui passe, puis la bonne réponse qui s'allume
+    const rep = quand(s, e.reponse);
+    html.push(`<div class="quiz" id="${n}"><h4>Vrai ou faux ?</h4><p style="font-size:${Math.round(Math.min(46, 1180 / Math.sqrt(e.texte.length * 9.5)))}px">${echap(insecable(e.texte))}</p><div class="temps"><i id="${n}t"></i></div><div class="choix"><div class="oui" id="${n}v">✓ Vrai</div><div class="non" id="${n}f">✗ Faux</div></div></div>`);
+    entreeSortie(`#${n}`, { opacity: 0, y: 40 }, { opacity: 1, y: 0 }, debut, null, 0.5, 'power3.out');
+    tw(`tl.fromTo("#${n}t", {scaleX:1}, {scaleX:0,duration:${r3(rep - quand(s, e.pense))},ease:"none"}, ${r3(quand(s, e.pense))});`);
+    tw(`tl.fromTo("#${n}${e.vrai ? 'v' : 'f'}", {scale:1}, {scale:1.22,duration:0.45,ease:"back.out(2.2)"}, ${r3(rep)});`);
+    tw(`tl.fromTo("#${n}${e.vrai ? 'f' : 'v'}", {scale:1,opacity:1}, {scale:0.85,opacity:0.25,duration:0.35}, ${r3(rep)});`);
   } else if (e.type === 'recap') {
     html.push('<div class="recap">');
     e.cartes.forEach((c, j) => {
       const p = id('mini');
-      html.push(`<div class="mini" id="${p}"><div class="photo" style="background-image:url('${image(c.image)}')"></div><b style="font-size:${corps(c.texte, 30, 280)}px">${echap(c.texte)}</b><span>${echap(c.detail)}</span></div>`);
+      html.push(`<div class="mini" id="${p}">${c.emoji ? `<div class="photo dessin">${dessin(c.emoji)}</div>` : `<div class="photo" style="background-image:url('${image(c.image)}')"></div>`}<b style="font-size:${corps(c.texte, 30, 280)}px">${echap(c.texte)}</b><span>${echap(c.detail)}</span></div>`);
       entreeSortie(`#${p}`, { opacity: 0, y: 70, rotation: j % 2 ? 8 : -8, scale: 0.6 }, { opacity: 1, y: 0, rotation: 0, scale: 1 }, quand(s, c.au) - 0.15, null, 0.6);
     });
     html.push('</div>');

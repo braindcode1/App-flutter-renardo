@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 717",
-   "texte": "Des petites lampes partout : on dirait que les étoiles sont descendues !",
+   "texte": "Bonjour ! Des petites lampes partout : on dirait que les étoiles sont descendues ! C'est parti !",
    "image": "assets/images/cultures/cours-717.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.48,
      "texte": "Divali, Holi : lumières et couleurs"
     },
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 2.83,
      "mot": "lampes",
      "texte": "Des petites lampes",
      "x": 0.294,
@@ -44,52 +44,221 @@
     {
      "au": 0.6,
      "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.093,
+     "mot": "Divali",
+     "texte": "Divali : les lampes, en automne",
+     "x": 0.166,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 1.88
     },
     {
-     "au": 4.87,
+     "type": "badge",
+     "au": 2.08,
+     "mot": "Holi",
+     "texte": "Holi : les couleurs, au printemps",
+     "x": 0.146,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 4.32
+    },
+    {
+     "type": "badge",
+     "au": 4.52,
+     "mot": "Inde",
+     "texte": "Nées en Inde",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🪔",
+     "texte": "Rangée de lampes"
+    }
+   ],
+   "clip": "scene-3",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Le mot Divali vient d'un mot sanskrit qui veut dire « rangée de lampes »."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.51,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🪔",
+     "texte": "Octobre ou novembre",
+     "fin": 3.86
+    },
+    {
+     "type": "fait",
+     "au": 4.01,
+     "emoji": "🌙",
+     "texte": "La date change"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Divali, la fête des lumières, tombe en octobre ou en novembre. Divali suit la Lune : sa date change chaque année."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 9.09,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Divali est la fête des lumières.",
+     "vrai": true,
+     "reponse": 9.09
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 7.13,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "On ne fête Divali qu'en Inde.",
+     "vrai": false,
+     "reponse": 7.13
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.36,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-717.webp",
+       "texte": "Divali et Holi",
+       "detail": "Divali : les lampes, en…",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-717.webp",
+       "texte": "Holi : les couleurs, au…",
+       "detail": "",
+       "au": 3.272
+      },
+      {
+       "emoji": "🪔",
+       "texte": "Le savais-tu ?",
+       "detail": "Rangée de lampes",
+       "au": 5.234
+      },
+      {
+       "emoji": "🪔",
+       "texte": "Et aussi",
+       "detail": "Octobre ou novembre",
+       "au": 6.252
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Divali allume des lampes en automne, Holi lance des couleurs au printemps : deux grandes fêtes nées en Inde."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-717.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Hourra"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.243,
-     "mot": "Divali",
-     "texte": "Divali : les lampes, en automne",
-     "x": 0.166,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
-     "couleur": "#C2255C",
-     "fin": 2.03
-    },
-    {
-     "type": "badge",
-     "au": 2.23,
-     "mot": "Holi",
-     "texte": "Holi : les couleurs, au printemps",
-     "x": 0.146,
-     "y": 0.872,
-     "couleur": "#E8731A",
-     "fin": 4.47
-    },
-    {
-     "type": "badge",
-     "au": 4.67,
-     "mot": "Inde",
-     "texte": "Nées en Inde",
-     "x": 0.353,
-     "y": 0.872,
-     "couleur": "#2B6CD4"
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 5.37
+     "au": 0.3
     }
    ],
-   "image2": {
-    "nom": "assets/images/cultures/cours-639.webp",
-    "au": 2.23,
-    "mot": "Holi"
-   }
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

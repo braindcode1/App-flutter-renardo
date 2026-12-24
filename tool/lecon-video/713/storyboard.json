@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 713",
-   "texte": "Une fanfare dans la rue, et boum ! Le ciel devient une fleur.",
+   "texte": "Bonjour ! Une fanfare dans la rue, et boum ! Le ciel devient une fleur. C'est parti !",
    "image": "assets/images/cultures/cours-713.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,7 +19,7 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.48,
      "texte": "Fête de la musique et 14 Juillet"
     },
     {
@@ -28,14 +28,14 @@
      "liste": [
       [
        "Une fanfare",
-       1.85
+       2.83
       ],
       [
        "Des lumières",
-       2.37
+       3.35
       ]
      ],
-     "au": 1.85
+     "au": 2.83
     }
    ],
    "entree": "coucou"
@@ -55,7 +55,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.025,
+     "au": 0.825,
      "mot": "musique",
      "texte": "La fête de la musique",
      "x": 0.264,
@@ -68,43 +68,217 @@
    "clip": "scene-3",
    "chapitre": "En juillet",
    "texte": "En juillet, la France fête son histoire sous les feux d'artifice.",
-   "image": "assets/images/cultures/cours-708.webp",
+   "image": "assets/images/cultures/cours-713.webp",
    "presenter": "PresenterADroite",
    "gestes": [
     {
      "au": 0.6,
      "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.195,
+     "mot": "juillet",
+     "texte": "Le 14 Juillet",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 2.075
     },
     {
-     "au": 2.66,
+     "type": "badge",
+     "au": 2.275,
+     "mot": "d'artifice",
+     "texte": "Les feux d'artifice",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🇫🇷",
+     "texte": "Depuis 1880"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Le 14 Juillet est la fête nationale de la France depuis 1880."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.19,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🎶",
+     "texte": "21 juin",
+     "fin": 3.48
+    },
+    {
+     "type": "fait",
+     "au": 3.63,
+     "emoji": "🎆",
+     "texte": "14 juillet"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "La fête de la Musique, c’est le 21 juin, quand l’été commence. La fête nationale, c’est le 14 juillet. Le soir, on regarde le feu d’artifice."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.75,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Beaucoup de pays ont une fête nationale.",
+     "vrai": true,
+     "reponse": 8.745
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.78,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "On peut ramasser un pétard par terre.",
+     "vrai": false,
+     "reponse": 6.785
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.4,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-713.webp",
+       "texte": "En juin",
+       "detail": "La fête de la musique",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-713.webp",
+       "texte": "En juillet",
+       "detail": "Le 14 Juillet",
+       "au": 3.59
+      },
+      {
+       "emoji": "🇫🇷",
+       "texte": "Le savais-tu ?",
+       "detail": "Depuis 1880",
+       "au": 5.278
+      },
+      {
+       "emoji": "🎶",
+       "texte": "Et aussi",
+       "detail": "21 juin",
+       "au": 6.304
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! En juin, on joue de la musique dans les rues. En juillet, la France fête son histoire sous les feux d'artifice."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-713.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Hourra"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 0.385,
-     "mot": "juillet",
-     "texte": "Le 14 Juillet",
-     "x": 0.343,
-     "y": 0.872,
-     "couleur": "#C2255C",
-     "fin": 2.265
-    },
-    {
-     "type": "badge",
-     "au": 2.465,
-     "mot": "d'artifice",
-     "texte": "Les feux d'artifice",
-     "x": 0.284,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
      "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 3.16
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 656",
-   "texte": "Une tempête, un séisme : qui part aider à l'autre bout de la Terre ?",
+   "texte": "Bonjour ! Une tempête, un séisme : qui part aider à l'autre bout de la Terre ? C'est parti !",
    "image": "assets/images/cultures/cours-656.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,7 +19,7 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.5,
      "texte": "S'entraider par-dessus les frontières"
     },
     {
@@ -28,14 +28,14 @@
      "liste": [
       [
        "Une tempête",
-       1.85
+       2.85
       ],
       [
        "Un séisme",
-       1.9700000000000002
+       2.97
       ]
      ],
-     "au": 1.85
+     "au": 2.85
     }
    ],
    "entree": "coucou"
@@ -55,7 +55,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.225,
+     "au": 1.045,
      "mot": "grand",
      "texte": "Trop grand pour un seul pays",
      "x": 0.195,
@@ -74,10 +74,6 @@
     {
      "au": 0.6,
      "geste": "PouceLeve"
-    },
-    {
-     "au": 3.75,
-     "geste": "Coeur"
     }
    ],
    "elements": [
@@ -87,23 +83,23 @@
      "liste": [
       [
        "ONU",
-       0.225
+       0.045
       ],
       [
        "UNICEF",
-       1.185
+       1.005
       ],
       [
        "Croix-Rouge",
-       1.985
+       1.805
       ]
      ],
-     "au": 0.225,
-     "fin": 3.345
+     "au": 0.045,
+     "fin": 3.165
     },
     {
      "type": "badge",
-     "au": 3.545,
+     "au": 3.365,
      "mot": "avec",
      "texte": "Faire avec les autres",
      "x": 0.264,
@@ -111,6 +107,193 @@
      "couleur": "#E8731A"
     }
    ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "➕",
+     "texte": "Henry Dunant, 1859"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? L'idée de la Croix-Rouge est venue au Suisse Henry Dunant après la bataille de Solférino, en 1859."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 7.24,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🌐",
+     "texte": "193 pays",
+     "image": "assets/images/ia/cours-41.webp",
+     "fin": 3.27
+    },
+    {
+     "type": "fait",
+     "au": 3.42,
+     "emoji": "🤝",
+     "texte": "Besoin des autres",
+     "fin": 5.18
+    },
+    {
+     "type": "fait",
+     "au": 5.33,
+     "emoji": "🏗️",
+     "texte": "Construire et soigner",
+     "image": "assets/images/geographie/cours-524.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Aujourd'hui, 193 pays sont membres de l'ONU. Tout le monde a besoin des autres. Pour réduire les inégalités, des États et des associations construisent des écoles, soignent et créent du travail."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "L'ONU est un seul pays.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Une ONG est créée par des citoyens.",
+     "vrai": true,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.64,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-633.webp",
+       "texte": "S'entraider",
+       "detail": "Trop grand pour un seul…",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-656.webp",
+       "texte": "Ceux qui aident",
+       "detail": "ONU",
+       "au": 4.54
+      },
+      {
+       "emoji": "➕",
+       "texte": "Le savais-tu ?",
+       "detail": "Henry Dunant, 1859",
+       "au": 6.768
+      },
+      {
+       "emoji": "🌐",
+       "texte": "Et aussi",
+       "detail": "193 pays",
+       "au": 8.084
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Quand un problème est trop grand pour un pays, on s'entraide. ONU, UNICEF, Croix-Rouge : aider, c'est faire avec les autres."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-656.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

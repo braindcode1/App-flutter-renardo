@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 652",
-   "texte": "Une valise, un départ, une nouvelle vie : écoutons ceux qui ont voyagé.",
+   "texte": "Bonjour ! Une valise, un départ, une nouvelle vie : écoutons ceux qui ont voyagé. C'est parti !",
    "image": "assets/images/cultures/cours-652.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.5,
      "texte": "Pourquoi change-t-on de pays ?"
     },
     {
      "type": "badge",
-     "au": 2.08,
+     "au": 3.08,
      "mot": "nouvelle",
      "texte": "Une nouvelle vie",
      "x": 0.313,
@@ -57,22 +57,22 @@
      "liste": [
       [
        "Travailler",
-       1.285
+       0.995
       ],
       [
        "Étudier",
-       2.085
+       1.795
       ],
       [
        "Sa famille",
-       3.485
+       3.195
       ],
       [
        "Fuir un danger",
-       4.165
+       3.875
       ]
      ],
-     "au": 1.285
+     "au": 0.995
     }
    ]
   },
@@ -86,16 +86,12 @@
     {
      "au": 0.6,
      "geste": "PresenterEcran"
-    },
-    {
-     "au": 1.81,
-     "geste": "Coeur"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.61,
+     "au": 1.43,
      "mot": "courage",
      "texte": "Il faut du courage",
      "x": 0.294,
@@ -103,6 +99,194 @@
      "couleur": "#C2255C"
     }
    ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🔬",
+     "texte": "Marie Curie"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? La physicienne Marie Curie est née en Pologne et a fait ses découvertes en France."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.39,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "❓",
+     "texte": "Un pays ?",
+     "image": "assets/images/ia/cours-39.webp",
+     "fin": 1.12
+    },
+    {
+     "type": "fait",
+     "au": 1.27,
+     "emoji": "🗺️",
+     "texte": "Frontières, lois, habitants",
+     "image": "assets/images/ia/cours-39.webp",
+     "fin": 6.18
+    },
+    {
+     "type": "fait",
+     "au": 6.33,
+     "emoji": "🤝",
+     "texte": "Avec respect",
+     "image": "assets/images/geographie/cours-524.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Qu'est-ce qu'un pays ? C'est un territoire avec des frontières, des habitants, des lois et un gouvernement. Et on parle de chacun avec respect."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.13,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "On quitte toujours son pays pour le plaisir.",
+     "vrai": false,
+     "reponse": 6.13
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.17,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Un réfugié est protégé car il est en danger dans son pays.",
+     "vrai": true,
+     "reponse": 4.17
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.56,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-653.webp",
+       "texte": "Pourquoi partir ?",
+       "detail": "Travailler",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-652.webp",
+       "texte": "Recommencer",
+       "detail": "Il faut du courage",
+       "au": 6.34
+      },
+      {
+       "emoji": "🔬",
+       "texte": "Le savais-tu ?",
+       "detail": "Marie Curie",
+       "au": 6.667
+      },
+      {
+       "emoji": "❓",
+       "texte": "Et aussi",
+       "detail": "Un pays ?",
+       "au": 7.964
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! On change de pays pour travailler, étudier, rejoindre sa famille ou fuir un danger. Partir et recommencer demande du courage."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-652.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

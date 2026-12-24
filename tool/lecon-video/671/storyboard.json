@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 671",
-   "texte": "Wǒ jiào… : à toi de compléter avec ton prénom !",
+   "texte": "Bonjour ! Wǒ jiào… : à toi de compléter avec ton prénom ! C'est parti !",
    "image": "assets/images/langues/cours-671.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.49,
      "texte": "Je me présente en chinois"
     },
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 2.84,
      "mot": "jiào",
      "texte": "Wǒ jiào… : je m'appelle",
      "x": 0.245,
@@ -37,7 +37,7 @@
   {
    "clip": "scene-2",
    "chapitre": "Je m'appelle…",
-   "texte": "Wo djiao : je m'appelle.",
+   "texte": "Wǒ jiào : je m'appelle.",
    "image": "assets/images/langues/cours-671.webp",
    "presenter": "PresenterADroite",
    "gestes": [
@@ -49,7 +49,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.535,
+     "au": 0.345,
      "mot": "jiào",
      "texte": "Wǒ jiào (我叫)",
      "x": 0.353,
@@ -68,37 +68,210 @@
     {
      "au": 0.6,
      "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.31,
+     "mot": "voix",
+     "texte": "Mā (妈) : maman",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 3.21
     },
     {
-     "au": 3.85,
+     "type": "badge",
+     "au": 3.41,
+     "mot": "change",
+     "texte": "Mǎ (马) : cheval",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🇫🇷",
+     "texte": "法国"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? En chinois, la France se dit Fǎguó. Ses deux caractères signifient « loi » et « pays » : ils ont été choisis pour le son."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.64,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.75,
+     "fin": 4.756,
+     "emoji": "🙋",
+     "texte": "我叫丽丽。",
+     "dit": "Wǒ jiào Lìlì.",
+     "sens": "Je m'appelle Lili."
+    },
+    {
+     "type": "mot",
+     "au": 5.056,
+     "repete": 6.226,
+     "fin": 8.404,
+     "emoji": "🎂",
+     "texte": "我十一岁。",
+     "dit": "Wǒ shíyī suì.",
+     "sens": "J'ai onze ans."
+    },
+    {
+     "type": "mot",
+     "au": 8.704,
+     "repete": 10.064,
+     "fin": 12.651,
+     "emoji": "🏠",
+     "texte": "我住在法国。",
+     "dit": "Wǒ zhù zài Fǎguó.",
+     "sens": "J'habite en France."
+    },
+    {
+     "type": "mot",
+     "au": 12.951,
+     "repete": 14.291,
+     "emoji": "🎵",
+     "texte": "我喜欢音乐。",
+     "dit": "Wǒ xǐhuan yīnyuè.",
+     "sens": "J'aime la musique."
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! Wǒ jiào Lìlì. Wǒ jiào Lìlì. Wǒ shíyī suì. Wǒ shíyī suì. Wǒ zhù zài Fǎguó. Wǒ zhù zài Fǎguó. Wǒ xǐhuan yīnyuè. Wǒ xǐhuan yīnyuè."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Un ton différent peut changer le sens d'un mot.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.99,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-671.webp",
+       "texte": "Je m'appelle…",
+       "detail": "Wǒ jiào (我叫)",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-666.webp",
+       "texte": "La voix change le sens",
+       "detail": "Mā (妈) : maman",
+       "au": 3.48
+      },
+      {
+       "emoji": "🇫🇷",
+       "texte": "Le savais-tu ?",
+       "detail": "法国",
+       "au": 5.983
+      },
+      {
+       "emoji": "🙋",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 7.147
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Wǒ jiào : je m'appelle. En chinois, le verbe ne se conjugue pas, mais la musique de la voix change le sens des mots."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-671.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Hourra"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.55,
-     "mot": "voix",
-     "texte": "Mā (妈) : maman",
-     "x": 0.333,
-     "y": 0.872,
-     "couleur": "#6741B8",
-     "fin": 3.45
-    },
-    {
-     "type": "badge",
-     "au": 3.65,
-     "mot": "change",
-     "texte": "Mǎ (马) : cheval",
-     "x": 0.323,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
      "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 4.35
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

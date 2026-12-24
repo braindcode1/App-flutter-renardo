@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 675",
-   "texte": "Attention, on démarre à droite ! Prêt à lire à l'envers ?",
+   "texte": "Bonjour ! Attention, on démarre à droite ! Prêt à lire à l'envers ? C'est parti !",
    "image": "assets/images/langues/cours-675.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.49,
      "texte": "L'alphabet arabe"
     },
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 2.84,
      "mot": "droite",
      "texte": "On démarre à droite",
      "x": 0.284,
@@ -49,17 +49,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 1.73,
+     "au": 1.57,
      "mot": "vingt-huit",
      "texte": "28 lettres",
      "x": 0.372,
      "y": 0.872,
      "couleur": "#6741B8",
-     "fin": 2.63
+     "fin": 2.47
     },
     {
      "type": "badge",
-     "au": 2.83,
+     "au": 2.67,
      "mot": "majuscules",
      "texte": "Pas de majuscules",
      "x": 0.304,
@@ -78,10 +78,6 @@
     {
      "au": 0.6,
      "geste": "Compter"
-    },
-    {
-     "au": 1.8,
-     "geste": "Hourra"
     }
    ],
    "elements": [
@@ -91,24 +87,211 @@
      "liste": [
       [
        "ب",
-       0.435
+       0.255
       ],
       [
        "ـبـ",
-       1.435
+       1.255
       ],
       [
        "ـب",
-       1.875
+       1.695
       ]
      ],
-     "au": 0.435
+     "au": 0.255
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "✒️",
+     "texte": "Persan et ourdou aussi"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Le persan et l'ourdou s'écrivent aussi avec l'alphabet arabe, auquel on a ajouté quelques lettres."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.44,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.54,
+     "fin": 4.27,
+     "emoji": "ا",
+     "texte": "أَلِف",
+     "dit": "alif",
+     "sens": "la lettre a long"
+    },
+    {
+     "type": "mot",
+     "au": 4.57,
+     "repete": 5.54,
+     "fin": 7.36,
+     "emoji": "ب",
+     "texte": "بَاء",
+     "dit": "bâ'",
+     "sens": "la lettre b"
+    },
+    {
+     "type": "mot",
+     "au": 7.66,
+     "repete": 8.53,
+     "fin": 10.25,
+     "emoji": "ت",
+     "texte": "تَاء",
+     "dit": "tâ'",
+     "sens": "la lettre t"
+    },
+    {
+     "type": "mot",
+     "au": 10.55,
+     "repete": 11.51,
+     "fin": 13.32,
+     "emoji": "ث",
+     "texte": "ثَاء",
+     "dit": "thâ'",
+     "sens": "la lettre th"
+    },
+    {
+     "type": "mot",
+     "au": 13.62,
+     "repete": 14.6,
+     "emoji": "🚪",
+     "texte": "بَاب",
+     "dit": "bâb",
+     "sens": "une porte"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! alif. alif. bâ'. bâ'. tâ'. tâ'. thâ'. thâ'. bâb. bâb."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "L'arabe se lit de droite à gauche.",
+     "vrai": true,
+     "reponse": 8.03
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-675.webp",
+       "texte": "De droite à gauche",
+       "detail": "28 lettres",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-641.webp",
+       "texte": "Les lettres changent",
+       "detail": "ب",
+       "au": 5.45
+      },
+      {
+       "emoji": "✒️",
+       "texte": "Le savais-tu ?",
+       "detail": "Persan et ourdou aussi",
+       "au": 5.515
+      },
+      {
+       "emoji": "ا",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 6.588
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! L'arabe s'écrit de droite à gauche, avec vingt-huit lettres et pas de majuscules. Une lettre peut changer de forme dans le mot."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-675.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 1.69
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

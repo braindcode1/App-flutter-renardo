@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 706",
-   "texte": "Ton prénom, on te l'a offert le tout premier jour !",
+   "texte": "Bonjour ! Ton prénom, on te l'a offert le tout premier jour ! C'est parti !",
    "image": "assets/images/cultures/cours-706.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.45,
      "texte": "La fête de mon prénom"
     },
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 2.8,
      "mot": "premier",
      "texte": "Un cadeau du premier jour",
      "x": 0.225,
@@ -49,17 +49,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.575,
+     "au": 0.385,
      "mot": "histoire",
      "texte": "Une histoire",
      "x": 0.353,
      "y": 0.872,
      "couleur": "#C2255C",
-     "fin": 1.475
+     "fin": 1.285
     },
     {
      "type": "badge",
-     "au": 1.675,
+     "au": 1.485,
      "mot": "sens",
      "texte": "Souvent un sens",
      "x": 0.323,
@@ -78,27 +78,211 @@
     {
      "au": 0.6,
      "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.95,
+     "mot": "respect",
+     "texte": "Une marque de respect",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🇬🇷",
+     "texte": "La fête du prénom en Grèce"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? En Grèce, la fête du prénom compte souvent autant que l'anniversaire."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
     },
     {
-     "au": 2.37,
+     "au": 5.5,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🙋",
+     "texte": "Me llamo…",
+     "image": "assets/images/espagnol/cours-178.webp",
+     "fin": 2.69
+    },
+    {
+     "type": "fait",
+     "au": 2.84,
+     "emoji": "❓",
+     "texte": "¿Cómo te llamas?",
+     "image": "assets/images/espagnol/cours-178.webp",
+     "fin": 6.67
+    },
+    {
+     "type": "fait",
+     "au": 6.82,
+     "emoji": "💬",
+     "texte": "Comment t'appelles-tu ?",
+     "image": "assets/images/espagnol/cours-178.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Pour dire ton prénom, tu dis : Me llamo. Pour demander le prénom de quelqu'un, tu dis : ¿Cómo te llamas? Ça veut dire : comment t'appelles-tu ?"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.72,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Tous les prénoms du monde sont sur le calendrier.",
+     "vrai": false,
+     "reponse": 8.715
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.76,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "On apprend à bien dire le prénom des autres.",
+     "vrai": true,
+     "reponse": 6.755
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-706.webp",
+       "texte": "Une histoire, un sens",
+       "detail": "Une histoire",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-635.webp",
+       "texte": "Bien dire les prénoms",
+       "detail": "Une marque de respect",
+       "au": 4.23
+      },
+      {
+       "emoji": "🇬🇷",
+       "texte": "Le savais-tu ?",
+       "detail": "La fête du prénom en Gr…",
+       "au": 5.522
+      },
+      {
+       "emoji": "🙋",
+       "texte": "Et aussi",
+       "detail": "Me llamo…",
+       "au": 6.596
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Ton prénom a une histoire et souvent un sens. On apprend à bien dire celui des autres : c'est une marque de respect."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-706.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Applaudir"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.17,
-     "mot": "respect",
-     "texte": "Une marque de respect",
-     "x": 0.264,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
-     "couleur": "#C2255C"
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 2.87
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

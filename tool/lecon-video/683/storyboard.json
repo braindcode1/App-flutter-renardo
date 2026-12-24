@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 683",
-   "texte": "Chamo-me… Tenho onze anos… Et toi, tu viens d'où ?",
+   "texte": "Bonjour ! Chamo-me… Tenho onze anos… Et toi, tu viens d'où ? C'est parti !",
    "image": "assets/images/langues/cours-683.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,22 +19,22 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.49,
      "texte": "Je me présente en portugais"
     },
     {
      "type": "badge",
-     "au": 1.85,
+     "au": 2.84,
      "mot": "Chamo-me",
      "texte": "Chamo-me… : je m'appelle",
      "x": 0.235,
      "y": 0.872,
      "couleur": "#6741B8",
-     "fin": 2.55
+     "fin": 3.54
     },
     {
      "type": "badge",
-     "au": 2.75,
+     "au": 3.74,
      "mot": "Tenho",
      "texte": "Tenho onze anos : j'ai onze ans",
      "x": 0.166,
@@ -59,7 +59,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.3,
+     "au": 0.1,
      "mot": "Chamo-me",
      "texte": "Chamo-me…",
      "x": 0.382,
@@ -78,37 +78,210 @@
     {
      "au": 0.6,
      "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.135,
+     "mot": "dure",
+     "texte": "Ser : ce qui dure",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 3.035
     },
     {
-     "au": 3.64,
+     "type": "badge",
+     "au": 3.235,
+     "mot": "passe",
+     "texte": "Estar : ce qui passe",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🧑‍🤝‍🧑",
+     "texte": "Tu ou você"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Au Portugal, on dit tu à un ami. Dans une grande partie du Brésil, on dit plutôt você."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 9.98,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.98,
+     "fin": 5.481,
+     "emoji": "🙋",
+     "texte": "Chamo-me Rita.",
+     "dit": "",
+     "sens": "Je m'appelle Rita."
+    },
+    {
+     "type": "mot",
+     "au": 5.781,
+     "repete": 7.371,
+     "fin": 10.452,
+     "emoji": "🎂",
+     "texte": "Tenho onze anos.",
+     "dit": "",
+     "sens": "J'ai onze ans."
+    },
+    {
+     "type": "mot",
+     "au": 10.752,
+     "repete": 12.112,
+     "fin": 14.698,
+     "emoji": "🏠",
+     "texte": "Moro em França.",
+     "dit": "",
+     "sens": "J'habite en France."
+    },
+    {
+     "type": "mot",
+     "au": 14.998,
+     "repete": 16.538,
+     "emoji": "🎵",
+     "texte": "Gosto de música.",
+     "dit": "",
+     "sens": "J'aime la musique."
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! Chamo-me Rita. Chamo-me Rita. Tenho onze anos. Tenho onze anos. Moro em França. Moro em França. Gosto de música. Gosto de música."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Moro em França veut dire j'habite en France.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.84,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-683.webp",
+       "texte": "Je m'appelle…",
+       "detail": "Chamo-me…",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-681.webp",
+       "texte": "Deux verbes être",
+       "detail": "Ser : ce qui dure",
+       "au": 3.38
+      },
+      {
+       "emoji": "🧑‍🤝‍🧑",
+       "texte": "Le savais-tu ?",
+       "detail": "Tu ou você",
+       "au": 5.81
+      },
+      {
+       "emoji": "🙋",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 6.94
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Chamo-me : je m'appelle. Le portugais a deux verbes être : un pour ce qui dure, et un pour ce qui passe."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-683.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Hourra"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 2.345,
-     "mot": "dure",
-     "texte": "Ser : ce qui dure",
-     "x": 0.304,
-     "y": 0.872,
-     "couleur": "#6741B8",
-     "fin": 3.245
-    },
-    {
-     "type": "badge",
-     "au": 3.445,
-     "mot": "passe",
-     "texte": "Estar : ce qui passe",
-     "x": 0.274,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
      "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 4.14
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

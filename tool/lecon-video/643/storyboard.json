@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 643",
-   "texte": "C'est moi qui l'avais ! Non, c'est moi ! Et si on respirait d'abord ?",
+   "texte": "Bonjour ! C'est moi qui l'avais ! Non, c'est moi ! Et si on respirait d'abord ? C'est parti !",
    "image": "assets/images/cultures/cours-643.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.48,
      "texte": "Se disputer, puis se réconcilier"
     },
     {
      "type": "badge",
-     "au": 2.705,
+     "au": 3.685,
      "mot": "respirait",
      "texte": "On respire d'abord",
      "x": 0.294,
@@ -49,7 +49,7 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.675,
+     "au": 0.515,
      "mot": "disputer",
      "texte": "Une dispute, ça arrive",
      "x": 0.254,
@@ -68,10 +68,6 @@
     {
      "au": 0.6,
      "geste": "LeverLaMain"
-    },
-    {
-     "au": 3.85,
-     "geste": "Hourra"
     }
    ],
    "elements": [
@@ -81,28 +77,213 @@
      "liste": [
       [
        "Je me calme",
-       0.645
+       0.475
       ],
       [
        "Je dis « je »",
-       1.325
+       1.155
       ],
       [
        "J'écoute",
-       2.285
+       2.115
       ],
       [
        "Une solution",
-       3.925
+       3.755
       ]
      ],
-     "au": 0.645
+     "au": 0.475
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🕊️",
+     "texte": "Élève médiateur"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Dans certaines écoles, des élèves apprennent à devenir médiateurs pour aider les autres à se réconcilier."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.91,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "💬",
+     "texte": "Chacun son tour",
+     "fin": 1.57
+    },
+    {
+     "type": "fait",
+     "au": 1.72,
+     "emoji": "✋",
+     "texte": "Frapper ne règle rien",
+     "fin": 4.1
+    },
+    {
+     "type": "fait",
+     "au": 4.25,
+     "emoji": "👂",
+     "texte": "Écouter les deux"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Chacun parle à son tour. Frapper fait mal et ne règle rien. Un médiateur ou un adulte écoute les deux, sans choisir de gagnant."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 7.37,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Une phrase avec « je » dit ce que je ressens.",
+     "vrai": true,
+     "reponse": 7.365
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.41,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Un médiateur choisit un gagnant et punit le perdant.",
+     "vrai": false,
+     "reponse": 5.405
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.97,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-650.webp",
+       "texte": "Rester amis",
+       "detail": "Une dispute, ça arrive",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-643.webp",
+       "texte": "Pour se réconcilier",
+       "detail": "Je me calme",
+       "au": 3.44
+      },
+      {
+       "emoji": "🕊️",
+       "texte": "Le savais-tu ?",
+       "detail": "Élève médiateur",
+       "au": 5.969
+      },
+      {
+       "emoji": "💬",
+       "texte": "Et aussi",
+       "detail": "Chacun son tour",
+       "au": 7.129
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! On peut se disputer et rester amis. Je me calme, je dis « je », j'écoute, et l'on cherche une solution ensemble."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-643.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 4.35
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }

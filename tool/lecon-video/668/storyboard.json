@@ -11,7 +11,7 @@
   {
    "clip": "scene-1",
    "chapitre": "Leçon 668",
-   "texte": "Grand frère ou petit frère ? En chinois, il y a un mot pour chacun !",
+   "texte": "Bonjour ! Grand frère ou petit frère ? En chinois, il y a un mot pour chacun ! C'est parti !",
    "image": "assets/images/langues/cours-668.webp",
    "presenter": "PresenterADroite",
    "gestes": [],
@@ -19,12 +19,12 @@
     {
      "type": "titre",
      "au": -0.6,
-     "fin": 1.5,
+     "fin": 2.5,
      "texte": "Ma famille en chinois"
     },
     {
      "type": "badge",
-     "au": 2.96,
+     "au": 3.96,
      "mot": "mot",
      "texte": "Un mot pour chacun",
      "x": 0.294,
@@ -49,17 +49,17 @@
    "elements": [
     {
      "type": "badge",
-     "au": 0.95,
+     "au": 0.77,
      "mot": "papa",
      "texte": "Bàba (爸爸) : papa",
      "x": 0.313,
      "y": 0.872,
      "couleur": "#6741B8",
-     "fin": 1.85
+     "fin": 1.67
     },
     {
      "type": "badge",
-     "au": 2.05,
+     "au": 1.87,
      "mot": "maman",
      "texte": "Māma (妈妈) : maman",
      "x": 0.304,
@@ -78,37 +78,220 @@
     {
      "au": 0.6,
      "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.52,
+     "mot": "grand",
+     "texte": "Gēge (哥哥) : grand frère",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.42
     },
     {
-     "au": 3.03,
+     "type": "badge",
+     "au": 2.62,
+     "mot": "petit",
+     "texte": "Dìdi (弟弟) : petit frère",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "👴",
+     "texte": "外公"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Les grands-parents du côté de la mère ont d'autres noms : le papa de maman peut se dire wàigōng."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.25,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.52,
+     "fin": 4.23,
+     "emoji": "👨",
+     "texte": "爸爸",
+     "dit": "bàba",
+     "sens": "papa"
+    },
+    {
+     "type": "mot",
+     "au": 4.53,
+     "repete": 5.39,
+     "fin": 7.1,
+     "emoji": "👩",
+     "texte": "妈妈",
+     "dit": "māma",
+     "sens": "maman"
+    },
+    {
+     "type": "mot",
+     "au": 7.4,
+     "repete": 8.31,
+     "fin": 10.07,
+     "emoji": "👦",
+     "texte": "哥哥",
+     "dit": "gēge",
+     "sens": "grand frère"
+    },
+    {
+     "type": "mot",
+     "au": 10.37,
+     "repete": 11.26,
+     "fin": 13.0,
+     "emoji": "👶",
+     "texte": "弟弟",
+     "dit": "dìdi",
+     "sens": "petit frère"
+    },
+    {
+     "type": "mot",
+     "au": 13.3,
+     "repete": 14.25,
+     "emoji": "👧",
+     "texte": "姐姐",
+     "dit": "jiějie",
+     "sens": "grande sœur"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! bàba. bàba. māma. māma. gēge. gēge. dìdi. dìdi. jiějie. jiějie."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Gēge veut dire petite sœur.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.23,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-668.webp",
+       "texte": "Papa, maman",
+       "detail": "Bàba (爸爸) : papa",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-670.webp",
+       "texte": "Grand et petit frère",
+       "detail": "Gēge (哥哥) : grand frère",
+       "au": 4.62
+      },
+      {
+       "emoji": "👴",
+       "texte": "Le savais-tu ?",
+       "detail": "外公",
+       "au": 6.271
+      },
+      {
+       "emoji": "👨",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 7.491
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Baba, papa. Mama, maman. En chinois, il y a un mot pour le grand frère et un autre pour le petit frère."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-668.webp",
+   "gestes": [
+    {
+     "au": 0.2,
      "geste": "Applaudir"
     }
    ],
    "elements": [
     {
      "type": "badge",
-     "au": 1.73,
-     "mot": "grand",
-     "texte": "Gēge (哥哥) : grand frère",
-     "x": 0.245,
-     "y": 0.872,
-     "couleur": "#6741B8",
-     "fin": 2.63
-    },
-    {
-     "type": "badge",
-     "au": 2.83,
-     "mot": "petit",
-     "texte": "Dìdi (弟弟) : petit frère",
-     "x": 0.245,
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
      "y": 0.872,
      "couleur": "#E8731A"
     },
     {
      "type": "confettis",
-     "au": 3.53
+     "au": 0.3
     }
-   ]
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
   }
  ]
 }
