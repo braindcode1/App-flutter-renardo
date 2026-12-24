@@ -7551,6 +7551,909 @@
    "nom": "Luthière"
   }
  },
+ "630": {
+  "animal": "Suricate",
+  "nom": "Tribu",
+  "pouvoir": "Cœur de famille",
+  "effet": "P",
+  "fiche": "suricate",
+  "vege": {
+   "fiche": "*petitpois",
+   "animal": "Petit pois",
+   "nom": "Famillette"
+  }
+ },
+ "631": {
+  "animal": "Oie",
+  "nom": "Bonpas",
+  "pouvoir": "Attendre son tour",
+  "effet": "B",
+  "fiche": "oie",
+  "vege": {
+   "fiche": "*haricot",
+   "animal": "Haricot",
+   "nom": "Réglisse"
+  }
+ },
+ "632": {
+  "animal": "Moineau",
+  "nom": "Voisinou",
+  "pouvoir": "Porte ouverte",
+  "effet": "B",
+  "fiche": "moineau",
+  "vege": {
+   "fiche": "*courgette",
+   "animal": "Courgette",
+   "nom": "Voisinette"
+  }
+ },
+ "633": {
+  "animal": "Ara",
+  "nom": "Salutou",
+  "pouvoir": "Dix bonjours",
+  "effet": "S",
+  "fiche": "ara",
+  "pays": "tz",
+  "vege": {
+   "fiche": "*framboise",
+   "animal": "Framboise",
+   "nom": "Bonjourette"
+  }
+ },
+ "634": {
+  "animal": "Zèbre",
+  "nom": "Unique",
+  "pouvoir": "Rayures à soi",
+  "effet": "X",
+  "fiche": "zebre",
+  "vege": {
+   "fiche": "*poivron",
+   "animal": "Poivron",
+   "nom": "Semblablette",
+   "pouvoir": "Couleur à soi"
+  }
+ },
+ "635": {
+  "animal": "Lapereau",
+  "nom": "Bienvenou",
+  "pouvoir": "Place gardée",
+  "effet": "C",
+  "fiche": "lapereau",
+  "vege": {
+   "fiche": "*cerise",
+   "animal": "Cerise",
+   "nom": "Accueillette"
+  }
+ },
+ "636": {
+  "animal": "Écureuil gris",
+  "nom": "Racinou",
+  "pouvoir": "Branche des anciens",
+  "effet": "S",
+  "fiche": "ecureuil",
+  "vege": {
+   "fiche": "*chataigne",
+   "animal": "Châtaigne",
+   "nom": "Ancêtrine"
+  }
+ },
+ "637": {
+  "animal": "Pigeon",
+  "nom": "Banquette",
+  "pouvoir": "Place offerte",
+  "effet": "V",
+  "fiche": "pigeon",
+  "vege": {
+   "fiche": "*concombre",
+   "animal": "Concombre",
+   "nom": "Squarine"
+  }
+ },
+ "638": {
+  "animal": "Loutre",
+  "nom": "Entraidou",
+  "pouvoir": "Cadeau du cœur",
+  "effet": "P",
+  "fiche": "loutre",
+  "vege": {
+   "fiche": "*clementine",
+   "animal": "Clémentine",
+   "nom": "Bénévoline"
+  }
+ },
+ "639": {
+  "animal": "Perroquet",
+  "nom": "Festivou",
+  "pouvoir": "Grande fête",
+  "effet": "D",
+  "fiche": "perroquet",
+  "pays": "tt",
+  "vege": {
+   "fiche": "*dragon",
+   "animal": "Fruit du dragon",
+   "nom": "Festivaline"
+  }
+ },
+ "640": {
+  "animal": "Cigogne",
+  "nom": "Coupolin",
+  "pouvoir": "Visite en silence",
+  "effet": "S",
+  "fiche": "cigogne",
+  "pays": "tr",
+  "vege": {
+   "fiche": "*figue",
+   "animal": "Figue",
+   "nom": "Vitraline"
+  }
+ },
+ "641": {
+  "animal": "Corbeau",
+  "nom": "Scribouille",
+  "pouvoir": "Encre du monde",
+  "effet": "S",
+  "fiche": "corbeau",
+  "pays": "ge",
+  "vege": {
+   "fiche": "*mure",
+   "animal": "Mûre",
+   "nom": "Encrine"
+  }
+ },
+ "642": {
+  "animal": "Hippocampe",
+  "nom": "Papadou",
+  "pouvoir": "Papa en or",
+  "effet": "B",
+  "fiche": "hippocampe",
+  "vege": {
+   "fiche": "*laitue",
+   "animal": "Laitue",
+   "nom": "Plianette",
+   "pouvoir": "Coup de main en or"
+  }
+ },
+ "643": {
+  "animal": "Chamois",
+  "nom": "Paixlà",
+  "pouvoir": "Pas vers l'autre",
+  "effet": "C",
+  "fiche": "chamois",
+  "vege": {
+   "fiche": "*radis",
+   "animal": "Radis",
+   "nom": "Réconciline"
+  }
+ },
+ "644": {
+  "animal": "Blaireau",
+  "nom": "Servicio",
+  "pouvoir": "Au service de tous",
+  "effet": "C",
+  "fiche": "blaireau",
+  "vege": {
+   "fiche": "*pommedeterre",
+   "animal": "Pomme de terre",
+   "nom": "Publiquette"
+  }
+ },
+ "645": {
+  "animal": "Raton laveur",
+  "nom": "Goûtetout",
+  "pouvoir": "Je goûte d'abord",
+  "effet": "R",
+  "fiche": "raton",
+  "pays": "et",
+  "vege": {
+   "fiche": "*pois",
+   "animal": "Pois chiche",
+   "nom": "Couscoussine"
+  }
+ },
+ "646": {
+  "animal": "Cerf",
+  "nom": "Librado",
+  "pouvoir": "Chemin choisi",
+  "effet": "C",
+  "fiche": "cerf",
+  "vege": {
+   "fiche": "*tournesol",
+   "animal": "Tournesol",
+   "nom": "Choisille"
+  }
+ },
+ "647": {
+  "animal": "Étourneau",
+  "nom": "Latinou",
+  "pouvoir": "Mots cousins",
+  "effet": "S",
+  "fiche": "etourneau",
+  "pays": "ro",
+  "vege": {
+   "fiche": "*raisin",
+   "animal": "Raisin",
+   "nom": "Cousinette"
+  }
+ },
+ "648": {
+  "animal": "Manchot",
+  "nom": "Officiel",
+  "pouvoir": "Promesse de protéger",
+  "effet": "B",
+  "fiche": "manchot",
+  "vege": {
+   "fiche": "*pomme",
+   "animal": "Pomme",
+   "nom": "Livretta"
+  }
+ },
+ "649": {
+  "animal": "Grue",
+  "nom": "Courbette",
+  "pouvoir": "Salut respectueux",
+  "effet": "D",
+  "fiche": "grue",
+  "pays": "th",
+  "vege": {
+   "fiche": "*kaki",
+   "animal": "Kaki",
+   "nom": "Courtoisine"
+  }
+ },
+ "650": {
+  "animal": "Chauve-souris",
+  "nom": "Surprizor",
+  "pouvoir": "Préjugé envolé",
+  "effet": "X",
+  "fiche": "chauve-souris",
+  "vege": {
+   "fiche": "*ramboutan",
+   "animal": "Ramboutan",
+   "nom": "Étonnette"
+  }
+ },
+ "651": {
+  "animal": "Chouette",
+  "nom": "Sagelivre",
+  "pouvoir": "Trois livres anciens",
+  "effet": "S",
+  "fiche": "chouette",
+  "vege": {
+   "fiche": "*olive",
+   "animal": "Olive",
+   "nom": "Parchemine"
+  }
+ },
+ "652": {
+  "animal": "Hirondelle",
+  "nom": "Migrador",
+  "pouvoir": "Courage du départ",
+  "effet": "C",
+  "fiche": "hirondelle",
+  "pays": "pl",
+  "vege": {
+   "fiche": "*patatedouce",
+   "animal": "Patate douce",
+   "nom": "Valisette"
+  }
+ },
+ "653": {
+  "animal": "Pélican",
+  "nom": "Motamot",
+  "pouvoir": "Mots en voyage",
+  "effet": "V",
+  "fiche": "pelican",
+  "pays": "ir",
+  "vege": {
+   "fiche": "*gingembre",
+   "animal": "Gingembre",
+   "nom": "Caravanette"
+  }
+ },
+ "654": {
+  "animal": "Wallaby",
+  "nom": "Cartaboum",
+  "pouvoir": "École du bout du monde",
+  "effet": "S",
+  "fiche": "wallaby",
+  "pays": "fi",
+  "vege": {
+   "fiche": "*myrtille",
+   "animal": "Myrtille",
+   "nom": "Écolinda"
+  }
+ },
+ "655": {
+  "animal": "Colombe",
+  "nom": "Universel",
+  "pouvoir": "Égaux en dignité",
+  "effet": "D",
+  "fiche": "colombe",
+  "vege": {
+   "fiche": "*grenade",
+   "animal": "Grenade",
+   "nom": "Universine"
+  }
+ },
+ "656": {
+  "animal": "Saint-bernard",
+  "nom": "Secourou",
+  "pouvoir": "Aide sans frontière",
+  "effet": "P",
+  "fiche": "saint",
+  "vege": {
+   "fiche": "*banane",
+   "animal": "Banane",
+   "nom": "Humanitine"
+  }
+ },
+ "657": {
+  "animal": "Luciole",
+  "nom": "Lumignon",
+  "pouvoir": "Mille petites lumières",
+  "effet": "D",
+  "fiche": "luciole",
+  "pays": "kh",
+  "vege": {
+   "fiche": "*nenuphar",
+   "animal": "Nénuphar",
+   "nom": "Lotusine"
+  }
+ },
+ "658": {
+  "animal": "Lézard",
+  "nom": "Patrimo",
+  "pouvoir": "Trésor transmis",
+  "effet": "B",
+  "fiche": "lezard",
+  "pays": "jo",
+  "vege": {
+   "fiche": "*epi",
+   "animal": "Épi de blé",
+   "nom": "Baguettine"
+  }
+ },
+ "659": {
+  "animal": "Âne",
+  "nom": "Baluchon",
+  "pouvoir": "Pas qui respecte",
+  "effet": "R",
+  "fiche": "ane",
+  "pays": "mv",
+  "vege": {
+   "fiche": "*physalis",
+   "animal": "Physalis",
+   "nom": "Vagabondine"
+  }
+ },
+ "660": {
+  "animal": "Biche",
+  "nom": "Lignée",
+  "pouvoir": "Mémoire de famille",
+  "effet": "S",
+  "fiche": "biche",
+  "vege": {
+   "fiche": "*noix",
+   "animal": "Noix",
+   "nom": "Aïeuline"
+  }
+ },
+ "661": {
+  "animal": "Hibou",
+  "nom": "Légisto",
+  "pouvoir": "La loi d'abord",
+  "effet": "C",
+  "fiche": "hibou",
+  "vege": {
+   "fiche": "*artichaut",
+   "animal": "Artichaut",
+   "nom": "Constitutine"
+  }
+ },
+ "662": {
+  "animal": "Renne",
+  "nom": "Arctico",
+  "pouvoir": "Savoir de la nature",
+  "effet": "S",
+  "fiche": "renne",
+  "pays": "sr",
+  "vege": {
+   "fiche": "*canneberge",
+   "animal": "Canneberge",
+   "nom": "Kayakine"
+  }
+ },
+ "663": {
+  "animal": "Hermine",
+  "nom": "Philoso",
+  "pouvoir": "Vérifier avant",
+  "effet": "S",
+  "fiche": "hermine",
+  "vege": {
+   "fiche": "*oignon",
+   "animal": "Oignon rose",
+   "nom": "Philosophine"
+  }
+ },
+ "664": {
+  "animal": "Oiseau kiwi",
+  "nom": "Murmuro",
+  "pouvoir": "Langue ravivée",
+  "effet": "D",
+  "fiche": "apteryx",
+  "pays": "pg",
+  "vege": {
+   "fiche": "*kiwi",
+   "animal": "Kiwi",
+   "nom": "Ravivette"
+  }
+ },
+ "665": {
+  "animal": "Tortue",
+  "nom": "Passeporto",
+  "pouvoir": "Esprit grand ouvert",
+  "effet": "R",
+  "fiche": "tortue",
+  "pays": "mu",
+  "vege": {
+   "fiche": "*pasteque",
+   "animal": "Pastèque",
+   "nom": "Tolérantine"
+  }
+ },
+ "666": {
+  "animal": "Panda",
+  "nom": "Nihao",
+  "pouvoir": "Voix qui monte et descend",
+  "effet": "D",
+  "fiche": "panda",
+  "vege": {
+   "fiche": "*litchi",
+   "animal": "Litchi",
+   "nom": "Nihaotine"
+  }
+ },
+ "667": {
+  "animal": "Carpe",
+  "nom": "Sansan",
+  "pouvoir": "Dix galets",
+  "effet": "V",
+  "fiche": "carpe",
+  "vege": {
+   "fiche": "*pakchoi",
+   "animal": "Pak-choï",
+   "nom": "Pakchoupette"
+  }
+ },
+ "668": {
+  "animal": "Grenouille",
+  "nom": "Didi",
+  "pouvoir": "Respect des aînés",
+  "effet": "P",
+  "fiche": "grenouille",
+  "vege": {
+   "fiche": "*bambou",
+   "animal": "Pousse de bambou",
+   "nom": "Meimei"
+  }
+ },
+ "669": {
+  "animal": "Pie",
+  "nom": "Pinceaulin",
+  "pouvoir": "Trait qui devient dessin",
+  "effet": "S",
+  "fiche": "pie",
+  "vege": {
+   "fiche": "*champignon",
+   "animal": "Champignon",
+   "nom": "Caractérine"
+  }
+ },
+ "670": {
+  "animal": "Lapin",
+  "nom": "Fêtolune",
+  "pouvoir": "Année nouvelle",
+  "effet": "V",
+  "fiche": "lapin",
+  "pays": "vn",
+  "vege": {
+   "fiche": "*mandarine",
+   "animal": "Mandarine",
+   "nom": "Printania"
+  }
+ },
+ "671": {
+  "animal": "Poulain",
+  "nom": "Quatretons",
+  "pouvoir": "Quatre tons",
+  "effet": "X",
+  "fiche": "poulain",
+  "vege": {
+   "fiche": "*rhubarbe",
+   "animal": "Rhubarbe",
+   "nom": "Cerfvolantine"
+  }
+ },
+ "672": {
+  "animal": "Dromadaire",
+  "nom": "Marhabou",
+  "pouvoir": "Salut de paix",
+  "effet": "B",
+  "fiche": "dromadaire",
+  "pays": "ma",
+  "vege": {
+   "fiche": "*menthe",
+   "animal": "Menthe",
+   "nom": "Marhabine"
+  }
+ },
+ "673": {
+  "animal": "Gazelle",
+  "nom": "Sifrou",
+  "pouvoir": "Dix bonds",
+  "effet": "V",
+  "fiche": "gazelle",
+  "pays": "tn",
+  "vege": {
+   "fiche": "*datte",
+   "animal": "Datte",
+   "nom": "Sifrette",
+   "pouvoir": "Dix dattes"
+  }
+ },
+ "674": {
+  "animal": "Flamant rose",
+  "nom": "Jaddou",
+  "pouvoir": "Cour de famille",
+  "effet": "P",
+  "fiche": "flamant",
+  "pays": "dz",
+  "vege": {
+   "fiche": "*abricot",
+   "animal": "Abricot",
+   "nom": "Habibette"
+  }
+ },
+ "675": {
+  "animal": "Héron",
+  "nom": "Alif",
+  "pouvoir": "Lettres liées",
+  "effet": "S",
+  "fiche": "heron",
+  "pays": "lb",
+  "vege": {
+   "fiche": "*pistache",
+   "animal": "Pistache",
+   "nom": "Calligraphine"
+  }
+ },
+ "676": {
+  "animal": "Faucon",
+  "nom": "Shérazou",
+  "pouvoir": "Mille et un marchés",
+  "effet": "R",
+  "fiche": "faucon",
+  "pays": "om",
+  "vege": {
+   "fiche": "*tamarin",
+   "animal": "Tamarin",
+   "nom": "Souquette"
+  }
+ },
+ "677": {
+  "animal": "Rossignol",
+  "nom": "Ismino",
+  "pouvoir": "Nom chanté",
+  "effet": "D",
+  "fiche": "rossignol",
+  "pays": "ae",
+  "vege": {
+   "fiche": "*jasmin",
+   "animal": "Jasmin",
+   "nom": "Yasmina"
+  }
+ },
+ "678": {
+  "animal": "Dauphin",
+  "nom": "Olalou",
+  "pouvoir": "Bonjour des vagues",
+  "effet": "V",
+  "fiche": "dauphin",
+  "pays": "pt",
+  "vege": {
+   "fiche": "*orange",
+   "animal": "Orange",
+   "nom": "Obrigadine"
+  }
+ },
+ "679": {
+  "animal": "Bernard-l'ermite",
+  "nom": "Coquillou",
+  "pouvoir": "Dix coquillages",
+  "effet": "S",
+  "fiche": "bernard",
+  "pays": "cv",
+  "vege": {
+   "fiche": "*coco",
+   "animal": "Noix de coco",
+   "nom": "Coquillette"
+  }
+ },
+ "680": {
+  "animal": "Capybara",
+  "nom": "Vovô",
+  "pouvoir": "Petit nom tendre",
+  "effet": "B",
+  "fiche": "capybara",
+  "pays": "st",
+  "vege": {
+   "fiche": "*goyave",
+   "animal": "Goyave",
+   "nom": "Vovozinha"
+  }
+ },
+ "681": {
+  "animal": "Anguille",
+  "nom": "Tildou",
+  "pouvoir": "Petite vague",
+  "effet": "R",
+  "fiche": "anguille",
+  "pays": "mz",
+  "vege": {
+   "fiche": "*poire",
+   "animal": "Poire",
+   "nom": "Cédilline"
+  }
+ },
+ "682": {
+  "animal": "Toucan",
+  "nom": "Natalou",
+  "pouvoir": "Pont d'océan",
+  "effet": "R",
+  "fiche": "toucan",
+  "pays": "ao",
+  "vege": {
+   "fiche": "*gombo",
+   "animal": "Gombo",
+   "nom": "Lusophonine"
+  }
+ },
+ "683": {
+  "animal": "Coq",
+  "nom": "Chamomé",
+  "pouvoir": "Fière présentation",
+  "effet": "C",
+  "fiche": "coq",
+  "pays": "tl",
+  "vege": {
+   "fiche": "*ananas",
+   "animal": "Ananas",
+   "nom": "Chamoline"
+  }
+ },
+ "684": {
+  "animal": "Chat gris",
+  "nom": "Ciaociao",
+  "pouvoir": "Double salut",
+  "effet": "X",
+  "fiche": "chat",
+  "vege": {
+   "fiche": "*basilic",
+   "animal": "Basilic",
+   "nom": "Ciaobelle"
+  }
+ },
+ "685": {
+  "animal": "Rouge-gorge",
+  "nom": "Quartetto",
+  "pouvoir": "Compte en musique",
+  "effet": "V",
+  "fiche": "rougegorge",
+  "vege": {
+   "fiche": "*citron",
+   "animal": "Citron",
+   "nom": "Quattrine"
+  }
+ },
+ "686": {
+  "animal": "Loup",
+  "nom": "Mammamia",
+  "pouvoir": "Grande tablée",
+  "effet": "P",
+  "fiche": "loup",
+  "vege": {
+   "fiche": "*tomate",
+   "animal": "Tomate",
+   "nom": "Nonnina"
+  }
+ },
+ "687": {
+  "animal": "Taupe",
+  "nom": "Chiavino",
+  "pouvoir": "Clé des sons",
+  "effet": "S",
+  "fiche": "taupe",
+  "vege": {
+   "fiche": "*melon",
+   "animal": "Melon",
+   "nom": "Gelatine"
+  }
+ },
+ "688": {
+  "animal": "Mouette",
+  "nom": "Gondolin",
+  "pouvoir": "Masque de Venise",
+  "effet": "R",
+  "fiche": "mouette",
+  "pays": "sm",
+  "vege": {
+   "fiche": "*fenouil",
+   "animal": "Fenouil",
+   "nom": "Vénitienne"
+  }
+ },
+ "689": {
+  "animal": "Coccinelle",
+  "nom": "Andiamo",
+  "pouvoir": "En route !",
+  "effet": "V",
+  "fiche": "coccinelle",
+  "pays": "si",
+  "vege": {
+   "fiche": "*courge",
+   "animal": "Courge",
+   "nom": "Valigina"
+  }
+ },
+ "690": {
+  "animal": "Hérisson",
+  "nom": "Hallolo",
+  "pouvoir": "Bonjour du matin",
+  "effet": "D",
+  "fiche": "herisson",
+  "pays": "be",
+  "vege": {
+   "fiche": "*quetsche",
+   "animal": "Quetsche",
+   "nom": "Hallotine"
+  }
+ },
+ "691": {
+  "animal": "Marmotte",
+  "nom": "Zehnou",
+  "pouvoir": "Dix pas de montagne",
+  "effet": "V",
+  "fiche": "marmotte",
+  "vege": {
+   "fiche": "*chourave",
+   "animal": "Chou-rave",
+   "nom": "Zehnette"
+  }
+ },
+ "692": {
+  "animal": "Ours",
+  "nom": "Opapou",
+  "pouvoir": "Gros câlin",
+  "effet": "B",
+  "fiche": "ours",
+  "vege": {
+   "fiche": "*noisette",
+   "animal": "Noisette",
+   "nom": "Omaline"
+  }
+ },
+ "693": {
+  "animal": "Teckel",
+  "nom": "Longmot",
+  "pouvoir": "Mot très long",
+  "effet": "R",
+  "fiche": "teckel",
+  "vege": {
+   "fiche": "*asperge",
+   "animal": "Asperge",
+   "nom": "Trémaline"
+  }
+ },
+ "694": {
+  "animal": "Coucou",
+  "nom": "Kuckuck",
+  "pouvoir": "Heure de la forêt",
+  "effet": "V",
+  "fiche": "coucou",
+  "pays": "li",
+  "vege": {
+   "fiche": "*edelweiss",
+   "animal": "Edelweiss",
+   "nom": "Édelweissa"
+  }
+ },
+ "695": {
+  "animal": "Martre",
+  "nom": "Ichbino",
+  "pouvoir": "Je suis moi",
+  "effet": "C",
+  "fiche": "martre",
+  "vege": {
+   "fiche": "*carotte",
+   "animal": "Carotte",
+   "nom": "Ichbine"
+  }
+ },
+ "696": {
+  "animal": "Mangouste",
+  "nom": "Namastou",
+  "pouvoir": "Salut du cœur",
+  "effet": "D",
+  "fiche": "mangouste",
+  "vege": {
+   "fiche": "*mangue",
+   "animal": "Mangue",
+   "nom": "Namastine"
+  }
+ },
+ "697": {
+  "animal": "Paon",
+  "nom": "Dassou",
+  "pouvoir": "Dix yeux d'or",
+  "effet": "V",
+  "fiche": "paon",
+  "vege": {
+   "fiche": "*lentille",
+   "animal": "Lentille",
+   "nom": "Dassine",
+   "pouvoir": "Dix bols d'épices"
+  }
+ },
+ "698": {
+  "animal": "Éléphanteau",
+  "nom": "Nanaji",
+  "pouvoir": "Famille serrée",
+  "effet": "B",
+  "fiche": "elephanteau",
+  "vege": {
+   "fiche": "*cardamome",
+   "animal": "Cardamome",
+   "nom": "Didiji"
+  }
+ },
+ "699": {
+  "animal": "Caméléon",
+  "nom": "Suspendu",
+  "pouvoir": "Sous la ligne",
+  "effet": "S",
+  "fiche": "cameleon",
+  "pays": "np",
+  "vege": {
+   "fiche": "*haricotvert",
+   "animal": "Haricot vert",
+   "nom": "Suspendine"
+  }
+ },
+ "700": {
+  "animal": "Tigre blanc",
+  "nom": "Bengalou",
+  "pouvoir": "Force paisible",
+  "effet": "C",
+  "fiche": "tigre",
+  "pays": "fj",
+  "vege": {
+   "fiche": "*noixdecajou",
+   "animal": "Noix de cajou",
+   "nom": "Moussonnette"
+  }
+ },
+ "701": {
+  "animal": "Martin-pêcheur",
+  "nom": "Meranam",
+  "pouvoir": "Nom qui brille",
+  "effet": "D",
+  "fiche": "martin",
+  "vege": {
+   "fiche": "*papaye",
+   "animal": "Papaye",
+   "nom": "Meranamie"
+  }
+ },
  "fiches": {
   "chouette": [
    "Forêts et vieux arbres creux",
@@ -9077,6 +9980,216 @@
    "DANGER : toxique",
    "Jamais dans une assiette !",
    "Ne touche ni ne mange un champignon sans un spécialiste."
+  ],
+  "suricate": [
+   "Savanes sèches du sud de l'Afrique",
+   "Insectes, scorpions, petits lézards",
+   "25 à 35 cm, sans la queue",
+   "Jusqu'à 10 ans environ",
+   "Pendant que les autres mangent, l'un d'eux monte la garde, debout."
+  ],
+  "ara": [
+   "Forêts d'Amérique du Sud",
+   "Graines, fruits, noix",
+   "80 à 90 cm avec la queue",
+   "30 à 50 ans",
+   "Il garde souvent le même compagnon toute sa vie."
+  ],
+  "hippocampe": [
+   "Herbiers et récifs des mers",
+   "De minuscules crustacés",
+   "De 2 à 35 cm",
+   "1 à 5 ans",
+   "C'est le papa qui porte les œufs dans sa poche, jusqu'à la naissance."
+  ],
+  "ane": [
+   "Fermes et prés, presque partout",
+   "Herbe, foin, paille",
+   "De 80 cm à 1,60 m au garrot",
+   "25 à 35 ans",
+   "Son ancêtre est l'âne sauvage d'Afrique."
+  ],
+  "renne": [
+   "Grand Nord : toundra et forêts froides",
+   "Herbes, feuilles, lichens",
+   "Environ 1 m à l'épaule",
+   "Environ 15 ans",
+   "Chez les rennes, les femelles aussi portent des bois."
+  ],
+  "apteryx": [
+   "Forêts de Nouvelle-Zélande",
+   "Vers, insectes, fruits tombés",
+   "35 à 45 cm",
+   "25 à 50 ans",
+   "Cet oiseau ne vole pas, et ses narines sont au bout de son bec."
+  ],
+  "panda": [
+   "Montagnes de Chine",
+   "Du bambou, presque uniquement",
+   "1,20 à 1,80 m",
+   "Environ 20 ans en liberté",
+   "Il passe plus de dix heures par jour à manger."
+  ],
+  "carpe": [
+   "Étangs et rivières calmes",
+   "Plantes, vers, larves",
+   "40 à 80 cm",
+   "Souvent plus de 20 ans",
+   "On l'élève en Chine depuis des milliers d'années."
+  ],
+  "dromadaire": [
+   "Déserts d'Afrique du Nord et d'Arabie",
+   "Herbes sèches et buissons épineux",
+   "Environ 2 m à la bosse",
+   "40 à 50 ans",
+   "Quand il a très soif, il boit environ 100 litres d'eau en un quart d'heure."
+  ],
+  "gazelle": [
+   "Savanes et déserts d'Afrique et d'Asie",
+   "Herbes, feuilles, jeunes pousses",
+   "De 55 cm à 1,10 m au garrot",
+   "10 à 15 ans",
+   "Son nom vient de l'arabe « ghazâl »."
+  ],
+  "flamant": [
+   "Lagunes et lacs salés",
+   "Petits crustacés et algues",
+   "1,20 à 1,45 m",
+   "30 ans et plus",
+   "Il naît gris : sa couleur rose vient de ce qu'il mange."
+  ],
+  "dauphin": [
+   "Mers chaudes et tempérées",
+   "Poissons et calmars",
+   "2 à 4 m",
+   "Jusqu'à 50 ans",
+   "Chaque grand dauphin a son sifflement à lui, un peu comme un prénom."
+  ],
+  "capybara": [
+   "Bords de l'eau en Amérique du Sud",
+   "Herbes et plantes d'eau",
+   "1 à 1,30 m de long",
+   "8 à 10 ans",
+   "C'est le plus gros rongeur du monde, et il nage très bien."
+  ],
+  "teckel": [
+   "Avec les humains ; né en Allemagne",
+   "Surtout de la viande",
+   "20 à 25 cm à l'épaule",
+   "12 à 16 ans",
+   "En allemand, « Dachshund » veut dire « chien à blaireau »."
+  ],
+  "mangouste": [
+   "Prés et buissons d'Inde et d'Asie du Sud",
+   "Insectes, souris, lézards, serpents",
+   "35 à 45 cm, sans la queue",
+   "Environ 7 ans en liberté",
+   "Elle est si rapide qu'elle ose affronter un cobra."
+  ],
+  "tigre": [
+   "Forêts d'Inde ; aujourd'hui, surtout des parcs",
+   "De la viande : cerfs et autres grands animaux",
+   "2,50 à 3 m avec la queue",
+   "10 à 20 ans",
+   "Ses rayures sont uniques, comme tes empreintes."
+  ],
+  "*kaki": [
+   "D'octobre à janvier",
+   "Chine",
+   "70 kcal",
+   "Kaki bien mûr à la petite cuillère",
+   "Au Japon, on le fait sécher suspendu à des fils."
+  ],
+  "*gingembre": [
+   "Toute l'année, importé",
+   "Asie du Sud-Est",
+   "80 kcal",
+   "Pain d'épices",
+   "Ce n'est pas une racine, mais une tige qui pousse sous la terre."
+  ],
+  "*ramboutan": [
+   "Toute l'année, importé",
+   "Asie du Sud-Est",
+   "Environ 70 kcal",
+   "Salade de fruits",
+   "Son nom vient du malais « rambut » : cheveu."
+  ],
+  "*pakchoi": [
+   "De juin à novembre",
+   "Chine",
+   "13 kcal",
+   "Poêlée de pak-choï",
+   "C'est un proche cousin du navet."
+  ],
+  "*bambou": [
+   "Au printemps",
+   "Asie",
+   "27 kcal",
+   "Soupe aux pousses de bambou bien cuites",
+   "Certains bambous grandissent de 90 cm en un jour."
+  ],
+  "*pistache": [
+   "Récolte en septembre",
+   "Asie centrale et de l'Ouest",
+   "560 kcal",
+   "Glace à la pistache",
+   "Sa coque s'ouvre souvent toute seule quand elle est mûre."
+  ],
+  "*tamarin": [
+   "Toute l'année, importé",
+   "Afrique tropicale",
+   "240 kcal",
+   "Boisson au tamarin",
+   "Son nom vient de l'arabe et veut dire « datte de l'Inde »."
+  ],
+  "*jasmin": [
+   "Fleurs de juin à septembre",
+   "Asie",
+   "Très léger",
+   "Thé au jasmin",
+   "C'est la fleur symbole de la Tunisie."
+  ],
+  "*goyave": [
+   "Toute l'année, importée",
+   "Amérique tropicale",
+   "68 kcal",
+   "Jus de goyave",
+   "Elle a bien plus de vitamine C qu'une orange."
+  ],
+  "*gombo": [
+   "De juillet à octobre",
+   "Afrique",
+   "33 kcal",
+   "Ragoût de gombos",
+   "Son nom vient d'une langue d'Angola."
+  ],
+  "*basilic": [
+   "De mai à octobre",
+   "Asie tropicale",
+   "23 kcal",
+   "Pesto",
+   "Il n'aime pas le froid : ses feuilles noircissent au réfrigérateur."
+  ],
+  "*fenouil": [
+   "De mai à novembre",
+   "Bassin méditerranéen",
+   "31 kcal",
+   "Salade de fenouil à l'orange",
+   "Son « bulbe » est fait de feuilles serrées, au goût d'anis."
+  ],
+  "*edelweiss": [
+   "Fleurs de juillet à septembre",
+   "Montagnes d'Asie et d'Europe",
+   "Pas à table",
+   "On l'admire sans la cueillir",
+   "En allemand, son nom veut dire « noble et blanc »."
+  ],
+  "*cardamome": [
+   "Toute l'année, importée",
+   "Sud de l'Inde",
+   "Une pincée suffit",
+   "Riz au lait à la cardamome",
+   "C'est une cousine du gingembre."
   ]
  }
 }

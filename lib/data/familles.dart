@@ -35,7 +35,7 @@ enum ElementCarte {
   String get decor => 'assets/cartes/ultra/ultra-$name.webp';
 
   /// L'élément d'une matière : son monde dans l'aventure.
-  static ElementCarte deMatiere(String id) => mondesElements.firstWhere((m) => m.matieres.contains(id), orElse: () => mondesElements.first).element;
+  static ElementCarte deMatiere(String id) => lieuxElements.firstWhere((m) => m.matieres.contains(id), orElse: () => mondesElements.first).element;
 }
 
 /// Le sixième élément, celui qui réunit : le cœur au milieu de la ronde, et le bonus des amis de la nature.
@@ -160,6 +160,8 @@ const objetsMagiques = {
   'apprendre': 'L\'Arbre-Livre',
   'monde': 'Les semelles à ressorts',
   'citoyennete': 'La lanterne',
+  'cultures': 'La boussole des cœurs',
+  'langues': 'Le coquillage des paroles',
 };
 
 /// La carte magique d'une matière : elle se gagne quand toutes les familles de la matière sont réunies. Dans un duel,
@@ -264,9 +266,9 @@ class CarteDuel {
   String get cle => '${famille.num}-${membre?.name ?? 'ultra'}';
 
   int brute(Force f) => switch (f) { Force.savoir => forces.$1, Force.courage => forces.$2, Force.vitesse => forces.$3 };
-  bool get aidee => membre == Membre.nature && amis.contains(famille.nature?.animal);
+  bool get aidee => jardinAmour.matieres.contains(famille.matiere.id) || membre == Membre.nature && amis.contains(famille.nature?.animal);
 
-  /// L'Amour : l'animal qui aime la plante lui donne dix points.
+  /// L'Amour donne dix points : à la plante que ton animal aime, et aux cartes du jardin (« Le monde et nous »).
   static const bonusAmour = 10;
 
   /// Ce que vaut une force, avec le pouvoir et l'animal ami, avant l'élément.

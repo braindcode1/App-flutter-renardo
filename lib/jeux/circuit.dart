@@ -30,6 +30,8 @@ const iles = <Ile>[
   Ile('vivant', 'biologie', "L'île du vivant", Couleurs.vert, Icons.eco_rounded),
   Ile('laboratoire', 'chimie', "L'île du laboratoire", Couleurs.bleu, Icons.science_rounded),
   Ile('republique', 'emc', "L'île du vivre-ensemble", Couleurs.rouge, Icons.diversity_3_rounded),
+  Ile('cultures', 'cultures', "L'île du monde et nous", Color(0xFFC2255C), Icons.volunteer_activism_rounded),
+  Ile('langues', 'langues', "L'île des langues", Color(0xFF6741B8), Icons.translate_rounded),
   Ile('arts', 'art', "L'île des arts", Couleurs.violet, Icons.palette_rounded),
   Ile('musique', 'musique', "L'île de la musique", Color(0xFF9D174D), Icons.music_note_rounded),
   Ile('techno', 'techno', "L'île de la technologie", Couleurs.sapin, Icons.settings_rounded),

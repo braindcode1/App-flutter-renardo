@@ -444,7 +444,7 @@ async function batir(id) {
   [joueur.x, joueur.z] = plan.depart; joueur.y = sol(joueur.x, joueur.z); joueur.cap = plan.cap ?? Math.PI; joueur.saut = null; joueur.vehicule = null; cam.lacet = joueur.cap - Math.PI; cam.libre = 0;
   for (const [i, a] of equipe.entries()) { a.x = joueur.x + (i ? 1.4 : -1.4); a.z = joueur.z + 1.4; monde.groupe.add(a.objet); if (a.anim) monde.mixers.push(a.anim.mixer); }
   const travaux = [semerDecor(plan, style), ramasser(plan), route(plan), depart(plan), lanternes(plan)];
-  travaux.push(jeu.peupler(plan), jeu.fleurs(plan)); if (id === 'arbre') travaux.push(forets(plan)); else if (id === 'famille') travaux.push(village2(plan)); else if (id === 'ile') { travaux.push(jeu.decorer(plan, ile)); { const q = plan.piste.sur(14, 4.4); poser(D.etabli(), q.x, q.z, q.cap + Math.PI * 0.75); mur(q.x, q.z, 0.8); objet(q.x, q.z, 3, ['Construire', 'Ma piste et mes décors'], () => menus.atelier(), { icone: 'outil', type: 'atelier' }); } } else if (id === 'harmonie') travaux.push(jardin(plan));
+  travaux.push(jeu.peupler(plan), jeu.fleurs(plan)); if (id === 'arbre') travaux.push(forets(plan)); else if (id === 'famille') travaux.push(village2(plan)); else if (id === 'ile') { travaux.push(jeu.decorer(plan, ile)); { const q = plan.piste.sur(14, 4.4); poser(D.etabli(), q.x, q.z, q.cap + Math.PI * 0.75); mur(q.x, q.z, 0.8); objet(q.x, q.z, 3, ['Construire', 'Ma piste et mes décors'], () => menus.atelier(), { icone: 'outil', type: 'atelier' }); } } else if (id === 'harmonie') travaux.push(jardin(plan), ...(donnees.mondes.harmonie?.villages || []).map((v, i) => village(plan, style, v, plan.lieux[i])));
   else {
     const dm = donnees.mondes[id];
     dm.villages.forEach((v, i) => travaux.push(village(plan, style, v, plan.lieux[i])));

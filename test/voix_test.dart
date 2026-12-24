@@ -13,6 +13,8 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   final phrases = (jsonDecode(File('tool/voix/phrases.json').readAsStringSync()) as Map<String, dynamic>).cast<String, String>();
   final index = jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map<String, dynamic>;
+  // pas encore enregistrées : écrites à l'écran, en silence (tool/voix/a_enregistrer.py)
+  final manquent = jsonDecode(File('tool/voix/a-enregistrer.json').readAsStringSync()) as Map<String, dynamic>;
 
   test('jamais la voix du téléphone', () {
     expect(File('pubspec.yaml').readAsStringSync(), isNot(contains('flutter_tts')));
@@ -30,14 +32,16 @@ void main() {
       expect(File('assets/voix/$clip.mp3').existsSync(), isTrue, reason: clip);
     }
     final contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync());
+    expect(manquent.keys.where(index.containsKey), isEmpty, reason: 'relancer tool/voix/a_enregistrer.py');
+    final connus = {...index, ...manquent};
     for (final a in contenu.activites) {
-      expect(index, contains('cours-${a.num.toString().padLeft(2, '0')}'));
+      expect(connus, contains('cours-${a.num.toString().padLeft(2, '0')}'));
       for (final p in a.anglais) {
         expect(index, contains(p.clip));
       }
     }
     for (final j in jeux) {
-      expect(index, contains('jeu-${j.id}'));
+      expect(connus, contains('jeu-${j.id}'));
     }
   });
 

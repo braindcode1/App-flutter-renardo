@@ -42,6 +42,9 @@ const personnages = <Personnage>[
   Personnage('champignon', "Champi", "Prof de la Terre", 'terre', Color(0xFF8A5A34)),
 ];
 
+/// Les matières sans prof à elles : un prof voisin les présente.
+const _voisins = {'cultures': 'emc', 'langues': 'monde'};
+
 /// Le guide choisi par l'enfant et les profs des classes.
 abstract final class Equipe {
   static const _cle = 'guide_v1', _cleProfs = 'profs_classe_v1';
@@ -56,7 +59,7 @@ abstract final class Equipe {
 
   /// Celui qui présente une leçon de [matiere] (champ `matiere` des chapitres).
   /// [toujours] : le prof, même si l'enfant préfère son guide en classe (cartes à collectionner).
-  static String presentateur(String? matiere, {bool toujours = false}) => (!profs && !toujours) || matiere == null || matiere.isEmpty ? guide.value : personnages.firstWhere((p) => p.matiere == matiere, orElse: () => de(guide.value)).id;
+  static String presentateur(String? matiere, {bool toujours = false}) => (!profs && !toujours) || matiere == null || matiere.isEmpty ? guide.value : personnages.firstWhere((p) => p.matiere == (_voisins[matiere] ?? matiere), orElse: () => de(guide.value)).id;
 
   /// À l'ouverture et quand on change d'enfant : chacun garde son guide.
   static void lire(Progres p) {

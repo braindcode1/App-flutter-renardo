@@ -30,20 +30,27 @@ const mondesElements = [
   MondeElement('feu', ElementCarte.feu, 'Le monde du Feu', ['techno', 'ia', 'art', 'sport', 'securite'], 'train'),
   MondeElement('eau', ElementCarte.eau, 'Le monde de l\'Eau', ['chimie', 'maths', 'argent', 'emc'], 'bateau'),
   MondeElement('vent', ElementCarte.air, 'Le monde de l\'Air', ['francais', 'anglais', 'espagnol', 'contes', 'musique'], 'avion'),
-  MondeElement('air', ElementCarte.ether, 'Le monde de l\'Éther', ['terre', 'temps', 'logique', 'apprendre', 'monde', 'citoyennete'], 'fusee-tables'),
+  MondeElement('air', ElementCarte.ether, 'Le monde de l\'Éther', ['terre', 'temps', 'logique', 'apprendre', 'monde', 'citoyennete', 'langues'], 'fusee-tables'),
 ];
 
+/// Le jardin de l'Amour a son village lui aussi : « Le monde et nous ». Il s'ouvre avec les cinq lumières ; avant, ses
+/// leçons se font dans « Mon école ». Ses cartes ont l'élément Éther, et l'aide de l'Amour ([CarteDuel.aidee]).
+const jardinAmour = MondeElement('harmonie', ElementCarte.ether, 'Le jardin de l\'Amour', ['cultures'], '');
+
+/// Tous les endroits qui ont des villages.
+const lieuxElements = [...mondesElements, jardinAmour];
+
 /// Le bâtiment des matières qui n'ont pas de salle à elles : les îles du circuit des jeux.
-const _batiments = {'biologie': 'ile-vivant', 'geographie': 'ile-geographie', 'techno': 'ile-techno', 'art': 'ile-arts', 'sport': 'ile-stade', 'chimie': 'ile-laboratoire', 'emc': 'ile-republique', 'espagnol': 'ile-espagnol', 'terre': 'ile-espace'};
+const _batiments = {'biologie': 'ile-vivant', 'geographie': 'ile-geographie', 'techno': 'ile-techno', 'art': 'ile-arts', 'sport': 'ile-stade', 'chimie': 'ile-laboratoire', 'emc': 'ile-republique', 'espagnol': 'ile-espagnol', 'terre': 'ile-espace', 'cultures': 'ile-ville', 'langues': 'ile-bibliotheque'};
 
 /// L'animal de la forêt qui accueille dans chaque village.
 const _animaux = {
   'biologie': 'blaireau', 'geographie': 'lapin', 'histoire': 'loup', 'cuisine': 'poule', 'techno': 'castor', 'ia': 'souris', 'art': 'canard', 'sport': 'faon', 'securite': 'ours', 'chimie': 'canard', 'maths': 'castor', //
-  'argent': 'cochon', 'emc': 'mouton', 'francais': 'souris', 'anglais': 'lapin', 'espagnol': 'vache', 'contes': 'loup', 'musique': 'canard', 'terre': 'chouette', 'temps': 'ours', 'logique': 'herisson', 'apprendre': 'ecureuil', 'monde': 'poussin', 'citoyennete': 'mouton',
+  'argent': 'cochon', 'emc': 'mouton', 'francais': 'souris', 'anglais': 'lapin', 'espagnol': 'vache', 'contes': 'loup', 'musique': 'canard', 'terre': 'chouette', 'temps': 'ours', 'logique': 'herisson', 'apprendre': 'ecureuil', 'monde': 'poussin', 'citoyennete': 'mouton', 'cultures': 'poule', 'langues': 'tortue',
 };
 
 /// Le nom court d'un village, pour son enseigne.
-const _courts = {'terre': 'L\'espace', 'sport': 'Le sport', 'logique': 'La logique', 'apprendre': 'Apprendre', 'cuisine': 'La cuisine', 'contes': 'Les contes', 'musique': 'La musique'};
+const _courts = {'terre': 'L\'espace', 'sport': 'Le sport', 'logique': 'La logique', 'apprendre': 'Apprendre', 'cuisine': 'La cuisine', 'contes': 'Les contes', 'musique': 'La musique', 'langues': 'Les langues'};
 
 /// Ce que l'enfant a gagné dans l'aventure. Les pierres, elles, viennent des étoiles des leçons : rien n'est compté deux fois.
 class EtatAventure {
@@ -148,7 +155,7 @@ List<Map<String, Object>> questionsDuMonde(List<Activite> lecons, Contenu conten
 /// Tous les jeux de l'application, rangés par matière (`salle`) ; ceux qui ne suivent aucune leçon sont à l'Arbre-Livre.
 /// Un jeu fermé dit comment l'ouvrir : la leçon `num`, ou encore `manque` leçons.
 List<Map<String, Object?>> jeuxAventure(Contenu contenu, Progres progres) {
-  final visibles = {for (final m in mondesElements) ...m.matieres};
+  final visibles = {for (final m in lieuxElements) ...m.matieres};
   final salleDe = {for (final s in contenu.salles) if (visibles.contains(s.id)) for (final a in s.activites) a.num: s.id};
   return [
     for (final j in jeux)
@@ -179,7 +186,7 @@ Map<String, Object?> donneesAventure(Contenu contenu, Progres progres) {
     'seuil': Aventure.seuilTemple,
     'papier': [for (final m in mondesElements) if (kits.where((k) => k.id == m.kit).firstOrNull case final k? when progres.kitFabrique(k)) m.id],
     'mondes': {
-      for (final m in mondesElements)
+      for (final m in lieuxElements)
         m.id: () {
           final lecons = leconsDuMonde(m, contenu);
           return {

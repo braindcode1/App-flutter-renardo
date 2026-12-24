@@ -14,7 +14,7 @@ module.exports = async (page) => {
   const dit = (m, t = 20000) => page.waitForFunction((x) => (window.__messages || []).some((y) => y.includes(x)), m, { timeout: t }).catch(() => { throw new Error(`message attendu : ${m}`); });
   const calme = () => page.waitForFunction(() => { const e = window.aventure.etat(); return e.monde && !e.transition; }, null, { timeout: 40000 });
   await page.evaluate((d) => window.aventure.maj(d), donnees()); await calme(); await page.waitForTimeout(2500); await photo('arbre');
-  if (process.env.AMOUR) { await page.evaluate((d) => window.aventure.maj(d), donnees({ monde: 'arbre', cristaux: ['terre', 'feu', 'eau', 'vent', 'air'] })); await photo('arbre-5'); await page.evaluate(() => window.aventure.aller('harmonie')); await calme(); await page.waitForTimeout(1500); return allumer(page, { etat, dit, calme, photo }); }
+  if (process.env.AMOUR) { await page.evaluate((d) => window.aventure.maj(d), donnees({ monde: 'arbre', cristaux: ['terre', 'feu', 'eau', 'vent', 'air'] })); await photo('arbre-5'); await page.evaluate(() => window.aventure.aller('harmonie')); await calme(); await page.waitForTimeout(1500); await page.evaluate((o) => window.aventure.placer(o.x, o.z + 7, Math.PI), (await etat()).objets.find((o) => o.type === 'pierre')); await page.waitForTimeout(1500); await photo('amour-village'); return allumer(page, { etat, dit, calme, photo }); }
   const voulus = (process.env.MONDES ?? 'terre,feu,eau,vent,air').split(',').filter(Boolean);
   for (const m of voulus) {
     await page.evaluate((x) => window.aventure.aller(x), m); await calme(); await page.waitForTimeout(1500); await photo(m);

@@ -52,7 +52,8 @@ export function planifier(monde, villages = [], ile = null) {
   const depart = [0, m.rayon - 9], place = [0, monde === 'arbre' ? 9 : monde === 'famille' ? 13 : 14], temple = [0, -(m.rayon - 13)];
   // les villages en arc autour de la place : à gauche et à droite, puis vers le temple
   const lieux = villages.map((id, i) => {
-    const cote = i % 2 ? 1 : -1, rang = Math.floor(i / 2), rangs = Math.ceil(villages.length / 2);
+    const cote = i % 2 ? 1 : -1, rang = Math.floor(i / 2), rangs = villages.length > 6 ? Math.floor(villages.length / 2) : Math.ceil(villages.length / 2);
+    if (calme) return { id, x: (i % 2 ? 1 : -1) * m.rayon * 0.54, z: 3 - rang * 18, cote: cote }; // le jardin de l'Amour : à côté de l'arbre
     if (i === villages.length - 1 && villages.length % 2) return { id, x: 0, z: -(m.rayon * 0.3), cote: 0 };
     const z = rangs === 1 ? -2 : mix(13, -(m.rayon * 0.42), rang / (rangs - 1));
     return { id, x: cote * (m.rayon * 0.5 + (rang % 2 ? -2 : 1)), z, cote };
@@ -61,7 +62,7 @@ export function planifier(monde, villages = [], ile = null) {
   const anneau = calme ? 0 : m.rayon - (m.flottant ? 3 : 5.5);
   const chemins = [[depart, place]];
   if (anneau) chemins.push([depart, [0, anneau]]);
-  if (calme) chemins.push([place, [0, 0]]);
+  if (calme) { chemins.push([place, [0, 0]]); for (const l of lieux) chemins.push([place, [l.x, l.z]]); }
   else {
     // le grand chemin monte vers le temple ; il contourne le village du milieu, chaque village a son embranchement
     const milieu = lieux.find((l) => l.cote === 0);

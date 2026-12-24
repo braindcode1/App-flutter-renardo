@@ -1,0 +1,1448 @@
+{
+ "chapitres": [
+  {
+   "n": 145,
+   "titre": "Le chinois",
+   "couleur": "#6741B8",
+   "clair": "#EBE3FB",
+   "pose": "applaudit",
+   "accroche": "Nǐ hǎo ! Des mots qui chantent et des dessins qui se lisent.",
+   "contenu": [
+    "Nǐ hǎo ! Bonjour en chinois",
+    "Compter jusqu'à dix en chinois",
+    "Ma famille en chinois",
+    "Les caractères chinois",
+    "La Chine : fêtes, thé et inventions",
+    "Je me présente en chinois"
+   ],
+   "classe": "CP-6e",
+   "matiere": "langues"
+  },
+  {
+   "n": 146,
+   "titre": "L'arabe",
+   "couleur": "#6741B8",
+   "clair": "#EBE3FB",
+   "pose": "applaudit",
+   "accroche": "Marhaban ! Une écriture qui danse de droite à gauche.",
+   "contenu": [
+    "Marhaban ! Bonjour en arabe",
+    "Compter jusqu'à dix en arabe",
+    "Ma famille en arabe",
+    "L'alphabet arabe",
+    "Le monde arabophone",
+    "Je me présente en arabe"
+   ],
+   "classe": "CP-6e",
+   "matiere": "langues"
+  },
+  {
+   "n": 147,
+   "titre": "Le portugais",
+   "couleur": "#6741B8",
+   "clair": "#EBE3FB",
+   "pose": "applaudit",
+   "accroche": "Olá ! De Lisbonne à Rio, une langue traverse l'océan.",
+   "contenu": [
+    "Olá ! Bonjour en portugais",
+    "Compter jusqu'à dix en portugais",
+    "Ma famille en portugais",
+    "Les sons du portugais",
+    "Du Portugal au Brésil, la lusophonie",
+    "Je me présente en portugais"
+   ],
+   "classe": "CP-6e",
+   "matiere": "langues"
+  },
+  {
+   "n": 148,
+   "titre": "L'italien",
+   "couleur": "#6741B8",
+   "clair": "#EBE3FB",
+   "pose": "applaudit",
+   "accroche": "Ciao ! Une langue qui chante et qui sent bon le basilic.",
+   "contenu": [
+    "Ciao ! Bonjour en italien",
+    "Compter jusqu'à dix en italien",
+    "Ma famille en italien",
+    "Lire l'italien sans se tromper",
+    "L'Italie : art, fêtes et saveurs",
+    "Je me présente en italien"
+   ],
+   "classe": "CP-6e",
+   "matiere": "langues"
+  },
+  {
+   "n": 149,
+   "titre": "L'allemand",
+   "couleur": "#6741B8",
+   "clair": "#EBE3FB",
+   "pose": "applaudit",
+   "accroche": "Hallo ! Des mots longs comme des trains.",
+   "contenu": [
+    "Hallo ! Bonjour en allemand",
+    "Compter jusqu'à dix en allemand",
+    "Ma famille en allemand",
+    "Les sons et les grands mots de l'allemand",
+    "Les pays où l'on parle allemand",
+    "Je me présente en allemand"
+   ],
+   "classe": "CP-6e",
+   "matiere": "langues"
+  },
+  {
+   "n": 150,
+   "titre": "Le hindi",
+   "couleur": "#6741B8",
+   "clair": "#EBE3FB",
+   "pose": "applaudit",
+   "accroche": "Namasté ! L'une des grandes langues de l'Inde.",
+   "contenu": [
+    "Namasté ! Bonjour en hindi",
+    "Compter jusqu'à dix en hindi",
+    "Ma famille en hindi",
+    "L'écriture du hindi : la devanagari",
+    "L'Inde : un pays, beaucoup de langues",
+    "Je me présente en hindi"
+   ],
+   "classe": "CP-6e",
+   "matiere": "langues"
+  }
+ ],
+ "lecons": [
+  {
+   "chap": 145,
+   "titre": "Nǐ hǎo ! Bonjour en chinois",
+   "pose": "applaudit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Nǐ hǎo ! Deux petits mots, et te voilà en Chine !",
+   "apprendre": "Savoir dire bonjour, merci et au revoir en chinois.",
+   "explication": "En Chine, pour dire bonjour, on dit <b>nǐ hǎo</b> (ni hao). Cela veut dire « toi, bien ». C'est joli, non ? Pour dire merci : <b>xièxie</b> (sié-sié). Pour dire au revoir : <b>zàijiàn</b> (dzaï-djièn). En chinois, la voix <b>chante</b> un peu : elle monte, elle descend, elle fait une petite vague. Dans nǐ hǎo, la voix descend puis remonte. On peut suivre la <b>musique</b> du mot avec son doigt dans l'air ! Le chinois est la langue maternelle de plusieurs centaines de millions de personnes. En Chine, on parle aussi d'autres langues. Celle que l'on apprend à l'école s'appelle le <b>mandarin</b>.",
+   "savais": "En chinois, bonjour s'écrit avec deux caractères : 你好.",
+   "etapes": [
+    "Dis nǐ hǎo en suivant la musique du mot avec ton doigt.",
+    "Salue ton doudou en chinois, puis remercie-le.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Apprends à un enfant de CP à dire bonjour, merci et au revoir en chinois, avec la prononciation écrite simplement.",
+   "conseil": "Ne cherchez pas la prononciation parfaite : l'important est d'oser et d'écouter la musique des mots.",
+   "items": [
+    "Nǐ hǎo veut dire bonjour.",
+    "Xièxie veut dire au revoir.",
+    "En chinois, la voix monte et descend.",
+    "En Chine, on ne parle qu'une seule langue.",
+    "Zàijiàn se dit quand on s'en va."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "En chinois, bonjour se dit ni hao, et merci se dit sié-sié. La voix monte et descend, comme une petite musique.",
+   "type": "vraifaux",
+   "num": 666,
+   "image": "assets/images/langues/cours-666.webp"
+  },
+  {
+   "chap": 145,
+   "titre": "Compter jusqu'à dix en chinois",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Un trait, deux traits, trois traits : tu sais déjà lire le chinois !",
+   "apprendre": "Dire les nombres de un à dix en chinois et reconnaître les trois premiers.",
+   "explication": "Regarde : <b>一</b>, <b>二</b>, <b>三</b>. Un trait, deux traits, trois traits : ce sont <b>un, deux, trois</b> en chinois ! On dit <b>yī</b> (i), <b>èr</b> (ar), <b>sān</b> (sane). Puis <b>sì</b> (se) quatre, <b>wǔ</b> (ou) cinq, <b>liù</b> (lio) six, <b>qī</b> (tchi) sept, <b>bā</b> (ba) huit, <b>jiǔ</b> (djio) neuf et <b>shí</b> (cheu) dix. Ensuite, c'est très <b>logique</b> : onze se dit <b>shí yī</b>, « dix-un » ; douze, <b>shí èr</b>, « dix-deux ». Et vingt se dit <b>èr shí</b>, « deux-dix ». Pas de mot spécial à apprendre comme « seize » ou « quatre-vingts » ! En Chine, on sait aussi compter jusqu'à dix avec les doigts d'une <b>seule main</b>.",
+   "savais": "Beaucoup de Chinois aiment le nombre huit : bā ressemble à un mot qui évoque la richesse.",
+   "etapes": [
+    "Trace 一, 二 et 三 avec un pinceau ou un gros feutre.",
+    "Compte tes pas en chinois, de un à cinq, puis jusqu'à dix.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Apprends à un enfant de CE1 à compter jusqu'à vingt en chinois en lui montrant la logique de « dix-un, dix-deux ».",
+   "conseil": "Comptez en chinois dans les escaliers, une marche par nombre : le mouvement aide la mémoire.",
+   "items": [
+    "三 veut dire trois.",
+    "Shí veut dire deux.",
+    "Onze se dit « dix-un » en chinois.",
+    "二 est le nombre cinq.",
+    "Yī, èr, sān : un, deux, trois."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un trait, deux traits, trois traits : i, ar, sane. En chinois, onze se dit dix-un, et douze se dit dix-deux. C'est logique !",
+   "type": "vraifaux",
+   "num": 667,
+   "image": "assets/images/langues/cours-667.webp"
+  },
+  {
+   "chap": 145,
+   "titre": "Ma famille en chinois",
+   "pose": "famille",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Grand frère ou petit frère ? En chinois, il y a un mot pour chacun !",
+   "apprendre": "Nommer les membres de la famille en chinois.",
+   "explication": "En chinois, papa se dit <b>bàba</b> (baba) et maman, <b>māma</b> (mama). Facile ! Pour les frères et sœurs, le chinois est très <b>précis</b> : il a un mot différent pour les plus grands et les plus petits. Le grand frère est <b>gēge</b> (gueu-gueu), le petit frère <b>dìdi</b> (di-di). La grande sœur est <b>jiějie</b> (djié-djié), la petite sœur <b>mèimei</b> (meï-meï). Le papa de papa est <b>yéye</b> (yé-yé), et sa maman <b>nǎinai</b> (naï-naï). Tu as remarqué ? Beaucoup de ces mots se disent en <b>doublant</b> la syllabe. Dans la tradition chinoise, on montre un grand respect aux <b>aînés</b>. Pour dire « voici ma maman », on dit <b>zhè shì wǒ māma</b> (djeu che wo mama).",
+   "savais": "Les grands-parents du côté de la mère ont d'autres noms : le papa de maman peut se dire wàigōng.",
+   "etapes": [
+    "Dessine une famille et dis chaque nom en chinois.",
+    "Trouve comment tu appellerais tes frères et sœurs, ou ceux d'un ami.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Apprends à un enfant de CE2 les mots de la famille en chinois et explique pourquoi il y a deux mots pour « frère ».",
+   "conseil": "Jouez aux devinettes : « C'est la grande sœur de Li : gēge ou jiějie ? »",
+   "items": [
+    "Māma veut dire maman.",
+    "Gēge veut dire petite sœur.",
+    "Il y a un mot pour le grand frère et un autre pour le petit frère.",
+    "Yéye est le mot pour bébé.",
+    "Beaucoup de ces mots doublent la syllabe."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Baba, papa. Mama, maman. En chinois, il y a un mot pour le grand frère et un autre pour le petit frère.",
+   "type": "vraifaux",
+   "num": 668,
+   "image": "assets/images/langues/cours-668.webp"
+  },
+  {
+   "chap": 145,
+   "titre": "Les caractères chinois",
+   "pose": "dictee",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Un arbre : 木. Deux arbres : 林. Trois arbres… devine !",
+   "apprendre": "Comprendre comment sont faits quelques caractères chinois.",
+   "explication": "Le chinois ne s'écrit pas avec un alphabet, mais avec des <b>caractères</b>. Les plus anciens étaient de petits <b>dessins</b>. Regarde : <b>人</b> (rén), une personne qui marche ; <b>山</b> (shān), une montagne à trois sommets ; <b>木</b> (mù), un arbre ; <b>日</b> (rì), le soleil ; <b>月</b> (yuè), la lune. On peut les <b>combiner</b> : deux arbres, <b>林</b>, font un bois ; trois arbres, <b>森</b>, évoquent une forêt. Le soleil et la lune ensemble, <b>明</b>, veulent dire « clair ». Mais la plupart des caractères mêlent une partie pour le <b>sens</b> et une partie pour le <b>son</b>. On trace les <b>traits</b> dans un ordre précis. Pour apprendre la prononciation, les élèves utilisent le <b>pinyin</b> : du chinois écrit avec nos lettres.",
+   "savais": "Pour lire un journal chinois, il faut connaître environ 3 000 caractères.",
+   "etapes": [
+    "Trace 木, 林 et 森 avec un pinceau.",
+    "Invente ton propre caractère pour « jouer » et fais-le deviner.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Montre à un enfant de CM1 six caractères chinois qui ressemblent à ce qu'ils veulent dire, avec leur histoire simplifiée.",
+   "conseil": "Faites tracer lentement chaque caractère, en nommant les traits : la main aide vraiment à retenir.",
+   "items": [
+    "山 veut dire montagne.",
+    "Le chinois a un alphabet de 26 lettres.",
+    "Deux arbres ensemble font un bois.",
+    "On trace les traits dans n'importe quel ordre.",
+    "Le pinyin écrit les sons avec nos lettres."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Un arbre, deux arbres font un bois, trois arbres font une forêt. Les caractères chinois se combinent comme des briques.",
+   "type": "vraifaux",
+   "num": 669,
+   "image": "assets/images/langues/cours-669.webp"
+  },
+  {
+   "chap": 145,
+   "titre": "La Chine : fêtes, thé et inventions",
+   "pose": "cartable",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Le papier de ton cahier ? Une idée chinoise vieille de 2 000 ans !",
+   "apprendre": "Découvrir la Chine par ses fêtes, sa cuisine et ses inventions.",
+   "explication": "La <b>Chine</b> est l'un des deux pays les plus peuplés du monde, avec l'Inde. Sa capitale est <b>Pékin</b>. On y mange du <b>riz</b> surtout au sud, et des <b>nouilles</b> ou des petits pains surtout au nord. On y boit du <b>thé</b> depuis très longtemps. La plus grande fête est la <b>fête du Printemps</b>, le Nouvel An lunaire : on se réunit en famille, on mange des <b>raviolis</b>, on accroche du rouge. Chaque année porte le nom d'un <b>animal</b> : il y en a douze, comme le dragon, le lapin ou le tigre. En automne, à la <b>fête de la Lune</b>, on partage des gâteaux ronds. La Chine a inventé le <b>papier</b>, la <b>boussole</b>, l'imprimerie et la porcelaine. Des <b>communautés chinoises</b> vivent aussi dans beaucoup d'autres pays.",
+   "savais": "La fête du Printemps est inscrite au patrimoine immatériel de l'UNESCO depuis 2024.",
+   "etapes": [
+    "Cherche l'animal de ton année de naissance dans le calendrier chinois.",
+    "Trouve chez toi trois objets inventés en Chine.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Présente à un enfant de CM2 la fête du Printemps en Chine : préparatifs, repas, décorations et vœux.",
+   "conseil": "La Chine est immense : précisez toujours « dans telle région », comme on le ferait pour l'Europe.",
+   "items": [
+    "La capitale de la Chine est Pékin.",
+    "La fête du Printemps a lieu en été.",
+    "Le papier a été inventé en Chine.",
+    "Il y a cent animaux dans le calendrier chinois.",
+    "On mange des raviolis au Nouvel An."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "La Chine a inventé le papier et la boussole. À la fête du Printemps, on se réunit, on mange des raviolis et l'on accroche du rouge.",
+   "type": "vraifaux",
+   "num": 670,
+   "image": "assets/images/langues/cours-670.webp"
+  },
+  {
+   "chap": 145,
+   "titre": "Je me présente en chinois",
+   "pose": "eleve-trophee",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Wǒ jiào… : à toi de compléter avec ton prénom !",
+   "apprendre": "Se présenter en quelques phrases simples en chinois.",
+   "explication": "Avec quatre phrases, tu peux te <b>présenter</b>. <b>Wǒ jiào…</b> (wo djiao) : je m'appelle… <b>Wǒ shíyī suì</b> (wo cheu-i souei) : j'ai onze ans. <b>Wǒ zhù zài Fǎguó</b> (wo djou dzaï fa-gouo) : j'habite en France. <b>Wǒ xǐhuan…</b> (wo si-houane) : j'aime… Bonne nouvelle : en chinois, le verbe ne se <b>conjugue</b> pas ! <b>Wǒ</b> veut dire je, <b>nǐ</b> tu, <b>tā</b> il ou elle, et le verbe ne change jamais. Pour faire une question, on ajoute souvent <b>ma</b> à la fin : <b>nǐ hǎo ma ?</b> « Tu vas bien ? » Pour dire non, on place <b>bù</b> devant le verbe : <b>wǒ bù xǐhuan</b>, « je n'aime pas ». Attention aux <b>tons</b> : mā peut vouloir dire maman, et mǎ, cheval !",
+   "savais": "Fǎguó, la France, s'écrit 法国. Pris un par un, ces caractères signifient « loi » et « pays » : ils ont été choisis pour le son.",
+   "etapes": [
+    "Prépare ta présentation avec les quatre phrases.",
+    "Pose la question « nǐ hǎo ma ? » à l'adulte, puis échangez les rôles.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Fais jouer à un élève de sixième un court dialogue en chinois entre deux enfants qui se rencontrent, avec pinyin et traduction.",
+   "conseil": "Faites répéter la présentation à voix haute, debout : c'est un vrai oral, et une fierté.",
+   "items": [
+    "Wǒ jiào sert à dire son prénom.",
+    "En chinois, le verbe change avec chaque personne.",
+    "« Ma » à la fin de la phrase fait une question.",
+    "Fǎguó veut dire la Chine.",
+    "Un ton différent peut changer le sens d'un mot."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Wo djiao : je m'appelle. En chinois, le verbe ne se conjugue pas, mais la musique de la voix change le sens des mots.",
+   "type": "vraifaux",
+   "num": 671,
+   "image": "assets/images/langues/cours-671.webp"
+  },
+  {
+   "chap": 146,
+   "titre": "Marhaban ! Bonjour en arabe",
+   "pose": "applaudit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Marhaban ! Sens-tu l'odeur de la menthe et du pain chaud ?",
+   "apprendre": "Savoir dire bonjour, merci et au revoir en arabe.",
+   "explication": "En arabe, pour dire bonjour, on peut dire <b>marhaban</b> (mar-ha-bane). Beaucoup de gens disent aussi <b>as-salâmu 'alaykum</b> (as-salamou alaïkoum), qui veut dire « la <b>paix</b> sur vous ». Pour dire merci : <b>choukran</b>. Pour dire au revoir : <b>ma'a s-salâma</b> (ma-as-salama), « avec la paix ». Le <b>h</b> de marhaban se souffle fort, comme quand on fait de la buée sur une vitre. Essaie ! L'arabe est parlé dans plus de <b>vingt pays</b>, du Maroc jusqu'à l'Irak. Chaque pays a aussi sa façon de parler, l'arabe <b>dialectal</b>. En France, beaucoup de familles parlent l'arabe. Peut-être un camarade peut-il t'apprendre un mot ?",
+   "savais": "L'arabe est l'une des six langues officielles de l'ONU.",
+   "etapes": [
+    "Souffle le « h » de marhaban devant une vitre ou un miroir.",
+    "Dis bonjour et merci en arabe à quelqu'un de la maison.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Apprends à un enfant de CP à dire bonjour, merci et au revoir en arabe, avec la prononciation écrite simplement.",
+   "conseil": "Si un proche parle arabe, laissez-le guider : il connaît la musique de son pays.",
+   "items": [
+    "Marhaban veut dire bonjour.",
+    "Choukran veut dire au revoir.",
+    "L'arabe est parlé dans plus de vingt pays.",
+    "Le h de marhaban ne s'entend pas.",
+    "Beaucoup de familles de France parlent l'arabe."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "En arabe, bonjour se dit marhaban, et merci se dit choukran. Le h se souffle, comme pour faire de la buée sur une vitre.",
+   "type": "vraifaux",
+   "num": 672,
+   "image": "assets/images/langues/cours-672.webp"
+  },
+  {
+   "chap": 146,
+   "titre": "Compter jusqu'à dix en arabe",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Wâhid, ithnân, thalâtha… et nos chiffres dans tout ça ? Une surprise !",
+   "apprendre": "Dire les nombres de un à dix en arabe et découvrir l'histoire de nos chiffres.",
+   "explication": "Comptons en arabe ! <b>Wâhid</b> (oua-hid) un, <b>ithnân</b> (ith-nane) deux, <b>thalâtha</b> (tha-la-tha) trois, <b>arba'a</b> (ar-ba-a) quatre, <b>khamsa</b> (ram-sa) cinq, <b>sitta</b> six, <b>sab'a</b> sept, <b>thamâniya</b> huit, <b>tis'a</b> neuf, <b>'achara</b> dix. Le <b>th</b> se dit avec la langue entre les dents, comme en anglais. Le <b>kh</b> racle un peu la gorge. Tu connais déjà nos chiffres 1, 2, 3 : on les appelle <b>chiffres arabes</b>. Ils sont nés en <b>Inde</b>, puis des savants de langue arabe les ont fait voyager jusqu'en <b>Europe</b>. Au Maroc ou en Tunisie, on écrit les mêmes que nous. En Égypte, on en voit souvent d'autres : <b>١ ٢ ٣</b>.",
+   "savais": "Le mot « chiffre » vient de l'arabe sifr, qui veut dire « zéro » ou « vide ».",
+   "etapes": [
+    "Compte tes doigts en arabe, d'abord jusqu'à cinq, puis jusqu'à dix.",
+    "Raconte à l'adulte le voyage des chiffres, de l'Inde à l'Europe.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Apprends à un enfant de CE1 à compter jusqu'à dix en arabe et raconte-lui simplement le voyage de nos chiffres.",
+   "conseil": "Chantez les nombres en frappant dans les mains : cinq d'abord, dix ensuite.",
+   "items": [
+    "Wâhid veut dire un.",
+    "Nos chiffres sont nés en France.",
+    "Khamsa veut dire cinq.",
+    "'Achara veut dire trois.",
+    "Le mot « chiffre » vient de l'arabe."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Ouahid, ithnane, thalatha : un, deux, trois en arabe. Nos chiffres sont nés en Inde, et les savants arabes les ont fait voyager.",
+   "type": "vraifaux",
+   "num": 673,
+   "image": "assets/images/langues/cours-673.webp"
+  },
+  {
+   "chap": 146,
+   "titre": "Ma famille en arabe",
+   "pose": "famille",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Oumm, ab, akh, oukht : quatre petits mots pour toute une maison.",
+   "apprendre": "Nommer les membres de la famille en arabe.",
+   "explication": "En arabe, maman se dit <b>oumm</b>, et papa, <b>ab</b>. À la maison, les enfants disent plutôt <b>mama</b> et <b>baba</b> : cela te rappelle quelque chose ? Frère se dit <b>akh</b>, avec un son qui racle la gorge. Sœur se dit <b>oukht</b>. Le grand-père est <b>jadd</b> et la grand-mère <b>jadda</b>. Pour dire « <b>mon</b> » ou « <b>ma</b> », on ajoute un petit <b>i</b> à la fin du mot : <b>oummî</b>, ma maman ; <b>akhî</b>, mon frère ; <b>oukhtî</b>, ma sœur ; <b>jaddî</b>, mon grand-père. Pratique ! L'arabe distingue l'<b>oncle</b> du côté du père, <b>'amm</b>, et celui du côté de la mère, <b>khâl</b>. Dans de nombreuses familles, on appelle aussi « mon oncle » un ami âgé, par <b>respect</b>.",
+   "savais": "Beaucoup de noms de lieux ou de familles contiennent « ibn », qui veut dire « fils de ».",
+   "etapes": [
+    "Dis « ma maman », « mon frère » et « ma sœur » en arabe.",
+    "Dessine une famille et écris les noms arabes avec nos lettres.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Apprends à un enfant de CE2 les mots de la famille en arabe et montre-lui comment dire « mon » et « ma ».",
+   "conseil": "Les sons kh et h demandent du temps : riez-en ensemble, sans corriger à chaque mot.",
+   "items": [
+    "Oumm veut dire maman.",
+    "Akh veut dire grand-mère.",
+    "On ajoute un « i » à la fin pour dire « mon » ou « ma ».",
+    "Il n'y a qu'un seul mot pour tous les oncles.",
+    "Jadda veut dire grand-mère."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Oumm, maman. Ab, papa. Pour dire ma maman, on ajoute un i : oummi. En arabe, mon et ma se mettent à la fin.",
+   "type": "vraifaux",
+   "num": 674,
+   "image": "assets/images/langues/cours-674.webp"
+  },
+  {
+   "chap": 146,
+   "titre": "L'alphabet arabe",
+   "pose": "dictee",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Attention, on démarre à droite ! Prêt à lire à l'envers ?",
+   "apprendre": "Découvrir comment s'écrit l'arabe et reconnaître quelques lettres.",
+   "explication": "L'arabe s'écrit de <b>droite à gauche</b>, et ses livres s'ouvrent de l'autre côté. Son alphabet a <b>28 lettres</b>. Il n'y a pas de <b>majuscules</b>. Les lettres d'un mot se tiennent souvent par la main : elles <b>changent de forme</b> selon leur place, au début, au milieu ou à la fin. Certaines ne diffèrent que par des <b>points</b> : <b>ب</b> (b) a un point dessous, <b>ت</b> (t) deux points dessus, <b>ث</b> (th) trois points dessus. La première lettre est <b>ا</b>, alif : un simple trait. Dans la plupart des textes, on n'écrit pas les <b>voyelles courtes</b> : le lecteur les devine. Exemple : <b>باب</b> se lit « bâb » et veut dire <b>porte</b>. L'art de la belle écriture s'appelle la <b>calligraphie</b>.",
+   "savais": "Le persan et l'ourdou s'écrivent aussi avec l'alphabet arabe, auquel on a ajouté quelques lettres.",
+   "etapes": [
+    "Trace ب, ت et ث en partant de la droite et compte leurs points.",
+    "Cherche la lettre ب deux fois dans le mot باب.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Montre à un enfant de CM1 cinq lettres arabes, leurs points et un mot simple pour chacune, avec la traduction.",
+   "conseil": "Un roseau taillé ou un feutre biseauté rend la calligraphie magique : laissez l'enfant décorer son prénom.",
+   "items": [
+    "L'arabe se lit de droite à gauche.",
+    "L'alphabet arabe a 40 lettres.",
+    "Les points aident à distinguer les lettres.",
+    "L'arabe utilise des majuscules.",
+    "باب veut dire porte."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "L'arabe s'écrit de droite à gauche, avec vingt-huit lettres et pas de majuscules. Une lettre peut changer de forme dans le mot.",
+   "type": "vraifaux",
+   "num": 675,
+   "image": "assets/images/langues/cours-675.webp"
+  },
+  {
+   "chap": 146,
+   "titre": "Le monde arabophone",
+   "pose": "cartable",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Du Maroc à Oman, une langue et mille couleurs !",
+   "apprendre": "Découvrir des pays où l'on parle arabe, leurs savants, leurs fêtes et leurs plats.",
+   "explication": "On parle arabe en Afrique du Nord et au Moyen-Orient : au <b>Maroc</b>, en <b>Algérie</b>, en <b>Tunisie</b>, en <b>Égypte</b>, au <b>Liban</b>, en Irak, en Arabie saoudite… Ces pays sont très différents : montagnes enneigées, grands <b>déserts</b>, villes géantes comme <b>Le Caire</b>. On y parle aussi d'autres langues, comme le <b>tamazight</b> (berbère) ou le <b>kurde</b>. Attention, <b>arabe</b> et <b>musulman</b> ne veulent pas dire la même chose : arabe, c'est une langue et une culture ; musulman, une religion. Il y a des Arabes chrétiens, et la plupart des musulmans du monde ne parlent pas arabe tous les jours. Autour de l'an <b>1000</b>, de grands savants comme <b>Ibn al-Haytham</b> ont étudié la lumière. On y goûte le <b>couscous</b>, le <b>houmous</b>, les gâteaux au miel.",
+   "savais": "Le recueil des Mille et Une Nuits réunit des contes venus d'Inde, de Perse et du monde arabe.",
+   "etapes": [
+    "Situe cinq pays arabophones sur une carte.",
+    "Lis avec l'adulte un conte des Mille et Une Nuits.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Présente à un enfant de CM2 trois pays où l'on parle arabe, avec un paysage, un plat et une chose surprenante pour chacun.",
+   "conseil": "Faites bien la différence entre langue, pays et religion : la confusion est fréquente, même chez les adultes.",
+   "items": [
+    "On parle arabe en Égypte.",
+    "Arabe et musulman veulent dire la même chose.",
+    "On parle aussi le tamazight au Maroc et en Algérie.",
+    "Tous les pays arabophones sont couverts de désert.",
+    "Ibn al-Haytham a étudié la lumière."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Du Maroc à l'Irak, on parle arabe dans plus de vingt pays. Arabe, c'est une langue et une culture. Musulman, c'est une religion.",
+   "type": "vraifaux",
+   "num": 676,
+   "image": "assets/images/langues/cours-676.webp"
+  },
+  {
+   "chap": 146,
+   "titre": "Je me présente en arabe",
+   "pose": "eleve-trophee",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Ismî… : trois lettres et demie, et la conversation commence !",
+   "apprendre": "Se présenter en quelques phrases simples en arabe.",
+   "explication": "Pour te présenter en arabe, commence par <b>marhaban</b>. Puis : <b>ismî…</b> (iss-mi), je m'appelle… Mot à mot : « mon nom, … ». Tu reconnais le petit <b>î</b> qui veut dire « mon » ! En arabe, on ne dit pas le verbe <b>être</b> au présent : « moi élève » suffit. <b>Anâ tilmîdh</b> (ana til-midh), je suis élève, pour un garçon ; <b>anâ tilmîdha</b> pour une fille : le <b>-a</b> marque souvent le féminin. <b>Askounou fî Faransâ</b> (ass-kou-nou fi fa-rane-sa) : j'habite en France. <b>Ouhibbou…</b> (ou-hib-bou) : j'aime… Par exemple <b>ouhibbou l-qirâ'a</b>, j'aime la lecture. Pour demander le prénom, on dit <b>mâ ismouka ?</b> à un garçon et <b>mâ ismouki ?</b> à une fille.",
+   "savais": "Le petit mot al, « le » ou « la », se cache dans des mots français : algèbre, alcôve, alezan.",
+   "etapes": [
+    "Prépare ta présentation avec quatre phrases.",
+    "Demande son prénom à l'adulte en choisissant la bonne forme.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Fais jouer à un élève de sixième un court dialogue en arabe entre deux élèves qui se rencontrent, avec prononciation et traduction.",
+   "conseil": "L'arabe appris ici est l'arabe standard, celui des livres. À l'oral, chaque pays a son dialecte : les deux sont utiles.",
+   "items": [
+    "Ismî sert à dire son prénom.",
+    "Il faut toujours dire le verbe être au présent.",
+    "La terminaison -a marque souvent le féminin.",
+    "Faransâ veut dire le Maroc.",
+    "On ne pose pas la question pareil à un garçon et à une fille."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Ismi : je m'appelle. En arabe, au présent, on ne dit pas le verbe être, et l'on ne parle pas pareil à un garçon et à une fille.",
+   "type": "vraifaux",
+   "num": 677,
+   "image": "assets/images/langues/cours-677.webp"
+  },
+  {
+   "chap": 147,
+   "titre": "Olá ! Bonjour en portugais",
+   "pose": "applaudit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Olá ! On entend la mer, et une guitare quelque part…",
+   "apprendre": "Savoir dire bonjour, merci et au revoir en portugais.",
+   "explication": "Au <b>Portugal</b> et au <b>Brésil</b>, on dit <b>olá</b> (o-la) pour dire bonjour. Le matin, on dit <b>bom dia</b> (bon di-a), « bon jour ». Pour dire au revoir, on dit <b>tchau</b> (tcha-o), comme les Italiens ! Pour dire merci, il y a une surprise : un garçon dit <b>obrigado</b> (o-bri-ga-dou), et une fille dit <b>obrigada</b> (o-bri-ga-da). Chacun parle de <b>soi</b>. Et toi, que vas-tu dire ? Pour dire s'il te plaît : <b>por favor</b> (pour fa-vor). Le Brésil est bien plus grand que le Portugal, et l'on n'y prononce pas tout pareil, mais on se <b>comprend</b>. En France, beaucoup de familles ont des parents ou des grands-parents <b>portugais</b>.",
+   "savais": "Au Brésil, olá se dit aussi oi, prononcé comme « oï ».",
+   "etapes": [
+    "Choisis entre obrigado et obrigada, et dis merci à l'adulte.",
+    "Chante bom dia en ouvrant les rideaux demain matin.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Apprends à un enfant de CP à dire bonjour, merci et au revoir en portugais, avec la prononciation écrite simplement.",
+   "conseil": "Le matin, installez un petit rituel : chacun dit bonjour dans une langue différente.",
+   "items": [
+    "Olá veut dire bonjour.",
+    "Tout le monde dit obrigado, même les filles.",
+    "On parle portugais au Brésil.",
+    "Tchau veut dire merci.",
+    "Bom dia se dit le matin."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "En portugais, bonjour se dit ola. Pour dire merci, un garçon dit obrigado et une fille dit obrigada.",
+   "type": "vraifaux",
+   "num": 678,
+   "image": "assets/images/langues/cours-678.webp"
+  },
+  {
+   "chap": 147,
+   "titre": "Compter jusqu'à dix en portugais",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Um, dois, três… la vague arrive : prêt à sauter ?",
+   "apprendre": "Dire les nombres de un à dix en portugais.",
+   "explication": "Comptons les vagues ! <b>Um</b> (oun) un, <b>dois</b> (doïch) deux, <b>três</b> (tréch) trois, <b>quatro</b> (couatrou) quatre, <b>cinco</b> (sincou) cinq, <b>seis</b> (seïch) six, <b>sete</b> (sète) sept, <b>oito</b> (oïtou) huit, <b>nove</b> (nove) neuf, <b>dez</b> (dèch) dix. Au Portugal, le <b>s</b> de la fin se dit souvent <b>ch</b>. Dans beaucoup de régions du Brésil, il se dit <b>s</b>. Tu trouves que ces mots ressemblent au français ou à l'espagnol ? C'est normal : ces langues viennent du <b>latin</b>. Un et deux ont une forme pour le <b>féminin</b> : on dit <b>um</b> gato, un chat, et <b>uma</b> casa, une maison ; <b>dois</b> gatos, deux chats, et <b>duas</b> casas, deux maisons.",
+   "savais": "« Six » se dit seis, mais au Brésil, on dit souvent meia, « demi », dans un numéro de téléphone : six, c'est une demi-douzaine !",
+   "etapes": [
+    "Compte dix sauts en portugais.",
+    "Compare um, dois, três avec un, deux, trois : qu'est-ce qui se ressemble ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Apprends à un enfant de CE1 à compter jusqu'à dix en portugais et compare chaque nombre avec le français.",
+   "conseil": "Faites compter des objets réels, cuillères ou coquillages : le nombre prend du sens.",
+   "items": [
+    "Três veut dire trois.",
+    "Dez veut dire deux.",
+    "Le portugais vient du latin.",
+    "Cinco veut dire huit.",
+    "On dit uma casa, une maison."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Oun, doïch, tréch : un, deux, trois en portugais. Ces mots ressemblent aux nôtres, car le portugais vient du latin.",
+   "type": "vraifaux",
+   "num": 679,
+   "image": "assets/images/langues/cours-679.webp"
+  },
+  {
+   "chap": 147,
+   "titre": "Ma famille en portugais",
+   "pose": "famille",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Avô ou avó ? Un petit accent, et grand-père devient grand-mère !",
+   "apprendre": "Nommer les membres de la famille en portugais.",
+   "explication": "En portugais, maman se dit <b>mãe</b> (maïn) et papa, <b>pai</b> (paï). La petite vague sur le a s'appelle un <b>til</b> : elle fait parler un peu du <b>nez</b>. Frère se dit <b>irmão</b> (ir-maon), sœur <b>irmã</b> (ir-man). Les grands-parents sont malins : <b>avô</b> (a-vo), le grand-père, a un son <b>fermé</b>, comme dans « vélo » ; <b>avó</b> (a-vo), la grand-mère, a un son <b>ouvert</b>, comme dans « or ». Un seul accent change tout ! Fils se dit <b>filho</b> (fi-liou), et fille <b>filha</b> (fi-lia). Pour dire « ma maman », on dit <b>a minha mãe</b>, et « mon papa », <b>o meu pai</b>. Au Brésil, on ajoute souvent <b>-inho</b> ou <b>-inha</b> pour parler tendrement : <b>vovozinha</b>, petite mamie.",
+   "savais": "Dans les pays lusophones, on porte souvent le nom de famille de sa mère et celui de son père.",
+   "etapes": [
+    "Dis avô puis avó en ouvrant bien la bouche pour le deuxième.",
+    "Présente ta famille en portugais à l'aide d'un dessin.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Apprends à un enfant de CE2 les mots de la famille en portugais, avec une astuce pour ne pas confondre avô et avó.",
+   "conseil": "Pour le son nasal de mãe, faites pincer le nez : l'enfant sent tout de suite la vibration.",
+   "items": [
+    "Mãe veut dire maman.",
+    "Avó veut dire grand-père.",
+    "Le til est une petite vague au-dessus de la lettre.",
+    "Irmã veut dire cousin.",
+    "Pai veut dire papa."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Maïn, maman. Paï, papa. Attention : un petit accent change le grand-père en grand-mère !",
+   "type": "vraifaux",
+   "num": 680,
+   "image": "assets/images/langues/cours-680.webp"
+  },
+  {
+   "chap": 147,
+   "titre": "Les sons du portugais",
+   "pose": "dictee",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Pão, coração, manhã : entends-tu la petite vague ?",
+   "apprendre": "Reconnaître les signes du portugais : til, nh, lh et cédille.",
+   "explication": "Le portugais utilise le même <b>alphabet</b> que nous, avec quelques signes à lui. Le <b>til</b> (~) rend la voyelle <b>nasale</b> : <b>pão</b> (paon), le pain ; <b>mão</b> (maon), la main ; <b>coração</b> (cou-ra-saon), le cœur. La <b>cédille</b> existe comme en français : le ç se dit « ss ». <b>Nh</b> se dit <b>gn</b> : <b>banho</b> (ba-gnou), le bain. <b>Lh</b> se dit « li » : <b>folha</b> (fo-lia), la feuille. Beaucoup de mots en <b>-tion</b> du français finissent en <b>-ção</b> : natation, <b>natação</b> ; attention, <b>atenção</b>. Avec cette clé, tu devines des dizaines de mots ! Enfin, au Portugal, le <b>o</b> de la fin se prononce presque <b>ou</b> : <b>gato</b> (ga-tou), le chat.",
+   "savais": "Le mot saudade est célèbre : il dit un manque doux et triste à la fois, difficile à traduire.",
+   "etapes": [
+    "Transforme en portugais : tradition, information, invention.",
+    "Dis pão, mão et coração en pinçant le nez, puis sans.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Propose à un enfant de CM1 dix mots français en -tion et fais-lui trouver le mot portugais en -ção, avec la prononciation.",
+   "conseil": "Réécoutez une chanson portugaise ou brésilienne et repérez ensemble les sons « ão ».",
+   "items": [
+    "Pão veut dire pain.",
+    "Nh se prononce comme un n suivi d'un h.",
+    "Natação ressemble à natation.",
+    "Le portugais n'utilise pas la cédille.",
+    "Le til rend la voyelle nasale."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pao, le pain. Mao, la main. En portugais, une petite vague sur la lettre fait parler du nez, et les mots en tion finissent en çao.",
+   "type": "vraifaux",
+   "num": 681,
+   "image": "assets/images/langues/cours-681.webp"
+  },
+  {
+   "chap": 147,
+   "titre": "Du Portugal au Brésil, la lusophonie",
+   "pose": "cartable",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Un petit pays d'Europe, et une langue sur quatre continents !",
+   "apprendre": "Découvrir les pays où l'on parle portugais, leurs fêtes et leurs plats.",
+   "explication": "Le portugais est une langue officielle dans <b>neuf pays</b> : le <b>Portugal</b>, le <b>Brésil</b>, l'<b>Angola</b>, le <b>Mozambique</b>, le <b>Cap-Vert</b>, la Guinée-Bissau, São Tomé-et-Principe, la Guinée équatoriale et le <b>Timor oriental</b>. On les appelle pays <b>lusophones</b>. Comment est-ce arrivé ? À partir du 15e siècle, des marins portugais ont fait le tour de l'Afrique ; <b>Vasco de Gama</b> est arrivé en Inde en 1498. Ils ont fait du commerce, mais aussi <b>colonisé</b> des terres et déporté des millions d'Africains réduits en <b>esclavage</b>, surtout vers le Brésil. Aujourd'hui, ces pays sont <b>indépendants</b> et chacun a sa culture : le <b>fado</b> au Portugal, la <b>samba</b> au Brésil, la <b>morna</b> au Cap-Vert. On y goûte des <b>pastéis de nata</b>, la <b>feijoada</b> et la <b>cachupa</b>.",
+   "savais": "Le Brésil compte environ vingt fois plus d'habitants que le Portugal.",
+   "etapes": [
+    "Place les neuf pays lusophones sur une carte du monde.",
+    "Écoute avec l'adulte un fado, puis une samba, et compare.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Présente à un enfant de CM2 trois pays lusophones de trois continents : capitale, musique, plat et un mot du pays.",
+   "conseil": "Parlez aussi de la part douloureuse de cette histoire, avec des mots justes : l'enfant peut l'entendre.",
+   "items": [
+    "On parle portugais en Angola.",
+    "Le Brésil est une région du Portugal.",
+    "Le fado est une musique du Portugal.",
+    "Vasco de Gama est arrivé en Inde en 1998.",
+    "Lusophone veut dire « qui parle portugais »."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "On parle portugais dans neuf pays, sur quatre continents. Du fado à la samba, chaque pays a sa musique et sa culture.",
+   "type": "vraifaux",
+   "num": 682,
+   "image": "assets/images/langues/cours-682.webp"
+  },
+  {
+   "chap": 147,
+   "titre": "Je me présente en portugais",
+   "pose": "eleve-trophee",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Chamo-me… Tenho onze anos… Et toi, tu viens d'où ?",
+   "apprendre": "Se présenter en quelques phrases simples en portugais.",
+   "explication": "Pour te présenter : <b>chamo-me…</b> (cha-mou-me) au Portugal, <b>me chamo…</b> au Brésil : je m'appelle. <b>Tenho onze anos</b> (té-gnou onze a-nouch) : j'ai onze ans, mot à mot « je <b>tiens</b> onze ans ». <b>Moro em França</b> (mo-rou aïn fran-sa) : j'habite en France. <b>Sou francês</b>, je suis français ; <b>sou francesa</b>, je suis française. <b>Gosto de…</b> (goch-tou de) : j'aime… <b>Gosto de música</b>. Le portugais a deux verbes <b>être</b> : <b>ser</b>, pour ce qui dure (<b>sou alto</b>, je suis grand), et <b>estar</b>, pour ce qui passe (<b>estou cansado</b>, je suis fatigué). L'espagnol fait pareil ! Le sujet est souvent inutile : <b>moro</b> suffit pour dire « j'habite », car la <b>terminaison</b> du verbe dit déjà qui parle.",
+   "savais": "Au Portugal, on dit tu à un ami ; dans une grande partie du Brésil, on dit plutôt você.",
+   "etapes": [
+    "Écris ta présentation en quatre phrases et dis-la à voix haute.",
+    "Choisis ser ou estar : je suis fatigué, je suis grand.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Fais jouer à un élève de sixième un dialogue en portugais entre deux élèves qui se rencontrent, avec traduction et prononciation.",
+   "conseil": "Si l'enfant apprend l'espagnol, comparez : les ressemblances donnent confiance, les différences font sourire.",
+   "items": [
+    "Tenho onze anos veut dire j'ai onze ans.",
+    "Ser et estar veulent dire avoir.",
+    "Gosto de sert à dire ce qu'on aime.",
+    "Il faut toujours dire le sujet en portugais.",
+    "Moro em França veut dire j'habite en France."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Chamo-me : je m'appelle. Le portugais a deux verbes être : un pour ce qui dure, et un pour ce qui passe.",
+   "type": "vraifaux",
+   "num": 683,
+   "image": "assets/images/langues/cours-683.webp"
+  },
+  {
+   "chap": 148,
+   "titre": "Ciao ! Bonjour en italien",
+   "pose": "applaudit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Ciao, ciao ! Un mot pour arriver, le même pour repartir !",
+   "apprendre": "Savoir dire bonjour, merci et au revoir en italien.",
+   "explication": "En <b>Italie</b>, on dit <b>ciao</b> (tcha-o) à ses amis. Ce petit mot est magique : il veut dire <b>salut</b> quand on arrive, et aussi quand on <b>s'en va</b> ! À un adulte qu'on connaît peu, on dit <b>buongiorno</b> (bouon-djor-no), bonjour. Le soir, on dit <b>buonasera</b> (bouo-na-sé-ra). Pour dire merci : <b>grazie</b> (gra-tsi-é). Pour dire s'il te plaît : <b>per favore</b> (per fa-vo-ré). Pour dire au revoir poliment : <b>arrivederci</b> (a-ri-vé-der-tchi). Les Italiens parlent aussi beaucoup avec les <b>mains</b> ! L'italien se parle en Italie, mais aussi dans une partie de la <b>Suisse</b>. Tu connais déjà des mots italiens : <b>pizza</b>, <b>spaghetti</b>, <b>piano</b> !",
+   "savais": "L'Italie a la forme d'une botte : on la reconnaît tout de suite sur une carte.",
+   "etapes": [
+    "Dis ciao en arrivant dans une pièce, puis en repartant.",
+    "Cherche dans la cuisine trois mots italiens.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Apprends à un enfant de CP à dire bonjour, merci et au revoir en italien, avec la prononciation écrite simplement.",
+   "conseil": "Au moment des pâtes, passez en italien : per favore, grazie. Le repas devient un jeu.",
+   "items": [
+    "Ciao se dit en arrivant et en partant.",
+    "Grazie veut dire bonsoir.",
+    "Pizza est un mot italien.",
+    "L'Italie a la forme d'un ballon.",
+    "Buongiorno veut dire bonjour."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "En italien, ciao se dit pour arriver et pour repartir. Merci se dit gratsié. Et tu connais déjà pizza et piano !",
+   "type": "vraifaux",
+   "num": 684,
+   "image": "assets/images/langues/cours-684.webp"
+  },
+  {
+   "chap": 148,
+   "titre": "Compter jusqu'à dix en italien",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Uno, due, tre… et la musique commence !",
+   "apprendre": "Dire les nombres de un à dix en italien.",
+   "explication": "En italien, on compte ainsi : <b>uno</b> (ou-no) un, <b>due</b> (dou-é) deux, <b>tre</b> (tré) trois, <b>quattro</b> (couat-tro) quatre, <b>cinque</b> (tchine-coué) cinq, <b>sei</b> (seï) six, <b>sette</b> (set-té) sept, <b>otto</b> (ot-to) huit, <b>nove</b> (no-vé) neuf, <b>dieci</b> (di-é-tchi) dix. Quand tu vois deux lettres <b>pareilles</b>, comme dans sette ou otto, tu les fais durer un peu plus <b>longtemps</b>. Le <b>c</b> devant i ou e se dit <b>tch</b> : cinque, dieci. Tu connais peut-être des mots cousins : un <b>quatuor</b>, c'est quatre musiciens ; un <b>trio</b>, trois. Beaucoup de mots de la <b>musique</b> viennent de l'italien : piano, solo, allegro.",
+   "savais": "Pinocchio, le pantin de bois, est né en Italie : son auteur s'appelle Carlo Collodi.",
+   "etapes": [
+    "Compte jusqu'à dix en italien en marchant comme un chef d'orchestre.",
+    "Dis sette et otto en faisant bien durer le t.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Apprends à un enfant de CE1 à compter jusqu'à dix en italien et montre-lui les mots français cousins.",
+   "conseil": "Mettez une musique et comptez les temps en italien : uno, due, tre, quattro !",
+   "items": [
+    "Tre veut dire trois.",
+    "Otto veut dire deux.",
+    "Beaucoup de mots de musique viennent de l'italien.",
+    "Dieci se prononce « di-é-ki ».",
+    "Cinque veut dire cinq."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Ouno, doué, tré, couattro, tchinecoué ! Quand une lettre est double, en italien, on la fait durer un peu plus longtemps.",
+   "type": "vraifaux",
+   "num": 685,
+   "image": "assets/images/langues/cours-685.webp"
+  },
+  {
+   "chap": 148,
+   "titre": "Ma famille en italien",
+   "pose": "famille",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Mamma mia ! Toute la famille est à table !",
+   "apprendre": "Nommer les membres de la famille en italien.",
+   "explication": "En italien, maman se dit <b>mamma</b> et papa, <b>papà</b> : on appuie sur le <b>a</b> de la fin. Attention, <b>papa</b> sans accent veut dire… le <b>pape</b> ! Frère se dit <b>fratello</b> (fra-tel-lo) et sœur <b>sorella</b> (so-rel-la). Le grand-père est <b>nonno</b>, la grand-mère <b>nonna</b>. As-tu trouvé le secret ? Beaucoup de mots <b>masculins</b> finissent par <b>-o</b> et beaucoup de mots <b>féminins</b> par <b>-a</b>. Un enfant : <b>bambino</b> ; une enfant : <b>bambina</b>. Au pluriel, le -o devient <b>-i</b>, et le -a devient <b>-e</b> : un <b>nonno</b>, deux <b>nonni</b> ; une <b>nonna</b>, deux <b>nonne</b>. Pour dire « voici ma maman » : <b>ecco la mia mamma</b>. Les spaghetti et les confetti sont donc… des pluriels !",
+   "savais": "Mamma mia, « ma maman », sert à montrer sa surprise.",
+   "etapes": [
+    "Transforme au féminin : nonno, bambino.",
+    "Présente ta famille avec « ecco… ».",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Apprends à un enfant de CE2 les mots de la famille en italien et fais-lui découvrir la règle du -o et du -a.",
+   "conseil": "Laissez l'enfant trouver la règle du -o et du -a tout seul, à partir des exemples : il la gardera mieux.",
+   "items": [
+    "Nonna veut dire grand-mère.",
+    "Fratello veut dire sœur.",
+    "Beaucoup de mots masculins finissent par -o.",
+    "Papà et papa veulent dire la même chose.",
+    "Spaghetti est un pluriel."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Mamma, papà, nonno, nonna : la famille en italien. Souvent, le masculin finit par o et le féminin finit par a.",
+   "type": "vraifaux",
+   "num": 686,
+   "image": "assets/images/langues/cours-686.webp"
+  },
+  {
+   "chap": 148,
+   "titre": "Lire l'italien sans se tromper",
+   "pose": "dictee",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Gnocchi, ciao, chiave : trois pièges, trois clés !",
+   "apprendre": "Savoir lire les lettres c, g, gli et gn en italien.",
+   "explication": "L'italien s'écrit presque <b>comme il se prononce</b>. Son alphabet n'a que <b>21 lettres</b> : j, k, w, x et y ne servent que dans des mots étrangers. Mais il y a trois clés à connaître. Première clé : <b>c</b> devant <b>e</b> ou <b>i</b> se dit <b>tch</b> : <b>cena</b> (tché-na), le dîner. Avec un <b>h</b>, il redevient <b>k</b> : <b>chiave</b> (kia-vé), la clé. Deuxième clé : <b>g</b> devant e ou i se dit <b>dj</b> : <b>gelato</b> (djé-la-to), la glace ; avec un h, <b>g</b> dur : <b>spaghetti</b>. Troisième clé : <b>gn</b> se dit comme dans « montagne » : <b>gnocchi</b> (gno-ki) ; et <b>gli</b> se dit à peu près « li » : <b>famiglia</b> (fa-mi-lia). Alors, <b>bruschetta</b> se dit… <b>brous-ket-ta</b> !",
+   "savais": "L'italien d'aujourd'hui doit beaucoup au poète Dante, qui écrivait à Florence vers 1300.",
+   "etapes": [
+    "Lis à voix haute : ciao, chiave, gelato, spaghetti, gnocchi.",
+    "Cherche un menu italien et lis les plats avec les trois clés.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne à un enfant de CM1 dix mots italiens de la cuisine et fais-lui trouver la prononciation grâce aux règles de c, g et gn.",
+   "conseil": "Donnez-lui le menu d'une pizzeria : c'est un exercice de lecture très motivant.",
+   "items": [
+    "Gelato se dit « djé-la-to ».",
+    "Bruschetta se dit « brous-chet-ta ».",
+    "L'alphabet italien a 21 lettres.",
+    "Le h de chiave se prononce très fort.",
+    "Gn se dit comme dans montagne."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "En italien, c devant i se dit tch : ciao. Avec un h, il se dit k : chiave. Et gn se dit comme dans montagne.",
+   "type": "vraifaux",
+   "num": 687,
+   "image": "assets/images/langues/cours-687.webp"
+  },
+  {
+   "chap": 148,
+   "titre": "L'Italie : art, fêtes et saveurs",
+   "pose": "cartable",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Une botte, des volcans, des chefs-d'œuvre… et une sorcière gentille !",
+   "apprendre": "Découvrir l'Italie par ses villes, ses artistes, ses fêtes et sa cuisine.",
+   "explication": "L'<b>Italie</b> a pour capitale <b>Rome</b>, la ville du <b>Colisée</b>. À <b>Venise</b>, les rues sont des canaux, et le <b>carnaval</b> est célèbre pour ses masques. À <b>Florence</b>, des artistes comme <b>Michel-Ange</b> et <b>Léonard de Vinci</b> ont travaillé à la <b>Renaissance</b>. Au sud, il y a des <b>volcans</b> : le Vésuve et l'<b>Etna</b>. L'Italie n'est un seul pays que depuis <b>1861</b> : avant, elle était divisée en plusieurs États. C'est pourquoi chaque région a son accent, ses plats et ses fêtes. Dans la nuit du 5 au 6 janvier, la <b>Befana</b>, une vieille sorcière gentille, apporte des <b>friandises</b> aux enfants. La <b>pizza</b> de Naples, les <b>lasagnes</b> de Bologne, le <b>risotto</b> du nord : on voyage aussi avec l'assiette !",
+   "savais": "Deux tout petits pays se trouvent à l'intérieur de l'Italie : le Vatican et Saint-Marin.",
+   "etapes": [
+    "Place Rome, Venise, Florence et Naples sur une carte.",
+    "Fabrique un masque de carnaval de Venise en papier.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Présente à un enfant de CM2 quatre villes italiennes avec, pour chacune, un monument, un plat et une anecdote vraie.",
+   "conseil": "Suivez une recette italienne avec l'enfant : il lit, il mesure, il goûte.",
+   "items": [
+    "La capitale de l'Italie est Rome.",
+    "La Befana est un volcan.",
+    "Léonard de Vinci était un artiste italien.",
+    "L'Italie est un seul pays depuis l'Antiquité.",
+    "Le Vatican se trouve à l'intérieur de l'Italie."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Rome et son Colisée, Venise et ses masques, Florence et ses artistes. Et en janvier, la Befana apporte des friandises !",
+   "type": "vraifaux",
+   "num": 688,
+   "image": "assets/images/langues/cours-688.webp"
+  },
+  {
+   "chap": 148,
+   "titre": "Je me présente en italien",
+   "pose": "eleve-trophee",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Mi chiamo… Ho undici anni… Andiamo !",
+   "apprendre": "Se présenter en quelques phrases simples en italien.",
+   "explication": "Pour te présenter : <b>mi chiamo…</b> (mi kia-mo), je m'appelle. <b>Ho undici anni</b> (o oun-di-tchi an-ni), j'ai onze ans : comme en français, on utilise le verbe <b>avoir</b>. <b>Abito in Francia</b> (a-bi-to in fran-tcha), j'habite en France. <b>Sono francese</b>, je suis français ou française : ici, le mot ne change pas ! <b>Mi piace la musica</b> (mi pia-tché), j'aime la musique, mot à mot « la musique me <b>plaît</b> ». Si l'on aime plusieurs choses, on dit <b>mi piacciono</b> : <b>mi piacciono i gatti</b>, j'aime les chats. Pour la question : <b>come ti chiami ?</b> Comment t'appelles-tu ? <b>Quanti anni hai ?</b> Quel âge as-tu ? On ne dit pas souvent <b>io</b>, « je » : la fin du verbe suffit.",
+   "savais": "Andiamo veut dire « allons-y » : c'est aussi ce qu'on crie pour encourager.",
+   "etapes": [
+    "Prépare ta présentation en cinq phrases.",
+    "Choisis : mi piace ou mi piacciono la pizza ? i gelati ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Fais jouer à un élève de sixième un dialogue en italien entre deux élèves en vacances, avec traduction et prononciation.",
+   "conseil": "Enregistrer la voix n'est pas nécessaire : un public d'une seule personne attentive suffit.",
+   "items": [
+    "Mi chiamo sert à dire son prénom.",
+    "En italien, on dit « je suis onze ans ».",
+    "Mi piacciono s'emploie pour plusieurs choses.",
+    "Abito in Francia veut dire je pars en France.",
+    "On peut souvent ne pas dire « io »."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Mi kiamo : je m'appelle. O oundici anni : j'ai onze ans. En italien, la fin du verbe dit déjà qui parle.",
+   "type": "vraifaux",
+   "num": 689,
+   "image": "assets/images/langues/cours-689.webp"
+  },
+  {
+   "chap": 149,
+   "titre": "Hallo ! Bonjour en allemand",
+   "pose": "applaudit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Hallo ! Ça ressemble à « allô », mais sans téléphone !",
+   "apprendre": "Savoir dire bonjour, merci et au revoir en allemand.",
+   "explication": "En <b>Allemagne</b>, on dit <b>hallo</b> (ha-lo) à ses amis. Le <b>h</b> s'entend : souffle doucement, comme pour faire de la buée sur une vitre ! Le matin, on dit <b>guten Morgen</b> (gou-teun mor-gueun). Dans la journée, on dit <b>guten Tag</b> (gou-teun tak), bonjour. Le soir, <b>guten Abend</b> (gou-teun a-beunt), et au lit, <b>gute Nacht</b> (gou-teu nakht), bonne nuit. Pour dire merci : <b>danke</b> (dan-keu). Pour dire s'il te plaît : <b>bitte</b> (bi-teu). Et pour dire salut en partant : <b>tschüss</b> (tchuss). L'Allemagne est un pays <b>voisin</b> de la France. On parle aussi allemand en <b>Autriche</b> et dans une grande partie de la <b>Suisse</b>.",
+   "savais": "Bitte sert deux fois : il veut dire « s'il te plaît », et aussi « de rien » quand on te dit merci !",
+   "etapes": [
+    "Dis hallo en soufflant bien le h, la main devant la bouche.",
+    "À table, dis bitte pour demander et danke pour remercier.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Apprends à un enfant de CP à dire bonjour, merci et au revoir en allemand, avec la prononciation écrite simplement.",
+   "conseil": "Le soir, dites « gute Nacht » avant d'éteindre la lumière : un mot répété chaque jour ne s'oublie pas.",
+   "items": [
+    "Hallo veut dire bonjour.",
+    "Danke veut dire au revoir.",
+    "L'Allemagne est un pays voisin de la France.",
+    "En allemand, on n'entend pas le h de hallo.",
+    "Tschüss se dit en partant."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "En allemand, bonjour se dit hallo, en soufflant le h. Merci se dit dannkeu, et salut, en partant, se dit tchuss !",
+   "type": "vraifaux",
+   "num": 690,
+   "image": "assets/images/langues/cours-690.webp"
+  },
+  {
+   "chap": 149,
+   "titre": "Compter jusqu'à dix en allemand",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Eins, zwei, drei… le train va partir, compte les wagons !",
+   "apprendre": "Dire les nombres de un à dix en allemand.",
+   "explication": "Comptons les wagons ! <b>Eins</b> (aïns) un, <b>zwei</b> (tsvaï) deux, <b>drei</b> (draï) trois, <b>vier</b> (fir) quatre, <b>fünf</b> (funf) cinq, <b>sechs</b> (zèks) six, <b>sieben</b> (zi-beun) sept, <b>acht</b> (akht) huit, <b>neun</b> (noïn) neuf, <b>zehn</b> (tsén) dix. Écoute bien le <b>z</b> : en allemand, il se dit <b>ts</b>, comme dans « tsar » ! Le <b>v</b> de vier se dit <b>f</b>. Et les lettres <b>ei</b> se disent <b>aï</b>. Les deux petits points de fünf s'appellent un <b>umlaut</b> (oum-laout) : ils changent le <b>son</b> de la lettre. Ici, le u se dit comme dans « lune ». Avec ces nombres, tu peux donner ton <b>âge</b> : <b>ich bin sieben</b>, j'ai sept ans.",
+   "savais": "Au téléphone, les Allemands disent parfois zwo au lieu de zwei, pour ne pas le confondre avec drei.",
+   "etapes": [
+    "Compte dix pas en allemand, comme un train qui démarre.",
+    "Montre des doigts : l'adulte dit le nombre en allemand, puis échangez.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Apprends à un enfant de CE1 à compter jusqu'à dix en allemand, avec la prononciation et un petit jeu pour retenir.",
+   "conseil": "Comptez les marches de l'escalier en allemand : bouger en parlant aide à retenir.",
+   "items": [
+    "Drei veut dire trois.",
+    "Zehn veut dire deux.",
+    "En allemand, le z se dit ts.",
+    "Acht veut dire quatre.",
+    "Fünf porte deux petits points."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Aïnss, tsvaï, draï : un, deux, trois en allemand ! La lettre z se dit tss, et vier, quatre, se dit fir.",
+   "type": "vraifaux",
+   "num": 691,
+   "image": "assets/images/langues/cours-691.webp"
+  },
+  {
+   "chap": 149,
+   "titre": "Ma famille en allemand",
+   "pose": "famille",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Oma, Opa ! Deux petits mots tout ronds, à trouver dans l'arbre !",
+   "apprendre": "Nommer les membres de la famille en allemand.",
+   "explication": "En allemand, maman se dit <b>Mama</b> et papa, <b>Papa</b> : facile ! La mère, c'est <b>die Mutter</b> (di mou-teur), et le père, <b>der Vater</b> (dèr fa-teur). Le frère : <b>der Bruder</b> (brou-deur) ; la sœur : <b>die Schwester</b> (chvès-teur). Mamie se dit <b>Oma</b> et papi, <b>Opa</b>. As-tu remarqué ? Tous ces noms prennent une <b>majuscule</b> ! En allemand, <b>tous les noms</b> en ont une, même le chat ou la table. Il y a aussi trois petits mots pour « le » et « la » : <b>der</b> pour le masculin, <b>die</b> pour le féminin, et <b>das</b> pour le <b>neutre</b>, qui n'existe pas en français : <b>das Kind</b>, l'enfant. « Ma sœur » se dit <b>meine Schwester</b>, et « mon frère », <b>mein Bruder</b>.",
+   "savais": "Mutter ressemble à l'anglais mother, et Vater à father : l'allemand et l'anglais sont des langues cousines.",
+   "etapes": [
+    "Dessine un arbre de famille et écris les mots allemands avec leur majuscule.",
+    "Choisis mein ou meine : Bruder, Schwester.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Apprends à un enfant de CE2 les mots de la famille en allemand et explique-lui simplement der, die et das.",
+   "conseil": "Écrivez les mots der en bleu, die en rouge et das en vert : la couleur aide la mémoire.",
+   "items": [
+    "Oma veut dire mamie.",
+    "Bruder veut dire sœur.",
+    "En allemand, tous les noms prennent une majuscule.",
+    "L'allemand n'a qu'un seul mot pour « le » et « la ».",
+    "Das Kind veut dire l'enfant."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Mouteur, la mère. Fateur, le père. Et pour mamie et papi : Oma et Opa. En allemand, tous les noms ont une majuscule.",
+   "type": "vraifaux",
+   "num": 692,
+   "image": "assets/images/langues/cours-692.webp"
+  },
+  {
+   "chap": 149,
+   "titre": "Les sons et les grands mots de l'allemand",
+   "pose": "dictee",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Handschuh : une chaussure pour la main ? Mais oui, un gant !",
+   "apprendre": "Lire les sons de l'allemand et découper les mots composés.",
+   "explication": "L'allemand se lit presque toujours <b>de la même façon</b>. Quelques clés : <b>w</b> se dit <b>v</b> (<b>Wasser</b>, l'eau) ; <b>z</b> se dit <b>ts</b> ; <b>sch</b> se dit <b>ch</b> (<b>Schule</b>, l'école) ; <b>ei</b> se dit <b>aï</b>, mais <b>ie</b> se dit <b>i</b> ; <b>eu</b> se dit <b>oï</b>. Les points changent le son : <b>ä</b> (è), <b>ö</b> (eu), <b>ü</b> (u). Et la lettre <b>ß</b> se dit <b>ss</b> : <b>Straße</b>, la rue. L'allemand aime aussi <b>coller</b> les mots : <b>Hand</b>, la main, et <b>Schuh</b>, la chaussure, donnent <b>Handschuh</b>, le gant ! <b>Kühl</b>, frais, et <b>Schrank</b>, l'armoire, donnent <b>Kühlschrank</b>, le réfrigérateur. L'astuce : commence par la <b>fin</b>. Le dernier mot dit ce que <b>c'est</b>.",
+   "savais": "En Suisse, on n'utilise pas la lettre ß : on écrit ss à la place, Strasse au lieu de Straße.",
+   "etapes": [
+    "Découpe et devine : Handtasche, avec Tasche, le sac.",
+    "Lis à voix haute : Wasser, Schule, zwei, vier, neun.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne à un enfant de CM1 huit mots composés allemands à découper comme un jeu, avec le sens de chaque morceau.",
+   "conseil": "Écrivez chaque morceau sur un papier et assemblez-les : les longs mots deviennent un jeu de construction.",
+   "items": [
+    "Handschuh veut dire gant.",
+    "En allemand, w se prononce comme dans « wapiti ».",
+    "La lettre ß se dit ss.",
+    "Dans un mot composé, c'est le premier mot qui dit ce que c'est.",
+    "Kühlschrank veut dire réfrigérateur."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "En allemand, on colle les mots : hannt, la main, et chou, la chaussure, donnent hanntchou, le gant ! Commence toujours par la fin.",
+   "type": "vraifaux",
+   "num": 693,
+   "image": "assets/images/langues/cours-693.webp"
+  },
+  {
+   "chap": 149,
+   "titre": "Les pays où l'on parle allemand",
+   "pose": "cartable",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Des Alpes à la mer du Nord, une langue passe les frontières !",
+   "apprendre": "Découvrir les pays où l'on parle allemand, leurs villes et leurs traditions.",
+   "explication": "L'allemand est une langue officielle dans <b>six pays</b> d'Europe : l'<b>Allemagne</b> (capitale <b>Berlin</b>), l'<b>Autriche</b> (<b>Vienne</b>), le <b>Liechtenstein</b> (Vaduz), et aussi la <b>Suisse</b>, le <b>Luxembourg</b> et la <b>Belgique</b>, où l'on parle encore d'autres langues. L'Allemagne est formée de seize régions, les <b>Länder</b>. De 1961 à 1989, un <b>mur</b> a coupé Berlin en deux : des familles ont été séparées. Il est tombé le <b>9 novembre 1989</b>, et le pays s'est <b>réunifié</b> le 3 octobre 1990. En Autriche, <b>Mozart</b> est né à Salzbourg en 1756. Côté traditions, les enfants allemands reçoivent, le jour de leur entrée à l'école, un grand <b>cornet</b> en carton rempli de surprises : la <b>Schultüte</b> !",
+   "savais": "L'allemand est la langue maternelle la plus répandue dans l'Union européenne.",
+   "etapes": [
+    "Place les six pays et leurs capitales sur une carte d'Europe.",
+    "Fabrique une petite Schultüte en papier et cache un mot gentil dedans.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Présente à un enfant de CM2 l'Allemagne, l'Autriche et la Suisse : une ville, un plat et une tradition vraie pour chacune.",
+   "conseil": "Regardez ensemble des images de la chute du mur de Berlin : la joie des gens raconte l'histoire mieux qu'un long discours.",
+   "items": [
+    "La capitale de l'Autriche est Vienne.",
+    "Le mur de Berlin est tombé en 1789.",
+    "On parle allemand dans une partie de la Suisse.",
+    "Mozart est né à Berlin.",
+    "La Schultüte est un cornet rempli de surprises."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "On parle allemand en Allemagne, en Autriche, en Suisse et dans trois autres pays. Le mur de Berlin est tombé en 1989.",
+   "type": "vraifaux",
+   "num": 694,
+   "image": "assets/images/langues/cours-694.webp"
+  },
+  {
+   "chap": 149,
+   "titre": "Je me présente en allemand",
+   "pose": "eleve-trophee",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Ich heiße… Und du ? À toi de te présenter !",
+   "apprendre": "Se présenter en quelques phrases simples en allemand.",
+   "explication": "Pour te présenter : <b>ich heiße…</b> (ich haï-seu), je m'appelle. <b>Ich bin elf Jahre alt</b> (ich bine elf ya-reu alt), j'ai onze ans : en allemand, on <b>est</b> onze ans, comme en anglais ! <b>Ich wohne in Lyon</b> (vo-neu), j'habite à Lyon. <b>Ich komme aus Frankreich</b> (ko-meu aous frank-raïch), je viens de France. Pour dire ce que tu aimes faire, ajoute <b>gern</b> après le verbe : <b>ich spiele gern Fußball</b>, j'aime jouer au football ; <b>ich lese gern</b>, j'aime lire. Une règle d'or : dans une phrase simple, le <b>verbe</b> est à la <b>deuxième place</b>. <b>Heute spiele ich</b> : aujourd'hui, je joue. Le verbe change selon la personne : <b>ich wohne</b>, <b>du wohnst</b>.",
+   "savais": "On dit du à un ami, et Sie, avec une majuscule, à un adulte que l'on ne connaît pas bien.",
+   "etapes": [
+    "Prépare ta présentation en cinq phrases et dis-la à voix haute.",
+    "Commence par heute, puis remets les mots en ordre : ich, spiele, Fußball.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Fais jouer à un élève de sixième un dialogue en allemand entre deux correspondants, avec traduction et prononciation.",
+   "conseil": "Laissez l'enfant se présenter à un proche : quelques phrases dites pour de vrai valent une longue liste de mots.",
+   "items": [
+    "Ich heiße sert à dire son prénom.",
+    "En allemand, on dit « j'ai onze ans » avec le verbe avoir.",
+    "Gern sert à dire ce qu'on aime faire.",
+    "Le verbe est toujours le dernier mot d'une phrase simple.",
+    "On dit Sie à un adulte qu'on ne connaît pas bien."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Ich haïsseu : je m'appelle. En allemand, on ne dit pas « j'ai onze ans », mais « je suis onze ans » : ich bine elf yareu alt.",
+   "type": "vraifaux",
+   "num": 695,
+   "image": "assets/images/langues/cours-695.webp"
+  },
+  {
+   "chap": 150,
+   "titre": "Namasté ! Bonjour en hindi",
+   "pose": "applaudit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Namasté ! Les mains se joignent, et le sourire arrive !",
+   "apprendre": "Savoir dire bonjour et merci en hindi, et découvrir où l'on parle cette langue.",
+   "explication": "En <b>Inde</b>, un très grand pays d'<b>Asie</b>, beaucoup de gens parlent <b>hindi</b> (hine-di). Attention : « l'indien » n'est <b>pas une langue</b> ! L'Inde a <b>beaucoup</b> de langues, et le hindi est la plus parlée. Pour dire bonjour, on dit <b>namasté</b> (na-mas-té). Souvent, on joint les deux <b>mains</b> devant soi en baissant un peu la tête : c'est un signe de <b>respect</b>. Namasté sert aussi pour dire <b>au revoir</b> ! Merci se dit <b>dhanyavad</b> (dan-ya-vad) ou <b>shoukriya</b> (chou-kri-ya). Oui se dit <b>han</b>, par le nez, et non se dit <b>nahin</b> (na-hi). En hindi, namasté s'écrit <b>नमस्ते</b> : regarde la ligne tout en haut, les lettres semblent s'y <b>accrocher</b> comme du linge sur un fil !",
+   "savais": "Les mots pyjama et jungle viennent de l'Inde : tu connais déjà un peu de hindi !",
+   "etapes": [
+    "Dis namasté en joignant les mains, avec un sourire.",
+    "Regarde नमस्ते et suis du doigt la ligne du haut.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Apprends à un enfant de CP à dire bonjour, merci et au revoir en hindi, avec la prononciation écrite simplement.",
+   "conseil": "Cherchez l'Inde ensemble sur un globe, puis dites bonjour en hindi : le mot trouve sa place dans le monde.",
+   "items": [
+    "Namasté veut dire bonjour.",
+    "« L'indien » est la seule langue de l'Inde.",
+    "L'Inde est un pays d'Asie.",
+    "Dhanyavad veut dire non.",
+    "On peut aussi dire namasté pour dire au revoir."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "En hindi, bonjour se dit namasté, les mains jointes. Et merci se dit dane-ya-vade. L'Inde a beaucoup de langues !",
+   "type": "vraifaux",
+   "num": 696,
+   "image": "assets/images/langues/cours-696.webp"
+  },
+  {
+   "chap": 150,
+   "titre": "Compter jusqu'à dix en hindi",
+   "pose": "tableau",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Ek, do, tine… compte les cerfs-volants avec moi !",
+   "apprendre": "Dire les nombres de un à dix en hindi et découvrir ses chiffres.",
+   "explication": "Comptons les cerfs-volants ! <b>Ek</b> (ék) un, <b>do</b> (do) deux, <b>tin</b> (tine) trois, <b>char</b> (tchar) quatre, <b>panch</b> (pantch) cinq, <b>chhah</b> (tché) six, <b>sat</b> (sate) sept, <b>ath</b> (ate) huit, <b>nau</b> (no) neuf, <b>das</b> (deusse) dix. Écoute : <b>do</b> et deux, <b>sat</b> et sept, <b>das</b> et dix se ressemblent un peu. Ce n'est pas un hasard : le hindi et le français sont des langues <b>cousines</b>, très éloignées ! Le hindi a aussi ses propres <b>chiffres</b> : <b>१</b> un, <b>२</b> deux, <b>३</b> trois. Et nos chiffres à nous, 1, 2, 3 ? Ils viennent aussi de l'<b>Inde</b> ! Des savants de langue <b>arabe</b> les ont fait voyager, puis ils sont arrivés en <b>Europe</b>.",
+   "savais": "Zéro se dit shoûnya en hindi. Il y a très longtemps, des savants de l'Inde ont écrit des règles pour calculer avec zéro.",
+   "etapes": [
+    "Compte dix sauts en hindi.",
+    "Recopie १, २ et ३, puis compare-les avec 1, 2 et 3.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Apprends à un enfant de CE1 à compter jusqu'à dix en hindi et raconte-lui le voyage des chiffres depuis l'Inde.",
+   "conseil": "Commencez par cinq nombres seulement, puis ajoutez les autres le lendemain : la mémoire aime les petits morceaux.",
+   "items": [
+    "Ek veut dire un.",
+    "Das veut dire trois.",
+    "Nos chiffres sont nés en Inde.",
+    "Le hindi n'a pas de chiffres à lui.",
+    "Do veut dire deux."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Èk, do, tine : un, deux, trois en hindi ! Nos chiffres viennent de l'Inde. Ils ont beaucoup voyagé avant d'arriver chez nous.",
+   "type": "vraifaux",
+   "num": 697,
+   "image": "assets/images/langues/cours-697.webp"
+  },
+  {
+   "chap": 150,
+   "titre": "Ma famille en hindi",
+   "pose": "famille",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Dada, dadi, nana, nani : quatre grands-parents, quatre mots !",
+   "apprendre": "Nommer les membres de la famille en hindi.",
+   "explication": "En hindi, maman se dit <b>man</b>, par le nez, comme la fin du mot « maman ». Papa se dit <b>papa</b>, et père, <b>pita</b> (pi-ta). Frère se dit <b>bhaï</b> (ba-i) et sœur <b>bahan</b> (bé-henn). Pour les grands-parents, le hindi est très <b>précis</b> : du côté du <b>papa</b>, on dit <b>dada</b> et <b>dadi</b> ; du côté de la <b>maman</b>, on dit <b>nana</b> et <b>nani</b>. On sait tout de suite de qui l'on parle ! Les oncles aussi ont des noms différents : le frère de la maman s'appelle <b>mama</b> ! Fils se dit <b>béta</b> et fille <b>béti</b>. Souvent, la fin en <b>-a</b> est masculine et la fin en <b>-i</b> féminine. « Mon frère » se dit <b>méra bhaï</b>, et « ma sœur », <b>méri bahan</b>.",
+   "savais": "Une grande sœur s'appelle souvent didi, et un grand frère, bhaïya : on évite de dire seulement leur prénom, par respect.",
+   "etapes": [
+    "Trouve ton mot hindi pour chaque grand-parent : dada, dadi, nana ou nani.",
+    "Choisis méra ou méri : béta, béti.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Apprends à un enfant de CE2 les mots de la famille en hindi et montre-lui la différence entre dada et nana.",
+   "conseil": "Toutes les familles sont différentes : laissez l'enfant choisir les mots qui conviennent à la sienne.",
+   "items": [
+    "Nani est la maman de la maman.",
+    "Bhaï veut dire sœur.",
+    "En hindi, mama est le frère de la maman.",
+    "Dada et nana désignent la même personne.",
+    "Béti veut dire fille."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Dada et dadi : les parents de papa. Nana et nani : les parents de maman. En hindi, chaque grand-parent a son mot !",
+   "type": "vraifaux",
+   "num": 698,
+   "image": "assets/images/langues/cours-698.webp"
+  },
+  {
+   "chap": 150,
+   "titre": "L'écriture du hindi : la devanagari",
+   "pose": "dictee",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Des lettres suspendues à une ligne, comme sur un fil à linge !",
+   "apprendre": "Comprendre comment fonctionne la devanagari, l'écriture du hindi.",
+   "explication": "Le hindi s'écrit avec la <b>devanagari</b>. On la lit de <b>gauche à droite</b>, comme le français. Une <b>ligne horizontale</b> relie les lettres en haut de chaque mot. Il n'y a pas de <b>majuscules</b>. Le grand secret : chaque consonne porte déjà un petit <b>a</b>. Ainsi, <b>क</b> se lit <b>ka</b>, et <b>म</b> se lit <b>ma</b>. Pour changer de voyelle, on ajoute un <b>signe</b> autour de la lettre : <b>कि</b> ki, <b>कु</b> kou, <b>के</b> ké, <b>को</b> ko. Regarde bien <b>कि</b> : le signe du i se place <b>avant</b> la consonne, mais on le prononce <b>après</b> ! À la fin d'un mot, le petit a ne s'entend presque jamais : <b>कमल</b>, <b>ka-mal</b>, le lotus. La même écriture sert au <b>marathi</b>, au <b>népalais</b> et au <b>sanskrit</b>.",
+   "savais": "Dans l'ordre de la devanagari, les consonnes sont rangées selon l'endroit de la bouche où on les prononce.",
+   "etapes": [
+    "Recopie क, म et ल, puis assemble-les pour écrire कमल, le lotus.",
+    "Retrouve la lettre म dans कमल et dans नमस्ते.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Montre à un enfant de CM1 comment les signes des voyelles changent la lettre क en devanagari, avec la prononciation.",
+   "conseil": "Tracez en grand, au pinceau ou à la craie : la lettre d'abord, la ligne du haut à la fin.",
+   "items": [
+    "La devanagari se lit de gauche à droite.",
+    "La devanagari a des lettres majuscules.",
+    "क se lit ka.",
+    "La devanagari sert seulement à écrire le hindi.",
+    "कमल veut dire lotus."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "La dévanagari est l'écriture du hindi. Ses lettres pendent sous une ligne, et chaque consonne porte déjà un petit a.",
+   "type": "vraifaux",
+   "num": 699,
+   "image": "assets/images/langues/cours-699.webp"
+  },
+  {
+   "chap": 150,
+   "titre": "L'Inde : un pays, beaucoup de langues",
+   "pose": "cartable",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "« Tu parles indien ? » Ouvre l'oreille : quelle langue, au juste ?",
+   "apprendre": "Découvrir l'Inde, la diversité de ses langues, de ses fêtes et de ses plats.",
+   "explication": "L'<b>Inde</b> a pour capitale <b>New Delhi</b>. C'est le pays le plus <b>peuplé</b> du monde, avec plus de 1,4 milliard d'habitants. On entend parfois « parler indien », mais cette langue <b>n'existe pas</b> ! La Constitution de l'Inde cite <b>22 langues</b> : le <b>hindi</b>, le <b>bengali</b>, le <b>marathi</b>, le <b>télougou</b>, le <b>tamoul</b>, l'<b>ourdou</b>… et l'on en parle bien d'autres. Le <b>hindi</b> et l'<b>anglais</b> servent au gouvernement du pays. Beaucoup d'enfants grandissent avec <b>deux ou trois</b> langues. L'Inde a été dominée par les <b>Britanniques</b>. Elle est devenue <b>indépendante</b> le <b>15 août 1947</b>, après une longue lutte où <b>Gandhi</b> a défendu la <b>non-violence</b>. On y pratique plusieurs <b>religions</b>, et l'on y célèbre de nombreuses fêtes.",
+   "savais": "Sur un billet de banque indien, la valeur est écrite en dix-sept langues !",
+   "etapes": [
+    "Cherche sur une carte où l'on parle hindi, bengali et tamoul.",
+    "Compte les langues parlées dans ta classe ou ta famille.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Présente à un enfant de CM2 cinq langues de l'Inde : la région où on les parle, leur écriture et le mot bonjour.",
+   "conseil": "Quand quelqu'un dit « l'indien », corrigez en douceur : « Quelle langue de l'Inde ? » La question intéresse tout le monde.",
+   "items": [
+    "La capitale de l'Inde est New Delhi.",
+    "Tous les habitants de l'Inde parlent la même langue.",
+    "Le tamoul est une langue de l'Inde.",
+    "L'Inde est devenue indépendante en 1847.",
+    "Gandhi a défendu la non-violence."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Parler indien ? Cette langue n'existe pas ! En Inde, on parle hindi, bengali, tamoul, et beaucoup d'autres langues.",
+   "type": "vraifaux",
+   "num": 700,
+   "image": "assets/images/langues/cours-700.webp"
+  },
+  {
+   "chap": 150,
+   "titre": "Je me présente en hindi",
+   "pose": "eleve-trophee",
+   "age": "dès 11 ans",
+   "duree": "20 min",
+   "bulle": "Méra nam… Le verbe attend la fin de la phrase. Patience !",
+   "apprendre": "Se présenter en hindi, avec les formes du garçon et de la fille.",
+   "explication": "Pour te présenter : <b>méra nam … hè</b>, mon nom est… (<b>मेरा नाम … है</b>). En hindi, le <b>verbe</b> se met à la <b>fin</b> ! Pour l'âge, un garçon dit <b>main gyarah sal ka houn</b>, et une fille <b>main gyarah sal ki houn</b> : j'ai onze ans. <b>Main</b>, « je », se dit presque comme la « main » en français ! Pour dire « j'habite en France », un garçon dit <b>main France mén rahta houn</b>, et une fille <b>main France mén rahti houn</b>. Tu as compris : <b>-a</b> pour le garçon, <b>-i</b> pour la fille. Regarde aussi <b>France mén</b>, mot à mot « France <b>dans</b> » : le petit mot vient <b>après</b> le nom. Pour dire « j'aime la musique » : <b>moudjhé sanguit passand hè</b>, « à moi, la musique plaît ».",
+   "savais": "Le mot kal veut dire à la fois hier et demain : c'est le verbe qui permet de savoir !",
+   "etapes": [
+    "Prépare ta présentation en quatre phrases et dis-la à voix haute.",
+    "Choisis la bonne forme pour toi : rahta ou rahti, ka ou ki.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Fais jouer à un élève de sixième un dialogue en hindi entre un garçon et une fille, avec devanagari, prononciation et traduction.",
+   "conseil": "Comparez l'ordre des mots en français et en hindi avec des étiquettes à déplacer : la grammaire devient visible.",
+   "items": [
+    "En hindi, le verbe se met à la fin de la phrase.",
+    "Une fille dit rahta et un garçon dit rahti.",
+    "Méra nam veut dire mon nom.",
+    "Main veut dire « tu » en hindi.",
+    "Kal peut vouloir dire hier ou demain."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Méra namm : mon nom. En hindi, le verbe attend la fin de la phrase. J'habite se dit rèta pour un garçon, rèti pour une fille.",
+   "type": "vraifaux",
+   "num": 701,
+   "image": "assets/images/langues/cours-701.webp"
+  }
+ ],
+ "reponses": {
+  "666": "Voici trois petits mots chinois à emporter partout.\n\nNǐ hǎo, 你好 : bonjour. On peut le dire à n'importe quelle heure de la journée. Xièxie, 谢谢 : merci. On répond souvent bú kèqi, qui veut dire « de rien ». Zàijiàn, 再见 : au revoir. Mot à mot, cela veut dire « se revoir ».\n\nLes petits signes au-dessus des lettres montrent la musique de la voix. Elle peut rester haute, monter, descendre puis remonter, ou descendre d'un coup. On appelle cela des tons. Au début, c'est amusant et un peu difficile, comme apprendre une chanson. Écoute bien, répète, et surtout, n'aie pas peur de te tromper !",
+  "667": "Les nombres chinois de un à dix : 一 yī, 二 èr, 三 sān, 四 sì, 五 wǔ, 六 liù, 七 qī, 八 bā, 九 jiǔ, 十 shí.\n\nAprès dix, on fait comme avec des briques. Onze : 十一, dix et un. Quinze : 十五, dix et cinq. Vingt : 二十, deux fois dix. Trente-quatre : 三十四, trois dix et quatre. Avec dix caractères seulement, tu peux donc écrire tous les nombres jusqu'à quatre-vingt-dix-neuf !\n\nEn Chine, on utilise aussi beaucoup nos chiffres, 1, 2, 3, pour les prix ou les numéros de téléphone. Les caractères sont plutôt employés dans les textes, sur les menus ou pour les dates importantes.",
+  "668": "Voici la famille en chinois : 爸爸 bàba, papa. 妈妈 māma, maman. 哥哥 gēge, grand frère. 弟弟 dìdi, petit frère. 姐姐 jiějie, grande sœur. 妹妹 mèimei, petite sœur. 爷爷 yéye et 奶奶 nǎinai, les parents de papa.\n\nRegarde bien les caractères de māma, jiějie, mèimei et nǎinai. À gauche, on voit toujours le même petit dessin : 女. Il veut dire « femme ». C'est un indice ! Beaucoup de caractères chinois sont ainsi construits : une partie donne une idée du sens, l'autre aide à deviner le son.\n\nLes noms aussi sont organisés autrement : en Chine, on dit d'abord le nom de famille, puis le prénom.",
+  "669": "Les plus anciens caractères chinois connus ont plus de trois mille ans. Ils étaient gravés sur des os et des carapaces de tortue.\n\nCertains sont restés proches du dessin : 山 la montagne, 口 la bouche, 木 l'arbre. D'autres montrent une idée : 上 au-dessus, 下 au-dessous. Mais la plupart sont composés de deux morceaux. Par exemple, dans 妈, maman, la partie de gauche, 女, veut dire femme, et celle de droite, 马, se lit « ma » : elle donne le son.\n\nL'art d'écrire au pinceau s'appelle la calligraphie. Les Japonais ont aussi emprunté des caractères chinois : ils les appellent kanji. Un Chinois et un Japonais peuvent donc parfois comprendre un même panneau sans parler la même langue !",
+  "670": "Pour la fête du Printemps, des centaines de millions de Chinois voyagent afin de retrouver leur famille. On nettoie la maison avant la fête, puis on colle sur les portes des papiers rouges avec des souhaits. Le soir du réveillon, on dîne ensemble. Les enfants reçoivent une enveloppe rouge. La fête se termine quinze jours plus tard avec la fête des Lanternes.\n\nPour souhaiter la bonne année, on dit xīnnián kuàilè.\n\nLes douze animaux sont : le rat, le bœuf, le tigre, le lapin, le dragon, le serpent, le cheval, la chèvre, le singe, le coq, le chien et le cochon. Comme l'année lunaire commence en janvier ou en février, vérifie bien la date si tu es né en début d'année !",
+  "671": "Voici une petite présentation complète.\n\n你好！我叫 Tom。我十一岁。我住在法国。我喜欢足球。Nǐ hǎo ! Wǒ jiào Tom. Wǒ shíyī suì. Wǒ zhù zài Fǎguó. Wǒ xǐhuan zúqiú. « Bonjour ! Je m'appelle Tom. J'ai onze ans. J'habite en France. J'aime le football. »\n\nPour demander le prénom : nǐ jiào shénme míngzi ? Pour demander l'âge à un enfant : nǐ jǐ suì ?\n\nLes quatre tons du mandarin : le premier est haut et droit, mā ; le deuxième monte, má ; le troisième descend puis remonte, mǎ ; le quatrième tombe, mà. Beaucoup d'élèves les apprennent en bougeant la tête ou la main. Avec dix minutes par jour, tu progresseras plus vite qu'avec une heure le dimanche.",
+  "672": "Voici trois mots d'arabe pour commencer.\n\nMarhaban, مرحبا : bonjour. Choukran, شكرا : merci. Ma'a s-salâma, مع السلامة : au revoir. Pour répondre à as-salâmu 'alaykum, on dit wa 'alaykumu s-salâm : « et sur vous la paix ».\n\nLe mot salâm, la paix, se retrouve dans beaucoup de salutations. Il ressemble au mot hébreu shalom : l'arabe et l'hébreu sont des langues cousines.\n\nD'un pays à l'autre, on se salue un peu différemment. Au Maroc, on entend souvent labas, « ça va ? ». En Égypte, on dit ezzayak à un garçon et ezzayek à une fille. C'est comme en français : on ne dit pas tout à fait pareil à Paris, à Bruxelles ou à Québec.",
+  "673": "Les nombres arabes de un à dix : واحد wâhid, اثنان ithnân, ثلاثة thalâtha, أربعة arba'a, خمسة khamsa, ستة sitta, سبعة sab'a, ثمانية thamâniya, تسعة tis'a, عشرة 'achara. Zéro se dit sifr, صفر.\n\nVoici le grand voyage des chiffres. En Inde, des savants inventent une écriture des nombres avec un zéro. Au neuvième siècle, à Bagdad, al-Khwarizmi explique comment calculer avec eux. Peu à peu, ces chiffres arrivent en Afrique du Nord et en Espagne, puis dans toute l'Europe, où l'on utilisait les chiffres romains.\n\nEssaie de poser une addition avec des chiffres romains : tu comprendras pourquoi tout le monde a préféré les nouveaux !",
+  "674": "La famille en arabe : أم oumm, maman ; أب ab, papa ; أخ akh, frère ; أخت oukht, sœur ; جد jadd, grand-père ; جدة jadda, grand-mère ; ابن ibn, fils ; بنت bint, fille.\n\nLa petite terminaison -î veut dire « mon, ma, mes ». Kitâb, un livre ; kitâbî, mon livre. Bayt, une maison ; baytî, ma maison. Papa est un mot un peu spécial : ab devient abî, mon papa.\n\nEn arabe, les mots sont construits autour d'une racine, souvent trois consonnes. K-t-b parle d'écriture : kitâb, livre ; kâtib, écrivain ; maktaba, bibliothèque ; maktûb, écrit. Avec une seule racine, tu devines toute une famille de mots !",
+  "675": "Regarde trois lettres presque jumelles : ب, ت, ث. La même petite barque, avec un, deux ou trois points. C'est comme un code secret !\n\nUne lettre s'adapte à ses voisines. Seule, le b s'écrit ب ; au début d'un mot, بـ ; au milieu, ـبـ ; à la fin, ـب. On reconnaît toujours son point.\n\nPour les débutants, on ajoute de petits signes au-dessus et au-dessous des lettres : ce sont les voyelles courtes a, ou, i. Les livres pour enfants les montrent. Ensuite, on s'en passe : comme si tu lisais « bnjr » et comprenais « bonjour ».\n\nLa calligraphie orne des livres, des palais et des mosquées. Certains artistes dessinent même des animaux ou des bateaux avec des lettres.",
+  "676": "Le monde arabophone va de l'océan Atlantique au golfe Persique. On y trouve le désert du Sahara, mais aussi des forêts de cèdres au Liban, des stations de ski au Maroc et la vallée très verte du Nil.\n\nEntre le huitième et le treizième siècle, Bagdad, Le Caire et Cordoue ont été de grands centres de savoir. On y a traduit des livres grecs, indiens et persans, développé l'algèbre, la médecine et l'astronomie. Beaucoup de noms d'étoiles, comme Aldébaran, viennent de l'arabe.\n\nCôté fêtes, l'Aïd el-Fitr réunit les familles musulmanes à la fin du ramadan ; Noël est fêté par les chrétiens du Liban, d'Égypte ou de Syrie. Et partout, l'hospitalité compte : on offre volontiers du thé ou du café à celui qui arrive.",
+  "677": "Une présentation complète, d'abord en arabe, à lire de droite à gauche.\n\nمرحبا، اسمي لينا. أنا تلميذة. أسكن في فرنسا. أحب القراءة. Marhaban, ismî Lînâ. Anâ tilmîdha. Askounou fî Faransâ. Ouhibbou l-qirâ'a. « Bonjour, je m'appelle Lina. Je suis élève. J'habite en France. J'aime la lecture. »\n\nPour répondre à une rencontre, on peut dire tacharrafnâ : « enchanté ». Pour demander « et toi ? » : wa anta ? à un garçon, wa anti ? à une fille.\n\nPour bien progresser, apprends d'abord à l'oreille, puis reconnais les lettres une par une. Et profite des chansons, des dessins animés ou des proches qui parlent arabe.",
+  "678": "Les premiers mots de portugais : olá, bonjour ; bom dia, bonjour le matin ; boa tarde, bon après-midi ; boa noite, bonne nuit ou bonsoir ; tchau, salut ; até logo, à tout à l'heure ; por favor, s'il te plaît ; obrigado ou obrigada, merci.\n\nPourquoi deux mercis ? Parce que obrigado veut dire à peu près « je suis obligé », au sens de « je te dois quelque chose ». Alors le mot s'accorde avec celui qui parle, comme « content » et « contente » en français.\n\nAu Portugal, on avale un peu certaines lettres ; au Brésil, on les chante davantage. Un petit Portugais et une petite Brésilienne se comprennent quand même très bien.",
+  "679": "Les nombres portugais : um, dois, três, quatro, cinco, seis, sete, oito, nove, dez.\n\nCompare avec d'autres langues cousines. Trois : três en portugais, tres en espagnol, tre en italien. Huit : oito, ocho, otto. Neuf : nove en portugais et en italien, nueve en espagnol. Quand tu apprends l'une, tu avances un peu dans les autres.\n\nAprès dix : onze, doze, treze, catorze, quinze. Regarde bien : onze et quinze s'écrivent comme en français ! Mais ils se prononcent autrement, en faisant entendre le e final au Brésil. Pour jouer : lance deux dés, additionne-les et donne le résultat en portugais. Le premier qui fait dix fois juste a gagné.",
+  "680": "La famille en portugais : o pai, papa ; a mãe, maman ; o irmão, le frère ; a irmã, la sœur ; o avô, le grand-père ; a avó, la grand-mère ; o tio, l'oncle ; a tia, la tante ; o primo, le cousin ; a prima, la cousine.\n\nO veut dire « le » et a veut dire « la ». Très court ! Au pluriel, on ajoute un s : os primos, as primas.\n\nPour raconter : tenho um irmão e duas irmãs, « j'ai un frère et deux sœurs ». Le son nh de minha se dit comme notre gn dans « montagne », et le son lh de filho se dit à peu près comme « li » dans « million ». Ces deux paires de lettres sont une signature du portugais : si tu les vois, tu as reconnu la langue !",
+  "681": "Pour lire le portugais, voici les quatre clés.\n\nPremière clé, le til : ão se dit un peu comme « a-on » très vite, par le nez. Não, non ; pão, pain ; avião, avion. Deuxième clé, nh : vinho, vin ; galinha, poule. Troisième clé, lh : olho, œil ; filha, fille. Quatrième clé, ç : cabeça, tête ; coração, cœur.\n\nLa règle magique -tion devient -ção marche souvent : estação, station ; canção, chanson ; tradição, tradition ; invenção, invention. Au pluriel, on dit -ções : canções, des chansons.\n\nAttention aux faux amis : esquisito veut dire « bizarre », et non « exquis » ; polvo veut dire « poulpe », et non « poudre » !",
+  "682": "Lisbonne est la capitale du Portugal, Brasília celle du Brésil, Luanda celle de l'Angola, Maputo celle du Mozambique, Praia celle du Cap-Vert.\n\nQuelques fêtes. À Rio, au carnaval, des écoles de samba défilent avec des chars immenses. Au Portugal, en juin, on fête les saints populaires : à Lisbonne, on grille des sardines dans la rue ; à Porto, à la São João, on se tape gentiment sur la tête avec des marteaux en plastique !\n\nCôté cuisine : le pastel de nata, petite tarte à la crème ; la feijoada, un plat de haricots noirs au Brésil ; la cachupa, un ragoût de maïs au Cap-Vert.\n\nLa grande chanteuse capverdienne Cesária Évora chantait la morna pieds nus. Sa voix a fait connaître son archipel dans le monde entier.",
+  "683": "Une présentation complète : Olá ! Chamo-me Inês. Tenho onze anos. Sou francesa e moro em Lyon. Tenho um irmão. Gosto de música e de futebol. E tu ?\n\n« Bonjour ! Je m'appelle Inês. J'ai onze ans. Je suis française et j'habite à Lyon. J'ai un frère. J'aime la musique et le football. Et toi ? »\n\nLes questions utiles : como te chamas ? Comment t'appelles-tu ? Quantos anos tens ? Quel âge as-tu ? Onde moras ? Où habites-tu ? De que gostas ? Qu'est-ce que tu aimes ?\n\nAu Brésil, on entendra plutôt : qual é o seu nome ? Quantos anos você tem ? Les deux façons sont correctes. C'est comme le français de France et celui du Québec : des accents et des mots différents, une seule langue.",
+  "684": "Les premiers mots d'italien : ciao, salut ; buongiorno, bonjour ; buonasera, bonsoir ; buonanotte, bonne nuit ; per favore, s'il te plaît ; grazie, merci ; prego, de rien ; arrivederci, au revoir.\n\nEn italien, on prononce presque toutes les lettres. Le r roule un peu sur la langue. Et l'on appuie fort sur une syllabe : buonGIORno, gRAzie. C'est ce qui donne l'impression que la langue chante.\n\nLe savais-tu ? Le mot ciao vient de Venise. À l'origine, il voulait dire « je suis votre serviteur ». Aujourd'hui, on l'entend dans le monde entier, même en France, en Allemagne ou au Brésil, où il s'écrit tchau.",
+  "685": "Les nombres italiens : uno, due, tre, quattro, cinque, sei, sette, otto, nove, dieci.\n\nEntraîne-toi aux doubles consonnes. En italien, pala veut dire « pelle » et palla veut dire « ballon ». Si tu ne fais pas durer le l, tu demandes une pelle pour jouer au foot !\n\nAprès dix : undici, dodici, tredici, quattordici, quindici, sedici, puis diciassette, diciotto, diciannove et venti, vingt.\n\nLa musique parle italien. Allegro veut dire « joyeux, vif » ; piano, « doucement » ; forte, « fort » ; crescendo, « de plus en plus fort ». Quand un musicien japonais et une musicienne brésilienne jouent ensemble, ils lisent les mêmes mots italiens sur leur partition !",
+  "686": "La famille en italien : la mamma, il papà, il fratello, la sorella, il nonno, la nonna, lo zio, l'oncle, la zia, la tante, il cugino, le cousin, la cugina, la cousine.\n\nLe secret des terminaisons : -o pour le masculin, -a pour le féminin, -i pour le masculin pluriel, -e pour le féminin pluriel. Gatto, un chat ; gatta, une chatte ; gatti, des chats ; gatte, des chattes. Avec quatre lettres, tu sais tout ! Il y a bien sûr quelques exceptions, comme la mano, la main.\n\nLe dimanche, dans beaucoup de familles italiennes, on se réunit autour d'un long repas. La nonna a souvent sa recette secrète de sauce tomate. Et l'on parle tous en même temps, avec les mains !",
+  "687": "Les trois clés pour bien lire.\n\nC : casa, la maison, se dit « kaza ». Cena se dit « tchéna ». Chiesa, l'église, se dit « kiéza ». Le h ne s'entend jamais : il sert juste à durcir le son. G : gatto se dit « gatto ». Gelato se dit « djélato ». Ghiaccio, la glace de l'hiver, se dit « guiatcho ». Gn et gli : lasagne se dit comme en français ; famiglia, bottiglia, la bouteille, ont un son mouillé.\n\nEt sc ? Devant e ou i, il se dit « ch » : pesce, poisson, se dit « péché » ; sciarpa, écharpe, se dit « charpa ».\n\nAvec ces règles, tu peux lire presque n'importe quel mot italien, même sans le comprendre. Peu de langues sont aussi régulières !",
+  "688": "Commençons par Rome : on y voit le Colisée, où se battaient les gladiateurs, et la fontaine de Trevi. À Pise, une tour penche depuis des siècles, car le sol est mou. À Pompéi, l'éruption du Vésuve, en l'an 79, a recouvert une ville entière : on y marche encore dans les rues romaines.\n\nÀ Venise, on circule en bateau. Les masques permettaient autrefois aux riches et aux pauvres de s'amuser ensemble sans se reconnaître.\n\nLa légende de la Befana raconte qu'elle vole sur un balai et passe par la cheminée. Aux enfants, elle laisse des douceurs, et parfois un faux charbon… en sucre !\n\nL'art du pizzaïolo napolitain est inscrit au patrimoine immatériel de l'UNESCO depuis 2017.",
+  "689": "Une présentation complète : Ciao ! Mi chiamo Marco. Ho undici anni. Sono francese e abito a Nizza. Ho una sorella. Mi piace il calcio e mi piacciono i libri. E tu ?\n\n« Salut ! Je m'appelle Marco. J'ai onze ans. Je suis français et j'habite à Nice. J'ai une sœur. J'aime le football et j'aime les livres. Et toi ? »\n\nTu as vu ? Nice se dit Nizza en italien. Paris se dit Parigi, et Marseille, Marsiglia.\n\nLe verbe avoir : ho, hai, ha, abbiamo, avete, hanno. Le h ne s'entend pas : il sert à distinguer ho, « j'ai », de o, « ou ». Avec un adulte que tu ne connais pas, utilise Lei au lieu de tu : come si chiama ? C'est le « vous » de politesse.",
+  "690": "Les premiers mots d'allemand : hallo, salut ; guten Morgen, bonjour le matin ; guten Tag, bonjour ; guten Abend, bonsoir ; gute Nacht, bonne nuit ; danke, merci ; bitte, s'il te plaît ou de rien ; tschüss, salut en partant ; auf Wiedersehen, au revoir.\n\nJa (ya) veut dire oui, et nein (naïn) veut dire non. Retiens ces deux-là, ils servent tout le temps !\n\nLe ch de Nacht est un son que le français n'a pas : c'est un petit souffle au fond de la gorge, comme si l'on voulait chasser une miette. Essaie en douceur, sans te faire mal.\n\nLe savais-tu ? Dans le sud de l'Allemagne et en Autriche, on entend aussi servus pour dire bonjour ou au revoir, et en Suisse, grüezi. Une même langue peut avoir plusieurs bonjours !",
+  "691": "Les nombres allemands : eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn. Et zéro se dit null.\n\nAprès dix : elf, onze, et zwölf, douze. Puis c'est facile : dreizehn, treize, c'est drei et zehn, « trois-dix ». Vierzehn, quatorze ; fünfzehn, quinze.\n\nVoici une drôle d'habitude. Vingt et un se dit einundzwanzig : « un et vingt » ! On dit l'unité d'abord, la dizaine ensuite. Trente-deux, c'est zweiunddreißig, « deux et trente ». Quand on écrit un nombre sous la dictée, il faut donc bien écouter jusqu'au bout.\n\nUn jeu : pose dix petits objets sur la table. L'adulte dit un nombre en allemand, tu donnes le bon nombre d'objets. Puis c'est toi qui demandes, avec bitte, s'il te plaît, et danke, merci !",
+  "692": "La famille en allemand : die Mutter, la mère ; der Vater, le père ; der Bruder, le frère ; die Schwester, la sœur ; die Großmutter ou Oma, la grand-mère ; der Großvater ou Opa, le grand-père ; der Onkel, l'oncle ; die Tante, la tante ; der Cousin, le cousin ; die Cousine, la cousine.\n\nL'allemand a un mot très pratique : die Geschwister. Il veut dire « les frères et sœurs », tous ensemble. Le français n'a pas de mot courant pour cela !\n\nDer, die, das : il faut apprendre le petit mot avec le nom. Parfois, c'est surprenant : la fille se dit das Mädchen, au neutre, car tous les mots qui finissent par -chen sont neutres. Cette fin veut dire « petit ».\n\nPour raconter : ich habe einen Bruder, j'ai un frère ; ich habe eine Schwester, j'ai une sœur.",
+  "693": "Voici un jeu de construction. Hand et Tasche : Handtasche, le sac à main. Haus, la maison, et Tür, la porte : Haustür, la porte d'entrée. Kinder, les enfants, et Garten, le jardin : Kindergarten, le jardin d'enfants. Erde, la terre, et Beere, la baie : Erdbeere, la fraise ! Schild, le bouclier, et Kröte, le crapaud : Schildkröte, la tortue. Un crapaud avec un bouclier, c'est bien vu !\n\nLe petit mot der, die ou das est toujours celui du dernier morceau : die Tür, donc die Haustür.\n\nOn peut coller plus de deux mots. Donaudampfschifffahrt réunit le Danube, la vapeur, le bateau et le voyage : la navigation à vapeur sur le Danube. Regarde les trois f à la suite !\n\nPour les sons, retiens l'astuce de ei et ie : on prononce ie comme un long i, dans Liebe, l'amour ; et ei se dit « aï », dans Eis, la glace.",
+  "694": "Commençons par l'Allemagne. À Berlin, la porte de Brandebourg est devenue un symbole de l'unité du pays. Les frères Grimm, deux Allemands, ont recueilli des contes : Hänsel et Gretel, Raiponce. Autour du 11 novembre, dans de nombreuses villes, les enfants défilent avec des lanternes.\n\nEn Autriche, Vienne est célèbre pour sa musique et ses valses. On y mange la Wiener Schnitzel, une fine escalope panée.\n\nLa Suisse a quatre langues nationales : l'allemand, le français, l'italien et le romanche. On y déguste les rösti, des galettes de pommes de terre.\n\nLa France et l'Allemagne se sont fait plusieurs guerres, et l'Allemagne a connu, de 1933 à 1945, la terrible dictature nazie. Après la guerre, les deux pays ont choisi la paix. Le 22 janvier 1963, ils ont signé le traité de l'Élysée. Aujourd'hui, beaucoup d'élèves français et allemands se rendent visite.",
+  "695": "Une présentation complète : Hallo ! Ich heiße Lina. Ich bin elf Jahre alt. Ich komme aus Frankreich und wohne in Lyon. Ich habe einen Bruder. Ich spiele gern Fußball und ich höre gern Musik. Und du ?\n\n« Bonjour ! Je m'appelle Lina. J'ai onze ans. Je viens de France et j'habite à Lyon. J'ai un frère. J'aime jouer au football et écouter de la musique. Et toi ? »\n\nLes questions utiles : wie heißt du ? Comment t'appelles-tu ? Wie alt bist du ? Quel âge as-tu ? Wo wohnst du ? Où habites-tu ? Was machst du gern ? Qu'est-ce que tu aimes faire ?\n\nLe verbe être : ich bin, du bist, er ist, wir sind, ihr seid, sie sind. Le son ch de ich n'est pas tout à fait notre « ch » : c'est un souffle léger. Souris, avance la langue comme pour dire « i », et souffle.",
+  "696": "Les premiers mots de hindi : namasté (नमस्ते), bonjour et au revoir ; dhanyavad (धन्यवाद) ou shoukriya (शुक्रिया), merci ; han (हाँ), oui ; nahin (नहीं), non.\n\nPour dire « à bientôt », on dit phir milengé (फिर मिलेंगे), « nous nous reverrons ».\n\nLe mot namasté vient du sanskrit, une langue très ancienne de l'Inde. Il voulait dire à peu près « je m'incline devant toi ». C'est une salutation polie que l'on peut faire de loin, sans se toucher.\n\nOn ne dit pas bonjour partout de la même façon en Inde. Dans le sud, au Tamil Nadu, on dit vanakkam, en tamoul. Et beaucoup de gens disent aussi, tout simplement, hello, car l'anglais est très utilisé. Un pays, beaucoup de bonjours !",
+  "697": "Les nombres hindis, avec leurs chiffres : १ ek (एक), २ do (दो), ३ tin (तीन), ४ char (चार), ५ panch (पाँच), ६ chhah (छह), ७ sat (सात), ८ ath (आठ), ९ nau (नौ), १० das (दस). Et zéro : ० shoûnya (शून्य).\n\nEn Inde, on utilise aujourd'hui très souvent les chiffres 1, 2, 3, comme chez nous. Les chiffres १, २, ३ se voient encore dans des livres, sur des panneaux ou des calendriers.\n\nLe voyage des chiffres : ils sont nés en Inde, puis des savants du monde arabe les ont adoptés et les ont fait connaître. C'est pourquoi, en français, on les appelle « chiffres arabes ». En arabe, on parle de chiffres indiens !\n\nUne curiosité : en Inde, cent mille a son propre mot, lakh. Pour dire deux cent mille, on dit do lakh.",
+  "698": "La famille en hindi : man (माँ), maman ; pita (पिता), père ; bhaï (भाई), frère ; bahan (बहन), sœur ; béta (बेटा), fils ; béti (बेटी), fille ; dada (दादा) et dadi (दादी), les parents du père ; nana (नाना) et nani (नानी), les parents de la mère.\n\nLes oncles et les tantes : chacha (चाचा) est le petit frère du père, bua (बुआ) la sœur du père, mama (मामा) le frère de la mère, mausi (मौसी) la sœur de la mère. Quatre mots, là où le français n'en a que deux !\n\nEt les cousins ? On les appelle très souvent bhaï et bahan, frère et sœur, tout simplement.\n\n« Mon » et « ma » changent comme en français : méra béta (मेरा बेटा), mon fils ; méri béti (मेरी बेटी), ma fille. Pour parler avec respect, on ajoute le petit mot ji : dadi-ji.",
+  "699": "Prenons une seule lettre, क, et changeons sa voyelle : क ka, का kâ, avec un a long, कि ki, की kî, avec un i long, कु kou, कू koû, avec un ou long, के ké, को ko. Les signes se placent à droite, à gauche, au-dessus ou au-dessous. Et cela marche avec les autres consonnes : म ma, मि mi, मे mé.\n\nQuand une voyelle commence un mot, elle a sa propre lettre : अ a, आ â, इ i, ए é.\n\nLisons नमस्ते lettre par lettre : न na, म ma, स् s, ते té. Le s a perdu son petit a, et il s'accroche à la lettre suivante. On appelle cela une lettre liée.\n\nAutrefois, les phrases ne finissaient pas par un point, mais par une petite barre verticale : ।. On l'utilise encore en hindi !\n\nPour t'entraîner, écris नल (nal), le robinet, ou फल (phal), le fruit.",
+  "700": "Quelques langues et leurs régions. Le hindi se parle surtout dans le nord et le centre. Le bengali se parle au Bengale, à l'est, et au Bangladesh. Le marathi se parle autour de Mumbai. Le tamoul se parle au Tamil Nadu, dans le sud, et aussi au Sri Lanka. Plusieurs ont leur propre écriture : bonjour se dit namasté (नमस्ते) en hindi et vanakkam (வணக்கம்) en tamoul.\n\nLes fêtes sont nombreuses. Divali est la fête des lumières ; à Holi, on se lance des poudres de couleur. On fête aussi l'Aïd, Noël ou Vaisakhi, chacun selon sa religion ou sa région.\n\nDans l'assiette, cela change aussi : au nord, on mange souvent des galettes de blé, les rotis ; au sud, du riz et des dosas, de grandes crêpes croustillantes.\n\nÀ Agra, le Taj Mahal, en marbre blanc, a été construit au 17e siècle par l'empereur Shah Jahan, en souvenir de son épouse Mumtaz Mahal.",
+  "701": "Une présentation de fille : Namasté ! Méra nam Lina hè. Main gyarah sal ki houn. Main France mén rahti houn. Moudjhé sanguit passand hè.\nनमस्ते ! मेरा नाम लीना है। मैं ग्यारह साल की हूँ। मैं फ़्रांस में रहती हूँ। मुझे संगीत पसंद है।\n\n« Bonjour ! Je m'appelle Lina. J'ai onze ans. J'habite en France. J'aime la musique. »\n\nUn garçon change deux mots : ग्यारह साल का हूँ (gyarah sal ka houn) et रहता हूँ (rahta houn).\n\nPour demander le nom : toumhara nam kya hè ? (तुम्हारा नाम क्या है ?), comment t'appelles-tu ? Pour demander où l'on habite, on dit toum kahan rahté ho ? à un garçon, et toum kahan rahti ho ? à une fille.\n\nIl y a plusieurs façons de dire « tu » et « vous ». Toum (तुम) convient entre amis. Ap (आप) est la forme polie, pour les adultes : ap ka nam kya hè ? (आपका नाम क्या है ?). Dans le doute, choisis ap !"
+ }
+}
