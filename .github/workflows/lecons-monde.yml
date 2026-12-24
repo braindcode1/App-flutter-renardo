@@ -28,6 +28,8 @@ jobs:
       - name: Monter les leçons de cette part
         run: |
           awk -v p=${{ matrix.part }} 'NF>1 && NR%20==p' tool/lecon-video/lots-profs/monde.txt > /tmp/part.txt
+          # deux passages : le second ne refait que les leçons ratées
+          CONTROLE=1 bash tool/lecon-video/rendu-rapide/monter-profs.sh /tmp/part.txt
           CONTROLE=1 bash tool/lecon-video/rendu-rapide/monter-profs.sh /tmp/part.txt
           while read -r n prof; do [ -s "build/neuves/lecon-$n-$prof.mp4" ] || { echo "::warning::leçon $n à revoir"; rate=1; }; done < /tmp/part.txt
           rm -f build/neuves/*.log; exit ${rate:-0}

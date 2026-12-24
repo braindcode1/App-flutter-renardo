@@ -148,6 +148,13 @@
    ],
    "elements": [
     {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.61,
+     "emoji": "👂",
+     "texte": "Écoute, puis répète !"
+    },
+    {
      "type": "mot",
      "au": 1.66,
      "repete": 2.47,
@@ -242,6 +249,13 @@
     }
    ],
    "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
     {
      "type": "recap",
      "cartes": [

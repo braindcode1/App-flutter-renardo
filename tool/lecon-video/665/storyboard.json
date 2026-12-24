@@ -227,6 +227,13 @@
    ],
    "elements": [
     {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.26,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
      "type": "recap",
      "cartes": [
       {
