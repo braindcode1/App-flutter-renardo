@@ -727,6 +727,9 @@ function commandes() {
 
 function cadrer() { const w = innerWidth, h = Math.max(1, innerHeight); renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = w < h ? 58 : 46; camera.updateProjectionMatrix(); }
 const ASSISE = { y: 0.02, z: 0.28 };
+/** Dans le kart, tous ont le même corps : sinon celui qui a de longues oreilles ou des feuilles s'enfonce dans le siège. */
+const TETE = 1.039; let assis = 1;
+function mesurerTete() { renard.updateMatrixWorld(true); g3d.traverse((o) => { if (o.isBone && /Head$/.test(o.name)) assis = THREE.MathUtils.clamp(TETE / Math.max(0.1, o.getWorldPosition(new THREE.Vector3()).y - renard.position.y), 1, 1.3); }); }
 let lent = 0, qualite = 2;
 /** Si le téléphone peine, l'image s'allège toute seule : moins de pixels, puis plus d'ombres. */
 function alleger(dt) { lent = lent * 0.98 + (dt > 0.036 ? 1 : 0) * 0.02; if (lent > 0.55 && qualite > 0 && temps > 6) { qualite--; lent = 0; if (qualite === 1) renderer.setPixelRatio(Math.min(devicePixelRatio, 1.15)); else { renderer.shadowMap.enabled = false; soleil.castShadow = false; ombre.visible = true; scene.traverse((m) => { if (m.material) m.material.needsUpdate = true; }); } cadrer(); } }
@@ -735,6 +738,7 @@ function image(dt) {
   if (!monde?.ciel || enPause) return;
   temps += dt; M.vent.value = temps; majAnimations(dt); bouger(dt); suivre(dt);
   jeu.maj(dt, temps); tuto.maj(dt, temps); compteur();
+  renard.scale.setScalar(kart.actif ? assis : 1);
   if (kart.actif) { renard.visible = true; const tourne = kart.etourdi > 0 ? kart.etourdi / 1.3 * Math.PI * 4 : 0, o = kart.objet, a = Math.sin(joueur.cap), b = Math.cos(joueur.cap); o.position.set(joueur.x, joueur.y + Math.sin(temps * 34) * 0.012 * Math.min(1, joueur.vitesse), joueur.z); o.rotation.set(0, joueur.cap + kart.penche * 0.22 + tourne, -kart.penche * 0.07); renard.position.set(joueur.x - a * ASSISE.z, o.position.y + ASSISE.y, joueur.z - b * ASSISE.z); renard.rotation.y = joueur.cap + kart.penche * 0.22 + tourne; kart.anim?.mixer.update(dt); }
   else { renard.position.set(joueur.x, joueur.y + joueur.air, joueur.z); renard.visible = joueur.choc <= 0 || Math.floor(temps * 12) % 2 === 0; renard.rotation.y = angleVers(renard.rotation.y, joueur.cap, Math.min(1, dt * 14)); } ombre.position.set(joueur.x, sol(joueur.x, joueur.z) + 0.04, joueur.z);
   pilote.maj(dt); if (kart.actif) asseoir(); for (const m of monde.mixers) if (!m.loin) m.update(dt); for (const f of monde.majs) f(temps, dt); majEtincelles(dt); if (cinema.actif()) camera.layers.disable(1); else camera.layers.enable(1); if (cinema.actif()) { renard.visible = false; cinema.filmer(dt, camera, temps); monde.ciel.position.set(camera.position.x, 0, camera.position.z); } else filmer(dt); majBouton();
@@ -775,7 +779,7 @@ async function demarrer() {
   ambiance = new THREE.HemisphereLight('#ffffff', '#7a8a5a', 0.95); soleil = new THREE.DirectionalLight('#ffffff', 3.1); soleil.castShadow = true; soleil.shadow.mapSize.set(1024, 1024); Object.assign(soleil.shadow.camera, { left: -17, right: 17, top: 17, bottom: -17, near: 1, far: 60 }); soleil.shadow.bias = -0.0006; soleil.shadow.normalBias = 0.05;
   scene.add(ambiance, soleil, soleil.target);
   await document.fonts?.load('800 40px Baloo2').catch(() => {});
-  const g = await charger('/3d/renardeau.glb'); g3d = g.scene; renard = normaliser(g.scene, 1.7); pilote = piloteRenardeau(g, { fondu: 0.22 }); pilote.jouer(REPOS); ombre = ombreDouce(1.5, 1.3); ombre.visible = false; scene.add(renard, ombre);
+  const g = await charger('/3d/renardeau.glb'); g3d = g.scene; renard = normaliser(g.scene, 1.7); mesurerTete(); pilote = piloteRenardeau(g, { fondu: 0.22 }); pilote.jouer(REPOS); ombre = ombreDouce(1.5, 1.3); ombre.visible = false; scene.add(renard, ombre);
   const S = {
     joueur, kart, scene, modele, sculpte, poser, objet, mur, caches, sol, auSec, eclabousser, bandeau, dialogue, gagnerPieces, horsFilm, gagnerEclat, garder, envoyer, prendreKart, fondu, aller, garage, svg, etoiles, carte: ouvrirCarte, panneau: D.panneau, couleur: (e) => D.COULEURS[e] || '#e8731a',
     get monde() { return monde; }, get donnees() { return donnees; }, get jeu() { return jeu; }, repeindre: D.repeindre, parure: D.parure, etoile: () => modeleEtoile && cloner(modeleEtoile), lacet: () => cam.lacet, regarde: () => cam.libre > 0, equipe: () => equipe, parleAvec: () => parle, ecureuil: () => { const o = monde.objets.find((x) => x.type === 'ami'); if (o) eclabousser(o.x, sol(o.x, o.z) + 2, o.z, '#ffd84a', 30); }, occupe: () => parle || transition, parle: (o) => { parle = o; majInterface(); }, transition: (o) => { transition = o; },
