@@ -7,41 +7,70 @@
  "eleve": "zoe",
  "titre": "La métamorphose",
  "badge": "Mon jeu préféré",
- "accroche": "La chenille change tout",
+ "accroche": "Comment une chenille apprend-elle à voler ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La métamorphose !",
+   "texte": "Mon jeu raconte une transformation incroyable : la chenille qui devient papillon !",
    "dessin": {
-    "type": "question",
-    "texte": "La chenille change tout"
+    "type": "compare",
+    "gauche": {
+     "titre": "Avant",
+     "lignes": [
+      "une chenille"
+     ]
+    },
+    "droite": {
+     "titre": "Après",
+     "lignes": [
+      "un papillon"
+     ]
+    },
+    "signe": "→"
    }
   },
   {
-   "texte": "La chenille change tout. On y joue dès 7 ans !",
+   "texte": "Je touche les étapes dans le bon ordre. Mais attention, un intrus se cache parmi elles !",
    "dessin": {
-    "type": "liste",
+    "type": "question",
+    "texte": "Qui est l'intrus ?"
+   }
+  },
+  {
+   "texte": "J'ai retenu que tout recommence : le papillon pond des œufs, et une chenille sort.",
+   "dessin": {
+    "type": "cycle",
     "lignes": [
-     "La métamorphose",
-     "Dès 7 ans"
-    ],
-    "puces": true
+     "œuf",
+     "chenille",
+     "chrysalide",
+     "papillon"
+    ]
+   }
+  },
+  {
+   "texte": "Après le papillon, c'est le tour de la grenouille. Vous connaissez ses étapes ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "papillon",
+     "grenouille"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Je remets sa vie dans l'ordre !",
   "titre": "La métamorphose",
-  "texte": "La chenille change tout",
+  "texte": "Touche les étapes, et gare à l'intrus !",
   "kit": "metamorphose",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Exposé qui s'envole, Zoé !"
  },
  "carte": 355,
  "pays": "ki",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-10"
 }

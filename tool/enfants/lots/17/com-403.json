@@ -7,53 +7,69 @@
  "eleve": "jade",
  "titre": "Le climat change : s'adapter",
  "badge": "Jade présente son cours",
- "accroche": "Le climat change : s'adapter",
+ "accroche": "Comment un arbre peut-il rafraîchir une ville ?",
  "pages": [
   {
-   "texte": "Depuis plus d'un siècle, la température moyenne de la Terre augmente.",
+   "texte": "Depuis plus d'un siècle, la Terre se réchauffe. Des glaciers fondent et la mer monte.",
    "dessin": {
-    "type": "image",
-    "src": 539
+    "type": "image"
    }
   },
   {
-   "texte": "La cause principale : les gaz à effet de serre rejetés par nos activités, surtout quand on brûle du charbon, du pétrole et du gaz.",
+   "texte": "La cause principale, ce sont les gaz rejetés quand on brûle du charbon, du pétrole et du gaz.",
    "dessin": {
-    "type": "mot",
-    "mot": "gaz à effet de serre",
-    "src": 539,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "charbon",
+     "pétrole",
+     "gaz"
     ]
    }
   },
   {
-   "texte": "Les effets se voient déjà : plus de canicules, glaciers qui fondent, mer qui monte. Il faut agir de deux façons.",
+   "texte": "Il faut donc agir de deux façons : rejeter moins de gaz, et s'adapter à ce qui change déjà.",
    "dessin": {
-    "type": "mot",
-    "mot": "deux façons",
-    "src": 539,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Réduire",
+     "lignes": [
+      "moins de gaz"
+     ]
+    },
+    "droite": {
+     "titre": "S'adapter",
+     "lignes": [
+      "des arbres",
+      "des digues"
+     ]
+    },
+    "signe": "+"
    }
   },
   {
-   "texte": "Un arbre rafraîchit de deux façons : il fait de l'ombre, et ses feuilles rejettent de la vapeur d'eau dans l'air.",
+   "texte": "En ville, on plante des arbres. Ils font de l'ombre, et leurs feuilles rejettent de la vapeur d'eau !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "de l'ombre",
+     "de la vapeur d'eau"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Au bord de la mer, on renforce les digues. Et chez nous, où pourrait-on planter un arbre ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Où planter un arbre ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu nous donnes envie d'agir, Jade !"
  },
  "carte": 539,
  "pays": "be",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-02-07"
 }

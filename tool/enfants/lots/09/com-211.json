@@ -7,49 +7,76 @@
  "eleve": "lina",
  "titre": "La Terre tourne sur elle-même",
  "badge": "Lina présente son cours",
- "accroche": "La Terre tourne sur elle-même",
+ "accroche": "Et si le Soleil ne se levait pas vraiment ?",
  "pages": [
   {
-   "texte": "La Terre tourne sur elle-même comme une toupie, autour d'un axe imaginaire qui passe par le pôle Nord et le pôle Sud.",
+   "texte": "On dit que le Soleil se lève. En réalité, c'est nous qui tournons ! La Terre tourne sur elle-même, comme une toupie.",
    "dessin": {
-    "type": "image",
-    "src": 328
+    "type": "image"
    }
   },
   {
-   "texte": "Elle fait un tour complet en 24 heures environ : c'est une journée.",
+   "texte": "Un tour complet dure environ 24 heures : c'est une journée !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "24 heures",
-     "journée"
+    "type": "calcul",
+    "etapes": [
+     "1 tour = 24 h environ",
+     "1 tour = 1 journée"
     ]
    }
   },
   {
-   "texte": "Le Soleil n'éclaire qu'une moitié de la Terre à la fois. Du côté éclairé, c'est le jour ; de l'autre côté, c'est la nuit.",
+   "texte": "Le Soleil n'éclaire qu'une moitié de la Terre à la fois. D'un côté, c'est le jour ; de l'autre, c'est la nuit.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "jour",
-     "nuit"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Côté éclairé",
+     "lignes": [
+      "le jour"
+     ]
+    },
+    "droite": {
+     "titre": "Autre côté",
+     "lignes": [
+      "la nuit"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Près du pôle Nord, en été, le Soleil ne se couche pas pendant des semaines : on appelle cela le soleil de minuit.",
+   "texte": "Quand il est midi en France, il fait nuit en Nouvelle-Calédonie !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "compare",
+    "gauche": {
+     "titre": "France",
+     "lignes": [
+      "midi",
+      "il fait jour"
+     ]
+    },
+    "droite": {
+     "titre": "Nouvelle-Calédonie",
+     "lignes": [
+      "il fait nuit"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et près du pôle Nord, en été, le Soleil ne se couche pas pendant des semaines : c'est le soleil de minuit !",
+   "dessin": {
+    "type": "mot",
+    "mot": "soleil de minuit"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Ça tourne rond, bravo Lina !"
  },
  "carte": 328,
  "pays": "gh",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-30"
 }

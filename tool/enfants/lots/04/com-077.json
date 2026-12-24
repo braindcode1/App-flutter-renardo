@@ -7,10 +7,10 @@
  "eleve": "adam",
  "titre": "Arabie saoudite",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Arabie saoudite !",
+ "accroche": "Quel pays fait presque quatre fois la France ?",
  "pages": [
   {
-   "texte": "Capitale : Riyad. On y parle : arabe.",
+   "texte": "L'Arabie saoudite, en Asie, est immense : 3,9 fois la France !",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-sa.webp",
@@ -18,31 +18,57 @@
    }
   },
   {
-   "texte": "La Mecque y reçoit des millions de pèlerins.",
+   "texte": "Sa capitale est Riyad. On y parle arabe et on paie avec des riyals.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-sa.webp",
+    "legende": "Riyad"
+   }
+  },
+  {
+   "texte": "La ville de La Mecque reçoit des millions de pèlerins : des voyageurs qui viennent pour leur religion.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Riyad",
-     "Asie"
+     "La Mecque",
+     "pèlerins"
     ]
    }
   },
   {
-   "texte": "À table ! Kabsa, riz à la viande.",
+   "texte": "À table, on partage une kabsa : du riz à la viande. Ça sent bon !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Kabsa, riz à la viande"
+    "type": "liste",
+    "lignes": [
+     "Kabsa",
+     "Du riz",
+     "De la viande"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "C'est un royaume, unifié en 1932, avec sept voisins : la Jordanie, l'Irak, Oman et d'autres encore !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1932",
+      "texte": "Le royaume est unifié"
+     },
+     {
+      "date": "aujourd'hui",
+      "texte": "33 millions d'habitants"
+     }
     ]
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Un très grand voyage, Adam !"
  },
  "carte": 365,
  "pays": "sa",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-18"
 }

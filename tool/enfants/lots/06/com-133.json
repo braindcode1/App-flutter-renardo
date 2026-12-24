@@ -7,10 +7,18 @@
  "eleve": "sofia",
  "titre": "Sri Lanka",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Sri Lanka !",
+ "accroche": "Une capitale au nom long, long, long ?",
  "pages": [
   {
-   "texte": "Capitale : Sri Jayawardenepura Kotte. On y parle : cingalais, tamoul.",
+   "texte": "Prenez votre souffle ! La capitale du Sri Lanka s'appelle Sri Jayawardenepura Kotte.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-lk.webp",
+    "legende": "Sri Jayawardenepura Kotte"
+   }
+  },
+  {
+   "texte": "Le Sri Lanka se trouve en Asie, et il touche la mer. On y parle cingalais et tamoul.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-lk.webp",
@@ -18,31 +26,40 @@
    }
   },
   {
-   "texte": "Son thé est célèbre dans le monde entier.",
+   "texte": "Une tasse de thé ? Celui du Sri Lanka est célèbre dans le monde entier !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Sri Jayawardenepura Kotte",
-     "Asie"
+     "le thé",
+     "célèbre partout"
     ]
    }
   },
   {
-   "texte": "À table ! Riz et currys.",
+   "texte": "Au menu, il y a du riz et des currys. Ça sent bon !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Riz et currys"
-    ]
+    "type": "liste",
+    "lignes": [
+     "Plat : riz et currys",
+     "Monnaie : la roupie",
+     "Boisson : le thé"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et on finit par le Pidurutalagala : cette montagne monte à 2 524 mètres. Qui grimpe avec moi ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui grimpe à 2 524 mètres ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Un voyage délicieux, Sofia !"
  },
  "carte": 120,
  "pays": "lk",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-13"
 }

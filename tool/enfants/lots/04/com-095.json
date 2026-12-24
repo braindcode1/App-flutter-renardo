@@ -7,52 +7,74 @@
  "eleve": "ibrahim",
  "titre": "Prendre des notes",
  "badge": "Ibrahim présente son cours",
- "accroche": "Prendre des notes",
+ "accroche": "Comment écrire moins et garder l'essentiel ?",
  "pages": [
   {
-   "texte": "Prendre des notes, ce n'est pas tout recopier : c'est choisir.",
+   "texte": "Prendre des notes, ce n'est pas tout recopier : c'est choisir !",
    "dessin": {
-    "type": "image",
-    "src": 590
+    "type": "compare",
+    "gauche": {
+     "titre": "Tout recopier",
+     "lignes": [
+      "trop long"
+     ]
+    },
+    "droite": {
+     "titre": "Noter",
+     "lignes": [
+      "les mots-clés"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Écoute d'abord la phrase, puis écris les mots-clés.",
+   "texte": "Un exemple : pour dire que les volcans se forment là où le magma remonte, je note « volcan = magma remonte ».",
    "dessin": {
-    "type": "mot",
-    "mot": "mots-clés",
-    "src": 590,
-    "zoom": [
-     70,
-     45
+    "type": "calcul",
+    "etapes": [
+     "volcan = magma remonte"
     ]
    }
   },
   {
-   "texte": "Le professeur dit : « Les volcans se forment là où du magma remonte vers la surface. » Tu notes : « volcan = magma remonte ».",
+   "texte": "J'utilise des signes et des abréviations : une flèche, un plus, « ex. », « bcp »…",
    "dessin": {
-    "type": "image",
-    "src": 590,
-    "zoom": [
-     30,
-     45
+    "type": "mots",
+    "mots": [
+     "→ conséquence",
+     "= c'est",
+     "+ et",
+     "ex. exemple",
+     "bcp beaucoup"
     ]
    }
   },
   {
-   "texte": "Léonard de Vinci remplissait des carnets entiers de notes et de croquis, souvent écrits à l'envers, de droite à gauche.",
+   "texte": "Quand j'entends « retenez bien », j'ouvre grand les oreilles. Et le soir, je relis et je complète !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute",
+     "Je choisis",
+     "J'écris",
+     "Le soir, je relis"
+    ]
+   }
+  },
+  {
+   "texte": "Léonard de Vinci écrivait souvent à l'envers, de droite à gauche. Vous arriveriez à le lire ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Lire de droite à gauche ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "C'est noté, Ibrahim !"
  },
  "carte": 590,
  "pays": "za",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-05"
 }

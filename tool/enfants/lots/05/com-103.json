@@ -7,51 +7,65 @@
  "eleve": "leo",
  "titre": "Comprendre une histoire",
  "badge": "Léo présente son cours",
- "accroche": "Comprendre une histoire",
+ "accroche": "Un parapluie peut raconter la météo ?",
  "pages": [
   {
-   "texte": "Lis ce petit texte : « Le lion se réveille. Il a très faim. Le roi de la savane part chercher à manger. »",
+   "texte": "Écoutez : « J'ai pris mon parapluie. » Personne ne dit qu'il pleut, et pourtant on l'a compris !",
    "dessin": {
-    "type": "image",
-    "src": 106
+    "type": "compare",
+    "gauche": {
+     "titre": "Je lis",
+     "lignes": [
+      "J'ai pris",
+      "mon parapluie."
+     ]
+    },
+    "droite": {
+     "titre": "Je devine",
+     "lignes": [
+      "Il pleut !"
+     ]
+    },
+    "signe": "→"
    }
   },
   {
-   "texte": "Les mots il et le roi de la savane parlent du lion : un bon lecteur relie ces mots entre eux.",
+   "texte": "Un texte ne dit pas tout. Pour bien le comprendre, on cherche des indices.",
+   "dessin": {
+    "type": "mot",
+    "mot": "les indices"
+   }
+  },
+  {
+   "texte": "« Le lion se réveille. Il a très faim. » Ici, « il », c'est le lion. Le roi de la savane aussi !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Le roi de la savane",
-     "lion"
+     "le lion",
+     "il",
+     "le roi de la savane"
     ]
    }
   },
   {
-   "texte": "Un texte ne dit pas tout : il faut parfois deviner grâce aux indices.",
+   "texte": "Et si je trouve un bon titre, c'est que j'ai compris l'essentiel de l'histoire.",
    "dessin": {
-    "type": "mot",
-    "mot": "deviner",
-    "src": 106,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "image"
    }
   },
   {
-   "texte": "Donner un titre à un texte, c'est montrer qu'on a compris l'essentiel de l'histoire.",
+   "texte": "Quel titre donneriez-vous à l'histoire de mon lion affamé ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Quel titre pour ce lion affamé ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Quel bon détective, Léo !"
  },
  "carte": 106,
  "pays": "jm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-13"
 }

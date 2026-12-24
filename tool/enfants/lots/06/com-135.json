@@ -7,41 +7,63 @@
  "eleve": "lucia",
  "titre": "El memory de los amigos",
  "badge": "Mon jeu préféré",
- "accroche": "Salue en espagnol",
+ "accroche": "Et si les animaux parlaient espagnol ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : El memory de los amigos !",
+   "texte": "¡Hola! Dans ce jeu, des animaux me saluent… en espagnol !",
    "dessin": {
-    "type": "question",
-    "texte": "Salue en espagnol"
+    "type": "mots",
+    "mots": [
+     "¡Hola!",
+     "¡Buenos días!"
+    ]
    }
   },
   {
-   "texte": "Salue en espagnol. On y joue dès 6 ans !",
+   "texte": "J'écoute l'animal, puis je touche le panneau qui dit la même chose en français.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "El perro dit",
+     "lignes": [
+      "¡Adiós!"
+     ]
+    },
+    "droite": {
+     "titre": "Je touche",
+     "lignes": [
+      "au revoir"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "J'apprends à dire bonjour, merci et bonne nuit. Avec ça, on se fait vite des amigos !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "El memory de los amigos",
-     "Dès 6 ans"
+     "hola : bonjour, salut",
+     "gracias : merci",
+     "buenas noches : bonne nuit"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez saluer les animaux avec moi !",
   "titre": "El memory de los amigos",
-  "texte": "Salue en espagnol",
+  "texte": "Je trouve ce que l'animal me dit.",
   "kit": "hola-amigos",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "¡Gracias, Lucía! Bravo !"
  },
  "carte": 427,
  "pays": "ir",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-15"
 }

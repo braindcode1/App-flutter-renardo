@@ -7,41 +7,52 @@
  "eleve": "samuel",
  "titre": "Les barres de la forêt",
  "badge": "Mon jeu préféré",
- "accroche": "De la plus petite à la plus grande",
+ "accroche": "Combien d'écureuils dans la forêt ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les barres de la forêt !",
-   "dessin": {
-    "type": "question",
-    "texte": "De la plus petite à la plus grande"
-   }
-  },
-  {
-   "texte": "De la plus petite à la plus grande. On y joue dès 8 ans !",
+   "texte": "Voici les votes de la forêt : 5 cerfs, 8 lapins, 15 écureuils… Mais un tableau, ce n'est pas très parlant.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Les barres de la forêt",
-     "Dès 8 ans"
+     "cerfs : 5",
+     "lapins : 8",
+     "écureuils : 15"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "Alors je construis un diagramme ! Je touche la bonne hauteur pour chaque barre.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis le tableau",
+     "Je règle la barre",
+     "Je lis le diagramme"
+    ]
+   }
+  },
+  {
+   "texte": "D'un seul coup d'œil, je vois la plus grande barre. Et je réponds à la question !",
+   "dessin": {
+    "type": "question",
+    "texte": "Quelle est la plus grande barre ?"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Je fais grandir les barres !",
   "titre": "Les barres de la forêt",
-  "texte": "De la plus petite à la plus grande",
+  "texte": "Donne la bonne hauteur à chaque barre.",
   "kit": "diagramme-foret",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Tes barres sont au top, Samuel !"
  },
  "carte": 327,
  "pays": "tt",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-15"
 }

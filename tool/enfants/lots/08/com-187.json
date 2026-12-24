@@ -7,50 +7,68 @@
  "eleve": "hugo",
  "titre": "L'art de l'Antiquité",
  "badge": "Hugo présente son cours",
- "accroche": "L'art de l'Antiquité",
+ "accroche": "Les statues antiques étaient-elles blanches ?",
  "pages": [
   {
-   "texte": "Les vases grecs étaient des objets de tous les jours. Dans l'amphore, à deux anses, on gardait du vin ou de l'huile.",
+   "texte": "On les imagine toutes blanches… Pourtant, beaucoup de statues antiques étaient peintes de couleurs vives !",
    "dessin": {
-    "type": "image",
-    "src": 575
+    "type": "compare",
+    "gauche": {
+     "titre": "On imagine",
+     "lignes": [
+      "du blanc"
+     ]
+    },
+    "droite": {
+     "titre": "Autrefois",
+     "lignes": [
+      "des couleurs vives"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Leur décor raconte souvent des mythes.",
+   "texte": "Les couleurs se sont effacées avec le temps. Dommage, non ?",
    "dessin": {
-    "type": "image",
-    "src": 575,
-    "zoom": [
-     70,
-     45
-    ]
+    "type": "question",
+    "texte": "De quelle couleur était la statue ?"
    }
   },
   {
-   "texte": "Sur certains, les personnages sont noirs sur un fond rouge orangé ; sur d'autres, plus récents, c'est l'inverse.",
+   "texte": "Les vases grecs, eux, racontent souvent des mythes. Dans l'amphore, on gardait du vin ou de l'huile.",
+   "dessin": {
+    "type": "mot",
+    "mot": "l'amphore"
+   }
+  },
+  {
+   "texte": "Et les Romains décoraient leurs sols avec des milliers de petits morceaux : les tesselles.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "noirs",
-     "l'inverse"
+     "la mosaïque",
+     "les tesselles"
     ]
    }
   },
   {
-   "texte": "Les statues antiques n'étaient pas toutes blanches : beaucoup étaient peintes de couleurs vives, qui se sont effacées avec le temps.",
+   "texte": "Devant une œuvre, je dis ce que je vois, puis la matière, puis à quoi elle servait.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "etapes",
+    "lignes": [
+     "Ce que je vois",
+     "La matière",
+     "À quoi ça servait"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Quel œil d'artiste, Hugo !"
  },
  "carte": 575,
  "pays": "nr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-06"
 }

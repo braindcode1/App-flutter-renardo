@@ -7,51 +7,64 @@
  "eleve": "zoe",
  "titre": "J'imagine un personnage",
  "badge": "Zoé présente son cours",
- "accroche": "J'imagine un personnage",
+ "accroche": "De quoi mon héros a-t-il peur ?",
  "pages": [
   {
-   "texte": "Un bon personnage a un nom, une apparence, un caractère et un rêve.",
+   "texte": "Pour créer un bon personnage, je lui donne un nom, une apparence, un caractère et un rêve.",
    "dessin": {
-    "type": "image",
-    "src": 22
-   }
-  },
-  {
-   "texte": "L'IA peut te poser des questions pour t'aider à l'imaginer : que mange-t-il ? de quoi a-t-il peur ?",
-   "dessin": {
-    "type": "image",
-    "src": 22,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "un nom",
+     "une apparence",
+     "un caractère",
+     "un rêve"
     ]
    }
   },
   {
-   "texte": "Mais c'est toi qui décides de tout, et c'est toi qui le dessines !",
+   "texte": "L'IA peut me poser des questions pour m'aider : que mange-t-il ? De quoi a-t-il peur ?",
    "dessin": {
-    "type": "image",
-    "src": 22,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "image"
    }
   },
   {
-   "texte": "Riko a été imaginé avec ses lunettes, son sweat vert et ses grandes oreilles pour donner envie d'apprendre.",
+   "texte": "Mais c'est moi qui décide de tout, et c'est moi qui le dessine !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "compare",
+    "gauche": {
+     "titre": "L'IA",
+     "lignes": [
+      "pose des questions"
+     ]
+    },
+    "droite": {
+     "titre": "Moi",
+     "lignes": [
+      "je décide",
+      "je dessine"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Riko aussi a été imaginé : des lunettes, un sweat vert et de grandes oreilles, pour donner envie d'apprendre !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Des lunettes",
+     "Un sweat vert",
+     "De grandes oreilles"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Zoé, j'adore ton personnage !"
  },
  "carte": 22,
  "pays": "uz",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-06"
 }

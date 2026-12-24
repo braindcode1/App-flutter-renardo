@@ -7,41 +7,54 @@
  "eleve": "lucia",
  "titre": "Chacun chez soi",
  "badge": "Mon jeu préféré",
- "accroche": "Qui habite où ?",
+ "accroche": "Qui habite où ? Le fennec a perdu sa maison !",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Chacun chez soi !",
+   "texte": "Un fennec au milieu de la colline ? Il s'est perdu ! Aidons-le à retrouver sa maison.",
    "dessin": {
     "type": "question",
-    "texte": "Qui habite où ?"
+    "texte": "Où habite le fennec ?"
    }
   },
   {
-   "texte": "Qui habite où ? On y joue dès 8 ans !",
+   "texte": "Je touche le milieu où vit l'animal : la mer, la forêt, le désert ou la banquise.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la mer",
+     "la forêt",
+     "le désert",
+     "la banquise"
+    ]
+   }
+  },
+  {
+   "texte": "Le fennec retourne au désert, et le morse, sur la banquise. J'apprends où vit chaque animal !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Chacun chez soi",
-     "Dès 8 ans"
+     "La mer : le dauphin",
+     "La forêt : l'écureuil",
+     "Le désert : le fennec",
+     "La banquise : le morse"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez ramener les animaux chez eux !",
   "titre": "Chacun chez soi",
-  "texte": "Qui habite où ?",
+  "texte": "Je touche le milieu où vit l'animal.",
   "kit": "milieux-animaux",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Chacun est chez soi, bravo Lucía !"
  },
  "carte": 467,
  "pays": "td",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-23"
 }

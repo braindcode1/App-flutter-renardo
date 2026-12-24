@@ -7,41 +7,55 @@
  "eleve": "lucia",
  "titre": "Les trois caisses de mots",
  "badge": "Mon jeu préféré",
- "accroche": "Nom, verbe ou adjectif ?",
+ "accroche": "« Rusé », c'est un nom, un verbe ou un adjectif ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les trois caisses de mots !",
+   "texte": "Aidez-moi : Riko a des mots plein son étal, et il faut les ranger dans trois caisses !",
    "dessin": {
-    "type": "question",
-    "texte": "Nom, verbe ou adjectif ?"
+    "type": "mots",
+    "mots": [
+     "chat",
+     "courir",
+     "rusé",
+     "maison",
+     "lire",
+     "joyeux"
+    ]
    }
   },
   {
-   "texte": "Nom, verbe ou adjectif ? On y joue dès 7 ans !",
+   "texte": "Je lis le mot et je choisis sa caisse : les noms, les verbes ou les adjectifs.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Les trois caisses de mots",
-     "Dès 7 ans"
+     "Nom : chat, école",
+     "Verbe : chanter, dormir",
+     "Adjectif : rusé, petit"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "Alors, « rusé » ? C'est un adjectif ! À force de trier, je reconnais les mots de plus en plus vite.",
+   "dessin": {
+    "type": "question",
+    "texte": "Et « soleil », dans quelle caisse ?"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez ranger les mots avec moi !",
   "titre": "Les trois caisses de mots",
-  "texte": "Nom, verbe ou adjectif ?",
+  "texte": "Nom, verbe ou adjectif ? Je trouve la bonne caisse.",
   "kit": "caisses-mots",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Tout est bien rangé, Lucía !"
  },
  "carte": 19,
  "pays": "fj",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-21"
 }

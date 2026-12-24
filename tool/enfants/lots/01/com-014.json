@@ -7,10 +7,10 @@
  "eleve": "adam",
  "titre": "Chypre",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Chypre !",
+ "accroche": "Quelle déesse est née à Chypre, selon le mythe ?",
  "pages": [
   {
-   "texte": "Capitale : Nicosie. On y parle : grec, turc.",
+   "texte": "Je pose mes valises sur une île : Chypre ! Sa capitale s'appelle Nicosie.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-cy.webp",
@@ -18,31 +18,49 @@
    }
   },
   {
-   "texte": "Selon le mythe, Aphrodite y est née.",
+   "texte": "On y parle grec et turc. Pour payer, pas besoin de changer mes pièces : c'est l'euro !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-cy.webp",
+    "legende": "Nicosie"
+   }
+  },
+  {
+   "texte": "Selon le mythe, c'est là qu'est née Aphrodite elle-même.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Nicosie",
-     "Europe"
+     "Chypre",
+     "mythe",
+     "Aphrodite"
     ]
    }
   },
   {
-   "texte": "À table ! Halloumi, fromage grillé.",
+   "texte": "J'ai goûté le halloumi, un fromage que l'on mange grillé. Miam !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Halloumi, fromage grillé"
-    ]
+    "type": "liste",
+    "lignes": [
+     "Halloumi",
+     "Un fromage",
+     "Bien grillé"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Son sommet, c'est le mont Olympe : 1 952 mètres ! Vous préférez la plage ou la montagne ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Plage ou mont Olympe ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Merci pour la balade, Adam !"
  },
  "carte": 407,
  "pays": "cy",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-14"
 }

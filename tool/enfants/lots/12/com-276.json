@@ -7,52 +7,57 @@
  "eleve": "zoe",
  "titre": "Vrai ou truqué ?",
  "badge": "Zoé présente son cours",
- "accroche": "Vrai ou truqué ?",
+ "accroche": "Cette image est-elle vraie ou truquée ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, une IA peut fabriquer des images et des vidéos qui ont l'air vraies, mais qui ne le sont pas.",
+   "texte": "Aujourd'hui, une IA peut fabriquer des images et des vidéos qui ont l'air vraies, mais qui ne le sont pas !",
    "dessin": {
-    "type": "image",
-    "src": 25
+    "type": "question",
+    "texte": "Vraie ou truquée ?"
    }
   },
   {
-   "texte": "Quelques indices peuvent aider : des mains bizarres, des lettres mélangées, des ombres étranges.",
+   "texte": "Je cherche des indices : des mains bizarres, des lettres mélangées, des ombres étranges.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "des mains bizarres",
-     "des lettres mélangées",
-     "des ombres étranges"
+     "Des mains bizarres",
+     "Des lettres mélangées",
+     "Des ombres étranges"
     ],
     "puces": true
    }
   },
   {
-   "texte": "Mais parfois, on ne voit rien !",
+   "texte": "Mais parfois, on ne voit rien ! Alors je me demande qui a publié l'image, et si une source sérieuse en parle.",
    "dessin": {
-    "type": "image",
-    "src": 25,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "image"
    }
   },
   {
-   "texte": "Les fausses images et vidéos très réalistes fabriquées par une IA s'appellent parfois des « hypertrucages ».",
+   "texte": "Ces fausses images très réalistes s'appellent parfois des hypertrucages. Drôle de mot, non ?",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mot",
+    "mot": "hypertrucages"
+   }
+  },
+  {
+   "texte": "Mon conseil : avant de croire ou de partager, on vérifie !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je regarde",
+     "Je vérifie",
+     "Je décide"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Rien ne t'échappe, Zoé !"
  },
  "carte": 25,
  "pays": "ye",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-10-03"
 }

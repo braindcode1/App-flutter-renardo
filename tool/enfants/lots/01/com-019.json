@@ -7,51 +7,71 @@
  "eleve": "awa",
  "titre": "Qui décide dans mon pays ?",
  "badge": "Awa présente son cours",
- "accroche": "Qui décide dans mon pays ?",
+ "accroche": "Qui choisit le président ?",
  "pages": [
   {
-   "texte": "La France est une République : ce sont les citoyens qui choisissent, par le vote, les personnes qui décident.",
+   "texte": "La France est une République : les citoyens votent pour choisir les personnes qui décident.",
    "dessin": {
-    "type": "image",
-    "src": 34
+    "type": "image"
    }
   },
   {
-   "texte": "Dans chaque commune, les habitants élisent le conseil municipal pour 6 ans, et le conseil municipal élit le maire, qui travaille à la mairie.",
+   "texte": "Dans ma commune, les habitants élisent le conseil municipal. Ensuite, c'est lui qui élit le maire !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "conseil municipal",
-     "maire",
-     "mairie"
+    "type": "etapes",
+    "lignes": [
+     "Les habitants votent",
+     "Conseil municipal élu",
+     "Il élit le maire"
     ]
    }
   },
   {
-   "texte": "Pour tout le pays, les citoyens élisent le président de la République pour 5 ans : il travaille au palais de l'Élysée, à Paris.",
+   "texte": "Pour tout le pays, on élit le président de la République pour 5 ans. Il travaille au palais de l'Élysée.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "République",
-     "président de la République",
-     "Élysée"
-    ]
+    "type": "mot",
+    "mot": "5 ans"
    }
   },
   {
-   "texte": "À la mairie, on déclare les naissances, on se marie et on s'inscrit pour voter.",
+   "texte": "Les 577 députés et les 348 sénateurs discutent et votent les lois. Ensemble, ils forment le Parlement.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "compare",
+    "gauche": {
+     "titre": "Députés",
+     "lignes": [
+      "577",
+      "Assemblée nationale"
+     ]
+    },
+    "droite": {
+     "titre": "Sénateurs",
+     "lignes": [
+      "348",
+      "Sénat"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "À la mairie, on se marie, on déclare les naissances et on s'inscrit pour voter. Vous connaissez la vôtre ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Se marier",
+     "Déclarer une naissance",
+     "S'inscrire pour voter"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Vive la République, Awa !"
  },
  "carte": 34,
  "pays": "ba",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-19"
 }

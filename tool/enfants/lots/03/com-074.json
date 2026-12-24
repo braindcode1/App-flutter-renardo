@@ -7,53 +7,80 @@
  "eleve": "ines",
  "titre": "Au bord de l'eau",
  "badge": "Inès présente son cours",
- "accroche": "Au bord de l'eau",
+ "accroche": "Que veut dire le drapeau rouge à la plage ?",
  "pages": [
   {
-   "texte": "Au bord de l'eau, à la mer, à la piscine, au lac ou à la rivière, un adulte me surveille toujours, sans me quitter des yeux.",
+   "texte": "Mer, piscine, lac ou rivière : au bord de l'eau, un adulte me surveille toujours !",
    "dessin": {
-    "type": "image",
-    "src": 370
-   }
-  },
-  {
-   "texte": "Je ne vais jamais seul près de l'eau, même pour jouer au ballon.",
-   "dessin": {
-    "type": "mot",
-    "mot": "jamais seul",
-    "src": 370,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "mer",
+     "piscine",
+     "lac",
+     "rivière"
     ]
    }
   },
   {
-   "texte": "Je me baigne dans les endroits surveillés, où travaillent des maîtres-nageuses et des maîtres-nageurs.",
+   "texte": "Je regarde les drapeaux. Vert : la baignade est surveillée. Rouge : la baignade est interdite !",
    "dessin": {
-    "type": "mot",
-    "mot": "surveillés",
-    "src": 370,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Drapeau vert",
+     "lignes": [
+      "baignade surveillée"
+     ]
+    },
+    "droite": {
+     "titre": "Drapeau rouge",
+     "lignes": [
+      "baignade interdite"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Les brassards flottent parce qu'ils sont remplis d'air, qui est beaucoup plus léger que l'eau.",
+   "texte": "J'entre dans l'eau doucement, petit à petit, surtout si j'ai eu chaud au soleil.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Mes brassards flottent car ils sont remplis d'air. Mais ils ne remplacent jamais un adulte !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Brassards",
+     "lignes": [
+      "ils aident à flotter"
+     ]
+    },
+    "droite": {
+     "titre": "Adulte",
+     "lignes": [
+      "il me surveille"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Coup de fatigue ou coup de froid ? Hop, je sors de l'eau. Tout simplement !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Fatigue ou froid ?",
+     "Je sors de l'eau"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Des conseils en or, Inès !"
  },
  "carte": 370,
  "pays": "pk",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-15"
 }

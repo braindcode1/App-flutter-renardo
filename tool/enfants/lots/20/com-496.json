@@ -7,41 +7,73 @@
  "eleve": "samuel",
  "titre": "Pub ou information ?",
  "badge": "Mon jeu préféré",
- "accroche": "L'œil du détective",
+ "accroche": "« Le meilleur du monde ! » : on vous dit la vérité ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Pub ou information ? !",
+   "texte": "« Achetez vite ! » « Le meilleur du monde ! » Hum… Mon œil de détective se méfie.",
    "dessin": {
     "type": "question",
-    "texte": "L'œil du détective"
+    "texte": "Pub ou information ?"
    }
   },
   {
-   "texte": "L'œil du détective. On y joue dès 9 ans !",
+   "texte": "Je regarde chaque affiche et je décide : est-ce une publicité, ou une information ?",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Publicité",
+     "lignes": [
+      "« Achetez vite ! »",
+      "un slogan qui rime"
+     ]
+    },
+    "droite": {
+     "titre": "Information",
+     "lignes": [
+      "la météo de demain",
+      "l'horaire du bus"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Si c'est une pub, je cherche l'astuce qui donne envie d'acheter : une star, une rime, un petit prix…",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Pub ou information ?",
-     "Dès 9 ans"
+     "une star avec un soda",
+     "un slogan qui rime",
+     "« -50 % aujourd'hui »"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "La pub veut me faire acheter. L'information veut m'apprendre quelque chose. Je ne confonds plus !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je regarde",
+     "Je me méfie",
+     "Je décide"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "À vos loupes !",
   "titre": "Pub ou information ?",
-  "texte": "L'œil du détective",
+  "texte": "Publicité ou information ? À vous de juger",
   "kit": "detective-pub",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Rien ne t'échappe, Samuel !"
  },
  "carte": 334,
  "pays": "ag",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-05-10"
 }

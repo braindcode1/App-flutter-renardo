@@ -7,41 +7,79 @@
  "eleve": "lucia",
  "titre": "Cherche l'intrus",
  "badge": "Mon jeu préféré",
- "accroche": "Trois vont ensemble, pas le quatrième",
+ "accroche": "Une chaussure chez les fruits : qui l'a mise là ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Cherche l'intrus !",
+   "texte": "Une machine range quatre objets ensemble, mais elle s'est trompée une fois. À nous de l'aider !",
    "dessin": {
-    "type": "question",
-    "texte": "Trois vont ensemble, pas le quatrième"
+    "type": "mots",
+    "mots": [
+     "pomme",
+     "poire",
+     "banane",
+     "chaussure"
+    ]
    }
   },
   {
-   "texte": "Trois vont ensemble, pas le quatrième. On y joue dès 6 ans !",
+   "texte": "On cherche ce que trois objets ont en commun, puis on touche l'intrus : celui qui ne va pas avec eux.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Observer",
+     "Trouver le lien",
+     "Toucher l'intrus"
+    ]
+   }
+  },
+  {
+   "texte": "Mon piège préféré : rouge, bleu, lundi, vert. Vous avez trouvé ? Lundi, c'est un jour !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Des couleurs",
+     "lignes": [
+      "rouge",
+      "bleu",
+      "vert"
+     ]
+    },
+    "droite": {
+     "titre": "L'intrus",
+     "lignes": [
+      "lundi"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Avec ce jeu, j'apprends à ranger les mots par familles et à expliquer mon choix.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Cherche l'intrus",
-     "Dès 6 ans"
+     "Les fruits",
+     "Les animaux",
+     "Les saisons",
+     "Les formes"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "L'intrus ne m'échappera pas !",
   "titre": "Cherche l'intrus",
-  "texte": "Trois vont ensemble, pas le quatrième",
+  "texte": "Trois vont ensemble, pas le quatrième.",
   "kit": "intrus",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Rien ne t'échappe, Lucía !"
  },
  "carte": 103,
  "pays": "cu",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-06"
 }

@@ -7,52 +7,81 @@
  "eleve": "ines",
  "titre": "L'image animée",
  "badge": "Inès présente son cours",
- "accroche": "L'image animée",
+ "accroche": "Dans un dessin animé, rien ne bouge ?",
  "pages": [
   {
-   "texte": "Dans un dessin animé, rien ne bouge vraiment !",
+   "texte": "Dans un dessin animé, rien ne bouge vraiment ! C'est notre cerveau qui voit un mouvement.",
    "dessin": {
-    "type": "image",
-    "src": 573
+    "type": "compare",
+    "gauche": {
+     "titre": "On croit voir",
+     "lignes": [
+      "ça bouge !"
+     ]
+    },
+    "droite": {
+     "titre": "En vrai",
+     "lignes": [
+      "des images fixes"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "On montre très vite des images presque pareilles, et notre cerveau voit un mouvement.",
+   "texte": "On montre très vite des images presque pareilles. Regardez mon ballon qui rebondit !",
    "dessin": {
-    "type": "mot",
-    "mot": "mouvement",
-    "src": 573,
-    "zoom": [
-     70,
-     45
+    "type": "etapes",
+    "lignes": [
+     "Ballon en haut",
+     "Plus bas",
+     "Au sol",
+     "Il remonte"
     ]
    }
   },
   {
-   "texte": "Pour un ballon qui rebondit, on dessine le ballon en haut, un peu plus bas, encore plus bas, au sol, puis il remonte.",
+   "texte": "Petit changement entre les dessins : le geste paraît doux. Grand changement : il paraît rapide !",
    "dessin": {
-    "type": "image",
-    "src": 573,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Petit écart",
+     "lignes": [
+      "geste lent et doux"
+     ]
+    },
+    "droite": {
+     "titre": "Grand écart",
+     "lignes": [
+      "geste rapide"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "En 1908, le Français Émile Cohl a créé Fantasmagorie, l'un des tout premiers dessins animés, avec des centaines de dessins.",
+   "texte": "On peut essayer avec un folioscope : c'est un petit carnet qu'on fait défiler avec le pouce.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "image"
+   }
+  },
+  {
+   "texte": "En 1908, Émile Cohl a créé Fantasmagorie avec des centaines de dessins. Quelle patience !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1908",
+     "Émile Cohl",
+     "Fantasmagorie"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Une présentation animée, Inès !"
  },
  "carte": 573,
  "pays": "hn",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-09"
 }

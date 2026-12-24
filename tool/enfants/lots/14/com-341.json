@@ -7,51 +7,62 @@
  "eleve": "tom",
  "titre": "Couplet et refrain",
  "badge": "Tom présente son cours",
- "accroche": "Couplet et refrain",
+ "accroche": "Pourquoi le refrain reste dans la tête ?",
  "pages": [
   {
-   "texte": "Beaucoup de chansons sont construites comme une ronde. Le refrain est la partie qui revient : mêmes paroles, même musique.",
+   "texte": "Le refrain, c'est la partie qui revient toujours : mêmes paroles, même musique.",
    "dessin": {
-    "type": "image",
-    "src": 603
+    "type": "image"
    }
   },
   {
-   "texte": "C'est souvent le morceau qu'on retient en premier ! Entre deux refrains, il y a les couplets.",
+   "texte": "Entre deux refrains, il y a les couplets. Leurs paroles changent, et l'histoire avance !",
    "dessin": {
-    "type": "mot",
-    "mot": "couplets",
-    "src": 603,
-    "zoom": [
-     70,
-     45
+    "type": "compare",
+    "gauche": {
+     "titre": "Refrain",
+     "lignes": [
+      "il revient",
+      "mêmes paroles"
+     ]
+    },
+    "droite": {
+     "titre": "Couplet",
+     "lignes": [
+      "il raconte",
+      "paroles nouvelles"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Dans « Sur le pont d'Avignon », le couplet dit : « Les beaux messieurs font comme ça ». Vous connaissez ?",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "refrain",
+     "couplet",
+     "refrain",
+     "couplet"
     ]
    }
   },
   {
-   "texte": "La musique des couplets se ressemble, mais les paroles changent : elles racontent l'histoire petit à petit.",
+   "texte": "Au fait, au vrai pont d'Avignon, il ne reste que quatre arches. Il ne traverse plus tout le Rhône !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "couplets",
-     "paroles changent"
+     "quatre arches"
     ]
-   }
-  },
-  {
-   "texte": "Le vrai pont d'Avignon, le pont Saint-Bénézet, n'enjambe plus tout le Rhône : il ne lui reste que quatre arches.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Une chanson bien construite, Tom !"
  },
  "carte": 603,
  "pays": "vc",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-07"
 }

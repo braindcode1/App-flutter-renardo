@@ -7,53 +7,74 @@
  "eleve": "mei",
  "titre": "Être citoyen français",
  "badge": "Mei présente son cours",
- "accroche": "Être citoyen français",
+ "accroche": "Que peut-on faire le jour de ses 18 ans ?",
  "pages": [
   {
-   "texte": "Être citoyen français, c'est appartenir à la communauté politique de la France. Il faut avoir la nationalité française.",
+   "texte": "À 18 ans, un citoyen français peut voter, et même être candidat à une élection !",
    "dessin": {
-    "type": "image",
-    "src": 554
+    "type": "mot",
+    "mot": "18 ans"
    }
   },
   {
-   "texte": "On peut l'avoir dès la naissance, par exemple si l'un de ses parents est français.",
+   "texte": "Pour être citoyen français, il faut avoir la nationalité française. On l'a parfois dès la naissance.",
    "dessin": {
-    "type": "image",
-    "src": 554,
-    "zoom": [
-     70,
-     45
-    ]
+    "type": "image"
    }
   },
   {
-   "texte": "On peut aussi le devenir plus tard, à certaines conditions. À 18 ans, le citoyen peut voter et être candidat à des élections.",
+   "texte": "On peut aussi devenir français plus tard, à certaines conditions.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "citoyen",
-     "devenir",
-     "18 ans",
-     "voter",
-     "candidat"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Dès la naissance",
+     "lignes": [
+      "un parent français"
+     ]
+    },
+    "droite": {
+     "titre": "Plus tard",
+     "lignes": [
+      "à certaines conditions"
+     ]
+    },
+    "signe": "ou"
    }
   },
   {
-   "texte": "Sur la carte d'électeur, on peut lire que voter est un droit et que c'est aussi un devoir civique.",
+   "texte": "Un citoyen a des droits, comme voter, et des devoirs, comme respecter la loi et payer l'impôt.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Droits",
+     "lignes": [
+      "voter",
+      "être candidat"
+     ]
+    },
+    "droite": {
+     "titre": "Devoirs",
+     "lignes": [
+      "respecter la loi",
+      "payer l'impôt"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "Et la loi protège aussi les personnes d'une autre nationalité qui vivent en France.",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "La loi protège qui ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Une présentation citoyenne, Mei !"
  },
  "carte": 554,
  "pays": "fm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-02-21"
 }

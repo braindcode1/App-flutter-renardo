@@ -7,53 +7,70 @@
  "eleve": "noe",
  "titre": "Me llamo… : dire son prénom",
  "badge": "Noé présente son cours",
- "accroche": "Me llamo… : dire son prénom",
+ "accroche": "Un point d'interrogation à l'envers, c'est une blague ?",
  "pages": [
   {
-   "texte": "Pour dire son prénom, on dit Me llamo… (mé ya-mo) : je m'appelle.",
+   "texte": "¡Hola! Me llamo Noé. En espagnol, ça veut dire : je m'appelle Noé.",
    "dessin": {
-    "type": "image",
-    "src": 178
+    "type": "mot",
+    "mot": "Me llamo…"
    }
   },
   {
-   "texte": "Par exemple : « Me llamo Tomatina. » Les deux ll ensemble se prononcent comme un y.",
+   "texte": "Les deux L ensemble se prononcent comme un Y : on dit « mé ya-mo ».",
    "dessin": {
-    "type": "mot",
-    "mot": "ll",
-    "src": 178,
-    "zoom": [
-     70,
-     45
+    "type": "compare",
+    "gauche": {
+     "titre": "J'écris",
+     "lignes": [
+      "llamo"
+     ]
+    },
+    "droite": {
+     "titre": "Je dis",
+     "lignes": [
+      "ya-mo"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Pour demander un prénom : ¿Cómo te llamas? La question commence par un point à l'envers !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¿",
+     "Cómo te llamas",
+     "?"
     ]
    }
   },
   {
-   "texte": "Pour demander le prénom de quelqu'un, on dit ¿Cómo te llamas? (ko-mo té ya-mass) : comment t'appelles-tu ?",
+   "texte": "Et pour dire enchanté : mucho gusto ! Trois petites phrases, et je sais me présenter.",
    "dessin": {
-    "type": "mot",
-    "mot": "¿Cómo te llamas?",
-    "src": 178,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "liste",
+    "lignes": [
+     "¿Cómo te llamas?",
+     "Me llamo…",
+     "¡Mucho gusto!"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "Pendant longtemps, le « ll » a été considéré comme une lettre à part entière de l'alphabet espagnol.",
+   "texte": "À vous maintenant ! ¿Cómo te llamas?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "¿Cómo te llamas?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "¡Mucho gusto, Noé!"
  },
  "carte": 178,
  "pays": "mg",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-02-01"
 }

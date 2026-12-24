@@ -7,41 +7,75 @@
  "eleve": "lucia",
  "titre": "La gare des temps",
  "badge": "Mon jeu préféré",
- "accroche": "Hier, aujourd'hui, demain",
+ "accroche": "Attention au départ : ce train part-il hier ou demain ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La gare des temps !",
+   "texte": "À la gare des temps, les trains transportent des phrases. Et moi, je dois trouver le bon quai !",
    "dessin": {
-    "type": "question",
-    "texte": "Hier, aujourd'hui, demain"
+    "type": "mots",
+    "mots": [
+     "Hier",
+     "Aujourd'hui",
+     "Demain"
+    ]
    }
   },
   {
-   "texte": "Hier, aujourd'hui, demain. On y joue dès 8 ans !",
+   "texte": "Je regarde le verbe, puis j'envoie le train vers Hier, Aujourd'hui ou Demain.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Le train arrive",
+     "Je lis le verbe",
+     "Je choisis le quai"
+    ]
+   }
+  },
+  {
+   "texte": "« Je jouais », c'est hier. « Je joue », c'est aujourd'hui. « Je jouerai », c'est demain !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "La gare des temps",
-     "Dès 8 ans"
+     "Hier : je jouais",
+     "Aujourd'hui : je joue",
+     "Demain : je jouerai"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "Le verbe est un vrai panneau d'horaires : sa terminaison me dit quand ça se passe.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "il chantait",
+     "lignes": [
+      "hier"
+     ]
+    },
+    "droite": {
+     "titre": "il chantera",
+     "lignes": [
+      "demain"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "En voiture, le train va partir !",
   "titre": "La gare des temps",
-  "texte": "Hier, aujourd'hui, demain",
+  "texte": "Envoyez chaque phrase vers le bon quai",
   "kit": "gare-des-temps",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Pile à l'heure, Lucía !"
  },
  "carte": 390,
  "pays": "bz",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-01"
 }

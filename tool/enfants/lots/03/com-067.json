@@ -7,51 +7,84 @@
  "eleve": "leo",
  "titre": "Un, une, des : masculin, féminin, pluriel",
  "badge": "Léo présente son cours",
- "accroche": "Un, une, des : masculin, féminin, pluriel",
+ "accroche": "Quelle lettre s'écrit mais ne s'entend pas ?",
  "pages": [
   {
-   "texte": "On dit un ballon : c'est masculin. On dit une balle : c'est féminin.",
-   "dessin": {
-    "type": "image",
-    "src": 103
-   }
-  },
-  {
-   "texte": "Au féminin, on ajoute souvent un e : petit, petite ; grand, grande ; rond, ronde.",
-   "dessin": {
-    "type": "mot",
-    "mot": "féminin",
-    "src": 103,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Quand il y en a un seul, c'est le singulier.",
+   "texte": "Deux lapins, des pommes, mes amis… Il y a un S à la fin, mais on ne l'entend pas !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "un seul",
-     "singulier"
+     "deux lapins",
+     "des pommes",
+     "mes amis"
     ]
    }
   },
   {
-   "texte": "Le s du pluriel est souvent muet : on ne l'entend pas, mais on doit l'écrire !",
+   "texte": "Un seul, c'est le singulier. Plusieurs, c'est le pluriel : on ajoute souvent un S.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Singulier",
+     "lignes": [
+      "un lapin"
+     ]
+    },
+    "droite": {
+     "titre": "Pluriel",
+     "lignes": [
+      "deux lapins"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Un ballon, c'est masculin. Une balle, c'est féminin. Au féminin, on ajoute souvent un E.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Masculin",
+     "lignes": [
+      "petit",
+      "grand",
+      "rond"
+     ]
+    },
+    "droite": {
+     "titre": "Féminin",
+     "lignes": [
+      "petite",
+      "grande",
+      "ronde"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Les mots qui vont ensemble changent ensemble : un ballon rond, des ballons ronds !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "un ballon rond",
+     "des ballons ronds"
+    ]
+   }
+  },
+  {
+   "texte": "Même les actions changent : le chat miaule, les chats miaulent. Vous entendez une différence ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "miaule ou miaulent ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu accordes tout, Léo !"
  },
  "carte": 103,
  "pays": "tj",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-08"
 }

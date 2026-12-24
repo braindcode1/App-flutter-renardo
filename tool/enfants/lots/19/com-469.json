@@ -7,10 +7,10 @@
  "eleve": "sofia",
  "titre": "Costa Rica",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Costa Rica !",
+ "accroche": "Un pays sans armée ? Le Costa Rica !",
  "pages": [
   {
-   "texte": "Capitale : San José. On y parle : espagnol.",
+   "texte": "Voici le Costa Rica, en Amérique centrale, entre le Nicaragua et le Panama.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-cr.webp",
@@ -18,31 +18,57 @@
    }
   },
   {
-   "texte": "Il n'a plus d'armée depuis 1948.",
+   "texte": "Sa capitale, c'est San José. Là-bas, on parle espagnol : hola !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "San José",
-     "Amérique centrale"
+    "type": "image",
+    "src": "assets/monde/capitale-cr.webp",
+    "legende": "San José"
+   }
+  },
+  {
+   "texte": "Le plus étonnant ? Depuis 1948, ce pays n'a plus d'armée !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1821",
+      "texte": "l'indépendance"
+     },
+     {
+      "date": "1948",
+      "texte": "plus d'armée"
+     }
     ]
    }
   },
   {
-   "texte": "À table ! Gallo pinto, riz et haricots.",
+   "texte": "À table, on mange du gallo pinto : du riz et des haricots. Simple et bon !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Gallo pinto"
+     "gallo pinto",
+     "riz",
+     "haricots"
     ]
+   }
+  },
+  {
+   "texte": "Et pour voir loin, il faut grimper au Cerro Chirripó : 3 820 m ! Qui vient avec moi ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Cerro Chirripó",
+     "3 820 m"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Gracias, Sofia, quel voyage !"
  },
  "carte": 519,
  "pays": "cr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-13"
 }

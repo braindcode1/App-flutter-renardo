@@ -7,41 +7,79 @@
  "eleve": "samuel",
  "titre": "Le sudoku des fruits",
  "badge": "Mon jeu préféré",
- "accroche": "Quatre fruits, une seule place",
+ "accroche": "Pomme, fraise, banane, raisin : qui se cache là ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le sudoku des fruits !",
+   "texte": "Voici une grille gourmande : quatre fruits, et un point d'interrogation. Quel fruit se cache dessous ?",
    "dessin": {
-    "type": "question",
-    "texte": "Quatre fruits, une seule place"
+    "type": "mots",
+    "mots": [
+     "pomme",
+     "fraise",
+     "banane",
+     "raisin",
+     "?"
+    ]
    }
   },
   {
-   "texte": "Quatre fruits, une seule place. On y joue dès 6 ans !",
+   "texte": "La règle : chaque fruit va une seule fois dans chaque ligne, chaque colonne et chaque carré.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Le sudoku des fruits",
-     "Dès 6 ans"
+     "une fois par ligne",
+     "une fois par colonne",
+     "une fois par carré"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "Je regarde les fruits déjà là. S'il y a pomme, fraise et banane, il manque… le raisin !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Déjà là",
+     "lignes": [
+      "pomme",
+      "fraise",
+      "banane"
+     ]
+    },
+    "droite": {
+     "titre": "Il manque",
+     "lignes": [
+      "le raisin !"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Pas besoin de deviner : j'observe, j'élimine, et je trouve. C'est de la logique à croquer !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'observe",
+     "J'élimine",
+     "Je trouve"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "À table, on réfléchit !",
   "titre": "Le sudoku des fruits",
-  "texte": "Quatre fruits, une seule place",
+  "texte": "Trouvez le fruit caché sous le « ? »",
   "kit": "sudoku-fruits",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Quelle logique fruitée, Samuel !"
  },
  "carte": 560,
  "pays": "gy",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-11"
 }

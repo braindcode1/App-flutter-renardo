@@ -7,50 +7,56 @@
  "eleve": "hugo",
  "titre": "Une humanité plurielle",
  "badge": "Hugo présente son cours",
- "accroche": "Une humanité plurielle",
+ "accroche": "Et si nous n'étions pas les seuls humains ?",
  "pages": [
   {
-   "texte": "Les premiers humains apparaissent en Afrique. Peu à peu, par des migrations, ils se répandent sur d'autres continents.",
+   "texte": "Il a existé plusieurs espèces humaines ! En Europe vivait l'homme de Néandertal.",
    "dessin": {
-    "type": "image",
-    "src": 70
+    "type": "image"
    }
   },
   {
-   "texte": "Il a existé plusieurs espèces humaines : c'est une humanité plurielle. En Europe vivait l'homme de Néandertal.",
+   "texte": "Les premiers humains apparaissent en Afrique. Peu à peu, ils se répandent sur d'autres continents.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "plurielle",
-     "Néandertal"
+    "type": "etapes",
+    "lignes": [
+     "L'Afrique",
+     "Des migrations",
+     "D'autres continents"
     ]
    }
   },
   {
-   "texte": "Les plus anciennes traces d'Homo sapiens, notre espèce, datent d'environ 300 000 avant Jésus-Christ, dans l'actuel Maroc.",
+   "texte": "Vers 400 000 avant Jésus-Christ, ils domestiquent le feu : ils peuvent se chauffer, cuire et s'éclairer.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Homo sapiens",
-     "300 000 avant Jésus-Christ",
-     "Maroc"
+     "se chauffer",
+     "cuire",
+     "s'éclairer"
     ]
    }
   },
   {
-   "texte": "Néandertal et Homo sapiens ont vécu à la même époque : ils se sont rencontrés en Europe et au Proche-Orient.",
+   "texte": "Notre espèce s'appelle Homo sapiens. Ses plus anciennes traces ont été trouvées dans l'actuel Maroc.",
+   "dessin": {
+    "type": "mot",
+    "mot": "Homo sapiens"
+   }
+  },
+  {
+   "texte": "Néandertal et Homo sapiens se sont même rencontrés ! À votre avis, que se sont-ils dit ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Que se sont-ils dit ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Quelle belle aventure humaine, Hugo !"
  },
  "carte": 70,
  "pays": "zm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-10-04"
 }

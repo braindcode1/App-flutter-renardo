@@ -7,51 +7,64 @@
  "eleve": "malik",
  "titre": "Du besoin au croquis",
  "badge": "Malik présente son cours",
- "accroche": "Du besoin au croquis",
+ "accroche": "Comment dessiner une maison pour mésange ?",
  "pages": [
   {
-   "texte": "Le besoin : aider des mésanges à trouver un abri pour leur nid.",
-   "dessin": {
-    "type": "image",
-    "src": 544
-   }
-  },
-  {
-   "texte": "Avant de fabriquer, on cherche plusieurs solutions. Idée A : une boîte en bois au toit plat.",
-   "dessin": {
-    "type": "mot",
-    "mot": "plusieurs solutions",
-    "src": 544,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Idée B : une boîte en bois au toit penché. Idée C : une boîte en carton. On dessine un croquis de chaque idée.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "toit penché",
-     "croquis"
-    ]
-   }
-  },
-  {
-   "texte": "Un trou d'environ 3 centimètres suffit à une mésange. Un trou plus grand laisserait entrer des oiseaux plus gros.",
+   "texte": "Des mésanges cherchent un abri pour leur nid. Avant de fabriquer, je cherche plusieurs idées !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Quel abri pour une mésange ?"
+   }
+  },
+  {
+   "texte": "Je dessine chaque idée en croquis : un dessin rapide, avec des légendes et quelques mesures.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Toit plat ? L'eau reste dessus. Boîte en carton ? La pluie l'abîme.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Toit plat : l'eau reste",
+     "Carton : la pluie l'abîme"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Je choisis la boîte en bois au toit penché : l'eau glisse et le bois résiste !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Toit penché",
+     "lignes": [
+      "l'eau glisse"
+     ]
+    },
+    "droite": {
+     "titre": "Bois",
+     "lignes": [
+      "il résiste"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "Pour l'entrée, un trou d'environ 3 centimètres suffit. Plus grand, de plus gros oiseaux entreraient !",
+   "dessin": {
+    "type": "mot",
+    "mot": "3 centimètres"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Les mésanges te disent merci, Malik !"
  },
  "carte": 544,
  "pays": "pw",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-02-19"
 }

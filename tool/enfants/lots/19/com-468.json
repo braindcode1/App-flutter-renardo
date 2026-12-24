@@ -7,41 +7,73 @@
  "eleve": "lucia",
  "titre": "Je traverse bien",
  "badge": "Mon jeu préféré",
- "accroche": "Pas à pas, sans courir",
+ "accroche": "Quel est le premier geste pour bien traverser ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Je traverse bien !",
+   "texte": "Avant de traverser, le premier geste, c'est… de s'arrêter ! Toujours au bord du trottoir.",
    "dessin": {
     "type": "question",
-    "texte": "Pas à pas, sans courir"
+    "texte": "Que fait-on en premier ?"
    }
   },
   {
-   "texte": "Pas à pas, sans courir. On y joue dès 6 ans !",
+   "texte": "Au passage piéton, je choisis les bons gestes, un par un, dans l'ordre. Papi Mouton m'accompagne !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je m'arrête",
+     "Je regarde",
+     "J'écoute",
+     "Je traverse"
+    ]
+   }
+  },
+  {
+   "texte": "Je regarde à gauche, à droite, puis encore à gauche. Et j'écoute aussi !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Je traverse bien",
-     "Dès 6 ans"
+     "À gauche",
+     "À droite",
+     "Encore à gauche",
+     "J'écoute"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "Enfin, je traverse en marchant. Courir, c'est non, même si je suis en retard !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Oui",
+     "lignes": [
+      "je marche"
+     ]
+    },
+    "droite": {
+     "titre": "Non",
+     "lignes": [
+      "je cours"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "On traverse avec Papi Mouton ?",
   "titre": "Je traverse bien",
-  "texte": "Pas à pas, sans courir",
+  "texte": "Choisissez les bons gestes, dans l'ordre",
   "kit": "traverse-renardeau",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Prudence et réussite, bravo Lucía !"
  },
  "carte": 481,
  "pays": "pg",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-12"
 }

@@ -7,52 +7,57 @@
  "eleve": "lucia",
  "titre": "Communes, départements, régions",
  "badge": "Lucía présente son cours",
- "accroche": "Communes, départements, régions",
+ "accroche": "Qui s'occupe de ton école ? Et du collège ?",
  "pages": [
   {
-   "texte": "Pour s'occuper d'un grand pays, on le découpe. La plus petite part est la commune : une ville ou un village.",
+   "texte": "La France est un grand pays. Alors, pour s'en occuper, on la découpe !",
    "dessin": {
-    "type": "image",
-    "src": 526
+    "type": "image"
    }
   },
   {
-   "texte": "La France en compte près de 35 000. Elle est dirigée par le maire et le conseil municipal.",
+   "texte": "La plus petite part, c'est la commune : une ville ou un village. Il y en a près de 35 000 !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "près de 35 000",
-     "maire",
-     "conseil municipal"
+    "type": "mot",
+    "mot": "commune"
+   }
+  },
+  {
+   "texte": "Les communes forment des départements, et les départements forment des régions.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Près de 35 000 communes",
+     "101 départements",
+     "18 régions"
     ]
    }
   },
   {
-   "texte": "Plusieurs communes forment un département : il y en a 101. Plusieurs départements forment une région : il y en a 18.",
+   "texte": "À chacun ses écoles : la commune a l'école élémentaire, le département le collège, la région le lycée.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "département",
-     "101",
-     "région",
-     "18"
-    ]
+    "type": "liste",
+    "lignes": [
+     "Commune : l'école",
+     "Département : le collège",
+     "Région : le lycée"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "Dans un département, le préfet représente l'État. Il travaille à la préfecture, qui est souvent dans la plus grande ville du département.",
+   "texte": "Et l'État décide pour tout le pays. Vous connaissez le nom de votre département ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Quel est votre département ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "La France n'a plus de secret, Lucía !"
  },
  "carte": 526,
  "pays": "rs",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-26"
 }

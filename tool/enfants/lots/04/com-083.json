@@ -7,41 +7,64 @@
  "eleve": "zoe",
  "titre": "La machine à voyager",
  "badge": "Mon jeu préféré",
- "accroche": "Place les grands moments",
+ "accroche": "En quelle année a-t-on marché sur la Lune ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La machine à voyager !",
+   "texte": "Riko a une machine à voyager dans le temps ! Mais elle démarre seulement si on trouve la bonne période.",
    "dessin": {
     "type": "question",
-    "texte": "Place les grands moments"
+    "texte": "Prêts à voyager dans le temps ?"
    }
   },
   {
-   "texte": "Place les grands moments. On y joue dès 10 ans !",
+   "texte": "Un évènement s'affiche, et je choisis sa période parmi cinq gros boutons. C'est juste ? On décolle !",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "La machine à voyager",
-     "Dès 10 ans"
-    ],
-    "puces": true
+     "Je lis l'évènement",
+     "Je choisis la période",
+     "La machine part !"
+    ]
+   }
+  },
+  {
+   "texte": "1944 : les femmes ont le droit de vote. 1969 : on marche sur la Lune. 2002 : l'euro arrive dans nos poches !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1944",
+      "texte": "Droit de vote des femmes"
+     },
+     {
+      "date": "1969",
+      "texte": "On marche sur la Lune"
+     },
+     {
+      "date": "1989",
+      "texte": "Chute du mur de Berlin"
+     },
+     {
+      "date": "2002",
+      "texte": "L'euro dans nos poches"
+     }
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Ceinture, on part dans le temps !",
   "titre": "La machine à voyager",
-  "texte": "Place les grands moments",
+  "texte": "Place chaque évènement dans sa période.",
   "kit": "machine",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Retour vers le présent réussi, Zoé !"
  },
  "carte": 166,
  "pays": "cf",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-24"
 }

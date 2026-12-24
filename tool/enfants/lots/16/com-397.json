@@ -7,51 +7,70 @@
  "eleve": "jade",
  "titre": "Calculer avec les décimaux",
  "badge": "Jade présente son cours",
- "accroche": "Calculer avec les décimaux",
+ "accroche": "8,95 m en un seul saut : comment on compte ça ?",
  "pages": [
   {
-   "texte": "Pour poser une addition ou une soustraction de décimaux, on aligne les virgules : 2,50 + 1,75 = 4,25.",
+   "texte": "Le record du monde du saut en longueur est de 8,95 mètres ! Avec la virgule, on est très précis.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Pour additionner des nombres décimaux, j'aligne toujours les virgules.",
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "2,50 + 1,75 = 4,25"
+     "2,50",
+     "+ 1,75",
+     "= 4,25"
     ]
    }
   },
   {
-   "texte": "On peut ajouter des zéros à droite pour avoir autant de chiffres.",
-   "dessin": {
-    "type": "image",
-    "src": 169,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Pour multiplier par 10, chaque chiffre prend une valeur dix fois plus grande : 3,45 × 10 = 34,5 ; × 100 = 345.",
+   "texte": "Pour multiplier par 10, chaque chiffre prend une valeur dix fois plus grande.",
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "3,45 × 10 = 34,5"
+     "3,45 × 10 = 34,5",
+     "3,45 × 100 = 345"
     ]
    }
   },
   {
-   "texte": "Les distances des sauts en longueur aux Jeux olympiques se mesurent au centimètre : 8,95 m pour le record du monde.",
+   "texte": "Et 2,4 multiplié par 3 ? Ça fait 7,2 ! Trois sauts de 2,4 mètres, et me voilà à 7,2 mètres.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "calcul",
+    "etapes": [
+     "2,4 + 2,4 + 2,4 = 7,2",
+     "2,4 × 3 = 7,2"
+    ]
+   }
+  },
+  {
+   "texte": "Piège : pour 1,5 + 2,25, je peux écrire 1,50. Le zéro à droite ne change rien !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "1,5",
+     "lignes": [
+      "un et demi"
+     ]
+    },
+    "droite": {
+     "titre": "1,50",
+     "lignes": [
+      "un et demi"
+     ]
+    },
+    "signe": "="
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un exposé qui va loin, Jade !"
  },
  "carte": 169,
  "pays": "tm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-02-01"
 }

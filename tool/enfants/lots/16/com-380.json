@@ -7,41 +7,51 @@
  "eleve": "zoe",
  "titre": "Le dé de la gym",
  "badge": "Mon jeu préféré",
- "accroche": "Bouge en musique",
+ "accroche": "Riko danse. Saurez-vous tout retenir ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le dé de la gym !",
+   "texte": "Debout, on bouge ! Dans ce jeu, Riko me montre un enchaînement de gym.",
    "dessin": {
     "type": "question",
-    "texte": "Bouge en musique"
+    "texte": "Quel était le premier mouvement ?"
    }
   },
   {
-   "texte": "Bouge en musique. On y joue dès 6 ans !",
+   "texte": "Je regarde bien, puis je touche les mouvements dans le même ordre que lui.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Le dé de la gym",
-     "Dès 6 ans"
-    ],
-    "puces": true
+     "Je regarde Riko",
+     "Je retiens l'ordre",
+     "Je touche"
+    ]
+   }
+  },
+  {
+   "texte": "Je fais travailler ma mémoire. Et rien ne m'empêche de bouger en même temps !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mémoire",
+     "attention",
+     "mouvement"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "À vos baskets, on commence !",
   "titre": "Le dé de la gym",
-  "texte": "Bouge en musique",
+  "texte": "Retrouve les mouvements dans l'ordre.",
   "kit": "gym-renardeau",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Quelle mémoire, quelle forme, Zoé !"
  },
  "carte": 231,
  "pays": "sy",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-15"
 }

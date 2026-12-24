@@ -7,52 +7,70 @@
  "eleve": "kenji",
  "titre": "Danser et suivre un rythme",
  "badge": "Kenji présente son cours",
- "accroche": "Danser et suivre un rythme",
+ "accroche": "Les abeilles dansent-elles pour s'amuser ?",
  "pages": [
   {
-   "texte": "Danser, c'est s'exprimer avec son corps.",
+   "texte": "Danser, c'est parler avec son corps : léger comme une plume, ou lourd comme un ours !",
    "dessin": {
-    "type": "image",
-    "src": 340
+    "type": "compare",
+    "gauche": {
+     "titre": "Léger",
+     "lignes": [
+      "comme une plume"
+     ]
+    },
+    "droite": {
+     "titre": "Lourd",
+     "lignes": [
+      "comme un ours"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "On peut bouger vite ou lentement, se faire grand ou petit, être léger comme une plume ou lourd comme un ours.",
-   "dessin": {
-    "type": "image",
-    "src": 340,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Pour danser en musique, on écoute le rythme.",
+   "texte": "J'écoute la pulsation, le battement régulier de la musique. Je tape dans mes mains sur chaque temps.",
    "dessin": {
     "type": "mot",
-    "mot": "rythme",
-    "src": 340,
-    "zoom": [
-     30,
-     45
+    "mot": "pulsation"
+   }
+  },
+  {
+   "texte": "Ensuite, je fais un enchaînement : deux pas à droite, deux pas à gauche, un tour, et je salue.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "2 pas à droite",
+     "2 pas à gauche",
+     "un tour",
+     "je salue"
     ]
    }
   },
   {
-   "texte": "Les abeilles dansent en dessinant une sorte de huit pour indiquer à leurs compagnes où trouver des fleurs.",
+   "texte": "Les abeilles aussi dansent ! Elles dessinent un huit pour dire aux autres où trouver des fleurs.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "abeilles",
+     "un huit",
+     "des fleurs"
+    ]
+   }
+  },
+  {
+   "texte": "Qui veut inventer une danse avec moi à la récré ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "On danse ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Ton exposé a du rythme, Kenji !"
  },
  "carte": 340,
  "pays": "kz",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-06"
 }

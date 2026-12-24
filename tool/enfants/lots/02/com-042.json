@@ -7,10 +7,10 @@
  "eleve": "kenji",
  "titre": "Suède",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Suède !",
+ "accroche": "Quel pays est célèbre pour ses prix Nobel ?",
  "pages": [
   {
-   "texte": "Capitale : Stockholm. On y parle : suédois.",
+   "texte": "Mettez votre écharpe, on part en Suède, en Europe ! Sa capitale est Stockholm.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-se.webp",
@@ -18,31 +18,51 @@
    }
   },
   {
-   "texte": "Elle remet les prix Nobel.",
+   "texte": "On y parle suédois et on paie avec des couronnes suédoises. Une couronne pour payer, quelle idée !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-se.webp",
+    "legende": "Stockholm"
+   }
+  },
+  {
+   "texte": "C'est en Suède que l'on remet des prix Nobel. Et si un jour, c'était l'un de nous ?",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Stockholm",
-     "Europe"
+     "Suède",
+     "prix Nobel"
     ]
    }
   },
   {
-   "texte": "À table ! Boulettes de viande.",
+   "texte": "À midi, je prends des boulettes de viande. J'en reprendrais bien une assiette !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Boulettes de viande",
+     "Miam !"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "La Suède est presque aussi grande que la France. Ses voisins sont la Norvège et la Finlande.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Boulettes de viande"
+     "Norvège",
+     "Suède",
+     "Finlande"
     ]
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Un exposé digne d'un prix, Kenji !"
  },
  "carte": 602,
  "pays": "se",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-02-11"
 }

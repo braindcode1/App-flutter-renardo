@@ -7,49 +7,58 @@
  "eleve": "nathan",
  "titre": "Comment un conte est-il construit ?",
  "badge": "Nathan présente son cours",
- "accroche": "Comment un conte est-il construit ?",
+ "accroche": "Quel est le secret d'un bon conte ?",
  "pages": [
   {
-   "texte": "Un conte suit souvent le même chemin.",
+   "texte": "Il était une fois une petite poule qui vivait près d'un moulin. Le début présente le héros et le lieu.",
    "dessin": {
-    "type": "image",
-    "src": 397
+    "type": "image"
    }
   },
   {
-   "texte": "Au début, on présente le héros, le lieu et le moment : « Il était une fois une petite poule qui vivait près d'un moulin. »",
+   "texte": "Un jour, le moulin s'arrête : voilà le problème ! Alors, la poule part chercher de l'aide.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "début",
-     "Il était une fois"
+    "type": "mot",
+    "mot": "un problème"
+   }
+  },
+  {
+   "texte": "Le castor enlève les branches qui bouchaient la rivière. Et depuis, le moulin tourne chaque matin !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Début",
+     "Problème",
+     "Aventures",
+     "Fin"
     ]
    }
   },
   {
-   "texte": "Puis arrive un problème : un jour, le moulin s'arrête.",
+   "texte": "Pour suivre l'histoire, il y a des petits mots magiques : un jour, alors, soudain, enfin.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "problème",
-     "un jour"
+     "un jour",
+     "alors",
+     "soudain",
+     "enfin"
     ]
    }
   },
   {
-   "texte": "Avant d'être écrits dans des livres, les contes étaient racontés à voix haute, et ils passaient ainsi des grands-parents aux enfants.",
+   "texte": "Avant les livres, les grands-parents racontaient les contes à voix haute. Qui m'en raconte un ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Qui connaît un conte ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Il était une fois… un bel exposé, Nathan !"
  },
  "carte": 397,
  "pays": "jp",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-02-09"
 }

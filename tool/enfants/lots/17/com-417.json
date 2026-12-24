@@ -7,51 +7,65 @@
  "eleve": "ibrahim",
  "titre": "Évaporation : où va l'eau ?",
  "badge": "Ibrahim présente son cours",
- "accroche": "Évaporation : où va l'eau ?",
+ "accroche": "Qui a volé l'eau de la flaque ?",
  "pages": [
   {
-   "texte": "Ce matin, il y avait une flaque devant le terrier du lapin.",
+   "texte": "Ce matin, il y avait une flaque. Ce soir, plus rien ! Mais l'eau n'est pas perdue.",
    "dessin": {
-    "type": "image",
-    "src": 226
+    "type": "image"
    }
   },
   {
-   "texte": "Ce soir, elle a disparu ! L'eau ne s'est pas perdue : elle s'est transformée en vapeur d'eau, un gaz invisible qui part dans l'air.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "vapeur d'eau",
-     "gaz invisible"
-    ]
-   }
-  },
-  {
-   "texte": "C'est l'évaporation. Le linge mouillé sèche de la même façon.",
+   "texte": "Elle s'est transformée en vapeur d'eau, un gaz invisible qui part dans l'air. C'est l'évaporation !",
    "dessin": {
     "type": "mot",
-    "mot": "évaporation",
-    "src": 226,
-    "zoom": [
-     30,
-     45
-    ]
+    "mot": "évaporation"
    }
   },
   {
-   "texte": "Dans les marais salants de Guérande, en Bretagne, le soleil et le vent font s'évaporer l'eau de mer, et on récolte le sel qui reste.",
+   "texte": "Pour aller plus vite, il faut du soleil, du vent, et de l'eau bien étalée. Comme pour le linge !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "du soleil",
+     "du vent",
+     "une eau bien étalée"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et si l'eau est salée ? Elle s'évapore, mais le sel reste. C'est comme ça qu'on le récolte !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "L'eau",
+     "lignes": [
+      "part dans l'air"
+     ]
+    },
+    "droite": {
+     "titre": "Le sel",
+     "lignes": [
+      "reste dans l'assiette"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "La prochaine fois qu'une flaque disparaît, vous saurez où la chercher : dans l'air !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Où est passée la flaque ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Enquête résolue, Ibrahim !"
  },
  "carte": 226,
  "pays": "mk",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-02-21"
 }

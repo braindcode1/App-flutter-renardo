@@ -7,49 +7,70 @@
  "eleve": "kenji",
  "titre": "Savoir nager en sécurité",
  "badge": "Kenji présente son cours",
- "accroche": "Savoir nager en sécurité",
+ "accroche": "Bien nager, c'est nager vite ?",
  "pages": [
   {
-   "texte": "L'attestation du savoir-nager en sécurité se passe en CM1, en CM2 ou en sixième.",
+   "texte": "Pour savoir nager en sécurité, pas besoin d'aller vite : il faut aussi savoir flotter et se reposer.",
    "dessin": {
-    "type": "image",
-    "src": 583
+    "type": "compare",
+    "gauche": {
+     "titre": "Pas une course",
+     "lignes": [
+      "aucun temps limité"
+     ]
+    },
+    "droite": {
+     "titre": "Mais savoir",
+     "lignes": [
+      "nager",
+      "flotter"
+     ]
+    },
+    "signe": "→"
    }
   },
   {
-   "texte": "C'est un parcours à faire sans lunettes, sans s'accrocher et sans temps limité.",
+   "texte": "L'attestation se passe en CM1, en CM2 ou en sixième. C'est un parcours, sans lunettes !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "parcours",
-     "accrocher"
+    "type": "image"
+   }
+  },
+  {
+   "texte": "J'entre dans l'eau en chute arrière, je passe sous un obstacle, je nage sur le ventre, puis sur le dos.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "La chute arrière",
+     "Sous l'obstacle",
+     "Sur le ventre",
+     "Sur le dos"
     ]
    }
   },
   {
-   "texte": "Voici les étapes. Tu entres dans l'eau en chute arrière. Tu passes sous un obstacle, la tête sous l'eau.",
+   "texte": "Je fais aussi du surplace pendant 15 secondes. Je flotte, je respire, tout va bien !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "entres",
-     "sous un obstacle"
-    ]
+    "type": "mot",
+    "mot": "15 secondes"
    }
   },
   {
-   "texte": "Le parcours n'est pas une course. Savoir s'arrêter, flotter et se reposer dans l'eau est aussi important que nager vite.",
+   "texte": "Et même avec l'attestation, on se baigne dans une zone surveillée, et jamais seul.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "liste",
+    "lignes": [
+     "une zone surveillée",
+     "jamais seul"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Comme un poisson dans l'eau, Kenji !"
  },
  "carte": 583,
  "pays": "by",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-09"
 }

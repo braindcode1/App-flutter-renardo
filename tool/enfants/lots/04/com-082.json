@@ -7,51 +7,70 @@
  "eleve": "chloe",
  "titre": "La balance et la tare",
  "badge": "Chloé présente son cours",
- "accroche": "La balance et la tare",
+ "accroche": "Comment peser du riz sans peser le bol ?",
  "pages": [
   {
-   "texte": "Avec une balance à plateaux, je compare deux objets : le plateau du plus lourd descend.",
-   "dessin": {
-    "type": "image",
-    "src": 513
-   }
-  },
-  {
-   "texte": "Si les plateaux restent à la même hauteur, il y a équilibre : les masses sont égales.",
-   "dessin": {
-    "type": "mot",
-    "mot": "équilibre",
-    "src": 513,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Pour connaître une masse, je pose des masses marquées de l'autre côté, jusqu'à l'équilibre.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "équilibre",
-     "masses marquées"
-    ]
-   }
-  },
-  {
-   "texte": "La balance à plateaux est un instrument très ancien : on en voit déjà sur des dessins de l'Égypte antique.",
+   "texte": "Je veux peser mon riz, mais il est dans un bol. Et le bol pèse aussi quelque chose !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Comment peser le riz tout seul ?"
+   }
+  },
+  {
+   "texte": "Je pose le bol vide et j'appuie sur tare : la balance affiche 0. Je verse le riz, et je lis sa masse !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je pose le bol",
+     "J'appuie sur tare",
+     "Je verse le riz",
+     "Je lis"
+    ]
+   }
+  },
+  {
+   "texte": "Pas de touche tare ? Je fais une soustraction : bol plein moins bol vide.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "bol plein : 430 g",
+     "bol vide : 250 g",
+     "430 - 250 = 180 g de riz"
+    ]
+   }
+  },
+  {
+   "texte": "Avec une balance à plateaux, le plus lourd descend. À la même hauteur, c'est l'équilibre !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Équilibre",
+     "lignes": [
+      "même hauteur",
+      "masses égales"
+     ]
+    },
+    "droite": {
+     "titre": "Pas d'équilibre",
+     "lignes": [
+      "le plus lourd descend"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Cette balance est très ancienne : on en voit déjà sur des dessins de l'Égypte antique !",
+   "dessin": {
+    "type": "image"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu pèses tes mots, Chloé !"
  },
  "carte": 513,
  "pays": "zm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-23"
 }

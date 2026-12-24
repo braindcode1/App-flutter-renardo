@@ -7,52 +7,80 @@
  "eleve": "noe",
  "titre": "Una carta a un amigo",
  "badge": "Noé présente son cours",
- "accroche": "Una carta a un amigo",
+ "accroche": "Et si on écrivait une lettre en espagnol ?",
  "pages": [
   {
-   "texte": "Pour écrire à un ami, on commence par Querido (ké-ri-do) pour un garçon, Querida pour une fille : « cher », « chère ».",
+   "texte": "Je suis à la plage et j'écris à mon amie Ana, en espagnol ! Je commence par « Querida Ana: », avec deux points.",
    "dessin": {
-    "type": "image",
-    "src": 487
+    "type": "compare",
+    "gauche": {
+     "titre": "Pour un garçon",
+     "lignes": [
+      "Querido"
+     ]
+    },
+    "droite": {
+     "titre": "Pour une fille",
+     "lignes": [
+      "Querida"
+     ]
+    },
+    "signe": "/"
    }
   },
   {
-   "texte": "En espagnol, on met ensuite deux points : Querida Ana:. Puis on demande des nouvelles : ¿Qué tal?",
+   "texte": "Ensuite, je demande des nouvelles : ¿Qué tal? Et je dis où je suis : Estoy en la playa.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Je raconte : hace sol, il y a du soleil. Nado en el mar, je nage. Como helados, je mange des glaces !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Hace sol → il y a du soleil",
+     "Nado → je nage",
+     "Como helados → des glaces !"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Pour finir, j'écris « Un abrazo », je t'embrasse, ou « Hasta pronto », à bientôt. Et je signe !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Querida",
-     "deux points",
-     "Querida Ana",
-     "¿Qué tal?"
+     "Un abrazo",
+     "Hasta pronto"
     ]
    }
   },
   {
-   "texte": "Dis où tu es avec estoy (ès-toï) : Estoy en la playa, « je suis à la plage ». Parle du temps : Hace sol, il y a du soleil.",
+   "texte": "Attention : una carta, c'est une lettre. Une carte postale se dit una postal ! Vous écrivez à qui, vous ?",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "estoy",
-     "Estoy en la playa",
-     "Hace sol"
-    ]
-   }
-  },
-  {
-   "texte": "Una carta est une lettre. Une carte postale se dit una postal, et une carte à jouer peut aussi s'appeler una carta.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "compare",
+    "gauche": {
+     "titre": "Una carta",
+     "lignes": [
+      "une lettre"
+     ]
+    },
+    "droite": {
+     "titre": "Una postal",
+     "lignes": [
+      "une carte postale"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "¡Es genial, Noé !"
  },
  "carte": 487,
  "pays": "dj",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-10-11"
 }

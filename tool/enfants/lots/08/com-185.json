@@ -7,53 +7,78 @@
  "eleve": "leo",
  "titre": "Le cahier des charges",
  "badge": "Léo présente son cours",
- "accroche": "Le cahier des charges",
+ "accroche": "Une lampe « légère », ça veut dire quoi ?",
  "pages": [
   {
-   "texte": "Avant de créer un objet, on écrit son cahier des charges : la liste de ce qu'il doit faire et de ce qu'il doit respecter.",
+   "texte": "Avant de créer une lampe de vélo, on écrit une liste : c'est le cahier des charges.",
    "dessin": {
-    "type": "image",
-    "src": 548
+    "type": "image"
    }
   },
   {
-   "texte": "Prenons une lampe de vélo. Les fonctions disent à quoi elle sert : éclairer la route, rendre le cycliste visible.",
+   "texte": "Il dit à quoi sert la lampe, et ce qu'elle doit respecter.",
    "dessin": {
-    "type": "mot",
-    "mot": "fonctions",
-    "src": 548,
-    "zoom": [
-     70,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Elle sert à",
+     "lignes": [
+      "éclairer la route",
+      "être visible"
+     ]
+    },
+    "droite": {
+     "titre": "Elle doit",
+     "lignes": [
+      "résister à la pluie",
+      "tenir au guidon"
+     ]
+    },
+    "signe": "+"
    }
   },
   {
-   "texte": "Les contraintes sont les limites : résister à la pluie, tenir au guidon, ne pas coûter trop cher.",
+   "texte": "« Être légère », c'est trop vague ! J'écris plutôt : « peser moins de 100 grammes ». Ça, on peut le mesurer.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Trop vague",
+     "lignes": [
+      "être légère"
+     ]
+    },
+    "droite": {
+     "titre": "Mesurable",
+     "lignes": [
+      "moins de 100 g"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "À la fin, on vérifie chaque ligne : oui ou non ?",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "résister à la pluie",
-     "tenir au guidon",
-     "ne pas coûter trop cher"
+     "moins de 100 g : oui ou non ?",
+     "5 heures ou plus : oui ou non ?"
     ],
     "puces": true
    }
   },
   {
-   "texte": "Dans une entreprise, le cahier des charges sert d'accord écrit entre ceux qui demandent un objet et ceux qui le conçoivent.",
+   "texte": "Mais il ne dit pas comment faire. Alors, chaque équipe peut inventer une lampe différente !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Et toi, quelle lampe inventes-tu ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Mission bien définie, Léo !"
  },
  "carte": 548,
  "pays": "sy",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-04"
 }

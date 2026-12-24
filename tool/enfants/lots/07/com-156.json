@@ -7,41 +7,60 @@
  "eleve": "lucia",
  "titre": "La rueda del tiempo",
  "badge": "Mon jeu préféré",
- "accroche": "¿Qué tiempo hace?",
+ "accroche": "« Llueve » : je prends mon parapluie ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La rueda del tiempo !",
+   "texte": "¿Qué tiempo hace? Je vous demande quel temps il fait… en espagnol !",
    "dessin": {
     "type": "question",
     "texte": "¿Qué tiempo hace?"
    }
   },
   {
-   "texte": "¿Qué tiempo hace? On y joue dès 8 ans !",
+   "texte": "Je regarde le ciel du tableau, puis je touche la bonne phrase. Du soleil ? Hace sol !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Je vois",
+     "lignes": [
+      "du soleil"
+     ]
+    },
+    "droite": {
+     "titre": "Je touche",
+     "lignes": [
+      "Hace sol."
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Llueve, il pleut. Nieva, il neige. Hay tormenta, il y a de l'orage : vite, à l'abri !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "La rueda del tiempo",
-     "Dès 8 ans"
+     "Llueve : il pleut",
+     "Nieva : il neige",
+     "Hay tormenta : de l'orage"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez faire la météo avec moi !",
   "titre": "La rueda del tiempo",
-  "texte": "¿Qué tiempo hace?",
+  "texte": "Je regarde le ciel et je choisis la phrase.",
   "kit": "tiempo-meteo",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "¡Hace sol, Lucía! Bravo !"
  },
  "carte": 161,
  "pays": "kr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-05"
 }

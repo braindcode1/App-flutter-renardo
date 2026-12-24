@@ -7,51 +7,68 @@
  "eleve": "jade",
  "titre": "Les tableaux et les diagrammes",
  "badge": "Jade présente son cours",
- "accroche": "Les tableaux et les diagrammes",
+ "accroche": "Comment lire plein de nombres en un coup d'œil ?",
  "pages": [
   {
-   "texte": "Pour présenter des données, on peut faire un tableau : des lignes et des colonnes.",
+   "texte": "Trop de nombres, ça donne le tournis ! Moi, je les range dans un tableau ou dans un diagramme.",
    "dessin": {
-    "type": "image",
-    "src": 151
+    "type": "compare",
+    "gauche": {
+     "titre": "Tableau",
+     "lignes": [
+      "lignes",
+      "et colonnes"
+     ]
+    },
+    "droite": {
+     "titre": "Diagramme",
+     "lignes": [
+      "des barres"
+     ]
+    },
+    "signe": "ou"
    }
   },
   {
-   "texte": "Dans un tableau à double entrée, on lit une case au croisement d'une ligne et d'une colonne.",
+   "texte": "Dans un tableau à double entrée, je lis la case au croisement d'une ligne et d'une colonne.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je trouve la ligne",
+     "Puis la colonne",
+     "Je lis la case"
+    ]
+   }
+  },
+  {
+   "texte": "Dans un diagramme en barres, plus la barre est haute, plus le nombre est grand !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "N'oubliez jamais de lire le titre et les graduations. Sinon, on peut se tromper !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "tableau",
-     "tableau à double entrée"
+     "le titre",
+     "les graduations"
     ]
    }
   },
   {
-   "texte": "Un diagramme en barres montre les nombres par des barres : plus la barre est haute, plus le nombre est grand.",
+   "texte": "C'est un Écossais, William Playfair, qui a inventé les diagrammes en barres, en 1786 !",
    "dessin": {
     "type": "mot",
-    "mot": "diagramme en barres",
-    "src": 151,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Les diagrammes en barres ont été inventés par un Écossais, William Playfair, en 1786.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "mot": "1786"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu passes la barre, Jade !"
  },
  "carte": 151,
  "pays": "ml",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-10-10"
 }

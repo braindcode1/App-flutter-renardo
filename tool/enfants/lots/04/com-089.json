@@ -7,50 +7,57 @@
  "eleve": "lucas",
  "titre": "Les impôts, à quoi ça sert ?",
  "badge": "Lucas présente son cours",
- "accroche": "Les impôts, à quoi ça sert ?",
+ "accroche": "Savais-tu que tu paies déjà un impôt ?",
  "pages": [
   {
-   "texte": "Une école, un hôpital, une route, des pompiers : tout cela coûte cher.",
-   "dessin": {
-    "type": "image",
-    "src": 555
-   }
-  },
-  {
-   "texte": "Alors, on met de l'argent en commun : ce sont les impôts et les cotisations. Il en existe plusieurs sortes.",
+   "texte": "Une école, un hôpital, des pompiers : tout cela coûte cher. Alors, on met de l'argent en commun !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "en commun",
-     "impôts",
-     "cotisations"
+     "école",
+     "hôpital",
+     "route",
+     "pompiers"
     ]
    }
   },
   {
-   "texte": "L'impôt sur le revenu dépend de ce que l'on gagne. La TVA est comprise dans le prix de presque tout ce que l'on achète.",
+   "texte": "Cet argent commun, ce sont les impôts et les cotisations. Chacun participe selon ses moyens.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "impôt sur le revenu",
-     "TVA"
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Même moi, j'en paie un peu ! Quand j'achète un livre, la TVA est comprise dans le prix.",
+   "dessin": {
+    "type": "mot",
+    "mot": "TVA"
+   }
+  },
+  {
+   "texte": "Avec cet argent, on paie les services publics et la solidarité : les soins, les retraites, les aides.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "On met en commun",
+     "Le Parlement vote",
+     "On paie les services"
     ]
    }
   },
   {
-   "texte": "En 2024, sur mille euros de dépenses publiques, environ 88 allaient à l'éducation. Plus de la moitié servait à la santé, aux retraites et aux aides.",
+   "texte": "Chaque année, le Parlement vote le budget. Et vous, à quoi donneriez-vous le plus d'argent ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "À quoi donner le plus d'argent ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un exposé qui vaut de l'or, Lucas !"
  },
  "carte": 555,
  "pays": "dj",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-30"
 }

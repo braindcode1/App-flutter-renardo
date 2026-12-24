@@ -7,52 +7,69 @@
  "eleve": "nathan",
  "titre": "Nourrir et aménager : terrasses et irrigation",
  "badge": "Nathan présente son cours",
- "accroche": "Nourrir et aménager : terrasses et irrigation",
+ "accroche": "Des champs en escalier, pour quoi faire ?",
  "pages": [
   {
-   "texte": "Pour nourrir la population, il faut parfois transformer un lieu : on dit qu'on l'aménage.",
+   "texte": "Sur une pente, l'eau et la terre glissent. Alors on construit des champs plats, comme des marches d'escalier !",
    "dessin": {
-    "type": "image",
-    "src": 537
+    "type": "image"
    }
   },
   {
-   "texte": "Sur une pente, l'eau et la terre glissent.",
+   "texte": "On les appelle des terrasses. L'eau passe d'une marche à l'autre, et le riz pousse.",
    "dessin": {
-    "type": "image",
-    "src": 537,
-    "zoom": [
-     70,
-     45
+    "type": "etapes",
+    "lignes": [
+     "L'eau arrive en haut",
+     "Elle descend",
+     "Le riz pousse"
     ]
    }
   },
   {
-   "texte": "Alors, dans plusieurs régions d'Asie, on a construit des terrasses : des champs plats, posés comme des marches d'escalier et tenus par de petits murs.",
+   "texte": "S'il pleut trop peu, on irrigue : on apporte l'eau avec des canaux ou au goutte-à-goutte.",
    "dessin": {
-    "type": "mot",
-    "mot": "terrasses",
-    "src": 537,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Trop peu d'eau",
+     "lignes": [
+      "on irrigue"
+     ]
+    },
+    "droite": {
+     "titre": "Trop d'eau",
+     "lignes": [
+      "on fait des digues"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Environ un quart des Pays-Bas se trouve sous le niveau de la mer. Sans les digues et les pompes, une partie du pays serait sous l'eau !",
+   "texte": "Aux Pays-Bas, environ un quart du pays est sous le niveau de la mer. Des digues le protègent !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "parts",
+    "total": 4,
+    "prises": 1
+   }
+  },
+  {
+   "texte": "Tout ça demande beaucoup de travail. Et attention : trop pomper peut assécher une nappe d'eau.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "travail",
+     "entretien",
+     "eau précieuse"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu as gravi toutes les marches, Nathan !"
  },
  "carte": 537,
  "pays": "td",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-04"
 }

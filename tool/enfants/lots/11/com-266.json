@@ -7,10 +7,10 @@
  "eleve": "adam",
  "titre": "Suriname",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Suriname !",
+ "accroche": "Quel pays d'Amérique du Sud parle néerlandais ?",
  "pages": [
   {
-   "texte": "Capitale : Paramaribo. On y parle : néerlandais, sranan tongo.",
+   "texte": "Je vous emmène au Suriname ! C'est en Amérique du Sud, et pourtant on y parle néerlandais.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-sr.webp",
@@ -18,31 +18,57 @@
    }
   },
   {
-   "texte": "Une mosquée et une synagogue y sont voisines.",
+   "texte": "La capitale s'appelle Paramaribo. On y entend aussi une autre langue : le sranan tongo.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-sr.webp",
+    "legende": "Paramaribo"
+   }
+  },
+  {
+   "texte": "Ce que j'aime beaucoup : là-bas, une mosquée et une synagogue sont voisines !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Paramaribo",
-     "Amérique du Sud"
+     "une mosquée",
+     "une synagogue",
+     "voisines"
     ]
    }
   },
   {
-   "texte": "À table ! Pom, gratin de taro et poulet.",
+   "texte": "Le pays est environ 3 fois plus petit que la France. Son sommet, le Juliana Top, monte à 1 280 mètres.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Pom"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Suriname",
+     "lignes": [
+      "environ 3 fois",
+      "plus petit"
+     ]
+    },
+    "droite": {
+     "titre": "France",
+     "lignes": [
+      "plus grande"
+     ]
+    },
+    "signe": "<"
+   }
+  },
+  {
+   "texte": "Au dîner, on goûte le pom : un gratin de taro et de poulet. Alors, on y va ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui veut goûter le pom ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Quelle découverte, merci Adam !"
  },
  "carte": 239,
  "pays": "sr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-23"
 }

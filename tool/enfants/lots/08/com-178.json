@@ -7,49 +7,72 @@
  "eleve": "awa",
  "titre": "Classer et lire un arbre de parenté",
  "badge": "Awa présente son cours",
- "accroche": "Classer et lire un arbre de parenté",
+ "accroche": "Le crocodile, cousin du moineau ?",
  "pages": [
   {
-   "texte": "Pour classer les êtres vivants, on cherche les attributs qu'ils partagent : squelette interne, quatre membres, plumes, poils.",
+   "texte": "Le crocodile est plus proche parent du moineau que du lézard ! Incroyable, non ?",
    "dessin": {
-    "type": "image",
-    "src": 506
+    "type": "compare",
+    "gauche": {
+     "titre": "Le crocodile",
+     "lignes": [
+      "très proche",
+      "du moineau"
+     ]
+    },
+    "droite": {
+     "titre": "Le lézard",
+     "lignes": [
+      "parent",
+      "plus éloigné"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Deux espèces qui ont en commun un attribut hérité ont aussi un ancêtre commun. Un arbre de parenté montre cela.",
+   "texte": "Pour le savoir, on cherche ce que les êtres vivants partagent : un squelette, des plumes, des poils.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "ancêtre commun",
-     "arbre de parenté"
+     "squelette interne",
+     "quatre membres",
+     "plumes",
+     "poils"
     ]
    }
   },
   {
-   "texte": "Au bout des branches, on place les espèces. Chaque embranchement représente un ancêtre commun.",
+   "texte": "La souris et le chat ont des poils, pas le merle. Ils sont donc plus proches parents entre eux.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ancêtre commun",
-     "embranchement"
-    ]
+    "type": "liste",
+    "lignes": [
+     "la souris : des poils",
+     "le chat : des poils",
+     "le merle : pas de poils"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "Le crocodile est plus proche parent du moineau que du lézard ! Les oiseaux et les crocodiles ont un ancêtre commun plus récent.",
+   "texte": "On dessine tout ça dans un arbre. Chaque embranchement, c'est un ancêtre commun.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Mais attention, la souris ne descend pas du chat ! Ils ont eu un ancêtre commun, il y a longtemps.",
+   "dessin": {
+    "type": "mot",
+    "mot": "ancêtre commun"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un arbre bien expliqué, Awa !"
  },
  "carte": 506,
  "pays": "nz",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-27"
 }

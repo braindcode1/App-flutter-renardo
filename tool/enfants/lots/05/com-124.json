@@ -7,54 +7,69 @@
  "eleve": "aya",
  "titre": "Je fabrique ma maquette",
  "badge": "Aya présente son cours",
- "accroche": "Je fabrique ma maquette",
+ "accroche": "Une feuille de papier peut-elle porter lourd ?",
  "pages": [
   {
-   "texte": "Une maquette est un objet en petit qui sert à montrer ou à tester une idée.",
+   "texte": "Une feuille plate se plie sous une gomme. Mais en accordéon, elle porte bien plus lourd !",
    "dessin": {
-    "type": "image",
-    "src": 546
+    "type": "compare",
+    "gauche": {
+     "titre": "Feuille plate",
+     "lignes": [
+      "elle se plie"
+     ]
+    },
+    "droite": {
+     "titre": "En accordéon",
+     "lignes": [
+      "elle porte lourd"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Pour fabriquer un pont en carton, on s'organise. 1. On prépare le plan avec les mesures. 2. On fait la liste du matériel.",
+   "texte": "J'ai utilisé cette astuce pour ma maquette de pont. Une maquette, c'est un objet en petit.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "organise",
-     "plan",
-     "matériel"
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Je mesure, je trace, je découpe, j'assemble. Je laisse sécher, puis je teste !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Mesurer et tracer",
+     "Découper",
+     "Assembler",
+     "Tester"
     ]
    }
   },
   {
-   "texte": "3. On écrit les étapes dans l'ordre : mesurer, tracer, découper, assembler, laisser sécher, tester.",
+   "texte": "Le secret des ponts et des grues, c'est le triangle : il ne se déforme pas !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "mesurer",
-     "tracer",
-     "découper",
-     "assembler",
-     "laisser sécher",
-     "tester"
-    ]
+    "type": "mot",
+    "mot": "le triangle"
    }
   },
   {
-   "texte": "Regarde un pont métallique ou une grue : leurs barres forment souvent des triangles, car cette forme est très rigide.",
+   "texte": "Et si mon pont penche ? Je le renforce, et je teste encore !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mots",
+    "mots": [
+     "tester",
+     "renforcer",
+     "tester encore"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Ta maquette tient bon, Aya !"
  },
  "carte": 546,
  "pays": "tg",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-04"
 }

@@ -7,29 +7,52 @@
  "eleve": "lucia",
  "titre": "Les familles d'instruments",
  "badge": "Mon jeu préféré",
- "accroche": "Cordes, vents ou percussions ?",
+ "accroche": "Violon, trompette, tambour : qui est de la même famille ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les familles d'instruments !",
+   "texte": "Les instruments aussi ont une famille ! Il y en a trois : les cordes, les vents et les percussions.",
    "dessin": {
-    "type": "question",
-    "texte": "Cordes, vents ou percussions ?"
+    "type": "mots",
+    "mots": [
+     "cordes",
+     "vents",
+     "percussions"
+    ]
    }
   },
   {
-   "texte": "Cordes, vents ou percussions ? On y joue dès 8 ans !",
+   "texte": "Dans ce jeu, un instrument tourne sur son socle. À moi de le ranger dans sa famille !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Un instrument tourne",
+     "Je cherche sa famille",
+     "Je le range"
+    ]
+   }
+  },
+  {
+   "texte": "Le violon et la guitare : des cordes. La flûte et la trompette : des vents. Le tambour : une percussion !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Les familles d'instruments",
-     "Dès 8 ans"
+     "Cordes : violon, guitare",
+     "Vents : flûte, trompette",
+     "Percussions : tambour, djembé"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "Et le saxophone, à votre avis ? Il va avec les vents !",
+   "dessin": {
+    "type": "question",
+    "texte": "Et le saxophone ?"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Je range chaque instrument !",
   "titre": "Les familles d'instruments",
   "texte": "Cordes, vents ou percussions ?",
   "kit": "familles-instruments",
@@ -37,11 +60,10 @@
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Un exposé bien accordé, Lucía !"
  },
  "carte": 77,
  "pays": "cr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-18"
 }

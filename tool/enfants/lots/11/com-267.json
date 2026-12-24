@@ -7,51 +7,63 @@
  "eleve": "leo",
  "titre": "La vie d'un objet",
  "badge": "Léo présente son cours",
- "accroche": "La vie d'un objet",
+ "accroche": "D'où vient mon téléphone, et où finira-t-il ?",
  "pages": [
   {
-   "texte": "Un téléphone a une vie, comme tous les objets. On l'appelle son cycle de vie.",
+   "texte": "Un téléphone a une vie, comme tous les objets ! Elle commence dans la nature, avec des matières premières.",
    "dessin": {
-    "type": "image",
-    "src": 551
+    "type": "image"
    }
   },
   {
-   "texte": "1. L'extraction : on prend dans la nature des matières premières, comme des minerais pour les métaux ou du pétrole pour le plastique.",
+   "texte": "On extrait, on fabrique, on transporte, on utilise. Puis vient la fin de vie : réparer, donner, recycler ou jeter.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Extraire",
+     "Fabriquer",
+     "Transporter",
+     "Utiliser"
+    ]
+   }
+  },
+  {
+   "texte": "Il contient plusieurs dizaines de matières, dont du cuivre et même un tout petit peu d'or !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "extraction",
-     "matières premières"
+     "du cuivre",
+     "un peu d'or",
+     "du plastique"
     ]
    }
   },
   {
-   "texte": "2. La fabrication : des usines produisent les pièces et les assemblent.",
+   "texte": "Pour un téléphone, c'est surtout la fabrication qui pèse lourd sur la nature.",
    "dessin": {
     "type": "mot",
-    "mot": "fabrication",
-    "src": 551,
-    "zoom": [
-     30,
-     45
-    ]
+    "mot": "la fabrication"
    }
   },
   {
-   "texte": "Un téléphone contient plusieurs dizaines de matières différentes, dont du cuivre et même un tout petit peu d'or.",
+   "texte": "Le meilleur geste ? Le garder longtemps et le réparer. Le recyclage aide, mais il ne récupère pas tout !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "liste",
+    "lignes": [
+     "Le garder longtemps",
+     "Le réparer",
+     "Le donner",
+     "Le recycler"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Léo, un exposé à garder longtemps !"
  },
  "carte": 551,
  "pays": "bf",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-24"
 }

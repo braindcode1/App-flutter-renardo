@@ -7,51 +7,72 @@
  "eleve": "sofia",
  "titre": "L'écosystème de la mare",
  "badge": "Sofia présente son cours",
- "accroche": "L'écosystème de la mare",
+ "accroche": "Que se passe-t-il si la mare sèche trop tôt ?",
  "pages": [
   {
-   "texte": "Un écosystème, c'est un milieu, les êtres vivants qui l'habitent et toutes leurs relations.",
+   "texte": "Une mare, ce n'est pas juste de l'eau ! C'est tout un petit monde où chacun est lié aux autres.",
    "dessin": {
-    "type": "image",
-    "src": 499
+    "type": "image"
    }
   },
   {
-   "texte": "Prenons la mare. Le milieu, c'est ce qui n'est pas vivant : l'eau, la lumière, la température, la vase.",
+   "texte": "Il y a le milieu, comme l'eau et la lumière, et les êtres vivants. Ensemble, c'est un écosystème.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "l'eau",
-     "la lumière",
-     "la température",
-     "la vase"
+    "type": "compare",
+    "gauche": {
+     "titre": "Le milieu",
+     "lignes": [
+      "l'eau",
+      "la lumière",
+      "la vase"
+     ]
+    },
+    "droite": {
+     "titre": "Les vivants",
+     "lignes": [
+      "la grenouille",
+      "la libellule",
+      "le roseau"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "La grenouille mange des insectes. La libellule se pose sur le roseau. Tout le monde compte !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Grenouille : mange des insectes",
+     "Roseau : porte la libellule",
+     "Plantes : donnent de l'oxygène"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "La libellule commence sa vie sous l'eau, en larve. Pour certaines, ça dure plusieurs années !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Larve sous l'eau",
+     "Libellule dans l'air"
     ]
    }
   },
   {
-   "texte": "Les habitants se répartissent. Au bord, il y a les roseaux.",
+   "texte": "Alors, si la mare sèche trop tôt, tout l'écosystème est touché. Prenons-en soin !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "habitants",
-     "roseaux"
-    ]
-   }
-  },
-  {
-   "texte": "La libellule passe le début de sa vie sous l'eau, sous forme de larve. Selon l'espèce, cela dure de quelques mois à plusieurs années !",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mot",
+    "mot": "écosystème"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "On a plongé avec toi, Sofia !"
  },
  "carte": 499,
  "pays": "kp",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-20"
 }

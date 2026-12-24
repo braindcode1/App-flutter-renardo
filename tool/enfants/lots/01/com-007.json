@@ -7,10 +7,10 @@
  "eleve": "sofia",
  "titre": "Slovénie",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Slovénie !",
+ "accroche": "Un pays où l'on peint les maisons des abeilles ?",
  "pages": [
   {
-   "texte": "Capitale : Ljubljana. On y parle : slovène.",
+   "texte": "Je vous emmène en Slovénie, en Europe. Sa capitale a un nom amusant à dire : Ljubljana !",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-si.webp",
@@ -18,31 +18,48 @@
    }
   },
   {
-   "texte": "On y peint des façades de ruches.",
+   "texte": "Là-bas, on parle slovène et on paie en euros, comme chez nous.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-si.webp",
+    "legende": "Ljubljana"
+   }
+  },
+  {
+   "texte": "Ce que j'adore, c'est qu'on y peint des façades de ruches. Les abeilles ont de la chance !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Ljubljana",
-     "Europe"
+     "ruches",
+     "façades peintes",
+     "abeilles"
     ]
    }
   },
   {
-   "texte": "À table ! Potica, gâteau roulé aux noix.",
+   "texte": "Au goûter, je choisis la potica, un gâteau roulé aux noix. Après, je grimpe au Triglav, à 2 864 mètres !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Potica"
-    ]
+    "type": "liste",
+    "lignes": [
+     "Potica : gâteau aux noix",
+     "Triglav : 2 864 m"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le pays est 27 fois plus petit que la France, mais il a la mer et la montagne. On y va ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Plutôt mer ou montagne ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Beau voyage, Sofia !"
  },
  "carte": 204,
  "pays": "si",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-07"
 }

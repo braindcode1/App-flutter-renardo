@@ -7,52 +7,70 @@
  "eleve": "emma",
  "titre": "Le timbre : qui joue ?",
  "badge": "Emma présente son cours",
- "accroche": "Le timbre : qui joue ?",
+ "accroche": "Comment reconnaître une voix les yeux fermés ?",
  "pages": [
   {
-   "texte": "Quand quelqu'un que tu aimes t'appelle, tu sais qui c'est sans le voir : tu reconnais sa voix.",
-   "dessin": {
-    "type": "image",
-    "src": 599
-   }
-  },
-  {
-   "texte": "Pour les instruments, c'est pareil !",
-   "dessin": {
-    "type": "image",
-    "src": 599,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Une flûte et un piano peuvent jouer la même note, aussi fort l'une que l'autre, et pourtant on les distingue.",
+   "texte": "Quelqu'un que j'aime m'appelle : je sais qui c'est sans le voir ! Je reconnais sa voix grâce à son timbre.",
    "dessin": {
     "type": "mot",
-    "mot": "même note",
-    "src": 599,
-    "zoom": [
-     30,
-     45
+    "mot": "timbre"
+   }
+  },
+  {
+   "texte": "Une flûte et un piano peuvent jouer la même note, et pourtant on les distingue. Le timbre, c'est la couleur du son !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Flûte",
+     "lignes": [
+      "même note"
+     ]
+    },
+    "droite": {
+     "titre": "Piano",
+     "lignes": [
+      "même note"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Il dépend de la matière, de la forme, et de la façon de jouer : souffler, frotter, pincer ou frapper.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "souffler",
+     "frotter",
+     "pincer",
+     "frapper"
     ]
    }
   },
   {
-   "texte": "Dans le conte musical « Pierre et le Loup », de Sergueï Prokofiev, chaque personnage a son instrument : la flûte joue l'oiseau et la clarinette joue le chat.",
+   "texte": "Dans « Pierre et le Loup », de Prokofiev, la flûte joue l'oiseau et la clarinette joue le chat !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "La flûte → l'oiseau",
+     "La clarinette → le chat"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Fermez les yeux, quelqu'un va parler. Saurez-vous dire qui c'est ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Qui a parlé ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Quel joli timbre, Emma !"
  },
  "carte": 599,
  "pays": "tr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-05"
 }

@@ -7,51 +7,71 @@
  "eleve": "jade",
  "titre": "L'angle droit et l'équerre",
  "badge": "Jade présente son cours",
- "accroche": "L'angle droit et l'équerre",
+ "accroche": "Où se cachent les angles droits de la classe ?",
  "pages": [
   {
-   "texte": "Le coin d'une feuille, d'un livre ou d'une porte forme un angle droit.",
-   "dessin": {
-    "type": "image",
-    "src": 142
-   }
-  },
-  {
-   "texte": "Pour vérifier qu'un angle est droit, on place l'équerre : son coin droit doit se coller parfaitement à l'angle.",
-   "dessin": {
-    "type": "mot",
-    "mot": "équerre",
-    "src": 142,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Sur un dessin, on code l'angle droit avec un petit carré dans le coin.",
+   "texte": "Un angle droit, on en voit partout : le coin d'une feuille, d'un livre ou d'une porte !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "angle droit",
-     "petit carré"
+     "feuille",
+     "livre",
+     "porte"
     ]
    }
   },
   {
-   "texte": "On raconte que les bâtisseurs de l'Égypte ancienne vérifiaient les angles droits avec une corde à 13 nœuds.",
+   "texte": "Pour vérifier, je pose le coin droit de mon équerre sur l'angle. Il doit se coller parfaitement.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Plus petit que l'angle droit, c'est un angle aigu. Plus grand, c'est un angle obtus.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Aigu",
+     "lignes": [
+      "plus petit",
+      "que l'angle droit"
+     ]
+    },
+    "droite": {
+     "titre": "Obtus",
+     "lignes": [
+      "plus grand",
+      "que l'angle droit"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "On raconte que les bâtisseurs de l'Égypte ancienne utilisaient une corde à 13 nœuds pour vérifier leurs angles droits !",
+   "dessin": {
+    "type": "mot",
+    "mot": "13 nœuds"
+   }
+  },
+  {
+   "texte": "Pas d'équerre ? Pliez deux fois une feuille, et vous en avez une ! Qui veut essayer ?",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Une feuille",
+     "Je plie une fois",
+     "Je plie encore",
+     "Une équerre !"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Bravo Jade, c'est carré !"
  },
  "carte": 142,
  "pays": "cu",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-20"
 }

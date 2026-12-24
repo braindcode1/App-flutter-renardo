@@ -7,10 +7,10 @@
  "eleve": "adam",
  "titre": "Belgique",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Belgique !",
+ "accroche": "Qui sont les héros de BD de Belgique ?",
  "pages": [
   {
-   "texte": "Capitale : Bruxelles. On y parle : néerlandais, français, allemand.",
+   "texte": "Je n'ai pas fait beaucoup de route : la Belgique est notre voisine !",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-be.webp",
@@ -18,31 +18,47 @@
    }
   },
   {
-   "texte": "C'est le pays de Tintin et des Schtroumpfs.",
+   "texte": "Sa capitale est Bruxelles. Dans ce pays, on parle néerlandais, français et allemand.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-be.webp",
+    "legende": "Bruxelles"
+   }
+  },
+  {
+   "texte": "C'est le pays de Tintin et des Schtroumpfs. J'ai envie de tout lire !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Bruxelles",
-     "Europe"
+     "Tintin",
+     "les Schtroumpfs"
     ]
    }
   },
   {
-   "texte": "À table ! Moules-frites et gaufres.",
+   "texte": "Au repas : des moules-frites. Et au goûter : des gaufres !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Moules-frites et gaufres"
-    ]
+    "type": "liste",
+    "lignes": [
+     "Moules-frites",
+     "Gaufres"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Elle est 18 fois plus petite que la France, et son sommet fait 694 mètres. Alors, frites ou gaufres ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Frites ou gaufres ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Un voyage croustillant, Adam !"
  },
  "carte": 351,
  "pays": "be",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-08"
 }

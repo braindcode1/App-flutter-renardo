@@ -7,41 +7,63 @@
  "eleve": "zoe",
  "titre": "Le pont des contraires",
  "badge": "Mon jeu préféré",
- "accroche": "Un mot, son contraire",
+ "accroche": "Quel est le contraire de « plein » ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le pont des contraires !",
+   "texte": "Pour traverser la rivière, il me faut un pont. Et ce pont est fait de… contraires !",
    "dessin": {
     "type": "question",
-    "texte": "Un mot, son contraire"
+    "texte": "Le contraire de « plein » ?"
    }
   },
   {
-   "texte": "Un mot, son contraire. On y joue dès 6 ans !",
+   "texte": "Un mot est écrit sur le panneau. Je touche la planche qui porte son contraire, et le pont avance.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Le pont des contraires",
-     "Dès 6 ans"
-    ],
-    "puces": true
+     "Je lis le mot",
+     "Je cherche l'inverse",
+     "Je pose la planche"
+    ]
+   }
+  },
+  {
+   "texte": "Lourd, c'est léger. Rapide, c'est lent. Et le contraire de jour, c'est nuit !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Un mot",
+     "lignes": [
+      "lourd",
+      "rapide",
+      "jour"
+     ]
+    },
+    "droite": {
+     "titre": "Son contraire",
+     "lignes": [
+      "léger",
+      "lent",
+      "nuit"
+     ]
+    },
+    "signe": "↔"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "On traverse la rivière ?",
   "titre": "Le pont des contraires",
-  "texte": "Un mot, son contraire",
+  "texte": "Touchez la planche qui dit le contraire",
   "kit": "pont-contraires",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Bravo Zoé, le pont est solide !"
  },
  "carte": 271,
  "pays": "ua",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-02-23"
 }

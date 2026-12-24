@@ -7,50 +7,69 @@
  "eleve": "hugo",
  "titre": "Les premiers rois de France",
  "badge": "Hugo présente son cours",
- "accroche": "Les premiers rois de France",
+ "accroche": "Un roi de France… choisi par un vote ?",
  "pages": [
   {
-   "texte": "En 987, les grands seigneurs élisent Hugues Capet roi des Francs.",
-   "dessin": {
-    "type": "image",
-    "src": 52
-   }
-  },
-  {
-   "texte": "Son royaume est encore tout petit autour de Paris.",
-   "dessin": {
-    "type": "image",
-    "src": 52,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Ses descendants, les Capétiens, forment une dynastie : une famille où le pouvoir passe de père en fils.",
+   "texte": "En 987, les grands seigneurs élisent leur roi : il s'appelle Hugues Capet.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Capétiens",
-     "dynastie"
+     "987",
+     "Hugues Capet"
     ]
    }
   },
   {
-   "texte": "Le sacre utilisait une petite fiole d'huile sainte, la Sainte Ampoule, conservée à Reims.",
+   "texte": "Son royaume est tout petit, juste autour de Paris. Il grandira peu à peu avec les rois suivants.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "compare",
+    "gauche": {
+     "titre": "Au début",
+     "lignes": [
+      "tout petit",
+      "autour de Paris"
+     ]
+    },
+    "droite": {
+     "titre": "Plus tard",
+     "lignes": [
+      "le royaume",
+      "s'agrandit"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Ses descendants sont les Capétiens. Le pouvoir passe de père en fils : c'est une dynastie.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Le roi",
+     "Son fils",
+     "Son petit-fils"
+    ]
+   }
+  },
+  {
+   "texte": "Le roi est sacré à Reims : on lui donne la couronne, le sceptre et l'épée.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Pour le sacre, on gardait à Reims une petite fiole d'huile sainte. Son nom : la Sainte Ampoule !",
+   "dessin": {
+    "type": "mot",
+    "mot": "Sainte Ampoule"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Bravo Hugo, un exposé royal !"
  },
  "carte": 52,
  "pays": "fr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-11"
 }

@@ -7,10 +7,10 @@
  "eleve": "kenji",
  "titre": "Ukraine",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Ukraine !",
+ "accroche": "Des œufs peints comme des trésors, c'est dans quel pays ?",
  "pages": [
   {
-   "texte": "Capitale : Kiev (Kyiv). On y parle : ukrainien.",
+   "texte": "Je vous emmène en Ukraine, en Europe ! À Pâques, on y peint des œufs magnifiques : les pyssanky.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-ua.webp",
@@ -18,31 +18,49 @@
    }
   },
   {
-   "texte": "On y peint des œufs de Pâques, les pyssanky.",
+   "texte": "La capitale s'appelle Kiev, ou Kyiv en ukrainien. On paie avec une monnaie au drôle de nom : la hryvnia.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Kiev",
-     "Europe"
-    ]
+    "type": "image",
+    "src": "assets/monde/capitale-ua.webp",
+    "legende": "Kiev (Kyiv)"
    }
   },
   {
-   "texte": "À table ! Bortsch.",
+   "texte": "Le pays est un peu plus grand que la France. Il a sept voisins et aussi un bord de mer !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Bortsch"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "France",
+     "lignes": [
+      "un peu plus petite"
+     ]
+    },
+    "droite": {
+     "titre": "Ukraine",
+     "lignes": [
+      "un peu plus grande"
+     ]
+    },
+    "signe": "<"
+   }
+  },
+  {
+   "texte": "Son plus haut sommet, le Hoverla, monte à 2 061 mètres. Après la balade, on déguste un bon bortsch !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Sommet : Hoverla, 2 061 m",
+     "Plat : le bortsch"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Ton voyage était superbe, Kenji !"
  },
  "carte": 484,
  "pays": "ua",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-29"
 }

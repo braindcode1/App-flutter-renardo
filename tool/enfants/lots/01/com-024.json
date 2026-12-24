@@ -7,32 +7,43 @@
  "eleve": "mei",
  "titre": "Le calendrier",
  "badge": "Mei présente son cours",
- "accroche": "Le calendrier",
+ "accroche": "Combien de jours dans une semaine ? Et de mois par an ?",
  "pages": [
   {
-   "texte": "Pour se repérer dans le temps, les humains ont inventé le calendrier. Une année a 12 mois, de janvier à décembre.",
+   "texte": "Pour se repérer dans le temps, les humains ont inventé le calendrier.",
    "dessin": {
-    "type": "image",
-    "src": 43
+    "type": "image"
    }
   },
   {
-   "texte": "Un mois est fait de semaines. Une semaine a 7 jours : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.",
+   "texte": "Une année a 12 mois, une semaine a 7 jours et une journée dure 24 heures.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "semaine",
-     "7 jours"
+    "type": "liste",
+    "lignes": [
+     "Une année : 12 mois",
+     "Une semaine : 7 jours",
+     "Une journée : 24 heures"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Les sept jours, on les dit ensemble ? Lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche !",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "lundi, mardi",
+     "mercredi, jeudi",
+     "vendredi, samedi",
+     "dimanche"
     ]
    }
   },
   {
-   "texte": "Une journée dure 24 heures. Pour mesurer le temps, on utilise une montre, un réveil, une pendule ou un sablier.",
+   "texte": "Pour mesurer le temps, il y a la montre et le réveil, mais aussi le sablier : c'est le sable qui coule !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "journée",
-     "24 heures",
      "montre",
      "réveil",
      "pendule",
@@ -41,19 +52,18 @@
    }
   },
   {
-   "texte": "Un sablier mesure le temps avec du sable qui coule tout doucement d'un côté à l'autre.",
+   "texte": "Et vous, quel est votre jour préféré de la semaine ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Quel est votre jour préféré ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Pile à l'heure, Mei !"
  },
  "carte": 43,
  "pays": "dm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-24"
 }

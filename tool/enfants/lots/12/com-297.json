@@ -7,51 +7,62 @@
  "eleve": "noe",
  "titre": "Créer un enchaînement",
  "badge": "Noé présente son cours",
- "accroche": "Créer un enchaînement",
+ "accroche": "Comment réussir une figure impossible tout seul ?",
  "pages": [
   {
-   "texte": "En acrobatie à plusieurs, on crée des figures que l'on ne peut pas faire seul.",
+   "texte": "En acrobatie, il y a des figures que personne ne peut faire seul. À plusieurs, ça devient possible !",
    "dessin": {
-    "type": "image",
-    "src": 587
+    "type": "image"
    }
   },
   {
-   "texte": "Chacun a un rôle. Le porteur est en bas : il est solide et bien placé.",
+   "texte": "Chacun a un rôle. Le porteur est solide, en bas. Le voltigeur monte. Le pareur se tient tout près pour protéger.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Le porteur : en bas, solide",
+     "Le voltigeur : léger, précis",
+     "Le pareur : il protège"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Pour un enchaînement, il faut un début immobile, des figures, des liaisons et une fin tenue trois secondes.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Début immobile",
+     "Figures",
+     "Liaisons",
+     "Fin : 3 secondes"
+    ]
+   }
+  },
+  {
+   "texte": "La règle d'or, c'est la sécurité : un adulte formé, des tapis, et si quelqu'un dit stop, on arrête !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "rôle",
-     "porteur"
+     "un adulte formé",
+     "des tapis",
+     "stop = on arrête"
     ]
    }
   },
   {
-   "texte": "Le voltigeur monte ou s'appuie : il est léger et précis.",
-   "dessin": {
-    "type": "mot",
-    "mot": "voltigeur",
-    "src": 587,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Dans les cirques et les gymnases, les acrobates répètent d'abord leurs figures au sol, lentement, avant de les montrer.",
+   "texte": "Même au cirque, les acrobates répètent d'abord au sol, lentement. Quel rôle aimeriez-vous essayer ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Porteur, voltigeur ou pareur ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Quel équilibre, bravo Noé !"
  },
  "carte": 587,
  "pays": "ie",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-10-24"
 }

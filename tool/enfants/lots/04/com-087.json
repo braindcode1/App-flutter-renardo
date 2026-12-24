@@ -7,49 +7,69 @@
  "eleve": "samuel",
  "titre": "Lire un paysage",
  "badge": "Samuel présente son cours",
- "accroche": "Lire un paysage",
+ "accroche": "Et si les pierres te racontaient une histoire ?",
  "pages": [
   {
-   "texte": "Un géologue regarde un paysage comme un enquêteur. Premier indice, le relief : la forme du terrain.",
+   "texte": "Un géologue regarde un paysage comme un enquêteur. Moi aussi, je cherche des indices !",
    "dessin": {
-    "type": "image",
-    "src": 542
+    "type": "image"
    }
   },
   {
-   "texte": "Une vallée est souvent creusée par une rivière. Deuxième indice, les roches.",
+   "texte": "Indice un : le relief, la forme du terrain. Une vallée est souvent creusée par une rivière.",
    "dessin": {
     "type": "mots",
     "mots": [
+     "relief",
      "vallée",
-     "roches"
+     "rivière"
     ]
    }
   },
   {
-   "texte": "On les voit bien là où le sol est à nu, comme sur une falaise : c'est un affleurement.",
+   "texte": "Indice deux : les roches. Le calcaire est souvent clair, le granite est dur et plein de petits grains.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "falaise",
-     "affleurement"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Calcaire",
+     "lignes": [
+      "souvent clair"
+     ]
+    },
+    "droite": {
+     "titre": "Granite",
+     "lignes": [
+      "dur",
+      "petits grains"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Beaucoup de galets sont ronds parce que l'eau les a roulés et frottés les uns contre les autres pendant très longtemps.",
+   "texte": "Indice trois : l'eau et le vent usent les roches. C'est l'érosion !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mot",
+    "mot": "érosion"
+   }
+  },
+  {
+   "texte": "Et les galets, pourquoi sont-ils ronds ? L'eau les a roulés et frottés pendant très longtemps.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "L'eau les roule",
+     "Ils se frottent",
+     "Ils sont ronds"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Belle enquête, Samuel !"
  },
  "carte": 542,
  "pays": "iq",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-28"
 }

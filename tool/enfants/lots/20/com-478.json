@@ -7,41 +7,72 @@
  "eleve": "samuel",
  "titre": "La maison sans danger",
  "badge": "Mon jeu préféré",
- "accroche": "Trouve les pièges",
+ "accroche": "Quels pièges se cachent dans votre cuisine ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La maison sans danger !",
+   "texte": "La cuisine a l'air bien tranquille… Mais des dangers s'y cachent ! Je pars à leur recherche.",
    "dessin": {
     "type": "question",
-    "texte": "Trouve les pièges"
+    "texte": "Où sont les dangers ?"
    }
   },
   {
-   "texte": "Trouve les pièges. On y joue dès 7 ans !",
+   "texte": "Je touche ce qui n'est pas sûr. Ensuite, je choisis le bon geste, et c'est un adulte qui le fait.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je repère",
+     "Je choisis le geste",
+     "Un adulte le fait"
+    ]
+   }
+  },
+  {
+   "texte": "Pourquoi un adulte ? Parce que moi, je ne touche pas au danger : je préviens !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Moi",
+     "lignes": [
+      "je préviens"
+     ]
+    },
+    "droite": {
+     "titre": "L'adulte",
+     "lignes": [
+      "il agit"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Et chez vous ? Avec un adulte, faites le tour : la cuisine, la salle de bains, le salon, la chambre.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "La maison sans danger",
-     "Dès 7 ans"
+     "La cuisine",
+     "La salle de bains",
+     "Le salon",
+     "Ma chambre"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Ouvrez l'œil !",
   "titre": "La maison sans danger",
-  "texte": "Trouve les pièges",
+  "texte": "Trouvez ce qui n'est pas sûr dans la cuisine",
   "kit": "maison-dangers",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Une maison plus sûre grâce à toi !"
  },
  "carte": 28,
  "pays": "ml",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-22"
 }

@@ -7,49 +7,63 @@
  "eleve": "jade",
  "titre": "Le schéma en barres",
  "badge": "Jade présente son cours",
- "accroche": "Le schéma en barres",
+ "accroche": "Un problème trop difficile ? Dessinez des barres !",
  "pages": [
   {
-   "texte": "Quand un problème est difficile, on peut le dessiner avec des barres.",
-   "dessin": {
-    "type": "image",
-    "src": 445
-   }
-  },
-  {
-   "texte": "Exemple : « Il y a 35 billes, des rouges et des bleues. 12 sont rouges. Combien sont bleues ? » Je trace une grande barre pour le tout : 35.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "grande barre",
-     "tout"
-    ]
-   }
-  },
-  {
-   "texte": "En dessous, je trace deux petites barres pour les parties : 12 et un point d'interrogation.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "deux petites barres",
-     "parties"
-    ]
-   }
-  },
-  {
-   "texte": "Pas besoin de mesurer les barres ni de dessiner chaque bille : un schéma montre seulement ce qui est important.",
+   "texte": "35 billes, dont 12 rouges. Combien de bleues ? Au lieu de paniquer, je dessine !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "35 billes, 12 rouges : et les bleues ?"
+   }
+  },
+  {
+   "texte": "Une grande barre pour le tout : 35. Dessous, deux petites barres pour les parties.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Je cherche une partie, donc je fais une soustraction : 35 moins 12, il y a 23 billes bleues !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "35 - 12 = 23",
+     "23 billes bleues"
+    ]
+   }
+  },
+  {
+   "texte": "Et si je cherche le tout ? Là, je fais une addition !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Une partie",
+     "lignes": [
+      "35 - 12 = 23"
+     ]
+    },
+    "droite": {
+     "titre": "Le tout",
+     "lignes": [
+      "20 + 9 = 29"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pas besoin de dessiner chaque bille ni de mesurer. Le schéma montre juste l'important !",
+   "dessin": {
+    "type": "mot",
+    "mot": "le tout"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Problème résolu, bravo Jade !"
  },
  "carte": 445,
  "pays": "cr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-31"
 }

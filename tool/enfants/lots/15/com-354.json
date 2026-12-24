@@ -7,53 +7,64 @@
  "eleve": "malik",
  "titre": "Le circuit fermé",
  "badge": "Malik présente son cours",
- "accroche": "Le circuit fermé",
+ "accroche": "Pourquoi mon ampoule refuse de briller ?",
  "pages": [
   {
-   "texte": "Pour qu'une ampoule brille, l'électricité doit faire un tour complet : elle part d'une borne de la pile, passe dans l'ampoule et revient par l'autre borne.",
+   "texte": "Pour briller, une ampoule a besoin que l'électricité fasse un tour complet.",
    "dessin": {
-    "type": "image",
-    "src": 283
-   }
-  },
-  {
-   "texte": "Ce chemin en forme de boucle s'appelle un circuit électrique.",
-   "dessin": {
-    "type": "mot",
-    "mot": "circuit électrique",
-    "src": 283,
-    "zoom": [
-     70,
-     45
+    "type": "cycle",
+    "lignes": [
+     "la pile",
+     "un fil",
+     "l'ampoule",
+     "un autre fil"
     ]
    }
   },
   {
-   "texte": "Avec des fils de connexion, on peut éloigner l'ampoule de la pile.",
+   "texte": "Si la boucle est complète, le circuit est fermé : l'ampoule s'allume. S'il y a une coupure, elle s'éteint.",
    "dessin": {
-    "type": "mot",
-    "mot": "fils de connexion",
-    "src": 283,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Circuit fermé",
+     "lignes": [
+      "l'ampoule brille"
+     ]
+    },
+    "droite": {
+     "titre": "Circuit ouvert",
+     "lignes": [
+      "l'ampoule est éteinte"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Le mot « électricité » vient du grec « êlektron », qui veut dire « ambre » : une résine qui attire les petits objets quand on la frotte.",
+   "texte": "En cas de panne, je mène l'enquête : un fil mal branché ? Une ampoule grillée ? Une pile usée ?",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "liste",
+    "lignes": [
+     "un fil mal branché ?",
+     "une ampoule grillée ?",
+     "une pile usée ?"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le mot « électricité » vient du grec et veut dire « ambre » : une résine qui attire les petits objets !",
+   "dessin": {
+    "type": "mot",
+    "mot": "électricité"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Exposé électrisant, Malik !"
  },
  "carte": 283,
  "pays": "ec",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-20"
 }

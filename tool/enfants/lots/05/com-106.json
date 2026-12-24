@@ -7,50 +7,69 @@
  "eleve": "jade",
  "titre": "Les figures planes",
  "badge": "Jade présente son cours",
- "accroche": "Les figures planes",
+ "accroche": "Quelle forme les abeilles adorent-elles ?",
  "pages": [
   {
-   "texte": "Les figures planes sont toutes plates, on les dessine sur une feuille.",
+   "texte": "Je suis toute plate et on me dessine sur une feuille. Qui suis-je ? Une figure plane !",
    "dessin": {
-    "type": "image",
-    "src": 133
+    "type": "image"
    }
   },
   {
-   "texte": "Le triangle a 3 côtés. Le carré a 4 côtés de la même longueur.",
+   "texte": "Pour les reconnaître, je compte les côtés : le triangle en a 3, le carré et le rectangle en ont 4.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "triangle : 3 côtés",
+     "carré : 4 côtés",
+     "rectangle : 4 côtés"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le carré a 4 côtés de la même longueur. Le rectangle en a deux longs et deux courts.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le carré",
+     "lignes": [
+      "4 côtés pareils"
+     ]
+    },
+    "droite": {
+     "titre": "Le rectangle",
+     "lignes": [
+      "2 côtés longs",
+      "2 côtés courts"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et le disque ? Il est tout rond, sans aucun côté droit !",
+   "dessin": {
+    "type": "mot",
+    "mot": "le disque"
+   }
+  },
+  {
+   "texte": "Les abeilles, elles, construisent des hexagones : des formes à six côtés. Quelles architectes !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "triangle",
-     "3 côtés",
-     "carré"
+     "hexagone",
+     "6 côtés"
     ]
-   }
-  },
-  {
-   "texte": "Le rectangle a 4 côtés, deux longs et deux courts. Le disque est rond, sans côté droit.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "rectangle",
-     "disque"
-    ]
-   }
-  },
-  {
-   "texte": "Les abeilles construisent leurs alvéoles avec des formes à six côtés : des hexagones !",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Une présentation bien tracée, Jade !"
  },
  "carte": 133,
  "pays": "ag",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-16"
 }

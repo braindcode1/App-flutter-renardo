@@ -7,52 +7,58 @@
  "eleve": "emma",
  "titre": "Pancake Day : des crêpes en anglais",
  "badge": "Emma présente son cours",
- "accroche": "Pancake Day : des crêpes en anglais",
+ "accroche": "Une course… avec une crêpe dans une poêle ?",
  "pages": [
   {
-   "texte": "Au Royaume-Uni, le jour de Mardi gras s'appelle Pancake Day : on y mange des pancakes, des crêpes.",
+   "texte": "Au Royaume-Uni, Mardi gras s'appelle Pancake Day. Devinez ce qu'on mange : des crêpes !",
    "dessin": {
-    "type": "image",
-    "src": 85
+    "type": "image"
    }
   },
   {
-   "texte": "Pour la pâte, you need (il te faut) : flour (de la farine), eggs (des œufs) et milk (du lait).",
+   "texte": "Pour la pâte, il me faut flour, eggs et milk : de la farine, des œufs et du lait.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "you need",
-     "flour",
-     "eggs",
-     "milk"
+    "type": "liste",
+    "lignes": [
+     "flour : la farine",
+     "eggs : les œufs",
+     "milk : le lait"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et maintenant, les ordres du chef : take, prends ! Crack, casse ! Add, ajoute ! Mix, mélange !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Take a bowl.",
+     "Crack two eggs.",
+     "Add the milk.",
+     "Mix them all."
     ]
    }
   },
   {
-   "texte": "Les étapes : Take a bowl. (prends un bol), Put the flour in. (mets la farine dedans).",
+   "texte": "Ce jour-là, à Londres, on court en faisant sauter une crêpe dans sa poêle. C'est la pancake race !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "flour",
-     "Take a bowl",
-     "Put the flour in"
-    ]
+    "type": "mot",
+    "mot": "pancake race"
    }
   },
   {
-   "texte": "À Londres, le jour de Pancake Day, il y a des courses où l'on court en faisant sauter une crêpe dans une poêle : la pancake race !",
+   "texte": "Alors, qui veut faire la course avec moi ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Ta crêpe va-t-elle tomber ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Miam ! Well done, Emma !"
  },
  "carte": 85,
  "pays": "ie",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-12"
 }

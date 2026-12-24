@@ -7,53 +7,57 @@
  "eleve": "emma",
  "titre": "Mon paysage sonore",
  "badge": "Emma présente son cours",
- "accroche": "Mon paysage sonore",
+ "accroche": "Fermez les yeux : où sommes-nous ?",
  "pages": [
   {
-   "texte": "Un paysage sonore, c'est l'ensemble des sons d'un lieu. Au bord de la mer, on entend les vagues, le vent et les mouettes.",
-   "dessin": {
-    "type": "image",
-    "src": 614
-   }
-  },
-  {
-   "texte": "Dans une gare, des pas, des annonces et des trains.",
-   "dessin": {
-    "type": "image",
-    "src": 614,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Tu peux composer le tien ! Choisis un lieu, puis cherche des sons à faire avec ta voix, tes mains ou des objets.",
+   "texte": "Des vagues, du vent, des mouettes… Vous y êtes ? On est au bord de la mer, sans bouger d'ici !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "lieu",
-     "composer",
-     "voix",
-     "mains",
-     "objets"
+     "les vagues",
+     "le vent",
+     "les mouettes"
     ]
    }
   },
   {
-   "texte": "Le compositeur canadien Raymond Murray Schafer a fait connaître l'idée de paysage sonore. Il demandait à ses élèves de noter tous les sons entendus pendant une promenade.",
+   "texte": "Tous les sons d'un lieu forment son paysage sonore. Dans une gare : des pas, des annonces, des trains.",
+   "dessin": {
+    "type": "mot",
+    "mot": "paysage sonore"
+   }
+  },
+  {
+   "texte": "Pour composer le mien, j'utilise ma voix, mes mains et des objets. Je mélange trois sortes de sons.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "un fond : le vent",
+     "des retours : les vagues",
+     "une surprise : un oiseau"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Ensuite, je dessine ma partition avec mes signes à moi : une vague, un point, un zigzag !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Et si, sur le chemin du retour, on notait tous les sons qu'on entend ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Quels sons entendez-vous ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "On s'y croyait, bravo Emma !"
  },
  "carte": 614,
  "pays": "er",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-25"
 }

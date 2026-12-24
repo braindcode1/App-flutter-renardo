@@ -7,53 +7,64 @@
  "eleve": "noe",
  "titre": "Los días de la semana",
  "badge": "Noé présente son cours",
- "accroche": "Los días de la semana",
+ "accroche": "Une question avec un point à l'envers ?",
  "pages": [
   {
-   "texte": "En espagnol, la semaine compte sept jours. Écoute et répète : lunes (lou-nèss), lundi. Martes (mar-tèss), mardi.",
+   "texte": "¿Qué día es hoy? Je viens de vous demander : quel jour sommes-nous ?",
    "dessin": {
-    "type": "image",
-    "src": 187
+    "type": "question",
+    "texte": "¿Qué día es hoy?"
    }
   },
   {
-   "texte": "Miércoles (mi-èr-co-lèss), mercredi. Jueves (khoué-bèss), jeudi. Viernes (bi-èr-nèss), vendredi. Sábado (sa-ba-do), samedi.",
+   "texte": "En espagnol, la question commence par un point d'interrogation à l'envers. Drôle d'idée, non ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "¿ … ?"
+   }
+  },
+  {
+   "texte": "Voici les premiers jours : lunes, martes, miércoles, jueves.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "lunes : lundi",
+     "martes : mardi",
+     "miércoles : mercredi",
+     "jueves : jeudi"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et voici la fin de la semaine : viernes, sábado, domingo !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "viernes : vendredi",
+     "sábado : samedi",
+     "domingo : dimanche"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Lunes vient de la Lune, martes de Mars et viernes de Vénus. La semaine est dans le ciel !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "miércoles",
-     "jueves",
-     "viernes",
-     "sábado"
+     "la Lune",
+     "Mars",
+     "Vénus"
     ]
-   }
-  },
-  {
-   "texte": "Domingo (do-min-go), dimanche.",
-   "dessin": {
-    "type": "mot",
-    "mot": "domingo",
-    "src": 187,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Plusieurs jours espagnols viennent des noms des astres : lunes vient de la Lune, martes de la planète Mars et viernes de la planète Vénus.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "¡Muy bien, Noé! Belle semaine !"
  },
  "carte": 187,
  "pays": "me",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-24"
 }

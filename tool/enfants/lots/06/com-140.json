@@ -7,10 +7,10 @@
  "eleve": "adam",
  "titre": "Bosnie-Herzégovine",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Bosnie-Herzégovine !",
+ "accroche": "Trois langues dans un seul pays ?",
  "pages": [
   {
-   "texte": "Capitale : Sarajevo. On y parle : bosniaque, croate, serbe.",
+   "texte": "Bienvenue en Bosnie-Herzégovine ! Ce pays d'Europe a trois langues.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-ba.webp",
@@ -18,31 +18,52 @@
    }
   },
   {
-   "texte": "Mosquées, églises et synagogue se côtoient.",
+   "texte": "Les voici : le bosniaque, le croate et le serbe.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Sarajevo",
-     "Europe"
+     "bosniaque",
+     "croate",
+     "serbe"
     ]
    }
   },
   {
-   "texte": "À table ! Ćevapi, petites saucisses grillées.",
+   "texte": "À Sarajevo, la capitale, je me promène entre des mosquées, des églises et une synagogue.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-ba.webp",
+    "legende": "Sarajevo"
+   }
+  },
+  {
+   "texte": "Quelle bonne odeur ! Ce sont des ćevapi, de petites saucisses grillées.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Ćevapi"
+     "ćevapi",
+     "petites saucisses"
     ]
+   }
+  },
+  {
+   "texte": "On finit par le mont Maglić, à 2 386 mètres. Et ce pays touche aussi la mer !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Continent : Europe",
+     "Maglić : 2 386 m",
+     "Il y a la mer !"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Une belle découverte, Adam !"
  },
  "carte": 323,
  "pays": "ba",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-20"
 }

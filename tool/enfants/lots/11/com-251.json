@@ -7,41 +7,63 @@
  "eleve": "zoe",
  "titre": "Couleurs chaudes, couleurs froides",
  "badge": "Mon jeu préféré",
- "accroche": "Le soleil ou la glace ?",
+ "accroche": "Une couleur peut-elle donner chaud ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Couleurs chaudes, couleurs froides !",
+   "texte": "Le rouge me fait penser au feu, le bleu à la glace. Dans ce jeu, on trie les couleurs chaudes et froides !",
    "dessin": {
     "type": "question",
     "texte": "Le soleil ou la glace ?"
    }
   },
   {
-   "texte": "Le soleil ou la glace ? On y joue dès 6 ans !",
+   "texte": "Une tache de couleur apparaît. Je la range avec les couleurs chaudes ou avec les couleurs froides.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Couleurs chaudes, couleurs froides",
-     "Dès 6 ans"
-    ],
-    "puces": true
+     "Une tache apparaît",
+     "Chaude ou froide ?",
+     "Je la range"
+    ]
+   }
+  },
+  {
+   "texte": "Du côté chaud : rouge, orange, jaune. Du côté froid : bleu, vert, violet.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Chaudes",
+     "lignes": [
+      "rouge",
+      "orange",
+      "jaune"
+     ]
+    },
+    "droite": {
+     "titre": "Froides",
+     "lignes": [
+      "bleu",
+      "vert",
+      "violet"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Je trie les taches de couleur !",
   "titre": "Couleurs chaudes, couleurs froides",
-  "texte": "Le soleil ou la glace ?",
+  "texte": "Couleur chaude ou couleur froide ?",
   "kit": "chaud-froid",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Un exposé haut en couleur, Zoé !"
  },
  "carte": 530,
  "pays": "af",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-08"
 }

@@ -7,41 +7,70 @@
  "eleve": "zoe",
  "titre": "La dernière étoile",
  "badge": "Mon jeu préféré",
- "accroche": "Ne la prends surtout pas !",
+ "accroche": "Prendre la dernière étoile… et gagner !",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La dernière étoile !",
+   "texte": "Une seule étoile décide de tout : la dernière ! Celui qui la prend gagne la partie.",
    "dessin": {
     "type": "question",
-    "texte": "Ne la prends surtout pas !"
+    "texte": "Qui prendra la dernière étoile ?"
    }
   },
   {
-   "texte": "Ne la prends surtout pas ! On y joue dès 7 ans !",
+   "texte": "Chacun son tour, on prend une, deux ou trois étoiles. Pas une de plus !",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "La dernière étoile",
-     "Dès 7 ans"
-    ],
-    "puces": true
+    "type": "mots",
+    "mots": [
+     "1 étoile",
+     "2 étoiles",
+     "3 étoiles"
+    ]
+   }
+  },
+  {
+   "texte": "S'il reste quatre étoiles et que c'est à l'autre de jouer, je souris : j'ai gagné !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "L'autre prend",
+     "lignes": [
+      "1, 2 ou 3"
+     ]
+    },
+    "droite": {
+     "titre": "Je prends",
+     "lignes": [
+      "3, 2 ou 1"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "On croit jouer au hasard, mais non : il faut compter et prévoir le coup d'après !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "1 + 3 = 4",
+     "2 + 2 = 4",
+     "3 + 1 = 4"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Qui veut m'affronter ?",
   "titre": "La dernière étoile",
-  "texte": "Ne la prends surtout pas !",
+  "texte": "Prenez la dernière étoile pour gagner",
   "kit": "derniere-etoile",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Zoé, tu brilles comme une étoile !"
  },
  "carte": 5,
  "pays": "pw",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-15"
 }

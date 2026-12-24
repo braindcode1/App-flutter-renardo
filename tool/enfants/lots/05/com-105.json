@@ -7,10 +7,10 @@
  "eleve": "kenji",
  "titre": "Malawi",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Malawi !",
+ "accroche": "On embarque pour le Malawi ?",
  "pages": [
   {
-   "texte": "Capitale : Lilongwe. On y parle : anglais, chichewa.",
+   "texte": "Attachez vos ceintures, on atterrit en Afrique ! Voici le Malawi, un pays sans bord de mer.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-mw.webp",
@@ -18,31 +18,51 @@
    }
   },
   {
-   "texte": "La danse masquée gule wamkulu est très ancienne.",
+   "texte": "Sa capitale, c'est Lilongwe. Ici, on parle anglais et chichewa.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-mw.webp",
+    "legende": "Lilongwe"
+   }
+  },
+  {
+   "texte": "J'ai faim ! On me sert du nsima : c'est une pâte de maïs.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Lilongwe",
-     "Afrique"
+     "nsima",
+     "pâte de maïs"
     ]
    }
   },
   {
-   "texte": "À table ! Nsima, pâte de maïs.",
+   "texte": "Puis les danseurs arrivent, avec des masques ! Leur danse très ancienne s'appelle le gule wamkulu.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Nsima, pâte de maïs"
+     "gule wamkulu",
+     "la danse masquée"
     ]
+   }
+  },
+  {
+   "texte": "Avant de repartir, on grimpe au massif Mulanje, à 3 002 mètres. Qui vient avec moi ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Pays : Malawi",
+     "Continent : Afrique",
+     "Massif Mulanje : 3 002 m"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Quel beau voyage, Kenji !"
  },
  "carte": 554,
  "pays": "mw",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-15"
 }

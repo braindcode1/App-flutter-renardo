@@ -7,41 +7,70 @@
  "eleve": "samuel",
  "titre": "Si je suis perdu",
  "badge": "Mon jeu préféré",
- "accroche": "Je sais quoi faire",
+ "accroche": "Perdu au parc : que faire en premier ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Si je suis perdu !",
+   "texte": "Au parc, Riko ne voit plus son adulte. Il a un peu peur, mais il existe de bons réflexes !",
    "dessin": {
     "type": "question",
-    "texte": "Je sais quoi faire"
+    "texte": "Que doit faire Riko ?"
    }
   },
   {
-   "texte": "Je sais quoi faire. On y joue dès 6 ans !",
+   "texte": "À chaque situation, je choisis le bon réflexe. Le premier : je m'arrête et je reste où je suis.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Oui",
+     "lignes": [
+      "je reste où je suis"
+     ]
+    },
+    "droite": {
+     "titre": "Non",
+     "lignes": [
+      "je pars au hasard"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Ensuite, je regarde autour de moi. Je peux demander de l'aide à une caissière ou à un policier.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je m'arrête",
+     "Je regarde",
+     "Je demande de l'aide"
+    ]
+   }
+  },
+  {
+   "texte": "Je donne mon nom et le numéro de mon adulte. Et vous, vous le connaissez par cœur ?",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Si je suis perdu",
-     "Dès 6 ans"
+     "Mon nom",
+     "Le numéro de mon adulte"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "On aide Riko ?",
   "titre": "Si je suis perdu",
-  "texte": "Je sais quoi faire",
+  "texte": "Choisissez le bon réflexe à chaque fois",
   "kit": "perdu-trouve",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Tu gardes ton calme, bravo Samuel !"
  },
  "carte": 606,
  "pays": "rs",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-19"
 }

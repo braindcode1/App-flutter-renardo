@@ -7,51 +7,68 @@
  "eleve": "emma",
  "titre": "Je découvre la flûte à bec",
  "badge": "Emma présente son cours",
- "accroche": "Je découvre la flûte à bec",
+ "accroche": "Une flûte taillée dans un os de vautour ?",
  "pages": [
   {
-   "texte": "La flûte à bec est un instrument à vent de la famille des bois.",
+   "texte": "La flûte à bec est un instrument à vent. Elle a sept trous devant et un derrière.",
    "dessin": {
-    "type": "image",
-    "src": 605
+    "type": "image"
    }
   },
   {
-   "texte": "Elle a un bec où l'on pose les lèvres, et des trous : sept devant et un derrière.",
+   "texte": "Ma main gauche est en haut, ma main droite en bas. Plus je bouche de trous, plus la note est grave.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Peu de trous",
+     "lignes": [
+      "note aiguë"
+     ]
+    },
+    "droite": {
+     "titre": "Beaucoup de trous",
+     "lignes": [
+      "note grave"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Avec le pouce et un doigt, je joue un si. Deux doigts : un la. Trois doigts : un sol.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "1 doigt : si",
+     "2 doigts : la",
+     "3 doigts : sol"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le secret, c'est de souffler tout doucement, comme pour faire de la buée.",
+   "dessin": {
+    "type": "mot",
+    "mot": "de la buée"
+   }
+  },
+  {
+   "texte": "Une très vieille flûte, taillée dans un os de vautour, a plus de 35 000 ans !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "bec",
-     "trous"
+     "os de vautour",
+     "35 000 ans"
     ]
-   }
-  },
-  {
-   "texte": "On place la main gauche en haut et la main droite en bas. Le pouce gauche ferme le trou de derrière.",
-   "dessin": {
-    "type": "mot",
-    "mot": "gauche en haut",
-    "src": 605,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "L'une des plus anciennes flûtes connues a été taillée dans un os de vautour il y a plus de 35 000 ans. On l'a trouvée dans une grotte, en Allemagne.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Exposé sans fausse note, Emma !"
  },
  "carte": 605,
  "pays": "mn",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-11"
 }

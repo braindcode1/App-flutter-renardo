@@ -7,51 +7,66 @@
  "eleve": "zoe",
  "titre": "La bonne question",
  "badge": "Zoé présente son cours",
- "accroche": "La bonne question",
+ "accroche": "Pourquoi l'I.A. répond-elle parfois à côté ?",
  "pages": [
   {
-   "texte": "Quand on écrit à une IA, on lui donne une consigne. Plus elle est précise, meilleure est la réponse.",
+   "texte": "Quand j'écris à une I.A., je lui donne une consigne. Plus elle est précise, meilleure est la réponse !",
    "dessin": {
-    "type": "image",
-    "src": 7
+    "type": "image"
    }
   },
   {
-   "texte": "« Parle-moi des animaux » est trop vague.",
+   "texte": "« Parle-moi des animaux », c'est trop vague. Quels animaux ? Et combien ?",
    "dessin": {
-    "type": "image",
-    "src": 7,
-    "zoom": [
-     70,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Trop vague",
+     "lignes": [
+      "Parle-moi des animaux"
+     ]
+    },
+    "droite": {
+     "titre": "Précis",
+     "lignes": [
+      "3 animaux de la neige",
+      "et où ils vivent"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "« Donne-moi 3 animaux qui vivent dans la neige et dis où ils vivent » est beaucoup mieux !",
+   "texte": "Mon secret tient en trois questions : quoi, combien et pour qui.",
    "dessin": {
-    "type": "image",
-    "src": 7,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "liste",
+    "lignes": [
+     "Quoi ?",
+     "Combien ?",
+     "Pour qui ?"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "Les grands appellent cette consigne un « prompt ». C'est un mot anglais qui veut dire « inciter, pousser à ».",
+   "texte": "Les grands appellent cette consigne un prompt. En anglais, ça veut dire « inciter, pousser à ».",
+   "dessin": {
+    "type": "mot",
+    "mot": "prompt"
+   }
+  },
+  {
+   "texte": "Alors, quelle question précise allez-vous poser la prochaine fois ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Quoi, combien, pour qui ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Excellente question, Zoé !"
  },
  "carte": 7,
  "pays": "bw",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-09"
 }

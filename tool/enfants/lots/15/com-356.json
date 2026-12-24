@@ -7,41 +7,58 @@
  "eleve": "zoe",
  "titre": "Le potager en carrés",
  "badge": "Mon jeu préféré",
- "accroche": "Combien de carreaux ?",
+ "accroche": "Un potager de 12 carreaux, ça ressemble à quoi ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le potager en carrés !",
+   "texte": "Ici, je dessine mon potager ! On me donne un nombre de carreaux, et je l'agrandis en les touchant.",
    "dessin": {
     "type": "question",
-    "texte": "Combien de carreaux ?"
+    "texte": "Où ajouter un carreau ?"
    }
   },
   {
-   "texte": "Combien de carreaux ? On y joue dès 9 ans !",
+   "texte": "Les carreaux dedans, c'est l'aire. Le tour, avec la clôture, c'est le périmètre.",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "Le potager en carrés",
-     "Dès 9 ans"
-    ],
-    "puces": true
+    "type": "compare",
+    "gauche": {
+     "titre": "Aire",
+     "lignes": [
+      "la surface"
+     ]
+    },
+    "droite": {
+     "titre": "Périmètre",
+     "lignes": [
+      "le tour"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Douze carreaux, ça peut faire 4 sur 3, ou 6 sur 2. Deux formes différentes, la même aire !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "4 × 3 = 12",
+     "6 × 2 = 12"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Au potager, je compte !",
   "titre": "Le potager en carrés",
-  "texte": "Combien de carreaux ?",
+  "texte": "Agrandis le potager, compte la clôture.",
   "kit": "potager-aires",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Tu cultives bien tes maths, Zoé !"
  },
  "carte": 446,
  "pays": "na",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-22"
 }

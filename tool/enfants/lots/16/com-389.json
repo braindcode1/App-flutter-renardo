@@ -7,53 +7,67 @@
  "eleve": "malik",
  "titre": "Les engrenages",
  "badge": "Malik présente son cours",
- "accroche": "Les engrenages",
+ "accroche": "Une roue qui tourne à l'envers de l'autre ?",
  "pages": [
   {
-   "texte": "Un engrenage, ce sont au moins deux roues dentées dont les dents s'emboîtent.",
+   "texte": "Un engrenage, ce sont au moins deux roues dentées. Leurs dents s'emboîtent !",
    "dessin": {
-    "type": "image",
-    "src": 289
+    "type": "image"
    }
   },
   {
-   "texte": "Quand une roue tourne, elle entraîne l'autre, qui tourne dans le sens inverse.",
+   "texte": "Quand une roue tourne, elle entraîne l'autre… dans le sens inverse !",
    "dessin": {
-    "type": "mot",
-    "mot": "sens inverse",
-    "src": 289,
-    "zoom": [
-     70,
-     45
+    "type": "compare",
+    "gauche": {
+     "titre": "Roue 1",
+     "lignes": [
+      "elle tourne à droite"
+     ]
+    },
+    "droite": {
+     "titre": "Roue 2",
+     "lignes": [
+      "elle tourne à gauche"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Une petite roue de 10 dents fait deux tours pendant qu'une grande de 20 dents n'en fait qu'un.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "10 + 10 = 20 dents",
+     "2 petits tours = 1 grand"
     ]
    }
   },
   {
-   "texte": "La taille compte : si une petite roue de 10 dents entraîne une grande roue de 20 dents, la petite fait 2 tours pendant que la grande n'en fait qu'un.",
+   "texte": "On en trouve dans l'horloge, la boîte à musique ou le batteur à œufs à manivelle.",
    "dessin": {
-    "type": "mot",
-    "mot": "2 tours",
-    "src": 289,
-    "zoom": [
-     30,
-     45
+    "type": "mots",
+    "mots": [
+     "horloge",
+     "boîte à musique",
+     "batteur à œufs"
     ]
    }
   },
   {
-   "texte": "Le mécanisme d'Anticythère, retrouvé dans une épave en Grèce, a plus de 2 000 ans et contient déjà des dizaines de roues dentées.",
+   "texte": "Et un mécanisme grec, retrouvé dans une épave, a plus de 2 000 ans. Déjà plein de roues dentées !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mot",
+    "mot": "plus de 2 000 ans"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tout s'emboîte, bravo Malik !"
  },
  "carte": 289,
  "pays": "sm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-24"
 }

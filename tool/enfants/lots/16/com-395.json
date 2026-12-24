@@ -7,51 +7,56 @@
  "eleve": "lucia",
  "titre": "Poli avec l'IA ?",
  "badge": "Lucía présente son cours",
- "accroche": "Poli avec l'IA ?",
+ "accroche": "Faut-il dire merci à une IA ?",
  "pages": [
   {
-   "texte": "Une IA n'est pas triste si tu ne dis pas merci : elle n'a pas de sentiments.",
+   "texte": "Si je ne dis pas merci à une IA, elle n'est pas triste. Elle n'a pas de sentiments !",
    "dessin": {
-    "type": "image",
-    "src": 11
+    "type": "compare",
+    "gauche": {
+     "titre": "Une IA",
+     "lignes": [
+      "pas de sentiments"
+     ]
+    },
+    "droite": {
+     "titre": "Une personne",
+     "lignes": [
+      "des sentiments"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Mais tes habitudes, elles, te suivent partout !",
+   "texte": "Alors, pourquoi être poli ? Parce que mes habitudes me suivent partout, même avec les gens !",
    "dessin": {
-    "type": "image",
-    "src": 11,
-    "zoom": [
-     70,
-     45
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Et une demande calme et bien écrite donne souvent une réponse plus claire.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Demande claire",
+     "Réponse claire"
     ]
    }
   },
   {
-   "texte": "Si tu t'entraînes à être clair et poli avec une machine, tu le seras aussi avec les gens.",
+   "texte": "Une IA qui répond gentiment n'est pas une vraie amie. Mes vrais amis, c'est vous !",
    "dessin": {
-    "type": "image",
-    "src": 11,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Une IA qui répond gentiment n'est pas ton amie pour de vrai. Tes vrais amis, ce sont les personnes autour de toi.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mot",
+    "mot": "mes vrais amis"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Merci beaucoup, Lucía !"
  },
  "carte": 11,
  "pays": "se",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-30"
 }

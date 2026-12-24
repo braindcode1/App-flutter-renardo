@@ -7,51 +7,68 @@
  "eleve": "sofia",
  "titre": "Les besoins d'une plante",
  "badge": "Sofia présente son cours",
- "accroche": "Les besoins d'une plante",
+ "accroche": "Que devient une plante dans un placard ?",
  "pages": [
   {
-   "texte": "Une plante est vivante : elle a des besoins. Elle a besoin d'eau : ses racines la puisent dans la terre.",
-   "dessin": {
-    "type": "image",
-    "src": 199
-   }
-  },
-  {
-   "texte": "Sans eau, elle se fane. Elle a besoin de lumière : grâce à elle, ses feuilles fabriquent sa nourriture.",
+   "texte": "Une plante est vivante, alors elle a des besoins : de l'eau, de la lumière et de l'air.",
    "dessin": {
     "type": "mots",
     "mots": [
      "eau",
      "lumière",
-     "feuilles"
+     "air"
     ]
    }
   },
   {
-   "texte": "Enfermée dans un placard, elle jaunit et pousse mal.",
+   "texte": "Ses racines puisent l'eau dans la terre. Et grâce à la lumière, ses feuilles fabriquent sa nourriture.",
    "dessin": {
-    "type": "image",
-    "src": 199,
-    "zoom": [
-     30,
-     45
+    "type": "mot",
+    "mot": "racines et feuilles"
+   }
+  },
+  {
+   "texte": "Dans un placard, elle jaunit et pousse mal. Sans eau, elle se fane.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Dans le noir",
+     "lignes": [
+      "elle jaunit"
+     ]
+    },
+    "droite": {
+     "titre": "Sans eau",
+     "lignes": [
+      "elle se fane"
+     ]
+    },
+    "signe": "et"
+   }
+  },
+  {
+   "texte": "Pour vérifier, je prends deux plantes pareilles. J'en arrose une seule, et je compare après une semaine.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Deux plantes pareilles",
+     "J'arrose une seule",
+     "Je compare"
     ]
    }
   },
   {
-   "texte": "Une plante posée près d'une fenêtre se penche peu à peu vers la lumière.",
+   "texte": "Et près d'une fenêtre, la plante se penche peu à peu vers la lumière. Observez les vôtres !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "image"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu as la main verte, Sofia !"
  },
  "carte": 199,
  "pays": "km",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-05"
 }

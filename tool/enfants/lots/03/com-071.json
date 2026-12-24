@@ -7,52 +7,69 @@
  "eleve": "noe",
  "titre": "Les couleurs : rojo, azul, verde…",
  "badge": "Noé présente son cours",
- "accroche": "Les couleurs : rojo, azul, verde…",
+ "accroche": "Sais-tu dire « jaune » en espagnol ?",
  "pages": [
   {
-   "texte": "Voici des couleurs en espagnol : rojo (ro-kho) rouge, azul (a-soul) bleu, verde (bèr-dé) vert, amarillo (a-ma-ri-yo) jaune.",
-   "dessin": {
-    "type": "image",
-    "src": 181
-   }
-  },
-  {
-   "texte": "Il y a aussi blanco (blann-ko) blanc, negro (né-gro) noir, rosa (ro-sa) rose, naranja (na-rann-kha) orange.",
+   "texte": "Rojo, amarillo ! Ce sont les deux couleurs principales du drapeau de l'Espagne.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "blanco",
-     "negro",
-     "rosa",
-     "naranja"
+     "rojo",
+     "amarillo"
     ]
    }
   },
   {
-   "texte": "Le j espagnol se dit en soufflant fort au fond de la gorge. Certaines couleurs ressemblent au français : verde, blanco, rosa.",
+   "texte": "Rojo veut dire rouge. Pour dire ce J, on souffle fort au fond de la gorge. Essayez !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "verde",
-     "blanco",
-     "rosa"
-    ]
+    "type": "mot",
+    "mot": "rojo"
    }
   },
   {
-   "texte": "Le drapeau de l'Espagne a deux couleurs principales : le rouge et le jaune, rojo y amarillo.",
+   "texte": "Certaines couleurs ressemblent au français : verde, blanco, rosa. Trop facile !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "verde : vert",
+     "blanco : blanc",
+     "rosa : rose"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "D'autres sont des pièges : azul veut dire bleu, et amarillo veut dire jaune !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Azul",
+     "lignes": [
+      "bleu"
+     ]
+    },
+    "droite": {
+     "titre": "Amarillo",
+     "lignes": [
+      "jaune"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Je montre une feuille d'arbre et je dis : verde ! Et le ciel, comment le dites-vous ? Azul !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "De quelle couleur est le ciel ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "¡Muy bien, Noé!"
  },
  "carte": 181,
  "pays": "kh",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-12"
 }

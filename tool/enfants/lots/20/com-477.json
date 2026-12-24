@@ -7,51 +7,69 @@
  "eleve": "priya",
  "titre": "J'écris les paroles d'une chanson",
  "badge": "Priya présente son cours",
- "accroche": "J'écris les paroles d'une chanson",
+ "accroche": "Et si vous écriviez votre propre chanson ?",
  "pages": [
   {
-   "texte": "Pour écrire une chanson, choisis d'abord un sujet : la pluie, un ami, un voyage.",
-   "dessin": {
-    "type": "image",
-    "src": 613
-   }
-  },
-  {
-   "texte": "Écris ensuite le refrain : deux à quatre lignes courtes, faciles à retenir, qui disent l'idée principale.",
+   "texte": "Toutes les chansons commencent par une idée : la pluie, un ami, un voyage… Quelle est la vôtre ?",
    "dessin": {
     "type": "mots",
     "mots": [
-     "refrain",
-     "courtes"
+     "la pluie",
+     "un ami",
+     "un voyage"
     ]
    }
   },
   {
-   "texte": "Puis viennent les couplets, qui racontent les détails.",
+   "texte": "D'abord, j'écris le refrain : quelques lignes courtes, faciles à retenir. Puis les couplets racontent les détails.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le refrain",
+     "lignes": [
+      "court",
+      "facile à retenir"
+     ]
+    },
+    "droite": {
+     "titre": "Les couplets",
+     "lignes": [
+      "les détails"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "À la fin des lignes, je cherche des rimes. « Matin » et « jardin », ça sonne bien !",
    "dessin": {
     "type": "mot",
-    "mot": "couplets",
-    "src": 613,
-    "zoom": [
-     30,
-     45
-    ]
+    "mot": "rimes"
    }
   },
   {
-   "texte": "Beaucoup de chansons anciennes n'ont pas d'auteur connu : elles sont passées de bouche en bouche pendant des siècles. On les appelle des chansons traditionnelles.",
+   "texte": "Je compte aussi les syllabes : 8 dans une ligne, 8 dans la suivante. Et ça tombe en rythme !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Au brouillon, je relis, je change un mot, je recommence. Tous les auteurs font pareil !",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "Je chante",
+     "Je relis",
+     "Je change un mot"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "On veut l'écouter en boucle, Priya !"
  },
  "carte": 613,
  "pays": "iq",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-21"
 }
