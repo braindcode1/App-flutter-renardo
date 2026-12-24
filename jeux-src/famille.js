@@ -62,6 +62,6 @@ function teindre(materiau, { pull, poil }) {
 /** Habille une copie du modèle (déjà normalisée à 1,70 m, au repos) : couleurs, accessoires, proportions. */
 export function habiller(objet, id) {
   const M = membre(id); if (!M?.pull) return objet; objet.updateMatrixWorld(true); const os = {}; objet.traverse((n) => { if (n.isBone) os[n.name.replace(/^mixamorig:?/, '')] = n; if (n.isMesh) n.material = teindre(n.material, M); });
-  for (const a of M.acc || []) { const [porteur, objets] = ACC[a](M.couleurs?.[a]); const g = new THREE.Group(); g.add(...objets); if (porteur === 'Head') g.position.y = 0.09; objet.add(g); g.updateMatrixWorld(true); (os[porteur] || os.Head).attach(g); }
+  for (const a of M.acc || []) { const [porteur, objets] = ACC[a](M.couleurs?.[a]); const g = new THREE.Group(); g.add(...objets); g.position.y = porteur === 'Head' ? -0.09 : porteur === 'RightHand' ? 0 : -0.1; /* le lapin a la tête plus basse, sous ses longues oreilles */ objet.add(g); g.updateMatrixWorld(true); (os[porteur] || os.Head).attach(g); }
   os.Head.scale.multiplyScalar(M.tete || 1); objet.userData.dos = M.dos || 0; objet.userData.colonne = os.Spine1; const e = M.t / 1.7; for (const c of objet.children) { c.scale.multiplyScalar(e); c.position.multiplyScalar(e); } return objet;
 }
