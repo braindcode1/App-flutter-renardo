@@ -172,7 +172,7 @@ class _CoquilleState extends State<Coquille> {
       Parents(contenu: widget.contenu, progres: widget.progres),
     ];
     return Scaffold(
-      body: SafeArea(bottom: false, child: IndexedStack(index: onglet, children: pages)),
+      body: SafeArea(bottom: false, child: IndexedStack(index: onglet, children: [for (final (i, page) in pages.indexed) TickerMode(enabled: i == onglet, child: page)])),
       bottomNavigationBar: NavigationBar(
         selectedIndex: onglet,
         onDestinationSelected: (i) => setState(() => onglet = i),

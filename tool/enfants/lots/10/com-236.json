@@ -7,50 +7,74 @@
  "eleve": "nathan",
  "titre": "Je me repère sur le planisphère",
  "badge": "Nathan présente son cours",
- "accroche": "Je me repère sur le planisphère",
+ "accroche": "Comment trouver n'importe quel point du globe ?",
  "pages": [
   {
-   "texte": "Sur un planisphère, on trace des lignes imaginaires. L'équateur fait le tour de la Terre, à égale distance des deux pôles.",
+   "texte": "Sur le planisphère, il y a des lignes, mais personne ne les a vues en vrai : elles sont imaginaires !",
    "dessin": {
-    "type": "image",
-    "src": 531
+    "type": "image"
    }
   },
   {
-   "texte": "Il la partage en deux hémisphères : le nord, où se trouve l'Europe, et le sud, où se trouve l'Australie.",
+   "texte": "L'équateur partage la Terre en deux hémisphères : l'Europe est au nord, l'Australie est au sud.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "hémisphères",
-     "nord",
-     "sud"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Hémisphère nord",
+     "lignes": [
+      "l'Europe"
+     ]
+    },
+    "droite": {
+     "titre": "Hémisphère sud",
+     "lignes": [
+      "l'Australie"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Les lignes parallèles à l'équateur s'appellent justement des parallèles.",
+   "texte": "Les parallèles donnent la latitude, au nord ou au sud. Les méridiens donnent la longitude, à l'est ou à l'ouest.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "équateur",
-     "parallèles"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Latitude",
+     "lignes": [
+      "nord ou sud",
+      "les parallèles"
+     ]
+    },
+    "droite": {
+     "titre": "Longitude",
+     "lignes": [
+      "est ou ouest",
+      "les méridiens"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Le tour de la Terre à l'équateur mesure environ 40 000 kilomètres. Le méridien zéro traverse aussi l'ouest de la France, en Normandie par exemple.",
+   "texte": "Le méridien zéro passe par Greenwich, à Londres. Et il traverse aussi la Normandie !",
+   "dessin": {
+    "type": "mot",
+    "mot": "Greenwich"
+   }
+  },
+  {
+   "texte": "Le tour de la Terre à l'équateur fait environ 40 000 kilomètres. Vous le feriez à pied, vous ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "40 000 km à pied ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu ne perds jamais le nord, Nathan !"
  },
  "carte": 531,
  "pays": "mc",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-24"
 }

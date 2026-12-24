@@ -7,41 +7,71 @@
  "eleve": "samuel",
  "titre": "Les maillons de la chaîne",
  "badge": "Mon jeu préféré",
- "accroche": "Qui est mangé par qui ?",
+ "accroche": "Qui mange la sauterelle ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les maillons de la chaîne !",
+   "texte": "Une sauterelle grignote de l'herbe. Mais attention, quelqu'un a faim derrière elle !",
    "dessin": {
-    "type": "question",
-    "texte": "Qui est mangé par qui ?"
+    "type": "mots",
+    "mots": [
+     "l'herbe",
+     "la sauterelle",
+     "???"
+    ]
    }
   },
   {
-   "texte": "Qui est mangé par qui ? On y joue dès 9 ans !",
+   "texte": "C'est la grenouille ! Puis la couleuvre mange la grenouille, et l'aigle mange la couleuvre.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Les maillons de la chaîne",
-     "Dès 9 ans"
-    ],
-    "puces": true
+     "La sauterelle",
+     "La grenouille",
+     "La couleuvre",
+     "L'aigle"
+    ]
+   }
+  },
+  {
+   "texte": "Dans le jeu, je touche les êtres vivants dans l'ordre : qui est mangé par qui ?",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "L'herbe",
+     "lignes": [
+      "est mangée"
+     ]
+    },
+    "droite": {
+     "titre": "La sauterelle",
+     "lignes": [
+      "mange l'herbe"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "On appelle ça une chaîne alimentaire. Chaque maillon nourrit le suivant !",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel est le premier maillon ?"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez former la chaîne avec moi !",
   "titre": "Les maillons de la chaîne",
-  "texte": "Qui est mangé par qui ?",
+  "texte": "Je remets la chaîne dans le bon ordre.",
   "kit": "chaine-alimentaire",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "La chaîne est complète, Samuel !"
  },
  "carte": 14,
  "pays": "et",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-03"
 }

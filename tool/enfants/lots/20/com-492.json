@@ -7,41 +7,71 @@
  "eleve": "lucia",
  "titre": "La tirelire de mon projet",
  "badge": "Mon jeu préféré",
- "accroche": "Un peu chaque semaine",
+ "accroche": "Garder 2 € ou les dépenser tout de suite ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La tirelire de mon projet !",
+   "texte": "J'ai un projet, mais il coûte des sous. Heureusement, j'ai une tirelire… et de la patience !",
    "dessin": {
     "type": "question",
-    "texte": "Un peu chaque semaine"
+    "texte": "Quel est votre projet ?"
    }
   },
   {
-   "texte": "Un peu chaque semaine. On y joue dès 8 ans !",
+   "texte": "Chaque semaine, je reçois 2 € pour de faux. Je les garde, ou je dépense 1 € pour une petite envie.",
    "dessin": {
-    "type": "liste",
+    "type": "compare",
+    "gauche": {
+     "titre": "Je garde",
+     "lignes": [
+      "+ 2 €"
+     ]
+    },
+    "droite": {
+     "titre": "Une petite envie",
+     "lignes": [
+      "il reste 1 €"
+     ]
+    },
+    "signe": "ou"
+   }
+  },
+  {
+   "texte": "Ensuite, je calcule ce qu'il y a dans la tirelire. Avec 2 € par semaine, au bout de 3 semaines : 6 € !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "2 + 2 = 4",
+     "4 + 2 = 6",
+     "3 × 2 = 6"
+    ]
+   }
+  },
+  {
+   "texte": "Un peu chaque semaine, et le projet se rapproche. Encore un effort… J'ai réussi !",
+   "dessin": {
+    "type": "etapes",
     "lignes": [
-     "La tirelire de mon projet",
-     "Dès 8 ans"
-    ],
-    "puces": true
+     "Mon projet",
+     "J'économise",
+     "Encore un effort",
+     "J'ai réussi !"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "On remplit la tirelire ?",
   "titre": "La tirelire de mon projet",
-  "texte": "Un peu chaque semaine",
+  "texte": "Gardez ou dépensez, puis calculez",
   "kit": "tirelire-projet",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Quelle patience, Lucía !"
  },
  "carte": 266,
  "pays": "ie",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-05-06"
 }

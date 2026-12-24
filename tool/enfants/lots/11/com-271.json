@@ -7,52 +7,76 @@
  "eleve": "kenji",
  "titre": "Lire une carte d'orientation",
  "badge": "Kenji présente son cours",
- "accroche": "Lire une carte d'orientation",
+ "accroche": "Le chemin le plus court est-il le plus rapide ?",
  "pages": [
   {
-   "texte": "Une carte d'orientation est très précise. Trois outils t'aident à la lire.",
+   "texte": "En course d'orientation, je dois trouver des balises avec une carte. Mes trois outils : la légende, l'échelle et la boussole.",
    "dessin": {
-    "type": "image",
-    "src": 586
-   }
-  },
-  {
-   "texte": "La légende explique les couleurs : bleu pour l'eau, jaune pour les terrains découverts, blanc pour la forêt où l'on court facilement.",
-   "dessin": {
-    "type": "mot",
-    "mot": "légende",
-    "src": 586,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "la légende",
+     "l'échelle",
+     "la boussole"
     ]
    }
   },
   {
-   "texte": "Il y a aussi du vert pour la végétation qui freine, du brun pour le relief, du noir pour les rochers, les chemins et les bâtiments.",
+   "texte": "La légende explique les couleurs. Le bleu, c'est l'eau ; le vert, la végétation qui freine ; le brun, le relief.",
    "dessin": {
-    "type": "image",
-    "src": 586,
-    "zoom": [
-     30,
-     45
+    "type": "liste",
+    "lignes": [
+     "Bleu : l'eau",
+     "Vert : la végétation qui freine",
+     "Brun : le relief",
+     "Blanc : la forêt facile"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "L'échelle donne les distances. À 1/10 000, un centimètre sur la carte représente 100 mètres sur le terrain !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "échelle 1/10 000",
+     "1 cm → 10 000 cm",
+     "10 000 cm = 100 m"
     ]
    }
   },
   {
-   "texte": "Dans une course, chaque balise porte un code. Il permet de vérifier que l'on a trouvé la bonne, et pas celle d'un autre parcours.",
+   "texte": "Avec la boussole, je tourne la carte jusqu'à ce que son nord soit du même côté que l'aiguille.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Alors, tout droit dans le bois touffu ? Non ! Un chemin plus long peut être plus rapide.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Bois touffu",
+     "lignes": [
+      "plus court",
+      "mais lent"
+     ]
+    },
+    "droite": {
+     "titre": "Chemin",
+     "lignes": [
+      "plus long",
+      "mais rapide"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu as trouvé ta balise, Kenji !"
  },
  "carte": 586,
  "pays": "bb",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-28"
 }

@@ -7,49 +7,64 @@
  "eleve": "chloe",
  "titre": "De quoi est fait l'air ?",
  "badge": "Chloé présente son cours",
- "accroche": "De quoi est fait l'air ?",
+ "accroche": "Dans l'air, l'oxygène n'est pas le premier !",
  "pages": [
   {
-   "texte": "L'air n'est pas un seul gaz : c'est un mélange de gaz invisibles.",
+   "texte": "L'air, ce n'est pas un seul gaz. C'est un mélange de gaz invisibles !",
    "dessin": {
-    "type": "image",
-    "src": 522
+    "type": "image"
    }
   },
   {
-   "texte": "Imagine 100 billes pour représenter l'air sec. 78 billes bleues : c'est le diazote, souvent appelé azote.",
+   "texte": "Imaginez 100 billes : 78 pour le diazote, 21 pour le dioxygène et une pour tous les autres gaz.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "78",
-     "diazote"
+    "type": "calcul",
+    "etapes": [
+     "78 + 21 + 1 = 100"
     ]
    }
   },
   {
-   "texte": "21 billes rouges : c'est le dioxygène, l'oxygène dont notre corps a besoin pour vivre.",
+   "texte": "Le dioxyde de carbone est très rare : environ 4 parts sur 10 000 !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "21",
-     "dioxygène"
+     "4 sur 10 000"
     ]
    }
   },
   {
-   "texte": "Sans aucun effet de serre naturel, la Terre serait glacée. Mais quand ces gaz augmentent trop, le climat se réchauffe.",
+   "texte": "Avec la vapeur d'eau et le méthane, il retient une partie de la chaleur : c'est l'effet de serre.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mot",
+    "mot": "effet de serre"
+   }
+  },
+  {
+   "texte": "Sans lui, la Terre serait glacée. Mais s'il y a trop de ces gaz, le climat se réchauffe.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Aucun effet",
+     "lignes": [
+      "une Terre glacée"
+     ]
+    },
+    "droite": {
+     "titre": "Trop de gaz",
+     "lignes": [
+      "le climat se réchauffe"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Une bouffée d'air frais, merci Chloé !"
  },
  "carte": 522,
  "pays": "dk",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-28"
 }

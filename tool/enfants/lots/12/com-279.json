@@ -7,41 +7,65 @@
  "eleve": "lucia",
  "titre": "De quoi c'est fait ?",
  "badge": "Mon jeu préféré",
- "accroche": "Touche la matière",
+ "accroche": "Une clé, une bûche, un doudou : c'est en quoi ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : De quoi c'est fait ? !",
+   "texte": "Une table en tissu, une vitre en bois… Ça ne marcherait pas très bien ! Chaque objet a sa matière.",
    "dessin": {
     "type": "question",
-    "texte": "Touche la matière"
+    "texte": "Une vitre en bois ?"
    }
   },
   {
-   "texte": "Touche la matière. On y joue dès 6 ans !",
+   "texte": "Dans le jeu, un objet arrive sur la colline. Je touche le matériau dont il est fait !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Un objet arrive",
+     "Je l'observe",
+     "Je touche le matériau"
+    ]
+   }
+  },
+  {
+   "texte": "La clé est en métal, la bûche en bois, le bocal en verre et le doudou en tissu.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "De quoi c'est fait ?",
-     "Dès 6 ans"
+     "Métal : une clé",
+     "Bois : une bûche",
+     "Verre : un bocal",
+     "Tissu : un doudou"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "Et vous, combien de matières voyez-vous dans la classe ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bois",
+     "métal",
+     "verre",
+     "tissu"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Je trouve la bonne matière !",
   "titre": "De quoi c'est fait ?",
-  "texte": "Touche la matière",
+  "texte": "Bois, métal, verre ou tissu ?",
   "kit": "matieres-objets",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Un exposé solide, Lucía !"
  },
  "carte": 383,
  "pays": "ga",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-10-06"
 }

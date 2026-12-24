@@ -7,47 +7,67 @@
  "eleve": "jade",
  "titre": "Multiplier deux décimaux",
  "badge": "Jade présente son cours",
- "accroche": "Multiplier deux décimaux",
+ "accroche": "Multiplier peut donner un résultat plus petit !",
  "pages": [
   {
-   "texte": "Un rectangle mesure 1,2 dm sur 0,3 dm.",
-   "dessin": {
-    "type": "image",
-    "src": 463
-   }
-  },
-  {
-   "texte": "Quelle est son aire ? En centimètres, c'est 12 cm sur 3 cm : 12 × 3 = 36 petits carrés de 1 cm².",
+   "texte": "Multiplier, ça agrandit toujours ? Eh non ! 45 fois 0,1, ça fait seulement 4,5.",
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "12 × 3 = 36"
+     "45 × 0,1 = 4,5",
+     "45 ÷ 10 = 4,5"
     ]
    }
   },
   {
-   "texte": "Or 100 cm² font 1 dm², donc l'aire est de 36 centièmes : 1,2 × 0,3 = 0,36.",
+   "texte": "Pour 2,4 fois 1,5, j'oublie d'abord les virgules : 24 fois 15, ça fait 360.",
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "1,2 × 0,3 = 0,36"
+     "2,4 × 1,5 = ?",
+     "24 × 15 = 360"
     ]
    }
   },
   {
-   "texte": "Multiplier par 0,1, c'est prendre un dixième du nombre, donc le diviser par 10. Par exemple, 45 × 0,1 = 4,5.",
+   "texte": "Des dixièmes fois des dixièmes, ça donne des centièmes. Et 360 centièmes, c'est 3,6 !",
+   "dessin": {
+    "type": "mot",
+    "mot": "centièmes"
+   }
+  },
+  {
+   "texte": "Je vérifie : 2,4 fois 1,5, c'est proche de 2 fois 1,5, donc de 3. 3,6 est possible, mais pas 36 !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "3,6",
+     "lignes": [
+      "proche de 3 : oui"
+     ]
+    },
+    "droite": {
+     "titre": "36",
+     "lignes": [
+      "bien trop grand"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Un nombre multiplié par moins que 1 devient plus petit. Avouez, c'est surprenant !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Et 80 × 0,1 ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Virgules domptées, bravo Jade !"
  },
  "carte": 463,
  "pays": "fr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-05-05"
 }

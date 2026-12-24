@@ -7,41 +7,71 @@
  "eleve": "lucia",
  "titre": "Le permis vélo",
  "badge": "Mon jeu préféré",
- "accroche": "Roule prudemment jusqu'au bout",
+ "accroche": "Aurez-vous votre permis… vélo ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le permis vélo !",
+   "texte": "À vélo aussi, il y a des règles ! Je commence par choisir le bon équipement.",
    "dessin": {
-    "type": "question",
-    "texte": "Roule prudemment jusqu'au bout"
+    "type": "mots",
+    "mots": [
+     "un casque",
+     "une sonnette",
+     "des lumières",
+     "des freins"
+    ]
    }
   },
   {
-   "texte": "Roule prudemment jusqu'au bout. On y joue dès 6 ans !",
+   "texte": "Le casque est obligatoire avant 12 ans. Et il doit être bien attaché !",
    "dessin": {
-    "type": "liste",
+    "type": "question",
+    "texte": "Votre casque est-il attaché ?"
+   }
+  },
+  {
+   "texte": "Ensuite, je roule sur la piste. Au stop, je m'arrête. Pour tourner à gauche, je tends le bras gauche.",
+   "dessin": {
+    "type": "etapes",
     "lignes": [
-     "Le permis vélo",
-     "Dès 6 ans"
-    ],
-    "puces": true
+     "Stop : je m'arrête",
+     "Je tends le bras",
+     "Je tourne"
+    ]
+   }
+  },
+  {
+   "texte": "Un casque audio à vélo ? C'est interdit ! Il faut entendre ce qui se passe autour de soi.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Casque de vélo",
+     "lignes": [
+      "oui, bien attaché"
+     ]
+    },
+    "droite": {
+     "titre": "Casque audio",
+     "lignes": [
+      "interdit !"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "En selle, et prudence !",
   "titre": "Le permis vélo",
-  "texte": "Roule prudemment jusqu'au bout",
+  "texte": "Choisissez l'équipement et le bon geste",
   "kit": "permis-velo",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Permis accordé, bravo Lucía !"
  },
  "carte": 532,
  "pays": "ye",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-15"
 }

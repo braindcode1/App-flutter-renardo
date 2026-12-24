@@ -7,41 +7,68 @@
  "eleve": "lucia",
  "titre": "La roue de l'électricité",
  "badge": "Mon jeu préféré",
- "accroche": "Tourne et réponds",
+ "accroche": "Panne de lumière ! Qui répare l'ampoule ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La roue de l'électricité !",
+   "texte": "Oh non, l'ampoule est éteinte ! Quelque chose coupe le circuit, et je dois trouver quoi.",
    "dessin": {
     "type": "question",
-    "texte": "Tourne et réponds"
+    "texte": "Qu'est-ce qui coupe le circuit ?"
    }
   },
   {
-   "texte": "Tourne et réponds. On y joue dès 7 ans !",
+   "texte": "Je cherche la panne et je la touche pour la réparer. Circuit fermé ? L'ampoule s'allume !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Circuit ouvert",
+     "lignes": [
+      "ampoule éteinte"
+     ]
+    },
+    "droite": {
+     "titre": "Circuit fermé",
+     "lignes": [
+      "ampoule allumée"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "J'apprends aussi qu'une pile a deux bornes : la petite lamelle, c'est le +, et la grande, c'est le –.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "La roue de l'électricité",
-     "Dès 7 ans"
+     "Petite lamelle : borne +",
+     "Grande lamelle : borne –"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "Et je retiens la règle la plus importante : on ne joue jamais avec une prise !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Prise : danger !"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez réparer la lumière avec moi !",
   "titre": "La roue de l'électricité",
-  "texte": "Tourne et réponds",
+  "texte": "Je trouve ce qui coupe le circuit.",
   "kit": "circuit-ampoule",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Et la lumière fut ! Bravo, Lucía !"
  },
  "carte": 376,
  "pays": "do",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-12"
 }

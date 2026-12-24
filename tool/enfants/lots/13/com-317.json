@@ -7,41 +7,53 @@
  "eleve": "zoe",
  "titre": "Le voyage de la pomme",
  "badge": "Mon jeu préféré",
- "accroche": "Dans ton corps, tout droit !",
+ "accroche": "Où va la pomme une fois avalée ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le voyage de la pomme !",
+   "texte": "J'ai croqué une pomme, et la voilà partie en voyage dans mon corps ! C'est l'idée de ce jeu.",
    "dessin": {
     "type": "question",
-    "texte": "Dans ton corps, tout droit !"
+    "texte": "Où va la pomme ?"
    }
   },
   {
-   "texte": "Dans ton corps, tout droit ! On y joue dès 8 ans !",
+   "texte": "Je choisis où elle va, puis ce qui se passe dans chaque organe.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "la bouche",
+     "l'œsophage",
+     "l'estomac",
+     "l'intestin grêle"
+    ]
+   }
+  },
+  {
+   "texte": "Après l'intestin grêle, elle passe dans le gros intestin. Et la sortie ? Aux toilettes, bien sûr !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Le voyage de la pomme",
-     "Dès 8 ans"
+     "l'intestin grêle",
+     "le gros intestin",
+     "la sortie, aux toilettes"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "En route, petite pomme !",
   "titre": "Le voyage de la pomme",
-  "texte": "Dans ton corps, tout droit !",
+  "texte": "Guide la pomme d'un organe à l'autre.",
   "kit": "voyage-pomme",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Quel voyage croquant, Zoé !"
  },
  "carte": 406,
  "pays": "pl",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-13"
 }

@@ -7,10 +7,41 @@
  "eleve": "adam",
  "titre": "Guyana",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Guyana !",
+ "accroche": "Un pays d'Amérique du Sud qui parle anglais !",
  "pages": [
   {
-   "texte": "Capitale : Georgetown. On y parle : anglais, créole.",
+   "texte": "On s'envole pour l'Amérique du Sud, au Guyana ! La capitale, c'est Georgetown.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-gy.webp",
+    "legende": "Georgetown"
+   }
+  },
+  {
+   "texte": "On y parle anglais et créole. C'est une ancienne colonie britannique, indépendante depuis 1966.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "anglais",
+     "créole",
+     "indépendant en 1966"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Au menu : du pepperpot, un ragoût épicé. Attention, ça pique !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pepperpot",
+     "ragoût",
+     "épicé"
+    ]
+   }
+  },
+  {
+   "texte": "Et le sport, là-bas ? On joue au cricket ! Ses voisins sont le Brésil, le Suriname et le Venezuela.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-gy.webp",
@@ -18,31 +49,18 @@
    }
   },
   {
-   "texte": "On y joue au cricket.",
+   "texte": "Et vous, vous avez déjà essayé le cricket ?",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Georgetown",
-     "Amérique du Sud"
-    ]
-   }
-  },
-  {
-   "texte": "À table ! Pepperpot, ragoût épicé.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Pepperpot, ragoût épicé"
-    ]
+    "type": "question",
+    "texte": "Qui veut jouer au cricket ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Superbe escale, Adam !"
  },
  "carte": 197,
  "pays": "gy",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-25"
 }

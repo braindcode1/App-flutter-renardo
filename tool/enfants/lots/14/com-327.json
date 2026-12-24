@@ -7,51 +7,74 @@
  "eleve": "jade",
  "titre": "Les grands nombres",
  "badge": "Jade présente son cours",
- "accroche": "Les grands nombres",
+ "accroche": "Vous savez lire 642 130 du premier coup ?",
  "pages": [
   {
-   "texte": "On range les chiffres par classes de trois : la classe des mille et la classe des unités simples.",
+   "texte": "Pour lire un grand nombre, je fais des paquets de trois chiffres : les mille, puis les unités.",
    "dessin": {
-    "type": "image",
-    "src": 157
+    "type": "compare",
+    "gauche": {
+     "titre": "Les mille",
+     "lignes": [
+      "642"
+     ]
+    },
+    "droite": {
+     "titre": "Les unités",
+     "lignes": [
+      "130"
+     ]
+    },
+    "signe": "+"
    }
   },
   {
-   "texte": "642 130 se lit « six cent quarante-deux mille cent trente ».",
+   "texte": "642 130 se lit donc : six cent quarante-deux mille cent trente. Facile !",
    "dessin": {
     "type": "mots",
     "mots": [
+     "six cent quarante-deux",
      "mille",
-     "642 130"
+     "cent trente"
     ]
    }
   },
   {
-   "texte": "Il y a 6 centaines de mille, 4 dizaines de mille, 2 unités de mille, 1 centaine, 3 dizaines, 0 unité.",
+   "texte": "Pour comparer, je compte d'abord les chiffres. 98 765 en a moins que 120 004 : il est plus petit.",
    "dessin": {
-    "type": "mot",
-    "mot": "mille",
-    "src": 157,
-    "zoom": [
-     30,
-     45
+    "type": "calcul",
+    "etapes": [
+     "98 765 → 5 chiffres",
+     "120 004 → 6 chiffres",
+     "98 765 < 120 004"
     ]
    }
   },
   {
-   "texte": "Un éléphant pèse environ 6 000 kg, et une baleine bleue environ 150 000 kg !",
+   "texte": "Une baleine bleue pèse environ 150 000 kg, et un éléphant environ 6 000 kg. Quels nombres !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "compare",
+    "gauche": {
+     "titre": "Éléphant",
+     "lignes": [
+      "environ 6 000 kg"
+     ]
+    },
+    "droite": {
+     "titre": "Baleine bleue",
+     "lignes": [
+      "environ 150 000 kg"
+     ]
+    },
+    "signe": "<"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Bravo mille fois, Jade !"
  },
  "carte": 157,
  "pays": "do",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-23"
 }

@@ -7,51 +7,65 @@
  "eleve": "lucia",
  "titre": "Ma bande dessinée",
  "badge": "Lucía présente son cours",
- "accroche": "Ma bande dessinée",
+ "accroche": "À quoi sert une bulle en forme de nuage ?",
  "pages": [
   {
-   "texte": "Une BD raconte une histoire en cases. Chaque case montre un moment : le début, l'action, le problème, la fin.",
+   "texte": "Dans une BD, une bulle en nuage montre ce que le personnage pense, pas ce qu'il dit !",
    "dessin": {
-    "type": "image",
-    "src": 20
+    "type": "compare",
+    "gauche": {
+     "titre": "Bulle simple",
+     "lignes": [
+      "il parle"
+     ]
+    },
+    "droite": {
+     "titre": "Bulle nuage",
+     "lignes": [
+      "il pense"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Tu peux demander à une IA des idées de dialogues pour les bulles.",
+   "texte": "Moi aussi, je crée ma BD ! Chaque case montre un moment de l'histoire.",
    "dessin": {
-    "type": "image",
-    "src": 20,
-    "zoom": [
-     70,
-     45
+    "type": "etapes",
+    "lignes": [
+     "Le début",
+     "L'action",
+     "Le problème",
+     "La fin"
     ]
    }
   },
   {
-   "texte": "Ensuite, tu dessines toi-même tes personnages : ce sont tes dessins qui rendent ta BD unique.",
+   "texte": "Si je manque d'idées, une IA peut me proposer des dialogues pour remplir mes bulles.",
    "dessin": {
-    "type": "image",
-    "src": 20,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "mot",
+    "mot": "dialogues"
    }
   },
   {
-   "texte": "Dans une BD, les bulles en forme de nuage montrent ce qu'un personnage pense, pas ce qu'il dit.",
+   "texte": "Mais les dessins, c'est moi qui les fais ! C'est ce qui rend ma BD unique.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Et vous, qui serait le héros de votre première case ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Qui sera votre héros ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Quel talent, Lucía ! Vivement la suite !"
  },
  "carte": 20,
  "pays": "ee",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-14"
 }

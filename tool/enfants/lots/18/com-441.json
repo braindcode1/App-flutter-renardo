@@ -7,10 +7,10 @@
  "eleve": "kenji",
  "titre": "Guinée équatoriale",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Guinée équatoriale !",
+ "accroche": "Un pays d'Afrique où l'on parle espagnol ?",
  "pages": [
   {
-   "texte": "Capitale : Ciudad de la Paz. On y parle : espagnol, français, portugais.",
+   "texte": "Hola ! On est en Afrique, et pourtant on parle espagnol. Bienvenue en Guinée équatoriale !",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-gq.webp",
@@ -18,31 +18,48 @@
    }
   },
   {
-   "texte": "C'est le seul pays d'Afrique où l'espagnol est langue officielle.",
+   "texte": "C'est le seul pays d'Afrique où l'espagnol est langue officielle. On y parle aussi français et portugais.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Ciudad de la Paz",
-     "Afrique"
+     "espagnol",
+     "français",
+     "portugais"
     ]
    }
   },
   {
-   "texte": "À table ! Poulet à la sauce d'arachide.",
+   "texte": "La capitale est toute nouvelle : depuis 2026, c'est Ciudad de la Paz !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Poulet"
-    ]
+    "type": "image",
+    "src": "assets/monde/capitale-gq.webp",
+    "legende": "Ciudad de la Paz"
+   }
+  },
+  {
+   "texte": "Le pays est 20 fois plus petit que la France, mais son Pico Basilé dépasse 3 000 m !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Pico Basilé : 3 011 m",
+     "20 fois plus petit que la France"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Pour finir, un poulet à la sauce d'arachide. Qui veut goûter ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui veut goûter ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Muy bien, Kenji !"
  },
  "carte": 330,
  "pays": "gq",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-16"
 }

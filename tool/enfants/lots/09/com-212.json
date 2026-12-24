@@ -7,41 +7,53 @@
  "eleve": "zoe",
  "titre": "Le tour de la goutte",
  "badge": "Mon jeu préféré",
- "accroche": "Le voyage qui recommence",
+ "accroche": "Où part la goutte d'eau quand elle quitte la mer ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le tour de la goutte !",
+   "texte": "Je suis une goutte d'eau et je pars en voyage ! Dans ce jeu, on la suit partout, sans la perdre.",
    "dessin": {
     "type": "question",
-    "texte": "Le voyage qui recommence"
+    "texte": "Où va la goutte d'eau ?"
    }
   },
   {
-   "texte": "Le voyage qui recommence. On y joue dès 8 ans !",
+   "texte": "La règle est simple : je touche l'étape suivante de son voyage, de la mer au nuage et à la rivière.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Le tour de la goutte",
-     "Dès 8 ans"
-    ],
-    "puces": true
+     "Je regarde la goutte",
+     "Je cherche la suite",
+     "Je touche l'étape"
+    ]
+   }
+  },
+  {
+   "texte": "Le Soleil évapore l'eau, un nuage se forme, puis il pleut. La rivière ramène l'eau à la mer, et ça recommence !",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "La mer",
+     "L'eau s'évapore",
+     "Le nuage",
+     "La pluie",
+     "La rivière"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Je suis la goutte d'eau !",
   "titre": "Le tour de la goutte",
-  "texte": "Le voyage qui recommence",
+  "texte": "De la mer au nuage, puis à la rivière",
   "kit": "cycle-eau",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Quel tour de goutte, Zoé !"
  },
  "carte": 490,
  "pays": "vu",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-31"
 }

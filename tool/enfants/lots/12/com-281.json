@@ -7,55 +7,70 @@
  "eleve": "leo",
  "titre": "Quand ? Où ? Pourquoi ? Les compléments circonstanciels",
  "badge": "Léo présente son cours",
- "accroche": "Quand ? Où ? Pourquoi ? Les compléments circonstanciels",
+ "accroche": "Quand ? Où ? Pourquoi ? Menons l'enquête !",
  "pages": [
   {
-   "texte": "Les compléments circonstanciels donnent des précisions sur l'action.",
-   "dessin": {
-    "type": "image",
-    "src": 124
-   }
-  },
-  {
-   "texte": "Le complément de temps répond à la question quand ? : hier, chaque matin, en hiver.",
+   "texte": "Je suis détective ! Pour tout savoir sur une action, je pose trois questions : quand, où et pourquoi ?",
    "dessin": {
     "type": "mots",
     "mots": [
-     "temps",
      "quand ?",
-     "hier",
-     "chaque matin",
-     "en hiver"
-    ]
-   }
-  },
-  {
-   "texte": "Le complément de lieu répond à la question où ? : au parc, dans la forêt, sous la table.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "lieu",
      "où ?",
-     "au parc",
-     "dans la forêt",
-     "sous la table"
+     "pourquoi ?"
     ]
    }
   },
   {
-   "texte": "Un complément circonstanciel peut être un seul mot, comme « hier » ou « ici », ou tout un groupe de mots, comme « au fond du jardin ».",
+   "texte": "« Hier, les enfants sont restés dans la classe à cause de la pluie. » Cherchons les indices !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Quand ? Hier. Où ? Dans la classe. Pourquoi ? À cause de la pluie. Voilà trois compléments circonstanciels !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Temps : hier",
+     "Lieu : dans la classe",
+     "Cause : à cause de la pluie"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "On peut souvent les déplacer ou les supprimer. Parfois, un seul petit mot suffit, comme « ici » !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Un seul mot",
+     "lignes": [
+      "hier",
+      "ici"
+     ]
+    },
+    "droite": {
+     "titre": "Un groupe",
+     "lignes": [
+      "au fond du jardin"
+     ]
+    },
+    "signe": "ou"
+   }
+  },
+  {
+   "texte": "À vous d'enquêter : dites-moi une phrase qui commence par « en hiver » !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "En hiver, …"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Détective des phrases, bravo Léo !"
  },
  "carte": 124,
  "pays": "vn",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-10-08"
 }

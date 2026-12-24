@@ -7,41 +7,66 @@
  "eleve": "lucia",
  "titre": "Le memory des accords",
  "badge": "Mon jeu préféré",
- "accroche": "Un, puis plusieurs",
+ "accroche": "Un cheval, des… chevals ? Oh non !",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le memory des accords !",
+   "texte": "Un cheval, des chevaux. Un nez, des nez ! Au pluriel, les mots nous jouent des tours.",
    "dessin": {
-    "type": "question",
-    "texte": "Un, puis plusieurs"
+    "type": "compare",
+    "gauche": {
+     "titre": "Un seul",
+     "lignes": [
+      "un cheval",
+      "un nez"
+     ]
+    },
+    "droite": {
+     "titre": "Plusieurs",
+     "lignes": [
+      "des chevaux",
+      "des nez"
+     ]
+    },
+    "signe": "→"
    }
   },
   {
-   "texte": "Un, puis plusieurs. On y joue dès 8 ans !",
+   "texte": "Je regarde s'il y a un objet ou plusieurs. Puis je choisis les mots, perle après perle.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Le memory des accords",
-     "Dès 8 ans"
-    ],
-    "puces": true
+     "Je compte",
+     "Je choisis les mots",
+     "J'écris le groupe"
+    ]
+   }
+  },
+  {
+   "texte": "En jouant, j'apprends les pluriels : des oiseaux, des jeux, des animaux !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "des oiseaux",
+     "des jeux",
+     "des gâteaux",
+     "des animaux"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez enfiler les perles avec moi !",
   "titre": "Le memory des accords",
-  "texte": "Un, puis plusieurs",
+  "texte": "Un ou plusieurs ? Je choisis les bons mots.",
   "kit": "collier-accords",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Des accords parfaits, Lucía !"
  },
  "carte": 70,
  "pays": "km",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-24"
 }

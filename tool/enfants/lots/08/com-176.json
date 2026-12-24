@@ -7,51 +7,78 @@
  "eleve": "noe",
  "titre": "La comida : ce que j'aime manger",
  "badge": "Noé présente son cours",
- "accroche": "La comida : ce que j'aime manger",
+ "accroche": "À quelle heure dîne-t-on en Espagne ?",
  "pages": [
   {
-   "texte": "Pour dire ce que tu aimes, on utilise me gusta (mé gouss-ta), « j'aime ».",
+   "texte": "En Espagne, on dîne vers 21 heures ! Et on déjeune souvent vers 14 heures.",
    "dessin": {
-    "type": "image",
-    "src": 190
+    "type": "compare",
+    "gauche": {
+     "titre": "Le déjeuner",
+     "lignes": [
+      "vers 14 heures"
+     ]
+    },
+    "droite": {
+     "titre": "Le dîner",
+     "lignes": [
+      "vers 21 heures"
+     ]
+    }
    }
   },
   {
-   "texte": "Pour ce que tu n'aimes pas : no me gusta (no mé gouss-ta).",
+   "texte": "J'aime le pain ? Je dis : « Me gusta el pan. » Et pour le poisson : « No me gusta ! »",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "me gusta",
-     "no me gusta"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Me gusta",
+     "lignes": [
+      "J'aime"
+     ]
+    },
+    "droite": {
+     "titre": "No me gusta",
+     "lignes": [
+      "Je n'aime pas"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Exemples : Me gusta el pan (èl pann), « j'aime le pain » ; No me gusta el pescado (èl pèss-ca-do), « je n'aime pas le poisson ».",
+   "texte": "Sur ma table, il y a la manzana, la pomme, el queso, le fromage, et la leche, le lait.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "me gusta",
-     "no me gusta",
-     "Me gusta el pan",
-     "No me gusta el pescado"
-    ]
+    "type": "liste",
+    "lignes": [
+     "la manzana : la pomme",
+     "el queso : le fromage",
+     "la leche : le lait",
+     "el agua : l'eau"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "En Espagne, on déjeune souvent vers 14 heures et on dîne vers 21 heures, plus tard qu'en France.",
+   "texte": "Et quand j'adore vraiment, je dis : ¡Me encanta!",
+   "dessin": {
+    "type": "mot",
+    "mot": "¡Me encanta!"
+   }
+  },
+  {
+   "texte": "Et vous ? Dites-moi un plat que vous aimez, en commençant par « Me gusta » !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Me gusta… Et toi ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "¡Me encanta! Bravo, Noé !"
  },
  "carte": 190,
  "pays": "pe",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-25"
 }

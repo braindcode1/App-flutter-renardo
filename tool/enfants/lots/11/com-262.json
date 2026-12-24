@@ -7,51 +7,66 @@
  "eleve": "chloe",
  "titre": "Le palier de température",
  "badge": "Chloé présente son cours",
- "accroche": "Le palier de température",
+ "accroche": "Ma glace chauffe, mais le thermomètre ne bouge plus !",
  "pages": [
   {
-   "texte": "On laisse de la glace pilée se réchauffer et on note la température toutes les 2 minutes.",
-   "dessin": {
-    "type": "image",
-    "src": 519
-   }
-  },
-  {
-   "texte": "Exemple de mesures : -6 °C, -2 °C, 0 °C, 0 °C, 0 °C, 0 °C, 3 °C, 8 °C.",
-   "dessin": {
-    "type": "image",
-    "src": 519,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "On trace la courbe : le temps en bas, la température sur le côté.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "température",
-     "courbe",
-     "temps"
-    ]
-   }
-  },
-  {
-   "texte": "L'eau très salée gèle à une température plus basse que l'eau pure. C'est pourquoi la mer gèle moins facilement qu'un lac.",
+   "texte": "Je laisse de la glace se réchauffer. La température monte, puis elle reste bloquée à 0 degré. Mystère !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Le thermomètre est-il cassé ?"
+   }
+  },
+  {
+   "texte": "Pas du tout ! Pendant ce temps, la glace fond. Le moment où la courbe est plate s'appelle un palier.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Dans l'exemple, le palier va de 4 à 10 minutes : il dure donc 6 minutes.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "10 − 4 = 6 minutes"
+    ]
+   }
+  },
+  {
+   "texte": "Quand toute la glace a fondu, la courbe remonte. Le palier est l'indice d'un changement d'état !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Ça monte",
+     "Palier à 0 °C",
+     "Ça remonte"
+    ]
+   }
+  },
+  {
+   "texte": "L'eau très salée gèle à une température plus basse. Voilà pourquoi la mer gèle moins facilement qu'un lac !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Lac",
+     "lignes": [
+      "gèle plus facilement"
+     ]
+    },
+    "droite": {
+     "titre": "Mer",
+     "lignes": [
+      "gèle moins facilement"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Chloé, tu atteins un beau palier !"
  },
  "carte": 519,
  "pays": "tj",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-19"
 }

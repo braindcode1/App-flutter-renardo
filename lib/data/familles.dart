@@ -14,13 +14,14 @@ import 'progres.dart';
 /// aussi).
 const nomUltra = 'Ultra Instinct';
 
-/// Les cinq éléments. Chacun est fort contre le suivant : l'eau éteint le feu, le feu réchauffe l'air, l'air calme le
-/// vent, le vent emporte la terre, la terre boit l'eau.
+/// Les cinq éléments des cartes. Chacun est fort contre le suivant : l'eau éteint le feu, le feu réchauffe l'air, l'air
+/// monte jusqu'à l'éther (le ciel des étoiles), l'éther porte la terre, la terre boit l'eau. Le sixième, l'[amour], n'a
+/// pas de carte et ne bat personne : il réunit les familles. La connaissance les relie tous.
 enum ElementCarte {
   eau('Eau', 'L\'Eau', Icons.water_drop_rounded, Color(0xFF1492C8), Color(0xFF9BE8FF), Color(0xFF07365C)),
   feu('Feu', 'Le Feu', Icons.local_fire_department_rounded, Color(0xFFE8481C), Color(0xFFFFC55A), Color(0xFF5C1206)),
-  air('Air', 'L\'Air', Icons.cloud_rounded, Color(0xFF8A5BE0), Color(0xFFE6D6FF), Color(0xFF2B1660)),
-  vent('Vent', 'Le Vent', Icons.air_rounded, Color(0xFF35A79C), Color(0xFFD8FFF4), Color(0xFF0B4540)),
+  air('Air', 'L\'Air', Icons.air_rounded, Color(0xFF35A79C), Color(0xFFD8FFF4), Color(0xFF0B4540)),
+  ether('Éther', 'L\'Éther', Icons.auto_awesome_rounded, Color(0xFF8A5BE0), Color(0xFFE6D6FF), Color(0xFF2B1660)),
   terre('Terre', 'La Terre', Icons.terrain_rounded, Color(0xFF3F9A3A), Color(0xFFF2E27A), Color(0xFF173F16));
 
   const ElementCarte(this.nom, this.avecArticle, this.icone, this.couleur, this.clair, this.sombre);
@@ -33,9 +34,12 @@ enum ElementCarte {
   String get embleme => 'assets/cartes/ultra/element-$name.webp';
   String get decor => 'assets/cartes/ultra/ultra-$name.webp';
 
-  /// L'élément d'une matière : son monde dans le jeu des cinq éléments.
-  static ElementCarte deMatiere(String id) => values.byName(mondesElements.firstWhere((m) => m.matieres.contains(id), orElse: () => mondesElements.first).id);
+  /// L'élément d'une matière : son monde dans l'aventure.
+  static ElementCarte deMatiere(String id) => lieuxElements.firstWhere((m) => m.matieres.contains(id), orElse: () => mondesElements.first).element;
 }
+
+/// Le sixième élément, celui qui réunit : le cœur au milieu de la ronde, et le bonus des amis de la nature.
+const amour = (nom: 'Amour', icone: Icons.favorite_rounded, couleur: Color(0xFFE0446A), clair: Color(0xFFFFC2D2), sombre: Color(0xFF6B1230));
 
 /// Les trois formes d'une carte : elle se métamorphose avec les étoiles de la leçon.
 const formes = ['Éveil', 'Énergie', 'Super'];
@@ -65,16 +69,16 @@ const elevesUltra = [
   EleveUltra('malik', 'Malik', ElementCarte.eau),
   EleveUltra('jade', 'Jade', ElementCarte.eau),
   EleveUltra('mei', 'Mei', ElementCarte.eau),
-  EleveUltra('awa', 'Awa', ElementCarte.air),
-  EleveUltra('ines', 'Inès', ElementCarte.air),
-  EleveUltra('leo', 'Léo', ElementCarte.air),
-  EleveUltra('zoe', 'Zoé', ElementCarte.air),
-  EleveUltra('priya', 'Priya', ElementCarte.air),
-  EleveUltra('lina', 'Lina', ElementCarte.vent),
-  EleveUltra('ibrahim', 'Ibrahim', ElementCarte.vent),
-  EleveUltra('lucia', 'Lucía', ElementCarte.vent),
-  EleveUltra('tom', 'Tom', ElementCarte.vent),
-  EleveUltra('sofia', 'Sofia', ElementCarte.vent),
+  EleveUltra('awa', 'Awa', ElementCarte.ether),
+  EleveUltra('ines', 'Inès', ElementCarte.ether),
+  EleveUltra('leo', 'Léo', ElementCarte.ether),
+  EleveUltra('zoe', 'Zoé', ElementCarte.ether),
+  EleveUltra('priya', 'Priya', ElementCarte.ether),
+  EleveUltra('lina', 'Lina', ElementCarte.air),
+  EleveUltra('ibrahim', 'Ibrahim', ElementCarte.air),
+  EleveUltra('lucia', 'Lucía', ElementCarte.air),
+  EleveUltra('tom', 'Tom', ElementCarte.air),
+  EleveUltra('sofia', 'Sofia', ElementCarte.air),
 ];
 
 /// Les cinq cartes d'une famille.
@@ -130,7 +134,7 @@ class FamilleCartes {
   static List<FamilleCartes> toutes(Album a) => [for (final l in a.contenu.activites) if (Album.catalogue.containsKey('${l.num}')) FamilleCartes(l, a)];
 }
 
-/// Les cartes magiques : un kart, des chaussures ou un artefact du jeu des cinq éléments, transformé, pour chaque matière.
+/// Les cartes magiques : un kart, des chaussures ou un artefact du jeu des éléments, transformé, pour chaque matière.
 const objetsMagiques = {
   'biologie': 'Le kart de la forêt',
   'cuisine': 'La maison citrouille',
@@ -156,6 +160,8 @@ const objetsMagiques = {
   'apprendre': 'L\'Arbre-Livre',
   'monde': 'Les semelles à ressorts',
   'citoyennete': 'La lanterne',
+  'cultures': 'La boussole des cœurs',
+  'langues': 'Le coquillage des paroles',
 };
 
 /// La carte magique d'une matière : elle se gagne quand toutes les familles de la matière sont réunies. Dans un duel,
@@ -260,13 +266,16 @@ class CarteDuel {
   String get cle => '${famille.num}-${membre?.name ?? 'ultra'}';
 
   int brute(Force f) => switch (f) { Force.savoir => forces.$1, Force.courage => forces.$2, Force.vitesse => forces.$3 };
-  bool get aidee => membre == Membre.nature && amis.contains(famille.nature?.animal);
+  bool get aidee => jardinAmour.matieres.contains(famille.matiere.id) || membre == Membre.nature && amis.contains(famille.nature?.animal);
+
+  /// L'Amour donne dix points : à la plante que ton animal aime, et aux cartes du jardin (« Le monde et nous »).
+  static const bonusAmour = 10;
 
   /// Ce que vaut une force, avec le pouvoir et l'animal ami, avant l'élément.
   int valeur(Force f) {
     final basse = Force.values.reduce((a, b) => brute(b) < brute(a) ? b : a);
     final plus = switch (effet) { 'S' when f == Force.savoir => 20, 'C' when f == Force.courage => 20, 'V' when f == Force.vitesse => 20, 'D' when f == basse => brute(f), _ => 0 };
-    return brute(f) + plus + (aidee ? 10 : 0);
+    return brute(f) + plus + (aidee ? bonusAmour : 0);
   }
 
   /// Avec l'avantage de l'élément.

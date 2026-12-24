@@ -68,7 +68,7 @@ void main() {
     for (final MapEntry(key: id, value: v) in tutos.entries) {
       expect(ids, contains(id));
       expect(v.nom, 'tuto-$id');
-      expect(v.adresse.toString(), anyOf(startsWith('https://renardeau-learn-and-play.lovable.app/'), startsWith('https://github.com/braindcode1/App-flutter-renardo/releases/download/videos-riko/')));
+      expect(v.adresse.toString(), anyOf(startsWith('https://renardeau-learn-and-play.lovable.app/'), matches(r'^https://github\.com/braindcode1/App-flutter-renardo/releases/download/videos-riko(-2)?/')));
       expect(v.adresse.path, endsWith('/tuto-$id.mp4'));
       expect(v.sha256, matches(RegExp(r'^[0-9a-f]{64}$')), reason: id);
       expect(v.taille, greaterThan(100000), reason: id);

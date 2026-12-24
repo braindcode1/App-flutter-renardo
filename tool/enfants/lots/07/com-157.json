@@ -7,53 +7,74 @@
  "eleve": "malik",
  "titre": "Tester et corriger un programme",
  "badge": "Malik présente son cours",
- "accroche": "Tester et corriger un programme",
+ "accroche": "Boum ! Mon robot fonce dans le mur. Pourquoi ?",
  "pages": [
   {
-   "texte": "Un programme marche rarement du premier coup, et c'est normal !",
+   "texte": "Mon robot a 3 cases libres devant lui. Je lui dis d'avancer 5 fois… Boum, le mur !",
    "dessin": {
-    "type": "image",
-    "src": 547
+    "type": "compare",
+    "gauche": {
+     "titre": "Cases libres",
+     "lignes": [
+      "3"
+     ]
+    },
+    "droite": {
+     "titre": "Pas demandés",
+     "lignes": [
+      "5"
+     ]
+    },
+    "signe": "<"
    }
   },
   {
-   "texte": "Voici un robot et un mur. Entre eux, il y a 3 cases libres. Le programme dit : « répéter 5 fois : avancer d'une case ».",
+   "texte": "Je cherche l'erreur, je change une seule chose, et je teste encore. Cette fois, 3 pas : gagné !",
    "dessin": {
-    "type": "mot",
-    "mot": "3 cases libres",
-    "src": 547,
-    "zoom": [
-     70,
-     45
+    "type": "cycle",
+    "lignes": [
+     "Je teste",
+     "Je cherche",
+     "Je corrige"
     ]
    }
   },
   {
-   "texte": "On teste : au 4e pas, le robot touche le mur. On cherche l'erreur : 5 est trop grand.",
+   "texte": "Mais si le mur bouge ? Je lui dis plutôt d'avancer jusqu'à ce qu'un obstacle soit devant.",
    "dessin": {
     "type": "mot",
-    "mot": "teste",
-    "src": 547,
-    "zoom": [
-     30,
-     45
-    ]
+    "mot": "jusqu'à l'obstacle"
    }
   },
   {
-   "texte": "Les programmeurs professionnels passent beaucoup de temps à tester et à corriger. Se tromper fait partie du métier !",
+   "texte": "Un bon test vérifie plusieurs situations : un mur proche, un mur loin et un mur collé au robot.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "liste",
+    "lignes": [
+     "mur proche",
+     "mur loin",
+     "mur collé au robot"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Même les professionnels testent et corrigent longtemps. Se tromper fait partie du métier !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "se tromper",
+     "corriger",
+     "réussir"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Zéro bug aujourd'hui, Malik !"
  },
  "carte": 547,
  "pays": "ne",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-06"
 }

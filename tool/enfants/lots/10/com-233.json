@@ -7,41 +7,59 @@
  "eleve": "zoe",
  "titre": "Le dé de l'équipe",
  "badge": "Mon jeu préféré",
- "accroche": "Ensemble, on y arrive",
+ "accroche": "Un pont cassé, des amis : qui peut aider ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le dé de l'équipe !",
+   "texte": "Un ami est bloqué devant un pont ! Tout seul, c'est impossible. Dans ce jeu, il faut coopérer.",
    "dessin": {
     "type": "question",
-    "texte": "Ensemble, on y arrive"
+    "texte": "Qui peut aider notre ami ?"
    }
   },
   {
-   "texte": "Ensemble, on y arrive. On y joue dès 8 ans !",
+   "texte": "Je regarde de quoi on a besoin, puis je choisis l'ami dont la force convient pour poser la planche.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Le dé de l'équipe",
-     "Dès 8 ans"
-    ],
-    "puces": true
+     "Un ami a besoin d'aide",
+     "Je choisis qui l'aide",
+     "On pose la planche"
+    ]
+   }
+  },
+  {
+   "texte": "J'ai compris que chacun a sa force, et qu'ensemble, on y arrive ! Et vous, quelle est la vôtre ?",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Tout seul",
+     "lignes": [
+      "c'est difficile"
+     ]
+    },
+    "droite": {
+     "titre": "Ensemble",
+     "lignes": [
+      "on y arrive !"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Je construis le pont en équipe !",
   "titre": "Le dé de l'équipe",
-  "texte": "Ensemble, on y arrive",
+  "texte": "Quel ami a la bonne force pour aider ?",
   "kit": "cooperer-pont",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Quelle belle équipe, Zoé !"
  },
  "carte": 224,
  "pays": "ve",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-21"
 }

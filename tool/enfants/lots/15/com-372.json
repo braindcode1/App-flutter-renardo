@@ -7,53 +7,69 @@
  "eleve": "malik",
  "titre": "Les dangers de l'électricité",
  "badge": "Malik présente son cours",
- "accroche": "Les dangers de l'électricité",
+ "accroche": "Pourquoi ne jamais toucher une prise ?",
  "pages": [
   {
-   "texte": "L'électricité d'une petite pile plate n'est pas dangereuse.",
+   "texte": "L'électricité d'une petite pile plate n'est pas dangereuse. Mais celle des prises est très forte !",
    "dessin": {
-    "type": "image",
-    "src": 286
+    "type": "compare",
+    "gauche": {
+     "titre": "Pile plate",
+     "lignes": [
+      "pas dangereuse"
+     ]
+    },
+    "droite": {
+     "titre": "Prise",
+     "lignes": [
+      "très dangereuse"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Mais celle des prises de la maison est très forte : si elle traverse ton corps, elle peut te brûler gravement, et même tuer.",
+   "texte": "Alors, règle d'or : jamais les doigts ni un objet dans une prise, et on ne touche pas un fil abîmé.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "pas de doigts",
+     "pas d'objet",
+     "pas de fil abîmé"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "L'eau conduit l'électricité. Donc, jamais d'appareil électrique avec les mains mouillées !",
    "dessin": {
     "type": "mot",
-    "mot": "prises",
-    "src": 286,
-    "zoom": [
-     70,
-     45
+    "mot": "mains mouillées"
+   }
+  },
+  {
+   "texte": "Et l'éclair ? C'est une gigantesque étincelle électrique, entre un nuage et le sol, ou entre deux nuages.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "nuage",
+     "étincelle",
+     "sol"
     ]
    }
   },
   {
-   "texte": "Voici les règles d'or : ne jamais mettre les doigts ou un objet dans une prise. Ne jamais toucher un fil abîmé.",
+   "texte": "Les piles usagées, elles, vont au recyclage. Vous retenez tout ça ? C'est important !",
    "dessin": {
-    "type": "mot",
-    "mot": "règles d'or",
-    "src": 286,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Un éclair est une gigantesque étincelle électrique qui jaillit entre un nuage et le sol, ou entre deux nuages.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "image"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Exposé qui protège, merci Malik !"
  },
  "carte": 286,
  "pays": "ch",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-07"
 }

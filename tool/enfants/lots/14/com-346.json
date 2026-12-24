@@ -7,50 +7,71 @@
  "eleve": "leo",
  "titre": "Ranger les mots : l'alphabet et le dictionnaire",
  "badge": "Léo présente son cours",
- "accroche": "Ranger les mots : l'alphabet et le dictionnaire",
+ "accroche": "Où trouver « chevaux » dans le dictionnaire ?",
  "pages": [
   {
-   "texte": "L'alphabet a 26 lettres, toujours dans le même ordre.",
+   "texte": "L'alphabet a 26 lettres, et le dictionnaire range tous les mots dans cet ordre.",
    "dessin": {
-    "type": "image",
-    "src": 415
+    "type": "image"
    }
   },
   {
-   "texte": "Le dictionnaire range les mots dans cet ordre : c'est l'ordre alphabétique.",
+   "texte": "Je regarde la première lettre : arbre, ballon, chat. A, b, c, c'est facile !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "dictionnaire",
-     "ordre alphabétique"
+    "type": "etapes",
+    "lignes": [
+     "arbre",
+     "ballon",
+     "chat"
     ]
    }
   },
   {
-   "texte": "Pour ranger ballon, chat et arbre, regarde la première lettre : arbre, ballon, chat.",
+   "texte": "Et si la première lettre est la même ? Alors je regarde la deuxième : lapin, lion, loup.",
    "dessin": {
-    "type": "image",
-    "src": 415,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "liste",
+    "lignes": [
+     "la… lapin",
+     "li… lion",
+     "lo… loup"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "Dans l'alphabet français, il y a six voyelles : a, e, i, o, u et y. Toutes les autres lettres sont des consonnes.",
+   "texte": "Le piège : pour « chevaux », je cherche « cheval ». Et pour « nous chantons », je cherche « chanter » !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Je lis",
+     "lignes": [
+      "chevaux",
+      "nous chantons"
+     ]
+    },
+    "droite": {
+     "titre": "Je cherche",
+     "lignes": [
+      "cheval",
+      "chanter"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Un défi pour vous : dans quel ordre je range lune, lac et livre ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "lune, lac, livre : quel ordre ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "De A à Z, c'est parfait, Léo !"
  },
  "carte": 415,
  "pays": "eg",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-12"
 }

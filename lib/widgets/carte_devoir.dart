@@ -24,7 +24,7 @@ IconData iconeDevoir(FamilleDevoir f) => switch (f) {
     };
 Color couleurDevoir(FamilleDevoir f) => _cadre(f).$1;
 
-/// La carte gagnée avec un devoir : une plante, un objet, ou un trésor du jeu des cinq éléments, dans le même cadre que
+/// La carte gagnée avec un devoir : une plante, un objet, ou un trésor du jeu des éléments, dans le même cadre que
 /// les autres cartes de sa leçon. [gagnee] : sinon, l'ombre de la carte, avec un cadenas.
 class RectoDevoir extends StatelessWidget {
   const RectoDevoir(this.famille, {super.key, this.gagnee = true, this.toujours = false});
@@ -68,7 +68,7 @@ class RectoDevoir extends StatelessWidget {
   }
 }
 
-/// Les crédits du jeu des cinq éléments : une pièce d'or et le nombre.
+/// Les crédits du jeu des éléments : une pièce d'or et le nombre.
 class Credits extends StatelessWidget {
   const Credits(this.texte, {super.key, this.taille = 20});
   final String texte;

@@ -7,51 +7,67 @@
  "eleve": "leo",
  "titre": "Les récits des origines",
  "badge": "Léo présente son cours",
- "accroche": "Les récits des origines",
+ "accroche": "Des humains faits de maïs ? Quelle histoire !",
  "pages": [
   {
-   "texte": "D'où viennent le ciel, la mer et les humains ? Depuis très longtemps, les peuples répondent avec des récits des origines.",
+   "texte": "D'où viennent le ciel, la mer et les humains ? Depuis très longtemps, les peuples ont leurs récits.",
    "dessin": {
-    "type": "image",
-    "src": 430
+    "type": "image"
    }
   },
   {
-   "texte": "Chez les Grecs, le poète Hésiode raconte qu'au début il y avait Chaos, un grand vide, puis que Gaïa, la Terre, est apparue.",
+   "texte": "Chez les Grecs, il y a d'abord Chaos, un grand vide. Puis apparaît Gaïa, la Terre !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Grecs",
-     "Hésiode",
-     "Chaos",
-     "Gaïa"
+    "type": "etapes",
+    "lignes": [
+     "Chaos, un grand vide",
+     "Gaïa, la Terre"
     ]
    }
   },
   {
-   "texte": "Dans la Bible, le livre de la Genèse raconte que Dieu crée le monde en six jours et se repose le septième.",
+   "texte": "Dans la Bible, Dieu crée le monde en six jours. Chez les Mayas, les humains sont faits de maïs !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Bible",
-     "Genèse"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "La Genèse",
+     "lignes": [
+      "le monde en six jours"
+     ]
+    },
+    "droite": {
+     "titre": "Le Popol Vuh",
+     "lignes": [
+      "des humains de maïs"
+     ]
+    },
+    "signe": "et"
    }
   },
   {
-   "texte": "Le mot genèse vient du grec et veut dire naissance, origine. On parle aussi de la genèse d'un livre ou d'un film.",
+   "texte": "Leur point commun ? Au début, tout est vide ou mélangé, puis le monde s'organise.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mot",
+    "mot": "origines"
+   }
+  },
+  {
+   "texte": "Ce ne sont pas des explications scientifiques. Certains sont sacrés : on les lit tous avec respect.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "écouter",
+     "comparer",
+     "respecter"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Léo, on t'écouterait des heures !"
  },
  "carte": 430,
  "pays": "ve",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-03"
 }

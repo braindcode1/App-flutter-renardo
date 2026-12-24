@@ -7,52 +7,68 @@
  "eleve": "malik",
  "titre": "Un algorithme, c'est une recette",
  "badge": "Malik présente son cours",
- "accroche": "Un algorithme, c'est une recette",
+ "accroche": "Et si un gâteau vous apprenait à programmer ?",
  "pages": [
   {
-   "texte": "Un algorithme est une suite d'instructions précises, rangées dans un ordre, pour résoudre un problème.",
+   "texte": "Casser les œufs, ajouter la farine, mélanger, faire cuire : bravo, vous suivez un algorithme !",
    "dessin": {
-    "type": "image",
-    "src": 292
-   }
-  },
-  {
-   "texte": "Une recette de cuisine en est un bon exemple : casser les œufs, ajouter la farine, mélanger, faire cuire.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "casser les œufs",
-     "ajouter la farine",
-     "mélanger",
-     "faire cuire"
+    "type": "etapes",
+    "lignes": [
+     "Casser les œufs",
+     "Ajouter la farine",
+     "Mélanger",
+     "Faire cuire"
     ]
    }
   },
   {
-   "texte": "Si on change l'ordre, le gâteau est raté ! Un algorithme peut contenir une boucle : « répète 3 fois : fais un pas ».",
+   "texte": "Un algorithme, c'est une suite d'instructions précises, dans le bon ordre. Si on change l'ordre, c'est raté !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "algorithme",
-     "ordre",
-     "boucle"
-    ]
+    "type": "mot",
+    "mot": "algorithme"
    }
   },
   {
-   "texte": "Le mot « algorithme » vient du nom d'un savant du IXe siècle, al-Khwârizmî, qui a écrit des livres de mathématiques très célèbres.",
+   "texte": "On peut y mettre une boucle, pour répéter, ou une condition : s'il pleut, je prends mon parapluie.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "compare",
+    "gauche": {
+     "titre": "Boucle",
+     "lignes": [
+      "répète 3 fois"
+     ]
+    },
+    "droite": {
+     "titre": "Condition",
+     "lignes": [
+      "s'il pleut, alors…"
+     ]
+    },
+    "signe": "et"
+   }
+  },
+  {
+   "texte": "L'ordinateur obéit exactement, sans jamais deviner. Il faut donc tout lui dire clairement !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Le mot vient d'un savant du IXe siècle : al-Khwârizmî. Son nom est devenu un mot de tous les jours !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "al-Khwârizmî",
+     "algorithme"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Ta recette est parfaite, Malik !"
  },
  "carte": 292,
  "pays": "mw",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-02-08"
 }

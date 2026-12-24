@@ -7,51 +7,69 @@
  "eleve": "ibrahim",
  "titre": "Solide, liquide ou gaz ?",
  "badge": "Ibrahim présente son cours",
- "accroche": "Solide, liquide ou gaz ?",
+ "accroche": "Le sable coule, alors c'est un liquide ?",
  "pages": [
   {
-   "texte": "La matière peut être solide, liquide ou gazeuse. Un solide garde sa forme : une pierre, un glaçon, une cuillère.",
-   "dessin": {
-    "type": "image",
-    "src": 217
-   }
-  },
-  {
-   "texte": "On peut le prendre dans la main. Un liquide coule et prend la forme du récipient : l'eau, le lait, l'huile.",
+   "texte": "Un solide garde sa forme : une pierre, un glaçon, une cuillère.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "l'eau",
-     "le lait",
-     "l'huile"
+     "une pierre",
+     "un glaçon",
+     "une cuillère"
     ]
    }
   },
   {
-   "texte": "Verse de l'eau dans un verre, puis dans un bol : elle change de forme.",
+   "texte": "Un liquide coule. Si je verse de l'eau dans un verre, puis dans un bol, elle change de forme !",
    "dessin": {
-    "type": "image",
-    "src": 217,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "image"
    }
   },
   {
-   "texte": "Il existe un métal liquide : le mercure. Autrefois, on l'utilisait dans les thermomètres.",
+   "texte": "Un gaz est souvent invisible, comme l'air. Dans un ballon, il occupe toute la place.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "liste",
+    "lignes": [
+     "solide : garde sa forme",
+     "liquide : coule",
+     "gaz : prend toute la place"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et le sable ? Il coule, mais chaque grain est un petit solide. C'est un piège !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le tas de sable",
+     "lignes": [
+      "il coule"
+     ]
+    },
+    "droite": {
+     "titre": "Un grain",
+     "lignes": [
+      "il garde sa forme"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Encore plus fou : il existe un métal liquide, le mercure !",
+   "dessin": {
+    "type": "mot",
+    "mot": "mercure"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Exposé très solide, Ibrahim !"
  },
  "carte": 217,
  "pays": "cl",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-03"
 }

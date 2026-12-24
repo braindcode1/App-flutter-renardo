@@ -7,41 +7,63 @@
  "eleve": "lucia",
  "titre": "Conducteur ou isolant ?",
  "badge": "Mon jeu préféré",
- "accroche": "Le courant passe-t-il ?",
+ "accroche": "Une cuillère peut-elle allumer une ampoule ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Conducteur ou isolant ? !",
+   "texte": "Je mets une cuillère en métal dans un circuit, et l'ampoule s'allume ! Et avec une gomme ?",
    "dessin": {
     "type": "question",
-    "texte": "Le courant passe-t-il ?"
+    "texte": "L'ampoule va-t-elle s'allumer ?"
    }
   },
   {
-   "texte": "Le courant passe-t-il ? On y joue dès 8 ans !",
+   "texte": "Dans ce jeu, on place un objet dans le circuit. Je devine d'abord, et je regarde ensuite !",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Conducteur ou isolant ?",
-     "Dès 8 ans"
-    ],
-    "puces": true
+     "Un objet arrive",
+     "Je devine",
+     "Je regarde l'ampoule"
+    ]
+   }
+  },
+  {
+   "texte": "Une clé, une pièce, un clou en fer laissent passer le courant. Le bois sec, le verre et la gomme le bloquent.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Conducteur",
+     "lignes": [
+      "une clé",
+      "une pièce",
+      "un clou en fer"
+     ]
+    },
+    "droite": {
+     "titre": "Isolant",
+     "lignes": [
+      "du bois sec",
+      "du verre",
+      "une gomme"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Je devine si l'ampoule s'allume !",
   "titre": "Conducteur ou isolant ?",
-  "texte": "Le courant passe-t-il ?",
+  "texte": "Le courant passe-t-il dans cet objet ?",
   "kit": "conducteur-isolant",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Exposé lumineux, Lucía !"
  },
  "carte": 434,
  "pays": "iq",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-10-09"
 }

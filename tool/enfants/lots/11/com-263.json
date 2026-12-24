@@ -7,52 +7,67 @@
  "eleve": "lucia",
  "titre": "Où sont les huit milliards d'humains ?",
  "badge": "Lucía présente son cours",
- "accroche": "Où sont les huit milliards d'humains ?",
+ "accroche": "Où vivent les huit milliards d'humains ?",
  "pages": [
   {
-   "texte": "Nous sommes plus de huit milliards sur la Terre, mais très mal répartis.",
+   "texte": "On est plus de huit milliards sur la Terre ! Mais on n'est pas du tout bien répartis.",
    "dessin": {
-    "type": "image",
-    "src": 532
+    "type": "image"
    }
   },
   {
-   "texte": "Un foyer de peuplement est une grande région où vivent énormément de gens.",
+   "texte": "Environ six humains sur dix vivent en Asie. L'Inde et la Chine sont les deux pays les plus peuplés !",
+   "dessin": {
+    "type": "parts",
+    "total": 10,
+    "prises": 6
+   }
+  },
+  {
+   "texte": "Une région où vivent énormément de gens s'appelle un foyer de peuplement. L'Europe en est un aussi.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "L'Asie du Sud",
+     "L'Asie de l'Est",
+     "L'Europe"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "À l'inverse, le Sahara, l'Antarctique ou la forêt amazonienne sont presque vides.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Très peuplé",
+     "lignes": [
+      "autour de l'Inde"
+     ]
+    },
+    "droite": {
+     "titre": "Presque vide",
+     "lignes": [
+      "le Sahara",
+      "l'Antarctique"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pour comparer, on calcule la densité : le nombre d'habitants pour un kilomètre carré.",
    "dessin": {
     "type": "mot",
-    "mot": "foyer de peuplement",
-    "src": 532,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Les plus grands sont en Asie : l'Asie du Sud, autour de l'Inde, et l'Asie de l'Est, avec l'est de la Chine et le Japon.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Asie",
-     "Asie du Sud",
-     "Asie de l'Est"
-    ]
-   }
-  },
-  {
-   "texte": "Environ six humains sur dix vivent en Asie. L'Inde et la Chine sont les deux pays les plus peuplés du monde.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "mot": "densité"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Lucía, tu as fait le tour du monde !"
  },
  "carte": 532,
  "pays": "dz",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-20"
 }

@@ -7,49 +7,69 @@
  "eleve": "noe",
  "titre": "Mi día : ma journée",
  "badge": "Noé présente son cours",
- "accroche": "Mi día : ma journée",
+ "accroche": "À quelle heure déjeune-t-on en Espagne ?",
  "pages": [
   {
-   "texte": "Pour raconter ta journée, commence par por la mañana (por la ma-gna-na), le matin.",
+   "texte": "¡Me levanto a las siete! Je me lève à sept heures. Je vous raconte ma journée en espagnol.",
    "dessin": {
-    "type": "image",
-    "src": 484
+    "type": "image"
    }
   },
   {
-   "texte": "Me levanto a las siete (mé lé-vann-to a las sié-té) : je me lève à sept heures. Me ducho (dou-tcho) : je me douche.",
+   "texte": "Le matin, me ducho, je me douche. Desayuno, je prends mon petit déjeuner. Puis voy al colegio, je vais à l'école.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Me levanto a las siete",
-     "Me ducho"
-    ]
-   }
-  },
-  {
-   "texte": "Desayuno (dé-sa-you-no) : je prends mon petit déjeuner. Voy al colegio (boï al ko-lé-khio) : je vais à l'école.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "etapes",
+    "lignes": [
+     "Me ducho",
      "Desayuno",
      "Voy al colegio"
     ]
    }
   },
   {
-   "texte": "En Espagne, on mange souvent plus tard qu'en France : le déjeuner se prend souvent vers deux ou trois heures de l'après-midi.",
+   "texte": "L'après-midi, hago los deberes : je fais mes devoirs. Le soir, ceno, je dîne, et me acuesto, je me couche.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Por la tarde",
+     "lignes": [
+      "hago los deberes"
+     ]
+    },
+    "droite": {
+     "titre": "Por la noche",
+     "lignes": [
+      "ceno",
+      "me acuesto"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "L'astuce : je ne dis pas yo à chaque fois. La fin -o du verbe montre déjà que c'est moi !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "me levanto",
+     "desayuno",
+     "ceno"
+    ]
+   }
+  },
+  {
+   "texte": "En Espagne, on déjeune souvent vers deux ou trois heures de l'après-midi ! Vous tiendriez, vous ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Déjeuner à 3 heures ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "¡Qué buen día, Noé !"
  },
  "carte": 484,
  "pays": "gq",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-14"
 }

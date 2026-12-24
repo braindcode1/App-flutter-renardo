@@ -7,51 +7,62 @@
  "eleve": "chloe",
  "titre": "Échec et mat",
  "badge": "Chloé présente son cours",
- "accroche": "Échec et mat",
+ "accroche": "Le roi est en danger ! Comment le sauver ?",
  "pages": [
   {
-   "texte": "Quand une pièce menace de prendre le roi, on dit que le roi est en échec.",
+   "texte": "Aux échecs, quand une pièce menace le roi, il est en échec. Il faut le sauver tout de suite !",
    "dessin": {
-    "type": "image",
-    "src": 355
+    "type": "image"
    }
   },
   {
-   "texte": "Le joueur doit alors le sauver tout de suite.",
+   "texte": "J'ai trois solutions : bouger le roi, prendre l'attaquant ou, parfois, mettre une pièce entre les deux.",
    "dessin": {
-    "type": "image",
-    "src": 355,
-    "zoom": [
-     70,
-     45
-    ]
+    "type": "liste",
+    "lignes": [
+     "Déplacer le roi",
+     "Prendre la pièce qui attaque",
+     "Placer une pièce entre les deux"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "Il a trois solutions : déplacer le roi sur une case sûre, prendre la pièce qui attaque, ou, parfois, placer une pièce entre le roi et l'attaquant.",
+   "texte": "Rien ne marche ? Alors, c'est échec et mat : la partie est finie !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Échec",
+     "lignes": [
+      "Je peux encore",
+      "sauver mon roi"
+     ]
+    },
+    "droite": {
+     "titre": "Échec et mat",
+     "lignes": [
+      "La partie est finie"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Le savez-vous ? Ces mots viennent du persan « shah mat », et « shah » veut dire « roi ».",
    "dessin": {
     "type": "mots",
     "mots": [
-     "déplacer le roi",
-     "prendre",
-     "placer une pièce entre"
+     "shah",
+     "roi"
     ]
-   }
-  },
-  {
-   "texte": "L'expression « échec et mat » vient du persan « shah mat ». « Shah » veut dire « roi » ; on traduit souvent l'expression par « le roi est vaincu ».",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Échec et mat, Chloé ! Bravo !"
  },
  "carte": 355,
  "pays": "pt",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-19"
 }

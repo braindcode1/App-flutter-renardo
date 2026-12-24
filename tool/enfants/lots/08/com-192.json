@@ -7,54 +7,66 @@
  "eleve": "lucas",
  "titre": "Je fais une vraie pause",
  "badge": "Lucas présente son cours",
- "accroche": "Je fais une vraie pause",
+ "accroche": "Regarder un écran, c'est une vraie pause ?",
  "pages": [
   {
-   "texte": "Après un moment de travail, ton cerveau se fatigue : tu bâilles, tu gigotes, tu relis la même ligne.",
+   "texte": "Je bâille, je gigote, je relis la même ligne… Mon cerveau me dit : « Pause ! »",
    "dessin": {
-    "type": "image",
-    "src": 361
+    "type": "liste",
+    "lignes": [
+     "je bâille",
+     "je gigote",
+     "je relis la même ligne"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "C'est le signal d'une pause.",
+   "texte": "Un écran, ce n'est pas une vraie pause. Mes yeux et mon attention continuent de travailler !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Un écran",
+     "lignes": [
+      "les yeux travaillent"
+     ]
+    },
+    "droite": {
+     "titre": "Une vraie pause",
+     "lignes": [
+      "tout se repose"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Alors, je bouge, je bois de l'eau ou je respire lentement pendant quelques minutes.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "La plus grande des pauses, c'est la nuit ! Pendant que je dors, mon cerveau range ce que j'ai appris.",
    "dessin": {
     "type": "mot",
-    "mot": "pause",
-    "src": 361,
-    "zoom": [
-     70,
-     45
-    ]
+    "mot": "9 à 12 heures de sommeil"
    }
   },
   {
-   "texte": "Une vraie pause, ce sont quelques minutes pour bouger (t'étirer, sauter sur place), boire de l'eau, regarder par la fenêtre ou respirer lentement.",
+   "texte": "Le dauphin, lui, dort avec une moitié de son cerveau. L'autre moitié reste éveillée !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "pause",
-     "vraie pause",
-     "bouger",
-     "boire de l'eau",
-     "respirer"
-    ]
-   }
-  },
-  {
-   "texte": "Les dauphins dorment avec une seule moitié de leur cerveau à la fois : l'autre moitié reste éveillée pour qu'ils pensent à remonter respirer à la surface.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "parts",
+    "total": 2,
+    "prises": 1
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "On respire… Bravo, Lucas !"
  },
  "carte": 361,
  "pays": "kw",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-11"
 }

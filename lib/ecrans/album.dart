@@ -133,7 +133,7 @@ class _EcranAlbumState extends State<EcranAlbum> {
             const SizedBox(height: 14),
             _ChoixCollection(p),
             const SizedBox(height: 14),
-            GrosBouton(key: const Key('jeu-cartes'), texte: 'Le jeu des cartes', sousTexte: 'Familles, duels et cartes $nomUltra', icone: Icons.auto_awesome_rounded, couleur: ElementCarte.air.couleur, onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranJeuCartes(contenu: widget.contenu, progres: p)))),
+            GrosBouton(key: const Key('jeu-cartes'), texte: 'Le jeu des cartes', sousTexte: 'Familles, duels et cartes $nomUltra', icone: Icons.auto_awesome_rounded, couleur: ElementCarte.ether.couleur, onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => EcranJeuCartes(contenu: widget.contenu, progres: p)))),
             const SizedBox(height: 10),
             TextButton.icon(
               key: const Key('regle-cartes'),
@@ -201,7 +201,7 @@ class _EcranAlbumState extends State<EcranAlbum> {
 
   FamilleDevoir? famille;
 
-  /// Les cartes des devoirs : la nature (arbres et fleurs), le matériel, et les objets du jeu des cinq éléments.
+  /// Les cartes des devoirs : la nature (arbres et fleurs), le matériel, et les objets du jeu des éléments.
   List<Widget> _vueDevoirs(BuildContext context) {
     final gagnees = p.cartesDevoirs, faits = {for (final c in gagnees) c.id};
     final liste = famille == null ? gagnees.reversed.toList() : CarteDevoir.de(famille!);

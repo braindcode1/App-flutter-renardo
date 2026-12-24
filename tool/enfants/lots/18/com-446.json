@@ -7,53 +7,70 @@
  "eleve": "ibrahim",
  "titre": "Transformation : on ne peut pas revenir en arrière",
  "badge": "Ibrahim présente son cours",
- "accroche": "Transformation : on ne peut pas revenir en arrière",
+ "accroche": "Peut-on décuire un œuf ?",
  "pages": [
   {
-   "texte": "Quand un glaçon fond, l'eau change d'état mais reste de l'eau.",
+   "texte": "Un glaçon qui fond peut redevenir de la glace. Mais un œuf cuit ne redeviendra jamais cru !",
    "dessin": {
-    "type": "image",
-    "src": 232
+    "type": "compare",
+    "gauche": {
+     "titre": "Un glaçon",
+     "lignes": [
+      "on peut revenir"
+     ]
+    },
+    "droite": {
+     "titre": "Un œuf cuit",
+     "lignes": [
+      "on ne peut pas"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Si on la remet au congélateur, on retrouve de la glace. C'est un changement d'état : on peut revenir en arrière.",
+   "texte": "Pourquoi ? Quand le glaçon fond, c'est toujours de l'eau. Elle change seulement d'état.",
    "dessin": {
-    "type": "mot",
-    "mot": "changement d'état",
-    "src": 232,
-    "zoom": [
-     70,
-     45
+    "type": "etapes",
+    "lignes": [
+     "Glace",
+     "Eau liquide",
+     "Glace"
     ]
    }
   },
   {
-   "texte": "Mais quand on fait cuire un œuf, quand une bûche brûle ou quand un clou rouille, de nouvelles substances apparaissent.",
+   "texte": "Mais quand on cuit un œuf ou qu'une bûche brûle, de nouvelles substances apparaissent !",
    "dessin": {
-    "type": "mot",
-    "mot": "nouvelles substances",
-    "src": 232,
-    "zoom": [
-     30,
-     45
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Il y a des indices : une nouvelle couleur, une odeur, des bulles, de la chaleur ou de la lumière.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "couleur",
+     "odeur",
+     "bulles",
+     "chaleur",
+     "lumière"
     ]
    }
   },
   {
-   "texte": "La rouille se forme quand le fer est en contact avec l'air et l'eau : c'est pour cela qu'un vélo laissé sous la pluie rouille plus vite.",
+   "texte": "Même la rouille en fait partie ! Alors, mettez vos vélos à l'abri de la pluie.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mot",
+    "mot": "rouille"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Une démonstration bien cuite, Ibrahim !"
  },
  "carte": 232,
  "pays": "af",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-21"
 }

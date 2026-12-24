@@ -7,42 +7,68 @@
  "eleve": "sofia",
  "titre": "Brésil",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Brésil !",
+ "accroche": "Le pays où tout le monde danse !",
  "pages": [
   {
-   "texte": "Capitale : Brasilia. On y parle : portugais.",
+   "texte": "On part pour le Brésil, en Amérique du Sud ! Sa capitale est Brasilia.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-br.webp",
+    "legende": "Brasilia"
+   }
+  },
+  {
+   "texte": "C'est un géant : plus de quinze fois la France, avec 214 millions d'habitants !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "214 millions d'habitants",
+     "15,4 fois la France"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "On y parle portugais, car c'est une ancienne colonie portugaise. Le pays est indépendant depuis 1822.",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "Avant 1822",
+      "texte": "colonie portugaise"
+     },
+     {
+      "date": "1822",
+      "texte": "indépendance"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Je goûte la feijoada, avec ses haricots noirs. Et après, on danse la samba au carnaval !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "feijoada",
+     "samba",
+     "carnaval"
+    ]
+   }
+  },
+  {
+   "texte": "Alors, qui vient faire la fête avec moi au Brésil ?",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-br.webp",
     "legende": "Brésil"
    }
-  },
-  {
-   "texte": "Samba et carnaval font danser tout le pays.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Brasilia",
-     "Amérique du Sud"
-    ]
-   }
-  },
-  {
-   "texte": "À table ! Feijoada, haricots noirs.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Feijoada, haricots noirs"
-    ]
-   }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Quel rythme, Sofia !"
  },
  "carte": 609,
  "pays": "br",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-09"
 }

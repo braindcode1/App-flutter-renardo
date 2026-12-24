@@ -7,53 +7,70 @@
  "eleve": "lina",
  "titre": "Les satellites et les robots de l'espace",
  "badge": "Lina présente son cours",
- "accroche": "Les satellites et les robots de l'espace",
+ "accroche": "Un robot tout seul sur Mars, comment fait-il ?",
  "pages": [
   {
-   "texte": "Un satellite est un objet qui tourne autour d'une planète. La Lune est le satellite naturel de la Terre.",
+   "texte": "Sur Mars, des robots à roues roulent, prennent des photos et analysent les roches. On les appelle des rovers !",
    "dessin": {
-    "type": "image",
-    "src": 331
+    "type": "image"
    }
   },
   {
-   "texte": "Les humains ont aussi lancé des milliers de satellites artificiels.",
+   "texte": "Nos ordres mettent plusieurs minutes à arriver. Le robot doit donc savoir éviter seul certains obstacles.",
    "dessin": {
-    "type": "mot",
-    "mot": "satellites artificiels",
-    "src": 331,
-    "zoom": [
-     70,
-     45
+    "type": "etapes",
+    "lignes": [
+     "La Terre envoie l'ordre",
+     "Plusieurs minutes…",
+     "Le robot le reçoit"
     ]
    }
   },
   {
-   "texte": "Ils servent à prévoir la météo, à transmettre des appels et des images de télévision, à se repérer sur une carte ou à surveiller les forêts et les glaces.",
+   "texte": "Plus près de nous, il y a les satellites. La Lune est naturelle, mais les humains en ont lancé des milliers d'autres !",
    "dessin": {
-    "type": "mot",
-    "mot": "météo",
-    "src": 331,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Naturel",
+     "lignes": [
+      "la Lune"
+     ]
+    },
+    "droite": {
+     "titre": "Artificiels",
+     "lignes": [
+      "lancés par",
+      "les humains"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "La sonde Voyager 1, lancée en 1977, est l'objet fabriqué par les humains le plus éloigné de la Terre. Elle continue de voyager loin du Soleil.",
+   "texte": "Ils servent à prévoir la météo, à transmettre des appels et à se repérer sur une carte.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "liste",
+    "lignes": [
+     "Prévoir la météo",
+     "Transmettre des appels",
+     "Se repérer sur une carte"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et le champion de la distance, c'est Voyager 1 : partie en 1977, cette sonde voyage encore, loin du Soleil !",
+   "dessin": {
+    "type": "mot",
+    "mot": "Voyager 1"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un exposé de haut vol, Lina !"
  },
  "carte": 331,
  "pays": "id",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-27"
 }

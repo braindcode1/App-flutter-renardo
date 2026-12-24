@@ -7,52 +7,61 @@
  "eleve": "mei",
  "titre": "Cyberharcèlement : réagir et appeler le 3018",
  "badge": "Mei présente son cours",
- "accroche": "Cyberharcèlement : réagir et appeler le 3018",
+ "accroche": "Un message méchant en ligne : que faire ?",
  "pages": [
   {
-   "texte": "Le cyberharcèlement, ce sont des attaques répétées en ligne : insultes, moqueries, rumeurs, photos humiliantes.",
-   "dessin": {
-    "type": "image",
-    "src": 563
-   }
-  },
-  {
-   "texte": "Quand beaucoup de personnes envoient chacune un seul message contre quelqu'un, c'est aussi du harcèlement.",
+   "texte": "Le cyberharcèlement, ce sont des attaques répétées en ligne : insultes, moqueries, rumeurs.",
    "dessin": {
     "type": "mot",
-    "mot": "aussi",
-    "src": 563,
-    "zoom": [
-     70,
-     45
-    ]
+    "mot": "cyberharcèlement"
    }
   },
   {
-   "texte": "La loi le punit, et la victime n'est jamais coupable. Que faire ? 1. Ne pas répondre.",
+   "texte": "La loi le punit. Et surtout, la victime n'est jamais coupable !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "loi le punit",
-     "jamais coupable",
-     "Ne pas répondre"
+     "jamais coupable"
     ]
    }
   },
   {
-   "texte": "Le 3018 existe aussi sous forme d'application. On peut y discuter par écrit et y garder ses preuves à l'abri.",
+   "texte": "Si ça arrive, on ne répond pas, on garde les preuves, on bloque, et on en parle vite à un adulte.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "etapes",
+    "lignes": [
+     "Ne pas répondre",
+     "Garder les preuves",
+     "Bloquer et signaler",
+     "En parler à un adulte"
+    ]
+   }
+  },
+  {
+   "texte": "On peut aussi appeler le 3018, tous les jours de 9 h à 23 h. C'est gratuit et anonyme.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "3018",
+     "gratuit",
+     "anonyme",
+     "de 9 h à 23 h"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et si je suis témoin ? Je ne partage pas, je soutiens la victime et je préviens un adulte.",
+   "dessin": {
+    "type": "image"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Merci Mei, ton message est précieux !"
  },
  "carte": 563,
  "pays": "my",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-12"
 }

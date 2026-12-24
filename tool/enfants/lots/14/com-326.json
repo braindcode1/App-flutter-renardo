@@ -7,51 +7,68 @@
  "eleve": "leo",
  "titre": "Devant m, b, p",
  "badge": "Léo présente son cours",
- "accroche": "Devant m, b, p",
+ "accroche": "Bonbon triche avec l'orthographe !",
  "pages": [
   {
-   "texte": "Les sons an, en, in et on s'écrivent le plus souvent avec un n : manteau, vent, pinceau, montagne.",
+   "texte": "Vent, manteau, montagne : le plus souvent, on écrit ces sons avec un n.",
    "dessin": {
-    "type": "image",
-    "src": 412
-   }
-  },
-  {
-   "texte": "Mais devant trois lettres, m, b et p, le n devient un m.",
-   "dessin": {
-    "type": "image",
-    "src": 412,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "vent",
+     "manteau",
+     "montagne"
     ]
    }
   },
   {
-   "texte": "On écrit donc : chambre, tambour, lampe, ampoule ; emmener, temps ; timbre, grimper ; nombre, pompier.",
+   "texte": "Mais devant m, b et p, le n devient un m ! Regardez : tambour, lampe, timbre.",
    "dessin": {
-    "type": "image",
-    "src": 412,
-    "zoom": [
-     30,
-     45
+    "type": "liste",
+    "lignes": [
+     "tambour",
+     "lampe",
+     "timbre",
+     "emmener"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Mon astuce : je prononce b, p, m. Mes lèvres se touchent à chaque fois. Essayez !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "b",
+     "p",
+     "m"
     ]
    }
   },
   {
-   "texte": "Prononce b, p et m : tes lèvres se touchent à chaque fois. C'est un bon moyen de retenir ces trois lettres.",
+   "texte": "Et le gourmand de la bande, c'est bonbon : il garde son n devant le b !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "compare",
+    "gauche": {
+     "titre": "La règle",
+     "lignes": [
+      "tambour, avec un m"
+     ]
+    },
+    "droite": {
+     "titre": "L'exception",
+     "lignes": [
+      "bonbon, avec un n"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Exposé délicieux comme un bonbon, Léo !"
  },
  "carte": 412,
  "pays": "cg",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-22"
 }

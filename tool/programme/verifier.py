@@ -51,7 +51,7 @@ def controler(mat):
             e('hors de cette matière dans le plan')
             continue
         p = prevus[n]
-        if list(l) != CLES:
+        if list(l) != CLES and list(l) != CLES + ['anglais']:
             e('champs absents, en trop ou dans le désordre')
             continue
         if l['titre'] != p['titre'] or l['chap'] != p['chapitre'] or l['chap'] not in chap:

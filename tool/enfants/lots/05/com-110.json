@@ -7,50 +7,75 @@
  "eleve": "ines",
  "titre": "Les produits à ne pas toucher",
  "badge": "Inès présente son cours",
- "accroche": "Les produits à ne pas toucher",
+ "accroche": "Ça ressemble à du jus, mais… stop, danger !",
  "pages": [
   {
-   "texte": "Dans la maison, certains produits sont dangereux : l'eau de Javel, la lessive, le liquide vaisselle, le déboucheur d'évier, et aussi les médicaments.",
+   "texte": "À la maison, certains produits sont dangereux : la lessive, l'eau de Javel et même les médicaments.",
    "dessin": {
-    "type": "image",
-    "src": 373
+    "type": "liste",
+    "lignes": [
+     "l'eau de Javel",
+     "la lessive",
+     "le déboucheur d'évier",
+     "les médicaments"
+    ],
+    "puces": true
    }
   },
   {
    "texte": "Ils peuvent ressembler à du jus ou à des bonbons, mais ils peuvent rendre très malade.",
    "dessin": {
-    "type": "image",
-    "src": 373,
-    "zoom": [
-     70,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "On croit voir",
+     "lignes": [
+      "du jus",
+      "des bonbons"
+     ]
+    },
+    "droite": {
+     "titre": "En vrai",
+     "lignes": [
+      "un produit dangereux"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Sur l'emballage, un pictogramme de danger te prévient : un dessin noir dans un losange au bord rouge.",
+   "texte": "Pour nous prévenir, il y a un dessin noir dans un losange au bord rouge.",
+   "dessin": {
+    "type": "mot",
+    "mot": "Danger !"
+   }
+  },
+  {
+   "texte": "Ma règle : je ne touche pas, je ne sens pas, je ne goûte pas. Et je demande à un adulte !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "pictogramme de danger",
-     "losange au bord rouge"
+     "ne pas toucher",
+     "ne pas sentir",
+     "ne pas goûter"
     ]
    }
   },
   {
-   "texte": "En France, il existe des centres antipoison : des médecins y répondent au téléphone jour et nuit.",
+   "texte": "En France, des médecins répondent au téléphone jour et nuit : ce sont les centres antipoison.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mots",
+    "mots": [
+     "centre antipoison",
+     "jour et nuit"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Merci Inès, on fera attention !"
  },
  "carte": 373,
  "pays": "sg",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-20"
 }

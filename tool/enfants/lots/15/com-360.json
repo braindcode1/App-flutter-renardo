@@ -7,51 +7,71 @@
  "eleve": "priya",
  "titre": "Je découvre la batterie",
  "badge": "Priya présente son cours",
- "accroche": "Je découvre la batterie",
+ "accroche": "Un seul musicien, mais plein de tambours !",
  "pages": [
   {
-   "texte": "La batterie réunit plusieurs instruments à percussion, joués par une seule personne assise.",
+   "texte": "La batterie, c'est plusieurs instruments à percussion, joués par une seule personne.",
    "dessin": {
-    "type": "image",
-    "src": 604
+    "type": "image"
    }
   },
   {
-   "texte": "La grosse caisse, posée au sol, fait un son grave : « poum ». On la frappe avec une pédale, au pied.",
+   "texte": "La grosse caisse fait « poum », avec le pied. La caisse claire fait « tchac », un son sec !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Grosse caisse",
+     "lignes": [
+      "poum",
+      "son grave"
+     ]
+    },
+    "droite": {
+     "titre": "Caisse claire",
+     "lignes": [
+      "tchac",
+      "son sec"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Il y a aussi les toms et les cymbales. Deux cymbales qui se ferment, c'est le charleston !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "grosse caisse",
-     "pédale"
+     "toms",
+     "cymbales",
+     "charleston"
     ]
    }
   },
   {
-   "texte": "La caisse claire fait un son sec, « tchac », grâce à des petits fils de métal tendus sous le tambour.",
+   "texte": "La batterie est née vers 1900 aux États-Unis, grâce à une idée géniale : une pédale pour le pied.",
    "dessin": {
     "type": "mot",
-    "mot": "caisse claire",
-    "src": 604,
-    "zoom": [
-     30,
-     45
-    ]
+    "mot": "la pédale"
    }
   },
   {
-   "texte": "La batterie est née vers 1900 aux États-Unis : des musiciens ont eu l'idée de jouer plusieurs percussions à la fois, grâce à une pédale pour le pied.",
+   "texte": "Le rythme de base, on le fait ensemble ? Poum, tchac, poum, tchac !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "etapes",
+    "lignes": [
+     "poum",
+     "tchac",
+     "poum",
+     "tchac"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Poum, tchac, bravo Priya !"
  },
  "carte": 604,
  "pays": "tl",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-26"
 }

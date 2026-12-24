@@ -7,55 +7,71 @@
  "eleve": "leo",
  "titre": "Le complément qu'on peut déplacer",
  "badge": "Léo présente son cours",
- "accroche": "Le complément qu'on peut déplacer",
+ "accroche": "Quels mots peuvent voyager dans la phrase ?",
  "pages": [
   {
-   "texte": "Dans « Chaque matin, le boulanger prépare le pain. », le verbe est prépare ; le sujet est le boulanger ; le pain complète le verbe : c'est un complément d'objet.",
+   "texte": "« Chaque matin, le boulanger prépare le pain. » Dans cette phrase, un groupe de mots peut voyager. Lequel ?",
    "dessin": {
-    "type": "image",
-    "src": 118
+    "type": "question",
+    "texte": "Quel groupe peut se déplacer ?"
    }
   },
   {
-   "texte": "Et « chaque matin » ?",
+   "texte": "C'est « chaque matin » ! Je peux le mettre à la fin : « Le boulanger prépare le pain chaque matin. »",
    "dessin": {
-    "type": "mot",
-    "mot": "Chaque matin",
-    "src": 118,
-    "zoom": [
-     70,
-     45
+    "type": "etapes",
+    "lignes": [
+     "Chaque matin,",
+     "le boulanger",
+     "prépare le pain."
     ]
    }
   },
   {
-   "texte": "On peut le déplacer (« Le boulanger prépare le pain chaque matin. ») ou le supprimer (« Le boulanger prépare le pain. ») : la phrase garde son sens.",
+   "texte": "Je peux même le supprimer, et la phrase garde son sens. C'est un complément circonstanciel.",
+   "dessin": {
+    "type": "mot",
+    "mot": "circonstanciel"
+   }
+  },
+  {
+   "texte": "Le pain, lui, reste près du verbe : c'est un complément d'objet. Impossible de le mettre n'importe où !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Chaque matin",
+     "lignes": [
+      "se déplace",
+      "se supprime"
+     ]
+    },
+    "droite": {
+     "titre": "Le pain",
+     "lignes": [
+      "reste près du verbe"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Déplacer, supprimer, remplacer, ajouter : voilà mes quatre outils pour analyser une phrase !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Chaque matin",
-     "le boulanger",
-     "prépare",
-     "le pain",
      "déplacer",
-     "supprimer"
+     "supprimer",
+     "remplacer",
+     "ajouter"
     ]
-   }
-  },
-  {
-   "texte": "La nature d'un mot (nom, verbe…) ne change pas, mais sa fonction peut changer : « le pain » est complément ici, mais sujet dans « Le pain est chaud ».",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu maîtrises tes phrases, Léo !"
  },
  "carte": 118,
  "pays": "no",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-16"
 }

@@ -7,10 +7,10 @@
  "eleve": "sofia",
  "titre": "Dominique",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Dominique !",
+ "accroche": "Un pays 735 fois plus petit que la France ?",
  "pages": [
   {
-   "texte": "Capitale : Roseau. On y parle : anglais, créole.",
+   "texte": "Ouvrez grand les yeux, elle est toute petite ! La Dominique se trouve dans les Caraïbes.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-dm.webp",
@@ -18,31 +18,54 @@
    }
   },
   {
-   "texte": "Le peuple kalinago y vit toujours.",
+   "texte": "La France est 735 fois plus grande. Pourtant, il y a une montagne de 1 447 mètres !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "La Dominique",
+     "lignes": [
+      "toute petite"
+     ]
+    },
+    "droite": {
+     "titre": "La France",
+     "lignes": [
+      "735 fois plus grande"
+     ]
+    },
+    "signe": "<"
+   }
+  },
+  {
+   "texte": "Sa capitale s'appelle Roseau. Dans ce pays, on parle anglais et créole.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-dm.webp",
+    "legende": "Roseau"
+   }
+  },
+  {
+   "texte": "Le peuple kalinago vit toujours sur cette île.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Roseau",
-     "Caraïbes"
+     "le peuple kalinago"
     ]
    }
   },
   {
-   "texte": "À table ! Callaloo, soupe de feuilles.",
+   "texte": "Pour finir, une bonne soupe de feuilles : le callaloo ! Vous voulez goûter ?",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Callaloo"
-    ]
+    "type": "question",
+    "texte": "Une soupe de feuilles, ça te tente ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Un petit pays, un grand exposé !"
  },
  "carte": 92,
  "pays": "dm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-24"
 }

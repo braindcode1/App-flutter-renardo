@@ -7,51 +7,58 @@
  "eleve": "fatou",
  "titre": "La Marseillaise et le 14 Juillet",
  "badge": "Fatou présente son cours",
- "accroche": "La Marseillaise et le 14 Juillet",
+ "accroche": "La Marseillaise n'est pas née à Marseille !",
  "pages": [
   {
-   "texte": "La Marseillaise est l'hymne national de la France : le chant officiel du pays.",
-   "dessin": {
-    "type": "image",
-    "src": 244
-   }
-  },
-  {
-   "texte": "Elle a été écrite en 1792 à Strasbourg par Rouget de Lisle, pour les soldats.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "1792",
-     "Rouget de Lisle"
-    ]
-   }
-  },
-  {
-   "texte": "Des soldats venus de Marseille l'ont chantée en arrivant à Paris : c'est pour cela qu'on l'appelle la Marseillaise.",
+   "texte": "La Marseillaise est l'hymne de la France. Pourtant, elle a été écrite à Strasbourg, en 1792 !",
    "dessin": {
     "type": "mot",
-    "mot": "Marseillaise",
-    "src": 244,
-    "zoom": [
-     30,
-     45
+    "mot": "Strasbourg, 1792"
+   }
+  },
+  {
+   "texte": "Son auteur est Rouget de Lisle. Des soldats venus de Marseille l'ont chantée à Paris, d'où son nom.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "écrite à Strasbourg",
+     "chantée par des soldats",
+     "entendue à Paris"
     ]
    }
   },
   {
-   "texte": "Le 14 juillet est la fête nationale de la France depuis 1880.",
+   "texte": "Et le 14 juillet ? Il rappelle la prise de la Bastille, en 1789. C'est la fête nationale depuis 1880.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1789",
+      "texte": "prise de la Bastille"
+     },
+     {
+      "date": "1792",
+      "texte": "La Marseillaise"
+     },
+     {
+      "date": "1880",
+      "texte": "fête nationale"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Ce jour-là, il y a un défilé, des bals et des feux d'artifice. Vous préférez quoi, vous ?",
+   "dessin": {
+    "type": "image"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Vive cet exposé, Fatou !"
  },
  "carte": 244,
  "pays": "ru",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-09"
 }

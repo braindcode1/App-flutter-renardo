@@ -7,53 +7,75 @@
  "eleve": "fatou",
  "titre": "Mes droits et mes libertés",
  "badge": "Fatou présente son cours",
- "accroche": "Mes droits et mes libertés",
+ "accroche": "Être libre, c'est faire tout ce qu'on veut ?",
  "pages": [
   {
-   "texte": "Nos droits sont écrits dans de grands textes.",
+   "texte": "Être libre, c'est tout faire ? Non ! Ma liberté s'arrête quand elle fait du mal aux autres.",
    "dessin": {
-    "type": "image",
-    "src": 556
+    "type": "compare",
+    "gauche": {
+     "titre": "Je peux",
+     "lignes": [
+      "donner mon avis"
+     ]
+    },
+    "droite": {
+     "titre": "Je ne peux pas",
+     "lignes": [
+      "faire du mal"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Le 26 août 1789, pendant la Révolution, les députés adoptent la Déclaration des droits de l'homme et du citoyen.",
+   "texte": "Nos droits sont écrits dans de grands textes. En 1789, il y a eu la Déclaration des droits de l'homme.",
    "dessin": {
-    "type": "mot",
-    "mot": "26 août 1789",
-    "src": 556,
-    "zoom": [
-     70,
-     45
+    "type": "image"
+   }
+  },
+  {
+   "texte": "En 1948, l'ONU en adopte une autre, à Paris. Elle parle à tous les êtres humains, partout !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1789",
+      "texte": "Déclaration, en France"
+     },
+     {
+      "date": "1948",
+      "texte": "Déclaration universelle"
+     }
     ]
    }
   },
   {
-   "texte": "Elle affirme que les hommes naissent « libres et égaux en droits ».",
+   "texte": "Penser, s'exprimer, se déplacer : ce sont des libertés. Aller à l'école, c'est un droit aussi !",
    "dessin": {
-    "type": "mot",
-    "mot": "libres et égaux en droits",
-    "src": 556,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "liste",
+    "lignes": [
+     "penser",
+     "s'exprimer",
+     "se déplacer",
+     "le droit à l'éducation"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "En 1789, les femmes n'avaient pas les mêmes droits que les hommes. En 1791, Olympe de Gouges a écrit une déclaration pour les réclamer.",
+   "texte": "En 1791, Olympe de Gouges a réclamé les mêmes droits pour les femmes. Quel courage !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mot",
+    "mot": "Olympe de Gouges"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un exposé libre et juste, Fatou !"
  },
  "carte": 556,
  "pays": "mu",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-07"
 }

@@ -7,51 +7,69 @@
  "eleve": "jade",
  "titre": "Je me repère sur un quadrillage",
  "badge": "Jade présente son cours",
- "accroche": "Je me repère sur un quadrillage",
+ "accroche": "Où se cache la coccinelle ? Un indice : B1 !",
  "pages": [
   {
-   "texte": "Un quadrillage est une grille faite de cases. Les cases rangées de gauche à droite forment une ligne.",
+   "texte": "Une coccinelle se cache dans le jardin, en B1. B1 ? C'est l'adresse de sa case !",
    "dessin": {
-    "type": "image",
-    "src": 442
+    "type": "image"
    }
   },
   {
-   "texte": "Les cases rangées de bas en haut forment une colonne. Dans notre jardin, les colonnes portent une lettre : A, B, C, D.",
+   "texte": "Les colonnes portent une lettre et les lignes un numéro. Je dis toujours la lettre d'abord.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "La lettre",
+     "lignes": [
+      "la colonne"
+     ]
+    },
+    "droite": {
+     "titre": "Le numéro",
+     "lignes": [
+      "la ligne"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "La coccinelle avance de deux cases à droite : la voilà en D1. Elle monte d'une case… D2, sur la fleur !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "B1",
+     "2 cases à droite : D1",
+     "1 case en haut : D2"
+    ]
+   }
+  },
+  {
+   "texte": "Il existe souvent plusieurs chemins pour arriver au même endroit. À vous de choisir le vôtre !",
+   "dessin": {
+    "type": "question",
+    "texte": "Un autre chemin jusqu'à D2 ?"
+   }
+  },
+  {
+   "texte": "À la bataille navale, on fait pareil : une lettre, un numéro… touché !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "colonne",
-     "lettre"
+     "A1",
+     "B3",
+     "C2",
+     "touché !"
     ]
-   }
-  },
-  {
-   "texte": "Les lignes portent un numéro : 1, 2, 3, 4, en partant du bas.",
-   "dessin": {
-    "type": "mot",
-    "mot": "numéro",
-    "src": 442,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "À la bataille navale, les joueurs utilisent aussi une lettre et un numéro pour désigner une case.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Touché ! Bravo, Jade !"
  },
  "carte": 442,
  "pays": "uz",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-19"
 }

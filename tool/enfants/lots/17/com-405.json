@@ -7,41 +7,52 @@
  "eleve": "lucia",
  "titre": "La pyramide du pharaon",
  "badge": "Mon jeu préféré",
- "accroche": "Quatre faces, un secret",
+ "accroche": "Qui osera bâtir la pyramide du pharaon ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La pyramide du pharaon !",
+   "texte": "Je construis une pyramide sans soulever une seule pierre ! Mes outils, ce sont mes réponses.",
    "dessin": {
     "type": "question",
-    "texte": "Quatre faces, un secret"
+    "texte": "Qui bâtit la pyramide ?"
    }
   },
   {
-   "texte": "Quatre faces, un secret. On y joue dès 11 ans !",
+   "texte": "J'écoute une question sur l'Égypte et je touche la bonne réponse. Chaque réussite pose un bloc !",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "La pyramide du pharaon",
-     "Dès 11 ans"
-    ],
-    "puces": true
+     "J'écoute",
+     "Je réponds",
+     "Un bloc se pose"
+    ]
+   }
+  },
+  {
+   "texte": "On y croise le Nil, le pharaon, les hiéroglyphes et même le sphinx. L'Égypte devient facile à retenir !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le Nil",
+     "le pharaon",
+     "les hiéroglyphes",
+     "le sphinx"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Prêts pour l'Égypte ?",
   "titre": "La pyramide du pharaon",
-  "texte": "Quatre faces, un secret",
+  "texte": "Une bonne réponse, un bloc de pyramide",
   "kit": "pyramide-pharaon",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Le pharaon serait fier de toi !"
  },
  "carte": 33,
  "pays": "cm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-02-09"
 }

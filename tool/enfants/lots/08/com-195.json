@@ -7,41 +7,59 @@
  "eleve": "lucia",
  "titre": "Le voyage du glaçon",
  "badge": "Mon jeu préféré",
- "accroche": "De la glace au nuage",
+ "accroche": "Où va l'eau d'un glaçon qui fond ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le voyage du glaçon !",
+   "texte": "Voici un glaçon bien dur. Si le soleil le chauffe, que va-t-il devenir ?",
    "dessin": {
     "type": "question",
-    "texte": "De la glace au nuage"
+    "texte": "Que devient le glaçon ?"
    }
   },
   {
-   "texte": "De la glace au nuage. On y joue dès 6 ans !",
+   "texte": "Il fond et devient de l'eau. Si on chauffe encore, l'eau se change en vapeur !",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Le voyage du glaçon",
-     "Dès 6 ans"
-    ],
-    "puces": true
+     "La glace",
+     "L'eau",
+     "La vapeur"
+    ]
+   }
+  },
+  {
+   "texte": "Dans le jeu, j'ai deux boutons : Chauffer et Refroidir. À moi de choisir le bon !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Chauffer",
+     "lignes": [
+      "la glace fond"
+     ]
+    },
+    "droite": {
+     "titre": "Refroidir",
+     "lignes": [
+      "l'eau gèle"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez faire fondre la glace !",
   "titre": "Le voyage du glaçon",
-  "texte": "De la glace au nuage",
+  "texte": "Je chauffe ou je refroidis pour réussir.",
   "kit": "glacon-fond",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Un exposé très frais, Lucía !"
  },
  "carte": 201,
  "pays": "si",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-14"
 }

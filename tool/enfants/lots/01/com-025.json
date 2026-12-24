@@ -7,52 +7,74 @@
  "eleve": "hugo",
  "titre": "Les grandes périodes de l'histoire",
  "badge": "Hugo présente son cours",
- "accroche": "Les grandes périodes de l'histoire",
+ "accroche": "3 millions d'années en une minute, chiche ?",
  "pages": [
   {
-   "texte": "Pour s'y retrouver, les historiens ont découpé l'histoire en grandes périodes.",
+   "texte": "L'histoire est si longue que les historiens l'ont découpée en cinq grandes périodes.",
    "dessin": {
-    "type": "image",
-    "src": 46
+    "type": "image"
    }
   },
   {
-   "texte": "La Préhistoire commence avec les premiers humains, il y a environ 3 millions d'années.",
+   "texte": "La Préhistoire commence avec les premiers humains, il y a environ 3 millions d'années !",
    "dessin": {
     "type": "mot",
-    "mot": "Préhistoire",
-    "src": 46,
-    "zoom": [
-     70,
-     45
-    ]
+    "mot": "Préhistoire"
    }
   },
   {
-   "texte": "L'Antiquité commence avec l'invention de l'écriture, vers 3000 avant Jésus-Christ. Le Moyen Âge va de 476 à 1492.",
+   "texte": "Puis on invente l'écriture : c'est l'Antiquité. Ensuite vient le Moyen Âge, de 476 à 1492.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Antiquité",
-     "écriture",
-     "Moyen Âge"
+    "type": "frise",
+    "dates": [
+     {
+      "date": "vers -3000",
+      "texte": "L'Antiquité commence"
+     },
+     {
+      "date": "476",
+      "texte": "Le Moyen Âge commence"
+     },
+     {
+      "date": "1492",
+      "texte": "Le Moyen Âge finit"
+     }
     ]
    }
   },
   {
-   "texte": "Ce découpage est une convention utilisée en Europe : d'autres régions du monde découpent leur histoire autrement.",
+   "texte": "Après, ce sont les Temps modernes. Et depuis 1789, on est dans l'époque contemporaine : la nôtre !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1492",
+      "texte": "Début des Temps modernes"
+     },
+     {
+      "date": "1789",
+      "texte": "Époque contemporaine"
+     },
+     {
+      "date": "aujourd'hui",
+      "texte": "Elle continue !"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Ce découpage est utilisé en Europe. Ailleurs, on peut découper l'histoire autrement !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Et vous, quelle est votre période ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un sacré voyage dans le temps, Hugo !"
  },
  "carte": 46,
  "pays": "sz",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-25"
 }

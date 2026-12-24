@@ -7,41 +7,63 @@
  "eleve": "samuel",
  "titre": "Les devinettes à emporter",
  "badge": "Mon jeu préféré",
- "accroche": "Qui suis-je ?",
+ "accroche": "Qui a des dents mais ne mord jamais ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les devinettes à emporter !",
+   "texte": "J'ai des dents, mais je ne mords pas. Qui suis-je ? Un peigne, bien sûr !",
    "dessin": {
     "type": "question",
-    "texte": "Qui suis-je ?"
+    "texte": "Des dents, mais je ne mords pas ?"
    }
   },
   {
-   "texte": "Qui suis-je ? On y joue dès 6 ans !",
+   "texte": "Dans ce jeu, Riko décrit un objet en une phrase. On écoute, puis on touche le bon objet parmi trois.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute",
+     "Je réfléchis",
+     "Je touche"
+    ]
+   }
+  },
+  {
+   "texte": "Une autre ? Plus je sèche, plus je suis mouillée. C'est la serviette !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "je sèche",
+     "je suis mouillée",
+     "la serviette"
+    ]
+   }
+  },
+  {
+   "texte": "J'apprends à écouter chaque mot : un seul indice peut tout changer.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Les devinettes à emporter",
-     "Dès 6 ans"
+     "Bien écouter",
+     "Chercher l'indice",
+     "Choisir un objet"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Devinez avec moi !",
   "titre": "Les devinettes à emporter",
-  "texte": "Qui suis-je ?",
+  "texte": "Écoute Riko et trouve l'objet caché.",
   "kit": "devinette",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Tu nous as bien fait chercher, Samuel !"
  },
  "carte": 273,
  "pays": "gh",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-16"
 }

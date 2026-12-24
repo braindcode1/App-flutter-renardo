@@ -7,41 +7,53 @@
  "eleve": "samuel",
  "titre": "La rueda de los colores",
  "badge": "Mon jeu préféré",
- "accroche": "Tourne et nomme",
+ "accroche": "« Amarillo », c'est quelle couleur ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La rueda de los colores !",
+   "texte": "Un lampion s'allume… Il est jaune ! Mais comment dit-on jaune en espagnol ?",
    "dessin": {
     "type": "question",
-    "texte": "Tourne et nomme"
+    "texte": "Jaune, en espagnol ?"
    }
   },
   {
-   "texte": "Tourne et nomme. On y joue dès 6 ans !",
+   "texte": "C'est amarillo ! Je regarde la couleur, puis je touche son nom en espagnol.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Le lampion s'allume",
+     "Je vois sa couleur",
+     "Je touche son nom"
+    ]
+   }
+  },
+  {
+   "texte": "Rojo, azul, verde… Avec ce jeu, j'apprends huit couleurs !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "La rueda de los colores",
-     "Dès 6 ans"
+     "rojo : rouge",
+     "azul : bleu",
+     "verde : vert",
+     "naranja : orange"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez allumer les lampions avec moi !",
   "titre": "La rueda de los colores",
-  "texte": "Tourne et nomme",
+  "texte": "Je trouve la couleur en espagnol.",
   "kit": "colores-lampions",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "¡Qué colores! Bravo, Samuel !"
  },
  "carte": 546,
  "pays": "at",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-22"
 }

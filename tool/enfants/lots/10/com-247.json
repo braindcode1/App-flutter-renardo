@@ -7,41 +7,53 @@
  "eleve": "samuel",
  "titre": "La roue des mélanges",
  "badge": "Mon jeu préféré",
- "accroche": "Deux couleurs, une surprise",
+ "accroche": "Jaune et bleu, ça donne quelle couleur ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La roue des mélanges !",
+   "texte": "Je mélange du jaune et du bleu, et hop, une surprise : du vert ! Dans ce jeu, on fabrique des couleurs.",
    "dessin": {
-    "type": "question",
-    "texte": "Deux couleurs, une surprise"
+    "type": "calcul",
+    "etapes": [
+     "jaune + bleu = vert"
+    ]
    }
   },
   {
-   "texte": "Deux couleurs, une surprise. On y joue dès 6 ans !",
+   "texte": "Le tableau montre une couleur. Je touche les deux pots à mélanger dans le bocal pour la fabriquer.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "La roue des mélanges",
-     "Dès 6 ans"
-    ],
-    "puces": true
+     "Je regarde la couleur",
+     "Je touche deux pots",
+     "Ça se mélange !"
+    ]
+   }
+  },
+  {
+   "texte": "Rouge et jaune donnent de l'orange. Bleu et rouge donnent du violet. Et rouge avec blanc ? Du rose !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "rouge + jaune = orange",
+     "bleu + rouge = violet",
+     "rouge + blanc = rose"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Je mélange deux couleurs !",
   "titre": "La roue des mélanges",
-  "texte": "Deux couleurs, une surprise",
+  "texte": "Quels pots faut-il pour cette couleur ?",
   "kit": "primaires-melange",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Tu nous en fais voir de belles !"
  },
  "carte": 462,
  "pays": "fm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-04"
 }

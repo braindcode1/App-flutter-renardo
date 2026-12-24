@@ -7,41 +7,58 @@
  "eleve": "zoe",
  "titre": "Les perles en suite",
  "badge": "Mon jeu préféré",
- "accroche": "Continue le collier",
+ "accroche": "Rouge, bleu, jaune, rouge, bleu… et après ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les perles en suite !",
+   "texte": "Rouge, bleu, jaune, rouge, bleu… Quelle perle vient après ? Jaune, bien sûr !",
    "dessin": {
-    "type": "question",
-    "texte": "Continue le collier"
+    "type": "mots",
+    "mots": [
+     "rouge",
+     "bleu",
+     "jaune",
+     "rouge",
+     "bleu",
+     "?"
+    ]
    }
   },
   {
-   "texte": "Continue le collier. On y joue dès 6 ans !",
+   "texte": "Dans ce jeu, on regarde une suite d'objets. On cherche ce qui se répète, puis on touche l'objet suivant.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Les perles en suite",
-     "Dès 6 ans"
-    ],
-    "puces": true
+     "Regarder la suite",
+     "Trouver ce qui revient",
+     "Toucher le suivant"
+    ]
+   }
+  },
+  {
+   "texte": "Mon astuce : je dis la suite à voix haute. Quand ça recommence, j'ai trouvé le secret !",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "rouge",
+     "bleu",
+     "jaune"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "On continue la suite ?",
   "titre": "Les perles en suite",
-  "texte": "Continue le collier",
+  "texte": "Trouve ce qui vient après !",
   "kit": "suite",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Quel joli collier, Zoé !"
  },
  "carte": 392,
  "pays": "az",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-23"
 }

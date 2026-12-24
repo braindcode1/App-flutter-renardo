@@ -7,41 +7,64 @@
  "eleve": "lucia",
  "titre": "Le memory des dangers",
  "badge": "Mon jeu préféré",
- "accroche": "Un signe, un danger",
+ "accroche": "Une flamme, une tête de mort : que disent ces dessins ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le memory des dangers !",
+   "texte": "Sur certains produits de la maison, il y a un losange rouge. Ça veut dire : attention, danger !",
    "dessin": {
-    "type": "question",
-    "texte": "Un signe, un danger"
+    "type": "mots",
+    "mots": [
+     "losange rouge",
+     "danger"
+    ]
    }
   },
   {
-   "texte": "Un signe, un danger. On y joue dès 9 ans !",
+   "texte": "Dans le jeu, je regarde le dessin, je dis ce qu'il signifie, puis je choisis le bon réflexe.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je regarde le dessin",
+     "Je dis le danger",
+     "Je choisis le réflexe"
+    ]
+   }
+  },
+  {
+   "texte": "La flamme : ça prend feu facilement. La tête de mort : c'est un poison mortel. La bombe : ça peut exploser !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Le memory des dangers",
-     "Dès 9 ans"
+     "Flamme : prend feu",
+     "Tête de mort : poison",
+     "Bombe : peut exploser"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "Moi, je retiens surtout une chose : ces produits se rangent dans un placard fermé, et on n'y touche pas !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "placard fermé"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Je déchiffre les losanges rouges !",
   "titre": "Le memory des dangers",
-  "texte": "Un signe, un danger",
+  "texte": "Quel danger ? Je choisis le bon réflexe",
   "kit": "pictogrammes",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Tu as l'œil, Lucía, bravo !"
  },
  "carte": 558,
  "pays": "gd",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-04"
 }

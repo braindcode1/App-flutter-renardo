@@ -77,6 +77,16 @@ const scenes = {
       await page.locator('#bas button', { hasText: 'Servir' }).click();
     }
   },
+  /** La course du zodiaque : quatre animaux sont arrivés, le dragon est attendu. */
+  async 'course-du-zodiaque'(page) {
+    for (;;) {
+      const k = await page.evaluate(() => window.__aide?.());
+      if (k === 'dragon') break;
+      if (k) await page.evaluate((c) => document.querySelector(`#mus [data-k="${c}"]`)?.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, cancelable: true })), k);
+      await page.waitForTimeout(80);
+    }
+    await page.waitForTimeout(900);
+  },
   /** Six planètes déjà rangées. */
   async 'voyage-planetes'(page) {
     for (let m = 0; m < 6; m++) {

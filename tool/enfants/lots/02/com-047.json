@@ -7,51 +7,78 @@
  "eleve": "lina",
  "titre": "Pourquoi les saisons ?",
  "badge": "Lina présente son cours",
- "accroche": "Pourquoi les saisons ?",
+ "accroche": "Noël en plein été, c'est possible ?",
  "pages": [
   {
-   "texte": "La Terre tourne autour du Soleil en un an. Son axe est incliné, et il garde la même direction pendant tout le voyage.",
-   "dessin": {
-    "type": "image",
-    "src": 541
-   }
-  },
-  {
-   "texte": "En juin, l'hémisphère nord penche vers le Soleil.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "juin",
-     "vers le Soleil"
-    ]
-   }
-  },
-  {
-   "texte": "En France, le Soleil monte haut dans le ciel, ses rayons arrivent plus droit et chauffent mieux, et les journées sont longues : c'est l'été.",
-   "dessin": {
-    "type": "mot",
-    "mot": "été",
-    "src": 541,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "À Paris, il y a environ seize heures de jour vers le 21 juin, et seulement un peu plus de huit heures vers le 21 décembre.",
+   "texte": "En Australie, Noël tombe en été ! Je vous explique ce mystère.",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Pourquoi Noël en été ?"
+   }
+  },
+  {
+   "texte": "La Terre tourne autour du Soleil en un an. Et son axe est incliné, toujours dans la même direction.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "En juin, notre moitié de la Terre penche vers le Soleil. Il monte haut et chauffe mieux : c'est l'été !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Juin en France",
+     "lignes": [
+      "Soleil haut",
+      "longues journées"
+     ]
+    },
+    "droite": {
+     "titre": "Décembre",
+     "lignes": [
+      "Soleil bas",
+      "courtes journées"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Dans l'hémisphère sud, tout est inversé. Quand j'ai mon bonnet, là-bas, c'est l'été !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Chez nous",
+     "lignes": [
+      "l'hiver"
+     ]
+    },
+    "droite": {
+     "titre": "En Australie",
+     "lignes": [
+      "l'été"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "À Paris, vers le 21 juin, il y a environ seize heures de jour. Vers le 21 décembre, un peu plus de huit !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "21 juin : environ 16 h",
+     "21 décembre : un peu plus de 8 h"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu rayonnes en toute saison, Lina !"
  },
  "carte": 541,
  "pays": "ng",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-02-16"
 }

@@ -7,52 +7,70 @@
  "eleve": "ibrahim",
  "titre": "Distance et durée d'un déplacement",
  "badge": "Ibrahim présente son cours",
- "accroche": "Distance et durée d'un déplacement",
+ "accroche": "Pourquoi chronométrer trois fois la même voiture ?",
  "pages": [
   {
-   "texte": "Le blaireau lâche une petite voiture en haut d'une planche inclinée.",
+   "texte": "Une petite voiture descend une planche. Pour décrire son trajet, il me faut deux mesures.",
    "dessin": {
-    "type": "image",
-    "src": 514
+    "type": "image"
    }
   },
   {
-   "texte": "Pour bien décrire son déplacement, il lui faut deux mesures.",
+   "texte": "La distance, c'est la longueur du chemin. La durée, c'est le temps entre le départ et l'arrêt.",
    "dessin": {
-    "type": "mot",
-    "mot": "déplacement",
-    "src": 514,
-    "zoom": [
-     70,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "La distance",
+     "lignes": [
+      "mètre ruban",
+      "2 m = 200 cm"
+     ]
+    },
+    "droite": {
+     "titre": "La durée",
+     "lignes": [
+      "chronomètre",
+      "4 s"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "La distance : la longueur du chemin entre le point de départ et le point d'arrivée.",
+   "texte": "Je fais trois essais : 4, 5 et 4 secondes. C'est normal, on appuie parfois trop tôt ou trop tard !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Essai 1 : 4 s",
+     "Essai 2 : 5 s",
+     "Essai 3 : 4 s"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "En recommençant, j'obtiens un résultat plus fiable. Une seule mesure peut nous tromper !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "distance",
-     "départ",
-     "arrivée"
+     "plusieurs essais",
+     "résultat plus fiable"
     ]
    }
   },
   {
-   "texte": "Lors des grandes courses d'athlétisme, une caméra spéciale filme la ligne d'arrivée pour connaître l'ordre et les temps avec précision.",
+   "texte": "Aux grandes courses d'athlétisme, une caméra spéciale filme l'arrivée pour être très précis.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mot",
+    "mot": "ligne d'arrivée"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Des mesures au top, Ibrahim !"
  },
  "carte": 514,
  "pays": "bg",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-30"
 }

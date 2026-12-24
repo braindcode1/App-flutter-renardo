@@ -7,54 +7,58 @@
  "eleve": "hugo",
  "titre": "Le musée imaginaire",
  "badge": "Hugo présente son cours",
- "accroche": "Le musée imaginaire",
+ "accroche": "Et si tu avais un musée rien que pour toi ?",
  "pages": [
   {
-   "texte": "Un musée imaginaire, c'est réunir des images d'œuvres du monde entier. Pour le ranger, on peut suivre le temps.",
+   "texte": "Mon musée n'a pas de murs ! C'est un musée imaginaire : j'y réunis des images d'œuvres du monde entier.",
    "dessin": {
-    "type": "image",
-    "src": 572
+    "type": "image"
    }
   },
   {
-   "texte": "Préhistoire : les chevaux de Lascaux. Antiquité : la Vénus de Milo, une statue grecque en marbre.",
+   "texte": "Je peux le ranger dans le temps : d'abord les chevaux de Lascaux, puis la Vénus de Milo.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Préhistoire",
-     "Lascaux",
-     "Antiquité",
-     "Vénus de Milo"
-    ]
-   }
-  },
-  {
-   "texte": "Moyen Âge : les vitraux des cathédrales. Temps modernes : La Joconde de Léonard de Vinci, peinte à la Renaissance.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "temps",
-     "Moyen Âge",
-     "vitraux",
-     "Temps modernes",
+    "type": "etapes",
+    "lignes": [
+     "Chevaux de Lascaux",
+     "Vénus de Milo",
+     "Vitraux",
      "La Joconde"
     ]
    }
   },
   {
-   "texte": "L'écrivain André Malraux a rendu célèbre l'idée de musée imaginaire dans un livre publié en 1947.",
+   "texte": "Plus tard, voici La Joconde de Léonard de Vinci, Monet et les papiers découpés de Matisse.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Léonard de Vinci : La Joconde",
+     "Monet : Impression, soleil levant",
+     "Matisse : papiers découpés"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Pour chaque œuvre, j'écris un cartel : le titre, l'artiste, la date, la technique et le lieu.",
+   "dessin": {
+    "type": "mot",
+    "mot": "cartel"
+   }
+  },
+  {
+   "texte": "On peut aussi ranger par thème : les animaux, la mer, les visages. Et vous, que mettriez-vous ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Quelle œuvre dans votre musée ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Quelle collection, Hugo !"
  },
  "carte": 572,
  "pays": "mh",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-02"
 }

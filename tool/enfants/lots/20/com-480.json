@@ -7,52 +7,65 @@
  "eleve": "lucia",
  "titre": "L'Union européenne",
  "badge": "Lucía présente son cours",
- "accroche": "L'Union européenne",
+ "accroche": "Pourquoi y a-t-il 12 étoiles sur ce drapeau ?",
  "pages": [
   {
-   "texte": "L'Union européenne est un groupe de 27 pays d'Europe qui travaillent ensemble.",
+   "texte": "Un drapeau bleu, 12 étoiles dorées en cercle : c'est celui de l'Union européenne !",
    "dessin": {
-    "type": "image",
-    "src": 316
+    "type": "image"
    }
   },
   {
-   "texte": "La France en fait partie, avec par exemple l'Allemagne, l'Italie, l'Espagne ou la Belgique.",
+   "texte": "Mais il n'y a pas une étoile par pays ! L'Union compte 27 pays. Le 12 est un symbole d'unité.",
    "dessin": {
-    "type": "image",
-    "src": 316,
-    "zoom": [
-     70,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Les étoiles",
+     "lignes": [
+      "12"
+     ]
+    },
+    "droite": {
+     "titre": "Les pays",
+     "lignes": [
+      "27"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Ces pays ont décidé de coopérer pour vivre en paix et commercer plus facilement.",
+   "texte": "Ces pays coopèrent pour vivre en paix et pour commercer plus facilement.",
    "dessin": {
     "type": "mot",
-    "mot": "paix",
-    "src": 316,
-    "zoom": [
-     30,
-     45
-    ]
+    "mot": "la paix"
    }
   },
   {
-   "texte": "Le drapeau européen a toujours 12 étoiles, quel que soit le nombre de pays : ce nombre est un symbole de perfection et d'unité.",
+   "texte": "Beaucoup utilisent l'euro. Et souvent, on passe d'un pays à l'autre sans contrôle à la frontière !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "une monnaie : l'euro",
+     "souvent sans contrôle",
+     "un Parlement élu"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "La Suisse et la Norvège, elles, n'en font pas partie. Qui peut me citer un pays de l'Union ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Qui peut citer un pays de l'Union ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Douze étoiles pour toi, Lucía !"
  },
  "carte": 316,
  "pays": "ro",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-24"
 }

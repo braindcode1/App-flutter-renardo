@@ -7,51 +7,75 @@
  "eleve": "mei",
  "titre": "Je prépare mon entrée en 6e",
  "badge": "Mei présente son cours",
- "accroche": "Je prépare mon entrée en 6e",
+ "accroche": "Le collège, ça fait vraiment peur ?",
  "pages": [
   {
-   "texte": "En sixième, tu entres au collège. Qu'est-ce qui change ? Tu as plusieurs professeurs, un par matière ou presque.",
+   "texte": "Plusieurs professeurs, des salles différentes, un emploi du temps qui change : c'est ça, le collège !",
    "dessin": {
-    "type": "image",
-    "src": 588
+    "type": "compare",
+    "gauche": {
+     "titre": "À l'école",
+     "lignes": [
+      "je sais déjà lire",
+      "et compter"
+     ]
+    },
+    "droite": {
+     "titre": "Au collège",
+     "lignes": [
+      "plusieurs professeurs",
+      "plusieurs salles"
+     ]
+    },
+    "signe": "→"
    }
   },
   {
-   "texte": "Tu changes souvent de salle. Ton emploi du temps n'est pas le même chaque jour.",
+   "texte": "Un souci ? Je demande ! Le professeur principal suit la classe, les surveillants veillent sur nous.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Le professeur principal",
+     "Le ou la CPE",
+     "Les surveillants",
+     "L'infirmier ou l'infirmière"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Au CDI, on peut lire et faire des recherches. Et quand on n'a pas cours, on va en permanence.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "salle",
-     "emploi du temps"
+     "CDI",
+     "permanence"
     ]
    }
   },
   {
-   "texte": "Des adultes sont là pour t'aider : le professeur principal suit ta classe.",
+   "texte": "Le savez-vous ? Le CM1, le CM2 et la sixième forment le même cycle. On continue ce qu'on a commencé !",
    "dessin": {
-    "type": "mot",
-    "mot": "professeur principal",
-    "src": 588,
-    "zoom": [
-     30,
-     45
+    "type": "etapes",
+    "lignes": [
+     "CM1",
+     "CM2",
+     "Sixième"
     ]
    }
   },
   {
-   "texte": "La sixième appartient au même cycle que le CM1 et le CM2 : le cycle 3. On continue ce qu'on a commencé à l'école.",
+   "texte": "Avoir un peu peur, c'est normal : tous les sixièmes sont nouveaux en même temps !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "image"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Le collège n'a qu'à bien se tenir, Mei !"
  },
  "carte": 588,
  "pays": "cm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-15"
 }

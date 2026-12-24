@@ -7,52 +7,70 @@
  "eleve": "emma",
  "titre": "Le bruit, le son, le silence",
  "badge": "Emma présente son cours",
- "accroche": "Le bruit, le son, le silence",
+ "accroche": "Peut-on entendre une cloche dans l'espace ?",
  "pages": [
   {
-   "texte": "Un son naît quand quelque chose vibre, c'est-à-dire bouge très vite.",
+   "texte": "Quand je tape sur une cloche, elle tremble un peu. C'est ça, un son : quelque chose qui vibre !",
    "dessin": {
-    "type": "image",
-    "src": 593
-   }
-  },
-  {
-   "texte": "Tape sur une cloche : elle tremble un peu, et tes oreilles entendent « ding ».",
-   "dessin": {
-    "type": "image",
-    "src": 593,
-    "zoom": [
-     70,
-     45
+    "type": "etapes",
+    "lignes": [
+     "Je tape",
+     "La cloche vibre",
+     "J'entends « ding »"
     ]
    }
   },
   {
-   "texte": "On dit souvent bruit pour un son sans note précise : une porte qui claque, du papier qu'on froisse, des pas dans le gravier.",
+   "texte": "Une porte qui claque, du papier froissé : on dit souvent que c'est un bruit, un son sans note précise.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Un son",
+     "lignes": [
+      "une cloche : ding !"
+     ]
+    },
+    "droite": {
+     "titre": "Un bruit",
+     "lignes": [
+      "une porte qui claque"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pour décrire un son, je cherche les bons mots : fort ou doux, long ou court, près ou loin ?",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "une porte qui claque",
-     "du papier qu'on froisse",
-     "des pas dans le gravier"
+     "Fort ou doux ?",
+     "Long ou court ?",
+     "Près ou loin ?"
     ],
     "puces": true
    }
   },
   {
-   "texte": "Dans l'espace, entre les planètes, on n'entend rien : il n'y a pas d'air pour porter les sons jusqu'à nos oreilles.",
+   "texte": "Le silence compte aussi : il laisse la musique respirer. Écoutez… Chut !",
+   "dessin": {
+    "type": "mot",
+    "mot": "silence"
+   }
+  },
+  {
+   "texte": "Et dans l'espace, on n'entend rien : il n'y a pas d'air pour porter les sons !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Une cloche dans l'espace ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un exposé qui sonne bien, Emma !"
  },
  "carte": 593,
  "pays": "cv",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-02-28"
 }

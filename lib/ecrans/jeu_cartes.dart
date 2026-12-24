@@ -71,7 +71,7 @@ class _EcranJeuCartesState extends State<EcranJeuCartes> {
                   const SizedBox(height: 16),
                   GrosBouton(key: const Key('duel'), texte: 'Duel contre Riko', sousTexte: '${widget.progres.duelsGagnes} duel${widget.progres.duelsGagnes > 1 ? 's' : ''} gagné${widget.progres.duelsGagnes > 1 ? 's' : ''}', icone: Icons.sports_kabaddi_rounded, couleur: ElementCarte.feu.couleur, onTap: () => Navigator.of(context).push(_page(EcranDuel(contenu: widget.contenu, progres: widget.progres)))),
                   const SizedBox(height: 12),
-                  GrosBouton(key: const Key('regles-cartes'), texte: 'Comment on joue ?', icone: Icons.school_rounded, couleur: ElementCarte.air.couleur, hauteur: 60, onTap: () => Navigator.of(context).push(_page(ReglesCartes(contenu: widget.contenu, progres: widget.progres)))),
+                  GrosBouton(key: const Key('regles-cartes'), texte: 'Comment on joue ?', icone: Icons.school_rounded, couleur: ElementCarte.ether.couleur, hauteur: 60, onTap: () => Navigator.of(context).push(_page(ReglesCartes(contenu: widget.contenu, progres: widget.progres)))),
                   const SizedBox(height: 12),
                   GrosBouton(key: const Key('livre-cartes'), texte: 'Mon livre des cartes', sousTexte: 'Il se colorie avec chaque carte gagnée', icone: Icons.auto_stories_rounded, couleur: ElementCarte.terre.couleur, onTap: () => Navigator.of(context).push(_page(EcranLivreCartes(contenu: widget.contenu, progres: widget.progres)))),
                   const SizedBox(height: 12),
@@ -80,7 +80,7 @@ class _EcranJeuCartesState extends State<EcranJeuCartes> {
                   Text('Mes cartes magiques', style: _titre.copyWith(fontSize: 26)),
                   Row(children: [
                     Expanded(child: Text('${magies.where((m) => m.gagnee).length} sur ${magies.length}. Réunis toutes les familles d\'une matière !', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 15))),
-                    BoutonInfo(key: const Key('info-magie'), clips: const ['cartes-magique'], couleur: ElementCarte.air.couleur),
+                    BoutonInfo(key: const Key('info-magie'), clips: const ['cartes-magique'], couleur: ElementCarte.ether.couleur),
                   ]),
                   const SizedBox(height: 10),
                   SizedBox(
@@ -104,7 +104,7 @@ class _EcranJeuCartesState extends State<EcranJeuCartes> {
                     leading: Icon(widget.progres.finVue ? Icons.emoji_events_rounded : Icons.lock_rounded, color: Couleurs.or, size: 34),
                     title: Text('La carte suprême', style: _titre.copyWith(fontSize: 19)),
                     subtitle: Text(widget.progres.finVue ? 'Touche pour revoir la fin du jeu.' : 'Réunis les ${magies.length} cartes magiques : Riko se transforme !', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700)),
-                    onTap: () => widget.progres.finVue ? FeteFinale.montrer(context, FinDuJeu(magies)) : unawaited(Voix.instance.direClip('cartes-supreme')),
+                    onTap: () => widget.progres.finVue ? FeteFinale.montrer(context, FinDuJeu(magies)) : unawaited(Voix.instance.dire('Réunis les vingt-six cartes magiques, et tu gagnes la carte suprême !')),
                   ),
                   const SizedBox(height: 22),
                   Text('Mes familles', style: _titre.copyWith(fontSize: 26)),
@@ -347,8 +347,11 @@ class BoutonInfo extends StatelessWidget {
 
 /// Une règle : ce que dit le professeur (le même texte que l'enregistrement) et le dessin qui la montre.
 class RegleCarte {
-  const RegleCarte(this.clip, this.titre, this.texte);
+  const RegleCarte(this.clip, this.titre, this.texte, {this.note});
   final String clip, titre, texte;
+
+  /// Une phrase à lire, sans voix.
+  final String? note;
 }
 
 const reglesCartes = [
@@ -359,9 +362,9 @@ const reglesCartes = [
   RegleCarte('cartes-evolution', 'La métamorphose', 'Avec tes étoiles, tes cartes se métamorphosent : Éveil, Énergie, puis Super !'),
   RegleCarte('cartes-forces', 'Les trois forces', 'Chaque carte a trois forces : Savoir, Courage et Vitesse.'),
   RegleCarte('cartes-choisir', 'Le duel', 'Pour jouer, choisis une carte, puis une force. Le plus grand nombre gagne la manche !'),
-  RegleCarte('cartes-elements', 'Les cinq éléments', 'L\'eau éteint le feu. Le feu réchauffe l\'air. L\'air calme le vent. Le vent emporte la terre. Et la terre boit l\'eau.'),
+  RegleCarte('cartes-elements', 'Les éléments', 'L\'eau éteint le feu. Le feu réchauffe l\'air. Et la terre boit l\'eau.', note: 'L\'air monte jusqu\'à l\'éther, le ciel des étoiles. L\'éther porte la terre.'),
   RegleCarte('cartes-avantage', 'L\'avantage', 'Le bon élément donne vingt points de plus.'),
-  RegleCarte('cartes-lien', 'Les amis de la nature', 'Dans la nature, tout est lié ! Si tu as l\'animal qui aime ta plante, ta carte gagne dix points.'),
+  RegleCarte('cartes-lien', 'L\'Amour, le 6e élément', 'Dans la nature, tout est lié ! Si tu as l\'animal qui aime ta plante, ta carte gagne dix points.', note: 'L\'Amour ne bat personne : il réunit. C\'est lui qui fait les familles.'),
   RegleCarte('cartes-trois-points', 'Gagner', 'Le premier à trois points gagne le duel.'),
   RegleCarte('cartes-perfect', 'Perfect !', 'Toute la famille est réunie ? Perfect ! Les cinq cartes fusionnent.'),
   RegleCarte('cartes-ultra', nomUltra, 'Et voici la carte la plus forte : la carte Ultra Instinct !'),
@@ -423,6 +426,7 @@ class _ReglesCartesState extends State<ReglesCartes> {
               Text(r.titre, textAlign: TextAlign.center, style: _titre.copyWith(fontSize: 29, color: const Color(0xFFFFE28A))),
               Expanded(child: LayoutBuilder(key: ValueKey('dessin-$i'), builder: (context, c) => Center(child: FittedBox(fit: BoxFit.scaleDown, child: _dessin(c.biggest))))),
               SousTitre(r.texte, couleur: f.element.couleur),
+              if (r.note case final n?) Padding(padding: const EdgeInsets.only(top: 8), child: Text(n, textAlign: TextAlign.center, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 17))),
               const SizedBox(height: 14),
               Row(children: [
                 if (i > 0) Padding(padding: const EdgeInsets.only(right: 10), child: IconButton.filled(key: const Key('regle-avant'), tooltip: 'Avant', iconSize: 30, padding: const EdgeInsets.all(14), style: IconButton.styleFrom(backgroundColor: Colors.white24, foregroundColor: Colors.white), onPressed: () => _aller(i - 1), icon: const Icon(Icons.arrow_back_rounded))),
@@ -469,7 +473,7 @@ class _ReglesCartesState extends State<ReglesCartes> {
       'cartes-elements' || 'cartes-avantage' => RoueElements(min(w, h)),
       'cartes-lien' => FittedBox(child: Row(mainAxisSize: MainAxisSize.min, children: [
           _carte(Membre.nature, carte(2, 1) * .84, 0),
-          const Entree(ordre: 3, echelle: 0, child: Padding(padding: EdgeInsets.symmetric(horizontal: 8), child: Icon(Icons.favorite_rounded, color: Color(0xFFFF6B8E), size: 46))),
+          const Entree(ordre: 3, echelle: 0, child: Padding(padding: EdgeInsets.symmetric(horizontal: 8), child: Icon(Icons.favorite_rounded, color: Color(0xFFFF6B8E), size: 56))),
           SizedBox(width: carte(2, 1) * .84, child: Entree(ordre: 5, child: VersoDevoir(f.nature!, element: f.element))),
         ])),
       'cartes-trois-points' => Row(mainAxisSize: MainAxisSize.min, children: [for (var n = 0; n < 3; n++) Entree(ordre: n * 4, echelle: 0, child: Icon(Icons.star_rounded, color: Couleurs.or, size: min(w / 3.2, 120)))]),
@@ -486,7 +490,7 @@ class _ReglesCartesState extends State<ReglesCartes> {
   }
 }
 
-/// La ronde des cinq éléments : chaque flèche va vers celui qu'il bat.
+/// La ronde des éléments : chaque flèche va vers celui qu'il bat.
 class RoueElements extends StatelessWidget {
   const RoueElements(this.taille, {super.key});
   final double taille;
@@ -514,7 +518,20 @@ class RoueElements extends StatelessWidget {
             ),
           ),
         ],
-        Center(child: Text('+20', style: _titre.copyWith(fontSize: taille * .16, color: Couleurs.or))),
+        // l'Amour, au milieu : il ne bat personne, il réunit
+        Center(
+          child: Entree(
+            ordre: 11,
+            echelle: 0,
+            child: SizedBox.square(
+              dimension: taille * .3,
+              child: Stack(alignment: Alignment.center, children: [
+                Icon(amour.icone, size: taille * .3, color: amour.couleur),
+                Text(amour.nom, style: _titre.copyWith(fontSize: taille * .055, color: Colors.white)),
+              ]),
+            ),
+          ),
+        ),
       ]),
     );
   }
@@ -712,6 +729,7 @@ class _EcranDuelState extends State<EcranDuel> {
         Text('$b', style: _titre.copyWith(fontSize: 40, color: r <= 0 ? Couleurs.or : Colors.white)),
       ]),
       Text(duel.finie ? (duel.moi == duel.lui ? 'Match nul !' : duel.gagne ? 'Tu as gagné le duel !' : 'Riko a gagné ce duel.') : texte, textAlign: TextAlign.center, style: _titre.copyWith(fontSize: 23)),
+      if (c.aidee) const Text('L\'Amour aide ta carte : +${CarteDuel.bonusAmour} !', textAlign: TextAlign.center, style: TextStyle(color: Color(0xFFFFC2D2), fontWeight: FontWeight.w800, fontSize: 15)),
       if (pourquoi != null) Text(pourquoi, textAlign: TextAlign.center, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 15)),
       const SizedBox(height: 10),
       ConstrainedBox(constraints: const BoxConstraints(maxWidth: 380), child: GrosBouton(key: const Key('duel-suite'), texte: duel.finie ? 'Une revanche !' : 'Manche suivante', icone: duel.finie ? Icons.replay_rounded : Icons.arrow_forward_rounded, couleur: Couleurs.orange, hauteur: 58, onTap: _suite)),

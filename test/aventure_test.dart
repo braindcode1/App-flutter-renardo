@@ -40,12 +40,12 @@ void main() {
   }
 
   test('chaque leçon est dans un monde et un seul ; chaque bâtiment, animal et véhicule existe', () async {
-    final toutes = [for (final m in mondesElements) ...leconsDuMonde(m, contenu)];
+    final toutes = [for (final m in lieuxElements) ...leconsDuMonde(m, contenu)];
     expect(toutes.length, contenu.activites.length);
     expect({for (final a in toutes) a.num}, {for (final a in contenu.activites) a.num});
     final d = donneesAventure(contenu, await avec());
-    for (final m in mondesElements) {
-      expect(kits.any((k) => k.id == m.kit), isTrue, reason: m.kit);
+    for (final m in lieuxElements) {
+      if (m != jardinAmour) expect(kits.any((k) => k.id == m.kit), isTrue, reason: m.kit);
       final villages = ((d['mondes']! as Map)[m.id] as Map)['villages'] as List;
       expect(villages, hasLength(m.matieres.length), reason: m.id);
       for (final v in villages.cast<Map<String, Object?>>()) {

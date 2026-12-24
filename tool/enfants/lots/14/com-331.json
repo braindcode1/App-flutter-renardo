@@ -7,41 +7,59 @@
  "eleve": "samuel",
  "titre": "Le dé de la pente",
  "badge": "Mon jeu préféré",
- "accroche": "Une rampe, six essais",
+ "accroche": "Monter une caisse lourde sans se fatiguer ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le dé de la pente !",
+   "texte": "Ma mission dans ce jeu : faire monter une caisse sur le quai, grâce à une rampe.",
    "dessin": {
     "type": "question",
-    "texte": "Une rampe, six essais"
+    "texte": "Quelle rampe choisir ?"
    }
   },
   {
-   "texte": "Une rampe, six essais. On y joue dès 8 ans !",
+   "texte": "Je choisis une rampe avec les boutons. Ensuite, je regarde l'effort sur la jauge.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Le dé de la pente",
-     "Dès 8 ans"
-    ],
-    "puces": true
+     "Je choisis la rampe",
+     "La caisse monte",
+     "Je lis la jauge"
+    ]
+   }
+  },
+  {
+   "texte": "Pente douce ou pente raide ? Je teste, je compare, et je comprends par moi-même !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Pente douce",
+     "lignes": [
+      "quel effort ?"
+     ]
+    },
+    "droite": {
+     "titre": "Pente raide",
+     "lignes": [
+      "quel effort ?"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Allez, on pousse la caisse !",
   "titre": "Le dé de la pente",
-  "texte": "Une rampe, six essais",
+  "texte": "Choisis la bonne rampe pour la caisse.",
   "kit": "rampe-inclinee",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Tu remontes la pente avec brio, Samuel !"
  },
  "carte": 21,
  "pays": "mm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-27"
 }

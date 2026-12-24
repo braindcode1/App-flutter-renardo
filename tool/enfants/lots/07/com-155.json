@@ -7,49 +7,74 @@
  "eleve": "lina",
  "titre": "D'où vient la lumière ?",
  "badge": "Lina présente son cours",
- "accroche": "D'où vient la lumière ?",
+ "accroche": "La Lune fabrique-t-elle sa lumière ?",
  "pages": [
   {
-   "texte": "Une source de lumière produit sa propre lumière : le Soleil, la flamme d'une bougie, une lampe allumée, une luciole.",
+   "texte": "La Lune brille dans la nuit, mais elle ne fabrique pas de lumière ! Elle renvoie celle du Soleil.",
    "dessin": {
-    "type": "image",
-    "src": 322
+    "type": "compare",
+    "gauche": {
+     "titre": "Le Soleil",
+     "lignes": [
+      "produit la lumière"
+     ]
+    },
+    "droite": {
+     "titre": "La Lune",
+     "lignes": [
+      "la renvoie"
+     ]
+    },
+    "signe": "→"
    }
   },
   {
-   "texte": "On l'appelle aussi source primaire. D'autres objets ne produisent pas de lumière : ils renvoient celle qu'ils reçoivent.",
+   "texte": "Le Soleil, une bougie allumée ou une luciole produisent leur lumière. Ce sont des sources !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "source primaire",
-     "renvoient"
+    "type": "liste",
+    "lignes": [
+     "le Soleil",
+     "une bougie allumée",
+     "une lampe allumée",
+     "une luciole"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Pour voir un objet, il faut que sa lumière arrive jusqu'à nos yeux. Dans le noir complet, on ne voit rien.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "La lumière éclaire",
+     "L'objet la renvoie",
+     "Mes yeux la reçoivent"
     ]
    }
   },
   {
-   "texte": "C'est le cas de la Lune, d'un miroir ou d'une feuille blanche. Ce sont des objets éclairés.",
+   "texte": "La lumière du Soleil met environ 8 minutes pour venir jusqu'à nous !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Lune",
-     "objets éclairés"
-    ]
+    "type": "mot",
+    "mot": "8 minutes"
    }
   },
   {
-   "texte": "La lumière du Soleil met environ 8 minutes pour arriver jusqu'à la Terre.",
+   "texte": "Un conseil : ne regardez jamais le Soleil directement. Sa lumière abîme les yeux.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mots",
+    "mots": [
+     "Soleil : danger",
+     "pour les yeux"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un exposé lumineux, Lina !"
  },
  "carte": 322,
  "pays": "gw",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-04"
 }

@@ -15,7 +15,7 @@
 // animés officiels. La carte est donc complète même sans aucun fichier dans assets/3d/carte/.
 import * as THREE from 'three';
 import { clone as cloner } from 'three/examples/jsm/utils/SkeletonUtils.js';
-import { envoyer, charger, normaliser, creerRendu, ombreDouce, piloteRenardeau, boucleImages } from './commun.js';
+import { envoyer, charger, normaliser, creerRendu, ombreDouce, piloteRenardeau, boucleImages, qualiteAuto } from './commun.js';
 import { animerBouche, poserBouche } from './bouche.js';
 import { creerCompagnons } from './animaux.js';
 import { DECOR, batiment, dessinerPanneau, confettis, textureCanvas, mat } from './carte-decor.js';
@@ -943,7 +943,7 @@ async function demarrer() {
     pilote.lancer('Idle_11', true);
     await creerEleves();
     gestes();
-    boucleImages(renderer, image);
+    boucleImages(renderer, image, 0.05, qualiteAuto(renderer, soleil));
     while (enAttente.length) enAttente.shift()();
     envoyer('pret', { modeles: [...gabarits.keys(), ...[...presents].filter((n) => !replis.has(n) && !gabarits.has(n))], replis: [...replis] });
   } catch (e) {

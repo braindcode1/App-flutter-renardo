@@ -7,17 +7,35 @@
  "eleve": "priya",
  "titre": "Je compose une mélodie",
  "badge": "Priya présente son cours",
- "accroche": "Je compose une mélodie",
+ "accroche": "Une mélodie peut-elle poser une question ?",
  "pages": [
   {
-   "texte": "Une mélodie est une suite de notes que l'on peut chanter. Comme un texte, elle est faite de phrases, avec des respirations.",
+   "texte": "Écoutez : do, ré, mi, do, mi, fa, sol… On attend la suite, non ? C'est une question musicale !",
    "dessin": {
-    "type": "image",
-    "src": 619
+    "type": "image"
    }
   },
   {
-   "texte": "Pour en inventer une, choisis cinq notes : do, ré, mi, fa, sol.",
+   "texte": "Et voici la réponse : sol, fa, mi, ré, do, ré, do. Ça y est, on se sent arrivé !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "La question",
+     "lignes": [
+      "finit sur sol ou ré"
+     ]
+    },
+    "droite": {
+     "titre": "La réponse",
+     "lignes": [
+      "finit sur do"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Pour composer, je choisis seulement cinq notes : do, ré, mi, fa et sol.",
    "dessin": {
     "type": "mots",
     "mots": [
@@ -30,31 +48,35 @@
    }
   },
   {
-   "texte": "Écris d'abord une question de huit temps qui finit sur ré ou sur sol : on sent que ce n'est pas terminé.",
+   "texte": "Mes secrets : je répète une idée, j'avance par notes voisines, et je fais un seul grand saut.",
    "dessin": {
-    "type": "mot",
-    "mot": "question",
-    "src": 619,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "liste",
+    "lignes": [
+     "Répéter une idée",
+     "Des notes voisines",
+     "Un seul grand saut"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "Le début de la Cinquième symphonie de Beethoven tient en quatre notes : trois courtes et une longue. Avec cette toute petite idée, il construit un mouvement entier.",
+   "texte": "Beethoven a bâti tout un mouvement avec quatre notes : trois courtes, une longue. À vous !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "etapes",
+    "lignes": [
+     "courte",
+     "courte",
+     "courte",
+     "longue"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Magnifique ! Merci Priya !"
  },
  "carte": 619,
  "pays": "sg",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-05-14"
 }

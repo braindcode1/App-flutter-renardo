@@ -7,41 +7,84 @@
  "eleve": "samuel",
  "titre": "Les règles de la classe",
  "badge": "Mon jeu préféré",
- "accroche": "Oui, ou non ?",
+ "accroche": "Porte verte ou porte rouge : oserez-vous passer ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les règles de la classe !",
+   "texte": "Couper la parole, c'est oui ou c'est non ? Dans ce jeu, je dois choisir la bonne porte !",
    "dessin": {
     "type": "question",
-    "texte": "Oui, ou non ?"
+    "texte": "Couper la parole : oui ou non ?"
    }
   },
   {
-   "texte": "Oui, ou non ? On y joue dès 6 ans !",
+   "texte": "J'écoute la situation. Si c'est respectueux, je passe par la porte verte. Sinon, je prends la rouge !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Porte verte",
+     "lignes": [
+      "c'est respectueux"
+     ]
+    },
+    "droite": {
+     "titre": "Porte rouge",
+     "lignes": [
+      "ce n'est pas",
+      "respectueux"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Lever le doigt, aider, dire merci : porte verte ! Crier, bousculer, se moquer : porte rouge !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Oui",
+     "lignes": [
+      "lever le doigt",
+      "aider",
+      "dire merci"
+     ]
+    },
+    "droite": {
+     "titre": "Non",
+     "lignes": [
+      "crier",
+      "bousculer",
+      "se moquer"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Avec ces règles, on se sent bien en classe et on apprend mieux à vivre ensemble.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Les règles de la classe",
-     "Dès 6 ans"
+     "J'attends mon tour",
+     "J'écoute les autres",
+     "Je range mes affaires"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Je choisis la bonne porte !",
   "titre": "Les règles de la classe",
-  "texte": "Oui, ou non ?",
+  "texte": "Verte si c'est respectueux, rouge sinon",
   "kit": "regles-classe",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Toujours respectueux, ton jeu !"
  },
  "carte": 54,
  "pays": "ca",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-11"
 }

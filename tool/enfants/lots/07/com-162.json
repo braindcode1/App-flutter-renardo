@@ -7,53 +7,71 @@
  "eleve": "awa",
  "titre": "Gérer son effort",
  "badge": "Awa présente son cours",
- "accroche": "Gérer son effort",
+ "accroche": "Partir à fond, c'est une bonne idée ?",
  "pages": [
   {
-   "texte": "Courir vite et courir longtemps, ce n'est pas le même effort.",
+   "texte": "Si je pars trop fort, je m'essouffle vite et je dois m'arrêter. Le secret, c'est d'être régulier !",
    "dessin": {
-    "type": "image",
-    "src": 582
+    "type": "compare",
+    "gauche": {
+     "titre": "Partir à fond",
+     "lignes": [
+      "vite essoufflé"
+     ]
+    },
+    "droite": {
+     "titre": "Allure régulière",
+     "lignes": [
+      "je tiens longtemps"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Si tu pars trop fort, tu es vite essoufflé et tu dois t'arrêter.",
+   "texte": "Une allure régulière, c'est la même vitesse du début à la fin.",
    "dessin": {
     "type": "mot",
-    "mot": "vite",
-    "src": 582,
-    "zoom": [
-     70,
-     45
+    "mot": "allure régulière"
+   }
+  },
+  {
+   "texte": "Mon astuce, c'est le test de la phrase. J'arrive à parler en courant ? Mon allure est bonne !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je cours",
+     "Je dis une phrase",
+     "J'y arrive : bravo !"
     ]
    }
   },
   {
-   "texte": "Le secret, c'est l'allure régulière : la même vitesse du début à la fin.",
+   "texte": "Un marathon, c'est 42 kilomètres et 195 mètres. On s'entraîne pendant des mois pour y arriver !",
    "dessin": {
-    "type": "mot",
-    "mot": "allure régulière",
-    "src": 582,
-    "zoom": [
-     30,
-     45
+    "type": "mots",
+    "mots": [
+     "42 km et 195 m"
     ]
    }
   },
   {
-   "texte": "Le marathon est une course de 42 kilomètres et 195 mètres. Les coureurs s'entraînent pendant des mois pour tenir leur allure.",
+   "texte": "Et si j'ai mal ou si la tête me tourne, je m'arrête et je préviens un adulte.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "liste",
+    "lignes": [
+     "Je m'arrête",
+     "Je préviens un adulte"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Quelle endurance, Awa !"
  },
  "carte": 582,
  "pays": "ad",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-11"
 }

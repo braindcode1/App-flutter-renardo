@@ -7,49 +7,64 @@
  "eleve": "jade",
  "titre": "Habiter un désert, une île, une montagne",
  "badge": "Jade présente son cours",
- "accroche": "Habiter un désert, une île, une montagne",
+ "accroche": "Prendre un téléphérique pour aller travailler ?",
  "pages": [
   {
-   "texte": "Certains lieux imposent des contraintes : la sécheresse, la pente, l'isolement. Les habitants trouvent des solutions.",
+   "texte": "Un désert, une île, une montagne : on peut y habiter, mais il faut s'adapter !",
    "dessin": {
-    "type": "image",
-    "src": 536
+    "type": "image"
    }
   },
   {
-   "texte": "Dans le désert, la contrainte est le manque d'eau.",
+   "texte": "Dans le désert, il manque de l'eau. On creuse des puits, ou on enlève le sel de l'eau de mer.",
+   "dessin": {
+    "type": "mot",
+    "mot": "dessalement"
+   }
+  },
+  {
+   "texte": "Sur une petite île, tout arrive par bateau ou par avion. Une tempête peut tout bloquer !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "désert",
-     "eau"
+     "bateau",
+     "avion",
+     "eau de pluie"
     ]
    }
   },
   {
-   "texte": "On creuse des puits et, au bord de la mer, on enlève le sel de l'eau : c'est le dessalement. Il demande beaucoup d'énergie.",
+   "texte": "À La Paz, en Bolivie, la ville est très en pente. Alors on prend des téléphériques, comme des bus !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "eau",
-     "dessalement"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "La difficulté",
+     "lignes": [
+      "la pente"
+     ]
+    },
+    "droite": {
+     "titre": "La solution",
+     "lignes": [
+      "le téléphérique"
+     ]
+    },
+    "signe": "→"
    }
   },
   {
-   "texte": "Les habitants des Andes vivent à très haute altitude, où l'air contient moins d'oxygène. Au fil des générations, leur corps s'y est adapté.",
+   "texte": "Et ces lieux ont aussi des atouts : le soleil, la mer, la neige. Vous choisiriez lequel ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Désert, île ou montagne ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu as pris de la hauteur, Jade !"
  },
  "carte": 536,
  "pays": "om",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-19"
 }

@@ -7,53 +7,65 @@
  "eleve": "nathan",
  "titre": "Les métiers d'hier et de demain",
  "badge": "Nathan présente son cours",
- "accroche": "Les métiers d'hier et de demain",
+ "accroche": "Qui allumait les lampes des rues, autrefois ?",
  "pages": [
   {
-   "texte": "Les métiers changent avec le temps et les inventions.",
+   "texte": "Autrefois, chaque soir, quelqu'un allumait les lampes à gaz des rues. Et le matin, il les éteignait !",
    "dessin": {
-    "type": "image",
-    "src": 406
+    "type": "image"
    }
   },
   {
-   "texte": "Autrefois, l'allumeuse ou l'allumeur de réverbères allumait chaque soir les lampes des rues.",
+   "texte": "On apportait aussi l'eau dans les maisons. Aujourd'hui, elle arrive toute seule au robinet !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Hier",
+     "lignes": [
+      "le porteur d'eau"
+     ]
+    },
+    "droite": {
+     "titre": "Aujourd'hui",
+     "lignes": [
+      "l'eau au robinet"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Certains métiers existent toujours : la forgeronne ou le forgeron travaille encore le métal chauffé.",
    "dessin": {
     "type": "mot",
-    "mot": "allumeur de réverbères",
-    "src": 406,
-    "zoom": [
-     70,
-     45
-    ]
+    "mot": "la forge"
    }
   },
   {
-   "texte": "La porteuse ou le porteur d'eau apportait l'eau dans les maisons : aujourd'hui, l'eau arrive au robinet.",
+   "texte": "Et il y a des métiers nouveaux : créer des applications ou entretenir des éoliennes.",
    "dessin": {
-    "type": "mot",
-    "mot": "porteur d'eau",
-    "src": 406,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "liste",
+    "lignes": [
+     "développeuse, développeur",
+     "technicienne d'éoliennes",
+     "technicien d'éoliennes"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "Avant l'éclairage électrique, des allumeurs de réverbères allumaient chaque soir les lampes à gaz des rues et les éteignaient le matin.",
+   "texte": "Demain, il y aura des métiers qui n'existent pas encore. Lequel allez-vous inventer ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Quel métier vas-tu inventer ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Quel beau métier d'orateur, Nathan !"
  },
  "carte": 406,
  "pays": "ni",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-28"
 }

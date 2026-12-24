@@ -7,51 +7,59 @@
  "eleve": "zoe",
  "titre": "J'invente une histoire",
  "badge": "Zoé présente son cours",
- "accroche": "J'invente une histoire",
+ "accroche": "Qui est l'auteur : l'IA ou moi ?",
  "pages": [
   {
-   "texte": "Une histoire a un héros, un lieu, un problème et une solution.",
+   "texte": "Pour inventer une histoire, il me faut quatre choses : un héros, un lieu, un problème et une solution.",
    "dessin": {
-    "type": "image",
-    "src": 19
-   }
-  },
-  {
-   "texte": "Choisis-les toi-même ! L'IA peut ensuite t'aider à trouver des idées pour la suite ou des mots pour décrire.",
-   "dessin": {
-    "type": "image",
-    "src": 19,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "un héros",
+     "un lieu",
+     "un problème",
+     "une solution"
     ]
    }
   },
   {
-   "texte": "Mais c'est toi l'auteur : tu gardes ce que tu aimes, tu changes ce qui ne te plaît pas.",
+   "texte": "L'IA peut m'aider à trouver des idées pour la suite, ou des mots pour décrire.",
    "dessin": {
-    "type": "image",
-    "src": 19,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "image"
    }
   },
   {
-   "texte": "Les auteurs de livres réécrivent souvent leur histoire plusieurs fois avant d'être contents.",
+   "texte": "Mais l'auteur, c'est moi ! Je garde ce que j'aime et je change ce qui ne me plaît pas.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "L'IA",
+     "lignes": [
+      "propose des idées"
+     ]
+    },
+    "droite": {
+     "titre": "Moi",
+     "lignes": [
+      "je choisis",
+      "je change"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Les auteurs de livres réécrivent souvent leur histoire plusieurs fois. Et vous, quel serait votre héros ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Quel serait votre héros ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Vivement la suite, Zoé !"
  },
  "carte": 19,
  "pays": "mk",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-10"
 }

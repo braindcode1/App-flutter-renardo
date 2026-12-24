@@ -7,10 +7,10 @@
  "eleve": "adam",
  "titre": "Bénin",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Bénin !",
+ "accroche": "Un village bâti sur l'eau ? C'est au Bénin !",
  "pages": [
   {
-   "texte": "Capitale : Porto-Novo. On y parle : français, fon, yoruba.",
+   "texte": "Un village entier bâti sur l'eau, ça existe ! Je vous emmène à Ganvié, au Bénin !",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-bj.webp",
@@ -18,31 +18,57 @@
    }
   },
   {
-   "texte": "Ganvié est un village bâti sur l'eau.",
+   "texte": "Le Bénin est en Afrique, au bord de la mer. Sa capitale s'appelle Porto-Novo.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-bj.webp",
+    "legende": "Porto-Novo"
+   }
+  },
+  {
+   "texte": "On y parle français, fon et yoruba. Trois langues pour se faire des amis !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Porto-Novo",
-     "Afrique"
+     "français",
+     "fon",
+     "yoruba"
     ]
    }
   },
   {
-   "texte": "À table ! Amiwo, pâte de maïs rouge.",
+   "texte": "Au menu, je choisis l'amiwo, une pâte de maïs rouge. Et je paie en francs CFA !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Amiwo, pâte de maïs rouge"
+    "type": "liste",
+    "lignes": [
+     "Plat : l'amiwo",
+     "Monnaie : le franc CFA"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Autrefois, c'était le royaume du Dahomey. Le pays est indépendant depuis 1960.",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "Autrefois",
+      "texte": "le royaume du Dahomey"
+     },
+     {
+      "date": "1960",
+      "texte": "l'indépendance"
+     }
     ]
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Un exposé plein de couleurs, Adam !"
  },
  "carte": 113,
  "pays": "bj",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-30"
 }

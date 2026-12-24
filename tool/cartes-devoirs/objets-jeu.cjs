@@ -1,4 +1,4 @@
-// Photos des objets du jeu des 5 éléments pour leurs cartes : NODE_PATH=/opt/node22/lib/node_modules node objets-jeu.cjs <dossier>
+// Photos des objets du jeu des 6 éléments pour leurs cartes : NODE_PATH=/opt/node22/lib/node_modules node objets-jeu.cjs <dossier>
 const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path');
 const R = path.join(__dirname, '../..'), S = process.argv[2], esbuild = require(R + '/jeux-src/node_modules/esbuild');
 const L = { foret: 'kart-foret', feu: 'kart-feu', eau: 'kart-eau', vent: 'kart-vent', nuage: 'kart-nuage' };

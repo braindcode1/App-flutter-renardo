@@ -7,51 +7,65 @@
  "eleve": "lucia",
  "titre": "Explique-moi comme si j'avais 8 ans",
  "badge": "Lucía présente son cours",
- "accroche": "Explique-moi comme si j'avais 8 ans",
+ "accroche": "C'est trop compliqué ? J'ai une phrase magique !",
  "pages": [
   {
-   "texte": "Parfois, une explication est pleine de mots compliqués.",
+   "texte": "Parfois, une explication est pleine de mots compliqués. Et là, on n'y comprend rien !",
    "dessin": {
-    "type": "image",
-    "src": 8
+    "type": "image"
    }
   },
   {
-   "texte": "Avec une IA, tu peux demander : « Explique-moi comme si j'avais 8 ans », « Donne-moi un exemple de la vie de tous les jours » ou « Fais un dessin avec des mots ».",
-   "dessin": {
-    "type": "image",
-    "src": 8,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Ce n'est pas tricher : c'est apprendre à comprendre. Et tu peux redemander autant de fois que tu veux !",
-   "dessin": {
-    "type": "image",
-    "src": 8,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Expliquer une idée à quelqu'un d'autre est une très bonne façon de vérifier qu'on l'a comprise.",
+   "texte": "Avec une IA, je demande : « Explique-moi comme si j'avais 8 ans. » Et tout devient plus simple !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Explique-moi comme si j'avais 8 ans"
+   }
+  },
+  {
+   "texte": "Je peux aussi demander un exemple de tous les jours, et recommencer autant de fois que je veux.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "un exemple",
+     "un dessin avec des mots",
+     "encore une fois"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Ce n'est pas tricher : c'est apprendre à comprendre !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Tricher",
+     "lignes": [
+      "copier sans comprendre"
+     ]
+    },
+    "droite": {
+     "titre": "Apprendre",
+     "lignes": [
+      "chercher à comprendre"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et pour vérifier que j'ai compris ? J'explique l'idée à quelqu'un d'autre. C'est ce que je fais, là !",
+   "dessin": {
+    "type": "mot",
+    "mot": "j'explique à mon tour"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Limpide, Lucía ! Tout est compris !"
  },
  "carte": 8,
  "pays": "et",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-14"
 }

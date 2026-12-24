@@ -7,51 +7,70 @@
  "eleve": "noe",
  "titre": "Attaquer et défendre",
  "badge": "Noé présente son cours",
- "accroche": "Attaquer et défendre",
+ "accroche": "Sans ballon, je sers à quoi ?",
  "pages": [
   {
-   "texte": "Dans un jeu de ballon, tout dépend d'une question : qui a le ballon ?",
+   "texte": "Au jeu de ballon, je me pose toujours une question : qui a le ballon ?",
    "dessin": {
-    "type": "image",
-    "src": 581
+    "type": "question",
+    "texte": "Qui a le ballon ?"
    }
   },
   {
-   "texte": "Si c'est ton équipe, tu es attaquant, même si le ballon n'est pas dans tes mains. Ton but : avancer vers la cible et marquer.",
+   "texte": "C'est mon équipe ? J'attaque ! C'est l'autre équipe ? Je défends, sans pousser ni tenir.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "J'attaque",
+     "lignes": [
+      "avancer",
+      "marquer"
+     ]
+    },
+    "droite": {
+     "titre": "Je défends",
+     "lignes": [
+      "protéger la cible",
+      "reprendre le ballon"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Même sans ballon, j'aide mon équipe : je vais dans un espace libre pour recevoir une passe.",
+   "dessin": {
+    "type": "mot",
+    "mot": "se démarquer"
+   }
+  },
+  {
+   "texte": "Le ballon est perdu ? On ne râle pas : tout le monde défend aussitôt !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Ballon perdu !",
+     "Je ne râle pas",
+     "Je défends"
+    ]
+   }
+  },
+  {
+   "texte": "Une bonne équipe se parle : « Je suis libre ! », « Je reviens ! » Et vous, vous dites quoi ?",
    "dessin": {
     "type": "mots",
     "mots": [
-     "attaquant",
-     "avancer"
+     "Je suis libre !",
+     "Je reviens !"
     ]
-   }
-  },
-  {
-   "texte": "Sans ballon, tu peux beaucoup aider : tu te démarques, c'est-à-dire que tu vas dans un espace libre où l'on peut te faire une passe.",
-   "dessin": {
-    "type": "mot",
-    "mot": "démarques",
-    "src": 581,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Au basket, un joueur peut marquer puis défendre son panier quelques secondes plus tard. Tous les joueurs font les deux.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Quel esprit d'équipe, Noé !"
  },
  "carte": 581,
  "pays": "li",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-10"
 }

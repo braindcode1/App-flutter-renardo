@@ -7,50 +7,61 @@
  "eleve": "ibrahim",
  "titre": "Les pictogrammes de danger à la maison",
  "badge": "Ibrahim présente son cours",
- "accroche": "Les pictogrammes de danger à la maison",
+ "accroche": "Que veut dire ce losange bordé de rouge ?",
  "pages": [
   {
-   "texte": "Certains produits de la maison sont dangereux : produits ménagers, déboucheur, eau de Javel, colles.",
+   "texte": "Un losange blanc bordé de rouge, sur une bouteille : stop ! C'est un pictogramme de danger.",
    "dessin": {
-    "type": "image",
-    "src": 235
+    "type": "image"
    }
   },
   {
-   "texte": "Leur étiquette porte un pictogramme : un losange bordé de rouge avec un dessin noir.",
+   "texte": "La flamme dit que le produit prend feu facilement. La tête de mort, qu'il est toxique.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Flamme : ça prend feu",
+     "Tête de mort : c'est toxique",
+     "Main rongée : ça brûle la peau"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "L'arbre et le poisson morts ? Le produit est dangereux pour la nature.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "pictogramme",
-     "losange bordé de rouge"
+     "arbre mort",
+     "poisson mort",
+     "danger !"
     ]
    }
   },
   {
-   "texte": "La flamme veut dire que le produit prend feu facilement. La tête de mort signale un produit toxique, qui peut tuer.",
+   "texte": "Mes réflexes : je ne touche pas, je ne respire pas le produit, et je préviens un adulte.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "flamme",
-     "tête de mort",
-     "toxique"
+    "type": "etapes",
+    "lignes": [
+     "Je ne touche pas",
+     "Je ne respire pas",
+     "Je préviens"
     ]
    }
   },
   {
-   "texte": "Il existe neuf pictogrammes de danger, et tous ont la même forme : un losange blanc bordé de rouge.",
+   "texte": "Il existe neuf pictogrammes, tous en losange. Chez vous, demandez à un adulte de vous en montrer un !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Lequel connaissez-vous ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu nous protèges tous, Ibrahim !"
  },
  "carte": 235,
  "pays": "dz",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-02"
 }

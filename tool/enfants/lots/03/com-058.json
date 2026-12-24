@@ -7,41 +7,72 @@
  "eleve": "samuel",
  "titre": "Le memory des drapeaux",
  "badge": "Mon jeu préféré",
- "accroche": "Un drapeau, un pays",
+ "accroche": "Combien de drapeaux sais-tu reconnaître ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le memory des drapeaux !",
+   "texte": "Le Japon, le Brésil, le Maroc… À chaque pays son drapeau. Mais lequel ?",
    "dessin": {
-    "type": "question",
-    "texte": "Un drapeau, un pays"
+    "type": "mots",
+    "mots": [
+     "Japon",
+     "Brésil",
+     "Maroc",
+     "Canada",
+     "Suisse"
+    ]
    }
   },
   {
-   "texte": "Un drapeau, un pays. On y joue dès 7 ans !",
+   "texte": "Riko me demande le drapeau d'un pays, et je touche le bon.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Le memory des drapeaux",
-     "Dès 7 ans"
-    ],
-    "puces": true
+     "J'écoute le pays",
+     "Je cherche",
+     "Je touche le drapeau"
+    ]
+   }
+  },
+  {
+   "texte": "Une fois sur deux, c'est l'inverse : je vois le drapeau et je choisis le nom du pays !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Un pays",
+     "lignes": [
+      "trouver son drapeau"
+     ]
+    },
+    "droite": {
+     "titre": "Un drapeau",
+     "lignes": [
+      "trouver son pays"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "À force de jouer, on retient les couleurs. Et vous, quel drapeau connaissez-vous le mieux ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel est votre drapeau préféré ?"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Le tour du monde en drapeaux !",
   "titre": "Le memory des drapeaux",
-  "texte": "Un drapeau, un pays",
+  "texte": "Un drapeau, un pays : lequel va avec ?",
   "kit": "drapeaux",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Tu fais flotter les drapeaux, Samuel !"
  },
  "carte": 364,
  "pays": "ps",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-02-27"
 }

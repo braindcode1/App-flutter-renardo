@@ -7,52 +7,57 @@
  "eleve": "noe",
  "titre": "Arbitrer",
  "badge": "Noé présente son cours",
- "accroche": "Arbitrer",
+ "accroche": "Et si on jouait un match sans arbitre ?",
  "pages": [
   {
-   "texte": "Sans arbitre, un match peut vite devenir une dispute ! L'arbitre connaît les règles, observe le jeu et prend des décisions.",
+   "texte": "Sans arbitre, un match peut vite devenir une dispute ! Alors, à quoi sert vraiment ce métier ?",
    "dessin": {
-    "type": "image",
-    "src": 584
+    "type": "image"
    }
   },
   {
-   "texte": "Il a trois qualités. Il est impartial : il siffle de la même façon pour les deux équipes, même si son meilleur ami joue.",
+   "texte": "Un bon arbitre est impartial, attentif et clair. Il siffle pareil pour tous, même si son meilleur ami joue !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Impartial",
+     "Attentif",
+     "Clair"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Il veille aussi à la sécurité : il arrête le jeu si quelqu'un est blessé.",
    "dessin": {
     "type": "mot",
-    "mot": "impartial",
-    "src": 584,
-    "zoom": [
-     70,
-     45
-    ]
+    "mot": "sécurité"
    }
   },
   {
-   "texte": "Il est attentif : il se déplace pour bien voir. Il est clair : il siffle, il fait un geste, il explique en peu de mots.",
+   "texte": "Au football, les cartons jaune et rouge existent depuis 1970. Les couleurs se comprennent dans toutes les langues !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "attentif",
-     "clair",
-     "geste"
+     "carton jaune",
+     "carton rouge",
+     "1970"
     ]
    }
   },
   {
-   "texte": "Au football, les cartons jaune et rouge servent depuis 1970 : les couleurs se comprennent dans toutes les langues.",
+   "texte": "Un arbitre peut se tromper, comme un joueur peut rater un but. Et on accepte sa décision !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Qui veut arbitrer le prochain match ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Carton plein pour toi, Noé !"
  },
  "carte": 584,
  "pays": "az",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-06"
 }

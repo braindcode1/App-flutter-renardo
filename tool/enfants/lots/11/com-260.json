@@ -7,53 +7,71 @@
  "eleve": "awa",
  "titre": "Qui vit ici, et pourquoi ?",
  "badge": "Awa présente son cours",
- "accroche": "Qui vit ici, et pourquoi ?",
+ "accroche": "Où se cachent les grenouilles en hiver ?",
  "pages": [
   {
-   "texte": "Le peuplement d'un milieu, c'est l'ensemble des espèces qui y vivent.",
-   "dessin": {
-    "type": "image",
-    "src": 509
-   }
-  },
-  {
-   "texte": "Il dépend des conditions de vie : température, lumière, humidité, nourriture.",
-   "dessin": {
-    "type": "mot",
-    "mot": "conditions de vie",
-    "src": 509,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Regarde un étang. Au printemps, l'eau se réchauffe : les grenouilles pondent, les roseaux poussent.",
-   "dessin": {
-    "type": "mot",
-    "mot": "printemps",
-    "src": 509,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Quand un étang gèle, la glace flotte en surface. Dessous, l'eau reste liquide : c'est ainsi que les poissons passent l'hiver.",
+   "texte": "En hiver, l'étang paraît vide. Mais les grenouilles sont là, au ralenti, et des larves attendent dans la vase !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "L'étang est-il vraiment vide ?"
+   }
+  },
+  {
+   "texte": "Tout dépend des conditions de vie : la température, la lumière, l'humidité et la nourriture.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "température",
+     "lumière",
+     "humidité",
+     "nourriture"
+    ]
+   }
+  },
+  {
+   "texte": "Au printemps, les grenouilles pondent. En été, les libellules volent. En automne, l'hirondelle migre vers l'Afrique.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Printemps : ponte des grenouilles",
+     "Été : vol des libellules",
+     "Automne : départ des hirondelles"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "L'ensemble des espèces qui vivent dans un milieu s'appelle le peuplement.",
+   "dessin": {
+    "type": "mot",
+    "mot": "peuplement"
+   }
+  },
+  {
+   "texte": "Quand l'étang gèle, la glace flotte et l'eau reste liquide dessous. C'est ainsi que les poissons passent l'hiver !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "En surface",
+     "lignes": [
+      "la glace flotte"
+     ]
+    },
+    "droite": {
+     "titre": "Dessous",
+     "lignes": [
+      "l'eau est liquide"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un exposé plein de vie, Awa !"
  },
  "carte": 509,
  "pays": "sb",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-17"
 }

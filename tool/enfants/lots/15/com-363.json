@@ -7,41 +7,53 @@
  "eleve": "lucia",
  "titre": "Du champ à l'assiette",
  "badge": "Mon jeu préféré",
- "accroche": "D'où ça vient ?",
+ "accroche": "D'où viennent vraiment les frites ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Du champ à l'assiette !",
+   "texte": "La farine vient du blé, et le chocolat, de la fève de cacao. Mais que se passe-t-il entre les deux ?",
    "dessin": {
     "type": "question",
-    "texte": "D'où ça vient ?"
+    "texte": "D'où vient cet aliment ?"
    }
   },
   {
-   "texte": "D'où ça vient ? On y joue dès 9 ans !",
+   "texte": "Dans ce jeu, je remets en ordre le voyage de chaque aliment. Je touche les étapes, de la première à la dernière.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "la première étape",
+     "les suivantes",
+     "mon assiette"
+    ]
+   }
+  },
+  {
+   "texte": "Maintenant, je sais d'où viennent mes plats préférés : la frite vient de la pomme de terre, le ketchup de la tomate !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Du champ à l'assiette",
-     "Dès 9 ans"
+     "frite : pomme de terre",
+     "ketchup : tomate",
+     "pop-corn : maïs",
+     "sucre : betterave"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Du champ jusqu'à mon assiette !",
   "titre": "Du champ à l'assiette",
-  "texte": "D'où ça vient ?",
+  "texte": "Remets les étapes dans l'ordre.",
   "kit": "champ-assiette",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Exposé délicieux, Lucía !"
  },
  "carte": 571,
  "pays": "bh",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-29"
 }

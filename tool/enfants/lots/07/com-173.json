@@ -7,50 +7,69 @@
  "eleve": "jade",
  "titre": "Le signe ×",
  "badge": "Jade présente son cours",
- "accroche": "Le signe ×",
+ "accroche": "20 + 20 + 20 + 20… Il y a plus court ?",
  "pages": [
   {
-   "texte": "Quand on ajoute plusieurs fois le même nombre, on peut multiplier.",
-   "dessin": {
-    "type": "image",
-    "src": 139
-   }
-  },
-  {
-   "texte": "20 + 20 + 20 + 20 + 20 + 20 + 20, c'est 7 × 20 (« sept fois vingt ») = 140.",
-   "dessin": {
-    "type": "mot",
-    "mot": "7 × 20",
-    "src": 139,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Dans un potager de 8 colonnes de 4 salades, il y a 8 × 4 salades, mais aussi 4 rangées de 8 salades : 8 × 4 = 4 × 8 = 32.",
+   "texte": "20 + 20 + 20 + 20 + 20 + 20 + 20 : c'est long ! Moi, j'écris 7 × 20, et je trouve 140.",
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "4 × 8 = 32"
+     "20 ajouté 7 fois",
+     "7 × 20 = 140"
     ]
    }
   },
   {
-   "texte": "Le signe × a été utilisé pour la première fois par un mathématicien anglais, William Oughtred, en 1631.",
+   "texte": "Ce petit signe se lit « fois ». Il sert quand on ajoute plusieurs fois le même nombre.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mots",
+    "mots": [
+     "×",
+     "fois"
+    ]
+   }
+  },
+  {
+   "texte": "Dans mon potager, j'ai 8 colonnes de 4 salades. Ça fait 32 salades !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Je peux aussi compter 4 rangées de 8 salades. C'est pareil : l'ordre ne change pas le résultat !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "8 × 4",
+     "lignes": [
+      "32 salades"
+     ]
+    },
+    "droite": {
+     "titre": "4 × 8",
+     "lignes": [
+      "32 salades"
+     ]
+    },
+    "signe": "="
+   }
+  },
+  {
+   "texte": "Le signe × a été utilisé pour la première fois en 1631, par le mathématicien William Oughtred.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "1631",
+     "William Oughtred"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Fois mille bravos, Jade !"
  },
  "carte": 139,
  "pays": "cl",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-22"
 }

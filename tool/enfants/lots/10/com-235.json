@@ -7,49 +7,66 @@
  "eleve": "adam",
  "titre": "Mouvement droit ou circulaire ?",
  "badge": "Adam présente son cours",
- "accroche": "Mouvement droit ou circulaire ?",
+ "accroche": "Assis dans un train : je bouge ou je ne bouge pas ?",
  "pages": [
   {
-   "texte": "Un mouvement est rectiligne quand l'objet avance en ligne droite, comme un train sur une voie bien droite.",
+   "texte": "Je suis assis dans le train. Pour ma voisine de siège, je suis immobile. Mais pour quelqu'un sur le quai, j'avance !",
    "dessin": {
-    "type": "image",
-    "src": 518
+    "type": "compare",
+    "gauche": {
+     "titre": "Dans le train",
+     "lignes": [
+      "je suis immobile"
+     ]
+    },
+    "droite": {
+     "titre": "Sur le quai",
+     "lignes": [
+      "on me voit avancer"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Il est circulaire quand l'objet suit un cercle, comme une cabine de grande roue autour du centre.",
+   "texte": "Qui a raison ? Les deux ! Un mouvement se décrit toujours par rapport à quelqu'un ou à quelque chose.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "circulaire",
-     "un cercle"
-    ]
+    "type": "mot",
+    "mot": "par rapport à"
    }
   },
   {
-   "texte": "Mais tout dépend de celui qui regarde ! Dans le train, tu es assis. Pour ta voisine de siège, tu es immobile.",
+   "texte": "Il y a aussi la forme du chemin. En ligne droite, le mouvement est rectiligne. En cercle, il est circulaire.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "celui qui regarde",
-     "immobile"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Rectiligne",
+     "lignes": [
+      "le train tout droit"
+     ]
+    },
+    "droite": {
+     "titre": "Circulaire",
+     "lignes": [
+      "la grande roue"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Tu te crois immobile sur ta chaise ? Par rapport au Soleil, tu voyages avec la Terre, qui en fait le tour en une année.",
+   "texte": "Vous vous croyez immobiles sur vos chaises ? Par rapport au Soleil, vous voyagez avec la Terre !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Et là, sur ma chaise, je bouge ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Ça avance bien, bravo Adam !"
  },
  "carte": 518,
  "pays": "jp",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-23"
 }

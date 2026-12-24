@@ -7,51 +7,74 @@
  "eleve": "tom",
  "titre": "La portée et la clé de sol",
  "badge": "Tom présente son cours",
- "accroche": "La portée et la clé de sol",
+ "accroche": "Pourquoi la clé de sol est-elle si bizarre ?",
  "pages": [
   {
-   "texte": "La musique s'écrit sur une portée : cinq lignes et quatre interlignes, que l'on compte de bas en haut.",
+   "texte": "Cette drôle de boucle, au début de la musique, c'est la clé de sol. Autrefois, c'était la lettre G !",
    "dessin": {
-    "type": "image",
-    "src": 609
+    "type": "mot",
+    "mot": "clé de sol"
    }
   },
   {
-   "texte": "Plus une note est placée haut, plus elle est aiguë. Au début, on dessine une clé.",
+   "texte": "Au Moyen Âge, le sol s'appelait G. À force d'être copiée, la lettre s'est transformée.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "aiguë",
-     "clé"
+    "type": "frise",
+    "dates": [
+     {
+      "date": "Moyen Âge",
+      "texte": "le sol s'écrit G"
+     },
+     {
+      "date": "Aujourd'hui",
+      "texte": "la clé de sol"
+     }
     ]
    }
   },
   {
-   "texte": "La clé de sol s'enroule autour de la deuxième ligne : la note posée sur cette ligne est un sol.",
+   "texte": "Les notes vivent sur la portée : cinq lignes, que l'on compte de bas en haut.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "clé",
-     "clé de sol",
-     "deuxième ligne",
-     "sol"
-    ]
+    "type": "image"
    }
   },
   {
-   "texte": "La clé de sol vient de la lettre G : au Moyen Âge, on notait les sons avec des lettres, et le sol s'appelait G. À force d'être copiée, la lettre s'est transformée.",
+   "texte": "La clé s'enroule autour de la deuxième ligne : la note posée là est un sol !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "liste",
+    "lignes": [
+     "2e ligne : sol",
+     "juste au-dessus : la",
+     "3e ligne : si"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et plus une note est placée haut, plus elle est aiguë. On monte, on monte !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "En bas",
+     "lignes": [
+      "plus grave"
+     ]
+    },
+    "droite": {
+     "titre": "En haut",
+     "lignes": [
+      "plus aigu"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu as trouvé la clé, Tom !"
  },
  "carte": 609,
  "pays": "br",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-13"
 }

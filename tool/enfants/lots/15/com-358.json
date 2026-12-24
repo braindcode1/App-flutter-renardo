@@ -7,51 +7,76 @@
  "eleve": "kenji",
  "titre": "Les cinq sens",
  "badge": "Kenji présente son cours",
- "accroche": "Les cinq sens",
+ "accroche": "Pourquoi tout est fade quand j'ai le nez bouché ?",
  "pages": [
   {
-   "texte": "Ton corps a cinq sens pour découvrir le monde. La vue, avec les yeux : tu vois le ballon arriver.",
+   "texte": "J'ai cinq sens pour découvrir le monde : la vue, l'ouïe, l'odorat, le goût et le toucher.",
    "dessin": {
-    "type": "image",
-    "src": 343
+    "type": "liste",
+    "lignes": [
+     "la vue",
+     "l'ouïe",
+     "l'odorat",
+     "le goût",
+     "le toucher"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "L'ouïe, avec les oreilles : tu entends le coup de sifflet. L'odorat, avec le nez : tu sens l'herbe coupée du stade.",
+   "texte": "Au stade, je vois le ballon, j'entends le sifflet et je sens l'herbe coupée !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "ouïe",
-     "odorat"
+     "les yeux",
+     "les oreilles",
+     "le nez"
     ]
    }
   },
   {
-   "texte": "Le goût, avec la langue : tu reconnais le sucré, le salé, l'acide ou l'amer.",
+   "texte": "Mes sens envoient des informations à mon cerveau. C'est lui qui les comprend !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Mon nez sent",
+     "Mon cerveau reçoit",
+     "Je comprends"
+    ]
+   }
+  },
+  {
+   "texte": "Le goût et l'odorat travaillent ensemble. Voilà pourquoi, le nez bouché, les aliments ont moins de goût !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Goût",
+     "lignes": [
+      "la langue"
+     ]
+    },
+    "droite": {
+     "titre": "Odorat",
+     "lignes": [
+      "le nez"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "Et le plus grand organe du corps ? C'est la peau !",
    "dessin": {
     "type": "mot",
-    "mot": "goût",
-    "src": 343,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "La peau est le plus grand organe du corps humain : c'est grâce à elle que tu peux toucher.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "mot": "la peau"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Exposé plein de bon sens, Kenji !"
  },
  "carte": 343,
  "pays": "lv",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-24"
 }

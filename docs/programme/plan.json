@@ -125,6 +125,16 @@
    "nom": "La musique",
    "source": "Programme d'éducation musicale, cycles 2 et 3",
    "priorite": 1
+  },
+  "cultures": {
+   "nom": "Le monde et nous",
+   "source": "BO n° 24 du 13 juin 2024 (EMC) et enseignement laïque des faits religieux",
+   "priorite": 1
+  },
+  "langues": {
+   "nom": "Les langues du monde",
+   "source": "BO n° 31 du 30 juillet 2020 (langues vivantes), éveil à la diversité linguistique",
+   "priorite": 1
   }
  },
  "faites": {
@@ -2484,6 +2494,966 @@
    "objectif": "Découvrir luthier, ingénieur du son, chef",
    "image": "Un atelier de luthier",
    "fichier": "cours-629.webp"
+  },
+  {
+   "num": 630,
+   "chapitre": 139,
+   "matiere": "cultures",
+   "classe": "CP",
+   "titre": "Ma famille, ta famille",
+   "objectif": "Comprendre que toutes les familles sont différentes, et que chacune compte.",
+   "image": "Un grand arbre avec des petites maisons de toutes les couleurs accrochées à ses branches",
+   "fichier": "cours-630.webp"
+  },
+  {
+   "num": 631,
+   "chapitre": 139,
+   "matiere": "cultures",
+   "classe": "CP",
+   "titre": "Des règles à la maison et dans la rue",
+   "objectif": "Reconnaître des règles de la vie de tous les jours et dire à quoi elles servent.",
+   "image": "Un passage piéton vu de haut avec un feu vert, une maison et un petit magasin",
+   "fichier": "cours-631.webp"
+  },
+  {
+   "num": 632,
+   "chapitre": 139,
+   "matiere": "cultures",
+   "classe": "CP",
+   "titre": "Mon quartier et mes voisins",
+   "objectif": "Découvrir les gens qui vivent autour de soi et comment bien vivre avec eux.",
+   "image": "Une petite rue animée avec une boulangerie, des fenêtres fleuries et des guirlandes",
+   "fichier": "cours-632.webp"
+  },
+  {
+   "num": 633,
+   "chapitre": 139,
+   "matiere": "cultures",
+   "classe": "CP",
+   "titre": "Bonjour en dix langues",
+   "objectif": "Savoir saluer dans plusieurs langues et avoir envie de les écouter.",
+   "image": "Un globe souriant sans visage entouré de bulles colorées vides et de ballons",
+   "fichier": "cours-633.webp"
+  },
+  {
+   "num": 634,
+   "chapitre": 139,
+   "matiere": "cultures",
+   "classe": "CP",
+   "titre": "Pareils et différents",
+   "objectif": "Voir ce que tous les enfants du monde ont en commun, et ce qui change.",
+   "image": "Une grande table avec des assiettes du monde, des baguettes, une fourchette et du pain plat",
+   "fichier": "cours-634.webp"
+  },
+  {
+   "num": 635,
+   "chapitre": 139,
+   "matiere": "cultures",
+   "classe": "CP",
+   "titre": "Un nouvel élève arrive",
+   "objectif": "Savoir accueillir quelqu'un qui arrive et qui ne connaît personne.",
+   "image": "Une porte de classe ouverte avec des dessins de bienvenue et un porte-manteau libre",
+   "fichier": "cours-635.webp"
+  },
+  {
+   "num": 636,
+   "chapitre": 140,
+   "matiere": "cultures",
+   "classe": "CE1",
+   "titre": "Mon arbre généalogique",
+   "objectif": "Comprendre les liens entre parents, grands-parents, oncles, tantes et cousins.",
+   "image": "Un arbre avec des cadres photo vides suspendus à ses branches, dans un salon chaleureux",
+   "fichier": "cours-636.webp"
+  },
+  {
+   "num": 637,
+   "chapitre": 140,
+   "matiere": "cultures",
+   "classe": "CE1",
+   "titre": "Au parc, au bus, à la piscine",
+   "objectif": "Connaître les règles des lieux que l'on partage avec tout le monde.",
+   "image": "Un parc avec un arrêt de bus, un banc, une boîte à livres et un panneau à dessins",
+   "fichier": "cours-637.webp"
+  },
+  {
+   "num": 638,
+   "chapitre": 140,
+   "matiere": "cultures",
+   "classe": "CE1",
+   "titre": "Aider et partager : la solidarité",
+   "objectif": "Comprendre ce qu'est la solidarité et trouver comment aider à sa mesure.",
+   "image": "Un carton ouvert avec des livres, un manteau plié et un ours en peluche",
+   "fichier": "cours-638.webp"
+  },
+  {
+   "num": 639,
+   "chapitre": 140,
+   "matiere": "cultures",
+   "classe": "CE1",
+   "titre": "Les fêtes autour du monde",
+   "objectif": "Découvrir de grandes fêtes de plusieurs pays et ce qu'elles ont en commun.",
+   "image": "Des lanternes rouges, des poudres de couleur et des masques de carnaval sur une place",
+   "fichier": "cours-639.webp"
+  },
+  {
+   "num": 640,
+   "chapitre": 140,
+   "matiere": "cultures",
+   "classe": "CE1",
+   "titre": "De beaux lieux pour prier",
+   "objectif": "Reconnaître quelques lieux religieux et savoir s'y comporter avec respect.",
+   "image": "Une ville imaginaire avec un clocher, une coupole, un minaret et un temple coloré au soleil",
+   "fichier": "cours-640.webp"
+  },
+  {
+   "num": 641,
+   "chapitre": 140,
+   "matiere": "cultures",
+   "classe": "CE1",
+   "titre": "Les écritures du monde",
+   "objectif": "Découvrir que toutes les langues ne s'écrivent pas avec nos lettres.",
+   "image": "Une table avec un pinceau, de l'encre, un roseau taillé et une feuille de points en relief",
+   "fichier": "cours-641.webp"
+  },
+  {
+   "num": 642,
+   "chapitre": 141,
+   "matiere": "cultures",
+   "classe": "CE2",
+   "titre": "À la maison, chacun participe",
+   "objectif": "Comprendre que les tâches de la maison se partagent, sans différence entre filles et garçons.",
+   "image": "Une cuisine lumineuse avec une table à moitié mise, un panier de linge plié et des plantes",
+   "fichier": "cours-642.webp"
+  },
+  {
+   "num": 643,
+   "chapitre": 141,
+   "matiere": "cultures",
+   "classe": "CE2",
+   "titre": "Se disputer, puis se réconcilier",
+   "objectif": "Apprendre à régler un désaccord avec des mots, sans violence.",
+   "image": "Un pont de bois entre deux petites collines, avec un ballon posé au milieu",
+   "fichier": "cours-643.webp"
+  },
+  {
+   "num": 644,
+   "chapitre": 141,
+   "matiere": "cultures",
+   "classe": "CE2",
+   "titre": "Qui fait vivre ma ville ?",
+   "objectif": "Découvrir les services publics et les personnes qui travaillent pour tous.",
+   "image": "Une place de ville au lever du jour avec une école, un camion de pompiers et des arbres taillés",
+   "fichier": "cours-644.webp"
+  },
+  {
+   "num": 645,
+   "chapitre": 141,
+   "matiere": "cultures",
+   "classe": "CE2",
+   "titre": "Les repas du monde",
+   "objectif": "Découvrir ce que l'on mange ailleurs et goûter avec curiosité et respect.",
+   "image": "Une longue table avec du riz, une grande galette souple, des tortillas, de la semoule et des légumes",
+   "fichier": "cours-645.webp"
+  },
+  {
+   "num": 646,
+   "chapitre": 141,
+   "matiere": "cultures",
+   "classe": "CE2",
+   "titre": "Croire ou ne pas croire : chacun est libre",
+   "objectif": "Comprendre que chacun est libre de croire ou de ne pas croire, et que cela se respecte.",
+   "image": "Plusieurs chemins de couleurs différentes qui mènent au même grand arbre dans une clairière",
+   "fichier": "cours-646.webp"
+  },
+  {
+   "num": 647,
+   "chapitre": 141,
+   "matiere": "cultures",
+   "classe": "CE2",
+   "titre": "Les familles de langues",
+   "objectif": "Découvrir que des langues sont cousines et se ressemblent.",
+   "image": "Un grand arbre aux branches colorées avec des feuilles de formes proches, sans aucune lettre",
+   "fichier": "cours-647.webp"
+  },
+  {
+   "num": 648,
+   "chapitre": 142,
+   "matiere": "cultures",
+   "classe": "CM1",
+   "titre": "La famille et la loi",
+   "objectif": "Savoir que la loi protège la famille et les enfants.",
+   "image": "Une mairie fleurie avec un grand livre fermé et un cœur en papier posés sur une table",
+   "fichier": "cours-648.webp"
+  },
+  {
+   "num": 649,
+   "chapitre": 142,
+   "matiere": "cultures",
+   "classe": "CM1",
+   "titre": "La politesse change selon les pays",
+   "objectif": "Découvrir des gestes de politesse différents et éviter les malentendus.",
+   "image": "Une entrée de maison avec des chaussures rangées, un coussin et une théière fumante",
+   "fichier": "cours-649.webp"
+  },
+  {
+   "num": 650,
+   "chapitre": 142,
+   "matiere": "cultures",
+   "classe": "CM1",
+   "titre": "Les idées toutes faites",
+   "objectif": "Reconnaître un stéréotype et apprendre à le remettre en question.",
+   "image": "Des boîtes de couleur ouvertes d'où sortent des objets très différents et surprenants",
+   "fichier": "cours-650.webp"
+  },
+  {
+   "num": 651,
+   "chapitre": 142,
+   "matiere": "cultures",
+   "classe": "CM1",
+   "titre": "Judaïsme, christianisme, islam",
+   "objectif": "Connaître quelques repères sur trois religions qui croient en un seul Dieu.",
+   "image": "Trois livres anciens fermés côte à côte, une lampe et une ville de pierre claire au loin",
+   "fichier": "cours-651.webp"
+  },
+  {
+   "num": 652,
+   "chapitre": 142,
+   "matiere": "cultures",
+   "classe": "CM1",
+   "titre": "Pourquoi change-t-on de pays ?",
+   "objectif": "Comprendre pourquoi des personnes migrent et ce qu'elles vivent.",
+   "image": "Une vieille valise ouverte avec une carte, une écharpe et un petit bateau de papier, sur un quai",
+   "fichier": "cours-652.webp"
+  },
+  {
+   "num": 653,
+   "chapitre": 142,
+   "matiere": "cultures",
+   "classe": "CM1",
+   "titre": "Les mots voyageurs",
+   "objectif": "Découvrir que le français est plein de mots venus d'autres langues.",
+   "image": "Des petits bateaux en papier colorés qui traversent une mer entre des ports ensoleillés",
+   "fichier": "cours-653.webp"
+  },
+  {
+   "num": 654,
+   "chapitre": 143,
+   "matiere": "cultures",
+   "classe": "CM2",
+   "titre": "Aller à l'école ailleurs",
+   "objectif": "Comparer la vie d'élèves de plusieurs pays et savoir que l'école est un droit.",
+   "image": "Des cartables de plusieurs pays alignés sur un banc devant un paysage de montagne et de rizières",
+   "fichier": "cours-654.webp"
+  },
+  {
+   "num": 655,
+   "chapitre": 143,
+   "matiere": "cultures",
+   "classe": "CM2",
+   "titre": "Des droits pour tous les humains",
+   "objectif": "Connaître la Déclaration universelle des droits de l'homme et son idée principale.",
+   "image": "Une colombe au-dessus d'une table ronde avec un grand parchemin sans texte et des chaises de toutes les couleurs",
+   "fichier": "cours-655.webp"
+  },
+  {
+   "num": 656,
+   "chapitre": 143,
+   "matiere": "cultures",
+   "classe": "CM2",
+   "titre": "S'entraider par-dessus les frontières",
+   "objectif": "Découvrir des organisations qui aident les populations dans le monde.",
+   "image": "Des caisses de secours, une tente blanche et un puits au soleil dans un village",
+   "fichier": "cours-656.webp"
+  },
+  {
+   "num": 657,
+   "chapitre": 143,
+   "matiere": "cultures",
+   "classe": "CM2",
+   "titre": "Hindouisme, bouddhisme et autres traditions",
+   "objectif": "Connaître quelques repères sur des religions et des sagesses nées en Asie et ailleurs.",
+   "image": "Des petites lampes à huile allumées près de fleurs de lotus sur l'eau, au crépuscule",
+   "fichier": "cours-657.webp"
+  },
+  {
+   "num": 658,
+   "chapitre": 143,
+   "matiere": "cultures",
+   "classe": "CM2",
+   "titre": "Les trésors de l'humanité",
+   "objectif": "Comprendre ce qu'est le patrimoine mondial et pourquoi on le protège.",
+   "image": "Une grande muraille sur des collines, un récif de corail et un pain doré, réunis comme dans un livre d'images",
+   "fichier": "cours-658.webp"
+  },
+  {
+   "num": 659,
+   "chapitre": 143,
+   "matiere": "cultures",
+   "classe": "CM2",
+   "titre": "Voyager en respectant les autres",
+   "objectif": "Préparer un voyage, même imaginaire, avec curiosité et respect.",
+   "image": "Un sac de voyage avec une gourde, un carnet fermé, une carte et un chapeau devant un train",
+   "fichier": "cours-659.webp"
+  },
+  {
+   "num": 660,
+   "chapitre": 144,
+   "matiere": "cultures",
+   "classe": "6e",
+   "titre": "La famille à travers le temps",
+   "objectif": "Comprendre que la famille a changé selon les époques et les lieux.",
+   "image": "Trois petites maisons côte à côte : une villa romaine, une ferme ancienne et un immeuble moderne",
+   "fichier": "cours-660.webp"
+  },
+  {
+   "num": 661,
+   "chapitre": 144,
+   "matiere": "cultures",
+   "classe": "6e",
+   "titre": "Coutume, règle ou loi ?",
+   "objectif": "Distinguer une habitude, une règle et une loi, et savoir qui les décide.",
+   "image": "Une pyramide de trois blocs de couleur posée près d'un brin de muguet et d'une balance",
+   "fichier": "cours-661.webp"
+  },
+  {
+   "num": 662,
+   "chapitre": 144,
+   "matiere": "cultures",
+   "classe": "6e",
+   "titre": "Les peuples autochtones",
+   "objectif": "Découvrir des peuples qui vivaient sur une terre avant d'autres, et leurs droits.",
+   "image": "Un kayak sur une mer froide, une pirogue sculptée et une grande case, dans un paysage à trois climats",
+   "fichier": "cours-662.webp"
+  },
+  {
+   "num": 663,
+   "chapitre": 144,
+   "matiere": "cultures",
+   "classe": "6e",
+   "titre": "Savoir, croire, penser",
+   "objectif": "Distinguer un savoir, une croyance et une opinion pour mieux discuter.",
+   "image": "Trois bocaux de verre : l'un avec une règle et une loupe, l'autre avec une bougie, le dernier avec un pinceau",
+   "fichier": "cours-663.webp"
+  },
+  {
+   "num": 664,
+   "chapitre": 144,
+   "matiere": "cultures",
+   "classe": "6e",
+   "titre": "Des langues en danger",
+   "objectif": "Comprendre pourquoi des langues disparaissent et comment on peut les sauver.",
+   "image": "Une bibliothèque dans un arbre creux, avec des livres lumineux et quelques étagères qui s'éteignent",
+   "fichier": "cours-664.webp"
+  },
+  {
+   "num": 665,
+   "chapitre": 144,
+   "matiere": "cultures",
+   "classe": "6e",
+   "titre": "Le passeport de l'esprit ouvert",
+   "objectif": "Réunir ce qui aide à vivre avec les autres : connaître, écouter, respecter.",
+   "image": "Un passeport ouvert sans texte avec des tampons de formes colorées, une boussole et une plume",
+   "fichier": "cours-665.webp"
+  },
+  {
+   "num": 702,
+   "chapitre": 151,
+   "matiere": "cultures",
+   "classe": "CP",
+   "titre": "La fête des mères",
+   "objectif": "Comprendre à quoi sert la fête des mères et comment dire merci à quelqu'un qu'on aime.",
+   "image": "Un grand bouquet de fleurs des champs, un collier de pâtes colorées et une carte pliée vierge avec un cœur découpé, sur une table au soleil",
+   "fichier": "cours-702.webp"
+  },
+  {
+   "num": 703,
+   "chapitre": 151,
+   "matiere": "cultures",
+   "classe": "CP",
+   "titre": "La fête des pères",
+   "objectif": "Connaître la fête des pères et préparer une attention pour quelqu'un qu'on aime.",
+   "image": "Un petit atelier avec une boîte à outils en bois, un nœud papillon en papier et une tasse décorée de pois",
+   "fichier": "cours-703.webp"
+  },
+  {
+   "num": 704,
+   "chapitre": 151,
+   "matiere": "cultures",
+   "classe": "CP",
+   "titre": "La fête des grands-parents",
+   "objectif": "Découvrir les fêtes des grands-mères et des grands-pères et écouter les souvenirs des anciens.",
+   "image": "Un fauteuil à bascule avec un plaid, un album ouvert aux pages vierges, des lunettes et une assiette de biscuits",
+   "fichier": "cours-704.webp"
+  },
+  {
+   "num": 705,
+   "chapitre": 151,
+   "matiere": "cultures",
+   "classe": "CP",
+   "titre": "Joyeux anniversaire !",
+   "objectif": "Savoir ce qu'est un anniversaire et découvrir comment on le fête ailleurs.",
+   "image": "Un gâteau d'anniversaire avec des bougies allumées, des ballons et des guirlandes de papier dans un jardin",
+   "fichier": "cours-705.webp"
+  },
+  {
+   "num": 706,
+   "chapitre": 151,
+   "matiere": "cultures",
+   "classe": "CP",
+   "titre": "La fête de mon prénom",
+   "objectif": "Découvrir que chaque prénom a une histoire et que certains ont un jour de fête.",
+   "image": "Un petit calendrier mural aux cases vides avec une fleur collée dans une case, près d'une fenêtre fleurie",
+   "fichier": "cours-706.webp"
+  },
+  {
+   "num": 707,
+   "chapitre": 151,
+   "matiere": "cultures",
+   "classe": "CP",
+   "titre": "Noël, une fête de lumière",
+   "objectif": "Connaître les origines et les traditions de Noël, et savoir que tout le monde ne le fête pas.",
+   "image": "Un sapin décoré de boules et d'étoiles près d'une cheminée, avec des paquets et des biscuits, la neige dehors",
+   "fichier": "cours-707.webp"
+  },
+  {
+   "num": 708,
+   "chapitre": 152,
+   "matiere": "cultures",
+   "classe": "CE1",
+   "titre": "Le jour de l'An",
+   "objectif": "Comprendre ce qu'est le jour de l'An et ce qu'est une bonne résolution.",
+   "image": "Une ville sous la neige la nuit, des confettis et des feux d'artifice dans le ciel, une grande horloge au cadran sans chiffres",
+   "fichier": "cours-708.webp"
+  },
+  {
+   "num": 709,
+   "chapitre": 152,
+   "matiere": "cultures",
+   "classe": "CE1",
+   "titre": "L'Épiphanie et la galette",
+   "objectif": "Connaître l'origine de l'Épiphanie et la tradition de la galette des rois.",
+   "image": "Une galette dorée avec une part servie, une couronne en papier doré et une petite fève en forme d'étoile",
+   "fichier": "cours-709.webp"
+  },
+  {
+   "num": 710,
+   "chapitre": 152,
+   "matiere": "cultures",
+   "classe": "CE1",
+   "titre": "Chandeleur et carnaval",
+   "objectif": "Relier les crêpes, Mardi gras et le carnaval à la fin de l'hiver.",
+   "image": "Des crêpes qui sautent dans une poêle, avec des masques de carnaval en papier et des serpentins autour",
+   "fichier": "cours-710.webp"
+  },
+  {
+   "num": 711,
+   "chapitre": 152,
+   "matiere": "cultures",
+   "classe": "CE1",
+   "titre": "Pâques : œufs et printemps",
+   "objectif": "Connaître l'origine de Pâques et ses traditions de printemps.",
+   "image": "Un jardin de printemps avec des œufs décorés cachés dans l'herbe, un panier et des cloches en chocolat",
+   "fichier": "cours-711.webp"
+  },
+  {
+   "num": 712,
+   "chapitre": 152,
+   "matiere": "cultures",
+   "classe": "CE1",
+   "titre": "Le 1er mai et le muguet",
+   "objectif": "Comprendre pourquoi le 1er mai est un jour férié et connaître la tradition du muguet.",
+   "image": "Un petit panier de muguet, des rubans de couleur et un banc dans un village fleuri",
+   "fichier": "cours-712.webp"
+  },
+  {
+   "num": 713,
+   "chapitre": 152,
+   "matiere": "cultures",
+   "classe": "CE1",
+   "titre": "Fête de la musique et 14 Juillet",
+   "objectif": "Connaître deux fêtes de l'été en France et ce qu'elles célèbrent.",
+   "image": "Un kiosque à musique décoré de lampions, des instruments posés et un feu d'artifice au-dessus d'une rivière",
+   "fichier": "cours-713.webp"
+  },
+  {
+   "num": 714,
+   "chapitre": 153,
+   "matiere": "cultures",
+   "classe": "CE2",
+   "titre": "Le mois de ramadan",
+   "objectif": "Comprendre ce qu'est le ramadan pour les musulmans et comment respecter ceux qui le font.",
+   "image": "Une table le soir avec des dattes, de l'eau, une soupe fumante et des lanternes allumées, un croissant de lune dans le ciel",
+   "fichier": "cours-714.webp"
+  },
+  {
+   "num": 715,
+   "chapitre": 153,
+   "matiere": "cultures",
+   "classe": "CE2",
+   "titre": "Les deux fêtes de l'Aïd",
+   "objectif": "Connaître l'Aïd el-Fitr et l'Aïd al-Adha, deux grandes fêtes des musulmans.",
+   "image": "Des plateaux de petits gâteaux, des tasses de thé à la menthe et des paquets enrubannés sur un tapis coloré",
+   "fichier": "cours-715.webp"
+  },
+  {
+   "num": 716,
+   "chapitre": 153,
+   "matiere": "cultures",
+   "classe": "CE2",
+   "titre": "Hanoukka et les fêtes juives",
+   "objectif": "Découvrir Hanoukka, Pessah et Roch Hachana, des fêtes du judaïsme.",
+   "image": "Un chandelier à neuf bougies allumées près d'une fenêtre, des beignets dorés et une petite toupie en bois lisse",
+   "fichier": "cours-716.webp"
+  },
+  {
+   "num": 717,
+   "chapitre": 153,
+   "matiere": "cultures",
+   "classe": "CE2",
+   "titre": "Divali, Holi : lumières et couleurs",
+   "objectif": "Découvrir deux grandes fêtes de l'Inde et ce qu'elles veulent dire.",
+   "image": "Une cour avec des centaines de petites lampes à huile allumées, des dessins de poudre colorée au sol en forme de fleurs",
+   "fichier": "cours-717.webp"
+  },
+  {
+   "num": 718,
+   "chapitre": 153,
+   "matiere": "cultures",
+   "classe": "CE2",
+   "titre": "Vesak, la fête du Bouddha",
+   "objectif": "Découvrir Vesak, grande fête des bouddhistes, et l'idée de prendre soin de chaque être vivant.",
+   "image": "Des lanternes en forme de lotus flottant sur un étang au clair de lune, un arbre au feuillage en cœur",
+   "fichier": "cours-718.webp"
+  },
+  {
+   "num": 719,
+   "chapitre": 154,
+   "matiere": "cultures",
+   "classe": "CM1",
+   "titre": "Pourquoi les dates des fêtes changent",
+   "objectif": "Comprendre la différence entre un calendrier qui suit le Soleil et un calendrier qui suit la Lune.",
+   "image": "Le Soleil, la Terre et la Lune en jouets de bois tournant sur des anneaux de cuivre, un calendrier aux cases vides",
+   "fichier": "cours-719.webp"
+  },
+  {
+   "num": 720,
+   "chapitre": 154,
+   "matiere": "cultures",
+   "classe": "CM1",
+   "titre": "Le Nouvel An chinois",
+   "objectif": "Connaître les préparatifs, les symboles et la durée du Nouvel An chinois.",
+   "image": "Une rue décorée de lanternes rouges avec un dragon de tissu rouge et or, des mandarines dans un panier",
+   "fichier": "cours-720.webp"
+  },
+  {
+   "num": 721,
+   "chapitre": 154,
+   "matiere": "cultures",
+   "classe": "CM1",
+   "titre": "Les douze animaux du zodiaque chinois",
+   "objectif": "Connaître les douze animaux du calendrier chinois et la légende de la grande course.",
+   "image": "Une rivière traversée par une file de petits jouets en bois en forme d'animaux, un rat, un buffle, un tigre et un lapin en tête",
+   "fichier": "cours-721.webp"
+  },
+  {
+   "num": 722,
+   "chapitre": 154,
+   "matiere": "cultures",
+   "classe": "CM1",
+   "titre": "L'horoscope : croire ou savoir ?",
+   "objectif": "Distinguer l'astronomie, qui est une science, de l'astrologie, qui est une croyance.",
+   "image": "Un ciel étoilé au-dessus d'une colline avec des constellations reliées par des lignes, et un télescope",
+   "fichier": "cours-722.webp"
+  },
+  {
+   "num": 723,
+   "chapitre": 155,
+   "matiere": "cultures",
+   "classe": "CM2",
+   "titre": "Mille façons de fêter le Nouvel An",
+   "objectif": "Comparer des Nouvel An de plusieurs peuples et comprendre ce qu'ils ont en commun.",
+   "image": "Une grande table ronde avec des plats de fête du monde, un bol de blé germé vert, des grenades, des lanternes et des fleurs",
+   "fichier": "cours-723.webp"
+  },
+  {
+   "num": 724,
+   "chapitre": 155,
+   "matiere": "cultures",
+   "classe": "CM2",
+   "titre": "Halloween, Toussaint, Jour des morts",
+   "objectif": "Comparer trois façons de penser aux morts ou de jouer avec la peur au début de novembre.",
+   "image": "Des citrouilles sculptées souriantes, des bougies, des feuilles d'automne et un pot de chrysanthèmes",
+   "fichier": "cours-724.webp"
+  },
+  {
+   "num": 725,
+   "chapitre": 155,
+   "matiere": "cultures",
+   "classe": "CM2",
+   "titre": "Les fêtes des récoltes",
+   "objectif": "Comprendre pourquoi tant de peuples fêtent les récoltes et remercient la terre.",
+   "image": "Une grande table de récolte dans un champ avec des pains, du maïs, des raisins, des courges et des gerbes de blé",
+   "fichier": "cours-725.webp"
+  },
+  {
+   "num": 666,
+   "chapitre": 145,
+   "matiere": "langues",
+   "classe": "CP",
+   "titre": "Nǐ hǎo ! Bonjour en chinois",
+   "objectif": "Savoir dire bonjour, merci et au revoir en chinois.",
+   "image": "Des lanternes rouges et une théière sur une table basse près d'une fenêtre ronde",
+   "fichier": "cours-666.webp"
+  },
+  {
+   "num": 667,
+   "chapitre": 145,
+   "matiere": "langues",
+   "classe": "CE1",
+   "titre": "Compter jusqu'à dix en chinois",
+   "objectif": "Dire les nombres de un à dix en chinois et reconnaître les trois premiers.",
+   "image": "Un pinceau, une pierre à encre et dix galets bien rangés sur une table en bois",
+   "fichier": "cours-667.webp"
+  },
+  {
+   "num": 668,
+   "chapitre": 145,
+   "matiere": "langues",
+   "classe": "CE2",
+   "titre": "Ma famille en chinois",
+   "objectif": "Nommer les membres de la famille en chinois.",
+   "image": "Des bols de raviolis fumants et des baguettes autour d'une grande table ronde",
+   "fichier": "cours-668.webp"
+  },
+  {
+   "num": 669,
+   "chapitre": 145,
+   "matiere": "langues",
+   "classe": "CM1",
+   "titre": "Les caractères chinois",
+   "objectif": "Comprendre comment sont faits quelques caractères chinois.",
+   "image": "Un pinceau qui trace un arbre à l'encre sur un rouleau de papier, près de montagnes brumeuses",
+   "fichier": "cours-669.webp"
+  },
+  {
+   "num": 670,
+   "chapitre": 145,
+   "matiere": "langues",
+   "classe": "CM2",
+   "titre": "La Chine : fêtes, thé et inventions",
+   "objectif": "Découvrir la Chine par ses fêtes, sa cuisine et ses inventions.",
+   "image": "Un dragon de papier rouge et or au-dessus d'une rue décorée de lanternes, avec des raviolis",
+   "fichier": "cours-670.webp"
+  },
+  {
+   "num": 671,
+   "chapitre": 145,
+   "matiere": "langues",
+   "classe": "6e",
+   "titre": "Je me présente en chinois",
+   "objectif": "Se présenter en quelques phrases simples en chinois.",
+   "image": "Une carte postale vierge, un sceau rouge et un cerf-volant posés sur un bureau",
+   "fichier": "cours-671.webp"
+  },
+  {
+   "num": 672,
+   "chapitre": 146,
+   "matiere": "langues",
+   "classe": "CP",
+   "titre": "Marhaban ! Bonjour en arabe",
+   "objectif": "Savoir dire bonjour, merci et au revoir en arabe.",
+   "image": "Une théière en métal, des verres colorés et des feuilles de menthe sur un plateau",
+   "fichier": "cours-672.webp"
+  },
+  {
+   "num": 673,
+   "chapitre": 146,
+   "matiere": "langues",
+   "classe": "CE1",
+   "titre": "Compter jusqu'à dix en arabe",
+   "objectif": "Dire les nombres de un à dix en arabe et découvrir l'histoire de nos chiffres.",
+   "image": "Un tapis avec dix dattes alignées, un boulier et une carte aux chemins dorés, sans aucun chiffre",
+   "fichier": "cours-673.webp"
+  },
+  {
+   "num": 674,
+   "chapitre": 146,
+   "matiere": "langues",
+   "classe": "CE2",
+   "titre": "Ma famille en arabe",
+   "objectif": "Nommer les membres de la famille en arabe.",
+   "image": "Une maison à cour intérieure avec une fontaine, des coussins et un plat de couscous",
+   "fichier": "cours-674.webp"
+  },
+  {
+   "num": 675,
+   "chapitre": 146,
+   "matiere": "langues",
+   "classe": "CM1",
+   "titre": "L'alphabet arabe",
+   "objectif": "Découvrir comment s'écrit l'arabe et reconnaître quelques lettres.",
+   "image": "Un roseau taillé, un encrier et des arabesques bleues et dorées sur un parchemin",
+   "fichier": "cours-675.webp"
+  },
+  {
+   "num": 676,
+   "chapitre": 146,
+   "matiere": "langues",
+   "classe": "CM2",
+   "titre": "Le monde arabophone",
+   "objectif": "Découvrir des pays où l'on parle arabe, leurs savants, leurs fêtes et leurs plats.",
+   "image": "Un marché couvert plein d'épices, de lampes ajourées et de tapis, avec une palmeraie au loin",
+   "fichier": "cours-676.webp"
+  },
+  {
+   "num": 677,
+   "chapitre": 146,
+   "matiere": "langues",
+   "classe": "6e",
+   "titre": "Je me présente en arabe",
+   "objectif": "Se présenter en quelques phrases simples en arabe.",
+   "image": "Un cahier ouvert sans texte, un plumier décoré d'arabesques et une branche de jasmin",
+   "fichier": "cours-677.webp"
+  },
+  {
+   "num": 678,
+   "chapitre": 147,
+   "matiere": "langues",
+   "classe": "CP",
+   "titre": "Olá ! Bonjour en portugais",
+   "objectif": "Savoir dire bonjour, merci et au revoir en portugais.",
+   "image": "Une fenêtre avec des carreaux bleus et blancs, une guitare et un bateau au loin",
+   "fichier": "cours-678.webp"
+  },
+  {
+   "num": 679,
+   "chapitre": 147,
+   "matiere": "langues",
+   "classe": "CE1",
+   "titre": "Compter jusqu'à dix en portugais",
+   "objectif": "Dire les nombres de un à dix en portugais.",
+   "image": "Dix coquillages alignés sur le sable devant une petite vague",
+   "fichier": "cours-679.webp"
+  },
+  {
+   "num": 680,
+   "chapitre": 147,
+   "matiere": "langues",
+   "classe": "CE2",
+   "titre": "Ma famille en portugais",
+   "objectif": "Nommer les membres de la famille en portugais.",
+   "image": "Un déjeuner dans un jardin avec une nappe brodée, des sardines grillées et des oranges",
+   "fichier": "cours-680.webp"
+  },
+  {
+   "num": 681,
+   "chapitre": 147,
+   "matiere": "langues",
+   "classe": "CM1",
+   "titre": "Les sons du portugais",
+   "objectif": "Reconnaître les signes du portugais : til, nh, lh et cédille.",
+   "image": "Une boulangerie avec des petits pains dorés et un mur de carreaux bleus peints de vagues",
+   "fichier": "cours-681.webp"
+  },
+  {
+   "num": 682,
+   "chapitre": 147,
+   "matiere": "langues",
+   "classe": "CM2",
+   "titre": "Du Portugal au Brésil, la lusophonie",
+   "objectif": "Découvrir les pays où l'on parle portugais, leurs fêtes et leurs plats.",
+   "image": "Un tramway jaune en pente, des perroquets colorés et des tartelettes à la crème",
+   "fichier": "cours-682.webp"
+  },
+  {
+   "num": 683,
+   "chapitre": 147,
+   "matiere": "langues",
+   "classe": "6e",
+   "titre": "Je me présente en portugais",
+   "objectif": "Se présenter en quelques phrases simples en portugais.",
+   "image": "Une carte postale vierge, un petit coq coloré en céramique et un ballon",
+   "fichier": "cours-683.webp"
+  },
+  {
+   "num": 684,
+   "chapitre": 148,
+   "matiere": "langues",
+   "classe": "CP",
+   "titre": "Ciao ! Bonjour en italien",
+   "objectif": "Savoir dire bonjour, merci et au revoir en italien.",
+   "image": "Une place ensoleillée avec une fontaine, un scooter et une glace à trois boules",
+   "fichier": "cours-684.webp"
+  },
+  {
+   "num": 685,
+   "chapitre": 148,
+   "matiere": "langues",
+   "classe": "CE1",
+   "titre": "Compter jusqu'à dix en italien",
+   "objectif": "Dire les nombres de un à dix en italien.",
+   "image": "Dix balles colorées en rang près d'un violon et d'une baguette de chef d'orchestre",
+   "fichier": "cours-685.webp"
+  },
+  {
+   "num": 686,
+   "chapitre": 148,
+   "matiere": "langues",
+   "classe": "CE2",
+   "titre": "Ma famille en italien",
+   "objectif": "Nommer les membres de la famille en italien.",
+   "image": "Une grande table sous une vigne avec un plat de pâtes fumantes, des tomates et du basilic",
+   "fichier": "cours-686.webp"
+  },
+  {
+   "num": 687,
+   "chapitre": 148,
+   "matiere": "langues",
+   "classe": "CM1",
+   "titre": "Lire l'italien sans se tromper",
+   "objectif": "Savoir lire les lettres c, g, gli et gn en italien.",
+   "image": "Une vieille clé dorée, un cornet de glace et un livre relié posés sur un rebord de pierre",
+   "fichier": "cours-687.webp"
+  },
+  {
+   "num": 688,
+   "chapitre": 148,
+   "matiere": "langues",
+   "classe": "CM2",
+   "titre": "L'Italie : art, fêtes et saveurs",
+   "objectif": "Découvrir l'Italie par ses villes, ses artistes, ses fêtes et sa cuisine.",
+   "image": "Une gondole sur un canal, un masque doré et une pizza sortant du four à bois",
+   "fichier": "cours-688.webp"
+  },
+  {
+   "num": 689,
+   "chapitre": 148,
+   "matiere": "langues",
+   "classe": "6e",
+   "titre": "Je me présente en italien",
+   "objectif": "Se présenter en quelques phrases simples en italien.",
+   "image": "Une valise ouverte avec un ballon, un livre fermé et une carte de la côte méditerranéenne",
+   "fichier": "cours-689.webp"
+  },
+  {
+   "num": 690,
+   "chapitre": 149,
+   "matiere": "langues",
+   "classe": "CP",
+   "titre": "Hallo ! Bonjour en allemand",
+   "objectif": "Savoir dire bonjour, merci et au revoir en allemand.",
+   "image": "Une rue de maisons à colombages avec des fleurs aux fenêtres, un vélo et un panier de bretzels",
+   "fichier": "cours-690.webp"
+  },
+  {
+   "num": 691,
+   "chapitre": 149,
+   "matiere": "langues",
+   "classe": "CE1",
+   "titre": "Compter jusqu'à dix en allemand",
+   "objectif": "Dire les nombres de un à dix en allemand.",
+   "image": "Un petit train en bois avec dix wagons colorés qui passe devant des sapins",
+   "fichier": "cours-691.webp"
+  },
+  {
+   "num": 692,
+   "chapitre": 149,
+   "matiere": "langues",
+   "classe": "CE2",
+   "titre": "Ma famille en allemand",
+   "objectif": "Nommer les membres de la famille en allemand.",
+   "image": "Un grand arbre dans un jardin, une table avec un gâteau aux pommes et des tasses de chocolat",
+   "fichier": "cours-692.webp"
+  },
+  {
+   "num": 693,
+   "chapitre": 149,
+   "matiere": "langues",
+   "classe": "CM1",
+   "titre": "Les sons et les grands mots de l'allemand",
+   "objectif": "Lire les sons de l'allemand et découper les mots composés.",
+   "image": "Des gants en laine, des blocs de bois à emboîter et une tortue près d'un panier de fraises",
+   "fichier": "cours-693.webp"
+  },
+  {
+   "num": 694,
+   "chapitre": 149,
+   "matiere": "langues",
+   "classe": "CM2",
+   "titre": "Les pays où l'on parle allemand",
+   "objectif": "Découvrir les pays où l'on parle allemand, leurs villes et leurs traditions.",
+   "image": "Une ville au bord d'un fleuve avec des montagnes enneigées, des lanternes en papier et un grand cornet coloré",
+   "fichier": "cours-694.webp"
+  },
+  {
+   "num": 695,
+   "chapitre": 149,
+   "matiere": "langues",
+   "classe": "6e",
+   "titre": "Je me présente en allemand",
+   "objectif": "Se présenter en quelques phrases simples en allemand.",
+   "image": "Un sac à dos, un ballon et une enveloppe fermée posés sur le banc d'une gare fleurie",
+   "fichier": "cours-695.webp"
+  },
+  {
+   "num": 696,
+   "chapitre": 150,
+   "matiere": "langues",
+   "classe": "CP",
+   "titre": "Namasté ! Bonjour en hindi",
+   "objectif": "Savoir dire bonjour et merci en hindi, et découvrir où l'on parle cette langue.",
+   "image": "Une cour ensoleillée avec des guirlandes de fleurs orange, un paon et un vase en cuivre",
+   "fichier": "cours-696.webp"
+  },
+  {
+   "num": 697,
+   "chapitre": 150,
+   "matiere": "langues",
+   "classe": "CE1",
+   "titre": "Compter jusqu'à dix en hindi",
+   "objectif": "Dire les nombres de un à dix en hindi et découvrir ses chiffres.",
+   "image": "Dix cerfs-volants colorés dans un ciel bleu au-dessus de toits en terrasse",
+   "fichier": "cours-697.webp"
+  },
+  {
+   "num": 698,
+   "chapitre": 150,
+   "matiere": "langues",
+   "classe": "CE2",
+   "titre": "Ma famille en hindi",
+   "objectif": "Nommer les membres de la famille en hindi.",
+   "image": "Une terrasse avec une balançoire en bois, des coussins brodés et un plateau de mangues",
+   "fichier": "cours-698.webp"
+  },
+  {
+   "num": 699,
+   "chapitre": 150,
+   "matiere": "langues",
+   "classe": "CM1",
+   "titre": "L'écriture du hindi : la devanagari",
+   "objectif": "Comprendre comment fonctionne la devanagari, l'écriture du hindi.",
+   "image": "Un pinceau, un encrier et une feuille blanche sur une table basse, près d'une fleur de lotus",
+   "fichier": "cours-699.webp"
+  },
+  {
+   "num": 700,
+   "chapitre": 150,
+   "matiere": "langues",
+   "classe": "CM2",
+   "titre": "L'Inde : un pays, beaucoup de langues",
+   "objectif": "Découvrir l'Inde, la diversité de ses langues, de ses fêtes et de ses plats.",
+   "image": "Un palais de marbre blanc au bord d'une rivière, des petites lampes allumées et des bols d'épices colorées",
+   "fichier": "cours-700.webp"
+  },
+  {
+   "num": 701,
+   "chapitre": 150,
+   "matiere": "langues",
+   "classe": "6e",
+   "titre": "Je me présente en hindi",
+   "objectif": "Se présenter en hindi, avec les formes du garçon et de la fille.",
+   "image": "Un cahier fermé, un sitar et un cerf-volant posés sur un tapis coloré près d'une fenêtre",
+   "fichier": "cours-701.webp"
   }
  ],
  "jeux": [

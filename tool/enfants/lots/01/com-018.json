@@ -7,52 +7,69 @@
  "eleve": "zoe",
  "titre": "Une IA, c'est quoi ?",
  "badge": "Zoé présente son cours",
- "accroche": "Une IA, c'est quoi ?",
+ "accroche": "L'intelligence artificielle a-t-elle des sentiments ?",
  "pages": [
   {
-   "texte": "« IA » veut dire intelligence artificielle.",
+   "texte": "I.A., ça veut dire intelligence artificielle. Et artificiel veut dire : fabriqué par les humains.",
    "dessin": {
-    "type": "image",
-    "src": 1
-   }
-  },
-  {
-   "texte": "C'est un programme d'ordinateur qui a regardé des milliers et des milliers d'exemples (des textes, des images, des sons).",
-   "dessin": {
-    "type": "image",
-    "src": 1,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "Intelligence",
+     "Artificielle"
     ]
    }
   },
   {
-   "texte": "Elle apprend ainsi à faire une tâche : répondre à une question, reconnaître un dessin, traduire un mot…",
+   "texte": "Une fleur en plastique est une fleur artificielle ! Une I.A., elle, est un programme d'ordinateur.",
    "dessin": {
-    "type": "liste",
-    "lignes": [
-     "répondre à une question",
-     "reconnaître un dessin",
-     "traduire un mot"
-    ],
-    "puces": true
+    "type": "image"
    }
   },
   {
-   "texte": "Le mot « artificiel » veut dire « fabriqué par les humains ». Une fleur en plastique est une fleur artificielle !",
+   "texte": "Pour apprendre, elle a regardé des milliers d'exemples : des textes, des images et des sons.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Des exemples",
+     "Elle apprend",
+     "Elle fait une tâche"
+    ]
+   }
+  },
+  {
+   "texte": "Mais elle ne pense pas comme nous. Elle n'a ni sentiments ni souvenirs de vacances !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Moi",
+     "lignes": [
+      "je pense",
+      "j'ai des sentiments"
+     ]
+    },
+    "droite": {
+     "titre": "Une I.A.",
+     "lignes": [
+      "c'est un programme",
+      "aucun sentiment"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et elle ne sait pas vraiment ce qui est vrai. Alors, vous lui feriez toujours confiance ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Une I.A. a-t-elle toujours raison ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Très intelligent, Zoé !"
  },
  "carte": 1,
  "pays": "lk",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-18"
 }

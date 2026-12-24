@@ -7,52 +7,72 @@
  "eleve": "awa",
  "titre": "Mon carnet de performances",
  "badge": "Awa présente son cours",
- "accroche": "Mon carnet de performances",
+ "accroche": "Comment savoir si je progresse vraiment en sport ?",
  "pages": [
   {
-   "texte": "Un carnet de performances sert à voir tes progrès, pas à te comparer aux autres.",
+   "texte": "Mon secret, c'est un carnet de performances. Il sert à voir mes progrès, pas à me comparer aux autres !",
    "dessin": {
-    "type": "image",
-    "src": 585
+    "type": "image"
    }
   },
   {
-   "texte": "Pour qu'une mesure soit utile, il faut garder les mêmes conditions : même distance, même terrain, même façon de mesurer.",
+   "texte": "À chaque essai, je note la date, l'activité, le résultat avec son unité, et ma sensation.",
    "dessin": {
-    "type": "mot",
-    "mot": "mêmes conditions",
-    "src": 585,
-    "zoom": [
-     70,
-     45
-    ]
+    "type": "liste",
+    "lignes": [
+     "La date",
+     "L'activité",
+     "Le résultat et son unité",
+     "Ma sensation : facile, dur…"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "Note la date, l'activité, le résultat avec son unité (secondes, mètres, tours) et ta sensation : facile, moyen, dur.",
+   "texte": "Pour comparer, je garde les mêmes conditions : même distance, même terrain, même façon de mesurer.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "facile",
-     "moyen",
-     "dur"
+     "même distance",
+     "même terrain",
+     "même mesure"
     ]
    }
   },
   {
-   "texte": "Au saut en longueur, on mesure jusqu'à la trace la plus proche de la planche d'appel. Tomber en arrière coûte donc des centimètres !",
+   "texte": "Attention, à la course, un temps plus petit est un progrès ! Au saut en longueur, c'est le contraire.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Course",
+     "lignes": [
+      "moins de temps",
+      "= progrès"
+     ]
+    },
+    "droite": {
+     "titre": "Saut en longueur",
+     "lignes": [
+      "plus de distance",
+      "= progrès"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Je me fixe un objectif précis : gagner un tour en un mois. Et vous, quel est votre objectif ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Quel est votre objectif ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Record battu, bravo Awa !"
  },
  "carte": 585,
  "pays": "cz",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-03"
 }

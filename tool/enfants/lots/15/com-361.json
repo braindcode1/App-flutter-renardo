@@ -7,52 +7,68 @@
  "eleve": "lucia",
  "titre": "Comment l'IA reconnaît un chat",
  "badge": "Lucía présente son cours",
- "accroche": "Comment l'IA reconnaît un chat",
+ "accroche": "Pourquoi une IA confond renard et chat ?",
  "pages": [
   {
-   "texte": "Une IA ne « voit » pas un chat comme toi. Pour elle, une image est faite de petits points de couleur.",
+   "texte": "Une IA ne voit pas un chat comme nous. Pour elle, une image, ce sont des petits points de couleur.",
    "dessin": {
-    "type": "image",
-    "src": 5
+    "type": "mot",
+    "mot": "pixels"
    }
   },
   {
-   "texte": "En regardant des milliers de photos de chats, elle apprend quels indices reviennent souvent : la forme des oreilles, les moustaches, les yeux.",
+   "texte": "Elle regarde des milliers de photos de chats, et elle apprend les indices qui reviennent souvent.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "la forme des oreilles",
-     "les moustaches",
-     "les yeux"
-    ],
-    "puces": true
-   }
-  },
-  {
-   "texte": "Si on lui montre un renard, elle peut se tromper, parce que les renards aussi ont des oreilles pointues !",
-   "dessin": {
-    "type": "image",
-    "src": 5,
-    "zoom": [
-     30,
-     45
+     "Des milliers de photos",
+     "Des indices",
+     "« C'est un chat ! »"
     ]
    }
   },
   {
-   "texte": "Les petits points qui forment une image sur un écran s'appellent des pixels.",
+   "texte": "Ses indices ? La forme des oreilles, les moustaches et les yeux.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mots",
+    "mots": [
+     "oreilles",
+     "moustaches",
+     "yeux"
+    ]
+   }
+  },
+  {
+   "texte": "Mais un renard aussi a des oreilles pointues. Alors, elle peut se tromper !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Chat",
+     "lignes": [
+      "oreilles pointues"
+     ]
+    },
+    "droite": {
+     "titre": "Renard",
+     "lignes": [
+      "oreilles pointues"
+     ]
+    },
+    "signe": "?"
+   }
+  },
+  {
+   "texte": "Moralité : même une IA peut confondre. Moi, je garde l'œil ouvert !",
+   "dessin": {
+    "type": "image"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Enquête résolue, Lucía !"
  },
  "carte": 5,
  "pays": "lr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-27"
 }

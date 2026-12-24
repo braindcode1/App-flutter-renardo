@@ -11,4 +11,7 @@ for q in 29 31; do
   ffmpeg -nostdin -v error -y -i "$o" -c:v libx264 -profile:v high -pix_fmt yuv420p -preset slow -tune animation -crf $q -c:a copy -movflags +faststart "$f"
 done
 [ "$(stat -c %s "$f")" -le $max ] || { echo "::warning::$(basename "$f") : trop lourde, pas mise en ligne"; exit 1; }
-gh release upload videos-riko "$f" --clobber -R "$GITHUB_REPOSITORY" < /dev/null
+# GitHub limite une version à 1 000 fichiers : la suite va dans « videos-riko-2 » (liste-videos.py lit les deux)
+gh release upload videos-riko "$f" --clobber -R "$GITHUB_REPOSITORY" < /dev/null && exit 0
+gh release view videos-riko-2 -R "$GITHUB_REPOSITORY" > /dev/null 2>&1 || gh release create videos-riko-2 -R "$GITHUB_REPOSITORY" --prerelease --title 'Vidéos de Riko (suite)' --notes 'Suite de videos-riko.' < /dev/null || true
+gh release upload videos-riko-2 "$f" --clobber -R "$GITHUB_REPOSITORY" < /dev/null

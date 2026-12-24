@@ -7,40 +7,57 @@
  "eleve": "zoe",
  "titre": "Le quiz du détective",
  "badge": "Zoé présente son cours",
- "accroche": "Le quiz du détective",
+ "accroche": "Et si tu enquêtais sur ton livre préféré ?",
  "pages": [
   {
-   "texte": "Après avoir lu un chapitre de ton livre préféré, demande à un adulte de faire préparer par l'IA quelques questions sur l'histoire : qui ? où ? quand ? pourquoi ?",
+   "texte": "Je viens de finir un chapitre. Maintenant, je deviens détective !",
    "dessin": {
-    "type": "image",
-    "src": 16
+    "type": "image"
    }
   },
   {
-   "texte": "Réponds sans regarder le livre, puis vérifie dans le texte. Tu deviens un vrai détective de la lecture !",
+   "texte": "Avec un adulte, je demande à l'IA de préparer quelques questions sur l'histoire.",
    "dessin": {
-    "type": "image",
-    "src": 16,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "Qui ?",
+     "Où ?",
+     "Quand ?",
+     "Pourquoi ?"
     ]
    }
   },
   {
-   "texte": "Se poser des questions après une lecture aide à mieux retenir l'histoire.",
+   "texte": "Je réponds sans regarder le livre. Ensuite, je vérifie dans le texte.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis",
+     "Je réponds",
+     "Je vérifie"
+    ]
+   }
+  },
+  {
+   "texte": "Se poser des questions après une lecture, ça aide à mieux retenir l'histoire !",
+   "dessin": {
+    "type": "mot",
+    "mot": "mieux retenir"
+   }
+  },
+  {
+   "texte": "Et vous, sur quel livre allez-vous enquêter ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Sur quel livre vas-tu enquêter ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Enquête réussie, détective Zoé !"
  },
  "carte": 16,
  "pays": "sm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-13"
 }

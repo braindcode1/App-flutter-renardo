@@ -7,53 +7,70 @@
  "eleve": "tom",
  "titre": "Les accords : plusieurs notes ensemble",
  "badge": "Tom présente son cours",
- "accroche": "Les accords : plusieurs notes ensemble",
+ "accroche": "Trois accords suffisent pour des centaines de chansons ?",
  "pages": [
   {
-   "texte": "Une mélodie, ce sont des notes jouées l'une après l'autre.",
-   "dessin": {
-    "type": "image",
-    "src": 615
-   }
-  },
-  {
-   "texte": "Un accord, ce sont au moins trois notes différentes jouées en même temps.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "accord",
-     "trois notes",
-     "en même temps"
-    ]
-   }
-  },
-  {
-   "texte": "Pour construire un accord facile au piano, pars de do, saute une note, joue mi, saute encore une note, joue sol : do-mi-sol, c'est l'accord de do majeur.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "accord",
-     "do",
-     "mi",
-     "sol",
-     "accord de do majeur"
-    ]
-   }
-  },
-  {
-   "texte": "Le mot « arpège » vient de l'italien « arpa », la harpe : sur cet instrument, on fait souvent sonner les notes d'un accord l'une après l'autre.",
+   "texte": "Une note, puis une autre, puis une autre : c'est une mélodie. Et si je les joue toutes ensemble ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Et toutes ensemble ?"
+   }
+  },
+  {
+   "texte": "Ça fait un accord ! Il faut au moins trois notes différentes, jouées en même temps.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Une mélodie",
+     "lignes": [
+      "l'une après l'autre"
+     ]
+    },
+    "droite": {
+     "titre": "Un accord",
+     "lignes": [
+      "en même temps"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "La recette au piano : je pars de do, je saute une note, mi, je saute encore, sol. Voilà do majeur !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "do",
+     "mi",
+     "sol"
+    ]
+   }
+  },
+  {
+   "texte": "Avec trois accords, do, fa et sol, on peut accompagner des centaines de chansons !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "do : do-mi-sol",
+     "fa : fa-la-do",
+     "sol : sol-si-ré"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et si je joue les notes une par une ? C'est un arpège, un mot qui vient de la harpe !",
+   "dessin": {
+    "type": "mot",
+    "mot": "arpège"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Accord parfait, Tom !"
  },
  "carte": 615,
  "pays": "md",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-30"
 }

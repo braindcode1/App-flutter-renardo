@@ -7,53 +7,70 @@
  "eleve": "nathan",
  "titre": "La France des outre-mer",
  "badge": "Nathan présente son cours",
- "accroche": "La France des outre-mer",
+ "accroche": "Une frontière de la France… avec le Brésil ?",
  "pages": [
   {
-   "texte": "La France ne se trouve pas seulement en Europe.",
-   "dessin": {
-    "type": "image",
-    "src": 528
-   }
-  },
-  {
-   "texte": "Les outre-mer sont des territoires français situés loin de l'Hexagone, dans plusieurs océans.",
-   "dessin": {
-    "type": "mot",
-    "mot": "outre-mer",
-    "src": 528,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "En Amérique, il y a la Guadeloupe et la Martinique, des îles des Antilles, et la Guyane, couverte d'une immense forêt.",
+   "texte": "La plus longue frontière terrestre de la France la sépare du Brésil ! Elle se trouve en Guyane.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Amérique",
-     "Guadeloupe",
-     "Martinique",
-     "Guyane"
+     "la Guyane",
+     "le Brésil"
     ]
    }
   },
   {
-   "texte": "La plus longue frontière terrestre de la France n'est pas en Europe : elle sépare la Guyane du Brésil, au cœur de la forêt amazonienne !",
+   "texte": "Eh oui, la France n'est pas seulement en Europe. Il y a aussi les outre-mer, dans plusieurs océans.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "En Amérique, on trouve la Guadeloupe et la Martinique. Dans l'océan Indien, La Réunion et Mayotte.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "En Amérique",
+     "lignes": [
+      "la Guadeloupe",
+      "la Martinique",
+      "la Guyane"
+     ]
+    },
+    "droite": {
+     "titre": "Océan Indien",
+     "lignes": [
+      "La Réunion",
+      "Mayotte"
+     ]
+    }
+   }
+  },
+  {
+   "texte": "Et dans le Pacifique, il y a la Polynésie française et la Nouvelle-Calédonie.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "la Polynésie française",
+     "la Nouvelle-Calédonie",
+     "Wallis-et-Futuna"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "On y parle français, mais aussi créole, tahitien et des langues kanak. Et vous, où iriez-vous ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Quelle île veux-tu découvrir ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un tour du monde réussi, Nathan !"
  },
  "carte": 528,
  "pays": "py",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-01"
 }

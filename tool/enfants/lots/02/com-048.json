@@ -7,41 +7,63 @@
  "eleve": "lucia",
  "titre": "Le memory de la République",
  "badge": "Mon jeu préféré",
- "accroche": "Qui travaille où ?",
+ "accroche": "Qui travaille au palais de l'Élysée ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le memory de la République !",
+   "texte": "Le maire, les députés, les juges… Chacun travaille quelque part. Mais où ?",
    "dessin": {
     "type": "question",
     "texte": "Qui travaille où ?"
    }
   },
   {
-   "texte": "Qui travaille où ? On y joue dès 7 ans !",
+   "texte": "Riko pose une question, et je touche le bon panneau. Pour la réentendre, je touche Riko !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute Riko",
+     "Je réfléchis",
+     "Je touche un panneau"
+    ]
+   }
+  },
+  {
+   "texte": "Le maire est à la mairie, les députés à l'Assemblée nationale et le président au palais de l'Élysée.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Le memory de la République",
-     "Dès 7 ans"
+     "Maire : la mairie",
+     "Députés : l'Assemblée nationale",
+     "Président : l'Élysée",
+     "Juges : le tribunal"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "Et les pompiers, vous savez où ils travaillent ? À la caserne !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "les pompiers",
+     "la caserne"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Chacun à sa place !",
   "titre": "Le memory de la République",
-  "texte": "Qui travaille où ?",
+  "texte": "Touche le bon panneau pour chaque métier.",
   "kit": "republique",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Tu connais la République, Lucía !"
  },
  "carte": 194,
  "pays": "br",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-02-17"
 }

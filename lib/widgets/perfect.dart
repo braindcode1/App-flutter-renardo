@@ -340,7 +340,7 @@ class Formes extends StatelessWidget {
       ]);
 }
 
-/// Le dos des cartes pendant la fusion : les cinq éléments autour d'une étoile.
+/// Le dos des cartes pendant la fusion : les éléments autour d'une étoile.
 class DosUltra extends StatelessWidget {
   const DosUltra(this.element, {super.key});
   final ElementCarte element;

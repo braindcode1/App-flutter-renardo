@@ -7,53 +7,66 @@
  "eleve": "jade",
  "titre": "Grammes et kilogrammes",
  "badge": "Jade présente son cours",
- "accroche": "Grammes et kilogrammes",
+ "accroche": "Un gros objet est-il toujours lourd ?",
  "pages": [
   {
-   "texte": "La masse dit si un objet est lourd ou léger. On la mesure avec une balance.",
+   "texte": "Un ballon gonflé est gros, mais il est tout léger ! Gros et lourd, ce n'est pas la même chose.",
    "dessin": {
-    "type": "image",
-    "src": 145
+    "type": "compare",
+    "gauche": {
+     "titre": "Gros",
+     "lignes": [
+      "prend de la place"
+     ]
+    },
+    "droite": {
+     "titre": "Lourd",
+     "lignes": [
+      "a une grande masse"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Les petites masses s'écrivent en grammes (g) : une pomme pèse environ 150 g.",
+   "texte": "Pour savoir si un objet est lourd ou léger, je mesure sa masse avec une balance.",
    "dessin": {
-    "type": "mot",
-    "mot": "grammes",
-    "src": 145,
-    "zoom": [
-     70,
-     45
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Une pomme pèse environ 150 grammes. Un paquet de farine, lui, pèse 1 kilogramme.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Une pomme : environ 150 g",
+     "Un paquet de farine : 1 kg"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "À retenir par cœur : 1 kilogramme, c'est 1 000 grammes !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "1 kg = 1 000 g"
     ]
    }
   },
   {
-   "texte": "Les plus grandes en kilogrammes (kg) : un paquet de farine pèse 1 kg.",
-   "dessin": {
-    "type": "mot",
-    "mot": "kilogrammes",
-    "src": 145,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Un litre d'eau pèse presque exactement un kilogramme.",
+   "texte": "Et un litre d'eau, il pèse combien ? Presque exactement un kilogramme !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Combien pèse un litre d'eau ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Ton exposé a du poids, Jade !"
  },
  "carte": 145,
  "pays": "ar",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-17"
 }

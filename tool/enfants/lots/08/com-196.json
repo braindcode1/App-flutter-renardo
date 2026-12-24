@@ -7,10 +7,18 @@
  "eleve": "sofia",
  "titre": "Macédoine du Nord",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Macédoine du Nord !",
+ "accroche": "Où est née Mère Teresa ?",
  "pages": [
   {
-   "texte": "Capitale : Skopje. On y parle : macédonien, albanais.",
+   "texte": "Mère Teresa est née ici, à Skopje. C'est la capitale de la Macédoine du Nord !",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-mk.webp",
+    "legende": "Skopje"
+   }
+  },
+  {
+   "texte": "Nous sommes en Europe. Le pays n'a pas de mer, mais il a des voisins, comme la Grèce et l'Albanie.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-mk.webp",
@@ -18,31 +26,43 @@
    }
   },
   {
-   "texte": "Mère Teresa est née à Skopje.",
+   "texte": "Autour de moi, on parle macédonien et albanais.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Skopje",
-     "Europe"
+     "macédonien",
+     "albanais"
     ]
    }
   },
   {
-   "texte": "À table ! Tavče gravče, haricots au four.",
+   "texte": "À table ! Je découvre le tavče gravče : ce sont des haricots cuits au four.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Tavče gravče"
+     "tavče gravče",
+     "haricots au four"
     ]
+   }
+  },
+  {
+   "texte": "Bien rassasiés, on part vers le mont Korab. Il monte à 2 764 mètres !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Continent : Europe",
+     "Capitale : Skopje",
+     "Mont Korab : 2 764 m"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Un exposé au sommet, Sofia !"
  },
  "carte": 78,
  "pays": "mk",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-15"
 }

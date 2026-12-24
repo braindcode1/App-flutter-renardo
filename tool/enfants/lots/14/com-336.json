@@ -7,10 +7,40 @@
  "eleve": "kenji",
  "titre": "Nigeria",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Nigeria !",
+ "accroche": "Un pays qui tourne des milliers de films !",
  "pages": [
   {
-   "texte": "Capitale : Abuja. On y parle : anglais, haoussa, yoruba, igbo.",
+   "texte": "Silence, on tourne ! Je vous emmène au Nigeria, en Afrique. Sa capitale est Abuja.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-ng.webp",
+    "legende": "Abuja"
+   }
+  },
+  {
+   "texte": "Son cinéma s'appelle Nollywood. On y tourne des milliers de films !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Nollywood"
+    ]
+   }
+  },
+  {
+   "texte": "211 millions de personnes y vivent. On parle anglais, haoussa, yoruba et igbo.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "anglais",
+     "haoussa",
+     "yoruba",
+     "igbo"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "À l'entracte, on goûte le jollof et le suya. Et le plus haut sommet atteint 2 419 mètres !",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-ng.webp",
@@ -18,31 +48,18 @@
    }
   },
   {
-   "texte": "Nollywood tourne des milliers de films.",
+   "texte": "Si vous tourniez un film là-bas, ce serait quoi : une aventure ou une comédie ?",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Abuja",
-     "Afrique"
-    ]
-   }
-  },
-  {
-   "texte": "À table ! Jollof et suya.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Jollof et suya"
-    ]
+    "type": "question",
+    "texte": "Quel film tourner ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Clap de fin parfait, Kenji !"
  },
  "carte": 400,
  "pays": "ng",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-02"
 }

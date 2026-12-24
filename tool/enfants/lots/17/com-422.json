@@ -7,41 +7,71 @@
  "eleve": "zoe",
  "titre": "Les aimants du verbe",
  "badge": "Mon jeu préféré",
- "accroche": "Le sujet attrape son verbe",
+ "accroche": "Un aimant peut-il attraper un verbe ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les aimants du verbe !",
+   "texte": "Dans ce jeu, j'ai un aimant très spécial : il attrape les mots !",
    "dessin": {
     "type": "question",
-    "texte": "Le sujet attrape son verbe"
+    "texte": "Où se cache le verbe ?"
    }
   },
   {
-   "texte": "Le sujet attrape son verbe. On y joue dès 7 ans !",
+   "texte": "Je lis la phrase et j'attrape d'abord le verbe. Ensuite, je cherche son sujet.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis",
+     "J'attrape le verbe",
+     "Je trouve le sujet"
+    ]
+   }
+  },
+  {
+   "texte": "Mon astuce : je me demande « Qui est-ce qui… ? ». Qui est-ce qui chante ? Les oiseaux !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le sujet",
+     "lignes": [
+      "les oiseaux"
+     ]
+    },
+    "droite": {
+     "titre": "Le verbe",
+     "lignes": [
+      "chantent"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "Et quand le sujet change, le verbe change aussi : tu chantes, nous chantons, vous chantez.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Les aimants du verbe",
-     "Dès 7 ans"
+     "tu chantes",
+     "nous chantons",
+     "vous chantez"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Sortez vos aimants !",
   "titre": "Les aimants du verbe",
-  "texte": "Le sujet attrape son verbe",
+  "texte": "Attrapez le verbe, puis son sujet",
   "kit": "aimants-sujet",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Attrapé ! Bravo, Zoé !"
  },
  "carte": 322,
  "pays": "mg",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-02-26"
 }

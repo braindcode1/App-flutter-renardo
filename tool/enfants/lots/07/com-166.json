@@ -7,52 +7,64 @@
  "eleve": "zoe",
  "titre": "Mes tables en s'amusant",
  "badge": "Zoé présente son cours",
- "accroche": "Mes tables en s'amusant",
+ "accroche": "L'IA : ta calculatrice ou ton entraîneur ?",
  "pages": [
   {
-   "texte": "L'IA peut poser des questions de calcul sans s'arrêter, une par une, et te dire si ta réponse est juste.",
+   "texte": "L'IA peut me poser des questions de calcul. Mais c'est moi qui calcule, dans ma tête !",
    "dessin": {
-    "type": "image",
-    "src": 13
+    "type": "compare",
+    "gauche": {
+     "titre": "L'IA",
+     "lignes": [
+      "pose la question"
+     ]
+    },
+    "droite": {
+     "titre": "Moi",
+     "lignes": [
+      "je calcule"
+     ]
+    },
+    "signe": "→"
    }
   },
   {
-   "texte": "Le secret : c'est toi qui calcules dans ta tête ou sur ton cahier.",
+   "texte": "Je lui demande une seule question à la fois. Et elle doit attendre ma réponse !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Elle demande",
+     "Je calcule",
+     "Elle vérifie"
+    ]
+   }
+  },
+  {
+   "texte": "Comme ça, l'IA devient mon entraîneur, pas ma calculatrice.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Mon secret pour les tables : un peu chaque jour, c'est mieux que beaucoup en une seule fois !",
    "dessin": {
     "type": "mot",
-    "mot": "toi",
-    "src": 13,
-    "zoom": [
-     70,
-     45
-    ]
+    "mot": "un peu chaque jour"
    }
   },
   {
-   "texte": "Demande-lui de poser une seule question à la fois et d'attendre ta réponse.",
-   "dessin": {
-    "type": "image",
-    "src": 13,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Répéter un peu chaque jour aide mieux à retenir que réviser beaucoup une seule fois.",
+   "texte": "On essaie ? Attention, je pose la question, et c'est vous qui calculez !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "7 × 5 = ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Quel entraînement, Zoé !"
  },
  "carte": 13,
  "pays": "lr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-15"
 }

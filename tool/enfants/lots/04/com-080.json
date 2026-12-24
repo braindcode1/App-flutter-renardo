@@ -7,51 +7,69 @@
  "eleve": "nathan",
  "titre": "Les héros et leurs épreuves",
  "badge": "Nathan présente son cours",
- "accroche": "Les héros et leurs épreuves",
+ "accroche": "Pourquoi le héros a-t-il souvent trois épreuves ?",
  "pages": [
   {
-   "texte": "Le héros ou l'héroïne d'un conte doit souvent quitter sa maison pour réussir une mission : c'est la quête.",
+   "texte": "Dans un conte, le héros ou l'héroïne quitte souvent sa maison pour une mission : c'est la quête.",
    "dessin": {
-    "type": "image",
-    "src": 400
+    "type": "mot",
+    "mot": "la quête"
    }
   },
   {
-   "texte": "Sur son chemin, il passe des épreuves : traverser une forêt sombre, répondre à une énigme, échapper à un ogre.",
+   "texte": "En chemin, il y a des épreuves, souvent trois. Et la dernière est la plus difficile !",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "traverser une forêt sombre",
-     "répondre à une énigme",
-     "échapper à un ogre"
-    ],
-    "puces": true
-   }
-  },
-  {
-   "texte": "Souvent, les épreuves vont par trois, et la dernière est la plus difficile.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "épreuves",
-     "trois"
+     "Forêt sombre",
+     "Une énigme",
+     "Échapper à l'ogre"
     ]
    }
   },
   {
-   "texte": "Une lieue mesure environ quatre kilomètres : avec les bottes de sept lieues du Petit Poucet, un seul pas ferait près de trente kilomètres !",
+   "texte": "Des alliés l'aident, comme une fée. Des ennemis veulent l'arrêter, comme un loup ou une sorcière.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "compare",
+    "gauche": {
+     "titre": "Alliés",
+     "lignes": [
+      "une fée",
+      "un animal"
+     ]
+    },
+    "droite": {
+     "titre": "Ennemis",
+     "lignes": [
+      "un loup",
+      "une sorcière"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Le Petit Poucet, lui, a une ruse : il sème des cailloux blancs pour retrouver son chemin.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Et avec des bottes de sept lieues, un seul pas ferait près de trente kilomètres. Où iriez-vous ?",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "1 lieue = environ 4 km",
+     "7 × 4 = 28 km"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Mission accomplie, Nathan !"
  },
  "carte": 400,
  "pays": "rw",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-21"
 }

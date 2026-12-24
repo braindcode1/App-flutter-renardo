@@ -7,41 +7,75 @@
  "eleve": "zoe",
  "titre": "Le cartable de demain",
  "badge": "Mon jeu préféré",
- "accroche": "Dedans ou dehors ?",
+ "accroche": "Un chat dans le cartable ? Mauvaise idée !",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le cartable de demain !",
+   "texte": "Ma trousse, mes cahiers, mon chat… Oups, non, pas mon chat ! Tout ne va pas dans un cartable.",
    "dessin": {
     "type": "question",
-    "texte": "Dedans ou dehors ?"
+    "texte": "Le chat vient-il à l'école ?"
    }
   },
   {
-   "texte": "Dedans ou dehors ? On y joue dès 8 ans !",
+   "texte": "Je lis l'emploi du temps de demain, et je touche seulement les affaires dont j'ai besoin.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis l'emploi du temps",
+     "Je choisis",
+     "C'est prêt !"
+    ]
+   }
+  },
+  {
+   "texte": "Mes livres du jour et ma gourde ? Oui ! Ma console et la télécommande ? Elles restent à la maison.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Dans le cartable",
+     "lignes": [
+      "ma trousse",
+      "mes livres du jour",
+      "une gourde"
+     ]
+    },
+    "droite": {
+     "titre": "À la maison",
+     "lignes": [
+      "ma console",
+      "un marteau",
+      "mon oreiller"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Dans la vraie vie, je le prépare la veille, au calme. Le matin, plus besoin de courir !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Le cartable de demain",
-     "Dès 8 ans"
+     "Je prépare la veille",
+     "Je vérifie ma trousse",
+     "J'enlève l'inutile"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Dedans ou dehors ?",
   "titre": "Le cartable de demain",
-  "texte": "Dedans ou dehors ?",
+  "texte": "Choisissez les affaires pour demain",
   "kit": "cartable-demain",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Ton cartable est parfait, Zoé !"
  },
  "carte": 362,
  "pays": "kh",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-05"
 }

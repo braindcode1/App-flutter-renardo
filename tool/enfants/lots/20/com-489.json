@@ -7,41 +7,70 @@
  "eleve": "lucia",
  "titre": "Du moins cher au plus cher",
  "badge": "Mon jeu préféré",
- "accroche": "Range les étiquettes",
+ "accroche": "Le plus petit prix est-il toujours le meilleur ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Du moins cher au plus cher !",
+   "texte": "Deux stands vendent la même chose, mais pas au même prix. À moi de trouver le moins cher !",
    "dessin": {
     "type": "question",
-    "texte": "Range les étiquettes"
+    "texte": "Quel stand choisir ?"
    }
   },
   {
-   "texte": "Range les étiquettes. On y joue dès 8 ans !",
+   "texte": "Je compare d'abord les euros. Et si c'est pareil, je regarde les centimes : 1 € 75, c'est moins que 1 € 80.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "1 € 75",
+     "lignes": [
+      "moins cher"
+     ]
+    },
+    "droite": {
+     "titre": "1 € 80",
+     "lignes": [
+      "plus cher"
+     ]
+    },
+    "signe": "<"
+   }
+  },
+  {
+   "texte": "Mais il y a un piège : la quantité ! Un prix plus petit, c'est peut-être aussi un paquet plus petit.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je lis le prix",
+     "Je lis la quantité",
+     "Je compare"
+    ]
+   }
+  },
+  {
+   "texte": "Au magasin, je vais ouvrir l'œil. Le plus petit prix n'est pas toujours la meilleure affaire !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Du moins cher au plus cher",
-     "Dès 8 ans"
+     "le prix",
+     "la quantité"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "À vos porte-monnaie !",
   "titre": "Du moins cher au plus cher",
-  "texte": "Range les étiquettes",
+  "texte": "Touchez le stand le moins cher",
   "kit": "juste-prix",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Bonne affaire, Lucía !"
  },
  "carte": 215,
  "pays": "bw",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-05-03"
 }

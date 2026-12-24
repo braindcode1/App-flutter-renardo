@@ -7,50 +7,57 @@
  "eleve": "jade",
  "titre": "L'addition en colonnes",
  "badge": "Jade présente son cours",
- "accroche": "L'addition en colonnes",
+ "accroche": "45 + 37 : où est passée la petite retenue ?",
  "pages": [
   {
-   "texte": "Pour calculer 45 + 37, on écrit les nombres l'un sous l'autre : les unités sous les unités, les dizaines sous les dizaines.",
+   "texte": "Pour calculer 45 + 37, j'écris les unités sous les unités, et les dizaines sous les dizaines.",
    "dessin": {
-    "type": "image",
-    "src": 130
+    "type": "image"
    }
   },
   {
-   "texte": "On commence par la droite : 5 + 7 = 12.",
+   "texte": "Je commence par la droite : 5 + 7 = 12. J'écris 2, et je garde 1 dizaine en retenue !",
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "5 + 7 = 12"
+     "5 + 7 = 12",
+     "j'écris 2, je retiens 1"
     ]
    }
   },
   {
-   "texte": "On écrit 2 et on garde 1 dizaine en retenue, qu'on pose en haut de la colonne des dizaines.",
+   "texte": "Ensuite, les dizaines : 1 + 4 + 3 = 8. Résultat : 82 !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "1 + 4 + 3 = 8",
+     "45 + 37 = 82"
+    ]
+   }
+  },
+  {
+   "texte": "Retenue vient de retenir : je garde le chiffre en mémoire pour la colonne suivante.",
    "dessin": {
     "type": "mot",
-    "mot": "1 dizaine en retenue",
-    "src": 130,
-    "zoom": [
-     30,
-     45
-    ]
+    "mot": "retenue"
    }
   },
   {
-   "texte": "Le mot « retenue » vient de « retenir » : on garde le chiffre en mémoire pour la colonne suivante.",
+   "texte": "Mon astuce : 45 + 37, c'est environ 40 + 40, donc à peu près 80. Mon résultat est logique !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "calcul",
+    "etapes": [
+     "40 + 40 = 80",
+     "82 est proche de 80"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Le compte est bon, Jade !"
  },
  "carte": 130,
  "pays": "dz",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-09"
 }

@@ -7,51 +7,62 @@
  "eleve": "leo",
  "titre": "Choisir le bon matériau",
  "badge": "Léo présente son cours",
- "accroche": "Choisir le bon matériau",
+ "accroche": "Pourquoi pas des bottes en papier ?",
  "pages": [
   {
-   "texte": "Pour choisir un matériau, on part de la contrainte : ce que l'objet doit respecter.",
+   "texte": "Des bottes en papier sous la pluie ? Mauvaise idée ! Chaque objet a besoin du bon matériau.",
    "dessin": {
-    "type": "image",
-    "src": 545
+    "type": "question",
+    "texte": "Des bottes en papier ?"
    }
   },
   {
-   "texte": "Ensuite, on cherche la propriété qui répond à cette contrainte.",
+   "texte": "Pour des pieds au sec, il faut un matériau étanche, qui ne laisse pas passer l'eau : le caoutchouc.",
+   "dessin": {
+    "type": "mot",
+    "mot": "étanche"
+   }
+  },
+  {
+   "texte": "Pour garder une boisson chaude, il faut un isolant, comme le liège. Et pour un pont, de l'acier résistant !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Bottes : caoutchouc étanche",
+     "Gobelet : liège isolant",
+     "Pont : acier résistant"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "La laine a un secret : elle garde la chaleur surtout grâce à l'air emprisonné entre ses fibres !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "contrainte",
-     "propriété"
+     "laine",
+     "air emprisonné",
+     "chaleur"
     ]
    }
   },
   {
-   "texte": "Des bottes doivent garder les pieds au sec : il faut un matériau étanche, qui ne laisse pas passer l'eau, comme le caoutchouc.",
+   "texte": "Ma méthode : je pense à ce que l'objet doit supporter, puis je cherche le matériau qui convient.",
    "dessin": {
-    "type": "mot",
-    "mot": "étanche",
-    "src": 545,
-    "zoom": [
-     30,
-     45
+    "type": "etapes",
+    "lignes": [
+     "Quel besoin ?",
+     "Quelle propriété ?",
+     "Quel matériau ?"
     ]
-   }
-  },
-  {
-   "texte": "La laine garde la chaleur surtout grâce à l'air emprisonné entre ses fibres : l'air immobile est un très bon isolant.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Du solide, Léo !"
  },
  "carte": 545,
  "pays": "ml",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-29"
 }

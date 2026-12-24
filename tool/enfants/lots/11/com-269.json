@@ -7,53 +7,74 @@
  "eleve": "lucas",
  "titre": "Liberté de conscience et neutralité de l'État",
  "badge": "Lucas présente son cours",
- "accroche": "Liberté de conscience et neutralité de l'État",
+ "accroche": "La laïcité, ça veut dire quoi, en deux idées ?",
  "pages": [
   {
-   "texte": "La laïcité tient en deux idées.",
-   "dessin": {
-    "type": "image",
-    "src": 561
-   }
-  },
-  {
-   "texte": "Première idée, la liberté de conscience : chacun choisit de croire, de ne pas croire ou de changer d'avis.",
+   "texte": "La laïcité tient en deux idées. La première : chacun choisit de croire, de ne pas croire ou de changer d'avis.",
    "dessin": {
     "type": "mot",
-    "mot": "liberté de conscience",
-    "src": 561,
-    "zoom": [
-     70,
-     45
-    ]
+    "mot": "liberté de conscience"
    }
   },
   {
-   "texte": "On peut aussi pratiquer sa religion, seul ou avec d'autres, si l'on respecte la loi.",
+   "texte": "La deuxième : l'État est neutre. Il ne favorise et ne rejette aucune religion.",
    "dessin": {
-    "type": "mot",
-    "mot": "pratiquer",
-    "src": 561,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Moi",
+     "lignes": [
+      "je suis libre",
+      "de croire ou non"
+     ]
+    },
+    "droite": {
+     "titre": "L'État",
+     "lignes": [
+      "il est neutre"
+     ]
+    },
+    "signe": "et"
    }
   },
   {
-   "texte": "En Alsace et en Moselle, certaines règles sont différentes : ces territoires étaient allemands quand la loi de 1905 a été votée.",
+   "texte": "À la mairie ou à l'hôpital public, l'agent sert tout le monde de la même façon. C'est lui qui est neutre, pas le visiteur !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "image"
+   }
+  },
+  {
+   "texte": "À l'école publique, les élèves ne portent pas de signe qui montre clairement une religion. Chacun apprend libre de toute pression.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Accueillir tout le monde",
+     "Apprendre sans pression"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Étonnant : en Alsace et en Moselle, certaines règles sont différentes, car ces territoires étaient allemands en 1905 !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1905",
+      "texte": "Vote de la loi"
+     },
+     {
+      "date": "Aujourd'hui",
+      "texte": "Des règles encore différentes"
+     }
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "C'est très clair, merci Lucas !"
  },
  "carte": 561,
  "pays": "pk",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-26"
 }

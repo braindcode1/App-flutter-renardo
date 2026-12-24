@@ -37,7 +37,7 @@ const echap = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').repl
 
 // ---------- fichiers
 for (const d of ['assets/3d', 'assets/fonts', 'assets/images', 'assets/objets', 'assets/vendor', 'assets/audio']) mkdirSync(join(projet, d), { recursive: true });
-copyFileSync(join(renardo, 'assets/3d/renardeau.glb'), join(projet, 'assets/3d/renardeau.glb'));
+if (existsSync(join(renardo, 'assets/3d/renardeau.glb'))) copyFileSync(join(renardo, 'assets/3d/renardeau.glb'), join(projet, 'assets/3d/renardeau.glb')); // absent ici : le prof est posé par rendre-neuve.sh
 copyFileSync(join(renardo, 'assets/3d/bouche.json'), join(projet, 'assets/3d/bouche.json'));
 for (const f of ['Baloo2-700.ttf', 'Baloo2-800.ttf', 'Nunito-600.ttf']) copyFileSync(join(renardo, 'assets/fonts', f), join(projet, 'assets/fonts', f));
 copyFileSync(join(build, '..', 'renardeau-lecon.js'), join(projet, 'assets/vendor/renardeau-lecon.js'));
@@ -111,6 +111,7 @@ S.forEach((s, i) => {
   entreeSortie(`#chap${i}`, { opacity: 0, x: -40 }, { opacity: 1, x: 0 }, i === 0 ? 0.3 : s.debut - 0.45, i + 1 < S.length ? finScene(i) - 0.1 : null, 0.55);
 });
 
+const SCHEMA = (nom) => !!process.env.SCHEMA && nom.startsWith('lecon-'); // dessin avec du texte jusqu'au bord : montré entier
 const ENTIERES = new Set(JSON.parse(readFileSync(new URL('../images-entieres.json', import.meta.url), 'utf8')).images);
 // carte
 html.push('<div id="carte">');
@@ -120,12 +121,12 @@ S.forEach((s, i) => {
   tw(`tl.set("#couche${i}", {visibility:"visible"}, ${r3(debut)});`);
   if (i + 1 < S.length) tw(`tl.set("#couche${i}", {visibility:"hidden"}, ${r3(fin)});`);
   const photos = [];
-  if (s.image) photos.push({ url: image(s.image), de: debut, entiere: ENTIERES.has(s.image) });
-  if (s.image2) photos.push({ url: image(s.image2.nom), de: quand(s, s.image2.au) - 0.3, entiere: ENTIERES.has(s.image2.nom) });
+  if (s.image) photos.push({ url: image(s.image), de: debut, entiere: SCHEMA(s.image) || ENTIERES.has(s.image) });
+  if (s.image2) photos.push({ url: image(s.image2.nom), de: quand(s, s.image2.au) - 0.3, entiere: SCHEMA(s.image2.nom) || ENTIERES.has(s.image2.nom) });
   photos.forEach((p, j) => {
     const pid = `photo${i}-${j}`;
     if (p.entiere) { // image à compter : montrée entière, sur un fond flou de la même image
-      html.push(`<div class="photo entiere" id="${pid}"><div class="flou" style="background-image:url('${p.url}')"></div><div class="nette" id="${pid}n" style="background-image:url('${p.url}')"></div></div>`);
+      html.push(`<div class="photo entiere${process.env.SCHEMA && p.url.includes('/lecon-') ? ' schema' : ''}" id="${pid}"><div class="flou" style="background-image:url('${p.url}')"></div><div class="nette" id="${pid}n" style="background-image:url('${p.url}')"></div></div>`);
       tw(`tl.fromTo("#${pid}n", {scale:0.985}, {scale:1,duration:${r3(fin - p.de)},ease:"none"}, ${r3(p.de)});`);
     } else {
       html.push(`<div class="photo" id="${pid}" style="background-image:url('${p.url}')"></div>`);

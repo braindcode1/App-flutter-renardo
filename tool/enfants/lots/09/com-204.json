@@ -7,51 +7,60 @@
  "eleve": "noe",
  "titre": "Les fêtes : los Reyes, el Día de Muertos",
  "badge": "Noé présente son cours",
- "accroche": "Les fêtes : los Reyes, el Día de Muertos",
+ "accroche": "Des cadeaux le 6 janvier ? Direction l'Espagne !",
  "pages": [
   {
-   "texte": "En Espagne, une grande fête des enfants, c'est los Reyes Magos (los ré-yès ma-goss), les Rois mages.",
-   "dessin": {
-    "type": "image",
-    "src": 193
-   }
-  },
-  {
-   "texte": "Le 6 janvier, Melchor, Gaspar et Baltasar apportent des cadeaux.",
+   "texte": "En Espagne, les enfants attendent los Reyes Magos, les Rois mages. Ils apportent les cadeaux le 6 janvier !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "6 janvier",
-     "cadeaux"
+     "Melchor",
+     "Gaspar",
+     "Baltasar"
     ]
    }
   },
   {
-   "texte": "La veille, un grand défilé, la cabalgata (ca-bal-ga-ta), traverse les villes.",
+   "texte": "La veille, un grand défilé traverse les villes : la cabalgata. Et on mange une couronne briochée, le roscón de Reyes !",
    "dessin": {
-    "type": "mot",
-    "mot": "cabalgata",
-    "src": 193,
-    "zoom": [
-     30,
-     45
+    "type": "liste",
+    "lignes": [
+     "La cabalgata : le défilé",
+     "Le roscón : la brioche"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Au Mexique, le 1er et le 2 novembre, c'est el Día de Muertos. Les familles se souviennent de leurs proches, dans la joie.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "On décore un autel, la ofrenda, avec des bougies, des photos et des fleurs orange.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "bougies",
+     "photos",
+     "fleurs orange"
     ]
    }
   },
   {
-   "texte": "Le Día de Muertos est inscrit au patrimoine culturel immatériel de l'humanité de l'UNESCO.",
+   "texte": "Cette fête est même inscrite au patrimoine de l'UNESCO ! Et vous, quelle est votre fête préférée ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Quelle est votre fête préférée ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "¡Muy bien, Noé !"
  },
  "carte": 193,
  "pays": "bi",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-23"
 }

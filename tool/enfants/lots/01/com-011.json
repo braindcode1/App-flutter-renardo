@@ -7,52 +7,68 @@
  "eleve": "ines",
  "titre": "Raconter avec des images",
  "badge": "Inès présente son cours",
- "accroche": "Raconter avec des images",
+ "accroche": "Peut-on raconter une histoire sans écrire ?",
  "pages": [
   {
-   "texte": "On peut raconter sans presque écrire, avec des images. Dans une bande dessinée, chaque image est une case.",
+   "texte": "Je peux vous raconter une histoire presque sans mots. Mon secret : la bande dessinée !",
    "dessin": {
-    "type": "image",
-    "src": 570
+    "type": "image"
    }
   },
   {
-   "texte": "On la lit de gauche à droite, puis de haut en bas. Pour un récit en trois cases, pense à : avant, pendant, après.",
+   "texte": "Case un : un chat regarde une pelote. Case deux : il saute ! Case trois : il est tout emmêlé.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Avant : il regarde",
+     "Pendant : il saute",
+     "Après : emmêlé !"
+    ]
+   }
+  },
+  {
+   "texte": "Entre deux cases, il manque un moment. C'est une ellipse, et c'est le lecteur qui l'imagine !",
+   "dessin": {
+    "type": "mot",
+    "mot": "ellipse"
+   }
+  },
+  {
+   "texte": "Un plan large montre le lieu. Un gros plan montre une émotion.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Plan large",
+     "lignes": [
+      "montre le lieu"
+     ]
+    },
+    "droite": {
+     "titre": "Gros plan",
+     "lignes": [
+      "montre une émotion"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "La tapisserie de Bayeux raconte une conquête en images, sur près de 70 mètres de long. Quelle BD !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "avant",
-     "pendant",
-     "après"
+     "Bayeux",
+     "broderie",
+     "près de 70 mètres"
     ]
-   }
-  },
-  {
-   "texte": "Case 1 : un chat regarde une pelote. Case 2 : il saute ! Case 3 : il est tout emmêlé.",
-   "dessin": {
-    "type": "mot",
-    "mot": "case",
-    "src": 570,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "La tapisserie de Bayeux raconte en images la conquête de l'Angleterre en 1066. C'est une broderie de près de 70 mètres de long !",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Quelle belle histoire, Inès !"
  },
  "carte": 570,
  "pays": "ht",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-11"
 }
