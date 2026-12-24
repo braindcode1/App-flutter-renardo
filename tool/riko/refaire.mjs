@@ -74,7 +74,7 @@ const apres = join(S, `lecon-${num}.mp4`), x = info.width - l, f = Math.round(in
 // raccord fondu sur quelques pixels, là où il n'y a que le fond
 const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-i', avant, '-f', 'image2pipe', '-framerate', String(ips), '-c:v', 'mjpeg', '-i', '-',
   '-filter_complex', `[1:v]format=yuva444p,geq=lum='p(X,Y)':cb='p(X,Y)':cr='p(X,Y)':a='min(255,X*255/${f})'[b];[0:v][b]overlay=${x}:0:eof_action=repeat,format=yuv420p[v]`,
-  '-map', '[v]', '-map', '0:a', '-c:a', 'copy', '-c:v', 'libx264', '-preset', 'slow', '-crf', '23', '-r', String(ips), '-movflags', '+faststart', apres], { stdio: ['pipe', 'inherit', 'inherit'] });
+  '-map', '[v]', '-map', '0:a', '-c:a', 'copy', '-c:v', 'libx264', '-preset', 'slow', '-tune', 'animation', '-crf', '27', '-r', String(ips), '-movflags', '+faststart', apres], { stdio: ['pipe', 'inherit', 'inherit'] });
 const fini = new Promise((ok, ko) => ff.on('exit', (c) => (c ? ko(new Error('ffmpeg ' + c)) : ok())));
 const t0 = Date.now(), LOT = 12;
 for (let i = 0; i < n; i += LOT) {
