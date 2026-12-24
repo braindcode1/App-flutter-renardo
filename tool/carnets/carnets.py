@@ -220,7 +220,7 @@ def lecon(a, jour, total, cl, parent, album, double=False):
     p, el = PROF_DE[mid], FAM[a['num']]['eleve']
     titre_ex, ex = exercice(a, parent)
     expl = re.sub(r'&lt;(/?b)&gt;', r'<\1>', html.escape(insec(a['explication']), quote=False))
-    voc = ''.join(f'<span><b>{e(x)}</b> {e(y)}</span>' for x, y in a.get('anglais', []))
+    voc = ''.join(f'<span><b>{e(x)}</b> {e(y)}</span>' for x, y, *_ in a.get('anglais') or [])
     voc = f'<div class="voc">{voc}</div>' if voc else ''
     mag = ''
     if parent and mid == 'ia' and 'enard' not in a['magique']:
@@ -255,7 +255,7 @@ def regle(cl, parent):
 
 def suivi(groupes, jours):
     l = ''.join(f'''<div class="su" style="--c:{MAT[m]['couleur']};--k:{MAT[m]['clair']}"><img src="{prof(PROF_DE[m])}"><b>{e(MAT[m]['titre'])}</b><p>{''.join(f'<a href="#l{a["num"]}">{jours[a["num"]]}</a>' for a in ls)}</p></div>''' for m, ls in groupes)
-    return figma('tableau-de-suivi', f'<div class="pan sus {"serre" if max(len(x) for _, x in groupes) > 20 else ""}">{l}<div class="lég"><span>En jaune : j\'ai lu</span><span>En vert : quiz et devoir faits</span><span>Une étoile : 3 étoiles au quiz</span></div></div>')
+    return figma('tableau-de-suivi', f'<div class="pan sus {"serre" if max(len(x) for _, x in groupes) > 20 or len(groupes) > 20 else ""}">{l}<div class="lég"><span>En jaune : j\'ai lu</span><span>En vert : quiz et devoir faits</span><span>Une étoile : 3 étoiles au quiz</span></div></div>')
 
 def ouverture(m, ls, jours, cl, parent):
     M = MAT[m]
@@ -364,7 +364,7 @@ h1,h2,h3,h4{font-family:B;font-weight:800;line-height:1.05;color:#101A3C}small{f
 .gains{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm}.gains li{text-align:center;font-size:9.5pt;line-height:1.2}.gains b{display:block;margin:0 auto 1mm;background:#101A3C;color:#FFD873}.gains strong{display:block;font:800 11.5pt B}
 .porte{display:flex;gap:6mm;align-items:center;font-size:12pt}.porte svg{width:38mm;flex:none}.pied2{text-align:center;font:700 12pt B;color:#101A3C}
 .su{display:flex;align-items:center;gap:2.5mm;border-left:1.6mm solid var(--c);border-radius:2.5mm;padding:.6mm 2mm;background:linear-gradient(90deg,var(--k),#fff)}.su img{height:9.5mm;width:7.5mm;object-fit:contain}.su b{width:42mm;font:800 11.5pt/1 B;color:#101A3C}.su p{flex:1;display:flex;flex-wrap:wrap;gap:1.2mm}.su a{width:8.2mm;height:8.2mm;border-radius:50%;border:.45mm solid var(--c);text-align:center;font:700 9.5pt/7.8mm B;color:#444;background:#fff}
-.sus{display:flex;flex-direction:column;justify-content:space-evenly}.serre .su a{width:7.4mm;height:7.4mm;font-size:8.5pt;line-height:7mm}.serre .su p{gap:.8mm}.lég{display:flex;justify-content:space-between;font:700 10.5pt B;color:#101A3C}
+.sus{display:flex;flex-direction:column;justify-content:space-evenly}.serre .su{padding:.2mm 2mm;gap:2mm}.serre .su img{height:8mm;width:6.5mm}.serre .su b{width:40mm;font-size:11pt}.serre .su a{width:7.2mm;height:7.2mm;font-size:8.5pt;line-height:6.8mm}.serre .su p{gap:.7mm}.lég{display:flex;justify-content:space-between;font:700 10.5pt B;color:#101A3C}
 @page paysage{size:297mm 210mm;margin:0}.couche{page:paysage;width:297mm;height:210mm}.dpl img{width:297mm;height:210mm;display:block}
 .scene.grande{position:absolute;left:13.5mm;top:57mm;width:105mm;height:100mm}
 .guide{font-size:13pt;line-height:1.3;display:flex;flex-direction:column;gap:4mm;justify-content:space-evenly}.guide .scene{background-position:center 25%}.guide .bloc{margin:0;padding:3mm 5mm}.guide ul{display:grid;grid-template-columns:1fr 1fr;gap:1.7mm 6mm;font:700 12.5pt/1.1 B}.guide li{display:flex;align-items:center;gap:2.5mm}.guide li u{flex:none;width:5mm;height:5mm;border:.5mm solid #EA5B1F;border-radius:1.2mm}.guide li small{margin-left:auto;color:#666;font-size:10pt}
