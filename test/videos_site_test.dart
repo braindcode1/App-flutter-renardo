@@ -5,6 +5,7 @@ import 'package:crypto/crypto.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/data/videos_site.dart';
 import 'package:renardeau/jeux/catalogue.dart';
+import 'package:renardeau/jeux/recre.dart';
 
 void main() {
   late Directory dossier;
@@ -63,7 +64,8 @@ void main() {
 
   test('les tutoriels de jeux : chacun a son jeu au catalogue, une adresse du site et une durée', () {
     final tutos = VideoSite.tutos(File('assets/data/tutos-jeux.json').readAsStringSync());
-    final ids = {for (final j in jeux) j.id};
+    final ids = {for (final j in jeux) j.id, for (final j in jeuxRecre) 'recre-${j.id}'};
+    expect(tutos.keys, containsAll([for (final j in jeuxRecre) 'recre-${j.id}']));
     expect(tutos, isNotEmpty);
     for (final MapEntry(key: id, value: v) in tutos.entries) {
       expect(ids, contains(id));

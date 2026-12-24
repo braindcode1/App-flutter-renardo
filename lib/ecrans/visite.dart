@@ -36,18 +36,20 @@ const etapesVisite = [
   EtapeVisite(cible: 'ecouter-accueil', titre: 'Je te lis tout', texte: 'Tu vois le haut-parleur ? Appuie dessus et je lis le texte à voix haute. Appuie encore pour m\'arrêter.', animation: Animations3D.ecoute, pose: 'lecture', couleur: Couleurs.bleu, icone: Icons.volume_up_rounded),
   EtapeVisite(cible: 'matieres-haut', titre: 'Les matières', texte: 'Les bulles autour de moi, ce sont les matières. Touche une bulle, et tu vois toutes ses leçons.', animation: Animations3D.parle, pose: 'cartable', couleur: Couleurs.vert, icone: Icons.bubble_chart_rounded),
   EtapeVisite(cible: 'aventure', titre: 'L\'aventure', texte: 'Avec moi, pars explorer six mondes !', animation: Animations3D.montrerEnHaut, pose: 'eleve-marche', couleur: Couleurs.sapin, icone: Icons.explore_rounded),
-  EtapeVisite(titre: 'Glisse ton doigt', texte: 'Glisse ton doigt vers le haut pour voir la suite.', geste: Geste.glisserHaut, sansVoix: true, animation: Animations3D.montrerEnHaut, pose: 'eleve-tablette', couleur: Couleurs.bleu, icone: Icons.swipe_up_rounded),
-  EtapeVisite(cible: 'choisir-perso', titre: 'Choisis ton copain', texte: 'Touche ici pour changer de copain, ou pour habiller ton élève.', sansVoix: true, animation: Animations3D.danse, pose: 'applaudit', couleur: Couleurs.rouge, icone: Icons.checkroom_rounded),
+  EtapeVisite(titre: 'Glisse ton doigt', texte: 'Glisse ton doigt vers le haut pour voir la suite.', geste: Geste.glisserHaut, animation: Animations3D.montrerEnHaut, pose: 'eleve-tablette', couleur: Couleurs.bleu, icone: Icons.swipe_up_rounded),
+  EtapeVisite(cible: 'choisir-perso', titre: 'Choisis ton copain', texte: 'Touche ici pour changer de copain, ou pour habiller ton élève.', animation: Animations3D.danse, pose: 'applaudit', couleur: Couleurs.rouge, icone: Icons.checkroom_rounded),
   EtapeVisite(cible: 'presentation', titre: 'La visite en 3D', texte: 'Avec ce bouton jaune, je te fais la visite en 3D. Je te présente les matières et les jeux, un par un.', animation: Animations3D.coucou, pose: 'eleve-marche', couleur: Couleurs.or, icone: Icons.view_in_ar_rounded),
   EtapeVisite(cible: 'jouer', titre: 'Appuie sur le gros bouton', texte: 'Sur l\'accueil, le gros bouton orange lance ta prochaine activité. Un seul appui, et c\'est parti !', animation: Animations3D.parleDroite, pose: 'tableau', couleur: Couleurs.orange, icone: Icons.play_circle_fill_rounded),
   EtapeVisite(cible: 'album', titre: 'Ton album', texte: 'Voici ton album. Tu y retrouves tes cartes, tes équipes, tes diplômes et la carte du monde.', animation: Animations3D.bravo, pose: 'eleve-trophee', couleur: Couleurs.sapin, icone: Icons.style_rounded),
+  EtapeVisite(cible: 'ouvrir-recre', titre: 'La récré', texte: 'C\'est la récré ! Foot, basket, ping-pong, tennis ou billes : joue seul, ou avec un ami.', animation: Animations3D.saute, pose: 'eleve-trophee', couleur: Couleurs.bleu, icone: Icons.sports_soccer_rounded),
+  EtapeVisite(cible: 'ouvrir-avatar', titre: 'Ton avatar', texte: 'Ici, c\'est ton avatar. Habille-le, parle avec lui, et fais-toi des copains d\'école !', animation: Animations3D.coucou, pose: 'applaudit', couleur: Couleurs.violet, icone: Icons.face_rounded),
   EtapeVisite(titre: 'Les petites révisions', texte: 'Chaque jour, je te repose quelques questions déjà vues. C\'est comme ça qu\'on n\'oublie pas !', animation: Animations3D.reflechir, pose: 'reflechit', couleur: Couleurs.violet, icone: Icons.replay_rounded),
   EtapeVisite(cible: 'onglet-0', titre: 'La petite maison', texte: 'La petite maison te ramène toujours ici, à l\'accueil. Si tu es perdu, appuie dessus !', animation: Animations3D.montrerEnBas, pose: 'eleve-marche', couleur: Couleurs.orange, icone: Icons.home_rounded),
   EtapeVisite(cible: 'onglet-1', titre: 'Mon école', texte: 'Ici, c\'est la carte de mon école. Choisis une classe, entre, et fais ses leçons.', animation: Animations3D.parle, pose: 'cartable', couleur: Couleurs.bleu, icone: Icons.map_rounded),
-  EtapeVisite(titre: 'Bouge la carte', texte: 'Sur la carte, glisse un doigt pour avancer. Écarte deux doigts pour t\'approcher.', geste: Geste.pincer, sansVoix: true, animation: Animations3D.presenterEcran, pose: 'eleve-tablette', couleur: Couleurs.bleu, icone: Icons.pinch_rounded),
+  EtapeVisite(titre: 'Bouge la carte', texte: 'Sur la carte, glisse un doigt pour avancer. Écarte deux doigts pour t\'approcher.', geste: Geste.pincer, animation: Animations3D.presenterEcran, pose: 'eleve-tablette', couleur: Couleurs.bleu, icone: Icons.pinch_rounded),
   EtapeVisite(cible: 'onglet-2', titre: 'Ouvre mes jeux 3D', texte: 'Chaque activité terminée te rapproche d\'un jeu. Dans l\'onglet Jeux, cours, trie et choisis la bonne porte avec moi !', animation: Animations3D.saute, pose: 'eleve-trophee', couleur: Couleurs.rouge, icone: Icons.sports_esports_rounded),
   EtapeVisite(cible: 'onglet-3', titre: 'Ma classe', texte: 'Dans Ma classe, tu choisis ton niveau, du CP à la terminale. Demande à un adulte de regarder avec toi.', animation: Animations3D.leverLaMain, pose: 'tableau', couleur: Couleurs.sapin, icone: Icons.school_rounded),
-  EtapeVisite(cible: 'onglet-3', titre: 'Le défi du jour', texte: 'Un cours et un jeu, chaque jour : c\'est ton défi du jour !', sansVoix: true, animation: Animations3D.compter, pose: 'eleve-trophee', couleur: Couleurs.orange, icone: Icons.today_rounded),
+  EtapeVisite(cible: 'onglet-3', titre: 'Le défi du jour', texte: 'Un cours et un jeu, chaque jour : c\'est ton défi du jour !', animation: Animations3D.compter, pose: 'eleve-trophee', couleur: Couleurs.orange, icone: Icons.today_rounded),
   EtapeVisite(cible: 'onglet-4', titre: 'À toi de jouer !', texte: 'Tu peux revoir ce tutoriel quand tu veux, dans l\'espace Parents. Allez, on y va !', animation: Animations3D.danse, pose: 'applaudit', couleur: Couleurs.violet, icone: Icons.family_restroom_rounded),
 ];
 
@@ -88,6 +90,9 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
   Rect? trou;
   final renard = ControleurRenardeau();
   final _minuteurs = <Timer>[];
+
+  /// Le bouton pour lequel l'accueil a défilé : à la fin, la page revient en haut.
+  Element? _descendu;
   late final _pouls = AnimationController(vsync: this, duration: const Duration(milliseconds: 900));
 
   EtapeVisite get etape => widget.etapes[i];
@@ -157,6 +162,7 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
       await Scrollable.ensureVisible(e, alignment: !widget.page ? .5 : debut ? 0 : 1, duration: Anim.permises(context) ? const Duration(milliseconds: 300) : Duration.zero);
       await WidgetsBinding.instance.endOfFrame;
       if (!mounted) return;
+      _descendu = e;
     }
     _mesurer();
     // les boutons arrivent en glissant à l'ouverture : on vise de nouveau quand ils sont posés
@@ -203,6 +209,8 @@ class _VisiteGuideeState extends State<VisiteGuidee> with SingleTickerProviderSt
 
   Future<void> _finir() async {
     await Voix.instance.arreter();
+    final e = _descendu;
+    if (!widget.page && e != null && e.mounted) Scrollable.maybeOf(e)?.position.jumpTo(0);
     widget.onFini();
   }
 

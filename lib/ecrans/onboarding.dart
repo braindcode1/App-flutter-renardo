@@ -1,14 +1,21 @@
+import 'dart:math';
+
 import 'package:flutter/material.dart';
 
 import '../app/tablette.dart';
 import '../app/theme.dart';
+import '../data/accessoires.dart';
+import '../data/eleves.dart';
+import '../data/personnages.dart';
 import '../data/progres.dart';
 import '../widgets/anim.dart';
 import '../widgets/ecouter.dart';
 import '../widgets/geste.dart';
+import '../widgets/podium.dart';
 import '../widgets/renardeau3d.dart';
 import '../widgets/scene_renardeau.dart';
 import '../widgets/voix.dart';
+import 'recre.dart';
 
 /// Une page racontée par Renardeau.
 class PageRenardeau {
@@ -35,6 +42,12 @@ const pagesAccueil = [
 /// Les deux carnets en papier, pour travailler sans écran.
 const pageCarnets = PageRenardeau(titre: 'Et sans écran ?', texte: 'Imprime ton carnet avec un adulte : un carnet pour toi, et un pour tes parents !', animation: Animations3D.montrerEnHaut, pose: 'eleve-livre', couleur: Couleurs.sapin, demo: 'carnets');
 
+/// L'enfant construit son avatar : il choisit un élève, puis l'habille avec ce qui est offert au départ. Il le garde comme guide.
+const pagesAvatar = [
+  PageRenardeau(titre: 'Crée ton avatar', texte: 'Maintenant, crée ton avatar ! Touche un visage, et regarde-le arriver.', animation: Animations3D.coucou, pose: 'eleve-marche', couleur: Couleurs.violet),
+  PageRenardeau(titre: 'Habille ton avatar', texte: 'Habille-le comme tu veux ! Choisis sa couleur et ses accessoires. Avec tes leçons, tu vas en gagner d\'autres.', animation: Animations3D.saute, pose: 'applaudit', couleur: Couleurs.violet),
+];
+
 /// « Comment on fabrique un jeu avec l'I.A. ? », raconté par Renardeau dans la
 /// salle de jeux. Les activités 31 à 33 font faire chaque étape à l'enfant.
 const pagesCreerJeu = [
@@ -57,11 +70,14 @@ const pagesCartes = [
 
 /// Des pages racontées par Renardeau, avec le choix du surnom à la première ouverture.
 class Parcours extends StatefulWidget {
-  const Parcours({super.key, required this.pages, required this.progres, required this.onFini, this.demanderSurnom = false, this.etiquette = 'Bienvenue'});
+  const Parcours({super.key, required this.pages, required this.progres, required this.onFini, this.demanderSurnom = false, this.creerAvatar = false, this.etiquette = 'Bienvenue'});
   final List<PageRenardeau> pages;
   final Progres progres;
   final VoidCallback onFini;
   final bool demanderSurnom;
+
+  /// Après les pages, l'enfant construit son avatar ([pagesAvatar]).
+  final bool creerAvatar;
   final String etiquette;
   @override
   State<Parcours> createState() => _ParcoursState();
@@ -72,8 +88,25 @@ class _ParcoursState extends State<Parcours> {
   late final champ = TextEditingController(text: widget.progres.surnom);
 
   /// La dernière étape de la présentation est le choix du surnom.
-  int get total => widget.pages.length + (widget.demanderSurnom ? 1 : 0);
-  bool get surSurnom => widget.demanderSurnom && i == widget.pages.length;
+  late final pages = [...widget.pages, if (widget.creerAvatar) ...pagesAvatar];
+  int get total => pages.length + (widget.demanderSurnom ? 1 : 0);
+  bool get surSurnom => widget.demanderSurnom && i == pages.length;
+
+  /// 0 : choisir l'élève ; 1 : l'habiller ; -1 : une autre page.
+  int get etapeAvatar => widget.creerAvatar && !surSurnom && i >= widget.pages.length ? i - widget.pages.length : -1;
+
+  /// L'élève choisi ; null tant que l'enfant n'en a touché aucun (Riko reste alors le guide).
+  Eleve? avatar = Equipe.de(Equipe.guide.value) is Eleve ? Equipe.de(Equipe.guide.value) as Eleve : null;
+
+  Future<void> _choisirAvatar(Eleve e) async {
+    setState(() => avatar = e);
+    await Equipe.choisir(widget.progres, e.id);
+  }
+
+  Future<void> _porter(Tenue t) async {
+    await Equipe.porter(widget.progres, avatar!, t);
+    if (mounted) setState(() {});
+  }
 
   static const _surnomTitre = 'Choisis ton surnom';
   static const _surnomTexte = 'Invente un surnom de détective. Pas ton vrai nom : c\'est notre premier secret !';
@@ -87,7 +120,7 @@ class _ParcoursState extends State<Parcours> {
 
   /// L'école s'anime autour de lui, page après page.
   void _demo() {
-    if (widget.pages.any((p) => p.demo != null)) renard.demo(surSurnom ? null : widget.pages[i].demo);
+    if (pages.any((p) => p.demo != null) && etapeAvatar < 0) renard.demo(surSurnom ? null : pages[i].demo);
   }
 
   /// Renardeau en 3D, gardé d'une page à l'autre (il parle pendant la lecture).
@@ -95,11 +128,13 @@ class _ParcoursState extends State<Parcours> {
 
   void _lire() {
     if (!widget.progres.lectureAuto || !mounted) return;
-    renard.lire(surSurnom ? _surnomTexte : widget.pages[i].texte);
+    renard.lire(surSurnom ? _surnomTexte : pages[i].texte);
   }
 
   void _aller(int page) {
+    // sans élève choisi, la page des vêtements habille la première de la classe
     setState(() => i = page);
+    if (etapeAvatar == 1 && avatar == null) _choisirAvatar(eleves.first);
     _demo();
     // après la nouvelle image : le geste de la page part d'abord, la parole suit
     WidgetsBinding.instance.addPostFrameCallback((_) => _lire());
@@ -125,9 +160,94 @@ class _ParcoursState extends State<Parcours> {
     super.dispose();
   }
 
+  /// L'avatar en 3D ; avant le premier choix, la main montre qu'il faut toucher un visage.
+  Widget _podium() {
+    final e = avatar;
+    if (e != null) {
+      final couleur = pulls[Equipe.tenue(e).pull].couleur;
+      return AnimatedContainer(
+        duration: const Duration(milliseconds: 350),
+        margin: const EdgeInsets.only(top: 8),
+        clipBehavior: Clip.antiAlias,
+        decoration: BoxDecoration(borderRadius: BorderRadius.circular(32), gradient: LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color.lerp(couleur, Colors.white, .28)!, Color.lerp(couleur, Colors.white, .66)!])),
+        child: Podium(key: const Key('podium-avatar'), perso: e, couleur: couleur, animation: pages[i].animation),
+      );
+    }
+    return Container(
+      margin: const EdgeInsets.only(top: 8),
+      clipBehavior: Clip.antiAlias,
+      decoration: BoxDecoration(borderRadius: BorderRadius.circular(32)),
+      child: LayoutBuilder(builder: (context, c) {
+        // trois élèves sur le podium de l'image, dessinée au bas du cadre
+        final h = min(c.maxHeight * .66, c.maxWidth * .95);
+        return Stack(alignment: Alignment.bottomCenter, children: [
+          const Positioned.fill(child: Image(image: AssetImage('assets/jeux/images/fond-carte.webp'), fit: BoxFit.cover, alignment: Alignment.bottomCenter)),
+          Positioned(
+            bottom: max(c.maxHeight, c.maxWidth) * .15,
+            child: Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
+              for (final x in [eleves[1], eleves[0], eleves[2]]) Image.asset(x.image, height: x == eleves[0] ? h : h * .82, fit: BoxFit.contain, excludeFromSemantics: true),
+            ]),
+          ),
+        ]);
+      }),
+    );
+  }
+
+  Widget _bande(double hauteur, List<Widget> enfants, {Key? cle}) => SizedBox(
+        height: hauteur,
+        child: ListView.separated(key: cle, scrollDirection: Axis.horizontal, padding: const EdgeInsets.symmetric(horizontal: 4), itemCount: enfants.length, separatorBuilder: (_, _) => const SizedBox(width: 8), itemBuilder: (_, k) => Center(child: enfants[k])),
+      );
+
+  Widget _visages() => Padding(
+        padding: const EdgeInsets.only(top: 12),
+        child: Stack(clipBehavior: Clip.none, children: [
+          _bande(82, cle: const Key('visages'), [for (final e in eleves) VisageEleve(key: Key('visage-${e.id}'), e: e, choisi: e.id == avatar?.id, onTap: () => _choisirAvatar(e))]),
+          if (avatar == null) Positioned(left: 108 - MainQuiMontre.taille / 2, top: 34 - MainQuiMontre.taille / 2, child: const IgnorePointer(child: MainQuiMontre(Geste.toucher, couleur: Couleurs.violet))),
+        ]),
+      );
+
+  /// Ce qui est offert au départ : les pulls, puis un accessoire de chaque sorte.
+  Widget _placard() {
+    final e = avatar ?? eleves.first, t = Equipe.tenue(e);
+    Widget rond(String cle, String nom, bool choisi, VoidCallback onTap, Widget enfant, {Color fond = Colors.white}) => Semantics(
+          button: true,
+          selected: choisi,
+          label: nom,
+          excludeSemantics: true,
+          child: GestureDetector(
+            key: Key(cle),
+            onTap: onTap,
+            child: Container(
+              width: 58,
+              height: 58,
+              padding: const EdgeInsets.all(7),
+              decoration: BoxDecoration(color: fond, shape: BoxShape.circle, border: Border.all(color: choisi ? Couleurs.orange : Colors.black12, width: choisi ? 4 : 2)),
+              child: enfant,
+            ),
+          ),
+        );
+    return Column(mainAxisSize: MainAxisSize.min, children: [
+      const SizedBox(height: 10),
+      _bande(64, [
+        for (final (k, p) in pulls.indexed)
+          if (p.cours == 0 || k == e.pull)
+            rond('creer-pull-$k', 'Pull ${p.nom}', t.pull == k, () => _porter(Tenue(k, t.cheveux, t.lunettes, t.accessoires)), DecoratedBox(decoration: BoxDecoration(color: p.couleur, shape: BoxShape.circle))),
+      ]),
+      const SizedBox(height: 6),
+      _bande(64, cle: const Key('creer-accessoires'), [
+        for (final MapEntry(key: endroit, value: placard) in placards.entries)
+          for (final a in placard.choix)
+            if (a.cours == 0)
+              rond('creer-$endroit-${a.id}', a.nom, t.accessoires[endroit]?.id == a.id, () => _porter(t.avec(endroit, t.accessoires[endroit]?.id == a.id ? null : (id: a.id, encre: _encres[endroit] ?? 0))), Image.asset(vignette(endroit, a.id), fit: BoxFit.contain, cacheWidth: 140)),
+      ]),
+    ]);
+  }
+
+  static const _encres = {'yeux': 8, 'jambes': 8, 'pieds': 5};
+
   @override
   Widget build(BuildContext context) {
-    final p = surSurnom ? null : widget.pages[i];
+    final p = surSurnom ? null : pages[i];
     final couleur = p?.couleur ?? Couleurs.orange;
     final texte = p?.texte ?? _surnomTexte;
     return Scaffold(
@@ -167,13 +287,13 @@ class _ParcoursState extends State<Parcours> {
             Expanded(
               child: SizedBox.expand( // toute la largeur pour la scène
               child: Stack(alignment: Alignment.center, children: [
-                AnimatedContainer(
+                if (etapeAvatar < 0) AnimatedContainer(
                   duration: const Duration(milliseconds: 400),
                   width: 260,
                   height: 260,
                   decoration: BoxDecoration(color: couleur.withValues(alpha: .16), shape: BoxShape.circle),
                 ),
-                Positioned.fill(
+                if (etapeAvatar >= 0) Positioned.fill(child: _podium()) else Positioned.fill(
                   child: LayoutBuilder(
                     builder: (context, c) => Renardeau3D(controleur: renard, animation: p?.animation ?? Animations3D.saute, pose2d: p?.pose ?? 'cartable', hauteur: c.maxHeight),
                   ),
@@ -212,6 +332,7 @@ class _ParcoursState extends State<Parcours> {
                 ),
                 const SizedBox(height: 8),
                 Entree(ordre: 2, child: SousTitre(texte, couleur: couleur)),
+                if (etapeAvatar == 0) _visages() else if (etapeAvatar == 1) _placard(),
                 if (surSurnom) ...[
                   const SizedBox(height: 12),
                   Entree(

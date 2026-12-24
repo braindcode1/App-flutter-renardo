@@ -161,7 +161,33 @@ void main() {
     expect(File(ServeurJeux.fichier('/scene-recre.bundle.js')!).existsSync(), isTrue);
     for (final j in [...jeuxRecre.map((j) => j.id), 'avatar']) {
       expect(File('assets/jeux/images/recre-$j.webp').existsSync(), isTrue, reason: j);
+      if (j == 'avatar') continue;
+      for (final sorte in ['terrain', 'icone']) {
+        expect(File('assets/jeux/images/$sorte-$j.webp').existsSync(), isTrue, reason: '$sorte-$j');
+      }
     }
+  });
+
+  test('chaque jeu de la récré a sa règle, dite mot pour mot par la voix', () {
+    final voix = jsonDecode(File('assets/voix/index.json').readAsStringSync()) as Map<String, dynamic>;
+    for (final j in jeuxRecre) {
+      expect(voix['jeu-recre-${j.id}'], reglesRecre[j.id], reason: j.id);
+      expect(File('assets/voix/jeu-recre-${j.id}.mp3').existsSync(), isTrue, reason: j.id);
+    }
+  });
+
+  testWidgets('« Comment jouer ? » : la règle, puis la partie', (t) async {
+    await ouvrir(t, (p) => EcranRecre(progres: p));
+    await t.ensureVisible(find.byKey(const Key('tuto-recre-foot')));
+    await t.pumpAndSettle();
+    await t.tap(find.byKey(const Key('tuto-recre-foot')));
+    await t.pumpAndSettle();
+    expect(find.byType(TutoRecre), findsOneWidget);
+    expect(find.text('Touche le but, là où tu veux tirer.'), findsOneWidget);
+    await t.scrollUntilVisible(find.byKey(const Key('tuto-recre-jouer')), 200, scrollable: find.descendant(of: find.byKey(const Key('tuto-recre')), matching: find.byType(Scrollable)).first);
+    await t.tap(find.byKey(const Key('tuto-recre-jouer')));
+    await t.pumpAndSettle();
+    expect(t.widget<PartieRecre>(find.byType(PartieRecre)).jeu, 'foot');
   });
 
   testWidgets('l\'espace récré : un copain, un mode, un jeu', (t) async {
