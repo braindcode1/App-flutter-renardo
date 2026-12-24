@@ -1,43 +1,222 @@
 {
-"Narrateur":["Simon","mvhJVdVoTWVUtL4keT7W","Conteur tendre et précis, phrases courtes, un sourire dans la voix, piano et accordéon doux derrière"],
-"Riko":["Julien","papd083UqIoSWdSkh3fG","Vif, chaleureux, un peu essoufflé"],
-"Lina":["Philippine","Yx2a8qp2EqI9c5i8MzBo","Curieuse et courageuse"],
-"Noé":["Leon","5hs4q0PzlPQREPpq7uQ9","Rêveur, un peu hésitant, puis fier"],
-"Solène":["Morgane","ZYOBieLaunTiQrTrvNQq","Lointaine, douce, lumineuse"],
-"Orso":["Maxime","5Qfm4RqcAer0xoyWtoHC","Jeune, surpris de sa propre voix"],
-"Amis filles":["Maevys","x10MLxaAmShMYt7vs7pl","Sofia, Awa, Chloé, Mei, Fatou, Inès, Emma, Priya, Aya, Jade, Lucia, Zoé"],
-"Amis garçons":["Antoine","2EuzZ3s05snGYhNj8uRM","Adam, Kenji, Ibrahim, Lucas, Hugo, Rayan, Tom, Léo, Malik, Nathan, Samuel"],
-"Roi Caillasse":["Paul K","5l4ttmr4SKNgi0HnOelT","Lent, lourd, comme un éboulement triste"],
-"Grogne-Braise":["ThunderBlade","4TfTGcPwoefWe878B0rm","Explosif et comique"],
-"Dame Tempête":["Jane","txtf1EDouKke753vN8SL","Froide puis tremblante"],
-"Baron Bourrasque":["François-Louis","UBXZKOKbt62aLQHhc1Jm","Théâtral, toujours pressé"],
-"Comte Éclipse":["Adrien","TTtB1x9U8PF0Vgf20IAP","Bas, calme, nocturne"],
-"Grand Brumeux":["Gaspard","33ritDQDbehrbmfcJgxF","Immense, étouffé, perdu"],
-"La Brume":["Gaspard","33ritDQDbehrbmfcJgxF","Chuchoté, avec beaucoup d'écho"],
-"Le Boudeur":["Gronk","Pu9MMuPx0BqjFaVxHf8W","Grognon et attachant"],
-"Carotin":["Olivier D","GFj5Qf6cNQ3Lgp8VKBwc","Proviseur solennel"],
-"Plume":["Hugo","DbbNuBL7lf62XwY7arQb","Lettré, malicieux"],
-"Bruno":["Guillaume","ohItIVrXTBI80RrUECOD","Grave et rassurant"],
-"Lupo":["Olivier","Qrl71rx6Yg8RvyPYRGCQ","Conteur d'histoire"],
-"Flore":["Clara Dupont","glDtoWIoIgk38YbycCwG","Voyageuse"],
-"Cannelle":["Gaëlle","tKaoyJLW05zqV0tIH9FD","Douce, proche de la nature"],
-"Baptiste":["Theo","NyxenPOqNyllHIzSoPbJ","Bricoleur enthousiaste"],
-"Pico":["Tristan","hv6gVog5LgtIUX88Nmq8","Précis et rapide"],
-"Pixel":["Marcel (conversation)","kENkNtk0xyzG09WW40xE","Moderne, amusé"],
-"Barnabé":["Marcel (narration)","YV28ox2c5Cuh5rim0LrW","Chaleureux, grand voyageur"],
-"Dormette":["Marie-Alice","tMyQcCxfGDdIt7wJ2RQw","Endormie et tendre"],
-"Laina":["Emilie","d3AXX0BlgJHYFCuH9X88","À l'écoute"],
-"Rocky":["Hugo","DbbNuBL7lf62XwY7arQb","Énergique, ton plus ferme que Plume"],
-"Fraisie":["Victoire","O31r762Gb3WFygrEOGh0","Gourmande"],
-"Citronella":["Manon","m5U7XCsc8v988k2RJAqN","Scientifique pétillante"],
-"Myrtillou":["Olivier","Qrl71rx6Yg8RvyPYRGCQ","Petit accent anglais, ton plus léger que Lupo"],
-"Tomatina":["Clara","t8BrjWUT5Z23DLLBzbuY","Solaire"],
-"Potiron":["Guillaume","ohItIVrXTBI80RrUECOD","Vieux conteur, plus lent que Bruno"],
-"Pommeline":["Claire Estelle","6vTyAgAT8PncODBcLjRf","Nette et organisée"],
-"Aubergina":["Marie","sANWqF1bCMzR6eyZbCGw","Artiste"],
-"Orangine":["Lucie","KmqhNPEmmOndTBOPk4mJ","Sportive"],
-"Poirella":["Audrey","McVZB9hVxVSk3Equu8EH","Patiente"],
-"Broco":["Theo","NyxenPOqNyllHIzSoPbJ","Citoyen convaincu, plus posé que Baptiste"],
-"Pisette":["Jade","3C1zYzXNXNzrB66ON8rj","Chantante"],
-"Champi":["Tristan","hv6gVog5LgtIUX88Nmq8","Rêveur, la tête dans les étoiles"]
+ "Narrateur": [
+  "Simon",
+  "mvhJVdVoTWVUtL4keT7W",
+  "Conteur tendre et précis, phrases courtes, un sourire dans la voix, piano et accordéon doux derrière"
+ ],
+ "Riko": [
+  "Julien",
+  "papd083UqIoSWdSkh3fG",
+  "Vif, chaleureux, un peu essoufflé"
+ ],
+ "Lina": [
+  "Philippine",
+  "Yx2a8qp2EqI9c5i8MzBo",
+  "Curieuse et courageuse"
+ ],
+ "Noé": [
+  "Leon",
+  "5hs4q0PzlPQREPpq7uQ9",
+  "Rêveur, un peu hésitant, puis fier"
+ ],
+ "Solène": [
+  "Morgane",
+  "ZYOBieLaunTiQrTrvNQq",
+  "Lointaine, douce, lumineuse"
+ ],
+ "Orso": [
+  "Maxime",
+  "5Qfm4RqcAer0xoyWtoHC",
+  "Jeune, surpris de sa propre voix"
+ ],
+ "Amis filles": [
+  "Maevys",
+  "x10MLxaAmShMYt7vs7pl",
+  "Sofia, Awa, Chloé, Mei, Fatou, Inès, Emma, Priya, Aya, Jade, Lucia, Zoé"
+ ],
+ "Amis garçons": [
+  "Antoine",
+  "2EuzZ3s05snGYhNj8uRM",
+  "Adam, Kenji, Ibrahim, Lucas, Hugo, Rayan, Tom, Léo, Malik, Nathan, Samuel"
+ ],
+ "Roi Caillasse": [
+  "Paul K",
+  "5l4ttmr4SKNgi0HnOelT",
+  "Lent, lourd, comme un éboulement triste"
+ ],
+ "Grogne-Braise": [
+  "ThunderBlade",
+  "4TfTGcPwoefWe878B0rm",
+  "Explosif et comique"
+ ],
+ "Dame Tempête": [
+  "Jane",
+  "txtf1EDouKke753vN8SL",
+  "Froide puis tremblante"
+ ],
+ "Baron Bourrasque": [
+  "François-Louis",
+  "UBXZKOKbt62aLQHhc1Jm",
+  "Théâtral, toujours pressé"
+ ],
+ "Comte Éclipse": [
+  "Adrien",
+  "TTtB1x9U8PF0Vgf20IAP",
+  "Bas, calme, nocturne"
+ ],
+ "Grand Brumeux": [
+  "Gaspard",
+  "33ritDQDbehrbmfcJgxF",
+  "Immense, étouffé, perdu"
+ ],
+ "La Brume": [
+  "Gaspard",
+  "33ritDQDbehrbmfcJgxF",
+  "Chuchoté, avec beaucoup d'écho"
+ ],
+ "Le Boudeur": [
+  "Gronk",
+  "Pu9MMuPx0BqjFaVxHf8W",
+  "Grognon et attachant"
+ ],
+ "Carotin": [
+  "Olivier D",
+  "GFj5Qf6cNQ3Lgp8VKBwc",
+  "Proviseur solennel"
+ ],
+ "Plume": [
+  "Hugo",
+  "DbbNuBL7lf62XwY7arQb",
+  "Lettré, malicieux"
+ ],
+ "Bruno": [
+  "Guillaume",
+  "ohItIVrXTBI80RrUECOD",
+  "Grave et rassurant"
+ ],
+ "Lupo": [
+  "Olivier",
+  "Qrl71rx6Yg8RvyPYRGCQ",
+  "Conteur d'histoire"
+ ],
+ "Flore": [
+  "Clara Dupont",
+  "glDtoWIoIgk38YbycCwG",
+  "Voyageuse"
+ ],
+ "Cannelle": [
+  "Gaëlle",
+  "tKaoyJLW05zqV0tIH9FD",
+  "Douce, proche de la nature"
+ ],
+ "Baptiste": [
+  "Theo",
+  "NyxenPOqNyllHIzSoPbJ",
+  "Bricoleur enthousiaste"
+ ],
+ "Pico": [
+  "Tristan",
+  "hv6gVog5LgtIUX88Nmq8",
+  "Précis et rapide"
+ ],
+ "Pixel": [
+  "Marcel (conversation)",
+  "kENkNtk0xyzG09WW40xE",
+  "Moderne, amusé"
+ ],
+ "Barnabé": [
+  "Marcel (narration)",
+  "YV28ox2c5Cuh5rim0LrW",
+  "Chaleureux, grand voyageur"
+ ],
+ "Dormette": [
+  "Marie-Alice",
+  "tMyQcCxfGDdIt7wJ2RQw",
+  "Endormie et tendre"
+ ],
+ "Laina": [
+  "Emilie",
+  "d3AXX0BlgJHYFCuH9X88",
+  "À l'écoute"
+ ],
+ "Rocky": [
+  "Hugo",
+  "DbbNuBL7lf62XwY7arQb",
+  "Énergique, ton plus ferme que Plume"
+ ],
+ "Fraisie": [
+  "Victoire",
+  "O31r762Gb3WFygrEOGh0",
+  "Gourmande"
+ ],
+ "Citronella": [
+  "Manon",
+  "m5U7XCsc8v988k2RJAqN",
+  "Scientifique pétillante"
+ ],
+ "Myrtillou": [
+  "Olivier",
+  "Qrl71rx6Yg8RvyPYRGCQ",
+  "Petit accent anglais, ton plus léger que Lupo"
+ ],
+ "Tomatina": [
+  "Clara",
+  "t8BrjWUT5Z23DLLBzbuY",
+  "Solaire"
+ ],
+ "Potiron": [
+  "Guillaume",
+  "ohItIVrXTBI80RrUECOD",
+  "Vieux conteur, plus lent que Bruno"
+ ],
+ "Pommeline": [
+  "Claire Estelle",
+  "6vTyAgAT8PncODBcLjRf",
+  "Nette et organisée"
+ ],
+ "Aubergina": [
+  "Marie",
+  "sANWqF1bCMzR6eyZbCGw",
+  "Artiste"
+ ],
+ "Orangine": [
+  "Lucie",
+  "KmqhNPEmmOndTBOPk4mJ",
+  "Sportive"
+ ],
+ "Poirella": [
+  "Audrey",
+  "McVZB9hVxVSk3Equu8EH",
+  "Patiente"
+ ],
+ "Broco": [
+  "Theo",
+  "NyxenPOqNyllHIzSoPbJ",
+  "Citoyen convaincu, plus posé que Baptiste"
+ ],
+ "Pisette": [
+  "Jade",
+  "3C1zYzXNXNzrB66ON8rj",
+  "Chantante"
+ ],
+ "Champi": [
+  "Tristan",
+  "hv6gVog5LgtIUX88Nmq8",
+  "Rêveur, la tête dans les étoiles"
+ ],
+ "Papi Hulot": [
+  "Olivier D",
+  "GFj5Qf6cNQ3Lgp8VKBwc",
+  "Vieux hibou grognon et très drôle"
+ ],
+ "Caillou": [
+  "Paul K",
+  "5l4ttmr4SKNgi0HnOelT",
+  "Petit rocher très lent, tendre et digne"
+ ],
+ "Tournesol": [
+  "Jade",
+  "3C1zYzXNXNzrB66ON8rj",
+  "Fleur polie, fatiguée puis éclatante"
+ ]
 }

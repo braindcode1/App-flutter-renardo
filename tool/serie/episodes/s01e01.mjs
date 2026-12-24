@@ -1,74 +1,97 @@
-// Saison 1, épisode 1 : version courte TikTok, seulement avec des voix déjà enregistrées.
-// ATELIER : dossier des fichiers de l'atelier du site (glb-*, carte-*) ; DECORS : les decor-*.jpg ; PERSOS : les personnages de tool/glb ; VOIX : public/voix-riko/bibliotheque du site.
-import { existsSync } from 'fs'
-const { ATELIER: A, DECORS: D, PERSOS: P, VOIX: X } = process.env, R = new URL('../../../assets/', import.meta.url).pathname
-const v = f => [`${R}voix/${f}.mp3`, `${X}/${f}.mp3`].find(existsSync), dec = n => `${D}/decor-${n}.jpg`, el = n => `${A}/glb-eleve-${n}.glb`, d3 = n => `${R}3d/${n}.glb`
-const eleve = (id, x, gestes, o = {}) => ({ id, glb: el(id), x, gestes, ...o }), hulotte = (x, gestes, o = {}) => ({ id: 'hulotte', glb: `${P}/hulotte.glb`, x, gestes, ...o })
-const riko = (x, gestes, o = {}) => ({ id: 'riko', glb: `${A}/glb-prof-riko.glb`, x, gestes, ...o })
-const roi = (x, o = {}) => ({ id: 'roi', glb: d3('aventure/vilain-caillou'), h: 1, x, dodo: [5, .05], ...o })
-const son = n => `${R}sons/son-${n}.mp3`
+// Saison 1, épisode 1 : La forêt qui oubliait ses noms (leçon 198 : animal, végétal, ni l'un ni l'autre).
+import { decor, eleve, prof, carte, chose, nature, bois, son, effet, musique, REPLIQUES } from '../commun.mjs'
+const arbre = (o = {}) => chose('arbre-livre', 3.1, [0, -1.6], { vent: true, ...o })
+const brumeux = (place, o = {}) => ({ ...chose('grand-brumeux', 1.9, place), borne: 45, flotte: .07, dodo: 1.7, ...o })
 export default {
-  musique: `${R}musique/aventure/conte.ogg`, volume: .34,
-  plans: [
-    { decor: dec('foret-printemps'), cam: [[.5, .3, 1.5], [.5, .5, 1.02]], fondu: .5,
-      persos: [{ id: 'arbre', glb: d3('aventure/arbre-livre'), h: 1.75, x: 0, z: -.9, large: 1 }], fx: [{ type: 'poussiere', t0: 0, t1: 9, z: -.7, R: 1.7, h: 1.1, n: 40 }],
-      voix: [{ f: v('contes/arbre-1'), texte: 'Il était une fois une forêt où l\'on n\'oubliait jamais rien.' }] },
-    { decor: dec('foret-printemps'), cam: [[.5, .56, 1.25], [.5, .62, 1.6]],
-      persos: [{ id: 'arbre', glb: d3('aventure/arbre-livre'), h: 1.75, x: 0, z: -.9, large: 1 }, eleve('lina', -.62, [[0, 'Listening_Gesture'], [3, 'Clapping_Run']], { ry: 28, z: .2 }), eleve('noe', .62, [[0, 'Idle_11'], [3.4, 'Hop_with_Arms_Raised']], { ry: -28, z: .2 })],
-      fx: [{ type: 'lumieres', t0: 3, y: 1.35, z: -.5, R: .8 }, { type: 'halo', t0: 3, t1: 9, y: .9, z: -1.2, R: 3.4 }],
-      voix: [{ f: v('contes/arbre-2'), texte: 'Au milieu, un arbre gardait tout ce que les enfants avaient appris. Chaque leçon y allumait une petite lumière.' }], sons: [{ f: son('etoile-1'), t: 3.2, v: .4 }, { f: son('etoile-2'), t: 3.9, v: .4 }, { f: son('etoile-3'), t: 4.6, v: .4 }] },
-    { decor: dec('ecole-foret'), cam: [[.36, .6, 1.5], [.52, .58, 1.3]],
-      persos: [eleve('noe', -.45, [[0, 'Idle_11'], [3, 'Talk_with_Right_Hand_Open'], [6, 'Confused_Scratch']], { ry: 32 }), riko(.45, [[0, 'Listening_Gesture'], [6, 'Confused_Scratch']], { ry: -28 })],
-      puces: [{ sur: 'noe', texte: '?', t0: 3.6, t1: 8.4, grand: 110, fond: '#ffd95a' }, { sur: 'riko', texte: '?', t0: 6.2, t1: 8.4, grand: 110 }],
-      voix: [{ f: v('contes/arbre-3'), texte: 'Un mardi, à 8 heures 27, un enfant a demandé : « Apprendre, à quoi ça sert ? » Personne n\'a su répondre.', par: null }] },
-    { decor: dec('foret-printemps'), cam: [[.5, .5, 1.05], [.5, .56, 1.4]], gris: [0, 1, .3, 2], tremble: [[1.1, 2.4, 9]],
-      persos: [{ id: 'arbre', glb: d3('aventure/arbre-livre'), h: 1.75, x: 0, z: -.9, large: 1 }, { id: 'brumeux', glb: d3('aventure/grand-brumeux'), h: 1.3, x: 0, z: .3, y: .1, t0: 1.1, flotte: .06, dodo: [2, .05] }],
-      fx: [{ type: 'lumieres', t0: -3, eteint: 1.9, y: 1.35, z: -.5, R: .8 }, { type: 'brume', t0: 0, t1: 20 }],
-      voix: [{ f: v('contes/arbre-4'), texte: 'Alors la brume est venue. Et les cinq lumières se sont éteintes.', pause: .6 }], sons: [{ f: `${R}musique/effets/vent.mp3`, t: 0, v: .35 }] },
-    { decor: dec('foret-printemps'), s: 3, cam: [[.5, .5, 1], [.5, .5, 1.06]], gris: [1, 1], vif: 1, titre: [.1, 'La forêt<br>qui oubliait<br>ses noms', 2.95, 'Saison 1 · Épisode 1'], fx: [{ type: 'feuille', t0: 0, t1: 2.6, y: .3 }], sons: [{ f: son('rideau'), t: 0, v: .5 }] },
-    { decor: dec('foret-printemps'), gris: [1, 1], cam: [[.42, .62, 1.5], [.48, .62, 1.6]],
-      persos: [hulotte(-.3, [[0, 'Confus'], [2.1, 'Parle_Calme'], [4.6, 'Ne_Sait_Pas']], { ry: 12, h: .95, z: .2 }), roi(.5, { h: .5, z: 0, ry: -20 })],
-      puces: [{ sous: 'hulotte', texte: '<s>hibou</s> caillou ?', t0: .5 }, { sous: 'roi', texte: '<s>caillou</s> roi !', t0: 1.2 }],
-      bulles: [{ t0: .5, t1: 3.9, texte: 'Euh… je crois que je suis un caillou.', par: 'hulotte', y: 400 }],
-      voix: [{ f: v('quiz-197-1'), t: 4.1, texte: 'Un caillou est un être vivant.', pause: .5 }] },
-    { decor: dec('foret-printemps'), s: 4.2, gris: [1, 1], cam: [[.5, .56, 1.15], [.5, .5, 1.45]], tremble: [[.2, 1.1, 12], [2.4, 3, 6]],
-      persos: [roi(0, { h: 1.45, t0: .1, z: .1 })], fx: [{ type: 'brume', t0: -2, t1: 9, h: .4, o: .25 }],
-      bulles: [{ t0: .7, t1: 4.1, texte: 'Je suis le Roi Caillasse. Ici, plus personne ne sait qui est vivant !', y: 330 }], sons: [{ f: son('tampon'), t: .15, v: .9 }] },
-    { decor: dec('ecole-foret'), cam: [[.5, .56, 1.35], [.5, .56, 1.45]],
-      persos: [riko(.05, [[0, 'Wave_One_Hand'], [2.2, 'Talk_with_Hands_Open']]), eleve('lina', -.6, [[0, 'Listening_Gesture']], { ry: 40, z: .1 }), eleve('awa', .6, [[0, 'Idle_11']], { ry: -35, z: .1 })],
-      voix: [{ f: v('com-regarde-bien'), texte: 'Regarde bien !', par: 'riko', t: .7, pause: .5 }] },
-    { decor: dec('foret-printemps'), gris: [.55, .1, 1, 6], cam: [[.5, .56, 1.3], [.5, .6, 1.42]],
-      persos: [riko(0, [[0, 'Talk_with_Hands_Open'], [3.2, 'Talk_with_Right_Hand_Open'], [6.4, 'Talk_with_Left_Hand_Raised']], { z: -.5 }),
-        { id: 'ecureuil', glb: d3('animaux/ecureuil'), h: .5, x: -.52, z: .45, t0: .35, ry: 25 }, { id: 'noisetier', glb: d3('aventure/feuillu-1'), h: .85, x: .02, z: .5, t0: 1.0, e: .75 }, { id: 'pot', glb: d3('aventure/pot-de-miel'), h: .34, x: .54, z: .45, t0: 1.6 }],
-      puces: [{ sous: 'ecureuil', texte: 'animal', t0: 3.9, fond: '#ffd95a' }, { sous: 'noisetier', texte: 'végétal', t0: 4.6, fond: '#8ee07a' }, { sous: 'pot', texte: 'objet', t0: 7.4, fond: '#cfd6e6' }],
-      voix: [{ f: v('cours-198'), par: 'riko', texte: 'Écureuil, noisetier ou panier ? Trions-les ensemble ! Les animaux et les végétaux sont des êtres vivants. Les objets, comme une table en bois, ne sont pas vivants.', t: .3, pause: .5 }], sons: [{ f: son('carte'), t: .35, v: .4 }, { f: son('carte'), t: 1, v: .4 }, { f: son('carte'), t: 1.6, v: .4 }] },
-    { decor: dec('foret-printemps'), cam: [[.5, .58, 1.4], [.5, .58, 1.5]],
-      persos: [riko(-.42, [[0, 'Talk_with_Right_Hand_Open'], [4.3, 'Listening_Gesture'], [7.4, 'Agree_Gesture']], { ry: 14 }), eleve('noe', .5, [[0, 'Listening_Gesture'], [3.4, 'Confused_Scratch'], [7.2, 'Victory_Cheer']], { ry: -14 })],
-      puces: [{ x: .3, y: .29, texte: 'Vrai', t0: 1.4, t1: 7.1, fond: '#8ee07a', grand: 78 }, { x: .7, y: .29, texte: 'Faux', t0: 1.6, t1: 7.1, fond: '#ff9b8a', grand: 78 }, { x: .5, y: .28, texte: 'Vrai !', t0: 7.1, fond: '#8ee07a', grand: 110 }],
-      voix: [{ f: v('com-vrai-ou-faux'), texte: 'Vrai ou faux ?', par: 'riko', t: .3 }, { f: v('quiz-198-1'), texte: 'L\'escargot est un animal.', par: 'riko' }, { f: v('com-trois-deux-un'), texte: 'Trois, deux, un...', par: 'riko', pause: .4 }, { f: v('com-oui-c-est-la-bonne-reponse'), texte: 'Oui ! C\'est la bonne réponse !', par: 'riko' }], sons: [{ f: son('etoile-3'), t: 7.1, v: .5 }] },
-    { decor: dec('foret-nuit'), ton: 'nuit', cam: [[.5, .5, 1.02], [.5, .55, 1.3]],
-      persos: [eleve('lina', 0, [[0, 'Wave_One_Hand'], [2, 'Victory_Cheer']], { z: .1 }), eleve('noe', -.62, [[0, 'Idle_11'], [2.4, 'Motivational_Cheer']], { ry: 18, z: -.4 }), eleve('awa', .62, [[0, 'Idle_11'], [2.4, 'Clapping_Run']], { ry: -18, z: -.4 })],
-      fx: [{ type: 'feuille', t0: 1.6, t1: 3.4, y: 1.5, z: .5 }, { type: 'halo', t0: 3.2, t1: 12, y: .8, z: -.6, R: 3.6 }, { type: 'lumieres', t0: 4.2, y: 1.45, R: .95 }, { type: 'poussiere', t0: 3.2, t1: 12, R: 1.5, n: 60 }],
-      voix: [{ f: v('contes/arbre-5'), texte: 'Pour les rallumer, il ne faut ni épée, ni magie. Il faut une graine, une étincelle, une goutte, un mot et une question.', pause: .3 }] },
-    { decor: dec('foret-nuit'), ton: 'nuit', s: 6, eclat: 2.6, cam: [[.5, .6, 1.25], [.5, .56, 1.5]], tremble: [[1.9, 2.7, 7]],
-      persos: [hulotte(0, [[0, 'Pouvoir_Charge'], [2.6, 'Ultra_Transformation'], [4.6, 'Ultra_Pose']], { h: 1.05, va: [2.2, 3, 0, 0], ve: 1.18 })],
-      cartes: [{ img: `${A}/carte-animal-198.jpg`, x: .2, y: .31, l: 300, t0: 3, t1: 6, r: -8 }, { img: `${A}/carte-vege-198.jpg`, x: .8, y: .31, l: 300, t0: 3.3, t1: 6, r: 8 }],
-      fx: [{ type: 'poussiere', t0: .2, t1: 6, n: 90, couleur: '#8dff9a', R: 1.1 }, { type: 'halo', t0: 1, t1: 6, R: 4, couleur: '#ffd860' }],
-      voix: [{ f: v('cartes-metamorphose'), texte: 'Regarde ! Ta carte se métamorphose !', t: .2 }, { f: v('cartes-cri'), texte: 'Ultra Instinct !', t: 3.6 }], sons: [{ f: son('or'), t: 2.6, v: .8 }] },
-    { decor: dec('foret-nuit'), ton: 'nuit', s: 6.4, cam: [[.5, .54, 1.05], [.5, .56, 1.2]], tremble: [[1.4, 3.2, 7]], eclat: 3.5,
-      persos: [hulotte(-.5, [[0, 'Bouclier'], [3.4, 'Ultra_Attaque'], [4.6, 'Saut_De_Joie']], { ry: 48, h: .95 }), eleve('lina', -.78, [[0, 'Motivational_Cheer'], [3.6, 'Victory_Cheer']], { ry: 40, z: -.55 }), roi(.62, { h: 1.15, z: -.1, ry: -45, va: [3.5, 4.6], ve: .28, tremble: 1 })],
-      fx: [{ type: 'rayon', t0: 1.2, t1: 3.2, x: .5, vx: 0, couleur: '#a58cff' }, { type: 'bouclier', t0: .3, t1: 3.7, x: -.5, R: .72, y: .55 }, { type: 'rayon', t0: 3.3, t1: 4.7, x: -.3, vx: .6, vy: .4, couleur: '#8dff9a' }, { type: 'poussiere', t0: 3.8, t1: 7, x: .6, n: 50 }],
-      voix: [{ f: v('cartes-duel'), texte: 'Que le duel commence !', t: .1 }, { f: v('cartes-manche'), texte: 'Manche gagnée !', t: 4.7 }], sons: [{ f: son('tampon'), t: 1.4, v: .7 }, { f: son('etoile-3'), t: 3.6, v: .7 }] },
-    { decor: dec('foret-printemps'), gris: [1, 0, .3, 1.6], cam: [[.5, .54, 1.12], [.5, .54, 1.3]],
-      persos: [eleve('lina', -.3, [[0, 'Agree_Gesture'], [2.4, 'Bubble_Dance']], { ry: 16, z: -.2 }), eleve('noe', .3, [[0, 'Agree_Gesture'], [2.4, 'Hop_with_Arms_Raised']], { ry: -16, z: -.2 }), hulotte(-.4, [[0, 'Danse_Bras_En_Lair']], { z: .8, h: .62, ry: 10 }), roi(.42, { h: .26, z: .9 })],
-      puces: [{ sous: 'hulotte', texte: 'hibou', t0: 1.3, fond: '#ffd95a' }, { sous: 'roi', texte: 'caillou', t0: 1.8, fond: '#cfd6e6' }],
-      fx: [{ type: 'poussiere', t0: 0, t1: 9, R: 2, n: 60 }], voix: [{ f: `${R}musique/histoires/idee-ensemble.mp3`, texte: 'Les deux amis se donnent la main et cherchent ensemble. À deux, on est plus forts !', t: .5, pause: .4 }] },
-    { decor: dec('chateau-brumes'), ton: 'soir', cam: [[.78, .2, 1.7], [.5, .5, 1.02]],
-      persos: [eleve('lina', -.3, [[0, 'Listening_Gesture'], [3, 'Motivational_Cheer']], { ry: 165, z: .1, large: 1 }), eleve('noe', .25, [[0, 'Idle_11'], [3, 'Agree_Gesture']], { ry: 190, z: .1, large: 1 }), hulotte(.62, [[0, 'Vole_Sur_Place']], { ry: 205, y: .8, h: .6, large: 1, flotte: .07 })],
-      fx: [{ type: 'lumieres', t0: 1, n: 7, y: 1.75, z: -1, R: .8 }],
-      titre: [2.6, 'Et toi ?', 9, 'Qui délivrera la princesse Solène ?'], voix: [{ f: v('contes/arbre-6'), texte: 'Cinq petits riens. Et toi.', pause: 1.6 }] },
-    { decor: dec('ecole-foret'), cam: [[.5, .56, 1.3], [.5, .55, 1.15]], fondu: .5,
-      persos: [riko(0, [[0, 'Wave_One_Hand']], { z: .1 }), eleve('lina', -.62, [[0, 'Wave_One_Hand']], { ry: 14, z: -.2 }), eleve('awa', .62, [[0, 'Bubble_Dance']], { ry: -14, z: -.2 })],
-      bulles: [{ t0: 2.9, t1: 9, texte: 'Prochain épisode : Le caillou qui voulait un anniversaire', y: 330 }], voix: [{ f: v('com-a-demain-pour-une-nouvelle-decouverte'), texte: 'À demain, pour une nouvelle découverte !', par: 'riko', t: .5, pause: 2.6 }] },
+  titre: 'La forêt qui oubliait ses noms', voix: REPLIQUES + '/s01e01', musique: musique('conte'), volume: .34,
+  qui: { Narrateur: '-', 'Grand Brumeux': 'brumeux', Lina: 'lina', 'Noé': 'noe', 'Papi Hulot': 'hulot', Fraisie: 'fraisie', Riko: 'riko', 'Solène': 'solene' },
+  scenes: [
+    { // 1. La nuit : l'Arbre-Livre, puis le voleur
+      decor: decor('foret-nuit', .63, { retourne: true }), ton: 'nuit', fondu: .6, debut: .8, objets: bois(3),
+      persos: { arbre: arbre(), feuille: { glb: 'feuille', place: [.35, -.75, 1.25], tetu: true }, brumeux: brumeux([3.6, -.2]) },
+      script: [
+        { plan: ['arbre'], type: 'moyen', haut: .06, avance: .3, tourne: 12 }, { fx: 'lucioles' }, { fx: 'halo', sur: 'arbre', y: 1.9, R: 4, o: .5, d: 21 }, { fx: 'poussiere', sur: 'arbre', R: 2, h: 1.6, n: 50, d: 20 },
+        { titre: 'La forêt qui oubliait ses noms', petit: 'L\'école de Riko · Épisode 1', d: 4.2 }, { attend: 1 }, { dit: 'n1', pause: .1 },
+        { plan: ['feuille'], type: 'large', zoom: 1.8, avance: .3 }, { dit: 'n2', pause: .5 },
+        { va: 'brumeux', a: [1.15, -.1], d: 3 }, { fx: 'brume' }, { plan: ['brumeux', 'arbre'], type: 'taille', angle: -8, avance: .15, zoom: .72 }, { son: effet('vent'), v: .5 }, { dit: 'n3', pause: .4 },
+        { plan: ['brumeux'], type: 'gros', angle: 8, avance: .12 }, { regarde: 'brumeux', vers: 'feuille' }, { dit: 'b1' },
+        { plan: ['brumeux', 'feuille'], type: 'moyen', angle: -8, suit: true }, { tremble: .05, d: .8 }, { va: 'feuille', a: [.2, .5, .9], d: 1.1 }, { regarde: 'brumeux', vers: 0 }, { son: son('papier') }, { gris: .85, d: 3.5 }, { dit: 'b2', pause: .2 },
+        { plan: [[1.5, 0, 1.6]], type: 'tresLarge' }, { va: 'brumeux', a: [5, -1], d: 2 }, { va: 'feuille', a: [4.8, -.3, .9], d: 2 }, { attend: 1.5 },
+      ] },
+    { // 2. Le matin : Lina et Noé marchent dans la forêt trop silencieuse
+      decor: decor('foret-printemps', .61), gris0: .55, objets: bois(5),
+      persos: { lina: eleve('lina', [-4.6, .1]), noe: eleve('noe', [-5.5, -.25]), hulot: carte('hulotte', .85, [2.05, -.15], { ry: -20 }) },
+      script: [
+        { gris: .55, d: .1 }, { va: 'lina', a: [-.35, .15], d: 9.2 }, { va: 'noe', a: [-1.25, -.15], d: 9.4 }, { plan: ['lina', 'noe'], type: 'moyen', suit: true, angle: 24, tourne: -34, haut: .04 }, { regarde: 'lina', vers: [3, 1, 1.8] }, { regarde: 'noe', vers: 'lina' }, { dit: 'n4', pause: .5 },
+        { plan: ['lina'], type: 'gros' }, { geste: 'lina', nom: 'Chut' }, { dit: 'l1', a: 'noe', geste: 'Ecoute' },
+        { plan: ['noe'], type: 'gros' }, { humeur: 'noe', est: 'peur' }, { dit: 'o1' },
+        { plan: ['lina', 'noe'], type: 'taille', angle: 6 }, { dit: 'l2', a: [0, 3, 1.6], pause: .5 },
+        { regarde: 'lina', vers: 'hulot' }, { regarde: 'noe', vers: 'hulot' }, { va: 'lina', a: [1, .2], d: 2 }, { va: 'noe', a: [.25, -.25], d: 2.2 }, { plan: ['lina', 'hulot'], type: 'moyen', suit: true, angle: -20 }, { humeur: 'lina', est: 'surpris' }, { attend: 1.7 }, { dit: 'l3', a: 'hulot' },
+        { plan: ['hulot'], type: 'gros', avance: .1 }, { geste: 'hulot', nom: 'Repos_Mains_Dos', d: 9 }, { dit: 'h1', a: 'lina' },
+        { humeur: 'lina', est: 'joie' }, { plan: ['lina', 'noe'], type: 'taille', angle: 26 }, { geste: 'noe', nom: 'Confused_Scratch', d: 4 }, { dit: 'l4', a: 'hulot' },
+        { plan: ['hulot', 'lina'], type: 'taille', angle: -16 }, { dit: 'h2', a: 'lina', geste: 'Non_Doigt' },
+      ] },
+    { // 3. Riko explique, et la fraise arrive
+      decor: decor('foret-printemps', .61), gris0: .55, objets: bois(8),
+      persos: { hulot: carte('hulotte', .85, [.75, -.45], { ry: -25 }), lina: eleve('lina', [-.15, -.1]), noe: eleve('noe', [-.95, -.35]), riko: prof('riko', [4.6, .5]), fraisie: carte('fraisie', .75, [-4, .75]) },
+      script: [
+        { gris: .55, d: .1 }, { plan: ['lina'], type: 'taille' }, { regarde: 'lina', vers: [4, .5, 1] }, { dit: 'l5', geste: 'Attends', pause: 0 },
+        { va: 'riko', a: [1.75, .1], d: 1.9 }, { plan: ['riko'], type: 'large', suit: true, angle: 25 }, { regarde: 'noe', vers: 'riko' }, { attend: 1.6 },
+        { plan: ['riko', 'lina'], type: 'taille', angle: -24 }, { dit: 'r1', a: 'lina' },
+        { plan: ['noe'], type: 'gros' }, { humeur: 'noe', est: 'peur' }, { dit: 'o2', a: 'lina', geste: 'JaiPeur', pause: .4 },
+        { humeur: 'noe', est: 'content' }, { plan: ['riko', 'lina', 'noe'], type: 'taille', angle: -6, avance: .1 }, { dit: 'r2', a: 'lina', geste: 'Reflechir' }, { humeur: 'lina', est: 'joie' }, { geste: 'lina', nom: 'Idee' }, { attend: .9 },
+      ] },
+    { // 4. Les trois questions au hibou
+      decor: decor('foret-printemps', .61), gris0: .5, objets: bois(8),
+      persos: { hulot: carte('hulotte', .85, [.55, -.1], { ry: -30 }), lina: eleve('lina', [-1.7, .1], { humeur: 'joie' }), noe: eleve('noe', [-1.75, -.75]), fraisie: carte('fraisie', .75, [-4.4, .9]) },
+      script: [
+        { gris: .5, d: .1 }, { va: 'lina', a: [-.4, .05], d: 1.7 }, { regarde: 'hulot', vers: 'lina' }, { plan: ['lina', 'hulot'], type: 'taille', suit: true, angle: 8 }, { panneau: ['Il est né', 'Il mange', 'Il grandit'] }, { attend: .9 }, { dit: 'l6', a: 'hulot', geste: 'Reflechir' },
+        { plan: ['hulot'], type: 'gros' }, { dit: 'h3', a: 'lina', geste: 'Parle_Calme' }, { coche: 0 }, { son: son('etoile-1') }, { attend: .3 },
+        { plan: ['lina', 'hulot'], type: 'taille', angle: 20 }, { dit: 'l7', a: 'hulot' }, { plan: ['hulot'], type: 'gros' }, { dit: 'h4', a: 'lina', geste: 'Mange' }, { coche: 1 }, { son: son('etoile-2') }, { attend: .3 },
+        { plan: ['lina'], type: 'gros' }, { dit: 'l8', a: 'hulot' }, { plan: ['hulot'], type: 'taille', avance: .12 }, { dit: 'h5', a: 'lina', geste: 'Raconte' }, { coche: 2 }, { son: son('etoile-3') }, { attend: .5 },
+        { plan: ['lina', 'hulot'], type: 'taille', angle: -6, avance: .12 }, { mot: 'VIVANT !', sur: 'hulot', d: 3.4, fond: '#ffe07a', retard: 2.2 }, { gris: .3, d: 4 }, { dit: 'l9', a: 'hulot', geste: 'Idee', pause: .15 }, { finPanneau: true },
+        { fx: 'coeur', sur: 'hulot', d: 1.2, R: 1.3 }, { mot: 'Animal', sur: 'hulot', d: 2.6, fond: '#ffd2e2' }, { son: son('animal') }, { humeur: 'hulot', est: 'joie' }, { plan: ['hulot'], type: 'gros' }, { dit: 'h6', a: 'lina', geste: 'Surprise', pause: -1.6 },
+        { plan: ['hulot', 'lina'], type: 'moyen', suit: true, haut: -.06 }, { geste: 'hulot', nom: 'Vole_Sur_Place', d: 9 }, { va: 'hulot', a: [.5, -.15, .75], d: 1.6 }, { geste: 'lina', nom: 'Applaudir' }, { attend: 2.4 },
+      ] },
+    { // 5. La fraise, puis le caillou
+      decor: decor('jardin-fleurs', .58), gris0: .35, objets: [{ glb: nature('buisson-1'), h: .5, x: -2.2, z: -.9 }, { glb: nature('buisson-2'), h: .6, x: 2.4, z: -1.2 }],
+      persos: { lina: eleve('lina', [.45, .05], { ry: -30 }), noe: eleve('noe', [1.25, -.35], { ry: -30 }), fraisie: carte('fraisie', .75, [-3.2, .4]), hulot: { ...carte('hulotte', .85, [1.9, -.7, .5], { flotte: .08 }) }, caillou: chose('rocher-2', .42, [-1.35, .35], { ry: 20 }) },
+      script: [
+        { gris: .35, d: .1 }, { geste: 'hulot', nom: 'Vole_Sur_Place', d: 90 }, { va: 'fraisie', a: [-.35, .15], d: 2.2 }, { plan: ['fraisie', 'lina'], type: 'moyen', suit: true, angle: -10 }, { attend: 1.5 }, { dit: 'f1', a: 'lina', geste: 'Crie_Hourra' },
+        { humeur: 'lina', est: 'joie' }, { plan: ['lina', 'fraisie'], type: 'taille', angle: 12, avance: .1 }, { mot: 'Végétal', sur: 'fraisie', d: 3, fond: '#cdf5b4', retard: 6.2 }, { gris: .12, d: 7 }, { dit: 'l10', a: 'fraisie', geste: 'Compter' }, { son: son('vegefruit') }, { fx: 'coeur', sur: 'fraisie', d: 1.2 },
+        { plan: ['fraisie'], type: 'moyen', angle: -6 }, { humeur: 'fraisie', est: 'joie' }, { regarde: 'fraisie', vers: 10 }, { dit: 'f2', a: false, geste: 'Saut_De_Joie' },
+        { va: 'fraisie', a: [-2.1, -.7], d: 1.6 }, { va: 'lina', a: [-.6, .3], d: 1.9 }, { va: 'noe', a: [.15, -.2], d: 1.9 }, { regarde: 'lina', vers: 'caillou' }, { regarde: 'noe', vers: 'caillou' }, { plan: ['lina', 'caillou'], type: 'moyen', suit: true, angle: 10 }, { dit: 'n5' },
+        { plan: ['caillou', 'lina'], type: 'taille', angle: -18, haut: .08 }, { panneau: ['Il est né', 'Il mange', 'Il grandit'] }, { regarde: 'lina', vers: 'caillou' }, { dit: 'l11', a: 'caillou', geste: 'Ecoute' },
+        { plan: ['caillou'], type: 'large', avance: .25 }, { coche: 0, ok: false, retard: .4 }, { coche: 1, ok: false, retard: 1.1 }, { coche: 2, ok: false, retard: 1.8 }, { attend: .4 }, { dit: 'n6' }, { finPanneau: true },
+        { regarde: 'lina', vers: 'caillou' }, { plan: ['lina', 'caillou', 'noe'], type: 'taille', angle: 8 }, { mot: 'Pas vivant', sur: 'caillou', d: 3, fond: '#e3e6ee', retard: 1 }, { gris: 0, d: 4 }, { dit: 'l12', geste: 'PresenterADroite', a: 'caillou', pause: .5 },
+      ] },
+    { // 6. Le retour du voleur : les trois noms rendent la lumière
+      decor: decor('foret-printemps', .61, { teinte: '#b9a9d8' }), ton: 'brume', objets: bois(3),
+      persos: { arbre: arbre(), brumeux: brumeux([4.4, -.3]), feuille: { glb: 'feuille', place: [4.2, .3, .8], tetu: true }, noe: eleve('noe', [-1.55, -.1], { ry: 30 }), lina: eleve('lina', [-.75, .25], { ry: 30 }), riko: prof('riko', [-1.35, -.95], { ry: 30 }), hulot: carte('hulotte', .85, [-2.2, .4], { ry: 30 }), fraisie: carte('fraisie', .75, [-.25, .75], { ry: 30 }) },
+      script: [
+        { gris: .35, d: 1 }, { fx: 'brume', d: 17 }, { va: 'brumeux', a: [1.35, -.1], d: 2.8 }, { va: 'feuille', a: [.42, .55, .95], d: 2.8 }, { son: effet('vent'), v: .6 }, { plan: ['noe', 'lina'], type: 'taille', angle: 16 }, { humeur: ['noe', 'lina'], est: 'peur' }, { dit: 'o3', a: 'brumeux', geste: 'Regarde' },
+        { plan: ['brumeux'], type: 'taille', angle: -14, haut: -.12, avance: .15 }, { tremble: .06, d: 2.4 }, { dit: 'b3', a: 'lina' },
+        { plan: ['riko', 'lina', 'noe', 'fraisie'], type: 'taille', angle: 18 }, { humeur: ['noe', 'lina', 'fraisie', 'hulot'], est: 'joie' }, { dit: 'r3', a: 'lina', geste: 'Fort' }, { regarde: 'lina', vers: 'brumeux' },
+        { plan: ['lina', 'hulot', 'fraisie', 'noe'], type: 'taille', angle: 10, avance: .2 }, { geste: 'hulot', nom: 'Pouvoir_Charge', d: 3 }, { geste: 'fraisie', nom: 'Pouvoir_Charge', d: 3 }, { geste: 'noe', nom: 'LeverLesBras' }, { fx: 'halo', sur: 'lina', d: 7, R: 2.6 }, { fx: 'poussiere', sur: 'lina', d: 7 }, { dit: 'l13', a: 'brumeux', geste: 'LeverLesBras', pause: 0 },
+        { plan: ['lina', 'brumeux'], type: 'moyen', angle: -4 }, { eclat: true }, { son: son('or'), v: .7 }, { fx: 'rayon', de: 'lina', vers: 'feuille', d: 3.4, vy: .2 }, { fx: 'rayon', de: 'hulot', vers: 'feuille', d: 3.4, vy: .2, couleur: '#ff9ec4' }, { fx: 'rayon', de: 'fraisie', vers: 'feuille', d: 3.4, vy: .2, couleur: '#8ff07a' }, { geste: 'lina', nom: 'SuperHeros' }, { gris: 0, d: 2 }, { attend: .9 },
+        { taille: 'brumeux', a: .4, d: 2.6 }, { va: 'feuille', a: [.35, .1, 1.6], d: 2 }, { plan: ['brumeux'], type: 'large', zoom: .75, suit: true }, { dit: 'b4', a: false }, { va: 'brumeux', a: [4.8, -1.4], d: 1.6 }, { attend: 1.1 },
+      ] },
+    { // 7. L'arbre se rallume, et une voix appelle
+      decor: decor('foret-printemps', .61), objets: bois(3),
+      persos: { arbre: arbre(), feuille: { glb: 'feuille', place: [.3, .5, .95], tetu: true }, lina: eleve('lina', [-.45, .35], { ry: 20, humeur: 'joie' }), noe: eleve('noe', [1.05, .35], { ry: -20 }), riko: prof('riko', [-1.35, -.2], { ry: 25 }) },
+      script: [
+        { regarde: 'lina', vers: 'feuille' }, { regarde: 'noe', vers: 'feuille' }, { regarde: 'riko', vers: 'feuille' }, { fx: 'lucioles' }, { fx: 'halo', sur: 'feuille', y: .2, R: 1.6 }, { plan: ['lina', 'feuille', 'noe'], type: 'taille', avance: .15 }, { attend: .6 }, { humeur: ['lina', 'noe'], est: 'surpris' }, { dit: 's1', echo: true, a: false, pause: .1, avec: true }, { attend: 3.2 },
+      ], fin: 0 },
+    { decor: decor('chateau-brumes', .57), ton: 'soir', persos: { feuille: { glb: 'feuille', place: [0, .6, .5], tetu: true } }, debut: .1,
+      script: [{ fx: 'brume', h: .5, o: .22 }, { fx: 'lucioles' }, { plan: [[0, -4, 3.2]], type: 'large', avance: .3, dy: .4 }, { attend: 2.4 }, { dit: 's2', echo: true, pause: .4 }] },
+    { decor: decor('foret-printemps', .61), objets: bois(3),
+      persos: { arbre: arbre(), feuille: { glb: 'feuille', place: [.3, .5, .95], tetu: true }, lina: eleve('lina', [-.45, .35], { ry: 20 }), noe: eleve('noe', [1.05, .35], { ry: -20 }), riko: prof('riko', [-1.35, -.2], { ry: 25 }) },
+      script: [
+        { fx: 'lucioles' }, { fx: 'halo', sur: 'feuille', y: .2, R: 1.6, d: 17 }, { regarde: 'lina', vers: 'feuille' }, { regarde: 'riko', vers: 'feuille' }, { plan: ['noe'], type: 'gros' }, { dit: 'o4', a: 'feuille' },
+        { plan: ['feuille'], type: 'large', zoom: 2 }, { dit: 's3', echo: true, a: false }, { humeur: 'noe', est: 'surpris' }, { plan: ['noe', 'lina'], type: 'taille', angle: -8 }, { dit: 'o5', a: 'lina', geste: 'JaiFaim' }, { humeur: ['lina', 'noe'], est: 'joie' }, { geste: 'lina', nom: 'Rire' }, { attend: .9 },
+        { plan: ['lina'], type: 'gros', avance: .14 }, { dit: 'l14', a: 'feuille', geste: 'Fort' }, { plan: ['riko', 'lina', 'noe'], type: 'taille' }, { dit: 'r4', a: 'lina' },
+        { va: 'feuille', a: [.35, -.75, 1.6], d: 2.4 }, { va: 'lina', a: [-2.6, 2.4], d: 7, retard: .8 }, { va: 'noe', a: [-1.7, 2.7], d: 6.6, retard: .5 }, { va: 'riko', a: [-3.4, 1.7], d: 7, retard: .9 }, { regarde: 'lina', vers: 'noe' }, { regarde: 'noe', vers: 'lina' },
+        { plan: ['arbre'], type: 'moyen', avance: -.3, haut: .04 }, { son: son('monde') }, { fx: 'poussiere', sur: 'arbre', R: 2, h: 1.6, n: 60 }, { fx: 'lumieres', sur: 'arbre', y: 2.1, R: 1.4 }, { dit: 'n7', pause: .3 }, { titre: 'À demain !', petit: 'Épisode 2 : le caillou qui voulait un anniversaire', d: 3 }, { attend: 2.8 },
+      ] },
   ],
 }
