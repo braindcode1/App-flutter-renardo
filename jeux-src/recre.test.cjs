@@ -1,5 +1,5 @@
 // Joue de vraies parties de la récré dans Chromium : node recre.test.cjs <jeu|cour> [solo|deux|ligne] ; GLB=<dossier> : élèves habillés par
-// l'application (ELEVES=<dossier> flutter test test/habiller_test.dart), sinon leurs fichiers bruts. Captures : captures-test/recre-*.png. SANS=1 : règles seules, sans dessiner.
+// l'application (ELEVES=<dossier> flutter test test/habiller_test.dart), sinon leurs fichiers bruts. Captures : captures-test/recre-*.png. SANS=1 : règles seules, sans dessiner. LARGEUR, HAUTEUR, ECHELLE : la taille de l'écran (fiche Google Play).
 const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path');
 const [jeu, mode = 'solo'] = process.argv.slice(2), A = path.join(__dirname, '../assets'), C = path.join(__dirname, 'captures-test'); fs.mkdirSync(C, { recursive: true });
 const types = { js: 'text/javascript', html: 'text/html', json: 'application/json', ttf: 'font/ttf', glb: 'model/gltf-binary' };
@@ -12,9 +12,9 @@ const srv = http.createServer((q, r) => {
   r.setHeader('content-type', types[u.pathname === '/recre' ? 'html' : u.pathname.split('.').pop()]); r.end(o);
 }).listen(0, async () => {
   const nav = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), erreurs = [], base = `http://127.0.0.1:${srv.address().port}/recre`;
-  const petit = Number(process.env.TAILLE || 1), W = Math.round(412 * petit), H = Math.round(870 * petit);
+  const petit = Number(process.env.TAILLE || 1), W = Number(process.env.LARGEUR) || Math.round(412 * petit), H = Number(process.env.HAUTEUR) || Math.round(870 * petit);
   const ouvrir = async (cote, a, b) => {
-    const p = await nav.newPage({ viewport: { width: W, height: H } }); p.on('pageerror', (e) => erreurs.push(String(e.stack).slice(0, 400))); p.on('console', (m) => m.type() === 'error' && erreurs.push(m.text()));
+    const p = await nav.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: Number(process.env.ECHELLE || 1) }); p.on('pageerror', (e) => erreurs.push(String(e.stack).slice(0, 400))); p.on('console', (m) => m.type() === 'error' && erreurs.push(m.text()));
     if (process.env.SANS) await p.addInitScript(() => { for (const f of ['drawElements', 'drawArrays', 'drawElementsInstanced']) WebGL2RenderingContext.prototype[f] = () => {}; });
     await p.goto(`${base}?jeu=${jeu}&mode=${mode}&cote=${cote}&a=${a}&b=${b}&na=${cote ? 'Lina' : 'Lina'}&nb=Weï${process.env.LENT ? '' : '&vite'}`); await p.waitForFunction(() => (window.__messages || []).some((m) => /"type":"(pret|erreur)"/.test(m)), null, { timeout: 60000 }); return p;
   };
