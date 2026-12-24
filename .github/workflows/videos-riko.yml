@@ -42,7 +42,7 @@ jobs:
               bash tool/riko/en-ligne.sh "build/riko/lecon-$num-$prof.mp4" || rate=1
             else echo "::warning::leçon $num à revoir"; rate=1; fi
           done < <(awk -v p=${{ matrix.part }} 'NF>1 && NR%20==p' tool/riko/lots/cours.txt)
-          mkdir -p planches; mv build/riko/*.jpg planches/ 2>/dev/null; exit $rate
+          mkdir -p planches; mv build/riko/*.jpg planches/ 2>/dev/null || true; exit $rate
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'planches-${{ matrix.part }}', path: planches, retention-days: 7 }

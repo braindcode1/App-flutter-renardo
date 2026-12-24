@@ -1,5 +1,6 @@
-"""Retire « Renardeau » des leçons 15, 18 et 22 avant refaire.mjs : python3 tool/riko/sans-nom.py <num>
+"""Retire « Renardeau » des leçons 15, 18 et 22 avant refaire.mjs : python3 tool/riko/sans-nom.py <num>   (et de la leçon 178)
 15 et 18 : « Chez Renardeau, » est coupé (voix et image) et le sous-titre est réécrit. 22 : la scène sur la tenue du renard est retirée.
+178 : « Par exemple : Me llamo Renardeau ! » est coupé, jusqu'au volet de la scène suivante.
 Entrées : build/riko/avant-<num>.mp4, build/lecon-video/<num>/timeline.json. Sortie : build/riko/coupe-<num>.mp4 et timeline.json à jour.
 """
 import json
@@ -24,6 +25,8 @@ mots = s['mots']
 if n == '22':
     a, b = s['debut'] - .55, T['scenes'][i + 1]['debut'] - .55
     phrase = None
+elif n == '178':
+    a, b, phrase = 276 / IPS, 349 / IPS, None  # un silence, puis le volet qui couvre déjà l'étiquette
 else:
     chez = next(j for j, m in enumerate(mots) if m[0] == 'Chez')
     a, b = s['debut'] + mots[chez][1] - .05, s['debut'] + mots[chez + 2][1] - .05
@@ -97,8 +100,11 @@ moins = b - a
 if n == '22':
     T['scenes'].pop(i)
 else:
+    if n == '178':
+        chez = len(mots)
+        s['gestes'], s['elements'] = [], s['elements'][:1]
     garde = [m for m in mots if s['debut'] + m[2] <= a + .1] + [[m[0], round(m[1] - moins, 3), round(m[2] - moins, 3)] for m in mots[chez + 2:]]
-    s['mots'], s['calage'] = garde, 1  # refaire.mjs cale la scène sur sa première seconde
+    s['mots'], s['calage'] = garde, 3 if n == '178' else 1  # refaire.mjs cale la scène sur sa première seconde
 
     if isinstance(s.get('bouche'), str):
         p = len(s['bouche']) / s['duree']; u = a - s['debut']

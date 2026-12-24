@@ -34,7 +34,7 @@ jobs:
             bash tool/riko/rendre-neuve.sh "$num" "$prof" || { echo "::warning::leçon $num à revoir"; rate=1; continue; }
             bash tool/riko/en-ligne.sh "build/neuves/lecon-$num-$prof.mp4" || rate=1
           done < <(awk -v p=${{ matrix.part }} 'NF>1 && NR%20==p' tool/riko/lots/neuves.txt)
-          mv build/neuves/*.jpg planches/ 2>/dev/null; exit $rate
+          mv build/neuves/*.jpg planches/ 2>/dev/null || true; exit $rate
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'planches-neuves-${{ matrix.part }}', path: planches, retention-days: 14 }
