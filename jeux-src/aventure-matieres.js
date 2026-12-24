@@ -10,7 +10,7 @@ const chargeur = new THREE.TextureLoader(), T = new Map();
 export const vent = { value: 0 };
 export async function texture(nom) {
   if (!T.has(nom)) T.set(nom, chargeur.loadAsync(`/aventure/mat/${nom}.webp`).then((t) => {
-    t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = nom.startsWith('sol-') || nom.startsWith('mur-') || nom === 'ecorce' || nom === 'bois-planches' ? THREE.MirroredRepeatWrapping : THREE.ClampToEdgeWrapping; t.anisotropy = 4; return t;
+    t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = nom.startsWith('sol-') || nom.startsWith('mur-') || nom === 'ecorce' || nom === 'bois-planches' ? THREE.MirroredRepeatWrapping : THREE.ClampToEdgeWrapping; t.anisotropy = 2; return t;
   }).catch((e) => { console.warn('texture', nom, e); const b = new THREE.DataTexture(new Uint8Array([200, 200, 200, 255]), 1, 1); b.colorSpace = THREE.SRGBColorSpace; b.needsUpdate = true; return b; }));
   return T.get(nom);
 }
@@ -49,8 +49,11 @@ export async function matiereSol(monde) {
         // le bord du chemin suit les cailloux et les brins, il n'est jamais flou
         float bord = dot(g, vec3(0.33)) - dot(k, vec3(0.33));
         k = mix(k, g * c1, smoothstep(0.38, 0.62, vPoids.x + bord * 0.5));
-        k = mix(k, texture2D(t3, vMonde.xz * 0.2).rgb * c3, smoothstep(0.3, 0.7, vPoids.z));
-        k = mix(k, triplan(t2, vMonde, vNormale, 0.17) * c2, smoothstep(0.25, 0.7, vPoids.y));
+        // le rivage et la roche ne sont lus que là où il y en a : le sol couvre la moitié de l'écran
+        vec3 px = dFdx(vMonde), py = dFdy(vMonde);
+        if (vPoids.z > 0.3) k = mix(k, textureGrad(t3, vMonde.xz * 0.2, px.xz * 0.2, py.xz * 0.2).rgb * c3, smoothstep(0.3, 0.7, vPoids.z));
+        if (vPoids.y > 0.25) { vec3 b = pow(abs(vNormale), vec3(4.0)), p = vMonde * 0.17, x = px * 0.17, y = py * 0.17; b /= b.x + b.y + b.z;
+          k = mix(k, (textureGrad(t2, p.zy, x.zy, y.zy).rgb * b.x + textureGrad(t2, p.xz, x.xz, y.xz).rgb * b.y + textureGrad(t2, p.xy, x.xy, y.xy).rgb * b.z) * c2, smoothstep(0.25, 0.7, vPoids.y)); }
         diffuseColor.rgb = pow(k, vec3(0.86)) * vColor.rgb;`);
   };
   m.customProgramCacheKey = () => 'sol';
@@ -205,8 +208,8 @@ export function mer(plan, style) {
       void main(){ vec2 q = p.xz; float large = smoothstep(70.0, 190.0, length(q)); vec3 vue = normalize(vec3(cameraPosition.x, cameraPosition.y - ${plan.mer.toFixed(2)}, cameraPosition.z) - vec3(p.x, 0.0, p.z)); vec3 k; float a = 1.0;
         ${nuages ? `float n = fbm(q * 0.045 + t * 0.012) * 0.75 + fbm(q * 0.13 - t * 0.02) * 0.25; k = mix(c * 0.78, vec3(1.0), smoothstep(0.32, 0.72, n)); k = mix(k, bas, large);`
     : lave ? `float n = fbm(q * 0.16 + vec2(t * 0.03, t * 0.02)), v = abs(fbm(q * 0.3 - t * 0.035) - 0.5) * 2.0; vec3 croute = vec3(0.13, 0.045, 0.035) * (0.6 + n); vec3 feu = mix(vec3(1.0, 0.18, 0.02), vec3(1.0, 0.78, 0.25), smoothstep(0.18, 0.0, v)); k = mix(croute, feu * 1.5, smoothstep(0.34, 0.06, v) * smoothstep(0.2, 0.55, n + 0.12)); k = mix(k, bas, large * 0.8);`
-      : `vec2 e = vec2(0.09, 0.0); float o0 = fbm(q * 0.55 + t * vec2(0.16, 0.1)) + fbm(q * 0.9 - t * vec2(0.12, 0.17)) * 0.6; float ox = fbm((q + e.xy) * 0.55 + t * vec2(0.16, 0.1)) + fbm((q + e.xy) * 0.9 - t * vec2(0.12, 0.17)) * 0.6; float oz = fbm((q + e.yx) * 0.55 + t * vec2(0.16, 0.1)) + fbm((q + e.yx) * 0.9 - t * vec2(0.12, 0.17)) * 0.6;
-          vec3 n = normalize(vec3((o0 - ox) * 2.6, 1.0, (o0 - oz) * 2.6)); vec2 uv = (q + l) / (2.0 * l); float prof = (all(greaterThan(uv, vec2(0.0))) && all(lessThan(uv, vec2(1.0)))) ? (texture2D(fond, uv).r * 255.0 - 128.0) / 42.0 : 3.0;
+      : `vec2 e = vec2(0.09, 0.0); float o0 = 0.0, ox = 0.0, oz = 0.0, loin = length(q - cameraPosition.xz), fin = smoothstep(62.0, 38.0, loin); if (loin < 62.0) { o0 = fbm(q * 0.55 + t * vec2(0.16, 0.1)) + fbm(q * 0.9 - t * vec2(0.12, 0.17)) * 0.6; ox = fbm((q + e.xy) * 0.55 + t * vec2(0.16, 0.1)) + fbm((q + e.xy) * 0.9 - t * vec2(0.12, 0.17)) * 0.6; oz = fbm((q + e.yx) * 0.55 + t * vec2(0.16, 0.1)) + fbm((q + e.yx) * 0.9 - t * vec2(0.12, 0.17)) * 0.6; }
+          vec3 n = normalize(vec3((o0 - ox) * 2.6 * fin, 1.0, (o0 - oz) * 2.6 * fin)); vec2 uv = (q + l) / (2.0 * l); float prof = (all(greaterThan(uv, vec2(0.0))) && all(lessThan(uv, vec2(1.0)))) ? (texture2D(fond, uv).r * 255.0 - 128.0) / 42.0 : 3.0;
           float fr = pow(1.0 - max(dot(n, vue), 0.0), 3.5); vec3 creux = mix(c * vec3(0.75, 1.12, 1.05) + 0.1, c * 0.5, smoothstep(0.2, 2.6, prof)); k = mix(creux, mix(bas, haut, 0.55), clamp(fr * 0.75, 0.0, 0.8));
           vec3 s = normalize(vec3(-0.45, 0.6, 0.35)); k += soleil * pow(max(dot(reflect(-vue, n), s), 0.0), 90.0) * 0.9; float ecume = smoothstep(0.42, 0.0, prof + sin(t * 1.1 + o0 * 5.0) * 0.12) * smoothstep(0.42, 0.62, fbm(q * 2.6 + t * 0.3) + 0.12); k = mix(k, vec3(1.0), ecume * 0.85);
           a = mix(mix(0.5, 0.93, smoothstep(0.0, 1.6, prof)), 1.0, max(large, fr)); a = max(a, ecume); k = mix(k, bas, large * 0.85);`}

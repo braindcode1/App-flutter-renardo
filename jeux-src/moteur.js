@@ -4,7 +4,8 @@
 // Chaque jeu est un module de jeux/<id>.js : `export default { id, async creer(api) { …; return (dt) => {…}; } }`.
 import * as THREE from 'three';
 import { creerCompagnons } from './animaux.js';
-import { envoyer, charger, normaliser, vieRenardeau, varier } from './commun.js';
+import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
+import { envoyer, charger, normaliser, vieRenardeau, varier, tempsLisse, veiller, qualiteAuto } from './commun.js';
 import { animerBouche, poserBouche } from './bouche.js';
 import { creerGestes } from './gestes.js';
 
@@ -13,7 +14,6 @@ const params = new URLSearchParams(location.search);
 
 // ---------- scène commune
 const renderer = new THREE.WebGLRenderer({ canvas: $('#scene'), antialias: true, powerPreference: 'high-performance' });
-renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -53,6 +53,8 @@ async function chargerObjets(noms, taille = 0.8) {
     const t = new THREE.Box3().setFromObject(g.scene).getSize(new THREE.Vector3());
     modeles[n] = normaliser(g.scene, taille * (t.y / Math.max(t.x, t.y, t.z)));
     modeles[n].userData.nom = n;
+    // un objet sans animation n'est dessiné que s'il est devant la caméra
+    if (!g.animations?.length) modeles[n].traverse((m) => { if (m.isMesh && !m.isSkinnedMesh) m.frustumCulled = true; });
   }));
 }
 /** Copie d'un objet chargé (géométrie et textures partagées). Posé sur y = 0, centré. */
@@ -111,33 +113,26 @@ function foret(avecChemin = true) {
     chemin.position.y = 0.01;
     chemin.receiveShadow = true;
     scene.add(chemin);
-    for (const x of [-0.68, 0.68]) {
-      for (let i = 0; i < 24; i++) {
-        const trait = new THREE.Mesh(new THREE.PlaneGeometry(0.09, 1.3), new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: 0.75 }));
-        trait.rotation.x = -Math.PI / 2;
-        trait.position.set(x, 0.02, -i * 3 + 6);
-        scene.add(trait);
-        decor.push({ o: trait, pas: 72 });
-      }
-    }
+    // tous les traits en un seul dessin : ils se répètent tous les 3 m, il suffit de reculer d'un cran
+    const traits = [];
+    for (const x of [-0.68, 0.68]) for (let i = 0; i < 24; i++) traits.push(new THREE.PlaneGeometry(0.09, 1.3).rotateX(-Math.PI / 2).translate(x, 0.02, -i * 3 + 6));
+    const trait = new THREE.Mesh(mergeGeometries(traits), new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: 0.75 }));
+    trait.frustumCulled = false;
+    scene.add(trait);
+    decor.push({ o: trait, pas: 3, bord: 2 });
   } else {
     scene.fog = null;
   }
   const tronc = new THREE.CylinderGeometry(0.16, 0.22, 1, 8);
   const feuille = new THREE.ConeGeometry(0.9, 1.6, 9);
   const verts = ['#2e8b57', '#3aa565', '#1f5b45'];
+  // un sapin = un seul dessin (couleurs dans les sommets) ; trois modèles suffisent pour les 26
+  const peinte = (g, couleur) => { const c = new THREE.Color(couleur), n = g.attributes.position.count, t = new Float32Array(n * 3); for (let i = 0; i < n; i++) c.toArray(t, i * 3); return g.setAttribute('color', new THREE.BufferAttribute(t, 3)); };
+  const sapins = [0, 1, 2].map((i) => mergeGeometries([peinte(tronc.clone().translate(0, 0.5, 0), '#8a5a33'), ...[0, 1, 2].map((k) => peinte(feuille.clone().scale(1 - k * 0.22, 1 - k * 0.22, 1 - k * 0.22).translate(0, 1.4 + k * 0.7, 0), verts[(i + k) % 3]))]));
+  const bois = new THREE.MeshLambertMaterial({ vertexColors: true });
   for (let i = 0; i < 26; i++) {
-    const a = new THREE.Group();
-    const t = new THREE.Mesh(tronc, new THREE.MeshLambertMaterial({ color: '#8a5a33' }));
-    t.position.y = 0.5;
-    a.add(t);
-    for (let k = 0; k < 3; k++) {
-      const f = new THREE.Mesh(feuille, new THREE.MeshLambertMaterial({ color: verts[(i + k) % 3] }));
-      f.position.y = 1.4 + k * 0.7;
-      f.scale.setScalar(1 - k * 0.22);
-      f.castShadow = true;
-      a.add(f);
-    }
+    const a = new THREE.Mesh(sapins[i % 3], bois);
+    a.castShadow = true;
     const cote = i % 2 ? 1 : -1;
     a.position.set(cote * (3.6 + ((i * 37) % 50) / 10), 0, -i * 2.8 + 6);
     a.scale.setScalar(0.9 + ((i * 13) % 7) / 10);
@@ -149,7 +144,7 @@ function foret(avecChemin = true) {
 function defiler(dz) {
   for (const d of decor) {
     d.o.position.z += dz;
-    if (d.o.position.z > 8) d.o.position.z -= d.pas;
+    if (d.o.position.z > (d.bord ?? 8)) d.o.position.z -= d.pas;
   }
 }
 
@@ -162,19 +157,22 @@ function placerJauge() {
   j.style.top = q && !q.hidden ? `${q.getBoundingClientRect().bottom + 8}px` : '';
 }
 
+/** N'écrit que ce qui change : beaucoup de jeux mettent l'affichage à jour à chaque image, et chaque écriture refait la mise en page. */
+const ecrire = (el, t) => { if (el.textContent !== String(t)) el.textContent = t; };
+
 const hud = {
   /** Score affiché en haut à gauche (⭐ n). */
-  score(n) { etat.score = n; $('#score').textContent = `⭐ ${n}`; },
+  score(n) { etat.score = n; ecrire($('#score'), `⭐ ${n}`); },
   /** Cœurs en haut à droite ; `null` les cache. */
   vies(n) { etat.vies = n; $('#vies').hidden = n === null; $('#vies').textContent = n > 0 ? '🧡'.repeat(n) : ''; },
   /** Barre orange du haut, de 1 (pleine) à 0 (vide) : temps restant ou avancement. */
-  temps(ratio) { $('#temps').style.width = `${Math.max(0, Math.min(1, ratio)) * 100}%`; },
+  temps(ratio) { const l = `${(Math.max(0, Math.min(1, ratio)) * 100).toFixed(1)}%`; if (l !== hud.l) $('#temps').style.width = hud.l = l; },
   /** Petite consigne sous la barre du haut. */
-  consigne(t) { $('#consigne').textContent = t; },
+  consigne(t) { ecrire($('#consigne'), t); },
   /** Grand cartouche blanc (question, phrase à lire) ; `null` le cache. */
-  question(t) { $('#question').hidden = t === null; if (t !== null) $('#question').textContent = t; placerJauge(); },
+  question(t) { if (hud.q === t) return; hud.q = t; $('#question').hidden = t === null; if (t !== null) $('#question').textContent = t; placerJauge(); },
   /** Jauge violette avec un texte (« La machine apprend : 3 / 12 ») ; `null` la cache. */
-  jauge(texte, ratio = 0) { $('#jauge').hidden = texte === null; if (texte !== null) { $('#jauge span').textContent = texte; $('#jauge i').style.width = `${ratio * 100}%`; placerJauge(); } },
+  jauge(texte, ratio = 0) { const j = `${texte} ${ratio.toFixed(3)}`; if (hud.j === j) return; hud.j = j; $('#jauge').hidden = texte === null; if (texte !== null) { $('#jauge span').textContent = texte; $('#jauge i').style.width = `${ratio * 100}%`; placerJauge(); } },
   /** Message qui rebondit au milieu de l'écran (« Bravo ! »). Vert par défaut, rouge '#C0392B' pour une erreur. */
   bandeau(texte, couleur = '#1F5B45', duree = 1100) {
     const b = $('#bandeau');
@@ -284,12 +282,12 @@ function majAnimations(dt) {
   }
 }
 
-const etincelles = [];
+const etincelles = [], GRAIN = new THREE.SphereGeometry(0.07, 6, 6);
 /** Gerbe d'étincelles à une position (or par défaut, rouge pour une erreur). */
 function etinceler(pos, couleur = '#F2B33D') {
-  const g = new THREE.SphereGeometry(0.07, 6, 6);
+  const matiere = new THREE.MeshBasicMaterial({ color: couleur, transparent: true });
   for (let i = 0; i < 10; i++) {
-    const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: couleur, transparent: true }));
+    const m = new THREE.Mesh(GRAIN, matiere);
     m.position.copy(pos);
     const a = (i / 10) * Math.PI * 2;
     scene.add(m);
@@ -303,7 +301,7 @@ function majEtincelles(dt) {
     e.v.y -= 9 * dt;
     e.m.position.addScaledVector(e.v, dt);
     e.m.material.opacity = 1 - e.t / 0.7;
-    if (e.t > 0.7) { scene.remove(e.m); etincelles.splice(i, 1); }
+    if (e.t > 0.7) { scene.remove(e.m); e.m.material.dispose(); etincelles.splice(i, 1); }
   }
 }
 
@@ -354,6 +352,19 @@ export const api = {
   melanger: (t) => { const a = [...t]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; },
 };
 
+/**
+ * Prépare tout avant « 3, 2, 1 » : les matériaux sont compilés, et les objets qui n'apparaîtront que plus tard sont dessinés une
+ * fois, minuscules, pour que leur première apparition ne bloque pas une image en pleine partie. Renvoie ce groupe, à enlever ensuite.
+ */
+async function prechauffer() {
+  const reserve = new THREE.Group();
+  for (const o of Object.values(modeles)) { const c = o.clone(true); c.traverse((m) => { m.frustumCulled = false; }); reserve.add(c); }
+  reserve.scale.setScalar(0.0001);
+  scene.add(reserve);
+  await Promise.race([renderer.compileAsync(scene, camera).catch(() => {}), new Promise((ok) => setTimeout(ok, 2500))]);
+  return reserve;
+}
+
 export async function lancer(jeux) {
   const id = params.get('jeu') || 'course';
   api.id = id;
@@ -368,24 +379,25 @@ export async function lancer(jeux) {
     api.config = await fetch('/config.json').then((r) => r.json()).catch(() => ({}));
     await chargerRenardeau();
     const maj = await jeu.creer(api);
+    const reserve = await prechauffer();
     $('#chargement').remove();
     envoyer('pret', { jeu: id });
-    const horloge = new THREE.Clock();
     const compte = $('#compte');
+    renard.mixer.update(0); animaux.maj(0); // tout le monde prend la pose pendant le décompte
     for (const c of ['3', '2', '1', 'Partez !']) {
       compte.textContent = c;
       compte.classList.remove('pop'); void compte.offsetWidth; compte.classList.add('pop');
       renderer.render(scene, camera);
+      reserve.removeFromParent();
       await new Promise((r) => setTimeout(r, params.has('vite') ? 30 : 750));
     }
     compte.remove();
-    etat.enPause = false;
-    horloge.getDelta();
-    document.addEventListener('visibilitychange', () => { etat.enPause = document.hidden; horloge.getDelta(); });
-    renderer.setAnimationLoop(() => {
+    let pas = tempsLisse();
+    const qualite = qualiteAuto(renderer, soleil);
+    const image = (t) => {
       // ?vite (tests) : le temps du jeu avance 4 fois plus vite
-      const dt = Math.min(horloge.getDelta(), 0.05) * (params.has('vite') ? 4 : 1);
-      if (etat.enPause) return;
+      const dt = pas(t) * (params.has('vite') ? 4 : 1);
+      qualite(t);
       etat.temps += dt;
       renard.vie.avant();
       renard.mixer.update(dt);
@@ -395,7 +407,8 @@ export async function lancer(jeux) {
       if (!etat.fini && maj) maj(dt);
       majEtincelles(dt);
       renderer.render(scene, camera);
-    });
+    };
+    veiller(() => { etat.enPause = false; pas = tempsLisse(); renderer.setAnimationLoop(image); }, () => { etat.enPause = true; renderer.setAnimationLoop(null); });
   } catch (e) {
     const c = $('#chargement');
     if (c) c.textContent = 'Oups, le jeu ne se lance pas sur cet appareil.';

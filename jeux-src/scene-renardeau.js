@@ -9,7 +9,7 @@
 // en marchant puis fait coucou).
 import * as THREE from 'three';
 import { animerBouche, poserBouche } from './bouche.js';
-import { envoyer, charger, normaliser, creerRendu, ombreDouce, creerAnimateur, piloteRenardeau, boucleImages, BRAVOS, REPOS } from './commun.js';
+import { envoyer, charger, normaliser, creerRendu, ombreDouce, creerAnimateur, piloteRenardeau, boucleImages, qualiteAuto, BRAVOS, REPOS } from './commun.js';
 
 const HAUTEUR = 1.7;
 
@@ -202,7 +202,7 @@ async function demarrer() {
     const regler = await poserBouche(gltf.scene);
     pilote = piloteRenardeau(gltf, { vivant: true });
     if (regler) pilote.levres = animerBouche(regler);
-    boucleImages(renderer, image);
+    boucleImages(renderer, image, 0.05, qualiteAuto(renderer));
     if (entreeFinie) {
       pilote.lancer(REPOS, true);
       while (enAttente.length) enAttente.shift()();

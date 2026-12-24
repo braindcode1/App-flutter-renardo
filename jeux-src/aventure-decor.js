@@ -90,14 +90,16 @@ function ilesFlottantes(plan) {
     const route = new THREE.Mesh(anneau, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.35, emissive: '#ffffff', emissiveIntensity: 0.06, side: THREE.DoubleSide })); route.position.y = plan.base - 0.02; route.receiveShadow = true; out.add(route);
     for (const c of [-2.6, 2.6]) { const bord = maille(new THREE.TorusGeometry(R + c, 0.16, 8, N).rotateX(Math.PI / 2), '#fff6d8', { lueur: 0.25 }); bord.position.y = plan.base + 0.06; out.add(bord); }
   }
+  const lattes = teintes.map(() => []);
   for (const [a, b] of plan.chemins) {
     const l = Math.hypot(b[0] - a[0], b[1] - a[1]), angle = Math.atan2(b[0] - a[0], b[1] - a[1]);
     for (let s = 0.5, i = 0; s < l; s += 1, i++) {
       const x = a[0] + (b[0] - a[0]) * s / l, z = a[1] + (b[1] - a[1]) * s / l;
       if (plan.plats.some((p) => Math.hypot(x - p.x, z - p.z) < p.r + 0.8)) continue;
-      const m = new THREE.Mesh(planche, teintes[i % 6]); m.position.set(x, plan.base - 0.15, z); m.rotation.y = angle; m.receiveShadow = true; out.add(m);
+      lattes[i % 6].push(new THREE.Matrix4().makeRotationY(angle).setPosition(x, plan.base - 0.15, z));
     }
   }
+  lattes.forEach((l, k) => { if (!l.length) return; const m = new THREE.InstancedMesh(planche, teintes[k], l.length); l.forEach((x, i) => m.setMatrixAt(i, x)); m.receiveShadow = true; m.computeBoundingSphere(); out.add(m); }); // un seul dessin par couleur
   return out;
 }
 

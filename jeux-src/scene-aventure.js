@@ -32,7 +32,10 @@ const FRUITS = ['fraise', 'carotte', 'citrouille', 'melon', 'orange', 'banane', 
 const GARDIENS = { terre: 'ours', feu: 'lion', eau: 'tortue', vent: 'chouette', air: 'faon' };
 const NOMS = { terre: 'Terre', feu: 'Feu', eau: 'Eau', vent: 'Vent', air: 'Air', harmonie: 'Harmonie', arbre: 'Arbre-Livre', ile: 'Mon île', famille: 'Ma famille' };
 const PAPIER = { terre: ['ton kart', 'Le grand prix des karts'], feu: ['ton petit train', 'Le petit train à vapeur'], eau: ['ton bateau', 'La caravelle en papier'], vent: ['ton avion', "L'avion du tour du monde"], air: ['ta fusée', 'La fusée des tables'] };
-const VITESSE = { marche: 2.6, course: 5.4 };
+/** En mètres par seconde. Avec les meilleures baskets et le sprint, il reste juste derrière le plus lent des karts (11). */
+const VITESSE = { pas: 1.6, trot: 3.8, course: 7.6, sprint: 1.15 };
+/** De 0 à 1, le même mouvement quel que soit le nombre d'images par seconde. */
+const doux = (vite, dt) => 1 - Math.exp(-vite * dt);
 
 let g3d;
 let renderer, scene, camera, soleil, ambiance, pilote, renard, ombre;
@@ -40,10 +43,10 @@ let donnees = null, monde = null; // { id, plan, groupe, objets, passerelles, ma
 let temps = 0, enPause = false, parle = false, coeurs = 3, transition = false;
 const { animer, maj: majAnimations } = creerAnimateur();
 const joueur = { x: 0, z: 0, y: 0, cap: Math.PI, vitesse: 0, geste: 0, saut: null, vehicule: null };
-const cam = { lacet: 0, hauteur: 0.36, distance: 7.4, libre: 0, cible: new THREE.Vector3() };
+const cam = { lacet: 0, hauteur: 0.36, distance: 7.4, libre: 0, cible: new THREE.Vector3(), but: new THREE.Vector3() };
 const kart = { actif: false, id: null, objet: null, anim: null, v: 11, t: 2.5, turbo: 0, etoile: 0, roule: 0, penche: 0, fichier: null };
 let finPieces = 0, jeu = null, menus = null, cinema = null, tuto = null, modeleEtoile = null;
-const manche = { id: null, x: 0, y: 0, ox: 0, oy: 0 }, touches = new Set();
+const manche = { id: null, x: 0, y: 0, ox: 0, oy: 0, R: 56, morte: 0.1, pleine: 0.86 }, touches = new Set();
 const gabarits = new Map(), equipe = [];
 let proche = null; // l'objet à portée du bouton
 
@@ -57,10 +60,17 @@ async function modele(chemin, taille, emprise = false) {
   const x = await gabarit(chemin);
   if (!x) return null;
   const copie = cloner(x.scene); copie.rotation.y += AVANT[chemin.split('/').pop()] || 0; const objet = normaliser(copie, taille, emprise);
-  objet.traverse((m) => { if (m.isMesh) m.receiveShadow = true; });
-  return { objet, anim: x.animations.length ? animateur(copie, x.animations) : null };
+  const bouge = x.animations.length > 0; objet.traverse((m) => { if (m.isMesh) { m.receiveShadow = true; if (!bouge && !m.isSkinnedMesh) m.frustumCulled = true; } });
+  if (bouge) { const t = new THREE.Box3().setFromObject(objet).getSize(new THREE.Vector3()); acteurs.push({ objet, copie, h: t.y / 2, r: t.length() * 0.65 + 2.5 }); }
+  return { objet, anim: bouge ? animateur(copie, x.animations) : null };
 }
 
+/** Les modèles animés : trois.js ne sait pas s'ils sont dans l'image ; on le vérifie ici, avec de la marge pour leur ombre. */
+let acteurs = []; const champ3d = new THREE.Frustum(), vueCam = new THREE.Matrix4(), bulle3d = new THREE.Sphere();
+function trierActeurs() {
+  camera.updateMatrixWorld(); champ3d.setFromProjectionMatrix(vueCam.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse));
+  for (const a of acteurs) { if (!a.objet.parent) { a.copie.visible = true; continue; } a.objet.getWorldPosition(bulle3d.center); bulle3d.center.y += a.h; bulle3d.radius = a.r; a.copie.visible = champ3d.intersectsSphere(bulle3d); }
+}
 /** Un objet sculpté du décor (immobile, caché quand il est derrière la caméra) ; rien si le fichier manque : le dessin simple prend sa place. */
 async function sculpte(nom, haut) { const m = await modele(`aventure/${nom}`, haut); if (!m) return null; m.objet.traverse((x) => { x.frustumCulled = true; }); return m.objet; }
 /** Les pièces, les panneaux et les vilains ne sont pas dans le film des contes : la caméra ne voit plus leur calque. */
@@ -138,7 +148,7 @@ async function semerDecor(plan, style) {
     const lieux = [];
     for (let i = 0; i < n; i++) { const p = libre(['arbre', 'cerisier', 'sapin'].includes(nom) ? 4.6 : rayon ? 3.4 : 2.7, ['arbre', 'cerisier', 'sapin'].includes(nom) ? 3.2 : 0); if (!p) continue; const e = (0.75 + r() * 0.6) * (fabrique ? taille : 1); lieux.push([p[0], p[1] - 0.05, p[2], r() * 6.3, e]); if (rayon) mur(p[0], p[2], fabrique ? rayon * e * 0.42 : rayon * e * 0.62); if (['arbre', 'cerisier', 'sapin'].includes(nom)) monde.feuillages.push([p[0], p[2], e * (nom === 'sapin' ? 1.7 : 2.1)]); }
     if (!lieux.length) return;
-    if (bois3d.length) return bois3d.forEach((o, k) => { const l = lieux.filter((_, i) => i % bois3d.length === k); if (l.length) monde.groupe.add(D.semer(o, l)); });
+    if (bois3d.length) return bois3d.forEach((o, k) => { const l = lieux.filter((_, i) => i % bois3d.length === k); if (!l.length) return; const s = D.semer(o, l); if (nom === 'buisson') s.traverse((x) => { x.castShadow = false; }); monde.groupe.add(s); });
     const pierres = nom === 'rocher' ? (await Promise.all(ROCHERS.map(([n, h]) => sculpte(n, h)))).filter(Boolean) : []; if (monde.plan !== plan) return;
     if (!pierres.length) return monde.groupe.add(D.semer(m.objet, lieux));
     pierres.forEach((o, k) => { const l = lieux.filter((_, i) => i % pierres.length === k).map(([x, y, z, a, e]) => [x, y - 0.12, z, a, e * 0.72]); if (l.length) monde.groupe.add(D.semer(teinter(o, plan.monde), l)); });
@@ -386,9 +396,30 @@ async function village2(plan) {
   poser(D.etabli(), -9, 1, 0.8); mur(-9, 1, 0.9); objet(-8.4, 2, 2.8, ['Ranger', "L'arbre de la famille"], () => menus.arbre(), { icone: 'coeur', type: 'atelier' });
 }
 
-async function construire(id) {
+/** Le monde se prépare sans être montré, puis tout part d'un coup vers la carte graphique : plus rien à compiler pendant la partie. */
+let prepare = false;
+async function construire(id) { prepare = true; try { await batir(id); await prechauffer(); } finally { prepare = false; mesure.n = mesure.t = 0; } }
+async function prechauffer() {
+  const remis = [], images = new Set(), temoin = eclabousser(joueur.x, joueur.y - 30, joueur.z, '#ffffff', 1);
+  scene.traverse((m) => {
+    if (m.isMesh && !m.isInstancedMesh && !m.isSkinnedMesh && m.castShadow) { m.geometry.boundingSphere || m.geometry.computeBoundingSphere(); m.updateWorldMatrix(true, false); if (m.geometry.boundingSphere.radius * m.matrixWorld.getMaxScaleOnAxis() < 0.28) m.castShadow = false; } // l'ombre d'un œil ou d'un bouton ne se voit pas
+    remis.push([m, m.visible, m.frustumCulled]); m.visible = true; m.frustumCulled = false;
+    for (const x of [m.material].flat()) if (x) for (const v of Object.values(x)) if (v?.isTexture && v.image) images.add(v);
+  });
+  try {
+    for (const t of images) renderer.initTexture(t);
+    await renderer.compileAsync(scene, camera); renderer.setViewport(0, 0, 2, 2); renderer.render(scene, camera);
+  } catch (e) { console.warn('préparation', e); } finally {
+    for (const [m, v, f] of remis) { m.visible = v; m.frustumCulled = f; } temoin.t = 9; cadrer();
+  }
+}
+async function batir(id) {
   const ile = id === 'ile' ? reparer(donnees.piste) : null, plan = planifier(id, (donnees.mondes[id]?.villages || []).map((v) => v.id), ile && { theme: ile.theme, piste: pisteLibre(ile.r), places: emplacements(ile.r) }), peau = plan.monde, style = D.STYLES[peau];
-  if (monde) { scene.remove(monde.groupe); monde.groupe.traverse((m) => { if (m.isInstancedMesh) m.dispose(); }); }
+  if (monde) { // l'ancien monde rend toute sa mémoire (ce qui sert encore sera renvoyé à la carte graphique)
+    scene.remove(monde.groupe); for (const a of equipe) monde.groupe.remove(a.objet);
+    monde.groupe.traverse((m) => { if (m.isInstancedMesh) m.dispose(); m.geometry?.dispose(); m.skeleton?.dispose(); if (m.isSprite && m.material.map?.isCanvasTexture) m.material.map.dispose(); m.material?.uniforms?.fond?.value?.dispose(); });
+    acteurs = acteurs.filter((a) => { let q = a.objet; while (q.parent) q = q.parent; return q === scene || equipe.some((e) => e.objet === a.objet); });
+  }
   monde = { id, plan, piste: plan.piste || (plan.anneau ? pisteAnneau(plan.anneau) : null), groupe: new THREE.Group(), objets: [], murs: [], passerelles: [], feuillages: [], couverts: [], gens: null, majs: [], mixers: [], aPrendre: [], lointains: [], suivis: 0 };
   scene.add(monde.groupe);
   scene.fog = new THREE.Fog(style.brume, 38, 165); soleil.color.set(style.soleil); ambiance.color.set(style.bas).lerp(new THREE.Color('#ffffff'), 0.55); cam.distance = id === 'arbre' ? 10.5 : id === 'harmonie' ? 10 : 8.4; cam.recul = cam.distance; cam.hauteur = id === 'arbre' ? 0.3 : 0.38; ambiance.groundColor.set(style.herbe[1]);
@@ -442,12 +473,16 @@ let rond = null;
 function etincelle() { // un point lumineux, plutôt qu'un carré
   if (rond) return rond; const c = document.createElement('canvas'); c.width = c.height = 32; const x = c.getContext('2d'), g = x.createRadialGradient(16, 16, 0, 16, 16, 16); g.addColorStop(0, '#fff'); g.addColorStop(0.45, '#ffffffee'); g.addColorStop(1, '#fff0'); x.fillStyle = g; x.fillRect(0, 0, 32, 32); rond = new THREE.CanvasTexture(c); return rond;
 }
+const repos3d = []; // les gerbes finies resservent : rien à créer pendant la course
 function eclabousser(x, y, z, couleur, n = 24) {
-  const p = new THREE.Points(new THREE.BufferGeometry().setAttribute('position', new THREE.Float32BufferAttribute(Array.from({ length: n }, () => [x, y, z]).flat(), 3)), new THREE.PointsMaterial({ color: couleur, map: etincelle(), size: 0.34, transparent: true, depthWrite: false }));
-  scene.add(p); etincelles.push({ p, t: 0, v: Array.from({ length: n }, () => [(Math.random() - 0.5) * 5, 1.5 + Math.random() * 4, (Math.random() - 0.5) * 5]) });
+  n = Math.min(n, 64); let e = repos3d.pop();
+  if (!e) { const p = new THREE.Points(new THREE.BufferGeometry().setAttribute('position', new THREE.BufferAttribute(new Float32Array(192), 3).setUsage(THREE.DynamicDrawUsage)), new THREE.PointsMaterial({ map: etincelle(), size: 0.34, transparent: true, depthWrite: false })); p.frustumCulled = false; e = { p, v: new Float32Array(192) }; }
+  const a = e.p.geometry.attributes.position; e.t = 0; e.n = n; e.p.material.color.set(couleur); e.p.material.opacity = 1; e.p.geometry.setDrawRange(0, n);
+  for (let i = 0; i < n; i++) { a.setXYZ(i, x, y, z); e.v[i * 3] = (Math.random() - 0.5) * 5; e.v[i * 3 + 1] = 1.5 + Math.random() * 4; e.v[i * 3 + 2] = (Math.random() - 0.5) * 5; }
+  a.needsUpdate = true; scene.add(e.p); etincelles.push(e); return e;
 }
 function majEtincelles(dt) {
-  for (let i = etincelles.length - 1; i >= 0; i--) { const e = etincelles[i], a = e.p.geometry.attributes.position; e.t += dt; e.v.forEach((v, k) => { v[1] -= 6 * dt; a.setXYZ(k, a.getX(k) + v[0] * dt, a.getY(k) + v[1] * dt, a.getZ(k) + v[2] * dt); }); a.needsUpdate = true; e.p.material.opacity = Math.max(0, 1 - e.t / 1.3); if (e.t > 1.3) { scene.remove(e.p); e.p.geometry.dispose(); e.p.material.dispose(); etincelles.splice(i, 1); } }
+  for (let i = etincelles.length - 1; i >= 0; i--) { const e = etincelles[i], a = e.p.geometry.attributes.position; e.t += dt; for (let k = 0; k < e.n * 3; k += 3) { e.v[k + 1] -= 6 * dt; for (let c = 0; c < 3; c++) a.array[k + c] += e.v[k + c] * dt; } a.needsUpdate = true; e.p.material.opacity = Math.max(0, 1 - e.t / 1.3); if (e.t > 1.3) { scene.remove(e.p); etincelles.splice(i, 1); repos3d.push(e); } }
 }
 function texte(titre, sous, couleur) {
   const c = document.createElement('canvas'); c.width = 512; c.height = 160; const x = c.getContext('2d');
@@ -569,11 +604,12 @@ function bouger(dt) {
   let mx = manche.x, my = manche.y;
   if (touches.size) { mx = (touches.has('ArrowRight') ? 1 : 0) - (touches.has('ArrowLeft') ? 1 : 0); my = (touches.has('ArrowDown') ? 1 : 0) - (touches.has('ArrowUp') ? 1 : 0); }
   let force = Math.min(1, Math.hypot(mx, my));
+  if (force > 0.3 && !parle) joueur.geste = 0; // dès qu'on pousse le rond, il repart : un geste ne bloque jamais
   if (parle || transition || joueur.geste > 0) force = 0;
-  const but = force < 0.12 ? 0 : force < 0.6 ? VITESSE.marche : (VITESSE.course + donnees.baskets * K.EQUIPEMENT.baskets.gain) * (joueur.elan > 1.4 ? 1.22 : 1); joueur.elan = force > 0.92 && !kart.actif && joueur.vitesse > 3 ? (joueur.elan || 0) + dt : 0; // à fond un moment : il sprinte
-  if (joueur.elan > 1.4 && Math.floor(temps * 7) !== Math.floor((temps - dt) * 7)) eclabousser(joueur.x, joueur.y + 0.1, joueur.z, '#fff4dc', 3);
-  if (kart.actif) conduire(dt, force, mx, my); else joueur.vitesse += (but - joueur.vitesse) * Math.min(1, dt * 9);
-  if (force >= 0.12 && !kart.actif) joueur.cap = angleVers(joueur.cap, Math.atan2(mx, my) + cam.lacet, Math.min(1, dt * 11));
+  const max = (VITESSE.course + donnees.baskets * K.EQUIPEMENT.baskets.gain) * (joueur.elan > 0.9 ? VITESSE.sprint : 1), but = force <= 0 ? 0 : force < 0.45 ? VITESSE.pas + (VITESSE.trot - VITESSE.pas) * force / 0.45 : VITESSE.trot + (max - VITESSE.trot) * Math.min(1, (force - 0.45) / 0.45); joueur.elan = force > 0.92 && !kart.actif && joueur.vitesse > 3 ? (joueur.elan || 0) + dt : 0; // à fond un moment : il sprinte
+  if (joueur.elan > 0.9 && Math.floor(temps * 7) !== Math.floor((temps - dt) * 7)) eclabousser(joueur.x, joueur.y + 0.1, joueur.z, '#fff4dc', 3);
+  if (kart.actif) conduire(dt, force, mx, my); else joueur.vitesse += (but - joueur.vitesse) * doux(but > joueur.vitesse ? 11 : 14, dt);
+  if (force > 0 && !kart.actif) joueur.cap = angleVers(joueur.cap, Math.atan2(mx, my) + cam.lacet, doux(17, dt));
   if (joueur.saut) { // il saute tout seul une marche ou un petit vide
     const s = joueur.saut; s.t += dt / s.duree; const k = Math.min(1, s.t); joueur.x = s.x0 + (s.x1 - s.x0) * k; joueur.z = s.z0 + (s.z1 - s.z0) * k; joueur.y = s.y0 + (s.y1 - s.y0) * k + Math.sin(k * Math.PI) * s.h; if (k >= 1) joueur.saut = null;
   } else if (joueur.vitesse > 0.15) {
@@ -587,17 +623,17 @@ function bouger(dt) {
     }
     for (const [x, z, r] of monde.murs) { const ex = joueur.x - x, ez = joueur.z - z, d = Math.hypot(ex, ez), m = r + (kart.actif ? 0.9 : 0.35); if (d < m && d > 0.001) { const nx = x + ex / d * m, nz = z + ez / d * m; if (auSec(nx, nz)) { joueur.x = nx; joueur.z = nz; } } }
   }
-  if (!joueur.saut) joueur.y += (sol(joueur.x, joueur.z) - joueur.y) * Math.min(1, dt * 16);
+  if (!joueur.saut) joueur.y += (sol(joueur.x, joueur.z) - joueur.y) * doux(20, dt);
   if (kart.actif) { if (pilote.courante !== REPOS) pilote.jouer(REPOS); }
   else if (joueur.air > 0.02) { /* en l'air : il garde sa pose de saut */ }
-  else if (joueur.geste <= 0) { const n = joueur.vitesse > 3.6 ? 'Running' : joueur.vitesse > 0.4 ? 'Walking' : REPOS; if (pilote.courante !== n && !(n === REPOS && parle)) pilote.jouer(n, { boucle: true }); }
+  else if (joueur.geste <= 0) { const n = joueur.vitesse > 3.6 ? 'Running' : joueur.vitesse > 0.4 ? 'Walking' : REPOS; if (pilote.courante !== n && !(n === REPOS && parle)) pilote.jouer(n, { boucle: true }); if (n !== REPOS && pilote.actions[n]) pilote.actions[n].timeScale = THREE.MathUtils.clamp(joueur.vitesse / (n === 'Running' ? 5.6 : 2.5), 0.75, 1.6); } // ses pas suivent sa vitesse
   if (!parle) for (let i = monde.aPrendre.length - 1; i >= 0; i--) { const a = monde.aPrendre[i]; if (Math.hypot(a.x - joueur.x, a.z - joueur.z) < 1.1) { monde.aPrendre.splice(i, 1); a.prendre(); } }
 }
 function suivre(dt) {
   if (kart.actif) return;
   equipe.forEach((a, i) => {
     const c = i ? 1 : -1, bx = joueur.x - Math.sin(joueur.cap) * 1.7 + Math.cos(joueur.cap) * c * 1.25, bz = joueur.z - Math.cos(joueur.cap) * 1.7 - Math.sin(joueur.cap) * c * 1.25;
-    const d = Math.hypot(bx - a.x, bz - a.z), k = Math.min(1, dt * (d > 5 ? 6 : 2.6));
+    const d = Math.hypot(bx - a.x, bz - a.z), k = doux(d > 3 ? 7 : 3.4, dt);
     a.objet.visible = !joueur.vehicule;
     if (d > 0.35) { const nx = a.x + (bx - a.x) * k, nz = a.z + (bz - a.z) * k; a.objet.rotation.y = angleVers(a.objet.rotation.y, Math.atan2(bx - a.x, bz - a.z), Math.min(1, dt * 8)); if (auSec(nx, nz) || d > 7) { a.x = nx; a.z = nz; } }
     a.objet.position.set(a.x, Math.max(sol(a.x, a.z), monde.plan.mer) + (d > 0.6 ? Math.abs(Math.sin(temps * 10 + i)) * 0.22 : 0), a.z);
@@ -605,8 +641,8 @@ function suivre(dt) {
 }
 function filmer(dt) {
   cam.libre = Math.max(0, cam.libre - dt);
-  if (!cam.libre && joueur.vitesse > 1 && !joueur.vehicule && kart.actif) cam.lacet = angleVers(cam.lacet, joueur.cap - Math.PI, Math.min(1, dt * 2.6));
-  else if (!cam.libre && joueur.vitesse > 1 && !joueur.vehicule) { const arriere = Math.abs(Math.sin((joueur.cap - Math.PI - cam.lacet) / 2)) > 0.93; if (!arriere) cam.lacet = angleVers(cam.lacet, joueur.cap - Math.PI, Math.min(1, dt * 0.85)); }
+  if (!cam.libre && joueur.vitesse > 1 && !joueur.vehicule && kart.actif) cam.lacet = angleVers(cam.lacet, joueur.cap - Math.PI, doux(2.6, dt));
+  else if (!cam.libre && joueur.vitesse > 1 && !joueur.vehicule) { const arriere = Math.abs(Math.sin((joueur.cap - Math.PI - cam.lacet) / 2)) > 0.93; if (!arriere) cam.lacet = angleVers(cam.lacet, joueur.cap - Math.PI, doux(0.95, dt)); }
   if (joueur.vehicule) cam.lacet = angleVers(cam.lacet, joueur.cap - Math.PI, Math.min(1, dt * 1.2));
   const debout = innerHeight > innerWidth, dessous = monde.couverts.some(([x, z, r]) => Math.hypot(x - joueur.x, z - joueur.z) < r); cam.bas = (cam.bas || 0) + ((dessous ? 1 : 0) - (cam.bas || 0)) * Math.min(1, dt * 5); const h = cam.hauteur + (0.1 - cam.hauteur) * cam.bas; // sous un tunnel, la caméra descend et se rapproche
   // un arbre ou un mur entre la caméra et lui : la caméra se rapproche
@@ -615,15 +651,20 @@ function filmer(dt) {
   d += (3.9 - d) * cam.bas;
   if (cam.bas < 0.3) for (const [mx, mz, mr] of monde.murs) { const ex = mx - joueur.x, ez = mz - joueur.z, le = ex * Math.sin(cam.lacet) + ez * Math.cos(cam.lacet), cote = Math.abs(ex * Math.cos(cam.lacet) - ez * Math.sin(cam.lacet)), large = mr + 0.5; if (le > 0.8 && le < d + large && cote < large) d = Math.max(3.1, Math.min(d, le - large * 0.75)); }
   for (const [fx, fz, fr] of monde.feuillages) { const ex = fx - joueur.x, ez = fz - joueur.z, le = ex * Math.sin(cam.lacet) + ez * Math.cos(cam.lacet), cote = Math.abs(ex * Math.cos(cam.lacet) - ez * Math.sin(cam.lacet)); if (le > 0 && le < d + fr && cote < fr) d = Math.max(3.4, Math.min(d, le - Math.sqrt(Math.max(0, fr * fr - cote * cote)))); }
-  cam.recul = (cam.recul ?? d) + (d - (cam.recul ?? d)) * Math.min(1, dt * (d < (cam.recul ?? d) ? 9 : 2)); d = cam.recul;
+  // elle s'approche en douceur, et attend un peu avant de reculer : plus de va-et-vient en longeant les arbres
+  cam.recul ??= d; if (d < cam.recul - 0.05) cam.attend = 0.7; else cam.attend = Math.max(0, (cam.attend || 0) - dt); if (d < cam.recul || !cam.attend) cam.recul += (d - cam.recul) * doux(d < cam.recul ? 6 : 1.6, dt); d = cam.recul;
   const x = joueur.x + Math.sin(cam.lacet) * Math.cos(h) * d, z = joueur.z + Math.cos(cam.lacet) * Math.cos(h) * d;
-  cam.cible.lerp(new THREE.Vector3(joueur.x, joueur.y + 1.45 + joueur.air * 0.35, joueur.z), Math.min(1, dt * 10));
+  cam.cible.lerp(cam.but.set(joueur.x, joueur.y + 1.45 + joueur.air * 0.35, joueur.z), doux(12, dt));
   const y = Math.max(cam.cible.y + Math.sin(h) * d + 0.25, sol(x, z) + 0.9);
-  camera.position.lerp(new THREE.Vector3(x, y, z), Math.min(1, dt * 9)); camera.lookAt(cam.cible);
+  camera.position.lerp(cam.but.set(x, y, z), doux(10, dt)); camera.lookAt(cam.cible);
   monde.ciel.position.set(camera.position.x, 0, camera.position.z);
   eclairer(joueur);
 }
-function eclairer({ x, y, z }) { soleil.position.set(x - 11, y + 19, z + 9); soleil.target.position.set(x, y, z); soleil.target.updateMatrixWorld(); }
+const versSoleil = new THREE.Vector3(-11, 19, 9), droiteS = new THREE.Vector3(0, 1, 0).cross(versSoleil).normalize(), hautS = versSoleil.clone().cross(droiteS).normalize(), posS = new THREE.Vector3();
+/** Le soleil suit le joueur par pas d'un point d'ombre exactement : le bord des ombres ne scintille plus. */
+function eclairer({ x, y, z }) {
+  posS.set(x, y, z); const pas = 32 / 1024; for (const axe of [droiteS, hautS]) { const d = posS.dot(axe); posS.addScaledVector(axe, Math.round(d / pas) * pas - d); }
+  soleil.position.copy(posS).add(versSoleil); soleil.target.position.copy(posS); soleil.target.updateMatrixWorld(); }
 
 // ---------------------------------------------------------------- interface (HTML par-dessus la scène)
 
@@ -673,7 +714,7 @@ function majHud(secousse) {
 function majInterface() { document.body.classList.toggle('parle', parle); }
 function majBouton() {
   let m = null; if (!parle && !transition && !joueur.vehicule && !joueur.saut) for (const o of monde.objets) { if (jeu.enCourse()) break; const d = Math.hypot(o.x - joueur.x, o.z - joueur.z); if (d < o.r && (!m || d < m.d)) m = { o, d }; }
-  if (kart.actif && m?.o.type === 'arche' && m.d < 1.7 && joueur.vitesse > 3 && !jeu.enCourse()) { m.o.action(); return; } // on passe les arches en roulant
+  if (kart.actif && m?.o.type === 'arche' && m.d < 1.7 && joueur.vitesse > 3 && !jeu.enCourse() && !tuto.actif()) { m.o.action(); return; } // on passe les arches en roulant (pas pendant la leçon de jeu)
   if ((m?.o || null) === proche) return;
   proche = m?.o || null; const b = $('#agir'); b.classList.toggle('la', !!proche); $('#aide').classList.toggle('la', !!proche);
   if (proche) { b.innerHTML = svg(proche.icone); b.style.background = D.COULEURS[proche.icone] || { livre: '#2864b7', jeu: '#7754bc', brume: '#5b6f9c', coffre: '#b97a00', papier: '#0e8f96', coeur: '#e0446a', kart: '#d5271f', outil: '#0e8f96' }[proche.icone] || '#e8731a'; b.setAttribute('aria-label', proche.texte[0]); ecrire($('#verbe'), proche.texte[0]); ecrire($('#quoi'), proche.texte[1]); }
@@ -704,17 +745,27 @@ function ouvrirCarte() {
 }
 function fermerCarte() { if ($('#carte').classList.contains('la')) { $('#carte').classList.remove('la'); parle = false; majInterface(); } }
 
+const placerManche = () => { $('#manche').style.cssText = `left:0;top:0;bottom:auto;transform:translate3d(${manche.ox - 70}px,${manche.oy - 70}px,0)`; };
+/** Le doigt pousse le rond : au-delà du bord, le rond suit le doigt (changer de sens est immédiat, on ne perd jamais la commande). */
+function pousser(px, py) {
+  let dx = px - manche.ox, dy = py - manche.oy, d = Math.hypot(dx, dy);
+  if (d > manche.R) { const k = (d - manche.R) / d; manche.ox += dx * k; manche.oy += dy * k; dx -= dx * k; dy -= dy * k; d = manche.R; placerManche(); }
+  const f = THREE.MathUtils.clamp((d / manche.R - manche.morte) / (manche.pleine - manche.morte), 0, 1); // rien au tout début, à fond un peu avant le bord
+  manche.x = d ? dx / d * f : 0; manche.y = d ? dy / d * f : 0; $('#boule').style.transform = `translate3d(${dx}px,${dy}px,0)`; $('#manche').classList.toggle('fond', f >= 1);
+}
+function lacherManche() { Object.assign(manche, { id: null, x: 0, y: 0 }); $('#boule').style.transform = ''; const b = $('#manche'); b.style.cssText = ''; b.classList.remove('tenu', 'fond'); }
+
 function commandes() {
-  const zone = $('#scene'), boule = $('#boule'), base = $('#manche'); let glisse = null;
+  const zone = $('#scene'), base = $('#manche'); let glisse = null;
   zone.addEventListener('pointerdown', (e) => {
     debloquer(); reveiller(); zone.setPointerCapture(e.pointerId);
-    if (e.clientX < innerWidth * 0.55 && e.clientY > innerHeight * 0.42 && manche.id === null) { Object.assign(manche, { id: e.pointerId, ox: e.clientX, oy: e.clientY, x: 0, y: 0 }); base.style.cssText = `left:${e.clientX - 62}px;top:${e.clientY - 62}px;bottom:auto`; base.classList.add('tenu'); } else glisse = { id: e.pointerId, x: e.clientX, y: e.clientY };
+    if (e.clientX < innerWidth * 0.55 && e.clientY > innerHeight * 0.3 && manche.id === null) { Object.assign(manche, { id: e.pointerId, ox: e.clientX, oy: e.clientY, x: 0, y: 0 }); placerManche(); base.classList.add('tenu'); } else glisse = { id: e.pointerId, x: e.clientX, y: e.clientY };
   });
   zone.addEventListener('pointermove', (e) => {
-    if (e.pointerId === manche.id) { const dx = e.clientX - manche.ox, dy = e.clientY - manche.oy, d = Math.hypot(dx, dy), k = d > 50 ? 50 / d : 1; manche.x = dx * k / 50; manche.y = dy * k / 50; boule.style.transform = `translate(${dx * k}px,${dy * k}px)`; } else if (glisse?.id === e.pointerId) { cam.lacet -= (e.clientX - glisse.x) * 0.0075; cam.hauteur = THREE.MathUtils.clamp(cam.hauteur + (e.clientY - glisse.y) * 0.004, 0.12, 1.05); cam.libre = 3.5; glisse.x = e.clientX; glisse.y = e.clientY; }
+    if (e.pointerId === manche.id) pousser(e.clientX, e.clientY); else if (glisse?.id === e.pointerId) { cam.lacet -= (e.clientX - glisse.x) * 0.0075; cam.hauteur = THREE.MathUtils.clamp(cam.hauteur + (e.clientY - glisse.y) * 0.004, 0.12, 1.05); cam.libre = 3.5; glisse.x = e.clientX; glisse.y = e.clientY; }
   });
-  const fin = (e) => { if (e.pointerId === manche.id) { Object.assign(manche, { id: null, x: 0, y: 0 }); boule.style.transform = ''; base.style.cssText = ''; base.classList.remove('tenu'); } if (glisse?.id === e.pointerId) glisse = null; };
-  zone.addEventListener('pointerup', fin); zone.addEventListener('pointercancel', fin);
+  const fin = (e) => { if (e.pointerId === manche.id) lacherManche(); if (glisse?.id === e.pointerId) glisse = null; };
+  zone.addEventListener('pointerup', fin); zone.addEventListener('pointercancel', fin); zone.addEventListener('lostpointercapture', fin); addEventListener('blur', lacherManche);
   $('#agir').onclick = () => { debloquer(); if (proche && !parle && !transition) { const o = proche; joueur.vitesse = 0; proche = null; $('#agir').classList.remove('la'); $('#aide').classList.remove('la'); o.action(); } };
   $('#kart').onclick = () => { debloquer(); if (parle || transition || joueur.vehicule) return; if (kart.actif) quitterKart(); else void prendreKart(); };
   $('#sortir').onclick = fermerGarage; $('#menu').onclick = () => { debloquer(); reveiller(); menus.menu(); };
@@ -730,24 +781,36 @@ const ASSISE = { y: 0.02, z: 0.28 };
 /** Dans le kart, tous ont le même corps : sinon celui qui a de longues oreilles ou des feuilles s'enfonce dans le siège. */
 const TETE = 1.039; let assis = 1;
 function mesurerTete() { renard.updateMatrixWorld(true); g3d.traverse((o) => { if (o.isBone && /Head$/.test(o.name)) assis = THREE.MathUtils.clamp(TETE / Math.max(0.1, o.getWorldPosition(new THREE.Vector3()).y - renard.position.y), 1, 1.3); }); }
-let lent = 0, qualite = 2;
-/** Si le téléphone peine, l'image s'allège toute seule : moins de pixels, puis plus d'ombres. */
-function alleger(dt) { lent = lent * 0.98 + (dt > 0.036 ? 1 : 0) * 0.02; if (lent > 0.55 && qualite > 0 && temps > 6) { qualite--; lent = 0; if (qualite === 1) renderer.setPixelRatio(Math.min(devicePixelRatio, 1.15)); else { renderer.shadowMap.enabled = false; soleil.castShadow = false; ombre.visible = true; scene.traverse((m) => { if (m.material) m.material.needsUpdate = true; }); } cadrer(); } }
+/** Si le téléphone peine, l'image s'allège toute seule, par petits crans : un peu moins de points, puis plus d'ombres portées.
+ *  Rien n'est recompilé (sinon l'image se figerait), et un cran qui n'a rien apporté est rendu. */
+const FINESSES = [2, 1.7, 1.5, 1.3, 1.15, 1, 0.85], mesure = { t: 0, n: 0, cran: 2, haut: 0, bon: 0, avant: 0, vain: 0, ombres: true, fige: false };
+const finesse = () => Math.min(devicePixelRatio, FINESSES[mesure.cran]);
+function ombresPortees(oui) { mesure.ombres = oui; soleil.shadow.autoUpdate = oui; soleil.shadow.intensity = oui ? 1 : 0; ombre.visible = !oui; }
+function alleger(dt) {
+  mesure.t += dt; if (++mesure.n < 30 || mesure.t < 1.2) return; const m = mesure.t / mesure.n; mesure.t = mesure.n = 0; if (temps < 3) return;
+  const regler3 = (c) => { const a = finesse(); mesure.cran = c; if (finesse() !== a) renderer.setPixelRatio(finesse()); };
+  if (m > 0.0205 && !mesure.fige) {
+    mesure.bon = 0; mesure.vain = mesure.avant && m > mesure.avant * 0.94 ? mesure.vain + 1 : 0; mesure.avant = m;
+    if (mesure.vain >= 3) { mesure.fige = true; regler3(Math.max(mesure.haut, mesure.cran - 2)); return; } // ce n'est pas l'image qui coûte : inutile de la rendre plus floue
+    if (mesure.cran >= 4 && mesure.ombres) ombresPortees(false); else if (mesure.cran < FINESSES.length - 1) { mesure.haut = mesure.cran + 1; regler3(mesure.cran + 1); }
+  } else if (m < 0.0178 && mesure.cran > mesure.haut && ++mesure.bon > 4) { mesure.bon = 0; mesure.avant = 0; regler3(mesure.cran - 1); }
+}
 
 function image(dt) {
-  if (!monde?.ciel || enPause) return;
-  temps += dt; M.vent.value = temps; majAnimations(dt); bouger(dt); suivre(dt);
-  jeu.maj(dt, temps); tuto.maj(dt, temps); compteur();
+  if (!monde?.ciel || enPause || prepare) return;
+  // une image lente est découpée en petits pas : il avance toujours à la même vitesse, sans traverser un mur
+  const n = Math.max(1, Math.ceil(dt / 0.034)), p = dt / n; for (let i = 0; i < n; i++) { temps += p; bouger(p); suivre(p); jeu.maj(p, temps); }
+  M.vent.value = temps; majAnimations(dt); tuto.maj(dt, temps); compteur();
   renard.scale.setScalar(kart.actif ? assis : 1);
   if (kart.actif) { renard.visible = true; const tourne = kart.etourdi > 0 ? kart.etourdi / 1.3 * Math.PI * 4 : 0, o = kart.objet, a = Math.sin(joueur.cap), b = Math.cos(joueur.cap); o.position.set(joueur.x, joueur.y + Math.sin(temps * 34) * 0.012 * Math.min(1, joueur.vitesse), joueur.z); o.rotation.set(0, joueur.cap + kart.penche * 0.22 + tourne, -kart.penche * 0.07); renard.position.set(joueur.x - a * ASSISE.z, o.position.y + ASSISE.y, joueur.z - b * ASSISE.z); renard.rotation.y = joueur.cap + kart.penche * 0.22 + tourne; kart.anim?.mixer.update(dt); }
-  else { renard.position.set(joueur.x, joueur.y + joueur.air, joueur.z); renard.visible = joueur.choc <= 0 || Math.floor(temps * 12) % 2 === 0; renard.rotation.y = angleVers(renard.rotation.y, joueur.cap, Math.min(1, dt * 14)); } ombre.position.set(joueur.x, sol(joueur.x, joueur.z) + 0.04, joueur.z);
+  else { renard.position.set(joueur.x, joueur.y + joueur.air, joueur.z); renard.visible = joueur.choc <= 0 || Math.floor(temps * 12) % 2 === 0; renard.rotation.y = angleVers(renard.rotation.y, joueur.cap, doux(24, dt)); } ombre.position.set(joueur.x, sol(joueur.x, joueur.z) + 0.04, joueur.z);
   pilote.maj(dt); if (kart.actif) asseoir(); for (const m of monde.mixers) if (!m.loin) m.update(dt); for (const f of monde.majs) f(temps, dt); majEtincelles(dt); if (cinema.actif()) camera.layers.disable(1); else camera.layers.enable(1); if (cinema.actif()) { renard.visible = false; cinema.filmer(dt, camera, temps); monde.ciel.position.set(camera.position.x, 0, camera.position.z); } else filmer(dt); majBouton();
-  if (++monde.suivis % 6 === 0 && fondPlan) majPlan();
+  if (++monde.suivis % 8 === 0 && fondPlan) majPlan();
   // les personnages et les objets animés lointains se reposent
   if (monde.suivis % 20 === 0) { const f = cinema.foyer() || joueur; for (const l of monde.lointains) { const v = Math.hypot((l.x ?? l.o.position.x) - f.x, (l.z ?? l.o.position.z) - f.z) < l.d; l.o.visible = v; if (l.m) l.m.loin = !v; } }
   if (finBandeau && temps > finBandeau) { finBandeau = 0; $('#bandeau').classList.remove('la'); }
   if (globalThis.__film) return; // tournage (outils/film-aventure.cjs) : c'est lui qui demande les images
-  alleger(dt); renderer.render(scene, camera);
+  trierActeurs(); alleger(dt); renderer.render(scene, camera);
 }
 
 let demarre = false;
@@ -761,11 +824,15 @@ window.aventure = {
     if (m && a && JSON.stringify([m.villages, donnees.papier]) !== JSON.stringify([a.villages, avant.papier])) { const ou = { x: joueur.x, z: joueur.z, cap: joueur.cap, lacet: cam.lacet }; await construire(id); if (auSec(ou.x, ou.z)) { Object.assign(joueur, { x: ou.x, z: ou.z, cap: ou.cap, y: sol(ou.x, ou.z) }); cam.lacet = ou.lacet; } if (m.faites > a.faites) { geste('Victory_Cheer'); sons.fanfare(); eclabousser(joueur.x, joueur.y + 2, joueur.z, '#ffd84a', 40); bandeau('Une pierre rallumée !', conseil()); } } else majHud();
   },
   son(actif) { regler(!!actif); reveiller(); },
-  pause(oui) { enPause = !!oui; pauseMusique(oui); },
+  pause(oui) { enPause = !!oui; if (manche.id !== null) lacherManche(); touches.clear(); pauseMusique(oui); },
   /** Pour les essais automatiques. */
   etat() { return { ...jeu?.etat(), monde: monde?.id, kart: kart.actif, vitesse: joueur.vitesse, pieces: donnees?.pieces, x: joueur.x, z: joueur.z, y: joueur.y, coeurs, parle, transition, proche: proche?.texte, objets: monde?.objets.map((o) => ({ type: o.type, x: o.x, z: o.z, texte: o.texte })), equipe: equipe.map((a) => a.id), passages: monde?.passerelles.filter((p) => p.y !== null).length, dessins: renderer.info.render.calls, triangles: renderer.info.render.triangles }; },
   placer(x, z, cap = Math.PI) { Object.assign(joueur, { x, z, cap, y: sol(x, z), saut: null }); cam.lacet = cap - Math.PI; cam.cible.set(x, joueur.y + 1.4, z); camera.position.set(x + Math.sin(cam.lacet) * 7, joueur.y + 4, z + Math.cos(cam.lacet) * 7); cam.libre = 0; joueur.vitesse = 0; },
-  poids() { const c = {}; scene.traverse((m) => { if (!m.isMesh && !m.isPoints) return; let v = true; for (let q = m; q; q = q.parent) if (!q.visible) v = false; if (!v) return; const g = m.geometry, n = (g.index?.count ?? g.attributes.position.count) / 3 * (m.isInstancedMesh ? m.count : 1), k = `${m.material.type}|${m.material.map?.source?.data?.width || 0}|${m.isInstancedMesh ? 'i' : ''}${Math.round((g.index?.count ?? g.attributes.position.count) / 3)}|${m.material.color?.getHexString()}|${g.type}`; (c[k] ??= [0, 0])[0] += n; c[k][1]++; }); return Object.entries(c).sort((a, b) => b[1][0] - a[1][0]).slice(0, 14).map(([k, [n, q]]) => `${k} x${q} = ${Math.round(n)}`); },
+  poids() { // ce que la caméra voit vraiment : [triangles, dessins, dont ceux qui font une ombre] par sorte d'objet
+    const c = {}, f = new THREE.Frustum().setFromProjectionMatrix(new THREE.Matrix4().multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse));
+    scene.traverseVisible((m) => { if (!m.isMesh && !m.isPoints && !m.isSprite) return; const vu = !m.frustumCulled || f.intersectsObject(m), g = m.geometry, n = (g.index?.count ?? g.attributes.position.count) / 3 * (m.isInstancedMesh ? m.count : 1), noms = []; for (let q = m; q && noms.length < 3; q = q.parent) if (q.name) noms.push(q.name); const k = `${m.type}|${m.material.name || m.material.type}|${noms.join('<')}|${m.frustumCulled ? '' : 'toujours'}`, x = (c[k] ??= [0, 0, 0, 0]); if (vu) { x[0] += Math.round(n); x[1]++; } if (m.castShadow) { x[2] += Math.round(n); x[3]++; } });
+    return Object.entries(c).sort((a, b) => b[1][1] + b[1][3] - a[1][1] - a[1][3]).map(([k, v]) => `${k} ${v.join(' ')}`);
+  },
   cap: () => cam.lacet + Math.PI,
   glisser(dx, dz) { joueur.x += dx; joueur.z += dz; },
   tomber(h) { joueur.air = h; joueur.vy = -0.5; },
@@ -775,8 +842,8 @@ window.aventure = {
 
 async function demarrer() {
   renderer = creerRendu($('#scene')); renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
-  scene = new THREE.Scene(); camera = new THREE.PerspectiveCamera(58, 1, 0.1, 420);
-  ambiance = new THREE.HemisphereLight('#ffffff', '#7a8a5a', 0.95); soleil = new THREE.DirectionalLight('#ffffff', 3.1); soleil.castShadow = true; soleil.shadow.mapSize.set(1024, 1024); Object.assign(soleil.shadow.camera, { left: -17, right: 17, top: 17, bottom: -17, near: 1, far: 60 }); soleil.shadow.bias = -0.0006; soleil.shadow.normalBias = 0.05;
+  renderer.setPixelRatio(finesse()); scene = new THREE.Scene(); camera = new THREE.PerspectiveCamera(58, 1, 0.1, 420);
+  ambiance = new THREE.HemisphereLight('#ffffff', '#7a8a5a', 0.95); soleil = new THREE.DirectionalLight('#ffffff', 3.1); soleil.castShadow = true; soleil.shadow.mapSize.set(1024, 1024); Object.assign(soleil.shadow.camera, { left: -16, right: 16, top: 16, bottom: -16, near: 1, far: 60 }); soleil.shadow.bias = -0.0006; soleil.shadow.normalBias = 0.05;
   scene.add(ambiance, soleil, soleil.target);
   await document.fonts?.load('800 40px Baloo2').catch(() => {});
   const g = await charger('/3d/renardeau.glb'); g3d = g.scene; renard = normaliser(g.scene, 1.7); mesurerTete(); pilote = piloteRenardeau(g, { fondu: 0.22 }); pilote.jouer(REPOS); ombre = ombreDouce(1.5, 1.3); ombre.visible = false; scene.add(renard, ombre);
@@ -787,7 +854,7 @@ async function demarrer() {
     derriere: () => { cam.lacet = joueur.cap - Math.PI; cam.libre = 0; }, soigner: () => { coeurs = 3; majHud(true); }, perdreCoeur: () => { coeurs--; majHud(true); if (coeurs <= 0) void repos(); },
   };
   Object.assign(S, { eclairer, raconter, tutoriel: () => { if (kart.actif) quitterKart(); placerDepart(); return tuto.lancer(); }, nom: (id) => (id === 'arbre' ? "dans la forêt de l'Arbre-Livre" : id === 'ile' ? 'sur ton île' : id === 'harmonie' ? "dans le jardin de l'Harmonie" : D_NOM(id).replace('Le', 'dans le')) }); jeu = creerJeu(S); menus = creerMenus(S); cinema = creerCinema(S); tuto = creerTuto(S); void modele('objets/etoile', 0.75).then((x) => { modeleEtoile = x?.objet; }); $('#passer').onclick = () => { debloquer(); cinema.passer(); };
-  cadrer(); addEventListener('resize', cadrer); commandes(); if (globalThis.__film) window.aventure.pas = (dt, garder) => { image(dt); if (!garder) return null; renderer.render(scene, camera); return $('#scene').toDataURL('image/jpeg', 0.93); }; else boucleImages(renderer, image);
+  cadrer(); addEventListener('resize', cadrer); commandes(); if (globalThis.__film) window.aventure.pas = (dt, garder) => { image(dt); if (!garder) return null; renderer.render(scene, camera); return $('#scene').toDataURL('image/jpeg', 0.93); }; else boucleImages(renderer, image, 0.1);
   envoyer('pret');
 }
 demarrer().catch((e) => { console.error(e); envoyer('erreur', { message: String(e?.message || e) }); });

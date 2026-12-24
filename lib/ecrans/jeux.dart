@@ -132,7 +132,8 @@ class _SalleDeJeuxState extends State<SalleDeJeux> {
   @override
   Widget build(BuildContext context) => IndexedStack(index: _surCircuit ? 1 : 0, sizing: StackFit.expand, children: [
         StoreJeux(contenu: widget.contenu, progres: widget.progres, versActivites: widget.versActivites, versCircuit: () => setState(() => _surCircuit = _circuitVu = true)),
-        if (_circuitVu) _circuit(context) else const SizedBox.shrink(),
+        // le circuit caché derrière le store s'arrête de dessiner
+        if (_circuitVu) TickerMode(enabled: _surCircuit, child: _circuit(context)) else const SizedBox.shrink(),
       ]);
 
   Widget _circuit(BuildContext context) => Stack(children: [

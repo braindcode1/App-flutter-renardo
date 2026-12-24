@@ -11,7 +11,7 @@
 import * as THREE from 'three';
 import { clone as cloner } from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
-import { envoyer, charger, normaliser, animateur, vieRenardeau } from './commun.js';
+import { envoyer, charger, normaliser, animateur, vieRenardeau, veiller, tempsLisse, qualiteAuto } from './commun.js';
 import { planifier, surChemin, animationDuStand, COTE } from './circuit-plan.js';
 import { FABRIQUES, SOLS, CHARTE, ruban, bordure, etiquette, etoilesGagnees, afficheRepli, texEclat, guirlande, nuage, cadenas, mat, toile } from './circuit-decor.js';
 import { sons, debloquer, regler } from './circuit-sons.js';
@@ -38,7 +38,7 @@ const tailleIle = { e: 6.5 };
 /** Médaille selon les étoiles gagnées. */
 const MEDAILLES = [null, 'medaille-bronze', 'medaille-argent', 'medaille-or'];
 
-let renderer, scene, camera, horloge, lumiere;
+let renderer, scene, camera, lumiere;
 const vue = { cible: new THREE.Vector3(), zoom: 1, largeur: 22 };
 let renard = null; // { groupe, jouer, mixer, noms }
 let kart = null; // { objet, siege, anim, roues }
@@ -393,6 +393,7 @@ function standDe(d) {
 
 /** Étoiles, médaille et cadenas d'un stand (refaits quand la progression change). */
 function etatStand(s) {
+  vivants = null;
   s.groupe.remove(s.extras);
   s.extras = new THREE.Group();
   s.groupe.add(s.extras);
@@ -530,6 +531,7 @@ function construire() {
     carte.traverse((m) => { if (m.isMesh || m.isSprite) { m.geometry?.dispose(); } });
   }
   carte = new THREE.Group();
+  vivants = null;
   scene.add(carte);
   stands.clear();
   animes.length = 0;
@@ -828,8 +830,11 @@ async function recevoirDonnees(d) {
 
 // ---------------------------------------------------------------- boucle
 
-function boucle() {
-  const dt = Math.min(horloge.getDelta(), 0.05);
+let vivants = null; // ce qui bouge tout seul dans la carte (fanions, médailles, engrenages) : cherché une fois, pas à chaque image
+let pas = null, qualite = null;
+function boucle(t) {
+  const dt = pas(t);
+  qualite(t);
   temps += dt;
   renard?.maj(dt);
   for (const m of anims) m.update(dt);
@@ -839,12 +844,13 @@ function boucle() {
     majSequence(dt);
     if (renard.etat === 'kart' && !trajet) placerKart(sKart);
     // petit balancement des fanions
-    carte.traverse((o) => {
+    if (!vivants) { vivants = []; carte.traverse((o) => { const u = o.userData; if (u.flotte !== undefined || u.tourne || u.engrenage) vivants.push(o); }); }
+    for (const o of vivants) {
       const u = o.userData;
       if (u.flotte !== undefined) o.rotation.z = Math.sin(temps * 3 + u.flotte) * 0.15;
       if (u.tourne) o.rotation.y = temps * u.tourne;
       if (u.engrenage) o.rotation.y = temps * u.engrenage;
-    });
+    }
   }
   majEclats(dt);
   renderer.clear();
@@ -858,7 +864,6 @@ function boucle() {
 async function demarrer() {
   try {
     renderer = new THREE.WebGLRenderer({ canvas: $('#scene'), antialias: true, powerPreference: 'high-performance' });
-    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
     renderer.setClearColor('#69c3ee');
     renderer.autoClear = false;
     renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -874,15 +879,12 @@ async function demarrer() {
     Object.assign(lumiere.shadow.camera, { left: -26, right: 26, top: 26, bottom: -26, near: 1, far: 80 });
     lumiere.shadow.bias = -0.0008;
     scene.add(lumiere, lumiere.target);
-    horloge = new THREE.Clock();
+    qualite = qualiteAuto(renderer, lumiere);
     cadrer();
     addEventListener('resize', cadrer);
     gestes();
     await chargerRenard();
-    renderer.setAnimationLoop(boucle);
-    document.addEventListener('visibilitychange', () => {
-      if (document.hidden) { renderer.setAnimationLoop(null); sons.moteur(0); } else { horloge.getDelta(); renderer.setAnimationLoop(boucle); }
-    });
+    veiller(() => { pas = tempsLisse(); renderer.setAnimationLoop(boucle); }, () => { renderer.setAnimationLoop(null); sons.moteur(0); });
     envoyer('pret', { animations: renard.noms });
     while (enAttente.length) enAttente.shift()();
   } catch (e) {
