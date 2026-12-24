@@ -50,7 +50,10 @@ if __name__ == '__main__':
             films.append((m[1], fiche(a)))
     with ThreadPoolExecutor(6) as p:
         for (j, f), s in zip(films, p.map(lambda x: duree(x[1]['chemin']), films)):
-            tutos['videos'][j] = {**f, 'duree': s}
+            if s < 12:
+                print(f'tuto-{j} : {s} s, coupé, à refaire')
+            else:
+                tutos['videos'][j] = {**f, 'duree': s}
     lecons['videos'] = dict(sorted(lecons['videos'].items(), key=lambda x: int(x[0])))
     ecrire('videos-cours.json', lecons)
     ecrire('tutos-jeux.json', tutos)
