@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
+import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../data/cartes.dart';
 import '../data/contenu.dart';
@@ -122,7 +123,7 @@ class _EcranDevoirState extends State<EcranDevoir> {
   Widget build(BuildContext context) => Scaffold(
         backgroundColor: Couleurs.creme,
         appBar: AppBar(backgroundColor: couleur, foregroundColor: Colors.white, title: Text('Devoir ${a.num}', style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 20, color: Colors.white))),
-        body: SafeArea(
+        body: Colonne(child: SafeArea(
           top: false,
           child: Stack(children: [
             Column(children: [
@@ -139,7 +140,7 @@ class _EcranDevoirState extends State<EcranDevoir> {
             ]),
             if (etape == EtapeDevoir.fini) const Positioned.fill(child: IgnorePointer(child: Confettis())),
           ]),
-        ),
+        )),
       );
 
   Widget _boutonAide() => Container(

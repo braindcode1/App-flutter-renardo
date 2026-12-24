@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../data/progres.dart';
 import '../widgets/anim.dart';
@@ -109,7 +110,7 @@ class _ParcoursState extends State<Parcours> {
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(20, 10, 20, 16),
-          child: Column(children: [
+          child: Colonne(largeur: 720, child: Column(children: [
             Row(children: [
               Expanded(
                 child: Row(children: [
@@ -213,7 +214,7 @@ class _ParcoursState extends State<Parcours> {
                 onTap: _suivant,
               ),
             ),
-          ]),
+          ])),
         ),
       ),
     );

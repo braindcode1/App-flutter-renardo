@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../app/rappels.dart';
+import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../app/version.dart';
 import '../data/contenu.dart';
@@ -97,7 +98,7 @@ class Parents extends StatelessWidget {
     final lecons = contenu.activites.where((a) => progres.faite(a.num)).length;
     final etoiles = contenu.activites.fold(0, (n, a) => n + progres.etoiles(a.num));
     final jeuxGagnes = jeux.where((j) => progres.etoilesJeu(j.id) > 0).length;
-    return ListView(
+    return Colonne(child: ListView(
       padding: const EdgeInsets.fromLTRB(18, 14, 18, 28),
       children: [
         // En-tête : Renardeau en famille et le tableau de bord de l'enfant.
@@ -425,7 +426,7 @@ class Parents extends StatelessWidget {
           child: Text('L\'école de Riko · version $version · achat unique, sans abonnement', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700)),
         ),
       ],
-    );
+    ));
   }
 
   /// La politique de confidentialité, lisible dans l'application (aucun lien vers un site).

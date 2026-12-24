@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 
+import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../data/contenu.dart';
 import '../data/progres.dart';
@@ -163,8 +164,7 @@ class _EcranActiviteState extends State<EcranActivite> {
         children: [
           Container(
             color: couleur,
-            padding: const EdgeInsets.fromLTRB(18, 0, 18, 18),
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            child: Colonne(child: Container(width: double.infinity, padding: const EdgeInsets.fromLTRB(18, 0, 18, 18), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text('Chapitre ${chap.n} · ${chap.titre}'.toUpperCase(), style: const TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w700, fontSize: 12.5, letterSpacing: 1, color: Colors.white)),
               Text(a.titre, style: t.headlineMedium!.copyWith(color: Colors.white)),
               const SizedBox(height: 10),
@@ -173,9 +173,9 @@ class _EcranActiviteState extends State<EcranActivite> {
                 Pastille(a.duree, couleur: couleur),
                 Pastille('avec un adulte', couleur: couleur),
               ]),
-            ]),
+            ]))),
           ),
-          Padding(
+          Colonne(child: Padding(
             padding: const EdgeInsets.fromLTRB(18, 14, 18, 28),
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
               CartesAGagner(contenu: widget.contenu, progres: widget.progres, lecon: a, couleur: couleur),
@@ -317,7 +317,7 @@ class _EcranActiviteState extends State<EcranActivite> {
               const SizedBox(height: 14),
               CarteLeDevoir(key: const Key('devoir'), activite: a, contenu: widget.contenu, progres: widget.progres, couleur: couleur),
             ]),
-          ),
+          )),
         ],
       ),
     );
