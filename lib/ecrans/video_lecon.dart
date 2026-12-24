@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
 import '../data/contenu.dart';
+import '../data/personnages.dart';
 import '../widgets/anim.dart';
 import '../widgets/communs.dart';
 import '../widgets/renardeau3d.dart';
@@ -380,7 +381,7 @@ class _EcranVideoLeconState extends State<EcranVideoLecon> with TickerProviderSt
       bottom: bas,
       width: large,
       height: haut,
-      child: IgnorePointer(child: Renardeau3D(controleur: renard, animation: Animations3D.coucou, pose2d: a.pose, hauteur: haut, suitVoix: true, montre: Animations3D.presenterAGauche)),
+      child: IgnorePointer(child: Renardeau3D(perso: Equipe.presentateur(widget.chapitre.matiere), controleur: renard, animation: Animations3D.coucou, pose2d: a.pose, hauteur: haut, suitVoix: true, montre: Animations3D.presenterAGauche)),
     );
   }
 }

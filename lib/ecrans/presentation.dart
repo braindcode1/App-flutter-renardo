@@ -53,7 +53,7 @@ class EcranPresentation extends StatefulWidget {
       EtapePresentation(
         titre: surnom.isEmpty ? 'Bienvenue dans ma forêt !' : 'Bienvenue, $surnom !',
         clip: 'presente-bonjour',
-        texte: "Coucou ! Bienvenue à l'école de Riko. Ici, il y a plein de leçons, et des jeux en 3D. Je te fais la visite ?",
+        texte: "Coucou ! Bienvenue à l'école de Riko. Il y a plein de leçons, et des jeux en 3D. Je te fais la visite ?",
         couleur: Couleurs.orange,
         geste: Animations3D.coucou,
       ),

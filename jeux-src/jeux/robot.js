@@ -168,7 +168,7 @@ export default {
       }
       api.jouer('Idle_11');
       hud.question('Riko a fait exactement ce que tu as dit. Change une flèche !');
-      api.dire('Riko a fait exactement ce que tu as dit. Change une flèche !');
+      api.dire('Change une flèche !');
       explication = 3.5;
       occupe = false;
     };

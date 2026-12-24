@@ -17,7 +17,7 @@ class PageRenardeau {
 }
 
 const pagesPresentation = [
-  PageRenardeau(titre: 'Coucou, moi c\'est Riko !', texte: 'Je suis un petit lapin très curieux. Avec moi, tu vas découvrir l\'I.A. en t\'amusant.', animation: Animations3D.coucou, pose: 'eleve-marche', couleur: Couleurs.orange),
+  PageRenardeau(titre: 'Coucou, moi c\'est Riko !', texte: 'Je suis très curieux. Avec moi, tu vas découvrir l\'I.A. en t\'amusant.', animation: Animations3D.coucou, pose: 'eleve-marche', couleur: Couleurs.orange),
   PageRenardeau(titre: 'C\'est quoi, une I.A. ?', texte: 'C\'est une machine qui a beaucoup appris. Elle peut répondre, dessiner et inventer des histoires. Mais elle peut aussi se tromper !', animation: Animations3D.parle, pose: 'reflechit', couleur: Couleurs.bleu),
   PageRenardeau(titre: 'Toujours avec un adulte', texte: 'L\'I.A., on l\'utilise à deux. Demande à un adulte de rester à côté de toi pour chaque activité.', animation: Animations3D.daccord, pose: 'famille', couleur: Couleurs.vert),
   PageRenardeau(titre: 'Gagne des étoiles !', texte: 'Plein d\'activités t\'attendent. Tu gagnes des étoiles, tu ouvres mes jeux en 3D, et à la fin tu reçois ton diplôme.', animation: Animations3D.bravo, pose: 'eleve-trophee', couleur: Couleurs.violet),

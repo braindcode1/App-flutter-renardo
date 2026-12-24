@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
 import '../data/contenu.dart';
+import '../data/personnages.dart';
 import '../data/progres.dart';
 import '../data/revisions.dart';
 import '../widgets/anim.dart';
@@ -183,7 +184,7 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
       key: ValueKey('question-$i'),
       padding: const EdgeInsets.fromLTRB(18, 0, 18, 24),
       children: [
-        Renardeau3D(key: const Key('quiz-renardeau'), animation: anim, pose2d: r == null ? 'reflechit' : (juste ? 'applaudit' : 'tableau'), hauteur: 190),
+        Renardeau3D(key: const Key('quiz-renardeau'), perso: prof, animation: anim, pose2d: r == null ? 'reflechit' : (juste ? 'applaudit' : 'tableau'), hauteur: 190),
         Entree(
           key: ValueKey('carte-$i'),
           dx: 60,
@@ -279,11 +280,14 @@ class _EcranQuizState extends State<EcranQuiz> with TickerProviderStateMixin {
     ]);
   }
 
+  /// Le professeur de la matière ; en révision, plusieurs matières se mélangent : c'est le guide de l'enfant.
+  late final prof = Equipe.presentateur(widget.contenu?.chapitres.where((c) => c.n == widget.activite?.chap).firstOrNull?.matiere);
+
   Widget _resultat() => ListView(
         key: const ValueKey('resultat'),
         padding: const EdgeInsets.fromLTRB(18, 0, 18, 24),
         children: [
-          Renardeau3D(animation: etoiles == 3 ? Animations3D.leverLesBras : Animations3D.applaudir, pose2d: etoiles == 3 ? 'eleve-trophee' : 'applaudit', hauteur: 210),
+          Renardeau3D(perso: prof, animation: etoiles == 3 ? Animations3D.leverLesBras : Animations3D.applaudir, pose2d: etoiles == 3 ? 'eleve-trophee' : 'applaudit', hauteur: 210),
           Text(etoiles == 3 ? 'Bravo, champion !' : 'Bien joué !', key: const Key('quiz-fin'), textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineMedium),
           Text('$justes bonne${justes > 1 ? 's' : ''} réponse${justes > 1 ? 's' : ''} sur $total', textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 17)),
           const SizedBox(height: 6),

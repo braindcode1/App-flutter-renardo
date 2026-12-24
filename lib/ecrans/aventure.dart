@@ -6,6 +6,7 @@ import '../app/theme.dart';
 import '../data/aventure.dart';
 import '../data/contenu.dart';
 import '../data/kits.dart';
+import '../data/personnages.dart';
 import '../data/progres.dart';
 import '../jeux/catalogue.dart';
 import '../widgets/communs.dart';
@@ -14,6 +15,7 @@ import 'activite.dart';
 import 'album.dart';
 import 'jeux.dart';
 import 'kits.dart';
+import 'personnages.dart';
 
 /// Pilote du grand monde 3D (jeux-src/scene-aventure.js).
 class ControleurAventure extends ControleurScene {
@@ -114,13 +116,18 @@ class EcranAventureState extends State<EcranAventure> {
         body: SafeArea(
           bottom: false,
           child: Stack(fit: StackFit.expand, children: [
-            SceneWeb(
+            ValueListenableBuilder(
+              // un autre personnage choisi dans la maison : la forêt se recharge avec lui
+              valueListenable: Equipe.guide,
+              builder: (context, perso, _) => SceneWeb(
+              key: ValueKey('aventure-$perso'),
               controleur: scene,
               adresse: (s) => s.adresseAventure(),
               onMessage: recevoir,
               delai: const Duration(seconds: 40),
               chargement: Image.asset('assets/jeux/aventure/arbre.webp', fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox()),
               repli: ListenableBuilder(listenable: p, builder: (_, _) => _ListeMondes(contenu: widget.contenu, progres: p, onLecon: _lecon)),
+              ),
             ),
             Positioned(
               left: 12,
@@ -220,6 +227,7 @@ class EcranMaison extends StatelessWidget {
                 ),
               ),
             const Align(alignment: Alignment(-.75, .97), child: Renardeau('eleve-marche', hauteur: 210)),
+            Align(alignment: const Alignment(-.5, .4), child: BoutonPersonnage(key: const Key('choisir-perso-aventure'), progres: progres)),
             Align(
               alignment: const Alignment(.8, .95),
               child: FilledButton.icon(key: const Key('sortir-maison'), style: FilledButton.styleFrom(backgroundColor: Couleurs.vert, padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 15)), onPressed: () => Navigator.of(context).pop(), icon: const Icon(Icons.park_rounded), label: const Text('Dans la forêt')),

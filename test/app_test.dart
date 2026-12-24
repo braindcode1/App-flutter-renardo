@@ -7,6 +7,7 @@ import 'dart:typed_data';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/data/contenu.dart';
+import 'package:renardeau/data/personnages.dart';
 import 'package:renardeau/data/progres.dart';
 import 'package:renardeau/data/videos_site.dart';
 import 'package:renardeau/ecrans/activite.dart';
@@ -111,7 +112,7 @@ void main() {
     });
 
     test('la bouche mobile va avec le modèle officiel (python3 tool/bouche.py)', () {
-      final glb = File('assets/3d/renardeau.glb').readAsBytesSync();
+      final glb = File('assets/3d/profs/riko.bin').readAsBytesSync();
       final n = ByteData.sublistView(glb).getUint32(12, Endian.little);
       final gltf = jsonDecode(utf8.decode(glb.sublist(20, 20 + n))) as Map<String, dynamic>;
       final p = gltf['meshes'][0]['primitives'][0];
@@ -154,7 +155,6 @@ void main() {
 
     test('le serveur ne sert que les fichiers des jeux', () {
       expect(ServeurJeux.fichier('/'), 'assets/jeux/index.html');
-      expect(ServeurJeux.fichier('/3d/renardeau.glb'), 'assets/3d/renardeau.glb');
       expect(ServeurJeux.fichier('/3d/bouche.json'), 'assets/3d/bouche.json');
       expect(ServeurJeux.fichier('/3d/autre.json'), isNull);
       expect(ServeurJeux.fichier('/3d/objets/etoile.glb'), 'assets/3d/objets/etoile.glb');
@@ -172,7 +172,7 @@ void main() {
       expect(ServeurJeux.adresseFond('assets/images/histoire/cours-42.webp'), '/fond/histoire/cours-42.webp');
       expect(ServeurJeux.adresseFond('assets/renardeau/renardeau-tete.webp'), isNull);
       expect(ServeurJeux.adresseFond(null), isNull);
-      for (final f in ['assets/jeux/scene.html', 'assets/jeux/scene-renardeau.bundle.js', 'assets/3d/renardeau.glb']) {
+      for (final f in ['assets/jeux/scene.html', 'assets/jeux/scene-renardeau.bundle.js', 'assets/3d/profs/gestes.bin', for (final p in personnages) ...['assets/3d/profs/${p.id}.bin', p.image]]) {
         expect(File(f).existsSync(), isTrue, reason: f);
       }
       for (final a in contenu.activites.where((a) => a.image != null)) {

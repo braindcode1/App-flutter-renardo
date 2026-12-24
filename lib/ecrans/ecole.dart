@@ -16,7 +16,7 @@ import 'livre.dart';
 
 /// Ce que Renardeau dit en présentant son école (clip → phrase).
 const phrasesEcole = {
-  'ecole-intro': "Bienvenue à l'école de Riko ! Ici, chaque maison est une classe. Touche une classe pour y entrer avec moi. Et si tu veux, je te fais la visite : touche le petit drapeau !",
+  'ecole-intro': "Bienvenue à l'école de Riko ! Et ici, chaque maison est une classe. Touche une classe pour y entrer avec moi. Et si tu veux, je te fais la visite : touche le petit drapeau !",
   'ecole-visite': "C'est parti pour la visite ! Suis-moi, je te montre toutes mes classes.",
   'ecole-fin': "Et voilà, tu connais toute mon école ! Alors, par quelle classe on commence ?",
 };

@@ -20,6 +20,7 @@ import '../widgets/voix.dart';
 import 'activite.dart';
 import 'jeux.dart';
 import 'kits.dart';
+import 'personnages.dart';
 import 'store.dart';
 
 /// La leçon qui ouvre un jeu, s'il y en a une précise.
@@ -154,6 +155,8 @@ class _FicheJeuState extends State<FicheJeu> {
                         Expanded(child: Bulle(ouvert ? jeu.regle : phrase, clip: ouvert ? clip : 'jeu-ferme', couleur: jeu.couleur, taille: 15.5)),
                       ]),
                     ),
+                    const SizedBox(height: 10),
+                    Center(child: BoutonPersonnage(key: const Key('choisir-perso-jeu'), progres: p)),
                     if (Kit.duJeu(jeu.id) case final k?) ...[TitreRang(p.kitGagne(k) ? 'Ton jeu à fabriquer' : 'À gagner : un jeu à fabriquer'), Padding(padding: const EdgeInsets.symmetric(horizontal: 18), child: _kit(k))],
                     if (lecon != null) ...[const TitreRang('Le cours qui va avec'), Padding(padding: const EdgeInsets.symmetric(horizontal: 18), child: _cours(lecon))],
                     const TitreRang('Des jeux qui se ressemblent'),

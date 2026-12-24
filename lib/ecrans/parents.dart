@@ -87,7 +87,7 @@ class Parents extends StatelessWidget {
     if (ok ?? false) await progres.toutEffacer();
   }
 
-  static const version = '1.8.0';
+  static const version = '1.9.0';
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(listenable: progres, builder: _page);
@@ -450,7 +450,7 @@ class Parents extends StatelessWidget {
         ? ('Vidéos de cours', 'Les vidéos de cours sont dans l\'application. Elle ne se connecte jamais à Internet.')
         : (
               'Vidéos de cours',
-              'La seule connexion à Internet : une vidéo (environ 4 Mo) est téléchargée depuis le site de Riko quand on appuie dessus, puis gardée sur le téléphone pour être revue sans connexion. Comme pour toute page web, l\'hébergeur du site voit alors l\'adresse Internet de l\'appareil.',
+              'La seule connexion à Internet : une vidéo (environ 4 Mo) est téléchargée depuis GitHub, où elle est rangée, quand on appuie dessus, puis gardée sur le téléphone pour être revue sans connexion. Comme pour toute page web, l\'hébergeur voit alors l\'adresse Internet de l\'appareil.',
             ),
     ('Achat', 'L\'application s\'achète une seule fois sur Google Play. Le paiement est géré par Google : l\'application ne voit aucune donnée bancaire.'),
     ('Effacer ses données', '« Effacer la progression » ci-dessous supprime tout. Désinstaller l\'application efface aussi toutes ses données.'),
