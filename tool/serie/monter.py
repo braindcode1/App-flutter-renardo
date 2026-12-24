@@ -3,7 +3,7 @@ python3 monter.py <dossier des films> s01e01 [s01e02]   (ouv-s01e01.mp4, ep1.mp4
 import json, os, subprocess as sp, sys
 I = os.path.dirname(os.path.abspath(__file__)); D, ep = sys.argv[1:3]; suite = sys.argv[3] if len(sys.argv) > 3 else None; n = lambda e: f'{D}/ep{int(e[4:])}.mp4'
 EXTRAITS = {'s01e02': [(17.2, 2.3), (24.0, 2.2), (41.0, 5.5)], 's01e03': [(10.0, 2.3), (94.0, 2.2), (87.1, 5.5)]}   # (début, durée) dans le film suivant : 10 secondes, la dernière avec sa réplique
-F = 14.34; dur = lambda f: float(sp.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f])); T = f'{I}/../campagne/'
+F = 14.34; dur = lambda f: float(sp.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f])); T = f'{I}/../campagne/kit/'
 e = ['-i', f'{D}/ouv-{ep}.mp4', '-i', n(ep), '-i', f'{D}/fin-{ep}.mp4']; g = []; b = []; A = 'aresample=48000,aformat=channel_layouts=stereo'
 def bout(i, a, z, k, vol=1): g.append(f'[{i}:v]trim={a}:{z},setpts=PTS-STARTPTS,fps=24,setsar=1,format=yuv420p[v{k}];[{i}:a]atrim={a}:{z},asetpts=PTS-STARTPTS,{A},volume={vol},afade=t=in:d=0.03,afade=t=out:st={z - a - .05}:d=0.05[a{k}]')
 bout(0, 0, dur(e[1]), 'o'); bout(1, 0, dur(e[3]), 'f'); bout(2, 0, F, 'g'); b += ['o', 'f', 'g']
