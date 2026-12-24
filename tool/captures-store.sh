@@ -9,14 +9,15 @@ export ECHELLE=2.625 SCENARIO=captures-store.cjs NODE_PATH="${NODE_PATH:-/opt/no
 cd jeux-src
 scene() { CAPTURE=$1 LARGEUR=$3 HAUTEUR=$4 ADRESSE=$5 node tester.js "$2"; }
 scene ecole carte 411 743 & p1=$!
-scene visite carte 411 743 & p2=$!
+scene aventure aventure 411 823 '/' & p2=$!
 scene circuit circuit 411 743 & p3=$!
 wait $p1; wait $p2; wait $p3
 scene accueil scene 223 250 '/?cadre=boite' & p1=$!
 scene lecon scene 411 823 '/?cadre=plein' & p2=$!
 wait $p1; wait $p2
 pids=
-for jeu in pizzeria-fractions voyage-planetes alerte-volcan; do scene $jeu $jeu 411 823 & pids="$pids $!"; done
+for jeu in pizzeria-fractions; do scene $jeu $jeu 411 823 & pids="$pids $!"; done
+scene course aventure 411 823 '/' & pids="$pids $!"
 for p in $pids; do wait "$p"; done
 cd ..
 rm -f play/captures/*.png

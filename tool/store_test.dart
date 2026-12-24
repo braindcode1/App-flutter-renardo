@@ -5,8 +5,12 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:renardeau/app/theme.dart';
+import 'package:renardeau/data/aventure.dart';
+import 'package:renardeau/data/cartes.dart';
 import 'package:renardeau/data/contenu.dart';
 import 'package:renardeau/data/progres.dart';
+import 'package:renardeau/ecrans/album.dart';
+import 'package:renardeau/ecrans/aventure.dart';
 import 'package:renardeau/ecrans/explication.dart';
 import 'package:renardeau/ecrans/jeux.dart';
 import 'package:renardeau/jeux/catalogue.dart';
@@ -38,6 +42,7 @@ void main() {
     SceneWeb.actif = false;
     EcranJeu.actif = false;
     contenu = Contenu.depuisJson(File('assets/data/ia-enfants.json').readAsStringSync());
+    Album.catalogue = jsonDecode(File('assets/data/cartes.json').readAsStringSync()) as Map<String, dynamic>;
     for (final (famille, fichiers) in const [
       ('Baloo2', ['fonts/Baloo2-600', 'fonts/Baloo2-700', 'fonts/Baloo2-800']),
       ('Nunito', ['fonts/Nunito-400', 'fonts/Nunito-600', 'fonts/Nunito-700', 'fonts/Nunito-800']),
@@ -83,6 +88,7 @@ void main() {
         // ignore: invalid_use_of_visible_for_testing_member
         'carte': carte.journal.single,
         'circuit': donneesCircuit(contenu, p, modeles: noms('assets/3d/circuit', '.glb'), affiches: {for (final a in noms('assets/jeux/affiches', '.webp')) a.replaceFirst('affiche-', '')}),
+        'aventure': donneesAventure(contenu, p),
         'fond': l.image,
       }));
       // ignore: avoid_print
@@ -127,24 +133,26 @@ void main() {
 
   Widget app(Widget home) => MaterialApp(debugShowCheckedModeBanner: false, theme: themeRenardeau(), home: home);
 
-  testWidgets('01-ecole', (t) async {
+  for (final (nom, scene) in const [('01-aventure', 'aventure'), ('02-course', 'course')]) {
+    testWidgets(nom, (t) async {
+      final p = await progres();
+      await capturer(t, nom, app(EcranAventure(contenu: contenu, progres: p, allerA: (_) {})), {'aventure': '$scene-411x823'});
+    });
+  }
+  testWidgets('05-cartes', (t) async {
     final p = await progres();
-    await capturer(t, '01-ecole', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 1), {'carte': 'ecole-411x743'});
-  });
-  testWidgets('02-visite', (t) async {
-    final p = await progres();
-    await capturer(t, '02-visite', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 1), {'carte': 'visite-411x743'}, avant: () async {
-      await t.tap(find.byKey(const Key('visiter')));
-      await t.pump();
-      for (var i = 0; i < 5; i++) {
-        await t.tap(find.byKey(const Key('classe-suivante')));
-        await t.pump(const Duration(milliseconds: 100));
-      }
+    await capturer(t, '05-cartes', app(EcranAlbum(contenu: contenu, progres: p, vue: Vue.cartes)), {}, avant: () async {
+      await t.drag(find.byType(CustomScrollView), const Offset(0, -620));
+      await t.pump(const Duration(seconds: 1));
     });
   });
-  testWidgets('03-accueil', (t) async {
+  testWidgets('03-ecole', (t) async {
     final p = await progres();
-    await capturer(t, '03-accueil', RenardeauApp(contenu: contenu, progres: p), {'renardeau': 'accueil-223x250'});
+    await capturer(t, '03-ecole', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 1), {'carte': 'ecole-411x743'});
+  });
+  testWidgets('08-accueil', (t) async {
+    final p = await progres();
+    await capturer(t, '08-accueil', RenardeauApp(contenu: contenu, progres: p), {'renardeau': 'accueil-223x250'});
   });
   testWidgets('04-lecon', (t) async {
     final a = lecon(contenu);
@@ -153,11 +161,11 @@ void main() {
       await t.pump();
     });
   });
-  testWidgets('05-circuit', (t) async {
+  testWidgets('07-circuit', (t) async {
     final p = await progres();
-    await capturer(t, '05-circuit', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2), {'circuit': 'circuit-411x743'});
+    await capturer(t, '07-circuit', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2), {'circuit': 'circuit-411x743'});
   });
-  for (final (nom, id) in const [('06-jeu-pizzas', 'pizzeria-fractions'), ('07-jeu-planetes', 'voyage-planetes'), ('08-jeu-volcan', 'alerte-volcan')]) {
+  for (final (nom, id) in const [('06-jeu-pizzas', 'pizzeria-fractions')]) {
     testWidgets(nom, (t) async {
       final p = await progres();
       await capturer(t, nom, app(EcranJeu(jeu: jeux.firstWhere((j) => j.id == id), contenu: contenu, progres: p)), {'jeu': '$id-411x823'});

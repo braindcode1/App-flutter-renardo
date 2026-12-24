@@ -12,6 +12,12 @@ const manche = async (page, objet, n) => {
   return page.evaluate((o) => window[o], objet);
 };
 
+const aventure = async (page, monde) => {
+  await page.evaluate((d) => { window.aventure.maj(d); }, { ...donnees.aventure, monde, sac: require('./scene-aventure-donnees.cjs').donnees().sac });
+  await page.waitForFunction((m) => { const e = window.aventure.etat(); return document.querySelector('#attente').classList.contains('fini') && e.monde === m && !e.transition; }, monde, { timeout: 150000 });
+  await page.waitForTimeout(2500);
+};
+
 const scenes = {
   async ecole(page) {
     await page.evaluate((js) => (0, eval)(js), donnees.carte);
@@ -24,6 +30,20 @@ const scenes = {
     await message(page, '"type":"arrivee","id":"histoire"');
     await page.evaluate(() => window.carte.parler(9, { bouche: 'D7/w4x'.repeat(30), debut: Date.now() }));
     await page.waitForTimeout(2600);
+  },
+  /** Le grand monde : Renardeau marche vers l'arbre des cinq mondes. */
+  async aventure(page) {
+    await aventure(page, process.env.MONDE || 'arbre');
+    await page.evaluate((z) => window.aventure.placer(0, z, Math.PI), Number(process.env.Z || 17));
+    await page.waitForTimeout(3000);
+  },
+  /** La course de karts, lancée, au milieu de la piste. */
+  async course(page) {
+    await aventure(page, 'eau');
+    await page.evaluate(() => { window.aventure.jeu().demarrerCourse({ monde: 'eau', niveau: 'vif' }); });
+    await page.waitForFunction(() => window.aventure.course()?.partie, null, { timeout: 90000 });
+    await page.keyboard.down('ArrowUp');
+    await page.waitForTimeout(2500);
   },
   async accueil(page) {
     await page.evaluate(() => window.renardeau.jouer('Wave_One_Hand', { boucle: true }));
@@ -77,7 +97,7 @@ const scenes = {
 module.exports = async (page) => {
   await scenes[nom](page);
   const { width, height } = page.viewportSize();
-  await page.screenshot({ path: path.join(dossier, `${nom}-${width}x${height}.png`), omitBackground: true });
+  await page.screenshot({ path: path.join(dossier, `${nom}-${width}x${height}.png`), omitBackground: true, timeout: 120000 });
   const erreurs = await page.evaluate(() => (window.__messages || []).filter((m) => m.includes('"type":"erreur"')));
   console.log(nom, `${width} × ${height}`, erreurs.length ? erreurs : 'ok');
   process.exit(erreurs.length ? 1 : 0);
