@@ -232,7 +232,8 @@ void main() {
       for (final p in [...pagesAccueil, ...pagesCreerJeu, ...pagesCartes]) {
         expect(index.containsValue(p.texte), isTrue, reason: p.titre);
       }
-      for (final e in etapesVisite) {
+      for (final e in [...etapesVisite, ...etapesVisiteCours(quiz: true), ...etapesVisiteCours(quiz: false)]) {
+        if (e.clip != null) expect(index[e.clip], e.texte, reason: e.titre);
         final clip = index.entries.where((v) => v.value == e.texte).map((v) => v.key);
         expect(clip.isEmpty, e.sansVoix, reason: '${e.titre} : enlever « sansVoix » dès que la phrase est enregistrée');
         if (e.sansVoix) continue;
