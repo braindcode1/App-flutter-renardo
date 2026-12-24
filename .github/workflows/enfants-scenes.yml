@@ -7,7 +7,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: enfants-scenes
+  group: enfants-scenes-${{ github.sha }}
 jobs:
   scenes:
     runs-on: ubuntu-latest
