@@ -1,0 +1,266 @@
+{
+ "num": 735,
+ "titre": "Les produits laitiers",
+ "matiere": "Cuisine",
+ "couleur": "#B91C1C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-735.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 735",
+   "texte": "Bonjour ! Comment le lait devient-il yaourt ? Grâce à de tout petits ouvriers ! C'est parti !",
+   "image": "assets/images/cuisine/cours-735.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.56,
+     "texte": "Les produits laitiers"
+    },
+    {
+     "type": "badge",
+     "au": 2.86,
+     "texte": "De petits ouvriers",
+     "x": 0.293,
+     "y": 0.872,
+     "couleur": "#B91C1C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Trois cousins",
+   "texte": "Lait, yaourt ou fromage :",
+   "image": "cuisine-735-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des os solides",
+   "texte": "Ils apportent du calcium, qui aide tes os à grandir solides.",
+   "image": "assets/images/cuisine/cours-735.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Calcium",
+       0.815
+      ]
+     ],
+     "au": 0.3
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Il faut plus de dix litres de lait pour faire un kilo d'emmental.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🧀",
+     "texte": "Plus de 10 litres"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À retenir aussi",
+   "texte": "Pour faire un yaourt, on ajoute au lait tiède de bonnes bactéries. Certaines personnes ne digèrent pas le lait. On trouve aussi du calcium dans les amandes.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.41,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🥛",
+     "texte": "De bonnes bactéries",
+     "fin": 3.41
+    },
+    {
+     "type": "fait",
+     "au": 3.61,
+     "emoji": "🌰",
+     "texte": "Aussi ailleurs"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.45,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Tous les fromages se fabriquent en une heure.",
+     "vrai": false,
+     "reponse": 8.445
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Le calcium aide à construire les os.",
+     "vrai": true,
+     "reponse": 6.485
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule",
+   "texte": "On récapitule ! Lait, yaourt ou fromage : ils apportent du calcium, qui aide tes os à grandir solides.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.42,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.1,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "cuisine-735-2",
+       "texte": "Trois cousins",
+       "detail": "De petits ouvriers",
+       "au": 1.3
+      },
+      {
+       "image": "assets/images/cuisine/cours-735.webp",
+       "texte": "Des os solides",
+       "detail": "Calcium",
+       "au": 2.46
+      },
+      {
+       "emoji": "🧀",
+       "texte": "Le savais-tu ?",
+       "detail": "Plus de 10 litres",
+       "au": 3.62
+      },
+      {
+       "emoji": "🥛",
+       "texte": "Et aussi",
+       "detail": "De bonnes bactéries",
+       "au": 4.79
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cuisine/cours-735.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

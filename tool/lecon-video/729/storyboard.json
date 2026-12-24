@@ -1,0 +1,266 @@
+{
+ "num": 729,
+ "titre": "Le goûter",
+ "matiere": "Cuisine",
+ "couleur": "#B91C1C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-729.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 729",
+   "texte": "Bonjour ! L'école est finie et ton ventre gargouille ? C'est l'heure du goûter ! C'est parti !",
+   "image": "assets/images/cuisine/cours-729.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.68,
+     "texte": "Le goûter"
+    },
+    {
+     "type": "badge",
+     "au": 1.98,
+     "texte": "Le ventre gargouille",
+     "x": 0.273,
+     "y": 0.872,
+     "couleur": "#B91C1C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un ou deux aliments",
+   "texte": "Au goûter, choisis un ou deux aliments, assieds-toi et savoure.",
+   "image": "cuisine-729-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Pas faim ? Va jouer !",
+   "texte": "Si tu n'as pas faim, va jouer !",
+   "image": "assets/images/cuisine/cours-729.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Jouer",
+       1.3
+      ]
+     ],
+     "au": 0.3
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? On l'appelle aussi le quatre-heures, car on le prenait vers quatre heures.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🕓",
+     "texte": "Le quatre-heures"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À retenir aussi",
+   "texte": "Du pain avec du chocolat, un fruit ou un yaourt : le goûter peut être tout simple. Devant un écran, on oublie d'écouter son ventre. Alors, on goûte tranquillement.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.95,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🍞",
+     "texte": "Simple et bon",
+     "fin": 4.95
+    },
+    {
+     "type": "fait",
+     "au": 5.15,
+     "emoji": "📵",
+     "texte": "Sans écran"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.45,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Le goûter est obligatoire, même sans faim.",
+     "vrai": false,
+     "reponse": 8.445
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Du pain et un fruit font un bon goûter.",
+     "vrai": true,
+     "reponse": 6.485
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule",
+   "texte": "On récapitule ! Au goûter, choisis un ou deux aliments, assieds-toi et savoure. Si tu n'as pas faim, va jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.56,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.1,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "cuisine-729-2",
+       "texte": "Un ou deux aliments",
+       "detail": "Le ventre gargouille",
+       "au": 1.3
+      },
+      {
+       "image": "assets/images/cuisine/cours-729.webp",
+       "texte": "Pas faim ? Va jouer !",
+       "detail": "Jouer",
+       "au": 2.53
+      },
+      {
+       "emoji": "🕓",
+       "texte": "Le savais-tu ?",
+       "detail": "Le quatre-heures",
+       "au": 3.76
+      },
+      {
+       "emoji": "🍞",
+       "texte": "Et aussi",
+       "detail": "Simple et bon",
+       "au": 4.99
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cuisine/cours-729.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

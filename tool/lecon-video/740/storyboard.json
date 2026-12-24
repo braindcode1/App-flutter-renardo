@@ -1,0 +1,274 @@
+{
+ "num": 740,
+ "titre": "Les protéines, des briques pour grandir",
+ "matiere": "Cuisine",
+ "couleur": "#B91C1C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-740.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 740",
+   "texte": "Bonjour ! Tes cheveux et tes muscles sont construits avec les mêmes briques ! C'est parti !",
+   "image": "assets/images/cuisine/cours-740.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.7299999999999998,
+     "texte": "Les protéines, des briques pour grandir"
+    },
+    {
+     "type": "badge",
+     "au": 2.03,
+     "texte": "Les mêmes briques",
+     "x": 0.303,
+     "y": 0.872,
+     "couleur": "#B91C1C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des colliers de perles",
+   "texte": "Les protéines sont des colliers de perles.",
+   "image": "cuisine-740-2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": []
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ton corps construit",
+   "texte": "Ton corps les défait, puis construit tes muscles, ta peau et tes cheveux.",
+   "image": "assets/images/cuisine/cours-740.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Muscles",
+       2.02
+      ],
+      [
+       "Peau",
+       2.68
+      ],
+      [
+       "Cheveux",
+       3.34
+      ]
+     ],
+     "au": 0.3
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le savais-tu ?",
+   "texte": "Le savais-tu ? Tes ongles, tes cheveux et les plumes des oiseaux contiennent la même famille de protéines.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🪶",
+     "texte": "Ongles et plumes"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "À retenir aussi",
+   "texte": "Il existe vingt sortes de perles, et neuf doivent venir de ce que tu manges. On trouve des protéines dans les œufs et le poisson, mais aussi dans les lentilles et le soja.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.16,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "📿",
+     "texte": "20 sortes de perles",
+     "fin": 4.16
+    },
+    {
+     "type": "fait",
+     "au": 4.36,
+     "emoji": "🥚",
+     "texte": "Animales ou végétales"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.45,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "On trouve des protéines seulement dans la viande.",
+     "vrai": false,
+     "reponse": 8.445
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Les protéines aident à construire les muscles.",
+     "vrai": true,
+     "reponse": 6.485
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule",
+   "texte": "On récapitule ! Les protéines sont des colliers de perles. Ton corps les défait, puis construit tes muscles, ta peau et tes cheveux.",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.67,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "fin": 1.1,
+     "emoji": "📝",
+     "texte": "On récapitule !"
+    },
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "cuisine-740-2",
+       "texte": "Des colliers de perles",
+       "detail": "Les mêmes briques",
+       "au": 1.3
+      },
+      {
+       "image": "assets/images/cuisine/cours-740.webp",
+       "texte": "Ton corps construit",
+       "detail": "Muscles, Peau, Cheveux",
+       "au": 2.58
+      },
+      {
+       "emoji": "🪶",
+       "texte": "Le savais-tu ?",
+       "detail": "Ongles et plumes",
+       "au": 3.87
+      },
+      {
+       "emoji": "📿",
+       "texte": "Et aussi",
+       "detail": "20 sortes de perles",
+       "au": 5.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cuisine/cours-740.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}
