@@ -12,6 +12,7 @@ import '../jeux/catalogue.dart';
 import '../widgets/communs.dart';
 import 'album.dart';
 import 'bilan.dart';
+import 'carnets.dart';
 import 'controle_parental.dart';
 import 'enfants.dart';
 import 'onboarding.dart';
@@ -192,6 +193,15 @@ class Parents extends StatelessWidget {
           ),
           const Divider(height: 1, indent: 72),
           ListTile(
+            key: const Key('carnets'),
+            leading: const _Pastille(Icons.auto_stories_rounded, Couleurs.sapin),
+            title: const Text('Mes livres', style: TextStyle(fontWeight: FontWeight.w800)),
+            subtitle: const Text('Les carnets, les cartes et les diplômes à imprimer'),
+            trailing: const Icon(Icons.chevron_right_rounded),
+            onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (context) => EcranCarnets(contenu: contenu, progres: progres))),
+          ),
+          const Divider(height: 1, indent: 72),
+          ListTile(
             key: const Key('enfants'),
             leading: const _Pastille(Icons.groups_rounded, Couleurs.bleu),
             title: const Text('Mes enfants', style: TextStyle(fontWeight: FontWeight.w800)),
@@ -284,7 +294,7 @@ class Parents extends StatelessWidget {
                 onTap: () => Navigator.of(context).push(
                   MaterialPageRoute<void>(
                     builder: (context) => Parcours(
-                      pages: pagesPresentation,
+                      pages: pagesAccueil,
                       progres: progres,
                       onFini: () {
                         Navigator.of(context).pop();
