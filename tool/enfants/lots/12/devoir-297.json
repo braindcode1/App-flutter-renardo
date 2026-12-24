@@ -38,9 +38,12 @@
    "texte": "Sur le plan de la classe, on ne dessine pas les pieds des tables.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "plan"
+    "type": "mot",
+    "mot": "plan",
+    "src": 297,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -48,9 +51,12 @@
    "texte": "On voit seulement leur dessus : des rectangles.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "rectangles"
+    "type": "mot",
+    "mot": "rectangles",
+    "src": 297,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -66,7 +72,7 @@
    }
   },
   {
-   "texte": "Pour comprendre un plan, on lit la légende.",
+   "texte": "Pour comprendre un plan, on lit la légende. Elle explique ce que veut dire chaque couleur ou chaque dessin.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -77,26 +83,26 @@
    }
   },
   {
-   "texte": "Elle explique ce que veut dire chaque couleur ou chaque dessin.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 297,
-    "zoom": [
-     30,
-     40
-    ]
-   }
-  },
-  {
    "texte": "Par exemple, un rectangle marron, c'est une table, et un trait bleu, c'est une fenêtre.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 297,
     "zoom": [
-     70,
-     45
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Sur le plan, tu retrouves la porte, le tableau, le bureau de la maîtresse ou du maître, et même ta place !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "plan",
+     "porte",
+     "tableau"
     ]
    }
   },
@@ -104,8 +110,13 @@
    "texte": "Avant de construire une maison ou une école, des architectes dessinent son plan vu de dessus.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 297,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -139,5 +150,6 @@
  "carte": 297,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-24"
 }

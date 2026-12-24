@@ -38,9 +38,12 @@
    "texte": "Pour la trouver, on observe ce qui se répète ou ce qui change.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "observe"
+    "type": "mot",
+    "mot": "observe",
+    "src": 347,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -48,9 +51,12 @@
    "texte": "Avec gland, feuille, gland, feuille, le motif « gland-feuille » se répète : après une feuille vient un gland.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "motif"
+    "type": "mot",
+    "mot": "motif",
+    "src": 347,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -58,9 +64,12 @@
    "texte": "Avec 2, 4, 6, 8, on ajoute 2 à chaque fois : le suivant est 10.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ajoute 2"
+    "type": "mot",
+    "mot": "ajoute 2",
+    "src": 347,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -68,9 +77,12 @@
    "texte": "Avec 20, 15, 10, on enlève 5 : le suivant est 5.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "enlève 5"
+    "type": "mot",
+    "mot": "enlève 5",
+    "src": 347,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -80,7 +92,6 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "suite",
      "règle",
      "vérifie"
     ]
@@ -99,18 +110,24 @@
    }
   },
   {
-   "texte": "Les abeilles construisent des alvéoles à six côtés,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "La règle est « ajouter 3 » et le suivant est 12.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "règle",
+    "src": 347,
+    "zoom": [
+     30,
+     45
+    ]
    }
   },
   {
-   "texte": "toutes semblables : c'est un motif qui se répète dans la nature.",
+   "texte": "Les abeilles construisent des alvéoles à six côtés, toutes semblables : c'est un motif qui se répète dans la nature.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 347,
     "zoom": [
      60,
@@ -149,5 +166,6 @@
  "carte": 347,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-13"
 }

@@ -35,24 +35,15 @@
    }
   },
   {
-   "texte": "En voici un tout petit : « Petite lune dans la nuit, / Tu veilles sur mon lit. / Le vent se tait sans bruit,",
+   "texte": "En voici un tout petit : « Petite lune dans la nuit, / Tu veilles sur mon lit. / Le vent se tait sans bruit, / Et moi, je te souris. » Chaque ligne s'appelle un vers.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "vers",
     "src": 411,
     "zoom": [
      70,
      45
-    ]
-   }
-  },
-  {
-   "texte": "/ Et moi, je te souris. » Chaque ligne s'appelle un vers.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "vers"
     ]
    }
   },
@@ -68,24 +59,15 @@
    }
   },
   {
-   "texte": "Pour l'apprendre, dis le premier vers trois fois.",
+   "texte": "Pour l'apprendre, dis le premier vers trois fois. Ajoute le deuxième, puis le troisième, puis le dernier.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "vers"
-    ]
-   }
-  },
-  {
-   "texte": "Ajoute le deuxième, puis le troisième, puis le dernier.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "vers",
     "src": 411,
     "zoom": [
-     30,
-     40
+     25,
+     65
     ]
    }
   },
@@ -93,9 +75,36 @@
    "texte": "Ferme les yeux et imagine la lune et le lit.",
    "etape": "3. J'explique",
    "dessin": {
+    "type": "mot",
+    "mot": "imagine",
+    "src": 411,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour bien le dire, tiens-toi droit, regarde les gens, parle assez fort et pas trop vite.",
+   "etape": "3. J'explique",
+   "dessin": {
     "type": "mots",
     "mots": [
-     "imagine"
+     "regarde",
+     "pas trop vite"
+    ]
+   }
+  },
+  {
+   "texte": "Fais une petite pause à la fin de chaque vers.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "vers",
+    "src": 411,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -103,8 +112,13 @@
    "texte": "On apprend bien un poème en le disant le soir, puis en le redisant le lendemain matin.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 411,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -138,5 +152,6 @@
  "carte": 411,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-15"
 }

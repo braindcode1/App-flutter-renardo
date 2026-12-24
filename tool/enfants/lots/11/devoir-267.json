@@ -35,24 +35,15 @@
    }
   },
   {
-   "texte": "Les cordes vibrent quand on les frotte, les pince",
+   "texte": "Les cordes vibrent quand on les frotte, les pince ou les frappe : violon, violoncelle, contrebasse, harpe, guitare.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "cordes"
-    ]
-   }
-  },
-  {
-   "texte": "ou les frappe : violon, violoncelle, contrebasse, harpe, guitare.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "cordes",
     "src": 267,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
@@ -60,14 +51,17 @@
    "texte": "Les vents sonnent quand on souffle dedans.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "vents"
+    "type": "mot",
+    "mot": "vents",
+    "src": 267,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "On distingue les bois (flûte, clarinette, hautbois, basson) et les cuivres (trompette,",
+   "texte": "On distingue les bois (flûte, clarinette, hautbois, basson) et les cuivres (trompette, trombone, cor, tuba), où ce sont les lèvres qui vibrent contre l'embouchure.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -78,40 +72,36 @@
    }
   },
   {
-   "texte": "trombone, cor, tuba), où ce sont les lèvres qui vibrent contre l'embouchure.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 267,
-    "zoom": [
-     30,
-     40
-    ]
-   }
-  },
-  {
    "texte": "Les percussions se frappent, se secouent ou se grattent : tambour, timbales, xylophone, triangle, maracas.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "percussions"
+     "tambour",
+     "timbales",
+     "xylophone",
+     "triangle",
+     "maracas"
     ]
    }
   },
   {
-   "texte": "La flûte traversière est aujourd'hui presque toujours en métal,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Le piano a des cordes frappées par de petits marteaux : on le range souvent à part, parmi les claviers.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "cordes",
+     "piano"
+    ]
    }
   },
   {
-   "texte": "mais elle fait partie des bois : autrefois, elle était fabriquée en bois.",
+   "texte": "La flûte traversière est aujourd'hui presque toujours en métal, mais elle fait partie des bois : autrefois, elle était fabriquée en bois.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 267,
     "zoom": [
      60,
@@ -150,5 +140,6 @@
  "carte": 267,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-24"
 }

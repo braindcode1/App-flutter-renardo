@@ -10,30 +10,29 @@
  "accroche": "Heures et minutes : calculer des durées",
  "pages": [
   {
-   "texte": "Le train part à 9 h 45 et arrive à 11 h 20.",
+   "texte": "Le train part à 9 h 45 et arrive à 11 h 20. Pour trouver la durée, j'avance par bonds sur une ligne du temps.",
    "dessin": {
     "type": "image",
     "src": 454
    }
   },
   {
-   "texte": "Pour trouver la durée, j'avance par bonds sur une ligne du temps.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "durée",
-     "bonds"
-    ]
-   }
-  },
-  {
-   "texte": "De 9 h 45 à 10 h : 15 minutes.",
+   "texte": "De 9 h 45 à 10 h : 15 minutes. De 10 h à 11 h : 1 heure. De 11 h à 11 h 20 : 20 minutes.",
    "dessin": {
     "type": "image",
     "src": 454,
     "zoom": [
-     50,
-     70
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En tout : 1 h et 15 + 20 = 35 minutes. Le voyage dure 1 h 35. Pour trouver l'heure de fin, j'ajoute la durée.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "15 + 20 = 35"
     ]
    }
   },
@@ -51,5 +50,6 @@
  "carte": 454,
  "pays": "dj",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-23"
 }

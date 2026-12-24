@@ -10,23 +10,14 @@
  "accroche": "Pourquoi le jour et la nuit ?",
  "pages": [
   {
-   "texte": "Pour comprendre un phénomène trop grand,",
+   "texte": "Pour comprendre un phénomène trop grand, les scientifiques fabriquent un modèle : une version simple et petite.",
    "dessin": {
     "type": "image",
     "src": 540
    }
   },
   {
-   "texte": "les scientifiques fabriquent un modèle : une version simple et petite.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "modèle"
-    ]
-   }
-  },
-  {
-   "texte": "Ici, la lampe joue le Soleil et la balle joue la Terre.",
+   "texte": "Ici, la lampe joue le Soleil et la balle joue la Terre. Colle une gommette sur la balle : c'est ta ville.",
    "dessin": {
     "type": "mots",
     "mots": [
@@ -36,7 +27,18 @@
    }
   },
   {
-   "texte": "Sur l'équateur, le sol tourne avec la Terre à plus de 1 600 kilomètres à l'heure !",
+   "texte": "La lampe éclaire seulement une moitié de la balle. Fais tourner la balle sur elle-même, sans bouger la lampe.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "lampe",
+     "balle",
+     "une moitié"
+    ]
+   }
+  },
+  {
+   "texte": "Sur l'équateur, le sol tourne avec la Terre à plus de 1 600 kilomètres à l'heure ! On ne sent rien, car tout tourne avec nous, même l'air.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +51,6 @@
  "carte": 540,
  "pays": "se",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-05"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Quand un groupe doit choisir, il peut voter.",
+   "texte": "Quand un groupe doit choisir, il peut voter. Chacun donne son choix, et chaque voix compte autant.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,54 +35,24 @@
    }
   },
   {
-   "texte": "Chacun donne son choix, et chaque voix compte autant.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 249,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Le vote peut se faire à main levée ou à bulletin secret :",
+   "texte": "Le vote peut se faire à main levée ou à bulletin secret : on écrit son choix sur un papier que personne ne voit, puis on le glisse dans une urne.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "main levée",
-     "bulletin secret"
-    ]
-   }
-  },
-  {
-   "texte": "on écrit son choix sur un papier que personne ne voit, puis on le glisse dans une urne.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "bulletin secret",
      "urne"
     ]
    }
   },
   {
-   "texte": "Ensuite, on compte les bulletins : c'est le dépouillement.",
+   "texte": "Ensuite, on compte les bulletins : c'est le dépouillement. La majorité, c'est le plus grand nombre de voix.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "dépouillement"
-    ]
-   }
-  },
-  {
-   "texte": "La majorité, c'est le plus grand nombre de voix.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "dépouillement",
      "majorité"
     ]
    }
@@ -94,8 +64,34 @@
     "type": "image",
     "src": 249,
     "zoom": [
-     70,
-     45
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Ceux qui ont perdu acceptent le résultat : c'est la démocratie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "démocratie",
+    "src": 249,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Mais la majorité doit respecter tout le monde. En France, on vote aux élections à partir de 18 ans.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "majorité",
+    "src": 249,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -103,8 +99,13 @@
    "texte": "En France, voter est un droit, mais ce n'est pas une obligation : chaque électeur choisit d'aller voter ou non.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 249,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -138,5 +139,6 @@
  "carte": 249,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-06"
 }

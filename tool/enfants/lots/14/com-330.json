@@ -17,22 +17,24 @@
    }
   },
   {
-   "texte": "Ceux qui mangent seulement des végétaux (herbe, feuilles, fruits,",
+   "texte": "Ceux qui mangent seulement des végétaux (herbe, feuilles, fruits, graines) sont herbivores : le lapin, le chevreuil, l'escargot.",
    "dessin": {
-    "type": "image",
-    "src": 202,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "le lapin",
+     "le chevreuil",
+     "l'escargot"
     ]
    }
   },
   {
-   "texte": "graines) sont herbivores : le lapin, le chevreuil, l'escargot.",
+   "texte": "Ceux qui mangent d'autres animaux sont carnivores : le loup, la chouette, le brochet.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "herbivores"
+     "le loup",
+     "la chouette",
+     "le brochet"
     ]
    }
   },
@@ -50,5 +52,6 @@
  "carte": 202,
  "pays": "ir",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-26"
 }

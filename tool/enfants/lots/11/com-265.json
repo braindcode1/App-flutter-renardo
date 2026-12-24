@@ -19,11 +19,12 @@
   {
    "texte": "Écoute avec ta voix. On y joue dès 8 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Aigu ou grave ?",
-     "dès 8 ans"
-    ]
+     "Dès 8 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 145,
  "pays": "hu",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-22"
 }

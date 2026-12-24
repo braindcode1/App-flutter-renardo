@@ -35,7 +35,7 @@
    }
   },
   {
-   "texte": "Avec un mot-outil comme comme, tel ou pareil à, c'est une comparaison :",
+   "texte": "Avec un mot-outil comme comme, tel ou pareil à, c'est une comparaison : « Le nuage est rond comme une baleine. »",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -43,39 +43,31 @@
      "mot-outil",
      "comme",
      "tel",
-     "pareil à"
+     "comparaison"
     ]
    }
   },
   {
-   "texte": "« Le nuage est rond comme une baleine. » Sans mot-outil,",
+   "texte": "Sans mot-outil, c'est une métaphore : « Une baleine blanche glisse dans le ciel. »",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "mot-outil",
-     "comme",
-     "comme"
-    ]
-   }
-  },
-  {
-   "texte": "c'est une métaphore : « Une baleine blanche glisse dans le ciel. » Le poète ne ment pas :",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "métaphore"
     ]
    }
   },
   {
-   "texte": "il nous fait voir le nuage autrement.",
+   "texte": "Le poète ne ment pas : il nous fait voir le nuage autrement.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "voir"
+    "type": "mot",
+    "mot": "voir",
+    "src": 428,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -85,7 +77,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "point commun"
+     "la forme",
+     "la couleur",
+     "le mouvement"
     ]
    }
   },
@@ -96,8 +90,30 @@
     "type": "image",
     "src": 428,
     "zoom": [
-     70,
-     45
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Point commun : le croissant de lune est courbe et brillant, comme la lame d'une faucille.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "comme",
+     "point commun"
+    ]
+   }
+  },
+  {
+   "texte": "On peut aussi donner des gestes humains à une chose : « Le vent chuchote. » C'est une personnification.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "chuchote",
+     "personnification"
     ]
    }
   },
@@ -105,8 +121,13 @@
    "texte": "La faucille d'or se trouve dans Booz endormi, un poème du recueil La Légende des siècles, publié en 1859.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 428,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -127,9 +148,9 @@
      "mot-outil",
      "comme",
      "tel",
-     "pareil à",
      "comparaison",
-     "métaphore"
+     "métaphore",
+     "voir"
     ]
    }
   }
@@ -140,5 +161,6 @@
  "carte": 428,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-03"
 }

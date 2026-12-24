@@ -27,22 +27,11 @@
    }
   },
   {
-   "texte": "La Seconde Guerre mondiale dure de 1939 à 1945.",
+   "texte": "La Seconde Guerre mondiale dure de 1939 à 1945. En juin 1940, la France est battue par l'Allemagne nazie et occupée.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 66
-   }
-  },
-  {
-   "texte": "En juin 1940, la France est battue par l'Allemagne nazie et occupée.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "juin 1940",
-     "occupée"
-    ]
    }
   },
   {
@@ -58,63 +47,86 @@
    }
   },
   {
-   "texte": "Le 18 juin 1940, depuis Londres, le général de Gaulle appelle les Français à continuer le combat :",
+   "texte": "Le 18 juin 1940, depuis Londres, le général de Gaulle appelle les Français à continuer le combat : c'est le début de la Résistance, avec des héros comme Jean Moulin.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "juin 1940",
      "18 juin 1940",
-     "de Gaulle"
-    ]
-   }
-  },
-  {
-   "texte": "c'est le début de la Résistance, avec des héros comme Jean Moulin.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "de Gaulle",
      "Résistance",
      "Jean Moulin"
     ]
    }
   },
   {
-   "texte": "Les nazis veulent exterminer les Juifs d'Europe ; le régime de Vichy y participe,",
+   "texte": "Les nazis veulent exterminer les Juifs d'Europe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "Juifs",
+    "src": 66,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Le régime de Vichy y participe, par exemple lors de la rafle du Vel d'Hiv, en 1942.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "régime de Vichy",
-     "Juifs"
-    ]
-   }
-  },
-  {
-   "texte": "par exemple lors de la rafle du Vel d'Hiv, en 1942.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "rafle du Vel d'Hiv",
      "1942"
     ]
    }
   },
   {
-   "texte": "Beaucoup de lieux en France portent le nom de Justes,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Des Français, les « Justes parmi les Nations », cachent et sauvent des Juifs.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Juifs",
+    "src": 66,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "de résistants ou de victimes, pour qu'on ne les oublie pas.",
+   "texte": "Le 6 juin 1944, les Alliés débarquent en Normandie. Le 8 mai 1945, l'Allemagne nazie capitule.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "6 juin 1944",
+     "Normandie",
+     "8 mai 1945"
+    ]
+   }
+  },
+  {
+   "texte": "La guerre a fait entre 60 et 70 millions de morts dans le monde, dont 6 millions de Juifs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Juifs",
+     "6 millions de Juifs"
+    ]
+   }
+  },
+  {
+   "texte": "Beaucoup de lieux en France portent le nom de Justes, de résistants ou de victimes, pour qu'on ne les oublie pas.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 66,
     "zoom": [
      60,
@@ -153,5 +165,6 @@
  "carte": 66,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-07"
 }

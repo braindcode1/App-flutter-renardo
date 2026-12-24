@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Quand je suis bloqué, j'essaie d'abord seul : je relis la consigne,",
+   "texte": "Quand je suis bloqué, j'essaie d'abord seul : je relis la consigne, je regarde ma leçon, un exemple ou un affichage de la classe.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,24 +35,15 @@
    }
   },
   {
-   "texte": "je regarde ma leçon, un exemple ou un affichage de la classe.",
+   "texte": "Si je reste bloqué, je demande de l'aide : ce n'est pas une honte, c'est une façon d'apprendre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "demande de l'aide",
     "src": 366,
     "zoom": [
      70,
      45
-    ]
-   }
-  },
-  {
-   "texte": "Si je reste bloqué, je demande de l'aide : ce n'est pas une honte, c'est une façon d'apprendre.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "demande de l'aide"
     ]
    }
   },
@@ -63,56 +54,41 @@
     "type": "image",
     "src": 366,
     "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Pour être bien aidé, je dis précisément ce qui me bloque : « Je ne comprends pas ce mot » ou « Je ne sais pas par où commencer ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "précisément",
+    "src": 366,
+    "zoom": [
      25,
      65
     ]
    }
   },
   {
-   "texte": "Pour être bien aidé, je dis précisément ce qui me bloque :",
+   "texte": "Je demande poliment et au bon moment. Ensuite, je remercie. Moi aussi, je peux aider les autres !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "précisément"
+     "poliment",
+     "remercie"
     ]
    }
   },
   {
-   "texte": "« Je ne comprends pas ce mot » ou « Je ne sais pas par où commencer ».",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 366,
-    "zoom": [
-     30,
-     40
-    ]
-   }
-  },
-  {
-   "texte": "Je demande poliment et au bon moment.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "poliment"
-    ]
-   }
-  },
-  {
-   "texte": "Les oies sauvages volent en V : chacune profite de l'air soulevé par celle de devant,",
+   "texte": "Les oies sauvages volent en V : chacune profite de l'air soulevé par celle de devant, et elles se relaient à la tête du groupe.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "et elles se relaient à la tête du groupe.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 366,
     "zoom": [
      60,
@@ -150,5 +126,6 @@
  "carte": 366,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-01"
 }

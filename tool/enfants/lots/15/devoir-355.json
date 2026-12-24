@@ -47,22 +47,13 @@
    }
   },
   {
-   "texte": "Il a trois solutions : déplacer le roi sur une case sûre, prendre la pièce",
+   "texte": "Il a trois solutions : déplacer le roi sur une case sûre, prendre la pièce qui attaque, ou, parfois, placer une pièce entre le roi et l'attaquant.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "déplacer le roi",
-     "prendre"
-    ]
-   }
-  },
-  {
-   "texte": "qui attaque, ou, parfois, placer une pièce entre le roi et l'attaquant.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "prendre",
      "placer une pièce entre"
     ]
    }
@@ -71,14 +62,17 @@
    "texte": "Si aucune solution ne marche, c'est échec et mat : la partie est finie et le joueur qui a fait mat a gagné.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "échec et mat"
+    "type": "mot",
+    "mot": "échec et mat",
+    "src": 355,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "On ne prend jamais le roi. Attention au pat : le roi n'est pas en échec,",
+   "texte": "On ne prend jamais le roi. Attention au pat : le roi n'est pas en échec, mais le joueur ne peut faire aucun coup permis.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -89,14 +83,15 @@
    }
   },
   {
-   "texte": "mais le joueur ne peut faire aucun coup permis.",
+   "texte": "Alors personne ne gagne : c'est une partie nulle.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "partie nulle",
     "src": 355,
     "zoom": [
-     70,
-     45
+     50,
+     50
     ]
    }
   },
@@ -104,20 +99,21 @@
    "texte": "L'expression « échec et mat » vient du persan « shah mat ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 355,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "« Shah » veut dire « roi » ; on traduit souvent l'expression par « le roi est vaincu ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 355,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -151,5 +147,6 @@
  "carte": 355,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-21"
 }

@@ -10,38 +10,39 @@
  "accroche": "Les sons et les lettres",
  "pages": [
   {
-   "texte": "Quand on parle, on fait des sons.",
+   "texte": "Quand on parle, on fait des sons. Pour les écrire, on utilise des lettres.",
    "dessin": {
     "type": "image",
     "src": 100
    }
   },
   {
-   "texte": "Pour les écrire, on utilise des lettres.",
+   "texte": "Parfois, une seule lettre écrit un son : a, i, l, m.",
+   "dessin": {
+    "type": "image",
+    "src": 100,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Parfois, il faut deux lettres pour un seul son : ou dans loup, ch dans chat, on dans bonbon.",
    "dessin": {
     "type": "mots",
     "mots": [
      "lettres",
-     "i",
-     "l",
-     "ou"
+     "deux lettres",
+     "loup",
+     "ch",
+     "chat",
+     "bonbon"
     ]
    }
   },
   {
-   "texte": "Parfois, une seule lettre écrit un son : a, i, l, m.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "a",
-     "i",
-     "l",
-     "m"
-    ]
-   }
-  },
-  {
-   "texte": "En français, il y a 26 lettres mais environ 36 sons : c'est",
+   "texte": "En français, il y a 26 lettres mais environ 36 sons : c'est pour ça qu'on a besoin de groupes de lettres comme ou, ch ou on.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -54,5 +55,6 @@
  "carte": 100,
  "pays": "ua",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-29"
 }

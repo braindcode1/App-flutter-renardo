@@ -38,7 +38,7 @@
    }
   },
   {
-   "texte": "Un animal qui mange de la viande est carnivore ; un animal",
+   "texte": "Un animal qui mange de la viande est carnivore ; un animal qui mange des plantes est herbivore : la fin « vore » veut dire « qui mange ».",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +51,6 @@
  "carte": 112,
  "pays": "mv",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-21"
 }

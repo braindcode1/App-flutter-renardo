@@ -58,21 +58,12 @@
    }
   },
   {
-   "texte": "À partir du IXe siècle avant Jésus-Christ commence la rédaction de la Bible hébraïque.",
+   "texte": "À partir du IXe siècle avant Jésus-Christ commence la rédaction de la Bible hébraïque. Ses premiers livres forment la Torah.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Bible hébraïque"
-    ]
-   }
-  },
-  {
-   "texte": "Ses premiers livres forment la Torah.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Bible hébraïque",
      "Torah"
     ]
    }
@@ -81,9 +72,12 @@
    "texte": "Après la conquête de leur royaume par les Babyloniens, une partie des Judéens part en exil à Babylone.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "exil"
+    "type": "mot",
+    "mot": "exil",
+    "src": 74,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -91,9 +85,11 @@
    "texte": "Le judaïsme est encore pratiqué aujourd'hui dans le monde entier.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Juda"
+    "type": "image",
+    "src": 74,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -101,8 +97,13 @@
    "texte": "Selon la Bible, Moïse reçoit de Dieu les Tables de la Loi, où sont écrits les Dix Commandements.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 74,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -136,5 +137,6 @@
  "carte": 74,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-15"
 }

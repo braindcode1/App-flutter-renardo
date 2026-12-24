@@ -27,22 +27,11 @@
    }
   },
   {
-   "texte": "Une plante est vivante : elle a des besoins.",
+   "texte": "Une plante est vivante : elle a des besoins. Elle a besoin d'eau : ses racines la puisent dans la terre.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 199
-   }
-  },
-  {
-   "texte": "Elle a besoin d'eau : ses racines la puisent dans la terre.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "eau",
-     "racines"
-    ]
    }
   },
   {
@@ -64,8 +53,8 @@
     "type": "image",
     "src": 199,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
@@ -75,31 +64,21 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "eau",
      "air",
      "température"
     ]
    }
   },
   {
-   "texte": "Pour le vérifier, on fait une expérience : on prend deux plantes pareilles,",
+   "texte": "Pour le vérifier, on fait une expérience : on prend deux plantes pareilles, on arrose l'une et pas l'autre, puis on compare au bout d'une semaine.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "expérience"
-    ]
-   }
-  },
-  {
-   "texte": "on arrose l'une et pas l'autre, puis on compare au bout d'une semaine.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "expérience",
     "src": 199,
     "zoom": [
-     70,
-     45
+     75,
+     30
     ]
    }
   },
@@ -107,8 +86,13 @@
    "texte": "Une plante posée près d'une fenêtre se penche peu à peu vers la lumière.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 199,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -142,5 +126,6 @@
  "carte": 199,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-18"
 }

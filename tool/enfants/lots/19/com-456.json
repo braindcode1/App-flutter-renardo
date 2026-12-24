@@ -17,18 +17,7 @@
    }
   },
   {
-   "texte": "Exemple : « Il y a 35 billes, des rouges",
-   "dessin": {
-    "type": "image",
-    "src": 445,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "et des bleues. 12 sont rouges. Combien sont bleues ? » Je trace une grande barre pour le tout : 35.",
+   "texte": "Exemple : « Il y a 35 billes, des rouges et des bleues. 12 sont rouges. Combien sont bleues ? » Je trace une grande barre pour le tout : 35.",
    "dessin": {
     "type": "mots",
     "mots": [
@@ -38,7 +27,17 @@
    }
   },
   {
-   "texte": "Pas besoin de mesurer les barres ni de dessiner chaque bille :",
+   "texte": "En dessous, je trace deux petites barres pour les parties : 12 et un point d'interrogation.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "deux petites barres",
+     "parties"
+    ]
+   }
+  },
+  {
+   "texte": "Pas besoin de mesurer les barres ni de dessiner chaque bille : un schéma montre seulement ce qui est important.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +50,6 @@
  "carte": 445,
  "pays": "cr",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-31"
 }

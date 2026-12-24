@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Les angles se mesurent en degrés (°).",
+   "texte": "Les angles se mesurent en degrés (°). Un angle droit mesure 90°. Un demi-tour fait 180° et un tour complet 360°.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,24 +35,15 @@
    }
   },
   {
-   "texte": "Un angle droit mesure 90°. Un demi-tour fait 180° et un tour complet 360°.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "angle droit",
-     "90°",
-     "360°"
-    ]
-   }
-  },
-  {
    "texte": "On peut construire un angle égal à la somme de deux angles en les plaçant côte à côte, sommet contre sommet.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "somme"
+    "type": "mot",
+    "mot": "somme",
+    "src": 173,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -72,9 +63,11 @@
    "texte": "Les angles s'écrivent avec un petit chapeau sur la lettre du sommet.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "somme"
+    "type": "image",
+    "src": 173,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -82,8 +75,13 @@
    "texte": "On compte 360 degrés dans un tour : un nombre choisi par les astronomes de Babylone.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 173,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -117,5 +115,6 @@
  "carte": 173,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-22"
 }

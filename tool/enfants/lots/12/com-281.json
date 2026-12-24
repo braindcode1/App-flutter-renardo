@@ -24,7 +24,8 @@
      "temps",
      "quand ?",
      "hier",
-     "chaque matin"
+     "chaque matin",
+     "en hiver"
     ]
    }
   },
@@ -36,12 +37,13 @@
      "lieu",
      "où ?",
      "au parc",
-     "dans la forêt"
+     "dans la forêt",
+     "sous la table"
     ]
    }
   },
   {
-   "texte": "Un complément circonstanciel peut être un seul mot, comme « hier »",
+   "texte": "Un complément circonstanciel peut être un seul mot, comme « hier » ou « ici », ou tout un groupe de mots, comme « au fond du jardin ».",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -54,5 +56,6 @@
  "carte": 124,
  "pays": "vn",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-08"
 }

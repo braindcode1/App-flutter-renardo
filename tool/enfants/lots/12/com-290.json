@@ -19,9 +19,12 @@
   {
    "texte": "Il y a plusieurs raisons. D'abord, la nature.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "nature"
+    "type": "mot",
+    "mot": "nature",
+    "src": 533,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -36,7 +39,7 @@
    }
   },
   {
-   "texte": "En Égypte, presque tous les habitants vivent près du Nil.",
+   "texte": "En Égypte, presque tous les habitants vivent près du Nil. Le reste du pays est surtout un désert.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +52,6 @@
  "carte": 533,
  "pays": "za",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-17"
 }

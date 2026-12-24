@@ -41,8 +41,7 @@
     "type": "mots",
     "mots": [
      "ne se coupent jamais",
-     "parallèles",
-     "droite"
+     "parallèles"
     ]
    }
   },
@@ -72,8 +71,13 @@
    "texte": "Les lignes d'un cahier sont parallèles, et la marge leur est perpendiculaire.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 162,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -107,5 +111,6 @@
  "carte": 162,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-11"
 }

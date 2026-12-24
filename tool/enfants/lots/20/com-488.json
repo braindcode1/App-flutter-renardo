@@ -17,16 +17,7 @@
    }
   },
   {
-   "texte": "Remplace le mi par le mi bémol, la touche noire juste à sa gauche :",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "mi bémol"
-    ]
-   }
-  },
-  {
-   "texte": "do-mi bémol-sol est un accord mineur.",
+   "texte": "Remplace le mi par le mi bémol, la touche noire juste à sa gauche : do-mi bémol-sol est un accord mineur.",
    "dessin": {
     "type": "mots",
     "mots": [
@@ -36,7 +27,19 @@
    }
   },
   {
-   "texte": "En musique, un bémol baisse une note d'un demi-ton et un dièse la monte d'un demi-ton.",
+   "texte": "Une seule note a baissé, et l'humeur change !",
+   "dessin": {
+    "type": "mot",
+    "mot": "humeur",
+    "src": 616,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En musique, un bémol baisse une note d'un demi-ton et un dièse la monte d'un demi-ton. Sur le piano, c'est l'écart entre deux touches voisines, noires comprises.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +52,6 @@
  "carte": 616,
  "pays": "ao",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-02"
 }

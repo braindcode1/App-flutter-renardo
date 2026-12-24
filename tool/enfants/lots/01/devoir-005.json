@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Une IA ne « voit » pas un chat comme toi.",
+   "texte": "Une IA ne « voit » pas un chat comme toi. Pour elle, une image est faite de petits points de couleur.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,39 +35,16 @@
    }
   },
   {
-   "texte": "Pour elle, une image est faite de petits points de couleur.",
+   "texte": "En regardant des milliers de photos de chats, elle apprend quels indices reviennent souvent : la forme des oreilles, les moustaches, les yeux.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
-    "src": 5,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "En regardant des milliers de photos de chats, elle apprend quels indices reviennent souvent :",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 5,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "la forme des oreilles, les moustaches, les yeux.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 5,
-    "zoom": [
-     25,
-     65
-    ]
+    "type": "liste",
+    "lignes": [
+     "la forme des oreilles",
+     "les moustaches",
+     "les yeux"
+    ],
+    "puces": true
    }
   },
   {
@@ -77,8 +54,8 @@
     "type": "image",
     "src": 5,
     "zoom": [
-     75,
-     30
+     30,
+     45
     ]
    }
   },
@@ -86,8 +63,13 @@
    "texte": "Les petits points qui forment une image sur un écran s'appellent des pixels.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 5,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -105,7 +87,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "Comment l'IA reconnaît u"
+     "la forme des oreilles",
+     "les moustaches",
+     "les yeux"
     ]
    }
   }
@@ -116,5 +100,6 @@
  "carte": 5,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-05"
 }

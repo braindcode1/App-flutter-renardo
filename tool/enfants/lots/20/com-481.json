@@ -10,14 +10,14 @@
  "accroche": "Mon paysage sonore",
  "pages": [
   {
-   "texte": "Un paysage sonore, c'est l'ensemble des sons d'un lieu.",
+   "texte": "Un paysage sonore, c'est l'ensemble des sons d'un lieu. Au bord de la mer, on entend les vagues, le vent et les mouettes.",
    "dessin": {
     "type": "image",
     "src": 614
    }
   },
   {
-   "texte": "Au bord de la mer, on entend les vagues, le vent et les mouettes.",
+   "texte": "Dans une gare, des pas, des annonces et des trains.",
    "dessin": {
     "type": "image",
     "src": 614,
@@ -28,18 +28,20 @@
    }
   },
   {
-   "texte": "Dans une gare, des pas, des annonces et des trains.",
+   "texte": "Tu peux composer le tien ! Choisis un lieu, puis cherche des sons à faire avec ta voix, tes mains ou des objets.",
    "dessin": {
-    "type": "image",
-    "src": 614,
-    "zoom": [
-     50,
-     70
+    "type": "mots",
+    "mots": [
+     "lieu",
+     "composer",
+     "voix",
+     "mains",
+     "objets"
     ]
    }
   },
   {
-   "texte": "Le compositeur canadien Raymond Murray Schafer a fait connaître l'idée de paysage sonore.",
+   "texte": "Le compositeur canadien Raymond Murray Schafer a fait connaître l'idée de paysage sonore. Il demandait à ses élèves de noter tous les sons entendus pendant une promenade.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -52,5 +54,6 @@
  "carte": 614,
  "pays": "er",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-25"
 }

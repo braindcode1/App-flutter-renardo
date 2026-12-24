@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : IA ou pas IA ?.",
+   "texte": "Aujourd'hui, je vous présente : IA ou pas IA ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "On trouve de l'IA dans des objets qu'on utilise sans y penser : le téléphone qui reconnaît un visage",
+   "texte": "On trouve de l'IA dans des objets qu'on utilise sans y penser : le téléphone qui reconnaît un visage pour se déverrouiller.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,7 +35,7 @@
    }
   },
   {
-   "texte": "pour se déverrouiller, l'application qui propose la prochaine chanson, le correcteur qui souligne les fautes.",
+   "texte": "Il y en a dans l'application qui propose la prochaine chanson et dans le correcteur qui souligne les fautes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -47,26 +47,14 @@
    }
   },
   {
-   "texte": "Mais tout n'est pas de l'IA !",
+   "texte": "Mais tout n'est pas de l'IA ! Une calculatrice suit des règles fixes : elle n'apprend rien avec des exemples.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 4,
     "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "Une calculatrice suit des règles fixes : elle n'apprend rien avec des exemples.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 4,
-    "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
@@ -74,8 +62,13 @@
    "texte": "Une calculatrice ne se trompe pas en calcul, mais elle ne saura jamais te raconter une histoire.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 4,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -93,7 +86,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "IA ou pas IA ?"
+     "Mon sujet",
+     "Un exemple",
+     "Ce que j'ai appris"
     ]
    }
   }
@@ -104,5 +99,6 @@
  "carte": 4,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-04"
 }

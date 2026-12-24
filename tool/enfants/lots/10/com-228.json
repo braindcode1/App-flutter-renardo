@@ -10,26 +10,40 @@
  "accroche": "Le complément qu'on peut déplacer",
  "pages": [
   {
-   "texte": "Dans « Chaque matin, le boulanger prépare le pain. », le verbe est prépare ;",
+   "texte": "Dans « Chaque matin, le boulanger prépare le pain. », le verbe est prépare ; le sujet est le boulanger ; le pain complète le verbe : c'est un complément d'objet.",
    "dessin": {
     "type": "image",
     "src": 118
    }
   },
   {
-   "texte": "le sujet est le boulanger ; le pain complète le verbe : c'est un complément d'objet.",
+   "texte": "Et « chaque matin » ?",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "le boulanger",
-     "le pain",
-     "sujet",
-     "le boulanger"
+    "type": "mot",
+    "mot": "Chaque matin",
+    "src": 118,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "La nature d'un mot (nom, verbe…) ne change pas, mais sa fonction peut changer :",
+   "texte": "On peut le déplacer (« Le boulanger prépare le pain chaque matin. ») ou le supprimer (« Le boulanger prépare le pain. ») : la phrase garde son sens.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Chaque matin",
+     "le boulanger",
+     "prépare",
+     "le pain",
+     "déplacer",
+     "supprimer"
+    ]
+   }
+  },
+  {
+   "texte": "La nature d'un mot (nom, verbe…) ne change pas, mais sa fonction peut changer : « le pain » est complément ici, mais sujet dans « Le pain est chaud ».",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -42,5 +56,6 @@
  "carte": 118,
  "pays": "no",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-16"
 }

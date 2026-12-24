@@ -10,19 +10,10 @@
  "accroche": "Les matériaux : bois, métal, verre, plastique",
  "pages": [
   {
-   "texte": "Les objets sont faits de matériaux.",
+   "texte": "Les objets sont faits de matériaux. Le bois vient des arbres : il est solide, on peut le scier, et il flotte souvent.",
    "dessin": {
     "type": "image",
     "src": 220
-   }
-  },
-  {
-   "texte": "Le bois vient des arbres : il est solide, on peut le scier, et il flotte souvent.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "bois"
-    ]
    }
   },
   {
@@ -30,7 +21,21 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "métal"
+     "une casserole",
+     "une clé",
+     "une cuillère"
+    ]
+   }
+  },
+  {
+   "texte": "Un aimant attire le fer, mais pas tous les métaux. Le verre est transparent : on voit à travers une vitre.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "aimant",
+     "pas tous les métaux",
+     "verre",
+     "transparent"
     ]
    }
   },
@@ -48,5 +53,6 @@
  "carte": 220,
  "pays": "jo",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-21"
 }

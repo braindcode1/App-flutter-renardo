@@ -38,31 +38,23 @@
    "texte": "Une recette de cuisine en est un bon exemple : casser les œufs, ajouter la farine, mélanger, faire cuire.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
-    "src": 292,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Si on change l'ordre, le gâteau est raté !",
-   "etape": "3. J'explique",
-   "dessin": {
     "type": "mots",
     "mots": [
-     "ordre"
+     "casser les œufs",
+     "ajouter la farine",
+     "mélanger",
+     "faire cuire"
     ]
    }
   },
   {
-   "texte": "Un algorithme peut contenir une boucle : « répète 3 fois : fais un pas ».",
+   "texte": "Si on change l'ordre, le gâteau est raté ! Un algorithme peut contenir une boucle : « répète 3 fois : fais un pas ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "algorithme",
+     "ordre",
      "boucle"
     ]
    }
@@ -71,9 +63,12 @@
    "texte": "Il peut aussi contenir une condition : « s'il pleut, alors prends ton parapluie, sinon prends ta casquette ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "condition"
+    "type": "mot",
+    "mot": "condition",
+    "src": 292,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -95,24 +90,17 @@
     "type": "image",
     "src": 292,
     "zoom": [
-     70,
-     45
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Le mot « algorithme » vient du nom d'un savant du IXe siècle,",
+   "texte": "Le mot « algorithme » vient du nom d'un savant du IXe siècle, al-Khwârizmî, qui a écrit des livres de mathématiques très célèbres.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "al-Khwârizmî, qui a écrit des livres de mathématiques très célèbres.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 292,
     "zoom": [
      60,
@@ -151,5 +139,6 @@
  "carte": 292,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-19"
 }

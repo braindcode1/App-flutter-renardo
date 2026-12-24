@@ -43,7 +43,9 @@
      "fort",
      "doux",
      "nuances",
-     "italiens"
+     "italiens",
+     "piano",
+     "forte"
     ]
    }
   },
@@ -78,7 +80,6 @@
     "type": "mots",
     "mots": [
      "doux",
-     "crescendo",
      "decrescendo"
     ]
    }
@@ -98,25 +99,21 @@
    "texte": "Une souris peut couiner doucement ou très fort : son cri reste aigu.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "fort"
+    "type": "mot",
+    "mot": "fort",
+    "src": 269,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Le piano s'appelait d'abord « pianoforte » : on l'a nommé ainsi parce qu'il peut jouer doux",
+   "texte": "Le piano s'appelait d'abord « pianoforte » : on l'a nommé ainsi parce qu'il peut jouer doux ou fort, selon la force avec laquelle on appuie sur les touches.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "ou fort, selon la force avec laquelle on appuie sur les touches.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 269,
     "zoom": [
      60,
@@ -155,5 +152,6 @@
  "carte": 269,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-26"
 }

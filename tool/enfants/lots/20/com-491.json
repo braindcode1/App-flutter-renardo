@@ -35,7 +35,7 @@
    }
   },
   {
-   "texte": "Multiplier par 0,1, c'est prendre un dixième du nombre, donc le diviser par 10.",
+   "texte": "Multiplier par 0,1, c'est prendre un dixième du nombre, donc le diviser par 10. Par exemple, 45 × 0,1 = 4,5.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +48,6 @@
  "carte": 463,
  "pays": "fr",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-05"
 }

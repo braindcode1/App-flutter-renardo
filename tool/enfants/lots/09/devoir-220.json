@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "Les objets sont faits de matériaux.",
+   "texte": "Les objets sont faits de matériaux. Le bois vient des arbres : il est solide, on peut le scier, et il flotte souvent.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 220
-   }
-  },
-  {
-   "texte": "Le bois vient des arbres : il est solide, on peut le scier, et il flotte souvent.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "bois"
-    ]
    }
   },
   {
@@ -50,51 +40,60 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "métal"
+     "une casserole",
+     "une clé",
+     "une cuillère"
     ]
    }
   },
   {
-   "texte": "Un aimant attire le fer, mais pas tous les métaux.",
+   "texte": "Un aimant attire le fer, mais pas tous les métaux. Le verre est transparent : on voit à travers une vitre.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "aimant",
-     "pas tous les métaux"
-    ]
-   }
-  },
-  {
-   "texte": "Le verre est transparent : on voit à travers une vitre.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "pas tous les métaux",
      "verre",
      "transparent"
     ]
    }
   },
   {
-   "texte": "Il est fragile, il se casse facilement.",
+   "texte": "Il est fragile, il se casse facilement. On le fabrique avec du sable.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "fragile"
+    "type": "mot",
+    "mot": "fragile",
+    "src": 220,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "On le fabrique avec du sable.",
+   "texte": "Le plastique est léger et peut avoir toutes les couleurs : une bouteille, un seau de plage.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "plastique",
     "src": 220,
     "zoom": [
-     70,
-     45
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "On choisit le matériau selon ce que l'objet doit faire : une fenêtre en verre pour voir dehors, une casserole en métal pour cuire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "métal",
+     "verre",
+     "choisit le matériau"
     ]
    }
   },
@@ -102,8 +101,13 @@
    "texte": "Le verre est fabriqué avec du sable chauffé à une température très élevée, jusqu'à ce qu'il fonde.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 220,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -137,5 +141,6 @@
  "carte": 220,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-08"
 }

@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "Deux quantités sont proportionnelles quand on passe de",
+   "texte": "Deux quantités sont proportionnelles quand on passe de l'une à l'autre en multipliant toujours par le même nombre.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 170
-   }
-  },
-  {
-   "texte": "l'une à l'autre en multipliant toujours par le même nombre.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "même nombre"
-    ]
    }
   },
   {
@@ -51,13 +41,13 @@
     "type": "image",
     "src": 170,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "On peut utiliser un tableau, passer par l'unité, ou ajouter des colonnes :",
+   "texte": "On peut utiliser un tableau, passer par l'unité, ou ajouter des colonnes : 3 cahiers + 6 cahiers = 9 cahiers, donc 6 € + 12 € = 18 €.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -68,26 +58,14 @@
    }
   },
   {
-   "texte": "3 cahiers + 6 cahiers = 9 cahiers, donc 6 € + 12 € = 18 €.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 170,
-    "zoom": [
-     75,
-     30
-    ]
-   }
-  },
-  {
    "texte": "Attention : ton âge et ta taille ne sont pas proportionnels !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 170,
     "zoom": [
-     30,
-     40
+     25,
+     65
     ]
    }
   },
@@ -95,8 +73,13 @@
    "texte": "Les cartes routières utilisent la proportionnalité : c'est l'échelle.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 170,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -128,5 +111,6 @@
  "carte": 170,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-19"
 }

@@ -29,9 +29,12 @@
   {
    "texte": "Pour bien le poser, retiens ceci : la case du coin en bas à droite est toujours claire.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "en bas à droite"
+    "type": "mot",
+    "mot": "en bas à droite",
+    "src": 352,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -49,5 +52,6 @@
  "carte": 352,
  "pays": "mx",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-14"
 }

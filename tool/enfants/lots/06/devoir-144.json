@@ -27,22 +27,11 @@
    }
   },
   {
-   "texte": "Pour les petites longueurs, on utilise le centimètre (cm).",
+   "texte": "Pour les petites longueurs, on utilise le centimètre (cm). Pour les plus grandes, le mètre (m) : 1 m = 100 cm.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 144
-   }
-  },
-  {
-   "texte": "Pour les plus grandes, le mètre (m) : 1 m = 100 cm.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "mètre",
-     "1 m = 100 cm"
-    ]
    }
   },
   {
@@ -52,8 +41,8 @@
     "type": "image",
     "src": 144,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
@@ -63,7 +52,6 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "mètre",
      "kilomètre",
      "1 km = 1 000 m"
     ]
@@ -73,9 +61,12 @@
    "texte": "Pour mesurer une ligne brisée, on mesure chaque morceau et on additionne.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "additionne"
+    "type": "mot",
+    "mot": "additionne",
+    "src": 144,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -83,10 +74,11 @@
    "texte": "Choisis toujours l'unité qui va bien : on ne mesure pas une fourmi en kilomètres !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "mètre",
-     "kilomètre"
+    "type": "image",
+    "src": 144,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -94,8 +86,13 @@
    "texte": "Le mètre a été inventé en France en 1791, pendant la Révolution.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 144,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -129,5 +126,6 @@
  "carte": 144,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-24"
 }

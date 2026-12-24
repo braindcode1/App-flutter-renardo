@@ -17,25 +17,32 @@
    }
   },
   {
-   "texte": "Pour fabriquer un pont en carton, on s'organise.",
+   "texte": "Pour fabriquer un pont en carton, on s'organise. 1. On prépare le plan avec les mesures. 2. On fait la liste du matériel.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "organise"
+     "organise",
+     "plan",
+     "matériel"
     ]
    }
   },
   {
-   "texte": "1. On prépare le plan avec les mesures.",
+   "texte": "3. On écrit les étapes dans l'ordre : mesurer, tracer, découper, assembler, laisser sécher, tester.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "plan"
+     "mesurer",
+     "tracer",
+     "découper",
+     "assembler",
+     "laisser sécher",
+     "tester"
     ]
    }
   },
   {
-   "texte": "Regarde un pont métallique ou une grue :",
+   "texte": "Regarde un pont métallique ou une grue : leurs barres forment souvent des triangles, car cette forme est très rigide.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +55,6 @@
  "carte": 546,
  "pays": "tg",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-04"
 }

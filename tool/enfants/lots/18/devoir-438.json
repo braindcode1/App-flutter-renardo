@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "Un mot a deux « étiquettes ».",
+   "texte": "Un mot a deux « étiquettes ». Sa classe (ou nature) dit ce qu'il est : on la trouve dans le dictionnaire.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 438
-   }
-  },
-  {
-   "texte": "Sa classe (ou nature) dit ce qu'il est : on la trouve dans le dictionnaire.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "classe",
-     "ce qu'il est",
-     "dans"
-    ]
    }
   },
   {
@@ -52,9 +40,11 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "classe",
-     "varient",
-     "nom"
+     "le nom",
+     "le déterminant",
+     "l'adjectif",
+     "le pronom",
+     "le verbe"
     ]
    }
   },
@@ -66,59 +56,65 @@
     "mots": [
      "invariables",
      "vite",
-     "dans",
      "mais"
     ]
    }
   },
   {
-   "texte": "Sa fonction dit ce qu'il fait dans la phrase : sujet,",
+   "texte": "Sa fonction dit ce qu'il fait dans la phrase : sujet, complément d'objet, attribut du sujet, complément circonstanciel…",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "dans",
      "fonction",
      "ce qu'il fait"
     ]
    }
   },
   {
-   "texte": "complément d'objet, attribut du sujet, complément circonstanciel…",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 438,
-    "zoom": [
-     30,
-     40
-    ]
-   }
-  },
-  {
-   "texte": "La classe reste la même, la fonction change !",
+   "texte": "La classe reste la même, la fonction change ! « Le chat dort » : sujet. « Je caresse le chat » : complément d'objet direct.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "classe",
-     "fonction"
+     "fonction",
+     "Le chat"
     ]
    }
   },
   {
-   "texte": "Un même mot écrit peut avoir deux classes : ferme est un nom dans « la ferme »,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "« Cet animal est un chat » : attribut.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "un chat",
+    "src": 438,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "un verbe dans « il ferme » et un adjectif dans « un sol ferme ».",
+   "texte": "Chat est toujours un nom. C'est comme un joueur : il reste la même personne, qu'il soit gardien ou attaquant.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "nom",
+    "src": 438,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Un même mot écrit peut avoir deux classes : ferme est un nom dans « la ferme », un verbe dans « il ferme » et un adjectif dans « un sol ferme ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 438,
     "zoom": [
      60,
@@ -146,7 +142,7 @@
      "varient",
      "invariables",
      "vite",
-     "dans"
+     "mais"
     ]
    }
   }
@@ -157,5 +153,6 @@
  "carte": 438,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-13"
 }

@@ -17,7 +17,7 @@
    }
   },
   {
-   "texte": "Choisis-les toi-même ! L'IA peut ensuite t'aider à trouver des idées",
+   "texte": "Choisis-les toi-même ! L'IA peut ensuite t'aider à trouver des idées pour la suite ou des mots pour décrire.",
    "dessin": {
     "type": "image",
     "src": 19,
@@ -28,13 +28,13 @@
    }
   },
   {
-   "texte": "pour la suite ou des mots pour décrire.",
+   "texte": "Mais c'est toi l'auteur : tu gardes ce que tu aimes, tu changes ce qui ne te plaît pas.",
    "dessin": {
     "type": "image",
     "src": 19,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
@@ -52,5 +52,6 @@
  "carte": 19,
  "pays": "mk",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-10"
 }

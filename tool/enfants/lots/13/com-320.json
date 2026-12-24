@@ -10,20 +10,10 @@
  "accroche": "Je découvre le piano",
  "pages": [
   {
-   "texte": "Le piano a un clavier avec des touches blanches et noires.",
+   "texte": "Le piano a un clavier avec des touches blanches et noires. À gauche, les sons sont graves ; à droite, ils sont aigus.",
    "dessin": {
     "type": "image",
     "src": 602
-   }
-  },
-  {
-   "texte": "À gauche, les sons sont graves ; à droite, ils sont aigus.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "gauche",
-     "droite"
-    ]
    }
   },
   {
@@ -35,6 +25,18 @@
      "noires",
      "deux",
      "trois"
+    ]
+   }
+  },
+  {
+   "texte": "C'est ton repère ! La touche blanche juste à gauche d'un groupe de deux noires, c'est un do.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "gauche",
+     "noires",
+     "deux",
+     "do"
     ]
    }
   },
@@ -52,5 +54,6 @@
  "carte": 602,
  "pays": "hr",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-16"
 }

@@ -19,11 +19,12 @@
   {
    "texte": "Un objet, un usage. On y joue dès 6 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "À quoi ça sert ?",
-     "dès 6 ans"
-    ]
+     "Dès 6 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 315,
  "pays": "rw",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-02"
 }

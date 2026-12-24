@@ -35,23 +35,14 @@
    }
   },
   {
-   "texte": "Avec de l'eau et de la chaleur, la graine germe : une petite racine sort",
+   "texte": "Avec de l'eau et de la chaleur, la graine germe : une petite racine sort et descend dans la terre, puis une tige monte avec ses premières feuilles.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "graine",
      "germe",
-     "racine"
-    ]
-   }
-  },
-  {
-   "texte": "et descend dans la terre, puis une tige monte avec ses premières feuilles.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "racine",
      "tige",
      "feuilles"
     ]
@@ -69,24 +60,11 @@
    }
   },
   {
-   "texte": "Grâce aux abeilles et aux autres insectes qui transportent le pollen,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 200,
-    "zoom": [
-     75,
-     30
-    ]
-   }
-  },
-  {
-   "texte": "beaucoup de fleurs deviennent des fruits, et dans les fruits, il y a de nouvelles graines.",
+   "texte": "Grâce aux abeilles et aux autres insectes qui transportent le pollen, beaucoup de fleurs deviennent des fruits, et dans les fruits, il y a de nouvelles graines.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "graine",
      "fleurs",
      "fruits"
     ]
@@ -96,25 +74,47 @@
    "texte": "C'est ainsi que la plante se reproduit.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "se reproduit"
+    "type": "mot",
+    "mot": "se reproduit",
+    "src": 200,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Une graine peut attendre longtemps avant de germer :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Le haricot donne un plant de haricot, qui fait des fleurs, puis des gousses remplies de haricots.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "fleurs",
+    "src": 200,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "certaines restent vivantes pendant des années dans la terre.",
+   "texte": "Ensuite, la plante vieillit et meurt : c'est son cycle de vie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "cycle de vie",
+    "src": 200,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Une graine peut attendre longtemps avant de germer : certaines restent vivantes pendant des années dans la terre.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 200,
     "zoom": [
      60,
@@ -153,5 +153,6 @@
  "carte": 200,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-19"
 }

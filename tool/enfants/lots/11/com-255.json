@@ -10,26 +10,34 @@
  "accroche": "Lire et rapprocher deux documents",
  "pages": [
   {
-   "texte": "Un document composite mêle plusieurs éléments : un titre,",
+   "texte": "Un document composite mêle plusieurs éléments : un titre, un texte, une image avec sa légende, un schéma, un tableau.",
    "dessin": {
     "type": "image",
     "src": 121
    }
   },
   {
-   "texte": "un texte, une image avec sa légende, un schéma, un tableau.",
+   "texte": "Pour bien le lire, on se demande d'abord quelle est sa nature (article, carte, photo…) et sa source (d'où il vient).",
    "dessin": {
     "type": "mots",
     "mots": [
-     "texte",
-     "image",
-     "légende",
-     "schéma"
+     "nature",
+     "source"
     ]
    }
   },
   {
-   "texte": "Une légende, sous une image, ce n'est pas une histoire de chevaliers :",
+   "texte": "On peut aussi rapprocher deux documents de genres différents : par exemple, un article sur les abeilles et un schéma de la ruche.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "schéma",
+     "rapprocher deux documents"
+    ]
+   }
+  },
+  {
+   "texte": "Une légende, sous une image, ce n'est pas une histoire de chevaliers : c'est le petit texte qui explique l'image !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -42,5 +50,6 @@
  "carte": 121,
  "pays": "fi",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-12"
 }

@@ -40,30 +40,19 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "air",
      "sentir",
      "vent"
     ]
    }
   },
   {
-   "texte": "Le vent, c'est de l'air qui se déplace.",
+   "texte": "Le vent, c'est de l'air qui se déplace. L'air prend de la place : il gonfle un ballon, une bulle de savon, un pneu de vélo.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "air",
-     "vent"
-    ]
-   }
-  },
-  {
-   "texte": "L'air prend de la place : il gonfle un ballon, une bulle de savon, un pneu de vélo.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "air",
+     "vent",
      "prend de la place"
     ]
    }
@@ -102,11 +91,27 @@
    }
   },
   {
+   "texte": "L'air est un gaz, et c'est bien de la matière.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "air",
+     "gaz"
+    ]
+   }
+  },
+  {
    "texte": "L'air que tu respires contient surtout un gaz appelé azote, et environ un cinquième d'oxygène.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 219,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -140,5 +145,6 @@
  "carte": 219,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-07"
 }

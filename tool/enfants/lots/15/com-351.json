@@ -10,20 +10,10 @@
  "accroche": "Vite, lentement, de plus en plus vite",
  "pages": [
   {
-   "texte": "Deux cyclistes roulent pendant la même durée.",
+   "texte": "Deux cyclistes roulent pendant la même durée. Celle qui parcourt la plus grande distance est la plus rapide.",
    "dessin": {
     "type": "image",
     "src": 523
-   }
-  },
-  {
-   "texte": "Celle qui parcourt la plus grande distance est la plus rapide.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "plus grande distance",
-     "rapide"
-    ]
    }
   },
   {
@@ -38,7 +28,19 @@
    }
   },
   {
-   "texte": "Vers 1880, le savant français Étienne-Jules Marey prenait",
+   "texte": "Maintenant, suivons un seul cycliste et notons sa position chaque seconde. Sur le plat : 0 m, 4 m, 8 m, 12 m.",
+   "dessin": {
+    "type": "mot",
+    "mot": "chaque seconde",
+    "src": 523,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Vers 1880, le savant français Étienne-Jules Marey prenait plusieurs images d'un mouvement sur une même photo : c'est la chronophotographie.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +53,6 @@
  "carte": 523,
  "pays": "kr",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-17"
 }

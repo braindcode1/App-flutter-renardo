@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Charles Perrault est un écrivain français qui a vécu il y a plus de trois cents ans.",
+   "texte": "Charles Perrault est un écrivain français qui a vécu il y a plus de trois cents ans. En 1697, il publie un livre de contes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,41 +35,19 @@
    }
   },
   {
-   "texte": "En 1697, il publie un livre de contes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "contes"
-    ]
-   }
-  },
-  {
-   "texte": "Ces histoires existaient déjà : on se les racontait à voix haute.",
+   "texte": "Ces histoires existaient déjà : on se les racontait à voix haute. Perrault les a écrites avec ses mots.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 398,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Perrault les a écrites avec ses mots.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 398,
-    "zoom": [
-     25,
-     65
-    ]
-   }
-  },
-  {
-   "texte": "Dans son livre, on trouve Le Petit Chaperon rouge, Cendrillon et sa pantoufle de verre, Le Petit Poucet,",
+   "texte": "Dans son livre, on trouve Le Petit Chaperon rouge, Cendrillon et sa pantoufle de verre, Le Petit Poucet, le plus petit de sept frères.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -81,28 +59,37 @@
    }
   },
   {
-   "texte": "le plus petit de sept frères, ou encore Le Chat botté, un chat très malin qui aide son maître grâce à ses ruses.",
+   "texte": "Il y a aussi Le Chat botté, un chat très malin qui aide son maître grâce à ses ruses.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Le Chat botté"
+    "type": "mot",
+    "mot": "Le Chat botté",
+    "src": 398,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Le livre de Perrault s'appelait « Histoires ou contes du temps passé »,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "À la fin de chaque conte, Perrault ajoute une moralité : une petite leçon, écrite en vers, pour faire réfléchir le lecteur.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "moralité",
+    "src": 398,
+    "zoom": [
+     75,
+     30
+    ]
    }
   },
   {
-   "texte": "mais on l'appelle aussi « Contes de ma mère l'Oye ».",
+   "texte": "Le livre de Perrault s'appelait « Histoires ou contes du temps passé », mais on l'appelle aussi « Contes de ma mère l'Oye ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 398,
     "zoom": [
      60,
@@ -141,5 +128,6 @@
  "carte": 398,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-02"
 }

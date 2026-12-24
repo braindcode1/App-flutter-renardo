@@ -19,24 +19,28 @@
   {
    "texte": "La Préhistoire commence avec les premiers humains, il y a environ 3 millions d'années.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Préhistoire"
+    "type": "mot",
+    "mot": "Préhistoire",
+    "src": 46,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "L'Antiquité commence avec l'invention de l'écriture, vers 3000 avant Jésus-Christ.",
+   "texte": "L'Antiquité commence avec l'invention de l'écriture, vers 3000 avant Jésus-Christ. Le Moyen Âge va de 476 à 1492.",
    "dessin": {
     "type": "mots",
     "mots": [
      "Antiquité",
-     "écriture"
+     "écriture",
+     "Moyen Âge"
     ]
    }
   },
   {
-   "texte": "Ce découpage est une convention utilisée en Europe :",
+   "texte": "Ce découpage est une convention utilisée en Europe : d'autres régions du monde découpent leur histoire autrement.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +53,6 @@
  "carte": 46,
  "pays": "sz",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-25"
 }

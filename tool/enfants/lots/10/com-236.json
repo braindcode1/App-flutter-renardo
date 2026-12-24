@@ -10,19 +10,10 @@
  "accroche": "Je me repère sur le planisphère",
  "pages": [
   {
-   "texte": "Sur un planisphère, on trace des lignes imaginaires.",
+   "texte": "Sur un planisphère, on trace des lignes imaginaires. L'équateur fait le tour de la Terre, à égale distance des deux pôles.",
    "dessin": {
     "type": "image",
     "src": 531
-   }
-  },
-  {
-   "texte": "L'équateur fait le tour de la Terre, à égale distance des deux pôles.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "équateur"
-    ]
    }
   },
   {
@@ -37,7 +28,17 @@
    }
   },
   {
-   "texte": "Le tour de la Terre à l'équateur mesure environ 40 000 kilomètres.",
+   "texte": "Les lignes parallèles à l'équateur s'appellent justement des parallèles.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "équateur",
+     "parallèles"
+    ]
+   }
+  },
+  {
+   "texte": "Le tour de la Terre à l'équateur mesure environ 40 000 kilomètres. Le méridien zéro traverse aussi l'ouest de la France, en Normandie par exemple.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +51,6 @@
  "carte": 531,
  "pays": "mc",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-24"
 }

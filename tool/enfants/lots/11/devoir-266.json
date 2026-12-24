@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Claude Monet est un peintre français né en 1840.",
+   "texte": "Claude Monet est un peintre français né en 1840. Il est l'un des grands peintres de l'impressionnisme.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,29 +35,7 @@
    }
   },
   {
-   "texte": "Il est l'un des grands peintres de l'impressionnisme.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "impressionnisme"
-    ]
-   }
-  },
-  {
-   "texte": "Les impressionnistes peignent souvent dehors,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 266,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "avec de petites touches de couleur, pour montrer la lumière qui change.",
+   "texte": "Les impressionnistes peignent souvent dehors, avec de petites touches de couleur, pour montrer la lumière qui change.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -71,9 +49,12 @@
    "texte": "À Giverny, en Normandie, Monet a créé un jardin avec un bassin et un petit pont japonais.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Giverny"
+    "type": "mot",
+    "mot": "Giverny",
+    "src": 266,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -81,9 +62,12 @@
    "texte": "Sur l'eau flottent des nymphéas : ce sont des fleurs aquatiques, qu'on appelle souvent nénuphars.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "nymphéas"
+    "type": "mot",
+    "mot": "nymphéas",
+    "src": 266,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -94,8 +78,19 @@
     "type": "image",
     "src": 266,
     "zoom": [
-     70,
-     45
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "On peut admirer de très grands Nymphéas au musée de l'Orangerie, à Paris.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "nymphéas",
+     "musée de l'Orangerie"
     ]
    }
   },
@@ -103,8 +98,13 @@
    "texte": "Le mot « impressionnisme » vient d'un tableau de Monet intitulé Impression, soleil levant.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 266,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -138,5 +138,6 @@
  "carte": 266,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-23"
 }

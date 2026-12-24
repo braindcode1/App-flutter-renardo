@@ -10,29 +10,33 @@
  "accroche": "Les unités de mesure",
  "pages": [
   {
-   "texte": "Les unités ont des préfixes qui disent combien elles valent :",
+   "texte": "Les unités ont des préfixes qui disent combien elles valent : kilo veut dire mille, centi un centième, milli un millième.",
    "dessin": {
     "type": "image",
     "src": 166
    }
   },
   {
-   "texte": "kilo veut dire mille, centi un centième, milli un millième.",
+   "texte": "Longueurs : 1 km = 1 000 m, 1 m = 100 cm = 1 000 mm. Masses : 1 t (tonne) = 1 000 kg, 1 kg = 1 000 g, 1 g = 1 000 mg.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "kilo",
-     "centi",
-     "milli"
+    "type": "mot",
+    "mot": "1 000 mm",
+    "src": 166,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Longueurs : 1 km = 1 000 m, 1 m = 100 cm = 1 000 mm.",
+   "texte": "Contenances : 1 L = 100 cL = 1 000 mL, et 1 hL = 100 L.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "1 000 mm"
+    "type": "mot",
+    "mot": "1 000 mL",
+    "src": 166,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -50,5 +54,6 @@
  "carte": 166,
  "pays": "nr",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-17"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Pour déplacer un robot ou un personnage sur un quadrillage, on lui donne des instructions simples :",
+   "texte": "Pour déplacer un robot ou un personnage sur un quadrillage, on lui donne des instructions simples.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,7 +35,7 @@
    }
   },
   {
-   "texte": "avancer d'une case, tourner à gauche ou tourner à droite d'un quart de tour, sur place.",
+   "texte": "Par exemple : avancer d'une case, tourner à gauche ou tourner à droite d'un quart de tour, sur place.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -53,29 +53,19 @@
     "type": "image",
     "src": 293,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Exemple : « avancer, avancer, tourner à droite,",
+   "texte": "Exemple : « avancer, avancer, tourner à droite, avancer » le fait aller deux cases tout droit, puis une case vers sa droite.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "avancer",
      "tourner à droite"
-    ]
-   }
-  },
-  {
-   "texte": "avancer » le fait aller deux cases tout droit, puis une case vers sa droite.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "avancer"
     ]
    }
   },
@@ -94,30 +84,45 @@
    "texte": "Sur une tablette, on assemble des blocs d'instructions comme des pièces de puzzle.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "blocs"
+    "type": "mot",
+    "mot": "blocs",
+    "src": 293,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "En 1947, des informaticiens ont trouvé un vrai papillon de nuit coincé dans un ordinateur géant :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Si le robot se trompe de chemin, le programme a un bug : chercher l'erreur et la corriger, c'est le débogage.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "bug",
+     "débogage"
+    ]
    }
   },
   {
-   "texte": "ils l'ont collé dans leur cahier, en notant qu'ils avaient trouvé un « bug », c'est-à-dire un insecte.",
+   "texte": "En 1947, des informaticiens ont trouvé un vrai papillon de nuit coincé dans un ordinateur géant.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 293,
     "zoom": [
      60,
      40
     ]
+   }
+  },
+  {
+   "texte": "Ils l'ont collé dans leur cahier, en notant qu'ils avaient trouvé un « bug », c'est-à-dire un insecte.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -151,5 +156,6 @@
  "carte": 293,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-20"
 }

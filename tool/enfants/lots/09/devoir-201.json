@@ -38,9 +38,12 @@
    "texte": "Ce sont des animaux, donc des êtres vivants.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "animaux"
+    "type": "mot",
+    "mot": "animaux",
+    "src": 201,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -51,54 +54,42 @@
     "type": "mots",
     "mots": [
      "pattes",
-     "insecte",
-     "6"
+     "insecte"
     ]
    }
   },
   {
-   "texte": "Une araignée en a 8 : ce n'est donc pas un insecte.",
+   "texte": "Une araignée en a 8 : ce n'est donc pas un insecte. Le ver de terre et l'escargot n'ont pas de pattes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
+     "pattes",
      "insecte",
-     "araignée",
-     "8"
+     "araignée"
     ]
    }
   },
   {
-   "texte": "Le ver de terre et l'escargot n'ont pas de pattes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "pattes"
-    ]
-   }
-  },
-  {
-   "texte": "Chacun se nourrit à sa façon : la coccinelle mange des pucerons,",
+   "texte": "Chacun se nourrit à sa façon : la coccinelle mange des pucerons, l'escargot mange des feuilles, le ver de terre avale de la terre et des débris de plantes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 201,
     "zoom": [
-     30,
-     40
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "l'escargot mange des feuilles, le ver de terre avale de la terre et des débris de plantes.",
+   "texte": "Pour les observer, on utilise une loupe, puis on les relâche là où on les a trouvées.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
-    "src": 201,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "loupe",
+     "relâche"
     ]
    }
   },
@@ -106,8 +97,13 @@
    "texte": "Une coccinelle peut manger des dizaines de pucerons en une seule journée.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 201,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -129,8 +125,8 @@
      "animaux",
      "pattes",
      "insecte",
-     "6",
-     "araignée"
+     "araignée",
+     "loupe"
     ]
    }
   }
@@ -141,5 +137,6 @@
  "carte": 201,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-20"
 }

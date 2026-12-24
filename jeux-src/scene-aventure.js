@@ -558,8 +558,26 @@ async function route(plan) {
   if (bo) for (const p of o.boites) { const x = cloner(bo.objet); poser(x, p.x, p.z, 0, 0.45); const y = x.position.y; let libre = 0; monde.majs.push((t) => { x.visible = t > libre; x.rotation.y = t * 1.3; x.position.y = y + Math.sin(t * 2 + p.x) * 0.12; if (x.visible && Math.hypot(p.x - joueur.x, p.z - joueur.z) < (kart.actif ? 1.5 : 1.2) && !transition) { libre = t + 7; jeu.surprise(p.x, y + 0.6, p.z); } }); }
 }
 function gagnerPieces(n) { donnees.pieces += n; sons.piece(); $('#pieces b').textContent = donnees.pieces; const p = $('#pieces'); p.classList.remove('bouge'); void p.offsetWidth; p.classList.add('bouge'); garder(); }
+/** Range dans le sac les crédits et les objets gagnés avec les devoirs (lib/data/devoirs.dart), une seule fois chacun. Un objet déjà à lui est remplacé par son prix. Renvoie la phrase à montrer. */
+function rangerCadeaux() { const a = rangerDevoirs(), b = offrirTout(); return b || a; }
+/** La carte suprême (lib/widgets/fin_du_jeu.dart) offre tous les karts, les artefacts et l'équipement, une seule fois. */
+function offrirTout() {
+  if (!donnees.fin) return ''; let neuf = false; const moteurs = donnees.moteurs || (donnees.moteurs = {});
+  for (const k of K.KARTS) { if (!donnees.karts.includes(k.id)) { donnees.karts.push(k.id); neuf = true; } if ((moteurs[k.id] || 0) < 3) { moteurs[k.id] = 3; neuf = true; } }
+  for (const x of ARTEFACTS) if (!donnees.artefacts.includes(x.id)) { donnees.artefacts.push(x.id); neuf = true; }
+  for (const e of ['baskets', 'ressorts']) if (donnees[e] < 3) { donnees[e] = 3; neuf = true; }
+  if (neuf) garder(); return neuf ? 'Tout est débloqué ! Les karts, les chaussures et les artefacts sont à toi.' : '';
+}
+function rangerDevoirs() {
+  const neufs = (donnees.cadeaux || []).filter((c) => c.n > donnees.devoirs); if (!neufs.length) return ''; let pieces = 0; const objets = [];
+  for (const c of neufs) {
+    pieces += c.pieces; if (!c.sorte) continue; const liste = { kart: donnees.karts, artefact: donnees.artefacts }[c.sorte];
+    if (liste ? !liste.includes(c.cle) : donnees[c.sorte] < 3) { if (liste) liste.push(c.cle); else donnees[c.sorte] += 1; objets.push(c.nom); } else pieces += c.prix;
+  }
+  donnees.pieces += pieces; donnees.devoirs = Math.max(...neufs.map((c) => c.n)); garder(); return `+ ${pieces} pièces${objets.length ? ` et ${objets.join(', ')}` : ''}`;
+}
 /** Garde le sac (pièces, karts, artefacts, piste) dans l'application, au plus une fois par seconde. */
-function garder() { clearTimeout(finPieces); finPieces = setTimeout(() => envoyer('sac', { sac: Object.fromEntries(['pieces', 'depense', 'karts', 'kart', 'artefacts', 'coupes', 'contes', 'vu', 'piste', 'famille', 'moteurs', 'baskets', 'ressorts', 'tuto'].filter((k) => donnees[k] != null).map((k) => [k, donnees[k]])) }), 900); }
+function garder() { clearTimeout(finPieces); finPieces = setTimeout(() => envoyer('sac', { sac: Object.fromEntries(['pieces', 'depense', 'karts', 'kart', 'artefacts', 'coupes', 'contes', 'vu', 'piste', 'famille', 'moteurs', 'baskets', 'ressorts', 'tuto', 'devoirs'].filter((k) => donnees[k] != null).map((k) => [k, donnees[k]])) }), 900); }
 const etoiles = () => Math.max(0, (donnees.etoiles || 0) + donnees.eclats.length - donnees.depense);
 
 // ---------------------------------------------------------------- la ligne de départ (la course est dans aventure-jeu.js)
@@ -817,9 +835,11 @@ let demarre = false;
 window.aventure = {
   /** Les données de l'enfant. La première fois : le monde se construit. Ensuite (retour d'une leçon) : il se met à jour. */
   async maj(d) {
-    const avant = donnees; donnees = { eclats: [], enigmes: [], amis: [], papier: [], cristaux: [], pieces: 0, depense: 0, karts: [], kart: 'renardeau', artefacts: [], coupes: [], contes: [], famille: [], moteurs: {}, baskets: 0, ressorts: 0, tuto: false, vu: false, piste: null, mesJeux: [], jeux: [], seuil: 10, ...d, ...d.sac };
-    if (avant) for (const k of ['pieces', 'depense', 'karts', 'kart', 'artefacts', 'coupes', 'contes', 'vu', 'piste', 'famille', 'moteurs', 'baskets', 'ressorts', 'tuto']) donnees[k] = avant[k]; // la scène a toujours le sac le plus récent
-    if (!demarre) { demarre = true; await construire(donnees.monde || 'arbre'); await fondu(false); $('#attente').classList.add('fini'); jeu.majBoutons(); if (donnees.contes.includes(monde.id)) bandeau(monde.plan.nom, conseil()); else await raconter(monde.id); return; }
+    const avant = donnees; donnees = { eclats: [], enigmes: [], amis: [], papier: [], cristaux: [], pieces: 0, depense: 0, karts: [], kart: 'renardeau', artefacts: [], coupes: [], contes: [], famille: [], moteurs: {}, baskets: 0, ressorts: 0, devoirs: 0, tuto: false, vu: false, piste: null, mesJeux: [], jeux: [], seuil: 10, ...d, ...d.sac };
+    if (avant) for (const k of ['pieces', 'depense', 'karts', 'kart', 'artefacts', 'coupes', 'contes', 'vu', 'piste', 'famille', 'moteurs', 'baskets', 'ressorts', 'tuto', 'devoirs']) donnees[k] = avant[k]; // la scène a toujours le sac le plus récent
+    const recu = rangerCadeaux();
+    if (!demarre) { demarre = true; await construire(donnees.monde || 'arbre'); await fondu(false); $('#attente').classList.add('fini'); jeu.majBoutons(); if (donnees.contes.includes(monde.id)) bandeau(recu ? 'Bravo pour tes devoirs !' : monde.plan.nom, recu || conseil()); else await raconter(monde.id); return; }
+    if (recu) { sons.fanfare(); bandeau('Bravo pour tes devoirs !', recu); }
     const id = monde.id, m = donnees.mondes[id], a = avant?.mondes[id]; donnees.monde = id;
     if (m && a && JSON.stringify([m.villages, donnees.papier]) !== JSON.stringify([a.villages, avant.papier])) { const ou = { x: joueur.x, z: joueur.z, cap: joueur.cap, lacet: cam.lacet }; await construire(id); if (auSec(ou.x, ou.z)) { Object.assign(joueur, { x: ou.x, z: ou.z, cap: ou.cap, y: sol(ou.x, ou.z) }); cam.lacet = ou.lacet; } if (m.faites > a.faites) { geste('Victory_Cheer'); sons.fanfare(); eclabousser(joueur.x, joueur.y + 2, joueur.z, '#ffd84a', 40); bandeau('Une pierre rallumée !', conseil()); } } else majHud();
   },

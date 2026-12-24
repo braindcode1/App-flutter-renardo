@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "En cas d'urgence, on appelle des numéros gratuits : le 15 pour le SAMU (un malaise, une blessure grave), le 17",
+   "texte": "En cas d'urgence, on appelle des numéros gratuits : le 15 pour le SAMU (un malaise, une blessure grave).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,21 +35,25 @@
    }
   },
   {
-   "texte": "pour la police ou la gendarmerie, le 18 pour les pompiers (un feu,",
+   "texte": "Le 17, c'est la police ou la gendarmerie.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "18"
+    "type": "mot",
+    "mot": "17",
+    "src": 376,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "un accident) et le 112, le numéro d'urgence européen.",
+   "texte": "On fait le 18 pour les pompiers (un feu, un accident) et le 112, le numéro d'urgence européen.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
+     "18",
      "112"
     ]
    }
@@ -58,9 +62,12 @@
    "texte": "Le 114 sert aux personnes sourdes ou malentendantes, par SMS.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "114"
+    "type": "mot",
+    "mot": "114",
+    "src": 376,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -70,7 +77,6 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "qui",
      "où",
      "ce qui se passe"
     ]
@@ -83,8 +89,8 @@
     "type": "image",
     "src": 376,
     "zoom": [
-     30,
-     40
+     50,
+     50
     ]
    }
   },
@@ -92,9 +98,11 @@
    "texte": "On n'appelle jamais pour s'amuser : la ligne doit rester libre pour les personnes qui ont besoin d'aide.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "qui"
+    "type": "image",
+    "src": 376,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -102,8 +110,13 @@
    "texte": "Le 112 fonctionne dans tous les pays de l'Union européenne, depuis un téléphone fixe ou portable.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 376,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -137,5 +150,6 @@
  "carte": 376,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-11"
 }

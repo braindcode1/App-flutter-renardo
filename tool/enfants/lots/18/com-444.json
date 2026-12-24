@@ -10,27 +10,31 @@
  "accroche": "Je me repère sur un quadrillage",
  "pages": [
   {
-   "texte": "Un quadrillage est une grille faite de cases.",
+   "texte": "Un quadrillage est une grille faite de cases. Les cases rangées de gauche à droite forment une ligne.",
    "dessin": {
     "type": "image",
     "src": 442
    }
   },
   {
-   "texte": "Les cases rangées de gauche à droite forment une ligne.",
+   "texte": "Les cases rangées de bas en haut forment une colonne. Dans notre jardin, les colonnes portent une lettre : A, B, C, D.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "ligne"
+     "colonne",
+     "lettre"
     ]
    }
   },
   {
-   "texte": "Les cases rangées de bas en haut forment une colonne.",
+   "texte": "Les lignes portent un numéro : 1, 2, 3, 4, en partant du bas.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "colonne"
+    "type": "mot",
+    "mot": "numéro",
+    "src": 442,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -48,5 +52,6 @@
  "carte": 442,
  "pays": "uz",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-19"
 }

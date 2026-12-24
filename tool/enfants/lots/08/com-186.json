@@ -17,25 +17,27 @@
    }
   },
   {
-   "texte": "Ses quinze articles parlent de la République, puis de l'École.",
+   "texte": "Ses quinze articles parlent de la République, puis de l'École. Pourquoi l'école est-elle laïque ?",
    "dessin": {
     "type": "mots",
     "mots": [
-     "quinze articles"
-    ]
-   }
-  },
-  {
-   "texte": "Pourquoi l'école est-elle laïque ?",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "quinze articles",
      "laïque"
     ]
    }
   },
   {
-   "texte": "Chaque année, le 9 décembre est la journée de la laïcité.",
+   "texte": "D'abord pour accueillir tous les élèves de la même façon, quelles que soient les croyances de leur famille.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "accueillir tous les élèves",
+     "élèves"
+    ]
+   }
+  },
+  {
+   "texte": "Chaque année, le 9 décembre est la journée de la laïcité. Cette date rappelle la loi de séparation des Églises et de l'État, du 9 décembre 1905.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +50,6 @@
  "carte": 558,
  "pays": "lb",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-05"
 }

@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : Besoin ou envie ?.",
+   "texte": "Aujourd'hui, je vous présente : Besoin ou envie ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "Un besoin, c'est ce qui est nécessaire pour vivre et grandir en bonne santé : manger,",
+   "texte": "Un besoin, c'est ce qui est nécessaire pour vivre et grandir en bonne santé : manger, boire, avoir un logement, porter des vêtements chauds, se soigner, aller à l'école.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 377
-   }
-  },
-  {
-   "texte": "boire, avoir un logement, porter des vêtements chauds, se soigner, aller à l'école.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "boire",
-     "logement",
-     "vêtements"
-    ]
    }
   },
   {
@@ -52,63 +40,54 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "envie"
+     "un nouveau jouet",
+     "des bonbons",
+     "un jeu vidéo"
     ]
    }
   },
   {
-   "texte": "Les envies ne sont pas interdites !",
+   "texte": "Les envies ne sont pas interdites ! Mais on s'occupe d'abord des besoins.",
    "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "envie"
-    ]
-   }
-  },
-  {
-   "texte": "Mais on s'occupe d'abord des besoins.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "besoin"
-    ]
-   }
-  },
-  {
-   "texte": "Parfois, il faut bien réfléchir : un manteau chaud est un besoin en hiver,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "besoin"
-    ]
-   }
-  },
-  {
-   "texte": "mais un troisième manteau parce qu'il est joli est plutôt une envie.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "envie"
-    ]
-   }
-  },
-  {
-   "texte": "Un être humain peut vivre plusieurs semaines sans manger,",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "mais seulement quelques jours sans boire : l'eau est un besoin vital.",
-   "etape": "4. Le savais-tu ?",
    "dessin": {
     "type": "image",
+    "src": 377,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Parfois, il faut bien réfléchir : un manteau chaud est un besoin en hiver, mais un troisième manteau parce qu'il est joli est plutôt une envie.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "besoin",
+     "envie"
+    ]
+   }
+  },
+  {
+   "texte": "Avant d'acheter, on peut se poser une question magique : « Est-ce que j'en ai vraiment besoin ? »",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "besoin",
+    "src": 377,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Un être humain peut vivre plusieurs semaines sans manger, mais seulement quelques jours sans boire : l'eau est un besoin vital.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 377,
     "zoom": [
      60,
@@ -147,5 +126,6 @@
  "carte": 377,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-12"
 }

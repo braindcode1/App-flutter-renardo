@@ -27,22 +27,13 @@
    }
   },
   {
-   "texte": "Ajouter, c'est mettre ensemble : 5 + 3 = 8.",
+   "texte": "Ajouter, c'est mettre ensemble : 5 + 3 = 8. Retirer, c'est enlever : 8 - 3 = 5.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "5 + 3 = 8"
-    ]
-   }
-  },
-  {
-   "texte": "Retirer, c'est enlever : 8 - 3 = 5.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "calcul",
-    "etapes": [
-     "8 - 3 = 5"
+     "5 + 3 = 8",
+     "8 − 3 = 5"
     ]
    }
   },
@@ -53,25 +44,40 @@
     "type": "calcul",
     "etapes": [
      "32 + 15 = 47",
-     "47 - 15 = 32"
+     "47 − 15 = 32"
     ]
    }
   },
   {
-   "texte": "Dans une addition, l'ordre ne change rien : 3 + 5 = 5 + 3.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "calcul",
-    "etapes": [
-     "3 + 5 = 5"
-    ]
-   }
-  },
-  {
-   "texte": "Mais dans une soustraction, si !",
+   "texte": "Dans une addition, l'ordre ne change rien : 3 + 5 = 5 + 3. Mais dans une soustraction, si !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
+    "src": 129,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le signe = veut dire « vaut autant que » : on le met seulement entre deux choses égales.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 129,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Il faut connaître par cœur les compléments à 10 : 7 + 3, 6 + 4, 8 + 2…",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "compléments à 10",
     "src": 129,
     "zoom": [
      75,
@@ -80,31 +86,16 @@
    }
   },
   {
-   "texte": "Le signe = veut dire « vaut autant que » : on le met seulement entre deux choses égales.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "="
-    ]
-   }
-  },
-  {
-   "texte": "Il faut connaître par cœur les compléments à 10 : 7 + 3, 6 + 4, 8 + 2…",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "compléments à 10"
-    ]
-   }
-  },
-  {
    "texte": "Le signe = a été inventé en 1557 par un savant gallois : deux traits pareils, « rien n'est plus égal ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 129,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -124,7 +115,6 @@
     "mots": [
      "Ajouter",
      "Retirer",
-     "=",
      "compléments à 10"
     ]
    }
@@ -136,5 +126,6 @@
  "carte": 129,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-09"
 }

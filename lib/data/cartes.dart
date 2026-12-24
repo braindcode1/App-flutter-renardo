@@ -68,8 +68,11 @@ extension ChoixCollection on Progres {
 
 /// Une carte de l'album : l'animal ou le Végéfruité d'une leçon, ou le prof pour une matière entière.
 class CarteAlbum {
-  const CarteAlbum({required this.cle, required this.numero, required this.nom, required this.espece, required this.pouvoir, required this.effet, required this.lecon, required this.matiere, required this.image, required this.forces, this.maitresse = false, this.collection = Collection.foret, this.fiche = const []});
+  const CarteAlbum({required this.cle, required this.numero, required this.nom, required this.espece, required this.pouvoir, required this.effet, required this.lecon, required this.matiere, required this.image, required this.forces, this.maitresse = false, this.collection = Collection.foret, this.fiche = const [], this.code = ''});
   final Collection collection;
+
+  /// La lettre de son pouvoir ([effets]).
+  final String code;
 
   /// Le dos de la carte : cinq informations dans l'ordre de [Collection.rubriques].
   final List<String> fiche;
@@ -144,6 +147,7 @@ class Album {
       espece: (v['animal'] ?? d['animal']) as String,
       pouvoir: (v['pouvoir'] ?? d['pouvoir']) as String,
       effet: effets[d['effet']]!,
+      code: d['effet'] as String,
       lecon: a.titre,
       matiere: contenu.salleDuChapitre(a.chap).matiere,
       image: collection.image(a.num),

@@ -10,23 +10,36 @@
  "accroche": "La vie d'un objet",
  "pages": [
   {
-   "texte": "Un téléphone a une vie, comme tous les objets.",
+   "texte": "Un téléphone a une vie, comme tous les objets. On l'appelle son cycle de vie.",
    "dessin": {
     "type": "image",
     "src": 551
    }
   },
   {
-   "texte": "On l'appelle son cycle de vie.",
+   "texte": "1. L'extraction : on prend dans la nature des matières premières, comme des minerais pour les métaux ou du pétrole pour le plastique.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "cycle de vie"
+     "extraction",
+     "matières premières"
     ]
    }
   },
   {
-   "texte": "Un téléphone contient plusieurs dizaines de matières différentes,",
+   "texte": "2. La fabrication : des usines produisent les pièces et les assemblent.",
+   "dessin": {
+    "type": "mot",
+    "mot": "fabrication",
+    "src": 551,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Un téléphone contient plusieurs dizaines de matières différentes, dont du cuivre et même un tout petit peu d'or.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -39,5 +52,6 @@
  "carte": 551,
  "pays": "bf",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-24"
 }

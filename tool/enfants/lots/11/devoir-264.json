@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "Une nature morte est une œuvre qui représente des objets immobiles :",
+   "texte": "Une nature morte est une œuvre qui représente des objets immobiles : des fruits, des fleurs coupées, un vase, des légumes, une cruche ou des livres.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 264
-   }
-  },
-  {
-   "texte": "des fruits, des fleurs coupées, un vase, des légumes, une cruche ou des livres.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 264,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -58,28 +46,19 @@
    }
   },
   {
-   "texte": "Ensuite, il observe les formes et les couleurs.",
+   "texte": "Ensuite, il observe les formes et les couleurs. Il regarde aussi la lumière : de quel côté éclaire-t-elle ?",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "formes",
-     "couleurs"
-    ]
-   }
-  },
-  {
-   "texte": "Il regarde aussi la lumière : de quel côté éclaire-t-elle ?",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "couleurs",
      "lumière"
     ]
    }
   },
   {
-   "texte": "Où se trouve l'ombre ? Le peintre français Paul Cézanne",
+   "texte": "Où se trouve l'ombre ? Le peintre français Paul Cézanne a peint de très nombreuses natures mortes avec des pommes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -90,12 +69,14 @@
    }
   },
   {
-   "texte": "a peint de très nombreuses natures mortes avec des pommes.",
+   "texte": "Il les plaçait avec soin, parfois sur une nappe froissée, pour créer de beaux reliefs.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ombre"
+    "type": "image",
+    "src": 264,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -103,8 +84,13 @@
    "texte": "En anglais, une nature morte se dit « still life », ce qui veut dire « vie immobile ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 264,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -138,5 +124,6 @@
  "carte": 264,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-21"
 }

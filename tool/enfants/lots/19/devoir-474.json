@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "Une roue a 8 secteurs égaux, dont 2 jaunes.",
+   "texte": "Une roue a 8 secteurs égaux, dont 2 jaunes. J'ai 2 chances sur 8 de tomber sur du jaune.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 474
-   }
-  },
-  {
-   "texte": "J'ai 2 chances sur 8 de tomber sur du jaune.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 474,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -58,64 +46,72 @@
    }
   },
   {
-   "texte": "C'est 2/8, ou 1/4. En nombre décimal, c'est 0,25.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "1/4",
-     "0,25",
-     "0",
-     "1"
-    ]
-   }
-  },
-  {
-   "texte": "En pourcentage, c'est 25 %. Une probabilité est toujours entre 0 et 1.",
+   "texte": "C'est 2/8, ou 1/4. En nombre décimal, c'est 0,25. En pourcentage, c'est 25 %. Une probabilité est toujours entre 0 et 1.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "probabilité",
+     "1/4",
+     "0,25",
      "25 %",
-     "entre 0 et 1",
-     "0"
+     "entre 0 et 1"
     ]
    }
   },
   {
-   "texte": "Si elle vaut 0, l'évènement est impossible.",
+   "texte": "Si elle vaut 0, l'évènement est impossible. Si elle vaut 1, il est certain.",
    "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "0"
-    ]
-   }
-  },
-  {
-   "texte": "Si elle vaut 1, il est certain.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "1"
-    ]
-   }
-  },
-  {
-   "texte": "Quand la météo annonce 20 % de risque de pluie,",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "elle donne une probabilité : la pluie est peu probable, mais pas impossible.",
-   "etape": "4. Le savais-tu ?",
    "dessin": {
     "type": "image",
+    "src": 474,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Plus elle est proche de 1, plus l'évènement a de chances d'arriver.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 474,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Ne pas tomber sur du jaune : 6 secteurs sur 8, donc 6/8 = 0,75.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "0,75",
+    "src": 474,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Et 0,25 + 0,75 = 1. Si je tourne la roue 100 fois, j'aurai à peu près 25 fois du jaune, rarement 25 tout juste : c'est le hasard !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "0,25 + 0,75 = 1"
+    ]
+   }
+  },
+  {
+   "texte": "Quand la météo annonce 20 % de risque de pluie, elle donne une probabilité : la pluie est peu probable, mais pas impossible.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 474,
     "zoom": [
      60,
@@ -154,5 +150,6 @@
  "carte": 474,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-18"
 }

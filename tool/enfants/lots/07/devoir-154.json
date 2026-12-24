@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Le losange a 4 côtés de même longueur, mais ses angles ne sont pas forcément droits :",
+   "texte": "Le losange a 4 côtés de même longueur, mais ses angles ne sont pas forcément droits : il a l'air de pencher, comme un cerf-volant bien régulier.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,34 +35,13 @@
    }
   },
   {
-   "texte": "il a l'air de pencher, comme un cerf-volant bien régulier.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 154,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Le carré est à la fois un rectangle et un losange !",
+   "texte": "Le carré est à la fois un rectangle et un losange ! Le triangle rectangle a un angle droit, qu'on vérifie avec l'équerre.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "losange",
-     "carré"
-    ]
-   }
-  },
-  {
-   "texte": "Le triangle rectangle a un angle droit, qu'on vérifie avec l'équerre.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "carré",
      "triangle rectangle"
     ]
    }
@@ -82,8 +61,13 @@
    "texte": "Le mot « losange » viendrait d'une pierre plate, la « lauze », que l'on taille pour couvrir les toits.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 154,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -102,6 +86,7 @@
     "type": "mots",
     "mots": [
      "losange",
+     "4 côtés de même longueur",
      "carré",
      "triangle rectangle",
      "petit trait",
@@ -116,5 +101,6 @@
  "carte": 154,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-03"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Au Moyen Âge, les seigneurs construisent des châteaux forts pour se défendre :",
+   "texte": "Au Moyen Âge, les seigneurs construisent des châteaux forts pour se défendre : un donjon, de hauts remparts avec des créneaux, des douves et un pont-levis.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,80 +35,61 @@
    }
   },
   {
-   "texte": "un donjon, de hauts remparts avec des créneaux, des douves et un pont-levis.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "donjon",
-     "créneaux",
-     "pont-levis"
-    ]
-   }
-  },
-  {
    "texte": "On bâtit aussi des églises. Les églises romanes ont des murs épais, de petites fenêtres et des arcs arrondis.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "romanes"
+    "type": "mot",
+    "mot": "romanes",
+    "src": 274,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Plus tard, les cathédrales gothiques, comme Notre-Dame de Paris, montent très haut : leurs arcs sont brisés,",
+   "texte": "Plus tard, les cathédrales gothiques, comme Notre-Dame de Paris, montent très haut.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "gothiques"
+    "type": "mot",
+    "mot": "gothiques",
+    "src": 274,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "c'est-à-dire pointus, et de grandes fenêtres sont décorées de vitraux, des images en verre coloré.",
+   "texte": "Leurs arcs sont brisés, c'est-à-dire pointus, et de grandes fenêtres sont décorées de vitraux, des images en verre coloré.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "vitraux"
+    "type": "mot",
+    "mot": "vitraux",
+    "src": 274,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "À la Renaissance, les rois font construire des châteaux plus confortables,",
+   "texte": "À la Renaissance, les rois font construire des châteaux plus confortables, avec de grandes fenêtres et des jardins, comme Chambord, parmi les châteaux de la Loire.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Renaissance"
-    ]
-   }
-  },
-  {
-   "texte": "avec de grandes fenêtres et des jardins, comme Chambord, parmi les châteaux de la Loire.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Renaissance",
      "Chambord"
     ]
    }
   },
   {
-   "texte": "Le château de Chambord possède un célèbre escalier à double révolution :",
+   "texte": "Le château de Chambord possède un célèbre escalier à double révolution : deux personnes peuvent monter et descendre en même temps sans jamais se croiser.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "deux personnes peuvent monter et descendre en même temps sans jamais se croiser.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 274,
     "zoom": [
      60,
@@ -147,5 +128,6 @@
  "carte": 274,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-01"
 }

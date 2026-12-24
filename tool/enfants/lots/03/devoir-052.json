@@ -58,7 +58,7 @@
    }
   },
   {
-   "texte": "Pour montrer que son pouvoir vient de Dieu, le roi est sacré dans la cathédrale de Reims :",
+   "texte": "Pour montrer que son pouvoir vient de Dieu, le roi est sacré dans la cathédrale de Reims : on lui donne la couronne, le sceptre et l'épée.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -69,7 +69,7 @@
    }
   },
   {
-   "texte": "on lui donne la couronne, le sceptre et l'épée.",
+   "texte": "Peu à peu, les rois agrandissent le royaume, lèvent des impôts et frappent leur propre monnaie.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -81,23 +81,16 @@
    }
   },
   {
-   "texte": "Peu à peu, les rois agrandissent le royaume, lèvent des impôts et frappent leur propre monnaie.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 52,
-    "zoom": [
-     30,
-     40
-    ]
-   }
-  },
-  {
    "texte": "Le sacre utilisait une petite fiole d'huile sainte, la Sainte Ampoule, conservée à Reims.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 52,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -131,5 +124,6 @@
  "carte": 52,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-21"
 }

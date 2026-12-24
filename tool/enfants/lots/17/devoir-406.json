@@ -38,9 +38,12 @@
    "texte": "Autrefois, l'allumeuse ou l'allumeur de réverbères allumait chaque soir les lampes des rues.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "allumeur de réverbères"
+    "type": "mot",
+    "mot": "allumeur de réverbères",
+    "src": 406,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -48,9 +51,12 @@
    "texte": "La porteuse ou le porteur d'eau apportait l'eau dans les maisons : aujourd'hui, l'eau arrive au robinet.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "porteur d'eau"
+    "type": "mot",
+    "mot": "porteur d'eau",
+    "src": 406,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -58,45 +64,68 @@
    "texte": "La rémouleuse ou le rémouleur passait dans les villages pour aiguiser les couteaux.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "rémouleur"
+    "type": "mot",
+    "mot": "rémouleur",
+    "src": 406,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Certains métiers existent toujours mais ont évolué :",
+   "texte": "Certains métiers existent toujours mais ont évolué : la forgeronne ou le forgeron travaille encore le métal chauffé.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "évolué"
-    ]
-   }
-  },
-  {
-   "texte": "la forgeronne ou le forgeron travaille encore le métal chauffé.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "évolué",
      "forgeron"
     ]
    }
   },
   {
-   "texte": "Avant l'éclairage électrique,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Aujourd'hui, de nouveaux métiers apparaissent : la développeuse ou le développeur crée des applications.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "nouveaux métiers",
+     "développeuse"
+    ]
    }
   },
   {
-   "texte": "des allumeurs de réverbères allumaient chaque soir les lampes à gaz des rues et les éteignaient le matin.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "La technicienne ou le technicien d'éoliennes entretient ces grandes machines qui produisent de l'électricité avec le vent.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "technicienne",
+    "src": 406,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Demain, il y aura des métiers qui n'existent pas encore !",
+   "etape": "3. J'explique",
    "dessin": {
     "type": "image",
+    "src": 406,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Avant l'éclairage électrique, des allumeurs de réverbères allumaient chaque soir les lampes à gaz des rues et les éteignaient le matin.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 406,
     "zoom": [
      60,
@@ -135,5 +164,6 @@
  "carte": 406,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-10"
 }

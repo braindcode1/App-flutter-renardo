@@ -10,28 +10,33 @@
  "accroche": "Je compte jusqu'à 100",
  "pages": [
   {
-   "texte": "Pour compter beaucoup d'objets, on fait des paquets de dix.",
+   "texte": "Pour compter beaucoup d'objets, on fait des paquets de dix. Dix paquets de dix, ça fait cent.",
    "dessin": {
     "type": "image",
     "src": 127
    }
   },
   {
-   "texte": "Dix paquets de dix, ça fait cent.",
+   "texte": "Pour écrire un nombre, on utilise seulement dix chiffres : 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "paquets de dix",
-     "cent"
+    "type": "mot",
+    "mot": "chiffres",
+    "src": 127,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Pour écrire un nombre, on utilise seulement dix chiffres : 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.",
+   "texte": "On peut compter de un en un (37, 38, 39, 40) ou de dix en dix (10, 20, 30, 40…).",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "chiffres"
+    "type": "mot",
+    "mot": "dix en dix",
+    "src": 127,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -49,5 +54,6 @@
  "carte": 127,
  "pays": "il",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-31"
 }

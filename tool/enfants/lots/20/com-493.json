@@ -17,26 +17,28 @@
    }
   },
   {
-   "texte": "À l'époque baroque, aux XVIIe et XVIIIe siècles, on entend le clavecin",
+   "texte": "À l'époque baroque, aux XVIIe et XVIIIe siècles, on entend le clavecin et le violon : c'est le temps de Vivaldi et de Bach.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "baroque"
-    ]
-   }
-  },
-  {
-   "texte": "et le violon : c'est le temps de Vivaldi et de Bach.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "baroque",
      "Vivaldi",
      "Bach"
     ]
    }
   },
   {
-   "texte": "Avant l'invention de l'enregistrement, on ne pouvait entendre de la musique",
+   "texte": "À l'époque classique, à la fin du XVIIIe siècle, Mozart écrit des mélodies claires et équilibrées.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "classique",
+     "Mozart"
+    ]
+   }
+  },
+  {
+   "texte": "Avant l'invention de l'enregistrement, on ne pouvait entendre de la musique que si quelqu'un la jouait ou la chantait près de soi. Le phonographe d'Edison date de 1877.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +51,6 @@
  "carte": 617,
  "pays": "jm",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-07"
 }

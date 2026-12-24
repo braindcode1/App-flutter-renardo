@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Ton corps n'est pas tout raide comme un bâton.",
+   "texte": "Ton corps n'est pas tout raide comme un bâton. Il bouge grâce à ses articulations.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,81 +35,70 @@
    }
   },
   {
-   "texte": "Il bouge grâce à ses articulations.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "articulations"
-    ]
-   }
-  },
-  {
-   "texte": "Une articulation, c'est l'endroit où deux os se rejoignent.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "deux os se rejoignent"
-    ]
-   }
-  },
-  {
-   "texte": "Certaines articulations servent surtout à plier.",
+   "texte": "Une articulation, c'est l'endroit où deux os se rejoignent. Certaines articulations servent surtout à plier.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "articulations",
+     "deux os se rejoignent",
      "plier"
     ]
    }
   },
   {
-   "texte": "Ton coude plie ton bras. Ton genou plie ta jambe.",
+   "texte": "Ton coude plie ton bras. Ton genou plie ta jambe. Tes doigts plient aussi pour attraper un crayon.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "coude",
-     "genou"
-    ]
-   }
-  },
-  {
-   "texte": "Tes doigts plient aussi pour attraper un crayon.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "genou",
      "doigts"
     ]
    }
   },
   {
-   "texte": "D'autres articulations peuvent tourner dans plusieurs sens.",
+   "texte": "D'autres articulations peuvent tourner dans plusieurs sens. Avec ton épaule, tu fais de grands ronds avec le bras.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "articulations",
-     "tourner"
+     "tourner",
+     "épaule"
     ]
    }
   },
   {
-   "texte": "Ton pouce peut toucher le bout de tous les autres doigts.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Avec ta hanche, tu fais des ronds avec la jambe. Entre deux articulations, l'os est dur et ne plie pas.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "articulations",
+     "hanche"
+    ]
    }
   },
   {
-   "texte": "C'est très pratique pour tenir un crayon ou fermer un bouton !",
-   "etape": "4. Le savais-tu ?",
+   "texte": "C'est comme un pantin en bois : il bouge seulement là où ses morceaux sont attachés.",
+   "etape": "3. J'explique",
    "dessin": {
     "type": "image",
+    "src": 493,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Ton pouce peut toucher le bout de tous les autres doigts. C'est très pratique pour tenir un crayon ou fermer un bouton !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 493,
     "zoom": [
      60,
@@ -148,5 +137,6 @@
  "carte": 493,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-07"
 }

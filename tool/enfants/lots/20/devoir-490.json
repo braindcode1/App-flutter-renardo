@@ -61,9 +61,12 @@
    "texte": "Il marche longtemps ; il a faim : Tiene hambre (amm-bré).",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Tiene hambre"
+    "type": "mot",
+    "mot": "Tiene hambre",
+    "src": 490,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -83,9 +86,12 @@
    "texte": "Touché par sa générosité, le dieu ne lui fait aucun mal.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "générosité"
+    "type": "mot",
+    "mot": "générosité",
+    "src": 490,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -93,9 +99,25 @@
    "texte": "Il le soulève très haut, et l'image du lapin reste dessinée sur la lune : El conejo está en la luna.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "El conejo está en la luna"
+    "type": "mot",
+    "mot": "El conejo está en la luna",
+    "src": 490,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Cette légende explique les taches sombres de la lune et transmet une leçon : el conejo es pequeño, pero generoso, il est petit, mais généreux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "explique",
+    "src": 490,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -103,20 +125,21 @@
    "texte": "Les taches sombres de la lune sont de grandes plaines de lave refroidie.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 490,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "On les appelle des mers, mais elles n'ont pas d'eau !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 490,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -150,5 +173,6 @@
  "carte": 490,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-04"
 }

@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "Pour raconter un fait terminé, on utilise un temps du passé : le pretérito,",
+   "texte": "Pour raconter un fait terminé, on utilise un temps du passé : le pretérito, qui ressemble à notre passé simple, mais que l'on emploie aussi à l'oral.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 489
-   }
-  },
-  {
-   "texte": "qui ressemble à notre passé simple, mais que l'on emploie aussi à l'oral.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 489,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -79,7 +67,9 @@
      "-er",
      "-ir",
      "-í",
-     "comí"
+     "comí",
+     "salí",
+     "ir"
     ]
    }
   },
@@ -107,18 +97,23 @@
    }
   },
   {
-   "texte": "Fui veut dire je suis allé, mais aussi j'ai été : les verbes ir",
-   "etape": "4. Le savais-tu ?",
+   "texte": "L'accent compte : canto, je chante ; canté, j'ai chanté.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "accent",
+     "canto",
+     "canté"
+    ]
    }
   },
   {
-   "texte": "et ser ont exactement les mêmes formes à ce temps du passé.",
+   "texte": "Fui veut dire je suis allé, mais aussi j'ai été : les verbes ir et ser ont exactement les mêmes formes à ce temps du passé.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 489,
     "zoom": [
      60,
@@ -157,5 +152,6 @@
  "carte": 489,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-03"
 }

@@ -47,54 +47,63 @@
    }
   },
   {
-   "texte": "Sans échauffement, on risque de se faire mal.",
+   "texte": "Sans échauffement, on risque de se faire mal. On commence doucement : on marche, puis on trottine.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
-    "src": 337,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "On commence doucement : on marche, puis on trottine.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "doucement"
-    ]
-   }
-  },
-  {
-   "texte": "Ensuite, on fait bouger les articulations : on tourne les chevilles,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "articulations"
-    ]
-   }
-  },
-  {
-   "texte": "les genoux, les poignets et les épaules, et on penche la tête lentement.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "doucement",
     "src": 337,
     "zoom": [
      30,
-     40
+     45
     ]
    }
   },
   {
-   "texte": "On finit par de petits sauts sur place.",
+   "texte": "Ensuite, on fait bouger les articulations : on tourne les chevilles, les genoux, les poignets et les épaules, et on penche la tête lentement.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "articulations",
+    "src": 337,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "On finit par de petits sauts sur place. Un bon échauffement dure environ dix minutes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "dix minutes",
+    "src": 337,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pendant l'effort, on boit de l'eau par petites gorgées.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "boit de l'eau",
+    "src": 337,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Après le sport, on récupère au calme : on marche et on respire lentement.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "récupère au calme",
     "src": 337,
     "zoom": [
      70,
@@ -106,8 +115,13 @@
    "texte": "Le cœur est un muscle : quand tu cours, il bat plus vite pour envoyer plus de sang à tes muscles.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 337,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -141,5 +155,6 @@
  "carte": 337,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-03"
 }

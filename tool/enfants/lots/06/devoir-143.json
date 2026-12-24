@@ -48,22 +48,13 @@
    }
   },
   {
-   "texte": "Le triangle rectangle a un angle droit.",
+   "texte": "Le triangle rectangle a un angle droit. Le cercle se trace avec un compas : on pique la pointe au centre et on tourne.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "rectangle",
-     "triangle rectangle"
-    ]
-   }
-  },
-  {
-   "texte": "Le cercle se trace avec un compas : on pique la pointe au centre et on tourne.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "triangle rectangle",
      "cercle",
      "compas",
      "centre"
@@ -85,8 +76,13 @@
    "texte": "Le mot « compas » vient du latin et veut dire « mesurer avec le pas ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 143,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -107,9 +103,9 @@
      "rectangle",
      "4 angles droits",
      "carré",
+     "4 côtés de même longueur",
      "triangle rectangle",
-     "cercle",
-     "compas"
+     "cercle"
     ]
    }
   }
@@ -120,5 +116,6 @@
  "carte": 143,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-23"
 }

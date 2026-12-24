@@ -27,22 +27,11 @@
    }
   },
   {
-   "texte": "En cuisine, on prépare d'abord son poste de travail :",
+   "texte": "En cuisine, on prépare d'abord son poste de travail : on se lave les mains avec du savon, on attache les cheveux longs et on met un tablier.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 394
-   }
-  },
-  {
-   "texte": "on se lave les mains avec du savon, on attache les cheveux longs et on met un tablier.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "lave les mains",
-     "tablier"
-    ]
    }
   },
   {
@@ -59,24 +48,15 @@
    }
   },
   {
-   "texte": "Pour sortir un plat chaud, l'adulte prend des maniques.",
+   "texte": "Pour sortir un plat chaud, l'adulte prend des maniques. Les manches des casseroles sont tournés vers l'intérieur.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "maniques"
-    ]
-   }
-  },
-  {
-   "texte": "Les manches des casseroles sont tournés vers l'intérieur.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "maniques",
     "src": 394,
     "zoom": [
-     75,
-     30
+     30,
+     45
     ]
    }
   },
@@ -84,9 +64,12 @@
    "texte": "On demande aussi si quelqu'un a une allergie, par exemple aux arachides, aux œufs ou au lait.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "allergie"
+    "type": "mot",
+    "mot": "allergie",
+    "src": 394,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -94,27 +77,35 @@
    "texte": "Toi, tu peux faire beaucoup de choses : laver les fruits, peser, verser, mélanger, décorer.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
-    "src": 394,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "laver les fruits",
+     "peser",
+     "verser",
+     "mélanger",
+     "décorer"
     ]
    }
   },
   {
-   "texte": "En Europe, quatorze allergènes principaux, comme le lait, les œufs ou les arachides,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "À la fin, on range et on nettoie ensemble.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "range",
+    "src": 394,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "doivent être signalés aux clients, par exemple dans les restaurants.",
+   "texte": "En Europe, quatorze allergènes principaux, comme le lait, les œufs ou les arachides, doivent être signalés aux clients, par exemple dans les restaurants.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 394,
     "zoom": [
      60,
@@ -153,5 +144,6 @@
  "carte": 394,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-29"
 }

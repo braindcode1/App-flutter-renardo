@@ -17,27 +17,31 @@
    }
   },
   {
-   "texte": "Mais celle des prises de la maison est très forte :",
+   "texte": "Mais celle des prises de la maison est très forte : si elle traverse ton corps, elle peut te brûler gravement, et même tuer.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "prises"
-    ]
-   }
-  },
-  {
-   "texte": "si elle traverse ton corps, elle peut te brûler gravement, et même tuer.",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "prises",
     "src": 286,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Un éclair est une gigantesque étincelle électrique",
+   "texte": "Voici les règles d'or : ne jamais mettre les doigts ou un objet dans une prise. Ne jamais toucher un fil abîmé.",
+   "dessin": {
+    "type": "mot",
+    "mot": "règles d'or",
+    "src": 286,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Un éclair est une gigantesque étincelle électrique qui jaillit entre un nuage et le sol, ou entre deux nuages.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +54,6 @@
  "carte": 286,
  "pays": "ch",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-07"
 }

@@ -17,6 +17,29 @@
    }
   },
   {
+   "texte": "Le début répond à qui, où et quand : « Un matin, Lili trouve une vieille carte dans le jardin. »",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "début",
+     "où",
+     "quand"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite arrive un problème : « Mais une partie de la carte est déchirée ! »",
+   "dessin": {
+    "type": "mot",
+    "mot": "problème",
+    "src": 421,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
    "texte": "Dans L'Île au trésor, un roman écrit il y a plus de cent ans, l'aventure commence aussi avec une carte.",
    "dessin": {
     "type": "question",
@@ -30,5 +53,6 @@
  "carte": 421,
  "pays": "lb",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-16"
 }

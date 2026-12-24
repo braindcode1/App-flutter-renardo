@@ -38,12 +38,12 @@
    "texte": "On peut fabriquer un contraire avec un petit morceau au début du mot : invisible, décoller.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "visible",
-     "invisible",
-     "in",
-     "dé"
+    "type": "mot",
+    "mot": "invisible",
+    "src": 104,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -51,11 +51,12 @@
    "texte": "Le morceau re veut dire « encore » : recoller, c'est coller encore.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "re",
-     "re",
-     "colle"
+    "type": "mot",
+    "mot": "re",
+    "src": 104,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -65,10 +66,11 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "re",
-     "re",
      "famille",
-     "chant"
+     "chant",
+     "chanter",
+     "dormeur",
+     "dormir"
     ]
    }
   },
@@ -78,26 +80,19 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "re",
-     "re",
      "trousse",
-     "colle"
+     "colle",
+     "bureau",
+     "ardoise"
     ]
    }
   },
   {
-   "texte": "Un poirier, c'est l'arbre qui donne des poires,",
+   "texte": "Un poirier, c'est l'arbre qui donne des poires, et un cerisier donne des cerises : le morceau « ier » indique l'arbre.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "et un cerisier donne des cerises : le morceau « ier » indique l'arbre.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 104,
     "zoom": [
      60,
@@ -136,5 +131,6 @@
  "carte": 104,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-14"
 }

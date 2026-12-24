@@ -10,21 +10,10 @@
  "accroche": "Habiter un désert, une île, une montagne",
  "pages": [
   {
-   "texte": "Certains lieux imposent des contraintes : la sécheresse, la pente, l'isolement.",
+   "texte": "Certains lieux imposent des contraintes : la sécheresse, la pente, l'isolement. Les habitants trouvent des solutions.",
    "dessin": {
     "type": "image",
     "src": 536
-   }
-  },
-  {
-   "texte": "Les habitants trouvent des solutions.",
-   "dessin": {
-    "type": "image",
-    "src": 536,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -38,7 +27,17 @@
    }
   },
   {
-   "texte": "Les habitants des Andes vivent à très haute altitude, où l'air contient moins d'oxygène.",
+   "texte": "On creuse des puits et, au bord de la mer, on enlève le sel de l'eau : c'est le dessalement. Il demande beaucoup d'énergie.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "eau",
+     "dessalement"
+    ]
+   }
+  },
+  {
+   "texte": "Les habitants des Andes vivent à très haute altitude, où l'air contient moins d'oxygène. Au fil des générations, leur corps s'y est adapté.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +50,6 @@
  "carte": 536,
  "pays": "om",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-19"
 }

@@ -10,32 +10,36 @@
  "accroche": "Exposer une œuvre",
  "pages": [
   {
-   "texte": "Une œuvre ne se montre pas n'importe comment !",
+   "texte": "Une œuvre ne se montre pas n'importe comment ! Exposer, c'est faire des choix.",
    "dessin": {
     "type": "image",
     "src": 577
    }
   },
   {
-   "texte": "Exposer, c'est faire des choix.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Exposer"
-    ]
-   }
-  },
-  {
    "texte": "Le lieu : un mur clair et vide aide à bien voir ; un fond très décoré distrait.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Le lieu"
+    "type": "mot",
+    "mot": "Le lieu",
+    "src": 577,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Dans les musées, les dessins",
+   "texte": "La hauteur : on place souvent le milieu du tableau à peu près au niveau des yeux des visiteurs.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "La hauteur",
+     "yeux"
+    ]
+   }
+  },
+  {
+   "texte": "Dans les musées, les dessins et les aquarelles sont souvent montrés dans une lumière douce, car ils sont très fragiles.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +52,6 @@
  "carte": 577,
  "pays": "br",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-31"
 }

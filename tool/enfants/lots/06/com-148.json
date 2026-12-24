@@ -19,23 +19,29 @@
   {
    "texte": "Autrefois, l'allumeuse ou l'allumeur de réverbères allumait chaque soir les lampes des rues.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "allumeur de réverbères"
+    "type": "mot",
+    "mot": "allumeur de réverbères",
+    "src": 406,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
    "texte": "La porteuse ou le porteur d'eau apportait l'eau dans les maisons : aujourd'hui, l'eau arrive au robinet.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "porteur d'eau"
+    "type": "mot",
+    "mot": "porteur d'eau",
+    "src": 406,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Avant l'éclairage électrique,",
+   "texte": "Avant l'éclairage électrique, des allumeurs de réverbères allumaient chaque soir les lampes à gaz des rues et les éteignaient le matin.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +54,6 @@
  "carte": 406,
  "pays": "ni",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-28"
 }

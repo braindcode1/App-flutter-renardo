@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Une matière scolaire se dit una asignatura (a-sig-na-tou-ra).",
+   "texte": "Une matière scolaire se dit una asignatura (a-sig-na-tou-ra). Voici las matemáticas, les maths.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,45 +35,35 @@
    }
   },
   {
-   "texte": "Voici las matemáticas, les maths ; la lengua, la langue (en Espagne, l'espagnol) ; el inglés, l'anglais ;",
+   "texte": "La lengua, la langue (en Espagne, l'espagnol). El inglés, l'anglais. La historia, l'histoire.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "las matemáticas",
      "la lengua",
-     "el inglés"
+     "el inglés",
+     "la historia"
     ]
    }
   },
   {
-   "texte": "la historia, l'histoire ; las ciencias (sièn-siass), les sciences ; la educación física, le sport.",
+   "texte": "Las ciencias (sièn-siass), les sciences. La educación física, le sport.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "la historia",
      "las ciencias",
      "la educación física"
     ]
    }
   },
   {
-   "texte": "Pour dire le jour : El lunes tengo inglés, « le lundi, j'ai anglais ».",
+   "texte": "Pour dire le jour : El lunes tengo inglés, « le lundi, j'ai anglais ». Pour dire ce qu'il y a : hay (aï).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "El lunes tengo inglés"
-    ]
-   }
-  },
-  {
-   "texte": "Pour dire ce qu'il y a : hay (aï).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "El lunes tengo inglés",
      "hay"
     ]
    }
@@ -82,9 +72,12 @@
    "texte": "En mi colegio hay un patio grande : dans mon collège, il y a une grande cour.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "hay"
+    "type": "mot",
+    "mot": "hay",
+    "src": 488,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -95,24 +88,40 @@
     "type": "image",
     "src": 488,
     "zoom": [
-     70,
-     45
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "En Espagne, l'école primaire dure six ans, jusqu'à douze ans environ.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Et pourquoi : porque es divertida, « parce qu'elle est amusante ».",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "pourquoi",
+     "porque es divertida"
+    ]
    }
   },
   {
-   "texte": "Ensuite, on va souvent à l'instituto.",
+   "texte": "Avec plusieurs matières, on dit me gustan : Me gustan las ciencias.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "las ciencias",
+     "me gustan",
+     "Me gustan las ciencias"
+    ]
+   }
+  },
+  {
+   "texte": "En Espagne, l'école primaire dure six ans, jusqu'à douze ans environ. Ensuite, on va souvent à l'instituto.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 488,
     "zoom": [
      60,
@@ -151,5 +160,6 @@
  "carte": 488,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-02"
 }

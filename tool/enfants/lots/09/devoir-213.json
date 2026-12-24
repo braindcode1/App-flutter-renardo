@@ -47,27 +47,17 @@
    }
   },
   {
-   "texte": "On cherche des attributs : un squelette interne avec une colonne vertébrale (ce sont les vertébrés),",
+   "texte": "On cherche des attributs : un squelette interne avec une colonne vertébrale (ce sont les vertébrés), des poils, des plumes, des écailles, six pattes…",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "attributs",
      "squelette interne",
-     "vertébrés"
-    ]
-   }
-  },
-  {
-   "texte": "des poils, des plumes, des écailles, six pattes…",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "vertébrés",
      "poils",
      "plumes",
-     "écailles",
-     "six pattes"
+     "écailles"
     ]
    }
   },
@@ -86,9 +76,24 @@
    "texte": "Le papillon a six pattes et un squelette externe : il est rangé avec la fourmi.",
    "etape": "3. J'explique",
    "dessin": {
+    "type": "mot",
+    "mot": "six pattes",
+    "src": 213,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Les groupes sont emboîtés, comme des boîtes rangées les unes dans les autres : la boîte « a des poils » se trouve dans la grande boîte « a un squelette interne ».",
+   "etape": "3. J'explique",
+   "dessin": {
     "type": "mots",
     "mots": [
-     "six pattes"
+     "squelette interne",
+     "poils",
+     "emboîtés"
     ]
    }
   },
@@ -96,8 +101,13 @@
    "texte": "La chauve-souris est le seul animal à poils capable de voler vraiment, en battant des ailes.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 213,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -131,5 +141,6 @@
  "carte": 213,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-01"
 }

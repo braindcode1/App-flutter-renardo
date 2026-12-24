@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "La Mésopotamie est une région du Proche-Orient située entre deux fleuves,",
+   "texte": "La Mésopotamie est une région du Proche-Orient située entre deux fleuves, le Tigre et l'Euphrate, dans le Croissant fertile.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,35 +35,13 @@
    }
   },
   {
-   "texte": "le Tigre et l'Euphrate, dans le Croissant fertile.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Tigre",
-     "Euphrate",
-     "Croissant fertile"
-    ]
-   }
-  },
-  {
-   "texte": "Vers 3000 avant Jésus-Christ, les premières cités-États y apparaissent, comme Ur",
+   "texte": "Vers 3000 avant Jésus-Christ, les premières cités-États y apparaissent, comme Ur ou Uruk : une ville et les terres qui l'entourent, gouvernées par un roi.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "3000 avant Jésus-Christ",
      "cités-États",
-     "Ur"
-    ]
-   }
-  },
-  {
-   "texte": "ou Uruk : une ville et les terres qui l'entourent, gouvernées par un roi.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "Ur",
      "Uruk"
     ]
@@ -73,10 +51,12 @@
    "texte": "Au centre de la cité se dresse le temple, la maison du dieu protecteur.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Ur",
-     "temple"
+    "type": "mot",
+    "mot": "temple",
+    "src": 72,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -84,10 +64,12 @@
    "texte": "À la même époque naît l'écriture cunéiforme : des signes en forme de clous, tracés dans l'argile fraîche.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Ur",
-     "écriture cunéiforme"
+    "type": "mot",
+    "mot": "écriture cunéiforme",
+    "src": 72,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -95,9 +77,12 @@
    "texte": "Le scribe sait écrire : il compte les récoltes, note les lois et les impôts.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "scribe"
+    "type": "mot",
+    "mot": "scribe",
+    "src": 72,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -105,8 +90,13 @@
    "texte": "L'épopée de Gilgamesh, un roi d'Uruk, est l'un des plus anciens récits écrits de l'humanité.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 72,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -140,5 +130,6 @@
  "carte": 72,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-13"
 }

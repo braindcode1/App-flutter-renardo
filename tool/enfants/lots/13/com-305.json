@@ -10,30 +10,30 @@
  "accroche": "Le losange et le triangle rectangle",
  "pages": [
   {
-   "texte": "Le losange a 4 côtés de même longueur, mais ses angles ne sont pas forcément droits :",
+   "texte": "Le losange a 4 côtés de même longueur, mais ses angles ne sont pas forcément droits : il a l'air de pencher, comme un cerf-volant bien régulier.",
    "dessin": {
     "type": "image",
     "src": 154
    }
   },
   {
-   "texte": "il a l'air de pencher, comme un cerf-volant bien régulier.",
-   "dessin": {
-    "type": "image",
-    "src": 154,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Le carré est à la fois un rectangle et un losange !",
+   "texte": "Le carré est à la fois un rectangle et un losange ! Le triangle rectangle a un angle droit, qu'on vérifie avec l'équerre.",
    "dessin": {
     "type": "mots",
     "mots": [
      "losange",
-     "carré"
+     "carré",
+     "triangle rectangle"
+    ]
+   }
+  },
+  {
+   "texte": "Pour montrer que des segments ont la même longueur, on fait le même petit trait sur chacun : c'est le codage.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "petit trait",
+     "codage"
     ]
    }
   },
@@ -51,5 +51,6 @@
  "carte": 154,
  "pays": "sg",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-01"
 }

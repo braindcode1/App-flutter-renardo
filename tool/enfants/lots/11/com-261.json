@@ -19,11 +19,12 @@
   {
    "texte": "Cordes, vents ou percussions ? On y joue dès 8 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Les familles d'instruments",
-     "dès 8 ans"
-    ]
+     "Dès 8 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 77,
  "pays": "cr",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-18"
 }

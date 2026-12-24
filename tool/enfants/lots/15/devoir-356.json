@@ -38,9 +38,12 @@
    "texte": "Au début et à la fin de la partie, on se serre la main et on se dit bonjour.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "serre la main"
+    "type": "mot",
+    "mot": "serre la main",
+    "src": 356,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -48,9 +51,12 @@
    "texte": "Pendant la partie, on reste silencieux pour laisser l'autre réfléchir.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "silencieux"
+    "type": "mot",
+    "mot": "silencieux",
+    "src": 356,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -58,7 +64,8 @@
    "texte": "Une règle importante : pièce touchée, pièce jouée.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "pièce touchée, pièce jouée",
     "src": 356,
     "zoom": [
      25,
@@ -79,20 +86,24 @@
    }
   },
   {
-   "texte": "Pour seulement la remettre au milieu de sa case, dis d'abord « j'adoube ».",
+   "texte": "Pour seulement la remettre au milieu de sa case, dis d'abord « j'adoube ». Quand on gagne, on ne se moque pas.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "j'adoube"
+    "type": "mot",
+    "mot": "j'adoube",
+    "src": 356,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Quand on gagne, on ne se moque pas.",
+   "texte": "Quand on perd, on félicite l'autre : chaque partie apprend quelque chose.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "félicite",
     "src": 356,
     "zoom": [
      70,
@@ -101,11 +112,28 @@
    }
   },
   {
+   "texte": "Après la partie, on peut regarder ensemble les coups pour progresser tous les deux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 356,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
    "texte": "La Fédération internationale des échecs a été créée à Paris en 1924.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 356,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -123,7 +151,6 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "avec",
      "serre la main",
      "silencieux",
      "j'adoube",
@@ -138,5 +165,6 @@
  "carte": 356,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-22"
 }

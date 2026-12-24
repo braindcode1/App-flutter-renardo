@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Certains métiers cultivent et élèvent : l'agricultrice",
+   "texte": "Certains métiers cultivent et élèvent : l'agricultrice ou l'agriculteur fait pousser le blé, la maraîchère ou le maraîcher cultive des légumes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,17 +35,7 @@
    }
   },
   {
-   "texte": "ou l'agriculteur fait pousser le blé, la maraîchère ou le maraîcher cultive des légumes,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "maraîchère"
-    ]
-   }
-  },
-  {
-   "texte": "l'éleveuse ou l'éleveur s'occupe des vaches et des moutons, l'apicultrice ou l'apiculteur élève des abeilles.",
+   "texte": "L'éleveuse ou l'éleveur s'occupe des vaches et des moutons, l'apicultrice ou l'apiculteur élève des abeilles.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -56,23 +46,14 @@
    }
   },
   {
-   "texte": "D'autres fabriquent et transforment : la menuisière ou le menuisier travaille le bois,",
+   "texte": "D'autres fabriquent et transforment : la menuisière ou le menuisier travaille le bois, l'ouvrière ou l'ouvrier fabrique des objets en usine.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "fabriquent",
      "transforment",
-     "menuisière"
-    ]
-   }
-  },
-  {
-   "texte": "l'ouvrière ou l'ouvrier fabrique des objets en usine.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "menuisière",
      "ouvrière"
     ]
    }
@@ -81,9 +62,25 @@
    "texte": "Ces métiers sont souvent reliés comme une chaîne.",
    "etape": "3. J'explique",
    "dessin": {
+    "type": "mot",
+    "mot": "chaîne",
+    "src": 405,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Du blé au pain : l'agricultrice récolte le blé, la meunière ou le meunier le moud en farine, puis la boulangère ou le boulanger pétrit la pâte et fait cuire le pain.",
+   "etape": "3. J'explique",
+   "dessin": {
     "type": "mots",
     "mots": [
-     "chaîne"
+     "agricultrice",
+     "blé au pain",
+     "meunier",
+     "boulangère"
     ]
    }
   },
@@ -91,8 +88,13 @@
    "texte": "Autrefois, les moulins qui broyaient le blé en farine tournaient grâce à la force du vent ou de l'eau.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 405,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -126,5 +128,6 @@
  "carte": 405,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-09"
 }

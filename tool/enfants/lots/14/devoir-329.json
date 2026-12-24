@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "En plus de tourner sur elle-même, la Terre tourne autour du Soleil.",
+   "texte": "En plus de tourner sur elle-même, la Terre tourne autour du Soleil. Ce grand voyage s'appelle la révolution.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 329
-   }
-  },
-  {
-   "texte": "Ce grand voyage s'appelle la révolution.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "révolution"
-    ]
    }
   },
   {
@@ -59,30 +49,72 @@
    "texte": "Comme on ne compte pas les quarts de jour, on ajoute un jour tous les quatre ans : le 29 février.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "29 février"
+    "type": "mot",
+    "mot": "29 février",
+    "src": 329,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Cette année de 366 jours s'appelle une année bissextile.",
+   "texte": "Cette année de 366 jours s'appelle une année bissextile. L'axe de la Terre est penché.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "année",
-     "année bissextile"
+     "année bissextile",
+     "penché"
     ]
    }
   },
   {
-   "texte": "L'axe de la Terre est penché.",
+   "texte": "Selon la période de l'année, la France reçoit les rayons du Soleil plus ou moins directement : c'est ce qui crée les saisons.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "penché"
+     "année",
+     "saisons"
+    ]
+   }
+  },
+  {
+   "texte": "En été, le Soleil monte haut dans le ciel et les journées sont longues.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 329,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "En hiver, il reste bas et les journées sont courtes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 329,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Attention : les saisons ne viennent pas de la distance entre la Terre et le Soleil !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "saisons",
+    "src": 329,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -90,8 +122,13 @@
    "texte": "Début janvier, en plein hiver pour la France, la Terre est un peu plus proche du Soleil qu'en juillet.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 329,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -125,5 +162,6 @@
  "carte": 329,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-25"
 }

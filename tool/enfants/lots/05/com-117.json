@@ -17,27 +17,29 @@
    }
   },
   {
-   "texte": "Étape 1 : observer. Choisis un lieu, comme un coin de jardin,",
+   "texte": "Étape 1 : observer. Choisis un lieu, comme un coin de jardin, de cour ou un balcon, et note les plantes et les animaux que tu vois.",
+   "dessin": {
+    "type": "mot",
+    "mot": "observer",
+    "src": 504,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Étape 2 : choisir une action adaptée. Peu de fleurs ? On sème des fleurs de la région pour nourrir les pollinisateurs.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "observer"
+     "choisir",
+     "pollinisateurs"
     ]
    }
   },
   {
-   "texte": "de cour ou un balcon, et note les plantes et les animaux que tu vois.",
-   "dessin": {
-    "type": "image",
-    "src": 504,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "La plupart des abeilles sauvages vivent seules, sans ruche.",
+   "texte": "La plupart des abeilles sauvages vivent seules, sans ruche. En France, on en compte près d'un millier d'espèces, et beaucoup nichent dans le sol.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +52,6 @@
  "carte": 504,
  "pays": "gn",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-27"
 }

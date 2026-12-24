@@ -10,21 +10,10 @@
  "accroche": "Où vivent les habitants de la France ?",
  "pages": [
   {
-   "texte": "La France compte environ 68 millions d'habitants.",
+   "texte": "La France compte environ 68 millions d'habitants. Ils ne sont pas répartis de la même façon partout.",
    "dessin": {
     "type": "image",
     "src": 307
-   }
-  },
-  {
-   "texte": "Ils ne sont pas répartis de la même façon partout.",
-   "dessin": {
-    "type": "image",
-    "src": 307,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -38,7 +27,19 @@
    }
   },
   {
-   "texte": "La France compte près de 35 000 communes :",
+   "texte": "Les plus grandes villes sont Paris, Marseille, Lyon et Toulouse.",
+   "dessin": {
+    "type": "mot",
+    "mot": "Paris",
+    "src": 307,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La France compte près de 35 000 communes : certaines sont de très grandes villes, d'autres de tout petits villages.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +52,6 @@
  "carte": 307,
  "pays": "gm",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-03"
 }

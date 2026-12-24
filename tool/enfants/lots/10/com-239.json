@@ -10,34 +10,38 @@
  "accroche": "Les satellites et les robots de l'espace",
  "pages": [
   {
-   "texte": "Un satellite est un objet qui tourne autour d'une planète.",
+   "texte": "Un satellite est un objet qui tourne autour d'une planète. La Lune est le satellite naturel de la Terre.",
    "dessin": {
     "type": "image",
     "src": 331
    }
   },
   {
-   "texte": "La Lune est le satellite naturel de la Terre.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "satellite",
-     "Lune"
-    ]
-   }
-  },
-  {
    "texte": "Les humains ont aussi lancé des milliers de satellites artificiels.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "satellite",
-     "satellites artificiels"
+    "type": "mot",
+    "mot": "satellites artificiels",
+    "src": 331,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "La sonde Voyager 1, lancée en 1977, est l'objet fabriqué par les humains le plus éloigné de la Terre.",
+   "texte": "Ils servent à prévoir la météo, à transmettre des appels et des images de télévision, à se repérer sur une carte ou à surveiller les forêts et les glaces.",
+   "dessin": {
+    "type": "mot",
+    "mot": "météo",
+    "src": 331,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La sonde Voyager 1, lancée en 1977, est l'objet fabriqué par les humains le plus éloigné de la Terre. Elle continue de voyager loin du Soleil.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +54,6 @@
  "carte": 331,
  "pays": "id",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-27"
 }

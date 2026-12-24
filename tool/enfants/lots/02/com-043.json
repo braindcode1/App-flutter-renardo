@@ -17,27 +17,29 @@
    }
   },
   {
-   "texte": "Le sang circule dans des tuyaux, les vaisseaux.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "sang",
-     "vaisseaux"
-    ]
-   }
-  },
-  {
-   "texte": "Les artères partent du cœur.",
+   "texte": "Le sang circule dans des tuyaux, les vaisseaux. Les artères partent du cœur.",
    "dessin": {
     "type": "mots",
     "mots": [
      "cœur",
+     "sang",
+     "vaisseaux",
      "artères"
     ]
    }
   },
   {
-   "texte": "Le sang n'est jamais bleu ! Quand il transporte moins d'oxygène, il est rouge foncé.",
+   "texte": "Les veines y reviennent. Entre les deux, il y a les capillaires, plus fins qu'un cheveu.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "veines",
+     "capillaires"
+    ]
+   }
+  },
+  {
+   "texte": "Le sang n'est jamais bleu ! Quand il transporte moins d'oxygène, il est rouge foncé. Le bleu sert seulement à s'y retrouver sur les dessins.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +52,6 @@
  "carte": 502,
  "pays": "va",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-12"
 }

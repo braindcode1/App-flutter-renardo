@@ -10,36 +10,36 @@
  "accroche": "La division posée",
  "pages": [
   {
-   "texte": "Dans la division de 157 par 4 : 157 est le dividende, 4 le diviseur.",
+   "texte": "Dans la division de 157 par 4 : 157 est le dividende, 4 le diviseur. On cherche le quotient et le reste.",
    "dessin": {
     "type": "image",
     "src": 160
    }
   },
   {
-   "texte": "On cherche le quotient et le reste.",
+   "texte": "En 15 dizaines, combien de fois 4 ? 3 fois (12), il reste 3 dizaines. On abaisse le 7 : en 37, combien de fois 4 ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "reste",
+    "src": 160,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "9 fois (36), il reste 1. Donc 157 = (4 × 39) + 1 : chaque écureuil a 39 glands et il en reste 1.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "quotient",
      "reste",
-     "reste"
+     "157 = (4 × 39) + 1"
     ]
    }
   },
   {
-   "texte": "En 15 dizaines, combien de fois 4 ?",
-   "dessin": {
-    "type": "image",
-    "src": 160,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "Nos chiffres et le calcul posé ont été popularisés en",
+   "texte": "Nos chiffres et le calcul posé ont été popularisés en Europe par un livre italien de 1202, écrit par Fibonacci.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -52,5 +52,6 @@
  "carte": 160,
  "pays": "py",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-13"
 }

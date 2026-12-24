@@ -10,20 +10,10 @@
  "accroche": "Les organes de la reproduction et les règles",
  "pages": [
   {
-   "texte": "Pour parler du corps, on utilise les mots justes.",
+   "texte": "Pour parler du corps, on utilise les mots justes. Chez la femme, les deux ovaires contiennent les ovules.",
    "dessin": {
     "type": "image",
     "src": 503
-   }
-  },
-  {
-   "texte": "Chez la femme, les deux ovaires contiennent les ovules.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "ovaires",
-     "ovules"
-    ]
    }
   },
   {
@@ -37,7 +27,18 @@
    }
   },
   {
-   "texte": "L'ovule est l'une des plus grosses cellules du corps humain :",
+   "texte": "Le vagin relie l'utérus à la vulve, la partie visible.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "utérus",
+     "vagin",
+     "vulve"
+    ]
+   }
+  },
+  {
+   "texte": "L'ovule est l'une des plus grosses cellules du corps humain : environ un dixième de millimètre, presque visible à l'œil nu !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +51,6 @@
  "carte": 503,
  "pays": "ye",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-22"
 }

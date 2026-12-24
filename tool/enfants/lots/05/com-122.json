@@ -17,9 +17,10 @@
    }
   },
   {
-   "texte": "C'est la ville la plus peuplée de France :",
+   "texte": "C'est la ville la plus peuplée de France : plus de deux millions d'habitants, et bien plus avec sa banlieue.",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "deux millions",
     "src": 527,
     "zoom": [
      70,
@@ -28,16 +29,17 @@
    }
   },
   {
-   "texte": "plus de deux millions d'habitants, et bien plus avec sa banlieue.",
+   "texte": "Ensuite viennent Marseille, un grand port au bord de la Méditerranée, et Lyon, là où le Rhône rencontre la Saône.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "deux millions"
+     "Marseille",
+     "Lyon"
     ]
    }
   },
   {
-   "texte": "Marseille est l'une des plus vieilles villes de France :",
+   "texte": "Marseille est l'une des plus vieilles villes de France : des marins grecs l'ont fondée il y a environ 2 600 ans, sous le nom de Massalia.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +52,6 @@
  "carte": 527,
  "pays": "pl",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-02"
 }

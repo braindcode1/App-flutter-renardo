@@ -10,36 +10,30 @@
  "accroche": "Les numéros d'urgence",
  "pages": [
   {
-   "texte": "En cas d'urgence, on appelle des numéros gratuits :",
+   "texte": "En cas d'urgence, on appelle des numéros gratuits : le 15 pour le SAMU (un malaise, une blessure grave).",
    "dessin": {
     "type": "image",
     "src": 376
    }
   },
   {
-   "texte": "le 15 pour le SAMU (un malaise, une blessure grave), le 17",
+   "texte": "Le 17, c'est la police ou la gendarmerie.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "15",
-     "17"
+    "type": "mot",
+    "mot": "17",
+    "src": 376,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "pour la police ou la gendarmerie, le 18 pour les pompiers (un feu,",
+   "texte": "On fait le 18 pour les pompiers (un feu, un accident) et le 112, le numéro d'urgence européen.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "18"
-    ]
-   }
-  },
-  {
-   "texte": "un accident) et le 112, le numéro d'urgence européen.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "18",
      "112"
     ]
    }
@@ -58,5 +52,6 @@
  "carte": 376,
  "pays": "kz",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-25"
 }

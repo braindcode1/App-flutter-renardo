@@ -17,27 +17,31 @@
    }
   },
   {
-   "texte": "Première idée, la liberté de conscience :",
+   "texte": "Première idée, la liberté de conscience : chacun choisit de croire, de ne pas croire ou de changer d'avis.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "liberté de conscience"
-    ]
-   }
-  },
-  {
-   "texte": "chacun choisit de croire, de ne pas croire ou de changer d'avis.",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "liberté de conscience",
     "src": 561,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "En Alsace et en Moselle, certaines règles sont différentes :",
+   "texte": "On peut aussi pratiquer sa religion, seul ou avec d'autres, si l'on respecte la loi.",
+   "dessin": {
+    "type": "mot",
+    "mot": "pratiquer",
+    "src": 561,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En Alsace et en Moselle, certaines règles sont différentes : ces territoires étaient allemands quand la loi de 1905 a été votée.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +54,6 @@
  "carte": 561,
  "pays": "pk",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-26"
 }

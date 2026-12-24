@@ -19,9 +19,21 @@
   {
    "texte": "20 + 20 + 20 + 20 + 20 + 20 + 20, c'est 7 × 20 (« sept fois vingt ») = 140.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "7 × 20"
+    "type": "mot",
+    "mot": "7 × 20",
+    "src": 139,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans un potager de 8 colonnes de 4 salades, il y a 8 × 4 salades, mais aussi 4 rangées de 8 salades : 8 × 4 = 4 × 8 = 32.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "4 × 8 = 32"
     ]
    }
   },
@@ -39,5 +51,6 @@
  "carte": 139,
  "pays": "cl",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-22"
 }

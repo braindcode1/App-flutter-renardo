@@ -17,25 +17,29 @@
    }
   },
   {
-   "texte": "Si c'est ton équipe, tu es attaquant, même si le ballon n'est pas dans tes mains.",
+   "texte": "Si c'est ton équipe, tu es attaquant, même si le ballon n'est pas dans tes mains. Ton but : avancer vers la cible et marquer.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "attaquant"
-    ]
-   }
-  },
-  {
-   "texte": "Ton but : avancer vers la cible et marquer.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "attaquant",
      "avancer"
     ]
    }
   },
   {
-   "texte": "Au basket, un joueur peut marquer puis défendre son panier quelques secondes plus tard.",
+   "texte": "Sans ballon, tu peux beaucoup aider : tu te démarques, c'est-à-dire que tu vas dans un espace libre où l'on peut te faire une passe.",
+   "dessin": {
+    "type": "mot",
+    "mot": "démarques",
+    "src": 581,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Au basket, un joueur peut marquer puis défendre son panier quelques secondes plus tard. Tous les joueurs font les deux.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +52,6 @@
  "carte": 581,
  "pays": "li",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-10"
 }

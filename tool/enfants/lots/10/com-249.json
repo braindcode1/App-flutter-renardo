@@ -33,13 +33,13 @@
     "type": "image",
     "src": 22,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Riko a été imaginé avec ses lunettes, son sweat vert",
+   "texte": "Riko a été imaginé avec ses lunettes, son sweat vert et ses grandes oreilles pour donner envie d'apprendre.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -52,5 +52,6 @@
  "carte": 22,
  "pays": "uz",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-06"
 }

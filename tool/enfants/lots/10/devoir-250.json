@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Le harcèlement, c'est quand un ou plusieurs élèves font du mal à un autre de façon répétée :",
+   "texte": "Le harcèlement, c'est quand un ou plusieurs élèves font du mal à un autre de façon répétée : moqueries, surnoms blessants, coups, mise à l'écart, messages méchants sur un écran.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,31 +35,7 @@
    }
   },
   {
-   "texte": "moqueries, surnoms blessants, coups, mise à l'écart, messages méchants sur un écran.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 250,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Ce n'est pas une simple dispute : la victime se sent seule et a peur.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 250,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "Le harcèlement est interdit par la loi.",
+   "texte": "Ce n'est pas une simple dispute : la victime se sent seule et a peur. Le harcèlement est interdit par la loi.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -73,9 +49,12 @@
    "texte": "Si tu en es victime, parle à un adulte de confiance : un parent, ton enseignant.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "parle"
+    "type": "mot",
+    "mot": "parle",
+    "src": 250,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -86,8 +65,8 @@
     "type": "image",
     "src": 250,
     "zoom": [
-     30,
-     40
+     25,
+     65
     ]
    }
   },
@@ -103,11 +82,27 @@
    }
   },
   {
+   "texte": "Ensemble, on peut faire cesser le harcèlement. Chacun a le droit de se sentir en sécurité à l'école.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "harcèlement",
+     "sécurité"
+    ]
+   }
+  },
+  {
    "texte": "En France, une journée nationale de lutte contre le harcèlement à l'école a lieu chaque année en novembre.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 250,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -141,5 +136,6 @@
  "carte": 250,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-07"
 }

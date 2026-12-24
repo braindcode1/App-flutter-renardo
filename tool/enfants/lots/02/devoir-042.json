@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "La Terre est une grosse boule qui tourne sur elle-même.",
+   "texte": "La Terre est une grosse boule qui tourne sur elle-même. Quand ton pays est tourné vers le Soleil, c'est le jour.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,52 +35,26 @@
    }
   },
   {
-   "texte": "Quand ton pays est tourné vers le Soleil, c'est le jour.",
+   "texte": "Quand il est tourné de l'autre côté, c'est la nuit. Un tour complet dure une journée.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "jour"
+    "type": "mot",
+    "mot": "nuit",
+    "src": 42,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Quand il est tourné de l'autre côté, c'est la nuit.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "nuit"
-    ]
-   }
-  },
-  {
-   "texte": "Un tour complet dure une journée.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "jour"
-    ]
-   }
-  },
-  {
-   "texte": "Pendant l'année, il y a aussi quatre saisons : le printemps (les fleurs poussent),",
+   "texte": "Pendant l'année, il y a aussi quatre saisons : le printemps (les fleurs poussent), l'été (il fait chaud), l'automne (les feuilles tombent) et l'hiver (il fait froid).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "saisons",
-     "printemps"
-    ]
-   }
-  },
-  {
-   "texte": "l'été (il fait chaud), l'automne (les feuilles tombent) et l'hiver (il fait froid).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "printemps",
      "été",
      "automne",
      "hiver"
@@ -91,8 +65,13 @@
    "texte": "Quand c'est la nuit en France, c'est le jour de l'autre côté de la Terre, par exemple en Australie !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 42,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -126,5 +105,6 @@
  "carte": 42,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-11"
 }

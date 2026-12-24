@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Pour écrire à un ami, on commence par Querido (ké-ri-do)",
+   "texte": "Pour écrire à un ami, on commence par Querido (ké-ri-do) pour un garçon, Querida pour une fille : « cher », « chère ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,54 +35,26 @@
    }
   },
   {
-   "texte": "pour un garçon, Querida pour une fille : « cher », « chère ».",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Querida"
-    ]
-   }
-  },
-  {
-   "texte": "En espagnol, on met ensuite deux points : Querida Ana:.",
+   "texte": "En espagnol, on met ensuite deux points : Querida Ana:. Puis on demande des nouvelles : ¿Qué tal?",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "Querida",
      "deux points",
-     "Querida Ana:"
-    ]
-   }
-  },
-  {
-   "texte": "Puis on demande des nouvelles : ¿Qué tal?",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Querida Ana",
      "¿Qué tal?"
     ]
    }
   },
   {
-   "texte": "Dis où tu es avec estoy (ès-toï) : Estoy en la playa, « je suis à la plage ».",
+   "texte": "Dis où tu es avec estoy (ès-toï) : Estoy en la playa, « je suis à la plage ». Parle du temps : Hace sol, il y a du soleil.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "estoy",
-     "Estoy en la playa"
-    ]
-   }
-  },
-  {
-   "texte": "Parle du temps : Hace sol, il y a du soleil.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Estoy en la playa",
      "Hace sol"
     ]
    }
@@ -99,18 +71,47 @@
    }
   },
   {
-   "texte": "Una carta est une lettre. Une carte postale se dit una postal,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Donne ton avis : ¡Es genial!",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "¡Es genial!",
+    "src": 487,
+    "zoom": [
+     75,
+     30
+    ]
    }
   },
   {
-   "texte": "et une carte à jouer peut aussi s'appeler una carta.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Pour finir : Un abrazo (a-bra-so), « je t'embrasse » (mot à mot, une accolade), ou Hasta pronto (as-ta pronn-to), « à bientôt ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Un abrazo",
+     "Hasta pronto"
+    ]
+   }
+  },
+  {
+   "texte": "Et tu signes !",
+   "etape": "3. J'explique",
    "dessin": {
     "type": "image",
+    "src": 487,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Una carta est une lettre. Une carte postale se dit una postal, et une carte à jouer peut aussi s'appeler una carta.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 487,
     "zoom": [
      60,
@@ -136,7 +137,7 @@
      "Querido",
      "Querida",
      "deux points",
-     "Querida Ana:",
+     "Querida Ana",
      "¿Qué tal?",
      "estoy"
     ]
@@ -149,5 +150,6 @@
  "carte": 487,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-01"
 }

@@ -38,9 +38,12 @@
    "texte": "Courir vite : on part au signal, on regarde droit devant, on lève les genoux et on balance les bras.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Courir vite"
+    "type": "mot",
+    "mot": "Courir vite",
+    "src": 338,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -48,14 +51,17 @@
    "texte": "Courir longtemps, c'est différent : on va moins vite, à son rythme, pour ne pas s'essouffler.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "longtemps"
+    "type": "mot",
+    "mot": "longtemps",
+    "src": 338,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Sauter loin : on prend de l'élan, on pousse sur un seul pied,",
+   "texte": "Sauter loin : on prend de l'élan, on pousse sur un seul pied, puis on retombe sur les deux pieds en pliant les genoux.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -66,10 +72,11 @@
    }
   },
   {
-   "texte": "puis on retombe sur les deux pieds en pliant les genoux.",
+   "texte": "Lancer loin : on met le bras en arrière, le pied opposé devant (main droite, pied gauche devant), et on lance vers l'avant et vers le haut.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Lancer loin",
     "src": 338,
     "zoom": [
      75,
@@ -78,40 +85,24 @@
    }
   },
   {
-   "texte": "Lancer loin : on met le bras en arrière, le pied opposé devant (main droite,",
+   "texte": "On peut aussi lancer précis : on vise une cible, comme un cerceau posé au sol.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Lancer loin"
-    ]
-   }
-  },
-  {
-   "texte": "pied gauche devant), et on lance vers l'avant et vers le haut.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "précis",
     "src": 338,
     "zoom": [
-     70,
-     45
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Le guépard est l'animal terrestre le plus rapide :",
+   "texte": "Le guépard est l'animal terrestre le plus rapide : il peut dépasser cent kilomètres à l'heure, mais seulement sur une courte distance.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "il peut dépasser cent kilomètres à l'heure, mais seulement sur une courte distance.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 338,
     "zoom": [
      60,
@@ -150,5 +141,6 @@
  "carte": 338,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-04"
 }

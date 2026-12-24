@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "Quand on lit mot… après… mot…, on comprend mal.",
+   "texte": "Quand on lit mot… après… mot…, on comprend mal. Un bon lecteur lit par groupes de mots.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 416
-   }
-  },
-  {
-   "texte": "Un bon lecteur lit par groupes de mots.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "groupes de mots"
-    ]
    }
   },
   {
@@ -51,8 +41,8 @@
     "type": "image",
     "src": 416,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
@@ -60,9 +50,12 @@
    "texte": "On ne coupe pas « le petit » de « chat », car ces mots vont ensemble.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ensemble"
+    "type": "mot",
+    "mot": "ensemble",
+    "src": 416,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -73,8 +66,8 @@
     "type": "image",
     "src": 416,
     "zoom": [
-     75,
-     30
+     25,
+     65
     ]
    }
   },
@@ -82,9 +75,12 @@
    "texte": "Pense aussi aux liaisons : dans « les amis », on entend un « z » entre les deux mots.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "liaisons"
+    "type": "mot",
+    "mot": "liaisons",
+    "src": 416,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -92,9 +88,25 @@
    "texte": "Relis la même phrase plusieurs fois : la troisième fois, elle coule toute seule !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "plusieurs fois"
+    "type": "mot",
+    "mot": "plusieurs fois",
+    "src": 416,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Lire sans hésiter, ce n'est pas lire le plus vite possible : c'est lire juste, et bien se faire comprendre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "juste",
+    "src": 416,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -102,8 +114,13 @@
    "texte": "Dans certaines bibliothèques, des enfants s'entraînent à lire à voix haute devant un chien calme et bien éduqué.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 416,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -136,5 +153,6 @@
  "carte": 416,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-20"
 }

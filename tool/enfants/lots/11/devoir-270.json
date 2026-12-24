@@ -35,22 +35,13 @@
    }
   },
   {
-   "texte": "Ils sont placés en demi-cercle selon leur famille : les cordes devant,",
+   "texte": "Ils sont placés en demi-cercle selon leur famille : les cordes devant, les bois au milieu, les cuivres et les percussions au fond, car ils sonnent plus fort.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "demi-cercle",
-     "cordes"
-    ]
-   }
-  },
-  {
-   "texte": "les bois au milieu, les cuivres et les percussions au fond, car ils sonnent plus fort.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "cordes",
      "bois",
      "cuivres",
      "percussions"
@@ -61,28 +52,22 @@
    "texte": "Face à eux se tient le chef d'orchestre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "chef d'orchestre"
+    "type": "mot",
+    "mot": "chef d'orchestre",
+    "src": 270,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Il ne joue d'aucun instrument : avec sa baguette et ses mains,",
+   "texte": "Il ne joue d'aucun instrument : avec sa baguette et ses mains, il indique la vitesse de la musique, le moment où chacun commence et les nuances.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "baguette"
-    ]
-   }
-  },
-  {
-   "texte": "il indique la vitesse de la musique, le moment où chacun commence et les nuances.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "baguette",
      "vitesse"
     ]
    }
@@ -91,25 +76,34 @@
    "texte": "Les musiciens lisent la musique sur une partition.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "partition"
+    "type": "mot",
+    "mot": "partition",
+    "src": 270,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Avant un concert, c'est souvent le hautbois qui joue la note la :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Le chef, lui, a une grande partition avec les parties de tous les instruments.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "partition",
+    "src": 270,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "tous les musiciens règlent alors leur instrument sur elle pour jouer juste ensemble.",
+   "texte": "Avant un concert, c'est souvent le hautbois qui joue la note la : tous les musiciens règlent alors leur instrument sur elle pour jouer juste ensemble.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 270,
     "zoom": [
      60,
@@ -148,5 +142,6 @@
  "carte": 270,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-27"
 }

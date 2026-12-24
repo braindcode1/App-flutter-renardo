@@ -49,9 +49,12 @@
    "texte": "La veille, un grand défilé, la cabalgata (ca-bal-ga-ta), traverse les villes.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "cabalgata"
+    "type": "mot",
+    "mot": "cabalgata",
+    "src": 193,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -59,9 +62,12 @@
    "texte": "On mange une couronne briochée, le roscón de Reyes (ros-conn dé ré-yès).",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "roscón de Reyes"
+    "type": "mot",
+    "mot": "roscón de Reyes",
+    "src": 193,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -80,9 +86,23 @@
    "texte": "C'est une fête joyeuse : les familles se souviennent de leurs proches disparus.",
    "etape": "3. J'explique",
    "dessin": {
+    "type": "mot",
+    "mot": "joyeuse",
+    "src": 193,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Elles décorent un autel, la ofrenda (la o-frèn-da), avec des bougies, des photos et des fleurs orange, les cempasúchil (sèm-pa-sou-tchil).",
+   "etape": "3. J'explique",
+   "dessin": {
     "type": "mots",
     "mots": [
-     "joyeuse"
+     "la ofrenda",
+     "cempasúchil"
     ]
    }
   },
@@ -90,8 +110,13 @@
    "texte": "Le Día de Muertos est inscrit au patrimoine culturel immatériel de l'humanité de l'UNESCO.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 193,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -125,5 +150,6 @@
  "carte": 193,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-12"
 }

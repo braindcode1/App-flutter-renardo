@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : Comment un conte est-il construit ?.",
+   "texte": "Aujourd'hui, je vous présente : Comment un conte est-il construit ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -35,7 +35,7 @@
    }
   },
   {
-   "texte": "Au début, on présente le héros, le lieu et le moment : « Il était une fois une petite poule",
+   "texte": "Au début, on présente le héros, le lieu et le moment : « Il était une fois une petite poule qui vivait près d'un moulin. »",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -46,7 +46,7 @@
    }
   },
   {
-   "texte": "qui vivait près d'un moulin. » Puis arrive un problème : un jour, le moulin s'arrête.",
+   "texte": "Puis arrive un problème : un jour, le moulin s'arrête.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -60,9 +60,12 @@
    "texte": "Ensuite viennent les aventures : la poule cherche de l'aide, elle demande au hérisson, puis au castor.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "aventures"
+    "type": "mot",
+    "mot": "aventures",
+    "src": 397,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -78,18 +81,37 @@
    }
   },
   {
-   "texte": "Avant d'être écrits dans des livres, les contes étaient racontés à voix haute,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "La fin montre que tout va mieux : « Et depuis, le moulin tourne chaque matin. »",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "fin",
+    "src": 397,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "et ils passaient ainsi des grands-parents aux enfants.",
+   "texte": "Des petits mots aident à suivre l'ordre de l'histoire : un jour, alors, soudain, enfin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un jour",
+     "alors",
+     "soudain",
+     "enfin"
+    ]
+   }
+  },
+  {
+   "texte": "Avant d'être écrits dans des livres, les contes étaient racontés à voix haute, et ils passaient ainsi des grands-parents aux enfants.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 397,
     "zoom": [
      60,
@@ -128,5 +150,6 @@
  "carte": 397,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-01"
 }

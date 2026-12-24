@@ -38,9 +38,12 @@
    "texte": "Pour l'éviter, on fait une liste de courses et on achète seulement ce qu'il faut.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "liste de courses"
+    "type": "mot",
+    "mot": "liste de courses",
+    "src": 395,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -48,9 +51,12 @@
    "texte": "On se sert une petite portion et on se ressert si on a encore faim.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "petite portion"
+    "type": "mot",
+    "mot": "petite portion",
+    "src": 395,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -58,31 +64,25 @@
    "texte": "On range les aliments au bon endroit, par exemple les yaourts au réfrigérateur.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "réfrigérateur"
-    ]
-   }
-  },
-  {
-   "texte": "On lit les dates : « à consommer jusqu'au » est une date limite à respecter ;",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "à consommer jusqu'au"
-    ]
-   }
-  },
-  {
-   "texte": "« à consommer de préférence avant le » veut dire que l'aliment reste souvent bon après, s'il est bien conservé.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "réfrigérateur",
     "src": 395,
     "zoom": [
-     30,
-     40
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "On lit les dates : « à consommer jusqu'au » est une date limite à respecter ; « à consommer de préférence avant le » veut dire que l'aliment reste souvent bon après, s'il est bien conservé.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "à consommer jusqu'au",
+    "src": 395,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -90,25 +90,34 @@
    "texte": "Les restes deviennent de nouveaux plats : le pain rassis devient du pain perdu, les légumes fanés une soupe.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "restes"
+    "type": "mot",
+    "mot": "restes",
+    "src": 395,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Dans un composteur, les épluchures se transforment en compost en quelques mois,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Les épluchures peuvent aller au compost.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "compost",
+    "src": 395,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {
-   "texte": "grâce aux vers de terre et à de minuscules êtres vivants.",
+   "texte": "Dans un composteur, les épluchures se transforment en compost en quelques mois, grâce aux vers de terre et à de minuscules êtres vivants.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 395,
     "zoom": [
      60,
@@ -147,5 +156,6 @@
  "carte": 395,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-30"
 }

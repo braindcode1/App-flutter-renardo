@@ -41,9 +41,7 @@
     "type": "mots",
     "mots": [
      "dictionnaire",
-     "ordre alphabétique",
-     "a",
-     "b"
+     "ordre alphabétique"
     ]
    }
   },
@@ -51,12 +49,11 @@
    "texte": "Pour ranger ballon, chat et arbre, regarde la première lettre : arbre, ballon, chat.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "a",
-     "b",
-     "c",
-     "a"
+    "type": "image",
+    "src": 415,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -66,10 +63,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "a",
-     "deuxième",
-     "a",
-     "i"
+     "lapin",
+     "lion",
+     "loup"
     ]
    }
   },
@@ -77,38 +73,37 @@
    "texte": "En haut des pages, des mots-repères montrent le premier et le dernier mot : ils te font gagner du temps.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "a",
-     "a",
-     "i",
-     "o"
+    "type": "mot",
+    "mot": "mots-repères",
+    "src": 415,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Attention à la forme du mot !",
+   "texte": "Attention à la forme du mot ! Pour « chevaux », cherche cheval, au singulier.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "a",
-     "a",
-     "i",
-     "o"
+    "type": "mot",
+    "mot": "cheval",
+    "src": 415,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Pour « chevaux », cherche cheval, au singulier.",
+   "texte": "Pour « nous chantons », cherche chanter, à l'infinitif. Le dictionnaire donne le sens du mot et sa bonne orthographe.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "a",
-     "c",
-     "a",
-     "i"
+     "dictionnaire",
+     "chanter",
+     "sens"
     ]
    }
   },
@@ -116,20 +111,21 @@
    "texte": "Dans l'alphabet français, il y a six voyelles : a, e, i, o, u et y.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 415,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "Toutes les autres lettres sont des consonnes.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 415,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -150,9 +146,9 @@
      "26 lettres",
      "dictionnaire",
      "ordre alphabétique",
-     "a",
-     "b",
-     "c"
+     "deuxième",
+     "mots-repères",
+     "cheval"
     ]
    }
   }
@@ -163,5 +159,6 @@
  "carte": 415,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-19"
 }

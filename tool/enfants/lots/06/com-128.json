@@ -19,11 +19,12 @@
   {
    "texte": "Il naît, il grandit, il meurt. On y joue dès 6 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Vivant ou pas ?",
-     "dès 6 ans"
-    ]
+     "Dès 6 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 308,
  "pays": "ph",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-08"
 }

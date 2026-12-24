@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Chaque jour, on se déplace pour aller à l'école, au travail",
+   "texte": "Chaque jour, on se déplace pour aller à l'école, au travail ou faire les courses : c'est la mobilité du quotidien.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,22 +35,15 @@
    }
   },
   {
-   "texte": "ou faire les courses : c'est la mobilité du quotidien.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "mobilité du quotidien"
-    ]
-   }
-  },
-  {
    "texte": "On peut marcher, prendre le vélo, la voiture ou les transports en commun (bus, tramway, métro).",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "transports en commun"
+    "type": "mot",
+    "mot": "transports en commun",
+    "src": 313,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -58,9 +51,12 @@
    "texte": "Pour aller de ville en ville, on utilise l'autoroute ou le train à grande vitesse.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "train à grande vitesse"
+    "type": "mot",
+    "mot": "train à grande vitesse",
+    "src": 313,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -68,9 +64,12 @@
    "texte": "En France, beaucoup de lignes partent de Paris : le réseau a une forme d'étoile.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "étoile"
+    "type": "mot",
+    "mot": "étoile",
+    "src": 313,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -92,24 +91,30 @@
     "type": "image",
     "src": 313,
     "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "La voiture et l'avion polluent beaucoup : la marche, le vélo et le train sont plus respectueux de l'environnement.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "avion",
+    "src": 313,
+    "zoom": [
      70,
      45
     ]
    }
   },
   {
-   "texte": "Le tunnel sous la Manche, ouvert en 1994, relie la France au Royaume-Uni :",
+   "texte": "Le tunnel sous la Manche, ouvert en 1994, relie la France au Royaume-Uni : il mesure environ 50 kilomètres, dont près de 38 sous la mer.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "il mesure environ 50 kilomètres, dont près de 38 sous la mer.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 313,
     "zoom": [
      60,
@@ -148,5 +153,6 @@
  "carte": 313,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-09"
 }

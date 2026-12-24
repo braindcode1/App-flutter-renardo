@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Une IA peut se tromper, même quand elle écrit un jeu : un kart",
+   "texte": "Une IA peut se tromper, même quand elle écrit un jeu : un kart qui traverse le mur, un score qui ne monte pas, un bouton trop petit.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,33 +35,12 @@
    }
   },
   {
-   "texte": "qui traverse le mur, un score qui ne monte pas, un bouton trop petit.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 33,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Ces erreurs s'appellent des bugs.",
+   "texte": "Ces erreurs s'appellent des bugs. Alors on teste : on joue pour de vrai, plusieurs fois, et on note ce qui ne va pas.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "bugs"
-    ]
-   }
-  },
-  {
-   "texte": "Alors on teste : on joue pour de vrai, plusieurs fois, et on note ce qui ne va pas.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "bugs",
      "teste"
     ]
    }
@@ -73,8 +52,8 @@
     "type": "image",
     "src": 33,
     "zoom": [
-     75,
-     30
+     30,
+     45
     ]
    }
   },
@@ -82,9 +61,12 @@
    "texte": "On change une seule chose à la fois, puis on rejoue pour vérifier.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "une seule chose à la fois"
+    "type": "mot",
+    "mot": "une seule chose à la fois",
+    "src": 33,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -95,24 +77,17 @@
     "type": "image",
     "src": 33,
     "zoom": [
-     70,
-     45
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Les jeux de cette application ont été fabriqués ainsi : décrits à une IA,",
+   "texte": "Les jeux de cette application ont été fabriqués ainsi : décrits à une IA, puis joués, vérifiés et corrigés de nombreuses fois par des adultes.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "puis joués, vérifiés et corrigés de nombreuses fois par des adultes.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 33,
     "zoom": [
      60,
@@ -147,5 +122,6 @@
  "carte": 33,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-02"
 }

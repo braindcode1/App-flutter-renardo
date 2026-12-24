@@ -19,23 +19,29 @@
   {
    "texte": "Place-les côte à côte, pointe contre pointe : ils forment un angle plat, comme une ligne droite.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "angle plat"
+    "type": "mot",
+    "mot": "angle plat",
+    "src": 469,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
    "texte": "Un angle plat mesure 180°. Dans tous les triangles, la somme des trois angles est 180°.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "angle plat"
+    "type": "mot",
+    "mot": "angle plat",
+    "src": 469,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Un triangle ne peut pas avoir deux angles droits :",
+   "texte": "Un triangle ne peut pas avoir deux angles droits : 90 + 90 = 180, il ne resterait plus rien pour le troisième angle !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +54,6 @@
  "carte": 469,
  "pays": "bo",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-12"
 }

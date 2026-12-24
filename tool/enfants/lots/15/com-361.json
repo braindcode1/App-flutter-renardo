@@ -10,19 +10,31 @@
  "accroche": "Comment l'IA reconnaît un chat",
  "pages": [
   {
-   "texte": "Une IA ne « voit » pas un chat comme toi.",
+   "texte": "Une IA ne « voit » pas un chat comme toi. Pour elle, une image est faite de petits points de couleur.",
    "dessin": {
     "type": "image",
     "src": 5
    }
   },
   {
-   "texte": "Pour elle, une image est faite de petits points de couleur.",
+   "texte": "En regardant des milliers de photos de chats, elle apprend quels indices reviennent souvent : la forme des oreilles, les moustaches, les yeux.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "la forme des oreilles",
+     "les moustaches",
+     "les yeux"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Si on lui montre un renard, elle peut se tromper, parce que les renards aussi ont des oreilles pointues !",
    "dessin": {
     "type": "image",
     "src": 5,
     "zoom": [
-     70,
+     30,
      45
     ]
    }
@@ -41,5 +53,6 @@
  "carte": 5,
  "pays": "lr",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-27"
 }

@@ -17,31 +17,28 @@
    }
   },
   {
-   "texte": "Ses terminaisons sont toujours les mêmes : je jouais,",
+   "texte": "Ses terminaisons sont toujours les mêmes : je jouais, tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ais",
-     "ais",
-     "ai",
-     "a"
+    "type": "image",
+    "src": 418,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient.",
+   "texte": "Pour dire ce qui se passera plus tard, on utilise le futur.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "ais",
-     "ais",
-     "ait",
-     "ions"
+     "plus tard",
+     "futur"
     ]
    }
   },
   {
-   "texte": "Les fins du futur ressemblent au verbe avoir : j'ai,",
+   "texte": "Les fins du futur ressemblent au verbe avoir : j'ai, tu as, il a, puis je jouerai, tu joueras, il jouera.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -54,5 +51,6 @@
  "carte": 418,
  "pays": "zw",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-28"
 }

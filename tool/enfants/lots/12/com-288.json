@@ -17,26 +17,28 @@
    }
   },
   {
-   "texte": "L'eau et l'huile, non : elles sont non miscibles.",
+   "texte": "L'eau et l'huile, non : elles sont non miscibles. Si je secoue le flacon fermé, je vois des gouttes.",
    "dessin": {
     "type": "mots",
     "mots": [
      "miscibles",
-     "non miscibles"
-    ]
-   }
-  },
-  {
-   "texte": "Si je secoue le flacon fermé, je vois des gouttes.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "non miscibles",
      "gouttes"
     ]
    }
   },
   {
-   "texte": "La vinaigrette se sépare toute seule, car l'huile remonte.",
+   "texte": "Mais si j'attends, deux couches se forment, l'huile toujours au-dessus, même si je l'ai versée en premier !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "couches",
+     "au-dessus"
+    ]
+   }
+  },
+  {
+   "texte": "La vinaigrette se sépare toute seule, car l'huile remonte. C'est pour cela qu'on la remue juste avant de la servir.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +51,6 @@
  "carte": 520,
  "pays": "np",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-15"
 }

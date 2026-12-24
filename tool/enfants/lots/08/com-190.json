@@ -27,16 +27,17 @@
    }
   },
   {
-   "texte": "Voici les étapes. Tu entres dans l'eau en chute arrière.",
+   "texte": "Voici les étapes. Tu entres dans l'eau en chute arrière. Tu passes sous un obstacle, la tête sous l'eau.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "entres"
+     "entres",
+     "sous un obstacle"
     ]
    }
   },
   {
-   "texte": "Le parcours n'est pas une course.",
+   "texte": "Le parcours n'est pas une course. Savoir s'arrêter, flotter et se reposer dans l'eau est aussi important que nager vite.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +50,6 @@
  "carte": 583,
  "pays": "by",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-09"
 }

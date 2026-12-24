@@ -17,25 +17,28 @@
    }
   },
   {
-   "texte": "La noire a une petite tête pleine et une queue :",
+   "texte": "La noire a une petite tête pleine et une queue : elle dure un temps, c'est-à-dire un battement de la pulsation.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "noire"
-    ]
-   }
-  },
-  {
-   "texte": "elle dure un temps, c'est-à-dire un battement de la pulsation.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "noire",
      "un temps"
     ]
    }
   },
   {
-   "texte": "Quand il y a une seule croche, elle porte un petit crochet au bout de sa queue :",
+   "texte": "On peut dire « ta ». Deux croches, reliées par une barre, durent un temps à elles deux : elles vont deux fois plus vite.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un temps",
+     "croches",
+     "à elles deux"
+    ]
+   }
+  },
+  {
+   "texte": "Quand il y a une seule croche, elle porte un petit crochet au bout de sa queue : c'est lui qui lui a donné son nom.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +51,6 @@
  "carte": 608,
  "pays": "ar",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-28"
 }

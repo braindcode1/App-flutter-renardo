@@ -27,22 +27,11 @@
    }
   },
   {
-   "texte": "Écrire, c'est un travail en plusieurs étapes.",
+   "texte": "Écrire, c'est un travail en plusieurs étapes. D'abord, on prépare au brouillon : on note ses idées, en liste ou en schéma.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 120
-   }
-  },
-  {
-   "texte": "D'abord, on prépare au brouillon : on note ses idées, en liste ou en schéma.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "prépare",
-     "brouillon"
-    ]
    }
   },
   {
@@ -61,31 +50,25 @@
    "texte": "Un texte cohérent suit un ordre logique, ne change pas de personnage sans prévenir et garde le même temps.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "cohérent"
-    ]
-   }
-  },
-  {
-   "texte": "Enfin, on améliore : on relit, on corrige les accords (sujet et verbe,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "améliore"
-    ]
-   }
-  },
-  {
-   "texte": "groupe nominal), on remplace les mots répétés, on ajoute un détail.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "cohérent",
     "src": 120,
     "zoom": [
      30,
-     40
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Enfin, on améliore : on relit, on corrige les accords (sujet et verbe, groupe nominal), on remplace les mots répétés, on ajoute un détail.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "améliore",
+    "src": 120,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -93,25 +76,21 @@
    "texte": "Un lecteur, adulte ou camarade, peut aussi donner des pistes.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "pistes"
+    "type": "mot",
+    "mot": "pistes",
+    "src": 120,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Les manuscrits de beaucoup d'écrivains célèbres sont couverts de ratures :",
+   "texte": "Les manuscrits de beaucoup d'écrivains célèbres sont couverts de ratures : même eux améliorent leur texte plusieurs fois.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "même eux améliorent leur texte plusieurs fois.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 120,
     "zoom": [
      60,
@@ -150,5 +129,6 @@
  "carte": 120,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-30"
 }

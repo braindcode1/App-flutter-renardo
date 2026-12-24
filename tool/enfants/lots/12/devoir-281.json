@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Certains objets peuvent être dangereux.",
+   "texte": "Certains objets peuvent être dangereux. Il faut connaître les risques.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,62 +35,11 @@
    }
   },
   {
-   "texte": "Il faut connaître les risques.",
+   "texte": "Les objets coupants ou pointus, comme les couteaux ou les ciseaux, peuvent blesser : on porte les ciseaux fermés, pointes vers le bas.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "risques"
-    ]
-   }
-  },
-  {
-   "texte": "Les objets coupants ou pointus, comme les couteaux ou les ciseaux,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "coupants"
-    ]
-   }
-  },
-  {
-   "texte": "peuvent blesser : on porte les ciseaux fermés, pointes vers le bas.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 281,
-    "zoom": [
-     25,
-     65
-    ]
-   }
-  },
-  {
-   "texte": "Les objets chauds peuvent brûler : une casserole sur le feu, un four, un fer à repasser.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "chauds"
-    ]
-   }
-  },
-  {
-   "texte": "L'électricité est dangereuse : on ne met jamais rien dans une prise",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "électricité"
-    ]
-   }
-  },
-  {
-   "texte": "et on ne touche pas un appareil électrique avec les mains mouillées.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "coupants",
     "src": 281,
     "zoom": [
      70,
@@ -99,18 +48,63 @@
    }
   },
   {
-   "texte": "En France, on appelle les pompiers au dix-huit,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Les objets chauds peuvent brûler : une casserole sur le feu, un four, un fer à repasser.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "liste",
+    "lignes": [
+     "une casserole sur le feu",
+     "un four",
+     "un fer à repasser"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "et le cent-douze est un numéro d'urgence qui marche dans toute l'Europe.",
+   "texte": "L'électricité est dangereuse : on ne met jamais rien dans une prise et on ne touche pas un appareil électrique avec les mains mouillées.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "électricité",
+    "src": 281,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Les produits ménagers ne se goûtent jamais, même s'ils sentent bon : un petit dessin sur l'étiquette prévient du danger.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "produits ménagers",
+    "src": 281,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "En cas de doute, la règle d'or : je demande à un adulte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "je demande à un adulte",
+    "src": 281,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "En France, on appelle les pompiers au dix-huit, et le cent-douze est un numéro d'urgence qui marche dans toute l'Europe.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 281,
     "zoom": [
      60,
@@ -149,5 +143,6 @@
  "carte": 281,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-08"
 }

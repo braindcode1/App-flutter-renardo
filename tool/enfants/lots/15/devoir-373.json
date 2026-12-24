@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "Dans la maison, certains produits sont dangereux : l'eau de Javel, la lessive,",
+   "texte": "Dans la maison, certains produits sont dangereux : l'eau de Javel, la lessive, le liquide vaisselle, le déboucheur d'évier, et aussi les médicaments.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 373
-   }
-  },
-  {
-   "texte": "le liquide vaisselle, le déboucheur d'évier, et aussi les médicaments.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "médicaments"
-    ]
    }
   },
   {
@@ -51,8 +41,8 @@
     "type": "image",
     "src": 373,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
@@ -74,13 +64,13 @@
     "type": "image",
     "src": 373,
     "zoom": [
-     75,
-     30
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Les médicaments, c'est seulement un adulte qui les donne.",
+   "texte": "Les médicaments, c'est seulement un adulte qui les donne. On ne verse jamais un produit dans une bouteille d'eau ou de jus.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -91,14 +81,14 @@
    }
   },
   {
-   "texte": "On ne verse jamais un produit dans une bouteille d'eau ou de jus.",
+   "texte": "Au moindre doute, tu demandes à un adulte.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 373,
     "zoom": [
-     70,
-     45
+     50,
+     50
     ]
    }
   },
@@ -106,8 +96,13 @@
    "texte": "En France, il existe des centres antipoison : des médecins y répondent au téléphone jour et nuit.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 373,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -140,5 +135,6 @@
  "carte": 373,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-08"
 }

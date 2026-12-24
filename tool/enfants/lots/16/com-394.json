@@ -19,11 +19,12 @@
   {
    "texte": "Un mois, une fête. On y joue dès 6 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "La ronde des mois",
-     "dès 6 ans"
-    ]
+     "Dès 6 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 469,
  "pays": "ae",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-29"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Un satellite est un objet qui tourne autour d'une planète.",
+   "texte": "Un satellite est un objet qui tourne autour d'une planète. La Lune est le satellite naturel de la Terre.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,39 +35,46 @@
    }
   },
   {
-   "texte": "La Lune est le satellite naturel de la Terre.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "satellite",
-     "Lune"
-    ]
-   }
-  },
-  {
    "texte": "Les humains ont aussi lancé des milliers de satellites artificiels.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "satellite",
-     "satellites artificiels"
+    "type": "mot",
+    "mot": "satellites artificiels",
+    "src": 331,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Ils servent à prévoir la météo, à transmettre des appels et des images de télévision,",
+   "texte": "Ils servent à prévoir la météo, à transmettre des appels et des images de télévision, à se repérer sur une carte ou à surveiller les forêts et les glaces.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "météo"
+    "type": "mot",
+    "mot": "météo",
+    "src": 331,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "à se repérer sur une carte ou à surveiller les forêts et les glaces.",
+   "texte": "Pour aller plus loin, on envoie des sondes spatiales : ce sont des robots sans personne à bord.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "sondes spatiales",
+    "src": 331,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Des sondes ont visité toutes les planètes du système solaire.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -79,17 +86,18 @@
    }
   },
   {
-   "texte": "Pour aller plus loin, on envoie des sondes spatiales : ce sont des robots sans personne à bord.",
+   "texte": "Sur Mars, des robots à roues, appelés rovers ou astromobiles, roulent, prennent des photos et analysent les roches.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "sondes spatiales"
+     "Mars",
+     "rovers"
     ]
    }
   },
   {
-   "texte": "Des sondes ont visité toutes les planètes du système solaire.",
+   "texte": "Les ordres envoyés depuis la Terre mettent plusieurs minutes à leur parvenir : le robot doit donc savoir éviter seul certains obstacles.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -104,20 +112,21 @@
    "texte": "La sonde Voyager 1, lancée en 1977, est l'objet fabriqué par les humains le plus éloigné de la Terre.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 331,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "Elle continue de voyager loin du Soleil.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 331,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -151,5 +160,6 @@
  "carte": 331,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-27"
 }

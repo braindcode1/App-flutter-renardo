@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "Le cœur est un muscle à peu près gros comme ton poing.",
+   "texte": "Le cœur est un muscle à peu près gros comme ton poing. Il est placé dans ta poitrine, un peu à gauche.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 342
-   }
-  },
-  {
-   "texte": "Il est placé dans ta poitrine, un peu à gauche.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 342,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -72,10 +60,12 @@
    "texte": "Quand tu cours, tes muscles travaillent beaucoup et ont besoin de plus d'oxygène.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "muscle",
-     "oxygène"
+    "type": "mot",
+    "mot": "oxygène",
+    "src": 342,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -94,9 +84,37 @@
    "texte": "Tu peux sentir chaque battement grâce au pouls, au poignet ou dans le cou.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "pouls"
+    "type": "mot",
+    "mot": "pouls",
+    "src": 342,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Au repos, le cœur d'un enfant bat environ 80 fois par minute.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "cœur",
+    "src": 342,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Après une course, il peut dépasser 150 battements par minute ! Quand tu te reposes, il ralentit peu à peu.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 342,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -104,8 +122,13 @@
    "texte": "Le cœur d'un adulte bat environ 100 000 fois par jour, sans jamais s'arrêter pour se reposer.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 342,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -139,5 +162,6 @@
  "carte": 342,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-08"
 }

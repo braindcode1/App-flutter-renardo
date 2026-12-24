@@ -19,11 +19,12 @@
   {
    "texte": "Vrai ou faux dans la grotte ? On y joue dès 8 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "La cocotte de la Préhistoire",
-     "dès 8 ans"
-    ]
+     "Dès 8 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 483,
  "pays": "sb",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-06"
 }

@@ -2,7 +2,7 @@
  "id": "com-475",
  "serie": "com",
  "genre": "jeu",
- "lecon": 600,
+ "lecon": 606,
  "matiere": "ia",
  "eleve": "samuel",
  "titre": "Si je suis perdu",
@@ -19,11 +19,12 @@
   {
    "texte": "Je sais quoi faire. On y joue dès 6 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Si je suis perdu",
-     "dès 6 ans"
-    ]
+     "Dès 6 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -38,8 +39,9 @@
  "bravo": {
   "texte": "Tu apprends en jouant !"
  },
- "carte": 600,
+ "carte": 606,
  "pays": "rs",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-19"
 }

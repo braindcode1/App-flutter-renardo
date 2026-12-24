@@ -10,16 +10,17 @@
  "accroche": "Robot ou IA ?",
  "pages": [
   {
-   "texte": "Un robot est une machine qui bouge : un bras",
+   "texte": "Un robot est une machine qui bouge : un bras qui fabrique des voitures, un aspirateur qui roule tout seul.",
    "dessin": {
     "type": "image",
     "src": 2
    }
   },
   {
-   "texte": "qui fabrique des voitures, un aspirateur qui roule tout seul.",
+   "texte": "Une IA est un programme : elle peut vivre dans un téléphone, un ordinateur ou une enceinte, sans bras ni jambes.",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "IA",
     "src": 2,
     "zoom": [
      70,
@@ -28,7 +29,19 @@
    }
   },
   {
-   "texte": "Le mot « robot » vient d'une pièce de théâtre tchèque de 1920.",
+   "texte": "Certains robots utilisent une IA pour voir les obstacles ou comprendre une phrase, mais beaucoup de robots n'en ont pas du tout !",
+   "dessin": {
+    "type": "mot",
+    "mot": "IA",
+    "src": 2,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « robot » vient d'une pièce de théâtre tchèque de 1920. Il vient d'un mot qui veut dire « travail ».",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -41,5 +54,6 @@
  "carte": 2,
  "pays": "al",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-10"
 }

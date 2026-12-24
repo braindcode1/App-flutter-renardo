@@ -38,9 +38,12 @@
    "texte": "Au printemps, on trouve des radis, des asperges et les premières fraises.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "printemps"
+    "type": "mot",
+    "mot": "printemps",
+    "src": 388,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -48,9 +51,12 @@
    "texte": "En été, c'est le temps des tomates, des courgettes, des melons et des abricots.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "été"
+    "type": "mot",
+    "mot": "été",
+    "src": 388,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -58,9 +64,12 @@
    "texte": "En automne, on récolte les pommes, les poires, le raisin et le potiron.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "automne"
+    "type": "mot",
+    "mot": "automne",
+    "src": 388,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -68,9 +77,12 @@
    "texte": "En hiver, on mange des poireaux, des choux, des endives et des clémentines.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "hiver"
+    "type": "mot",
+    "mot": "hiver",
+    "src": 388,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -101,8 +113,13 @@
    "texte": "Pour les savants qui étudient les plantes, la tomate est un fruit, car elle contient des graines.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 388,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -136,5 +153,6 @@
  "carte": 388,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-23"
 }

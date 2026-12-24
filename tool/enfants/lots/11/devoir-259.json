@@ -50,9 +50,12 @@
    "texte": "D'autres couleurs nous font penser au froid ou à la fraîcheur : ce sont les couleurs froides.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "couleurs froides"
+    "type": "mot",
+    "mot": "couleurs froides",
+    "src": 259,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -69,24 +72,27 @@
    }
   },
   {
-   "texte": "Les artistes choisissent leurs couleurs pour donner une impression : un dessin plein de rouge",
+   "texte": "Les artistes choisissent leurs couleurs pour donner une impression : un dessin plein de rouge et d'orange semble joyeux et chaleureux.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "rouge",
+     "orange",
      "impression"
     ]
    }
   },
   {
-   "texte": "et d'orange semble joyeux et chaleureux ; un dessin tout en bleu semble calme ou froid.",
+   "texte": "Un dessin tout en bleu semble calme ou froid.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "orange",
-     "bleu"
+    "type": "mot",
+    "mot": "bleu",
+    "src": 259,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -103,18 +109,11 @@
    }
   },
   {
-   "texte": "Dans le ciel, les étoiles bleues sont plus chaudes",
+   "texte": "Dans le ciel, les étoiles bleues sont plus chaudes que les étoiles rouges : en vrai, le bleu peut être très chaud !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "que les étoiles rouges : en vrai, le bleu peut être très chaud !",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 259,
     "zoom": [
      60,
@@ -153,5 +152,6 @@
  "carte": 259,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-16"
 }

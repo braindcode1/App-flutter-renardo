@@ -38,9 +38,12 @@
    "texte": "Le blé est récolté, puis moulu en farine, et le boulanger en fait du pain : c'est la transformation.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "transformation"
+    "type": "mot",
+    "mot": "transformation",
+    "src": 312,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -48,9 +51,12 @@
    "texte": "Des camions, des trains et des bateaux transportent ensuite les produits jusqu'aux magasins.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "transportent"
+    "type": "mot",
+    "mot": "transportent",
+    "src": 312,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -58,17 +64,21 @@
    "texte": "Certains aliments viennent de loin : la banane ou le cacao poussent dans des pays chauds, ils sont importés.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "importés"
+    "type": "mot",
+    "mot": "importés",
+    "src": 312,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "D'autres sont achetés directement à l'agriculteur, au marché",
+   "texte": "D'autres sont achetés directement à l'agriculteur, au marché ou à la ferme : c'est un circuit court, avec moins de transport.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "circuit court",
     "src": 312,
     "zoom": [
      75,
@@ -77,38 +87,24 @@
    }
   },
   {
-   "texte": "ou à la ferme : c'est un circuit court, avec moins de transport.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "circuit court"
-    ]
-   }
-  },
-  {
    "texte": "Manger des fruits et des légumes de saison, produits près de chez soi, limite la pollution.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "saison"
+    "type": "mot",
+    "mot": "saison",
+    "src": 312,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Le cacao du chocolat ne pousse pas en France : il vient surtout d'Afrique de l'Ouest,",
+   "texte": "Le cacao du chocolat ne pousse pas en France : il vient surtout d'Afrique de l'Ouest, et la Côte d'Ivoire en est le premier producteur au monde.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "et la Côte d'Ivoire en est le premier producteur au monde.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 312,
     "zoom": [
      60,
@@ -147,5 +143,6 @@
  "carte": 312,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-08"
 }

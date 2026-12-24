@@ -38,28 +38,22 @@
    "texte": "Le premier empereur s'appelle Auguste (de 27 avant Jésus-Christ à 14 après Jésus-Christ).",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Auguste"
+    "type": "mot",
+    "mot": "Auguste",
+    "src": 50,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Au forum, on fait du commerce et on discute des affaires de la ville.",
+   "texte": "Au forum, on fait du commerce et on discute des affaires de la ville. On se lave et on se retrouve aux thermes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "forum"
-    ]
-   }
-  },
-  {
-   "texte": "On se lave et on se retrouve aux thermes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "forum",
      "thermes"
     ]
    }
@@ -68,28 +62,22 @@
    "texte": "On assiste aux spectacles dans l'amphithéâtre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "amphithéâtre"
+    "type": "mot",
+    "mot": "amphithéâtre",
+    "src": 50,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Les aqueducs amènent l'eau. La société est très inégale :",
+   "texte": "Les aqueducs amènent l'eau. La société est très inégale : il y a des citoyens riches, des pauvres et de nombreux esclaves, privés de liberté.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "aqueducs"
-    ]
-   }
-  },
-  {
-   "texte": "il y a des citoyens riches, des pauvres et de nombreux esclaves, privés de liberté.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "aqueducs",
      "esclaves"
     ]
    }
@@ -98,8 +86,13 @@
    "texte": "Le Colisée de Rome pouvait accueillir environ 50 000 spectateurs !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 50,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -133,5 +126,6 @@
  "carte": 50,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-19"
 }

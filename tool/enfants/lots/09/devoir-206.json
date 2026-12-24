@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "Le milieu de vie d'un animal, c'est l'endroit où il vit : la forêt,",
+   "texte": "Le milieu de vie d'un animal, c'est l'endroit où il vit : la forêt, la mare, la prairie, la montagne, l'océan, le désert ou la banquise.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 206
-   }
-  },
-  {
-   "texte": "la mare, la prairie, la montagne, l'océan, le désert ou la banquise.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 206,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -61,9 +49,12 @@
    "texte": "Le corps des animaux est adapté à leur milieu.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "adapté"
+    "type": "mot",
+    "mot": "adapté",
+    "src": 206,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -74,23 +65,38 @@
     "type": "image",
     "src": 206,
     "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Le canard a des pattes palmées pour nager. La taupe a de larges pattes avant en forme de pelle pour creuser la terre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "pattes palmées",
+    "src": 206,
+    "zoom": [
      75,
      30
     ]
    }
   },
   {
-   "texte": "Le canard a des pattes palmées pour nager.",
+   "texte": "Le dromadaire peut rester plusieurs jours sans boire dans le désert.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "pattes palmées"
+    "type": "image",
+    "src": 206,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "La taupe a de larges pattes avant en forme de pelle pour creuser la terre.",
+   "texte": "Si un milieu est abîmé, les animaux qui y vivent sont en danger.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -105,8 +111,13 @@
    "texte": "Sous son pelage blanc, l'ours polaire a la peau noire.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 206,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -139,5 +150,6 @@
  "carte": 206,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-25"
 }

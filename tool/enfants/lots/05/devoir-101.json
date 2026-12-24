@@ -40,10 +40,8 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "l",
-     "a",
-     "la",
-     "l"
+     "la lune",
+     "un ami"
     ]
    }
   },
@@ -51,12 +49,11 @@
    "texte": "Certains mots reviennent très souvent, comme le et la : à force de les lire, on les reconnaît tout de suite.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "l",
-     "a",
-     "la",
-     "l"
+    "type": "image",
+    "src": 101,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -66,36 +63,19 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "l",
-     "a",
-     "l",
-     "u"
+     "point",
+     "petite pause"
     ]
    }
   },
   {
-   "texte": "Attention aux lettres muettes : on écrit le t de chat, mais on ne l'entend pas.",
+   "texte": "Attention aux lettres muettes : on écrit le t de chat, mais on ne l'entend pas. On l'entend dans chaton !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "l",
-     "a",
-     "l",
-     "u"
-    ]
-   }
-  },
-  {
-   "texte": "On l'entend dans chaton !",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "l",
-     "a",
-     "l",
-     "t"
+     "muettes",
+     "chaton"
     ]
    }
   },
@@ -103,8 +83,13 @@
    "texte": "La lettre muette de « gros » s'entend dans « grossir » : un mot de la même famille aide à savoir comment écrire.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 101,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -122,12 +107,12 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "l",
-     "a",
-     "la",
-     "u",
      "lu",
-     "la lune"
+     "la lune",
+     "un ami",
+     "point",
+     "petite pause",
+     "muettes"
     ]
    }
   }
@@ -138,5 +123,6 @@
  "carte": 101,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-11"
 }

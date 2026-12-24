@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Une émotion, c'est ce que tu ressens à l'intérieur, dans ton cœur et dans ton corps.",
+   "texte": "Une émotion, c'est ce que tu ressens à l'intérieur, dans ton cœur et dans ton corps. Il y a quatre grandes émotions.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,22 +35,15 @@
    }
   },
   {
-   "texte": "Il y a quatre grandes émotions.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "émotion"
-    ]
-   }
-  },
-  {
    "texte": "La joie : tu souris, tu as envie de sauter, comme l'écureuil qui trouve une noisette.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "joie"
+    "type": "mot",
+    "mot": "joie",
+    "src": 237,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -58,9 +51,12 @@
    "texte": "La peur : ton cœur bat vite, tu veux te cacher, comme le lapin qui entend un bruit.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "peur"
+    "type": "mot",
+    "mot": "peur",
+    "src": 237,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -76,32 +72,40 @@
    }
   },
   {
-   "texte": "La tristesse : tu as envie de pleurer, comme quand ton ami part loin.",
+   "texte": "La tristesse : tu as envie de pleurer, comme quand ton ami part loin. Toutes les émotions sont normales.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "tristesse"
+     "tristesse",
+     "normales"
     ]
    }
   },
   {
-   "texte": "Toutes les émotions sont normales.",
+   "texte": "On peut les reconnaître sur un visage : la bouche, les yeux et les sourcils nous aident.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "émotion",
-     "normales"
-    ]
+    "type": "liste",
+    "lignes": [
+     "la bouche",
+     "les yeux",
+     "les sourcils nous aident"
+    ],
+    "puces": true
    }
   },
   {
    "texte": "Quand tu as peur, ton corps fabrique de l'adrénaline : c'est elle qui fait battre ton cœur plus vite.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 237,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -135,5 +139,6 @@
  "carte": 237,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-25"
 }

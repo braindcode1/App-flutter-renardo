@@ -119,6 +119,8 @@ async function preparer() {
   // une fois toute la leçon : la pose de chaque os et de chaque forme du visage, image par image
   const noeuds = [], visages = [];
   gltf.scene.traverse((o) => { if (o.isBone || o === gltf.scene) noeuds.push(o); if (o.morphTargetInfluences?.length) visages.push(o); });
+  // chaque morceau du visage se montre ou se cache image par image (sinon il garderait l'état de la dernière image) ; les paupières
+  // restent toujours cachées : elles ont la couleur du renard, pas celle du prof
   const parImage = noeuds.length * 7 + visages.reduce((n, m) => n + m.morphTargetInfluences.length + 1, 0);
   const n = Math.ceil(donnees.total * IPS) + 1;
   const poses = new Float32Array(n * parImage);
@@ -131,11 +133,7 @@ async function preparer() {
     pilote.maj(dt);
     let k = i * parImage;
     for (const o of noeuds) { poses.set([o.position.x, o.position.y, o.position.z, o.quaternion.x, o.quaternion.y, o.quaternion.z, o.quaternion.w], k); k += 7; }
-    // la visibilité aussi (paupières, dedans de la bouche) ; et les yeux ouverts à la fin : la dernière image reste affichée
-    for (const m of visages) {
-      poses.set(m.morphTargetInfluences, k); k += m.morphTargetInfluences.length;
-      poses[k++] = m.visible && !(m.name === 'paupieres' && t > donnees.total - 0.3) ? 1 : 0;
-    }
+    for (const m of visages) { poses.set(m.morphTargetInfluences, k); k += m.morphTargetInfluences.length; poses[k++] = m.visible && m.name !== 'paupieres' ? 1 : 0; }
   }
 
   function rendre(temps) {
@@ -143,7 +141,7 @@ async function preparer() {
     const i = Math.min(n - 1, Math.round(t * IPS));
     let k = i * parImage;
     for (const o of noeuds) { o.position.set(poses[k], poses[k + 1], poses[k + 2]); o.quaternion.set(poses[k + 3], poses[k + 4], poses[k + 5], poses[k + 6]); k += 7; }
-    for (const m of visages) { for (let j = 0; j < m.morphTargetInfluences.length; j++) m.morphTargetInfluences[j] = poses[k + j]; k += m.morphTargetInfluences.length; m.visible = poses[k++] > 0.5; }
+    for (const m of visages) { for (let j = 0; j < m.morphTargetInfluences.length; j++) m.morphTargetInfluences[j] = poses[k + j]; k += m.morphTargetInfluences.length; m.visible = poses[k++] > 0; }
     const courante = scenes.findIndex((s, j) => t < finScene(j));
     for (const { nom, o, mixer } of objets) {
       const s = scenes[courante];

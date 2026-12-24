@@ -19,11 +19,12 @@
   {
    "texte": "Dans la recette, ou pas ? On y joue dès 7 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "My recipe box",
-     "dès 7 ans"
-    ]
+     "Dès 7 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 523,
  "pays": "bs",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-14"
 }

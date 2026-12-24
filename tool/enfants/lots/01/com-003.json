@@ -30,14 +30,17 @@
   {
    "texte": "Une nuit au congélateur… Le lendemain, l'eau est devenue de la glace, et la glace dépasse le trait !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "glace"
+    "type": "mot",
+    "mot": "glace",
+    "src": 511,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Avec 10 litres d'eau, on obtient environ 11 litres de glace.",
+   "texte": "Avec 10 litres d'eau, on obtient environ 11 litres de glace. La glace prend donc un peu plus de place que l'eau.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +53,6 @@
  "carte": 511,
  "pays": "uy",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-03"
 }

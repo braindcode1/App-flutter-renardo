@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Pour se repérer, on découpe le temps en unités : la seconde, la minute, l'heure,",
+   "texte": "Pour se repérer, on découpe le temps en unités : la seconde, la minute, l'heure, le jour, la semaine, le mois, l'année, le siècle (100 ans) et le millénaire (1 000 ans).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,42 +35,20 @@
    }
   },
   {
-   "texte": "le jour, la semaine, le mois, l'année, le siècle (100 ans) et le millénaire (1 000 ans).",
+   "texte": "Au fil de l'histoire, les humains ont inventé des instruments de plus en plus précis : l'horloge solaire (l'ombre d'un bâton tourne avec le Soleil).",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "jour",
-     "semaine",
-     "mois",
-     "année"
-    ]
-   }
-  },
-  {
-   "texte": "Au fil de l'histoire, les humains ont inventé des instruments de plus en plus précis :",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "horloge solaire",
     "src": 68,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "l'horloge solaire (l'ombre d'un bâton tourne avec le Soleil),",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "horloge solaire"
-    ]
-   }
-  },
-  {
-   "texte": "la clepsydre (de l'eau qui s'écoule), le sablier, l'horloge mécanique, l'horloge à quartz et l'horloge atomique.",
+   "texte": "Ensuite viennent la clepsydre (de l'eau qui s'écoule), le sablier, l'horloge mécanique, l'horloge à quartz et l'horloge atomique.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -78,7 +56,8 @@
      "clepsydre",
      "sablier",
      "horloge mécanique",
-     "horloge à quartz"
+     "horloge à quartz",
+     "horloge atomique"
     ]
    }
   },
@@ -89,8 +68,8 @@
     "type": "image",
     "src": 68,
     "zoom": [
-     30,
-     40
+     25,
+     65
     ]
    }
   },
@@ -106,18 +85,11 @@
    }
   },
   {
-   "texte": "La clepsydre est une « horloge à eau » : on mesure le temps",
+   "texte": "La clepsydre est une « horloge à eau » : on mesure le temps qui passe en regardant le niveau de l'eau monter ou descendre.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "qui passe en regardant le niveau de l'eau monter ou descendre.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 68,
     "zoom": [
      60,
@@ -156,5 +128,6 @@
  "carte": 68,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-09"
 }

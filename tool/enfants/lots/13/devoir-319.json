@@ -38,9 +38,12 @@
    "texte": "Elles sont tellement loin qu'elles nous paraissent toutes petites, comme des points lumineux.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "loin"
+    "type": "mot",
+    "mot": "loin",
+    "src": 319,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -51,8 +54,8 @@
     "type": "image",
     "src": 319,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
@@ -103,18 +106,11 @@
    }
   },
   {
-   "texte": "Vénus, qu'on appelle souvent « l'étoile du Berger »,",
+   "texte": "Vénus, qu'on appelle souvent « l'étoile du Berger », n'est pas une étoile : c'est une planète éclairée par le Soleil.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "n'est pas une étoile : c'est une planète éclairée par le Soleil.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 319,
     "zoom": [
      60,
@@ -153,5 +149,6 @@
  "carte": 319,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-15"
 }

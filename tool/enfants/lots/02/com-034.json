@@ -2,7 +2,7 @@
  "id": "com-034",
  "serie": "com",
  "genre": "jeu",
- "lecon": 579,
+ "lecon": 585,
  "matiere": "ia",
  "eleve": "samuel",
  "titre": "Le chemin du robot",
@@ -19,11 +19,12 @@
   {
    "texte": "Programme tes pas. On y joue dès 6 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Le chemin du robot",
-     "dès 6 ans"
-    ]
+     "Dès 6 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -38,8 +39,9 @@
  "bravo": {
   "texte": "Tu apprends en jouant !"
  },
- "carte": 579,
+ "carte": 585,
  "pays": "ar",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-03"
 }

@@ -10,32 +10,38 @@
  "accroche": "Beethoven et l'Ode à la joie",
  "pages": [
   {
-   "texte": "Ludwig van Beethoven naît à Bonn, en Allemagne, en 1770.",
+   "texte": "Ludwig van Beethoven naît à Bonn, en Allemagne, en 1770. C'est un grand pianiste et un compositeur.",
    "dessin": {
     "type": "image",
     "src": 612
    }
   },
   {
-   "texte": "C'est un grand pianiste et un compositeur.",
+   "texte": "Vers 30 ans, il comprend qu'il devient sourd. C'est terrible pour un musicien !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "compositeur"
+    "type": "mot",
+    "mot": "sourd",
+    "src": 612,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Vers 30 ans, il comprend qu'il devient sourd.",
+   "texte": "Mais il continue de composer : il entend la musique dans sa tête.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "sourd"
+    "type": "mot",
+    "mot": "dans sa tête",
+    "src": 612,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "La mélodie de l'Ode à la joie est l'hymne européen.",
+   "texte": "La mélodie de l'Ode à la joie est l'hymne européen. Il se joue sans paroles : l'Europe a beaucoup de langues, mais la musique parle à tous.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +54,6 @@
  "carte": 612,
  "pays": "rw",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-14"
 }

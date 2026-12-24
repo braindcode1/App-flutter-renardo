@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Comment partager 4 gâteaux entre 5 personnes ?",
+   "texte": "Comment partager 4 gâteaux entre 5 personnes ? Je coupe chaque gâteau en 5 parts égales.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,10 +35,11 @@
    }
   },
   {
-   "texte": "Je coupe chaque gâteau en 5 parts égales.",
+   "texte": "Chacun reçoit une part de chaque gâteau : 4 parts d'un cinquième, donc 4/5 de gâteau.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "4/5",
     "src": 462,
     "zoom": [
      70,
@@ -47,22 +48,15 @@
    }
   },
   {
-   "texte": "Chacun reçoit une part de chaque gâteau : 4 parts d'un cinquième, donc 4/5 de gâteau.",
+   "texte": "Ainsi, 4 ÷ 5 = 4/5. La fraction est le quotient : le résultat exact de la division du haut par le bas.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "4/5"
-    ]
-   }
-  },
-  {
-   "texte": "Ainsi, 4 ÷ 5 = 4/5. La fraction est le quotient : le résultat exact de la division du haut par le bas.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "calcul",
-    "etapes": [
-     "4 ÷ 5 = 4"
+     "4/5",
+     "4 ÷ 5 = 4/5",
+     "quotient",
+     "exact"
     ]
    }
   },
@@ -70,31 +64,49 @@
    "texte": "C'est le nombre qui, multiplié par 5, donne 4 : 5 × 4/5 = 4.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "4/5"
+    "type": "mot",
+    "mot": "4/5",
+    "src": 462,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Ce quotient peut être un nombre entier : 10/5 = 2.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "quotient",
-     "entier"
-    ]
-   }
-  },
-  {
-   "texte": "Il peut être un nombre décimal : 4/5 = 0,8 et 3/4 = 0,75.",
+   "texte": "Ce quotient peut être un nombre entier : 10/5 = 2. Il peut être un nombre décimal : 4/5 = 0,8 et 3/4 = 0,75.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "4/5",
+     "quotient",
+     "entier",
      "décimal"
+    ]
+   }
+  },
+  {
+   "texte": "Mais parfois, la division ne s'arrête jamais : 1 ÷ 3 donne 0,333… avec des 3 sans fin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "ne s'arrête jamais",
+    "src": 462,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Dans ce cas, seule la fraction 1/3 donne la valeur exacte. Attention à l'ordre : 4/5 n'est pas 5/4 !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "4/5",
+     "1/3"
     ]
    }
   },
@@ -102,20 +114,21 @@
    "texte": "La barre d'une fraction joue le même rôle que le signe de la division.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 462,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "Sur le signe ÷, les deux points tiennent la place des deux nombres.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 462,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -149,5 +162,6 @@
  "carte": 462,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-06"
 }

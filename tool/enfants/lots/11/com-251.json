@@ -19,11 +19,12 @@
   {
    "texte": "Le soleil ou la glace ? On y joue dès 6 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Couleurs chaudes, couleurs froides",
-     "dès 6 ans"
-    ]
+     "Dès 6 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 530,
  "pays": "af",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-08"
 }

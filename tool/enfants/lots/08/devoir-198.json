@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : Animal, végétal ou objet ?.",
+   "texte": "Aujourd'hui, je vous présente : Animal, végétal ou objet ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -35,46 +35,27 @@
    }
   },
   {
-   "texte": "Les animaux sont vivants : ils mangent d'autres êtres vivants",
+   "texte": "Les animaux sont vivants : ils mangent d'autres êtres vivants et la plupart se déplacent, comme l'écureuil ou l'escargot.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "animaux",
+    "src": 198,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les végétaux sont vivants aussi : l'herbe, le noisetier, la fleur. Ils restent à leur place et poussent.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "animaux"
-    ]
-   }
-  },
-  {
-   "texte": "et la plupart se déplacent, comme l'écureuil ou l'escargot.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 198,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "Les végétaux sont vivants aussi : l'herbe, le noisetier, la fleur.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "végétaux"
-    ]
-   }
-  },
-  {
-   "texte": "Ils restent à leur place et poussent.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 198,
-    "zoom": [
-     75,
-     30
+     "l'herbe",
+     "le noisetier",
+     "la fleur"
     ]
    }
   },
@@ -84,17 +65,35 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "objets"
+     "un panier",
+     "une cuillère",
+     "un ballon"
     ]
    }
   },
   {
-   "texte": "Attention : une table en bois est un objet, même si le bois vient d'un arbre.",
+   "texte": "Attention : une table en bois est un objet, même si le bois vient d'un arbre. Elle ne grandit plus et ne se nourrit pas.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "table en bois"
+    "type": "mot",
+    "mot": "table en bois",
+    "src": 198,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "De même, une feuille morte a été vivante, mais elle ne l'est plus.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "feuille morte",
+    "src": 198,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -102,8 +101,13 @@
    "texte": "Les champignons ne sont ni des animaux ni des végétaux : les scientifiques les classent dans un groupe à part.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 198,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -136,5 +140,6 @@
  "carte": 198,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-17"
 }

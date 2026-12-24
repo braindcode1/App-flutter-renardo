@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Le périmètre d'une figure, c'est la longueur de son tour.",
+   "texte": "Le périmètre d'une figure, c'est la longueur de son tour. Pour un polygone, on additionne les longueurs de tous ses côtés.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,32 +35,12 @@
    }
   },
   {
-   "texte": "Pour un polygone, on additionne les longueurs de tous ses côtés.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "polygone",
-     "longueur"
-    ]
-   }
-  },
-  {
-   "texte": "Un rectangle de 5 m sur 3 m a pour périmètre 5 + 3 + 5 + 3 = 16 m.",
+   "texte": "Un rectangle de 5 m sur 3 m a pour périmètre 5 + 3 + 5 + 3 = 16 m. Un carré de 4 cm de côté : 4 × 4 = 16 cm.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "5 + 3 + 5 + 3 = 16"
-    ]
-   }
-  },
-  {
-   "texte": "Un carré de 4 cm de côté : 4 × 4 = 16 cm.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "calcul",
-    "etapes": [
+     "5 + 3 + 5 + 3 = 16",
      "4 × 4 = 16"
     ]
    }
@@ -80,9 +60,12 @@
    "texte": "On peut avoir le même périmètre avec des formes très différentes !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "périmètre"
+    "type": "mot",
+    "mot": "périmètre",
+    "src": 163,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -90,8 +73,13 @@
    "texte": "La grande muraille de Chine fait plus de 20 000 km de long.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 163,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -125,5 +113,6 @@
  "carte": 163,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-12"
 }

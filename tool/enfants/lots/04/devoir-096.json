@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : Excuse me, where is the museum ?.",
+   "texte": "Aujourd'hui, je vous présente : Excuse me, where is the museum ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -47,54 +47,37 @@
    }
   },
   {
-   "texte": "Les réponses : Go straight ahead. (allez tout droit),",
+   "texte": "Les réponses : Go straight ahead. (allez tout droit), Turn left. (tournez à gauche), Turn right. (tournez à droite).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Go straight ahead."
+     "Go straight ahead",
+     "Turn left",
+     "Turn right"
     ]
    }
   },
   {
-   "texte": "Turn left. (tournez à gauche), Turn right. (tournez à droite).",
+   "texte": "Pour situer : It's next to the park. (c'est à côté du parc), on the left (sur la gauche), on the right (sur la droite).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Turn left.",
-     "Turn right."
-    ]
-   }
-  },
-  {
-   "texte": "Pour situer : It's next to the park. (c'est à côté du parc),",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "It's next to the park."
-    ]
-   }
-  },
-  {
-   "texte": "on the left (sur la gauche), on the right (sur la droite).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "It's next to the park",
      "on the left",
      "on the right"
     ]
    }
   },
   {
-   "texte": "On n'oublie pas de remercier : Thank you so much!",
+   "texte": "On n'oublie pas de remercier : Thank you so much! On vous répond : You're welcome. (de rien).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Thank you so much!"
+     "Thank you so much!",
+     "You're welcome"
     ]
    }
   },
@@ -102,8 +85,13 @@
    "texte": "À Londres, l'entrée du British Museum est gratuite : on peut y voir des trésors venus du monde entier.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 96,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -121,11 +109,11 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "Excuse me, please.",
-     "Go straight ahead.",
-     "Turn left.",
-     "Turn right.",
-     "It's next to the park.",
+     "Excuse me, please",
+     "Go straight ahead",
+     "Turn left",
+     "Turn right",
+     "It's next to the park",
      "on the left"
     ]
    }
@@ -137,5 +125,6 @@
  "carte": 96,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-06"
 }

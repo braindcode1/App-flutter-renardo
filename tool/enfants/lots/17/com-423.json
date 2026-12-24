@@ -19,26 +19,27 @@
   {
    "texte": "En France, les lois sont votées par le Parlement : l'Assemblée nationale et le Sénat.",
    "dessin": {
+    "type": "mot",
+    "mot": "Parlement",
+    "src": 253,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Elles protègent les personnes et leurs biens. Quand quelqu'un ne respecte pas la loi, c'est la justice qui intervient.",
+   "dessin": {
     "type": "mots",
     "mots": [
      "loi",
-     "Parlement"
+     "justice"
     ]
    }
   },
   {
-   "texte": "Elles protègent les personnes et leurs biens.",
-   "dessin": {
-    "type": "image",
-    "src": 253,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "En France, les jugements sont rendus « au nom du peuple français » :",
+   "texte": "En France, les jugements sont rendus « au nom du peuple français » : cette formule est écrite en tête des décisions de justice.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +52,6 @@
  "carte": 253,
  "pays": "no",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-27"
 }

@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : Conducteur ou isolant ?.",
+   "texte": "Aujourd'hui, je vous présente : Conducteur ou isolant ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -35,43 +35,25 @@
    }
   },
   {
-   "texte": "Ce sont surtout les métaux : le fer d'un clou,",
+   "texte": "Ce sont surtout les métaux : le fer d'un clou, le cuivre d'un fil, l'aluminium d'une feuille de papier aluminium.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "métaux"
-    ]
-   }
-  },
-  {
-   "texte": "le cuivre d'un fil, l'aluminium d'une feuille de papier aluminium.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "métaux",
     "src": 285,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "D'autres matières ne la laissent pas passer : ce sont des isolants,",
+   "texte": "D'autres matières ne la laissent pas passer : ce sont des isolants, comme le plastique, le bois, le verre, le caoutchouc ou le papier.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "isolants"
-    ]
-   }
-  },
-  {
-   "texte": "comme le plastique, le bois, le verre, le caoutchouc ou le papier.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "isolants",
      "plastique"
     ]
    }
@@ -83,8 +65,8 @@
     "type": "image",
     "src": 285,
     "zoom": [
-     30,
-     40
+     25,
+     65
     ]
    }
   },
@@ -95,24 +77,30 @@
     "type": "image",
     "src": 285,
     "zoom": [
-     70,
-     45
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Le cuivre conduit très bien l'électricité : c'est",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Voilà pourquoi un fil électrique a du cuivre à l'intérieur, pour conduire, et une gaine en plastique autour, pour nous protéger.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "plastique",
+    "src": 285,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "pour cela qu'on l'utilise dans la plupart des fils électriques.",
+   "texte": "Le cuivre conduit très bien l'électricité : c'est pour cela qu'on l'utilise dans la plupart des fils électriques.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 285,
     "zoom": [
      60,
@@ -149,5 +137,6 @@
  "carte": 285,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-12"
 }

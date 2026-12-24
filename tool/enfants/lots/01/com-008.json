@@ -17,28 +17,30 @@
    }
   },
   {
-   "texte": "D'où vient-elle ? On cherche sa source d'énergie.",
+   "texte": "D'où vient-elle ? On cherche sa source d'énergie. La lampe de poche utilise l'énergie d'une pile.",
    "dessin": {
     "type": "mots",
     "mots": [
      "énergie",
-     "source d'énergie"
-    ]
-   }
-  },
-  {
-   "texte": "La lampe de poche utilise l'énergie d'une pile.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "énergie",
+     "source d'énergie",
      "lampe de poche",
      "pile"
     ]
    }
   },
   {
-   "texte": "Depuis très longtemps, les moulins à vent",
+   "texte": "Le vélo avance grâce à la force de tes muscles, et ton énergie à toi vient de ce que tu manges !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "énergie",
+     "vélo",
+     "muscles"
+    ]
+   }
+  },
+  {
+   "texte": "Depuis très longtemps, les moulins à vent et les moulins à eau servent à écraser les grains de blé pour faire de la farine.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +53,6 @@
  "carte": 543,
  "pays": "ls",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-08"
 }

@@ -10,26 +10,38 @@
  "accroche": "Mots de sens proche et expressions",
  "pages": [
   {
-   "texte": "Pour ne pas répéter le même mot, on peut utiliser un mot de sens proche,",
+   "texte": "Pour ne pas répéter le même mot, on peut utiliser un mot de sens proche, un synonyme : la voiture, l'automobile, le véhicule.",
    "dessin": {
     "type": "image",
     "src": 109
    }
   },
   {
-   "texte": "un synonyme : la voiture, l'automobile, le véhicule.",
+   "texte": "Certains mots sont généraux, d'autres plus précis : un aliment, puis un laitage, puis un fromage, puis le gruyère.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "synonyme",
-     "voiture",
-     "automobile",
-     "véhicule"
+     "généraux",
+     "précis",
+     "aliment",
+     "laitage",
+     "fromage",
+     "gruyère"
     ]
    }
   },
   {
-   "texte": "Le parapluie protège de la pluie, et l'antivol protège contre le vol :",
+   "texte": "Certaines expressions ne veulent pas dire ce que disent les mots : avoir une peur bleue, c'est avoir très peur.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "expressions",
+     "avoir une peur bleue"
+    ]
+   }
+  },
+  {
+   "texte": "Le parapluie protège de la pluie, et l'antivol protège contre le vol : dans ces mots, para et anti veulent dire « contre ».",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -42,5 +54,6 @@
  "carte": 109,
  "pays": "ws",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-21"
 }

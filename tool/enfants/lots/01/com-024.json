@@ -10,28 +10,33 @@
  "accroche": "Le calendrier",
  "pages": [
   {
-   "texte": "Pour se repérer dans le temps, les humains ont inventé le calendrier.",
+   "texte": "Pour se repérer dans le temps, les humains ont inventé le calendrier. Une année a 12 mois, de janvier à décembre.",
    "dessin": {
     "type": "image",
     "src": 43
    }
   },
   {
-   "texte": "Une année a 12 mois, de janvier à décembre.",
+   "texte": "Un mois est fait de semaines. Une semaine a 7 jours : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "année",
-     "12 mois"
+     "semaine",
+     "7 jours"
     ]
    }
   },
   {
-   "texte": "Un mois est fait de semaines.",
+   "texte": "Une journée dure 24 heures. Pour mesurer le temps, on utilise une montre, un réveil, une pendule ou un sablier.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "semaine"
+     "journée",
+     "24 heures",
+     "montre",
+     "réveil",
+     "pendule",
+     "sablier"
     ]
    }
   },
@@ -49,5 +54,6 @@
  "carte": 43,
  "pays": "dm",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-24"
 }

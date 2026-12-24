@@ -38,9 +38,12 @@
    "texte": "On garde le début et on change un mot : J'ai un vélo.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "J'ai un vélo."
+    "type": "mot",
+    "mot": "J'ai un vélo",
+    "src": 105,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -50,7 +53,7 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "J'ai un ballon.",
+     "J'ai un ballon",
      "majuscule",
      "espace",
      "point"
@@ -61,9 +64,12 @@
    "texte": "Pendant que tu écris, dis doucement ce que tu écris : cela t'aide à ne pas oublier de son.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "dis"
+    "type": "mot",
+    "mot": "dis",
+    "src": 105,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -71,25 +77,21 @@
    "texte": "Ensuite, relis ta phrase avec un adulte pour vérifier.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "relis"
+    "type": "mot",
+    "mot": "relis",
+    "src": 105,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "On n'écrit pas toujours comme on parle : à l'oral,",
+   "texte": "On n'écrit pas toujours comme on parle : à l'oral, on dit souvent « j'ai pas », mais à l'écrit, on écrit « je n'ai pas ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "on dit souvent « j'ai pas », mais à l'écrit, on écrit « je n'ai pas ».",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 105,
     "zoom": [
      60,
@@ -113,9 +115,9 @@
     "type": "mots",
     "mots": [
      "modèle",
-     "J'ai un chat.",
-     "J'ai un vélo.",
-     "J'ai un ballon.",
+     "J'ai un chat",
+     "J'ai un vélo",
+     "J'ai un ballon",
      "majuscule",
      "espace"
     ]
@@ -128,5 +130,6 @@
  "carte": 105,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-15"
 }

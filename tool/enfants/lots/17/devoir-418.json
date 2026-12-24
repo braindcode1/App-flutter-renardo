@@ -35,28 +35,14 @@
    }
   },
   {
-   "texte": "Ses terminaisons sont toujours les mêmes : je jouais,",
+   "texte": "Ses terminaisons sont toujours les mêmes : je jouais, tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ais",
-     "ais",
-     "ai",
-     "a"
-    ]
-   }
-  },
-  {
-   "texte": "tu jouais, il jouait, nous jouions, vous jouiez, ils jouaient.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "ais",
-     "ais",
-     "ait",
-     "ions"
+    "type": "image",
+    "src": 418,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -67,45 +53,47 @@
     "type": "mots",
     "mots": [
      "plus tard",
-     "futur",
-     "as",
-     "a"
+     "futur"
     ]
    }
   },
   {
-   "texte": "Avec les verbes en -er, on garde tout l'infinitif et on ajoute la fin :",
+   "texte": "Avec les verbes en -er, on garde tout l'infinitif et on ajoute la fin : je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "a"
+    "type": "image",
+    "src": 418,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "je jouerai, tu joueras, il jouera, nous jouerons, vous jouerez, ils joueront.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "ai",
-     "as",
-     "a",
-     "ons"
-    ]
-   }
-  },
-  {
-   "texte": "Être et avoir sont à part. Avant : j'étais, j'avais.",
+   "texte": "Être et avoir sont à part. Avant : j'étais, j'avais. Plus tard : je serai, j'aurai.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "avant",
-     "ais",
-     "ais",
-     "ai"
+     "plus tard",
+     "Être",
+     "avoir",
+     "étais",
+     "avais"
+    ]
+   }
+  },
+  {
+   "texte": "Des mots t'aident à choisir : autrefois et avant, ou bien demain et plus tard.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "avant",
+     "plus tard",
+     "autrefois",
+     "demain"
     ]
    }
   },
@@ -113,8 +101,13 @@
    "texte": "Les fins du futur ressemblent au verbe avoir : j'ai, tu as, il a, puis je jouerai, tu joueras, il jouera.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 418,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -148,5 +141,6 @@
  "carte": 418,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-22"
 }

@@ -35,25 +35,17 @@
    }
   },
   {
-   "texte": "Une vieille comptine anglaise dit : One, two, buckle my shoe (un, deux,",
+   "texte": "Une vieille comptine anglaise dit : One, two, buckle my shoe (un, deux, j'attache ma chaussure), three, four, shut the door (trois, quatre, je ferme la porte).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "one",
      "two",
-     "One, two, buckle my shoe"
-    ]
-   }
-  },
-  {
-   "texte": "j'attache ma chaussure), three, four, shut the door (trois, quatre, je ferme la porte).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "three",
-     "four"
+     "four",
+     "One, two, buckle my shoe",
+     "three, four, shut the door"
     ]
    }
   },
@@ -66,7 +58,8 @@
      "red",
      "blue",
      "green",
-     "white"
+     "white",
+     "brown"
     ]
    }
   },
@@ -74,10 +67,12 @@
    "texte": "Pour dire ta couleur préférée : My favourite colour is green.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "green",
-     "green"
+    "type": "mot",
+    "mot": "green",
+    "src": 79,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -85,10 +80,12 @@
    "texte": "Dans green, on fait durer le son « i » très longtemps !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "green",
-     "green"
+    "type": "mot",
+    "mot": "green",
+    "src": 79,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -96,8 +93,13 @@
    "texte": "En anglais, la couleur se place avant le mot : on dit a red apple, mot à mot « une rouge pomme » !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 79,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -120,7 +122,7 @@
      "three",
      "four",
      "five",
-     "red"
+     "One, two, buckle my shoe"
     ]
    }
   }
@@ -131,5 +133,6 @@
  "carte": 79,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-20"
 }

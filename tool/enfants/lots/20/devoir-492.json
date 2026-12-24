@@ -35,26 +35,13 @@
    }
   },
   {
-   "texte": "1. Ton prénom et ton âge : Me llamo Alba y tengo once años.",
+   "texte": "1. Ton prénom et ton âge : Me llamo Alba y tengo once años. 2. Ton pays : Vivo en Francia, « j'habite en France ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "1.",
-     "y",
-     "tengo"
-    ]
-   }
-  },
-  {
-   "texte": "2. Ton pays : Vivo en Francia, « j'habite en France ».",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "2.",
      "Vivo en Francia",
-     "y"
+     "tengo"
     ]
    }
   },
@@ -64,34 +51,22 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "3.",
      "Tengo el pelo corto",
      "tengo"
     ]
    }
   },
   {
-   "texte": "4. Ton caractère : Soy curioso ou curiosa, « je suis curieux, curieuse ».",
+   "texte": "4. Ton caractère : Soy curioso ou curiosa, « je suis curieux, curieuse ». 5. Ta famille : Tengo un hermano.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "4.",
      "Soy curioso",
      "curiosa",
-     "y"
-    ]
-   }
-  },
-  {
-   "texte": "5. Ta famille : Tengo un hermano.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "5.",
-     "Tengo un hermano.",
-     "tengo"
+     "Tengo un hermano",
+     "tengo",
+     "soy"
     ]
    }
   },
@@ -99,26 +74,44 @@
    "texte": "6. Tes goûts : Me gusta leer, pero no me gusta correr, « j'aime lire, mais je n'aime pas courir ».",
    "etape": "3. J'explique",
    "dessin": {
+    "type": "mot",
+    "mot": "pero",
+    "src": 492,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Relie tes phrases avec y (et), también (aussi), pero (mais).",
+   "etape": "3. J'explique",
+   "dessin": {
     "type": "mots",
     "mots": [
-     "6.",
+     "también",
      "pero"
     ]
    }
   },
   {
-   "texte": "Beaucoup d'Espagnols portent deux noms de famille :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Attention : pour l'âge, on dit tengo, jamais soy. Respire à chaque point, souris, et va doucement : une minute, c'est assez !",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "tengo",
+     "soy",
+     "doucement"
+    ]
    }
   },
   {
-   "texte": "le plus souvent, le premier de leur père et le premier de leur mère.",
+   "texte": "Beaucoup d'Espagnols portent deux noms de famille : le plus souvent, le premier de leur père et le premier de leur mère.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 492,
     "zoom": [
      60,
@@ -142,11 +135,11 @@
     "type": "mots",
     "mots": [
      "portrait complet",
-     "1.",
-     "2.",
      "Vivo en Francia",
-     "3.",
-     "Tengo el pelo corto"
+     "Tengo el pelo corto",
+     "Soy curioso",
+     "curiosa",
+     "Tengo un hermano"
     ]
    }
   }
@@ -157,5 +150,6 @@
  "carte": 492,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-06"
 }

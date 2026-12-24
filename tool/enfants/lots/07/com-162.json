@@ -19,24 +19,29 @@
   {
    "texte": "Si tu pars trop fort, tu es vite essoufflé et tu dois t'arrêter.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "vite"
+    "type": "mot",
+    "mot": "vite",
+    "src": 582,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
    "texte": "Le secret, c'est l'allure régulière : la même vitesse du début à la fin.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "vite",
-     "allure régulière"
+    "type": "mot",
+    "mot": "allure régulière",
+    "src": 582,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Le marathon est une course de 42 kilomètres et 195 mètres.",
+   "texte": "Le marathon est une course de 42 kilomètres et 195 mètres. Les coureurs s'entraînent pendant des mois pour tenir leur allure.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +54,6 @@
  "carte": 582,
  "pays": "ad",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-11"
 }

@@ -19,9 +19,12 @@
   {
    "texte": "Si les plateaux restent à la même hauteur, il y a équilibre : les masses sont égales.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "équilibre"
+    "type": "mot",
+    "mot": "équilibre",
+    "src": 513,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -36,7 +39,7 @@
    }
   },
   {
-   "texte": "La balance à plateaux est un instrument très ancien :",
+   "texte": "La balance à plateaux est un instrument très ancien : on en voit déjà sur des dessins de l'Égypte antique.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +52,6 @@
  "carte": 513,
  "pays": "zm",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-23"
 }

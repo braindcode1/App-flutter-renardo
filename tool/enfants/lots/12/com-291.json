@@ -29,14 +29,17 @@
   {
    "texte": "Quand tu envoies une photo, elle est découpée en petits paquets numérotés.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "paquets"
+    "type": "mot",
+    "mot": "paquets",
+    "src": 552,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Entre les continents, presque toutes les données voyagent dans des câbles posés au fond des mers,",
+   "texte": "Entre les continents, presque toutes les données voyagent dans des câbles posés au fond des mers, et non par satellite.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +52,6 @@
  "carte": 552,
  "pays": "md",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-18"
 }

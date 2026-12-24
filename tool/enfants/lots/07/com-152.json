@@ -19,14 +19,29 @@
   {
    "texte": "Les outre-mer sont des territoires français situés loin de l'Hexagone, dans plusieurs océans.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "outre-mer"
+    "type": "mot",
+    "mot": "outre-mer",
+    "src": 528,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "La plus longue frontière terrestre de la France n'est pas en Europe :",
+   "texte": "En Amérique, il y a la Guadeloupe et la Martinique, des îles des Antilles, et la Guyane, couverte d'une immense forêt.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Amérique",
+     "Guadeloupe",
+     "Martinique",
+     "Guyane"
+    ]
+   }
+  },
+  {
+   "texte": "La plus longue frontière terrestre de la France n'est pas en Europe : elle sépare la Guyane du Brésil, au cœur de la forêt amazonienne !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -39,5 +54,6 @@
  "carte": 528,
  "pays": "py",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-01"
 }

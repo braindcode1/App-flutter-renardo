@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Trois amis goûtent : le lapin, le hérisson et l'écureuil.",
+   "texte": "Trois amis goûtent : le lapin, le hérisson et l'écureuil. Il y a une carotte, une pomme et une noisette, une pour chacun.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,32 +35,12 @@
    }
   },
   {
-   "texte": "Il y a une carotte, une pomme et une noisette, une pour chacun.",
+   "texte": "Indice 1 : « Le lapin mange la carotte. » Indice 2 : « L'écureuil ne mange pas la pomme. » On fait un tableau et on barre les cases impossibles.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "noisette",
-     "pomme"
-    ]
-   }
-  },
-  {
-   "texte": "Indice 1 : « Le lapin mange la carotte. » Indice 2 :",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "lapin"
-    ]
-   }
-  },
-  {
-   "texte": "« L'écureuil ne mange pas la pomme. » On fait un tableau et on barre les cases impossibles.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "lapin",
      "écureuil",
      "tableau",
      "barre",
@@ -69,23 +49,12 @@
    }
   },
   {
-   "texte": "La carotte est au lapin. Il reste la pomme et la noisette.",
+   "texte": "La carotte est au lapin. Il reste la pomme et la noisette. L'écureuil ne mange pas la pomme : il mange donc la noisette.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "lapin",
-     "noisette",
-     "pomme"
-    ]
-   }
-  },
-  {
-   "texte": "L'écureuil ne mange pas la pomme : il mange donc la noisette.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "écureuil",
      "noisette",
      "pomme"
@@ -93,29 +62,48 @@
    }
   },
   {
-   "texte": "Il ne reste que la pomme : le hérisson mange la pomme.",
+   "texte": "Il ne reste que la pomme : le hérisson mange la pomme. On a déduit la réponse sans deviner.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "hérisson",
-     "pomme"
+     "pomme",
+     "déduit"
     ]
    }
   },
   {
-   "texte": "L'écureuil roux cache des noisettes pour l'hiver",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Quand il ne reste qu'une seule possibilité, c'est forcément la bonne.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "image",
+    "src": 349,
+    "zoom": [
+     75,
+     30
+    ]
    }
   },
   {
-   "texte": "et en oublie certaines : elles peuvent devenir de nouveaux arbres.",
+   "texte": "Pour finir, on vérifie que chaque indice est respecté.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "vérifie",
+    "src": 349,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "L'écureuil roux cache des noisettes pour l'hiver et en oublie certaines : elles peuvent devenir de nouveaux arbres.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 349,
     "zoom": [
      60,
@@ -154,5 +142,6 @@
  "carte": 349,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-15"
 }

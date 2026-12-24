@@ -17,27 +17,31 @@
    }
   },
   {
-   "texte": "Voici un robot et un mur. Entre eux, il y a 3 cases libres.",
+   "texte": "Voici un robot et un mur. Entre eux, il y a 3 cases libres. Le programme dit : « répéter 5 fois : avancer d'une case ».",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "3 cases libres"
-    ]
-   }
-  },
-  {
-   "texte": "Le programme dit : « répéter 5 fois : avancer d'une case ».",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "3 cases libres",
     "src": 547,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Les programmeurs professionnels passent beaucoup de temps à tester et à corriger.",
+   "texte": "On teste : au 4e pas, le robot touche le mur. On cherche l'erreur : 5 est trop grand.",
+   "dessin": {
+    "type": "mot",
+    "mot": "teste",
+    "src": 547,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les programmeurs professionnels passent beaucoup de temps à tester et à corriger. Se tromper fait partie du métier !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +54,6 @@
  "carte": 547,
  "pays": "ne",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-06"
 }

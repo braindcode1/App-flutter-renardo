@@ -27,22 +27,11 @@
    }
   },
   {
-   "texte": "L'eau existe sous trois états : solide (la glace),",
+   "texte": "L'eau existe sous trois états : solide (la glace), liquide (l'eau du robinet) et gazeux (la vapeur d'eau, invisible).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 228
-   }
-  },
-  {
-   "texte": "liquide (l'eau du robinet) et gazeux (la vapeur d'eau, invisible).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "liquide",
-     "gazeux"
-    ]
    }
   },
   {
@@ -73,7 +62,6 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "0 °C",
      "100 °C",
      "ébullition"
     ]
@@ -86,8 +74,34 @@
     "type": "image",
     "src": 228,
     "zoom": [
-     30,
-     40
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pendant un changement d'état, la température ne bouge pas : un verre d'eau avec des glaçons reste à environ 0 °C tant qu'il reste de la glace.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "0 °C",
+    "src": 228,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Autre surprise : la glace prend plus de place que l'eau liquide.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "liquide",
+    "src": 228,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -95,8 +109,13 @@
    "texte": "En haut du mont Blanc, l'air est moins pesant : l'eau y bout vers 85 °C au lieu de 100 °C.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 228,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -130,5 +149,6 @@
  "carte": 228,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-16"
 }

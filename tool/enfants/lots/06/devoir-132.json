@@ -35,42 +35,23 @@
    }
   },
   {
-   "texte": "Le cube a 6 faces, toutes des carrés pareils, comme un dé.",
+   "texte": "Le cube a 6 faces, toutes des carrés pareils, comme un dé. Le pavé ressemble à une boîte à chaussures.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "cube",
-     "face"
-    ]
-   }
-  },
-  {
-   "texte": "Le pavé ressemble à une boîte à chaussures.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "pavé"
     ]
    }
   },
   {
-   "texte": "La boule roule dans tous les sens.",
+   "texte": "La boule roule dans tous les sens. Le cylindre ressemble à une boîte de conserve, le cône à un cornet de glace.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "boule"
-    ]
-   }
-  },
-  {
-   "texte": "Le cylindre ressemble à une boîte de conserve, le cône à un cornet de glace.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "boule",
      "cylindre",
      "cône"
     ]
@@ -80,9 +61,12 @@
    "texte": "Une face, c'est une partie plate du solide.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "face"
+    "type": "mot",
+    "mot": "face",
+    "src": 132,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -90,8 +74,13 @@
    "texte": "Un dé est un cube : la somme de deux faces opposées fait toujours sept !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 132,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -125,5 +114,6 @@
  "carte": 132,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-12"
 }

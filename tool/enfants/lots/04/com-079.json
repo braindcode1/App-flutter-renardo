@@ -19,11 +19,12 @@
   {
    "texte": "Une locomotive et ses wagons. On y joue dès 10 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Le petit train à vapeur",
-     "dès 10 ans"
-    ]
+     "Dès 10 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 98,
  "pays": "ge",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-20"
 }

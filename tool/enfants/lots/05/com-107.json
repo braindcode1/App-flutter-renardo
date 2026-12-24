@@ -2,7 +2,7 @@
  "id": "com-107",
  "serie": "com",
  "genre": "jeu",
- "lecon": 574,
+ "lecon": 580,
  "matiere": "ia",
  "eleve": "zoe",
  "titre": "Les dominos des syllabes",
@@ -19,11 +19,12 @@
   {
    "texte": "Le mot, puis ses morceaux. On y joue dès 6 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Les dominos des syllabes",
-     "dès 6 ans"
-    ]
+     "Dès 6 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -38,8 +39,9 @@
  "bravo": {
   "texte": "Tu apprends en jouant !"
  },
- "carte": 574,
+ "carte": 580,
  "pays": "ly",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-17"
 }

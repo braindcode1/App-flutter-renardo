@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Touche le devant de ton bras, au-dessus du coude : c'est le biceps.",
+   "texte": "Touche le devant de ton bras, au-dessus du coude : c'est le biceps. Derrière, il y a le triceps.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,22 +35,15 @@
    }
   },
   {
-   "texte": "Derrière, il y a le triceps.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "triceps"
-    ]
-   }
-  },
-  {
    "texte": "Ces deux muscles sont attachés aux os par des tendons, solides comme des cordes.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "tendons"
+    "type": "mot",
+    "mot": "tendons",
+    "src": 495,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -72,8 +65,8 @@
     "type": "image",
     "src": 495,
     "zoom": [
-     75,
-     30
+     25,
+     65
     ]
    }
   },
@@ -102,18 +95,36 @@
    }
   },
   {
-   "texte": "Le mot « biceps » veut dire « deux têtes » en latin : ce muscle est attaché en haut par deux tendons.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Ces deux muscles font des mouvements opposés : on dit qu'ils sont antagonistes.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "antagonistes",
+    "src": 495,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {
-   "texte": "Le triceps en a trois !",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Tes jambes marchent de la même façon, avec des muscles devant et derrière la cuisse.",
+   "etape": "3. J'explique",
    "dessin": {
     "type": "image",
+    "src": 495,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « biceps » veut dire « deux têtes » en latin : ce muscle est attaché en haut par deux tendons. Le triceps en a trois !",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 495,
     "zoom": [
      60,
@@ -152,5 +163,6 @@
  "carte": 495,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-09"
 }

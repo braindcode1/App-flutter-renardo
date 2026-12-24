@@ -35,23 +35,15 @@
    }
   },
   {
-   "texte": "Les résultats possibles sont les issues.",
+   "texte": "Les résultats possibles sont les issues. Avec un dé, il y a 6 issues.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "issues",
-     "possible"
-    ]
-   }
-  },
-  {
-   "texte": "Avec un dé, il y a 6 issues.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "issues"
+    "type": "mot",
+    "mot": "issues",
+    "src": 161,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -71,9 +63,12 @@
    "texte": "Dans un sac avec 8 billes rouges et 2 bleues, tirer une rouge est plus probable.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "plus probable"
+    "type": "mot",
+    "mot": "plus probable",
+    "src": 161,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -81,9 +76,12 @@
    "texte": "Attention : deux issues ne veulent pas toujours dire « une chance sur deux » !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "issues"
+    "type": "mot",
+    "mot": "issues",
+    "src": 161,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -91,8 +89,13 @@
    "texte": "Lancer une pièce 10 fois de suite ne donne pas forcément 5 piles et 5 faces.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 161,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -126,5 +129,6 @@
  "carte": 161,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-10"
 }

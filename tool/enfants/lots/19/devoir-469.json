@@ -38,9 +38,12 @@
    "texte": "Place-les côte à côte, pointe contre pointe : ils forment un angle plat, comme une ligne droite.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "angle plat"
+    "type": "mot",
+    "mot": "angle plat",
+    "src": 469,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -48,9 +51,12 @@
    "texte": "Un angle plat mesure 180°. Dans tous les triangles, la somme des trois angles est 180°.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "angle plat"
+    "type": "mot",
+    "mot": "angle plat",
+    "src": 469,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -58,9 +64,12 @@
    "texte": "Je peux donc trouver un angle sans le mesurer.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "sans le mesurer"
+    "type": "mot",
+    "mot": "sans le mesurer",
+    "src": 469,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -71,7 +80,7 @@
     "type": "calcul",
     "etapes": [
      "70 + 60 = 130",
-     "180 - 130 = 50"
+     "180 − 130 = 50"
     ]
    }
   },
@@ -79,9 +88,12 @@
    "texte": "Dans un triangle rectangle, un angle mesure 90°, donc les deux autres font 90° ensemble.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "rectangle"
+    "type": "mot",
+    "mot": "rectangle",
+    "src": 469,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -96,18 +108,22 @@
    }
   },
   {
-   "texte": "Un triangle ne peut pas avoir deux angles droits :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Dans un triangle isocèle, deux angles sont égaux : si l'angle du sommet mesure 40°, il reste 140°, donc 70° pour chacun des deux autres.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "isocèle",
+     "70°"
+    ]
    }
   },
   {
-   "texte": "90 + 90 = 180, il ne resterait plus rien pour le troisième angle !",
+   "texte": "Un triangle ne peut pas avoir deux angles droits : 90 + 90 = 180, il ne resterait plus rien pour le troisième angle !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 469,
     "zoom": [
      60,
@@ -146,5 +162,6 @@
  "carte": 469,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-13"
 }

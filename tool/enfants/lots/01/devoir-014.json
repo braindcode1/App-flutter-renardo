@@ -38,32 +38,23 @@
    "texte": "Avec un adulte, demande à l'IA d'écrire de petites phrases qui utilisent ces mots.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "tes"
+    "type": "image",
+    "src": 14,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Ensuite, l'adulte te les dicte, tu les écris, puis vous corrigez ensemble.",
+   "texte": "Ensuite, l'adulte te les dicte, tu les écris, puis vous corrigez ensemble. Tu t'entraînes sur tes mots, à ton niveau.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 14,
     "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "Tu t'entraînes sur tes mots, à ton niveau.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "tes",
-     "ton"
+     30,
+     45
     ]
    }
   },
@@ -71,8 +62,13 @@
    "texte": "Écrire un mot à la main aide à mieux retenir son orthographe.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 14,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -90,8 +86,9 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "tes",
-     "ton"
+     "Mon sujet",
+     "Un exemple",
+     "Ce que j'ai appris"
     ]
    }
   }
@@ -102,5 +99,6 @@
  "carte": 14,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-14"
 }

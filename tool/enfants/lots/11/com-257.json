@@ -17,25 +17,27 @@
    }
   },
   {
-   "texte": "Me levanto a las siete (mé lé-vann-to a las sié-té) : je me lève à sept heures.",
+   "texte": "Me levanto a las siete (mé lé-vann-to a las sié-té) : je me lève à sept heures. Me ducho (dou-tcho) : je me douche.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Me levanto a las siete"
-    ]
-   }
-  },
-  {
-   "texte": "Me ducho (dou-tcho) : je me douche.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Me levanto a las siete",
      "Me ducho"
     ]
    }
   },
   {
-   "texte": "En Espagne, on mange souvent plus tard qu'en France :",
+   "texte": "Desayuno (dé-sa-you-no) : je prends mon petit déjeuner. Voy al colegio (boï al ko-lé-khio) : je vais à l'école.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Desayuno",
+     "Voy al colegio"
+    ]
+   }
+  },
+  {
+   "texte": "En Espagne, on mange souvent plus tard qu'en France : le déjeuner se prend souvent vers deux ou trois heures de l'après-midi.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +50,6 @@
  "carte": 484,
  "pays": "gq",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-14"
 }

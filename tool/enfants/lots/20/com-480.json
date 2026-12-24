@@ -30,14 +30,17 @@
   {
    "texte": "Ces pays ont décidé de coopérer pour vivre en paix et commercer plus facilement.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "paix"
+    "type": "mot",
+    "mot": "paix",
+    "src": 316,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Le drapeau européen a toujours 12 étoiles, quel que soit le nombre de pays :",
+   "texte": "Le drapeau européen a toujours 12 étoiles, quel que soit le nombre de pays : ce nombre est un symbole de perfection et d'unité.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +53,6 @@
  "carte": 316,
  "pays": "ro",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-24"
 }

@@ -10,25 +10,37 @@
  "accroche": "Arbitrer",
  "pages": [
   {
-   "texte": "Sans arbitre, un match peut vite devenir une dispute !",
+   "texte": "Sans arbitre, un match peut vite devenir une dispute ! L'arbitre connaît les règles, observe le jeu et prend des décisions.",
    "dessin": {
     "type": "image",
     "src": 584
    }
   },
   {
-   "texte": "L'arbitre connaît les règles, observe le jeu et prend des décisions.",
+   "texte": "Il a trois qualités. Il est impartial : il siffle de la même façon pour les deux équipes, même si son meilleur ami joue.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "arbitre",
-     "règles",
-     "décisions"
+    "type": "mot",
+    "mot": "impartial",
+    "src": 584,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Au football, les cartons jaune et rouge servent depuis 1970 :",
+   "texte": "Il est attentif : il se déplace pour bien voir. Il est clair : il siffle, il fait un geste, il explique en peu de mots.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "attentif",
+     "clair",
+     "geste"
+    ]
+   }
+  },
+  {
+   "texte": "Au football, les cartons jaune et rouge servent depuis 1970 : les couleurs se comprennent dans toutes les langues.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -41,5 +53,6 @@
  "carte": 584,
  "pays": "az",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-06"
 }

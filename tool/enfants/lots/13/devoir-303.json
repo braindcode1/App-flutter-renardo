@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : Ville, village ou campagne ?.",
+   "texte": "Aujourd'hui, je vous présente : Ville, village ou campagne ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -35,25 +35,13 @@
    }
   },
   {
-   "texte": "En ville, il y a beaucoup d'habitants, des immeubles, des magasins,",
+   "texte": "En ville, il y a beaucoup d'habitants, des immeubles, des magasins, des rues animées et des transports comme le bus, le tramway ou le métro.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "ville",
      "immeubles"
-    ]
-   }
-  },
-  {
-   "texte": "des rues animées et des transports comme le bus, le tramway ou le métro.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 303,
-    "zoom": [
-     50,
-     70
     ]
    }
   },
@@ -74,32 +62,36 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "village",
-     "campagne",
-     "champs",
-     "fermes"
+     "des champs",
+     "des prés",
+     "des fermes",
+     "des forêts"
     ]
    }
   },
   {
-   "texte": "Les agriculteurs y cultivent du blé ou élèvent des vaches.",
+   "texte": "Les agriculteurs y cultivent du blé ou élèvent des vaches. En ville, beaucoup de choses sont proches, mais il y a du bruit.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "ville",
     "src": 303,
     "zoom": [
-     30,
-     40
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "En ville, beaucoup de choses sont proches, mais il y a du bruit.",
+   "texte": "À la campagne, c'est calme, mais il faut parfois prendre la voiture ou le car pour aller à l'école ou faire les courses.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ville"
+    "type": "mot",
+    "mot": "campagne",
+    "src": 303,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -107,8 +99,13 @@
    "texte": "En France, il y a environ 35 000 communes, et la plupart sont des villages de moins de mille habitants.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 303,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -142,5 +139,6 @@
  "carte": 303,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-30"
 }

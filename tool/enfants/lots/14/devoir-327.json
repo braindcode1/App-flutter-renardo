@@ -35,21 +35,12 @@
    }
   },
   {
-   "texte": "C'est une étoile : une énorme boule de gaz très chaude qui produit sa propre lumière.",
+   "texte": "C'est une étoile : une énorme boule de gaz très chaude qui produit sa propre lumière. Autour de lui tournent huit planètes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "étoile"
-    ]
-   }
-  },
-  {
-   "texte": "Autour de lui tournent huit planètes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "étoile",
      "huit planètes"
     ]
    }
@@ -58,9 +49,12 @@
    "texte": "Dans l'ordre, en partant du Soleil : Mercure, Vénus, la Terre, Mars, Jupiter, Saturne, Uranus et Neptune.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Soleil"
+    "type": "mot",
+    "mot": "Soleil",
+    "src": 327,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -68,9 +62,12 @@
    "texte": "Les quatre premières sont des planètes rocheuses : elles ont un sol dur.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "planètes rocheuses"
+    "type": "mot",
+    "mot": "planètes rocheuses",
+    "src": 327,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -78,9 +75,12 @@
    "texte": "Les quatre suivantes sont des planètes géantes, bien plus grosses et faites surtout de gaz.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "planètes géantes"
+    "type": "mot",
+    "mot": "planètes géantes",
+    "src": 327,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -88,25 +88,46 @@
    "texte": "Une planète ne produit pas de lumière : elle est éclairée par le Soleil.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Soleil"
+    "type": "mot",
+    "mot": "Soleil",
+    "src": 327,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Vénus est la planète la plus chaude du système solaire, encore plus chaude",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Pour retenir l'ordre, une phrase aide : « Me Voici Toute Mouillée, J'ai Suivi Un Nuage ».",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "image",
+    "src": 327,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {
-   "texte": "que Mercure, pourtant plus proche du Soleil : son épaisse atmosphère garde la chaleur.",
+   "texte": "Depuis 2006, Pluton n'est plus classée parmi les planètes : c'est une planète naine.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "planète naine",
+    "src": 327,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Vénus est la planète la plus chaude du système solaire, encore plus chaude que Mercure, pourtant plus proche du Soleil : son épaisse atmosphère garde la chaleur.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 327,
     "zoom": [
      60,
@@ -145,5 +166,6 @@
  "carte": 327,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-23"
 }

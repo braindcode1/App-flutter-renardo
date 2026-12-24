@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Une fraction décimale a pour dénominateur 10, 100 ou 1 000.",
+   "texte": "Une fraction décimale a pour dénominateur 10, 100 ou 1 000. Un dixième (1/10) : l'unité partagée en 10.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,22 +35,15 @@
    }
   },
   {
-   "texte": "Un dixième (1/10) : l'unité partagée en 10.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "dixième"
-    ]
-   }
-  },
-  {
    "texte": "Un centième (1/100) : l'unité partagée en 100.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "centième"
+    "type": "mot",
+    "mot": "centième",
+    "src": 158,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -70,9 +63,12 @@
    "texte": "On additionne des fractions de même dénominateur en ajoutant les numérateurs : 2/5 + 1/5 = 3/5.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "3/5"
+    "type": "mot",
+    "mot": "3/5",
+    "src": 158,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -80,8 +76,13 @@
    "texte": "Au CM1, les fractions ont un dénominateur jusqu'à 20, sauf les centièmes.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 158,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -115,5 +116,6 @@
  "carte": 158,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-07"
 }

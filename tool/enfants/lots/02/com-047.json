@@ -10,21 +10,10 @@
  "accroche": "Pourquoi les saisons ?",
  "pages": [
   {
-   "texte": "La Terre tourne autour du Soleil en un an.",
+   "texte": "La Terre tourne autour du Soleil en un an. Son axe est incliné, et il garde la même direction pendant tout le voyage.",
    "dessin": {
     "type": "image",
     "src": 541
-   }
-  },
-  {
-   "texte": "Son axe est incliné, et il garde la même direction pendant tout le voyage.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "axe",
-     "incliné",
-     "même direction"
-    ]
    }
   },
   {
@@ -38,7 +27,19 @@
    }
   },
   {
-   "texte": "À Paris, il y a environ seize heures de jour vers le 21 juin,",
+   "texte": "En France, le Soleil monte haut dans le ciel, ses rayons arrivent plus droit et chauffent mieux, et les journées sont longues : c'est l'été.",
+   "dessin": {
+    "type": "mot",
+    "mot": "été",
+    "src": 541,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "À Paris, il y a environ seize heures de jour vers le 21 juin, et seulement un peu plus de huit heures vers le 21 décembre.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +52,6 @@
  "carte": 541,
  "pays": "ng",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-16"
 }

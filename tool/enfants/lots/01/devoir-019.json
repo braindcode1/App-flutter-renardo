@@ -53,8 +53,8 @@
     "type": "image",
     "src": 19,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
@@ -62,8 +62,13 @@
    "texte": "Les auteurs de livres réécrivent souvent leur histoire plusieurs fois avant d'être contents.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 19,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -95,5 +100,6 @@
  "carte": 19,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-19"
 }

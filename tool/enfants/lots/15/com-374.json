@@ -27,6 +27,18 @@
    }
   },
   {
+   "texte": "Des soldats venus de Marseille l'ont chantée en arrivant à Paris : c'est pour cela qu'on l'appelle la Marseillaise.",
+   "dessin": {
+    "type": "mot",
+    "mot": "Marseillaise",
+    "src": 244,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
    "texte": "Le 14 juillet est la fête nationale de la France depuis 1880.",
    "dessin": {
     "type": "question",
@@ -40,5 +52,6 @@
  "carte": 244,
  "pays": "ru",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-09"
 }

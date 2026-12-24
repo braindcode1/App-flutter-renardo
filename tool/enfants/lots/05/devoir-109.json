@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Pour ne pas répéter le même mot, on peut utiliser un mot de sens proche,",
+   "texte": "Pour ne pas répéter le même mot, on peut utiliser un mot de sens proche, un synonyme : la voiture, l'automobile, le véhicule.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,35 +35,13 @@
    }
   },
   {
-   "texte": "un synonyme : la voiture, l'automobile, le véhicule.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "synonyme",
-     "voiture",
-     "automobile",
-     "véhicule"
-    ]
-   }
-  },
-  {
-   "texte": "Certains mots sont généraux, d'autres plus précis :",
+   "texte": "Certains mots sont généraux, d'autres plus précis : un aliment, puis un laitage, puis un fromage, puis le gruyère.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "généraux",
-     "précis"
-    ]
-   }
-  },
-  {
-   "texte": "un aliment, puis un laitage, puis un fromage, puis le gruyère.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "précis",
      "aliment",
      "laitage",
      "fromage",
@@ -72,7 +50,7 @@
    }
   },
   {
-   "texte": "Certaines expressions ne veulent pas dire ce que disent les mots : avoir une peur bleue, c'est avoir très peur ;",
+   "texte": "Certaines expressions ne veulent pas dire ce que disent les mots : avoir une peur bleue, c'est avoir très peur.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -83,12 +61,15 @@
    }
   },
   {
-   "texte": "prendre ses jambes à son cou, c'est s'enfuir en courant ; la nuit tombe veut dire qu'il commence à faire nuit.",
+   "texte": "Prendre ses jambes à son cou, c'est s'enfuir en courant. La nuit tombe veut dire qu'il commence à faire nuit.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "la nuit tombe"
+    "type": "mot",
+    "mot": "la nuit tombe",
+    "src": 109,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -96,25 +77,21 @@
    "texte": "On parle de sens figuré.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "sens figuré"
+    "type": "mot",
+    "mot": "sens figuré",
+    "src": 109,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Le parapluie protège de la pluie, et l'antivol protège contre le vol :",
+   "texte": "Le parapluie protège de la pluie, et l'antivol protège contre le vol : dans ces mots, para et anti veulent dire « contre ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "dans ces mots, para et anti veulent dire « contre ».",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 109,
     "zoom": [
      60,
@@ -153,5 +130,6 @@
  "carte": 109,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-19"
 }

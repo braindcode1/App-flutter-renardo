@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Sous tes pieds, le sol est plein de vie.",
+   "texte": "Sous tes pieds, le sol est plein de vie. En surface, il y a une couche de feuilles mortes : la litière.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,36 +35,14 @@
    }
   },
   {
-   "texte": "En surface, il y a une couche de feuilles mortes : la litière.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "litière"
-    ]
-   }
-  },
-  {
-   "texte": "Dessous, la terre est sombre et humide.",
+   "texte": "Dessous, la terre est sombre et humide. Beaucoup d'animaux y vivent, à l'abri de la lumière et de la sécheresse.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 496,
     "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "Beaucoup d'animaux y vivent, à l'abri de la lumière et de la sécheresse.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 496,
-    "zoom": [
-     25,
-     65
+     70,
+     45
     ]
    }
   },
@@ -72,9 +50,12 @@
    "texte": "Pour les reconnaître, on compte leurs pattes.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "pattes"
+    "type": "mot",
+    "mot": "pattes",
+    "src": 496,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -90,30 +71,62 @@
    }
   },
   {
-   "texte": "Le carabe a six pattes : c'est un insecte.",
+   "texte": "Le carabe a six pattes : c'est un insecte. Le cloporte adulte a quatorze pattes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "pattes",
      "carabe",
-     "insecte"
+     "insecte",
+     "cloporte",
+     "quatorze pattes"
     ]
    }
   },
   {
-   "texte": "Aucun mille-pattes de ton jardin n'a mille pattes !",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Ce n'est pas un insecte, mais un crustacé, comme le crabe ! Le mille-pattes en a beaucoup plus.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "pattes",
+     "insecte",
+     "crustacé",
+     "mille-pattes"
+    ]
    }
   },
   {
-   "texte": "La plupart en ont de quelques dizaines à quelques centaines.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Le cloporte et le ver de terre mangent des feuilles mortes. Le carabe, lui, chasse souvent d'autres petites bêtes.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "ver de terre",
+     "carabe",
+     "cloporte"
+    ]
+   }
+  },
+  {
+   "texte": "Après l'observation, on remet chacun chez lui.",
+   "etape": "3. J'explique",
    "dessin": {
     "type": "image",
+    "src": 496,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Aucun mille-pattes de ton jardin n'a mille pattes ! La plupart en ont de quelques dizaines à quelques centaines.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 496,
     "zoom": [
      60,
@@ -152,5 +165,6 @@
  "carte": 496,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-10"
 }

@@ -17,27 +17,29 @@
    }
   },
   {
-   "texte": "Pour vérifier qu'un angle est droit, on place l'équerre :",
+   "texte": "Pour vérifier qu'un angle est droit, on place l'équerre : son coin droit doit se coller parfaitement à l'angle.",
+   "dessin": {
+    "type": "mot",
+    "mot": "équerre",
+    "src": 142,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Sur un dessin, on code l'angle droit avec un petit carré dans le coin.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "équerre"
+     "angle droit",
+     "petit carré"
     ]
    }
   },
   {
-   "texte": "son coin droit doit se coller parfaitement à l'angle.",
-   "dessin": {
-    "type": "image",
-    "src": 142,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "On raconte que les bâtisseurs de l'Égypte ancienne",
+   "texte": "On raconte que les bâtisseurs de l'Égypte ancienne vérifiaient les angles droits avec une corde à 13 nœuds.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +52,6 @@
  "carte": 142,
  "pays": "cu",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-20"
 }

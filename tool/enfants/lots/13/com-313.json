@@ -10,19 +10,10 @@
  "accroche": "À quoi sert cet objet ?",
  "pages": [
   {
-   "texte": "Autour de toi, il y a des objets : un crayon, une chaise, une lampe.",
+   "texte": "Autour de toi, il y a des objets : un crayon, une chaise, une lampe. Un objet est fabriqué par les humains.",
    "dessin": {
     "type": "image",
     "src": 277
-   }
-  },
-  {
-   "texte": "Un objet est fabriqué par les humains.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "fabriqué"
-    ]
    }
   },
   {
@@ -31,13 +22,24 @@
     "type": "mots",
     "mots": [
      "objets",
-     "fabriqué",
      "nature"
     ]
    }
   },
   {
-   "texte": "Les premières cuillères n'étaient pas en métal :",
+   "texte": "Chaque objet a un usage : il sert à quelque chose.",
+   "dessin": {
+    "type": "mot",
+    "mot": "usage",
+    "src": 277,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les premières cuillères n'étaient pas en métal : on les fabriquait en bois, en os ou avec des coquillages.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +52,6 @@
  "carte": 277,
  "pays": "us",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-09"
 }

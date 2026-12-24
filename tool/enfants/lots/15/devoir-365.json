@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Pour bien me préparer, je révise en plusieurs fois :",
+   "texte": "Pour bien me préparer, je révise en plusieurs fois : un peu chaque jour vaut mieux qu'une longue séance la veille.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,24 +35,15 @@
    }
   },
   {
-   "texte": "un peu chaque jour vaut mieux qu'une longue séance la veille.",
+   "texte": "Je ne fais pas que relire : je me teste.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "me teste",
     "src": 365,
     "zoom": [
      70,
      45
-    ]
-   }
-  },
-  {
-   "texte": "Je ne fais pas que relire : je me teste.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "me teste"
     ]
    }
   },
@@ -63,27 +54,18 @@
     "type": "image",
     "src": 365,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Je refais un exercice déjà corrigé pour m'entraîner.",
+   "texte": "Je refais un exercice déjà corrigé pour m'entraîner. Je peux faire une carte mentale : le titre au centre, les idées autour.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "m'entraîner"
-    ]
-   }
-  },
-  {
-   "texte": "Je peux faire une carte mentale : le titre au centre, les idées autour.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "m'entraîner",
      "carte mentale"
     ]
    }
@@ -92,25 +74,34 @@
    "texte": "La veille, je dors bien : le sommeil aide à retenir.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "dors bien"
+    "type": "mot",
+    "mot": "dors bien",
+    "src": 365,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Pendant le sommeil, le cerveau trie et range ce",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Le jour de l'évaluation, je respire calmement, je lis chaque consigne et je relis mes réponses à la fin.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "relis",
+    "src": 365,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "que l'on a appris dans la journée : bien dormir aide à mieux retenir.",
+   "texte": "Pendant le sommeil, le cerveau trie et range ce que l'on a appris dans la journée : bien dormir aide à mieux retenir.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 365,
     "zoom": [
      60,
@@ -133,6 +124,7 @@
    "dessin": {
     "type": "mots",
     "mots": [
+     "révise en plusieurs fois",
      "me teste",
      "m'entraîner",
      "carte mentale",
@@ -148,5 +140,6 @@
  "carte": 365,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-31"
 }

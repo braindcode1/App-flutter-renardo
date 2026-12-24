@@ -10,16 +10,17 @@
  "accroche": "Les fruits et légumes de saison",
  "pages": [
   {
-   "texte": "Les fruits et les légumes poussent chacun à leur saison,",
+   "texte": "Les fruits et les légumes poussent chacun à leur saison, quand il fait assez chaud ou assez frais pour eux.",
    "dessin": {
     "type": "image",
     "src": 388
    }
   },
   {
-   "texte": "quand il fait assez chaud ou assez frais pour eux.",
+   "texte": "Au printemps, on trouve des radis, des asperges et les premières fraises.",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "printemps",
     "src": 388,
     "zoom": [
      70,
@@ -28,11 +29,14 @@
    }
   },
   {
-   "texte": "Au printemps, on trouve des radis, des asperges et les premières fraises.",
+   "texte": "En été, c'est le temps des tomates, des courgettes, des melons et des abricots.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "printemps"
+    "type": "mot",
+    "mot": "été",
+    "src": 388,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -50,5 +54,6 @@
  "carte": 388,
  "pays": "tz",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-08"
 }

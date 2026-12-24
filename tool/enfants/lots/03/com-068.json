@@ -10,19 +10,10 @@
  "accroche": "L'addition en colonnes",
  "pages": [
   {
-   "texte": "Pour calculer 45 + 37, on écrit les nombres l'un sous l'autre :",
+   "texte": "Pour calculer 45 + 37, on écrit les nombres l'un sous l'autre : les unités sous les unités, les dizaines sous les dizaines.",
    "dessin": {
     "type": "image",
     "src": 130
-   }
-  },
-  {
-   "texte": "les unités sous les unités, les dizaines sous les dizaines.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "unités sous les unités"
-    ]
    }
   },
   {
@@ -31,6 +22,18 @@
     "type": "calcul",
     "etapes": [
      "5 + 7 = 12"
+    ]
+   }
+  },
+  {
+   "texte": "On écrit 2 et on garde 1 dizaine en retenue, qu'on pose en haut de la colonne des dizaines.",
+   "dessin": {
+    "type": "mot",
+    "mot": "1 dizaine en retenue",
+    "src": 130,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -48,5 +51,6 @@
  "carte": 130,
  "pays": "dz",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-09"
 }

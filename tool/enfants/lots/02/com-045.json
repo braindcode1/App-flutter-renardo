@@ -17,7 +17,7 @@
    }
   },
   {
-   "texte": "Il ne donne pas l'heure ! Pour en fabriquer un,",
+   "texte": "Il ne donne pas l'heure ! Pour en fabriquer un, on prend deux petites bouteilles en plastique bien sèches.",
    "dessin": {
     "type": "image",
     "src": 512,
@@ -28,18 +28,18 @@
    }
   },
   {
-   "texte": "on prend deux petites bouteilles en plastique bien sèches.",
+   "texte": "On met du sable fin ou du sel fin dans l'une.",
    "dessin": {
     "type": "image",
     "src": 512,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Autrefois, les marins utilisaient des sabliers sur les bateaux",
+   "texte": "Autrefois, les marins utilisaient des sabliers sur les bateaux pour mesurer le temps pendant leurs voyages.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -52,5 +52,6 @@
  "carte": 512,
  "pays": "tv",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-14"
 }

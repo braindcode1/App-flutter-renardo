@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Quand on parle, on fait des sons.",
+   "texte": "Quand on parle, on fait des sons. Pour les écrire, on utilise des lettres.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,28 +35,14 @@
    }
   },
   {
-   "texte": "Pour les écrire, on utilise des lettres.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "lettres",
-     "i",
-     "l",
-     "ou"
-    ]
-   }
-  },
-  {
    "texte": "Parfois, une seule lettre écrit un son : a, i, l, m.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "a",
-     "i",
-     "l",
-     "m"
+    "type": "image",
+    "src": 100,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -67,9 +53,11 @@
     "type": "mots",
     "mots": [
      "lettres",
-     "a",
-     "i",
-     "l"
+     "deux lettres",
+     "loup",
+     "ch",
+     "chat",
+     "bonbon"
     ]
    }
   },
@@ -80,51 +68,29 @@
     "type": "mots",
     "mots": [
      "sons",
-     "a",
-     "i",
-     "l"
+     "syllabes",
+     "mo"
     ]
    }
   },
   {
-   "texte": "Un mot se découpe en syllabes : mo-to, la-pin, pa-pi-llon.",
+   "texte": "Un mot se découpe en syllabes : mo-to, la-pin, pa-pi-llon. Tape dans tes mains à chaque syllabe !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "a",
-     "i",
-     "l",
-     "m"
+     "mo-to",
+     "la-pin",
+     "pa-pi-llon"
     ]
    }
   },
   {
-   "texte": "Tape dans tes mains à chaque syllabe !",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "a",
-     "i",
-     "l",
-     "m"
-    ]
-   }
-  },
-  {
-   "texte": "En français, il y a 26 lettres mais environ 36 sons : c'est",
+   "texte": "En français, il y a 26 lettres mais environ 36 sons : c'est pour ça qu'on a besoin de groupes de lettres comme ou, ch ou on.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "pour ça qu'on a besoin de groupes de lettres comme ou, ch ou on.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 100,
     "zoom": [
      60,
@@ -149,10 +115,10 @@
     "mots": [
      "sons",
      "lettres",
-     "a",
-     "i",
-     "l",
-     "m"
+     "deux lettres",
+     "loup",
+     "ch",
+     "chat"
     ]
    }
   }
@@ -163,5 +129,6 @@
  "carte": 100,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-10"
 }

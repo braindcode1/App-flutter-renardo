@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Ma maison se dit mi casa (mi ka-sa).",
+   "texte": "Ma maison se dit mi casa (mi ka-sa). Voici les pièces : la cocina (ko-si-na), la cuisine. El salón (sa-lonn), le salon.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,34 +35,13 @@
    }
   },
   {
-   "texte": "Voici les pièces : la cocina (ko-si-na), la cuisine ; el salón (sa-lonn), le salon ;",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "la cocina",
-     "el salón"
-    ]
-   }
-  },
-  {
-   "texte": "el dormitorio (dor-mi-to-rio), la chambre ; el baño (ba-gno),",
+   "texte": "El dormitorio (dor-mi-to-rio), la chambre. El baño (ba-gno), la salle de bains. El jardín (khar-dinn), le jardin.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "el dormitorio",
      "el baño",
-     "ñ"
-    ]
-   }
-  },
-  {
-   "texte": "la salle de bains ; el jardín (khar-dinn), le jardin.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "el jardín"
     ]
    }
@@ -71,9 +50,11 @@
    "texte": "Le ñ de « baño » se prononce comme « gn » dans « montagne ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ñ"
+    "type": "image",
+    "src": 184,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -81,11 +62,12 @@
    "texte": "Pour demander où est quelqu'un, on dit : « ¿Dónde está papá? » (donn-dé ès-ta : où est papa ?).",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "¿Dónde está papá?",
-     "¿",
-     "?"
+    "type": "mot",
+    "mot": "¿Dónde está papá?",
+    "src": 184,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -101,18 +83,23 @@
    }
   },
   {
-   "texte": "La lettre ñ s'appelle « eñe » (é-gné) : elle n'existe pas en français,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "En espagnol écrit, une question commence par ¿ à l'envers et finit par ?.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "image",
+    "src": 184,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "mais elle fait partie de l'alphabet espagnol.",
+   "texte": "La lettre ñ s'appelle « eñe » (é-gné) : elle n'existe pas en français, mais elle fait partie de l'alphabet espagnol.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 184,
     "zoom": [
      60,
@@ -151,5 +138,6 @@
  "carte": 184,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-03"
 }

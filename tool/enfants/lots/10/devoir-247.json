@@ -35,24 +35,15 @@
    }
   },
   {
-   "texte": "Dans un groupe, chacun peut avoir un rôle : le secrétaire écrit,",
+   "texte": "Dans un groupe, chacun peut avoir un rôle : le secrétaire écrit, le gardien du temps surveille l'horloge, le porte-parole présente le travail.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "rôle"
-    ]
-   }
-  },
-  {
-   "texte": "le gardien du temps surveille l'horloge, le porte-parole présente le travail.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "rôle",
     "src": 247,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
@@ -69,26 +60,14 @@
    }
   },
   {
-   "texte": "Par exemple, pour construire une cabane, le castor coupe les branches,",
+   "texte": "Par exemple, pour construire une cabane, le castor coupe les branches, l'écureuil les porte et le hérisson les range : seul, personne n'irait aussi vite.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 247,
     "zoom": [
-     75,
-     30
-    ]
-   }
-  },
-  {
-   "texte": "l'écureuil les porte et le hérisson les range : seul, personne n'irait aussi vite.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 247,
-    "zoom": [
-     30,
-     40
+     25,
+     65
     ]
    }
   },
@@ -104,11 +83,28 @@
    }
   },
   {
+   "texte": "Quand le groupe réussit, tout le monde réussit !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 247,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
    "texte": "Certaines fourmis s'accrochent les unes aux autres pour former des ponts vivants et traverser un trou ensemble.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 247,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -142,5 +138,6 @@
  "carte": 247,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-04"
 }

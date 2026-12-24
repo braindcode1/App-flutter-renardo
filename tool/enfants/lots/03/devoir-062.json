@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "En 1792, la France est en guerre.",
+   "texte": "En 1792, la France est en guerre. En avril, on compose La Marseillaise.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 62
-   }
-  },
-  {
-   "texte": "En avril, on compose La Marseillaise.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "La Marseillaise"
-    ]
    }
   },
   {
@@ -60,9 +50,12 @@
    "texte": "Des femmes participent aussi à la vie politique, comme Pauline Léon.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Pauline Léon"
+    "type": "mot",
+    "mot": "Pauline Léon",
+    "src": 62,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -91,11 +84,30 @@
    }
   },
   {
+   "texte": "Il crée le Code civil, les lycées et les préfets, mais il rétablit l'esclavage en 1802 et supprime la liberté de la presse.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Code civil",
+     "lycées",
+     "préfets",
+     "rétablit l'esclavage",
+     "1802"
+    ]
+   }
+  },
+  {
    "texte": "Le Code civil de Napoléon, écrit en 1804, est encore en partie utilisé aujourd'hui.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 62,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -129,5 +141,6 @@
  "carte": 62,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-03"
 }

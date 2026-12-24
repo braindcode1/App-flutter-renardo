@@ -10,14 +10,14 @@
  "accroche": "La bonne question",
  "pages": [
   {
-   "texte": "Quand on écrit à une IA, on lui donne une consigne.",
+   "texte": "Quand on écrit à une IA, on lui donne une consigne. Plus elle est précise, meilleure est la réponse.",
    "dessin": {
     "type": "image",
     "src": 7
    }
   },
   {
-   "texte": "Plus elle est précise, meilleure est la réponse.",
+   "texte": "« Parle-moi des animaux » est trop vague.",
    "dessin": {
     "type": "image",
     "src": 7,
@@ -28,18 +28,18 @@
    }
   },
   {
-   "texte": "« Parle-moi des animaux » est trop vague.",
+   "texte": "« Donne-moi 3 animaux qui vivent dans la neige et dis où ils vivent » est beaucoup mieux !",
    "dessin": {
     "type": "image",
     "src": 7,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Les grands appellent cette consigne un « prompt ».",
+   "texte": "Les grands appellent cette consigne un « prompt ». C'est un mot anglais qui veut dire « inciter, pousser à ».",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -52,5 +52,6 @@
  "carte": 7,
  "pays": "bw",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-09"
 }

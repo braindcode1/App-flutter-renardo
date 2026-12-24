@@ -17,25 +17,29 @@
    }
   },
   {
-   "texte": "Plus une note est placée haut, plus elle est aiguë.",
+   "texte": "Plus une note est placée haut, plus elle est aiguë. Au début, on dessine une clé.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "aiguë"
-    ]
-   }
-  },
-  {
-   "texte": "Au début, on dessine une clé.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "aiguë",
      "clé"
     ]
    }
   },
   {
-   "texte": "La clé de sol vient de la lettre G : au Moyen Âge,",
+   "texte": "La clé de sol s'enroule autour de la deuxième ligne : la note posée sur cette ligne est un sol.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "clé",
+     "clé de sol",
+     "deuxième ligne",
+     "sol"
+    ]
+   }
+  },
+  {
+   "texte": "La clé de sol vient de la lettre G : au Moyen Âge, on notait les sons avec des lettres, et le sol s'appelait G. À force d'être copiée, la lettre s'est transformée.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +52,6 @@
  "carte": 609,
  "pays": "br",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-13"
 }

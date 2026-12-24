@@ -10,36 +10,36 @@
  "accroche": "Solide, liquide ou gaz ?",
  "pages": [
   {
-   "texte": "La matière peut être solide, liquide ou gazeuse.",
+   "texte": "La matière peut être solide, liquide ou gazeuse. Un solide garde sa forme : une pierre, un glaçon, une cuillère.",
    "dessin": {
     "type": "image",
     "src": 217
    }
   },
   {
-   "texte": "Un solide garde sa forme : une pierre, un glaçon, une cuillère.",
+   "texte": "On peut le prendre dans la main. Un liquide coule et prend la forme du récipient : l'eau, le lait, l'huile.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "solide",
-     "solide",
-     "solide"
+     "l'eau",
+     "le lait",
+     "l'huile"
     ]
    }
   },
   {
-   "texte": "On peut le prendre dans la main.",
+   "texte": "Verse de l'eau dans un verre, puis dans un bol : elle change de forme.",
    "dessin": {
     "type": "image",
     "src": 217,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Il existe un métal liquide : le mercure.",
+   "texte": "Il existe un métal liquide : le mercure. Autrefois, on l'utilisait dans les thermomètres.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -52,5 +52,6 @@
  "carte": 217,
  "pays": "cl",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-03"
 }

@@ -10,24 +10,38 @@
  "accroche": "Le cahier des charges",
  "pages": [
   {
-   "texte": "Avant de créer un objet, on écrit son cahier des charges :",
+   "texte": "Avant de créer un objet, on écrit son cahier des charges : la liste de ce qu'il doit faire et de ce qu'il doit respecter.",
    "dessin": {
     "type": "image",
     "src": 548
    }
   },
   {
-   "texte": "la liste de ce qu'il doit faire et de ce qu'il doit respecter.",
+   "texte": "Prenons une lampe de vélo. Les fonctions disent à quoi elle sert : éclairer la route, rendre le cycliste visible.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "doit faire",
-     "respecter"
+    "type": "mot",
+    "mot": "fonctions",
+    "src": 548,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Dans une entreprise, le cahier des charges sert d'accord écrit entre ceux",
+   "texte": "Les contraintes sont les limites : résister à la pluie, tenir au guidon, ne pas coûter trop cher.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "résister à la pluie",
+     "tenir au guidon",
+     "ne pas coûter trop cher"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Dans une entreprise, le cahier des charges sert d'accord écrit entre ceux qui demandent un objet et ceux qui le conçoivent.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -40,5 +54,6 @@
  "carte": 548,
  "pays": "sy",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-04"
 }

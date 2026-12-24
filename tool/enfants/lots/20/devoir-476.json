@@ -38,9 +38,12 @@
    "texte": "Placées les unes sous les autres, elles forment une séquence, lue de haut en bas.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "séquence"
+    "type": "mot",
+    "mot": "séquence",
+    "src": 476,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -51,8 +54,8 @@
     "type": "image",
     "src": 476,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
@@ -63,8 +66,7 @@
     "type": "mots",
     "mots": [
      "répétition",
-     "répéter 4 fois",
-     "5"
+     "répéter 4 fois"
     ]
    }
   },
@@ -80,22 +82,37 @@
    }
   },
   {
-   "texte": "Un programme peut aussi demander une information : c'est une entrée.",
+   "texte": "Un programme peut aussi demander une information : c'est une entrée. Ce qu'il montre à la fin est une sortie.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "entrée"
+     "entrée",
+     "sortie"
     ]
    }
   },
   {
-   "texte": "Ce qu'il montre à la fin est une sortie.",
+   "texte": "Exemple : « demander un nombre ; le multiplier par 2 ; ajouter 3 ; afficher le résultat ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 476,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Avec l'entrée 5, le calcul est 5 × 2 + 3, et la sortie est 13.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "sortie"
+     "entrée",
+     "sortie",
+     "13"
     ]
    }
   },
@@ -103,8 +120,13 @@
    "texte": "Pour un triangle équilatéral, on répète 3 fois, mais on tourne de 120° à chaque coin, car 3 × 120 = 360.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 476,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -138,5 +160,6 @@
  "carte": 476,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-20"
 }

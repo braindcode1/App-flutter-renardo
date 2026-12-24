@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Pour se repérer dans le temps, les humains ont inventé le calendrier.",
+   "texte": "Pour se repérer dans le temps, les humains ont inventé le calendrier. Une année a 12 mois, de janvier à décembre.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,28 +35,7 @@
    }
   },
   {
-   "texte": "Une année a 12 mois, de janvier à décembre.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "année",
-     "12 mois"
-    ]
-   }
-  },
-  {
-   "texte": "Un mois est fait de semaines.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "semaine"
-    ]
-   }
-  },
-  {
-   "texte": "Une semaine a 7 jours : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.",
+   "texte": "Un mois est fait de semaines. Une semaine a 7 jours : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -75,7 +54,9 @@
      "journée",
      "24 heures",
      "montre",
-     "réveil"
+     "réveil",
+     "pendule",
+     "sablier"
     ]
    }
   },
@@ -83,8 +64,13 @@
    "texte": "Un sablier mesure le temps avec du sable qui coule tout doucement d'un côté à l'autre.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 43,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -118,5 +104,6 @@
  "carte": 43,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-12"
 }

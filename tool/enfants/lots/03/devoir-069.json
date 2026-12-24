@@ -38,12 +38,11 @@
    "texte": "Un petit chiffre placé avant un grand se retire : IV = 4, IX = 9, XIV = 14.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "I",
-     "V",
-     "X",
-     "L"
+    "type": "image",
+    "src": 69,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -51,12 +50,12 @@
    "texte": "Nous vivons au XXIe siècle, qui a commencé en 2001.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "I",
-     "V",
-     "X",
-     "L"
+    "type": "mot",
+    "mot": "XXIe siècle",
+    "src": 69,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -66,36 +65,21 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "I",
-     "V",
-     "L",
-     "C"
+     "Antiquité",
+     "naissance de l'écriture"
     ]
    }
   },
   {
-   "texte": "Elle se termine en 395 ou 476 après Jésus-Christ.",
+   "texte": "Elle se termine en 395 ou 476 après Jésus-Christ. Le Moyen Âge se termine en 1453 ou 1492, au début des Temps modernes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "I",
-     "L",
-     "C",
-     "M"
-    ]
-   }
-  },
-  {
-   "texte": "Le Moyen Âge se termine en 1453 ou 1492, au début des Temps modernes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "I",
-     "L",
-     "M",
-     "Moyen Âge"
+     "395 ou 476",
+     "Moyen Âge",
+     "1453 ou 1492",
+     "Temps modernes"
     ]
    }
   },
@@ -105,26 +89,29 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "I",
-     "L",
-     "C",
-     "M"
+     "époque contemporaine",
+     "1789 ou 1815"
     ]
    }
   },
   {
-   "texte": "Avant Jésus-Christ, on compte les années à l'envers :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Il y a deux dates possibles à chaque fois, car les historiens en débattent !",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "image",
+    "src": 69,
+    "zoom": [
+     70,
+     45
+    ]
    }
   },
   {
-   "texte": "l'an 3000 avant Jésus-Christ est plus ancien que l'an 1000 avant Jésus-Christ.",
+   "texte": "Avant Jésus-Christ, on compte les années à l'envers : l'an 3000 avant Jésus-Christ est plus ancien que l'an 1000 avant Jésus-Christ.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 69,
     "zoom": [
      60,
@@ -148,11 +135,11 @@
     "type": "mots",
     "mots": [
      "chiffres romains",
-     "I",
-     "V",
-     "X",
-     "L",
-     "C"
+     "XXIe siècle",
+     "Antiquité",
+     "naissance de l'écriture",
+     "395 ou 476",
+     "Moyen Âge"
     ]
    }
   }
@@ -163,5 +150,6 @@
  "carte": 69,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-10"
 }

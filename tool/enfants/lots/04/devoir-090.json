@@ -35,51 +35,43 @@
    }
   },
   {
-   "texte": "I am in Australia. At the zoo, I can see kangaroos, koalas, snakes and crocodiles.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "koala",
-     "crocodile",
-     "kangaroo"
-    ]
-   }
-  },
-  {
-   "texte": "See you soon. Tom. En français : « Bonjour à tous ! Je suis en Australie. Au zoo,",
+   "texte": "I am in Australia. At the zoo, I can see kangaroos, koalas, snakes and crocodiles. See you soon. Tom.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 90,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "je peux voir des kangourous, des koalas,",
+   "texte": "En français : « Bonjour à tous ! Je suis en Australie. »",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "koala"
+    "type": "image",
+    "src": 90,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "des serpents et des crocodiles. À bientôt. Tom. » Beaucoup de mots ressemblent au français :",
+   "texte": "« Au zoo, je peux voir des kangourous, des koalas, des serpents et des crocodiles. À bientôt. Tom. »",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "crocodile"
+    "type": "image",
+    "src": 90,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "koala, crocodile, kangaroo.",
+   "texte": "Beaucoup de mots ressemblent au français : koala, crocodile, kangaroo.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -94,9 +86,27 @@
    "texte": "Sur une carte de vœux, on écrit : Happy New Year! (bonne année !).",
    "etape": "3. J'explique",
    "dessin": {
+    "type": "mot",
+    "mot": "Happy New Year!",
+    "src": 90,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "L'anglais se parle dans beaucoup de pays : le Royaume-Uni, l'Irlande, les États-Unis, le Canada, l'Australie, l'Inde…",
+   "etape": "3. J'explique",
+   "dessin": {
     "type": "mots",
     "mots": [
-     "Happy New Year!"
+     "le Royaume-Uni",
+     "l'Irlande",
+     "les États-Unis",
+     "le Canada",
+     "l'Australie",
+     "l'Inde"
     ]
    }
   },
@@ -104,8 +114,13 @@
    "texte": "En Australie, les saisons sont à l'envers des nôtres : à Noël, c'est l'été !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 90,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -137,5 +152,6 @@
  "carte": 90,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-31"
 }

@@ -10,35 +10,37 @@
  "accroche": "Raconter avec des images",
  "pages": [
   {
-   "texte": "On peut raconter sans presque écrire, avec des images.",
+   "texte": "On peut raconter sans presque écrire, avec des images. Dans une bande dessinée, chaque image est une case.",
    "dessin": {
     "type": "image",
     "src": 570
    }
   },
   {
-   "texte": "Dans une bande dessinée, chaque image est une case.",
+   "texte": "On la lit de gauche à droite, puis de haut en bas. Pour un récit en trois cases, pense à : avant, pendant, après.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "bande dessinée",
-     "case"
+     "avant",
+     "pendant",
+     "après"
     ]
    }
   },
   {
-   "texte": "On la lit de gauche à droite, puis de haut en bas.",
+   "texte": "Case 1 : un chat regarde une pelote. Case 2 : il saute ! Case 3 : il est tout emmêlé.",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "case",
     "src": 570,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "La tapisserie de Bayeux raconte en images la conquête de l'Angleterre en 1066.",
+   "texte": "La tapisserie de Bayeux raconte en images la conquête de l'Angleterre en 1066. C'est une broderie de près de 70 mètres de long !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +53,6 @@
  "carte": 570,
  "pays": "ht",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-11"
 }

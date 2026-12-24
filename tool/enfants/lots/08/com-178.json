@@ -10,34 +10,34 @@
  "accroche": "Classer et lire un arbre de parenté",
  "pages": [
   {
-   "texte": "Pour classer les êtres vivants, on cherche les attributs qu'ils partagent :",
+   "texte": "Pour classer les êtres vivants, on cherche les attributs qu'ils partagent : squelette interne, quatre membres, plumes, poils.",
    "dessin": {
     "type": "image",
     "src": 506
    }
   },
   {
-   "texte": "squelette interne, quatre membres, plumes, poils.",
+   "texte": "Deux espèces qui ont en commun un attribut hérité ont aussi un ancêtre commun. Un arbre de parenté montre cela.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "squelette interne",
-     "quatre membres",
-     "poils"
+     "ancêtre commun",
+     "arbre de parenté"
     ]
    }
   },
   {
-   "texte": "Deux espèces qui ont en commun un attribut hérité ont aussi un ancêtre commun.",
+   "texte": "Au bout des branches, on place les espèces. Chaque embranchement représente un ancêtre commun.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "ancêtre commun"
+     "ancêtre commun",
+     "embranchement"
     ]
    }
   },
   {
-   "texte": "Le crocodile est plus proche parent du moineau que du lézard !",
+   "texte": "Le crocodile est plus proche parent du moineau que du lézard ! Les oiseaux et les crocodiles ont un ancêtre commun plus récent.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +50,6 @@
  "carte": 506,
  "pays": "nz",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-27"
 }

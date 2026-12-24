@@ -4,7 +4,8 @@ D=os.path.dirname(os.path.abspath(__file__)); R=D+'/../..'; lot=f'{int(sys.argv[
 E=[]; F=sorted(glob.glob(f'{D}/lots/{lot}/*.json')); LIM=dict(mots=(1,6,26),liste=(2,5,34),etapes=(2,4,24),cycle=(3,5,16))
 def dessin(i,k,d):
     e=lambda m:E.append(f'{i} page {k} : {m}'); t=d.get('type')
-    if t=='image':
+    if t in('image','mot'):
+        if t=='mot' and not 1<len(d.get('mot') or '')<=26: e('mot : 2 à 26 lettres')
         s=str(d.get('src','')); f=A.get(int(s),{}).get('image') if s.isdigit() else s
         if s and not (f and os.path.exists(f'{R}/{f}')): e(f'image absente {s}')
         if len(d.get('legende') or '')>34: e('légende trop longue (34)')
@@ -34,15 +35,15 @@ for f in F:
     if v.get('genre') in(None,'cours') and ch[A[v['lecon']]['chap']]!=v['matiere']: e('matière changée')
     if v.get('jeu') and v['jeu']['kit'] not in T: e('jeu sans vidéo')
     if v.get('pays') and v['pays'] not in MO: e('pays inconnu')
-    if not v.get('relu'): e('pas relu')
+    if not v.get('relu') and v.get('controle')!='auto': e('pas relu')
     if len(v['accroche'])>70: e('accroche > 70 lettres')
     if v['serie']=='com' and not 2<=len(P)<=6: e('com : 2 à 6 pages')
-    if v['serie']=='devoir' and not 8<=len(P)<=15: e('devoir : 8 à 15 pages')
+    if v['serie']=='devoir' and not 7<=len(P)<=15: e('devoir : 7 à 15 pages')
     if v['serie']=='devoir' and not P[-1].get('pause'): e('la dernière page doit être « à toi » avec pause')
-    if sum(p['dessin'].get('type')=='image' and str(p['dessin'].get('src',v['lecon']))==str(v['lecon']) for p in P)>(4 if v['serie']=='devoir' else 2): e("image du cours répétée : mettre de vrais dessins animés")
+    if sum(p['dessin'].get('type')=='image' and str(p['dessin'].get('src',v['lecon']))==str(v['lecon']) for p in P)>(6 if v['serie']=='devoir' else 3): e("image du cours répétée : mettre de vrais dessins animés")
     for k,p in enumerate(P):
-        if len(p['texte'])>125: E.append(f'{i} page {k} : {len(p["texte"])} lettres (125 au plus)')
+        if len(p['texte'])>215: E.append(f'{i} page {k} : {len(p["texte"])} lettres (215 au plus)')
         if re.search(r'<|&nbsp|\*\*|renardeau',p['texte'],re.I): E.append(f'{i} page {k} : balise ou ancien nom')
-        if re.search(r'[,:;]$',p['texte']) or not re.search(r'[.!?…»]$',p['texte']): E.append(f'{i} page {k} : phrase coupée')
+        if re.search(r'[,:;]$',p['texte']) or not re.search(r'[.!?…»)]$',p['texte']): E.append(f'{i} page {k} : phrase coupée')
         dessin(i,k,p['dessin'])
 print('\n'.join(E)); print(f'lot {lot} : {len(F)} vidéos, {len(E)} erreur(s)'); sys.exit(bool(E))

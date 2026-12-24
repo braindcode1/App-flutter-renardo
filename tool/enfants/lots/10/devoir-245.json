@@ -38,53 +38,37 @@
    "texte": "Chaque commune a sa mairie, aussi appelée hôtel de ville.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "mairie"
-    ]
-   }
-  },
-  {
-   "texte": "Les électeurs de la commune élisent le conseil municipal pour 6 ans.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "conseil municipal",
-     "6 ans"
-    ]
-   }
-  },
-  {
-   "texte": "Ensuite, le conseil municipal élit le maire.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "conseil municipal",
-     "maire"
-    ]
-   }
-  },
-  {
-   "texte": "Le maire et son conseil s'occupent de la vie de tous les jours : les écoles maternelles",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "maire"
-    ]
-   }
-  },
-  {
-   "texte": "et élémentaires, la cantine, les parcs, les routes de la commune, la bibliothèque.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "mairie",
     "src": 245,
     "zoom": [
-     30,
-     40
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Les électeurs de la commune élisent le conseil municipal pour 6 ans. Ensuite, le conseil municipal élit le maire.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "conseil municipal",
+     "6 ans",
+     "maire"
+    ]
+   }
+  },
+  {
+   "texte": "Le maire et son conseil s'occupent de la vie de tous les jours : les écoles maternelles et élémentaires, la cantine, les parcs, les routes de la commune, la bibliothèque.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "maire",
+    "src": 245,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -92,9 +76,38 @@
    "texte": "Le maire célèbre aussi les mariages et enregistre les naissances.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "maire"
+    "type": "mot",
+    "mot": "maire",
+    "src": 245,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Lors des cérémonies, il porte une écharpe tricolore, bleu, blanc, rouge.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "écharpe tricolore",
+    "src": 245,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Dans certaines communes, les élèves élisent même un conseil municipal des enfants !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "conseil municipal",
+    "src": 245,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -102,8 +115,13 @@
    "texte": "Certaines communes françaises comptent moins de dix habitants, alors que Paris en compte plus de deux millions.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 245,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -137,5 +155,6 @@
  "carte": 245,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-02"
 }

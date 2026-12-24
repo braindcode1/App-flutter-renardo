@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : D'où viennent les aliments ?.",
+   "texte": "Aujourd'hui, je vous présente : D'où viennent les aliments ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -35,24 +35,15 @@
    }
   },
   {
-   "texte": "D'autres viennent des animaux : le lait de la vache ou de la chèvre,",
+   "texte": "D'autres viennent des animaux : le lait de la vache ou de la chèvre, les œufs de la poule, le miel des abeilles, la viande et le poisson.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "animaux"
-    ]
-   }
-  },
-  {
-   "texte": "les œufs de la poule, le miel des abeilles, la viande et le poisson.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "animaux",
     "src": 389,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
@@ -69,50 +60,34 @@
    }
   },
   {
-   "texte": "Souvent, l'aliment est transformé avant d'arriver dans ton assiette :",
+   "texte": "Souvent, l'aliment est transformé avant d'arriver dans ton assiette : le blé est moulu en farine, puis la farine devient du pain ou des pâtes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "transformé"
-    ]
-   }
-  },
-  {
-   "texte": "le blé est moulu en farine, puis la farine devient du pain ou des pâtes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "transformé",
      "farine"
     ]
    }
   },
   {
-   "texte": "Le lait devient du beurre, du yaourt ou du fromage.",
+   "texte": "Le lait devient du beurre, du yaourt ou du fromage. Les fèves de cacao, qui poussent sur un arbre, deviennent du chocolat.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 389,
     "zoom": [
-     70,
-     45
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "En France métropolitaine,",
+   "texte": "En France métropolitaine, la plus grande partie du sucre est fabriquée à partir d'une grosse racine : la betterave sucrière.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "la plus grande partie du sucre est fabriquée à partir d'une grosse racine : la betterave sucrière.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 389,
     "zoom": [
      60,
@@ -151,5 +126,6 @@
  "carte": 389,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-24"
 }

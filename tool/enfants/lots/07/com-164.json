@@ -17,26 +17,29 @@
    }
   },
   {
-   "texte": "Le meilleur moyen de retenir, c'est de se tester.",
+   "texte": "Le meilleur moyen de retenir, c'est de se tester. Lis ta leçon, puis ferme ton cahier.",
    "dessin": {
     "type": "mots",
     "mots": [
      "retenir",
-     "se tester"
-    ]
-   }
-  },
-  {
-   "texte": "Lis ta leçon, puis ferme ton cahier.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "se tester",
      "ferme ton cahier"
     ]
    }
   },
   {
-   "texte": "Des chercheurs ont montré que se tester sur une leçon aide davantage à la retenir",
+   "texte": "Pose-toi une question : « Combien de pattes a une araignée ? » Essaie de répondre dans ta tête ou à voix haute.",
+   "dessin": {
+    "type": "image",
+    "src": 358,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Des chercheurs ont montré que se tester sur une leçon aide davantage à la retenir que la relire plusieurs fois : on appelle cela « l'effet de test ».",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +52,6 @@
  "carte": 358,
  "pays": "sd",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-13"
 }

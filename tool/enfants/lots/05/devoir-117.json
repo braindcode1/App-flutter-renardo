@@ -27,24 +27,11 @@
    }
   },
   {
-   "texte": "Des synonymes ont un sens proche : content et joyeux.",
+   "texte": "Des synonymes ont un sens proche : content et joyeux. Des antonymes ont un sens contraire : content et triste.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 117
-   }
-  },
-  {
-   "texte": "Des antonymes ont un sens contraire : content et triste.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "content",
-     "antonymes",
-     "content",
-     "triste"
-    ]
    }
   },
   {
@@ -62,9 +49,12 @@
    "texte": "Une souris, c'est un petit animal, mais aussi l'objet qui fait bouger la flèche sur l'écran.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "souris"
+    "type": "mot",
+    "mot": "souris",
+    "src": 117,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -72,10 +62,12 @@
    "texte": "Une feuille pousse sur un arbre, ou se glisse dans un cahier.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "feuille",
-     "re"
+    "type": "mot",
+    "mot": "feuille",
+    "src": 117,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -83,10 +75,12 @@
    "texte": "Pour trouver le bon sens, on regarde le contexte, c'est-à-dire les mots autour.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "contexte",
-     "re"
+    "type": "mot",
+    "mot": "contexte",
+    "src": 117,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -96,26 +90,18 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "radical",
-     "préfixes",
-     "suffixes",
-     "re"
+     "faire",
+     "refaire",
+     "défaire"
     ]
    }
   },
   {
-   "texte": "En mathématiques, une « opération » est un calcul ; à l'hôpital,",
+   "texte": "En mathématiques, une « opération » est un calcul ; à l'hôpital, c'est une intervention du chirurgien : un mot change de sens selon la discipline.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "c'est une intervention du chirurgien : un mot change de sens selon la discipline.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 117,
     "zoom": [
      60,
@@ -154,5 +140,6 @@
  "carte": 117,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-27"
 }

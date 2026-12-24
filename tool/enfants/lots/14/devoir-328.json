@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "La Terre tourne sur elle-même comme une toupie,",
+   "texte": "La Terre tourne sur elle-même comme une toupie, autour d'un axe imaginaire qui passe par le pôle Nord et le pôle Sud.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 328
-   }
-  },
-  {
-   "texte": "autour d'un axe imaginaire qui passe par le pôle Nord et le pôle Sud.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "axe",
-     "pôle Nord",
-     "pôle Sud"
-    ]
    }
   },
   {
@@ -53,14 +41,23 @@
     "type": "mots",
     "mots": [
      "24 heures",
-     "journée",
-     "jour",
-     "est"
+     "journée"
     ]
    }
   },
   {
-   "texte": "Le Soleil n'éclaire qu'une moitié de la Terre à la fois.",
+   "texte": "Le Soleil n'éclaire qu'une moitié de la Terre à la fois. Du côté éclairé, c'est le jour ; de l'autre côté, c'est la nuit.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "jour",
+     "nuit"
+    ]
+   }
+  },
+  {
+   "texte": "En tournant, nous passons de l'un à l'autre.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -72,53 +69,49 @@
    }
   },
   {
-   "texte": "Du côté éclairé, c'est le jour ; de l'autre côté, c'est la nuit.",
+   "texte": "Le matin, le Soleil semble se lever du côté de l'est ; le soir, il semble se coucher du côté de l'ouest.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "jour",
-     "nuit",
-     "est"
+    "type": "mot",
+    "mot": "ouest",
+    "src": 328,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "En tournant, nous passons de l'un à l'autre.",
+   "texte": "En réalité, ce n'est pas le Soleil qui tourne autour de nous : c'est la Terre qui tourne !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 328,
     "zoom": [
-     30,
-     40
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Le matin, le Soleil semble se lever du côté de l'est ; le soir, il semble se coucher du côté de l'ouest.",
+   "texte": "Quand il est midi en France, il fait nuit de l'autre côté de la Terre, en Nouvelle-Calédonie par exemple.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "est",
-     "ouest"
+    "type": "mot",
+    "mot": "nuit",
+    "src": 328,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Près du pôle Nord, en été, le Soleil ne se couche pas pendant des semaines :",
+   "texte": "Près du pôle Nord, en été, le Soleil ne se couche pas pendant des semaines : on appelle cela le soleil de minuit.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "on appelle cela le soleil de minuit.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 328,
     "zoom": [
      60,
@@ -157,5 +150,6 @@
  "carte": 328,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-24"
 }

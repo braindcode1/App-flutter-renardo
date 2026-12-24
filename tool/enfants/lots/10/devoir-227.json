@@ -38,9 +38,12 @@
    "texte": "Ta main peut se tromper : pour être précis, on utilise un thermomètre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "thermomètre"
+    "type": "mot",
+    "mot": "thermomètre",
+    "src": 227,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -48,9 +51,12 @@
    "texte": "Dans un thermomètre à liquide, un liquide coloré est enfermé dans un tube très fin.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "thermomètre"
+    "type": "mot",
+    "mot": "thermomètre",
+    "src": 227,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -78,7 +84,7 @@
    }
   },
   {
-   "texte": "La température se mesure en degrés Celsius (°C).",
+   "texte": "La température se mesure en degrés Celsius (°C). Exemples : ton corps est à environ 37 °C, une classe à environ 20 °C.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -89,7 +95,7 @@
    }
   },
   {
-   "texte": "Exemples : ton corps est à environ 37 °C, une classe à environ 20 °C.",
+   "texte": "Sous 0 °C, on dit « moins » : -5 °C se lit « moins cinq degrés ». C'est plus froid que 0 °C.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -104,20 +110,21 @@
    "texte": "Le degré Celsius porte le nom d'Anders Celsius, un savant suédois.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 227,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "Au début, son échelle était à l'envers : 0 pour l'eau qui bout et 100 pour la glace !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 227,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -150,5 +157,6 @@
  "carte": 227,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-15"
 }

@@ -28,7 +28,19 @@
    }
   },
   {
-   "texte": "Environ un quart des Pays-Bas se trouve sous le niveau de la mer.",
+   "texte": "Alors, dans plusieurs régions d'Asie, on a construit des terrasses : des champs plats, posés comme des marches d'escalier et tenus par de petits murs.",
+   "dessin": {
+    "type": "mot",
+    "mot": "terrasses",
+    "src": 537,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Environ un quart des Pays-Bas se trouve sous le niveau de la mer. Sans les digues et les pompes, une partie du pays serait sous l'eau !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -41,5 +53,6 @@
  "carte": 537,
  "pays": "td",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-04"
 }

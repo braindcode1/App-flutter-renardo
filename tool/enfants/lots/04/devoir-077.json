@@ -38,9 +38,12 @@
    "texte": "Les Romains appellent Gaulois les Celtes des Gaules.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Gaulois"
+    "type": "mot",
+    "mot": "Gaulois",
+    "src": 77,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -57,42 +60,50 @@
    }
   },
   {
-   "texte": "Ce sont d'habiles agriculteurs et artisans : ils travaillent le fer, le bronze et l'or.",
+   "texte": "Ce sont d'habiles agriculteurs et artisans : ils travaillent le fer, le bronze et l'or. Leurs prêtres sont les druides.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "artisans"
-    ]
-   }
-  },
-  {
-   "texte": "Leurs prêtres sont les druides.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "artisans",
      "druides"
     ]
    }
   },
   {
-   "texte": "Les Celtes commercent avec les Grecs : vers 600 avant Jésus-Christ,",
+   "texte": "Les Celtes commercent avec les Grecs : vers 600 avant Jésus-Christ, des colons grecs fondent Massalia (Marseille).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "600 avant Jésus-Christ"
+     "600 avant Jésus-Christ",
+     "Massalia"
     ]
    }
   },
   {
-   "texte": "des colons grecs fondent Massalia (Marseille).",
+   "texte": "Les tombes princières de Vix contiennent des objets venus de Méditerranée.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Massalia"
+    "type": "mot",
+    "mot": "Vix",
+    "src": 77,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "En 52 avant Jésus-Christ, Jules César est vainqueur de Vercingétorix : les Gaules entrent peu à peu dans le monde romain.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "52 avant Jésus-Christ",
+    "src": 77,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -100,8 +111,13 @@
    "texte": "Paris vient des Parisii, Reims des Rèmes, Amiens des Ambiens et l'Auvergne des Arvernes !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 77,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -135,5 +151,6 @@
  "carte": 77,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-18"
 }

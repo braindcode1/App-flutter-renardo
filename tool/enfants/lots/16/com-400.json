@@ -10,14 +10,14 @@
  "accroche": "La biodiversité et sa protection",
  "pages": [
   {
-   "texte": "La biodiversité, c'est la variété de tous les êtres vivants :",
+   "texte": "La biodiversité, c'est la variété de tous les êtres vivants : plantes, animaux, champignons, micro-organismes.",
    "dessin": {
     "type": "image",
     "src": 214
    }
   },
   {
-   "texte": "plantes, animaux, champignons, micro-organismes.",
+   "texte": "Dans une mare, on trouve des grenouilles, des libellules, des nénuphars…",
    "dessin": {
     "type": "image",
     "src": 214,
@@ -28,18 +28,17 @@
    }
   },
   {
-   "texte": "Dans une mare, on trouve des grenouilles, des libellules, des nénuphars…",
+   "texte": "Chaque espèce a sa place : l'abeille pollinise les fleurs, le hérisson mange des limaces, le ver de terre aère le sol.",
    "dessin": {
-    "type": "image",
-    "src": 214,
-    "zoom": [
-     50,
-     70
+    "type": "mots",
+    "mots": [
+     "espèce",
+     "pollinise"
     ]
    }
   },
   {
-   "texte": "La France compte onze parcs nationaux ; le plus récent,",
+   "texte": "La France compte onze parcs nationaux. Le plus récent, le parc national de forêts, a été créé en 2019 entre la Champagne et la Bourgogne.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -52,5 +51,6 @@
  "carte": 214,
  "pays": "sa",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-04"
 }

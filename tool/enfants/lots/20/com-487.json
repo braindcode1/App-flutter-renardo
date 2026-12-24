@@ -10,21 +10,10 @@
  "accroche": "Trapèze, pentagone, hexagone",
  "pages": [
   {
-   "texte": "Un polygone est une figure fermée dont tous les côtés sont droits.",
+   "texte": "Un polygone est une figure fermée dont tous les côtés sont droits. Son nom dépend souvent du nombre de côtés.",
    "dessin": {
     "type": "image",
     "src": 460
-   }
-  },
-  {
-   "texte": "Son nom dépend souvent du nombre de côtés.",
-   "dessin": {
-    "type": "image",
-    "src": 460,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -39,7 +28,19 @@
    }
   },
   {
-   "texte": "« Penta » veut dire cinq en grec, et « hexa » veut dire six.",
+   "texte": "Le trapèze est un quadrilatère qui a deux côtés parallèles, appelés les bases.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "quadrilatère",
+     "trapèze",
+     "parallèles",
+     "bases"
+    ]
+   }
+  },
+  {
+   "texte": "« Penta » veut dire cinq en grec, et « hexa » veut dire six. C'est pour cela que la France, qui a à peu près six côtés, est surnommée l'Hexagone.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -52,5 +53,6 @@
  "carte": 460,
  "pays": "nl",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-01"
 }

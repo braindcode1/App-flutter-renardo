@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : Où vivent les habitants de la France ?.",
+   "texte": "Aujourd'hui, je vous présente : Où vivent les habitants de la France ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "La France compte environ 68 millions d'habitants.",
+   "texte": "La France compte environ 68 millions d'habitants. Ils ne sont pas répartis de la même façon partout.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 307
-   }
-  },
-  {
-   "texte": "Ils ne sont pas répartis de la même façon partout.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 307,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -61,9 +49,12 @@
    "texte": "Les plus grandes villes sont Paris, Marseille, Lyon et Toulouse.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Paris"
+    "type": "mot",
+    "mot": "Paris",
+    "src": 307,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -71,14 +62,17 @@
    "texte": "Beaucoup de gens vivent aussi au bord de la mer, sur le littoral, et dans les grandes vallées.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "littoral"
+    "type": "mot",
+    "mot": "littoral",
+    "src": 307,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Les montagnes et certaines campagnes ont moins d'habitants :",
+   "texte": "Les montagnes et certaines campagnes ont moins d'habitants : les villages y sont petits et souvent éloignés les uns des autres.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -89,10 +83,24 @@
    }
   },
   {
-   "texte": "les villages y sont petits et souvent éloignés les uns des autres.",
+   "texte": "Quand beaucoup de personnes vivent sur un petit espace, on dit que la région est très peuplée.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "très peuplée",
+    "src": 307,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Quand il y a peu de monde, elle est peu peuplée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "peu peuplée",
     "src": 307,
     "zoom": [
      70,
@@ -101,18 +109,11 @@
    }
   },
   {
-   "texte": "La France compte près de 35 000 communes :",
+   "texte": "La France compte près de 35 000 communes : certaines sont de très grandes villes, d'autres de tout petits villages.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "certaines sont de très grandes villes, d'autres de tout petits villages.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 307,
     "zoom": [
      60,
@@ -151,5 +152,6 @@
  "carte": 307,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-03"
 }

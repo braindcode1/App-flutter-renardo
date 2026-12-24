@@ -35,33 +35,36 @@
    }
   },
   {
-   "texte": "Le début répond à qui, où et quand : « Un matin,",
+   "texte": "Le début répond à qui, où et quand : « Un matin, Lili trouve une vieille carte dans le jardin. »",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "début",
-     "qui",
      "où",
      "quand"
     ]
    }
   },
   {
-   "texte": "Lili trouve une vieille carte dans le jardin. » Ensuite arrive un problème :",
+   "texte": "Ensuite arrive un problème : « Mais une partie de la carte est déchirée ! »",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "problème"
+    "type": "mot",
+    "mot": "problème",
+    "src": 421,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "« Mais une partie de la carte est déchirée ! » C'est le moment le plus important :",
+   "texte": "C'est le moment le plus important : sans problème, il n'y a pas d'aventure.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "problème",
     "src": 421,
     "zoom": [
      25,
@@ -70,17 +73,7 @@
    }
   },
   {
-   "texte": "sans problème, il n'y a pas d'aventure.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "problème"
-    ]
-   }
-  },
-  {
-   "texte": "Enfin, la fin donne la solution : « Lili regarde le vieux puits, reconnaît le dessin",
+   "texte": "Enfin, la fin donne la solution : « Lili regarde le vieux puits, reconnaît le dessin et creuse au bon endroit. »",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -91,15 +84,26 @@
    }
   },
   {
-   "texte": "et creuse au bon endroit. » Avant d'écrire, remplis un plan avec trois cases : début, problème, fin.",
+   "texte": "Avant d'écrire, remplis un plan avec trois cases : début, problème, fin. Écris une ou deux phrases par case.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "début",
      "problème",
+     "fin"
+    ]
+   }
+  },
+  {
+   "texte": "Garde le même temps et les mêmes personnages. Puis ajoute un titre qui donne envie, sans raconter la fin !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
      "fin",
-     "plan"
+     "même temps",
+     "titre"
     ]
    }
   },
@@ -107,8 +111,13 @@
    "texte": "Dans L'Île au trésor, un roman écrit il y a plus de cent ans, l'aventure commence aussi avec une carte.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 421,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -127,11 +136,11 @@
     "type": "mots",
     "mots": [
      "début",
-     "qui",
      "où",
      "quand",
      "problème",
-     "fin"
+     "fin",
+     "solution"
     ]
    }
   }
@@ -142,5 +151,6 @@
  "carte": 421,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-25"
 }

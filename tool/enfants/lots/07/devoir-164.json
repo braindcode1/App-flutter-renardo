@@ -38,9 +38,12 @@
    "texte": "Pour la mesurer, on compte combien de carreaux identiques il faut pour la recouvrir.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "carreaux"
+    "type": "mot",
+    "mot": "carreaux",
+    "src": 164,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -51,29 +54,16 @@
     "type": "mots",
     "mots": [
      "aire",
-     "1 centimètre carré",
-     "aire"
+     "1 centimètre carré"
     ]
    }
   },
   {
-   "texte": "Deux figures peuvent avoir la même aire mais des formes différentes,",
+   "texte": "Deux figures peuvent avoir la même aire mais des formes différentes, et un même périmètre mais des aires différentes !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "aire",
-     "aire"
-    ]
-   }
-  },
-  {
-   "texte": "et un même périmètre mais des aires différentes !",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "aire",
      "aire",
      "périmètre"
     ]
@@ -87,7 +77,6 @@
     "mots": [
      "aire",
      "surface",
-     "aire",
      "périmètre"
     ]
    }
@@ -96,8 +85,13 @@
    "texte": "Les sols des maisons romaines étaient couverts de mosaïques : des milliers de petits carreaux !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 164,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -130,5 +124,6 @@
  "carte": 164,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-13"
 }

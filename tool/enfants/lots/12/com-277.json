@@ -10,32 +10,35 @@
  "accroche": "Une humanité plurielle",
  "pages": [
   {
-   "texte": "Les premiers humains apparaissent en Afrique.",
+   "texte": "Les premiers humains apparaissent en Afrique. Peu à peu, par des migrations, ils se répandent sur d'autres continents.",
    "dessin": {
     "type": "image",
     "src": 70
    }
   },
   {
-   "texte": "Peu à peu, par des migrations, ils se répandent sur d'autres continents.",
+   "texte": "Il a existé plusieurs espèces humaines : c'est une humanité plurielle. En Europe vivait l'homme de Néandertal.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "migrations"
+     "plurielle",
+     "Néandertal"
     ]
    }
   },
   {
-   "texte": "Il a existé plusieurs espèces humaines : c'est une humanité plurielle.",
+   "texte": "Les plus anciennes traces d'Homo sapiens, notre espèce, datent d'environ 300 000 avant Jésus-Christ, dans l'actuel Maroc.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "plurielle"
+     "Homo sapiens",
+     "300 000 avant Jésus-Christ",
+     "Maroc"
     ]
    }
   },
   {
-   "texte": "Néandertal et Homo sapiens ont vécu à la même époque :",
+   "texte": "Néandertal et Homo sapiens ont vécu à la même époque : ils se sont rencontrés en Europe et au Proche-Orient.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +51,6 @@
  "carte": 70,
  "pays": "zm",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-04"
 }

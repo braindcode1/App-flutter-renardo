@@ -10,28 +10,34 @@
  "accroche": "Le musée imaginaire",
  "pages": [
   {
-   "texte": "Un musée imaginaire, c'est réunir des images d'œuvres du monde entier.",
+   "texte": "Un musée imaginaire, c'est réunir des images d'œuvres du monde entier. Pour le ranger, on peut suivre le temps.",
    "dessin": {
     "type": "image",
     "src": 572
    }
   },
   {
-   "texte": "Pour le ranger, on peut suivre le temps.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "temps"
-    ]
-   }
-  },
-  {
-   "texte": "Préhistoire : les chevaux de Lascaux.",
+   "texte": "Préhistoire : les chevaux de Lascaux. Antiquité : la Vénus de Milo, une statue grecque en marbre.",
    "dessin": {
     "type": "mots",
     "mots": [
      "Préhistoire",
-     "Lascaux"
+     "Lascaux",
+     "Antiquité",
+     "Vénus de Milo"
+    ]
+   }
+  },
+  {
+   "texte": "Moyen Âge : les vitraux des cathédrales. Temps modernes : La Joconde de Léonard de Vinci, peinte à la Renaissance.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "temps",
+     "Moyen Âge",
+     "vitraux",
+     "Temps modernes",
+     "La Joconde"
     ]
    }
   },
@@ -49,5 +55,6 @@
  "carte": 572,
  "pays": "mh",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-02"
 }

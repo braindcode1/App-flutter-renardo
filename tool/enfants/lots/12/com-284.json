@@ -10,34 +10,37 @@
  "accroche": "Una carta a un amigo",
  "pages": [
   {
-   "texte": "Pour écrire à un ami, on commence par Querido (ké-ri-do)",
+   "texte": "Pour écrire à un ami, on commence par Querido (ké-ri-do) pour un garçon, Querida pour une fille : « cher », « chère ».",
    "dessin": {
     "type": "image",
     "src": 487
    }
   },
   {
-   "texte": "pour un garçon, Querida pour une fille : « cher », « chère ».",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Querida"
-    ]
-   }
-  },
-  {
-   "texte": "En espagnol, on met ensuite deux points : Querida Ana:.",
+   "texte": "En espagnol, on met ensuite deux points : Querida Ana:. Puis on demande des nouvelles : ¿Qué tal?",
    "dessin": {
     "type": "mots",
     "mots": [
      "Querida",
      "deux points",
-     "Querida Ana:"
+     "Querida Ana",
+     "¿Qué tal?"
     ]
    }
   },
   {
-   "texte": "Una carta est une lettre. Une carte postale se dit una postal,",
+   "texte": "Dis où tu es avec estoy (ès-toï) : Estoy en la playa, « je suis à la plage ». Parle du temps : Hace sol, il y a du soleil.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "estoy",
+     "Estoy en la playa",
+     "Hace sol"
+    ]
+   }
+  },
+  {
+   "texte": "Una carta est une lettre. Une carte postale se dit una postal, et une carte à jouer peut aussi s'appeler una carta.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +53,6 @@
  "carte": 487,
  "pays": "dj",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-11"
 }

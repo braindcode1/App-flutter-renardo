@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Un quadrillage est une grille faite de cases.",
+   "texte": "Un quadrillage est une grille faite de cases. Les cases rangées de gauche à droite forment une ligne.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,27 +35,7 @@
    }
   },
   {
-   "texte": "Les cases rangées de gauche à droite forment une ligne.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "ligne"
-    ]
-   }
-  },
-  {
-   "texte": "Les cases rangées de bas en haut forment une colonne.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "colonne"
-    ]
-   }
-  },
-  {
-   "texte": "Dans notre jardin, les colonnes portent une lettre : A, B, C, D.",
+   "texte": "Les cases rangées de bas en haut forment une colonne. Dans notre jardin, les colonnes portent une lettre : A, B, C, D.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -69,33 +49,52 @@
    "texte": "Les lignes portent un numéro : 1, 2, 3, 4, en partant du bas.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ligne",
-     "numéro"
+    "type": "mot",
+    "mot": "numéro",
+    "src": 442,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Pour nommer une case, on dit la lettre puis le numéro.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "lettre",
-     "numéro"
-    ]
-   }
-  },
-  {
-   "texte": "La coccinelle est en B1 : colonne B, ligne 1.",
+   "texte": "Pour nommer une case, on dit la lettre puis le numéro. La coccinelle est en B1 : colonne B, ligne 1.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "ligne",
      "colonne",
+     "lettre",
+     "numéro",
      "B1"
+    ]
+   }
+  },
+  {
+   "texte": "Elle avance de 2 cases vers la droite : la voilà en D1. Puis elle monte d'une case : elle arrive en D2, sur la fleur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "D2",
+    "src": 442,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Il existe souvent plusieurs chemins pour aller au même endroit !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "plusieurs chemins",
+    "src": 442,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -103,8 +102,13 @@
    "texte": "À la bataille navale, les joueurs utilisent aussi une lettre et un numéro pour désigner une case.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 442,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -138,5 +142,6 @@
  "carte": 442,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-17"
 }

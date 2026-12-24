@@ -47,19 +47,7 @@
    }
   },
   {
-   "texte": "À partir de 1870, la IIIe République vote de grandes lois : la liberté de la presse,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 63,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "puis les lois Ferry (1882) qui rendent l'école gratuite, obligatoire et laïque.",
+   "texte": "À partir de 1870, la IIIe République vote de grandes lois : la liberté de la presse, puis les lois Ferry (1882) qui rendent l'école gratuite, obligatoire et laïque.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -67,7 +55,8 @@
      "lois Ferry",
      "1882",
      "gratuite",
-     "obligatoire"
+     "obligatoire",
+     "laïque"
     ]
    }
   },
@@ -83,24 +72,28 @@
    }
   },
   {
-   "texte": "La République a ses symboles : le drapeau tricolore, le 14 juillet,",
+   "texte": "La République a ses symboles : le drapeau tricolore, le 14 juillet, Marianne, La Marseillaise et la devise « Liberté, Égalité, Fraternité ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "symboles"
+    "type": "mot",
+    "mot": "symboles",
+    "src": 63,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Marianne, La Marseillaise et la devise « Liberté, Égalité, Fraternité ».",
+   "texte": "À la même époque, la France se constitue aussi un vaste empire colonial en Afrique et en Asie.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "empire colonial",
     "src": 63,
     "zoom": [
-     70,
-     45
+     50,
+     50
     ]
    }
   },
@@ -108,8 +101,13 @@
    "texte": "Les femmes ont dû attendre 1944 pour obtenir le droit de vote en France.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 63,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -143,5 +141,6 @@
  "carte": 63,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-04"
 }

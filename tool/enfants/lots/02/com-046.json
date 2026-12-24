@@ -17,26 +17,28 @@
    }
   },
   {
-   "texte": "Mais l'accès à ces besoins n'est pas le même partout.",
+   "texte": "Mais l'accès à ces besoins n'est pas le même partout. L'eau : dans beaucoup de pays, elle coule au robinet.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "soins",
-     "accès"
-    ]
-   }
-  },
-  {
-   "texte": "L'eau : dans beaucoup de pays, elle coule au robinet.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "accès",
      "L'eau"
     ]
    }
   },
   {
-   "texte": "En 2024, environ une personne sur quatre dans le monde n'avait pas chez elle une eau vraiment sûre.",
+   "texte": "Ailleurs, il faut marcher jusqu'à un puits, et l'eau n'est pas toujours propre. L'école : certains enfants n'y vont pas.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "école",
+     "L'eau",
+     "L'école"
+    ]
+   }
+  },
+  {
+   "texte": "En 2024, environ une personne sur quatre dans le monde n'avait pas chez elle une eau vraiment sûre. C'est trop, mais c'est moins qu'avant.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +51,6 @@
  "carte": 525,
  "pays": "gy",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-15"
 }

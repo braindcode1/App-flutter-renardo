@@ -38,26 +38,17 @@
    "texte": "Tous ses points sont à la même distance de A et de B.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "même distance"
-    ]
-   }
-  },
-  {
-   "texte": "Pour la tracer au compas : j'ouvre plus que la moitié de [AB],",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "même distance",
     "src": 470,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "je trace un arc de cercle avec la pointe en A, puis un autre avec la pointe en B, sans changer l'écartement.",
+   "texte": "Pour la tracer au compas : j'ouvre plus que la moitié de [AB], je trace un arc de cercle avec la pointe en A, puis un autre avec la pointe en B, sans changer l'écartement.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -74,44 +65,53 @@
     "type": "image",
     "src": 470,
     "zoom": [
-     75,
-     30
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "La bissectrice d'un angle part du sommet",
+   "texte": "La bissectrice d'un angle part du sommet et le partage en deux angles égaux : un angle de 80° donne deux angles de 40°.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "bissectrice"
-    ]
-   }
-  },
-  {
-   "texte": "et le partage en deux angles égaux : un angle de 80° donne deux angles de 40°.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "bissectrice",
      "deux angles égaux"
     ]
    }
   },
   {
-   "texte": "Les trois médiatrices d'un triangle se coupent en un seul point :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Le cercle, lui, est formé de tous les points à la même distance du centre : cette distance est le rayon.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "même distance",
+     "cercle",
+     "centre",
+     "rayon"
+    ]
    }
   },
   {
-   "texte": "c'est le centre d'un cercle qui passe par les trois sommets.",
+   "texte": "Le diamètre passe par le centre et vaut deux rayons.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "centre",
+     "diamètre",
+     "deux rayons"
+    ]
+   }
+  },
+  {
+   "texte": "Les trois médiatrices d'un triangle se coupent en un seul point : c'est le centre d'un cercle qui passe par les trois sommets.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 470,
     "zoom": [
      60,
@@ -150,5 +150,6 @@
  "carte": 470,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-14"
 }

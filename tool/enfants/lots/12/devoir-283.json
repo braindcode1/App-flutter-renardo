@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Pour qu'une ampoule brille, l'électricité doit faire un tour complet :",
+   "texte": "Pour qu'une ampoule brille, l'électricité doit faire un tour complet : elle part d'une borne de la pile, passe dans l'ampoule et revient par l'autre borne.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,24 +35,15 @@
    }
   },
   {
-   "texte": "elle part d'une borne de la pile, passe dans l'ampoule et revient par l'autre borne.",
+   "texte": "Ce chemin en forme de boucle s'appelle un circuit électrique.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "circuit électrique",
     "src": 283,
     "zoom": [
      70,
      45
-    ]
-   }
-  },
-  {
-   "texte": "Ce chemin en forme de boucle s'appelle un circuit électrique.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "circuit électrique"
     ]
    }
   },
@@ -60,9 +51,12 @@
    "texte": "Avec des fils de connexion, on peut éloigner l'ampoule de la pile.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "fils de connexion"
+    "type": "mot",
+    "mot": "fils de connexion",
+    "src": 283,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -70,47 +64,47 @@
    "texte": "Si la boucle est complète, sans coupure, le circuit est fermé : l'ampoule s'allume.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "fermé"
-    ]
-   }
-  },
-  {
-   "texte": "Si un fil est débranché ou coupé, le circuit est ouvert :",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "ouvert"
-    ]
-   }
-  },
-  {
-   "texte": "l'électricité ne passe plus et l'ampoule reste éteinte.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "fermé",
     "src": 283,
     "zoom": [
-     70,
-     45
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Le mot « électricité » vient du grec « êlektron », qui veut dire « ambre » :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Si un fil est débranché ou coupé, le circuit est ouvert : l'électricité ne passe plus et l'ampoule reste éteinte.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "ouvert",
+    "src": 283,
+    "zoom": [
+     75,
+     30
+    ]
    }
   },
   {
-   "texte": "une résine qui attire les petits objets quand on la frotte.",
+   "texte": "Quand une ampoule ne s'allume pas, on cherche la panne : un fil mal branché, une ampoule grillée ou une pile usée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "un fil mal branché",
+     "une ampoule grillée",
+     "une pile usée"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le mot « électricité » vient du grec « êlektron », qui veut dire « ambre » : une résine qui attire les petits objets quand on la frotte.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 283,
     "zoom": [
      60,
@@ -148,5 +142,6 @@
  "carte": 283,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-10"
 }

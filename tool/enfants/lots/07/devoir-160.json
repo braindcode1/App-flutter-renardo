@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Dans la division de 157 par 4 : 157 est le dividende, 4 le diviseur.",
+   "texte": "Dans la division de 157 par 4 : 157 est le dividende, 4 le diviseur. On cherche le quotient et le reste.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,49 +35,15 @@
    }
   },
   {
-   "texte": "On cherche le quotient et le reste.",
+   "texte": "En 15 dizaines, combien de fois 4 ? 3 fois (12), il reste 3 dizaines. On abaisse le 7 : en 37, combien de fois 4 ?",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "quotient",
-     "reste",
-     "reste"
-    ]
-   }
-  },
-  {
-   "texte": "En 15 dizaines, combien de fois 4 ?",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "reste",
     "src": 160,
     "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "3 fois (12), il reste 3 dizaines.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "reste",
-     "reste"
-    ]
-   }
-  },
-  {
-   "texte": "On abaisse le 7 : en 37, combien de fois 4 ?",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 160,
-    "zoom": [
-     75,
-     30
+     70,
+     45
     ]
    }
   },
@@ -88,8 +54,7 @@
     "type": "mots",
     "mots": [
      "reste",
-     "157 = (4 × 39) + 1",
-     "reste"
+     "157 = (4 × 39) + 1"
     ]
    }
   },
@@ -100,7 +65,6 @@
     "type": "mots",
     "mots": [
      "diviseur",
-     "reste",
      "reste"
     ]
    }
@@ -109,8 +73,13 @@
    "texte": "Nos chiffres et le calcul posé ont été popularisés en Europe par un livre italien de 1202, écrit par Fibonacci.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 160,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -144,5 +113,6 @@
  "carte": 160,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-09"
 }

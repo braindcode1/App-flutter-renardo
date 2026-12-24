@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Lis ce petit texte : « Le lion se réveille. Il a très faim.",
+   "texte": "Lis ce petit texte : « Le lion se réveille. Il a très faim. Le roi de la savane part chercher à manger. »",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,26 +35,12 @@
    }
   },
   {
-   "texte": "Le roi de la savane part chercher à manger. » Les mots il",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Il",
-     "Le roi de la savane",
-     "il",
-     "le roi de la savane"
-    ]
-   }
-  },
-  {
-   "texte": "et le roi de la savane parlent du lion : un bon lecteur relie ces mots entre eux.",
+   "texte": "Les mots il et le roi de la savane parlent du lion : un bon lecteur relie ces mots entre eux.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "Le roi de la savane",
-     "le roi de la savane",
      "lion"
     ]
    }
@@ -63,11 +49,12 @@
    "texte": "Un texte ne dit pas tout : il faut parfois deviner grâce aux indices.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Il",
-     "il",
-     "deviner"
+    "type": "mot",
+    "mot": "deviner",
+    "src": 106,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -75,16 +62,17 @@
    "texte": "Si quelqu'un écrit « J'ai pris mon parapluie », on comprend qu'il pleut.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Il",
-     "il",
-     "pleut"
+    "type": "mot",
+    "mot": "pleut",
+    "src": 106,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Pour lire à voix haute, on fait une pause aux points et aux virgules,",
+   "texte": "Pour lire à voix haute, on fait une pause aux points et aux virgules, et on lit d'un seul souffle les mots qui vont ensemble.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -95,23 +83,16 @@
    }
   },
   {
-   "texte": "et on lit d'un seul souffle les mots qui vont ensemble.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 106,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
    "texte": "Donner un titre à un texte, c'est montrer qu'on a compris l'essentiel de l'histoire.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 106,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -130,11 +111,11 @@
     "type": "mots",
     "mots": [
      "Le lion",
-     "Il",
      "Le roi de la savane",
-     "il",
-     "le roi de la savane",
-     "lion"
+     "lion",
+     "deviner",
+     "pleut",
+     "points"
     ]
    }
   }
@@ -145,5 +126,6 @@
  "carte": 106,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-16"
 }

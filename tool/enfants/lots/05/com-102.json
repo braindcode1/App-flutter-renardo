@@ -29,7 +29,18 @@
    }
   },
   {
-   "texte": "À Londres, le jour de Pancake Day,",
+   "texte": "Les étapes : Take a bowl. (prends un bol), Put the flour in. (mets la farine dedans).",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "flour",
+     "Take a bowl",
+     "Put the flour in"
+    ]
+   }
+  },
+  {
+   "texte": "À Londres, le jour de Pancake Day, il y a des courses où l'on court en faisant sauter une crêpe dans une poêle : la pancake race !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -42,5 +53,6 @@
  "carte": 85,
  "pays": "ie",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-12"
 }

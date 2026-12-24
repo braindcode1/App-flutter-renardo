@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Un planning est un tableau avec les jours de la semaine.",
+   "texte": "Un planning est un tableau avec les jours de la semaine. J'y note mes devoirs, mes activités et les dates importantes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,22 +35,15 @@
    }
   },
   {
-   "texte": "J'y note mes devoirs, mes activités et les dates importantes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "devoirs"
-    ]
-   }
-  },
-  {
    "texte": "Si je dois apprendre une poésie pour vendredi, je ne fais pas tout jeudi soir : je découpe le travail.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "découpe"
+    "type": "mot",
+    "mot": "découpe",
+    "src": 363,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -61,30 +54,21 @@
     "type": "image",
     "src": 363,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "On appelle ça anticiper : prévoir à l'avance.",
+   "texte": "On appelle ça anticiper : prévoir à l'avance. Je garde aussi du temps pour jouer et me reposer.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "anticiper"
-    ]
-   }
-  },
-  {
-   "texte": "Je garde aussi du temps pour jouer et me reposer.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "anticiper",
     "src": 363,
     "zoom": [
-     30,
-     40
+     25,
+     65
     ]
    }
   },
@@ -92,9 +76,12 @@
    "texte": "Chaque jour, je coche ce qui est fait : c'est motivant de voir la liste avancer !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "coche"
+    "type": "mot",
+    "mot": "coche",
+    "src": 363,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -102,8 +89,13 @@
    "texte": "Le mot « semaine » vient du latin septimana, qui veut dire « suite de sept » : une semaine compte sept jours.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 363,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -136,5 +128,6 @@
  "carte": 363,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-29"
 }

@@ -19,6 +19,7 @@ import 'ecrans/visite.dart';
 import 'widgets/sons.dart';
 import 'widgets/voix.dart';
 import 'app/rappels.dart';
+import 'data/devoirs.dart';
 import 'data/personnages.dart';
 
 /// Navigation de l'application (partagée avec le contrôle parental, qui s'affiche au-dessus des écrans).
@@ -35,6 +36,7 @@ Future<void> main() async {
   progres.addListener(() => Equipe.lire(progres)); // un autre enfant : son guide
   await Album.charger();
   await chargerKits();
+  await CarteDevoir.charger();
   await Monde.charger();
   Rappels.suivre(contenu, progres); // rappel du défi à 17 h, s'il est activé
   runApp(RenardeauApp(contenu: contenu, progres: progres));

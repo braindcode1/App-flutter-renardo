@@ -19,9 +19,22 @@
   {
    "texte": "Pour aller mieux, on peut la dire avec des mots.",
    "dessin": {
+    "type": "mot",
+    "mot": "dire avec des mots",
+    "src": 238,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On commence par « Je » : « Je suis en colère parce que tu as pris mon crayon. » « Je suis triste parce que je n'ai pas gagné. » On dit ce qu'on ressent et pourquoi.",
+   "dessin": {
     "type": "mots",
     "mots": [
-     "dire avec des mots"
+     "Je",
+     "pourquoi"
     ]
    }
   },
@@ -39,5 +52,6 @@
  "carte": 238,
  "pays": "at",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-03"
 }

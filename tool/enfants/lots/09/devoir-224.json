@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "L'écureuil a ramassé de l'eau boueuse dans la mare.",
+   "texte": "L'écureuil a ramassé de l'eau boueuse dans la mare. Pour la rendre plus claire, il la filtre.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,49 +35,27 @@
    }
   },
   {
-   "texte": "Pour la rendre plus claire, il la filtre.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "filtre",
-     "filtre"
-    ]
-   }
-  },
-  {
    "texte": "Un filtre a de tout petits trous : l'eau passe, mais les grains de terre restent bloqués.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "filtre",
-     "filtre"
+    "type": "mot",
+    "mot": "filtre",
+    "src": 224,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "On peut utiliser du papier filtre, du coton ou un tissu, posé dans un entonnoir.",
+   "texte": "On peut utiliser du papier filtre, du coton ou un tissu, posé dans un entonnoir. L'eau qui coule en dessous est plus claire.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "filtre",
      "filtre",
      "papier filtre",
      "entonnoir"
-    ]
-   }
-  },
-  {
-   "texte": "L'eau qui coule en dessous est plus claire.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 224,
-    "zoom": [
-     75,
-     30
     ]
    }
   },
@@ -88,7 +66,6 @@
     "type": "mots",
     "mots": [
      "filtre",
-     "filtre",
      "dissous"
     ]
    }
@@ -97,25 +74,33 @@
    "texte": "Et l'eau filtrée n'est pas forcément potable : elle peut contenir des microbes invisibles.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "potable"
+    "type": "mot",
+    "mot": "potable",
+    "src": 224,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Avant d'arriver au robinet,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "On ne la boit jamais ! La filtration sert à séparer un liquide et des petits morceaux solides.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "image",
+    "src": 224,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "l'eau passe souvent à travers de grands filtres remplis de sable dans les usines de traitement de l'eau.",
+   "texte": "Avant d'arriver au robinet, l'eau passe souvent à travers de grands filtres remplis de sable dans les usines de traitement de l'eau.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 224,
     "zoom": [
      60,
@@ -153,5 +138,6 @@
  "carte": 224,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-12"
 }

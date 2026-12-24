@@ -34,13 +34,12 @@
     "mots": [
      "température",
      "courbe",
-     "temps",
-     "température"
+     "temps"
     ]
    }
   },
   {
-   "texte": "L'eau très salée gèle à une température plus basse que l'eau pure.",
+   "texte": "L'eau très salée gèle à une température plus basse que l'eau pure. C'est pourquoi la mer gèle moins facilement qu'un lac.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -53,5 +52,6 @@
  "carte": 519,
  "pays": "tj",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-19"
 }

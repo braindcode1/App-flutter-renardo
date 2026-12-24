@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "Il existe plusieurs genres de textes.",
+   "texte": "Il existe plusieurs genres de textes. Un récit raconte une histoire.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 111
-   }
-  },
-  {
-   "texte": "Un récit raconte une histoire.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "récit"
-    ]
    }
   },
   {
@@ -59,9 +49,12 @@
    "texte": "Au théâtre, les personnages se parlent, et l'on écrit leur nom avant chaque réplique.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "théâtre"
+    "type": "mot",
+    "mot": "théâtre",
+    "src": 111,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -84,8 +77,8 @@
     "type": "image",
     "src": 111,
     "zoom": [
-     30,
-     40
+     75,
+     30
     ]
    }
   },
@@ -101,18 +94,11 @@
    }
   },
   {
-   "texte": "La Fontaine s'est inspiré de fables très anciennes,",
+   "texte": "La Fontaine s'est inspiré de fables très anciennes, écrites il y a plus de deux mille ans par un Grec nommé Ésope.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "écrites il y a plus de deux mille ans par un Grec nommé Ésope.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 111,
     "zoom": [
      60,
@@ -151,5 +137,6 @@
  "carte": 111,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-21"
 }

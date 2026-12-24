@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Un poème est souvent écrit en vers.",
+   "texte": "Un poème est souvent écrit en vers. Un groupe de vers s'appelle une strophe ; une strophe de quatre vers est un quatrain.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,66 +35,27 @@
    }
   },
   {
-   "texte": "Un groupe de vers s'appelle une strophe ; une strophe de quatre vers est un quatrain.",
+   "texte": "Le rythme vient du nombre de syllabes. Lis ces vers de Verlaine : « Il pleure dans mon cœur / Comme il pleut sur la ville ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "vers",
-     "strophe",
-     "quatrain",
-     "e"
-    ]
-   }
-  },
-  {
-   "texte": "Le rythme vient du nombre de syllabes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "rythme",
-     "syllabes",
-     "e",
-     "re"
+     "syllabes"
     ]
    }
   },
   {
-   "texte": "Lis ces vers de Verlaine : « Il pleure dans mon cœur / Comme il pleut sur la ville ».",
+   "texte": "Chacun a six syllabes. Le e compte devant une consonne (pleu-re-dans), mais pas devant une voyelle ni à la fin du vers (ville).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "vers",
-     "e",
-     "re",
-     "e"
-    ]
-   }
-  },
-  {
-   "texte": "Chacun a six syllabes. Le e compte devant une consonne (pleu-re-dans),",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "syllabes",
      "six syllabes",
-     "e",
      "re"
-    ]
-   }
-  },
-  {
-   "texte": "mais pas devant une voyelle ni à la fin du vers (ville).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "vers",
-     "e",
-     "e"
     ]
    }
   },
@@ -104,26 +65,41 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "e",
-     "re",
-     "e",
-     "rimes"
+     "rimes",
+     "plates",
+     "croisées",
+     "embrassées"
     ]
    }
   },
   {
-   "texte": "Un vers de douze syllabes s'appelle un alexandrin.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Le poète joue aussi avec les sons : répéter une consonne est une allitération, répéter une voyelle est une assonance.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "allitération",
+     "assonance"
+    ]
    }
   },
   {
-   "texte": "Un sonnet est un poème de quatorze vers.",
+   "texte": "Certains poèmes n'ont ni rime ni vers réguliers : on parle de vers libres.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vers",
+     "vers libres"
+    ]
+   }
+  },
+  {
+   "texte": "Un vers de douze syllabes s'appelle un alexandrin. Un sonnet est un poème de quatorze vers.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 433,
     "zoom": [
      60,
@@ -162,5 +138,6 @@
  "carte": 433,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-08"
 }

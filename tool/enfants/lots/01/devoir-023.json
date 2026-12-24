@@ -38,9 +38,12 @@
    "texte": "Une IA peut t'aider à trouver des idées de cases spéciales ou à vérifier que tes règles sont claires.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "règles"
+    "type": "mot",
+    "mot": "règles",
+    "src": 23,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -51,8 +54,8 @@
     "type": "image",
     "src": 23,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
@@ -60,8 +63,13 @@
    "texte": "Les créateurs de jeux testent leurs règles des dizaines de fois avec des joueurs avant de les terminer.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 23,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -92,5 +100,6 @@
  "carte": 23,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-23"
 }

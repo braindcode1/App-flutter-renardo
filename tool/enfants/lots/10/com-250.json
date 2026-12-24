@@ -17,27 +17,31 @@
    }
   },
   {
-   "texte": "En 1944, les femmes obtiennent le droit de vote.",
+   "texte": "En 1944, les femmes obtiennent le droit de vote. En 1958, le général de Gaulle fonde la Ve République, celle d'aujourd'hui.",
    "dessin": {
     "type": "mots",
     "mots": [
      "1944",
-     "droit de vote"
-    ]
-   }
-  },
-  {
-   "texte": "En 1958, le général de Gaulle fonde la Ve République, celle d'aujourd'hui.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "droit de vote",
      "1958",
      "Ve République"
     ]
    }
   },
   {
-   "texte": "Le drapeau européen a douze étoiles : ce nombre est un symbole de perfection",
+   "texte": "En 1965, les femmes peuvent travailler et ouvrir un compte en banque sans l'autorisation de leur mari.",
+   "dessin": {
+    "type": "mot",
+    "mot": "1965",
+    "src": 67,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le drapeau européen a douze étoiles : ce nombre est un symbole de perfection et d'unité, il ne change pas avec le nombre de pays.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +54,6 @@
  "carte": 67,
  "pays": "kp",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-07"
 }

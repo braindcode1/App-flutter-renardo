@@ -17,25 +17,29 @@
    }
   },
   {
-   "texte": "Quand elle touche une surface froide, elle se refroidit",
+   "texte": "Quand elle touche une surface froide, elle se refroidit et redevient de l'eau liquide : c'est la condensation.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "froide"
-    ]
-   }
-  },
-  {
-   "texte": "et redevient de l'eau liquide : c'est la condensation.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "froide",
      "condensation"
     ]
    }
   },
   {
-   "texte": "Ton souffle contient de la vapeur d'eau : c'est",
+   "texte": "Les minuscules gouttes forment la buée.",
+   "dessin": {
+    "type": "mot",
+    "mot": "buée",
+    "src": 229,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Ton souffle contient de la vapeur d'eau : c'est pour cela qu'en hiver, on dirait que tu fais de la fumée en respirant.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +52,6 @@
  "carte": 229,
  "pays": "sn",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-07"
 }

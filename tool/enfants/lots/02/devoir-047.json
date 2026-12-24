@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Le passé laisse des traces : des fossiles, des ossements, des grottes peintes, des ruines, des monuments,",
+   "texte": "Le passé laisse des traces : des fossiles, des ossements, des grottes peintes, des ruines, des monuments.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,7 +35,7 @@
    }
   },
   {
-   "texte": "des objets, des écrits, des images, des œuvres d'art et les témoignages des personnes âgées.",
+   "texte": "Il y a aussi des objets, des écrits, des images, des œuvres d'art et les témoignages des personnes âgées.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -43,7 +43,8 @@
      "objets",
      "écrits",
      "images",
-     "œuvres d'art"
+     "œuvres d'art",
+     "témoignages"
     ]
    }
   },
@@ -74,9 +75,12 @@
    "texte": "L'archiviste garde et range les vieux documents.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "archiviste"
+    "type": "mot",
+    "mot": "archiviste",
+    "src": 47,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -84,8 +88,13 @@
    "texte": "Un archéologue fouille très doucement, avec un petit pinceau, pour ne rien abîmer.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 47,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -119,5 +128,6 @@
  "carte": 47,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-16"
 }

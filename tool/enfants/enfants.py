@@ -164,8 +164,8 @@ def bouche(l,ouv,sour):
     fond=bande(h,b,-.0022); dents=bande(lambda t:(t*l*.86,H(t*.86)-.0006),lambda t:(t*l*.86,H(t*.86)-.0006-np.minimum(.011,.36*(H(t*.86)-Bz(t*.86)))*(ouv>.004)),-.0034); langue=bande(lambda t:(t*l*.6,Bz(t*.6)+.42*(H(t*.6)-Bz(t*.6))*(ouv>.004)*np.sqrt(np.maximum(0,1-t*t))),lambda t:(t*l*.6,Bz(t*.6)+.0006),-.0030)
     return np.concatenate([fond,dents,langue])
 FORMES=dict(ouverte=(.043,.04,.012),ronde=(.022,.034,.0),large=(.054,.016,.02),rire=(.06,.05,.026)); REPOS=(.057,0,.027)
-def paupiere(s,ferme):
-    c=OEIL(s); R=np.array([.05,.03,.051])*1.06; V=[]; t0=np.radians(18 if not ferme else 18); t1=np.radians(33 if not ferme else 150)
+def paupiere(s,ferme,cils=False):
+    c=OEIL(s); R=np.array([.05,.03,.051])*1.06; V=[]; t0=np.radians(18 if not ferme else 18); t1=np.radians((46 if not cils else 43) if not ferme else 152)
     for i in range(9):
         th=t0*(1-i/8)*0+t1*i/8
         for q in np.linspace(-1.5,1.5,22): d=np.array([np.sin(q),-np.cos(q)*np.sin(th),np.cos(q)*np.cos(th)]); V.append(c+d*R)
@@ -241,12 +241,14 @@ def fabriquer(C):
     v,t,no=maille(lambda P:cheveux(C,P),.0045,14000 if C['coupe']!='puffs' else 30000); m=np.clip((v[:,2]-.8)/.35,0,1)[:,None]; bruit=(.5+.5*np.sin(v[:,0]*95+np.sin(v[:,2]*28)*2))[:,None]; pose('cheveux',v,t,no,np.clip(ch*((.6 if C['coupe']!='puffs' else .85)+.25*m+.05*bruit),0,1))
     for v,t,no,ton in meches(C): pose('cheveux',v,t,no,np.clip(ch*ton[:,None]+.02*(ton[:,None]-.7),0,1))
     for s in(-1,1):
-        c=OEIL(s); axe=(-s*.03,-1,0); v1,t1,n1,k1=sphere(c,(.05,.03,.051),axe,[(0,.29,'#0b0808'),(.29,.6,C['iris']),(.6,.68,C['iris']),(.68,1.75,'#fbf8f4')]); ax_=np.array(axe,float)/np.linalg.norm(axe); w=(v1-c)/np.array([.05,.03,.051]); an=np.arccos(np.clip(w@ax_,-1,1)); az=np.arctan2(w[:,0],w[:,2]); ir=(np.abs(k1-hx(C['iris'])).sum(1)<1e-6)
-        lum=(1.05-.45*w[:,2]/.6+.13*np.sin(az*17)+.08*np.sin(az*31+1))*np.where(an>.605,.42,1)*np.where(an<.34,.75,1); k1=np.where(ir[:,None],np.clip(hx(C['iris'])*lum[:,None]*1.06+.015,0,1),k1); om=np.clip((w[:,2]-.2)/.8,0,1)*.28*(an>.69); k1=k1*(1-om[:,None]*np.array([.8,1,1])); pose('oeil',v1,t1,n1,k1)
-        for dx,dz,r in((.0125,.016,.0095),(-.012,-.014,.0045)): pose('reflet',*sphere(c+np.array([dx,-.0282,dz]),(r,.002,r),(0,-1,0),[(0,1.57,'#ffffff')],18))
-        a,f=paupiere(s,False),paupiere(s,True); t=tris(22,9); na=normales(a,t); 
+        c=OEIL(s); axe=(-s*.03,-1,0); v1,t1,n1,k1=sphere(c,(.05,.03,.051),axe,[(0,.36,'#0b0808'),(.36,.72,C['iris']),(.72,.8,C['iris']),(.8,1.75,'#fbf8f4')]); ax_=np.array(axe,float)/np.linalg.norm(axe); w=(v1-c)/np.array([.05,.03,.051]); an=np.arccos(np.clip(w@ax_,-1,1)); az=np.arctan2(w[:,0],w[:,2]); ir=(np.abs(k1-hx(C['iris'])).sum(1)<1e-6)
+        lum=(1.05-.45*w[:,2]/.72+.13*np.sin(az*17)+.08*np.sin(az*31+1))*np.where(an>.725,.42,1)*np.where(an<.41,.75,1); k1=np.where(ir[:,None],np.clip(hx(C['iris'])*lum[:,None]*1.06+.015,0,1),k1); om=np.clip((w[:,2]-.2)/.8,0,1)*.28*(an>.81); k1=k1*(1-om[:,None]*np.array([.8,1,1])); pose('oeil',v1,t1,n1,k1)
+        for dx,dz,r in((.0135,.013,.0105),(-.0135,-.016,.005)):
+            v1,t1,n1,k1=sphere(c+np.array([dx,-.0282 if dz>0 else -.0275,dz]),(r,.002,r),(0,-1,0),[(0,1.57,'#ffffff')],18); pose('reflet',v1,t1,n1,k1,dict(clignement=(np.tile([0,.05,0],(len(v1),1)),n1*0)))
+        a,f=paupiere(s,False,C['cils']),paupiere(s,True,C['cils']); t=tris(22,9); na=normales(a,t); 
         if (na*(a-c)).sum()<0: t=t[:,::-1]; na=-na
         nf=normales(f,t); pose('paupiere',a,t,na,peau*np.array([.95,.9,.88]),dict(clignement=(f-a,nf-na)))
+        R_=np.array([.05,.03,.051])*1.05; q_=np.linspace(-1.35,1.35,22); B_=c+np.c_[np.sin(q_),-np.cos(q_)*np.sin(np.radians(140)),np.cos(q_)*np.cos(np.radians(140))]*R_; v1,t1,n1=tube(B_,np.sin(np.linspace(.12,np.pi-.12,22))*.0052); pose('paupiere',v1,t1,n1,peau*np.array([.97,.88,.85]),dict(clignement=(np.tile([0,0,.002],(len(v1),1)),n1*0)))
         L=a.reshape(9,22,3)[-1]; Lf=f.reshape(9,22,3)[-1]; e=.0042 if C['cils'] else .0028; r=np.sin(np.linspace(.15,np.pi-.15,22))*e; v1,t1,n1=tube(L+[0,-.001,0],r); v2,_,n2=tube(Lf+[0,-.001,0],r); pose('paupiere',v1,t1,n1,hx('#1d1412'),dict(clignement=(v2-v1,n2-n1)))
         if C['cils']:
             for q in(16,18,20) if s>0 else (5,3,1): x=L[q]; xf=Lf[q]; d=np.array([s*.013,-.006,.009]); v1,t1,n1=tube([x,x+d*.5,x+d],[.0022,.0016,.0005]); v2,_,n2=tube([xf,xf+d*[.5,.5,-.4],xf+d*[1,1,-.7]],[.0022,.0016,.0005]); pose('paupiere',v1,t1,n1,hx('#1d1412'),dict(clignement=(v2-v1,n2-n1)))
@@ -294,7 +296,7 @@ def fabriquer(C):
         m=dict(name=nom,primitives=ps); cl=prims[groupes[0]][0][4]
         if cl: m['weights']=[0]*len(cl); m['extras']=dict(targetNames=list(cl))
         g['meshes'].append(m); v=dict(g['nodes'][noeud],mesh=len(g['meshes'])-1,name=nom); v.pop('children',None); g['nodes'].append(v); (pere['children'] if pere else g['scenes'][0]['nodes']).append(len(g['nodes'])-1)
-    fini('Tete',['peau','cheveux','oeil','reflet','lunettes']); fini('Paupieres',['paupiere']); fini('Bouche',['bouche','levres']); fini('Poignets',['tissu'],False)
+    fini('Tete',['peau','cheveux','oeil','lunettes']); fini('Paupieres',['paupiere','reflet']); fini('Bouche',['bouche','levres']); fini('Poignets',['tissu'],False)
     use=sorted({a['bufferView'] for a in ac if 'bufferView' in a}|{i['bufferView'] for i in g['images']}); neuf=bytearray(); carte={}; nb=[]
     for i in use:
         v=dict(bv[i])

@@ -40,27 +40,21 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "pomme de pin"
+     "un gland",
+     "une feuille",
+     "un champignon",
+     "une pomme de pin"
     ]
    }
   },
   {
-   "texte": "La règle : chaque image apparaît une seule fois dans chaque ligne,",
+   "texte": "La règle : chaque image apparaît une seule fois dans chaque ligne, dans chaque colonne et dans chaque carré de 4 cases.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "une seule fois",
-     "ligne"
-    ]
-   }
-  },
-  {
-   "texte": "dans chaque colonne et dans chaque carré de 4 cases.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "ligne",
      "colonne",
      "carré"
     ]
@@ -70,9 +64,12 @@
    "texte": "Pour trouver une case vide, on regarde ce qui manque.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "manque"
+    "type": "mot",
+    "mot": "manque",
+    "src": 350,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -101,18 +98,22 @@
    }
   },
   {
-   "texte": "Le mot « sudoku » vient du japonais.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "On ne devine jamais au hasard : on déduit, puis on vérifie.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "déduit",
+     "vérifie"
+    ]
    }
   },
   {
-   "texte": "Ce jeu de logique se résout sans faire aucun calcul.",
+   "texte": "Le mot « sudoku » vient du japonais. Ce jeu de logique se résout sans faire aucun calcul.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 350,
     "zoom": [
      60,
@@ -151,5 +152,6 @@
  "carte": 350,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-16"
 }

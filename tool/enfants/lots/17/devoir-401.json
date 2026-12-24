@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Pour inventer ton conte, réponds à cinq questions.",
+   "texte": "Pour inventer ton conte, réponds à cinq questions. Qui est ton héros ? Un petit écureuil courageux, par exemple.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,31 +35,12 @@
    }
   },
   {
-   "texte": "Qui est ton héros ? Un petit écureuil courageux, par exemple.",
+   "texte": "Où vit-il ? Dans un vieux chêne. Quel problème arrive ? Un jour, l'hiver approche et ses noisettes ont disparu.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Qui"
-    ]
-   }
-  },
-  {
-   "texte": "Où vit-il ? Dans un vieux chêne.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Où"
-    ]
-   }
-  },
-  {
-   "texte": "Quel problème arrive ? Un jour, l'hiver approche et ses noisettes ont disparu.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Où",
      "Quel problème",
      "un jour",
      "problème"
@@ -70,10 +51,12 @@
    "texte": "Qui l'aide ? Une taupe qui connaît tous les souterrains.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Qui",
-     "Qui l'aide"
+    "type": "mot",
+    "mot": "Qui l'aide",
+    "src": 401,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -81,10 +64,12 @@
    "texte": "Comment ça finit ? Ils retrouvent les noisettes et partagent un grand festin.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Comment ça finit",
-     "fin"
+    "type": "mot",
+    "mot": "Comment ça finit",
+    "src": 401,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -94,10 +79,35 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "« Il était une fois »",
+     "Il était une fois",
      "un jour",
      "alors",
-     "soudain"
+     "soudain",
+     "enfin"
+    ]
+   }
+  },
+  {
+   "texte": "Tu peux dessiner chaque moment avant de le raconter.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 401,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Ton conte n'a pas besoin d'être long : il doit avoir un début, un problème et une fin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "début",
+     "problème",
+     "fin"
     ]
    }
   },
@@ -105,8 +115,13 @@
    "texte": "Le mot « conte » vient du verbe « conter », un mot ancien qui veut dire « raconter ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 401,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -125,11 +140,11 @@
     "type": "mots",
     "mots": [
      "cinq questions",
-     "Qui",
      "Où",
      "Quel problème",
      "Qui l'aide",
-     "Comment ça finit"
+     "Comment ça finit",
+     "Il était une fois"
     ]
    }
   }
@@ -140,5 +155,6 @@
  "carte": 401,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-05"
 }

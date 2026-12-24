@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Un diagramme circulaire ressemble à une tarte coupée en parts.",
+   "texte": "Un diagramme circulaire ressemble à une tarte coupée en parts. Le disque entier montre le total.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,44 +35,28 @@
    }
   },
   {
-   "texte": "Le disque entier montre le total.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "total"
-    ]
-   }
-  },
-  {
    "texte": "Chaque part, ou secteur, montre une réponse : plus la part est grande, plus la réponse est fréquente.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "secteur"
-    ]
-   }
-  },
-  {
-   "texte": "Exemple : 24 élèves disent comment ils viennent à l'école.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "secteur",
     "src": 457,
     "zoom": [
-     25,
-     65
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "La moitié du disque est verte : à pied.",
+   "texte": "Exemple : 24 élèves disent comment ils viennent à l'école. La moitié du disque est verte : à pied.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "moitié"
+    "type": "mot",
+    "mot": "moitié",
+    "src": 457,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -87,18 +71,45 @@
    }
   },
   {
-   "texte": "On l'appelle aussi « camembert », comme le fromage rond !",
-   "etape": "4. Le savais-tu ?",
+   "texte": "24 ÷ 4 = 6 élèves. Le dernier quart est coupé en deux parts égales, le bus et la voiture : 6 ÷ 2 = 3 élèves pour chacun.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "calcul",
+    "etapes": [
+     "24 ÷ 4 = 6",
+     "6 ÷ 2 = 3"
+    ]
    }
   },
   {
-   "texte": "C'est un petit surnom, le vrai nom est diagramme circulaire.",
+   "texte": "Je vérifie : 12 + 6 + 3 + 3 = 24. La légende dit ce que veut dire chaque couleur.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "12 + 6 + 3 + 3 = 24"
+    ]
+   }
+  },
+  {
+   "texte": "Ce diagramme montre bien les parts d'un tout. Pour comparer des nombres précis, les barres sont plus pratiques.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "parts d'un tout",
+    "src": 457,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "On l'appelle aussi « camembert », comme le fromage rond ! C'est un petit surnom, le vrai nom est diagramme circulaire.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 457,
     "zoom": [
      60,
@@ -137,5 +148,6 @@
  "carte": 457,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-01"
 }

@@ -2,7 +2,7 @@
  "id": "com-401",
  "serie": "com",
  "genre": "jeu",
- "lecon": 588,
+ "lecon": 594,
  "matiere": "ia",
  "eleve": "zoe",
  "titre": "Les dominos romains",
@@ -19,11 +19,12 @@
   {
    "texte": "Un chiffre, deux écritures. On y joue dès 11 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Les dominos romains",
-     "dès 11 ans"
-    ]
+     "Dès 11 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -38,8 +39,9 @@
  "bravo": {
   "texte": "Tu apprends en jouant !"
  },
- "carte": 588,
+ "carte": 594,
  "pays": "ht",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-05"
 }

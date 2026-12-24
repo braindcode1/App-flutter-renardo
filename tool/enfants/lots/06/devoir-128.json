@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "Dans le nombre 47, le chiffre 4 compte les dizaines (4 paquets de dix)",
+   "texte": "Dans le nombre 47, le chiffre 4 compte les dizaines (4 paquets de dix) et le chiffre 7 compte les unités (7 objets tout seuls).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 128
-   }
-  },
-  {
-   "texte": "et le chiffre 7 compte les unités (7 objets tout seuls).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "unités"
-    ]
    }
   },
   {
@@ -58,22 +48,15 @@
    }
   },
   {
-   "texte": "Pour comparer deux nombres, on regarde d'abord les dizaines :",
+   "texte": "Pour comparer deux nombres, on regarde d'abord les dizaines : 52 est plus grand que 48, car 5 dizaines, c'est plus que 4 dizaines.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "dizaines"
-    ]
-   }
-  },
-  {
-   "texte": "52 est plus grand que 48, car 5 dizaines, c'est plus que 4 dizaines.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "dizaines"
+    "type": "mot",
+    "mot": "dizaines",
+    "src": 128,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -81,9 +64,12 @@
    "texte": "On écrit 52 > 48.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "52 > 48"
+    "type": "mot",
+    "mot": "52 > 48",
+    "src": 128,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -91,8 +77,13 @@
    "texte": "Les dix chiffres viennent de l'Inde : ils ont voyagé jusqu'en Europe il y a plus de mille ans.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 128,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -126,5 +117,6 @@
  "carte": 128,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-08"
 }

@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "Un nombre décimal s'écrit avec une virgule, placée juste après le chiffre des unités.",
+   "texte": "Un nombre décimal s'écrit avec une virgule, placée juste après le chiffre des unités. 3,25 = 3 + 2/10 + 5/100 = 3 + 25/100.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 159
-   }
-  },
-  {
-   "texte": "3,25 = 3 + 2/10 + 5/100 = 3 + 25/100.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "3,25"
-    ]
    }
   },
   {
@@ -57,17 +47,7 @@
    }
   },
   {
-   "texte": "Pour comparer, on compare d'abord la partie entière, puis les dixièmes,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "dixièmes"
-    ]
-   }
-  },
-  {
-   "texte": "puis les centièmes : 3,4 > 3,25, car 4 dixièmes, c'est plus que 2 dixièmes.",
+   "texte": "Pour comparer, on compare d'abord la partie entière, puis les dixièmes, puis les centièmes : 3,4 > 3,25, car 4 dixièmes, c'est plus que 2 dixièmes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -86,8 +66,8 @@
     "type": "image",
     "src": 159,
     "zoom": [
-     30,
-     40
+     25,
+     65
     ]
    }
   },
@@ -95,8 +75,13 @@
    "texte": "Ton prix au supermarché, 2,75 €, c'est 2 euros et 75 centimes : déjà un nombre décimal !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 159,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -130,5 +115,6 @@
  "carte": 159,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-08"
 }

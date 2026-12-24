@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "Pour parler de ses loisirs, on peut nuancer : I love swimming. (j'adore nager),",
+   "texte": "Pour parler de ses loisirs, on peut nuancer : I love swimming. (j'adore nager), I really like music. (j'aime beaucoup la musique).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 97
-   }
-  },
-  {
-   "texte": "I really like music. (j'aime beaucoup la musique),",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "I really like music."
-    ]
    }
   },
   {
@@ -50,8 +40,8 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "I like football.",
-     "I don't like rugby."
+     "I like football",
+     "I don't like rugby"
     ]
    }
   },
@@ -68,24 +58,14 @@
    }
   },
   {
-   "texte": "Pour donner son avis : It's fantastic! (c'est génial !),",
+   "texte": "Pour donner son avis : It's fantastic! (c'est génial !), It's funny. (c'est drôle), It's boring. (c'est ennuyeux).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "It's fantastic!"
-    ]
-   }
-  },
-  {
-   "texte": "It's funny. (c'est drôle), It's boring. (c'est ennuyeux).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "or",
-     "It's funny.",
-     "It's boring."
+     "It's fantastic!",
+     "It's funny",
+     "It's boring"
     ]
    }
   },
@@ -95,25 +75,17 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "or",
-     "I agree.",
-     "I don't agree."
+     "I agree",
+     "I don't agree"
     ]
    }
   },
   {
-   "texte": "Le football se dit football en Angleterre,",
+   "texte": "Le football se dit football en Angleterre, mais soccer aux États-Unis, où le mot football désigne un autre sport !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "mais soccer aux États-Unis, où le mot football désigne un autre sport !",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 97,
     "zoom": [
      60,
@@ -136,10 +108,10 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "I love swimming.",
-     "I really like music.",
-     "I like football.",
-     "I don't like rugby.",
+     "I love swimming",
+     "I really like music",
+     "I like football",
+     "I don't like rugby",
      "and",
      "or"
     ]
@@ -152,5 +124,6 @@
  "carte": 97,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-07"
 }

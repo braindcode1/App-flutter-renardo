@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Un texte explicatif aide le lecteur à comprendre ou à faire.",
+   "texte": "Un texte explicatif aide le lecteur à comprendre ou à faire. Prenons une cabane dans le salon.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,10 +35,11 @@
    }
   },
   {
-   "texte": "Prenons une cabane dans le salon.",
+   "texte": "Commence par un titre clair : « Construire une cabane avec un drap ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "titre",
     "src": 425,
     "zoom": [
      70,
@@ -47,22 +48,15 @@
    }
   },
   {
-   "texte": "Commence par un titre clair : « Construire une cabane avec un drap ».",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "titre"
-    ]
-   }
-  },
-  {
    "texte": "Donne ensuite la liste du matériel : deux chaises, un drap, des coussins.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "matériel"
+    "type": "mot",
+    "mot": "matériel",
+    "src": 425,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -70,26 +64,17 @@
    "texte": "Puis écris les étapes dans l'ordre et numérote-les.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "étapes dans l'ordre"
-    ]
-   }
-  },
-  {
-   "texte": "Une étape, une action ! Choisis une forme et garde-la partout :",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "étapes dans l'ordre",
     "src": 425,
     "zoom": [
-     30,
-     40
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "l'infinitif (« Placer deux chaises ») ou l'impératif (« Place deux chaises »).",
+   "texte": "Une étape, une action ! Choisis une forme et garde-la partout : l'infinitif (« Placer deux chaises ») ou l'impératif (« Place deux chaises »).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -100,18 +85,33 @@
    }
   },
   {
-   "texte": "Les plans des architectes sont des dessins qui expliquent :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Utilise des verbes précis : placer, étendre, fixer, au lieu de « faire » ou « mettre ».",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "faire",
+     "verbes précis"
+    ]
    }
   },
   {
-   "texte": "ils montrent aux ouvriers où placer chaque mur et chaque porte.",
+   "texte": "Dis aussi pourquoi : « Écarter les chaises pour avoir assez de place. » Un dessin avec des légendes peut remplacer beaucoup de mots.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "pourquoi",
+     "dessin avec des légendes"
+    ]
+   }
+  },
+  {
+   "texte": "Les plans des architectes sont des dessins qui expliquent : ils montrent aux ouvriers où placer chaque mur et chaque porte.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 425,
     "zoom": [
      60,
@@ -150,5 +150,6 @@
  "carte": 425,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-29"
 }

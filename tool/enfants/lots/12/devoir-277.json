@@ -18,7 +18,7 @@
    }
   },
   {
-   "texte": "Aujourd'hui, je vous présente : À quoi sert cet objet ?.",
+   "texte": "Aujourd'hui, je vous présente : À quoi sert cet objet ?",
    "etape": "2. J'annonce mon sujet",
    "dessin": {
     "type": "image",
@@ -27,21 +27,11 @@
    }
   },
   {
-   "texte": "Autour de toi, il y a des objets : un crayon, une chaise, une lampe.",
+   "texte": "Autour de toi, il y a des objets : un crayon, une chaise, une lampe. Un objet est fabriqué par les humains.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 277
-   }
-  },
-  {
-   "texte": "Un objet est fabriqué par les humains.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "fabriqué"
-    ]
    }
   },
   {
@@ -51,7 +41,6 @@
     "type": "mots",
     "mots": [
      "objets",
-     "fabriqué",
      "nature"
     ]
    }
@@ -60,28 +49,22 @@
    "texte": "Chaque objet a un usage : il sert à quelque chose.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "usage"
+    "type": "mot",
+    "mot": "usage",
+    "src": 277,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Pour le dire, on utilise un verbe : les ciseaux servent à couper,",
+   "texte": "Pour le dire, on utilise un verbe : les ciseaux servent à couper, la lampe sert à éclairer, le verre sert à boire, le parapluie sert à protéger de la pluie.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "couper"
-    ]
-   }
-  },
-  {
-   "texte": "la lampe sert à éclairer, le verre sert à boire, le parapluie sert à protéger de la pluie.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "couper",
      "éclairer",
      "boire",
      "protéger"
@@ -92,9 +75,25 @@
    "texte": "La forme de l'objet aide à son usage : la cuillère est creuse pour garder la soupe.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "usage"
+    "type": "mot",
+    "mot": "usage",
+    "src": 277,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Certains objets ont plusieurs usages : une boîte peut ranger des jouets ou des crayons.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "objets",
+    "src": 277,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -102,8 +101,13 @@
    "texte": "Les premières cuillères n'étaient pas en métal : on les fabriquait en bois, en os ou avec des coquillages.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 277,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -137,5 +141,6 @@
  "carte": 277,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-04"
 }

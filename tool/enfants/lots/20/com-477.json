@@ -17,7 +17,7 @@
    }
   },
   {
-   "texte": "Écris ensuite le refrain : deux à quatre lignes courtes,",
+   "texte": "Écris ensuite le refrain : deux à quatre lignes courtes, faciles à retenir, qui disent l'idée principale.",
    "dessin": {
     "type": "mots",
     "mots": [
@@ -27,18 +27,19 @@
    }
   },
   {
-   "texte": "faciles à retenir, qui disent l'idée principale.",
+   "texte": "Puis viennent les couplets, qui racontent les détails.",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "couplets",
     "src": 613,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Beaucoup de chansons anciennes n'ont pas d'auteur connu :",
+   "texte": "Beaucoup de chansons anciennes n'ont pas d'auteur connu : elles sont passées de bouche en bouche pendant des siècles. On les appelle des chansons traditionnelles.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +52,6 @@
  "carte": 613,
  "pays": "iq",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-21"
 }

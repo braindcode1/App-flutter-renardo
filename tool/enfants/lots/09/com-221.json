@@ -17,27 +17,29 @@
    }
   },
   {
-   "texte": "Une berceuse a un tempo lent, pour s'endormir.",
+   "texte": "Une berceuse a un tempo lent, pour s'endormir. Une musique de course a un tempo rapide.",
    "dessin": {
     "type": "mots",
     "mots": [
      "tempo",
-     "lent"
-    ]
-   }
-  },
-  {
-   "texte": "Une musique de course a un tempo rapide.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "tempo",
+     "lent",
      "rapide"
     ]
    }
   },
   {
-   "texte": "Le mot « tempo » vient de l'italien et veut dire « temps ».",
+   "texte": "Les musiciens utilisent des mots italiens : adagio veut dire lentement, allegro veut dire vif et rapide.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "rapide",
+     "adagio",
+     "allegro"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot « tempo » vient de l'italien et veut dire « temps ». On mesure le tempo en battements par minute : à 60, il y a un battement par seconde.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +52,6 @@
  "carte": 598,
  "pays": "lc",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-09"
 }

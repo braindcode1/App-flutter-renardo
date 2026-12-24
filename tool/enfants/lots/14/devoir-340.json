@@ -50,27 +50,34 @@
    "texte": "Pour danser en musique, on écoute le rythme.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "rythme"
+    "type": "mot",
+    "mot": "rythme",
+    "src": 340,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Le battement régulier de la musique s'appelle la pulsation :",
+   "texte": "Le battement régulier de la musique s'appelle la pulsation : on peut frapper dans ses mains ou taper du pied sur chaque temps.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "pulsation"
+    "type": "mot",
+    "mot": "pulsation",
+    "src": 340,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "on peut frapper dans ses mains ou taper du pied sur chaque temps.",
+   "texte": "Une danse est faite d'une suite de mouvements que l'on peut répéter : c'est un enchaînement.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "enchaînement",
     "src": 340,
     "zoom": [
      75,
@@ -79,17 +86,19 @@
    }
   },
   {
-   "texte": "Une danse est faite d'une suite de mouvements que l'on peut répéter : c'est un enchaînement.",
+   "texte": "Par exemple : deux pas à droite, deux pas à gauche, un tour sur soi, puis on salue.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "enchaînement"
+    "type": "image",
+    "src": 340,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Par exemple : deux pas à droite, deux pas à gauche, un tour sur soi, puis on salue.",
+   "texte": "On peut aussi danser à plusieurs en regardant les autres.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -101,11 +110,29 @@
    }
   },
   {
+   "texte": "Quand quelqu'un montre sa danse, le public regarde en silence et applaudit à la fin.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "public",
+    "src": 340,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
    "texte": "Les abeilles dansent en dessinant une sorte de huit pour indiquer à leurs compagnes où trouver des fleurs.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 340,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -137,5 +164,6 @@
  "carte": 340,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-06"
 }

@@ -49,24 +49,30 @@
    "texte": "On varie les verbes de parole : dit, demande, répond, s'écrie, murmure.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "verbes de parole"
+    "type": "mot",
+    "mot": "verbes de parole",
+    "src": 126,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Exemple : « Tu viens ? demande Sam. — J'arrive ! répond Inès. » Pour décrire, on aide le lecteur à voir :",
+   "texte": "Exemple : « Tu viens ? demande Sam. — J'arrive ! répond Inès. » Pour décrire, on aide le lecteur à voir.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "décrire"
+    "type": "mot",
+    "mot": "décrire",
+    "src": 126,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "on choisit des adjectifs précis, des couleurs, des sons, des odeurs,",
+   "texte": "On choisit des adjectifs précis, des couleurs, des sons, des odeurs, et on décrit dans un ordre (de haut en bas, de loin à près).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -79,42 +85,23 @@
    }
   },
   {
-   "texte": "et on décrit dans un ordre (de haut en bas, de loin à près).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 126,
-    "zoom": [
-     30,
-     40
-    ]
-   }
-  },
-  {
    "texte": "On prépare au brouillon, puis on relit en vérifiant les accords et la ponctuation.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 126,
     "zoom": [
-     70,
-     45
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Les guillemets français « » ne sont pas les mêmes partout :",
+   "texte": "Les guillemets français « » ne sont pas les mêmes partout : en anglais, on écrit plutôt “ ” pour faire parler les personnages.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "en anglais, on écrit plutôt “ ” pour faire parler les personnages.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 126,
     "zoom": [
      60,
@@ -153,5 +140,6 @@
  "carte": 126,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-06"
 }

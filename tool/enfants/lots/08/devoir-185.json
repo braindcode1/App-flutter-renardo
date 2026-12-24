@@ -35,64 +35,39 @@
    }
   },
   {
-   "texte": "Dedans, il y a el libro (li-bro), le livre ; el cuaderno (koua-dèr-no),",
+   "texte": "Dedans, il y a el libro (li-bro), le livre ; el cuaderno (koua-dèr-no), le cahier ; el estuche (ès-tou-tché), la trousse.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "el libro",
      "el cuaderno",
-     "u",
-     "e"
+     "el estuche"
     ]
    }
   },
   {
-   "texte": "le cahier ; el estuche (ès-tou-tché), la trousse.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "el estuche",
-     "u",
-     "e"
-    ]
-   }
-  },
-  {
-   "texte": "Dans la trousse, on trouve el lápiz (la-pis), le crayon ; la goma (go-ma),",
+   "texte": "Dans la trousse, on trouve el lápiz (la-pis), le crayon. La goma (go-ma), la gomme. La regla (ré-gla), la règle.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "el lápiz",
      "la goma",
-     "u",
-     "e"
+     "la regla"
     ]
    }
   },
   {
-   "texte": "la gomme ; la regla (ré-gla), la règle ; las tijeras (ti-khé-ras), les ciseaux.",
+   "texte": "Las tijeras (ti-khé-ras), les ciseaux. En espagnol, le u se dit « ou » et le e se dit « é ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "la regla",
-     "las tijeras",
-     "u",
-     "e"
-    ]
-   }
-  },
-  {
-   "texte": "En espagnol, le u se dit « ou » et le e se dit « é ».",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "u",
-     "e"
+    "type": "mot",
+    "mot": "las tijeras",
+    "src": 185,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -100,11 +75,25 @@
    "texte": "Pour dire ce que tu as : « Tengo un lápiz » (tén-go : j'ai un crayon).",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "u",
-     "e",
-     "Tengo un lápiz"
+    "type": "mot",
+    "mot": "Tengo un lápiz",
+    "src": 185,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Pour demander : « ¿Tienes una goma? » (tié-nès : as-tu une gomme ?).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "¿Tienes una goma?",
+    "src": 185,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -112,8 +101,13 @@
    "texte": "Le mot espagnol « lápiz » vient du latin « lapis », qui veut dire « pierre ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 185,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -147,5 +141,6 @@
  "carte": 185,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-04"
 }

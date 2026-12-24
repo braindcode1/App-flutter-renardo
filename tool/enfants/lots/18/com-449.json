@@ -10,19 +10,30 @@
  "accroche": "Vivre à la montagne ou au bord de la mer",
  "pages": [
   {
-   "texte": "À la montagne, on vit en altitude : plus on monte, plus il fait froid.",
+   "texte": "À la montagne, on vit en altitude : plus on monte, plus il fait froid. En hiver, il neige beaucoup.",
    "dessin": {
     "type": "image",
     "src": 304
    }
   },
   {
-   "texte": "En hiver, il neige beaucoup.",
+   "texte": "Les villages sont souvent dans les vallées, et les routes font beaucoup de virages : ce sont des routes en lacets.",
    "dessin": {
-    "type": "image",
+    "type": "mots",
+    "mots": [
+     "vallées",
+     "lacets"
+    ]
+   }
+  },
+  {
+   "texte": "Les chalets ont des toits en pente pour que la neige glisse. On y élève des vaches et on y fait du ski.",
+   "dessin": {
+    "type": "mot",
+    "mot": "chalets",
     "src": 304,
     "zoom": [
-     70,
+     30,
      45
     ]
    }
@@ -41,5 +52,6 @@
  "carte": 304,
  "pays": "cv",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-24"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Sous nos pieds, à plusieurs dizaines de kilomètres de profondeur,",
+   "texte": "Sous nos pieds, à plusieurs dizaines de kilomètres de profondeur, il fait si chaud que des roches fondent : c'est le magma.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,34 +35,15 @@
    }
   },
   {
-   "texte": "il fait si chaud que des roches fondent : c'est le magma.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "magma"
-    ]
-   }
-  },
-  {
-   "texte": "Il remonte par la cheminée du volcan et sort par le cratère : c'est une éruption.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "cheminée",
-     "cratère",
-     "éruption"
-    ]
-   }
-  },
-  {
-   "texte": "En surface, le magma s'appelle la lave.",
+   "texte": "Il remonte par la cheminée du volcan et sort par le cratère : c'est une éruption. En surface, le magma s'appelle la lave.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "magma",
+     "cheminée",
+     "cratère",
+     "éruption",
      "lave"
     ]
    }
@@ -71,14 +52,16 @@
    "texte": "Il existe deux grands types d'éruptions.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "éruption"
+    "type": "image",
+    "src": 332,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Dans une éruption effusive, la lave est fluide et coule comme une rivière de feu :",
+   "texte": "Dans une éruption effusive, la lave est fluide et coule comme une rivière de feu : c'est le cas du Piton de la Fournaise, à La Réunion.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -90,10 +73,38 @@
    }
   },
   {
-   "texte": "c'est le cas du Piton de la Fournaise, à La Réunion.",
+   "texte": "Dans une éruption explosive, la lave est épaisse et bouche la cheminée ; les gaz la font exploser en cendres et en blocs.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mots",
+    "mots": [
+     "cheminée",
+     "éruption",
+     "lave",
+     "explosive",
+     "cendres"
+    ]
+   }
+  },
+  {
+   "texte": "En 1902, la montagne Pelée, en Martinique, a ainsi détruit la ville de Saint-Pierre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "1902",
+    "src": 332,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Les volcanologues surveillent les volcans pour prévenir la population.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "volcanologues",
     "src": 332,
     "zoom": [
      70,
@@ -105,8 +116,13 @@
    "texte": "Le mot « volcan » vient de Vulcain, le dieu romain du feu et des forges.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 332,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -140,5 +156,6 @@
  "carte": 332,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-28"
 }

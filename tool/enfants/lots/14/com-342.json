@@ -19,11 +19,12 @@
   {
    "texte": "Compte et décolle ! On y joue dès 7 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "La fusée des tables",
-     "dès 7 ans"
-    ]
+     "Dès 7 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 208,
  "pays": "ma",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-08"
 }

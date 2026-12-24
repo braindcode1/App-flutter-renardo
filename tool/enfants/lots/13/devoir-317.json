@@ -41,8 +41,7 @@
     "type": "mots",
     "mots": [
      "lumière",
-     "chaleur",
-     "est"
+     "chaleur"
     ]
    }
   },
@@ -53,8 +52,8 @@
     "type": "image",
     "src": 317,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
@@ -70,35 +69,49 @@
    }
   },
   {
-   "texte": "Le matin, le Soleil semble se lever du côté de l'est.",
+   "texte": "Le matin, le Soleil semble se lever du côté de l'est. Au milieu de la journée, il est haut dans le ciel.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Soleil",
-     "est"
+    "type": "mot",
+    "mot": "Soleil",
+    "src": 317,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Au milieu de la journée, il est haut dans le ciel.",
+   "texte": "Le soir, il se couche du côté de l'ouest. En vrai, il ne tourne pas autour de nous : c'est la Terre qui tourne sur elle-même.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "est",
-     "jour"
+     "ouest",
+     "tourne sur elle-même"
     ]
    }
   },
   {
-   "texte": "Le soir, il se couche du côté de l'ouest.",
+   "texte": "C'est pour cela qu'il y a le jour et la nuit.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "est",
-     "ouest"
+     "jour",
+     "nuit"
+    ]
+   }
+  },
+  {
+   "texte": "Ton ombre change aussi : elle est longue le matin et plus courte au milieu de la journée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 317,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -106,8 +119,13 @@
    "texte": "La lumière du Soleil met environ 8 minutes pour arriver jusqu'à la Terre.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 317,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -130,7 +148,7 @@
      "lumière",
      "chaleur",
      "jamais en face",
-     "est"
+     "ouest"
     ]
    }
   }
@@ -141,5 +159,6 @@
  "carte": 317,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-13"
 }

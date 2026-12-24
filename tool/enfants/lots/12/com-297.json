@@ -29,14 +29,17 @@
   {
    "texte": "Le voltigeur monte ou s'appuie : il est léger et précis.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "voltigeur"
+    "type": "mot",
+    "mot": "voltigeur",
+    "src": 587,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Dans les cirques et les gymnases,",
+   "texte": "Dans les cirques et les gymnases, les acrobates répètent d'abord leurs figures au sol, lentement, avant de les montrer.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +52,6 @@
  "carte": 587,
  "pays": "ie",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-24"
 }

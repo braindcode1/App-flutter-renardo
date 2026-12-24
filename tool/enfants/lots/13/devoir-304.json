@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "À la montagne, on vit en altitude : plus on monte, plus il fait froid.",
+   "texte": "À la montagne, on vit en altitude : plus on monte, plus il fait froid. En hiver, il neige beaucoup.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,10 +35,73 @@
    }
   },
   {
-   "texte": "En hiver, il neige beaucoup.",
+   "texte": "Les villages sont souvent dans les vallées, et les routes font beaucoup de virages : ce sont des routes en lacets.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vallées",
+     "lacets"
+    ]
+   }
+  },
+  {
+   "texte": "Les chalets ont des toits en pente pour que la neige glisse. On y élève des vaches et on y fait du ski.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "chalets",
+    "src": 304,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Au bord de la mer, on vit sur le littoral, c'est-à-dire la côte.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "littoral",
+    "src": 304,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "On y trouve des plages, des falaises et des ports où arrivent les bateaux de pêche.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "ports",
+    "src": 304,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "En été, beaucoup de touristes viennent se baigner.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
+    "src": 304,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "En France, les Alpes et les Pyrénées sont des montagnes, et la Bretagne a un long littoral.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "littoral",
     "src": 304,
     "zoom": [
      70,
@@ -47,63 +110,16 @@
    }
   },
   {
-   "texte": "Les villages sont souvent dans les vallées,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "vallées"
-    ]
-   }
-  },
-  {
-   "texte": "et les routes font beaucoup de virages : ce sont des routes en lacets.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "lacets"
-    ]
-   }
-  },
-  {
-   "texte": "Les chalets ont des toits en pente pour que la neige glisse.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "chalets"
-    ]
-   }
-  },
-  {
-   "texte": "On y élève des vaches et on y fait du ski.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 304,
-    "zoom": [
-     30,
-     40
-    ]
-   }
-  },
-  {
-   "texte": "Au bord de la mer, on vit sur le littoral, c'est-à-dire la côte.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "littoral"
-    ]
-   }
-  },
-  {
    "texte": "Le mont Blanc, dans les Alpes, est le plus haut sommet de France : il mesure environ 4 800 mètres.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 304,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -137,5 +153,6 @@
  "carte": 304,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-31"
 }

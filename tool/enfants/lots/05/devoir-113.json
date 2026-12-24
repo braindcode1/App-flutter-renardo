@@ -38,11 +38,12 @@
    "texte": "Le déterminant, le nom et l'adjectif s'accordent ensemble : c'est la chaîne d'accords.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "chaîne d'accords",
-     "s",
-     "e"
+    "type": "mot",
+    "mot": "chaîne d'accords",
+    "src": 113,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -50,10 +51,11 @@
    "texte": "Au pluriel, on ajoute souvent un s ; au féminin, un e.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "s",
-     "e"
+    "type": "image",
+    "src": 113,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -61,12 +63,11 @@
    "texte": "Mais il y a des cas particuliers : un jeu, des jeux ; un oiseau, des oiseaux ; un cheval, des chevaux.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "s",
-     "e",
-     "x",
-     "x"
+    "type": "image",
+    "src": 113,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -74,12 +75,11 @@
    "texte": "Parfois, le féminin s'entend : un lecteur, une lectrice ; joyeux, joyeuse.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "s",
-     "e",
-     "x",
-     "x"
+    "type": "image",
+    "src": 113,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -87,20 +87,21 @@
    "texte": "Un bocal, des bocaux ; un journal, des journaux : beaucoup de mots en -al font leur pluriel en -aux.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 113,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "Mais on dit des festivals !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 113,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -121,9 +122,9 @@
      "groupe nominal",
      "les petites filles",
      "chaîne d'accords",
-     "s",
-     "e",
-     "x"
+     "eur",
+     "rice",
+     "eux"
     ]
    }
   }
@@ -134,5 +135,6 @@
  "carte": 113,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-23"
 }

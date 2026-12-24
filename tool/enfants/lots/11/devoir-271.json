@@ -46,46 +46,51 @@
    }
   },
   {
-   "texte": "Très jeune, il joue du clavecin et du violon.",
+   "texte": "Très jeune, il joue du clavecin et du violon. Vers 5 ans, il compose ses premiers petits morceaux !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "5 ans",
+    "src": 271,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Avec son père et sa sœur Nannerl, il voyage dans toute l'Europe et joue devant des rois et des reines : on l'appelle un enfant prodige.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "enfant prodige",
+    "src": 271,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Mozart meurt à Vienne en 1791, à 35 ans seulement, mais il laisse plus de 600 œuvres : des symphonies, des concertos et des opéras, comme La Flûte enchantée.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "600 œuvres",
+     "La Flûte enchantée"
+    ]
+   }
+  },
+  {
+   "texte": "Il a vécu au XVIIIe siècle.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 271,
     "zoom": [
      50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "Vers 5 ans, il compose ses premiers petits morceaux !",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "5 ans"
-    ]
-   }
-  },
-  {
-   "texte": "Avec son père et sa sœur Nannerl, il voyage dans toute l'Europe",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 271,
-    "zoom": [
-     75,
-     30
-    ]
-   }
-  },
-  {
-   "texte": "et joue devant des rois et des reines : on l'appelle un enfant prodige.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "enfant prodige"
+     50
     ]
    }
   },
@@ -93,20 +98,21 @@
    "texte": "Mozart a écrit douze variations sur la mélodie d'une chanson française, « Ah ! vous dirai-je, maman ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 271,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "Il n'a pas inventé l'air, mais il l'a transformé de mille façons.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 271,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -140,5 +146,6 @@
  "carte": 271,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-28"
 }

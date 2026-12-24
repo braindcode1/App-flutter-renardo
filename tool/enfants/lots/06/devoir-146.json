@@ -46,19 +46,7 @@
    }
   },
   {
-   "texte": "Quand elle est sur le 6, c'est « et demie » : 3 h 30.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 146,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "1 heure = 60 minutes, et 1 jour = 24 heures.",
+   "texte": "Quand elle est sur le 6, c'est « et demie » : 3 h 30. 1 heure = 60 minutes, et 1 jour = 24 heures.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -74,25 +62,21 @@
    "texte": "Si le goûter commence à 4 h et dure 30 minutes, il finit à 4 h 30.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "minutes"
+    "type": "mot",
+    "mot": "minutes",
+    "src": 146,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Les horloges tournent « dans le sens des aiguilles d'une montre »… parce",
+   "texte": "Les horloges tournent « dans le sens des aiguilles d'une montre »… parce que l'ombre des cadrans solaires tournait comme ça !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "que l'ombre des cadrans solaires tournait comme ça !",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 146,
     "zoom": [
      60,
@@ -131,5 +115,6 @@
  "carte": 146,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-26"
 }

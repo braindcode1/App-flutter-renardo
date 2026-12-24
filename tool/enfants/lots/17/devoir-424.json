@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Le héros ou l'héroïne, c'est d'abord le personnage principal d'un récit.",
+   "texte": "Le héros ou l'héroïne, c'est d'abord le personnage principal d'un récit. On suit ses aventures du début à la fin.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,10 +35,11 @@
    }
   },
   {
-   "texte": "On suit ses aventures du début à la fin.",
+   "texte": "Il a des qualités. Certains sont courageux, d'autres rusés, généreux ou patients.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "qualités",
     "src": 424,
     "zoom": [
      70,
@@ -47,35 +48,13 @@
    }
   },
   {
-   "texte": "Il a des qualités. Certains sont courageux, d'autres rusés, généreux ou patients.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "qualités"
-    ]
-   }
-  },
-  {
-   "texte": "Il a aussi des faiblesses : un héros peut avoir peur, douter ou se tromper.",
+   "texte": "Il a aussi des faiblesses : un héros peut avoir peur, douter ou se tromper. C'est même ce qui nous le rend proche !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "héros",
      "faiblesses"
-    ]
-   }
-  },
-  {
-   "texte": "C'est même ce qui nous le rend proche !",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 424,
-    "zoom": [
-     75,
-     30
     ]
    }
   },
@@ -103,18 +82,35 @@
    }
   },
   {
-   "texte": "Dans la Grèce antique, le mot héros désignait souvent un être plus fort",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Puis cherche une preuve dans le texte : « Elle est courageuse, car elle retourne chercher son ami dans la tempête. »",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "preuve",
+     "car"
+    ]
    }
   },
   {
-   "texte": "que les humains, né d'un dieu et d'un humain.",
+   "texte": "Un héros peut être un roi, une navigatrice ou un enfant comme toi.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "héros",
+    "src": 424,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans la Grèce antique, le mot héros désignait souvent un être plus fort que les humains, né d'un dieu et d'un humain.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 424,
     "zoom": [
      60,
@@ -153,5 +149,6 @@
  "carte": 424,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-28"
 }

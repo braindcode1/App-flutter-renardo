@@ -49,9 +49,12 @@
    "texte": "Les périphériques d'entrée font entrer les informations : clavier, souris, micro.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "périphériques d'entrée"
+    "type": "mot",
+    "mot": "périphériques d'entrée",
+    "src": 296,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -59,28 +62,22 @@
    "texte": "Le processeur, dans l'unité centrale, fait les calculs très vite : c'est un peu le cerveau.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "processeur"
+    "type": "mot",
+    "mot": "processeur",
+    "src": 296,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "La mémoire garde les informations : certaines s'effacent quand on éteint,",
+   "texte": "La mémoire garde les informations : certaines s'effacent quand on éteint, d'autres sont stockées sur un disque pour plus tard.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "mémoire"
-    ]
-   }
-  },
-  {
-   "texte": "d'autres sont stockées sur un disque pour plus tard.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "mémoire",
      "stockées"
     ]
    }
@@ -91,7 +88,35 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "périphériques de sortie"
+     "écran",
+     "imprimante",
+     "haut-parleurs"
+    ]
+   }
+  },
+  {
+   "texte": "Exemple : tu tapes un mot au clavier (entrée), l'ordinateur le traite, puis il s'affiche à l'écran (sortie).",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "ordinateur",
+    "src": 296,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Une tablette est aussi un ordinateur, en plus petit !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "ordinateur",
+    "src": 296,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -99,8 +124,13 @@
    "texte": "L'un des premiers ordinateurs, construit en 1946, pesait environ 30 tonnes et remplissait une grande salle.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 296,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -134,5 +164,6 @@
  "carte": 296,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-23"
 }

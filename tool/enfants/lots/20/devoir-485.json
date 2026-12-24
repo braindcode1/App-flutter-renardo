@@ -35,7 +35,7 @@
    }
   },
   {
-   "texte": "Tu réponds poliment : Quisiera un kilo de tomates, por favor (ki-sié-ra),",
+   "texte": "Tu réponds poliment : Quisiera un kilo de tomates, por favor (ki-sié-ra), « je voudrais un kilo de tomates, s'il vous plaît ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -47,34 +47,12 @@
    }
   },
   {
-   "texte": "« je voudrais un kilo de tomates, s'il vous plaît ».",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 485,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "Pour connaître le prix : ¿Cuánto cuesta? (kouann-to kouès-ta),",
+   "texte": "Pour connaître le prix : ¿Cuánto cuesta? (kouann-to kouès-ta), « combien ça coûte ? », pour une chose ; ¿Cuánto cuestan? pour plusieurs.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "¿Cuánto cuesta?"
-    ]
-   }
-  },
-  {
-   "texte": "« combien ça coûte ? », pour une chose ; ¿Cuánto cuestan? pour plusieurs.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "une",
+     "¿Cuánto cuesta?",
      "¿Cuánto cuestan?",
      "plusieurs"
     ]
@@ -84,25 +62,45 @@
    "texte": "Réponse : Son dos euros (sonn dos é-ou-ros), « ça fait deux euros ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Son dos euros"
+    "type": "mot",
+    "mot": "Son dos euros",
+    "src": 485,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "Le mot tomate vient du nahuatl, la langue des Aztèques, qui disaient tomatl.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Des mots utiles : las naranjas, les oranges ; los plátanos, les bananes ; las fresas, les fraises ; el pan, le pain.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "las naranjas",
+     "los plátanos",
+     "las fresas",
+     "el pan"
+    ]
    }
   },
   {
-   "texte": "L'espagnol nous l'a transmis !",
+   "texte": "Le vendeur demande : ¿Algo más?, « autre chose ? ». Nada más, gracias : rien d'autre, merci.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "¿Algo más?",
+     "Nada más, gracias"
+    ]
+   }
+  },
+  {
+   "texte": "Le mot tomate vient du nahuatl, la langue des Aztèques, qui disaient tomatl. L'espagnol nous l'a transmis !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 485,
     "zoom": [
      60,
@@ -128,9 +126,9 @@
      "en el mercado",
      "¡Hola! ¿Qué quieres?",
      "¿Cuánto cuesta?",
-     "une",
      "¿Cuánto cuestan?",
-     "plusieurs"
+     "plusieurs",
+     "Son dos euros"
     ]
    }
   }
@@ -141,5 +139,6 @@
  "carte": 485,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-29"
 }

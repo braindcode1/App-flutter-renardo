@@ -17,7 +17,7 @@
    }
   },
   {
-   "texte": "Avec une IA, tu peux demander : « Explique-moi comme si j'avais 8 ans »,",
+   "texte": "Avec une IA, tu peux demander : « Explique-moi comme si j'avais 8 ans », « Donne-moi un exemple de la vie de tous les jours » ou « Fais un dessin avec des mots ».",
    "dessin": {
     "type": "image",
     "src": 8,
@@ -28,13 +28,13 @@
    }
   },
   {
-   "texte": "« Donne-moi un exemple de la vie de tous les jours » ou « Fais un dessin avec des mots ».",
+   "texte": "Ce n'est pas tricher : c'est apprendre à comprendre. Et tu peux redemander autant de fois que tu veux !",
    "dessin": {
     "type": "image",
     "src": 8,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
@@ -52,5 +52,6 @@
  "carte": 8,
  "pays": "et",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-14"
 }

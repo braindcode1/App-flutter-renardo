@@ -35,28 +35,15 @@
    }
   },
   {
-   "texte": "Les lettres d'un mot se tiennent : on lève le crayon le moins possible.",
+   "texte": "Les lettres d'un mot se tiennent : on lève le crayon le moins possible. D'abord, regarde la hauteur.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "a",
-     "e",
-     "i",
-     "m"
-    ]
-   }
-  },
-  {
-   "texte": "D'abord, regarde la hauteur.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "hauteur",
-     "a",
-     "e",
-     "o"
+    "type": "mot",
+    "mot": "hauteur",
+    "src": 410,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -64,12 +51,11 @@
    "texte": "Les petites lettres comme a, e, i, m, o restent dans le premier étage.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "a",
-     "e",
-     "i",
-     "m"
+    "type": "image",
+    "src": 410,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -77,12 +63,11 @@
    "texte": "Les lettres à grande boucle, comme l, b, h, montent très haut.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "a",
-     "e",
-     "m",
-     "o"
+    "type": "image",
+    "src": 410,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -90,12 +75,11 @@
    "texte": "Les lettres g, j, y descendent sous la ligne.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "a",
-     "e",
-     "i",
-     "o"
+    "type": "image",
+    "src": 410,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -105,10 +89,21 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "a",
-     "e",
-     "i",
-     "m"
+     "sens",
+     "gauche"
+    ]
+   }
+  },
+  {
+   "texte": "Quand le mot est fini, ajoute les points et les accents. Laisse un petit espace avant le mot suivant.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "espace",
+    "src": 410,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -116,8 +111,13 @@
    "texte": "Le mot cursive vient d'un mot latin qui veut dire courir : le crayon court sur la ligne !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 410,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -137,10 +137,9 @@
     "mots": [
      "cursive",
      "hauteur",
-     "a",
-     "e",
-     "i",
-     "m"
+     "sens",
+     "gauche",
+     "espace"
     ]
    }
   }
@@ -151,5 +150,6 @@
  "carte": 410,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-14"
 }

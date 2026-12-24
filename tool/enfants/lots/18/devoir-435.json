@@ -35,25 +35,14 @@
    }
   },
   {
-   "texte": "Une seule proposition : la phrase est simple.",
+   "texte": "Une seule proposition : la phrase est simple. Plusieurs : elle est complexe.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "proposition",
      "simple",
-     "si"
-    ]
-   }
-  },
-  {
-   "texte": "Plusieurs : elle est complexe.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "complexe",
-     "si"
+     "complexe"
     ]
    }
   },
@@ -61,10 +50,11 @@
    "texte": "Les propositions sont comme des wagons, reliés de trois façons.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "proposition",
-     "si"
+    "type": "image",
+    "src": 435,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -72,30 +62,49 @@
    "texte": "Juxtaposées : une virgule ou un point-virgule les sépare.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Juxtaposées"
+    "type": "mot",
+    "mot": "Juxtaposées",
+    "src": 435,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
   {
-   "texte": "« Le vent souffle, les volets claquent. » Coordonnées :",
+   "texte": "« Le vent souffle, les volets claquent. » Coordonnées : une conjonction de coordination les relie (mais, ou, et, donc, or, ni, car).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "Coordonnées",
-     "que"
+     "mais"
     ]
    }
   },
   {
-   "texte": "une conjonction de coordination les relie (mais, ou, et, donc, or, ni, car).",
+   "texte": "« Il pleut, mais nous sortons. » Subordonnée : elle dépend d'une autre, la principale, et commence par un mot comme quand, si, que ou parce que.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "mais"
+     "mais",
+     "Subordonnée",
+     "principale",
+     "quand",
+     "si"
+    ]
+   }
+  },
+  {
+   "texte": "« Nous rentrons parce qu'il pleut. » Seule, « parce qu'il pleut » n'est pas complète : elle a besoin de l'autre wagon.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 435,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -103,8 +112,13 @@
    "texte": "Pour retenir les conjonctions de coordination, on récite une petite phrase : Mais où est donc Ornicar ?",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 435,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -138,5 +152,6 @@
  "carte": 435,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-03-10"
 }

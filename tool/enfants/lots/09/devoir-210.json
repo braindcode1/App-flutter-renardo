@@ -38,9 +38,12 @@
    "texte": "Les fruits et légumes apportent des vitamines : on en mange au moins cinq par jour.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "fruits et légumes"
+    "type": "mot",
+    "mot": "fruits et légumes",
+    "src": 210,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -59,9 +62,12 @@
    "texte": "La viande, le poisson, les œufs et les lentilles apportent des protéines pour construire les muscles.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "protéines"
+    "type": "mot",
+    "mot": "protéines",
+    "src": 210,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -92,9 +98,25 @@
    "texte": "La seule boisson indispensable, c'est l'eau.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "eau"
+    "type": "mot",
+    "mot": "eau",
+    "src": 210,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Un enfant fait en général quatre repas : petit-déjeuner, déjeuner, goûter et dîner.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "quatre repas",
+    "src": 210,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -102,8 +124,13 @@
    "texte": "La pomme de terre ne compte pas parmi les cinq fruits et légumes par jour : c'est un féculent.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 210,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -137,5 +164,6 @@
  "carte": 210,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-29"
 }

@@ -38,9 +38,12 @@
    "texte": "Je regarde mon emploi du temps : demain, il y a mathématiques, lecture et sport ?",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "emploi du temps"
+    "type": "mot",
+    "mot": "emploi du temps",
+    "src": 362,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -51,8 +54,8 @@
     "type": "image",
     "src": 362,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
@@ -60,19 +63,26 @@
    "texte": "Je vérifie ma trousse : un crayon taillé, une gomme, une règle, des stylos qui écrivent.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "trousse"
-    ]
+    "type": "liste",
+    "lignes": [
+     "un crayon taillé",
+     "une gomme",
+     "une règle",
+     "des stylos qui écrivent"
+    ],
+    "puces": true
    }
   },
   {
    "texte": "Je n'oublie pas le cahier de liaison s'il y a un mot à faire signer.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "cahier de liaison"
+    "type": "mot",
+    "mot": "cahier de liaison",
+    "src": 362,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -80,9 +90,12 @@
    "texte": "Enfin, j'enlève ce qui ne sert pas : un cartable léger est meilleur pour le dos.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "léger"
+    "type": "mot",
+    "mot": "léger",
+    "src": 362,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -90,9 +103,12 @@
    "texte": "Une petite liste affichée dans ma chambre m'aide à ne rien oublier.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "liste"
+    "type": "mot",
+    "mot": "liste",
+    "src": 362,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -100,8 +116,13 @@
    "texte": "Les médecins conseillent qu'un cartable ne pèse pas plus d'environ un dixième du poids de l'enfant qui le porte.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 362,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -135,5 +156,6 @@
  "carte": 362,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-28"
 }

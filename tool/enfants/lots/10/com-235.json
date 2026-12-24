@@ -10,21 +10,10 @@
  "accroche": "Mouvement droit ou circulaire ?",
  "pages": [
   {
-   "texte": "Un mouvement est rectiligne quand l'objet avance en ligne droite,",
+   "texte": "Un mouvement est rectiligne quand l'objet avance en ligne droite, comme un train sur une voie bien droite.",
    "dessin": {
     "type": "image",
     "src": 518
-   }
-  },
-  {
-   "texte": "comme un train sur une voie bien droite.",
-   "dessin": {
-    "type": "image",
-    "src": 518,
-    "zoom": [
-     70,
-     45
-    ]
    }
   },
   {
@@ -38,7 +27,17 @@
    }
   },
   {
-   "texte": "Tu te crois immobile sur ta chaise ?",
+   "texte": "Mais tout dépend de celui qui regarde ! Dans le train, tu es assis. Pour ta voisine de siège, tu es immobile.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "celui qui regarde",
+     "immobile"
+    ]
+   }
+  },
+  {
+   "texte": "Tu te crois immobile sur ta chaise ? Par rapport au Soleil, tu voyages avec la Terre, qui en fait le tour en une année.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +50,6 @@
  "carte": 518,
  "pays": "jp",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-23"
 }

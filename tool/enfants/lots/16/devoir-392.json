@@ -35,22 +35,13 @@
    }
   },
   {
-   "texte": "On y trouve le titre, le nombre de parts (ou de personnes),",
+   "texte": "On y trouve le titre, le nombre de parts (ou de personnes), la liste des ingrédients avec leurs quantités, les ustensiles et les étapes, numérotées dans l'ordre.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "titre",
-     "parts"
-    ]
-   }
-  },
-  {
-   "texte": "la liste des ingrédients avec leurs quantités, les ustensiles et les étapes, numérotées dans l'ordre.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "parts",
      "ingrédients",
      "ustensiles",
      "étapes"
@@ -86,8 +77,8 @@
     "type": "image",
     "src": 392,
     "zoom": [
-     30,
-     40
+     75,
+     30
     ]
    }
   },
@@ -95,25 +86,21 @@
    "texte": "On regarde aussi le temps de préparation et, s'il y en a un, le temps de cuisson.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "temps de préparation"
+    "type": "mot",
+    "mot": "temps de préparation",
+    "src": 392,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Les plus anciennes recettes connues ont été écrites il y a environ 3 700 ans,",
+   "texte": "Les plus anciennes recettes connues ont été écrites il y a environ 3 700 ans, sur des tablettes d'argile, en Mésopotamie.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "sur des tablettes d'argile, en Mésopotamie.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 392,
     "zoom": [
      60,
@@ -152,5 +139,6 @@
  "carte": 392,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-27"
 }

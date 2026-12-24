@@ -27,16 +27,18 @@
    }
   },
   {
-   "texte": "Le djembé est un tambour que l'on frappe à mains nues.",
+   "texte": "Le djembé est un tambour que l'on frappe à mains nues. En Inde, le sitar est un grand luth au son vibrant.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "djembé"
+     "djembé",
+     "Inde",
+     "sitar"
     ]
    }
   },
   {
-   "texte": "Le steel drum, des îles de Trinité-et-Tobago,",
+   "texte": "Le steel drum, des îles de Trinité-et-Tobago, a d'abord été fabriqué avec des bidons de pétrole en métal, martelés pour donner des notes.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +51,6 @@
  "carte": 611,
  "pays": "hu",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-04"
 }

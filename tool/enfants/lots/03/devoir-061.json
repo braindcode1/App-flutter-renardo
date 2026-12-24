@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Dans la nuit du 4 août 1789, les députés abolissent les privilèges :",
+   "texte": "Dans la nuit du 4 août 1789, les députés abolissent les privilèges : la noblesse et le clergé perdent leurs avantages.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,10 +35,11 @@
    }
   },
   {
-   "texte": "la noblesse et le clergé perdent leurs avantages.",
+   "texte": "Le 26 août 1789, ils adoptent la Déclaration des droits de l'Homme et du Citoyen.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "26 août 1789",
     "src": 61,
     "zoom": [
      70,
@@ -47,39 +48,20 @@
    }
   },
   {
-   "texte": "Le 26 août 1789, ils adoptent la Déclaration des droits de l'Homme et du Citoyen.",
+   "texte": "Elle dit que les hommes naissent et demeurent libres et égaux en droits, que la loi est la même pour tous et que le pouvoir appartient à la nation.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "26 août 1789"
-    ]
-   }
-  },
-  {
-   "texte": "Elle dit que les hommes naissent et demeurent libres et égaux en droits,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "libres et égaux en droits"
-    ]
-   }
-  },
-  {
-   "texte": "que la loi est la même pour tous et que le pouvoir appartient à la nation.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "libres et égaux en droits",
     "src": 61,
     "zoom": [
-     75,
-     30
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Les 5 et 6 octobre 1789, des femmes de Paris marchent jusqu'à Versailles",
+   "texte": "Les 5 et 6 octobre 1789, des femmes de Paris marchent jusqu'à Versailles pour réclamer du pain et ramènent le roi à Paris.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -90,14 +72,15 @@
    }
   },
   {
-   "texte": "pour réclamer du pain et ramènent le roi à Paris.",
+   "texte": "La monarchie absolue et l'Ancien Régime sont terminés.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "monarchie absolue",
     "src": 61,
     "zoom": [
-     70,
-     45
+     75,
+     30
     ]
    }
   },
@@ -105,8 +88,13 @@
    "texte": "La Déclaration de 1789 est toujours inscrite dans notre Constitution d'aujourd'hui.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 61,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -139,5 +127,6 @@
  "carte": 61,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-02"
 }

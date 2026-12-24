@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Les premiers humains apparaissent en Afrique.",
+   "texte": "Les premiers humains apparaissent en Afrique. Peu à peu, par des migrations, ils se répandent sur d'autres continents.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,52 +35,58 @@
    }
   },
   {
-   "texte": "Peu à peu, par des migrations, ils se répandent sur d'autres continents.",
+   "texte": "Il a existé plusieurs espèces humaines : c'est une humanité plurielle. En Europe vivait l'homme de Néandertal.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "migrations"
-    ]
-   }
-  },
-  {
-   "texte": "Il a existé plusieurs espèces humaines : c'est une humanité plurielle.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "plurielle"
-    ]
-   }
-  },
-  {
-   "texte": "En Europe vivait l'homme de Néandertal.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "plurielle",
      "Néandertal"
     ]
    }
   },
   {
-   "texte": "Les plus anciennes traces d'Homo sapiens, notre espèce,",
+   "texte": "Les plus anciennes traces d'Homo sapiens, notre espèce, datent d'environ 300 000 avant Jésus-Christ, dans l'actuel Maroc.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Homo sapiens"
+     "Homo sapiens",
+     "300 000 avant Jésus-Christ",
+     "Maroc"
     ]
    }
   },
   {
-   "texte": "datent d'environ 300 000 avant Jésus-Christ, dans l'actuel Maroc.",
+   "texte": "Vers 400 000 avant Jésus-Christ, les humains domestiquent le feu : ils savent l'entretenir pour se chauffer, cuire et s'éclairer.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Maroc"
+     "400 000 avant Jésus-Christ",
+     "domestiquent le feu"
+    ]
+   }
+  },
+  {
+   "texte": "Au Paléolithique, hommes et femmes sont des chasseurs-cueilleurs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Paléolithique",
+     "chasseurs-cueilleurs"
+    ]
+   }
+  },
+  {
+   "texte": "Dans les grottes de Lascaux et de Chauvet, ils ont peint des animaux.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Lascaux",
+     "Chauvet"
     ]
    }
   },
@@ -88,8 +94,13 @@
    "texte": "Néandertal et Homo sapiens ont vécu à la même époque : ils se sont rencontrés en Europe et au Proche-Orient.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 70,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -123,5 +134,6 @@
  "carte": 70,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-11"
 }

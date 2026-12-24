@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Quand il fait très froid, l'eau liquide devient de la glace : on dit qu'elle gèle.",
+   "texte": "Quand il fait très froid, l'eau liquide devient de la glace : on dit qu'elle gèle. Cela arrive à 0 degré (on écrit 0 °C).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,33 +35,13 @@
    }
   },
   {
-   "texte": "Cela arrive à 0 degré (on écrit 0 °C).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "0 degré"
-    ]
-   }
-  },
-  {
-   "texte": "La glace, c'est de l'eau solide.",
+   "texte": "La glace, c'est de l'eau solide. Quand il fait plus chaud, la glace fond : elle redevient de l'eau liquide.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "glace",
-     "eau solide"
-    ]
-   }
-  },
-  {
-   "texte": "Quand il fait plus chaud, la glace fond : elle redevient de l'eau liquide.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "glace",
+     "eau solide",
      "fond"
     ]
    }
@@ -70,9 +50,12 @@
    "texte": "Un bonhomme de neige fond au printemps, un glaçon fond dans un verre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "fond"
+    "type": "mot",
+    "mot": "fond",
+    "src": 218,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -88,18 +71,35 @@
    }
   },
   {
-   "texte": "Quand l'eau gèle, elle prend plus de place : c'est",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Au soleil, une flaque finit par disparaître : l'eau s'évapore, elle devient de la vapeur d'eau, un gaz invisible.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "s'évapore",
+     "vapeur d'eau"
+    ]
    }
   },
   {
-   "texte": "pour cela qu'une bouteille en verre pleine d'eau peut éclater au congélateur.",
+   "texte": "Un glaçon fond plus vite au soleil qu'à l'ombre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "fond",
+    "src": 218,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Quand l'eau gèle, elle prend plus de place : c'est pour cela qu'une bouteille en verre pleine d'eau peut éclater au congélateur.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 218,
     "zoom": [
      60,
@@ -138,5 +138,6 @@
  "carte": 218,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-06"
 }

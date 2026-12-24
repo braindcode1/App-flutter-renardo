@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Internet est un immense réseau qui relie des milliards d'ordinateurs,",
+   "texte": "Internet est un immense réseau qui relie des milliards d'ordinateurs, de tablettes et de téléphones dans le monde.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,24 +35,15 @@
    }
   },
   {
-   "texte": "de tablettes et de téléphones dans le monde.",
+   "texte": "Quand tu envoies un message, il voyage très vite, sous forme de signaux, dans des câbles.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "câbles",
     "src": 314,
     "zoom": [
      70,
      45
-    ]
-   }
-  },
-  {
-   "texte": "Quand tu envoies un message, il voyage très vite, sous forme de signaux, dans des câbles.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "câbles"
     ]
    }
   },
@@ -79,20 +70,37 @@
    }
   },
   {
-   "texte": "Les vidéos et les photos sont stockées dans des centres de données,",
+   "texte": "Les vidéos et les photos sont stockées dans des centres de données, de grands bâtiments remplis d'ordinateurs qui consomment beaucoup d'électricité.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "centres de données"
+    "type": "mot",
+    "mot": "centres de données",
+    "src": 314,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "de grands bâtiments remplis d'ordinateurs qui consomment beaucoup d'électricité.",
+   "texte": "Tout le monde n'a pas accès à Internet de la même façon : dans certaines régions isolées, la connexion est lente ou absente.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Internet",
+    "src": 314,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "On parle de fracture numérique.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "fracture numérique",
     "src": 314,
     "zoom": [
      70,
@@ -101,30 +109,11 @@
    }
   },
   {
-   "texte": "Presque toutes les informations",
+   "texte": "Presque toutes les informations qui passent d'un continent à l'autre sur Internet voyagent dans des câbles posés au fond des océans, et non par satellite.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "qui passent d'un continent à l'autre sur Internet voyagent dans des câbles posés au fond des océans,",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
-    "src": 314,
-    "zoom": [
-     60,
-     40
-    ]
-   }
-  },
-  {
-   "texte": "et non par satellite.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 314,
     "zoom": [
      60,
@@ -163,5 +152,6 @@
  "carte": 314,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-10"
 }

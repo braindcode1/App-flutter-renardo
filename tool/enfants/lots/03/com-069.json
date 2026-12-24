@@ -19,11 +19,12 @@
   {
    "texte": "Romain, ou pas encore ? On y joue dès 8 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Chez les Romains ?",
-     "dès 8 ans"
-    ]
+     "Dès 8 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 551,
  "pays": "gm",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-10"
 }

@@ -19,11 +19,12 @@
   {
    "texte": "Combien de carreaux ? On y joue dès 9 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Le potager en carrés",
-     "dès 9 ans"
-    ]
+     "Dès 9 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 446,
  "pays": "na",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-22"
 }

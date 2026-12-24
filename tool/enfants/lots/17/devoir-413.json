@@ -27,24 +27,11 @@
    }
   },
   {
-   "texte": "Quand il y a plusieurs choses, le nom se met au pluriel.",
+   "texte": "Quand il y a plusieurs choses, le nom se met au pluriel. Le plus souvent, on ajoute un s : un ballon, trois ballons.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 413
-   }
-  },
-  {
-   "texte": "Le plus souvent, on ajoute un s : un ballon, trois ballons.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "s",
-     "s",
-     "s",
-     "s"
-    ]
    }
   },
   {
@@ -54,8 +41,6 @@
     "type": "mots",
     "mots": [
      "pluriel",
-     "s",
-     "s",
      "rouge"
     ]
    }
@@ -64,12 +49,11 @@
    "texte": "On n'entend pas ce s, alors il faut y penser !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "s",
-     "s",
-     "s",
-     "s"
+    "type": "image",
+    "src": 413,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -81,34 +65,32 @@
     "mots": [
      "plusieurs",
      "pluriel",
-     "s",
-     "s"
+     "deux"
     ]
    }
   },
   {
-   "texte": "Si un mot finit déjà par s, x ou z, il ne change pas :",
+   "texte": "Si un mot finit déjà par s, x ou z, il ne change pas : une souris, des souris ; une voix, des voix ; un nez, des nez.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "s",
-     "s",
-     "s",
-     "s"
+    "type": "image",
+    "src": 413,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "une souris, des souris ; une voix, des voix ; un nez, des nez.",
+   "texte": "Les noms en -eau prennent un x : un bateau, des bateaux.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "s",
-     "s",
-     "s",
-     "s"
+    "type": "mot",
+    "mot": "-eau",
+    "src": 413,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -116,8 +98,13 @@
    "texte": "Le mot ciseaux est presque toujours au pluriel quand il parle de l'outil : on dit une paire de ciseaux.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 413,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -137,10 +124,9 @@
     "mots": [
      "plusieurs",
      "pluriel",
-     "s",
      "rouge",
-     "les",
-     "des"
+     "deux",
+     "-eau"
     ]
    }
   }
@@ -151,5 +137,6 @@
  "carte": 413,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-17"
 }

@@ -10,32 +10,36 @@
  "accroche": "Les outils et leur usage",
  "pages": [
   {
-   "texte": "Un outil est un objet qui aide à faire un travail.",
+   "texte": "Un outil est un objet qui aide à faire un travail. Chaque outil a un usage précis. Le marteau sert à enfoncer un clou.",
    "dessin": {
     "type": "image",
     "src": 280
    }
   },
   {
-   "texte": "Chaque outil a un usage précis.",
+   "texte": "Le tournevis sert à visser ou à dévisser une vis. La scie sert à couper le bois.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "outil"
+     "tournevis",
+     "scie"
     ]
    }
   },
   {
-   "texte": "Le marteau sert à enfoncer un clou.",
+   "texte": "Au jardin, la pelle sert à creuser et l'arrosoir sert à arroser.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "marteau"
+    "type": "mot",
+    "mot": "pelle",
+    "src": 280,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Les premiers outils étaient des pierres taillées :",
+   "texte": "Les premiers outils étaient des pierres taillées : ils ont été fabriqués il y a plus de deux millions d'années.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +52,6 @@
  "carte": 280,
  "pays": "in",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-30"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Un document composite mêle plusieurs éléments : un titre,",
+   "texte": "Un document composite mêle plusieurs éléments : un titre, un texte, une image avec sa légende, un schéma, un tableau.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,55 +35,24 @@
    }
   },
   {
-   "texte": "un texte, une image avec sa légende, un schéma, un tableau.",
+   "texte": "Pour bien le lire, on se demande d'abord quelle est sa nature (article, carte, photo…) et sa source (d'où il vient).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "texte",
-     "image",
-     "légende",
-     "schéma"
-    ]
-   }
-  },
-  {
-   "texte": "Pour bien le lire, on se demande d'abord quelle est sa nature (article,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "nature"
-    ]
-   }
-  },
-  {
-   "texte": "carte, photo…) et sa source (d'où il vient).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "nature",
      "source"
     ]
    }
   },
   {
-   "texte": "On peut aussi rapprocher deux documents de genres différents :",
+   "texte": "On peut aussi rapprocher deux documents de genres différents : par exemple, un article sur les abeilles et un schéma de la ruche.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
+     "schéma",
      "rapprocher deux documents"
-    ]
-   }
-  },
-  {
-   "texte": "par exemple, un article sur les abeilles et un schéma de la ruche.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "schéma"
     ]
    }
   },
@@ -99,18 +68,37 @@
    }
   },
   {
-   "texte": "Une légende, sous une image, ce n'est pas une histoire de chevaliers :",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Ensemble, ils donnent une information plus complète.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "plus complète",
+    "src": 121,
+    "zoom": [
+     75,
+     30
+    ]
    }
   },
   {
-   "texte": "c'est le petit texte qui explique l'image !",
+   "texte": "Parfois, il faut faire une inférence : relier deux indices pour trouver ce qui n'est écrit nulle part.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "inférence",
+    "src": 121,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Une légende, sous une image, ce n'est pas une histoire de chevaliers : c'est le petit texte qui explique l'image !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 121,
     "zoom": [
      60,
@@ -149,5 +137,6 @@
  "carte": 121,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-01"
 }

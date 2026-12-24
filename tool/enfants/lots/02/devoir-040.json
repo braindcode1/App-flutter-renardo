@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "La capitale d'un pays est la ville où se trouvent son gouvernement et son parlement.",
+   "texte": "La capitale d'un pays est la ville où se trouvent son gouvernement et son parlement. La capitale de la France est Paris.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,41 +35,21 @@
    }
   },
   {
-   "texte": "La capitale de la France est Paris.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "capitale",
-     "Paris"
-    ]
-   }
-  },
-  {
-   "texte": "Celle de l'Espagne est Madrid, celle de l'Italie est Rome, celle de l'Allemagne est Berlin,",
+   "texte": "Celle de l'Espagne est Madrid, celle de l'Italie est Rome, celle de l'Allemagne est Berlin, celle de la Belgique est Bruxelles, celle du Royaume-Uni est Londres.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "Madrid",
      "Rome",
-     "Berlin"
-    ]
-   }
-  },
-  {
-   "texte": "celle de la Belgique est Bruxelles, celle du Royaume-Uni est Londres.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Berlin",
      "Bruxelles",
      "Londres"
     ]
    }
   },
   {
-   "texte": "La capitale n'est pas toujours la plus grande ville du pays : la capitale de la Suisse est Berne et non Zurich,",
+   "texte": "La capitale n'est pas toujours la plus grande ville du pays : la capitale de la Suisse est Berne et non Zurich.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -80,7 +60,7 @@
    }
   },
   {
-   "texte": "celle de l'Australie est Canberra et non Sydney, celle des États-Unis est Washington et non New York.",
+   "texte": "Celle de l'Australie est Canberra et non Sydney. Celle des États-Unis est Washington et non New York.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -91,18 +71,11 @@
    }
   },
   {
-   "texte": "La capitale du Brésil, Brasilia, a été construite exprès pour devenir la capitale.",
+   "texte": "La capitale du Brésil, Brasilia, a été construite exprès pour devenir la capitale. Elle a été inaugurée en 1960.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "Elle a été inaugurée en 1960.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 40,
     "zoom": [
      60,
@@ -141,5 +114,6 @@
  "carte": 40,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-09"
 }

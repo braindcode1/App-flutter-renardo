@@ -2,7 +2,7 @@
  "id": "com-146",
  "serie": "com",
  "genre": "jeu",
- "lecon": 614,
+ "lecon": 620,
  "matiere": "ia",
  "eleve": "zoe",
  "titre": "La granja de papel",
@@ -19,11 +19,12 @@
   {
    "texte": "Les animaux de la ferme. On y joue dès 7 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "La granja de papel",
-     "dès 7 ans"
-    ]
+     "Dès 7 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -38,8 +39,9 @@
  "bravo": {
   "texte": "Tu apprends en jouant !"
  },
- "carte": 614,
+ "carte": 620,
  "pays": "vc",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-26"
 }

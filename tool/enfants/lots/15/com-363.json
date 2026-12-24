@@ -2,7 +2,7 @@
  "id": "com-363",
  "serie": "com",
  "genre": "jeu",
- "lecon": 565,
+ "lecon": 571,
  "matiere": "ia",
  "eleve": "lucia",
  "titre": "Du champ à l'assiette",
@@ -19,11 +19,12 @@
   {
    "texte": "D'où ça vient ? On y joue dès 9 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Du champ à l'assiette",
-     "dès 9 ans"
-    ]
+     "Dès 9 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -38,8 +39,9 @@
  "bravo": {
   "texte": "Tu apprends en jouant !"
  },
- "carte": 565,
+ "carte": 571,
  "pays": "bh",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-29"
 }

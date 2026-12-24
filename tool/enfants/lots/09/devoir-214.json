@@ -47,7 +47,7 @@
    }
   },
   {
-   "texte": "Chaque espèce a sa place : l'abeille pollinise les fleurs,",
+   "texte": "Chaque espèce a sa place : l'abeille pollinise les fleurs, le hérisson mange des limaces, le ver de terre aère le sol.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -58,58 +58,75 @@
    }
   },
   {
-   "texte": "le hérisson mange des limaces, le ver de terre aère le sol.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 214,
-    "zoom": [
-     25,
-     65
-    ]
-   }
-  },
-  {
-   "texte": "Mais la biodiversité est menacée par la destruction des milieux de vie, la pollution,",
+   "texte": "Mais la biodiversité est menacée par la destruction des milieux de vie, la pollution, le changement climatique et l'arrivée d'espèces venues d'ailleurs, appelées espèces envahissantes.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "biodiversité",
      "menacée",
-     "pollution"
-    ]
-   }
-  },
-  {
-   "texte": "le changement climatique et l'arrivée d'espèces venues d'ailleurs, appelées espèces envahissantes.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "espèce",
+     "pollution",
      "espèces envahissantes"
     ]
    }
   },
   {
-   "texte": "La France compte onze parcs nationaux ; le plus récent,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "On peut agir : laisser un coin d'herbes hautes, installer un nichoir ou un hôtel à insectes.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "nichoir",
+    "src": 214,
+    "zoom": [
+     75,
+     30
+    ]
    }
   },
   {
-   "texte": "le parc national de forêts, a été créé en 2019 entre la Champagne et la Bourgogne.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Il ne faut pas cueillir les plantes protégées, ni jeter de déchets dans la nature.",
+   "etape": "3. J'explique",
    "dessin": {
     "type": "image",
+    "src": 214,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Les parcs nationaux et les réserves naturelles protègent aussi des milieux fragiles.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "parcs nationaux",
+    "src": 214,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La France compte onze parcs nationaux.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 214,
     "zoom": [
      60,
      40
     ]
+   }
+  },
+  {
+   "texte": "Le plus récent, le parc national de forêts, a été créé en 2019 entre la Champagne et la Bourgogne.",
+   "etape": "4. Le savais-tu ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -143,5 +160,6 @@
  "carte": 214,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-02"
 }

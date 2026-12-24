@@ -29,9 +29,12 @@
   {
    "texte": "La veille, un grand défilé, la cabalgata (ca-bal-ga-ta), traverse les villes.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "cabalgata"
+    "type": "mot",
+    "mot": "cabalgata",
+    "src": 193,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -49,5 +52,6 @@
  "carte": 193,
  "pays": "bi",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-23"
 }

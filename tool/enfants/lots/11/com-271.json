@@ -10,16 +10,17 @@
  "accroche": "Lire une carte d'orientation",
  "pages": [
   {
-   "texte": "Une carte d'orientation est très précise.",
+   "texte": "Une carte d'orientation est très précise. Trois outils t'aident à la lire.",
    "dessin": {
     "type": "image",
     "src": 586
    }
   },
   {
-   "texte": "Trois outils t'aident à la lire.",
+   "texte": "La légende explique les couleurs : bleu pour l'eau, jaune pour les terrains découverts, blanc pour la forêt où l'on court facilement.",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "légende",
     "src": 586,
     "zoom": [
      70,
@@ -28,7 +29,18 @@
    }
   },
   {
-   "texte": "Dans une course, chaque balise porte un code.",
+   "texte": "Il y a aussi du vert pour la végétation qui freine, du brun pour le relief, du noir pour les rochers, les chemins et les bâtiments.",
+   "dessin": {
+    "type": "image",
+    "src": 586,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans une course, chaque balise porte un code. Il permet de vérifier que l'on a trouvé la bonne, et pas celle d'un autre parcours.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -41,5 +53,6 @@
  "carte": 586,
  "pays": "bb",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-28"
 }

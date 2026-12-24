@@ -38,9 +38,12 @@
    "texte": "C'est normal d'avoir un peu peur, mais il y a toujours une solution.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "peur"
+    "type": "mot",
+    "mot": "peur",
+    "src": 371,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -48,24 +51,31 @@
    "texte": "D'abord, je m'arrête et je respire : je ne cours pas partout.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "m'arrête"
+    "type": "mot",
+    "mot": "m'arrête",
+    "src": 371,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Puis je demande de l'aide à une personne de confiance : une caissière ou un caissier, une vendeuse",
+   "texte": "Puis je demande de l'aide à une personne de confiance : une caissière ou un caissier, une vendeuse ou un vendeur avec un badge.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "personne de confiance"
-    ]
+    "type": "liste",
+    "lignes": [
+     "une caissière",
+     "un caissier",
+     "une vendeuse",
+     "un vendeur avec un badge"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "ou un vendeur avec un badge, une policière ou un policier, ou un parent avec des enfants.",
+   "texte": "Cela peut aussi être une policière ou un policier, ou un parent avec des enfants.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -92,9 +102,25 @@
    "texte": "Je ne pars jamais avec quelqu'un hors du magasin ou dans une voiture.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "jamais"
+    "type": "mot",
+    "mot": "jamais",
+    "src": 371,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Avant une sortie, on choisit ensemble un point de rendez-vous.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "point de rendez-vous",
+    "src": 371,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -102,8 +128,13 @@
    "texte": "Le 112 est un numéro d'urgence gratuit qui fonctionne dans tous les pays de l'Union européenne.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 371,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -137,5 +168,6 @@
  "carte": 371,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-06"
 }

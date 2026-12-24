@@ -28,7 +28,18 @@
    }
   },
   {
-   "texte": "En France, chacun a un droit sur son image :",
+   "texte": "Alors on ne met jamais sa photo ni celle d'un copain dans une application d'IA sans l'accord d'un adulte.",
+   "dessin": {
+    "type": "image",
+    "src": 26,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En France, chacun a un droit sur son image : on doit demander la permission avant de publier la photo de quelqu'un.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -41,5 +52,6 @@
  "carte": 26,
  "pays": "mx",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-07"
 }

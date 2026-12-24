@@ -10,18 +10,11 @@
  "accroche": "La multiplication posée",
  "pages": [
   {
-   "texte": "Au CE2, on connaît les tables de multiplication.",
-   "dessin": {
-    "type": "image",
-    "src": 148
-   }
-  },
-  {
-   "texte": "Dans 6 × 7 = 42, 6 et 7 sont les facteurs et 42 est le produit.",
+   "texte": "Au CE2, on connaît les tables de multiplication. Dans 6 × 7 = 42, 6 et 7 sont les facteurs et 42 est le produit.",
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "6 × 7 = 42, 6"
+     "6 × 7 = 42"
     ]
    }
   },
@@ -30,9 +23,18 @@
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "3 : 3 × 4 = 12",
+     "3 × 4 = 12",
      "3 × 2 = 6",
      "3 × 1 = 3"
+    ]
+   }
+  },
+  {
+   "texte": "Résultat : 372. Avant, j'estime : 124 × 3, c'est environ 100 × 3 = 300.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "100 × 3 = 300"
     ]
    }
   },
@@ -50,5 +52,6 @@
  "carte": 148,
  "pays": "tn",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-13"
 }

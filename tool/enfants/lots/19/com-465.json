@@ -17,27 +17,29 @@
    }
   },
   {
-   "texte": "Le français vient surtout du latin, la langue des Romains,",
+   "texte": "Le français vient surtout du latin, la langue des Romains, parlée en Gaule il y a environ deux mille ans.",
+   "dessin": {
+    "type": "mot",
+    "mot": "latin",
+    "src": 439,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Aqua, l'eau, a donné aquatique et aquarium, mais aussi, en se transformant beaucoup, le mot eau.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "latin"
+     "aqua",
+     "eau"
     ]
    }
   },
   {
-   "texte": "parlée en Gaule il y a environ deux mille ans.",
-   "dessin": {
-    "type": "image",
-    "src": 439,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "Le mot école vient d'un mot grec, skholê,",
+   "texte": "Le mot école vient d'un mot grec, skholê, qui voulait d'abord dire loisir : le temps libre pour apprendre !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +52,6 @@
  "carte": 439,
  "pays": "cn",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-09"
 }

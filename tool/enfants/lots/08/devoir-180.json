@@ -35,10 +35,11 @@
    }
   },
   {
-   "texte": "Mot à mot, cela veut dire « j'ai … ans », comme en français !",
+   "texte": "Mot à mot, cela veut dire « j'ai … ans », comme en français ! Exemples : Tengo seis años : j'ai 6 ans.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Tengo seis años",
     "src": 180,
     "zoom": [
      70,
@@ -47,24 +48,15 @@
    }
   },
   {
-   "texte": "Exemples : Tengo seis años : j'ai 6 ans.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Tengo seis años",
-     "ñ"
-    ]
-   }
-  },
-  {
    "texte": "Tengo siete años : j'ai 7 ans.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Tengo siete años",
-     "ñ"
+    "type": "mot",
+    "mot": "Tengo siete años",
+    "src": 180,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -72,10 +64,12 @@
    "texte": "Pour demander l'âge de quelqu'un, on dit ¿Cuántos años tienes? (kouann-toss a-gnoss tié-nèss) : quel âge as-tu ?",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "¿Cuántos años tienes?",
-     "ñ"
+    "type": "mot",
+    "mot": "¿Cuántos años tienes?",
+    "src": 180,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -83,10 +77,24 @@
    "texte": "Attention à la lettre ñ : elle porte une petite vague et se prononce « gn », comme dans montagne.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "ñ",
-     "« gn »"
+    "type": "mot",
+    "mot": "gn",
+    "src": 180,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Maintenant, tu peux tout dire d'un coup : « ¡Hola! Me llamo Lapinou. Tengo ocho años. » Bonjour, je m'appelle Lapinou, j'ai 8 ans.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "image",
+    "src": 180,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -94,8 +102,13 @@
    "texte": "En anglais, on dit « je suis » sept ans, alors qu'en espagnol, comme en français, on dit « j'ai » sept ans.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 180,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -117,8 +130,7 @@
      "Tengo seis años",
      "Tengo siete años",
      "¿Cuántos años tienes?",
-     "ñ",
-     "« gn »"
+     "gn"
     ]
    }
   }
@@ -129,5 +141,6 @@
  "carte": 180,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-29"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Les filles et les garçons ont les mêmes droits.",
+   "texte": "Les filles et les garçons ont les mêmes droits. C'est écrit dans la loi : on parle d'égalité.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,24 +35,14 @@
    }
   },
   {
-   "texte": "C'est écrit dans la loi : on parle d'égalité.",
+   "texte": "À l'école, tout le monde apprend les mêmes choses : lire, compter, faire du sport.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "égalité"
-    ]
-   }
-  },
-  {
-   "texte": "À l'école, tout le monde apprend les mêmes choses : lire, compter, faire du sport.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 241,
-    "zoom": [
-     50,
-     70
+     "lire",
+     "compter",
+     "faire du sport"
     ]
    }
   },
@@ -63,8 +53,8 @@
     "type": "image",
     "src": 241,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
@@ -86,8 +76,34 @@
     "type": "image",
     "src": 241,
     "zoom": [
-     30,
-     40
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "Dire « les filles ne savent pas grimper » ou « les garçons ne pleurent pas », c'est un préjugé : une idée fausse.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "préjugé",
+    "src": 241,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Tout le monde peut avoir peur, être triste ou être fort. On respecte chacun et on joue tous ensemble.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "respecte",
+    "src": 241,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -95,8 +111,13 @@
    "texte": "En France, les femmes ont voté pour la première fois en 1945.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 241,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -130,5 +151,6 @@
  "carte": 241,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-29"
 }

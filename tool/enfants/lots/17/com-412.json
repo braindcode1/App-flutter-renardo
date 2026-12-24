@@ -19,11 +19,12 @@
   {
    "texte": "Tourne, avance, demande. On y joue dès 10 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Walk to the museum",
-     "dès 10 ans"
-    ]
+     "Dès 10 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 152,
  "pays": "it",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-16"
 }

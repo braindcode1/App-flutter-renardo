@@ -10,32 +10,34 @@
  "accroche": "Goûter avec les cinq sens",
  "pages": [
   {
-   "texte": "Quand on mange, on utilise ses cinq sens.",
+   "texte": "Quand on mange, on utilise ses cinq sens. Prenons une pomme. La vue : je vois qu'elle est rouge et brillante.",
    "dessin": {
     "type": "image",
     "src": 391
    }
   },
   {
-   "texte": "Prenons une pomme. La vue : je vois qu'elle est rouge et brillante.",
+   "texte": "Le toucher : sa peau est lisse et ferme. L'odorat : je sens son parfum avec mon nez.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "vue"
+     "toucher",
+     "odorat"
     ]
    }
   },
   {
-   "texte": "Le toucher : sa peau est lisse et ferme.",
+   "texte": "L'ouïe : j'entends le « crac » quand je la croque. Le goût : sur ma langue, elle est sucrée et un peu acide.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "toucher"
+     "ouïe",
+     "goût"
     ]
    }
   },
   {
-   "texte": "Quand on a le nez bouché, les aliments semblent avoir moins de goût,",
+   "texte": "Quand on a le nez bouché, les aliments semblent avoir moins de goût, car l'odorat aide beaucoup à les reconnaître.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +50,6 @@
  "carte": 391,
  "pays": "pg",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-19"
 }

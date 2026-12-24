@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Le corps se dit el cuerpo (el kouèr-po).",
+   "texte": "Le corps se dit el cuerpo (el kouèr-po). En haut, il y a la cabeza (la ca-bé-ssa), la tête.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,54 +35,26 @@
    }
   },
   {
-   "texte": "En haut, il y a la cabeza (la ca-bé-ssa), la tête.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "la cabeza"
-    ]
-   }
-  },
-  {
-   "texte": "Sur le visage : los ojos (los o-khoss), les yeux, la nariz (la na-riss), le nez,",
+   "texte": "Sur le visage : los ojos (los o-khoss), les yeux, la nariz (la na-riss), le nez, la boca (la bo-ca), la bouche, et las orejas (las o-ré-khass), les oreilles.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "los ojos",
-     "la nariz"
-    ]
-   }
-  },
-  {
-   "texte": "la boca (la bo-ca), la bouche, et las orejas (las o-ré-khass), les oreilles.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "la nariz",
      "la boca",
      "las orejas"
     ]
    }
   },
   {
-   "texte": "Ensuite : el brazo (el bra-sso), le bras, la mano (la ma-no),",
+   "texte": "Ensuite : el brazo (el bra-sso), le bras, la mano (la ma-no), la main, la pierna (la pièr-na), la jambe, et el pie (el pié), le pied.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "el brazo",
-     "la mano"
-    ]
-   }
-  },
-  {
-   "texte": "la main, la pierna (la pièr-na), la jambe, et el pie (el pié), le pied.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "la mano",
      "la pierna",
      "el pie"
     ]
@@ -100,11 +72,27 @@
    }
   },
   {
+   "texte": "Joue à Simón dice (si-monn di-ssé), le « Jacques a dit » espagnol : « Simón dice : tócate la nariz » (to-ca-té la na-riss), « touche ton nez ».",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la nariz",
+     "Simón dice"
+    ]
+   }
+  },
+  {
    "texte": "En espagnol, la mano, la main, est un mot féminin, même s'il se termine par -o.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 194,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -138,5 +126,6 @@
  "carte": 194,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-13"
 }

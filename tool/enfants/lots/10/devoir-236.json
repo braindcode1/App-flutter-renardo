@@ -49,9 +49,12 @@
    "texte": "Dans beaucoup de communes, les emballages en plastique, en métal, en papier et en carton vont dans le bac jaune.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "bac jaune"
+    "type": "mot",
+    "mot": "bac jaune",
+    "src": 236,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -59,9 +62,12 @@
    "texte": "Les bouteilles et les pots en verre vont dans le conteneur à verre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "verre"
+    "type": "mot",
+    "mot": "verre",
+    "src": 236,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -69,27 +75,34 @@
    "texte": "Les épluchures et les restes de repas peuvent aller au compost.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "compost"
+    "type": "mot",
+    "mot": "compost",
+    "src": 236,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "À l'usine, le verre est fondu pour fabriquer de nouvelles bouteilles,",
+   "texte": "À l'usine, le verre est fondu pour fabriquer de nouvelles bouteilles, et le plastique de certaines bouteilles devient de nouvelles bouteilles ou des fibres pour des vêtements.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "verre"
+    "type": "mot",
+    "mot": "verre",
+    "src": 236,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "et le plastique de certaines bouteilles devient de nouvelles bouteilles ou des fibres pour des vêtements.",
+   "texte": "Recycler permet d'économiser des matières premières, comme le sable ou le pétrole.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "recycler",
     "src": 236,
     "zoom": [
      70,
@@ -98,11 +111,27 @@
    }
   },
   {
+   "texte": "On peut aussi réduire ses déchets et réutiliser les objets.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "réduire",
+     "réutiliser"
+    ]
+   }
+  },
+  {
    "texte": "Le verre peut être recyclé à l'infini : une bouteille fondue peut redevenir une bouteille, encore et encore.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 236,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -136,5 +165,6 @@
  "carte": 236,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-24"
 }

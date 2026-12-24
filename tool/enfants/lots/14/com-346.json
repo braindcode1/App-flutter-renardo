@@ -22,26 +22,23 @@
     "type": "mots",
     "mots": [
      "dictionnaire",
-     "ordre alphabétique",
-     "a",
-     "b"
+     "ordre alphabétique"
     ]
    }
   },
   {
    "texte": "Pour ranger ballon, chat et arbre, regarde la première lettre : arbre, ballon, chat.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "a",
-     "b",
-     "c",
-     "a"
+    "type": "image",
+    "src": 415,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Dans l'alphabet français, il y a six voyelles : a, e, i, o, u et y.",
+   "texte": "Dans l'alphabet français, il y a six voyelles : a, e, i, o, u et y. Toutes les autres lettres sont des consonnes.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -54,5 +51,6 @@
  "carte": 415,
  "pays": "eg",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-12"
 }

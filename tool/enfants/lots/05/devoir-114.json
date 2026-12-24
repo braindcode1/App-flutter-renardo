@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Le verbe change selon le moment de l'action.",
+   "texte": "Le verbe change selon le moment de l'action. Présent : je joue au ballon.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,37 +35,13 @@
    }
   },
   {
-   "texte": "Présent : je joue au ballon.",
+   "texte": "Imparfait, pour le passé : je jouais au ballon. Futur : je jouerai au ballon.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Présent",
-     "e"
-    ]
-   }
-  },
-  {
-   "texte": "Imparfait, pour le passé : je jouais au ballon.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "e",
      "Imparfait",
-     "ais"
-    ]
-   }
-  },
-  {
-   "texte": "Futur : je jouerai au ballon.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "e",
-     "Futur",
-     "erai"
+     "Futur"
     ]
    }
   },
@@ -75,10 +51,10 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "e",
      "Passé composé",
      "ai joué",
-     "avoir"
+     "avoir",
+     "être"
     ]
    }
   },
@@ -88,10 +64,36 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "e",
      "faire",
      "aller",
-     "dire"
+     "dire",
+     "venir",
+     "pouvoir",
+     "voir"
+    ]
+   }
+  },
+  {
+   "texte": "Par exemple : la petite fille veut boire un chocolat. Les petits garçons veulent boire un chocolat.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "veut",
+     "veulent"
+    ]
+   }
+  },
+  {
+   "texte": "J'ai voulu boire un chocolat.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "ai voulu",
+    "src": 114,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -99,8 +101,13 @@
    "texte": "Au futur, les verbes en -er gardent tout leur infinitif : jouer, je jouerai ; chanter, je chanterai.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 114,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -120,10 +127,10 @@
     "mots": [
      "moment",
      "Présent",
-     "e",
      "Imparfait",
      "ais",
-     "Futur"
+     "Futur",
+     "erai"
     ]
    }
   }
@@ -134,5 +141,6 @@
  "carte": 114,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-24"
 }

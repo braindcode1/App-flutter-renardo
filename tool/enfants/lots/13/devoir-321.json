@@ -38,9 +38,12 @@
    "texte": "Quand ces gouttes se regroupent et deviennent trop lourdes, elles tombent : c'est la pluie.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "pluie"
+    "type": "mot",
+    "mot": "pluie",
+    "src": 321,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -56,24 +59,13 @@
    }
   },
   {
-   "texte": "Parfois, ce sont des billes de glace : la grêle.",
+   "texte": "Parfois, ce sont des billes de glace : la grêle. Les gros nuages gris foncé annoncent souvent la pluie.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "grêle"
-    ]
-   }
-  },
-  {
-   "texte": "Les gros nuages gris foncé annoncent souvent la pluie.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "nuage",
      "pluie",
-     "vent"
+     "grêle"
     ]
    }
   },
@@ -89,11 +81,41 @@
    }
   },
   {
+   "texte": "On ne le voit pas, mais on voit ce qu'il fait : les feuilles bougent, les nuages avancent, le linge sèche plus vite.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "les feuilles bougent",
+     "les nuages avancent",
+     "le linge sèche plus vite"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "La girouette montre d'où vient le vent. Pendant un orage, on s'abrite dans une maison, jamais sous un arbre.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "vent",
+     "girouette",
+     "orage"
+    ]
+   }
+  },
+  {
    "texte": "Les cristaux de neige ont presque toujours six branches ou six côtés.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 321,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -127,5 +149,6 @@
  "carte": 321,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-17"
 }

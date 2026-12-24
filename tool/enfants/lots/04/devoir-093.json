@@ -59,36 +59,27 @@
    }
   },
   {
-   "texte": "Une recette donne des ordres : Take a bowl. (prends un saladier),",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "a bowl",
-     "Take a bowl."
-    ]
-   }
-  },
-  {
-   "texte": "Mix the butter and the sugar. (mélange le beurre",
+   "texte": "Une recette donne des ordres : Take a bowl. (prends un saladier), Mix the butter and the sugar. (mélange le beurre et le sucre).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "butter",
-     "sugar"
+     "sugar",
+     "a bowl",
+     "Take a bowl"
     ]
    }
   },
   {
-   "texte": "et le sucre), Add the flour. (ajoute la farine), Bake for 20 minutes. (fais cuire 20 minutes).",
+   "texte": "Add the flour. (ajoute la farine), Bake for 20 minutes. (fais cuire 20 minutes).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "flour",
-     "Add the flour.",
-     "Bake for 20 minutes."
+     "Add the flour",
+     "Bake for 20 minutes"
     ]
    }
   },
@@ -99,8 +90,8 @@
     "type": "image",
     "src": 93,
     "zoom": [
-     70,
-     45
+     50,
+     50
     ]
    }
   },
@@ -108,8 +99,13 @@
    "texte": "En Écosse, on mange souvent du shortbread pour Noël et pour le Nouvel An.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 93,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -143,5 +139,6 @@
  "carte": 93,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-03"
 }

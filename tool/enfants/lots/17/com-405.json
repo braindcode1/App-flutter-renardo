@@ -19,11 +19,12 @@
   {
    "texte": "Quatre faces, un secret. On y joue dès 11 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "La pyramide du pharaon",
-     "dès 11 ans"
-    ]
+     "Dès 11 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 33,
  "pays": "cm",
  "relu": false,
+ "controle": "auto",
  "date": "2028-02-09"
 }

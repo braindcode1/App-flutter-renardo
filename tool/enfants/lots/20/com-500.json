@@ -10,19 +10,10 @@
  "accroche": "Je compose une mélodie",
  "pages": [
   {
-   "texte": "Une mélodie est une suite de notes que l'on peut chanter.",
+   "texte": "Une mélodie est une suite de notes que l'on peut chanter. Comme un texte, elle est faite de phrases, avec des respirations.",
    "dessin": {
     "type": "image",
     "src": 619
-   }
-  },
-  {
-   "texte": "Comme un texte, elle est faite de phrases, avec des respirations.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "phrases"
-    ]
    }
   },
   {
@@ -30,13 +21,28 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "cinq notes",
-     "do"
+     "do",
+     "ré",
+     "mi",
+     "fa",
+     "sol"
     ]
    }
   },
   {
-   "texte": "Le début de la Cinquième symphonie de Beethoven tient en quatre notes : trois courtes et une longue.",
+   "texte": "Écris d'abord une question de huit temps qui finit sur ré ou sur sol : on sent que ce n'est pas terminé.",
+   "dessin": {
+    "type": "mot",
+    "mot": "question",
+    "src": 619,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Le début de la Cinquième symphonie de Beethoven tient en quatre notes : trois courtes et une longue. Avec cette toute petite idée, il construit un mouvement entier.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +55,6 @@
  "carte": 619,
  "pays": "sg",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-14"
 }

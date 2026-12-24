@@ -17,22 +17,25 @@
    }
   },
   {
-   "texte": "El oso es alto (el o-sso èss al-to) : l'ours est grand.",
+   "texte": "El oso es alto (el o-sso èss al-to) : l'ours est grand. La tortuga es baja (la tor-tou-ga èss ba-kha) : la tortue est petite.",
    "dessin": {
     "type": "mots",
     "mots": [
      "es",
-     "El oso es alto"
+     "El oso es alto",
+     "La tortuga es baja"
     ]
    }
   },
   {
-   "texte": "La tortuga es baja (la tor-tou-ga èss ba-kha) : la tortue est petite.",
+   "texte": "Les adjectifs en -o changent au féminin : alto → alta, bajo → baja, simpático → simpática (sim-pa-ti-co), sympathique, gentil.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "es",
-     "La tortuga es baja"
+     "-o",
+     "alto → alta",
+     "bajo → baja",
+     "simpático → simpática"
     ]
    }
   },
@@ -50,5 +53,6 @@
  "carte": 196,
  "pays": "sr",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-20"
 }

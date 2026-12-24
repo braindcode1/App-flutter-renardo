@@ -28,7 +28,19 @@
    }
   },
   {
-   "texte": "Dans le conte musical « Pierre et le Loup », de Sergueï Prokofiev,",
+   "texte": "Une flûte et un piano peuvent jouer la même note, aussi fort l'une que l'autre, et pourtant on les distingue.",
+   "dessin": {
+    "type": "mot",
+    "mot": "même note",
+    "src": 599,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans le conte musical « Pierre et le Loup », de Sergueï Prokofiev, chaque personnage a son instrument : la flûte joue l'oiseau et la clarinette joue le chat.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -41,5 +53,6 @@
  "carte": 599,
  "pays": "tr",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-05"
 }

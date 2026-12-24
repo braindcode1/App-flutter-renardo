@@ -38,66 +38,44 @@
    "texte": "La Préhistoire commence avec les premiers humains, il y a environ 3 millions d'années.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Préhistoire"
+    "type": "mot",
+    "mot": "Préhistoire",
+    "src": 46,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "L'Antiquité commence avec l'invention de l'écriture, vers 3000 avant Jésus-Christ.",
+   "texte": "L'Antiquité commence avec l'invention de l'écriture, vers 3000 avant Jésus-Christ. Le Moyen Âge va de 476 à 1492.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "Antiquité",
-     "écriture"
-    ]
-   }
-  },
-  {
-   "texte": "Le Moyen Âge va de 476 à 1492.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "écriture",
      "Moyen Âge"
     ]
    }
   },
   {
-   "texte": "Les Temps modernes vont de 1492 à 1789.",
+   "texte": "Les Temps modernes vont de 1492 à 1789. L'époque contemporaine commence en 1789 et continue aujourd'hui.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Temps modernes"
-    ]
-   }
-  },
-  {
-   "texte": "L'époque contemporaine commence en 1789 et continue aujourd'hui.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Temps modernes",
      "époque contemporaine"
     ]
    }
   },
   {
-   "texte": "Ce découpage est une convention utilisée en Europe :",
+   "texte": "Ce découpage est une convention utilisée en Europe : d'autres régions du monde découpent leur histoire autrement.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "d'autres régions du monde découpent leur histoire autrement.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 46,
     "zoom": [
      60,
@@ -136,5 +114,6 @@
  "carte": 46,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-15"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Dans l'album The Very Hungry Caterpillar d'Eric Carle,",
+   "texte": "Dans l'album The Very Hungry Caterpillar d'Eric Carle, une petite chenille mange chaque jour un peu plus.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,71 +35,51 @@
    }
   },
   {
-   "texte": "une petite chenille mange chaque jour un peu plus : On Monday,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "s"
-    ]
-   }
-  },
-  {
-   "texte": "he ate through one apple (lundi, il a mangé une pomme de part en part),",
+   "texte": "On Monday, he ate through one apple (lundi, il a mangé une pomme de part en part).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 86,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "but he was still hungry (mais il avait encore faim).",
+   "texte": "But he was still hungry (mais il avait encore faim). On Tuesday (mardi) : two pears (deux poires).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "but he was still hungry",
-     "s"
-    ]
-   }
-  },
-  {
-   "texte": "On Tuesday (mardi) : two pears (deux poires).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "On Tuesday",
-     "two pears",
-     "s"
+     "two pears"
     ]
    }
   },
   {
-   "texte": "On Wednesday (mercredi) : three plums (trois prunes).",
+   "texte": "On Wednesday (mercredi) : three plums (trois prunes). On Thursday (jeudi) : four strawberries (quatre fraises).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "On Wednesday",
      "three plums",
-     "s"
+     "On Thursday",
+     "four strawberries"
     ]
    }
   },
   {
-   "texte": "On Thursday (jeudi) : four strawberries (quatre fraises).",
+   "texte": "On Friday (vendredi) : five oranges (cinq oranges). Au pluriel, on ajoute souvent un s : one apple, two pears.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "On Thursday",
-     "four strawberries",
-     "s"
+     "two pears",
+     "On Friday",
+     "five oranges"
     ]
    }
   },
@@ -107,8 +87,13 @@
    "texte": "En anglais, les jours de la semaine finissent tous par day, qui veut dire « jour » : Monday, Tuesday, Friday…",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 86,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -142,5 +127,6 @@
  "carte": 86,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-27"
 }

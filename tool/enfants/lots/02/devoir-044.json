@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Le temps avance toujours dans le même sens : on ne peut pas revenir en arrière.",
+   "texte": "Le temps avance toujours dans le même sens : on ne peut pas revenir en arrière. Hier et avant-hier sont dans le passé.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,34 +35,13 @@
    }
   },
   {
-   "texte": "Hier et avant-hier sont dans le passé.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Hier",
-     "avant-hier",
-     "passé"
-    ]
-   }
-  },
-  {
-   "texte": "Aujourd'hui, c'est le présent.",
+   "texte": "Aujourd'hui, c'est le présent. Demain et après-demain sont dans le futur.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "Aujourd'hui",
-     "présent"
-    ]
-   }
-  },
-  {
-   "texte": "Demain et après-demain sont dans le futur.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "présent",
      "Demain",
      "après-demain",
      "futur"
@@ -70,24 +49,15 @@
    }
   },
   {
-   "texte": "Pour ranger des moments dans l'ordre, on dessine une frise :",
+   "texte": "Pour ranger des moments dans l'ordre, on dessine une frise : une ligne où l'on place les évènements du plus ancien au plus récent.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "frise"
-    ]
-   }
-  },
-  {
-   "texte": "une ligne où l'on place les évènements du plus ancien au plus récent.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "frise",
     "src": 44,
     "zoom": [
      30,
-     40
+     45
     ]
    }
   },
@@ -97,23 +67,18 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "arbre généalogique"
+     "grands-parents",
+     "parents",
+     "enfants"
     ]
    }
   },
   {
-   "texte": "Tes grands-parents étaient des enfants, eux aussi !",
+   "texte": "Tes grands-parents étaient des enfants, eux aussi ! Demande-leur à quoi ils jouaient.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "Demande-leur à quoi ils jouaient.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 44,
     "zoom": [
      60,
@@ -152,5 +117,6 @@
  "carte": 44,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-13"
 }

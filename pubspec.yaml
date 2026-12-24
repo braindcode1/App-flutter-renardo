@@ -1,7 +1,7 @@
 name: renardeau
 description: "Renardeau : apprendre, jouer, progresser — et découvrir l'IA en famille."
 publish_to: 'none'
-version: 1.9.0+11
+version: 1.10.0+12
 
 environment:
   sdk: ^3.10.0
@@ -59,6 +59,8 @@ flutter:
     - assets/musique/aventure/
     - assets/sons/
     - assets/cartes/
+    - assets/cartes/devoirs/
+    - assets/cartes/ultra/
     - assets/monde/
     - assets/kits/
     - assets/drapeaux/

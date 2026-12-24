@@ -10,16 +10,17 @@
  "accroche": "Les fossiles racontent le passé",
  "pages": [
   {
-   "texte": "Un fossile est un reste ou une trace d'un être vivant très ancien, conservé dans la roche :",
+   "texte": "Un fossile est un reste ou une trace d'un être vivant très ancien, conservé dans la roche : une coquille, un os, une dent, l'empreinte d'une feuille ou d'un pas.",
    "dessin": {
     "type": "image",
     "src": 334
    }
   },
   {
-   "texte": "une coquille, un os, une dent, l'empreinte d'une feuille ou d'un pas.",
+   "texte": "Comment se forme-t-il ? Un animal meurt et il est vite recouvert de boue ou de sable, les sédiments.",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "sédiments",
     "src": 334,
     "zoom": [
      70,
@@ -28,16 +29,18 @@
    }
   },
   {
-   "texte": "Comment se forme-t-il ? Un animal meurt et il est vite recouvert de boue ou de sable, les sédiments.",
+   "texte": "Les parties molles disparaissent, mais les parties dures restent.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "sédiments"
+    "type": "image",
+    "src": 334,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "On trouve des fossiles d'animaux marins près du sommet de l'Everest :",
+   "texte": "On trouve des fossiles d'animaux marins près du sommet de l'Everest : ces roches se sont formées au fond d'une ancienne mer.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +53,6 @@
  "carte": 334,
  "pays": "gm",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-21"
 }

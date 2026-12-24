@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Au Royaume-Uni, le repas de Noël comporte souvent de la turkey (dinde),",
+   "texte": "Au Royaume-Uni, le repas de Noël comporte souvent de la turkey (dinde), des sprouts (choux de Bruxelles) et un Christmas pudding, un gâteau aux fruits secs.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,23 +35,15 @@
    }
   },
   {
-   "texte": "des sprouts (choux de Bruxelles) et un Christmas pudding, un gâteau aux fruits secs.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "sprouts",
-     "Christmas pudding"
-    ]
-   }
-  },
-  {
    "texte": "Le jour de Mardi gras, c'est Pancake Day.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Pancake Day"
+    "type": "mot",
+    "mot": "Pancake Day",
+    "src": 98,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -68,22 +60,13 @@
    }
   },
   {
-   "texte": "Aux États-Unis, on fête Thanksgiving en famille à la fin de l'automne,",
+   "texte": "Aux États-Unis, on fête Thanksgiving en famille à la fin de l'automne, avec souvent une tarte, comme l'apple pie (tarte aux pommes).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "États-Unis",
-     "Thanksgiving"
-    ]
-   }
-  },
-  {
-   "texte": "avec souvent une tarte, comme l'apple pie (tarte aux pommes).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Thanksgiving",
      "apple pie"
     ]
    }
@@ -92,9 +75,12 @@
    "texte": "Et pour un anniversaire, on chante Happy birthday!",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Happy birthday!"
+    "type": "mot",
+    "mot": "Happy birthday!",
+    "src": 98,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -102,8 +88,13 @@
    "texte": "Le jour de la Saint-Patrick, on porte du vert, la couleur de l'Irlande, et on voit partout des trèfles.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 98,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -137,5 +128,6 @@
  "carte": 98,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-04-08"
 }

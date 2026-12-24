@@ -35,21 +35,12 @@
    }
   },
   {
-   "texte": "Partagé en 2 : chaque part est un demi (1/2).",
+   "texte": "Partagé en 2 : chaque part est un demi (1/2). En 3 : un tiers (1/3). En 4 : un quart (1/4).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "un demi"
-    ]
-   }
-  },
-  {
-   "texte": "En 3 : un tiers (1/3). En 4 : un quart (1/4).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "un demi",
      "un tiers",
      "un quart"
     ]
@@ -67,19 +58,7 @@
    }
   },
   {
-   "texte": "Attention : plus on coupe de parts, plus chaque part est petite.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 141,
-    "zoom": [
-     75,
-     30
-    ]
-   }
-  },
-  {
-   "texte": "Un quart est plus petit qu'un demi !",
+   "texte": "Attention : plus on coupe de parts, plus chaque part est petite. Un quart est plus petit qu'un demi !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -93,8 +72,13 @@
    "texte": "Le mot « fraction » vient du latin frangere, qui veut dire « casser ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 141,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -128,5 +112,6 @@
  "carte": 141,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-21"
 }

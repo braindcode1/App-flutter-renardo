@@ -19,14 +19,28 @@
   {
    "texte": "On montre très vite des images presque pareilles, et notre cerveau voit un mouvement.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "mouvement"
+    "type": "mot",
+    "mot": "mouvement",
+    "src": 573,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "En 1908, le Français Émile Cohl a créé Fantasmagorie,",
+   "texte": "Pour un ballon qui rebondit, on dessine le ballon en haut, un peu plus bas, encore plus bas, au sol, puis il remonte.",
+   "dessin": {
+    "type": "image",
+    "src": 573,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "En 1908, le Français Émile Cohl a créé Fantasmagorie, l'un des tout premiers dessins animés, avec des centaines de dessins.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -39,5 +53,6 @@
  "carte": 573,
  "pays": "hn",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-09"
 }

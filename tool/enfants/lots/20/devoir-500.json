@@ -38,9 +38,12 @@
    "texte": "Elle commence souvent entre 8 et 14 ans, en général un peu plus tôt chez les filles.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "8 et 14 ans"
+    "type": "mot",
+    "mot": "8 et 14 ans",
+    "src": 500,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -48,28 +51,22 @@
    "texte": "Elle dure plusieurs années. Des hormones, messagers transportés par le sang, la déclenchent.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "hormones"
+    "type": "mot",
+    "mot": "hormones",
+    "src": 500,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "On grandit plus vite. Des poils poussent sous les bras et autour du sexe.",
+   "texte": "On grandit plus vite. Des poils poussent sous les bras et autour du sexe. On transpire davantage, et des boutons peuvent apparaître.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "poils"
-    ]
-   }
-  },
-  {
-   "texte": "On transpire davantage, et des boutons peuvent apparaître.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "poils",
      "boutons"
     ]
    }
@@ -86,12 +83,26 @@
    }
   },
   {
-   "texte": "Chez les garçons, les testicules et le pénis grandissent, et la voix devient plus grave.",
+   "texte": "Chez les garçons, les testicules et le pénis grandissent, et la voix devient plus grave. Les émotions peuvent aussi changer vite.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "voix",
+    "src": 500,
+    "zoom": [
+     50,
+     50
+    ]
+   }
+  },
+  {
+   "texte": "Chacun a son rythme : ni en retard, ni en avance, c'est ton corps. On peut poser ses questions à un adulte de confiance.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "voix"
+     "son rythme",
+     "adulte de confiance"
     ]
    }
   },
@@ -99,20 +110,21 @@
    "texte": "La voix de tout le monde change un peu à la puberté.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 500,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
    "texte": "Chez les garçons, elle peut faire des « couacs » pendant quelque temps : cela passe !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
-    "src": 500,
-    "zoom": [
-     60,
-     40
-    ]
+    "type": "question",
+    "texte": "Étonnant, non ?"
    }
   },
   {
@@ -146,5 +158,6 @@
  "carte": 500,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-05-14"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Un son peut être aigu ou grave : c'est sa hauteur.",
+   "texte": "Un son peut être aigu ou grave : c'est sa hauteur. Le chant de la mésange est aigu, comme un petit sifflet.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,39 +35,20 @@
    }
   },
   {
-   "texte": "Le chant de la mésange est aigu, comme un petit sifflet.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "aigu",
-     "petit"
-    ]
-   }
-  },
-  {
    "texte": "Le grondement de l'orage est grave, il fait vibrer le ventre.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "grave"
+    "type": "mot",
+    "mot": "grave",
+    "src": 268,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "En général, plus un instrument est petit, plus son son est aigu :",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "aigu",
-     "petit"
-    ]
-   }
-  },
-  {
-   "texte": "le violon est plus aigu que la contrebasse, la petite flûte est plus aiguë que le tuba.",
+   "texte": "En général, plus un instrument est petit, plus son son est aigu : le violon est plus aigu que la contrebasse, la petite flûte est plus aiguë que le tuba.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -91,31 +72,36 @@
    }
   },
   {
-   "texte": "Sur un piano, les sons graves sont à gauche et les sons aigus à droite.",
+   "texte": "Sur un piano, les sons graves sont à gauche et les sons aigus à droite. Attention : aigu ne veut pas dire fort !",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "aigu",
-     "grave",
      "gauche",
      "droite"
     ]
    }
   },
   {
-   "texte": "Les chauves-souris poussent des cris si aigus",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Un son grave peut être très doux.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "grave",
+    "src": 268,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "que nos oreilles ne peuvent pas les entendre : ce sont des ultrasons.",
+   "texte": "Les chauves-souris poussent des cris si aigus que nos oreilles ne peuvent pas les entendre : ce sont des ultrasons.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 268,
     "zoom": [
      60,
@@ -154,5 +140,6 @@
  "carte": 268,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-25"
 }

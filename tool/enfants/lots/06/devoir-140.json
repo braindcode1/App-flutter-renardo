@@ -38,30 +38,23 @@
    "texte": "Il est impair s'il reste quelqu'un tout seul : 7 lapins font 3 paires et il en reste 1.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "pair",
-     "impair"
+    "type": "mot",
+    "mot": "impair",
+    "src": 140,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Un nombre pair se termine par 0, 2, 4, 6 ou 8.",
+   "texte": "Un nombre pair se termine par 0, 2, 4, 6 ou 8. Le double de 6, c'est 12 ; la moitié de 12, c'est 6.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "pair",
-     "0, 2, 4, 6 ou 8"
-    ]
-   }
-  },
-  {
-   "texte": "Le double de 6, c'est 12 ; la moitié de 12, c'est 6.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "0, 2, 4, 6 ou 8",
      "double",
      "moitié"
     ]
@@ -71,9 +64,11 @@
    "texte": "Les nombres pairs entre 767 et 778 sont : 768, 770, 772, 774, 776.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "pair"
+    "type": "image",
+    "src": 140,
+    "zoom": [
+     25,
+     65
     ]
    }
   },
@@ -81,8 +76,13 @@
    "texte": "Un dé normal a autant de faces paires que de faces impaires : trois de chaque.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 140,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -115,5 +115,6 @@
  "carte": 140,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-20"
 }

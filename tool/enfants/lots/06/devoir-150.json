@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Si je coupe chaque part en deux, j'ai deux fois plus de parts,",
+   "texte": "Si je coupe chaque part en deux, j'ai deux fois plus de parts, deux fois plus petites : 3/4 = 6/8, et 1/2 = 5/10.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,71 +35,35 @@
    }
   },
   {
-   "texte": "deux fois plus petites : 3/4 = 6/8, et 1/2 = 5/10.",
+   "texte": "On peut graduer une bande-unité en quarts ou en dixièmes et mesurer des longueurs : « la bande mesure trois quarts d'unité » ou « 2 unités et un quart ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "3/4 = 6/8",
-     "1/2 = 5/10"
-    ]
-   }
-  },
-  {
-   "texte": "On peut graduer une bande-unité en quarts ou en dixièmes et mesurer des longueurs :",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "bande-unité"
-    ]
-   }
-  },
-  {
-   "texte": "« la bande mesure trois quarts d'unité » ou « 2 unités et un quart ».",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "bande-unité",
     "src": 150,
     "zoom": [
-     25,
-     65
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Pour comparer : 7/12 > 5/12 (même dénominateur : on compare les parts prises)",
+   "texte": "Pour comparer : 7/12 > 5/12 (même dénominateur : on compare les parts prises) et 5/8 > 5/12 (des huitièmes sont plus grands que des douzièmes).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "7/12 > 5/12"
-    ]
-   }
-  },
-  {
-   "texte": "et 5/8 > 5/12 (des huitièmes sont plus grands que des douzièmes).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "7/12 > 5/12",
      "5/8 > 5/12"
     ]
    }
   },
   {
-   "texte": "Le nombre du bas s'appelle le dénominateur : il « dénomme »,",
+   "texte": "Le nombre du bas s'appelle le dénominateur : il « dénomme », il donne le nom des parts (des quarts, des huitièmes…).",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "il donne le nom des parts (des quarts, des huitièmes…).",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 150,
     "zoom": [
      60,
@@ -137,5 +101,6 @@
  "carte": 150,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-30"
 }

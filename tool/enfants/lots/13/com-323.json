@@ -17,27 +17,31 @@
    }
   },
   {
-   "texte": "Quelqu'un a écrit des règles : « si la ligne est pleine, elle disparaît »,",
+   "texte": "Quelqu'un a écrit des règles : « si la ligne est pleine, elle disparaît », « si je touche l'étoile, je gagne un point », « à zéro vie, la partie s'arrête ».",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "règles"
-    ]
-   }
-  },
-  {
-   "texte": "« si je touche l'étoile, je gagne un point », « à zéro vie, la partie s'arrête ».",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "règles",
     "src": 31,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Une suite de règles à suivre dans l'ordre s'appelle un « algorithme ».",
+   "texte": "L'ordinateur lit ces règles très vite, et il les suit toujours de la même façon.",
+   "dessin": {
+    "type": "mot",
+    "mot": "règles",
+    "src": 31,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Une suite de règles à suivre dans l'ordre s'appelle un « algorithme ». Une recette de gâteau en est un aussi !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +54,6 @@
  "carte": 31,
  "pays": "ph",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-19"
 }

@@ -10,18 +10,29 @@
  "accroche": "Partager et protéger l'eau douce",
  "pages": [
   {
-   "texte": "Presque toute l'eau de la Terre est salée.",
+   "texte": "Presque toute l'eau de la Terre est salée. L'eau douce est rare, et une grande partie est prise dans les glaces.",
    "dessin": {
     "type": "image",
     "src": 530
    }
   },
   {
-   "texte": "L'eau douce est rare, et une grande partie est prise dans les glaces.",
+   "texte": "Pourtant, tout le monde en a besoin : les habitants pour boire et se laver, les agriculteurs pour arroser.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "eau douce"
+     "habitants",
+     "agriculteurs"
+    ]
+   }
+  },
+  {
+   "texte": "Il y a aussi les usines pour fabriquer, les centrales pour produire de l'électricité.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "usines",
+     "centrales"
     ]
    }
   },
@@ -39,5 +50,6 @@
  "carte": 530,
  "pays": "be",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-27"
 }

@@ -38,7 +38,7 @@
    }
   },
   {
-   "texte": "Les taches sombres de la lune sont de grandes plaines de lave refroidie.",
+   "texte": "Les taches sombres de la lune sont de grandes plaines de lave refroidie. On les appelle des mers, mais elles n'ont pas d'eau !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +51,6 @@
  "carte": 490,
  "pays": "fj",
  "relu": false,
+ "controle": "auto",
  "date": "2027-11-02"
 }

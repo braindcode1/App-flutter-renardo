@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Épargner, c'est mettre de l'argent de côté au lieu de le dépenser tout de suite.",
+   "texte": "Épargner, c'est mettre de l'argent de côté au lieu de le dépenser tout de suite. On peut le garder dans une tirelire.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,33 +35,13 @@
    }
   },
   {
-   "texte": "On peut le garder dans une tirelire.",
+   "texte": "L'épargne sert à réaliser un projet : un livre, un jeu, un cadeau pour quelqu'un qu'on aime. L'écureuil veut un livre à 12 €.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "tirelire"
-    ]
-   }
-  },
-  {
-   "texte": "L'épargne sert à réaliser un projet : un livre, un jeu, un cadeau pour quelqu'un qu'on aime.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "projet"
-    ]
-   }
-  },
-  {
-   "texte": "L'écureuil veut un livre à 12 €.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "12 €",
-     "2 €"
+     "projet",
+     "12 €"
     ]
    }
   },
@@ -69,9 +49,12 @@
    "texte": "Il met 2 € de côté chaque semaine.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "2 €"
+    "type": "mot",
+    "mot": "2 €",
+    "src": 381,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -90,25 +73,33 @@
    "texte": "En 6 semaines, il peut acheter son livre !",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "6 semaines"
+    "type": "mot",
+    "mot": "6 semaines",
+    "src": 381,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "L'écureuil roux cache des graines et des noisettes à l'automne",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Épargner demande de la patience : parfois, on dit « pas maintenant » à une petite envie pour réaliser un plus grand projet.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "Épargner",
+     "projet",
+     "patience"
+    ]
    }
   },
   {
-   "texte": "pour les manger pendant l'hiver : il fait des réserves, un peu comme une épargne.",
+   "texte": "L'écureuil roux cache des graines et des noisettes à l'automne pour les manger pendant l'hiver : il fait des réserves, un peu comme une épargne.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 381,
     "zoom": [
      60,
@@ -147,5 +138,6 @@
  "carte": 381,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-16"
 }

@@ -49,26 +49,17 @@
    "texte": "Un diagramme en barres montre les nombres par des barres : plus la barre est haute, plus le nombre est grand.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "diagramme en barres"
-    ]
-   }
-  },
-  {
-   "texte": "On repère tout de suite le plus grand et le plus petit !",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "diagramme en barres",
     "src": 151,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Il faut toujours lire le titre et les graduations.",
+   "texte": "On repère tout de suite le plus grand et le plus petit ! Il faut toujours lire le titre et les graduations.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
@@ -82,8 +73,13 @@
    "texte": "Les diagrammes en barres ont été inventés par un Écossais, William Playfair, en 1786.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 151,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -117,5 +113,6 @@
  "carte": 151,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-31"
 }

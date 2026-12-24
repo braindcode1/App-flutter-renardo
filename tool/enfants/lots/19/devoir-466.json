@@ -27,23 +27,11 @@
    }
   },
   {
-   "texte": "Le signe % se lit « pour cent ».",
+   "texte": "Le signe % se lit « pour cent ». 25 %, c'est 25 parts sur 100, donc 25/100 = 0,25.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 466
-   }
-  },
-  {
-   "texte": "25 %, c'est 25 parts sur 100, donc 25/100 = 0,25.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "%",
-     "25 %",
-     "25 %"
-    ]
    }
   },
   {
@@ -58,42 +46,58 @@
    }
   },
   {
-   "texte": "50 %, c'est la moitié : 50 % de 80, c'est 80 ÷ 2 = 40.",
+   "texte": "50 %, c'est la moitié : 50 % de 80, c'est 80 ÷ 2 = 40. 25 %, c'est le quart : 80 ÷ 4 = 20.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "80 ÷ 2 = 40"
-    ]
-   }
-  },
-  {
-   "texte": "25 %, c'est le quart : 80 ÷ 4 = 20.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "calcul",
-    "etapes": [
+     "80 ÷ 2 = 40",
      "80 ÷ 4 = 20"
     ]
    }
   },
   {
-   "texte": "10 %, c'est le dixième : 80 ÷ 10 = 8.",
+   "texte": "10 %, c'est le dixième : 80 ÷ 10 = 8. Avec 10 %, je trouve les autres : 30 % de 80, c'est 3 × 8 = 24.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "80 ÷ 10 = 8"
+     "80 ÷ 10 = 8",
+     "3 × 8 = 24"
     ]
    }
   },
   {
-   "texte": "Avec 10 %, je trouve les autres : 30 % de 80, c'est 3 × 8 = 24.",
+   "texte": "Et 100 %, c'est le tout. Un manteau à 60 € est en solde à « moins 25 % ». La remise est le quart de 60 : 15 €.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "25 %",
+     "quart",
+     "100 %",
+     "tout"
+    ]
+   }
+  },
+  {
+   "texte": "Je paie 60 - 15 = 45 €. Attention : un pourcentage est toujours un pourcentage de quelque chose.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "3 × 8 = 24"
+     "60 − 15 = 45"
+    ]
+   }
+  },
+  {
+   "texte": "50 % de 10, c'est bien moins que 10 % de 1 000 !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "50 %",
+     "10 %"
     ]
    }
   },
@@ -101,8 +105,13 @@
    "texte": "Pour 8 élèves sur 20 qui ont un vélo, on peut dire 40 % : 8 sur 20, c'est comme 40 sur 100.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 466,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -120,12 +129,12 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "%",
      "25 %",
      "un quart",
      "50 %",
      "moitié",
-     "quart"
+     "quart",
+     "10 %"
     ]
    }
   }
@@ -136,5 +145,6 @@
  "carte": 466,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-10"
 }

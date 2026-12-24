@@ -17,26 +17,28 @@
    }
   },
   {
-   "texte": "Le papillon pond des œufs sur une feuille.",
+   "texte": "Le papillon pond des œufs sur une feuille. De chaque œuf sort une chenille qui mange beaucoup et grandit.",
    "dessin": {
     "type": "mots",
     "mots": [
      "œufs",
+     "chenille",
      "papillon"
     ]
    }
   },
   {
-   "texte": "De chaque œuf sort une chenille qui mange beaucoup et grandit.",
+   "texte": "Puis elle s'immobilise et devient une chrysalide. À l'intérieur, son corps se transforme, et un papillon adulte en sort.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "chenille"
+     "chrysalide",
+     "papillon"
     ]
    }
   },
   {
-   "texte": "La chenille mange des feuilles, alors",
+   "texte": "La chenille mange des feuilles, alors que la plupart des papillons adultes boivent le nectar des fleurs avec leur trompe.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -49,5 +51,6 @@
  "carte": 205,
  "pays": "sl",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-14"
 }

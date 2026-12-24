@@ -38,64 +38,75 @@
    "texte": "He lives in Sherwood Forest. (il vit dans la forêt de Sherwood).",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "he",
-     "she",
-     "s",
-     "s"
+    "type": "mot",
+    "mot": "he",
+    "src": 480,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "He has a bow and arrows. (il a un arc et des flèches).",
+   "texte": "He has a bow and arrows. (il a un arc et des flèches). He helps poor people. (il aide les pauvres).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "He has a bow and arrows.",
-     "he",
-     "s",
-     "s"
+     "He has a bow and arrows",
+     "He helps poor people",
+     "he"
     ]
    }
   },
   {
-   "texte": "He helps poor people. (il aide les pauvres).",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "He helps poor people.",
-     "he",
-     "s",
-     "s"
-    ]
-   }
-  },
-  {
-   "texte": "Une autre légende parle de King Arthur, le roi Arthur, de son épée Excalibur",
+   "texte": "Une autre légende parle de King Arthur, le roi Arthur, de son épée Excalibur et des knights (chevaliers) de la Round Table, la Table ronde.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
      "King Arthur",
      "Excalibur",
-     "s",
-     "s"
+     "knights",
+     "Round Table"
     ]
    }
   },
   {
-   "texte": "et des knights (chevaliers) de la Round Table, la Table ronde.",
+   "texte": "Pour décrire un héros : He is brave. (il est courageux), She is clever. (elle est intelligente), He can ride a horse. (il sait monter à cheval).",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "knights",
-     "Round Table",
+     "He is brave",
+     "She is clever",
+     "He can ride a horse",
      "he",
-     "s"
+     "she"
+    ]
+   }
+  },
+  {
+   "texte": "Avec he et she, le verbe prend un s : he lives, she helps.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "he",
+     "she"
+    ]
+   }
+  },
+  {
+   "texte": "Une legend mêle le vrai et l'imaginaire : on n'est pas sûr que ces héros aient existé.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "legend",
+    "src": 480,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -103,8 +114,13 @@
    "texte": "Dans le mot knight, chevalier, on n'entend pas le k : il se prononce exactement comme night, la nuit.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 480,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -123,11 +139,11 @@
     "type": "mots",
     "mots": [
      "Robin Hood",
-     "He helps poor people.",
+     "He has a bow and arrows",
+     "He helps poor people",
      "King Arthur",
      "Excalibur",
-     "knights",
-     "Round Table"
+     "knights"
     ]
    }
   }
@@ -138,5 +154,6 @@
  "carte": 480,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-24"
 }

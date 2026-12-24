@@ -52,8 +52,8 @@
     "type": "image",
     "src": 380,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
@@ -99,18 +99,11 @@
    }
   },
   {
-   "texte": "Le mot « budget » vient d'un ancien mot français, « bougette »,",
+   "texte": "Le mot « budget » vient d'un ancien mot français, « bougette », qui désignait une petite bourse, un petit sac pour ranger son argent.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "qui désignait une petite bourse, un petit sac pour ranger son argent.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 380,
     "zoom": [
      60,
@@ -148,5 +141,6 @@
  "carte": 380,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-01-15"
 }

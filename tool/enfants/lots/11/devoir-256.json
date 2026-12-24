@@ -38,9 +38,12 @@
    "texte": "D'abord, on peut réduire ses déchets : une gourde plutôt que des bouteilles en plastique.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "réduire"
+    "type": "mot",
+    "mot": "réduire",
+    "src": 256,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -48,9 +51,12 @@
    "texte": "Ensuite, on réutilise : un pot de confiture vide devient une boîte à crayons.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "réutilise"
+    "type": "mot",
+    "mot": "réutilise",
+    "src": 256,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
@@ -69,9 +75,12 @@
    "texte": "On économise l'eau en fermant le robinet pendant le brossage des dents et en préférant une douche à un bain.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "économise l'eau"
+    "type": "mot",
+    "mot": "économise l'eau",
+    "src": 256,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
@@ -79,9 +88,12 @@
    "texte": "On économise l'énergie en éteignant la lumière quand on quitte une pièce.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "énergie"
+    "type": "mot",
+    "mot": "énergie",
+    "src": 256,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
@@ -98,11 +110,29 @@
    }
   },
   {
+   "texte": "Respecter les plantes et les animaux protège la biodiversité.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "biodiversité",
+    "src": 256,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
    "texte": "Une bouteille en plastique jetée dans la nature peut mettre des centaines d'années à se dégrader.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 256,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -136,5 +166,6 @@
  "carte": 256,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-09-13"
 }

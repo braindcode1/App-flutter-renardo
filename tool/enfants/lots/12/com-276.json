@@ -10,36 +10,37 @@
  "accroche": "Vrai ou truqué ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, une IA peut fabriquer des images",
+   "texte": "Aujourd'hui, une IA peut fabriquer des images et des vidéos qui ont l'air vraies, mais qui ne le sont pas.",
    "dessin": {
     "type": "image",
     "src": 25
    }
   },
   {
-   "texte": "et des vidéos qui ont l'air vraies, mais qui ne le sont pas.",
+   "texte": "Quelques indices peuvent aider : des mains bizarres, des lettres mélangées, des ombres étranges.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "des mains bizarres",
+     "des lettres mélangées",
+     "des ombres étranges"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Mais parfois, on ne voit rien !",
    "dessin": {
     "type": "image",
     "src": 25,
     "zoom": [
-     70,
+     30,
      45
     ]
    }
   },
   {
-   "texte": "Quelques indices peuvent aider : des mains bizarres, des lettres mélangées, des ombres étranges.",
-   "dessin": {
-    "type": "image",
-    "src": 25,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "Les fausses images et vidéos très réalistes fabriquées",
+   "texte": "Les fausses images et vidéos très réalistes fabriquées par une IA s'appellent parfois des « hypertrucages ».",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -52,5 +53,6 @@
  "carte": 25,
  "pays": "ye",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-03"
 }

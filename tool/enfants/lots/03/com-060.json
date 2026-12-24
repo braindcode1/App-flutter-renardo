@@ -10,14 +10,14 @@
  "accroche": "IA ou pas IA ?",
  "pages": [
   {
-   "texte": "On trouve de l'IA dans des objets qu'on utilise sans y penser : le téléphone qui reconnaît un visage",
+   "texte": "On trouve de l'IA dans des objets qu'on utilise sans y penser : le téléphone qui reconnaît un visage pour se déverrouiller.",
    "dessin": {
     "type": "image",
     "src": 4
    }
   },
   {
-   "texte": "pour se déverrouiller, l'application qui propose la prochaine chanson,",
+   "texte": "Il y en a dans l'application qui propose la prochaine chanson et dans le correcteur qui souligne les fautes.",
    "dessin": {
     "type": "image",
     "src": 4,
@@ -28,13 +28,13 @@
    }
   },
   {
-   "texte": "le correcteur qui souligne les fautes.",
+   "texte": "Mais tout n'est pas de l'IA ! Une calculatrice suit des règles fixes : elle n'apprend rien avec des exemples.",
    "dessin": {
     "type": "image",
     "src": 4,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
@@ -52,5 +52,6 @@
  "carte": 4,
  "pays": "fi",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-01"
 }

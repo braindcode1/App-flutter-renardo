@@ -28,7 +28,19 @@
    }
   },
   {
-   "texte": "Dans l'espace, entre les planètes, on n'entend rien :",
+   "texte": "On dit souvent bruit pour un son sans note précise : une porte qui claque, du papier qu'on froisse, des pas dans le gravier.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "une porte qui claque",
+     "du papier qu'on froisse",
+     "des pas dans le gravier"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Dans l'espace, entre les planètes, on n'entend rien : il n'y a pas d'air pour porter les sons jusqu'à nos oreilles.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -41,5 +53,6 @@
  "carte": 593,
  "pays": "cv",
  "relu": false,
+ "controle": "auto",
  "date": "2027-02-28"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Une BD raconte une histoire en cases.",
+   "texte": "Une BD raconte une histoire en cases. Chaque case montre un moment : le début, l'action, le problème, la fin.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,7 +35,7 @@
    }
   },
   {
-   "texte": "Chaque case montre un moment : le début, l'action, le problème, la fin.",
+   "texte": "Tu peux demander à une IA des idées de dialogues pour les bulles.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -47,26 +47,14 @@
    }
   },
   {
-   "texte": "Tu peux demander à une IA des idées de dialogues pour les bulles.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 20,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
    "texte": "Ensuite, tu dessines toi-même tes personnages : ce sont tes dessins qui rendent ta BD unique.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 20,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
@@ -74,8 +62,13 @@
    "texte": "Dans une BD, les bulles en forme de nuage montrent ce qu'un personnage pense, pas ce qu'il dit.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "Le savais-tu ?",
+    "src": 20,
+    "zoom": [
+     60,
+     40
+    ]
    }
   },
   {
@@ -93,7 +86,11 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "cases"
+     "cases",
+     "le début",
+     "l'action",
+     "le problème",
+     "la fin"
     ]
    }
   }
@@ -104,5 +101,6 @@
  "carte": 20,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-20"
 }

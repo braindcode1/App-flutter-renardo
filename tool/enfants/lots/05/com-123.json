@@ -19,9 +19,12 @@
   {
    "texte": "Elles sont tellement loin qu'elles nous paraissent toutes petites, comme des points lumineux.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "loin"
+    "type": "mot",
+    "mot": "loin",
+    "src": 319,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -31,13 +34,13 @@
     "type": "image",
     "src": 319,
     "zoom": [
-     50,
-     70
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Vénus, qu'on appelle souvent « l'étoile du Berger »,",
+   "texte": "Vénus, qu'on appelle souvent « l'étoile du Berger », n'est pas une étoile : c'est une planète éclairée par le Soleil.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +53,6 @@
  "carte": 319,
  "pays": "co",
  "relu": false,
+ "controle": "auto",
  "date": "2027-05-03"
 }

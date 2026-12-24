@@ -27,22 +27,11 @@
    }
   },
   {
-   "texte": "Après l'effort vient la récupération.",
+   "texte": "Après l'effort vient la récupération. D'abord, bois de l'eau : quand tu bouges, tu transpires et ton corps perd de l'eau.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
     "src": 346
-   }
-  },
-  {
-   "texte": "D'abord, bois de l'eau : quand tu bouges, tu transpires et ton corps perd de l'eau.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "bois de l'eau",
-     "transpires"
-    ]
    }
   },
   {
@@ -52,26 +41,43 @@
     "type": "image",
     "src": 346,
     "zoom": [
-     50,
-     70
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "Ensuite, respire calmement : inspire par le nez, souffle longtemps par la bouche.",
+   "texte": "Ensuite, respire calmement : inspire par le nez, souffle longtemps par la bouche. Ton cœur ralentit peu à peu.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "respire"
+    "type": "mot",
+    "mot": "respire",
+    "src": 346,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Ton cœur ralentit peu à peu.",
+   "texte": "Tu peux aussi marcher doucement et t'étirer sans forcer.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "étirer",
+    "src": 346,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "Enfin, le sommeil est le meilleur des repos : pendant la nuit, tes muscles récupèrent et ton cerveau range ce que tu as appris.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "sommeil",
     "src": 346,
     "zoom": [
      75,
@@ -80,28 +86,24 @@
    }
   },
   {
-   "texte": "Tu peux aussi marcher doucement et t'étirer sans forcer.",
+   "texte": "À ton âge, il faut dormir environ 10 heures par nuit. Les écrans juste avant le coucher retardent l'endormissement.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "étirer"
+    "type": "mot",
+    "mot": "10 heures",
+    "src": 346,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "C'est surtout pendant le sommeil profond",
+   "texte": "C'est surtout pendant le sommeil profond que le corps fabrique l'hormone de croissance, qui aide les enfants à grandir.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "que le corps fabrique l'hormone de croissance, qui aide les enfants à grandir.",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 346,
     "zoom": [
      60,
@@ -140,5 +142,6 @@
  "carte": 346,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-12"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Voici les nombres de 1 à 10 en espagnol : uno (ou-no) 1, dos (doss) 2, tres (trèss) 3, cuatro (koua-tro) 4,",
+   "texte": "Voici les nombres de 1 à 10 en espagnol : uno (ou-no) 1, dos (doss) 2, tres (trèss) 3, cuatro (koua-tro) 4, cinco (sinn-ko) 5.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,15 +35,16 @@
    }
   },
   {
-   "texte": "cinco (sinn-ko) 5, seis (sé-iss) 6, siete (sié-té) 7, ocho (o-tcho) 8, nueve (noué-bé) 9, diez (diéss) 10.",
+   "texte": "Ensuite : seis (sé-iss) 6, siete (sié-té) 7, ocho (o-tcho) 8, nueve (noué-bé) 9, diez (diéss) 10.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "cinco",
      "seis",
      "siete",
-     "ocho"
+     "ocho",
+     "nueve",
+     "diez"
     ]
    }
   },
@@ -55,8 +56,7 @@
     "mots": [
      "dos",
      "tres",
-     "cinco",
-     "dos"
+     "cinco"
     ]
    }
   },
@@ -66,8 +66,6 @@
    "dessin": {
     "type": "mots",
     "mots": [
-     "seis",
-     "siete",
      "seis",
      "siete"
     ]
@@ -81,8 +79,7 @@
     "mots": [
      "uno",
      "dos",
-     "tres",
-     "dos"
+     "tres…"
     ]
    }
   },
@@ -90,27 +87,21 @@
    "texte": "Par exemple, devant 3 champignons, tu dis tres.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "tres",
-     "tres",
-     "tres"
+    "type": "mot",
+    "mot": "tres",
+    "src": 179,
+    "zoom": [
+     50,
+     50
     ]
    }
   },
   {
-   "texte": "Les mots « cinco » et « cinq » se ressemblent parce qu'ils",
+   "texte": "Les mots « cinco » et « cinq » se ressemblent parce qu'ils viennent tous les deux du même mot latin : « quinque ».",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
-   }
-  },
-  {
-   "texte": "viennent tous les deux du même mot latin : « quinque ».",
-   "etape": "4. Le savais-tu ?",
-   "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 179,
     "zoom": [
      60,
@@ -149,5 +140,6 @@
  "carte": 179,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-06-28"
 }

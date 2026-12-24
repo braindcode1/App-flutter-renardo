@@ -2,7 +2,7 @@
 name: Scènes des enfants
 on:
   push:
-    branches: [claude/renardeau-payant]
+    branches: [claude/videos-riko-300]
     paths: [tool/enfants/scenes.txt]
 permissions:
   contents: read

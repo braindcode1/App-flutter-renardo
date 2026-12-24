@@ -10,25 +10,14 @@
  "accroche": "Manger selon ses besoins",
  "pages": [
   {
-   "texte": "Ton corps dépense de l'énergie tout le temps,",
+   "texte": "Ton corps dépense de l'énergie tout le temps, même quand tu dors : ton cœur bat, tu respires, tu restes au chaud.",
    "dessin": {
     "type": "image",
     "src": 501
    }
   },
   {
-   "texte": "même quand tu dors : ton cœur bat, tu respires, tu restes au chaud.",
-   "dessin": {
-    "type": "image",
-    "src": 501,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Cette énergie vient des aliments.",
+   "texte": "Cette énergie vient des aliments. Les besoins changent d'une personne à l'autre.",
    "dessin": {
     "type": "mots",
     "mots": [
@@ -38,7 +27,18 @@
    }
   },
   {
-   "texte": "Pour rester en bonne santé, il est conseillé aux enfants de bouger au moins une heure par jour.",
+   "texte": "Ils dépendent de l'âge, de la taille et de l'activité.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "âge",
+     "taille",
+     "activité"
+    ]
+   }
+  },
+  {
+   "texte": "Pour rester en bonne santé, il est conseillé aux enfants de bouger au moins une heure par jour. Marcher et jouer dehors, ça compte !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -51,5 +51,6 @@
  "carte": 501,
  "pays": "cy",
  "relu": false,
+ "controle": "auto",
  "date": "2027-01-01"
 }

@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "Pour aborder quelqu'un, on dit Perdona à un enfant",
+   "texte": "Pour aborder quelqu'un, on dit Perdona à un enfant et Perdone à un adulte qu'on ne connaît pas : « excuse-moi », « excusez-moi ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,68 +35,61 @@
    }
   },
   {
-   "texte": "et Perdone à un adulte qu'on ne connaît pas : « excuse-moi », « excusez-moi ».",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Perdone"
-    ]
-   }
-  },
-  {
    "texte": "Ensuite : ¿Dónde está la plaza? (donn-dé ès-ta la pla-sa), « où est la place ? ».",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "¿Dónde está la plaza?"
+    "type": "mot",
+    "mot": "¿Dónde está la plaza?",
+    "src": 483,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
   {
-   "texte": "On te répond : Sigue todo recto (si-gué to-do rèk-to), « continue tout droit » ;",
+   "texte": "On te répond : Sigue todo recto (si-gué to-do rèk-to), « continue tout droit » ; Gira a la derecha (khi-ra a la dé-ré-tcha), « tourne à droite » ; Gira a la izquierda (is-kièr-da), « tourne à gauche ».",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Sigue todo recto"
-    ]
-   }
-  },
-  {
-   "texte": "Gira a la derecha (khi-ra a la dé-ré-tcha), « tourne à droite » ;",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Gira a la derecha"
-    ]
-   }
-  },
-  {
-   "texte": "Gira a la izquierda (is-kièr-da), « tourne à gauche ».",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "Sigue todo recto",
+     "Gira a la derecha",
      "Gira a la izquierda"
     ]
    }
   },
   {
-   "texte": "En français, droite et tout droit se ressemblent.",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Pour situer un lieu : está cerca (sèr-ka), c'est près. Está lejos (lé-khos), c'est loin. Al lado del parque, à côté du parc.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mots",
+    "mots": [
+     "está cerca",
+     "está lejos",
+     "al lado del parque"
+    ]
    }
   },
   {
-   "texte": "En espagnol, pas de confusion possible : derecha et todo recto !",
+   "texte": "Des lieux utiles : la calle (ka-yé), la rue ; la estación, la gare ; el museo, le musée. Et on finit par ¡Gracias!",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "la calle",
+     "la estación",
+     "el museo",
+     "¡Gracias!"
+    ]
+   }
+  },
+  {
+   "texte": "En français, droite et tout droit se ressemblent. En espagnol, pas de confusion possible : derecha et todo recto !",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 483,
     "zoom": [
      60,
@@ -135,5 +128,6 @@
  "carte": 483,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2028-04-27"
 }

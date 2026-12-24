@@ -17,25 +17,29 @@
    }
   },
   {
-   "texte": "La grosse caisse, posée au sol, fait un son grave : « poum ».",
+   "texte": "La grosse caisse, posée au sol, fait un son grave : « poum ». On la frappe avec une pédale, au pied.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "grosse caisse"
-    ]
-   }
-  },
-  {
-   "texte": "On la frappe avec une pédale, au pied.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
+     "grosse caisse",
      "pédale"
     ]
    }
   },
   {
-   "texte": "La batterie est née vers 1900 aux États-Unis :",
+   "texte": "La caisse claire fait un son sec, « tchac », grâce à des petits fils de métal tendus sous le tambour.",
+   "dessin": {
+    "type": "mot",
+    "mot": "caisse claire",
+    "src": 604,
+    "zoom": [
+     30,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "La batterie est née vers 1900 aux États-Unis : des musiciens ont eu l'idée de jouer plusieurs percussions à la fois, grâce à une pédale pour le pied.",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -48,5 +52,6 @@
  "carte": 604,
  "pays": "tl",
  "relu": false,
+ "controle": "auto",
  "date": "2027-12-26"
 }

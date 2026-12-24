@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "La France est une République.",
+   "texte": "La France est une République. Sa devise tient en trois mots : Liberté, Égalité, Fraternité.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,62 +35,7 @@
    }
   },
   {
-   "texte": "Sa devise tient en trois mots : Liberté, Égalité, Fraternité.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "devise",
-     "liberté",
-     "égalité",
-     "fraternité"
-    ]
-   }
-  },
-  {
    "texte": "On la lit sur la façade des écoles et des mairies.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "image",
-    "src": 242,
-    "zoom": [
-     50,
-     70
-    ]
-   }
-  },
-  {
-   "texte": "La liberté, c'est pouvoir penser, parler, choisir ses amis, en respectant les autres",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "liberté"
-    ]
-   }
-  },
-  {
-   "texte": "et la loi : ma liberté s'arrête où commence celle des autres.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "liberté"
-    ]
-   }
-  },
-  {
-   "texte": "L'égalité, c'est avoir les mêmes droits et les mêmes devoirs,",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "égalité"
-    ]
-   }
-  },
-  {
-   "texte": "que l'on soit fille ou garçon, riche ou pauvre, d'ici ou d'ailleurs.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -102,18 +47,50 @@
    }
   },
   {
-   "texte": "La loi demande que la devise de la République soit écrite sur la façade des écoles publiques,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "La liberté, c'est pouvoir penser, parler, choisir ses amis, en respectant les autres et la loi : ma liberté s'arrête où commence celle des autres.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "mot",
+    "mot": "liberté",
+    "src": 242,
+    "zoom": [
+     30,
+     45
+    ]
    }
   },
   {
-   "texte": "avec le drapeau français et le drapeau européen.",
+   "texte": "L'égalité, c'est avoir les mêmes droits et les mêmes devoirs, que l'on soit fille ou garçon, riche ou pauvre, d'ici ou d'ailleurs.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "égalité",
+    "src": 242,
+    "zoom": [
+     25,
+     65
+    ]
+   }
+  },
+  {
+   "texte": "La fraternité, c'est s'entraider comme des frères et sœurs : aider un camarade tombé dans la cour, partager son goûter, bien accueillir un nouvel élève dans la classe.",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "fraternité",
+    "src": 242,
+    "zoom": [
+     75,
+     30
+    ]
+   }
+  },
+  {
+   "texte": "La loi demande que la devise de la République soit écrite sur la façade des écoles publiques, avec le drapeau français et le drapeau européen.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 242,
     "zoom": [
      60,
@@ -151,5 +128,6 @@
  "carte": 242,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-30"
 }

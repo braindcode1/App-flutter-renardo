@@ -27,7 +27,7 @@
    }
   },
   {
-   "texte": "La grenouille remplit un bocal avec de l'eau de la mare",
+   "texte": "La grenouille remplit un bocal avec de l'eau de la mare et de la terre, puis elle le laisse reposer sans le toucher.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "image",
@@ -35,22 +35,15 @@
    }
   },
   {
-   "texte": "et de la terre, puis elle le laisse reposer sans le toucher.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "reposer"
-    ]
-   }
-  },
-  {
    "texte": "Petit à petit, les grains de terre, plus lourds, tombent au fond : ils forment un dépôt.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "dépôt"
+    "type": "mot",
+    "mot": "dépôt",
+    "src": 225,
+    "zoom": [
+     70,
+     45
     ]
    }
   },
@@ -61,28 +54,19 @@
     "type": "image",
     "src": 225,
     "zoom": [
-     25,
-     65
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "C'est la décantation. Ensuite,",
+   "texte": "C'est la décantation. Ensuite, on peut verser doucement l'eau claire dans un autre récipient, sans faire bouger le dépôt.",
    "etape": "3. J'explique",
    "dessin": {
     "type": "mots",
     "mots": [
+     "dépôt",
      "décantation"
-    ]
-   }
-  },
-  {
-   "texte": "on peut verser doucement l'eau claire dans un autre récipient, sans faire bouger le dépôt.",
-   "etape": "3. J'explique",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "dépôt"
     ]
    }
   },
@@ -90,25 +74,46 @@
    "texte": "La décantation prend du temps : quelques minutes ou plusieurs heures.",
    "etape": "3. J'explique",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "décantation"
+    "type": "mot",
+    "mot": "décantation",
+    "src": 225,
+    "zoom": [
+     75,
+     30
     ]
    }
   },
   {
-   "texte": "Dans les stations d'épuration,",
-   "etape": "4. Le savais-tu ?",
+   "texte": "Avec l'eau et l'huile, c'est pareil : on attend, et l'huile, plus légère, remonte au-dessus de l'eau.",
+   "etape": "3. J'explique",
    "dessin": {
-    "type": "question",
-    "texte": "Le savais-tu ?"
+    "type": "image",
+    "src": 225,
+    "zoom": [
+     50,
+     50
+    ]
    }
   },
   {
-   "texte": "de grands bassins appelés décanteurs laissent les saletés de l'eau se déposer au fond.",
+   "texte": "On voit deux couches bien séparées. Décanter, c'est séparer grâce à la patience !",
+   "etape": "3. J'explique",
+   "dessin": {
+    "type": "mot",
+    "mot": "couches",
+    "src": 225,
+    "zoom": [
+     70,
+     45
+    ]
+   }
+  },
+  {
+   "texte": "Dans les stations d'épuration, de grands bassins appelés décanteurs laissent les saletés de l'eau se déposer au fond.",
    "etape": "4. Le savais-tu ?",
    "dessin": {
-    "type": "image",
+    "type": "mot",
+    "mot": "Le savais-tu ?",
     "src": 225,
     "zoom": [
      60,
@@ -145,5 +150,6 @@
  "carte": 225,
  "fin": "Présente ton devoir comme un pro !",
  "relu": false,
+ "controle": "auto",
  "date": "2027-08-13"
 }

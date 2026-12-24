@@ -30,14 +30,17 @@
   {
    "texte": "À chaque marche, le son devient un peu plus aigu.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "aigu"
+    "type": "mot",
+    "mot": "aigu",
+    "src": 601,
+    "zoom": [
+     30,
+     45
     ]
    }
   },
   {
-   "texte": "Au XIe siècle, le moine Guido d'Arezzo a tiré les noms",
+   "texte": "Au XIe siècle, le moine Guido d'Arezzo a tiré les noms des notes des premières syllabes d'un chant en latin. Au début, on disait « ut » au lieu de « do » !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -50,5 +53,6 @@
  "carte": 601,
  "pays": "jm",
  "relu": false,
+ "controle": "auto",
  "date": "2027-10-25"
 }

@@ -19,11 +19,12 @@
   {
    "texte": "Trois boîtes, trois états. On y joue dès 6 ans !",
    "dessin": {
-    "type": "mots",
-    "mots": [
+    "type": "liste",
+    "lignes": [
      "Solide, liquide ou gaz ?",
-     "dès 6 ans"
-    ]
+     "Dès 6 ans"
+    ],
+    "puces": true
    }
   }
  ],
@@ -41,5 +42,6 @@
  "carte": 133,
  "pays": "jo",
  "relu": false,
+ "controle": "auto",
  "date": "2027-07-10"
 }

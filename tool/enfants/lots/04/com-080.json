@@ -10,23 +10,36 @@
  "accroche": "Les héros et leurs épreuves",
  "pages": [
   {
-   "texte": "Le héros ou l'héroïne d'un conte doit souvent quitter sa maison",
+   "texte": "Le héros ou l'héroïne d'un conte doit souvent quitter sa maison pour réussir une mission : c'est la quête.",
    "dessin": {
     "type": "image",
     "src": 400
    }
   },
   {
-   "texte": "pour réussir une mission : c'est la quête.",
+   "texte": "Sur son chemin, il passe des épreuves : traverser une forêt sombre, répondre à une énigme, échapper à un ogre.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "traverser une forêt sombre",
+     "répondre à une énigme",
+     "échapper à un ogre"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Souvent, les épreuves vont par trois, et la dernière est la plus difficile.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "quête"
+     "épreuves",
+     "trois"
     ]
    }
   },
   {
-   "texte": "Une lieue mesure environ quatre kilomètres : avec les bottes de sept lieues du Petit Poucet,",
+   "texte": "Une lieue mesure environ quatre kilomètres : avec les bottes de sept lieues du Petit Poucet, un seul pas ferait près de trente kilomètres !",
    "dessin": {
     "type": "question",
     "texte": "Tu le savais ?"
@@ -39,5 +52,6 @@
  "carte": 400,
  "pays": "rw",
  "relu": false,
+ "controle": "auto",
  "date": "2027-03-21"
 }
