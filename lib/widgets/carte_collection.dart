@@ -103,7 +103,7 @@ class CadreCarte extends StatelessWidget {
 
   /// La fenêtre de la scène : son haut et sa hauteur.
   static const haut = 50.0;
-  static double hauteur(bool grande) => grande ? 206 : 196;
+  static double hauteur(bool grande) => grande ? 190 : 180;
 
   @override
   Widget build(BuildContext context) {
@@ -165,7 +165,7 @@ class CadreCarte extends StatelessWidget {
               top: bas + 43,
               bottom: 6,
               child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                FittedBox(fit: BoxFit.scaleDown, child: Text(genre, style: texteCarte.copyWith(fontSize: 13, fontWeight: FontWeight.w800, color: sombre))),
+                FittedBox(fit: BoxFit.scaleDown, child: Text(genre, style: texteCarte.copyWith(fontSize: 15.5, fontWeight: FontWeight.w800, color: sombre))),
                 Expanded(
                   child: Row(children: [
                     Container(width: 34, height: 34, decoration: const BoxDecoration(shape: BoxShape.circle, color: Couleurs.or), child: Icon(icone, size: 24, color: Couleurs.encre)),
@@ -178,8 +178,8 @@ class CadreCarte extends StatelessWidget {
                         child: SizedBox(
                           width: 229,
                           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                            FittedBox(fit: BoxFit.scaleDown, child: Text(pouvoir, style: titreCarte.copyWith(fontSize: 18))),
-                            Text(effet, style: texteCarte.copyWith(fontSize: 12.5, height: 1.1)),
+                            FittedBox(fit: BoxFit.scaleDown, child: Text(pouvoir, style: titreCarte.copyWith(fontSize: 20))),
+                            Text(effet, style: texteCarte.copyWith(fontSize: 15.5, height: 1.08)),
                           ]),
                         ),
                       ),
@@ -195,14 +195,14 @@ class CadreCarte extends StatelessWidget {
                         decoration: BoxDecoration(borderRadius: BorderRadius.circular(14), color: c),
                         child: Column(children: [
                           Text('$valeur', style: titreCarte.copyWith(fontSize: 23, height: 1, color: Colors.white)),
-                          Text(nom, style: texteCarte.copyWith(fontWeight: FontWeight.w800, fontSize: 11, height: 1.15, color: Colors.white)),
+                          Text(nom, style: texteCarte.copyWith(fontWeight: FontWeight.w800, fontSize: 12.5, height: 1.15, color: Colors.white)),
                         ]),
                       ),
                     ),
                   ],
                 ]),
                 const SizedBox(height: 4),
-                Text(pied, maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: texteCarte.copyWith(fontSize: 10.5)),
+                FittedBox(fit: BoxFit.scaleDown, child: Text(pied, style: texteCarte.copyWith(fontSize: 13, height: 1.15))),
               ]),
             ),
           ]),
@@ -249,7 +249,7 @@ class RectoCarte extends StatelessWidget {
         nom: carte.nom,
         pastille: EtoilesCarte(metal),
         scene: m ? CustomPaint(painter: _Rayons(Couleurs.creme, Color.lerp(couleur, Colors.white, .35)!)) : Image.asset(carte.image, fit: BoxFit.cover, alignment: const Alignment(0, -.85), errorBuilder: (_, _, _) => const SizedBox.shrink()),
-        surScene: m ? Positioned(left: 0, right: 0, bottom: 422 - 242, child: Center(child: Buste(prof, hauteur: 184, part: .52))) : null,
+        surScene: m ? Positioned(left: 0, right: 0, bottom: 426 - CadreCarte.haut - CadreCarte.hauteur(false), child: Center(child: Buste(prof, hauteur: 184, part: .52))) : null,
         prof: m ? null : prof,
         ruban: m ? Text(prof.role, style: titreCarte.copyWith(fontSize: 21, color: Colors.white)) : nomDuProf(prof),
         genre: '${carte.espece} · ${carte.matiere.titre}',
@@ -569,7 +569,7 @@ class VersoFiche extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 6),
-          Text('Le jeu : chacun retourne une carte et choisit une force, la plus haute gagne. Un pouvoir par manche !', textAlign: TextAlign.center, style: texteCarte.copyWith(fontSize: 10.5, height: 1.15, color: Colors.white)),
+          Text('Chacun retourne une carte et choisit une force : la plus haute gagne !', textAlign: TextAlign.center, style: texteCarte.copyWith(fontSize: 12, height: 1.15, color: Colors.white)),
         ]),
       ),
     );
@@ -729,7 +729,9 @@ class FeuilleDiplome extends StatelessWidget {
   final List<String> joueurs;
   final Metal metal;
   final Color couleur;
-  final DateTime date;
+
+  /// Sans date : une ligne pour l'écrire au stylo.
+  final DateTime? date;
 
   static const _mois = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 
@@ -805,7 +807,7 @@ class FeuilleDiplome extends StatelessWidget {
                       ])),
                       const Spacer(flex: 3),
                       Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
-                        Expanded(child: Text('Le ${date.day == 1 ? '1er' : date.day} ${_mois[date.month - 1]} ${date.year}', style: petit.copyWith(fontSize: 18))),
+                        Expanded(child: Text(switch (date) { final d? => 'Le ${d.day == 1 ? '1er' : d.day} ${_mois[d.month - 1]} ${d.year}', _ => 'Le ....................' }, style: petit.copyWith(fontSize: 18))),
                         Column(children: [
                           Container(width: 230, height: 44, decoration: const BoxDecoration(border: Border(bottom: BorderSide(color: Couleurs.encre, width: 1.5)))),
                           Text('Signature de l\'adulte', style: petit.copyWith(fontSize: 15)),

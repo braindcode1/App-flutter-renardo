@@ -21,6 +21,8 @@ import '../widgets/sons.dart';
 import '../widgets/voix.dart';
 import 'activite.dart';
 import 'album.dart';
+import 'carnets.dart';
+import 'livre_cartes.dart';
 
 const _nuit = Color(0xFF101A3C);
 const _titre = TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, height: 1.1, color: Colors.white);
@@ -70,6 +72,10 @@ class _EcranJeuCartesState extends State<EcranJeuCartes> {
                   GrosBouton(key: const Key('duel'), texte: 'Duel contre Riko', sousTexte: '${widget.progres.duelsGagnes} duel${widget.progres.duelsGagnes > 1 ? 's' : ''} gagné${widget.progres.duelsGagnes > 1 ? 's' : ''}', icone: Icons.sports_kabaddi_rounded, couleur: ElementCarte.feu.couleur, onTap: () => Navigator.of(context).push(_page(EcranDuel(contenu: widget.contenu, progres: widget.progres)))),
                   const SizedBox(height: 12),
                   GrosBouton(key: const Key('regles-cartes'), texte: 'Comment on joue ?', icone: Icons.school_rounded, couleur: ElementCarte.ether.couleur, hauteur: 60, onTap: () => Navigator.of(context).push(_page(ReglesCartes(contenu: widget.contenu, progres: widget.progres)))),
+                  const SizedBox(height: 12),
+                  GrosBouton(key: const Key('livre-cartes'), texte: 'Mon livre des cartes', sousTexte: 'Il se colorie avec chaque carte gagnée', icone: Icons.auto_stories_rounded, couleur: ElementCarte.terre.couleur, onTap: () => Navigator.of(context).push(_page(EcranLivreCartes(contenu: widget.contenu, progres: widget.progres)))),
+                  const SizedBox(height: 12),
+                  GrosBouton(key: const Key('mes-livres'), texte: 'Mes livres à imprimer', sousTexte: 'Les carnets, les cartes et les diplômes', icone: Icons.print_rounded, couleur: ElementCarte.eau.couleur, onTap: () => Navigator.of(context).push(_page(EcranCarnets(contenu: widget.contenu, progres: widget.progres)))),
                   const SizedBox(height: 18),
                   Text('Mes cartes magiques', style: _titre.copyWith(fontSize: 26)),
                   Row(children: [
