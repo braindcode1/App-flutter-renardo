@@ -5,6 +5,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:pdf/pdf.dart' show TtfParser;
 import 'package:renardeau/app/carnets_pdf.dart';
 import 'package:renardeau/app/impression.dart';
 import 'package:renardeau/app/theme.dart';
@@ -329,5 +330,28 @@ void main() {
     expect(utf8.decode(pdf.sublist(0, 5)), '%PDF-');
     expect(RegExp(r'/Type\s*/Page\b').allMatches(latin1.decode(pdf)).length, carnet.pages.length);
     expect(avance, 1);
+  });
+
+  testWidgets('le chinois, l\'arabe et le hindi sont dessinés dans les carnets', (t) async {
+    final police = ByteData.sublistView(File('assets/fonts/Nunito-600.ttf').readAsBytesSync());
+    final connus = TtfParser(police).charToGlyphIndexMap;
+    final secours = TtfParser(ByteData.sublistView(File('assets/fonts/Baloo2-600.ttf').readAsBytesSync())).charToGlyphIndexMap;
+    final album = Album(contenu, await avec());
+    final salle = contenu.salles.firstWhere((s) => s.matiere.id == 'langues'), mots = <String>{}, manquants = <String>{};
+    for (final classe in desClasses) {
+      for (final p in Carnet(album, classe, VersionCarnet.parent, salle: salle).pages) {
+        for (final s in p.lecon?.textes ?? const <String>[]) {
+          mots.addAll(ecrituresDuMonde.allMatches(s).map((m) => m[0]!));
+          for (final r in s.replaceAll(ecrituresDuMonde, '').runes) {
+            if (r > 32 && !connus.containsKey(r) && !secours.containsKey(r)) manquants.add(String.fromCharCode(r));
+          }
+        }
+      }
+    }
+    expect(manquants, isEmpty, reason: 'chaque signe est dans une police du carnet, ou dessiné');
+    expect(mots, containsAll(['山', 'नमस्ते']));
+    final dessin = (await t.runAsync(() => dessinerMot('山')))!;
+    expect(dessin.octets.length, dessin.l * dessin.h * 4);
+    expect(dessin.base, inInclusiveRange(1, dessin.h));
   });
 }
