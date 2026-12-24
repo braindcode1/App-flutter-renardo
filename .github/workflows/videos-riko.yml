@@ -31,6 +31,8 @@ jobs:
       - run: sudo apt-get install -y -qq ffmpeg >/dev/null
       - run: npm ci && npm i --no-save playwright && npx playwright install --with-deps --only-shell chromium
         working-directory: jeux-src
+      - name: Reprendre les voix des leçons 201 à 400, rangées dans leurs branches
+        run: bash tool/riko/voix.sh
       - name: Refaire les vidéos de cette part
         run: |
           rate=0

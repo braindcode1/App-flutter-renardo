@@ -26,8 +26,26 @@ if (!existsSync(join(B, 'timeline.json'))) run('node', [join(R, 'jeux-src/outils
 const T = JSON.parse(readFileSync(join(B, 'timeline.json')));
 const info = JSON.parse(run('ffprobe', ['-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height,r_frame_rate,nb_frames', '-of', 'json', avant])).streams[0];
 const ips = info.r_frame_rate.split('/').reduce((a, b) => a / b), n = Number(info.nb_frames), duree = n / ips;
-if (Math.abs(duree - T.total) > 0.12) { console.error(`lecon ${num} : la vidéo dure ${duree.toFixed(2)} s et le storyboard ${T.total} s : gestes décalés, à revoir`); process.exit(3); }
+if (Math.abs(duree - T.total) > 3) { console.error(`lecon ${num} : la vidéo dure ${duree.toFixed(2)} s et le storyboard ${T.total} s : à revoir`); process.exit(3); }
 
+// Chaque scène est recalée sur la voix de la vidéo : d'une version de ffmpeg à l'autre, les durées des MP3 changent un peu.
+const SR = 4000, son = (f) => { const b = execFileSync('ffmpeg', ['-v', 'error', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', String(SR), '-'], { maxBuffer: 1 << 28 }); return new Float32Array(b.buffer.slice(b.byteOffset, b.byteOffset + b.length)); };
+const piste = son(avant); let glisse = 0;
+for (const s of T.scenes) {
+  const v = son(join(R, 'tool/lecon-video', num, 'voix', `${s.clip}.mp3`)).subarray(0, SR * 5), centre = s.debut + glisse;
+  let mieux = -1, ou = centre, ev = 0; for (const x of v) ev += x * x;
+  for (let d = Math.round((centre - 0.7) * SR); d <= (centre + 0.7) * SR; d++) {
+    if (d < 0 || d + v.length > piste.length) continue;
+    let c = 0, e = 1e-9; for (let i = 0; i < v.length; i++) { const y = piste[d + i]; c += v[i] * y; e += y * y; }
+    c /= Math.sqrt(ev * e); if (c > mieux) { mieux = c; ou = d / SR; }
+  }
+  if (mieux < 0.5) { console.error(`lecon ${num} : la voix de ${s.clip} n'est pas celle de la vidéo (${mieux.toFixed(2)}), à revoir`); process.exit(3); }
+  glisse = ou - s.debut; s.debut = Math.round(ou * 1000) / 1000;
+}
+T.total = Math.round(duree * 1000) / 1000;
+console.log(`lecon ${num} : décalage final ${glisse.toFixed(3)} s`);
+
+if (process.env.SONDE) process.exit(0); // vérifier seulement le calage
 const js = run(join(R, 'jeux-src/node_modules/.bin/esbuild'), ['scene-lecon-hf.js', '--bundle', '--minify', '--format=iife', '--target=es2020'], { cwd: join(R, 'jeux-src') });
 const page0 = `<!doctype html><meta charset=utf-8><canvas id=scene3d width=520 height=720></canvas><script>window.LECON=${JSON.stringify(T).replaceAll('<', '\\u003c')}</script><script src=/scene.js></script><script src=/bande.js></script>`;
 const serveur = createServer((q, r) => {
