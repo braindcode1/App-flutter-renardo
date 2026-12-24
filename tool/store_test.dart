@@ -30,8 +30,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 const etape = String.fromEnvironment('ETAPE');
 const dossier = 'build/store';
 
-/// La leçon expliquée : « Les huit planètes ».
-Activite lecon(Contenu c) => c.activites.firstWhere((a) => a.num == 327);
+/// La leçon expliquée : Divali et Holi, les lumières et les couleurs.
+Activite lecon(Contenu c) => c.activites.firstWhere((a) => a.num == 717);
 
 void main() {
   late Contenu contenu;
@@ -165,7 +165,7 @@ void main() {
     final p = await progres();
     await capturer(t, '07-circuit', RenardeauApp(contenu: contenu, progres: p, ongletInitial: 2), {'circuit': 'circuit-411x743'});
   });
-  for (final (nom, id) in const [('06-jeu-pizzas', 'pizzeria-fractions')]) {
+  for (final (nom, id) in const [('06-jeu-zodiaque', 'course-du-zodiaque')]) {
     testWidgets(nom, (t) async {
       final p = await progres();
       await capturer(t, nom, app(EcranJeu(jeu: jeux.firstWhere((j) => j.id == id), contenu: contenu, progres: p)), {'jeu': '$id-411x823'});

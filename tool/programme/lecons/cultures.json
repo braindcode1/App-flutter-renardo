@@ -107,6 +107,90 @@
    ],
    "classe": "6e",
    "matiere": "cultures"
+  },
+  {
+   "n": 151,
+   "titre": "Les fêtes de ma famille",
+   "couleur": "#C2255C",
+   "clair": "#FCE0EA",
+   "pose": "famille",
+   "accroche": "Mères, pères, grands-parents, anniversaires et Noël : on fête ceux qu'on aime !",
+   "contenu": [
+    "La fête des mères",
+    "La fête des pères",
+    "La fête des grands-parents",
+    "Joyeux anniversaire !",
+    "La fête de mon prénom",
+    "Noël, une fête de lumière"
+   ],
+   "classe": "CP",
+   "matiere": "cultures"
+  },
+  {
+   "n": 152,
+   "titre": "Les fêtes de l'année",
+   "couleur": "#C2255C",
+   "clair": "#FCE0EA",
+   "pose": "applaudit",
+   "accroche": "Galette, crêpes, œufs, muguet et feux d'artifice : l'année est une ronde !",
+   "contenu": [
+    "Le jour de l'An",
+    "L'Épiphanie et la galette",
+    "Chandeleur et carnaval",
+    "Pâques : œufs et printemps",
+    "Le 1er mai et le muguet",
+    "Fête de la musique et 14 Juillet"
+   ],
+   "classe": "CE1",
+   "matiere": "cultures"
+  },
+  {
+   "n": 153,
+   "titre": "Les fêtes et les religions",
+   "couleur": "#C2255C",
+   "clair": "#FCE0EA",
+   "pose": "lecture",
+   "accroche": "Lanternes, bougies, lampes et lotus : des lumières pour se comprendre.",
+   "contenu": [
+    "Le mois de ramadan",
+    "Les deux fêtes de l'Aïd",
+    "Hanoukka et les fêtes juives",
+    "Divali, Holi : lumières et couleurs",
+    "Vesak, la fête du Bouddha"
+   ],
+   "classe": "CE2",
+   "matiere": "cultures"
+  },
+  {
+   "n": 154,
+   "titre": "Calendriers, zodiaques et Nouvel An",
+   "couleur": "#C2255C",
+   "clair": "#FCE0EA",
+   "pose": "reflechit",
+   "accroche": "La Lune, le Soleil et douze animaux font la course !",
+   "contenu": [
+    "Pourquoi les dates des fêtes changent",
+    "Le Nouvel An chinois",
+    "Les douze animaux du zodiaque chinois",
+    "L'horoscope : croire ou savoir ?"
+   ],
+   "classe": "CM1",
+   "matiere": "cultures"
+  },
+  {
+   "n": 155,
+   "titre": "Les fêtes du monde",
+   "couleur": "#C2255C",
+   "clair": "#FCE0EA",
+   "pose": "cartable",
+   "accroche": "Bonne année, mille fois ! Et merci à la terre.",
+   "contenu": [
+    "Mille façons de fêter le Nouvel An",
+    "Halloween, Toussaint, Jour des morts",
+    "Les fêtes des récoltes"
+   ],
+   "classe": "CM2",
+   "matiere": "cultures"
   }
  ],
  "lecons": [
@@ -1457,6 +1541,870 @@
    "type": "vraifaux",
    "num": 665,
    "image": "assets/images/cultures/cours-665.webp"
+  },
+  {
+   "chap": 151,
+   "titre": "La fête des mères",
+   "pose": "famille",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Un collier de pâtes ? C'est un vrai trésor quand il vient du cœur !",
+   "apprendre": "Comprendre à quoi sert la fête des mères et comment dire merci à quelqu'un qu'on aime.",
+   "explication": "En France, la <b>fête des mères</b> a lieu un dimanche, à la <b>fin du mois de mai</b> ou au tout début de juin. Ce jour-là, beaucoup d'enfants disent merci à leur maman avec un dessin, un poème, un bouquet ou un petit déjeuner. La date <b>change</b> d'un pays à l'autre. Toutes les familles ne sont pas pareilles : certains enfants ont deux mamans, d'autres ne vivent pas avec la leur, ou elle leur <b>manque</b>. Alors on peut fêter une mamie, une tante, une marraine, un papa ou <b>la personne qui prend soin de nous</b>. On peut aussi faire un dessin pour quelqu'un qui est loin ou qui n'est plus là. Le plus beau cadeau ne s'achète pas : c'est un <b>mot gentil</b> et un peu de temps ensemble.",
+   "savais": "Dans beaucoup de pays, comme la Belgique ou l'Italie, la fête des mères tombe le deuxième dimanche de mai.",
+   "etapes": [
+    "Choisis une personne qui prend soin de toi et trouve trois raisons de lui dire merci.",
+    "Fabrique une carte avec un cœur et dicte ton message à l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un enfant de six ans à écrire un petit poème de quatre lignes pour dire merci à une personne qui prend soin de lui.",
+   "conseil": "Demandez à l'enfant qui il veut fêter, sans supposer. Une absence peut rendre ce jour triste : on peut le dire, et choisir une autre personne.",
+   "items": [
+    "On peut offrir un dessin pour la fête des mères.",
+    "La fête des mères a lieu le même jour dans tous les pays.",
+    "On peut fêter une autre personne qui prend soin de nous.",
+    "Un cadeau doit toujours coûter cher.",
+    "En France, elle a lieu à la fin de mai ou au début de juin."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "La fête des mères sert à dire merci à une personne qui prend soin de nous. Un dessin et un mot gentil suffisent.",
+   "type": "vraifaux",
+   "num": 702,
+   "image": "assets/images/cultures/cours-702.webp"
+  },
+  {
+   "chap": 151,
+   "titre": "La fête des pères",
+   "pose": "famille",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Un nœud papillon en papier, et voilà un héros bien habillé !",
+   "apprendre": "Connaître la fête des pères et préparer une attention pour quelqu'un qu'on aime.",
+   "explication": "En France, la <b>fête des pères</b> a lieu le <b>troisième dimanche de juin</b>. En Espagne et en Italie, on la fête le <b>19 mars</b>. Ce jour-là, on dit merci à son papa pour les jeux, les câlins, les repas ou les leçons de vélo. Un papa peut cuisiner, coudre, réparer, chanter : il n'y a pas de métier ni de tâche réservés aux papas. Certains enfants ont <b>deux papas</b>, d'autres ne voient pas le leur, ou pas souvent. On peut alors fêter un papi, un oncle, un beau-père, une maman ou un autre adulte de <b>confiance</b>. Pour faire plaisir, pas besoin d'argent : un <b>bon pour une partie de cartes</b>, une chanson ou une promenade font de très beaux cadeaux.",
+   "savais": "Chez les manchots empereurs, c'est le père qui garde l'œuf au chaud sur ses pattes, pendant environ deux mois.",
+   "etapes": [
+    "Invente trois « bons cadeaux » : bon pour un câlin, bon pour une partie de jeu…",
+    "Plie un papier en accordéon, pince le milieu : tu as un nœud papillon !",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne à un enfant de six ans cinq idées de cadeaux à fabriquer sans rien acheter pour la fête des pères.",
+   "conseil": "Parlez de ce que chacun fait dans la maison : l'enfant découvre que les tâches se partagent.",
+   "items": [
+    "En France, la fête des pères est en juin.",
+    "Seuls les papas savent réparer.",
+    "Un moment ensemble peut être un cadeau.",
+    "Tous les pays fêtent les pères le même jour.",
+    "On peut fêter un papi ou un oncle."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "La fête des pères, c'est en juin, en France. On dit merci à un papa, ou à un adulte de confiance, avec une attention.",
+   "type": "vraifaux",
+   "num": 703,
+   "image": "assets/images/cultures/cours-703.webp"
+  },
+  {
+   "chap": 151,
+   "titre": "La fête des grands-parents",
+   "pose": "famille",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Et toi, papi, tu jouais à quoi quand tu étais petit ?",
+   "apprendre": "Découvrir les fêtes des grands-mères et des grands-pères et écouter les souvenirs des anciens.",
+   "explication": "En France, la <b>fête des grands-mères</b> a lieu le premier dimanche de <b>mars</b>, et la <b>fête des grands-pères</b> le premier dimanche d'<b>octobre</b>. Ce sont des fêtes récentes. Les grands-parents sont les parents de nos parents. Ils ont connu un monde <b>différent</b> : des écoles, des jeux, des téléphones qui ne ressemblaient pas aux nôtres. En leur posant des questions, on apprend l'<b>histoire de sa famille</b>. Certains vivent tout près, d'autres très loin, dans un autre pays. Certains enfants n'ont plus leurs grands-parents, ou ne les connaissent pas. On peut alors écouter une <b>voisine âgée</b> ou un ami de la famille. Un appel, une lettre ou une visite font souvent <b>très plaisir</b>.",
+   "savais": "Une personne a jusqu'à quatre grands-parents, mais huit arrière-grands-parents !",
+   "etapes": [
+    "Prépare trois questions pour une personne âgée : tes jeux, ton école, ton plat préféré ?",
+    "Pose-les avec l'adulte, puis dessine la réponse que tu préfères.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne à un enfant de six ans dix questions simples à poser à un grand-parent ou à une personne âgée sur son enfance.",
+   "conseil": "Notez ou enregistrez ces souvenirs avec l'accord de la personne : c'est un trésor pour plus tard.",
+   "items": [
+    "La fête des grands-mères est en mars, en France.",
+    "Les grands-parents n'ont jamais été des enfants.",
+    "On peut apprendre l'histoire de sa famille en posant des questions.",
+    "Toutes les personnes âgées vivent près de leur famille.",
+    "Un appel peut faire plaisir."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Les grands-parents ont mille souvenirs. Pose-leur des questions : tu découvriras l'histoire de ta famille.",
+   "type": "vraifaux",
+   "num": 704,
+   "image": "assets/images/cultures/cours-704.webp"
+  },
+  {
+   "chap": 151,
+   "titre": "Joyeux anniversaire !",
+   "pose": "applaudit",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Souffle les bougies… et une année de plus, une !",
+   "apprendre": "Savoir ce qu'est un anniversaire et découvrir comment on le fête ailleurs.",
+   "explication": "Ton <b>anniversaire</b>, c'est le jour où l'on fête ta <b>naissance</b>. Il revient chaque année, à la même date. En France, on prépare souvent un <b>gâteau</b> avec une bougie par année, on chante, puis on souffle. Au Mexique, les enfants cassent une <b>piñata</b>, un objet de papier rempli de friandises. En Chine, on peut manger de longues <b>nouilles</b> pour souhaiter une longue vie. Certaines familles ne fêtent pas les anniversaires, à cause de leurs habitudes ou de leur religion : c'est leur <b>choix</b>. Quand on organise une fête, on pense à ceux qui ne sont pas <b>invités</b> : on évite d'en parler devant eux. Et l'on dit <b>merci</b> pour chaque cadeau, même quand on l'a déjà !",
+   "savais": "Les personnes nées un 29 février n'ont leur vraie date que tous les quatre ans. Elles fêtent souvent leur anniversaire le 28 février ou le 1er mars.",
+   "etapes": [
+    "Trouve ta date d'anniversaire sur un calendrier.",
+    "Demande les dates de trois personnes que tu aimes et note-les avec l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de six ans comment on fête un anniversaire dans quatre pays du monde.",
+   "conseil": "Avant une fête, jouez la scène du cadeau déjà reçu : l'enfant s'entraîne à remercier avec sincérité.",
+   "items": [
+    "Un anniversaire revient chaque année.",
+    "Tout le monde est né le même jour.",
+    "Au Mexique, on peut casser une piñata.",
+    "On doit se moquer d'un cadeau qu'on a déjà.",
+    "Certaines familles ne fêtent pas les anniversaires."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Ton anniversaire fête le jour de ta naissance. Gâteau, piñata ou nouilles : chaque pays a sa façon de faire.",
+   "type": "vraifaux",
+   "num": 705,
+   "image": "assets/images/cultures/cours-705.webp"
+  },
+  {
+   "chap": 151,
+   "titre": "La fête de mon prénom",
+   "pose": "dictee",
+   "age": "dès 6 ans",
+   "duree": "10 min",
+   "bulle": "Ton prénom, on te l'a offert le tout premier jour !",
+   "apprendre": "Découvrir que chaque prénom a une histoire et que certains ont un jour de fête.",
+   "explication": "Sur beaucoup de calendriers français, il y a un <b>prénom</b> à côté de chaque jour. Ce jour-là, on peut dire « <b>bonne fête</b> » à ceux qui le portent. Cette habitude est ancienne : elle vient des <b>saints</b> fêtés par l'Église catholique. Mais tous les prénoms ne sont pas sur le calendrier, car il en existe des <b>milliers</b>, venus du monde entier. Un prénom a souvent un <b>sens</b> : en arabe, <b>Nour</b> veut dire « lumière » ; en grec ancien, <b>Sophie</b> vient du mot « sagesse » ; en japonais, <b>Sakura</b> est la fleur de cerisier. Le tien a une histoire : demande qui l'a choisi, et pourquoi. On fait attention à bien <b>prononcer</b> le prénom des autres, et on ne s'en moque jamais.",
+   "savais": "En Grèce, la fête du prénom compte souvent autant que l'anniversaire.",
+   "etapes": [
+    "Demande à l'adulte qui a choisi ton prénom, et pourquoi.",
+    "Écris ton prénom en grand et décore chaque lettre.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de six ans pourquoi certains prénoms ont une fête dans le calendrier, et donne le sens de cinq prénoms de pays différents.",
+   "conseil": "Si le prénom de l'enfant n'est pas dans le calendrier, choisissez ensemble un jour qui sera sa fête à lui.",
+   "items": [
+    "Un prénom peut avoir un sens.",
+    "Tous les prénoms du monde sont sur le calendrier.",
+    "On apprend à bien dire le prénom des autres.",
+    "On peut se moquer d'un prénom rare.",
+    "Nour veut dire « lumière » en arabe."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Ton prénom a une histoire et souvent un sens. On apprend à bien dire celui des autres : c'est une marque de respect.",
+   "type": "vraifaux",
+   "num": 706,
+   "image": "assets/images/cultures/cours-706.webp"
+  },
+  {
+   "chap": 151,
+   "titre": "Noël, une fête de lumière",
+   "pose": "applaudit",
+   "age": "dès 6 ans",
+   "duree": "15 min",
+   "bulle": "Ça sent le sapin et le pain d'épices : devine quelle fête arrive !",
+   "apprendre": "Connaître les origines et les traditions de Noël, et savoir que tout le monde ne le fête pas.",
+   "explication": "<b>Noël</b> se fête le <b>25 décembre</b>, et souvent dès la veille au soir. Pour les <b>chrétiens</b>, c'est le jour où l'on fête la <b>naissance de Jésus</b> ; certains vont à l'église et installent une <b>crèche</b>. Beaucoup de familles qui ne sont pas chrétiennes aiment aussi ce moment : on décore un <b>sapin</b>, on allume des lumières, on partage un repas. En décembre, dans l'hémisphère Nord, les jours sont <b>courts</b> : la lumière fait du bien ! Certaines églises orthodoxes fêtent Noël le <b>7 janvier</b>. D'autres familles ne fêtent pas Noël, et c'est très bien aussi. On n'a pas tous les mêmes cadeaux ni les mêmes moyens : le plus important est de <b>penser aux autres</b>.",
+   "savais": "En Australie, Noël tombe en plein été : certaines familles pique-niquent à la plage !",
+   "etapes": [
+    "Découpe une étoile en papier et accroche-la à la fenêtre.",
+    "Prépare avec l'adulte une attention pour quelqu'un qui est seul.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte à un enfant de six ans comment on fête Noël dans quatre pays, et explique que certaines familles ne le fêtent pas.",
+   "conseil": "Suivez les habitudes et les croyances de votre famille. Chaque enfant apprend ici que les autres peuvent faire autrement.",
+   "items": [
+    "Pour les chrétiens, Noël fête la naissance de Jésus.",
+    "Tout le monde dans le monde fête Noël.",
+    "En Australie, Noël est en été.",
+    "Noël se fête en juillet en France.",
+    "On peut penser à une personne seule."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Noël, c'est une fête chrétienne, et aussi un moment de lumière et de partage pour beaucoup de familles.",
+   "type": "vraifaux",
+   "num": 707,
+   "image": "assets/images/cultures/cours-707.webp"
+  },
+  {
+   "chap": 152,
+   "titre": "Le jour de l'An",
+   "pose": "applaudit",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Cinq, quatre, trois, deux, un… Bonne année !",
+   "apprendre": "Comprendre ce qu'est le jour de l'An et ce qu'est une bonne résolution.",
+   "explication": "En France, l'année commence le <b>1er janvier</b> : c'est le <b>jour de l'An</b>. La veille, le 31 décembre, beaucoup de gens restent éveillés jusqu'à <b>minuit</b> : c'est le <b>réveillon</b>. On se souhaite une bonne année et une bonne santé : ce sont les <b>vœux</b>. Mais il n'est pas minuit partout en même temps ! La Terre tourne, et chaque pays a son <b>heure</b> : les îles du Pacifique fêtent la nouvelle année bien avant Paris. En Espagne, on mange <b>douze grains de raisin</b>, un à chaque coup de cloche. Certaines personnes prennent une <b>résolution</b> : une bonne habitude à essayer, comme lire un peu chaque soir. D'autres calendriers commencent l'année un <b>autre jour</b>.",
+   "savais": "Janvier vient de Janus, un dieu romain à deux visages : un vers le passé, un vers l'avenir.",
+   "etapes": [
+    "Raconte ton plus beau souvenir de l'année passée.",
+    "Choisis une petite résolution facile à tenir et dessine-la.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Aide un enfant de sept ans à choisir une résolution simple, avec trois petites étapes pour y arriver.",
+   "conseil": "Proposez aussi une résolution de famille : l'enfant sera fier de vous la rappeler.",
+   "items": [
+    "Le jour de l'An est le 1er janvier en France.",
+    "Il est minuit partout au même moment.",
+    "En Espagne, on mange douze grains de raisin.",
+    "Une résolution est une punition.",
+    "Des vœux sont de bons souhaits."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Au jour de l'An, une nouvelle année commence. On se souhaite de belles choses, et chaque pays la fête à son heure.",
+   "type": "vraifaux",
+   "num": 708,
+   "image": "assets/images/cultures/cours-708.webp"
+  },
+  {
+   "chap": 152,
+   "titre": "L'Épiphanie et la galette",
+   "pose": "applaudit",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Attention à tes dents : il y a peut-être une fève !",
+   "apprendre": "Connaître l'origine de l'Épiphanie et la tradition de la galette des rois.",
+   "explication": "L'<b>Épiphanie</b> est une fête chrétienne du début de <b>janvier</b>. Elle rappelle la visite des <b>Rois mages</b> à l'enfant Jésus : selon la tradition, ils s'appelaient Gaspard, Melchior et Balthazar, et ils suivaient une <b>étoile</b>. En France, on partage surtout la <b>galette des rois</b>. À l'intérieur se cache une <b>fève</b> : autrefois, c'était une vraie graine de fève sèche. Celui qui la trouve porte la <b>couronne</b>. Le plus jeune se glisse sous la table et dit à qui donner chaque part : comme cela, c'est <b>juste</b> ! Dans le Sud, on mange plutôt une <b>brioche</b> en couronne avec des fruits confits. En Espagne, beaucoup d'enfants reçoivent leurs cadeaux ce jour-là. On peut aimer la galette sans être chrétien.",
+   "savais": "Au Mexique, on partage une brioche en forme d'anneau, la « rosca de reyes ».",
+   "etapes": [
+    "Dessine une couronne et découpe-la à la taille de ta tête.",
+    "Partage un gâteau en parts égales avec l'adulte : combien de parts ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte à un enfant de sept ans l'histoire de la galette des rois et explique comment la partager en huit parts égales.",
+   "conseil": "Profitez de la galette pour parler de moitié, de quart et de huitième.",
+   "items": [
+    "L'Épiphanie se fête en janvier.",
+    "La fève a toujours été en plastique.",
+    "La personne qui trouve la fève porte la couronne.",
+    "La galette est la même dans toutes les régions.",
+    "Selon la tradition, les Rois mages suivaient une étoile."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "L'Épiphanie rappelle les Rois mages. On partage une galette, et celui qui trouve la fève porte la couronne.",
+   "type": "vraifaux",
+   "num": 709,
+   "image": "assets/images/cultures/cours-709.webp"
+  },
+  {
+   "chap": 152,
+   "titre": "Chandeleur et carnaval",
+   "pose": "applaudit",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Hop ! La crêpe saute… et retombe dans la poêle, si tout va bien !",
+   "apprendre": "Relier les crêpes, Mardi gras et le carnaval à la fin de l'hiver.",
+   "explication": "En février, deux fêtes sentent bon le sucre. Le <b>2 février</b>, c'est la <b>Chandeleur</b>. Son nom vient des <b>chandelles</b>, les bougies que les chrétiens portaient ce jour-là. En France, on mange des <b>crêpes</b>, rondes et dorées comme un petit soleil. Un peu plus tard vient <b>Mardi gras</b>. Autrefois, les chrétiens mangeaient bien ce jour-là avant le <b>carême</b>, quarante jours de repas plus simples avant Pâques. C'est aussi le temps du <b>carnaval</b> : on se déguise, on défile, on rit. Celui de <b>Nice</b>, celui de <b>Dunkerque</b>, ceux des Antilles et de la Guyane sont célèbres. Derrière un <b>masque</b>, chacun peut devenir qui il veut. Mais on ne se déguise jamais pour se <b>moquer</b> d'un peuple.",
+   "savais": "La date de Mardi gras change chaque année : c'est toujours quarante-sept jours avant Pâques.",
+   "etapes": [
+    "Fabrique un masque avec une assiette en carton et des couleurs.",
+    "Prépare une pâte à crêpes avec l'adulte, qui s'occupe de la poêle.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Donne à un enfant de sept ans une recette simple de pâte à crêpes, avec les gestes réservés à l'adulte.",
+   "conseil": "Laissez l'enfant peser et mélanger la pâte. La cuisson, elle, reste votre travail d'adulte.",
+   "items": [
+    "La Chandeleur est le 2 février.",
+    "On fête Mardi gras en été.",
+    "Au carnaval, on se déguise.",
+    "Un enfant fait cuire les crêpes tout seul.",
+    "Le mot Chandeleur vient de chandelle."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Crêpes à la Chandeleur, masques au carnaval : à la fin de l'hiver, on cuisine, on défile et on rit ensemble.",
+   "type": "vraifaux",
+   "num": 710,
+   "image": "assets/images/cultures/cours-710.webp"
+  },
+  {
+   "chap": 152,
+   "titre": "Pâques : œufs et printemps",
+   "pose": "applaudit",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Un œuf dans l'herbe ! Et un autre sous le banc !",
+   "apprendre": "Connaître l'origine de Pâques et ses traditions de printemps.",
+   "explication": "<b>Pâques</b> se fête au <b>printemps</b>, un dimanche entre le 22 mars et le 25 avril. C'est la plus grande fête des <b>chrétiens</b> : ils croient que Jésus est mort, puis <b>ressuscité</b>, c'est-à-dire revenu à la vie. La date change, car elle suit la <b>Lune</b>. Beaucoup de familles, chrétiennes ou non, cherchent des <b>œufs en chocolat</b> dans le jardin ou la maison. L'<b>œuf</b> est un signe de vie qui commence. En France, on raconte que ce sont les <b>cloches</b> qui les apportent ; en Allemagne et en Alsace, c'est un <b>lièvre</b>. En Ukraine et en Pologne, on décore de vrais œufs avec des dessins très fins. Au printemps, les juifs fêtent <b>Pessah</b> : les deux noms ont la même racine.",
+   "savais": "Le mot Pâques vient de l'hébreu « Pessah ».",
+   "etapes": [
+    "Décore un œuf dur ou un œuf en papier avec des points et des lignes.",
+    "Cache cinq objets dans la pièce, puis guide l'adulte : tu chauffes, tu refroidis !",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de sept ans l'origine de Pâques, puis donne trois façons de décorer des œufs sans danger.",
+   "conseil": "Expliquez avec « les chrétiens croient que… » : l'enfant distingue une croyance d'un fait.",
+   "items": [
+    "Pâques se fête au printemps.",
+    "Pâques tombe toujours le même jour.",
+    "L'œuf est un signe de vie qui commence.",
+    "En Alsace, on parle d'un éléphant qui apporte les œufs.",
+    "Pour les chrétiens, Pâques est une très grande fête."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pâques est une grande fête chrétienne du printemps. On cherche des œufs, un signe de la vie qui recommence.",
+   "type": "vraifaux",
+   "num": 711,
+   "image": "assets/images/cultures/cours-711.webp"
+  },
+  {
+   "chap": 152,
+   "titre": "Le 1er mai et le muguet",
+   "pose": "eleve-marche",
+   "age": "dès 7 ans",
+   "duree": "10 min",
+   "bulle": "Treize clochettes sur un brin ? On dit que ça porte bonheur !",
+   "apprendre": "Comprendre pourquoi le 1er mai est un jour férié et connaître la tradition du muguet.",
+   "explication": "Le <b>1er mai</b>, en France, c'est la <b>fête du Travail</b>. Presque tout le monde se repose : c'est un jour <b>férié</b>. Cette fête rappelle les ouvriers et les ouvrières qui ont demandé, il y a plus de cent ans, de ne pas travailler plus de <b>huit heures par jour</b>. À l'époque, les journées étaient très longues, et même des <b>enfants</b> travaillaient. Aujourd'hui encore, certains <b>défilent</b> ce jour-là. On offre aussi un brin de <b>muguet</b> à ceux qu'on aime : on dit qu'il porte bonheur. C'est une jolie <b>coutume</b>, pas une vérité. Attention : le muguet est une plante <b>toxique</b>. On ne le met jamais à la bouche, on ne boit pas l'eau du vase, et on se lave les mains.",
+   "savais": "En Suède ou en Allemagne, on danse parfois autour d'un grand mât décoré de rubans, au printemps.",
+   "etapes": [
+    "Compte combien d'heures il y a dans une journée, puis enlève huit heures de travail.",
+    "Fabrique un brin de muguet en papier et offre-le.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte à un enfant de sept ans pourquoi le 1er mai est un jour férié, avec des mots simples.",
+   "conseil": "Gardez le vrai muguet hors de portée des petits et des animaux. En cas de doute, appelez un centre antipoison.",
+   "items": [
+    "Le 1er mai est la fête du Travail.",
+    "On peut goûter le muguet.",
+    "Autrefois, des enfants travaillaient.",
+    "Le muguet porte bonheur : c'est prouvé.",
+    "On se lave les mains après avoir touché du muguet."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Le 1er mai, on fête le travail et ceux qui ont demandé des journées plus justes. On offre du muguet, sans y goûter.",
+   "type": "vraifaux",
+   "num": 712,
+   "image": "assets/images/cultures/cours-712.webp"
+  },
+  {
+   "chap": 152,
+   "titre": "Fête de la musique et 14 Juillet",
+   "pose": "applaudit",
+   "age": "dès 7 ans",
+   "duree": "15 min",
+   "bulle": "Une fanfare dans la rue, et boum ! Le ciel devient une fleur.",
+   "apprendre": "Connaître deux fêtes de l'été en France et ce qu'elles célèbrent.",
+   "explication": "Le <b>21 juin</b>, c'est la <b>fête de la musique</b>. Elle est née en France en <b>1982</b>, et on la fête maintenant dans beaucoup de pays. Tout le monde peut jouer ou chanter dans la rue, débutants compris. C'est autour du premier jour de l'<b>été</b>, un des plus longs de l'année. Le <b>14 juillet</b>, c'est la <b>fête nationale</b> française. Elle rappelle deux événements : la <b>prise de la Bastille</b>, en 1789, au début de la Révolution, et la <b>fête de la Fédération</b>, en 1790, un grand rassemblement pour l'union du pays. Il y a un défilé, des <b>bals</b> et des <b>feux d'artifice</b>. Presque chaque pays a sa fête nationale. On regarde le feu d'artifice de <b>loin</b>, avec un adulte, et on ne ramasse jamais un pétard.",
+   "savais": "Le 14 Juillet est la fête nationale de la France depuis 1880.",
+   "etapes": [
+    "Invente un rythme avec tes mains, puis fais-le répéter à l'adulte.",
+    "Dessine un feu d'artifice avec des craies sur une feuille noire.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de sept ans ce que fête le 14 Juillet, en racontant 1789 et 1790 avec des mots simples.",
+   "conseil": "Le bruit fait peur à certains enfants et aux animaux : un casque antibruit ou un peu de distance aident beaucoup.",
+   "items": [
+    "La fête de la musique est le 21 juin.",
+    "Seuls les grands musiciens peuvent jouer ce jour-là.",
+    "Le 14 juillet est la fête nationale de la France.",
+    "On peut ramasser un pétard par terre.",
+    "Beaucoup de pays ont une fête nationale."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "En juin, on joue de la musique dans les rues. En juillet, la France fête son histoire sous les feux d'artifice.",
+   "type": "vraifaux",
+   "num": 713,
+   "image": "assets/images/cultures/cours-713.webp"
+  },
+  {
+   "chap": 153,
+   "titre": "Le mois de ramadan",
+   "pose": "lecture",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Quand le soleil se couche, une datte, un verre d'eau… et toute la famille à table !",
+   "apprendre": "Comprendre ce qu'est le ramadan pour les musulmans et comment respecter ceux qui le font.",
+   "explication": "Le <b>ramadan</b> est un mois important pour les <b>musulmans</b>, ceux qui suivent la religion appelée islam. Pendant ce mois, beaucoup d'adultes ne mangent pas et ne boivent pas du <b>lever du jour</b> au <b>coucher du soleil</b> : on dit qu'ils <b>jeûnent</b>. C'est un temps de prière, de partage et d'aide aux plus pauvres. Le soir, on mange ensemble : ce repas s'appelle l'<b>iftar</b>. On commence souvent par des <b>dattes</b> et de l'eau. Les <b>enfants</b>, les malades, les femmes enceintes et les personnes très âgées ne sont pas obligés de jeûner. Le mois de ramadan suit la <b>Lune</b> : chaque année, il commence environ <b>onze jours plus tôt</b>. Tous les musulmans ne le vivent pas de la même façon, et chacun fait ses choix.",
+   "savais": "Comme il avance chaque année, le ramadan peut tomber en hiver comme en été.",
+   "etapes": [
+    "Regarde la Lune ce soir : est-elle ronde ou en croissant ?",
+    "Demande à l'adulte : si un ami jeûne, comment lui montrer du respect ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de huit ans, de façon neutre et précise, ce qu'est le mois de ramadan pour les musulmans.",
+   "conseil": "Répondez aux questions avec « beaucoup de musulmans… » plutôt que « tous les musulmans ». Un enfant n'a pas à jeûner en cachette : c'est un sujet pour sa famille.",
+   "items": [
+    "Le ramadan est un mois important pour les musulmans.",
+    "Les petits enfants doivent jeûner.",
+    "Le repas du soir s'appelle l'iftar.",
+    "Le ramadan tombe toujours en juillet.",
+    "On ne se moque pas d'une personne qui jeûne."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pendant le ramadan, beaucoup de musulmans jeûnent le jour et partagent un repas le soir. C'est un mois de prière et de partage.",
+   "type": "vraifaux",
+   "num": 714,
+   "image": "assets/images/cultures/cours-714.webp"
+  },
+  {
+   "chap": 153,
+   "titre": "Les deux fêtes de l'Aïd",
+   "pose": "applaudit",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Des petits gâteaux pour les voisins : on sonne à toutes les portes !",
+   "apprendre": "Connaître l'Aïd el-Fitr et l'Aïd al-Adha, deux grandes fêtes des musulmans.",
+   "explication": "En arabe, le mot <b>aïd</b> veut dire « <b>fête</b> ». Les musulmans ont deux grandes fêtes. L'<b>Aïd el-Fitr</b> arrive à la fin du ramadan, quand le nouveau croissant de <b>Lune</b> annonce le mois suivant. On met de beaux habits, on va prier, on rend visite à la famille et l'on partage des <b>gâteaux</b>. Les enfants reçoivent souvent de petits cadeaux. On donne aussi à ceux qui ont peu, pour que <b>tout le monde</b> puisse fêter. Environ deux mois plus tard vient l'<b>Aïd al-Adha</b>, la « grande fête ». Elle rappelle l'histoire d'<b>Abraham</b>, que les musulmans appellent Ibrahim. On partage alors un repas de viande, souvent du mouton, avec la famille et les plus <b>pauvres</b>. Pour souhaiter une bonne fête, on peut dire « <b>Aïd moubarak</b> ».",
+   "savais": "Au Maroc, en Turquie, au Sénégal ou en Indonésie, les gâteaux de l'Aïd ne sont pas du tout les mêmes.",
+   "etapes": [
+    "Prépare avec l'adulte une assiette de gâteaux à partager.",
+    "Apprends à dire « Aïd moubarak » et cherche qui, près de toi, pourrait être content de l'entendre.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Présente à un enfant de huit ans les deux fêtes de l'Aïd, avec leur origine et trois traditions de pays différents.",
+   "conseil": "Si un voisin fête l'Aïd, un simple vœu crée un vrai lien, quelles que soient vos croyances.",
+   "items": [
+    "Le mot « aïd » veut dire « fête » en arabe.",
+    "L'Aïd el-Fitr arrive avant le ramadan.",
+    "On partage avec ceux qui ont peu.",
+    "Il n'y a des musulmans que dans un seul pays.",
+    "On peut dire « Aïd moubarak »."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "L'Aïd el-Fitr fête la fin du ramadan. L'Aïd al-Adha rappelle l'histoire d'Abraham. On partage, et on pense à chacun.",
+   "type": "vraifaux",
+   "num": 715,
+   "image": "assets/images/cultures/cours-715.webp"
+  },
+  {
+   "chap": 153,
+   "titre": "Hanoukka et les fêtes juives",
+   "pose": "lecture",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Une bougie de plus chaque soir : la fenêtre brille de mieux en mieux !",
+   "apprendre": "Découvrir Hanoukka, Pessah et Roch Hachana, des fêtes du judaïsme.",
+   "explication": "Les <b>juifs</b> ont plusieurs grandes fêtes. <b>Hanoukka</b>, la fête des lumières, dure <b>huit jours</b>, en novembre ou en décembre. Chaque soir, on allume une <b>bougie de plus</b> sur un chandelier à neuf branches : la neuvième bougie sert à allumer les autres. Elle rappelle une huile qui, selon la tradition, a brûlé huit jours au lieu d'un seul dans le <b>Temple de Jérusalem</b>. On mange des <b>beignets</b> et l'on joue à la <b>toupie</b>. Au printemps, <b>Pessah</b> rappelle la sortie d'Égypte, quand le peuple hébreu devient libre : on mange du pain plat, la <b>matsa</b>. En septembre ou en octobre, <b>Roch Hachana</b> est le Nouvel An juif : on goûte une <b>pomme trempée dans le miel</b> pour souhaiter une année douce. Chaque famille a ses habitudes.",
+   "savais": "Pour Pessah, le plus jeune enfant pose souvent quatre questions pendant le repas.",
+   "etapes": [
+    "Dessine un chandelier à neuf bougies : la plus haute est au milieu.",
+    "Calcule : combien de bougies allume-t-on en tout les trois premiers soirs, sans compter celle qui sert à allumer ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte à un enfant de huit ans l'histoire de Hanoukka selon la tradition juive et explique les règles de la toupie.",
+   "conseil": "La réponse du calcul est 1 + 2 + 3 = 6. Demandez ensuite : et pour les huit soirs ? (36)",
+   "items": [
+    "Hanoukka dure huit jours.",
+    "On allume toutes les bougies le premier soir.",
+    "À Pessah, on mange du pain plat.",
+    "Les juifs n'ont qu'une seule fête.",
+    "À Roch Hachana, on goûte une pomme avec du miel."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Hanoukka, Pessah, Roch Hachana : des bougies, du pain plat, une pomme au miel. Chaque fête juive raconte une histoire.",
+   "type": "vraifaux",
+   "num": 716,
+   "image": "assets/images/cultures/cours-716.webp"
+  },
+  {
+   "chap": 153,
+   "titre": "Divali, Holi : lumières et couleurs",
+   "pose": "applaudit",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Des petites lampes partout : on dirait que les étoiles sont descendues !",
+   "apprendre": "Découvrir deux grandes fêtes de l'Inde et ce qu'elles veulent dire.",
+   "explication": "<b>Divali</b> est la fête des <b>lumières</b>. Elle a lieu en <b>octobre ou en novembre</b> et dure plusieurs jours. Les familles <b>hindoues</b> allument de petites lampes à huile, les <b>diyas</b>, pour fêter la victoire de la <b>lumière sur l'obscurité</b>. Les sikhs et les jaïns la fêtent aussi, avec leurs propres histoires. Devant les maisons, on dessine des <b>rangolis</b> : de grands motifs en poudre colorée ou en pétales. On nettoie, on s'habille de neuf, on partage des <b>sucreries</b>. <b>Holi</b>, la fête des <b>couleurs</b>, arrive en février ou en mars, avec le printemps. On se lance des poudres et de l'eau colorée, et l'on se <b>réconcilie</b> si l'on s'est disputé. Ces fêtes voyagent avec les familles : on les fête aussi à La Réunion, à Londres ou à Paris.",
+   "savais": "Le mot Divali vient d'un mot sanskrit qui veut dire « rangée de lampes ».",
+   "etapes": [
+    "Dessine un rangoli symétrique : plie la feuille, trace, déplie.",
+    "Pense à une petite dispute à réparer et trouve les mots avec l'adulte.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de huit ans les fêtes de Divali et de Holi, avec leurs dates, leurs gestes et leur sens.",
+   "conseil": "Pour le rangoli, du riz coloré ou des graines sur une assiette marchent très bien. Les flammes restent l'affaire des adultes.",
+   "items": [
+    "Divali est la fête des lumières.",
+    "Holi se fête sans aucune couleur.",
+    "Un rangoli est un motif coloré tracé au sol.",
+    "On ne fête Divali qu'en Inde.",
+    "Les sikhs fêtent aussi Divali."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Divali allume des lampes en automne, Holi lance des couleurs au printemps : deux grandes fêtes nées en Inde.",
+   "type": "vraifaux",
+   "num": 717,
+   "image": "assets/images/cultures/cours-717.webp"
+  },
+  {
+   "chap": 153,
+   "titre": "Vesak, la fête du Bouddha",
+   "pose": "reflechit",
+   "age": "dès 8 ans",
+   "duree": "15 min",
+   "bulle": "Chut… Une lanterne en forme de lotus glisse sur l'eau.",
+   "apprendre": "Découvrir Vesak, grande fête des bouddhistes, et l'idée de prendre soin de chaque être vivant.",
+   "explication": "<b>Vesak</b> est une grande fête des <b>bouddhistes</b>. Elle a lieu au printemps, souvent en <b>mai</b>, un jour de <b>pleine Lune</b>. Elle rappelle la vie du <b>Bouddha</b>, un sage qui a vécu en Asie il y a environ <b>2 500 ans</b> : dans beaucoup de pays, on fête ce jour-là sa naissance, son <b>éveil</b> et sa mort. Les fidèles vont au <b>temple</b>, apportent des fleurs et allument des <b>lanternes</b>. Ils essaient d'être très attentifs aux autres et aux <b>animaux</b>, et beaucoup ne mangent pas de viande ce jour-là. En Corée, des rues entières se couvrent de lanternes en forme de <b>lotus</b>. Au Sri Lanka, on offre à manger aux passants. Le lotus pousse dans la <b>boue</b> et s'ouvre pourtant tout propre : c'est pourquoi les bouddhistes l'aiment tant.",
+   "savais": "L'Organisation des Nations unies reconnaît le jour de Vesak depuis 1999.",
+   "etapes": [
+    "Assieds-toi une minute, ferme les yeux et compte dix respirations.",
+    "Choisis une gentillesse à faire aujourd'hui pour une personne ou un animal.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte à un enfant de huit ans ce que les bouddhistes fêtent à Vesak et comment on le fête dans trois pays.",
+   "conseil": "La minute de calme n'a rien de religieux : c'est aussi un bon outil avant un exercice ou au coucher.",
+   "items": [
+    "Vesak est une fête des bouddhistes.",
+    "Vesak se fête toujours un jour sans Lune.",
+    "Le lotus pousse dans la boue.",
+    "Le Bouddha est né l'année dernière.",
+    "Ce jour-là, on essaie d'être attentif aux animaux."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "À Vesak, les bouddhistes se souviennent du Bouddha. On allume des lanternes et on prend soin de chaque être vivant.",
+   "type": "vraifaux",
+   "num": 718,
+   "image": "assets/images/cultures/cours-718.webp"
+  },
+  {
+   "chap": 154,
+   "titre": "Pourquoi les dates des fêtes changent",
+   "pose": "reflechit",
+   "age": "dès 9 ans",
+   "duree": "20 min",
+   "bulle": "Noël ne bouge pas, le ramadan avance, Pâques se promène. Mais pourquoi ?",
+   "apprendre": "Comprendre la différence entre un calendrier qui suit le Soleil et un calendrier qui suit la Lune.",
+   "explication": "Un <b>calendrier</b> sert à compter les jours. Celui qu'on utilise en France suit le <b>Soleil</b> : la Terre en fait le tour en <b>365 jours</b> et un quart. Noël, le 25 décembre, tombe donc toujours en hiver, au nord de l'équateur. D'autres calendriers suivent la <b>Lune</b>, qui repasse par la même forme tous les <b>29 jours et demi</b> environ. Douze mois de Lune font <b>354 jours</b> : c'est onze jours de moins ! Voilà pourquoi le <b>ramadan</b> avance chaque année. D'autres peuples mélangent les deux : les calendriers <b>juif</b> et <b>chinois</b> ajoutent parfois un <b>treizième mois</b> pour rester dans la bonne saison. Et <b>Pâques</b> ? C'est le dimanche qui suit la première pleine Lune du printemps. Aucun calendrier n'est « meilleur » : chacun répond à un <b>besoin</b>.",
+   "savais": "Tous les quatre ans ou presque, on ajoute un 29 février pour rattraper le quart de jour en trop.",
+   "etapes": [
+    "Calcule 365 − 354 : de combien de jours avance le calendrier de la Lune ?",
+    "Classe Noël, le ramadan, Pâques et le 14 Juillet : date fixe ou date qui change ?",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Explique à un enfant de neuf ans pourquoi le ramadan avance de onze jours par an alors que Noël ne bouge pas, avec un calcul simple.",
+   "conseil": "Observez la Lune ensemble pendant un mois et dessinez-la tous les trois jours : tout devient clair.",
+   "items": [
+    "Notre calendrier suit le Soleil.",
+    "Douze mois de Lune font 400 jours.",
+    "Le calendrier juif ajoute parfois un treizième mois.",
+    "Le ramadan commence toujours à la même date.",
+    "La date de Pâques dépend de la pleine Lune."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Certains calendriers suivent le Soleil, d'autres la Lune, d'autres les deux. C'est pour cela que des fêtes changent de date.",
+   "type": "vraifaux",
+   "num": 719,
+   "image": "assets/images/cultures/cours-719.webp"
+  },
+  {
+   "chap": 154,
+   "titre": "Le Nouvel An chinois",
+   "pose": "applaudit",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "On balaie, on accroche du rouge, et le dragon entre en scène !",
+   "apprendre": "Connaître les préparatifs, les symboles et la durée du Nouvel An chinois.",
+   "explication": "Le <b>Nouvel An chinois</b>, ou <b>fête du Printemps</b>, tombe entre le <b>21 janvier et le 20 février</b>. Avant la fête, on fait un grand <b>ménage</b> pour chasser la malchance de l'année passée. La veille au soir, toute la famille se réunit pour un grand <b>repas</b>. On y mange souvent du <b>poisson</b> : en chinois, le mot « poisson » se dit comme le mot « abondance ». On accroche des papiers <b>rouges</b>, la couleur de la joie, et les enfants reçoivent une <b>enveloppe rouge</b> avec un peu d'argent. Dans les rues, des équipes font danser un <b>dragon</b> de tissu. Quinze jours plus tard, la <b>fête des Lanternes</b> termine les festivités. Le Vietnam, avec le <b>Têt</b>, et la Corée, avec <b>Seollal</b>, fêtent aussi la nouvelle année lunaire.",
+   "savais": "Le dragon chinois n'est pas méchant : il apporte la pluie, la force et la chance.",
+   "etapes": [
+    "Plie une feuille rouge en enveloppe et glisse un mot gentil dedans.",
+    "Compare ce Nouvel An avec celui du 1er janvier : trouve deux points communs et une différence.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Décris à un enfant de neuf ans les quinze jours du Nouvel An chinois, du grand ménage à la fête des Lanternes.",
+   "conseil": "Beaucoup de villes françaises organisent un défilé : c'est une belle sortie gratuite.",
+   "items": [
+    "Le rouge est la couleur de la joie en Chine.",
+    "Le Nouvel An chinois est toujours le 1er janvier.",
+    "On fait le ménage avant la fête.",
+    "Le dragon chinois est un monstre méchant.",
+    "La fête des Lanternes termine les festivités."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Pour le Nouvel An chinois, on nettoie, on se réunit et on accroche du rouge. Quinze jours plus tard, on allume les lanternes.",
+   "type": "vraifaux",
+   "num": 720,
+   "image": "assets/images/cultures/cours-720.webp"
+  },
+  {
+   "chap": 154,
+   "titre": "Les douze animaux du zodiaque chinois",
+   "pose": "reflechit",
+   "age": "dès 9 ans",
+   "duree": "15 min",
+   "bulle": "Le rat a gagné la course… sur le dos du buffle ! Malin, non ?",
+   "apprendre": "Connaître les douze animaux du calendrier chinois et la légende de la grande course.",
+   "explication": "Dans le calendrier chinois, chaque année porte le nom d'un <b>animal</b>. Il y en a <b>douze</b>, toujours dans le même ordre : <b>rat, buffle, tigre, lapin, dragon, serpent, cheval, chèvre, singe, coq, chien, cochon</b>. Après le cochon, on recommence. Ton animal revient donc tous les <b>douze ans</b>. Une <b>légende</b> raconte que l'Empereur de Jade invita les animaux à traverser une rivière. Le rat voyagea sur la tête du buffle et sauta le premier sur la rive ! Selon la <b>tradition</b>, chaque animal donne des qualités : le tigre serait courageux, le lapin serait doux. C'est amusant, mais ce n'est <b>pas une science</b> : des millions de personnes ont le même animal que toi, et elles sont toutes <b>différentes</b>. Au Vietnam, le <b>chat</b> remplace le lapin.",
+   "savais": "L'année chinoise ne commence pas le 1er janvier : si tu es né en janvier ou en février, vérifie bien ton animal.",
+   "etapes": [
+    "Cherche avec l'adulte l'animal de ton année de naissance.",
+    "Range les douze animaux dans l'ordre, sans regarder.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Raconte à un enfant de neuf ans la légende de la course des douze animaux, comme un conte du soir.",
+   "conseil": "Faites écrire à l'enfant trois qualités qu'il a vraiment. Elles viennent de lui, pas de son année.",
+   "items": [
+    "Il y a douze animaux.",
+    "Le même animal revient chaque année.",
+    "Dans la légende, le rat arrive premier.",
+    "Ton animal décide de ton caractère.",
+    "Au Vietnam, le chat remplace le lapin."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Douze animaux se suivent dans le calendrier chinois. C'est une belle tradition, mais ton caractère, c'est toi qui le construis.",
+   "type": "vraifaux",
+   "num": 721,
+   "image": "assets/images/cultures/cours-721.webp"
+  },
+  {
+   "chap": 154,
+   "titre": "L'horoscope : croire ou savoir ?",
+   "pose": "reflechit",
+   "age": "dès 9 ans",
+   "duree": "20 min",
+   "bulle": "« Aujourd'hui, tu auras de la chance. » Ah oui ? Et comment le sait-on ?",
+   "apprendre": "Distinguer l'astronomie, qui est une science, de l'astrologie, qui est une croyance.",
+   "explication": "Un <b>horoscope</b> prétend dire ton caractère ou ta journée grâce à ton <b>signe</b> : Bélier, Lion, Poissons… Il y a <b>douze signes</b>, selon ta date de naissance. Cette idée, très ancienne, s'appelle l'<b>astrologie</b>. Les signes portent le nom de <b>constellations</b>, des dessins imaginés entre les étoiles par les peuples de l'Antiquité. L'<b>astronomie</b>, elle, est une <b>science</b> : elle observe, mesure et vérifie. Or, quand des chercheurs ont testé les horoscopes, ils n'ont trouvé <b>aucune preuve</b> qu'ils marchent. Pourquoi y croit-on parfois ? Parce que les phrases sont <b>floues</b> : « tu es gentil, mais parfois timide » va à presque tout le monde ! On peut lire son horoscope pour <b>s'amuser</b>, mais on ne prend jamais une vraie décision avec.",
+   "savais": "Vu de la Terre, le Soleil passe en fait devant treize constellations. La treizième s'appelle le Serpentaire, ou Ophiuchus.",
+   "etapes": [
+    "Lis à l'adulte trois horoscopes sans dire le signe : lequel lui ressemble ?",
+    "Écris une phrase floue qui irait à tout le monde.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Écris cinq phrases d'horoscope très vagues, puis explique à un enfant de neuf ans pourquoi elles semblent vraies pour tout le monde.",
+   "conseil": "Si un proche y croit, on n'a pas à se moquer. On peut dire : « Moi, je préfère vérifier. »",
+   "items": [
+    "L'astronomie est une science.",
+    "Les horoscopes ont été prouvés par la science.",
+    "Une phrase floue peut aller à beaucoup de monde.",
+    "Il faut suivre son horoscope pour décider.",
+    "Une constellation est un dessin imaginé entre des étoiles."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "L'astronomie étudie les étoiles et vérifie. L'horoscope est une croyance : on peut en rire, mais on ne décide pas avec.",
+   "type": "vraifaux",
+   "num": 722,
+   "image": "assets/images/cultures/cours-722.webp"
+  },
+  {
+   "chap": 155,
+   "titre": "Mille façons de fêter le Nouvel An",
+   "pose": "cartable",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Bonne année ! Oui, encore. Et ce n'est pas la dernière !",
+   "apprendre": "Comparer des Nouvel An de plusieurs peuples et comprendre ce qu'ils ont en commun.",
+   "explication": "Tous les peuples ne commencent pas l'année le 1er janvier. En <b>janvier</b>, les Amazighs d'Afrique du Nord fêtent <b>Yennayer</b>, lié aux travaux des champs. À l'arrivée du printemps, le 20 ou le 21 mars, l'Iran, l'Afghanistan et leurs voisins fêtent <b>Norouz</b>, « le jour nouveau » : on fait germer du <b>blé</b> et l'on dresse une table avec sept éléments symboliques. À la mi-avril, en Thaïlande, <b>Songkran</b> devient une immense bataille d'<b>eau</b>, signe de propreté et de renouveau. En septembre, l'Éthiopie fête <b>Enkutatash</b> avec des bouquets de fleurs jaunes. Et en automne, les juifs fêtent <b>Roch Hachana</b>. Les dates changent, mais on retrouve les mêmes idées : <b>nettoyer</b>, se <b>retrouver</b>, <b>pardonner</b> et espérer.",
+   "savais": "Norouz est fêté depuis plus de 3 000 ans, et l'UNESCO l'a inscrit au patrimoine de l'humanité.",
+   "etapes": [
+    "Place ces Nouvel An sur une frise des douze mois.",
+    "Fais germer des graines de blé ou de lentilles sur du coton humide.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Compare pour un enfant de dix ans quatre Nouvel An du monde : date, geste principal et symbole.",
+   "conseil": "Demandez : « Et nous, quel geste marque notre nouvelle année ? » On voit mieux ses habitudes en les comparant.",
+   "items": [
+    "Norouz arrive avec le printemps.",
+    "Tous les peuples commencent l'année le 1er janvier.",
+    "À Songkran, on s'arrose.",
+    "L'Éthiopie fête la nouvelle année en juillet.",
+    "Beaucoup de Nouvel An parlent de recommencer."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Yennayer, Norouz, Songkran, Enkutatash : la nouvelle année a mille dates, mais partout on espère et on recommence.",
+   "type": "vraifaux",
+   "num": 723,
+   "image": "assets/images/cultures/cours-723.webp"
+  },
+  {
+   "chap": 155,
+   "titre": "Halloween, Toussaint, Jour des morts",
+   "pose": "lecture",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Une citrouille qui sourit, un bouquet, une photo : trois fêtes, un même moment.",
+   "apprendre": "Comparer trois façons de penser aux morts ou de jouer avec la peur au début de novembre.",
+   "explication": "Le <b>31 octobre</b>, c'est <b>Halloween</b>. Cette fête vient d'anciennes traditions d'<b>Irlande</b> et d'Écosse, puis elle a grandi en Amérique du Nord. On se déguise, on creuse des <b>citrouilles</b> et l'on demande des bonbons : on joue à avoir <b>peur</b>. Le <b>1er novembre</b>, c'est la <b>Toussaint</b>, la fête de tous les saints chez les catholiques. En France, beaucoup de familles, croyantes ou non, <b>fleurissent les tombes</b> autour de cette date, souvent avec des chrysanthèmes. Au Mexique, les 1er et 2 novembre, le <b>Jour des morts</b> est à la fois tendre et joyeux : on prépare un <b>autel</b> avec des photos, des bougies, des fleurs orange et le plat préféré de ceux qu'on a perdus. Penser à quelqu'un qui est mort peut rendre <b>triste</b> et faire du <b>bien</b> en même temps.",
+   "savais": "Les premières lanternes d'Halloween n'étaient pas des citrouilles, mais des navets creusés !",
+   "etapes": [
+    "Dessine un bon souvenir avec quelqu'un qui te manque, ou avec un animal que tu aimais.",
+    "Range dans trois colonnes : Halloween, Toussaint, Jour des morts.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Compare avec délicatesse, pour un enfant de dix ans, Halloween, la Toussaint et le Jour des morts au Mexique.",
+   "conseil": "Si la leçon réveille un chagrin, prenez le temps d'écouter. Dire « tu as le droit d'être triste » suffit souvent.",
+   "items": [
+    "Halloween vient d'anciennes traditions d'Irlande et d'Écosse.",
+    "Le Jour des morts est une fête japonaise.",
+    "En France, on fleurit les tombes autour du 1er novembre.",
+    "Il est interdit d'être triste.",
+    "Au Mexique, on prépare un autel avec des photos."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Halloween joue avec la peur, la Toussaint fleurit les tombes, le Mexique fête ses morts. Chacun se souvient à sa façon.",
+   "type": "vraifaux",
+   "num": 724,
+   "image": "assets/images/cultures/cours-724.webp"
+  },
+  {
+   "chap": 155,
+   "titre": "Les fêtes des récoltes",
+   "pose": "cartable",
+   "age": "dès 10 ans",
+   "duree": "15 min",
+   "bulle": "Du riz, du maïs, du raisin : la terre a bien travaillé, et nous aussi !",
+   "apprendre": "Comprendre pourquoi tant de peuples fêtent les récoltes et remercient la terre.",
+   "explication": "Pendant des siècles, une bonne <b>récolte</b> voulait dire : assez à manger pour l'hiver. C'est pourquoi tant de peuples ont une <b>fête des moissons</b>. Dans le sud de l'Inde, à la mi-janvier, à <b>Pongal</b>, on fait bouillir du riz nouveau jusqu'à ce qu'il <b>déborde</b> : c'est signe d'abondance. En Corée, à l'automne, <b>Chuseok</b> réunit les familles autour de gâteaux de riz. En Chine, la <b>fête de la Lune</b> offre des gâteaux ronds. Les juifs construisent des cabanes pour <b>Souccot</b>. Aux États-Unis, <b>Thanksgiving</b> a lieu le quatrième jeudi de novembre ; mais des peuples <b>autochtones</b> y pensent avec tristesse, car leurs terres leur ont été prises. En France, on fête les <b>vendanges</b>. Remercier, c'est aussi ne pas <b>gaspiller</b>.",
+   "savais": "Au Ghana et au Nigeria, des villages fêtent la récolte des ignames, de grosses racines comestibles.",
+   "etapes": [
+    "Choisis un aliment de ton repas et remonte son chemin jusqu'au champ.",
+    "Trouve avec l'adulte deux façons de moins gaspiller cette semaine.",
+    "Réponds aux phrases : vrai ou faux ?"
+   ],
+   "magique": "Présente à un enfant de dix ans quatre fêtes des récoltes, avec leur pays, leur saison et l'aliment qu'on partage.",
+   "conseil": "Regardez les étiquettes des fruits et des légumes : pays, saison, distance. La géographie est dans l'assiette.",
+   "items": [
+    "Beaucoup de peuples fêtent les récoltes.",
+    "À Pongal, on jette le riz.",
+    "Chuseok est une fête de Corée.",
+    "Tout le monde aux États-Unis vit Thanksgiving de la même façon.",
+    "Ne pas gaspiller, c'est respecter la récolte."
+   ],
+   "reponses": [
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "voix": "Riz, maïs, raisin ou ignames : partout, on fête la récolte. Dire merci à la terre, c'est aussi ne pas gaspiller.",
+   "type": "vraifaux",
+   "num": 725,
+   "image": "assets/images/cultures/cours-725.webp"
   }
  ],
  "reponses": {
@@ -1495,6 +2443,30 @@
   "662": "Il y a des centaines de millions de personnes autochtones dans le monde, réparties dans environ 90 pays, selon l'ONU. Elles parlent une grande partie des langues de la planète.\n\nLeur histoire a souvent été dure. Des colons se sont installés sur leurs terres ; des maladies, des guerres et des lois injustes ont fait beaucoup de victimes. Au Canada et en Australie, des enfants ont été séparés de leur famille pour être placés dans des écoles ou des foyers. Ces États ont depuis présenté des excuses.\n\nAujourd'hui, ces peuples se font entendre. En Nouvelle-Zélande, le maori est une langue officielle. Au Canada, le Nunavut est un territoire où vivent surtout des Inuit. Des chefs d'Amazonie défendent la forêt devant le monde entier.",
   "663": "Prenons un exemple. « L'eau pure bout à cent degrés au niveau de la mer » : on peut le mesurer, partout. C'est un savoir. « Un être cher nous protège du ciel » : on ne peut ni le prouver ni prouver le contraire. C'est une croyance. « Les maths sont plus amusantes que le sport » : c'est une opinion, et ton voisin peut penser l'inverse.\n\nLe problème arrive quand on les mélange. Dire « c'est mon opinion » ne rend pas une erreur vraie. Et présenter une croyance comme un savoir empêche de discuter.\n\nLa liberté d'expression permet de critiquer une idée, même une religion. Mais elle ne permet pas d'insulter ou de menacer des personnes, ni d'appeler à la haine : la loi l'interdit. On critique des idées, on respecte des gens.",
   "664": "Une langue est vivante quand des enfants l'apprennent. Si seuls des grands-parents la parlent, elle est menacée. L'UNESCO suit ces langues avec attention.\n\nLes causes sont surtout humaines : colonisation, écoles où l'on punissait ceux qui parlaient leur langue, départ vers les villes, télévision et Internet dans quelques langues seulement.\n\nPour sauver une langue, on l'enregistre, on écrit des dictionnaires, on crée des livres, des dessins animés, des écoles. En Bretagne, au Pays basque ou en Corse, des classes enseignent en deux langues.\n\nParler une langue régionale ou la langue de ses parents n'empêche pas de bien parler français. Au contraire : le cerveau s'habitue à jongler. Le 21 février rappelle des étudiants qui, en 1952, à Dacca, ont défendu le droit de parler le bengali.",
-  "665": "Voici les sept pages du passeport de l'esprit ouvert.\n\nUn : je pose des questions au lieu de juger. Deux : j'écoute la réponse jusqu'au bout. Trois : je dis « je ne sais pas » quand je ne sais pas. Quatre : je vérifie avant de répéter une histoire sur quelqu'un. Cinq : je goûte, je lis, j'écoute des choses nouvelles. Six : je défends celui qu'on laisse de côté. Sept : je garde mes valeurs, et je refuse la haine.\n\nCela demande parfois du courage, surtout quand tout un groupe se moque. Tu n'es pas obligé d'aimer toutes les coutumes ni d'être d'accord avec tout le monde. Mais chaque personne mérite d'être traitée avec dignité. Plus on connaît les autres, plus le monde devient grand, et moins on s'y sent étranger."
+  "665": "Voici les sept pages du passeport de l'esprit ouvert.\n\nUn : je pose des questions au lieu de juger. Deux : j'écoute la réponse jusqu'au bout. Trois : je dis « je ne sais pas » quand je ne sais pas. Quatre : je vérifie avant de répéter une histoire sur quelqu'un. Cinq : je goûte, je lis, j'écoute des choses nouvelles. Six : je défends celui qu'on laisse de côté. Sept : je garde mes valeurs, et je refuse la haine.\n\nCela demande parfois du courage, surtout quand tout un groupe se moque. Tu n'es pas obligé d'aimer toutes les coutumes ni d'être d'accord avec tout le monde. Mais chaque personne mérite d'être traitée avec dignité. Plus on connaît les autres, plus le monde devient grand, et moins on s'y sent étranger.",
+  "702": "Voici un petit poème à recopier ou à changer :\n\n« Merci pour tes bras quand j'ai du chagrin,\nMerci pour ta voix qui chante au matin,\nMerci pour les jours de pluie et de jeux,\nAvec toi, tout près, mon cœur est heureux. »\n\nTu peux remplacer une ligne par un vrai souvenir : une balade, un gâteau, une histoire lue le soir. Ce sera encore plus beau, car toi seul connais ce souvenir !\n\nLa fête des mères existe dans beaucoup de pays, à des dates différentes. Si ce jour te rend triste, parce que quelqu'un te manque, tu as le droit de le dire à un adulte. Tu peux faire un dessin pour cette personne, ou fêter quelqu'un d'autre qui s'occupe de toi.",
+  "703": "Voici cinq idées qui ne coûtent rien.\n\n1. Un nœud papillon en papier plié, décoré avec des points.\n2. Un carnet de bons : bon pour un câlin, bon pour mettre la table, bon pour une partie de cartes.\n3. Un dessin de votre meilleur souvenir ensemble.\n4. Une petite chanson dont tu changes les paroles.\n5. Un pique-nique dans le salon, préparé avec un autre adulte.\n\nLe secret d'un bon cadeau, c'est de penser à ce que la personne aime. Aime-t-elle rire, marcher, écouter de la musique ?\n\nTu ne fêtes pas de papa ? Choisis un autre adulte qui compte pour toi. Il n'y a pas une seule bonne façon de fêter ce jour, et tu as aussi le droit de ne pas le fêter.",
+  "704": "Voici dix questions à poser.\n\n1. Où habitais-tu quand tu avais mon âge ?\n2. À quoi jouais-tu ?\n3. Comment était ton école ?\n4. Quel était ton plat préféré ?\n5. Avais-tu un animal ?\n6. Quelle bêtise as-tu faite ?\n7. Quelle chanson aimais-tu ?\n8. Comment fêtais-tu ton anniversaire ?\n9. Quel objet n'existait pas encore ?\n10. Quel conseil me donnes-tu ?\n\nÉcoute bien, sans couper la parole. Si la personne ne veut pas répondre à une question, passe à la suivante : certains souvenirs sont tristes.\n\nTu peux ensuite dessiner une réponse et l'offrir. Et si tu n'as pas de grands-parents près de toi, demande à une voisine ou à un voisin âgé, avec un adulte.",
+  "705": "Partons autour du monde !\n\nEn France, on souffle des bougies sur un gâteau pendant que les autres chantent.\n\nAu Mexique, on suspend une piñata. Les yeux bandés, chacun son tour, on essaie de la casser avec un bâton. Les adultes veillent à ce que tout le monde reste loin.\n\nEn Chine, on mange parfois des nouilles très longues. On essaie de ne pas les couper : elles représentent une longue vie.\n\nAu Danemark, on accroche souvent un petit drapeau près de la maison ou sur la table.\n\nDans certaines familles, on ne fête pas l'anniversaire, ou l'on préfère un autre jour important. Et beaucoup de gens fêtent surtout les « grands » nombres, comme dix ans. Toutes ces façons sont bonnes. Et toi, quel est ton meilleur souvenir d'anniversaire ?",
+  "706": "En France, beaucoup de calendriers indiquent un prénom par jour. Cela vient d'une tradition catholique : chaque jour, l'Église se souvient d'un saint ou d'une sainte. Aujourd'hui, beaucoup de gens disent « bonne fête » simplement pour faire plaisir.\n\nVoici cinq prénoms et leur sens :\nNour, en arabe : la lumière.\nSophie, du grec ancien : la sagesse.\nSakura, en japonais : la fleur de cerisier.\nFélix, du latin : heureux.\nStella, en latin et en italien : l'étoile.\n\nTon prénom n'est pas sur le calendrier ? C'est très courant ! Les prénoms voyagent, changent et s'inventent. Demande à ta famille pourquoi elle a choisi le tien : c'est peut-être le prénom d'une arrière-grand-mère, d'un héros de roman, ou un son qu'elle trouvait doux.",
+  "707": "Voyageons un peu !\n\nEn Allemagne, on ouvre les petites fenêtres d'un calendrier pendant tout le mois de décembre et l'on allume quatre bougies, une par semaine.\n\nEn Provence, on termine le grand repas par treize desserts : noix, dattes, oranges, nougat…\n\nAu Mexique, avant Noël, des groupes vont de maison en maison en chantant.\n\nEn Australie, c'est l'été : on peut manger dehors et nager.\n\nPour les chrétiens, ce jour rappelle la naissance de Jésus. D'autres familles gardent surtout le sapin, les lumières et le repas. Et beaucoup de familles dans le monde ne fêtent pas Noël : elles ont d'autres grandes fêtes dans l'année. Si un camarade ne fête pas Noël, demande-lui quelle est sa fête préférée : tu vas apprendre plein de choses !",
+  "708": "Une bonne résolution est petite, claire et agréable. « Devenir le meilleur en tout » est impossible ! « Lire deux pages avant de dormir », c'est possible.\n\nVoici trois étapes.\n1. Choisis une seule chose : lire, aider à mettre la table, dessiner.\n2. Décide du moment : après le goûter, avant de dormir.\n3. Mets une croix sur un calendrier chaque fois que tu y arrives.\n\nTu as oublié un jour ? Ce n'est pas grave : tu recommences le lendemain. Une habitude se construit petit à petit.\n\nEt sais-tu que la nouvelle année ne commence pas partout le même jour ? Le Nouvel An lunaire tombe en janvier ou en février, et Norouz, la nouvelle année de l'Iran et de ses voisins, arrive avec le printemps.",
+  "709": "Dans la Bible, des mages venus d'Orient suivent une étoile et offrent à Jésus de l'or, de l'encens et de la myrrhe. La tradition en a fait trois rois.\n\nBien plus tôt, pendant une fête de l'hiver, les Romains tiraient déjà au sort un « roi » d'un jour. Les traditions se mélangent souvent au fil du temps !\n\nPour partager une galette ronde en huit parts égales :\n1. Coupe-la en deux, en passant par le centre.\n2. Coupe encore en deux, en croix : cela fait quatre.\n3. Coupe chaque quart en deux : cela fait huit.\n\nDemande à un adulte de tenir le couteau. Puis le plus jeune passe sous la table et annonce à qui va chaque part. Personne ne peut tricher ! Et mâche doucement, à cause de la fève.",
+  "710": "Pour une douzaine de crêpes, il faut : 250 grammes de farine, 3 œufs, un demi-litre de lait et une pincée de sel.\n\n1. L'enfant verse la farine et le sel dans un saladier et fait un puits.\n2. Il casse les œufs dans un bol, puis les ajoute.\n3. Il verse le lait petit à petit et mélange bien, pour éviter les grumeaux.\n4. On laisse reposer la pâte.\n5. L'adulte fait cuire les crêpes : la poêle brûle.\n\nSi quelqu'un ne mange pas de lait ou d'œufs, à cause d'une allergie ou par choix, on trouve une autre recette avec l'adulte.\n\nUne vieille tradition dit de faire sauter la crêpe en tenant une pièce dans l'autre main pour avoir de la chance. C'est un jeu, pas une vérité !",
+  "711": "Pour les chrétiens, Pâques rappelle que Jésus est revenu à la vie trois jours après sa mort. C'est ce qu'ils croient, et c'est leur fête la plus importante.\n\nL'œuf est bien plus ancien comme signe de printemps : un petit animal en sort, et la vie recommence. On interdisait autrefois les œufs pendant le carême, alors il en restait beaucoup à Pâques !\n\nTrois façons de décorer un œuf dur, avec un adulte :\n1. Des gommettes et des feutres.\n2. Un bain coloré avec des pelures d'oignon : l'adulte fait bouillir l'eau.\n3. Du papier de soie déchiré et collé.\n\nEt si tu ne fêtes pas Pâques, tu peux quand même fêter le printemps : cherche les premières fleurs, écoute les oiseaux, plante une graine.",
+  "712": "Il y a longtemps, dans les usines, on travaillait souvent dix, douze heures par jour ou plus. Des hommes, des femmes et même des enfants faisaient ces longues journées.\n\nEn 1886, aux États-Unis, beaucoup d'ouvriers ont arrêté de travailler autour du 1er mai pour demander des journées de huit heures. Leur idée s'est répandue dans d'autres pays. Peu à peu, des lois ont changé les choses.\n\nAujourd'hui, le 1er mai est férié dans de nombreux pays. Certains défilent, d'autres se reposent en famille.\n\nLe muguet, lui, est une autre coutume, plus ancienne. On raconte qu'un roi de France en aurait offert aux dames de sa cour. Il sent très bon, mais il est toxique : on le regarde, on le sent, et c'est tout ! Un muguet en papier est sans danger.",
+  "713": "En 1789, beaucoup de Français sont en colère : le pain coûte cher et tout n'est pas juste. Le 14 juillet, des Parisiens prennent la Bastille, une prison du roi. C'est un grand moment du début de la Révolution.\n\nUn an plus tard, le 14 juillet 1790, on organise une grande fête à Paris : la fête de la Fédération. Des gens viennent de toute la France pour montrer qu'ils forment un seul pays.\n\nEn 1880, on choisit le 14 juillet comme fête nationale. Le matin, il y a un grand défilé à Paris. Le soir, dans beaucoup de villes, on danse et l'on regarde un feu d'artifice.\n\nD'autres pays ont leur propre date : les États-Unis fêtent la leur le 4 juillet, et la Suisse le 1er août. Une fête nationale rappelle un moment important d'un pays.",
+  "714": "Le ramadan est le neuvième mois du calendrier musulman. Les musulmans croient que c'est pendant ce mois que le Coran, leur livre sacré, a commencé à être transmis au prophète Mahomet.\n\nDu lever du jour au coucher du soleil, beaucoup d'adultes ne mangent pas et ne boivent pas. Ils essaient aussi d'être plus patients et plus généreux. Le soir, on se retrouve pour l'iftar : des dattes, une soupe, du pain, des plats différents selon les pays.\n\nLes enfants, les malades, les voyageurs et d'autres personnes n'ont pas à jeûner.\n\nComment être un bon copain ? Pose tes questions gentiment. N'insiste pas pour offrir un gâteau à quelqu'un qui jeûne. Et ne juge pas : certains jeûnent, d'autres non, et chacun est libre.",
+  "715": "Il y a deux grandes fêtes.\n\nL'Aïd el-Fitr, « la fête de la rupture du jeûne », marque la fin du ramadan. Le matin, beaucoup de musulmans vont prier ensemble. Avant la fête, ils donnent de quoi manger aux personnes pauvres. Ensuite viennent les visites, les gâteaux et les beaux habits.\n\nL'Aïd al-Adha, « la fête du sacrifice », rappelle une histoire racontée aussi dans la Bible : celle d'Abraham, prêt à obéir à Dieu. Elle a lieu au moment du grand pèlerinage à La Mecque.\n\nSelon les pays, les traditions changent. Au Maroc, on prépare des cornes de gazelle, de petits gâteaux aux amandes. En Turquie, on offre des sucreries aux enfants qui passent dire bonjour. En Indonésie, beaucoup de gens rentrent dans le village de leur famille.",
+  "716": "Selon la tradition juive, il y a plus de deux mille ans, le Temple de Jérusalem avait été abîmé. Quand on a voulu rallumer sa lampe, il ne restait de l'huile que pour un jour. Elle aurait pourtant brillé huit jours. Voilà pourquoi Hanoukka dure huit soirs.\n\nLa toupie s'appelle un « dreidel ». Elle a quatre côtés. Chaque joueur pose un jeton au milieu, puis fait tourner la toupie. Selon le côté qui tombe : on ne prend rien, on prend tout, on prend la moitié, ou on remet un jeton.\n\nPessah, au printemps, est la fête de la liberté. Le repas s'appelle le seder : on mange, on chante et l'on raconte la sortie d'Égypte.\n\nCertains juifs suivent toutes ces fêtes, d'autres quelques-unes, d'autres aucune : c'est à chacun de choisir.",
+  "717": "Divali tombe en octobre ou en novembre, une nuit sans Lune : les lampes n'en sont que plus belles. Beaucoup d'hindous racontent ce soir-là le retour du prince Rama dans son royaume : les habitants avaient allumé des lampes pour éclairer son chemin. D'autres remercient Lakshmi, la déesse de la prospérité.\n\nHoli arrive à la fin de l'hiver, à la pleine Lune. La veille, on allume souvent un grand feu. Le lendemain, tout le monde se couvre de couleurs : voisins, amis, petits et grands.\n\nPour faire un rangoli sans danger : prends une assiette, dessine une fleur, puis remplis chaque pétale avec du riz coloré ou des graines.\n\nUne règle importante à Holi : on demande avant de lancer de la couleur, et jamais dans les yeux !",
+  "718": "Selon la tradition, le Bouddha s'appelait Siddhartha. C'était un prince. En découvrant la maladie et la vieillesse, il a quitté son palais pour comprendre pourquoi les gens souffrent. Après avoir longtemps réfléchi sous un arbre, il aurait trouvé une façon de vivre plus paisible : les bouddhistes appellent cela l'éveil.\n\nAu Sri Lanka, à Vesak, on décore les rues avec de grandes lanternes de papier et l'on offre des repas gratuits.\n\nEn Corée du Sud, de longs défilés de lanternes en forme de lotus traversent les villes.\n\nEn Indonésie, des milliers de personnes marchent vers Borobudur, un immense temple ancien.\n\nLes dates et les noms changent un peu selon les pays. Partout, on retrouve la même idée : être bon envers tous les êtres vivants.",
+  "719": "Imagine deux coureurs sur une piste.\n\nLe premier, le calendrier du Soleil, met 365 jours pour faire un tour : une année. Le second, le calendrier de la Lune, compte douze mois de 29 ou 30 jours : 354 jours. Il finit son tour onze jours plus tôt !\n\nDonc, si le ramadan commence un certain jour, l'année suivante il commencera environ onze jours plus tôt sur notre calendrier. En 33 ans à peu près, il aura fait le tour de toutes les saisons.\n\nLes calendriers juif et chinois comptent aussi avec la Lune. Mais, quand l'écart devient trop grand, ils ajoutent un mois. Ainsi, Pessah reste au printemps et le Nouvel An chinois reste en janvier ou en février.\n\nPâques est une fête chrétienne qui regarde les deux : le printemps, donc le Soleil, et la pleine Lune.",
+  "720": "Avant la fête : on nettoie la maison, on achète des habits neufs, on colle des vœux sur les portes.\n\nLa veille : c'est le grand repas. Des millions de personnes voyagent pour retrouver leur famille. On mange du poisson, des raviolis au nord, des gâteaux de riz au sud.\n\nLe premier jour : on se souhaite une bonne année. Les plus âgés donnent des enveloppes rouges aux enfants. On évite de balayer : on dit que cela chasserait la chance !\n\nLes jours suivants : on rend visite aux proches. On regarde les danses du lion et du dragon.\n\nLe quinzième jour : c'est la fête des Lanternes. On accroche des lampions, on résout des devinettes et l'on mange des boulettes de riz rondes, un signe de famille réunie.\n\nChaque région a ses propres habitudes.",
+  "721": "Il y a très longtemps, l'Empereur de Jade annonça une course : les douze premiers animaux à traverser la rivière donneraient leur nom aux années.\n\nLe petit rat nageait mal. Il monta sur la tête du buffle et, à l'arrivée, sauta devant lui : premier ! Le buffle fut deuxième. Le tigre lutta contre le courant. Le lapin sauta de pierre en pierre, puis sur un tronc. Le dragon arriva cinquième : il s'était arrêté pour faire tomber la pluie, puis il avait soufflé sur le tronc du lapin pour l'aider.\n\nLe serpent, caché près du sabot du cheval, le fit sursauter et passa devant. La chèvre, le singe et le coq traversèrent ensemble sur un radeau. Le chien avait trop joué dans l'eau. Et le cochon, bon dernier, avait mangé puis fait la sieste !\n\nCette légende existe en plusieurs versions.",
+  "722": "Voici cinq phrases d'horoscope :\n\n1. Tu es sociable, mais tu aimes aussi être seul.\n2. Une petite surprise t'attend cette semaine.\n3. Quelqu'un pense à toi.\n4. Tu as des talents que tu n'utilises pas encore.\n5. Un peu de repos te fera du bien.\n\nTu te reconnais ? C'est normal : elles vont à presque tout le monde ! Les psychologues ont donné un nom à ce piège : l'effet Barnum. Notre cerveau retient aussi ce qui tombe juste, et oublie le reste.\n\nFais le test : lis à trois personnes le même texte en disant que c'est leur horoscope. Demande-leur si cela leur ressemble, puis dis-leur la vérité.\n\nLes vraies constellations, elles, sont magnifiques. Ce soir, si le ciel est clair, cherche la Grande Ourse avec un adulte : sept étoiles en forme de casserole.",
+  "723": "Quatre Nouvel An côte à côte.\n\nYennayer, vers le 12 janvier, chez les Amazighs. Geste : un grand repas, souvent un couscous. Symbole : la terre et les récoltes à venir.\n\nNorouz, le 20 ou le 21 mars, en Iran, en Afghanistan, chez les Kurdes et dans d'autres pays. Geste : une table avec sept éléments, dont du blé germé. Symbole : le printemps et la renaissance.\n\nSongkran, à la mi-avril, en Thaïlande. Geste : verser de l'eau sur les mains des plus âgés, puis s'arroser dans la rue. Symbole : laver l'année passée.\n\nEnkutatash, le 11 septembre le plus souvent, en Éthiopie. Geste : offrir des fleurs jaunes. Symbole : la fin de la saison des pluies.\n\nQuatre dates, une même envie : tourner la page ensemble.",
+  "724": "Halloween, le 31 octobre. Son origine est liée à Samain, une ancienne fête celte qui marquait l'entrée dans l'hiver. Des Irlandais l'ont emportée en Amérique. Aujourd'hui, c'est surtout un jeu : costumes, bonbons, citrouilles. Règle d'or : on sonne avec un adulte, et l'on dit merci.\n\nLa Toussaint, le 1er novembre. C'est une fête catholique. Le lendemain est le jour où les catholiques prient pour leurs morts. En France, beaucoup de gens vont au cimetière ces jours-là.\n\nLe Jour des morts, les 1er et 2 novembre, au Mexique. On raconte que les morts reviennent rendre visite. On les accueille avec des fleurs, de la musique, du pain sucré et des photos.\n\nCes fêtes montrent une même chose : partout, les humains cherchent comment garder une place à ceux qu'ils ont aimés.",
+  "725": "Pongal, en janvier, dans le sud de l'Inde. On cuit du riz nouveau avec du lait et du sucre. Quand la marmite déborde, tout le monde crie de joie. On remercie aussi le Soleil et les animaux de la ferme.\n\nChuseok, en septembre ou en octobre, en Corée. On rend hommage aux ancêtres et l'on mange des songpyeon, de petits gâteaux de riz en demi-lune.\n\nThanksgiving, en novembre aux États-Unis, en octobre au Canada. On partage un grand repas en disant merci. C'est aussi un jour pour connaître l'histoire des peuples autochtones, qui ont beaucoup souffert.\n\nLa fête des ignames, vers la fin de l'été, en Afrique de l'Ouest. On ne mange pas les nouvelles ignames avant la fête.\n\nUn point commun ? On mange ensemble ce que la terre a donné, et l'on pense à ceux qui l'ont cultivé."
  }
 }
