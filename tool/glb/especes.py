@@ -4,6 +4,7 @@ import colorsys, json, os, re, unicodedata, zlib
 from fiches import *
 from fiches import F as MODELES
 from personnage import tube, sphere, feuille
+from accessoires import MATIERE, CORPS
 A, L = {}, {}   # animaux, plantes
 def poser(x, p, n, t, c, os, v=None): x['D'].plus(p, n, t, (lin(H(c))*(1 if v is None else v[:, None])).clip(0, 1), os)
 def tube_os(pts, r0, r1, c, os='Head', n=20, sym=False, haut=True):
@@ -357,10 +358,11 @@ V('Jeune pousse', 'c0e48a', '8ac04c', 'rond', None, [tige([(0, -.02, 0), (0, .06
 RAC = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 TONS = ['e0503c', '3c7ad8', '3aa860', 'f2a83c', '8a5ad0', 'e8709a', '2aa8b0', 'c87a3c', '5a68c8', 'b8c23c', 'd84a78', '4a9ad8', '7a5a48', 'f0c23c', '6ac0a0', 'a84ac0', 'e87a3c', '44689a', '8ab84a', 'c84a4a', '58a8e0', 'd8a0c8', '3f8a7a', 'f09a7a', '9a8ae0', 'b07a5a']
 _cartes = _chap = None
+_mat = {}
 def cartes():
     global _cartes, _chap
     if _cartes is None:
-        _cartes = json.load(open(os.path.join(RAC, 'assets/data/cartes.json'))); d = json.load(open(os.path.join(RAC, 'assets/data/ia-enfants.json'))); _chap = {str(a.get('num', a.get('n'))): a.get('chap', 0) for a in d['activites']}
+        _cartes = json.load(open(os.path.join(RAC, 'assets/data/cartes.json'))); d = json.load(open(os.path.join(RAC, 'assets/data/ia-enfants.json'))); _chap = {str(a.get('num', a.get('n'))): a.get('chap', 0) for a in d['activites']}; m = {str(c['n']): c['matiere'] for c in d['chapitres']}; _mat.update({k: m.get(str(c)) for k, c in _chap.items()})
     return _cartes
 def teinter(rgb, dh, ds, dv):
     """Tourne un peu la teinte (matrice), puis règle la force et la clarté."""
@@ -378,11 +380,13 @@ def fiche(num, genre):
     if modele: return dict(modele)
     f = dict((A if genre == 'animal' else L)[e]); h = zlib.crc32(f'{genre}{num}{nom}'.encode()); r = np.random.default_rng(h); t = TONS[int(_chap.get(str(num), 0)) % len(TONS)]; dh, ds, dv = r.uniform(-.10, .10), r.uniform(.88, 1.16), r.uniform(.90, 1.10)
     f.update(id=slug(nom), nom=nom, cartes=[int(num)]); d = [g for g in f.get('details', ()) if not getattr(g, 'tenue', 0)]
-    if genre == 'animal': d += tenue_animal(h//7, t); base = f['couleur']
+    mat = _mat.get(str(num)); haut = any(not getattr(g, 'tenue', 0) for g in f.get('details', ())) or 'oreilles_haut' in f; acc = MATIERE.get(mat); c2 = TONS[h//13 % len(TONS)]
+    if genre == 'animal': d += ([] if mat in CORPS else tenue_animal(h//7, t)); base = f['couleur']
     else:
-        T_, sup = tenue_vege(h//7, t); d += T_; f.pop('short', 0); f.update(sup); c = f['couleur']; hab = dict(habit=clair(t, .35), habit2=clair(t, .7), botte=('7a4a30', clair(t, .2), '6a5a78', '4f6f7a')[h % 4], revers=clair(t, .8))
+        T_, sup = tenue_vege(h//7, t); d += [g for g in T_ if mat not in CORPS or g.__qualname__.startswith(('robe', 'boule')) or 'short' in sup and g.__qualname__.startswith('anneau')]; f.pop('short', 0); f.update(sup); c = f['couleur']; hab = dict(habit=clair(t, .35), habit2=clair(t, .7), botte=('7a4a30', clair(t, .2), '6a5a78', '4f6f7a')[h % 4], revers=clair(t, .8))
         if isinstance(c, tuple): base = peau(c[0], c[1], c[2], joue=c[3], **hab)
         else: base = c
+    if acc: d.append(acc(c2, haut)); f['matiere'] = mat
     def couleur(f_, P):
         g = base(f_, P)
         def col(p, n, z): c, hh = g(p, n, z); q = ~np.isin(z, ['habit', 'botte', 'revers', 'bas']); c = np.array(c); c[q] = teinter(c[q], dh, ds, dv); return c, hh
