@@ -72,7 +72,7 @@ class _CarteAnglaise extends StatelessWidget {
                     const SizedBox(width: 12),
                     Expanded(
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        Text(paire.en, style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 20, height: 1.15, color: couleur)),
+                        Text(paire.en.replaceFirst(' · ', '\n'), style: TextStyle(fontFamily: 'Baloo2', fontWeight: FontWeight.w800, fontSize: 20, height: 1.15, color: couleur)),
                         Text(paire.fr, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15, color: Couleurs.encre)),
                       ]),
                     ),
