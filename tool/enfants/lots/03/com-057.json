@@ -7,52 +7,70 @@
  "eleve": "lucas",
  "titre": "Plusieurs professeurs, un seul agenda",
  "badge": "Lucas présente son cours",
- "accroche": "Plusieurs professeurs, un seul agenda",
+ "accroche": "Où noter un devoir pour ne jamais l'oublier ?",
  "pages": [
   {
-   "texte": "Avec plusieurs professeurs, personne ne voit tous tes devoirs à la fois… sauf toi ! Ton agenda est donc ton meilleur allié.",
+   "texte": "Avec plusieurs professeurs, une seule personne voit tous mes devoirs : moi ! Il me faut un bon agenda.",
    "dessin": {
-    "type": "image",
-    "src": 589
+    "type": "image"
    }
   },
   {
-   "texte": "Règle numéro un : écris le devoir à la page du jour où il faut le rendre, pas du jour où il est donné.",
+   "texte": "Règle numéro un : j'écris le devoir au jour où il faut le rendre, pas au jour où il est donné.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Oui",
+     "lignes": [
+      "le jour où je rends"
+     ]
+    },
+    "droite": {
+     "titre": "Non",
+     "lignes": [
+      "le jour où il est donné"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Règle numéro deux : je note la matière, le travail et la page. « Faire les maths », c'est trop vague !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Maths",
+     "Exercice 4",
+     "Page 32"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Règle numéro trois : je regarde plus loin que demain, et j'écris des petits rappels.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je note",
+     "Je me rappelle",
+     "Je fais",
+     "Je coche !"
+    ]
+   }
+  },
+  {
+   "texte": "Agenda vient du latin et veut dire « les choses qui doivent être faites ». Tout est dans le mot !",
    "dessin": {
     "type": "mot",
-    "mot": "rendre",
-    "src": 589,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Règle numéro deux : note trois choses : la matière, le travail exact et la page.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "la matière",
-     "le travail exact",
-     "la page"
-    ]
-   }
-  },
-  {
-   "texte": "Le mot agenda vient du latin et veut dire « les choses qui doivent être faites ».",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "mot": "agenda"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "C'est noté, Lucas !"
  },
  "carte": 589,
  "pays": "bn",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-02-26"
 }

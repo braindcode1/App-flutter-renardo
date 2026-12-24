@@ -7,50 +7,72 @@
  "eleve": "sofia",
  "titre": "La métamorphose du papillon et de la grenouille",
  "badge": "Sofia présente son cours",
- "accroche": "La métamorphose du papillon et de la grenouille",
+ "accroche": "Ce bébé n'a pas de pattes… puis il saute !",
  "pages": [
   {
-   "texte": "Certains animaux changent complètement de forme en grandissant : c'est la métamorphose.",
+   "texte": "Certains animaux changent complètement de forme en grandissant. C'est la métamorphose !",
    "dessin": {
-    "type": "image",
-    "src": 205
+    "type": "mot",
+    "mot": "métamorphose"
    }
   },
   {
-   "texte": "Le papillon pond des œufs sur une feuille. De chaque œuf sort une chenille qui mange beaucoup et grandit.",
+   "texte": "La chenille sort d'un œuf et mange beaucoup. Elle devient chrysalide, puis papillon !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "œufs",
+    "type": "cycle",
+    "lignes": [
+     "œuf",
      "chenille",
-     "papillon"
-    ]
-   }
-  },
-  {
-   "texte": "Puis elle s'immobilise et devient une chrysalide. À l'intérieur, son corps se transforme, et un papillon adulte en sort.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
      "chrysalide",
      "papillon"
     ]
    }
   },
   {
-   "texte": "La chenille mange des feuilles, alors que la plupart des papillons adultes boivent le nectar des fleurs avec leur trompe.",
+   "texte": "Le têtard, lui, a une queue et des branchies. Ses pattes arrière poussent en premier.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "etapes",
+    "lignes": [
+     "un têtard",
+     "pattes arrière",
+     "pattes avant",
+     "une grenouille"
+    ]
+   }
+  },
+  {
+   "texte": "Ensuite, sa queue disparaît et il respire avec des poumons. C'est une grenouille !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Têtard",
+     "lignes": [
+      "une queue",
+      "des branchies"
+     ]
+    },
+    "droite": {
+     "titre": "Grenouille",
+     "lignes": [
+      "des pattes",
+      "des poumons"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Et côté repas ? La chenille mange des feuilles, mais la plupart des papillons boivent du nectar.",
+   "dessin": {
+    "type": "image"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu nous as transformés, Sofia !"
  },
  "carte": 205,
  "pays": "sl",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-14"
 }

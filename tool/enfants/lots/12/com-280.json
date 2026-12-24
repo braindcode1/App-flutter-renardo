@@ -7,10 +7,10 @@
  "eleve": "sofia",
  "titre": "Tanzanie",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Tanzanie !",
+ "accroche": "« Hakuna matata », ça vient de quelle langue ?",
  "pages": [
   {
-   "texte": "Capitale : Dodoma. On y parle : swahili, anglais.",
+   "texte": "Hakuna matata ! C'est du swahili, une langue qu'on parle en Tanzanie, en Afrique.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-tz.webp",
@@ -18,31 +18,55 @@
    }
   },
   {
-   "texte": "On chante « Hakuna matata » en swahili.",
+   "texte": "La capitale, c'est Dodoma. On y parle aussi anglais, et on paie en shillings tanzaniens.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Dodoma",
-     "Afrique"
+    "type": "image",
+    "src": "assets/monde/capitale-tz.webp",
+    "legende": "Dodoma"
+   }
+  },
+  {
+   "texte": "Le pays est né en 1964, quand le Tanganyika et Zanzibar se sont unis.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "Tanganyika + Zanzibar",
+     "= Tanzanie, en 1964"
     ]
    }
   },
   {
-   "texte": "À table ! Ugali et poisson.",
+   "texte": "Son plus haut sommet, le Kibo, grimpe à 5 895 mètres ! Et le pays est plus grand que la France.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Ugali et poisson"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "France",
+     "lignes": [
+      "1 fois"
+     ]
+    },
+    "droite": {
+     "titre": "Tanzanie",
+     "lignes": [
+      "1,7 fois"
+     ]
+    },
+    "signe": "<"
+   }
+  },
+  {
+   "texte": "Après la montée, on partage un ugali avec du poisson. Vous chantez avec moi ?",
+   "dessin": {
+    "type": "question",
+    "texte": "On chante « Hakuna matata » ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Hakuna matata, bravo Sofia !"
  },
  "carte": 22,
  "pays": "tz",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-10-07"
 }

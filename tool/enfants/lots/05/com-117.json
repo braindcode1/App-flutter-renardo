@@ -7,51 +7,69 @@
  "eleve": "kenji",
  "titre": "Agir pour la biodiversité",
  "badge": "Kenji présente son cours",
- "accroche": "Agir pour la biodiversité",
+ "accroche": "Un tas de feuilles mortes, c'est une maison ?",
  "pages": [
   {
-   "texte": "Aider la biodiversité, cela se prépare comme un vrai projet.",
-   "dessin": {
-    "type": "image",
-    "src": 504
-   }
-  },
-  {
-   "texte": "Étape 1 : observer. Choisis un lieu, comme un coin de jardin, de cour ou un balcon, et note les plantes et les animaux que tu vois.",
-   "dessin": {
-    "type": "mot",
-    "mot": "observer",
-    "src": 504,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Étape 2 : choisir une action adaptée. Peu de fleurs ? On sème des fleurs de la région pour nourrir les pollinisateurs.",
+   "texte": "Un tas de feuilles mortes, c'est un super abri ! Pour aider la nature, on peut faire simple.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "choisir",
-     "pollinisateurs"
+     "des feuilles mortes",
+     "un abri"
     ]
    }
   },
   {
-   "texte": "La plupart des abeilles sauvages vivent seules, sans ruche. En France, on en compte près d'un millier d'espèces, et beaucoup nichent dans le sol.",
+   "texte": "D'abord, j'observe un coin de cour ou de jardin. Je note les plantes et les animaux que je vois.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'observe",
+     "Je choisis une action",
+     "Je demande l'accord",
+     "Je compare"
+    ]
+   }
+  },
+  {
+   "texte": "Peu de fleurs ? On sème des fleurs de la région. Peu d'abris ? On laisse du bois et des feuilles.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Peu de fleurs",
+     "lignes": [
+      "on en sème"
+     ]
+    },
+    "droite": {
+     "titre": "Peu d'abris",
+     "lignes": [
+      "un tas de bois",
+      "et de feuilles"
+     ]
+    }
+   }
+  },
+  {
+   "texte": "Beaucoup d'abeilles sauvages vivent sans ruche : elles nichent toutes seules, dans le sol !",
+   "dessin": {
+    "type": "mot",
+    "mot": "abeilles solitaires"
+   }
+  },
+  {
+   "texte": "Et dans notre cour, on commence par observer quel coin ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Quel coin de la cour observer ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "La nature te dit merci, Kenji !"
  },
  "carte": 504,
  "pays": "gn",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-27"
 }

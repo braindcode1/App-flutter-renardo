@@ -7,53 +7,72 @@
  "eleve": "rayan",
  "titre": "Les monuments : châteaux et cathédrales",
  "badge": "Rayan présente son cours",
- "accroche": "Les monuments : châteaux et cathédrales",
+ "accroche": "Un escalier où l'on ne se croise jamais !",
  "pages": [
   {
-   "texte": "Au Moyen Âge, les seigneurs construisent des châteaux forts pour se défendre : un donjon, de hauts remparts avec des créneaux, des douves et un pont-levis.",
+   "texte": "Au Moyen Âge, les seigneurs construisent des châteaux forts pour se défendre.",
    "dessin": {
-    "type": "image",
-    "src": 274
+    "type": "image"
    }
   },
   {
-   "texte": "On bâtit aussi des églises. Les églises romanes ont des murs épais, de petites fenêtres et des arcs arrondis.",
+   "texte": "Il y a un donjon, de hauts remparts, des douves et un pont-levis. Pas facile d'entrer !",
    "dessin": {
-    "type": "mot",
-    "mot": "romanes",
-    "src": 274,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "donjon",
+     "remparts",
+     "douves",
+     "pont-levis"
     ]
    }
   },
   {
-   "texte": "Plus tard, les cathédrales gothiques, comme Notre-Dame de Paris, montent très haut.",
+   "texte": "On bâtit aussi des églises. Les romanes ont des arcs arrondis, et les gothiques des arcs pointus.",
    "dessin": {
-    "type": "mot",
-    "mot": "gothiques",
-    "src": 274,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Église romane",
+     "lignes": [
+      "murs épais",
+      "arcs arrondis"
+     ]
+    },
+    "droite": {
+     "titre": "Église gothique",
+     "lignes": [
+      "très haute",
+      "arcs brisés"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Le château de Chambord possède un célèbre escalier à double révolution : deux personnes peuvent monter et descendre en même temps sans jamais se croiser.",
+   "texte": "À la Renaissance, les châteaux deviennent plus confortables. Le plus fou, pour moi, c'est Chambord !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "liste",
+    "lignes": [
+     "grandes fenêtres",
+     "jardins",
+     "plus de confort"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Dans son escalier, deux personnes montent et descendent en même temps, sans jamais se croiser !",
+   "dessin": {
+    "type": "mot",
+    "mot": "double révolution"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Exposé monumental, Rayan !"
  },
  "carte": 274,
  "pays": "me",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-05"
 }

@@ -7,50 +7,62 @@
  "eleve": "lucia",
  "titre": "Travailler aux champs, à l'usine, au bureau",
  "badge": "Lucía présente son cours",
- "accroche": "Travailler aux champs, à l'usine, au bureau",
+ "accroche": "Champs, usine ou bureau : où travaille-t-on le plus ?",
  "pages": [
   {
-   "texte": "En France, les gens font des métiers très variés. On les classe en trois grands groupes.",
-   "dessin": {
-    "type": "image",
-    "src": 310
-   }
-  },
-  {
-   "texte": "Certains travaillent aux champs : ce sont les agriculteurs et les éleveurs, qui produisent notre nourriture.",
+   "texte": "Nourrir, fabriquer, aider : en France, on classe les métiers en trois grands groupes.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "aux champs",
-     "agriculteurs"
+     "nourrir",
+     "fabriquer",
+     "aider"
     ]
    }
   },
   {
-   "texte": "Ils sont aujourd'hui peu nombreux, car les machines les aident beaucoup.",
+   "texte": "Les agriculteurs et les éleveurs produisent notre nourriture. Leurs machines les aident beaucoup.",
    "dessin": {
-    "type": "image",
-    "src": 310,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "image"
    }
   },
   {
-   "texte": "Il y a environ cent ans, à peu près quatre travailleurs sur dix étaient agriculteurs en France. Aujourd'hui, c'est moins de trois sur cent.",
+   "texte": "À l'usine, on fabrique des voitures, des avions ou des médicaments. C'est l'industrie !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mot",
+    "mot": "industrie"
+   }
+  },
+  {
+   "texte": "Mais environ 3 travailleurs sur 4 rendent service aux autres : enseignants, médecins, vendeurs…",
+   "dessin": {
+    "type": "parts",
+    "total": 4,
+    "prises": 3
+   }
+  },
+  {
+   "texte": "Il y a cent ans, environ 4 travailleurs sur 10 étaient agriculteurs. Et vous, quel métier plus tard ?",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "Autrefois",
+      "texte": "4 agriculteurs sur 10"
+     },
+     {
+      "date": "Aujourd'hui",
+      "texte": "moins de 3 sur 100"
+     }
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Beau travail, Lucía !"
  },
  "carte": 310,
  "pays": "mt",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-11"
 }

@@ -7,41 +7,52 @@
  "eleve": "zoe",
  "titre": "Les dominos de fruits",
  "badge": "Mon jeu préféré",
- "accroche": "Un fruit, sa couleur dedans",
+ "accroche": "Couper des fruits au vol, sans rien rater : possible ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les dominos de fruits !",
+   "texte": "Attention, ça saute ! Des fruits bondissent hors des paniers, et je dois les couper en plein vol.",
    "dessin": {
     "type": "question",
-    "texte": "Un fruit, sa couleur dedans"
+    "texte": "Un fruit, ou autre chose ?"
    }
   },
   {
-   "texte": "Un fruit, sa couleur dedans. On y joue dès 11 ans !",
+   "texte": "Je glisse mon doigt sur la fraise, l'ananas ou la pastèque. Mais si ce n'est pas un fruit, je ne touche pas !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Un fruit saute",
+     "Je le reconnais",
+     "Je glisse mon doigt"
+    ]
+   }
+  },
+  {
+   "texte": "J'ouvre l'œil et je découvre l'intérieur : le kiwi est vert dedans, la pastèque a des pépins noirs.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Les dominos de fruits",
-     "Dès 11 ans"
+     "Kiwi : vert dedans",
+     "Pastèque : pépins noirs",
+     "Pêche : un gros noyau"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Un, deux, trois, coupez !",
   "titre": "Les dominos de fruits",
-  "texte": "Un fruit, sa couleur dedans",
+  "texte": "Coupe les fruits, et rien d'autre !",
   "kit": "fruits",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Quelle salade de fruits, Zoé !"
  },
  "carte": 75,
  "pays": "mc",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-02-10"
 }

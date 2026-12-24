@@ -7,50 +7,65 @@
  "eleve": "emma",
  "titre": "Du chant grégorien au jazz",
  "badge": "Emma présente son cours",
- "accroche": "Du chant grégorien au jazz",
+ "accroche": "Des siècles de musique en une minute ?",
  "pages": [
   {
-   "texte": "Au Moyen Âge, dans les monastères, on chante le chant grégorien : une seule mélodie, sans instrument.",
+   "texte": "On monte dans la machine à remonter le temps ! Premier arrêt : un monastère, au Moyen Âge.",
    "dessin": {
-    "type": "image",
-    "src": 617
+    "type": "image"
    }
   },
   {
-   "texte": "À l'époque baroque, aux XVIIe et XVIIIe siècles, on entend le clavecin et le violon : c'est le temps de Vivaldi et de Bach.",
+   "texte": "On y chante le chant grégorien : une seule mélodie, sans aucun instrument. Chut, écoutez…",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "baroque",
-     "Vivaldi",
-     "Bach"
+    "type": "mot",
+    "mot": "une seule mélodie"
+   }
+  },
+  {
+   "texte": "On avance ! Voici Vivaldi et Bach avec le clavecin et le violon, puis Mozart, puis Chopin.",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "Baroque",
+      "texte": "Vivaldi et Bach"
+     },
+     {
+      "date": "Fin XVIIIe",
+      "texte": "Mozart"
+     },
+     {
+      "date": "XIXe siècle",
+      "texte": "Chopin"
+     }
     ]
    }
   },
   {
-   "texte": "À l'époque classique, à la fin du XVIIIe siècle, Mozart écrit des mélodies claires et équilibrées.",
+   "texte": "Au début du XXe siècle, le jazz naît à La Nouvelle-Orléans. Ensuite viennent le rock et l'électro !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "classique",
-     "Mozart"
+    "type": "etapes",
+    "lignes": [
+     "Le jazz",
+     "Le rock",
+     "L'électro"
     ]
    }
   },
   {
-   "texte": "Avant l'invention de l'enregistrement, on ne pouvait entendre de la musique que si quelqu'un la jouait ou la chantait près de soi. Le phonographe d'Edison date de 1877.",
+   "texte": "Et les musiques anciennes ? On les joue toujours ! Vous, à quelle époque iriez-vous danser ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Quelle époque choisissez-vous ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un vrai voyage dans le temps, Emma !"
  },
  "carte": 617,
  "pays": "jm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-05-07"
 }

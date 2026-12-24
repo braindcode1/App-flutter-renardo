@@ -7,41 +7,65 @@
  "eleve": "zoe",
  "titre": "Mi casa de papel",
  "badge": "Mon jeu préféré",
- "accroche": "Une maison en espagnol",
+ "accroche": "Un lit dans la cuisine ? ¡No, no, no!",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Mi casa de papel !",
+   "texte": "Au secours, tout est mélangé dans ma maison ! Et les pièces sont écrites en espagnol.",
    "dessin": {
-    "type": "question",
-    "texte": "Une maison en espagnol"
+    "type": "mots",
+    "mots": [
+     "la cocina",
+     "el salón",
+     "el baño",
+     "el dormitorio"
+    ]
    }
   },
   {
-   "texte": "Une maison en espagnol. On y joue dès 7 ans !",
+   "texte": "Un objet arrive, et je touche la pièce où le ranger. Un lit ? Dans el dormitorio, la chambre !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "L'objet",
+     "lignes": [
+      "un lit"
+     ]
+    },
+    "droite": {
+     "titre": "La pièce",
+     "lignes": [
+      "el dormitorio"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Maintenant, je connais les pièces de la maison : la cocina, el salón, el baño… Et vous ?",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Mi casa de papel",
-     "Dès 7 ans"
+     "la cocina : la cuisine",
+     "el salón : le salon",
+     "el baño : la salle de bains"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez ranger ma maison avec moi !",
   "titre": "Mi casa de papel",
-  "texte": "Une maison en espagnol",
+  "texte": "Je range chaque objet dans la bonne pièce.",
   "kit": "casa-pieces",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "¡Mi casa es tu casa! Bravo, Zoé !"
  },
  "carte": 42,
  "pays": "al",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-29"
 }

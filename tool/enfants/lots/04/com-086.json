@@ -7,41 +7,73 @@
  "eleve": "zoe",
  "titre": "La tablette du scribe",
  "badge": "Mon jeu préféré",
- "accroche": "Un mot, son sens",
+ "accroche": "Le papyrus est-il d'Égypte ou de Grèce ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La tablette du scribe !",
+   "texte": "Des objets très anciens arrivent sur un tapis. Mais de quel pays viennent-ils ?",
    "dessin": {
     "type": "question",
-    "texte": "Un mot, son sens"
+    "texte": "Mésopotamie, Égypte ou Grèce ?"
    }
   },
   {
-   "texte": "Un mot, son sens. On y joue dès 11 ans !",
+   "texte": "Je touche la table du bon pays. À la fin, je remets trois évènements dans l'ordre.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "La tablette du scribe",
-     "Dès 11 ans"
-    ],
-    "puces": true
+     "Un objet arrive",
+     "Je trouve son pays",
+     "J'ordonne la fin"
+    ]
+   }
+  },
+  {
+   "texte": "L'écriture en forme de coins, c'est la Mésopotamie. Les hiéroglyphes et le papyrus, c'est l'Égypte !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Mésopotamie",
+     "lignes": [
+      "cunéiforme",
+      "Tigre et Euphrate"
+     ]
+    },
+    "droite": {
+     "titre": "Égypte",
+     "lignes": [
+      "hiéroglyphes",
+      "papyrus",
+      "Nil"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "J'ai aussi appris un mot : un scribe, c'est celui qui sait écrire. Comme nous tous, finalement !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "scribe",
+     "tablette",
+     "calame"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "À moi de ranger ces trésors !",
   "titre": "La tablette du scribe",
-  "texte": "Un mot, son sens",
+  "texte": "Range chaque objet dans son pays.",
   "kit": "scribe",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Digne d'un scribe, Zoé !"
  },
  "carte": 217,
  "pays": "vn",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-27"
 }

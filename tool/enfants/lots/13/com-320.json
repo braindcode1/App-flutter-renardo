@@ -7,53 +7,72 @@
  "eleve": "emma",
  "titre": "Je découvre le piano",
  "badge": "Emma présente son cours",
- "accroche": "Je découvre le piano",
+ "accroche": "Comment trouver le do parmi 88 touches ?",
  "pages": [
   {
-   "texte": "Le piano a un clavier avec des touches blanches et noires. À gauche, les sons sont graves ; à droite, ils sont aigus.",
+   "texte": "Sur un piano, les sons graves sont à gauche et les sons aigus à droite.",
    "dessin": {
-    "type": "image",
-    "src": 602
+    "type": "compare",
+    "gauche": {
+     "titre": "À gauche",
+     "lignes": [
+      "sons graves"
+     ]
+    },
+    "droite": {
+     "titre": "À droite",
+     "lignes": [
+      "sons aigus"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Regarde bien les touches noires : elles sont rangées par groupes de deux et de trois.",
+   "texte": "Les touches noires vont par deux ou par trois. Juste à gauche de deux noires, c'est le do !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "touches",
-     "noires",
-     "deux",
-     "trois"
+    "type": "mot",
+    "mot": "do"
+   }
+  },
+  {
+   "texte": "Ensuite, sur les touches blanches, je joue ré, mi, fa, sol, la, si.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "do, ré, mi, fa",
+     "sol, la, si"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Quand j'appuie, un petit marteau frappe des cordes cachées dans le piano. Étonnant, non ?",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'appuie",
+     "Le marteau frappe",
+     "La corde sonne"
     ]
    }
   },
   {
-   "texte": "C'est ton repère ! La touche blanche juste à gauche d'un groupe de deux noires, c'est un do.",
+   "texte": "Un grand piano a 88 touches. Avec les doigts bien arrondis, on y va ?",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "gauche",
-     "noires",
-     "deux",
-     "do"
+    "type": "calcul",
+    "etapes": [
+     "52 blanches + 36 noires",
+     "52 + 36 = 88"
     ]
-   }
-  },
-  {
-   "texte": "Un grand piano moderne a 88 touches : 52 blanches et 36 noires.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu as trouvé la bonne note, Emma !"
  },
  "carte": 602,
  "pays": "hr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-16"
 }

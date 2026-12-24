@@ -7,41 +7,71 @@
  "eleve": "samuel",
  "titre": "L'eau devient claire",
  "badge": "Mon jeu préféré",
- "accroche": "Les étapes du filtre",
+ "accroche": "De l'eau boueuse qui devient claire, c'est possible ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : L'eau devient claire !",
+   "texte": "Dans ce jeu, l'eau est pleine de boue. Mon but, c'est de la rendre claire avec un filtre dans une bouteille !",
    "dessin": {
     "type": "question",
-    "texte": "Les étapes du filtre"
+    "texte": "Comment nettoyer cette eau ?"
    }
   },
   {
-   "texte": "Les étapes du filtre. On y joue dès 7 ans !",
+   "texte": "Pour jouer, j'empile les couches dans la bouteille, du coton aux cailloux. L'ordre compte !",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "L'eau devient claire",
-     "Dès 7 ans"
-    ],
-    "puces": true
+     "Je commence : coton",
+     "J'empile les couches",
+     "Je finis : cailloux"
+    ]
+   }
+  },
+  {
+   "texte": "Quand l'eau repose, la terre tombe au fond. Ensuite, on verse, et le filtre retient les grains.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "On laisse reposer",
+     "La terre tombe au fond",
+     "On verse",
+     "Le filtre retient"
+    ]
+   }
+  },
+  {
+   "texte": "Attention, le piège : même quand elle est claire, cette eau n'est pas bonne à boire !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Eau claire",
+     "lignes": [
+      "on voit à travers"
+     ]
+    },
+    "droite": {
+     "titre": "Eau potable",
+     "lignes": [
+      "on peut la boire"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "J'empile les couches du filtre !",
   "titre": "L'eau devient claire",
-  "texte": "Les étapes du filtre",
+  "texte": "Du coton aux cailloux : l'eau devient claire",
   "kit": "filtre-eau",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Ton explication est claire, Samuel !"
  },
  "carte": 320,
  "pays": "tm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-21"
 }

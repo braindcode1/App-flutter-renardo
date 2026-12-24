@@ -7,10 +7,10 @@
  "eleve": "kenji",
  "titre": "Madagascar",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Madagascar !",
+ "accroche": "Une île plus grande que la France, ça existe ?",
  "pages": [
   {
-   "texte": "Capitale : Antananarivo. On y parle : malgache, français.",
+   "texte": "Oui, ça existe ! C'est Madagascar, une île d'Afrique un peu plus grande que la France.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-mg.webp",
@@ -18,31 +18,56 @@
    }
   },
   {
-   "texte": "On invite les ancêtres à la fête.",
+   "texte": "Sa capitale a un nom très long : Antananarivo ! Entraînez-vous à le dire sans respirer.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-mg.webp",
+    "legende": "Antananarivo"
+   }
+  },
+  {
+   "texte": "On y parle malgache et français, et on paie en ariary. Dans la tradition, on invite même les ancêtres à la fête !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Antananarivo",
-     "Afrique"
+     "malgache",
+     "français",
+     "ariary"
     ]
    }
   },
   {
-   "texte": "À table ! Romazava, bouillon de brèdes.",
+   "texte": "Aucun pays voisin, juste la mer tout autour ! Son sommet, le Maromokotro, monte à 2 876 mètres.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Romazava"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Pays voisins",
+     "lignes": [
+      "aucun"
+     ]
+    },
+    "droite": {
+     "titre": "Tout autour",
+     "lignes": [
+      "la mer"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Au menu, je vous sers un romazava : c'est un bouillon de brèdes. Vous goûtez ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Qui veut goûter le romazava ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Kenji, tu nous as fait rêver !"
  },
  "carte": 470,
  "pays": "mg",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-19"
 }

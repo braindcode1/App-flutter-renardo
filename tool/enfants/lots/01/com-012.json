@@ -7,50 +7,67 @@
  "eleve": "noe",
  "titre": "Je m'oriente avec un plan",
  "badge": "Noé présente son cours",
- "accroche": "Je m'oriente avec un plan",
+ "accroche": "Un chat peut-il t'aider à trouver ton chemin ?",
  "pages": [
   {
-   "texte": "Un plan montre un lieu vu d'en haut. Pour suivre un parcours, tu fais comme un petit explorateur.",
+   "texte": "Un plan, c'est un lieu vu d'en haut, comme si j'étais un oiseau. D'abord, je cherche où je suis.",
    "dessin": {
-    "type": "image",
-    "src": 578
+    "type": "image"
    }
   },
   {
-   "texte": "D'abord, tu cherches où tu es sur le plan : à côté du banc ? près de la porte ?",
+   "texte": "Ensuite, je tourne mon plan : ce qui est devant moi doit être en haut. On dit que j'oriente le plan.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "plan",
-     "où tu es"
+    "type": "mot",
+    "mot": "orienter le plan"
+   }
+  },
+  {
+   "texte": "Je choisis des repères qui ne bougent pas. Un chat, ça se sauve : mauvais repère !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Bon repère",
+     "lignes": [
+      "un arbre",
+      "un mur",
+      "un toboggan"
+     ]
+    },
+    "droite": {
+     "titre": "Mauvais repère",
+     "lignes": [
+      "un chat",
+      "un vélo"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Je garde mon pouce sur le plan et je le déplace en avançant. Si je me perds, je reviens au dernier repère.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Pouce sur le plan",
+     "J'avance",
+     "Je le déplace"
     ]
    }
   },
   {
-   "texte": "Ensuite, tu tournes le plan : ce qui est devant toi doit être en haut du plan. On dit que l'on oriente le plan.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "plan",
-     "tournes le plan",
-     "oriente"
-    ]
-   }
-  },
-  {
-   "texte": "La course d'orientation est un vrai sport : on court avec une carte, et les balises sont orange et blanches.",
+   "texte": "Il existe même un sport pour ça : la course d'orientation ! Qui veut chercher les balises avec moi ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Prêts à trouver les balises ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu as le sens de l'orientation, Noé !"
  },
  "carte": 578,
  "pays": "kg",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-12"
 }

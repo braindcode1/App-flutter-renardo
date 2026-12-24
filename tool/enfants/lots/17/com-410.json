@@ -7,51 +7,46 @@
  "eleve": "lucia",
  "titre": "Ma dictée sur mesure",
  "badge": "Lucía présente son cours",
- "accroche": "Ma dictée sur mesure",
+ "accroche": "Et si votre dictée était faite rien que pour vous ?",
  "pages": [
   {
-   "texte": "Ta maîtresse ou ton maître t'a donné des mots à apprendre ?",
+   "texte": "J'ai des mots à apprendre, et ma dictée est faite exprès pour moi ! Voici mon secret.",
    "dessin": {
-    "type": "image",
-    "src": 14
+    "type": "image"
    }
   },
   {
-   "texte": "Avec un adulte, demande à l'IA d'écrire de petites phrases qui utilisent ces mots.",
+   "texte": "Avec un adulte, je demande à l'IA d'écrire de petites phrases avec mes mots à moi.",
    "dessin": {
-    "type": "image",
-    "src": 14,
-    "zoom": [
-     70,
-     45
+    "type": "mot",
+    "mot": "mes mots"
+   }
+  },
+  {
+   "texte": "Ensuite, l'adulte me dicte les phrases, j'écris, et on corrige ensemble.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "L'IA propose",
+     "L'adulte dicte",
+     "J'écris",
+     "On corrige"
     ]
    }
   },
   {
-   "texte": "Ensuite, l'adulte te les dicte, tu les écris, puis vous corrigez ensemble. Tu t'entraînes sur tes mots, à ton niveau.",
-   "dessin": {
-    "type": "image",
-    "src": 14,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Écrire un mot à la main aide à mieux retenir son orthographe.",
+   "texte": "Et j'écris à la main ! Ça aide à mieux retenir l'orthographe d'un mot.",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Quel mot vous résiste ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Dix sur dix pour cette idée, Lucía !"
  },
  "carte": 14,
  "pays": "ci",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-02-14"
 }

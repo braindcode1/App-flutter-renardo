@@ -7,10 +7,10 @@
  "eleve": "sofia",
  "titre": "Brunei",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Brunei !",
+ "accroche": "Un village entier posé sur l'eau ? Direction Brunei !",
  "pages": [
   {
-   "texte": "Capitale : Bandar Seri Begawan. On y parle : malais.",
+   "texte": "On part en Asie, au bord de la mer, dans un tout petit pays : Brunei. Son seul voisin, c'est la Malaisie.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-bn.webp",
@@ -18,31 +18,50 @@
    }
   },
   {
-   "texte": "Un grand village sur pilotis borde la capitale.",
+   "texte": "Sa capitale s'appelle Bandar Seri Begawan. Tout près, il y a un grand village sur pilotis !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Bandar Seri Begawan",
-     "Asie"
-    ]
+    "type": "image",
+    "src": "assets/monde/capitale-bn.webp",
+    "legende": "Bandar Seri Begawan"
    }
   },
   {
-   "texte": "À table ! Ambuyat, pâte de sagou.",
+   "texte": "Là-bas, on parle malais, et on mange de l'ambuyat, une pâte de sagou.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Ambuyat, pâte de sagou"
-    ]
+    "type": "liste",
+    "lignes": [
+     "Langue : le malais",
+     "Plat : l'ambuyat",
+     "Monnaie : le dollar de Brunei"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Brunei est 96 fois plus petit que la France. Pourtant, son sommet, le Bukit Pagon, atteint 1 850 m !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Brunei",
+     "lignes": [
+      "96 fois plus petit"
+     ]
+    },
+    "droite": {
+     "titre": "France",
+     "lignes": [
+      "bien plus grande"
+     ]
+    },
+    "signe": "<"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Quel beau voyage, Sofia !"
  },
  "carte": 561,
  "pays": "bn",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-02-10"
 }

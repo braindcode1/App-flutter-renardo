@@ -7,53 +7,57 @@
  "eleve": "fatou",
  "titre": "Protéger la planète au quotidien",
  "badge": "Fatou présente son cours",
- "accroche": "Protéger la planète au quotidien",
+ "accroche": "Un pot de confiture peut-il aider la planète ?",
  "pages": [
   {
-   "texte": "Chaque jour, nos petits gestes comptent pour protéger la planète.",
-   "dessin": {
-    "type": "image",
-    "src": 256
-   }
-  },
-  {
-   "texte": "D'abord, on peut réduire ses déchets : une gourde plutôt que des bouteilles en plastique.",
-   "dessin": {
-    "type": "mot",
-    "mot": "réduire",
-    "src": 256,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Ensuite, on réutilise : un pot de confiture vide devient une boîte à crayons.",
-   "dessin": {
-    "type": "mot",
-    "mot": "réutilise",
-    "src": 256,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Une bouteille en plastique jetée dans la nature peut mettre des centaines d'années à se dégrader.",
+   "texte": "Mon pot de confiture est vide. Poubelle ? Non ! Il devient une boîte à crayons.",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Que faire d'un pot vide ?"
+   }
+  },
+  {
+   "texte": "Mon secret tient en trois mots : je réduis, je réutilise et je trie.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je réduis",
+     "Je réutilise",
+     "Je trie"
+    ]
+   }
+  },
+  {
+   "texte": "Je ferme aussi le robinet quand je me brosse les dents, et j'éteins la lumière en sortant.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Robinet fermé",
+     "Lumière éteinte",
+     "Douche plutôt que bain"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Une bouteille en plastique jetée dans la nature peut y rester des centaines d'années !",
+   "dessin": {
+    "type": "mot",
+    "mot": "plastique"
+   }
+  },
+  {
+   "texte": "Alors je prends ma gourde, et je viens à pied ou à vélo. Et vous, quel geste choisissez-vous ?",
+   "dessin": {
+    "type": "image"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "La planète te dit merci, Fatou !"
  },
  "carte": 256,
  "pays": "ng",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-12"
 }

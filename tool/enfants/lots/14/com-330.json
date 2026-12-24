@@ -7,51 +7,63 @@
  "eleve": "sofia",
  "titre": "Que mangent les animaux ?",
  "badge": "Sofia présente son cours",
- "accroche": "Que mangent les animaux ?",
+ "accroche": "La vache a combien de parties dans l'estomac ?",
  "pages": [
   {
-   "texte": "Tous les animaux doivent manger pour vivre et grandir.",
+   "texte": "Tous les animaux mangent, mais pas la même chose ! Le lapin, par exemple, ne mange que des végétaux.",
    "dessin": {
-    "type": "image",
-    "src": 202
+    "type": "image"
    }
   },
   {
-   "texte": "Ceux qui mangent seulement des végétaux (herbe, feuilles, fruits, graines) sont herbivores : le lapin, le chevreuil, l'escargot.",
+   "texte": "Il est herbivore. Le loup est carnivore. Et le sanglier mange de tout : il est omnivore.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "lapin : herbivore",
+     "loup : carnivore",
+     "sanglier : omnivore"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "La bouche donne des indices : le loup a des crocs pointus, la vache a de grosses dents plates.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le loup",
+     "lignes": [
+      "des crocs pointus"
+     ]
+    },
+    "droite": {
+     "titre": "La vache",
+     "lignes": [
+      "de grosses dents plates"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et l'estomac de la vache a quatre compartiments ! Écoutez leurs drôles de noms.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "le lapin",
-     "le chevreuil",
-     "l'escargot"
+     "la panse",
+     "le bonnet",
+     "le feuillet",
+     "la caillette"
     ]
-   }
-  },
-  {
-   "texte": "Ceux qui mangent d'autres animaux sont carnivores : le loup, la chouette, le brochet.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "le loup",
-     "la chouette",
-     "le brochet"
-    ]
-   }
-  },
-  {
-   "texte": "L'estomac de la vache a quatre compartiments : la panse, le bonnet, le feuillet et la caillette.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "J'ai dévoré ton exposé, Sofia !"
  },
  "carte": 202,
  "pays": "ir",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-26"
 }

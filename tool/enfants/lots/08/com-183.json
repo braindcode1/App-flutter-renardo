@@ -7,52 +7,65 @@
  "eleve": "lina",
  "titre": "Les phases de la Lune",
  "badge": "Lina présente son cours",
- "accroche": "Les phases de la Lune",
+ "accroche": "La Lune change-t-elle vraiment de forme ?",
  "pages": [
   {
-   "texte": "La Lune ne produit pas de lumière : elle est éclairée par le Soleil.",
+   "texte": "Un soir, elle est toute ronde. Un autre soir, c'est un croissant. Pourtant, la Lune ne change pas !",
    "dessin": {
-    "type": "image",
-    "src": 325
+    "type": "image"
    }
   },
   {
-   "texte": "Une moitié de la Lune est toujours éclairée, mais nous ne la voyons pas toujours en entier.",
-   "dessin": {
-    "type": "image",
-    "src": 325,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "La Lune tourne autour de la Terre.",
+   "texte": "Elle tourne autour de la Terre, éclairée par le Soleil. Nous voyons plus ou moins sa partie éclairée.",
    "dessin": {
     "type": "mot",
-    "mot": "tourne autour de la Terre",
-    "src": 325,
-    "zoom": [
-     30,
-     45
+    "mot": "les phases de la Lune"
+   }
+  },
+  {
+   "texte": "Nouvelle lune, premier quartier, pleine lune, dernier quartier… et ça recommence !",
+   "dessin": {
+    "type": "cycle",
+    "lignes": [
+     "nouvelle lune",
+     "premier quartier",
+     "pleine lune",
+     "dernier quartier"
     ]
    }
   },
   {
-   "texte": "La Lune montre toujours la même face à la Terre : depuis chez nous, on ne voit jamais sa face cachée.",
+   "texte": "La Lune est « menteuse » ! Si elle forme un D, elle croît. Si elle forme un C, elle décroît.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "D",
+     "lignes": [
+      "elle croît"
+     ]
+    },
+    "droite": {
+     "titre": "C",
+     "lignes": [
+      "elle décroît"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et elle nous montre toujours la même face. L'autre, on ne la voit jamais d'ici !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Que cache la face cachée ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un exposé clair de lune, Lina !"
  },
  "carte": 325,
  "pays": "cd",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-02"
 }

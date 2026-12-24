@@ -7,41 +7,50 @@
  "eleve": "zoe",
  "titre": "La marchande de Riko",
  "badge": "Mon jeu préféré",
- "accroche": "Des pièces, des billets, des prix",
+ "accroche": "Une pomme à 1 €, un ballon à 12 € : qui paie ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La marchande de Riko !",
-   "dessin": {
-    "type": "question",
-    "texte": "Des pièces, des billets, des prix"
-   }
-  },
-  {
-   "texte": "Des pièces, des billets, des prix. On y joue dès 6 ans !",
+   "texte": "Dans ce jeu, je fais mes courses ! Une pomme coûte 1 €, un livre 8 €, un ballon 12 €.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "La marchande de Riko",
-     "Dès 6 ans"
+     "une pomme : 1 €",
+     "un livre : 8 €",
+     "un ballon : 12 €"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "Je touche les pièces et les billets pour payer le prix juste. Pour le livre, je peux faire 5 + 2 + 1.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "5 + 2 + 1 = 8 €"
+    ]
+   }
+  },
+  {
+   "texte": "Et à la fin, on change de rôle : c'est moi qui rends la monnaie aux clients !",
+   "dessin": {
+    "type": "question",
+    "texte": "Combien je dois rendre ?"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Bienvenue à la boutique !",
   "titre": "La marchande de Riko",
-  "texte": "Des pièces, des billets, des prix",
+  "texte": "Paie le prix juste, puis rends la monnaie.",
   "kit": "marche-monnaie",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Le compte est bon, Zoé !"
  },
  "carte": 140,
  "pays": "st",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-04"
 }

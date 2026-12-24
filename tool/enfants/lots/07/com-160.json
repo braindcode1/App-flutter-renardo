@@ -7,41 +7,64 @@
  "eleve": "samuel",
  "titre": "El memory del cuerpo",
  "badge": "Mon jeu préféré",
- "accroche": "Le corps en espagnol",
+ "accroche": "« La nariz », c'est où sur mon visage ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : El memory del cuerpo !",
+   "texte": "Touchez votre nariz ! Vous avez trouvé ? C'est le nez, en espagnol.",
    "dessin": {
-    "type": "question",
-    "texte": "Le corps en espagnol"
+    "type": "mots",
+    "mots": [
+     "la nariz",
+     "le nez"
+    ]
    }
   },
   {
-   "texte": "Le corps en espagnol. On y joue dès 9 ans !",
+   "texte": "Riko montre une partie de son corps, et je touche son nom en espagnol. La main ? La mano !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Riko montre",
+     "lignes": [
+      "la main"
+     ]
+    },
+    "droite": {
+     "titre": "Je touche",
+     "lignes": [
+      "la mano"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "J'apprends les mots de la tête aux pieds : la cabeza, el brazo, la pierna, el pie !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "El memory del cuerpo",
-     "Dès 9 ans"
+     "la cabeza : la tête",
+     "el brazo : le bras",
+     "la pierna : la jambe",
+     "el pie : le pied"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez jouer avec Riko et moi !",
   "titre": "El memory del cuerpo",
-  "texte": "Le corps en espagnol",
+  "texte": "Je trouve le nom espagnol du corps.",
   "kit": "cuerpo-renardeau",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "¡De la cabeza a los pies! Bravo !"
  },
  "carte": 229,
  "pays": "kn",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-09"
 }

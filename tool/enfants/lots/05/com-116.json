@@ -7,53 +7,66 @@
  "eleve": "nathan",
  "titre": "Ulysse et le Minotaure",
  "badge": "Nathan présente son cours",
- "accroche": "Ulysse et le Minotaure",
+ "accroche": "Mon héros s'appelle… Personne !",
  "pages": [
   {
-   "texte": "Attention, ce sont deux héros différents ! Ulysse est le roi rusé de l'île d'Ithaque.",
+   "texte": "Prisonnier du cyclope, Ulysse lui dit : « Je m'appelle Personne. » Quelle drôle d'idée !",
    "dessin": {
-    "type": "image",
-    "src": 403
-   }
-  },
-  {
-   "texte": "Après la guerre de Troie, il met dix ans à rentrer chez lui.",
-   "dessin": {
-    "type": "mot",
-    "mot": "dix ans",
-    "src": 403,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "Ulysse",
+     "le cyclope",
+     "« Personne »"
     ]
    }
   },
   {
-   "texte": "Un poème très ancien, l'Odyssée, attribué à Homère, raconte son voyage.",
-   "dessin": {
-    "type": "mot",
-    "mot": "Odyssée",
-    "src": 403,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Le mot « odyssée » désigne aujourd'hui un long voyage plein d'aventures : il vient du poème qui raconte le retour d'Ulysse.",
+   "texte": "Le géant crie : « Personne m'attaque ! » Alors, personne ne vient l'aider. Malin, non ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Qui attaque le géant ? Personne !"
+   }
+  },
+  {
+   "texte": "Attention, le Minotaure, c'est une autre histoire ! C'est Thésée qui l'affronte, dans un labyrinthe.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Ulysse",
+     "lignes": [
+      "roi d'Ithaque",
+      "face au cyclope"
+     ]
+    },
+    "droite": {
+     "titre": "Thésée",
+     "lignes": [
+      "prince d'Athènes",
+      "face au Minotaure"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pour retrouver la sortie, Thésée suit une pelote de fil : c'est un cadeau de la princesse Ariane.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Ulysse, lui, met dix ans à rentrer. Depuis, un long voyage plein d'aventures s'appelle une odyssée.",
+   "dessin": {
+    "type": "mot",
+    "mot": "une odyssée"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Une vraie odyssée, bravo Nathan !"
  },
  "carte": 403,
  "pays": "sc",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-26"
 }

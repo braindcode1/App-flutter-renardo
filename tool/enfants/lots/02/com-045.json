@@ -7,51 +7,71 @@
  "eleve": "adam",
  "titre": "Le sablier",
  "badge": "Adam présente son cours",
- "accroche": "Le sablier",
+ "accroche": "Un objet qui mesure le temps sans donner l'heure ?",
  "pages": [
   {
-   "texte": "Un sablier mesure une durée : le temps qui passe entre un début et une fin.",
+   "texte": "Il mesure le temps, mais il ne donne pas l'heure. C'est le sablier !",
    "dessin": {
-    "type": "image",
-    "src": 512
+    "type": "image"
    }
   },
   {
-   "texte": "Il ne donne pas l'heure ! Pour en fabriquer un, on prend deux petites bouteilles en plastique bien sèches.",
+   "texte": "Pour en fabriquer un : deux petites bouteilles, du sable fin et un carton percé d'un petit trou.",
    "dessin": {
-    "type": "image",
-    "src": 512,
-    "zoom": [
-     70,
-     45
+    "type": "liste",
+    "lignes": [
+     "Deux bouteilles bien sèches",
+     "Du sable fin",
+     "Un carton percé",
+     "Du ruban adhésif"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "On retourne, et le sable coule. Combien de temps ? On le mesure avec un chronomètre.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je retourne",
+     "Le sable coule",
+     "Je mesure"
     ]
    }
   },
   {
-   "texte": "On met du sable fin ou du sel fin dans l'une.",
+   "texte": "Trop rapide ? On ajoute du sable ou on fait un trou plus petit. Trop long ? On enlève du sable.",
    "dessin": {
-    "type": "image",
-    "src": 512,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Trop rapide",
+     "lignes": [
+      "plus de sable",
+      "un trou plus petit"
+     ]
+    },
+    "droite": {
+     "titre": "Trop long",
+     "lignes": [
+      "moins de sable"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Autrefois, les marins utilisaient des sabliers sur les bateaux pour mesurer le temps pendant leurs voyages.",
+   "texte": "Autrefois, les marins emportaient des sabliers sur leurs bateaux. Et vous, que mesureriez-vous ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Que mesurer avec un sablier ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Le temps a filé, Adam !"
  },
  "carte": 512,
  "pays": "tv",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-02-14"
 }

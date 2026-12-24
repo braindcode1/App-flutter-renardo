@@ -7,41 +7,74 @@
  "eleve": "samuel",
  "titre": "La frise de la Révolution",
  "badge": "Mon jeu préféré",
- "accroche": "Remets 1789 en ordre",
+ "accroche": "Que s'est-il passé le 14 juillet 1789 ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La frise de la Révolution !",
+   "texte": "Nous sommes en 1789. Des feuilles d'un cahier racontent les plaintes des gens. Mais sont-elles vraies ?",
    "dessin": {
     "type": "question",
-    "texte": "Remets 1789 en ordre"
+    "texte": "Vraie plainte de 1789 ?"
    }
   },
   {
-   "texte": "Remets 1789 en ordre. On y joue dès 9 ans !",
+   "texte": "Je lis chaque feuille et je décide : vraie plainte ou pas. Après, je remets les évènements en ordre !",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "La frise de la Révolution",
-     "Dès 9 ans"
-    ],
-    "puces": true
+     "Je lis",
+     "Vrai ou faux ?",
+     "Je remets en ordre"
+    ]
+   }
+  },
+  {
+   "texte": "En mai, les États généraux. Le 14 juillet, la prise de la Bastille. Le 4 août, la fin des privilèges !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "mai 1789",
+      "texte": "Les États généraux"
+     },
+     {
+      "date": "14 juillet",
+      "texte": "La prise de la Bastille"
+     },
+     {
+      "date": "4 août",
+      "texte": "La fin des privilèges"
+     },
+     {
+      "date": "26 août",
+      "texte": "Les droits de l'homme"
+     }
+    ]
+   }
+  },
+  {
+   "texte": "Et la République ? Elle arrive plus tard, en septembre 1792. Vous le saviez ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "République",
+     "septembre 1792"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Retour en 1789 !",
   "titre": "La frise de la Révolution",
-  "texte": "Remets 1789 en ordre",
+  "texte": "Lis le cahier et remets 1789 en ordre.",
   "kit": "doleances",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Révolutionnaire, Samuel !"
  },
  "carte": 47,
  "pays": "bb",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-17"
 }

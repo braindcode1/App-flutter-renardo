@@ -7,51 +7,74 @@
  "eleve": "adam",
  "titre": "La Terre, ses continents et ses océans",
  "badge": "Adam présente son cours",
- "accroche": "La Terre, ses continents et ses océans",
+ "accroche": "Notre planète a-t-elle plus d'eau ou plus de terres ?",
  "pages": [
   {
-   "texte": "La Terre est une planète en forme de boule.",
+   "texte": "Notre planète est une boule, et les océans en couvrent environ 70 % !",
    "dessin": {
-    "type": "image",
-    "src": 37
+    "type": "image"
    }
   },
   {
-   "texte": "Pour la représenter, on utilise un globe (une boule, comme la vraie Terre) ou un planisphère (une carte à plat).",
+   "texte": "Il y a cinq océans. Le plus grand de tous, c'est le Pacifique.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Le Pacifique",
+     "L'Atlantique",
+     "L'Indien",
+     "L'Arctique",
+     "L'Austral"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Les grandes terres s'appellent les continents. Nous, en France, on habite en Europe !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "globe",
-     "planisphère"
+     "Europe",
+     "Afrique",
+     "Asie",
+     "Amérique",
+     "Océanie",
+     "Antarctique"
     ]
    }
   },
   {
-   "texte": "Les océans couvrent environ 70 % de la Terre.",
+   "texte": "Pour voir tout ça, je prends un globe, qui est rond, ou un planisphère, qui est plat.",
    "dessin": {
-    "type": "mot",
-    "mot": "70 %",
-    "src": 37,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Globe",
+     "lignes": [
+      "une boule"
+     ]
+    },
+    "droite": {
+     "titre": "Planisphère",
+     "lignes": [
+      "une carte à plat"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "L'Antarctique est un continent presque entièrement recouvert de glace. Personne n'y habite toute l'année, à part des scientifiques.",
+   "texte": "Un continent est presque tout couvert de glace, et seuls des scientifiques y vivent. Lequel ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "L'Antarctique, bien sûr !"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tour du monde réussi, Adam !"
  },
  "carte": 37,
  "pays": "it",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-22"
 }

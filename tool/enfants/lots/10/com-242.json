@@ -7,17 +7,10 @@
  "eleve": "mei",
  "titre": "L'intérêt général",
  "badge": "Mei présente son cours",
- "accroche": "L'intérêt général",
+ "accroche": "Terrain de sport, parking ou marché : qui décide ?",
  "pages": [
   {
-   "texte": "Une commune a un terrain vide.",
-   "dessin": {
-    "type": "image",
-    "src": 560
-   }
-  },
-  {
-   "texte": "Un adolescent veut un terrain de sport, une voisine veut un parking, un commerçant veut un marché.",
+   "texte": "Dans une commune, il y a un terrain vide. L'un veut du sport, l'autre un parking, un autre un marché !",
    "dessin": {
     "type": "mots",
     "mots": [
@@ -28,31 +21,55 @@
    }
   },
   {
-   "texte": "Chacun pense d'abord à son intérêt personnel, et c'est normal.",
+   "texte": "Chacun pense d'abord à son intérêt personnel, et c'est normal. Mais l'intérêt général, c'est ce qui est bon pour tous.",
    "dessin": {
-    "type": "mot",
-    "mot": "intérêt personnel",
-    "src": 560,
-    "zoom": [
-     30,
-     45
+    "type": "compare",
+    "gauche": {
+     "titre": "Personnel",
+     "lignes": [
+      "bon pour moi"
+     ]
+    },
+    "droite": {
+     "titre": "Général",
+     "lignes": [
+      "bon pour l'ensemble"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pour le trouver, on écoute, on s'informe, on débat, puis des élus décident.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "On écoute",
+     "On s'informe",
+     "On débat",
+     "Des élus décident"
     ]
    }
   },
   {
-   "texte": "Les musées, les bibliothèques publiques et les hôpitaux publics sont des exemples de services créés pour l'intérêt général.",
+   "texte": "Parfois, il faut faire un petit effort. Rouler moins vite devant l'école prend une minute, mais ça protège des enfants !",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Et vous, que feriez-vous de ce terrain ? Moi, je vois bien un parc avec des jeux, des bancs et des arbres !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Que faire du terrain vide ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un exposé utile à tous, Mei !"
  },
  "carte": 560,
  "pays": "ng",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-30"
 }

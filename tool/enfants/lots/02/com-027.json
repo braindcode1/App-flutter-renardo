@@ -7,41 +7,52 @@
  "eleve": "lucia",
  "titre": "La boîte à cachette",
  "badge": "Mon jeu préféré",
- "accroche": "Où est l'étoile ?",
+ "accroche": "Sous quel gobelet se cache l'étoile ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La boîte à cachette !",
+   "texte": "Une étoile se cache sous un gobelet. Facile ? Attendez, les gobelets changent de place !",
    "dessin": {
     "type": "question",
     "texte": "Où est l'étoile ?"
    }
   },
   {
-   "texte": "Où est l'étoile ? On y joue dès 6 ans !",
+   "texte": "On suit le bon gobelet des yeux, sans le lâcher. Quand tout s'arrête, on le touche !",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "La boîte à cachette",
-     "Dès 6 ans"
-    ],
-    "puces": true
+     "L'étoile se cache",
+     "Les gobelets bougent",
+     "Je suis des yeux",
+     "Je touche"
+    ]
+   }
+  },
+  {
+   "texte": "Ce jeu m'apprend à garder toute mon attention, même quand ça va vite.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "attention",
+     "patience",
+     "mémoire"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Je ne la quitte pas des yeux !",
   "titre": "La boîte à cachette",
-  "texte": "Où est l'étoile ?",
+  "texte": "Suis le bon gobelet jusqu'au bout.",
   "kit": "gobelet",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Des yeux de lynx, Lucía !"
  },
  "carte": 460,
  "pays": "mk",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-27"
 }

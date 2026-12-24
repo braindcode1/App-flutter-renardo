@@ -7,49 +7,52 @@
  "eleve": "jade",
  "titre": "Le périmètre",
  "badge": "Jade présente son cours",
- "accroche": "Le périmètre",
+ "accroche": "Combien de clôture pour mon potager ?",
  "pages": [
   {
-   "texte": "Le périmètre d'une figure, c'est la longueur de son tour. Pour un polygone, on additionne les longueurs de tous ses côtés.",
+   "texte": "Je veux entourer mon potager d'une clôture. La longueur du tour, c'est le périmètre !",
    "dessin": {
-    "type": "image",
-    "src": 163
+    "type": "image"
    }
   },
   {
-   "texte": "Un rectangle de 5 m sur 3 m a pour périmètre 5 + 3 + 5 + 3 = 16 m. Un carré de 4 cm de côté : 4 × 4 = 16 cm.",
+   "texte": "Il mesure 5 mètres sur 3. J'additionne tous les côtés, sans en oublier un seul.",
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "5 + 3 + 5 + 3 = 16",
-     "4 × 4 = 16"
+     "5 + 3 + 5 + 3 = 16 m"
     ]
    }
   },
   {
-   "texte": "Le périmètre s'exprime dans une unité de longueur : mm, cm, m, km.",
+   "texte": "Pour un carré, c'est encore plus rapide : quatre côtés de 4 cm, ça fait 16 cm.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "périmètre",
-     "longueur"
+    "type": "calcul",
+    "etapes": [
+     "4 × 4 = 16 cm"
     ]
    }
   },
   {
-   "texte": "La grande muraille de Chine fait plus de 20 000 km de long.",
+   "texte": "Et le champion des longueurs ? La Grande Muraille de Chine fait plus de 20 000 km !",
+   "dessin": {
+    "type": "mot",
+    "mot": "20 000 km"
+   }
+  },
+  {
+   "texte": "Une question pour vous : deux formes différentes peuvent-elles avoir le même périmètre ? Eh oui !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Même tour, autre forme ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tu as fait le tour du sujet, Jade !"
  },
  "carte": 163,
  "pays": "th",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-12-31"
 }

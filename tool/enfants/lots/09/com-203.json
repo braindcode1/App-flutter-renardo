@@ -7,10 +7,10 @@
  "eleve": "adam",
  "titre": "Canada",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Canada !",
+ "accroche": "Quel pays a mis une feuille d'arbre sur son drapeau ?",
  "pages": [
   {
-   "texte": "Capitale : Ottawa. On y parle : anglais, français.",
+   "texte": "Bienvenue au Canada, en Amérique du Nord ! Sur son drapeau, il y a une feuille d'érable.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-ca.webp",
@@ -18,31 +18,49 @@
    }
   },
   {
-   "texte": "La feuille d'érable orne son drapeau.",
+   "texte": "Sa capitale s'appelle Ottawa. Là-bas, on parle anglais et aussi français : pratique pour nous !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Ottawa",
-     "Amérique du Nord"
-    ]
+    "type": "image",
+    "src": "assets/monde/capitale-ca.webp",
+    "legende": "Ottawa"
    }
   },
   {
-   "texte": "À table ! Poutine et sirop d'érable.",
+   "texte": "Ce pays est immense : il est 18 fois plus grand que la France ! Son sommet, le mont Logan, monte à 5 959 mètres.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Poutine et sirop d'érable"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "France",
+     "lignes": [
+      "1 fois"
+     ]
+    },
+    "droite": {
+     "titre": "Canada",
+     "lignes": [
+      "18 fois plus grand"
+     ]
+    },
+    "signe": "<"
+   }
+  },
+  {
+   "texte": "Au menu, une bonne poutine, puis du sirop d'érable. Alors, qui part avec moi ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Poutine",
+     "Sirop d'érable"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Quel beau voyage au Canada, Adam !"
  },
  "carte": 281,
  "pays": "ca",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-22"
 }

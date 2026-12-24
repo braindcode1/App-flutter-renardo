@@ -7,41 +7,70 @@
  "eleve": "zoe",
  "titre": "Besoin ou envie ?",
  "badge": "Mon jeu préféré",
- "accroche": "On peut s'en passer ?",
+ "accroche": "Une glace : besoin ou envie ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Besoin ou envie ? !",
+   "texte": "J'ai besoin d'une glace ! Euh… besoin, vraiment ? Ou alors j'en ai juste envie ?",
    "dessin": {
     "type": "question",
-    "texte": "On peut s'en passer ?"
+    "texte": "Besoin ou envie ?"
    }
   },
   {
-   "texte": "On peut s'en passer ? On y joue dès 7 ans !",
+   "texte": "Une carte arrive, et je la mets dans le bon bac : les besoins d'un côté, les envies de l'autre.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Besoin ou envie ?",
-     "Dès 7 ans"
-    ],
-    "puces": true
+     "Je lis la carte",
+     "Je réfléchis",
+     "Je choisis le bac"
+    ]
+   }
+  },
+  {
+   "texte": "Boire de l'eau, dormir, être soigné, être aimé : ce sont des besoins. On ne peut pas s'en passer !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Un besoin",
+     "lignes": [
+      "boire de l'eau",
+      "dormir",
+      "être aimé"
+     ]
+    },
+    "droite": {
+     "titre": "Une envie",
+     "lignes": [
+      "une glace",
+      "un jouet neuf",
+      "un poster"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Mais attention, parfois, ça dépend ! C'est là qu'on se met à discuter tous ensemble.",
+   "dessin": {
+    "type": "question",
+    "texte": "Et si ça dépend ?"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "On trie les cartes ?",
   "titre": "Besoin ou envie ?",
-  "texte": "On peut s'en passer ?",
+  "texte": "Touchez le bon bac : besoin ou envie",
   "kit": "besoin-envie",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Bien réfléchi, Zoé !"
  },
  "carte": 147,
  "pays": "za",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-29"
 }

@@ -7,41 +7,62 @@
  "eleve": "samuel",
  "titre": "Les engrenages en carton",
  "badge": "Mon jeu préféré",
- "accroche": "Tourne la petite, regarde la grande",
+ "accroche": "Pourquoi ces deux roues tournent-elles à l'envers ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les engrenages en carton !",
+   "texte": "Quand deux roues dentées se touchent, elles tournent en sens contraire. Et c'est tout le secret de ce jeu !",
    "dessin": {
-    "type": "question",
-    "texte": "Tourne la petite, regarde la grande"
+    "type": "compare",
+    "gauche": {
+     "titre": "Roue 1",
+     "lignes": [
+      "tourne à droite"
+     ]
+    },
+    "droite": {
+     "titre": "Roue 2",
+     "lignes": [
+      "tourne à gauche"
+     ]
+    },
+    "signe": "↔"
    }
   },
   {
-   "texte": "Tourne la petite, regarde la grande. On y joue dès 9 ans !",
+   "texte": "Je place des roues entre la manivelle et la roue bleue. Elle doit tourner dans le sens de la flèche verte !",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Les engrenages en carton",
-     "Dès 9 ans"
-    ],
-    "puces": true
+     "La manivelle",
+     "Je place les roues",
+     "La roue bleue tourne"
+    ]
+   }
+  },
+  {
+   "texte": "Et avec des tailles différentes ? Quand la petite roue de 10 dents fait 2 tours, la grande de 20 dents en fait 1 !",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "10 dents × 2 tours = 20",
+     "20 dents × 1 tour = 20"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Je place les roues dentées !",
   "titre": "Les engrenages en carton",
-  "texte": "Tourne la petite, regarde la grande",
+  "texte": "La roue bleue doit suivre la flèche verte",
   "kit": "engrenages",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Ça tourne à merveille, Samuel !"
  },
  "carte": 553,
  "pays": "ss",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-10-16"
 }

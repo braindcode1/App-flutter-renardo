@@ -7,41 +7,54 @@
  "eleve": "zoe",
  "titre": "Les dominos des syllabes",
  "badge": "Mon jeu préféré",
- "accroche": "Le mot, puis ses morceaux",
+ "accroche": "Et si on pêchait des syllabes ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Les dominos des syllabes !",
+   "texte": "Aujourd'hui, je pars à la pêche… aux syllabes ! Une syllabe, c'est un morceau de mot.",
    "dessin": {
-    "type": "question",
-    "texte": "Le mot, puis ses morceaux"
+    "type": "mots",
+    "mots": [
+     "la",
+     "pin",
+     "ba",
+     "teau"
+    ]
    }
   },
   {
-   "texte": "Le mot, puis ses morceaux. On y joue dès 6 ans !",
+   "texte": "Je regarde l'image et j'écoute le mot. Puis je pêche le poisson qui porte sa première syllabe.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Les dominos des syllabes",
-     "Dès 6 ans"
-    ],
-    "puces": true
+     "J'écoute : lapin",
+     "Je pêche : la"
+    ]
+   }
+  },
+  {
+   "texte": "À la fin, j'assemble les morceaux : ba, na, ne… banane ! Voilà comment on fabrique un mot.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "ba + na + ne",
+     "= banane"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez à la pêche avec moi !",
   "titre": "Les dominos des syllabes",
-  "texte": "Le mot, puis ses morceaux",
+  "texte": "Je pêche la première syllabe du mot.",
   "kit": "peche-syllabes",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Belle pêche aux syllabes, Zoé !"
  },
  "carte": 580,
  "pays": "ly",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-17"
 }

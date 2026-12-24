@@ -7,41 +7,63 @@
  "eleve": "lucia",
  "titre": "Flotte ou coule ?",
  "badge": "Mon jeu préféré",
- "accroche": "Devine, puis essaie vraiment",
+ "accroche": "Une pomme dans l'eau : elle flotte ou elle coule ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Flotte ou coule ? !",
+   "texte": "Je lâche une pomme dans l'eau. À votre avis, elle flotte ou elle coule ?",
    "dessin": {
     "type": "question",
-    "texte": "Devine, puis essaie vraiment"
+    "texte": "La pomme : flotte ou coule ?"
    }
   },
   {
-   "texte": "Devine, puis essaie vraiment. On y joue dès 6 ans !",
+   "texte": "Elle flotte ! Dans ce jeu, je devine d'abord, puis je regarde ce qui se passe dans le bassin.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Flotte ou coule ?",
-     "Dès 6 ans"
-    ],
-    "puces": true
+     "L'objet arrive",
+     "Je devine",
+     "Plouf ! Je regarde"
+    ]
+   }
+  },
+  {
+   "texte": "Un bâton de bois flotte, mais une petite bille coule. J'apprends à essayer pour vérifier !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Ça flotte",
+     "lignes": [
+      "une pomme",
+      "un bâton de bois",
+      "une plume"
+     ]
+    },
+    "droite": {
+     "titre": "Ça coule",
+     "lignes": [
+      "une bille",
+      "une clé",
+      "un caillou"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez faire plouf avec moi !",
   "titre": "Flotte ou coule ?",
-  "texte": "Devine, puis essaie vraiment",
+  "texte": "Je devine : ça flotte ou ça coule ?",
   "kit": "flotte-coule",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Plouf ! Bien deviné, Lucía !"
  },
  "carte": 252,
  "pays": "uy",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-17"
 }

@@ -7,51 +7,74 @@
  "eleve": "mei",
  "titre": "Stop aux discriminations",
  "badge": "Mei présente son cours",
- "accroche": "Stop aux discriminations",
+ "accroche": "« Les filles ne jouent pas ici ! » C'est permis ?",
  "pages": [
   {
-   "texte": "Un préjugé, c'est une idée toute faite sur un groupe de personnes, sans les connaître.",
+   "texte": "Refuser une fille dans une équipe parce que c'est une fille ? C'est une discrimination, et c'est interdit.",
    "dessin": {
-    "type": "image",
-    "src": 557
+    "type": "mot",
+    "mot": "interdit par la loi"
    }
   },
   {
-   "texte": "Il devient une discrimination quand on traite quelqu'un moins bien à cause de ce qu'il est : lui refuser un logement, un travail, une place dans une équipe.",
+   "texte": "Tout commence par un préjugé : une idée toute faite sur des gens qu'on ne connaît pas.",
    "dessin": {
-    "type": "mot",
-    "mot": "discrimination",
-    "src": 557,
-    "zoom": [
-     70,
-     45
+    "type": "compare",
+    "gauche": {
+     "titre": "Un préjugé",
+     "lignes": [
+      "une idée toute faite"
+     ]
+    },
+    "droite": {
+     "titre": "Discrimination",
+     "lignes": [
+      "traiter moins bien"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Cela peut toucher l'origine, la couleur de peau, la religion ou un handicap. C'est toujours injuste.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "l'origine",
+     "la couleur de peau",
+     "la religion",
+     "le handicap"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Si je vois ça, je ne ris pas : je soutiens la personne et je préviens un adulte.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je ne ris pas",
+     "Je soutiens",
+     "Je préviens un adulte"
     ]
    }
   },
   {
-   "texte": "La loi l'interdit. Elle peut prendre plusieurs formes. Le racisme vise l'origine ou la couleur de peau.",
+   "texte": "En France, le Défenseur des droits aide gratuitement les victimes, même les enfants.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "loi l'interdit",
-     "racisme"
+     "Défenseur des droits",
+     "aide gratuite"
     ]
-   }
-  },
-  {
-   "texte": "En France, une institution indépendante, le Défenseur des droits, aide gratuitement les personnes victimes de discrimination, enfants compris.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Merci Mei, c'est très important."
  },
  "carte": 557,
  "pays": "om",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-07"
 }

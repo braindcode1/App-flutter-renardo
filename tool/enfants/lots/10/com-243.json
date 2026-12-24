@@ -7,51 +7,70 @@
  "eleve": "rayan",
  "titre": "Exposer une œuvre",
  "badge": "Rayan présente son cours",
- "accroche": "Exposer une œuvre",
+ "accroche": "Pourquoi les tableaux sont-ils accrochés à cette hauteur ?",
  "pages": [
   {
-   "texte": "Une œuvre ne se montre pas n'importe comment ! Exposer, c'est faire des choix.",
+   "texte": "Au musée, rien n'est posé au hasard ! Exposer une œuvre, c'est faire plein de choix.",
    "dessin": {
-    "type": "image",
-    "src": 577
+    "type": "image"
    }
   },
   {
-   "texte": "Le lieu : un mur clair et vide aide à bien voir ; un fond très décoré distrait.",
+   "texte": "On place souvent le milieu du tableau au niveau des yeux. Pour une classe de petits, on l'accroche donc plus bas !",
    "dessin": {
-    "type": "mot",
-    "mot": "Le lieu",
-    "src": 577,
-    "zoom": [
-     70,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Pour les grands",
+     "lignes": [
+      "plus haut"
+     ]
+    },
+    "droite": {
+     "titre": "Pour les petits",
+     "lignes": [
+      "plus bas"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "La hauteur : on place souvent le milieu du tableau à peu près au niveau des yeux des visiteurs.",
+   "texte": "Il faut un mur clair, de l'espace autour, et une lumière sans reflet. Le soleil direct abîme les couleurs !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Un mur clair",
+     "Du vide autour",
+     "Une lumière sans reflet"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "À côté, on ajoute un cartel : le titre, l'artiste, la date et la technique.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "La hauteur",
-     "yeux"
+     "titre",
+     "artiste",
+     "date",
+     "technique"
     ]
    }
   },
   {
-   "texte": "Dans les musées, les dessins et les aquarelles sont souvent montrés dans une lumière douce, car ils sont très fragiles.",
+   "texte": "Les dessins et les aquarelles sont si fragiles qu'on leur garde une lumière douce. On expose les nôtres ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Où exposer nos dessins ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Rayan, commissaire d'exposition !"
  },
  "carte": 577,
  "pays": "br",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-08-31"
 }

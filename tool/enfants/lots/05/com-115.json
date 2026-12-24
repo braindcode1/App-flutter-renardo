@@ -7,53 +7,65 @@
  "eleve": "aya",
  "titre": "Cuisiner avec un adulte",
  "badge": "Aya présente son cours",
- "accroche": "Cuisiner avec un adulte",
+ "accroche": "Que fait un vrai chef avant de cuisiner ?",
  "pages": [
   {
-   "texte": "En cuisine, on prépare d'abord son poste de travail : on se lave les mains avec du savon, on attache les cheveux longs et on met un tablier.",
+   "texte": "Avant de cuisiner, je me lave les mains, j'attache mes cheveux longs et je mets un tablier.",
    "dessin": {
-    "type": "image",
-    "src": 394
+    "type": "etapes",
+    "lignes": [
+     "Mains lavées",
+     "Cheveux attachés",
+     "Tablier mis"
+    ]
    }
   },
   {
-   "texte": "Le couteau, le four et les plaques de cuisson s'utilisent toujours avec un adulte.",
+   "texte": "Le couteau, le four et les plaques, c'est toujours avec un adulte.",
+   "dessin": {
+    "type": "mot",
+    "mot": "avec un adulte"
+   }
+  },
+  {
+   "texte": "Et moi, je fais quoi ? Plein de choses : je lave les fruits, je pèse, je verse et je décore !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "laver les fruits",
+     "peser et verser",
+     "mélanger",
+     "décorer"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Je demande aussi : « Quelqu'un a une allergie ? » Au lait, aux œufs ou aux arachides, par exemple.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "couteau",
-     "four",
-     "plaques de cuisson",
-     "avec un adulte"
+     "le lait",
+     "les œufs",
+     "les arachides"
     ]
    }
   },
   {
-   "texte": "Pour sortir un plat chaud, l'adulte prend des maniques. Les manches des casseroles sont tournés vers l'intérieur.",
+   "texte": "En Europe, les restaurants doivent signaler quatorze allergènes principaux. Ça en fait beaucoup !",
    "dessin": {
-    "type": "mot",
-    "mot": "maniques",
-    "src": 394,
-    "zoom": [
-     30,
-     45
+    "type": "mots",
+    "mots": [
+     "14 allergènes"
     ]
-   }
-  },
-  {
-   "texte": "En Europe, quatorze allergènes principaux, comme le lait, les œufs ou les arachides, doivent être signalés aux clients, par exemple dans les restaurants.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Aya, tu mérites ta toque de chef !"
  },
  "carte": 394,
  "pays": "lu",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-04-25"
 }

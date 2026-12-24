@@ -7,51 +7,66 @@
  "eleve": "jade",
  "titre": "Paris et les grandes villes de France",
  "badge": "Jade présente son cours",
- "accroche": "Paris et les grandes villes de France",
+ "accroche": "Quelle ville a environ 2 600 ans ?",
  "pages": [
   {
-   "texte": "Paris, la capitale, se trouve dans le nord du pays, sur la Seine.",
+   "texte": "Plus de deux millions d'habitants ! Paris, la capitale, est la ville la plus peuplée de France.",
    "dessin": {
-    "type": "image",
-    "src": 527
+    "type": "image"
    }
   },
   {
-   "texte": "C'est la ville la plus peuplée de France : plus de deux millions d'habitants, et bien plus avec sa banlieue.",
+   "texte": "Ensuite viennent Marseille, un grand port, et Lyon, là où le Rhône rencontre la Saône.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "1. Paris",
+     "2. Marseille",
+     "3. Lyon"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Beaucoup de grandes villes sont près d'un fleuve ou de la mer. C'était pratique pour le commerce !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Près d'un fleuve",
+     "lignes": [
+      "Paris : la Seine",
+      "Toulouse : la Garonne"
+     ]
+    },
+    "droite": {
+     "titre": "Près de la mer",
+     "lignes": [
+      "Marseille",
+      "Nice"
+     ]
+    }
+   }
+  },
+  {
+   "texte": "Des marins grecs ont fondé Marseille il y a environ 2 600 ans. Elle s'appelait Massalia !",
    "dessin": {
     "type": "mot",
-    "mot": "deux millions",
-    "src": 527,
-    "zoom": [
-     70,
-     45
-    ]
+    "mot": "Massalia"
    }
   },
   {
-   "texte": "Ensuite viennent Marseille, un grand port au bord de la Méditerranée, et Lyon, là où le Rhône rencontre la Saône.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Marseille",
-     "Lyon"
-    ]
-   }
-  },
-  {
-   "texte": "Marseille est l'une des plus vieilles villes de France : des marins grecs l'ont fondée il y a environ 2 600 ans, sous le nom de Massalia.",
+   "texte": "Et vous, quelle grande ville de France aimeriez-vous visiter ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Quelle ville veux-tu visiter ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un beau tour de France, Jade !"
  },
  "carte": 527,
  "pays": "pl",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-02"
 }

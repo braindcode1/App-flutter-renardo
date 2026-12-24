@@ -7,52 +7,70 @@
  "eleve": "mei",
  "titre": "Travailler en groupe",
  "badge": "Mei présente son cours",
- "accroche": "Travailler en groupe",
+ "accroche": "Travail de groupe : qui fait quoi ?",
  "pages": [
   {
    "texte": "Travailler en groupe, ce n'est pas laisser un seul élève tout faire !",
    "dessin": {
-    "type": "image",
-    "src": 591
+    "type": "image"
    }
   },
   {
-   "texte": "Commencez par relire la consigne ensemble : que faut-il rendre, et pour quand ?",
+   "texte": "D'abord, on relit la consigne ensemble. Que faut-il rendre, et pour quand ?",
    "dessin": {
-    "type": "mot",
-    "mot": "relire la consigne",
-    "src": 591,
-    "zoom": [
-     70,
-     45
-    ]
+    "type": "question",
+    "texte": "Que faut-il rendre ? Pour quand ?"
    }
   },
   {
-   "texte": "Puis partagez les rôles. Le gardien du temps regarde l'heure. Le secrétaire écrit les idées.",
+   "texte": "Ensuite, chacun a un rôle. Et la fois suivante, on échange !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Le gardien du temps",
+     "Le secrétaire",
+     "L'animateur",
+     "Le porte-parole"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Pas d'accord ? Je dis : « Je comprends ton idée, mais je propose… » On peut aussi voter !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "rôles",
-     "gardien du temps",
-     "secrétaire"
+     "écouter",
+     "proposer",
+     "voter"
     ]
    }
   },
   {
-   "texte": "Quand tu expliques une idée à un camarade, tu la comprends mieux toi-même : aider les autres te fait apprendre aussi !",
+   "texte": "Quand j'explique une idée à un camarade, je la comprends mieux moi-même. On y gagne tous les deux !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "compare",
+    "gauche": {
+     "titre": "J'explique",
+     "lignes": [
+      "j'aide un camarade"
+     ]
+    },
+    "droite": {
+     "titre": "J'apprends",
+     "lignes": [
+      "je comprends mieux"
+     ]
+    },
+    "signe": "→"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Quelle belle équipe, Mei !"
  },
  "carte": 591,
  "pays": "cg",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-11"
 }

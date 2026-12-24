@@ -18,6 +18,7 @@ Le 23/12, à la demande de Mika : **à partir de la leçon 325, voix et vidéos 
 
 ## Règles
 
+- **Compresser chaque vidéo avant de la mettre en ligne** : `python3 tool/compresser-video.py <vidéo>` (`tool/COMPRESSION.md`).
 1. Avant de commencer, récupère `main` et lis ce tableau, puis regarde si la branche de ta tranche existe déjà :
    `git ls-remote origin 'refs/heads/claude/lecons-video-*'`. Si elle existe, quelqu'un y travaille : reprends-la seulement
    si le propriétaire te le demande.

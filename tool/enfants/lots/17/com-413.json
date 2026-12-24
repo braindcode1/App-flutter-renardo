@@ -7,10 +7,10 @@
  "eleve": "adam",
  "titre": "Palestine",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Palestine !",
+ "accroche": "Un plat de riz qu'on renverse exprès ? En Palestine !",
  "pages": [
   {
-   "texte": "Capitale : Ramallah (siège du gouvernement). On y parle : arabe.",
+   "texte": "Bienvenue en Palestine, en Asie, au bord de la mer. Là-bas, on parle arabe.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-ps.webp",
@@ -18,31 +18,47 @@
    }
   },
   {
-   "texte": "La broderie tatreez change selon le village.",
+   "texte": "Le gouvernement est installé à Ramallah. On y paie en shekels.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-ps.webp",
+    "legende": "Ramallah"
+   }
+  },
+  {
+   "texte": "À table, on sert la maqlouba : un plat de riz que l'on retourne ! J'ai déjà faim.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "Ramallah",
-     "Asie"
+     "la maqlouba",
+     "riz renversé"
     ]
    }
   },
   {
-   "texte": "À table ! Maqlouba, riz renversé.",
+   "texte": "Là-bas, la broderie s'appelle le tatreez. Et devinez quoi ? Elle change selon le village !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Maqlouba, riz renversé"
-    ]
+    "type": "question",
+    "texte": "Un village, une broderie ?"
+   }
+  },
+  {
+   "texte": "Son plus haut sommet, le mont Nabi Yunis, mesure 1 026 m. On y grimpe ensemble ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Mont Nabi Yunis",
+     "1 026 m"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Merci Adam, on a bien voyagé !"
  },
  "carte": 141,
  "pays": "ps",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-02-17"
 }

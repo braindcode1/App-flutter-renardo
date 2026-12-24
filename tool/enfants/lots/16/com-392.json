@@ -7,10 +7,47 @@
  "eleve": "adam",
  "titre": "Corée du Nord",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Corée du Nord !",
+ "accroche": "Des nouilles… servies froides ?",
  "pages": [
   {
-   "texte": "Capitale : Pyongyang. On y parle : coréen.",
+   "texte": "Direction l'Asie, en Corée du Nord. Sa capitale s'appelle Pyongyang.",
+   "dessin": {
+    "type": "image",
+    "src": "assets/monde/capitale-kp.webp",
+    "legende": "Pyongyang"
+   }
+  },
+  {
+   "texte": "On y parle coréen. Et on y mange des nouilles froides : le naengmyeon !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "naengmyeon",
+     "nouilles froides"
+    ]
+   }
+  },
+  {
+   "texte": "Depuis 1945, la Corée est coupée en deux. Mais le taekwondo se pratique des deux côtés !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Corée du Nord",
+     "lignes": [
+      "taekwondo"
+     ]
+    },
+    "droite": {
+     "titre": "Corée du Sud",
+     "lignes": [
+      "taekwondo"
+     ]
+    },
+    "signe": "="
+   }
+  },
+  {
+   "texte": "26 millions de personnes y vivent. Et le mont Paektu s'élève à 2 744 mètres.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-kp.webp",
@@ -18,31 +55,18 @@
    }
   },
   {
-   "texte": "Le taekwondo se pratique dans les deux Corées.",
+   "texte": "Alors, vous goûteriez des nouilles froides ?",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Pyongyang",
-     "Asie"
-    ]
-   }
-  },
-  {
-   "texte": "À table ! Naengmyeon, nouilles froides.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "Naengmyeon"
-    ]
+    "type": "question",
+    "texte": "Des nouilles froides, ça vous dit ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Belle découverte de l'Asie, Adam !"
  },
  "carte": 155,
  "pays": "kp",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-27"
 }

@@ -7,41 +7,50 @@
  "eleve": "lucia",
  "titre": "Le puzzle du squelette",
  "badge": "Mon jeu préféré",
- "accroche": "Remets les os en place",
+ "accroche": "Où se range cet os ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le puzzle du squelette !",
+   "texte": "Oh là là, le squelette est en morceaux ! Riko a besoin de nous pour le remonter.",
    "dessin": {
     "type": "question",
-    "texte": "Remets les os en place"
+    "texte": "Où va cet os ?"
    }
   },
   {
-   "texte": "Remets les os en place. On y joue dès 8 ans !",
+   "texte": "Riko me présente un os. Je cherche sa place sur le squelette, et je la touche.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Le puzzle du squelette",
-     "Dès 8 ans"
-    ],
-    "puces": true
+     "Riko montre un os",
+     "Je cherche sa place",
+     "Je la touche"
+    ]
+   }
+  },
+  {
+   "texte": "Os après os, le squelette se complète. Et moi, j'apprends comment mon corps est construit !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "os après os",
+     "mon squelette"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez faire le puzzle avec moi !",
   "titre": "Le puzzle du squelette",
-  "texte": "Remets les os en place",
+  "texte": "Je remets chaque os à sa place.",
   "kit": "squelette-puzzle",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Tous les os sont là, Lucía !"
  },
  "carte": 518,
  "pays": "ch",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-26"
 }

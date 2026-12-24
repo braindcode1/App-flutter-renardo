@@ -7,10 +7,21 @@
  "eleve": "sofia",
  "titre": "Gambie",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Gambie !",
+ "accroche": "Une histoire racontée en musique ? En Gambie !",
  "pages": [
   {
-   "texte": "Capitale : Banjul. On y parle : anglais, mandingue, wolof.",
+   "texte": "Fermez les yeux… Un griot raconte l'histoire en jouant de la kora. On est en Gambie !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "un griot",
+     "une kora",
+     "une histoire"
+    ]
+   }
+  },
+  {
+   "texte": "C'est un pays d'Afrique au bord de la mer. Son seul voisin, c'est le Sénégal.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-gm.webp",
@@ -18,31 +29,37 @@
    }
   },
   {
-   "texte": "Les griots racontent l'histoire en jouant de la kora.",
+   "texte": "La capitale, c'est Banjul. Dans le pays, on parle anglais, mandingue et wolof.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Banjul",
-     "Afrique"
-    ]
+    "type": "image",
+    "src": "assets/monde/capitale-gm.webp",
+    "legende": "Banjul"
    }
   },
   {
-   "texte": "À table ! Domoda, ragoût à l'arachide.",
+   "texte": "Pas besoin d'être alpiniste : son plus haut sommet, Red Rock, mesure 53 mètres !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Domoda"
-    ]
+    "type": "question",
+    "texte": "On grimpe ? 53 mètres !"
+   }
+  },
+  {
+   "texte": "Et pour le repas, voici le domoda, un ragoût à l'arachide. Ça se paie en dalasis !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Plat : le domoda",
+     "Monnaie : le dalasi"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Tu racontes à merveille, Sofia !"
  },
  "carte": 505,
  "pays": "gm",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-05-04"
 }

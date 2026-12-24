@@ -7,10 +7,10 @@
  "eleve": "kenji",
  "titre": "Haïti",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Haïti !",
+ "accroche": "Dans quel pays paie-t-on avec des gourdes ?",
  "pages": [
   {
-   "texte": "Capitale : Port-au-Prince. On y parle : créole, français.",
+   "texte": "Une gourde, ça sert à boire ? En Haïti, dans les Caraïbes, c'est la monnaie !",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-ht.webp",
@@ -18,31 +18,54 @@
    }
   },
   {
-   "texte": "Ses peintures sont très colorées.",
+   "texte": "La capitale s'appelle Port-au-Prince. On y parle créole et français.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Port-au-Prince",
-     "Caraïbes"
+    "type": "image",
+    "src": "assets/monde/capitale-ht.webp",
+    "legende": "Port-au-Prince"
+   }
+  },
+  {
+   "texte": "Haïti est la première république noire, indépendante depuis 1804.",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1804",
+      "texte": "Haïti est indépendante"
+     },
+     {
+      "date": "aujourd'hui",
+      "texte": "11 millions d'habitants"
+     }
     ]
    }
   },
   {
-   "texte": "À table ! Griot et riz djon-djon.",
+   "texte": "Ses peintures sont très colorées. Et au repas, on sert du griot avec du riz djon-djon !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Griot et riz djon-djon"
-    ]
+    "type": "liste",
+    "lignes": [
+     "Des peintures colorées",
+     "Le griot",
+     "Le riz djon-djon"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et ça grimpe : le Pic la Selle monte à 2 674 mètres. Alors, on part peindre là-haut ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Que peindriez-vous là-haut ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Un exposé plein de couleurs, Kenji !"
  },
  "carte": 574,
  "pays": "ht",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-25"
 }

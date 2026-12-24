@@ -7,50 +7,71 @@
  "eleve": "hugo",
  "titre": "Paysans, villes et Église",
  "badge": "Hugo présente son cours",
- "accroche": "Paysans, villes et Église",
+ "accroche": "Vivre au temps des cathédrales, ça vous tente ?",
  "pages": [
   {
-   "texte": "La plupart des gens sont paysans : leur vie suit le calendrier des travaux des champs (labours, semailles, moissons, vendanges).",
-   "dessin": {
-    "type": "image",
-    "src": 55
-   }
-  },
-  {
-   "texte": "Dans les villes, on trouve des marchés, des foires et des artisans : forgerons, cordonniers, tisserands.",
+   "texte": "Remontons le temps ! À cette époque, la plupart des gens sont paysans.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "forgerons",
-     "cordonniers",
-     "tisserands"
+     "les paysans",
+     "les champs"
     ]
    }
   },
   {
-   "texte": "L'Église encadre toute la vie, dans la paroisse, du baptême à l'enterrement.",
+   "texte": "Leur vie suit les travaux des champs : ils labourent, ils sèment, puis ils récoltent.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Église",
-     "paroisse"
+    "type": "etapes",
+    "lignes": [
+     "Les labours",
+     "Les semailles",
+     "Les moissons",
+     "Les vendanges"
     ]
    }
   },
   {
-   "texte": "La dîme était une part des récoltes, environ un dixième, que les paysans donnaient à l'Église.",
+   "texte": "En ville, il y a des marchés, des foires et des artisans : le forgeron, le cordonnier, le tisserand.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Les églises romanes ont des murs épais. Les cathédrales gothiques sont hautes et lumineuses !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Église romane",
+     "lignes": [
+      "murs épais",
+      "petites fenêtres"
+     ]
+    },
+    "droite": {
+     "titre": "Gothique",
+     "lignes": [
+      "très haute",
+      "lumineuse"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Les paysans donnaient à l'Église environ un dixième de leurs récoltes : c'était la dîme.",
+   "dessin": {
+    "type": "parts",
+    "total": 10,
+    "prises": 1
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un beau voyage dans le temps, Hugo !"
  },
  "carte": 55,
  "pays": "dk",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-17"
 }

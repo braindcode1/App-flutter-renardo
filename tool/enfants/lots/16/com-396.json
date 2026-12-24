@@ -7,51 +7,61 @@
  "eleve": "leo",
  "titre": "Les héros et les héroïnes",
  "badge": "Léo présente son cours",
- "accroche": "Les héros et les héroïnes",
+ "accroche": "Un héros a-t-il le droit d'avoir peur ?",
  "pages": [
   {
-   "texte": "Le héros ou l'héroïne, c'est d'abord le personnage principal d'un récit. On suit ses aventures du début à la fin.",
-   "dessin": {
-    "type": "image",
-    "src": 424
-   }
-  },
-  {
-   "texte": "Il a des qualités. Certains sont courageux, d'autres rusés, généreux ou patients.",
-   "dessin": {
-    "type": "mot",
-    "mot": "qualités",
-    "src": 424,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Il a aussi des faiblesses : un héros peut avoir peur, douter ou se tromper. C'est même ce qui nous le rend proche !",
+   "texte": "Bien sûr ! Un héros peut avoir peur, douter ou se tromper. C'est ça qui nous le rend proche.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "héros",
-     "faiblesses"
+     "peur",
+     "doute",
+     "erreur"
     ]
    }
   },
   {
-   "texte": "Dans la Grèce antique, le mot héros désignait souvent un être plus fort que les humains, né d'un dieu et d'un humain.",
+   "texte": "Le héros ou l'héroïne, c'est le personnage principal du récit. On suit toutes ses aventures.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Il fait souvent un choix difficile. Et à la fin, il a changé !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "une aventure",
+     "un choix difficile",
+     "il a changé"
+    ]
+   }
+  },
+  {
+   "texte": "Pour le décrire, je regarde ce qu'il fait et ce qu'il dit. Puis je cherche une preuve dans le texte.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "ce qu'il fait",
+     "ce qu'il dit",
+     "ce que les autres pensent"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Un roi, une navigatrice, un enfant comme nous : tout le monde peut être un héros. Qui est le vôtre ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Qui est votre héros préféré ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Exposé héroïque, Léo !"
  },
  "carte": 424,
  "pays": "cu",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-31"
 }

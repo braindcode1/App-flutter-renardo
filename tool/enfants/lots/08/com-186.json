@@ -7,49 +7,72 @@
  "eleve": "lucas",
  "titre": "La Charte de la laïcité",
  "badge": "Lucas présente son cours",
- "accroche": "La Charte de la laïcité",
+ "accroche": "Une affiche de l'école qui nous protège ?",
  "pages": [
   {
-   "texte": "Dans ton école publique, une affiche présente la Charte de la laïcité.",
+   "texte": "Dans une école publique, il y a une affiche avec quinze articles : c'est la Charte de la laïcité.",
    "dessin": {
-    "type": "image",
-    "src": 558
+    "type": "image"
    }
   },
   {
-   "texte": "Ses quinze articles parlent de la République, puis de l'École. Pourquoi l'école est-elle laïque ?",
+   "texte": "L'école est laïque pour accueillir tous les élèves de la même façon, quelles que soient leurs croyances.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "quinze articles",
-     "laïque"
+     "tous accueillis",
+     "tous égaux"
     ]
    }
   },
   {
-   "texte": "D'abord pour accueillir tous les élèves de la même façon, quelles que soient les croyances de leur famille.",
+   "texte": "Croire ou ne pas croire, chacun est libre. Personne ne doit faire pression sur nous !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "accueillir tous les élèves",
-     "élèves"
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Croire",
+     "lignes": [
+      "c'est ma liberté"
+     ]
+    },
+    "droite": {
+     "titre": "Ne pas croire",
+     "lignes": [
+      "c'est ma liberté"
+     ]
+    },
+    "signe": "="
    }
   },
   {
-   "texte": "Chaque année, le 9 décembre est la journée de la laïcité. Cette date rappelle la loi de séparation des Églises et de l'État, du 9 décembre 1905.",
+   "texte": "On peut étudier l'histoire des religions, comme un savoir. Et les leçons sont les mêmes pour tous.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "mot",
+    "mot": "un savoir pour tous"
+   }
+  },
+  {
+   "texte": "Le 9 décembre, c'est la journée de la laïcité. Elle rappelle une loi du 9 décembre 1905.",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1905",
+      "texte": "Loi du 9 décembre"
+     },
+     {
+      "date": "Chaque année",
+      "texte": "Journée de la laïcité"
+     }
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Merci Lucas, c'est très clair !"
  },
  "carte": 558,
  "pays": "lb",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-05"
 }

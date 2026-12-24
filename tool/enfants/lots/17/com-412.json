@@ -7,41 +7,60 @@
  "eleve": "samuel",
  "titre": "Walk to the museum",
  "badge": "Mon jeu préféré",
- "accroche": "Tourne, avance, demande",
+ "accroche": "Sauriez-vous guider Riko en anglais ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Walk to the museum !",
+   "texte": "Riko veut aller au musée, et toutes les consignes sont en anglais ! C'est moi qui le guide.",
    "dessin": {
     "type": "question",
-    "texte": "Tourne, avance, demande"
+    "texte": "Where is the museum?"
    }
   },
   {
-   "texte": "Tourne, avance, demande. On y joue dès 10 ans !",
+   "texte": "J'écoute la consigne et je touche la bonne flèche : à gauche, à droite ou tout droit.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Walk to the museum",
-     "Dès 10 ans"
+     "Turn left : à gauche",
+     "Turn right : à droite",
+     "Go straight ahead : tout droit"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "Attention, « left » et « right », ça se mélange vite ! Mais à force de tourner, on ne les oublie plus.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Left",
+     "lignes": [
+      "la gauche"
+     ]
+    },
+    "droite": {
+     "titre": "Right",
+     "lignes": [
+      "la droite"
+     ]
+    },
+    "signe": "≠"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "On guide Riko au musée ?",
   "titre": "Walk to the museum",
-  "texte": "Tourne, avance, demande",
+  "texte": "Touchez la bonne flèche : left ou right ?",
   "kit": "city-walk",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Perfect, Samuel ! Go straight ahead !"
  },
  "carte": 152,
  "pays": "it",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-02-16"
 }

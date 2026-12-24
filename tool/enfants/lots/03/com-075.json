@@ -7,52 +7,70 @@
  "eleve": "tom",
  "titre": "Repérer une publicité",
  "badge": "Tom présente son cours",
- "accroche": "Repérer une publicité",
+ "accroche": "Et si cette vidéo voulait te vendre un jouet ?",
  "pages": [
   {
-   "texte": "Une publicité sert à te donner envie d'acheter un produit.",
+   "texte": "Une musique joyeuse, des couleurs vives, des enfants qui rient… Attention, c'est peut-être une publicité !",
    "dessin": {
-    "type": "image",
-    "src": 382
-   }
-  },
-  {
-   "texte": "On en voit à la télévision, sur les affiches, dans les magazines, dans les vidéos et dans les jeux.",
-   "dessin": {
-    "type": "image",
-    "src": 382,
-    "zoom": [
-     70,
-     45
+    "type": "mots",
+    "mots": [
+     "musique joyeuse",
+     "couleurs vives",
+     "« nouveau »",
+     "« offert »"
     ]
    }
   },
   {
-   "texte": "Elle utilise des astuces : une musique joyeuse, des couleurs vives, des enfants qui rient, des mots comme « nouveau » ou « offert ».",
+   "texte": "Son but, c'est de nous donner envie d'acheter. Elle montre les qualités, jamais les défauts !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Elle montre",
+     "lignes": [
+      "les qualités"
+     ]
+    },
+    "droite": {
+     "titre": "Elle cache",
+     "lignes": [
+      "les défauts"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Parfois, elle se cache : une personne qui présente un jouet dans une vidéo peut être payée pour ça.",
    "dessin": {
     "type": "mot",
-    "mot": "astuces",
-    "src": 382,
-    "zoom": [
-     30,
-     45
-    ]
+    "mot": "publicité"
    }
   },
   {
-   "texte": "Depuis 2018, en France, les chaînes de télévision publiques ne diffusent plus de publicité pendant les programmes destinés aux enfants de moins de 12 ans.",
+   "texte": "Depuis 2018, les chaînes publiques n'en passent plus pendant les programmes pour les moins de 12 ans.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Mon réflexe malin, ce sont trois questions. La plus importante : en ai-je vraiment besoin ?",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Qui veut me vendre ça ?",
+     "Qu'est-ce qu'on me cache ?",
+     "En ai-je vraiment besoin ?"
+    ],
+    "puces": true
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Rien ne te trompe, Tom !"
  },
  "carte": 382,
  "pays": "cn",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-03-16"
 }

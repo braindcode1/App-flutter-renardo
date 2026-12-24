@@ -7,41 +7,53 @@
  "eleve": "samuel",
  "titre": "La ronde des mois",
  "badge": "Mon jeu préféré",
- "accroche": "Un mois, une fête",
+ "accroche": "Quel mois vient juste après février ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La ronde des mois !",
+   "texte": "Oh non, des mois ont disparu du calendrier ! Il faut les remettre à leur place.",
    "dessin": {
     "type": "question",
-    "texte": "Un mois, une fête"
+    "texte": "Janvier, février… et après ?"
    }
   },
   {
-   "texte": "Un mois, une fête. On y joue dès 6 ans !",
+   "texte": "Je les range dans l'ordre. Ensuite, je trouve le mois juste avant ou juste après.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "janvier",
+     "février",
+     "mars",
+     "avril"
+    ]
+   }
+  },
+  {
+   "texte": "Pour m'aider, je pense aux fêtes : la galette en janvier, la musique en juin, la rentrée en septembre !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "La ronde des mois",
-     "Dès 6 ans"
+     "janvier : la galette",
+     "juin : la fête de la musique",
+     "septembre : la rentrée"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "La ronde commence !",
   "titre": "La ronde des mois",
-  "texte": "Un mois, une fête",
+  "texte": "Remets les mois dans l'ordre.",
   "kit": "ronde-des-mois",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Exposé pour toute l'année, Samuel !"
  },
  "carte": 469,
  "pays": "ae",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-29"
 }

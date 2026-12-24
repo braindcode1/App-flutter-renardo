@@ -7,51 +7,71 @@
  "eleve": "fatou",
  "titre": "Dire non au harcèlement",
  "badge": "Fatou présente son cours",
- "accroche": "Dire non au harcèlement",
+ "accroche": "Une dispute ou du harcèlement : quelle différence ?",
  "pages": [
   {
-   "texte": "Le harcèlement, c'est quand un ou plusieurs élèves font du mal à un autre de façon répétée : moqueries, surnoms blessants, coups, mise à l'écart, messages méchants sur un écran.",
+   "texte": "Une dispute, ça arrive. Le harcèlement, c'est faire du mal à quelqu'un encore et encore.",
    "dessin": {
-    "type": "image",
-    "src": 250
+    "type": "compare",
+    "gauche": {
+     "titre": "Une dispute",
+     "lignes": [
+      "ça arrive, ça passe"
+     ]
+    },
+    "droite": {
+     "titre": "Harcèlement",
+     "lignes": [
+      "ça se répète",
+      "on se sent seul"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Ce n'est pas une simple dispute : la victime se sent seule et a peur. Le harcèlement est interdit par la loi.",
+   "texte": "Ce sont des moqueries, des coups, une mise à l'écart ou des messages méchants. Et la loi l'interdit !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "harcèlement",
-     "interdit par la loi"
-    ]
+    "type": "liste",
+    "lignes": [
+     "moqueries",
+     "coups",
+     "mise à l'écart",
+     "messages méchants"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "Si tu en es victime, parle à un adulte de confiance : un parent, ton enseignant.",
+   "texte": "Si ça nous arrive, on en parle à un adulte de confiance. Ce n'est pas rapporter, c'est se protéger.",
    "dessin": {
     "type": "mot",
-    "mot": "parle",
-    "src": 250,
-    "zoom": [
-     30,
-     45
+    "mot": "parler"
+   }
+  },
+  {
+   "texte": "Et si on est témoin ? On ne rit pas, on reste près de la victime et on prévient un adulte.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je ne ris pas",
+     "Je reste près d'elle",
+     "Je préviens un adulte"
     ]
    }
   },
   {
-   "texte": "En France, une journée nationale de lutte contre le harcèlement à l'école a lieu chaque année en novembre.",
+   "texte": "Chaque année, en novembre, une journée entière est consacrée à ce combat. Ensemble, on peut dire stop !",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "image"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Merci Fatou, tes mots sont précieux."
  },
  "carte": 250,
  "pays": "vu",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-02-11"
 }

@@ -7,49 +7,71 @@
  "eleve": "hugo",
  "titre": "Athènes et la démocratie",
  "badge": "Hugo présente son cours",
- "accroche": "Athènes et la démocratie",
+ "accroche": "Qui avait le droit de voter à Athènes ?",
  "pages": [
   {
-   "texte": "Au Ve siècle avant Jésus-Christ, Athènes est très puissante, sous Périclès, et domine d'autres cités.",
+   "texte": "Direction Athènes, au Ve siècle avant Jésus-Christ. La cité est une démocratie !",
    "dessin": {
-    "type": "image",
-    "src": 76
+    "type": "mot",
+    "mot": "démocratie"
    }
   },
   {
-   "texte": "Elle est une démocratie : le pouvoir appartient au peuple des citoyens.",
+   "texte": "Les citoyens se réunissent à l'Assemblée. Ils votent les lois, et décident de la paix ou de la guerre.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Ils ont des droits, mais aussi des devoirs, comme défendre la cité.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Droits",
+     "lignes": [
+      "voter les lois",
+      "juger, gouverner"
+     ]
+    },
+    "droite": {
+     "titre": "Devoirs",
+     "lignes": [
+      "défendre la cité",
+      "aller aux fêtes"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "Mais tout le monde n'est pas citoyen : les femmes, les esclaves et les étrangers sont exclus.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "les femmes : non",
+     "les esclaves : non",
+     "les étrangers : non"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Aujourd'hui encore, on voit le Parthénon sur l'Acropole. C'est le temple de la déesse Athéna.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "démocratie",
-     "citoyens"
+     "Parthénon",
+     "Acropole",
+     "Athéna"
     ]
-   }
-  },
-  {
-   "texte": "Le citoyen a des droits : se réunir à l'Assemblée, sur la colline de la Pnyx, pour voter les lois et décider de la paix ou de la guerre.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "droits",
-     "Assemblée"
-    ]
-   }
-  },
-  {
-   "texte": "Sur l'Acropole d'Athènes se dresse le Parthénon, un temple dédié à la déesse Athéna, protectrice de la cité.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Je vote pour ton exposé, Hugo !"
  },
  "carte": 76,
  "pays": "li",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-21"
 }

@@ -7,52 +7,65 @@
  "eleve": "sofia",
  "titre": "La vie cachée du sol",
  "badge": "Sofia présente son cours",
- "accroche": "La vie cachée du sol",
+ "accroche": "Un cousin du crabe vit sous nos pieds ?",
  "pages": [
   {
-   "texte": "Sous tes pieds, le sol est plein de vie. En surface, il y a une couche de feuilles mortes : la litière.",
+   "texte": "Sous nos pieds, c'est très animé ! Soulevez des feuilles mortes : plein d'animaux s'y cachent.",
    "dessin": {
-    "type": "image",
-    "src": 496
+    "type": "image"
    }
   },
   {
-   "texte": "Dessous, la terre est sombre et humide. Beaucoup d'animaux y vivent, à l'abri de la lumière et de la sécheresse.",
+   "texte": "Pour les reconnaître, je compte leurs pattes : zéro pour le ver de terre, six pour le carabe.",
    "dessin": {
-    "type": "image",
-    "src": 496,
-    "zoom": [
-     70,
-     45
-    ]
+    "type": "liste",
+    "lignes": [
+     "Ver de terre : 0 patte",
+     "Carabe : 6 pattes",
+     "Cloporte : 14 pattes"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "Pour les reconnaître, on compte leurs pattes.",
+   "texte": "Le cloporte en a quatorze. Ce n'est pas un insecte : c'est un crustacé, comme le crabe !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le carabe",
+     "lignes": [
+      "un insecte"
+     ]
+    },
+    "droite": {
+     "titre": "Le cloporte",
+     "lignes": [
+      "un crustacé"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Le ver de terre creuse des galeries. Grâce à lui, l'air et l'eau passent dans le sol.",
    "dessin": {
     "type": "mot",
-    "mot": "pattes",
-    "src": 496,
-    "zoom": [
-     30,
-     45
-    ]
+    "mot": "galeries"
    }
   },
   {
-   "texte": "Aucun mille-pattes de ton jardin n'a mille pattes ! La plupart en ont de quelques dizaines à quelques centaines.",
+   "texte": "Et le mille-pattes de mon jardin ? Il n'a pas mille pattes ! Après l'observation, on remet chacun chez lui.",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Mille pattes, vraiment ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Sofia, tu as l'œil d'une loupe !"
  },
  "carte": 496,
  "pays": "mc",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-06"
 }

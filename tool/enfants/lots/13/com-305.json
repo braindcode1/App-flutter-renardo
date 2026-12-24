@@ -7,50 +7,61 @@
  "eleve": "jade",
  "titre": "Le losange et le triangle rectangle",
  "badge": "Jade présente son cours",
- "accroche": "Le losange et le triangle rectangle",
+ "accroche": "Le carré cache un autre nom. Lequel ?",
  "pages": [
   {
-   "texte": "Le losange a 4 côtés de même longueur, mais ses angles ne sont pas forcément droits : il a l'air de pencher, comme un cerf-volant bien régulier.",
+   "texte": "Le losange a quatre côtés de même longueur. Il a l'air de pencher, comme un cerf-volant.",
    "dessin": {
-    "type": "image",
-    "src": 154
+    "type": "image"
    }
   },
   {
-   "texte": "Le carré est à la fois un rectangle et un losange ! Le triangle rectangle a un angle droit, qu'on vérifie avec l'équerre.",
+   "texte": "Surprise : le carré est à la fois un rectangle et un losange !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Rectangle",
+     "lignes": [
+      "4 angles droits"
+     ]
+    },
+    "droite": {
+     "titre": "Losange",
+     "lignes": [
+      "4 côtés égaux"
+     ]
+    },
+    "signe": "+"
+   }
+  },
+  {
+   "texte": "Le triangle rectangle, lui, a un angle droit. Je le vérifie avec mon équerre.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "losange",
-     "carré",
-     "triangle rectangle"
+     "triangle rectangle",
+     "angle droit",
+     "équerre"
     ]
    }
   },
   {
-   "texte": "Pour montrer que des segments ont la même longueur, on fait le même petit trait sur chacun : c'est le codage.",
+   "texte": "Le mot « losange » viendrait de la « lauze », une pierre plate qui couvre les toits. Joli, non ?",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "petit trait",
-     "codage"
+    "type": "etapes",
+    "lignes": [
+     "la lauze",
+     "une pierre plate",
+     "le mot losange"
     ]
-   }
-  },
-  {
-   "texte": "Le mot « losange » viendrait d'une pierre plate, la « lauze », que l'on taille pour couvrir les toits.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Raisonnement bien carré, Jade !"
  },
  "carte": 154,
  "pays": "sg",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-01"
 }

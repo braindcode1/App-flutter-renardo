@@ -7,41 +7,72 @@
  "eleve": "zoe",
  "titre": "La roue des températures",
  "badge": "Mon jeu préféré",
- "accroche": "Froid, doux ou brûlant ?",
+ "accroche": "À quelle température l'eau se met-elle à geler ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : La roue des températures !",
+   "texte": "Brrr ou ouf ? Dans ce jeu, je règle un thermomètre pour trouver la bonne température !",
    "dessin": {
     "type": "question",
     "texte": "Froid, doux ou brûlant ?"
    }
   },
   {
-   "texte": "Froid, doux ou brûlant ? On y joue dès 8 ans !",
+   "texte": "J'écoute la situation, je fais monter ou descendre le thermomètre avec les flèches, puis je valide.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute",
+     "Je monte ou descends",
+     "Je valide"
+    ]
+   }
+  },
+  {
+   "texte": "On apprend des repères : l'eau gèle à 0 degré et elle bout à 100 degrés.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "0 °C",
+     "lignes": [
+      "l'eau gèle"
+     ]
+    },
+    "droite": {
+     "titre": "100 °C",
+     "lignes": [
+      "l'eau bout"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Un corps en bonne santé est à 37 degrés. Et le congélateur ? Il fait moins 18 !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "La roue des températures",
-     "Dès 8 ans"
+     "37 °C : le corps",
+     "20 °C : une chambre agréable",
+     "4 °C : le réfrigérateur",
+     "−18 °C : le congélateur"
     ],
     "puces": true
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Je règle le thermomètre !",
   "titre": "La roue des températures",
-  "texte": "Froid, doux ou brûlant ?",
+  "texte": "Je monte, je descends, puis je valide",
   "kit": "thermometre",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Tu es au top degré, Zoé !"
  },
  "carte": 439,
  "pays": "mw",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-28"
 }

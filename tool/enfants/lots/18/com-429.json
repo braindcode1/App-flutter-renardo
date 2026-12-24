@@ -7,41 +7,62 @@
  "eleve": "lucia",
  "titre": "Le facteur du quartier",
  "badge": "Mon jeu préféré",
- "accroche": "Porte la lettre à temps",
+ "accroche": "Une lettre à livrer, trois chemins… lequel choisir ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le facteur du quartier !",
+   "texte": "Riko a une lettre à porter, et il compte sur moi pour trouver le bon bâtiment !",
    "dessin": {
     "type": "question",
-    "texte": "Porte la lettre à temps"
+    "texte": "Où va cette lettre ?"
    }
   },
   {
-   "texte": "Porte la lettre à temps. On y joue dès 6 ans !",
+   "texte": "À chaque carrefour, je choisis : à gauche, tout droit ou à droite.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "à gauche",
+     "tout droit",
+     "à droite"
+    ]
+   }
+  },
+  {
+   "texte": "Je cherche des repères. Le pain, c'est à la boulangerie. Les livres, à la bibliothèque !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Le facteur du quartier",
-     "Dès 6 ans"
+     "Du pain : la boulangerie",
+     "Des livres : la bibliothèque"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "Et sur la lettre, on écrit toujours l'adresse. Sinon, bonne chance au facteur !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écris l'adresse",
+     "Je suis le chemin",
+     "Je livre la lettre"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "La tournée commence !",
   "titre": "Le facteur du quartier",
-  "texte": "Porte la lettre à temps",
+  "texte": "Guidez Riko jusqu'au bon bâtiment",
   "kit": "facteur-quartier",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Le courrier est arrivé, merci Lucía !"
  },
  "carte": 441,
  "pays": "tz",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-04"
 }

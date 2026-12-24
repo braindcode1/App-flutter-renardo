@@ -7,53 +7,85 @@
  "eleve": "aya",
  "titre": "Les fruits et légumes de saison",
  "badge": "Aya présente son cours",
- "accroche": "Les fruits et légumes de saison",
+ "accroche": "Des fraises en plein hiver, c'est normal ?",
  "pages": [
   {
    "texte": "Les fruits et les légumes poussent chacun à leur saison, quand il fait assez chaud ou assez frais pour eux.",
    "dessin": {
-    "type": "image",
-    "src": 388
+    "type": "image"
    }
   },
   {
-   "texte": "Au printemps, on trouve des radis, des asperges et les premières fraises.",
+   "texte": "Au printemps, voilà les radis et les premières fraises. En été, les tomates et les melons !",
    "dessin": {
-    "type": "mot",
-    "mot": "printemps",
-    "src": 388,
-    "zoom": [
-     70,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Printemps",
+     "lignes": [
+      "radis",
+      "asperges",
+      "fraises"
+     ]
+    },
+    "droite": {
+     "titre": "Été",
+     "lignes": [
+      "tomates",
+      "courgettes",
+      "melons"
+     ]
+    },
+    "signe": "→"
    }
   },
   {
-   "texte": "En été, c'est le temps des tomates, des courgettes, des melons et des abricots.",
+   "texte": "En automne, on récolte les pommes et le potiron. En hiver, on mange des poireaux et des clémentines.",
    "dessin": {
-    "type": "mot",
-    "mot": "été",
-    "src": 388,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "compare",
+    "gauche": {
+     "titre": "Automne",
+     "lignes": [
+      "pommes",
+      "raisin",
+      "potiron"
+     ]
+    },
+    "droite": {
+     "titre": "Hiver",
+     "lignes": [
+      "poireaux",
+      "choux",
+      "clémentines"
+     ]
+    },
+    "signe": "→"
    }
   },
   {
-   "texte": "Pour les savants qui étudient les plantes, la tomate est un fruit, car elle contient des graines.",
+   "texte": "Un fruit de saison a mûri au soleil : il est souvent plus savoureux. Et il voyage souvent moins !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Mûri au soleil",
+     "Souvent plus savoureux",
+     "Souvent moins de trajet"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Une surprise pour finir : pour les savants, la tomate est un fruit, car elle contient des graines !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "La tomate : fruit ou légume ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Une présentation bien mûre, Aya !"
  },
  "carte": 388,
  "pays": "tz",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-02-08"
 }

@@ -7,50 +7,67 @@
  "eleve": "adam",
  "titre": "La masse se conserve",
  "badge": "Adam présente son cours",
- "accroche": "La masse se conserve",
+ "accroche": "Le sel a disparu ? Pas si vite !",
  "pages": [
   {
-   "texte": "Je pèse un verre d'eau, une cuillère et une coupelle de sel, tout ensemble. La balance affiche par exemple 460 g.",
+   "texte": "Je verse du sel dans l'eau et je remue. Pouf, je ne le vois plus ! A-t-il disparu ?",
    "dessin": {
-    "type": "image",
-    "src": 515
+    "type": "question",
+    "texte": "Où est passé le sel ?"
    }
   },
   {
-   "texte": "Je verse le sel dans l'eau et je remue.",
+   "texte": "Je pèse tout avant : 460 grammes. Je pèse tout après : encore 460 grammes !",
    "dessin": {
-    "type": "image",
-    "src": 515,
-    "zoom": [
-     70,
-     45
+    "type": "compare",
+    "gauche": {
+     "titre": "Avant",
+     "lignes": [
+      "460 g"
+     ]
+    },
+    "droite": {
+     "titre": "Après",
+     "lignes": [
+      "460 g"
+     ]
+    },
+    "signe": "="
+   }
+  },
+  {
+   "texte": "Le sel s'est dissous, mais il est toujours là. On dit que la masse se conserve.",
+   "dessin": {
+    "type": "mot",
+    "mot": "la masse se conserve"
+   }
+  },
+  {
+   "texte": "Si je mélange 200 grammes d'eau et 10 grammes de sel, j'obtiens 210 grammes d'eau salée.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "200 g + 10 g",
+     "= 210 g d'eau salée"
     ]
    }
   },
   {
-   "texte": "Je repose tout sur la balance, même la coupelle vide et la cuillère : elle affiche encore 460 g !",
+   "texte": "Au XVIIIe siècle, Antoine Lavoisier pesait déjà tout avec précision, avant et après ses expériences.",
    "dessin": {
     "type": "mots",
     "mots": [
-     "tout",
-     "460 g"
+     "Antoine Lavoisier",
+     "XVIIIe siècle"
     ]
-   }
-  },
-  {
-   "texte": "Le savant français Antoine Lavoisier, au XVIIIe siècle, est célèbre pour ses pesées très précises avant et après ses expériences.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un exposé qui a du poids, Adam !"
  },
  "carte": 515,
  "pays": "eg",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-31"
 }

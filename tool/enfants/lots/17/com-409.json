@@ -7,52 +7,72 @@
  "eleve": "priya",
  "titre": "Le carnaval des sons d'animaux",
  "badge": "Priya présente son cours",
- "accroche": "Le carnaval des sons d'animaux",
+ "accroche": "Un éléphant qui danse la valse, ça s'entend ?",
  "pages": [
   {
-   "texte": "En 1886, le compositeur français Camille Saint-Saëns écrit Le Carnaval des animaux.",
+   "texte": "En 1886, Camille Saint-Saëns fait entrer tout un zoo dans la musique : c'est Le Carnaval des animaux !",
    "dessin": {
-    "type": "image",
-    "src": 607
+    "type": "image"
    }
   },
   {
-   "texte": "Chaque petit morceau fait le portrait d'un animal, sans paroles !",
+   "texte": "Il n'y a pas de paroles. Le lion rugit au piano, l'éléphant danse avec la contrebasse, très grave.",
    "dessin": {
-    "type": "image",
-    "src": 607,
-    "zoom": [
-     70,
-     45
+    "type": "liste",
+    "lignes": [
+     "Lion : piano",
+     "Éléphant : contrebasse",
+     "Cygne : violoncelle"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Le plus drôle, ce sont les tortues : elles dansent le cancan, un air très rapide, mais joué très lentement !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Le cancan",
+     "lignes": [
+      "très rapide"
+     ]
+    },
+    "droite": {
+     "titre": "Les tortues",
+     "lignes": [
+      "très lentes"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pour deviner l'animal, j'écoute : est-ce grave ou aigu ? Lent ou rapide ? Lourd ou léger ?",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "grave",
+     "aigu",
+     "lent",
+     "rapide",
+     "lourd",
+     "léger"
     ]
    }
   },
   {
-   "texte": "Le lion marche fièrement et on entend ses rugissements au piano.",
-   "dessin": {
-    "type": "mot",
-    "mot": "lion",
-    "src": 607,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Saint-Saëns a écrit ce carnaval pour s'amuser avec ses amis. Il n'a pas voulu le faire publier de son vivant, sauf « Le Cygne ».",
+   "texte": "Saint-Saëns a écrit ce carnaval pour s'amuser avec ses amis. Et vous, quelle musique pour une fourmi ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Quelle musique pour une fourmi ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Quelle oreille, Priya !"
  },
  "carte": 607,
  "pays": "ba",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-02-13"
 }

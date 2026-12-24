@@ -7,51 +7,71 @@
  "eleve": "sofia",
  "titre": "Le sommeil, les dents et l'hygiène",
  "badge": "Sofia présente son cours",
- "accroche": "Le sommeil, les dents et l'hygiène",
+ "accroche": "Que fait mon cerveau quand je dors ?",
  "pages": [
   {
-   "texte": "Pour être en bonne santé, il faut aussi prendre soin de son corps.",
+   "texte": "Quand je dors, mon corps grandit et mon cerveau range ce que j'ai appris !",
    "dessin": {
-    "type": "image",
-    "src": 211
+    "type": "image"
    }
   },
   {
-   "texte": "Le sommeil est indispensable : un enfant de ton âge a besoin de 9 à 12 heures de sommeil par nuit.",
+   "texte": "À notre âge, il faut 9 à 12 heures de sommeil par nuit. Et pas d'écran avant de dormir !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "sommeil",
-     "9 à 12 heures"
+     "9 à 12 heures",
+     "pas d'écran"
     ]
    }
   },
   {
-   "texte": "Pendant que tu dors, ton corps grandit et ton cerveau range ce que tu as appris. Évite les écrans avant de dormir.",
+   "texte": "Mes dents, je les brosse deux fois par jour, pendant deux minutes. Les caries n'aiment pas ça !",
    "dessin": {
-    "type": "mot",
-    "mot": "écrans",
-    "src": 211,
-    "zoom": [
-     30,
-     45
+    "type": "calcul",
+    "etapes": [
+     "2 fois par jour",
+     "2 min + 2 min = 4 min"
     ]
    }
   },
   {
-   "texte": "Un enfant a vingt dents de lait ; un adulte peut avoir jusqu'à trente-deux dents définitives.",
+   "texte": "Je me lave les mains avec du savon avant de manger, et après un passage aux toilettes.",
    "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "liste",
+    "lignes": [
+     "avant de manger",
+     "après les toilettes",
+     "quand je me mouche"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Un enfant a vingt dents de lait. Un adulte peut avoir jusqu'à trente-deux dents !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Enfant",
+     "lignes": [
+      "20 dents de lait"
+     ]
+    },
+    "droite": {
+     "titre": "Adulte",
+     "lignes": [
+      "jusqu'à 32 dents"
+     ]
+    },
+    "signe": "<"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Exposé brillant comme tes dents, Sofia !"
  },
  "carte": 211,
  "pays": "au",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-18"
 }

@@ -7,52 +7,76 @@
  "eleve": "leo",
  "titre": "Écrire sans répéter",
  "badge": "Léo présente son cours",
- "accroche": "Écrire sans répéter",
+ "accroche": "Le lion, le lion, le lion… Tu te répètes ?",
  "pages": [
   {
-   "texte": "Quand on écrit, on pense à son lecteur : le message doit être clair et bien orthographié.",
+   "texte": "Le lion dort. Le lion se lève. Le lion mange. Vous ne trouvez pas que je me répète ?",
    "dessin": {
-    "type": "image",
-    "src": 115
+    "type": "mots",
+    "mots": [
+     "le lion",
+     "le lion",
+     "le lion"
+    ]
    }
   },
   {
-   "texte": "Pour ne pas répéter toujours le même mot, on utilise des synonymes ou des mots plus généraux : le lion, le félin, le carnivore, le roi de la savane.",
+   "texte": "Je change de mot : le félin, le carnivore, le roi de la savane. C'est bien plus joli !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Au lieu de",
+     "lignes": [
+      "le lion"
+     ]
+    },
+    "droite": {
+     "titre": "J'écris",
+     "lignes": [
+      "le félin",
+      "le roi de la savane"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "Pour relier mes phrases, j'utilise des petits mots : d'abord, ensuite, alors, enfin.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "d'abord",
+     "ensuite",
+     "alors",
+     "enfin"
+    ]
+   }
+  },
+  {
+   "texte": "À la fin, je relis tout : les accords, les majuscules et les points.",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "le lion",
-     "le félin",
-     "le carnivore",
-     "le roi de la savane"
+     "Les accords sont-ils faits ?",
+     "Une majuscule au début ?",
+     "Un point à la fin ?"
     ],
     "puces": true
    }
   },
   {
-   "texte": "On relie les phrases avec des connecteurs : d'abord, ensuite, alors, parce que, enfin. On prépare ses idées sur un brouillon.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "connecteurs",
-     "brouillon"
-    ]
-   }
-  },
-  {
-   "texte": "Un même mot peut avoir un sens propre et un sens figuré : on souffle ses bougies, mais on peut aussi souffler une réponse à un camarade !",
+   "texte": "Et vous, comment appelleriez-vous le chat sans dire « chat » ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Un autre mot pour « chat » ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Zéro répétition, bravo Léo !"
  },
  "carte": 115,
  "pays": "se",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-07-19"
 }

@@ -7,49 +7,69 @@
  "eleve": "jade",
  "titre": "Heures et minutes : calculer des durées",
  "badge": "Jade présente son cours",
- "accroche": "Heures et minutes : calculer des durées",
+ "accroche": "Un train peut-il arriver à 14 h 85 ?",
  "pages": [
   {
-   "texte": "Le train part à 9 h 45 et arrive à 11 h 20. Pour trouver la durée, j'avance par bonds sur une ligne du temps.",
+   "texte": "14 h 50 plus 35 minutes, ça fait 14 h 85 ? Impossible ! Une heure, c'est 60 minutes, pas 100.",
    "dessin": {
-    "type": "image",
-    "src": 454
+    "type": "compare",
+    "gauche": {
+     "titre": "Une heure",
+     "lignes": [
+      "60 minutes"
+     ]
+    },
+    "droite": {
+     "titre": "Pas du tout",
+     "lignes": [
+      "100 minutes"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "De 9 h 45 à 10 h : 15 minutes. De 10 h à 11 h : 1 heure. De 11 h à 11 h 20 : 20 minutes.",
+   "texte": "Mon truc : j'avance par bonds. 10 minutes pour aller à 15 h, puis encore 25 : il est 15 h 25 !",
    "dessin": {
-    "type": "image",
-    "src": 454,
-    "zoom": [
-     70,
-     45
+    "type": "etapes",
+    "lignes": [
+     "14 h 50",
+     "+ 10 min : 15 h",
+     "+ 25 min : 15 h 25"
     ]
    }
   },
   {
-   "texte": "En tout : 1 h et 15 + 20 = 35 minutes. Le voyage dure 1 h 35. Pour trouver l'heure de fin, j'ajoute la durée.",
+   "texte": "Pour une durée, c'est pareil. De 9 h 45 à 11 h 20, je saute d'heure ronde en heure ronde.",
+   "dessin": {
+    "type": "image"
+   }
+  },
+  {
+   "texte": "15 minutes, plus une heure, plus 20 minutes : le voyage dure 1 h 35 !",
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "15 + 20 = 35"
+     "9 h 45 → 10 h : 15 min",
+     "10 h → 11 h : 1 h",
+     "11 h → 11 h 20 : 20 min",
+     "en tout : 1 h 35"
     ]
    }
   },
   {
-   "texte": "Quand il est 14 heures, on dit aussi « deux heures de l'après-midi », car 14 - 12 = 2.",
+   "texte": "Et pour trouver l'heure de début, je recule ! Au fait, combien de temps dure notre récré ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Combien dure notre récré ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Toujours à l'heure, Jade !"
  },
  "carte": 454,
  "pays": "dj",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-23"
 }

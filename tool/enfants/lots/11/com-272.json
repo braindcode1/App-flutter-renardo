@@ -7,41 +7,51 @@
  "eleve": "zoe",
  "titre": "Le puzzle de la grotte",
  "badge": "Mon jeu préféré",
- "accroche": "Une peinture en morceaux",
+ "accroche": "Que cache cette grotte dans le noir ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Le puzzle de la grotte !",
+   "texte": "Il fait tout noir dans la grotte… J'allume ma lampe, et des peintures apparaissent sur la paroi !",
    "dessin": {
     "type": "question",
-    "texte": "Une peinture en morceaux"
+    "texte": "Que cache la paroi ?"
    }
   },
   {
-   "texte": "Une peinture en morceaux. On y joue dès 9 ans !",
+   "texte": "La lampe éclaire la paroi. Je regarde bien les peintures, puis je réponds aux questions.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Le puzzle de la grotte",
-     "Dès 9 ans"
-    ],
-    "puces": true
+     "La lampe éclaire",
+     "J'observe",
+     "Je réponds"
+    ]
+   }
+  },
+  {
+   "texte": "Ce jeu m'apprend à observer les détails, comme quand on explore une vraie grotte !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "observer",
+     "se souvenir",
+     "répondre"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "J'explore la grotte à la lampe !",
   "titre": "Le puzzle de la grotte",
-  "texte": "Une peinture en morceaux",
+  "texte": "J'observe les peintures, puis je réponds",
   "kit": "grotte-peinte",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Tu éclaires la Préhistoire, Zoé !"
  },
  "carte": 264,
  "pays": "mt",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-09-29"
 }

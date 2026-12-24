@@ -7,41 +7,56 @@
  "eleve": "zoe",
  "titre": "Cube et pyramide",
  "badge": "Mon jeu préféré",
- "accroche": "Deux solides à monter",
+ "accroche": "Qui suis-je ? J'ai 6 faces, comme un dé !",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Cube et pyramide !",
-   "dessin": {
-    "type": "question",
-    "texte": "Deux solides à monter"
-   }
-  },
-  {
-   "texte": "Deux solides à monter. On y joue dès 6 ans !",
+   "texte": "J'ai 6 faces, 12 arêtes et 8 sommets. Je ressemble à un dé. Qui suis-je ? Un cube !",
    "dessin": {
     "type": "liste",
     "lignes": [
-     "Cube et pyramide",
-     "Dès 6 ans"
+     "6 faces",
+     "12 arêtes",
+     "8 sommets"
     ],
     "puces": true
+   }
+  },
+  {
+   "texte": "J'écoute Riko, puis je touche le bon solide. S'il faut, je touche Riko pour réécouter.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "J'écoute",
+     "Je regarde les formes",
+     "Je touche le solide"
+    ]
+   }
+  },
+  {
+   "texte": "Pour trouver, je regarde les faces plates, les pointes… et aussi ce qui roule !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "les faces plates",
+     "les pointes",
+     "ce qui roule"
+    ]
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Venez chercher le bon solide !",
   "titre": "Cube et pyramide",
-  "texte": "Deux solides à monter",
+  "texte": "J'écoute Riko et je touche le bon solide.",
   "kit": "solides",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Bien vu, Zoé ! Un sans-faute !"
  },
  "carte": 257,
  "pays": "hr",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-05"
 }

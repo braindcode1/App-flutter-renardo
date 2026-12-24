@@ -7,50 +7,57 @@
  "eleve": "sofia",
  "titre": "La biodiversité et sa protection",
  "badge": "Sofia présente son cours",
- "accroche": "La biodiversité et sa protection",
+ "accroche": "Un hôtel… pour les insectes ?",
  "pages": [
   {
-   "texte": "La biodiversité, c'est la variété de tous les êtres vivants : plantes, animaux, champignons, micro-organismes.",
+   "texte": "La biodiversité, c'est la variété de tous les êtres vivants : plantes, animaux, champignons.",
    "dessin": {
-    "type": "image",
-    "src": 214
+    "type": "image"
    }
   },
   {
-   "texte": "Dans une mare, on trouve des grenouilles, des libellules, des nénuphars…",
+   "texte": "Chacun a sa place : l'abeille pollinise les fleurs, et le ver de terre aère le sol.",
    "dessin": {
-    "type": "image",
-    "src": 214,
-    "zoom": [
-     70,
-     45
-    ]
+    "type": "liste",
+    "lignes": [
+     "abeille : pollinise",
+     "hérisson : mange des limaces",
+     "ver de terre : aère le sol"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "Chaque espèce a sa place : l'abeille pollinise les fleurs, le hérisson mange des limaces, le ver de terre aère le sol.",
+   "texte": "Mais elle est menacée par la pollution et par la destruction des milieux de vie.",
+   "dessin": {
+    "type": "mot",
+    "mot": "biodiversité menacée"
+   }
+  },
+  {
+   "texte": "On peut agir : installer un nichoir ou un hôtel à insectes, et garder un coin d'herbes hautes !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "espèce",
-     "pollinise"
+     "un nichoir",
+     "un hôtel à insectes",
+     "des herbes hautes"
     ]
    }
   },
   {
-   "texte": "La France compte onze parcs nationaux. Le plus récent, le parc national de forêts, a été créé en 2019 entre la Champagne et la Bourgogne.",
+   "texte": "La France a aussi onze parcs nationaux pour protéger la nature. Et nous, on commence par quoi ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "On commence par quoi ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "La nature te dit merci, Sofia !"
  },
  "carte": 214,
  "pays": "sa",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-02-04"
 }

@@ -7,10 +7,19 @@
  "eleve": "kenji",
  "titre": "Azerbaïdjan",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Azerbaïdjan !",
+ "accroche": "Une colline où le feu brûle ?",
  "pages": [
   {
-   "texte": "Capitale : Bakou. On y parle : azéri.",
+   "texte": "Au pays du feu, du gaz brûle sur une colline ! Ce pays, c'est l'Azerbaïdjan.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "le pays du feu"
+    ]
+   }
+  },
+  {
+   "texte": "Il se trouve en Asie. Parmi ses voisins, il y a la Géorgie, l'Iran et la Turquie.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-az.webp",
@@ -18,31 +27,38 @@
    }
   },
   {
-   "texte": "On l'appelle « le pays du feu » : du gaz y brûle sur une colline.",
+   "texte": "Je découvre Bakou, sa capitale. Ici, on parle azéri.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Bakou",
-     "Asie"
-    ]
+    "type": "image",
+    "src": "assets/monde/capitale-az.webp",
+    "legende": "Bakou"
    }
   },
   {
-   "texte": "À table ! Plov, riz au safran.",
+   "texte": "Au dîner, on m'apporte du plov : c'est un riz au safran. Je le paie en manats !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Plov, riz au safran"
-    ]
+    "type": "liste",
+    "lignes": [
+     "Plat : le plov",
+     "Langue : l'azéri",
+     "Monnaie : le manat"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Il me reste à grimper au Bazardüzü, à 3 586 mètres. Prêts pour l'aventure ?",
+   "dessin": {
+    "type": "question",
+    "texte": "Prêts à grimper à 3 586 mètres ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Un voyage tout feu tout flamme !"
  },
  "carte": 512,
  "pays": "az",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-17"
 }

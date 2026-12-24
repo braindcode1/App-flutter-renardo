@@ -7,51 +7,63 @@
  "eleve": "jade",
  "titre": "Les jours et les mois",
  "badge": "Jade présente son cours",
- "accroche": "Les jours et les mois",
+ "accroche": "Quel jour de la semaine vient de la Lune ?",
  "pages": [
   {
-   "texte": "Une semaine a 7 jours : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.",
+   "texte": "Dans « lundi », il y a la Lune ! Et « mardi » vient de la planète Mars.",
    "dessin": {
-    "type": "image",
-    "src": 136
+    "type": "compare",
+    "gauche": {
+     "titre": "lundi",
+     "lignes": [
+      "vient de la Lune"
+     ]
+    },
+    "droite": {
+     "titre": "mardi",
+     "lignes": [
+      "vient de Mars"
+     ]
+    }
    }
   },
   {
-   "texte": "Une année a 12 mois, de janvier à décembre. Sur un calendrier, on lit la date : par exemple « mardi 3 mars ».",
+   "texte": "Une semaine a 7 jours, et une année a 12 mois. Tout ça tient dans un calendrier !",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "année",
-     "12 mois",
-     "calendrier"
+    "type": "image"
+   }
+  },
+  {
+   "texte": "Avec trois petits mots, je voyage dans le temps : hier, aujourd'hui, demain !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "hier",
+     "aujourd'hui",
+     "demain"
     ]
    }
   },
   {
-   "texte": "Hier, aujourd'hui, demain : ces mots disent si un jour est passé, présent ou à venir.",
+   "texte": "La grande aiguille est sur le 12 ? Alors, la petite aiguille montre l'heure pile.",
    "dessin": {
-    "type": "image",
-    "src": 136,
-    "zoom": [
-     30,
-     45
-    ]
+    "type": "mot",
+    "mot": "l'heure pile"
    }
   },
   {
-   "texte": "Le mot « lundi » vient de la Lune, et « mardi » de Mars, une planète.",
+   "texte": "Et vous, quel est votre jour préféré ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Ton jour préféré, c'est lequel ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Jade, tu es à l'heure ! Bravo !"
  },
  "carte": 136,
  "pays": "st",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-05-23"
 }

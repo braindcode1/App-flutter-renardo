@@ -7,54 +7,63 @@
  "eleve": "adam",
  "titre": "Masse et volume selon le matériau",
  "badge": "Adam présente son cours",
- "accroche": "Masse et volume selon le matériau",
+ "accroche": "Même taille, mais bien plus lourd ?",
  "pages": [
   {
-   "texte": "Voici trois cubes identiques de 2 cm d'arête. Ils ont le même volume : 2 × 2 × 2 = 8 cm³.",
+   "texte": "J'ai trois cubes de la même taille : deux centimètres de côté. Leur volume est donc le même.",
    "dessin": {
     "type": "calcul",
     "etapes": [
-     "2 × 2 × 2 = 8"
+     "2 × 2 × 2 = 8 cm³"
     ]
    }
   },
   {
-   "texte": "Mais leur masse est très différente !",
+   "texte": "Pourtant, le cube en fer pèse environ 63 g, celui en pin 4 g, et celui en liège 2 g !",
    "dessin": {
-    "type": "mot",
-    "mot": "masse",
-    "src": 521,
-    "zoom": [
-     70,
-     45
+    "type": "liste",
+    "lignes": [
+     "fer : environ 63 g",
+     "pin : environ 4 g",
+     "liège : environ 2 g"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Et si je prends deux cubes de fer, j'ai deux fois plus de volume, donc deux fois plus de masse.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "63 + 63 = 126 g"
     ]
    }
   },
   {
-   "texte": "Le cube en fer pèse environ 63 g, celui en pin, un bois léger, environ 4 g, et celui en liège environ 2 g.",
+   "texte": "Un kilo de plumes ou un kilo de plomb : lequel est le plus lourd ? Aucun ! Mais les plumes prennent plus de place.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "fer",
-     "pin",
-     "liège"
-    ]
-   }
-  },
-  {
-   "texte": "« Qu'est-ce qui est le plus lourd : un kilo de plumes ou un kilo de plomb ? » Ni l'un ni l'autre ! Mais les plumes prennent beaucoup plus de place.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
+    "type": "compare",
+    "gauche": {
+     "titre": "1 kg de plumes",
+     "lignes": [
+      "beaucoup de place"
+     ]
+    },
+    "droite": {
+     "titre": "1 kg de plomb",
+     "lignes": [
+      "peu de place"
+     ]
+    },
+    "signe": "="
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Tes idées pèsent lourd, Adam !"
  },
  "carte": 521,
  "pays": "sc",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-07"
 }

@@ -7,54 +7,73 @@
  "eleve": "leo",
  "titre": "Les sons et les lettres",
  "badge": "Léo présente son cours",
- "accroche": "Les sons et les lettres",
+ "accroche": "26 lettres pour 36 sons : comment on fait ?",
  "pages": [
   {
-   "texte": "Quand on parle, on fait des sons. Pour les écrire, on utilise des lettres.",
+   "texte": "Le français a 26 lettres, mais environ 36 sons. Il n'y a pas assez de lettres pour tout le monde !",
    "dessin": {
-    "type": "image",
-    "src": 100
+    "type": "compare",
+    "gauche": {
+     "titre": "Lettres",
+     "lignes": [
+      "26"
+     ]
+    },
+    "droite": {
+     "titre": "Sons",
+     "lignes": [
+      "environ 36"
+     ]
+    },
+    "signe": "≠"
    }
   },
   {
-   "texte": "Parfois, une seule lettre écrit un son : a, i, l, m.",
+   "texte": "Alors, parfois, deux lettres s'unissent pour un seul son : ou dans loup, ch dans chat, on dans bonbon.",
    "dessin": {
-    "type": "image",
-    "src": 100,
-    "zoom": [
-     70,
-     45
+    "type": "liste",
+    "lignes": [
+     "ou : loup",
+     "ch : chat",
+     "on : bonbon"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Avec les sons, on fabrique des syllabes : m et o font mo.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "m + o = mo",
+     "mo + to = moto"
     ]
    }
   },
   {
-   "texte": "Parfois, il faut deux lettres pour un seul son : ou dans loup, ch dans chat, on dans bonbon.",
+   "texte": "Et avec les syllabes, on fait des mots. Tapez dans vos mains avec moi : pa, pi, llon !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "lettres",
-     "deux lettres",
-     "loup",
-     "ch",
-     "chat",
-     "bonbon"
+     "pa",
+     "pi",
+     "llon"
     ]
    }
   },
   {
-   "texte": "En français, il y a 26 lettres mais environ 36 sons : c'est pour ça qu'on a besoin de groupes de lettres comme ou, ch ou on.",
+   "texte": "À vous ! Combien de fois tapez-vous dans vos mains pour le mot lapin ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "la-pin : combien de syllabes ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Bien entendu, Léo !"
  },
  "carte": 100,
  "pays": "ua",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-01-29"
 }

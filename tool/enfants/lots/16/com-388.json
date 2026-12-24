@@ -7,51 +7,75 @@
  "eleve": "lucia",
  "titre": "Vivre avec le risque : cyclones, inondations, séismes",
  "badge": "Lucía présente son cours",
- "accroche": "Vivre avec le risque : cyclones, inondations, séismes",
+ "accroche": "La terre tremble : quel est le bon réflexe ?",
  "pages": [
   {
-   "texte": "Un aléa, c'est un phénomène naturel qui peut se produire : un séisme, un cyclone, une inondation.",
+   "texte": "On ne peut pas empêcher un séisme ou un cyclone. Mais on peut se préparer !",
    "dessin": {
-    "type": "image",
-    "src": 538
+    "type": "liste",
+    "lignes": [
+     "bâtiments solides",
+     "prévenir les gens",
+     "s'entraîner à l'école"
+    ],
+    "puces": true
    }
   },
   {
-   "texte": "Il y a un risque quand des personnes ou des maisons peuvent être touchées.",
+   "texte": "Pendant un séisme, je m'abrite sous un meuble solide, loin des fenêtres. Je ne cours pas dehors.",
    "dessin": {
     "type": "mot",
-    "mot": "risque",
-    "src": 538,
-    "zoom": [
-     70,
-     45
+    "mot": "sous un meuble solide"
+   }
+  },
+  {
+   "texte": "Pendant une inondation, je monte en hauteur. Je ne vais jamais dans l'eau, ni dans une cave.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Oui",
+     "lignes": [
+      "monter en hauteur"
+     ]
+    },
+    "droite": {
+     "titre": "Non",
+     "lignes": [
+      "aller dans l'eau",
+      "descendre à la cave"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Pendant un cyclone, je reste dans un bâtiment solide jusqu'à la fin de l'alerte.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "L'alerte commence",
+     "Je reste à l'abri",
+     "L'alerte est finie"
     ]
    }
   },
   {
-   "texte": "On ne peut pas empêcher un séisme, mais on peut se préparer : construire des bâtiments solides, prévenir la population, s'entraîner à l'école.",
+   "texte": "Au Japon, les élèves font souvent des exercices. Et dans tous les cas, j'écoute les adultes !",
    "dessin": {
     "type": "mots",
     "mots": [
-     "se préparer",
-     "séisme"
+     "exercices",
+     "consignes",
+     "adultes"
     ]
-   }
-  },
-  {
-   "texte": "Le Japon connaît beaucoup de séismes. Les élèves y font souvent des exercices, et de nombreux immeubles sont construits pour bouger sans tomber.",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Exposé qui peut sauver, merci Lucía !"
  },
  "carte": 538,
  "pays": "am",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-01-23"
 }

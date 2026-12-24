@@ -7,41 +7,73 @@
  "eleve": "lucia",
  "titre": "Échec et mat, à emporter",
  "badge": "Mon jeu préféré",
- "accroche": "Protège ton roi !",
+ "accroche": "Comment piéger un roi ?",
  "pages": [
   {
-   "texte": "Aujourd'hui, je vous montre un jeu de l'école de Riko : Échec et mat, à emporter !",
+   "texte": "Le roi noir se croit bien tranquille… Mais je joue les blancs, et j'ai un plan !",
    "dessin": {
-    "type": "question",
-    "texte": "Protège ton roi !"
+    "type": "mots",
+    "mots": [
+     "roi",
+     "dame",
+     "tour",
+     "fou",
+     "cavalier",
+     "pion"
+    ]
    }
   },
   {
-   "texte": "Protège ton roi ! On y joue dès 8 ans !",
+   "texte": "Je touche une pièce blanche, puis la case où elle va. Il faut trouver le coup qui gagne.",
    "dessin": {
-    "type": "liste",
+    "type": "etapes",
     "lignes": [
-     "Échec et mat, à emporter",
-     "Dès 8 ans"
-    ],
-    "puces": true
+     "Une pièce blanche",
+     "Une case",
+     "Échec et mat !"
+    ]
+   }
+  },
+  {
+   "texte": "Échec et mat, ça veut dire que le roi est attaqué et qu'il ne peut plus s'échapper !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Échec",
+     "lignes": [
+      "le roi est attaqué"
+     ]
+    },
+    "droite": {
+     "titre": "Échec et mat",
+     "lignes": [
+      "il ne peut plus fuir"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Le secret ? Regarder tout l'échiquier avant de jouer. Un bon coup, ça se prépare !",
+   "dessin": {
+    "type": "question",
+    "texte": "Quel est le coup gagnant ?"
    }
   }
  ],
  "jeu": {
-  "intro": "J'y joue avec Riko !",
+  "intro": "Les blancs jouent… et gagnent !",
   "titre": "Échec et mat, à emporter",
-  "texte": "Protège ton roi !",
+  "texte": "Trouvez le coup qui met le roi noir mat",
   "kit": "echec-et-mat",
   "debut": 9,
   "duree": 8
  },
  "bravo": {
-  "texte": "Tu apprends en jouant !"
+  "texte": "Échec et mat, bravo Lucía !"
  },
  "carte": 124,
  "pays": "bn",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-22"
 }

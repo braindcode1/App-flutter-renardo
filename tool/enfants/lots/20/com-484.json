@@ -7,53 +7,53 @@
  "eleve": "jade",
  "titre": "Le diagramme circulaire",
  "badge": "Jade présente son cours",
- "accroche": "Le diagramme circulaire",
+ "accroche": "Un camembert… en mathématiques ?",
  "pages": [
   {
-   "texte": "Un diagramme circulaire ressemble à une tarte coupée en parts. Le disque entier montre le total.",
+   "texte": "J'ai apporté un camembert, mais il ne se mange pas ! Son vrai nom : le diagramme circulaire.",
    "dessin": {
-    "type": "image",
-    "src": 457
+    "type": "image"
    }
   },
   {
-   "texte": "Chaque part, ou secteur, montre une réponse : plus la part est grande, plus la réponse est fréquente.",
+   "texte": "Le disque entier, c'est le total : 24 élèves. Plus une part est grande, plus la réponse est fréquente.",
    "dessin": {
     "type": "mot",
-    "mot": "secteur",
-    "src": 457,
-    "zoom": [
-     70,
-     45
+    "mot": "le total"
+   }
+  },
+  {
+   "texte": "La moitié vient à pied. La moitié de 24, ça fait 12 élèves !",
+   "dessin": {
+    "type": "parts",
+    "total": 2,
+    "prises": 1
+   }
+  },
+  {
+   "texte": "Un quart vient à vélo : 6 élèves. Le dernier quart se partage entre le bus et la voiture.",
+   "dessin": {
+    "type": "calcul",
+    "etapes": [
+     "24 ÷ 4 = 6 à vélo",
+     "6 ÷ 2 = 3 en bus",
+     "et 3 en voiture"
     ]
    }
   },
   {
-   "texte": "Exemple : 24 élèves disent comment ils viennent à l'école. La moitié du disque est verte : à pied.",
-   "dessin": {
-    "type": "mot",
-    "mot": "moitié",
-    "src": 457,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "On l'appelle aussi « camembert », comme le fromage rond ! C'est un petit surnom, le vrai nom est diagramme circulaire.",
+   "texte": "Je vérifie : 12, plus 6, plus 3, plus 3… 24 ! Et dans notre classe, ça donnerait quoi ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Et dans notre classe ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Une belle part de bravo, Jade !"
  },
  "carte": 457,
  "pays": "ss",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-04-28"
 }

@@ -7,50 +7,61 @@
  "eleve": "lucia",
  "titre": "D'où vient l'eau du robinet ?",
  "badge": "Lucía présente son cours",
- "accroche": "D'où vient l'eau du robinet ?",
+ "accroche": "D'où vient l'eau de mon verre ?",
  "pages": [
   {
-   "texte": "L'eau du robinet fait un long voyage.",
+   "texte": "J'ouvre le robinet, et l'eau coule. Mais avant, elle a fait un très long voyage !",
    "dessin": {
-    "type": "image",
-    "src": 529
+    "type": "image"
    }
   },
   {
-   "texte": "1. Le captage : on la pompe dans une rivière, un lac ou une nappe souterraine, une réserve d'eau cachée dans les roches.",
+   "texte": "On la pompe, on la nettoie à l'usine, puis elle attend dans un réservoir. Ensuite, elle file chez moi !",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Le captage",
+     "L'usine",
+     "Le réservoir",
+     "Les tuyaux"
+    ]
+   }
+  },
+  {
+   "texte": "En France, une grande partie de cette eau vient du sous-sol : environ deux tiers !",
+   "dessin": {
+    "type": "parts",
+    "total": 3,
+    "prises": 2
+   }
+  },
+  {
+   "texte": "L'eau sale repart dans les égouts. On la nettoie à la station d'épuration, puis elle rejoint la rivière.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "L'évier",
+     "Les égouts",
+     "La station d'épuration",
+     "La rivière"
+    ]
+   }
+  },
+  {
+   "texte": "Chez elle, une personne utilise environ 150 litres d'eau par jour. Et vous, où en utilisez-vous le plus ?",
    "dessin": {
     "type": "mots",
     "mots": [
-     "captage",
-     "nappe souterraine"
+     "150 litres par jour"
     ]
-   }
-  },
-  {
-   "texte": "En France, environ deux tiers de l'eau du robinet viennent du sous-sol.",
-   "dessin": {
-    "type": "image",
-    "src": 529,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "En France, une personne utilise chez elle environ 150 litres d'eau par jour : douche, toilettes, vaisselle, lessive, cuisine…",
-   "dessin": {
-    "type": "question",
-    "texte": "Tu le savais ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Clair comme de l'eau, Lucía !"
  },
  "carte": 529,
  "pays": "is",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-29"
 }

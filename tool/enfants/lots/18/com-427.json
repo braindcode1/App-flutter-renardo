@@ -7,10 +7,10 @@
  "eleve": "sofia",
  "titre": "Finlande",
  "badge": "Je découvre le monde",
- "accroche": "Direction : Finlande !",
+ "accroche": "Le pays où le sauna est une tradition : la Finlande !",
  "pages": [
   {
-   "texte": "Capitale : Helsinki. On y parle : finnois, suédois.",
+   "texte": "Bienvenue en Finlande, en Europe ! Ses voisins sont la Norvège, la Suède et la Russie.",
    "dessin": {
     "type": "image",
     "src": "assets/monde/pays-fi.webp",
@@ -18,31 +18,53 @@
    }
   },
   {
-   "texte": "Le sauna y est une tradition nationale.",
+   "texte": "Je vous emmène à Helsinki, la capitale. On y entend du finnois et du suédois.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Helsinki",
-     "Europe"
+    "type": "image",
+    "src": "assets/monde/capitale-fi.webp",
+    "legende": "Helsinki"
+   }
+  },
+  {
+   "texte": "Là-bas, le sauna est une tradition nationale. Et après, un bon bol de soupe de saumon !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Tradition : le sauna",
+     "Plat : la soupe de saumon"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "La Finlande est indépendante depuis 1917. On y paie en euros, comme chez nous !",
+   "dessin": {
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1917",
+      "texte": "la Finlande est indépendante"
+     },
+     {
+      "date": "Aujourd'hui",
+      "texte": "on y paie en euros"
+     }
     ]
    }
   },
   {
-   "texte": "À table ! Soupe de saumon.",
+   "texte": "C'est un grand pays : seulement 1,6 fois plus petit que la France. Qui vient au sauna avec moi ?",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "Soupe de saumon"
-    ]
+    "type": "question",
+    "texte": "Sauna ou soupe de saumon ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Un vrai globe-trotteur !"
+  "texte": "Chaud devant, bravo Sofia !"
  },
  "carte": 547,
  "pays": "fi",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-02"
 }

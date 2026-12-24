@@ -7,50 +7,71 @@
  "eleve": "leo",
  "titre": "Comprendre un texte documentaire",
  "badge": "Léo présente son cours",
- "accroche": "Comprendre un texte documentaire",
+ "accroche": "« Frugivore » : comment deviner ce mot ?",
  "pages": [
   {
-   "texte": "Un texte documentaire donne des informations sur le monde.",
-   "dessin": {
-    "type": "image",
-    "src": 112
-   }
-  },
-  {
-   "texte": "Les titres, les sous-titres et les paragraphes aident à trouver ce qu'on cherche.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "titres",
-     "sous-titres",
-     "paragraphes"
-    ]
-   }
-  },
-  {
-   "texte": "Quand on rencontre un mot inconnu, on cherche des indices.",
-   "dessin": {
-    "type": "mots",
-    "mots": [
-     "mot inconnu",
-     "indices"
-    ]
-   }
-  },
-  {
-   "texte": "Un animal qui mange de la viande est carnivore ; un animal qui mange des plantes est herbivore : la fin « vore » veut dire « qui mange ».",
+   "texte": "La chauve-souris géante d'Inde est frugivore. Au secours, je ne connais pas ce mot !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Frugivore, ça veut dire quoi ?"
+   }
+  },
+  {
+   "texte": "Je lis la suite : elle se nourrit surtout de mangues, de figues et de bananes. Un indice !",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "mangues",
+     "figues",
+     "goyaves",
+     "bananes"
+    ]
+   }
+  },
+  {
+   "texte": "Et dans « frugivore », j'entends presque « fruit ». Il mange donc des fruits, cet animal !",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "frugivore",
+     "lignes": [
+      "ressemble à fruit"
+     ]
+    },
+    "droite": {
+     "titre": "Le sens",
+     "lignes": [
+      "qui mange des fruits"
+     ]
+    },
+    "signe": "→"
+   }
+  },
+  {
+   "texte": "La fin « vore » veut dire « qui mange ». Un carnivore mange de la viande, un herbivore, des plantes.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "carnivore : de la viande",
+     "herbivore : des plantes",
+     "frugivore : des fruits"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Dans un documentaire, les titres aident aussi. Et pour vérifier, on ouvre le dictionnaire !",
+   "dessin": {
+    "type": "mot",
+    "mot": "le dictionnaire"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Mot mystère résolu, Léo !"
  },
  "carte": 112,
  "pays": "mv",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-06-21"
 }

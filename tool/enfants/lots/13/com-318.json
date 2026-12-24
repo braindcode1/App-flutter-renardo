@@ -7,53 +7,55 @@
  "eleve": "rayan",
  "titre": "Van Gogh et les tournesols",
  "badge": "Rayan présente son cours",
- "accroche": "Van Gogh et les tournesols",
+ "accroche": "Des fleurs peintes pour la chambre d'un ami !",
  "pages": [
   {
-   "texte": "Vincent van Gogh est un peintre né aux Pays-Bas en 1853.",
+   "texte": "Vincent van Gogh est un peintre né aux Pays-Bas en 1853. Il a vécu à Arles, en Provence.",
    "dessin": {
-    "type": "image",
-    "src": 265
-   }
-  },
-  {
-   "texte": "Il a vécu en France, notamment à Arles, en Provence, où le soleil est très lumineux.",
-   "dessin": {
-    "type": "mot",
-    "mot": "Arles",
-    "src": 265,
-    "zoom": [
-     70,
-     45
+    "type": "frise",
+    "dates": [
+     {
+      "date": "1853",
+      "texte": "naissance aux Pays-Bas"
+     },
+     {
+      "date": "Plus tard",
+      "texte": "il peint à Arles"
+     }
     ]
    }
   },
   {
-   "texte": "Là-bas, il a peint plusieurs tableaux de tournesols dans un vase.",
+   "texte": "Là-bas, il a peint des tournesols dans un vase. Le jaune est partout : citron, or, orangé !",
    "dessin": {
-    "type": "mot",
-    "mot": "tournesols dans un vase",
-    "src": 265,
-    "zoom": [
-     30,
-     45
+    "type": "mots",
+    "mots": [
+     "jaune citron",
+     "jaune d'or",
+     "orangé"
     ]
    }
   },
   {
-   "texte": "Van Gogh a peint ses tournesols à Arles pour décorer la chambre de son ami peintre, Paul Gauguin, qui venait le rejoindre.",
+   "texte": "Il posait la peinture en épaisseur. On croirait presque toucher les pétales !",
+   "dessin": {
+    "type": "mot",
+    "mot": "peinture épaisse"
+   }
+  },
+  {
+   "texte": "Et vous savez quoi ? Ces tableaux devaient décorer la chambre de son ami Paul Gauguin.",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Et vous, quel tableau pour un ami ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Exposé lumineux, Rayan !"
  },
  "carte": 265,
  "pays": "co",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-14"
 }

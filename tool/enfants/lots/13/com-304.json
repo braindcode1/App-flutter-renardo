@@ -7,52 +7,50 @@
  "eleve": "leo",
  "titre": "Le point et la majuscule",
  "badge": "Léo présente son cours",
- "accroche": "Le point et la majuscule",
+ "accroche": "Une phrase, c'est comme un petit train !",
  "pages": [
   {
-   "texte": "Une phrase ressemble à un petit train. Devant, il y a une grande lettre : la majuscule.",
+   "texte": "Pour moi, une phrase est un petit train. Devant, il y a une majuscule ; derrière, un point.",
    "dessin": {
-    "type": "image",
-    "src": 409
+    "type": "image"
    }
   },
   {
-   "texte": "Derrière, il y a un point : le train s'arrête. Lis ces mots : « le chat dort il est fatigué ».",
-   "dessin": {
-    "type": "mot",
-    "mot": "point",
-    "src": 409,
-    "zoom": [
-     70,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "C'est difficile, car tout est collé !",
-   "dessin": {
-    "type": "image",
-    "src": 409,
-    "zoom": [
-     30,
-     45
-    ]
-   }
-  },
-  {
-   "texte": "Les noms de villes et de pays prennent aussi une majuscule : Paris, Lyon, la France.",
+   "texte": "Écoutez : « le chat dort il est fatigué ». Tout est collé, c'est difficile à lire !",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "le chat dort il est fatigué"
+   }
+  },
+  {
+   "texte": "En fait, il y a deux phrases. Quand l'idée est finie, ma voix descend et je mets un point.",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "Le chat dort.",
+     "Il est fatigué."
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Les prénoms, les villes et les pays ont aussi leur majuscule, même au milieu d'une phrase.",
+   "dessin": {
+    "type": "mots",
+    "mots": [
+     "Léa",
+     "Paris",
+     "Lyon",
+     "la France"
+    ]
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Phrase parfaite, Léo. Point final !"
  },
  "carte": 409,
  "pays": "pt",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-10-31"
 }

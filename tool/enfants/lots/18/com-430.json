@@ -7,51 +7,70 @@
  "eleve": "jade",
  "titre": "La symétrie",
  "badge": "Jade présente son cours",
- "accroche": "La symétrie",
+ "accroche": "Peut-on dessiner comme un miroir ?",
  "pages": [
   {
-   "texte": "Dans une symétrie axiale, chaque point a son symétrique de l'autre côté de l'axe, à la même distance, sur une ligne perpendiculaire à l'axe.",
-   "dessin": {
-    "type": "image",
-    "src": 175
-   }
-  },
-  {
-   "texte": "Sur un quadrillage, avec un axe vertical ou horizontal, on compte les carreaux.",
+   "texte": "Un miroir retourne mon image, mais garde sa forme et sa taille. La symétrie, c'est pareil !",
    "dessin": {
     "type": "mot",
-    "mot": "axe",
-    "src": 175,
-    "zoom": [
-     70,
-     45
-    ]
+    "mot": "symétrie"
    }
   },
   {
-   "texte": "Avec un axe oblique (en diagonale des carreaux), on compte en suivant les diagonales.",
+   "texte": "Au milieu, il y a une ligne : l'axe. Chaque point a son double de l'autre côté, à la même distance.",
    "dessin": {
-    "type": "mots",
-    "mots": [
-     "axe",
-     "oblique"
+    "type": "compare",
+    "gauche": {
+     "titre": "À gauche",
+     "lignes": [
+      "3 carreaux de l'axe"
+     ]
+    },
+    "droite": {
+     "titre": "À droite",
+     "lignes": [
+      "3 carreaux de l'axe"
+     ]
+    },
+    "signe": "="
+   }
+  },
+  {
+   "texte": "Sur un quadrillage, c'est facile : je compte les carreaux jusqu'à l'axe, et je recompte après.",
+   "dessin": {
+    "type": "etapes",
+    "lignes": [
+     "Je compte",
+     "Je passe l'axe",
+     "Je recompte"
     ]
    }
   },
   {
-   "texte": "Beaucoup de monuments, comme les châteaux de la Loire, ont une façade symétrique.",
+   "texte": "Attention, l'axe n'est pas toujours vertical : il peut être horizontal, ou même en diagonale !",
+   "dessin": {
+    "type": "liste",
+    "lignes": [
+     "vertical",
+     "horizontal",
+     "oblique"
+    ],
+    "puces": true
+   }
+  },
+  {
+   "texte": "Beaucoup de châteaux de la Loire ont une façade symétrique. Et votre maison ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Votre maison est-elle symétrique ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Un exposé bien équilibré, Jade !"
  },
  "carte": 175,
  "pays": "jp",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2028-03-05"
 }

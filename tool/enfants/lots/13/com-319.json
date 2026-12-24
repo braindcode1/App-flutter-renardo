@@ -7,52 +7,67 @@
  "eleve": "kenji",
  "titre": "Je m'échauffe",
  "badge": "Kenji présente son cours",
- "accroche": "Je m'échauffe",
+ "accroche": "Pourquoi trottiner avant de sprinter ?",
  "pages": [
   {
-   "texte": "Avant de faire du sport, on s'échauffe.",
+   "texte": "Avant le sport, je m'échauffe. Mes muscles deviennent plus chauds et plus souples.",
    "dessin": {
-    "type": "image",
-    "src": 337
+    "type": "image"
    }
   },
   {
-   "texte": "L'échauffement prépare le corps : le cœur bat plus vite, les muscles deviennent plus chauds et plus souples.",
+   "texte": "Je commence doucement : je marche, puis je trottine. Je tourne les chevilles et les épaules, et je finis par des sauts.",
    "dessin": {
-    "type": "image",
-    "src": 337,
-    "zoom": [
-     70,
-     45
+    "type": "etapes",
+    "lignes": [
+     "marcher",
+     "trottiner",
+     "tourner les chevilles",
+     "petits sauts"
     ]
    }
   },
   {
-   "texte": "Sans échauffement, on risque de se faire mal. On commence doucement : on marche, puis on trottine.",
+   "texte": "Un bon échauffement dure environ dix minutes. Sans lui, on risque de se faire mal !",
    "dessin": {
-    "type": "mot",
-    "mot": "doucement",
-    "src": 337,
-    "zoom": [
-     30,
-     45
+    "type": "mots",
+    "mots": [
+     "dix minutes"
     ]
    }
   },
   {
-   "texte": "Le cœur est un muscle : quand tu cours, il bat plus vite pour envoyer plus de sang à tes muscles.",
+   "texte": "Le cœur est un muscle : quand on court, il bat plus vite pour envoyer plus de sang.",
+   "dessin": {
+    "type": "compare",
+    "gauche": {
+     "titre": "Au calme",
+     "lignes": [
+      "le cœur bat moins vite"
+     ]
+    },
+    "droite": {
+     "titre": "En course",
+     "lignes": [
+      "le cœur bat plus vite"
+     ]
+    },
+    "signe": "≠"
+   }
+  },
+  {
+   "texte": "Et après l'effort ? On marche et on respire lentement. Qui s'échauffe avec moi ?",
    "dessin": {
     "type": "question",
-    "texte": "Tu le savais ?"
+    "texte": "Qui s'échauffe avec moi ?"
    }
   }
  ],
  "bravo": {
-  "texte": "Ton exposé est super clair !"
+  "texte": "Quelle énergie, Kenji !"
  },
  "carte": 337,
  "pays": "tg",
- "relu": false,
- "controle": "auto",
+ "relu": true,
  "date": "2027-11-15"
 }
