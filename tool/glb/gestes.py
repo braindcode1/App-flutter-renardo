@@ -1,15 +1,21 @@
 """Plus de 120 gestes, calculés pour chaque personnage : mains et pieds visent un point (bouche, hanche, sol…)."""
+from math import sqrt
 import numpy as np
-from corps import norme, rx, ry, rz, champ, gradient, pas
+from corps import rx, ry, rz, champ, gradient, pas
 from personnage import quat, MORPHS
 IPS = 12
+
+_SIX = np.concatenate([np.eye(3), -np.eye(3)])*.004
+def croix(a, b): return np.array([a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]])
+def long(v): return sqrt(v[0]*v[0]+v[1]*v[1]+v[2]*v[2])
+def norme(v): return v/(long(v)+1e-9)
 
 class Rig:
     def __init__(s, f, X, sq):
         s.f, s.P, s.noms, s.V = f, X['P'], X['noms'], [v for v in X['V'] if v.os in ('Head', 'Hips', 'Spine', 'Spine1', 'Spine2', 'Neck')]; P = s.P; s.R0 = {n: sq['R'].get(n, np.eye(3)) for n in s.noms}; s.par = dict(sq['parent'])
         for a in ('Oeil', 'Paupiere', 'Sourcil'):
             for b in 'GD': s.par[a+b] = 'Head'
-        s.A = np.linalg.norm(P['LeftForeArm']-P['LeftArm'])+np.linalg.norm(P['LeftHand']-P['LeftForeArm']); s.J = np.linalg.norm(P['LeftLeg']-P['LeftUpLeg'])+np.linalg.norm(P['LeftFoot']-P['LeftLeg'])
+        s.A = long(P['LeftForeArm']-P['LeftArm'])+long(P['LeftHand']-P['LeftForeArm']); s.J = long(P['LeftLeg']-P['LeftUpLeg'])+long(P['LeftFoot']-P['LeftLeg'])
         x, y, z, a, b, c = f['tete']; bx, by, bw = f['bouche']; ex, ey, re = f['yeux']; e = P['LeftArm']; A = s.A; h = P['Hips']; av = z+c*.9; v = f.get('ventre', (.075, .1, .07)); S = lambda *k: e+A*np.array(k)
         s.L = dict(repos=S(.42, -.86, .16), hanche=np.array([v[0]*1.05, h[1]+.05, .03]), coeur=np.array([.035, P['Spine2'][1], v[2]+.05]), ventre=np.array([.05, h[1]+.06, v[2]+.05]), bouche=np.array([bw*.9, by-.005, av+.03]), menton=np.array([.02, by-bw*1.3, av+.02]), joue=np.array([a*.95, by+.02, z+c*.55]),
             yeux=np.array([ex, ey, av+.035]), front=np.array([a*.45, ey+re*1.6, av+.01]), oreille=np.array([a*1.25, ey+.02, z]), tete=np.array([a*.75, y+b*.85, z+.03]), devant=S(-.1, -.12, .97), dedans=S(-.55, -.25, .82), haut=S(.72, .72, .12), ciel=S(.45, .92, .1), cote=S(.99, .02, .08), offre=S(.42, -.32, .78), paume=S(.72, -.22, .62), bas=S(.25, -.95, .3), dos=S(.15, -.72, -.45), porte=S(-.32, -.38, .80), vole=S(.98, .25, -.05), sol=S(.05, -1.4, .55), tambour=S(-.1, -.55, .72), croise=S(-1.0, -.35, .55))
@@ -25,9 +31,9 @@ class Rig:
         def suit(n):
             a = par.get(n); D[n] = D[a]@E.get(n, np.eye(3)); Q[n] = Q[a]+D[a]@(P[n]-P[a])
             if n[:7] == 'Sourcil': Q[n] = Q[n]+D[a]@np.array([0, (g('b')*.42-g('fr')*.22)*s.f['yeux'][2], 0])
-        def cadre(d, pole): d = norme(d); k = norme(np.cross(d, pole)); return np.stack([d, np.cross(k, d), k], 1)
+        def cadre(d, pole): d = norme(d); k = norme(croix(d, pole)); return np.stack([d, croix(k, d), k], 1)
         def deux(a, m, e, but, pole, pb):
-            A = Q[a]; l1, l2 = np.linalg.norm(P[m]-P[a]), np.linalg.norm(P[e]-P[m]); v = but-A; r = np.linalg.norm(v); r2 = np.clip(r, abs(l1-l2)+.004, (l1+l2)*.997); u = v/(r+1e-9)
+            A = Q[a]; l1, l2 = long(P[m]-P[a]), long(P[e]-P[m]); v = but-A; r = long(v); r2 = np.clip(r, abs(l1-l2)+.004, (l1+l2)*.997); u = v/(r+1e-9)
             c = np.clip((l1*l1+r2*r2-l2*l2)/(2*l1*r2), -1, 1); w = norme(pole-u*(pole@u)); M = A+l1*(u*c+w*np.sqrt(1-c*c)); B = A+u*r2
             D[a] = cadre(M-A, w)@cadre(P[m]-P[a], pb).T; Q[m] = M; D[m] = cadre(B-M, w)@cadre(P[e]-P[m], pb).T; Q[e] = B
         for n in s.noms:
@@ -40,14 +46,15 @@ class Rig:
                 r = s.f.get('main', .034)*1.05
                 for _ in range(3):
                     d = champ(s.V, loc[None])[0]
-                    if d < r: loc = loc+gradient(s.V, loc[None])[0]*(r-d)
+                    if d >= r: break
+                    q = champ(s.V, loc+_SIX); loc = loc+norme(q[:3]-q[3:])*(r-d)
             hd = p.get('_tete', 0); T = 'Spine2'; but = Q[T]+D[T]@(loc-P[T])
             if hd: but = but*(1-hd)+hd*(Q['Head']+D['Head']@(loc-P['Head']))
             pole = D['Spine2']@(np.array([.62, -.62+g(k+'c'), -.55])*m); D[c+'Shoulder'] = D['Spine2']; Q[c+'Shoulder'] = Q['Spine2']+D['Spine2']@(P[c+'Shoulder']-P['Spine2']); Q[c+'Arm'] = Q['Spine2']+D['Spine2']@(P[c+'Arm']-P['Spine2'])
             deux(c+'Arm', c+'ForeArm', c+'Hand', but, pole, np.array([.1*sg, .1, -1.])); ax = norme(P[c+'Hand']-P[c+'ForeArm']); from_ = lambda v, a: _axe(v, a)
-            D[c+'Hand'] = D[c+'ForeArm']@from_(ax, sg*g(k+'r'))@from_(norme(np.cross(ax, [0, 0, 1])), -sg*0+g(k+'w'))@from_(np.array([0, 0, 1.]), -sg*g(k+'v'))
+            D[c+'Hand'] = D[c+'ForeArm']@from_(ax, sg*g(k+'r'))@from_(norme(croix(ax, [0, 0, 1])), -sg*0+g(k+'w'))@from_(np.array([0, 0, 1.]), -sg*g(k+'v'))
             for n in ('Index', 'Middle', 'Ring', 'Thumb'):
-                pl = g(k+'d')+(g(k+'i') if n == 'Index' else g(k+'p') if n == 'Thumb' else 0); u = norme(P[f'{c}Hand{n}2']-P[f'{c}Hand{n}1']); h = norme(np.cross(ax, [0, 0, 1.])) if n != 'Thumb' else ax*sg
+                pl = g(k+'d')+(g(k+'i') if n == 'Index' else g(k+'p') if n == 'Thumb' else 0); u = norme(P[f'{c}Hand{n}2']-P[f'{c}Hand{n}1']); h = norme(croix(ax, [0, 0, 1.])) if n != 'Thumb' else ax*sg
                 aa = np.array([0, 0, -sg*1.]) if n != 'Thumb' else np.array([0, 0, -sg*.6])
                 for i, q in ((1, 1.05), (2, 1.15)): N = f'{c}Hand{n}{i}'; a = par[N]; D[N] = D[a]@from_(aa, pl*q); Q[N] = Q[a]+D[a]@(P[N]-P[a])
             H = Q['Hips']; Q[c+'UpLeg'] = H+D['Hips']@(P[c+'UpLeg']-P['Hips']); off = np.array([sg*g(k+'fx'), g(k+'fy'), g(k+'fz')])*s.J; rl = p.get('_libre', 0)

@@ -121,7 +121,7 @@ def fabriquer(f, noms_os):
                 for i in (-1, 0, 1):
                     xx = s*bw*1.15; yy = a-b*.9+i*.010; z, _ = face(xx, yy); x = np.linspace(0, 1, 7)[:, None]; B.plus(*tube(np.array([xx, yy, z])+x*[s*.105, i*.022, .012]+x*x*[0, -.018, -.03], .0011*(1-.7*x[:, 0]), 4), lin(hexa(f.get('c_moustache', 'e8e0d8'))), 'Head')
     ctx = dict(f=f, P=P, V=V, D=D, B=N, face=face, coul=coul, noms=noms, pos=pos, nr=nr, tri=tri, j=j, w=w)
-    if not veg or f.get('poils'): poils(ctx)
+    if (not veg or f.get('poils')) and not f.get('lisse'): poils(ctx)
     for g in f.get('details', ()): g(ctx)
     return dict(C=C.fin(), D=D.fin(), B=B.fin(), E=E.fin(), N=N.fin() if N.k else None, img=img, rel=rel, oeil=oeil_image(hexa(f['iris'][0]), hexa(f['iris'][1])), P=P, noms=noms, V=V)
 

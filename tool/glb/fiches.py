@@ -70,15 +70,18 @@ def robe(c='c9b2ea', c2='f3eaff', y=.310, L=.125, r=.066, R=.135, n=9, forme='ju
         k = np.clip(.72+.22*(on.ravel()+1)/2+.15*Vv.ravel(), 0, 1.1); bord = (Vv.ravel() > .86); C = np.where(bord[:, None], lin(H(c2)), lin(H(c)))*k[:, None]; N = x['noms']; m = len(p)
         g_ = (np.abs(p[:, 0])/(R)*.5)*Vv.ravel(); j = np.zeros((m, 4), int); w = np.zeros((m, 4)); j[:, 0] = N.index('Hips'); j[:, 1] = N.index('LeftUpLeg'); j[:, 2] = N.index('RightUpLeg'); av = .42*Vv.ravel()*pas(-.6, .8, p[:, 2]/R); w[:, 1] = av*pas(-.3, .7, p[:, 0]/R); w[:, 2] = av*pas(-.3, .7, -p[:, 0]/R); w[:, 0] = 1-w[:, 1]-w[:, 2]
         x['D'].plus(p, nn, t, C.clip(0, 1), j=j, w=w); x['D'].plus(p-nn*.002, -nn, t[:, ::-1], (C*.6).clip(0, 1), j=j, w=w)
+    g.tenue = 1
     return g
 def anneau(y, r, rp, c, os, z=1., n=0):
     def g(x):
         a = np.linspace(0, 2*np.pi, 41); P = np.stack([np.sin(a)*r, y+n*np.cos(a), np.cos(a)*r*z], -1); p, m, t = tube(P, rp, 8); x['D'].plus(p, m, t, lin(H(c)), os)
+    g.tenue = 1
     return g
 def foulard(c, y=.565, r=.082):
     def g(x):
         for k, (dy, rr, rp) in enumerate(((0, r, .021), (.018, r*.93, .019), (-.016, r*1.06, .017))): anneau(y+dy, rr, rp, c, 'Neck' if k == 1 else 'Spine2', .95, -.012)(x)
         for s, L in ((.35, .12), (-.15, .10)): p, n, t, v = feuille((.0, y-.012, r*1.02+.026), (s, -1, .30), (0, .3, 1), L, .07, .05, 0, 10, 7, .8); x['D'].plus(p, n, t, (lin(H(c))*v[:, None]).clip(0, 1), 'Spine2')
+    g.tenue = 1
     return g
 def cape(c='4f7a45', y=.42, L=.13, r=.055, R=.13, n=7, os='Spine2', ouvert=.55, broche='f2c14e'):
     def g(x):
@@ -86,6 +89,7 @@ def cape(c='4f7a45', y=.42, L=.13, r=.055, R=.13, n=7, os='Spine2', ouvert=.55, 
         if (nn*(p*[1, 0, 1])).sum() < 0: t = t[:, ::-1]; nn = -nn
         C = lin(H(c))*(.8+.25*(on.ravel()+1)/2)[:, None]; x['D'].plus(p, nn, t, C.clip(0, 1), os); x['D'].plus(p-nn*.002, -nn, t[:, ::-1], C*.6, os)
         if broche: p, m, t = sphere((0, y-.004, r*1.10), (.014, .014, .007), 14, 10); x['B'].plus(p, m, t, lin(H(broche)), os)
+    g.tenue = 1
     return g
 def boule(c, r, k, os, brillant=True, abs_=True):
     def g(x): p, n, t = sphere(np.array(c, float), r, 18, 12); x['B' if brillant else 'D'].plus(p, n, t, lin(H(k)), os)
@@ -101,6 +105,7 @@ def lunettes(c='7a4a2a', verre='c7b4f5'):
             z, _ = F(s*.062, y); q = np.array([s*.062, y, z+.012]); R = ry(s*.28)@rx(-.42); P = np.stack([np.cos(a)*r, np.sin(a)*r, 0*a], -1)@R.T+q; p, n, t = tube(P, .011, 8); x['B'].plus(p, n, t, lin(H('c9973f')), 'Head'); p, n, t = sphere(q, (r*.95, r*.95, .012), 22, 12, R); x['B'].plus(p, n, t, lin(H(verre)), 'Head')
         Q = contour(x, y, f['tete'][2], .008, 40, .55, 2*np.pi-.55)
         p, n, t = tube(Q, .012, 8); x['D'].plus(p, n, t, lin(H(c)), 'Head')
+    g.tenue = 1
     return g
 def piquants(c1='6a4a34', c2='e6cfa8', n=520, L=.062):
     def g(x):
