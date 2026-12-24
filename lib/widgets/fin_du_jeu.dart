@@ -103,7 +103,7 @@ class _FeteFinaleState extends State<FeteFinale> with SingleTickerProviderStateM
     final centre = Offset(s.width / 2, s.height * .46), eclair = k(_carte - .1, .15) * (1 - k(_carte + .05, .9, Curves.easeOut));
     final ciel = k(_profs - .4, .8), monte = k(_profs - .5, 1.1, Curves.easeInOutCubic);
     // la carte : grande au milieu, puis en haut, au-dessus des professeurs
-    final grande = min(s.width * .74, (s.height - 170) * tailleCarte.aspectRatio), petite = min(s.width * .4, s.height * .3 * tailleCarte.aspectRatio);
+    final grande = min(s.width * .74, (s.height - 230) * tailleCarte.aspectRatio), petite = min(s.width * .4, s.height * .3 * tailleCarte.aspectRatio);
     final w = grande + (petite - grande) * monte, h = w / tailleCarte.aspectRatio, tour = k(_carte, 1.4, Curves.easeOutCubic);
     final y = centre.dy - h / 2 + (haut + 74 - (centre.dy - h / 2)) * monte;
     final (titre, texte) = t < _carte ? ('', '') : t < _profs ? ('La carte suprême !', '') : t < _college ? ('Merci !', 'Tu as appris avec nous, du premier au dernier cours.') : t < _cadeaux ? ('Tu es prêt !', 'Le collège t\'attend, et le monde entier aussi.') : ('Tout est débloqué !', 'Les karts, les chaussures et tous les artefacts sont à toi.');
