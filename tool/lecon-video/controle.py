@@ -1,6 +1,7 @@
 """Contrôle d'une vidéo de cours : images où Renardeau manque (clignotement).
 
-python3 tool/lecon-video/controle.py [--reparer] <mp4>…
+python3 tool/lecon-video/controle.py [--reparer] [--prof] <mp4>…
+--prof : la leçon est présentée par un professeur (autres couleurs) : on cherche ses traits foncés au lieu de l'orange de Renardeau.
 HyperFrames filme la vidéo en 4 morceaux ; la première image d'un morceau est parfois prise avant que Renardeau y soit
 dessiné. --reparer remplace ces images isolées par la suivante, puis contrôle de nouveau. Code de sortie 1 s'il en reste.
 """
@@ -21,6 +22,9 @@ def absences(mp4):
                            "-pix_fmt", "rgb24", "-"], check=True, capture_output=True).stdout
     im = np.frombuffer(brut, np.uint8).reshape(-1, H, L, 3).astype(int)
     r, v, b = im[..., 0], im[..., 1], im[..., 2]
+    if "--prof" in sys.argv:  # sans personnage, le fond est clair partout
+        fonce = (im.max(3) < 110).mean((1, 2))
+        return len(im), [int(i) for i in np.flatnonzero(fonce < 0.01)]
     pull = ((b > r + 40) & (b < 190) & (r < 90)).mean((1, 2))
     orange = ((r > 190) & (v < 150) & (b < 90)).mean((1, 2))
     return len(im), [int(i) for i in np.flatnonzero((pull < 0.02) | (orange < 0.02))]
@@ -53,7 +57,7 @@ def video(f):
 
 
 if __name__ == "__main__":
-    fichiers = [video(f) for f in sys.argv[1:] if f != "--reparer"]
+    fichiers = [video(f) for f in sys.argv[1:] if not f.startswith("--")]
     mauvais = 0
     for f in fichiers:
         n, a = absences(f)

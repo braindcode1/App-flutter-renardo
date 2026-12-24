@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:video_player/video_player.dart';
 
+import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../app/version.dart';
 import '../data/videos_site.dart';
@@ -222,7 +223,7 @@ class _PleinEcranState extends State<_PleinEcran> {
 
   @override
   void dispose() {
-    SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
+    orientationNormale();
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
     super.dispose();
   }

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../app/tablette.dart';
 import '../app/theme.dart';
 import '../data/bilan.dart';
 import '../data/contenu.dart';
@@ -24,7 +25,7 @@ class EcranBilan extends StatelessWidget {
     return Scaffold(
       backgroundColor: Couleurs.creme,
       appBar: AppBar(backgroundColor: Couleurs.creme, title: const Text('Bilan de la semaine')),
-      body: ListView(padding: const EdgeInsets.fromLTRB(18, 8, 18, 28), children: [
+      body: Colonne(child: ListView(padding: const EdgeInsets.fromLTRB(18, 8, 18, 28), children: [
         Container(
           padding: const EdgeInsets.all(16),
           decoration: BoxDecoration(
@@ -104,7 +105,7 @@ class EcranBilan extends StatelessWidget {
         ],
         const SizedBox(height: 14),
         Text('Les sept derniers jours. Ce bilan est calculé sur ce téléphone et n\'est envoyé nulle part.', textAlign: TextAlign.center, style: t.bodySmall),
-      ]),
+      ])),
     );
   }
 

@@ -1,0 +1,299 @@
+{
+ "num": 640,
+ "titre": "De beaux lieux pour prier",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-640.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 640",
+   "texte": "Bonjour ! Un clocher, un minaret, une étoile : que nous disent ces bâtiments ? C'est parti !",
+   "image": "assets/images/cultures/cours-640.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.5,
+     "texte": "De beaux lieux pour prier"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Clocher",
+       2.85
+      ],
+      [
+       "Minaret",
+       2.97
+      ],
+      [
+       "Étoile",
+       3.09
+      ]
+     ],
+     "au": 2.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des lieux de prière",
+   "texte": "Église, mosquée, synagogue, temple : des gens y prient, d'autres y admirent l'art.",
+   "image": "assets/images/cultures/cours-651.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    },
+    {
+     "au": 3.25,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Église",
+       0.127
+      ],
+      [
+       "Mosquée",
+       0.82
+      ],
+      [
+       "Synagogue",
+       1.54
+      ],
+      [
+       "Temple",
+       2.46
+      ]
+     ],
+     "au": 0.127
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Chacun est libre",
+   "texte": "Chacun est libre, et l'on y entre avec respect.",
+   "image": "assets/images/cultures/cours-640.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.215,
+     "mot": "respect",
+     "texte": "On entre avec respect",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "⛪",
+     "texte": "Plus de 800 ans"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? La cathédrale Notre-Dame de Paris a plus de 800 ans. Des milliers de personnes ont aidé à la réparer après l'incendie de 2019."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.48,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🤫",
+     "texte": "Un lieu de calme",
+     "fin": 2.68
+    },
+    {
+     "type": "fait",
+     "au": 2.83,
+     "emoji": "🧣",
+     "texte": "Se couvrir",
+     "fin": 6.37
+    },
+    {
+     "type": "fait",
+     "au": 6.52,
+     "emoji": "🧺",
+     "texte": "Goûter dehors"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Des personnes prient : c’est un lieu de calme. Dans certains lieux religieux, on se couvre la tête ou les épaules. On ne mange pas son goûter dans un lieu de prière."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Tout le monde est obligé d'aller prier.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "On trouve souvent une étoile à six branches sur une synagogue.",
+     "vrai": true,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.92,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-651.webp",
+       "texte": "Des lieux de prière",
+       "detail": "Église",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-640.webp",
+       "texte": "Chacun est libre",
+       "detail": "On entre avec respect",
+       "au": 7.17
+      },
+      {
+       "emoji": "⛪",
+       "texte": "Le savais-tu ?",
+       "detail": "Plus de 800 ans",
+       "au": 7.106
+      },
+      {
+       "emoji": "🤫",
+       "texte": "Et aussi",
+       "detail": "Un lieu de calme",
+       "au": 8.488
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Église, mosquée, synagogue, temple : des gens y prient, d'autres y admirent l'art. Chacun est libre, et l'on y entre avec respect."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-640.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

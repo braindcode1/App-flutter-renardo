@@ -1,0 +1,297 @@
+{
+ "num": 684,
+ "titre": "Ciao ! Bonjour en italien",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-684.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 684",
+   "texte": "Bonjour ! Ciao, ciao ! Un mot pour arriver, le même pour repartir ! C'est parti !",
+   "image": "assets/images/langues/cours-684.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.48,
+     "texte": "Ciao ! Bonjour en italien"
+    },
+    {
+     "type": "badge",
+     "au": 2.83,
+     "mot": "Ciao",
+     "texte": "Ciao ! Bonjour et salut",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Bonjour et merci",
+   "texte": "En italien, ciao se dit pour arriver et pour repartir. Merci se dit grazie.",
+   "image": "assets/images/langues/cours-688.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 3.23,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.468,
+     "mot": "ciao",
+     "texte": "Ciao : bonjour et salut",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 4.085
+    },
+    {
+     "type": "badge",
+     "au": 4.285,
+     "mot": "grazie",
+     "texte": "Grazie : merci",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des mots connus",
+   "texte": "Et tu connais déjà pizza et piano !",
+   "image": "assets/images/langues/cours-684.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Pizza",
+       0.91
+      ],
+      [
+       "Piano",
+       1.55
+      ]
+     ],
+     "au": 0.91
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "👢",
+     "texte": "Une botte !"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? L'Italie a la forme d'une botte : on la reconnaît tout de suite sur une carte."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 9.31,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.46,
+     "fin": 4.11,
+     "emoji": "👋",
+     "texte": "ciao",
+     "dit": "",
+     "sens": "salut !"
+    },
+    {
+     "type": "mot",
+     "au": 4.41,
+     "repete": 5.59,
+     "fin": 7.79,
+     "emoji": "🌅",
+     "texte": "buongiorno",
+     "dit": "",
+     "sens": "bonjour"
+    },
+    {
+     "type": "mot",
+     "au": 8.09,
+     "repete": 9.2,
+     "fin": 11.249,
+     "emoji": "🌙",
+     "texte": "buonasera",
+     "dit": "",
+     "sens": "bonsoir"
+    },
+    {
+     "type": "mot",
+     "au": 11.549,
+     "repete": 12.549,
+     "fin": 14.399,
+     "emoji": "🙏",
+     "texte": "grazie",
+     "dit": "",
+     "sens": "merci"
+    },
+    {
+     "type": "mot",
+     "au": 14.699,
+     "repete": 15.909,
+     "emoji": "🚪",
+     "texte": "arrivederci",
+     "dit": "",
+     "sens": "au revoir"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! ciao. ciao. buongiorno. buongiorno. buonasera. buonasera. grazie. grazie. arrivederci. arrivederci."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Grazie veut dire bonsoir.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.69,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-688.webp",
+       "texte": "Bonjour et merci",
+       "detail": "Ciao : bonjour et salut",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-684.webp",
+       "texte": "Des mots connus",
+       "detail": "Pizza",
+       "au": 7.08
+      },
+      {
+       "emoji": "👢",
+       "texte": "Le savais-tu ?",
+       "detail": "Une botte !",
+       "au": 6.826
+      },
+      {
+       "emoji": "👋",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 8.153
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! En italien, ciao se dit pour arriver et pour repartir. Merci se dit grazie. Et tu connais déjà pizza et piano !"
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-684.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

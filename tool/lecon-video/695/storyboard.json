@@ -1,0 +1,267 @@
+{
+ "num": 695,
+ "titre": "Je me présente en allemand",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-695.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 695",
+   "texte": "Bonjour ! Ich heiße… Und du ? À toi de te présenter ! C'est parti !",
+   "image": "assets/images/langues/cours-695.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.48,
+     "texte": "Je me présente en allemand"
+    },
+    {
+     "type": "badge",
+     "au": 2.83,
+     "mot": "heiße",
+     "texte": "Ich heiße… : je m'appelle",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Je m'appelle…",
+   "texte": "Ich heiße : je m'appelle.",
+   "image": "assets/images/langues/cours-695.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.29,
+     "mot": "heiße",
+     "texte": "Ich heiße…",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "« Je suis onze ans »",
+   "texte": "En allemand, on ne dit pas « j'ai onze ans », mais « je suis onze ans » : ich bin elf Jahre alt.",
+   "image": "assets/images/langues/cours-691.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 4.455,
+     "mot": "bin",
+     "texte": "Ich bin elf Jahre alt",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🎩",
+     "texte": "du ou Sie"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? On dit du à un ami, et Sie, avec une majuscule, à un adulte que l'on ne connaît pas bien."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 10.72,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.97,
+     "fin": 5.449,
+     "emoji": "🙋",
+     "texte": "Ich heiße Emma.",
+     "dit": "",
+     "sens": "Je m'appelle Emma."
+    },
+    {
+     "type": "mot",
+     "au": 5.749,
+     "repete": 7.489,
+     "fin": 10.893,
+     "emoji": "🎂",
+     "texte": "Ich bin elf Jahre alt.",
+     "dit": "",
+     "sens": "J'ai onze ans."
+    },
+    {
+     "type": "mot",
+     "au": 11.193,
+     "repete": 12.673,
+     "fin": 15.517,
+     "emoji": "🏠",
+     "texte": "Ich wohne in Lyon.",
+     "dit": "",
+     "sens": "J'habite à Lyon."
+    },
+    {
+     "type": "mot",
+     "au": 15.817,
+     "repete": 17.567,
+     "emoji": "⚽",
+     "texte": "Ich spiele gern Fußball.",
+     "dit": "",
+     "sens": "J'aime jouer au foot."
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! Ich heiße Emma. Ich heiße Emma. Ich bin elf Jahre alt. Ich bin elf Jahre alt. Ich wohne in Lyon. Ich wohne in Lyon. Ich spiele gern Fußball. Ich spiele gern Fußball."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "On dit Sie à un adulte qu'on ne connaît pas bien.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.8,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-695.webp",
+       "texte": "Je m'appelle…",
+       "detail": "Ich heiße…",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-691.webp",
+       "texte": "« Je suis onze ans »",
+       "detail": "Ich bin elf Jahre alt",
+       "au": 3.49
+      },
+      {
+       "emoji": "🎩",
+       "texte": "Le savais-tu ?",
+       "detail": "du ou Sie",
+       "au": 6.955
+      },
+      {
+       "emoji": "🙋",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 8.308
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Ich heiße : je m'appelle. En allemand, on ne dit pas « j'ai onze ans », mais « je suis onze ans » : ich bin elf Jahre alt."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-695.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

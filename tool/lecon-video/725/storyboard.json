@@ -1,0 +1,294 @@
+{
+ "num": 725,
+ "titre": "Les fêtes des récoltes",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-725.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 725",
+   "texte": "Bonjour ! Du riz, du maïs, du raisin : la terre a bien travaillé, et nous aussi ! C'est parti !",
+   "image": "assets/images/cultures/cours-725.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.49,
+     "texte": "Les fêtes des récoltes"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Riz",
+       2.84
+      ],
+      [
+       "Maïs",
+       2.96
+      ],
+      [
+       "Raisin",
+       3.08
+      ]
+     ],
+     "au": 2.84
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "La récolte",
+   "texte": "Riz, maïs, raisin ou ignames : partout, on fête la récolte.",
+   "image": "assets/images/cultures/cours-725.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Riz",
+       0.105
+      ],
+      [
+       "Maïs",
+       0.585
+      ],
+      [
+       "Raisin",
+       1.105
+      ],
+      [
+       "Ignames",
+       1.585
+      ]
+     ],
+     "au": 0.105
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Merci, la terre !",
+   "texte": "Dire merci à la terre, c'est aussi ne pas gaspiller.",
+   "image": "assets/images/cultures/cours-645.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.51,
+     "mot": "gaspiller",
+     "texte": "Ne pas gaspiller",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🍠",
+     "texte": "La fête des ignames"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Au Ghana et au Nigeria, des villages fêtent la récolte des ignames, de grosses racines comestibles."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.7,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🦃",
+     "texte": "Thanksgiving",
+     "image": "assets/images/anglais/cours-98.webp",
+     "fin": 3.86
+    },
+    {
+     "type": "fait",
+     "au": 4.01,
+     "emoji": "🥧",
+     "texte": "La tarte aux pommes",
+     "image": "assets/images/anglais/cours-98.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Aux États-Unis, on fête Thanksgiving en famille, à la fin de l'automne. Il y a souvent une tarte, comme l'apple pie, la tarte aux pommes."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 7.01,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Ne pas gaspiller, c'est respecter la récolte.",
+     "vrai": true,
+     "reponse": 7.005
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.05,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Tout le monde aux États-Unis vit Thanksgiving de la même façon.",
+     "vrai": false,
+     "reponse": 5.045
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.06,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-725.webp",
+       "texte": "La récolte",
+       "detail": "Riz",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-645.webp",
+       "texte": "Merci, la terre !",
+       "detail": "Ne pas gaspiller",
+       "au": 5.51
+      },
+      {
+       "emoji": "🍠",
+       "texte": "Le savais-tu ?",
+       "detail": "La fête des ignames",
+       "au": 6.07
+      },
+      {
+       "emoji": "🦃",
+       "texte": "Et aussi",
+       "detail": "Thanksgiving",
+       "au": 7.25
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Riz, maïs, raisin ou ignames : partout, on fête la récolte. Dire merci à la terre, c'est aussi ne pas gaspiller."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-725.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

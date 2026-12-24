@@ -1,0 +1,317 @@
+{
+ "num": 673,
+ "titre": "Compter jusqu'à dix en arabe",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-673.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 673",
+   "texte": "Bonjour ! Wâhid, ithnân, thalâtha… et nos chiffres dans tout ça ? Une surprise ! C'est parti !",
+   "image": "assets/images/langues/cours-673.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.49,
+     "texte": "Compter jusqu'à dix en arabe"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Wâhid",
+       2.84
+      ],
+      [
+       "Ithnân",
+       2.96
+      ],
+      [
+       "Thalâtha",
+       3.08
+      ]
+     ],
+     "au": 2.84
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un, deux, trois",
+   "texte": "Wâhid, ithnân, thalâtha : un, deux, trois en arabe.",
+   "image": "assets/images/langues/cours-673.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.075,
+     "mot": "Wâhid",
+     "texte": "Wâhid : un",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 0.775
+    },
+    {
+     "type": "badge",
+     "au": 0.975,
+     "mot": "ithnân",
+     "texte": "Ithnân : deux",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.675
+    },
+    {
+     "type": "badge",
+     "au": 1.875,
+     "mot": "thalâtha",
+     "texte": "Thalâtha : trois",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des chiffres voyageurs",
+   "texte": "Nos chiffres sont nés en Inde, et les savants arabes les ont fait voyager.",
+   "image": "assets/images/langues/cours-676.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.055,
+     "mot": "Inde",
+     "texte": "Nés en Inde",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 1.755
+    },
+    {
+     "type": "badge",
+     "au": 1.955,
+     "mot": "savants",
+     "texte": "Portés par les savants arabes",
+     "x": 0.185,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "0️⃣",
+     "texte": "sifr : zéro"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Le mot « chiffre » vient de l'arabe sifr, qui veut dire « zéro » ou « vide »."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.8,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.69,
+     "fin": 4.57,
+     "emoji": "1️⃣",
+     "texte": "وَاحِد",
+     "dit": "wâhid",
+     "sens": "un"
+    },
+    {
+     "type": "mot",
+     "au": 4.87,
+     "repete": 5.94,
+     "fin": 7.903,
+     "emoji": "2️⃣",
+     "texte": "اِثْنَان",
+     "dit": "ithnân",
+     "sens": "deux"
+    },
+    {
+     "type": "mot",
+     "au": 8.203,
+     "repete": 9.203,
+     "fin": 11.053,
+     "emoji": "3️⃣",
+     "texte": "ثَلَاثَة",
+     "dit": "thalâtha",
+     "sens": "trois"
+    },
+    {
+     "type": "mot",
+     "au": 11.353,
+     "repete": 12.263,
+     "fin": 14.023,
+     "emoji": "4️⃣",
+     "texte": "أَرْبَعَة",
+     "dit": "arba'a",
+     "sens": "quatre"
+    },
+    {
+     "type": "mot",
+     "au": 14.323,
+     "repete": 15.313,
+     "emoji": "5️⃣",
+     "texte": "خَمْسَة",
+     "dit": "khamsa",
+     "sens": "cinq"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! wâhid. wâhid. ithnân. ithnân. thalâtha. thalâtha. arba'a. arba'a. khamsa. khamsa."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Khamsa veut dire cinq.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.77,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-673.webp",
+       "texte": "Un, deux, trois",
+       "detail": "Wâhid : un",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-676.webp",
+       "texte": "Des chiffres voyageurs",
+       "detail": "Nés en Inde",
+       "au": 5.82
+      },
+      {
+       "emoji": "0️⃣",
+       "texte": "Le savais-tu ?",
+       "detail": "sifr : zéro",
+       "au": 6.926
+      },
+      {
+       "emoji": "1️⃣",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 8.273
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Wâhid, ithnân, thalâtha : un, deux, trois en arabe. Nos chiffres sont nés en Inde, et les savants arabes les ont fait voyager."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-673.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

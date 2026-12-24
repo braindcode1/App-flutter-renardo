@@ -1,0 +1,280 @@
+{
+ "num": 650,
+ "titre": "Les idées toutes faites",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-650.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 650",
+   "texte": "Bonjour ! « Ils sont tous comme ça ! » Tous ? Vraiment ? Menons l'enquête. C'est parti !",
+   "image": "assets/images/cultures/cours-650.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.5,
+     "texte": "Les idées toutes faites"
+    },
+    {
+     "type": "badge",
+     "au": 2.85,
+     "mot": "Tous",
+     "texte": "Tous ? Vraiment ?",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Attention au mot « tous »",
+   "texte": "Attention au mot « tous » ! Une idée toute faite enferme les gens.",
+   "image": "assets/images/cultures/cours-650.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.675,
+     "mot": "enferme",
+     "texte": "Une idée toute faite enferme",
+     "x": 0.195,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Je mène l'enquête",
+   "texte": "Moi, je rencontre, je vérifie et je peux changer d'avis.",
+   "image": "assets/images/cultures/cours-663.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Je rencontre",
+       0.6
+      ],
+      [
+       "Je vérifie",
+       1.48
+      ],
+      [
+       "Je change d'avis",
+       2.6
+      ]
+     ],
+     "au": 0.6
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🖨️",
+     "texte": "Toujours la même page"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Le mot « stéréotype » vient de l'imprimerie : c'était une plaque qui imprimait toujours la même page."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.33,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🏷️",
+     "texte": "Un préjugé",
+     "image": "assets/images/emc/cours-557.webp",
+     "fin": 4.51
+    },
+    {
+     "type": "fait",
+     "au": 4.66,
+     "emoji": "🚫",
+     "texte": "Une discrimination",
+     "image": "assets/images/emc/cours-557.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Un préjugé, c'est une idée toute faite sur un groupe de personnes, sans les connaître. Une discrimination, c'est traiter quelqu'un moins bien à cause de ce qu'il est."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.2,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Les gens d'un même pays sont tous pareils.",
+     "vrai": false,
+     "reponse": 6.195
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.23,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "On peut changer d'avis après avoir rencontré quelqu'un.",
+     "vrai": true,
+     "reponse": 4.235
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.34,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-650.webp",
+       "texte": "Attention au mot « tous…",
+       "detail": "Une idée toute faite en…",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-663.webp",
+       "texte": "Je mène l'enquête",
+       "detail": "Je rencontre",
+       "au": 5.47
+      },
+      {
+       "emoji": "🖨️",
+       "texte": "Le savais-tu ?",
+       "detail": "Toujours la même page",
+       "au": 6.408
+      },
+      {
+       "emoji": "🏷️",
+       "texte": "Et aussi",
+       "detail": "Un préjugé",
+       "au": 7.654
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Attention au mot « tous » ! Une idée toute faite enferme les gens. Moi, je rencontre, je vérifie et je peux changer d'avis."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-650.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

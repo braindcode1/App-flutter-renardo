@@ -1,0 +1,287 @@
+{
+ "num": 700,
+ "titre": "L'Inde : un pays, beaucoup de langues",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-700.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 700",
+   "texte": "Bonjour ! « Tu parles indien ? » Ouvre l'oreille : quelle langue, au juste ? C'est parti !",
+   "image": "assets/images/langues/cours-700.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.45,
+     "texte": "L'Inde : un pays, beaucoup de langues"
+    },
+    {
+     "type": "badge",
+     "au": 3.185,
+     "mot": "langue",
+     "texte": "Quelle langue, au juste ?",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une idée fausse",
+   "texte": "Parler indien ? Cette langue n'existe pas !",
+   "image": "assets/images/langues/cours-700.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.22,
+     "mot": "n'existe",
+     "texte": "« L'indien » n'existe pas",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Beaucoup de langues",
+   "texte": "En Inde, on parle hindi, bengali, tamoul, et beaucoup d'autres langues.",
+   "image": "assets/images/langues/cours-696.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Hindi",
+       1.045
+      ],
+      [
+       "Bengali",
+       1.685
+      ],
+      [
+       "Tamoul",
+       2.445
+      ]
+     ],
+     "au": 1.045
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "₹",
+     "texte": "Dix-sept langues"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Sur un billet de banque indien, la valeur est écrite en dix-sept langues !"
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.77,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.68,
+     "fin": 4.55,
+     "emoji": "🇮🇳",
+     "texte": "भारत",
+     "dit": "Bharat",
+     "sens": "l'Inde"
+    },
+    {
+     "type": "mot",
+     "au": 4.85,
+     "repete": 5.97,
+     "fin": 8.041,
+     "emoji": "🏛️",
+     "texte": "नई दिल्ली",
+     "dit": "Naï Dilli",
+     "sens": "New Delhi"
+    },
+    {
+     "type": "mot",
+     "au": 8.341,
+     "repete": 9.261,
+     "fin": 11.031,
+     "emoji": "💬",
+     "texte": "हिन्दी",
+     "dit": "hindi",
+     "sens": "le hindi"
+    },
+    {
+     "type": "mot",
+     "au": 11.331,
+     "repete": 12.301,
+     "fin": 14.121,
+     "emoji": "🐅",
+     "texte": "बाघ",
+     "dit": "baghh",
+     "sens": "le tigre"
+    },
+    {
+     "type": "mot",
+     "au": 14.421,
+     "repete": 15.331,
+     "emoji": "🦚",
+     "texte": "मोर",
+     "dit": "mor",
+     "sens": "le paon"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! Bharat. Bharat. Naï Dilli. Naï Dilli. hindi. hindi. baghh. baghh. mor. mor."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Tous les habitants de l'Inde parlent la même langue.",
+     "vrai": false,
+     "reponse": 6.479
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.12,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-700.webp",
+       "texte": "Une idée fausse",
+       "detail": "« L'indien » n'existe p…",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-696.webp",
+       "texte": "Beaucoup de langues",
+       "detail": "Hindi",
+       "au": 4.02
+      },
+      {
+       "emoji": "₹",
+       "texte": "Le savais-tu ?",
+       "detail": "Dix-sept langues",
+       "au": 6.142
+      },
+      {
+       "emoji": "🇮🇳",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 7.336
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Parler indien ? Cette langue n'existe pas ! En Inde, on parle hindi, bengali, tamoul, et beaucoup d'autres langues."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-700.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "num": 661,
+ "titre": "Coutume, règle ou loi ?",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-661.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 661",
+   "texte": "Bonjour ! Dire bonjour, porter un casque, voter : qui a décidé tout cela ? C'est parti !",
+   "image": "assets/images/cultures/cours-661.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.49,
+     "texte": "Coutume, règle ou loi ?"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Bonjour",
+       2.84
+      ],
+      [
+       "Casque",
+       2.96
+      ],
+      [
+       "Voter",
+       3.08
+      ]
+     ],
+     "au": 2.84
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Trois mots à distinguer",
+   "texte": "La coutume est une habitude, le règlement organise un lieu, la loi vaut pour tous.",
+   "image": "assets/images/cultures/cours-661.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 2.92,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.85,
+     "mot": "habitude",
+     "texte": "Coutume : une habitude",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 1.57
+    },
+    {
+     "type": "badge",
+     "au": 1.77,
+     "mot": "règlement",
+     "texte": "Règlement : pour un lieu",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.595
+    },
+    {
+     "type": "badge",
+     "au": 3.795,
+     "mot": "loi",
+     "texte": "Loi : pour tous",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "En démocratie",
+   "texte": "En démocratie, une loi peut être discutée et changée.",
+   "image": "assets/images/cultures/cours-655.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.055,
+     "mot": "changée",
+     "texte": "Une loi peut changer",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "📜",
+     "texte": "Coutumes de province"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Autrefois, certaines régions de France suivaient surtout des coutumes, différentes d'une province à l'autre."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.76,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🌿",
+     "texte": "Une coutume : le muguet",
+     "fin": 3.08
+    },
+    {
+     "type": "fait",
+     "au": 3.23,
+     "emoji": "⚖️",
+     "texte": "La loi, pour tous",
+     "image": "assets/images/emc/cours-553.webp",
+     "fin": 5.33
+    },
+    {
+     "type": "fait",
+     "au": 5.48,
+     "emoji": "🧑‍⚖️",
+     "texte": "Les limites",
+     "image": "assets/images/emc/cours-556.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "On offre du muguet le 1er mai, pour porter bonheur. La loi est la même pour tous. C'est la loi qui fixe les limites, et les juges la font respecter."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Le règlement du collège doit respecter la loi.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Une loi ne peut jamais changer.",
+     "vrai": false,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.05,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-661.webp",
+       "texte": "Trois mots à distinguer",
+       "detail": "Coutume : une habitude",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-655.webp",
+       "texte": "En démocratie",
+       "detail": "Une loi peut changer",
+       "au": 6.58
+      },
+      {
+       "emoji": "📜",
+       "texte": "Le savais-tu ?",
+       "detail": "Coutumes de province",
+       "au": 7.265
+      },
+      {
+       "emoji": "🌿",
+       "texte": "Et aussi",
+       "detail": "Une coutume : le muguet",
+       "au": 8.677
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! La coutume est une habitude, le règlement organise un lieu, la loi vaut pour tous. En démocratie, une loi peut être discutée et changée."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-661.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

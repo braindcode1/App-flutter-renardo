@@ -1,0 +1,317 @@
+{
+ "num": 669,
+ "titre": "Les caractères chinois",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-669.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 669",
+   "texte": "Bonjour ! Un arbre : 木. Deux arbres : 林. Trois arbres… devine ! C'est parti !",
+   "image": "assets/images/langues/cours-669.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.48,
+     "texte": "Les caractères chinois"
+    },
+    {
+     "type": "badge",
+     "au": 2.83,
+     "mot": "arbre",
+     "texte": "木  un arbre",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 3.53
+    },
+    {
+     "type": "badge",
+     "au": 3.73,
+     "mot": "Deux",
+     "texte": "林  un bois",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 4.52
+    },
+    {
+     "type": "badge",
+     "au": 4.72,
+     "mot": "Trois",
+     "texte": "森  … ?",
+     "x": 0.412,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les arbres s'ajoutent",
+   "texte": "Un arbre, deux arbres font un bois, trois arbres font une forêt.",
+   "image": "assets/images/langues/cours-669.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.28,
+     "mot": "arbre",
+     "texte": "木  un arbre",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 1.57
+    },
+    {
+     "type": "badge",
+     "au": 1.77,
+     "mot": "bois",
+     "texte": "林  un bois",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.67
+    },
+    {
+     "type": "badge",
+     "au": 2.87,
+     "mot": "forêt",
+     "texte": "森  une forêt",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Comme des briques",
+   "texte": "Les caractères chinois se combinent comme des briques.",
+   "image": "assets/images/langues/cours-667.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.22,
+     "mot": "combinent",
+     "texte": "日 + 月 = 明 : clair",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "📰",
+     "texte": "3 000 caractères"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Pour lire un journal chinois, il faut connaître environ 3 000 caractères."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 7.98,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.49,
+     "fin": 4.17,
+     "emoji": "🧍",
+     "texte": "人",
+     "dit": "rén",
+     "sens": "une personne"
+    },
+    {
+     "type": "mot",
+     "au": 4.47,
+     "repete": 5.37,
+     "fin": 7.12,
+     "emoji": "⛰️",
+     "texte": "山",
+     "dit": "shān",
+     "sens": "une montagne"
+    },
+    {
+     "type": "mot",
+     "au": 7.42,
+     "repete": 8.2,
+     "fin": 9.83,
+     "emoji": "🌳",
+     "texte": "木",
+     "dit": "mù",
+     "sens": "un arbre"
+    },
+    {
+     "type": "mot",
+     "au": 10.13,
+     "repete": 10.94,
+     "fin": 12.6,
+     "emoji": "🌲🌲",
+     "texte": "林",
+     "dit": "lín",
+     "sens": "un bois"
+    },
+    {
+     "type": "mot",
+     "au": 12.9,
+     "repete": 13.78,
+     "emoji": "💡",
+     "texte": "明",
+     "dit": "míng",
+     "sens": "lumineux"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! rén. rén. shān. shān. mù. mù. lín. lín. míng. míng."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.23,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "山 veut dire montagne.",
+     "vrai": true,
+     "reponse": 6.23
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.03,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-669.webp",
+       "texte": "Les arbres s'ajoutent",
+       "detail": "木  un arbre",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-667.webp",
+       "texte": "Comme des briques",
+       "detail": "日 + 月 = 明 : clair",
+       "au": 5.66
+      },
+      {
+       "emoji": "📰",
+       "texte": "Le savais-tu ?",
+       "detail": "3 000 caractères",
+       "au": 6.041
+      },
+      {
+       "emoji": "🧍",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 7.215
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Un arbre, deux arbres font un bois, trois arbres font une forêt. Les caractères chinois se combinent comme des briques."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-669.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

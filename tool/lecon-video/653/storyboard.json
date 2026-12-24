@@ -1,0 +1,305 @@
+{
+ "num": 653,
+ "titre": "Les mots voyageurs",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-653.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 653",
+   "texte": "Bonjour ! Tu parles arabe, italien et allemand sans le savoir. Si, si ! C'est parti !",
+   "image": "assets/images/cultures/cours-653.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.49,
+     "texte": "Les mots voyageurs"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Arabe",
+       2.84
+      ],
+      [
+       "Italien",
+       2.96
+      ],
+      [
+       "Allemand",
+       3.08
+      ]
+     ],
+     "au": 2.84
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "D'où viennent ces mots ?",
+   "texte": "Sucre vient de l'arabe, piano de l'italien, thé du chinois.",
+   "image": "assets/images/langues/cours-672.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.125,
+     "mot": "Sucre",
+     "texte": "Sucre : de l'arabe",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 1.14
+    },
+    {
+     "type": "badge",
+     "au": 1.34,
+     "mot": "piano",
+     "texte": "Piano : de l'italien",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.24
+    },
+    {
+     "type": "badge",
+     "au": 2.44,
+     "mot": "thé",
+     "texte": "Thé : du chinois",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/langues/cours-666.webp",
+    "au": 2.845,
+    "mot": "thé"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des mots voyageurs",
+   "texte": "Notre langue est pleine de mots voyageurs !",
+   "image": "assets/images/cultures/cours-653.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.895,
+     "mot": "pleine",
+     "texte": "Notre langue en est pleine",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🍊",
+     "texte": "Orange"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Le mot « orange » a voyagé depuis l'Asie, en passant par le persan et l'arabe."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.51,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🌍",
+     "texte": "Mots empruntés",
+     "image": "assets/images/francais/cours-439.webp",
+     "fin": 2.49
+    },
+    {
+     "type": "fait",
+     "au": 2.64,
+     "emoji": "🍬",
+     "texte": "Sucre et pyjama",
+     "image": "assets/images/francais/cours-439.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Le français a aussi emprunté à d'autres langues. Le mot sucre vient de l'arabe, par l'italien, et pyjama vient de l'Inde."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.68,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Les mots voyagent avec les marchands et les marins.",
+     "vrai": true,
+     "reponse": 8.675
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.72,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Les autres langues n'ont jamais pris de mots français.",
+     "vrai": false,
+     "reponse": 6.715
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.59,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-672.webp",
+       "texte": "D'où viennent ces mots ?",
+       "detail": "Sucre : de l'arabe",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-653.webp",
+       "texte": "Des mots voyageurs",
+       "detail": "Notre langue en est ple…",
+       "au": 5.27
+      },
+      {
+       "emoji": "🍊",
+       "texte": "Le savais-tu ?",
+       "detail": "Orange",
+       "au": 5.508
+      },
+      {
+       "emoji": "🌍",
+       "texte": "Et aussi",
+       "detail": "Mots empruntés",
+       "au": 6.579
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Sucre vient de l'arabe, piano de l'italien, thé du chinois. Notre langue est pleine de mots voyageurs !"
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-653.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

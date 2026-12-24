@@ -1,0 +1,275 @@
+{
+ "num": 721,
+ "titre": "Les douze animaux du zodiaque chinois",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-721.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 721",
+   "texte": "Bonjour ! Le rat a gagné la course… sur le dos du buffle ! Malin, non ? C'est parti !",
+   "image": "assets/images/cultures/cours-721.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.49,
+     "texte": "Les douze animaux du zodiaque chinois"
+    },
+    {
+     "type": "badge",
+     "au": 2.84,
+     "mot": "rat",
+     "texte": "Le rat a gagné !",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Douze animaux",
+   "texte": "Douze animaux se suivent dans le calendrier chinois.",
+   "image": "assets/images/cultures/cours-721.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.12,
+     "mot": "Douze",
+     "texte": "12 animaux",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Et toi ?",
+   "texte": "C'est une belle tradition, mais ton caractère, c'est toi qui le construis.",
+   "image": "assets/images/cultures/cours-650.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.775,
+     "mot": "caractère",
+     "texte": "Ton caractère, c'est toi !",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🗓️",
+     "texte": "Né en janvier ? Vérifie !"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? L'année chinoise ne commence pas le 1er janvier : si tu es né en janvier ou en février, vérifie bien ton animal."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 9.02,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "👑",
+     "texte": "L'Empereur de Jade",
+     "fin": 4.7
+    },
+    {
+     "type": "fait",
+     "au": 4.85,
+     "emoji": "🔄",
+     "texte": "Tous les 12 ans",
+     "fin": 9.6
+    },
+    {
+     "type": "fait",
+     "au": 9.75,
+     "emoji": "😄",
+     "texte": "Pas une science"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "La légende raconte que l’Empereur de Jade a invité les animaux à traverser une rivière. Il y a douze animaux, un par année. Tous les douze ans, le même animal revient. Non : c’est une tradition amusante, pas une science. Ton caractère, c’est toi !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Dans la légende, le rat arrive premier.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Ton animal décide de ton caractère.",
+     "vrai": false,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.75,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-721.webp",
+       "texte": "Douze animaux",
+       "detail": "12 animaux",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-650.webp",
+       "texte": "Et toi ?",
+       "detail": "Ton caractère, c'est to…",
+       "au": 3.91
+      },
+      {
+       "emoji": "🗓️",
+       "texte": "Le savais-tu ?",
+       "detail": "Né en janvier ? Vérifie…",
+       "au": 5.695
+      },
+      {
+       "emoji": "👑",
+       "texte": "Et aussi",
+       "detail": "L'Empereur de Jade",
+       "au": 6.803
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Douze animaux se suivent dans le calendrier chinois. C'est une belle tradition, mais ton caractère, c'est toi qui le construis."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-721.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

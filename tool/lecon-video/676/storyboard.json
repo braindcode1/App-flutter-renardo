@@ -1,0 +1,287 @@
+{
+ "num": 676,
+ "titre": "Le monde arabophone",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-676.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 676",
+   "texte": "Bonjour ! Du Maroc à Oman, une langue et mille couleurs ! C'est parti !",
+   "image": "assets/images/langues/cours-676.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.5,
+     "texte": "Le monde arabophone"
+    },
+    {
+     "type": "badge",
+     "au": 2.85,
+     "mot": "Oman",
+     "texte": "Du Maroc à Oman",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Plus de vingt pays",
+   "texte": "Du Maroc à l'Irak, on parle arabe dans plus de vingt pays.",
+   "image": "assets/images/langues/cours-676.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.26,
+     "mot": "Maroc",
+     "texte": "Du Maroc à l'Irak",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ne pas confondre",
+   "texte": "Arabe, c'est une langue et une culture. Musulman, c'est une religion.",
+   "image": "assets/images/langues/cours-675.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.99,
+     "mot": "langue",
+     "texte": "Arabe : langue et culture",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.6
+    },
+    {
+     "type": "badge",
+     "au": 2.8,
+     "mot": "religion",
+     "texte": "Musulman : religion",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🧞",
+     "texte": "Les Mille et Une Nuits"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Le recueil des Mille et Une Nuits réunit des contes venus d'Inde, de Perse et du monde arabe."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 9.46,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.77,
+     "fin": 4.819,
+     "emoji": "🇲🇦",
+     "texte": "المَغْرِب",
+     "dit": "al-Maghrib",
+     "sens": "le Maroc"
+    },
+    {
+     "type": "mot",
+     "au": 5.119,
+     "repete": 6.379,
+     "fin": 8.751,
+     "emoji": "🇩🇿",
+     "texte": "الجَزَائِر",
+     "dit": "al-Jazâ'ir",
+     "sens": "l'Algérie"
+    },
+    {
+     "type": "mot",
+     "au": 9.051,
+     "repete": 10.091,
+     "fin": 11.989,
+     "emoji": "🇹🇳",
+     "texte": "تُونِس",
+     "dit": "Toûnis",
+     "sens": "la Tunisie"
+    },
+    {
+     "type": "mot",
+     "au": 12.289,
+     "repete": 13.239,
+     "fin": 15.039,
+     "emoji": "🇪🇬",
+     "texte": "مِصْر",
+     "dit": "Misr",
+     "sens": "l'Égypte"
+    },
+    {
+     "type": "mot",
+     "au": 15.339,
+     "repete": 16.439,
+     "emoji": "🇱🇧",
+     "texte": "لُبْنَان",
+     "dit": "Loubnân",
+     "sens": "le Liban"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! al-Maghrib. al-Maghrib. al-Jazâ'ir. al-Jazâ'ir. Toûnis. Toûnis. Misr. Misr. Loubnân. Loubnân."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Arabe et musulman veulent dire la même chose.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.35,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-676.webp",
+       "texte": "Plus de vingt pays",
+       "detail": "Du Maroc à l'Irak",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-675.webp",
+       "texte": "Ne pas confondre",
+       "detail": "Arabe : langue et cultu…",
+       "au": 4.63
+      },
+      {
+       "emoji": "🧞",
+       "texte": "Le savais-tu ?",
+       "detail": "Les Mille et Une Nuits",
+       "au": 6.422
+      },
+      {
+       "emoji": "🇲🇦",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 7.671
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Du Maroc à l'Irak, on parle arabe dans plus de vingt pays. Arabe, c'est une langue et une culture. Musulman, c'est une religion."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-676.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

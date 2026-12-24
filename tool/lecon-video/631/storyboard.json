@@ -1,0 +1,301 @@
+{
+ "num": 631,
+ "titre": "Des règles à la maison et dans la rue",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-631.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 631",
+   "texte": "Bonjour ! Le bonhomme est rouge : on s'arrête ! Mais qui a inventé cette règle ? C'est parti !",
+   "image": "assets/images/cultures/cours-631.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.48,
+     "texte": "Des règles à la maison et dans la rue"
+    },
+    {
+     "type": "badge",
+     "au": 2.83,
+     "mot": "s'arrête",
+     "texte": "On s'arrête !",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "À quoi ça sert ?",
+   "texte": "Les règles nous protègent et rendent la vie plus juste.",
+   "image": "assets/images/cultures/cours-661.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.29,
+     "mot": "protègent",
+     "texte": "Elles nous protègent",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 1.19
+    },
+    {
+     "type": "badge",
+     "au": 1.39,
+     "mot": "juste",
+     "texte": "Plus juste pour tous",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Chaque lieu a ses règles",
+   "texte": "À la maison, dans la rue, chez un ami : chaque lieu a les siennes.",
+   "image": "assets/images/cultures/cours-642.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "La maison",
+       0.285
+      ],
+      [
+       "La rue",
+       1.085
+      ],
+      [
+       "Chez un ami",
+       1.725
+      ]
+     ],
+     "au": 0.285
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/cultures/cours-637.webp",
+    "au": 1.725,
+    "mot": "ami"
+   }
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🚦",
+     "texte": "Londres, 1868"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Le premier feu pour régler la circulation a été installé à Londres en 1868. Il marchait au gaz !"
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.02,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🤝",
+     "texte": "Pour bien vivre ensemble",
+     "image": "assets/images/emc/cours-239.webp",
+     "fin": 2.28
+    },
+    {
+     "type": "fait",
+     "au": 2.43,
+     "emoji": "🚦",
+     "texte": "Rouge : j'attends",
+     "fin": 5.01
+    },
+    {
+     "type": "fait",
+     "au": 5.16,
+     "emoji": "🏠",
+     "texte": "Les règles de la maison"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Les règles servent à bien vivre ensemble. Bonhomme rouge : j'attends sur le trottoir. Quand on est invité, on suit les règles de la maison."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.73,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Dans un magasin, on attend son tour.",
+     "vrai": true,
+     "reponse": 6.725
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.77,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Je peux traverser quand le bonhomme est rouge.",
+     "vrai": false,
+     "reponse": 4.765
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.89,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-661.webp",
+       "texte": "À quoi ça sert ?",
+       "detail": "Elles nous protègent",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-642.webp",
+       "texte": "Chaque lieu a ses règles",
+       "detail": "La maison",
+       "au": 4.2
+      },
+      {
+       "emoji": "🚦",
+       "texte": "Le savais-tu ?",
+       "detail": "Londres, 1868",
+       "au": 5.868
+      },
+      {
+       "emoji": "🤝",
+       "texte": "Et aussi",
+       "detail": "Pour bien vivre ensemble",
+       "au": 7.009
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Les règles nous protègent et rendent la vie plus juste. À la maison, dans la rue, chez un ami : chaque lieu a les siennes."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-631.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

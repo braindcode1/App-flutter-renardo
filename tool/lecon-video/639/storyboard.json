@@ -1,0 +1,289 @@
+{
+ "num": 639,
+ "titre": "Les fêtes autour du monde",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-639.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 639",
+   "texte": "Bonjour ! Des lanternes, des couleurs, des masques : on fait la fête sur toute la Terre ! C'est parti !",
+   "image": "assets/images/cultures/cours-639.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.49,
+     "texte": "Les fêtes autour du monde"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Lanternes",
+       2.84
+      ],
+      [
+       "Couleurs",
+       2.96
+      ],
+      [
+       "Masques",
+       3.08
+      ]
+     ],
+     "au": 2.84
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "D'un pays à l'autre",
+   "texte": "Lanternes en Chine, couleurs en Inde, carnaval au Brésil : partout, on fête avec de la musique, un repas et ceux qu'on aime.",
+   "image": "assets/images/cultures/cours-720.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.065,
+     "mot": "Lanternes",
+     "texte": "Chine : les lanternes",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 0.985
+    },
+    {
+     "type": "badge",
+     "au": 1.185,
+     "mot": "couleurs",
+     "texte": "Inde : les couleurs",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 1.905
+    },
+    {
+     "type": "badge",
+     "au": 2.105,
+     "mot": "carnaval",
+     "texte": "Brésil : le carnaval",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.665
+    },
+    {
+     "type": "badge",
+     "au": 4.865,
+     "mot": "musique",
+     "texte": "Musique, repas et amis",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/cultures/cours-639.webp",
+    "au": 1.185,
+    "mot": "couleurs"
+   }
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🌙",
+     "texte": "La Lune décide"
+    }
+   ],
+   "clip": "scene-3",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? La date du Nouvel An lunaire change chaque année, car elle suit la Lune."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.7,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🎶",
+     "texte": "21 juin : la musique",
+     "fin": 3.48
+    },
+    {
+     "type": "fait",
+     "au": 3.63,
+     "emoji": "🪔",
+     "texte": "Divali"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "La fête de la Musique, c’est le 21 juin, quand l’été commence. Divali, la fête des lumières, tombe en octobre ou en novembre."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.01,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Le Nouvel An lunaire se fête en janvier ou en février.",
+     "vrai": true,
+     "reponse": 8.01
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 6.05,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Toutes les fêtes du monde sont religieuses.",
+     "vrai": false,
+     "reponse": 6.05
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.14,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-720.webp",
+       "texte": "D'un pays à l'autre",
+       "detail": "Chine : les lanternes",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-639.webp",
+       "texte": "Inde : les couleurs",
+       "detail": "",
+       "au": 3.857
+      },
+      {
+       "emoji": "🌙",
+       "texte": "Le savais-tu ?",
+       "detail": "La Lune décide",
+       "au": 6.17
+      },
+      {
+       "emoji": "🎶",
+       "texte": "Et aussi",
+       "detail": "21 juin : la musique",
+       "au": 7.37
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Lanternes en Chine, couleurs en Inde, carnaval au Brésil : partout, on fête avec de la musique, un repas et ceux qu'on aime."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-639.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

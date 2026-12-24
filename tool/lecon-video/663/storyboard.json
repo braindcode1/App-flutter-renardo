@@ -1,0 +1,320 @@
+{
+ "num": 663,
+ "titre": "Savoir, croire, penser",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-663.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 663",
+   "texte": "Bonjour ! « L'eau bout. » « J'ai de la chance. » « Le bleu, c'est beau. » Pareil ? C'est parti !",
+   "image": "assets/images/cultures/cours-663.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.48,
+     "texte": "Savoir, croire, penser"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Je sais",
+       2.83
+      ],
+      [
+       "Je crois",
+       2.95
+      ],
+      [
+       "Je pense",
+       4.43
+      ]
+     ],
+     "au": 2.83
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Trois mots à distinguer",
+   "texte": "Un savoir se vérifie, une croyance se respecte, une opinion se discute.",
+   "image": "assets/images/cultures/cours-663.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 2.57,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.165,
+     "mot": "savoir",
+     "texte": "Savoir : ça se vérifie",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 1.445
+    },
+    {
+     "type": "badge",
+     "au": 1.645,
+     "mot": "croyance",
+     "texte": "Croyance : ça se respecte",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.965
+    },
+    {
+     "type": "badge",
+     "au": 3.165,
+     "mot": "opinion",
+     "texte": "Opinion : ça se discute",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Être tolérant",
+   "texte": "Être tolérant, c'est accepter que l'autre pense autrement.",
+   "image": "assets/images/cultures/cours-643.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.03,
+     "mot": "autrement",
+     "texte": "L'autre pense autrement",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "📖",
+     "texte": "Voltaire"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Au dix-huitième siècle, Voltaire a écrit un « Traité sur la tolérance » pour défendre la mémoire de Jean Calas, condamné injustement."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.77,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🔎",
+     "texte": "Fait ou opinion ?",
+     "image": "assets/images/francais/cours-427.webp",
+     "fin": 1.89
+    },
+    {
+     "type": "fait",
+     "au": 2.04,
+     "emoji": "🔢",
+     "texte": "Un fait",
+     "image": "assets/images/francais/cours-427.webp",
+     "fin": 3.92
+    },
+    {
+     "type": "fait",
+     "au": 4.07,
+     "emoji": "💬",
+     "texte": "Une opinion",
+     "image": "assets/images/francais/cours-427.webp",
+     "fin": 6.56
+    },
+    {
+     "type": "fait",
+     "au": 6.71,
+     "emoji": "💭",
+     "texte": "Chacun est libre",
+     "image": "assets/images/emc/cours-561.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Sépare le fait de l'opinion. Trente habitants, c'est un fait. C'est la plus belle cour, c'est une opinion ! Chacun est libre de croire ou de ne pas croire."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Un savoir peut être vérifié.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Être tolérant, c'est dire que tout est vrai.",
+     "vrai": false,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.66,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-663.webp",
+       "texte": "Trois mots à distinguer",
+       "detail": "Savoir : ça se vérifie",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-643.webp",
+       "texte": "Être tolérant",
+       "detail": "L'autre pense autrement",
+       "au": 5.98
+      },
+      {
+       "emoji": "📖",
+       "texte": "Le savais-tu ?",
+       "detail": "Voltaire",
+       "au": 6.797
+      },
+      {
+       "emoji": "🔎",
+       "texte": "Et aussi",
+       "detail": "Fait ou opinion ?",
+       "au": 8.118
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Un savoir se vérifie, une croyance se respecte, une opinion se discute. Être tolérant, c'est accepter que l'autre pense autrement."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-663.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

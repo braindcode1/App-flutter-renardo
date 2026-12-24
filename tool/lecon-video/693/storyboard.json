@@ -1,0 +1,301 @@
+{
+ "num": 693,
+ "titre": "Les sons et les grands mots de l'allemand",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-693.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 693",
+   "texte": "Bonjour ! Handschuh : une chaussure pour la main ? Mais oui, un gant ! C'est parti !",
+   "image": "assets/images/langues/cours-693.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.48,
+     "texte": "Les sons et les grands mots de l'allemand"
+    },
+    {
+     "type": "badge",
+     "au": 3.335,
+     "mot": "gant",
+     "texte": "Handschuh : le gant",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "On colle les mots",
+   "texte": "En allemand, on colle les mots : Hand, la main, et Schuh, la chaussure, donnent Handschuh, le gant !",
+   "image": "assets/images/langues/cours-693.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 3.84,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.675,
+     "mot": "main",
+     "texte": "Hand : la main",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 3.915
+    },
+    {
+     "type": "badge",
+     "au": 4.115,
+     "mot": "chaussure",
+     "texte": "Schuh : la chaussure",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 5.335
+    },
+    {
+     "type": "badge",
+     "au": 5.535,
+     "mot": "gant",
+     "texte": "Handschuh : le gant",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'astuce",
+   "texte": "Commence toujours par la fin.",
+   "image": "assets/images/langues/cours-691.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.36,
+     "mot": "fin",
+     "texte": "Commence par la fin",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "✍️",
+     "texte": "ß ou ss"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? En Suisse, on n'utilise pas la lettre ß : on écrit deux s à la place."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 10.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.77,
+     "fin": 4.819,
+     "emoji": "✋",
+     "texte": "die Hand",
+     "dit": "",
+     "sens": "la main"
+    },
+    {
+     "type": "mot",
+     "au": 5.119,
+     "repete": 6.179,
+     "fin": 8.121,
+     "emoji": "👞",
+     "texte": "der Schuh",
+     "dit": "",
+     "sens": "la chaussure"
+    },
+    {
+     "type": "mot",
+     "au": 8.421,
+     "repete": 9.581,
+     "fin": 11.737,
+     "emoji": "🧤",
+     "texte": "der Handschuh",
+     "dit": "",
+     "sens": "le gant"
+    },
+    {
+     "type": "mot",
+     "au": 12.037,
+     "repete": 13.437,
+     "fin": 16.11,
+     "emoji": "🧊",
+     "texte": "der Kühlschrank",
+     "dit": "",
+     "sens": "le réfrigérateur"
+    },
+    {
+     "type": "mot",
+     "au": 16.41,
+     "repete": 17.53,
+     "emoji": "💧",
+     "texte": "das Wasser",
+     "dit": "",
+     "sens": "l'eau"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! die Hand. die Hand. der Schuh. der Schuh. der Handschuh. der Handschuh. der Kühlschrank. der Kühlschrank. das Wasser. das Wasser."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Handschuh veut dire gant.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.01,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-693.webp",
+       "texte": "On colle les mots",
+       "detail": "Hand : la main",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-691.webp",
+       "texte": "L'astuce",
+       "detail": "Commence par la fin",
+       "au": 8.29
+      },
+      {
+       "emoji": "✍️",
+       "texte": "Le savais-tu ?",
+       "detail": "ß ou ss",
+       "au": 7.207
+      },
+      {
+       "emoji": "✋",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 8.609
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! En allemand, on colle les mots : Hand, la main, et Schuh, la chaussure, donnent Handschuh, le gant ! Commence toujours par la fin."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-693.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

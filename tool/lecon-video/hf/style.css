@@ -64,3 +64,33 @@ html, body { width: 1280px; height: 720px; overflow: hidden; }
 #sous-titres { position: absolute; left: 52px; top: 598px; width: 700px; height: 104px; display: grid; align-items: center; }
 .phrase { grid-area: 1 / 1; padding: 0 12px; text-align: center; font: 700 31px/1.22 Baloo, sans-serif; color: rgba(35,50,74,.34); visibility: hidden; word-spacing: .12em; }
 .phrase span { display: inline-block; transform-origin: 50% 70%; }
+/* cartes dessinées par le code : idée, mot étranger, vrai ou faux */
+.fait, .mot, .quiz { --ecritures: 'Noto Sans SC', 'Noto Sans CJK SC', 'Noto Naskh Arabic', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans', 'Noto Color Emoji'; }
+.fait { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; opacity: 0; }
+.fait .rond { width: 270px; height: 270px; border-radius: 50%; display: grid; place-items: center; background: color-mix(in srgb, var(--matiere) 16%, #fff);
+  box-shadow: inset 0 0 0 10px #fff, 0 10px 0 color-mix(in srgb, var(--matiere) 45%, #fff), 0 20px 34px rgba(35,50,74,.18); }
+.fait em { font: normal 800 138px/1.15 Baloo, var(--ecritures), sans-serif; color: var(--matiere); white-space: nowrap; }
+.fait em.lettres { font-size: 76px; }
+.fait b { max-width: 640px; text-align: center; text-wrap: balance; font: 800 54px/1.1 Baloo, var(--ecritures), sans-serif; color: var(--encre); }
+.mot { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; opacity: 0; }
+.mot i { font: normal 120px/1.2 Baloo, var(--ecritures), sans-serif; color: var(--matiere); }
+.mot b { font: 800 76px/1.3 Baloo, var(--ecritures), sans-serif; color: var(--matiere); white-space: nowrap; }
+.mot u { text-decoration: none; font: 700 38px/1.15 Baloo, var(--ecritures), sans-serif; color: var(--encre); }
+.mot span { font: 700 34px/1.2 Baloo, sans-serif; color: rgba(35,50,74,.72); }
+.mot s { margin-top: 12px; text-decoration: none; padding: 8px 24px 5px; border-radius: 999px; background: #FFD23F; box-shadow: 0 5px 0 #D9A400; font: 800 27px/1.1 Baloo, sans-serif; opacity: 0; }
+.quiz { position: absolute; inset: 0; padding: 26px 36px 30px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; opacity: 0; }
+.quiz h4 { padding: 7px 26px 4px; border-radius: 999px; background: var(--matiere); color: #fff; font: 800 32px/1.1 Baloo, sans-serif; }
+.quiz p { text-align: center; text-wrap: balance; font: 800 42px/1.2 Baloo, var(--ecritures), sans-serif; color: var(--encre); }
+.temps { width: 420px; height: 14px; border-radius: 99px; background: rgba(35,50,74,.12); overflow: hidden; }
+.temps i { display: block; height: 100%; border-radius: 99px; background: #FFD23F; transform-origin: 0 50%; }
+.choix { display: flex; gap: 60px; }
+.choix div { width: 210px; padding: 15px 0 9px; border-radius: 24px; text-align: center; color: #fff; font: 800 40px/1.1 Baloo, 'Noto Sans Symbols 2', 'DejaVu Sans', sans-serif; }
+.choix .oui { background: #2F9E6E; box-shadow: 0 8px 0 #1F7450; } .choix .non { background: #E0393E; box-shadow: 0 8px 0 #A8262A; }
+.mini .dessin { display: grid; place-items: center; font: 84px/1.2 Baloo, 'Noto Color Emoji', 'Noto Sans SC', 'Noto Sans CJK SC', 'Noto Naskh Arabic', sans-serif; color: var(--matiere); background: color-mix(in srgb, var(--matiere) 14%, #fff); }
+.fait .tableau { width: 480px; height: 300px; border-radius: 26px; border: 7px solid #fff; background: center / cover no-repeat; box-shadow: 0 9px 0 color-mix(in srgb, var(--matiere) 45%, #fff), 0 18px 32px rgba(35,50,74,.2); }
+.fait .rond.petit { position: absolute; right: 62px; top: 24px; width: 112px; height: 112px; box-shadow: inset 0 0 0 6px #fff, 0 6px 14px rgba(35,50,74,.25); }
+.fait .petit em { font-size: 56px; } .fait .petit em.lettres { font-size: 32px; }
+.jour, .mini .jour { display: inline-block; width: 1.2em; height: 1.32em; padding: 0; border-radius: .14em; overflow: hidden; background: #fff; color: #23324A; font: 800 .92em/1 Baloo, sans-serif; text-align: center; box-shadow: 0 .05em .12em rgba(35,50,74,.35); }
+.mini .jour { display: block; justify-self: center; font-size: 74px; }
+.jour small, .mini .jour small { display: block; margin: 0; padding: 0; background: #E0393E; color: #fff; font: 800 .2em/1.7 Baloo, sans-serif; }
+.jour q { display: block; height: 1em; line-height: 1; margin-top: .06em; quotes: none; }

@@ -273,7 +273,7 @@ const matieres = <Matiere>[
   ),
   Matiere(
     id: 'cultures',
-    court: 'Le monde et nous',
+    court: 'Cultures',
     titre: 'Le monde et nous',
     accroche: 'Familles, fêtes et respect',
     presentation: "Ici, c'est la classe du monde et nous ! Ma famille, les règles, les fêtes, les croyances et les pays : plus on se connaît, mieux on vit ensemble.",

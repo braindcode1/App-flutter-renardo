@@ -1,0 +1,307 @@
+{
+ "num": 670,
+ "titre": "La Chine : fêtes, thé et inventions",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-670.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 670",
+   "texte": "Bonjour ! Le papier de ton cahier ? Une idée chinoise vieille de 2 000 ans ! C'est parti !",
+   "image": "assets/images/langues/cours-670.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.5,
+     "texte": "La Chine : fêtes, thé et inventions"
+    },
+    {
+     "type": "badge",
+     "au": 2.85,
+     "mot": "papier",
+     "texte": "Le papier, une idée chinoise",
+     "x": 0.195,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des inventions",
+   "texte": "La Chine a inventé le papier et la boussole.",
+   "image": "assets/images/cultures/cours-641.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.375,
+     "mot": "papier",
+     "texte": "Le papier",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 1.275
+    },
+    {
+     "type": "badge",
+     "au": 1.475,
+     "mot": "boussole",
+     "texte": "La boussole",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/cultures/cours-652.webp",
+    "au": 2.0,
+    "mot": "boussole"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La fête du Printemps",
+   "texte": "À la fête du Printemps, on se réunit, on mange des raviolis et l'on accroche du rouge.",
+   "image": "assets/images/cultures/cours-720.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "En famille",
+       1.465
+      ],
+      [
+       "Des raviolis",
+       2.625
+      ],
+      [
+       "Du rouge",
+       4.025
+      ]
+     ],
+     "au": 1.465
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/langues/cours-668.webp",
+    "au": 2.625,
+    "mot": "raviolis"
+   }
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🧧",
+     "texte": "Au patrimoine depuis 2024"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? La fête du Printemps est inscrite au patrimoine immatériel de l'UNESCO depuis 2024."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.62,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.65,
+     "fin": 4.49,
+     "emoji": "🌏",
+     "texte": "中国",
+     "dit": "Zhōngguó",
+     "sens": "la Chine"
+    },
+    {
+     "type": "mot",
+     "au": 4.79,
+     "repete": 5.74,
+     "fin": 7.54,
+     "emoji": "🏯",
+     "texte": "北京",
+     "dit": "Běijīng",
+     "sens": "Pékin"
+    },
+    {
+     "type": "mot",
+     "au": 7.84,
+     "repete": 8.74,
+     "fin": 10.49,
+     "emoji": "🍵",
+     "texte": "茶",
+     "dit": "chá",
+     "sens": "le thé"
+    },
+    {
+     "type": "mot",
+     "au": 10.79,
+     "repete": 11.73,
+     "fin": 13.52,
+     "emoji": "🥟",
+     "texte": "饺子",
+     "dit": "jiǎozi",
+     "sens": "les raviolis"
+    },
+    {
+     "type": "mot",
+     "au": 13.82,
+     "repete": 14.87,
+     "emoji": "🧧",
+     "texte": "春节",
+     "dit": "Chūnjié",
+     "sens": "la fête du Printemps"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! Zhōngguó. Zhōngguó. Běijīng. Běijīng. chá. chá. jiǎozi. jiǎozi. Chūnjié. Chūnjié."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "La fête du Printemps a lieu en été.",
+     "vrai": false,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.34,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-641.webp",
+       "texte": "Des inventions",
+       "detail": "Le papier",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-720.webp",
+       "texte": "La fête du Printemps",
+       "detail": "En famille",
+       "au": 4.19
+      },
+      {
+       "emoji": "🧧",
+       "texte": "Le savais-tu ?",
+       "detail": "Au patrimoine depuis 20…",
+       "au": 6.408
+      },
+      {
+       "emoji": "🌏",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 7.654
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! La Chine a inventé le papier et la boussole. À la fête du Printemps, on se réunit, on mange des raviolis et l'on accroche du rouge."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-670.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

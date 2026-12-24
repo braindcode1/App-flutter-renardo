@@ -1,0 +1,287 @@
+{
+ "num": 677,
+ "titre": "Je me présente en arabe",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-677.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 677",
+   "texte": "Bonjour ! Ismî… : trois lettres et demie, et la conversation commence ! C'est parti !",
+   "image": "assets/images/langues/cours-677.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.49,
+     "texte": "Je me présente en arabe"
+    },
+    {
+     "type": "badge",
+     "au": 2.84,
+     "mot": "Ismî",
+     "texte": "Ismî… : je m'appelle",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Je m'appelle…",
+   "texte": "Ismî : je m'appelle.",
+   "image": "assets/images/langues/cours-677.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.087,
+     "mot": "Ismî",
+     "texte": "Ismî (اسمي)",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Garçon ou fille",
+   "texte": "En arabe, au présent, on ne dit pas le verbe être, et l'on ne parle pas pareil à un garçon et à une fille.",
+   "image": "assets/images/langues/cours-675.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.815,
+     "mot": "être",
+     "texte": "Pas de verbe être au présent",
+     "x": 0.195,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.715
+    },
+    {
+     "type": "badge",
+     "au": 2.915,
+     "mot": "garçon",
+     "texte": "Ana tilmîdh : garçon",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.815
+    },
+    {
+     "type": "badge",
+     "au": 4.015,
+     "mot": "fille",
+     "texte": "Ana tilmîdha : fille",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🔤",
+     "texte": "al : algèbre, alcôve"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Le petit mot al, « le » ou « la », se cache dans des mots français : algèbre, alcôve, alezan."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 10.37,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 3.36,
+     "fin": 6.678,
+     "emoji": "🙋",
+     "texte": "اِسْمِي لِينَا.",
+     "dit": "Ismî Lina.",
+     "sens": "Je m'appelle Lina."
+    },
+    {
+     "type": "mot",
+     "au": 6.978,
+     "repete": 8.258,
+     "fin": 10.672,
+     "emoji": "👦",
+     "texte": "أَنَا تِلْمِيذ.",
+     "dit": "Anâ tilmîdh.",
+     "sens": "Je suis un élève."
+    },
+    {
+     "type": "mot",
+     "au": 10.972,
+     "repete": 12.362,
+     "fin": 15.013,
+     "emoji": "👧",
+     "texte": "أَنَا تِلْمِيذَة.",
+     "dit": "Anâ tilmîdha.",
+     "sens": "Je suis une élève."
+    },
+    {
+     "type": "mot",
+     "au": 15.313,
+     "repete": 17.003,
+     "emoji": "🏠",
+     "texte": "أَسْكُنُ فِي فَرَنْسَا.",
+     "dit": "Askounou fî Faransâ.",
+     "sens": "J'habite en France."
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! Ismî Lina. Ismî Lina. Anâ tilmîdh. Anâ tilmîdh. Anâ tilmîdha. Anâ tilmîdha. Askounou fî Faransâ. Askounou fî Faransâ."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "On ne pose pas la question pareil à un garçon et à une fille.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.2,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-677.webp",
+       "texte": "Je m'appelle…",
+       "detail": "Ismî (اسمي)",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-675.webp",
+       "texte": "Garçon ou fille",
+       "detail": "Pas de verbe être au pr…",
+       "au": 3.26
+      },
+      {
+       "emoji": "🔤",
+       "texte": "Le savais-tu ?",
+       "detail": "al : algèbre, alcôve",
+       "au": 6.242
+      },
+      {
+       "emoji": "🙋",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 7.456
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Ismî : je m'appelle. En arabe, au présent, on ne dit pas le verbe être, et l'on ne parle pas pareil à un garçon et à une fille."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-677.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

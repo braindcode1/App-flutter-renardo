@@ -1,0 +1,309 @@
+{
+ "num": 633,
+ "titre": "Bonjour en dix langues",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-633.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 633",
+   "texte": "Bonjour ! Hello, hola, ciao, olá… Combien de bonjours sais-tu dire ? C'est parti !",
+   "image": "assets/images/cultures/cours-633.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.48,
+     "texte": "Bonjour en dix langues"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Hello",
+       2.83
+      ],
+      [
+       "Hola",
+       2.95
+      ],
+      [
+       "Ciao",
+       3.07
+      ],
+      [
+       "Olá",
+       3.19
+      ]
+     ],
+     "au": 2.83
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Partout, bonjour !",
+   "texte": "Hello, hola, ciao, olá : partout, on se dit bonjour.",
+   "image": "assets/images/langues/cours-690.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 2.52,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Hello",
+       0.025
+      ],
+      [
+       "Hola",
+       0.785
+      ],
+      [
+       "Ciao",
+       1.425
+      ],
+      [
+       "Olá",
+       2.145
+      ]
+     ],
+     "au": 0.025
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un petit cadeau",
+   "texte": "Saluer quelqu'un dans sa langue, c'est lui faire un petit cadeau.",
+   "image": "assets/images/cultures/cours-633.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.075,
+     "mot": "langue",
+     "texte": "Dans sa langue",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🤟",
+     "texte": "La langue des signes"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? On peut aussi saluer avec les mains : la langue des signes est une vraie langue, avec sa grammaire."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.97,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "👋",
+     "texte": "Hello !",
+     "image": "assets/images/anglais/cours-78.webp",
+     "fin": 2.9
+    },
+    {
+     "type": "fait",
+     "au": 3.05,
+     "emoji": "💃",
+     "texte": "¡Hola!",
+     "fin": 5.09
+    },
+    {
+     "type": "fait",
+     "au": 5.24,
+     "emoji": "😊",
+     "texte": "Un sourire suffit",
+     "image": "assets/images/anglais/cours-78.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Pour dire bonjour en anglais, on dit Hello! « Hola » sert à dire bonjour. Un sourire, ça se comprend dans toutes les langues !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Ciao est un bonjour italien.",
+     "vrai": true,
+     "reponse": 6.475
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.52,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Une langue que je ne comprends pas est une langue ratée.",
+     "vrai": false,
+     "reponse": 4.515
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.34,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-690.webp",
+       "texte": "Partout, bonjour !",
+       "detail": "Hello",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-633.webp",
+       "texte": "Un petit cadeau",
+       "detail": "Dans sa langue",
+       "au": 5.9
+      },
+      {
+       "emoji": "🤟",
+       "texte": "Le savais-tu ?",
+       "detail": "La langue des signes",
+       "au": 6.408
+      },
+      {
+       "emoji": "👋",
+       "texte": "Et aussi",
+       "detail": "Hello !",
+       "au": 7.654
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Hello, hola, ciao, olá : partout, on se dit bonjour. Saluer quelqu'un dans sa langue, c'est lui faire un petit cadeau."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-633.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

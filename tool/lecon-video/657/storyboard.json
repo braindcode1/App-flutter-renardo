@@ -1,0 +1,293 @@
+{
+ "num": 657,
+ "titre": "Hindouisme, bouddhisme et autres traditions",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-657.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 657",
+   "texte": "Bonjour ! Une fleur de lotus, une roue, des lumières : partons en Asie ! C'est parti !",
+   "image": "assets/images/cultures/cours-657.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.49,
+     "texte": "Hindouisme, bouddhisme et autres traditions"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Un lotus",
+       2.84
+      ],
+      [
+       "Une roue",
+       2.96
+      ],
+      [
+       "Des lumières",
+       3.08
+      ]
+     ],
+     "au": 2.84
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Nés en Inde",
+   "texte": "L'hindouisme et le bouddhisme sont nés en Inde.",
+   "image": "assets/images/langues/cours-700.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.083,
+     "mot": "L'hindouisme",
+     "texte": "Hindouisme et bouddhisme",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Divali",
+   "texte": "Divali est la fête des lumières. On découvre ces traditions pour mieux comprendre le monde.",
+   "image": "assets/images/cultures/cours-717.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.27,
+     "mot": "lumières",
+     "texte": "La fête des lumières",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 3.39
+    },
+    {
+     "type": "badge",
+     "au": 3.59,
+     "mot": "comprendre",
+     "texte": "Mieux comprendre le monde",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🕊️",
+     "texte": "Gandhi, sans violence"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Le mahatma Gandhi, qui a lutté sans violence pour l'indépendance de l'Inde, était hindou."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.64,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🪔",
+     "texte": "Divali",
+     "fin": 3.86
+    },
+    {
+     "type": "fait",
+     "au": 4.01,
+     "emoji": "📖",
+     "texte": "Étudier sans prier",
+     "image": "assets/images/emc/cours-558.webp",
+     "fin": 8.01
+    },
+    {
+     "type": "fait",
+     "au": 8.16,
+     "emoji": "💭",
+     "texte": "Chacun est libre",
+     "image": "assets/images/emc/cours-561.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Divali, la fête des lumières, tombe en octobre ou en novembre. On peut étudier l'histoire des religions, comme un savoir, sans prier. Chacun est libre de croire ou de ne pas croire."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "L'hindouisme est né en Inde.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Tous les habitants d'Asie ont la même religion.",
+     "vrai": false,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.34,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-700.webp",
+       "texte": "Nés en Inde",
+       "detail": "Hindouisme et bouddhisme",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-717.webp",
+       "texte": "Divali",
+       "detail": "La fête des lumières",
+       "au": 3.84
+      },
+      {
+       "emoji": "🕊️",
+       "texte": "Le savais-tu ?",
+       "detail": "Gandhi, sans violence",
+       "au": 6.408
+      },
+      {
+       "emoji": "🪔",
+       "texte": "Et aussi",
+       "detail": "Divali",
+       "au": 7.654
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! L'hindouisme et le bouddhisme sont nés en Inde. Divali est la fête des lumières. On découvre ces traditions pour mieux comprendre le monde."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-657.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

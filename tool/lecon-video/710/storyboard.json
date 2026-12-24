@@ -1,0 +1,278 @@
+{
+ "num": 710,
+ "titre": "Chandeleur et carnaval",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-710.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 710",
+   "texte": "Bonjour ! Hop ! La crêpe saute… et retombe dans la poêle, si tout va bien ! C'est parti !",
+   "image": "assets/images/cultures/cours-710.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.5,
+     "texte": "Chandeleur et carnaval"
+    },
+    {
+     "type": "badge",
+     "au": 2.85,
+     "mot": "crêpe",
+     "texte": "Hop, la crêpe !",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Chandeleur et carnaval",
+   "texte": "Crêpes à la Chandeleur, masques au carnaval : à la fin de l'hiver, on cuisine, on défile et on rit ensemble.",
+   "image": "assets/images/cultures/cours-710.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.495,
+     "mot": "Chandeleur",
+     "texte": "Chandeleur : les crêpes",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 1.375
+    },
+    {
+     "type": "badge",
+     "au": 1.575,
+     "mot": "carnaval",
+     "texte": "Carnaval : les masques",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.722
+    },
+    {
+     "type": "badge",
+     "au": 2.922,
+     "mot": "l'hiver",
+     "texte": "La fin de l'hiver",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/cultures/cours-639.webp",
+    "au": 1.215,
+    "mot": "masques"
+   }
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "jour:47 jours",
+     "texte": "47 jours avant Pâques"
+    }
+   ],
+   "clip": "scene-3",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? La date de Mardi gras change chaque année : c'est toujours quarante-sept jours avant Pâques."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.47,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "jour:2 février",
+     "texte": "2 février",
+     "fin": 3.67
+    },
+    {
+     "type": "fait",
+     "au": 3.82,
+     "emoji": "🇬🇧",
+     "texte": "Pancake Day",
+     "image": "assets/images/anglais/cours-85.webp",
+     "fin": 7.55
+    },
+    {
+     "type": "fait",
+     "au": 7.7,
+     "emoji": "🥞",
+     "texte": "Des crêpes !",
+     "image": "assets/images/anglais/cours-85.webp"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "La Chandeleur, c’est le 2 février. On fait sauter les crêpes ! Au Royaume-Uni, le jour de Mardi gras s'appelle Pancake Day. Ce jour-là, on mange des pancakes, des crêpes."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 7.23,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "On fête Mardi gras en été.",
+     "vrai": false,
+     "reponse": 7.225
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.27,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Le mot Chandeleur vient de chandelle.",
+     "vrai": true,
+     "reponse": 5.265
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-710.webp",
+       "texte": "Chandeleur et carnaval",
+       "detail": "Chandeleur : les crêpes",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-639.webp",
+       "texte": "Carnaval : les masques",
+       "detail": "",
+       "au": 3.447
+      },
+      {
+       "emoji": "jour:47 jours",
+       "texte": "Le savais-tu ?",
+       "detail": "47 jours avant Pâques",
+       "au": 5.515
+      },
+      {
+       "emoji": "jour:2 février",
+       "texte": "Et aussi",
+       "detail": "2 février",
+       "au": 6.588
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Crêpes à la Chandeleur, masques au carnaval : à la fin de l'hiver, on cuisine, on défile et on rit ensemble."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-710.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

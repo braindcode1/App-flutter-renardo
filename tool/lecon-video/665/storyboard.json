@@ -1,0 +1,291 @@
+{
+ "num": 665,
+ "titre": "Le passeport de l'esprit ouvert",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-665.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 665",
+   "texte": "Bonjour ! Dernier tampon du voyage : celui qui ouvre toutes les frontières. C'est parti !",
+   "image": "assets/images/cultures/cours-665.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.48,
+     "texte": "Le passeport de l'esprit ouvert"
+    },
+    {
+     "type": "badge",
+     "au": 2.83,
+     "mot": "tampon",
+     "texte": "Le dernier tampon",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'esprit ouvert",
+   "texte": "Connaître, écouter, respecter : voilà le passeport de l'esprit ouvert.",
+   "image": "assets/images/cultures/cours-665.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 2.66,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Connaître",
+       0.1
+      ],
+      [
+       "Écouter",
+       0.82
+      ],
+      [
+       "Respecter",
+       1.78
+      ]
+     ],
+     "au": 0.1
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Grandir ensemble",
+   "texte": "On peut rester soi-même et grandir avec les autres.",
+   "image": "assets/images/cultures/cours-633.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.615,
+     "mot": "soi-même",
+     "texte": "Rester soi-même",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "jour:16 novembre",
+     "texte": "16 novembre"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? La Journée internationale de la tolérance a lieu le 16 novembre."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 6.76,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🏷️",
+     "texte": "Un préjugé",
+     "image": "assets/images/emc/cours-557.webp",
+     "fin": 4.51
+    },
+    {
+     "type": "fait",
+     "au": 4.66,
+     "emoji": "🙋",
+     "texte": "Demander, c'est apprendre",
+     "fin": 7.98
+    },
+    {
+     "type": "fait",
+     "au": 8.13,
+     "emoji": "⚖️",
+     "texte": "Les mêmes droits",
+     "image": "assets/images/emc/cours-553.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Un préjugé, c'est une idée toute faite sur un groupe de personnes, sans les connaître. Demander, ce n’est pas une honte : c’est ainsi qu’on apprend. On peut être très différents et avoir les mêmes droits."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "On peut rester soi-même et apprendre des autres.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.03,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Avoir l'esprit ouvert, c'est n'avoir aucune idée.",
+     "vrai": false,
+     "reponse": 4.03
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.44,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-665.webp",
+       "texte": "L'esprit ouvert",
+       "detail": "Connaître",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-633.webp",
+       "texte": "Grandir ensemble",
+       "detail": "Rester soi-même",
+       "au": 6.15
+      },
+      {
+       "emoji": "jour:16 novembre",
+       "texte": "Le savais-tu ?",
+       "detail": "16 novembre",
+       "au": 6.53
+      },
+      {
+       "emoji": "🏷️",
+       "texte": "Et aussi",
+       "detail": "Un préjugé",
+       "au": 7.8
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Connaître, écouter, respecter : voilà le passeport de l'esprit ouvert. On peut rester soi-même et grandir avec les autres."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-665.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

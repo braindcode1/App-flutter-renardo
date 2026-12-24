@@ -1,0 +1,290 @@
+{
+ "num": 716,
+ "titre": "Hanoukka et les fêtes juives",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-716.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 716",
+   "texte": "Bonjour ! Une bougie de plus chaque soir : la fenêtre brille de mieux en mieux ! C'est parti !",
+   "image": "assets/images/cultures/cours-716.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.5,
+     "texte": "Hanoukka et les fêtes juives"
+    },
+    {
+     "type": "badge",
+     "au": 2.85,
+     "mot": "bougie",
+     "texte": "Une bougie de plus",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Trois fêtes juives",
+   "texte": "Hanoukka, Pessah, Roch Hachana : des bougies, du pain plat, une pomme au miel.",
+   "image": "assets/images/cultures/cours-716.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 2.92,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.65,
+     "mot": "bougies",
+     "texte": "Hanoukka : des bougies",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 2.55
+    },
+    {
+     "type": "badge",
+     "au": 2.75,
+     "mot": "pain",
+     "texte": "Pessah : du pain plat",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.65
+    },
+    {
+     "type": "badge",
+     "au": 3.85,
+     "mot": "pomme",
+     "texte": "Roch Hachana : pomme et miel",
+     "x": 0.195,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Des histoires",
+   "texte": "Chaque fête juive raconte une histoire.",
+   "image": "assets/images/cultures/cours-651.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.675,
+     "mot": "raconte",
+     "texte": "Chaque fête raconte",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "❓",
+     "texte": "Quatre questions"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Pour Pessah, le plus jeune enfant pose souvent quatre questions pendant le repas."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.81,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🕎",
+     "texte": "Le judaïsme",
+     "image": "assets/images/histoire/cours-74.webp",
+     "fin": 3.62
+    },
+    {
+     "type": "fait",
+     "au": 3.77,
+     "emoji": "📖",
+     "texte": "Étudier sans prier",
+     "image": "assets/images/emc/cours-558.webp"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Le judaïsme est encore pratiqué aujourd'hui, dans le monde entier. On peut étudier l'histoire des religions, comme un savoir, sans prier."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 7.44,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "On allume toutes les bougies le premier soir.",
+     "vrai": false,
+     "reponse": 7.435
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.48,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "À Roch Hachana, on goûte une pomme avec du miel.",
+     "vrai": true,
+     "reponse": 5.475
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.3,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-716.webp",
+       "texte": "Trois fêtes juives",
+       "detail": "Hanoukka : des bougies",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-651.webp",
+       "texte": "Des histoires",
+       "detail": "Chaque fête raconte",
+       "au": 6.67
+      },
+      {
+       "emoji": "❓",
+       "texte": "Le savais-tu ?",
+       "detail": "Quatre questions",
+       "au": 6.358
+      },
+      {
+       "emoji": "🕎",
+       "texte": "Et aussi",
+       "detail": "Le judaïsme",
+       "au": 7.594
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Hanoukka, Pessah, Roch Hachana : des bougies, du pain plat, une pomme au miel. Chaque fête juive raconte une histoire."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-716.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

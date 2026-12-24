@@ -1,0 +1,305 @@
+{
+ "num": 685,
+ "titre": "Compter jusqu'à dix en italien",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-685.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 685",
+   "texte": "Bonjour ! Uno, due, tre… et la musique commence ! C'est parti !",
+   "image": "assets/images/langues/cours-685.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.48,
+     "texte": "Compter jusqu'à dix en italien"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Uno",
+       2.83
+      ],
+      [
+       "Due",
+       2.95
+      ],
+      [
+       "Tre",
+       3.07
+      ]
+     ],
+     "au": 2.83
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Jusqu'à cinq",
+   "texte": "Uno, due, tre, quattro, cinque !",
+   "image": "assets/images/langues/cours-685.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Uno",
+       0.065
+      ],
+      [
+       "Due",
+       0.585
+      ],
+      [
+       "Tre",
+       1.025
+      ],
+      [
+       "Quattro",
+       1.505
+      ],
+      [
+       "Cinque",
+       2.172
+      ]
+     ],
+     "au": 0.065
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La lettre double",
+   "texte": "Quand une lettre est double, en italien, on la fait durer un peu plus longtemps.",
+   "image": "assets/images/langues/cours-688.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.377,
+     "mot": "durer",
+     "texte": "Otto, sette : on fait durer",
+     "x": 0.205,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🤥",
+     "texte": "Pinocchio"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Pinocchio, le pantin de bois, est né en Italie : son auteur s'appelle Carlo Collodi."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.01,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.45,
+     "fin": 4.09,
+     "emoji": "1️⃣",
+     "texte": "uno",
+     "dit": "",
+     "sens": "un"
+    },
+    {
+     "type": "mot",
+     "au": 4.39,
+     "repete": 5.25,
+     "fin": 6.96,
+     "emoji": "2️⃣",
+     "texte": "due",
+     "dit": "",
+     "sens": "deux"
+    },
+    {
+     "type": "mot",
+     "au": 7.26,
+     "repete": 7.92,
+     "fin": 9.43,
+     "emoji": "3️⃣",
+     "texte": "tre",
+     "dit": "",
+     "sens": "trois"
+    },
+    {
+     "type": "mot",
+     "au": 9.73,
+     "repete": 10.66,
+     "fin": 12.44,
+     "emoji": "4️⃣",
+     "texte": "quattro",
+     "dit": "",
+     "sens": "quatre"
+    },
+    {
+     "type": "mot",
+     "au": 12.74,
+     "repete": 13.73,
+     "emoji": "5️⃣",
+     "texte": "cinque",
+     "dit": "",
+     "sens": "cinq"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! uno. uno. due. due. tre. tre. quattro. quattro. cinque. cinque."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 8.07,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Beaucoup de mots de musique viennent de l'italien.",
+     "vrai": true,
+     "reponse": 8.07
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.91,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-685.webp",
+       "texte": "Jusqu'à cinq",
+       "detail": "Uno",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-688.webp",
+       "texte": "La lettre double",
+       "detail": "Otto, sette : on fait d…",
+       "au": 4.39
+      },
+      {
+       "emoji": "🤥",
+       "texte": "Le savais-tu ?",
+       "detail": "Pinocchio",
+       "au": 5.89
+      },
+      {
+       "emoji": "1️⃣",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 7.035
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Uno, due, tre, quattro, cinque ! Quand une lettre est double, en italien, on la fait durer un peu plus longtemps."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-685.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "num": 660,
+ "titre": "La famille à travers le temps",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-660.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 660",
+   "texte": "Bonjour ! Une famille romaine, une famille de 1900, la tienne : quel voyage ! C'est parti !",
+   "image": "assets/images/cultures/cours-660.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.48,
+     "texte": "La famille à travers le temps"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Rome",
+       2.83
+      ],
+      [
+       "1900",
+       3.06
+      ],
+      [
+       "Aujourd'hui",
+       4.02
+      ]
+     ],
+     "au": 2.83
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "De Rome à aujourd'hui",
+   "texte": "De la Rome antique à aujourd'hui, la famille a beaucoup changé.",
+   "image": "assets/images/cultures/cours-660.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.88,
+     "mot": "changé",
+     "texte": "La famille a changé",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Vers l'égalité",
+   "texte": "Ses règles suivent l'histoire, et l'égalité y a progressé peu à peu.",
+   "image": "assets/images/cultures/cours-648.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.675,
+     "mot": "l'égalité",
+     "texte": "L'égalité a progressé",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🏠",
+     "texte": "De mère en fille"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Chez les Minangkabau, en Indonésie, la maison familiale se transmet de mère en fille."
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.87,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🗳️",
+     "texte": "1944 : le vote",
+     "fin": 3.32
+    },
+    {
+     "type": "fait",
+     "au": 3.47,
+     "emoji": "🏦",
+     "texte": "1965 : travailler librement"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "En 1944, les femmes obtiennent le droit de vote. Puis en 1965, elles peuvent travailler et ouvrir un compte en banque sans l'autorisation de leur mari."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 6.06,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "La famille a toujours été la même partout.",
+     "vrai": false,
+     "reponse": 6.055
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est faux !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.09,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "À Rome, la familia comprenait aussi les esclaves.",
+     "vrai": true,
+     "reponse": 4.095
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.13,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-660.webp",
+       "texte": "De Rome à aujourd'hui",
+       "detail": "La famille a changé",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-648.webp",
+       "texte": "Vers l'égalité",
+       "detail": "L'égalité a progressé",
+       "au": 4.68
+      },
+      {
+       "emoji": "🏠",
+       "texte": "Le savais-tu ?",
+       "detail": "De mère en fille",
+       "au": 6.156
+      },
+      {
+       "emoji": "🗳️",
+       "texte": "Et aussi",
+       "detail": "1944 : le vote",
+       "au": 7.353
+      }
+     ]
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! De la Rome antique à aujourd'hui, la famille a beaucoup changé. Ses règles suivent l'histoire, et l'égalité y a progressé peu à peu."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-660.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-9",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

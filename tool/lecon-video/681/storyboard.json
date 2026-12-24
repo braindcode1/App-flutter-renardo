@@ -1,0 +1,307 @@
+{
+ "num": 681,
+ "titre": "Les sons du portugais",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-681.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 681",
+   "texte": "Bonjour ! Pão, coração, manhã : entends-tu la petite vague ? C'est parti !",
+   "image": "assets/images/langues/cours-681.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.48,
+     "texte": "Les sons du portugais"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Pão",
+       2.83
+      ],
+      [
+       "Coração",
+       2.95
+      ],
+      [
+       "Manhã",
+       3.07
+      ]
+     ],
+     "au": 2.83
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le pain, la main",
+   "texte": "Pão, le pain. Mão, la main.",
+   "image": "assets/images/langues/cours-681.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.425,
+     "mot": "pain",
+     "texte": "Pão : le pain",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 1.325
+    },
+    {
+     "type": "badge",
+     "au": 1.525,
+     "mot": "main",
+     "texte": "Mão : la main",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La petite vague",
+   "texte": "En portugais, une petite vague sur la lettre fait parler du nez, et les mots en tion finissent en ção.",
+   "image": "assets/images/langues/cours-679.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.37,
+     "mot": "vague",
+     "texte": "Le til ~ : on parle du nez",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 3.85
+    },
+    {
+     "type": "badge",
+     "au": 4.05,
+     "mot": "ção",
+     "texte": "Natation : natação",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "💭",
+     "texte": "Saudade"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? Le mot saudade est célèbre : il dit un manque doux et triste à la fois, difficile à traduire."
+  },
+  {
+   "chapitre": "Écoute et répète",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 8.65,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "mot",
+     "au": 1.66,
+     "repete": 2.41,
+     "fin": 4.01,
+     "emoji": "🍞",
+     "texte": "pão",
+     "dit": "",
+     "sens": "le pain"
+    },
+    {
+     "type": "mot",
+     "au": 4.31,
+     "repete": 5.21,
+     "fin": 6.96,
+     "emoji": "✋",
+     "texte": "mão",
+     "dit": "",
+     "sens": "la main"
+    },
+    {
+     "type": "mot",
+     "au": 7.26,
+     "repete": 8.3,
+     "fin": 10.199,
+     "emoji": "❤️",
+     "texte": "coração",
+     "dit": "",
+     "sens": "le cœur"
+    },
+    {
+     "type": "mot",
+     "au": 10.499,
+     "repete": 11.459,
+     "fin": 13.269,
+     "emoji": "🛁",
+     "texte": "banho",
+     "dit": "",
+     "sens": "le bain"
+    },
+    {
+     "type": "mot",
+     "au": 13.569,
+     "repete": 14.719,
+     "emoji": "🏊",
+     "texte": "natação",
+     "dit": "",
+     "sens": "la natation"
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Écoute, puis répète ! pão. pão. mão. mão. coração. coração. banho. banho. natação. natação."
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 5.99,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "Pão veut dire pain.",
+     "vrai": true,
+     "reponse": 5.99
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 5.87,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/langues/cours-681.webp",
+       "texte": "Le pain, la main",
+       "detail": "Pão : le pain",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/langues/cours-679.webp",
+       "texte": "La petite vague",
+       "detail": "Le til ~ : on parle du…",
+       "au": 4.28
+      },
+      {
+       "emoji": "💭",
+       "texte": "Le savais-tu ?",
+       "detail": "Saudade",
+       "au": 7.049
+      },
+      {
+       "emoji": "🍞",
+       "texte": "Les mots",
+       "detail": "à redire à voix haute",
+       "au": 8.419
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Pão, le pain. Mão, la main. En portugais, une petite vague sur la lettre fait parler du nez, et les mots en tion finissent en ção."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/langues/cours-681.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

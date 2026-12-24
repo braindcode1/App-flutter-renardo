@@ -1,0 +1,260 @@
+{
+ "num": 707,
+ "titre": "Noël, une fête de lumière",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-707.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 707",
+   "texte": "Bonjour ! Ça sent le sapin et le pain d'épices : devine quelle fête arrive ! C'est parti !",
+   "image": "assets/images/cultures/cours-707.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 2.49,
+     "texte": "Noël, une fête de lumière"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Le sapin",
+       2.84
+      ],
+      [
+       "Le pain d'épices",
+       2.96
+      ]
+     ],
+     "au": 2.84
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Noël",
+   "texte": "Noël, c'est une fête chrétienne, et aussi un moment de lumière et de partage pour beaucoup de familles.",
+   "image": "assets/images/cultures/cours-707.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.17,
+     "mot": "chrétienne",
+     "texte": "Une fête chrétienne",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 2.61
+    },
+    {
+     "type": "badge",
+     "au": 2.81,
+     "mot": "lumière",
+     "texte": "Lumière et partage",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "chapitre": "Le savais-tu ?",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.3,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.1,
+     "emoji": "🏖️",
+     "texte": "Noël à la plage"
+    }
+   ],
+   "clip": "scene-3",
+   "presenter": "PresenterADroite",
+   "texte": "Le savais-tu ? En Australie, Noël tombe en plein été : certaines familles pique-niquent à la plage !"
+  },
+  {
+   "chapitre": "À retenir aussi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.81,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "fait",
+     "au": 0.05,
+     "emoji": "🎄",
+     "texte": "25 décembre",
+     "fin": 3.08
+    },
+    {
+     "type": "fait",
+     "au": 3.23,
+     "emoji": "🎅",
+     "texte": "Christmas, Santa Claus"
+    }
+   ],
+   "clip": "scene-4",
+   "presenter": "PresenterADroite",
+   "texte": "Noël, c’est le 25 décembre, au début de l’hiver. Christmas veut dire Noël en anglais, et Santa Claus, c'est le Père Noël !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "Idee"
+    },
+    {
+     "au": 9.09,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 2.59,
+     "texte": "On peut penser à une personne seule.",
+     "vrai": true,
+     "reponse": 9.09
+    }
+   ],
+   "clip": "scene-5",
+   "presenter": "PresenterADroite",
+   "texte": "Vrai ou faux ? Lis bien, puis réfléchis ! C'est vrai !"
+  },
+  {
+   "chapitre": "Le défi",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.4,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 7.13,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "quiz",
+     "au": 0.05,
+     "pense": 0.63,
+     "texte": "Noël se fête en juillet en France.",
+     "vrai": false,
+     "reponse": 7.13
+    }
+   ],
+   "clip": "scene-6",
+   "presenter": "PresenterADroite",
+   "texte": "Et celle-ci ? C'est faux !"
+  },
+  {
+   "chapitre": "On récapitule",
+   "image": null,
+   "gestes": [
+    {
+     "au": 0.5,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.01,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "cartes": [
+      {
+       "image": "assets/images/cultures/cours-707.webp",
+       "texte": "Noël",
+       "detail": "Une fête chrétienne",
+       "au": 1.31
+      },
+      {
+       "image": "assets/images/cultures/cours-707.webp",
+       "texte": "Lumière et partage",
+       "detail": "",
+       "au": 3.006
+      },
+      {
+       "emoji": "🏖️",
+       "texte": "Le savais-tu ?",
+       "detail": "Noël à la plage",
+       "au": 4.81
+      },
+      {
+       "emoji": "🎄",
+       "texte": "Et aussi",
+       "detail": "25 décembre",
+       "au": 5.745
+      }
+     ]
+    }
+   ],
+   "clip": "scene-7",
+   "presenter": "PresenterADroite",
+   "texte": "On récapitule ! Noël, c'est une fête chrétienne, et aussi un moment de lumière et de partage pour beaucoup de familles."
+  },
+  {
+   "chapitre": "Bravo !",
+   "image": "assets/images/cultures/cours-707.webp",
+   "gestes": [
+    {
+     "au": 0.2,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.99,
+     "texte": "À toi de jouer !",
+     "x": 0.32,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 0.3
+    }
+   ],
+   "clip": "scene-8",
+   "presenter": "PresenterADroite",
+   "texte": "Bravo, tu as tout compris ! À toi de jouer !"
+  }
+ ]
+}

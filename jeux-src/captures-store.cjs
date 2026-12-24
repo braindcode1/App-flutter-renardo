@@ -49,6 +49,7 @@ const scenes = {
     await page.evaluate(() => window.renardeau.jouer('Wave_One_Hand', { boucle: true }));
     await page.waitForTimeout(1700);
   },
+  async mouton(page) { await scenes.accueil(page); },
   async lecon(page) {
     await page.evaluate((image) => window.renardeau.fond({ couleur: '#FFF8EC', image }), donnees.fond.replace('assets/images/', '/fond/'));
     await page.evaluate(() => { window.renardeau.jouer('Idle_11'); window.renardeau.presenter('Idee'); window.renardeau.parler(12, { bouche: 'D7/w4x'.repeat(40), debut: Date.now() }); });
