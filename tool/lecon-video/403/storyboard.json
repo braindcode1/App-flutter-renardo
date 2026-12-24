@@ -1,0 +1,250 @@
+{
+ "num": 403,
+ "titre": "Ulysse et le Minotaure",
+ "matiere": "Contes, mythes et métiers",
+ "couleur": "#1D4ED8",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 403",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre deux héros des mythes grecs : Ulysse et Thésée. Attention à ne pas les confondre ! C'est parti !",
+   "image": "assets/images/contes/cours-403.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Ulysse et le Minotaure"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Ulysse",
+   "texte": "[warmly] Ulysse est le roi rusé de l'île d'Ithaque. Après la guerre de Troie, il met dix ans à rentrer chez lui.",
+   "image": "lecon-403-ithaque-v2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "dix",
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "d'Ithaque",
+     "texte": "Ithaque",
+     "x": 0.06,
+     "y": 0.08,
+     "fin": "Après"
+    },
+    {
+     "type": "compteur",
+     "au": "dix",
+     "valeur": 10,
+     "legende": "ans de voyage",
+     "x": 0.5,
+     "y": 0.42
+    }
+   ],
+   "image2": {
+    "nom": "lecon-403-bateau",
+    "au": "Après"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'Odyssée",
+   "texte": "Un poème très ancien, l'Odyssée, attribué à Homère, raconte son voyage.",
+   "image": "lecon-403-odyssee",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "raconte",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "l'Odyssée",
+     "texte": "L'Odyssée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Le cyclope",
+   "texte": "[curious] Un jour, Ulysse est prisonnier du cyclope, un géant à un seul œil. Il lui dit qu'il s'appelle Personne.",
+   "image": "lecon-403-cyclope",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "géant",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "cyclope",
+     "texte": "Le cyclope",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    },
+    {
+     "type": "badge",
+     "au": "Personne",
+     "texte": "« Je m'appelle Personne »",
+     "x": 0.12,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Quelle ruse !",
+   "texte": "[cheerfully] Quand le géant appelle à l'aide, il crie : Personne m'attaque ! Alors, personne ne vient. Quelle ruse !",
+   "image": "lecon-403-cyclope-appelle",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "ruse",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "ruse",
+     "texte": "La ruse d'Ulysse",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "2 · Thésée",
+   "texte": "Thésée, lui, est prince d'Athènes. Il entre dans le labyrinthe de Crète pour affronter le Minotaure, un monstre moitié homme, moitié taureau.",
+   "image": "lecon-403-labyrinthe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "labyrinthe",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "prince",
+     "texte": "Thésée",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E",
+     "fin": "Minotaure"
+    },
+    {
+     "type": "badge",
+     "au": "monstre",
+     "texte": "Le Minotaure",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#E0393E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-403-minotaure",
+    "au": "Minotaure"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Le fil d'Ariane",
+   "texte": "[warmly] La princesse Ariane lui donne une pelote de fil. Il la déroule en avançant, puis la suit pour retrouver la sortie.",
+   "image": "lecon-403-fil",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "fil",
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "fil",
+     "texte": "Le fil d'Ariane",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : Ulysse met dix ans à rentrer chez lui, et Thésée affronte le Minotaure. Grâce au fil d'Ariane, il retrouve la sortie. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-403-bateau",
+       "texte": "Ulysse",
+       "detail": "10 ans pour rentrer",
+       "au": "Ulysse"
+      },
+      {
+       "image": "lecon-403-minotaure",
+       "texte": "Thésée",
+       "detail": "face au Minotaure",
+       "au": "Thésée"
+      },
+      {
+       "image": "lecon-403-fil",
+       "texte": "Le fil d'Ariane",
+       "detail": "pour sortir",
+       "au": "fil"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

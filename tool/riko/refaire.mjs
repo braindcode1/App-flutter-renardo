@@ -32,7 +32,7 @@ if (Math.abs(duree - T.total) > 3) { console.error(`lecon ${num} : la vidéo dur
 const SR = 4000, son = (f) => { const b = execFileSync('ffmpeg', ['-v', 'error', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', String(SR), '-'], { maxBuffer: 1 << 28 }); return new Float32Array(b.buffer.slice(b.byteOffset, b.byteOffset + b.length)); };
 const piste = son(avant); let glisse = 0;
 for (const s of T.scenes) {
-  const v = son(join(R, 'tool/lecon-video', num, 'voix', `${s.clip}.mp3`)).subarray(0, SR * 5), centre = s.debut + glisse;
+  const v = son(join(R, 'tool/lecon-video', num, 'voix', `${s.clip}.mp3`)).subarray(0, SR * (s.calage || 5)), centre = s.debut + glisse;
   let mieux = -1, ou = centre, ev = 0; for (const x of v) ev += x * x;
   for (let d = Math.round((centre - 0.7) * SR); d <= (centre + 0.7) * SR; d++) {
     if (d < 0 || d + v.length > piste.length) continue;
@@ -42,6 +42,7 @@ for (const s of T.scenes) {
   if (mieux < 0.5) { console.error(`lecon ${num} : la voix de ${s.clip} n'est pas celle de la vidéo (${mieux.toFixed(2)}), à revoir`); process.exit(3); }
   glisse = ou - s.debut; s.debut = Math.round(ou * 1000) / 1000;
 }
+if (process.env.SANS_OBJETS) for (const s of T.scenes) delete s.objet; // la vidéo d'origine n'a pas d'objet 3D (leçon 34)
 T.total = Math.round(duree * 1000) / 1000;
 console.log(`lecon ${num} : décalage final ${glisse.toFixed(3)} s`);
 

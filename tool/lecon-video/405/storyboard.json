@@ -1,0 +1,269 @@
+{
+ "num": 405,
+ "titre": "Les métiers qui fabriquent et cultivent",
+ "matiere": "Contes, mythes et métiers",
+ "couleur": "#1D4ED8",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 405",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on découvre des métiers qui fabriquent et qui cultivent. C'est parti !",
+   "image": "assets/images/contes/cours-405.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Fabriquer et cultiver"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "1 · Cultiver",
+   "texte": "[warmly] L'agricultrice ou l'agriculteur fait pousser le blé. La maraîchère ou le maraîcher cultive des légumes.",
+   "image": "lecon-405-ble",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "blé",
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pousser",
+     "texte": "Faire pousser le blé",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A",
+     "fin": "maraîchère"
+    },
+    {
+     "type": "badge",
+     "au": "cultive",
+     "texte": "Cultiver des légumes",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#2F9E6E"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-405-maraicher",
+    "au": "maraîchère"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "2 · Élever",
+   "texte": "L'éleveuse ou l'éleveur s'occupe des vaches et des moutons. L'apicultrice ou l'apiculteur élève des abeilles.",
+   "image": "lecon-405-eleveur",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "abeilles",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "vaches",
+     "texte": "Vaches et moutons",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4",
+     "fin": "L'apicultrice"
+    },
+    {
+     "type": "badge",
+     "au": "élève",
+     "texte": "Élever des abeilles",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-405-apiculteur",
+    "au": "L'apicultrice"
+   }
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "3 · Fabriquer",
+   "texte": "D'autres métiers fabriquent. La menuisière ou le menuisier travaille le bois. L'ouvrière ou l'ouvrier fabrique des objets en usine.",
+   "image": "lecon-405-menuisier",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "bois",
+     "geste": "TopLa"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "travaille",
+     "texte": "Travailler le bois",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E",
+     "fin": "L'ouvrière"
+    },
+    {
+     "type": "badge",
+     "au": "objets",
+     "texte": "Travailler à l'usine",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-405-usine",
+    "au": "L'ouvrière"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Une chaîne de métiers",
+   "texte": "[curious] Ces métiers sont souvent reliés, comme une chaîne. Suivons le chemin du blé au pain !",
+   "image": "lecon-405-chemin-du-pain",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "chaîne",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "blé",
+     "texte": "Du blé au pain",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Du blé à la farine",
+   "texte": "D'abord, l'agricultrice récolte le blé. Puis la meunière ou le meunier le moud en farine.",
+   "image": "lecon-405-recolte",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "farine",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "récolte",
+     "texte": "1 · Récolter",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A",
+     "fin": "Puis"
+    },
+    {
+     "type": "badge",
+     "au": "moud",
+     "texte": "2 · Moudre",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-405-farine",
+    "au": "Puis"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "De la farine au pain",
+   "texte": "[cheerfully] Enfin, la boulangère ou le boulanger pétrit la pâte et fait cuire le pain. Miam !",
+   "image": "lecon-405-boulanger",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Miam",
+     "geste": "Rire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "pétrit",
+     "texte": "3 · Pétrir et cuire",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2F9E6E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : l'agricultrice récolte le blé, le meunier fait la farine, et la boulangère cuit le pain. Tous ces métiers sont reliés. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-405-recolte",
+       "texte": "Le blé",
+       "detail": "récolté au champ",
+       "au": "blé"
+      },
+      {
+       "image": "lecon-405-farine",
+       "texte": "La farine",
+       "detail": "au moulin",
+       "au": "farine"
+      },
+      {
+       "image": "lecon-405-boulanger",
+       "texte": "Le pain",
+       "detail": "cuit au four",
+       "au": "pain"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}

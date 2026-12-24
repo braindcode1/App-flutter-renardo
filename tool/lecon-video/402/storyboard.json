@@ -1,0 +1,274 @@
+{
+ "num": 402,
+ "titre": "Les dieux grecs",
+ "matiere": "Contes, mythes et métiers",
+ "couleur": "#1D4ED8",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "relu",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 402",
+   "texte": "[excited] Bonjour ! Aujourd'hui, on part à la rencontre des dieux grecs. C'est parti !",
+   "image": "assets/images/contes/cours-402.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "C'est",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "titre",
+     "au": "Aujourd'hui",
+     "texte": "Les dieux grecs"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un mythe",
+   "texte": "[warmly] Un mythe est un très vieux récit inventé pour expliquer le monde : la foudre, la mer, les saisons.",
+   "image": "lecon-402-recit",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "récit",
+     "geste": "Lire"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mythe",
+     "texte": "Un mythe",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#7A4FC9"
+    },
+    {
+     "type": "puces",
+     "au": "foudre",
+     "y": 0.78,
+     "liste": [
+      [
+       "La foudre",
+       "foudre"
+      ],
+      [
+       "La mer",
+       "mer"
+      ],
+      [
+       "Les saisons",
+       "saisons"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le mont Olympe",
+   "texte": "Les Grecs de l'Antiquité racontaient que des dieux vivaient sur le mont Olympe.",
+   "image": "lecon-402-olympe",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "mont",
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "lieu",
+     "au": "mont",
+     "texte": "Mont Olympe",
+     "x": 0.06,
+     "y": 0.08
+    }
+   ]
+  },
+  {
+   "clip": "scene-4",
+   "chapitre": "Zeus et Héra",
+   "texte": "[excited] Zeus est le roi des dieux : il lance la foudre. Sa femme, Héra, protège le mariage.",
+   "image": "lecon-402-foudre",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "foudre",
+     "geste": "Surpris"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "Zeus",
+     "texte": "Zeus : la foudre",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E8731A",
+     "fin": "Héra"
+    },
+    {
+     "type": "badge",
+     "au": "mariage",
+     "texte": "Héra : le mariage",
+     "x": 0.3,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-402-mariage",
+    "au": "Héra"
+   }
+  },
+  {
+   "clip": "scene-5",
+   "chapitre": "Poséidon et Hadès",
+   "texte": "Poséidon, le frère de Zeus, règne sur la mer avec son trident. Son autre frère, Hadès, règne sur le monde souterrain.",
+   "image": "lecon-402-trident-v2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "trident",
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "mer",
+     "texte": "Poséidon : la mer",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#2B6CD4",
+     "fin": "Hadès"
+    },
+    {
+     "type": "badge",
+     "au": "souterrain",
+     "texte": "Hadès : sous la terre",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#7A4FC9"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-402-souterrain",
+    "au": "Hadès"
+   }
+  },
+  {
+   "clip": "scene-6",
+   "chapitre": "Athéna et Hermès",
+   "texte": "Athéna, la déesse de la sagesse, a pour animal la chouette. Hermès, le messager des dieux, porte des sandales ailées.",
+   "image": "lecon-402-chouette",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "sagesse",
+     "geste": "Reflechir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "sagesse",
+     "texte": "Athéna : la sagesse",
+     "x": 0.06,
+     "y": 0.82,
+     "couleur": "#2F9E6E",
+     "fin": "Hermès"
+    },
+    {
+     "type": "badge",
+     "au": "messager",
+     "texte": "Hermès : le messager",
+     "x": 0.2,
+     "y": 0.78,
+     "couleur": "#E8731A"
+    }
+   ],
+   "image2": {
+    "nom": "lecon-402-sandales",
+    "au": "Hermès"
+   }
+  },
+  {
+   "clip": "scene-7",
+   "chapitre": "Immortels",
+   "texte": "[curious] Ces dieux ressemblent aux humains : ils se fâchent, ils sont jaloux, ils aiment. Mais ils sont immortels : ils ne meurent jamais !",
+   "image": "lecon-402-temple-v2",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "immortels",
+     "geste": "LeverLesBras"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": "immortels",
+     "texte": "Immortels",
+     "x": 0.06,
+     "y": 0.08,
+     "couleur": "#E0393E"
+    }
+   ]
+  },
+  {
+   "clip": "scene-8",
+   "chapitre": "On récapitule !",
+   "texte": "[excited] On récapitule : Zeus est le roi des dieux, Poséidon règne sur la mer, et Athéna est la déesse de la sagesse. Bravo ! À toi de jouer !",
+   "image": null,
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": "Bravo",
+     "geste": "Hourra"
+    },
+    {
+     "au": "jouer",
+     "geste": "DeuxPouces"
+    }
+   ],
+   "elements": [
+    {
+     "type": "recap",
+     "au": "récapitule",
+     "cartes": [
+      {
+       "image": "lecon-402-foudre",
+       "texte": "Zeus",
+       "detail": "le roi des dieux",
+       "au": "Zeus"
+      },
+      {
+       "image": "lecon-402-trident-v2",
+       "texte": "Poséidon",
+       "detail": "la mer",
+       "au": "Poséidon"
+      },
+      {
+       "image": "lecon-402-chouette",
+       "texte": "Athéna",
+       "detail": "la sagesse",
+       "au": "Athéna"
+      }
+     ]
+    },
+    {
+     "type": "confettis",
+     "au": "Bravo"
+    }
+   ]
+  }
+ ]
+}
