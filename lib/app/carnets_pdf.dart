@@ -66,6 +66,9 @@ class FicheLecon {
   final List<String> etapes, items, lignes, colonnes;
   final List<(String, String)> mots;
   final List<bool> reponses;
+
+  /// Tout ce qui s'imprime.
+  Iterable<String> get textes => [titre, apprendre, explication, savais, legende, conseil, ...etapes, ...items, ...lignes, ...colonnes, for (final (a, b) in mots) ...[a, b]];
 }
 
 /// Une carte du carnet : sa place sur les pages à coller, et ses deux faces pour la planche à découper.
@@ -195,7 +198,43 @@ abstract final class Planches {
 
 // ——— La fabrication ———
 
-typedef _Travail = ({Carnet carnet, Map<String, Uint8List> images, List<Uint8List> polices});
+typedef _Travail = ({Carnet carnet, Map<String, Uint8List> images, List<Uint8List> polices, Map<String, MotDessine> ecritures});
+
+/// Le chinois, l'arabe et le hindi : les polices des carnets n'ont pas ces lettres, et le PDF ne sait ni les attacher ni
+/// les placer. Le téléphone dessine donc ces mots avec ses propres polices, et leur image est posée dans la ligne.
+typedef MotDessine = ({Uint8List octets, int l, int h, double base});
+const _signes = r'[\u0600-\u06FF\u0900-\u097F\u3000-\u303F\u4E00-\u9FFF\uFF00-\uFFEF]';
+// les chiffres arabes restent séparés : ils se lisent dans l'ordre de la phrase française
+final ecrituresDuMonde = RegExp('[\\u0660-\\u0669]+|$_signes+(?: +$_signes+)*');
+const _tailleMot = 64.0;
+
+Future<MotDessine> dessinerMot(String mot) async {
+  final arabe = RegExp(r'[\u0600-\u06FF]').hasMatch(mot);
+  final texte = TextPainter(
+    textDirection: arabe ? TextDirection.rtl : TextDirection.ltr,
+    text: TextSpan(
+      text: mot,
+      style: TextStyle(
+        fontSize: _tailleMot,
+        fontWeight: FontWeight.w700,
+        color: Colors.black,
+        locale: Locale(arabe ? 'ar' : RegExp(r'[\u0900-\u097F]').hasMatch(mot) ? 'hi' : 'zh'),
+        fontFamily: 'Noto Sans CJK SC',
+        fontFamilyFallback: const ['Noto Naskh Arabic', 'Noto Sans Devanagari'],
+      ),
+    ),
+  )..layout();
+  final l = texte.width.ceil() + 4, h = texte.height.ceil(), base = texte.computeDistanceToActualBaseline(TextBaseline.alphabetic);
+  final feuille = ui.PictureRecorder();
+  texte.paint(Canvas(feuille), const Offset(2, 0));
+  final dessin = feuille.endRecording(), image = await dessin.toImage(l, h);
+  final octets = (await image.toByteData(format: ui.ImageByteFormat.rawStraightRgba))!.buffer.asUint8List();
+  image.dispose();
+  dessin.dispose();
+  texte.dispose();
+  return (octets: octets, l: l, h: h, base: base);
+}
+
 
 Uint8List _petitJpeg(({Uint8List octets, int l, int h}) b) => img.encodeJpg(img.Image.fromBytes(width: b.l, height: b.h, bytes: b.octets.buffer, numChannels: 4), quality: Leger.qualite);
 
@@ -255,7 +294,15 @@ Future<Uint8List> pdfCarnet(BuildContext context, Album album, Carnet carnet, {v
     final o = await rootBundle.load('assets/fonts/$f.ttf');
     polices.add(Uint8List.fromList(o.buffer.asUint8List(o.offsetInBytes, o.lengthInBytes)));
   }
-  final pdf = await compute(_mettreEnPage, (carnet: carnet, images: images, polices: polices));
+  final ecritures = <String, MotDessine>{};
+  for (final f in fiches) {
+    for (final s in f.textes) {
+      for (final m in ecrituresDuMonde.allMatches(s)) {
+        ecritures[m[0]!] ??= await dessinerMot(m[0]!);
+      }
+    }
+  }
+  final pdf = await compute(_mettreEnPage, (carnet: carnet, images: images, polices: polices, ecritures: ecritures));
   avance?.call(1);
   return pdf;
 }
@@ -365,14 +412,45 @@ class _Papier {
   // les signes que les polices n'ont pas
   static String _net(String s) => s.replaceAll('☆', '*').replaceAll('☐', '(   )').replaceAll('✓', 'Fait').replaceAll('ᵉ', 'e');
   pw.TextStyle _s(double taille, {PdfColor couleur = _nuit, bool fort = false, bool grand = false}) => pw.TextStyle(font: grand ? titre : (fort ? gras : texte), fontFallback: [fleches], fontSize: taille, color: couleur, lineSpacing: grand ? 0 : 1.4);
-  pw.Widget _t(String s, double taille, {PdfColor couleur = _nuit, bool fort = false, bool grand = false, pw.TextAlign? a, int? lignes}) => pw.Text(_net(s), style: _s(taille, couleur: couleur, fort: fort, grand: grand), textAlign: a, maxLines: lignes);
+  pw.Widget _t(String s, double taille, {PdfColor couleur = _nuit, bool fort = false, bool grand = false, pw.TextAlign? a, int? lignes}) {
+    final style = _s(taille, couleur: couleur, fort: fort, grand: grand);
+    return pw.RichText(text: pw.TextSpan(style: style, children: _spans(_net(s), taille, couleur)), textAlign: a, maxLines: lignes);
+  }
 
   /// Un texte avec ses mots en gras.
   pw.Widget _riche(String s, double taille, PdfColor vif) => pw.RichText(
         text: pw.TextSpan(style: _s(taille), children: [
-          for (final (i, m) in _net(s).split(RegExp(r'</?b>')).indexed) pw.TextSpan(text: m, style: i.isOdd ? _s(taille, fort: true, couleur: vif) : null),
+          for (final (i, m) in _net(s).split(RegExp(r'</?b>')).indexed)
+            pw.TextSpan(style: i.isOdd ? _s(taille, fort: true, couleur: vif) : null, children: _spans(m, taille, i.isOdd ? vif : _nuit)),
         ]),
       );
+
+  /// Le texte, où chaque mot chinois, arabe ou hindi laisse la place à son dessin, à la couleur de la ligne.
+  List<pw.InlineSpan> _spans(String s, double taille, PdfColor couleur) {
+    final morceaux = <pw.InlineSpan>[];
+    var fin = 0;
+    for (final m in ecrituresDuMonde.allMatches(s)) {
+      final mot = t.ecritures[m[0]!];
+      if (mot == null) continue;
+      if (m.start > fin) morceaux.add(pw.TextSpan(text: s.substring(fin, m.start)));
+      final k = taille / _tailleMot;
+      morceaux.add(pw.WidgetSpan(baseline: -(mot.h - mot.base) * k, child: pw.Image(_teinte(m[0]!, mot, couleur), width: mot.l * k, height: mot.h * k)));
+      fin = m.end;
+    }
+    if (fin < s.length) morceaux.add(pw.TextSpan(text: s.substring(fin)));
+    return morceaux;
+  }
+
+  final _teintes = <(String, int), pw.ImageProvider>{};
+  pw.ImageProvider _teinte(String cle, MotDessine mot, PdfColor couleur) => _teintes[(cle, couleur.toInt())] ??= () {
+        final o = Uint8List.fromList(mot.octets), r = (couleur.red * 255).round(), v = (couleur.green * 255).round(), b = (couleur.blue * 255).round();
+        for (var i = 0; i < o.length; i += 4) {
+          o[i] = r;
+          o[i + 1] = v;
+          o[i + 2] = b;
+        }
+        return pw.RawImage(bytes: o, width: mot.l, height: mot.h);
+      }();
 
   /// Une image qui remplit toute sa place.
   pw.Widget? _image(String cle) => t.images[cle] == null ? null : pw.Container(decoration: pw.BoxDecoration(image: pw.DecorationImage(image: _images[cle]!, fit: pw.BoxFit.cover)));
@@ -407,6 +485,7 @@ class _Papier {
   late final PdfDocument _document;
   late final PdfFont _mesure = gras.getFont(pw.Context(document: _document));
   double _largeur(String s) {
+    if (ecrituresDuMonde.hasMatch(s)) return s.length * k * .9; // un mot dessiné
     try {
       return _mesure.stringMetrics(s).advanceWidth * k;
     } catch (_) {
