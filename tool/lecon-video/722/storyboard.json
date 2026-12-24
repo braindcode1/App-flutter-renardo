@@ -1,0 +1,104 @@
+{
+ "num": 722,
+ "titre": "L'horoscope : croire ou savoir ?",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-722.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 722",
+   "texte": "« Aujourd'hui, tu auras de la chance. » Ah oui ? Et comment le sait-on ?",
+   "image": "assets/images/cultures/cours-722.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "L'horoscope : croire ou savoir ?"
+    },
+    {
+     "type": "badge",
+     "au": 2.605,
+     "mot": "sait-on",
+     "texte": "Comment le sait-on ?",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'astronomie",
+   "texte": "L'astronomie étudie les étoiles et vérifie.",
+   "image": "assets/images/cultures/cours-722.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.34,
+     "mot": "vérifie",
+     "texte": "Une science : elle vérifie",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'horoscope",
+   "texte": "L'horoscope est une croyance : on peut en rire, mais on ne décide pas avec.",
+   "image": "assets/images/cultures/cours-663.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 2.96,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.975,
+     "mot": "croyance",
+     "texte": "Une croyance",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 2.565
+    },
+    {
+     "type": "badge",
+     "au": 2.765,
+     "mot": "décide",
+     "texte": "On ne décide pas avec",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 3.46
+    }
+   ]
+  }
+ ]
+}

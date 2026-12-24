@@ -1,0 +1,108 @@
+{
+ "num": 647,
+ "titre": "Les familles de langues",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-647.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 647",
+   "texte": "Luna, lua, lună, lune : tiens, ces mots ont un air de famille !",
+   "image": "assets/images/cultures/cours-647.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les familles de langues"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Luna",
+       1.85
+      ],
+      [
+       "Lua",
+       1.9700000000000002
+      ],
+      [
+       "Lună",
+       2.09
+      ],
+      [
+       "Lune",
+       2.59
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des langues cousines",
+   "texte": "Le français, l'espagnol, l'italien et le portugais sont des langues cousines : elles viennent toutes du latin.",
+   "image": "assets/images/cultures/cours-636.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 4.76,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Français",
+       0.405
+      ],
+      [
+       "Espagnol",
+       1.072
+      ],
+      [
+       "Italien",
+       1.898
+      ],
+      [
+       "Portugais",
+       2.565
+      ]
+     ],
+     "au": 0.405,
+     "fin": 4.365
+    },
+    {
+     "type": "badge",
+     "au": 4.565,
+     "mot": "latin",
+     "texte": "Leur ancêtre : le latin",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 5.26
+    }
+   ]
+  }
+ ]
+}

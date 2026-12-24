@@ -1,0 +1,104 @@
+{
+ "num": 706,
+ "titre": "La fête de mon prénom",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-706.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 706",
+   "texte": "Ton prénom, on te l'a offert le tout premier jour !",
+   "image": "assets/images/cultures/cours-706.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "La fête de mon prénom"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "premier",
+     "texte": "Un cadeau du premier jour",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Une histoire, un sens",
+   "texte": "Ton prénom a une histoire et souvent un sens.",
+   "image": "assets/images/cultures/cours-706.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.575,
+     "mot": "histoire",
+     "texte": "Une histoire",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 1.475
+    },
+    {
+     "type": "badge",
+     "au": 1.675,
+     "mot": "sens",
+     "texte": "Souvent un sens",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Bien dire les prénoms",
+   "texte": "On apprend à bien dire celui des autres : c'est une marque de respect.",
+   "image": "assets/images/cultures/cours-635.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 2.37,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.17,
+     "mot": "respect",
+     "texte": "Une marque de respect",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    },
+    {
+     "type": "confettis",
+     "au": 2.87
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "num": 705,
+ "titre": "Joyeux anniversaire !",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-705.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 705",
+   "texte": "Souffle les bougies… et une année de plus, une !",
+   "image": "assets/images/cultures/cours-705.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Joyeux anniversaire !"
+    },
+    {
+     "type": "badge",
+     "au": 2.145,
+     "mot": "plus",
+     "texte": "Une année de plus !",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le jour de ta naissance",
+   "texte": "Ton anniversaire fête le jour de ta naissance.",
+   "image": "assets/images/cultures/cours-706.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.395,
+     "mot": "anniversaire",
+     "texte": "Ton anniversaire",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Chaque pays fête",
+   "texte": "Gâteau, piñata ou nouilles : chaque pays a sa façon de faire.",
+   "image": "assets/images/cultures/cours-705.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    },
+    {
+     "au": 2.98,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Gâteau",
+       0.22
+      ],
+      [
+       "Piñata",
+       0.86
+      ],
+      [
+       "Nouilles",
+       1.66
+      ]
+     ],
+     "au": 0.22
+    },
+    {
+     "type": "confettis",
+     "au": 3.48
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/cultures/cours-645.webp",
+    "au": 1.66,
+    "mot": "nouilles"
+   }
+  }
+ ]
+}

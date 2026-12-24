@@ -1,0 +1,128 @@
+{
+ "num": 674,
+ "titre": "Ma famille en arabe",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-674.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 674",
+   "texte": "Oumm, ab, akh, oukht : quatre petits mots pour toute une maison.",
+   "image": "assets/images/langues/cours-674.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Ma famille en arabe"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Oumm",
+       1.85
+      ],
+      [
+       "Ab",
+       1.9700000000000002
+      ],
+      [
+       "Akh",
+       2.09
+      ],
+      [
+       "Oukht",
+       2.21
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Maman et papa",
+   "texte": "Oumm, maman. Ab, papa.",
+   "image": "assets/images/langues/cours-674.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.46,
+     "mot": "maman",
+     "texte": "Oumm (أم) : maman",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 1.36
+    },
+    {
+     "type": "badge",
+     "au": 1.56,
+     "mot": "papa",
+     "texte": "Ab (أب) : papa",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ma maman",
+   "texte": "Pour dire ma maman, on ajoute un i : oummi. En arabe, mon et ma se mettent à la fin.",
+   "image": "assets/images/langues/cours-672.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 4.64,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.477,
+     "mot": "oummî",
+     "texte": "Oummî (أمي) : ma maman",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 4.24
+    },
+    {
+     "type": "badge",
+     "au": 4.44,
+     "mot": "fin",
+     "texte": "« Mon » et « ma » à la fin",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 5.14
+    }
+   ]
+  }
+ ]
+}

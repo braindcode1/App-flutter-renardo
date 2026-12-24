@@ -1,0 +1,134 @@
+{
+ "num": 669,
+ "titre": "Les caractères chinois",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-669.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 669",
+   "texte": "Un arbre : 木. Deux arbres : 林. Trois arbres… devine !",
+   "image": "assets/images/langues/cours-669.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les caractères chinois"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "arbre",
+     "texte": "木  un arbre",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.55
+    },
+    {
+     "type": "badge",
+     "au": 2.75,
+     "mot": "Deux",
+     "texte": "林  un bois",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.54
+    },
+    {
+     "type": "badge",
+     "au": 3.74,
+     "mot": "Trois",
+     "texte": "森  … ?",
+     "x": 0.412,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les arbres s'ajoutent",
+   "texte": "Un arbre, deux arbres font un bois, trois arbres font une forêt.",
+   "image": "assets/images/langues/cours-669.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.5,
+     "mot": "arbre",
+     "texte": "木  un arbre",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 1.79
+    },
+    {
+     "type": "badge",
+     "au": 1.99,
+     "mot": "bois",
+     "texte": "林  un bois",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.89
+    },
+    {
+     "type": "badge",
+     "au": 3.09,
+     "mot": "forêt",
+     "texte": "森  une forêt",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Comme des briques",
+   "texte": "Les caractères chinois se combinent comme des briques.",
+   "image": "assets/images/langues/cours-667.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    },
+    {
+     "au": 1.8,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.39,
+     "mot": "combinent",
+     "texte": "日 + 月 = 明 : clair",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    },
+    {
+     "type": "confettis",
+     "au": 2.17
+    }
+   ]
+  }
+ ]
+}

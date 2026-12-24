@@ -1,0 +1,129 @@
+{
+ "num": 688,
+ "titre": "L'Italie : art, fêtes et saveurs",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-688.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 688",
+   "texte": "Une botte, des volcans, des chefs-d'œuvre… et une sorcière gentille !",
+   "image": "assets/images/langues/cours-688.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "L'Italie : art, fêtes et saveurs"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Une botte",
+       1.85
+      ],
+      [
+       "Des volcans",
+       1.9700000000000002
+      ],
+      [
+       "Une sorcière",
+       3.333
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Trois grandes villes",
+   "texte": "Rome et son Colisée, Venise et ses masques, Florence et ses artistes.",
+   "image": "assets/images/langues/cours-684.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.325,
+     "mot": "Rome",
+     "texte": "Rome et son Colisée",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 1.405
+    },
+    {
+     "type": "badge",
+     "au": 1.605,
+     "mot": "Venise",
+     "texte": "Venise et ses masques",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.805
+    },
+    {
+     "type": "badge",
+     "au": 3.005,
+     "mot": "Florence",
+     "texte": "Florence et ses artistes",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/langues/cours-688.webp",
+    "au": 1.605,
+    "mot": "Venise"
+   }
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La Befana",
+   "texte": "Et en janvier, la Befana apporte des friandises !",
+   "image": "assets/images/langues/cours-686.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 2.07,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.865,
+     "mot": "friandises",
+     "texte": "En janvier, des friandises",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    },
+    {
+     "type": "confettis",
+     "au": 2.57
+    }
+   ]
+  }
+ ]
+}

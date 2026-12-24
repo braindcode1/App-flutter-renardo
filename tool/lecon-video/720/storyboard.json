@@ -1,0 +1,104 @@
+{
+ "num": 720,
+ "titre": "Le Nouvel An chinois",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-720.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 720",
+   "texte": "On balaie, on accroche du rouge, et le dragon entre en scène !",
+   "image": "assets/images/cultures/cours-720.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le Nouvel An chinois"
+    },
+    {
+     "type": "badge",
+     "au": 2.48,
+     "mot": "dragon",
+     "texte": "Le dragon entre en scène !",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le Nouvel An chinois",
+   "texte": "Pour le Nouvel An chinois, on nettoie, on se réunit et on accroche du rouge.",
+   "image": "assets/images/langues/cours-670.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "On nettoie",
+       1.515
+      ],
+      [
+       "On se réunit",
+       2.475
+      ],
+      [
+       "Du rouge",
+       3.915
+      ]
+     ],
+     "au": 1.515
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Quinze jours après",
+   "texte": "Quinze jours plus tard, on allume les lanternes.",
+   "image": "assets/images/cultures/cours-718.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 1.8,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.21,
+     "mot": "lanternes",
+     "texte": "La fête des Lanternes",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    },
+    {
+     "type": "confettis",
+     "au": 1.91
+    }
+   ]
+  }
+ ]
+}

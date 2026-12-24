@@ -1,0 +1,116 @@
+{
+ "num": 656,
+ "titre": "S'entraider par-dessus les frontières",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-656.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 656",
+   "texte": "Une tempête, un séisme : qui part aider à l'autre bout de la Terre ?",
+   "image": "assets/images/cultures/cours-656.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "S'entraider par-dessus les frontières"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Une tempête",
+       1.85
+      ],
+      [
+       "Un séisme",
+       1.9700000000000002
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "S'entraider",
+   "texte": "Quand un problème est trop grand pour un pays, on s'entraide.",
+   "image": "assets/images/cultures/cours-633.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.225,
+     "mot": "grand",
+     "texte": "Trop grand pour un seul pays",
+     "x": 0.195,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ceux qui aident",
+   "texte": "ONU, UNICEF, Croix-Rouge : aider, c'est faire avec les autres.",
+   "image": "assets/images/cultures/cours-656.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 3.75,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "ONU",
+       0.225
+      ],
+      [
+       "UNICEF",
+       1.185
+      ],
+      [
+       "Croix-Rouge",
+       1.985
+      ]
+     ],
+     "au": 0.225,
+     "fin": 3.345
+    },
+    {
+     "type": "badge",
+     "au": 3.545,
+     "mot": "avec",
+     "texte": "Faire avec les autres",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

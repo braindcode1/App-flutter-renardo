@@ -1,0 +1,124 @@
+{
+ "num": 667,
+ "titre": "Compter jusqu'à dix en chinois",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-667.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 667",
+   "texte": "Un trait, deux traits, trois traits : tu sais déjà lire le chinois !",
+   "image": "assets/images/langues/cours-667.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Compter jusqu'à dix en chinois"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "一",
+       1.85
+      ],
+      [
+       "二",
+       1.9700000000000002
+      ],
+      [
+       "三",
+       2.09
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Un, deux, trois",
+   "texte": "Un trait, deux traits, trois traits : i, ar, sane.",
+   "image": "assets/images/langues/cours-667.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "一  yī",
+       2.61
+      ],
+      [
+       "二  èr",
+       3.09
+      ],
+      [
+       "三  sān",
+       3.53
+      ]
+     ],
+     "au": 2.61
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Onze et douze",
+   "texte": "En chinois, onze se dit dix-un, et douze se dit dix-deux. C'est logique !",
+   "image": "assets/images/langues/cours-670.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 4.51,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.985,
+     "mot": "dix-un",
+     "texte": "十一 : dix-un",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 3.785
+    },
+    {
+     "type": "badge",
+     "au": 3.985,
+     "mot": "dix-deux",
+     "texte": "十二 : dix-deux",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 5.01
+    }
+   ]
+  }
+ ]
+}

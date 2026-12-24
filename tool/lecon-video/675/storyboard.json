@@ -1,0 +1,114 @@
+{
+ "num": 675,
+ "titre": "L'alphabet arabe",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-675.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 675",
+   "texte": "Attention, on démarre à droite ! Prêt à lire à l'envers ?",
+   "image": "assets/images/langues/cours-675.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "L'alphabet arabe"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "droite",
+     "texte": "On démarre à droite",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "De droite à gauche",
+   "texte": "L'arabe s'écrit de droite à gauche, avec vingt-huit lettres et pas de majuscules.",
+   "image": "assets/images/langues/cours-675.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.73,
+     "mot": "vingt-huit",
+     "texte": "28 lettres",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.63
+    },
+    {
+     "type": "badge",
+     "au": 2.83,
+     "mot": "majuscules",
+     "texte": "Pas de majuscules",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les lettres changent",
+   "texte": "Une lettre peut changer de forme dans le mot.",
+   "image": "assets/images/cultures/cours-641.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    },
+    {
+     "au": 1.8,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "ب",
+       0.435
+      ],
+      [
+       "ـبـ",
+       1.435
+      ],
+      [
+       "ـب",
+       1.875
+      ]
+     ],
+     "au": 0.435
+    },
+    {
+     "type": "confettis",
+     "au": 1.69
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "num": 714,
+ "titre": "Le mois de ramadan",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-714.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 714",
+   "texte": "Quand le soleil se couche, une datte, un verre d'eau… et toute la famille à table !",
+   "image": "assets/images/cultures/cours-714.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le mois de ramadan"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Une datte",
+       1.85
+      ],
+      [
+       "De l'eau",
+       2.32
+      ],
+      [
+       "En famille",
+       3.76
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le jour et le soir",
+   "texte": "Pendant le ramadan, beaucoup de musulmans jeûnent le jour et partagent un repas le soir.",
+   "image": "assets/images/cultures/cours-714.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 2.55,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.24,
+     "mot": "jour",
+     "texte": "Le jour : on jeûne",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 3.14
+    },
+    {
+     "type": "badge",
+     "au": 3.34,
+     "mot": "soir",
+     "texte": "Le soir : on partage",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Un mois spécial",
+   "texte": "C'est un mois de prière et de partage.",
+   "image": "assets/images/cultures/cours-714.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 1.8,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.805,
+     "mot": "prière",
+     "texte": "Prière et partage",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  }
+ ]
+}

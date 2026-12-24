@@ -1,0 +1,118 @@
+{
+ "num": 640,
+ "titre": "De beaux lieux pour prier",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-640.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 640",
+   "texte": "Un clocher, un minaret, une étoile : que nous disent ces bâtiments ?",
+   "image": "assets/images/cultures/cours-640.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "De beaux lieux pour prier"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Clocher",
+       1.85
+      ],
+      [
+       "Minaret",
+       1.9700000000000002
+      ],
+      [
+       "Étoile",
+       2.09
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des lieux de prière",
+   "texte": "Église, mosquée, synagogue, temple : des gens y prient, d'autres y admirent l'art.",
+   "image": "assets/images/cultures/cours-651.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    },
+    {
+     "au": 3.25,
+     "geste": "Idee"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Église",
+       0.337
+      ],
+      [
+       "Mosquée",
+       1.03
+      ],
+      [
+       "Synagogue",
+       1.75
+      ],
+      [
+       "Temple",
+       2.67
+      ]
+     ],
+     "au": 0.337
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Chacun est libre",
+   "texte": "Chacun est libre, et l'on y entre avec respect.",
+   "image": "assets/images/cultures/cours-640.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 1.8,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.405,
+     "mot": "respect",
+     "texte": "On entre avec respect",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  }
+ ]
+}

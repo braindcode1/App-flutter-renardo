@@ -1,0 +1,104 @@
+{
+ "num": 671,
+ "titre": "Je me présente en chinois",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-671.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 671",
+   "texte": "Wǒ jiào… : à toi de compléter avec ton prénom !",
+   "image": "assets/images/langues/cours-671.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Je me présente en chinois"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "jiào",
+     "texte": "Wǒ jiào… : je m'appelle",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Je m'appelle…",
+   "texte": "Wo djiao : je m'appelle.",
+   "image": "assets/images/langues/cours-671.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.535,
+     "mot": "jiào",
+     "texte": "Wǒ jiào (我叫)",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La voix change le sens",
+   "texte": "En chinois, le verbe ne se conjugue pas, mais la musique de la voix change le sens des mots.",
+   "image": "assets/images/langues/cours-666.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 3.85,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.55,
+     "mot": "voix",
+     "texte": "Mā (妈) : maman",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 3.45
+    },
+    {
+     "type": "badge",
+     "au": 3.65,
+     "mot": "change",
+     "texte": "Mǎ (马) : cheval",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 4.35
+    }
+   ]
+  }
+ ]
+}

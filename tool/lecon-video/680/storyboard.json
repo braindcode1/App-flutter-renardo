@@ -1,0 +1,124 @@
+{
+ "num": 680,
+ "titre": "Ma famille en portugais",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-680.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 680",
+   "texte": "Avô ou avó ? Un petit accent, et grand-père devient grand-mère !",
+   "image": "assets/images/langues/cours-680.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Ma famille en portugais"
+    },
+    {
+     "type": "badge",
+     "au": 2.3,
+     "mot": "grand-père",
+     "texte": "Avô, le grand-père",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 3.2
+    },
+    {
+     "type": "badge",
+     "au": 3.4,
+     "mot": "grand-mère",
+     "texte": "Avó, la grand-mère",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Maman et papa",
+   "texte": "Maïn, maman. Paï, papa.",
+   "image": "assets/images/langues/cours-680.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.535,
+     "mot": "maman",
+     "texte": "Mãe : maman",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 1.435
+    },
+    {
+     "type": "badge",
+     "au": 1.635,
+     "mot": "papa",
+     "texte": "Pai : papa",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le petit accent",
+   "texte": "Attention : un petit accent change le grand-père en grand-mère !",
+   "image": "assets/images/langues/cours-682.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 2.77,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.475,
+     "mot": "grand-père",
+     "texte": "Avô : grand-père",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.375
+    },
+    {
+     "type": "badge",
+     "au": 2.575,
+     "mot": "grand-mère",
+     "texte": "Avó : grand-mère",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 3.27
+    }
+   ]
+  }
+ ]
+}

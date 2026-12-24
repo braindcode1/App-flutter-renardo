@@ -1,0 +1,128 @@
+{
+ "num": 663,
+ "titre": "Savoir, croire, penser",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-663.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 663",
+   "texte": "« L'eau bout. » « J'ai de la chance. » « Le bleu, c'est beau. » Pareil ?",
+   "image": "assets/images/cultures/cours-663.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Savoir, croire, penser"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Je sais",
+       1.85
+      ],
+      [
+       "Je crois",
+       1.9700000000000002
+      ],
+      [
+       "Je pense",
+       3.45
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Trois mots à distinguer",
+   "texte": "Un savoir se vérifie, une croyance se respecte, une opinion se discute.",
+   "image": "assets/images/cultures/cours-663.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 2.57,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.375,
+     "mot": "savoir",
+     "texte": "Savoir : ça se vérifie",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 1.655
+    },
+    {
+     "type": "badge",
+     "au": 1.855,
+     "mot": "croyance",
+     "texte": "Croyance : ça se respecte",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 3.175
+    },
+    {
+     "type": "badge",
+     "au": 3.375,
+     "mot": "opinion",
+     "texte": "Opinion : ça se discute",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Être tolérant",
+   "texte": "Être tolérant, c'est accepter que l'autre pense autrement.",
+   "image": "assets/images/cultures/cours-643.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    },
+    {
+     "au": 2.38,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.18,
+     "mot": "autrement",
+     "texte": "L'autre pense autrement",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    },
+    {
+     "type": "confettis",
+     "au": 2.88
+    }
+   ]
+  }
+ ]
+}

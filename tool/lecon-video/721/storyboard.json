@@ -1,0 +1,94 @@
+{
+ "num": 721,
+ "titre": "Les douze animaux du zodiaque chinois",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-721.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 721",
+   "texte": "Le rat a gagné la course… sur le dos du buffle ! Malin, non ?",
+   "image": "assets/images/cultures/cours-721.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les douze animaux du zodiaque chinois"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "rat",
+     "texte": "Le rat a gagné !",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Douze animaux",
+   "texte": "Douze animaux se suivent dans le calendrier chinois.",
+   "image": "assets/images/cultures/cours-721.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.34,
+     "mot": "Douze",
+     "texte": "12 animaux",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Et toi ?",
+   "texte": "C'est une belle tradition, mais ton caractère, c'est toi qui le construis.",
+   "image": "assets/images/cultures/cours-650.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 2.91,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.905,
+     "mot": "caractère",
+     "texte": "Ton caractère, c'est toi !",
+     "x": 0.215,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    },
+    {
+     "type": "confettis",
+     "au": 3.41
+    }
+   ]
+  }
+ ]
+}

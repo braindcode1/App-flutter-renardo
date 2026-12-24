@@ -1,0 +1,124 @@
+{
+ "num": 719,
+ "titre": "Pourquoi les dates des fêtes changent",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-719.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 719",
+   "texte": "Noël ne bouge pas, le ramadan avance, Pâques se promène. Mais pourquoi ?",
+   "image": "assets/images/cultures/cours-719.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Pourquoi les dates des fêtes changent"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Noël",
+       1.85
+      ],
+      [
+       "Ramadan",
+       1.9700000000000002
+      ],
+      [
+       "Pâques",
+       2.62
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Des calendriers",
+   "texte": "Certains calendriers suivent le Soleil, d'autres la Lune, d'autres les deux.",
+   "image": "assets/images/cultures/cours-719.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.545,
+     "mot": "Soleil",
+     "texte": "Le Soleil",
+     "x": 0.382,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 1.445
+    },
+    {
+     "type": "badge",
+     "au": 1.645,
+     "mot": "Lune",
+     "texte": "La Lune",
+     "x": 0.402,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.545
+    },
+    {
+     "type": "badge",
+     "au": 2.745,
+     "mot": "deux",
+     "texte": "Ou les deux",
+     "x": 0.363,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "La réponse",
+   "texte": "C'est pour cela que des fêtes changent de date.",
+   "image": "assets/images/cultures/cours-706.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Idee"
+    },
+    {
+     "au": 1.8,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.95,
+     "mot": "changent",
+     "texte": "Les dates changent",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    },
+    {
+     "type": "confettis",
+     "au": 1.65
+    }
+   ]
+  }
+ ]
+}

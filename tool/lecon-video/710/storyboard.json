@@ -1,0 +1,95 @@
+{
+ "num": 710,
+ "titre": "Chandeleur et carnaval",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-710.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 710",
+   "texte": "Hop ! La crêpe saute… et retombe dans la poêle, si tout va bien !",
+   "image": "assets/images/cultures/cours-710.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Chandeleur et carnaval"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "crêpe",
+     "texte": "Hop, la crêpe !",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Chandeleur et carnaval",
+   "texte": "Crêpes à la Chandeleur, masques au carnaval : à la fin de l'hiver, on cuisine, on défile et on rit ensemble.",
+   "image": "assets/images/cultures/cours-710.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 5.29,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.715,
+     "mot": "Chandeleur",
+     "texte": "Chandeleur : les crêpes",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 1.595
+    },
+    {
+     "type": "badge",
+     "au": 1.795,
+     "mot": "carnaval",
+     "texte": "Carnaval : les masques",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.942
+    },
+    {
+     "type": "badge",
+     "au": 3.142,
+     "mot": "l'hiver",
+     "texte": "La fin de l'hiver",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    },
+    {
+     "type": "confettis",
+     "au": 5.79
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/cultures/cours-639.webp",
+    "au": 1.435,
+    "mot": "masques"
+   }
+  }
+ ]
+}

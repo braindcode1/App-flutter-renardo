@@ -1,0 +1,94 @@
+{
+ "num": 704,
+ "titre": "La fête des grands-parents",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-704.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 704",
+   "texte": "Et toi, papi, tu jouais à quoi quand tu étais petit ?",
+   "image": "assets/images/cultures/cours-704.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "La fête des grands-parents"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "jouais",
+     "texte": "À quoi jouais-tu, papi ?",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Mille souvenirs",
+   "texte": "Les grands-parents ont mille souvenirs.",
+   "image": "assets/images/cultures/cours-704.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.9,
+     "mot": "mille",
+     "texte": "Mille souvenirs",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Pose des questions",
+   "texte": "Pose-leur des questions : tu découvriras l'histoire de ta famille.",
+   "image": "assets/images/cultures/cours-636.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 2.12,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.925,
+     "mot": "l'histoire",
+     "texte": "L'histoire de ta famille",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    },
+    {
+     "type": "confettis",
+     "au": 2.62
+    }
+   ]
+  }
+ ]
+}

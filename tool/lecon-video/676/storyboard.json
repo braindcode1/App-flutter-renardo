@@ -1,0 +1,104 @@
+{
+ "num": 676,
+ "titre": "Le monde arabophone",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-676.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 676",
+   "texte": "Du Maroc à Oman, une langue et mille couleurs !",
+   "image": "assets/images/langues/cours-676.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le monde arabophone"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "Oman",
+     "texte": "Du Maroc à Oman",
+     "x": 0.323,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Plus de vingt pays",
+   "texte": "Du Maroc à l'Irak, on parle arabe dans plus de vingt pays.",
+   "image": "assets/images/langues/cours-676.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.44,
+     "mot": "Maroc",
+     "texte": "Du Maroc à l'Irak",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Ne pas confondre",
+   "texte": "Arabe, c'est une langue et une culture. Musulman, c'est une religion.",
+   "image": "assets/images/langues/cours-675.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 3.19,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.18,
+     "mot": "langue",
+     "texte": "Arabe : langue et culture",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.79
+    },
+    {
+     "type": "badge",
+     "au": 2.99,
+     "mot": "religion",
+     "texte": "Musulman : religion",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 3.69
+    }
+   ]
+  }
+ ]
+}

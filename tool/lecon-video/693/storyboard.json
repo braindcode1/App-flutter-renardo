@@ -1,0 +1,118 @@
+{
+ "num": 693,
+ "titre": "Les sons et les grands mots de l'allemand",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-693.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 693",
+   "texte": "Handschuh : une chaussure pour la main ? Mais oui, un gant !",
+   "image": "assets/images/langues/cours-693.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les sons et les grands mots de l'allemand"
+    },
+    {
+     "type": "badge",
+     "au": 2.355,
+     "mot": "gant",
+     "texte": "Handschuh : le gant",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "On colle les mots",
+   "texte": "En allemand, on colle les mots : hannt, la main, et chou, la chaussure, donnent hanntchou, le gant !",
+   "image": "assets/images/langues/cours-693.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 3.84,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 2.815,
+     "mot": "main",
+     "texte": "Hand : la main",
+     "x": 0.333,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 4.055
+    },
+    {
+     "type": "badge",
+     "au": 4.255,
+     "mot": "chaussure",
+     "texte": "Schuh : la chaussure",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 5.475
+    },
+    {
+     "type": "badge",
+     "au": 5.675,
+     "mot": "gant",
+     "texte": "Handschuh : le gant",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#2B6CD4"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "L'astuce",
+   "texte": "Commence toujours par la fin.",
+   "image": "assets/images/langues/cours-691.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    },
+    {
+     "au": 1.8,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.56,
+     "mot": "fin",
+     "texte": "Commence par la fin",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    },
+    {
+     "type": "confettis",
+     "au": 1.26
+    }
+   ]
+  }
+ ]
+}

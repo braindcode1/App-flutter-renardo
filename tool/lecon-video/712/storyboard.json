@@ -1,0 +1,114 @@
+{
+ "num": 712,
+ "titre": "Le 1er mai et le muguet",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-712.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 712",
+   "texte": "Treize clochettes sur un brin ? On dit que ça porte bonheur !",
+   "image": "assets/images/cultures/cours-712.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Le 1er mai et le muguet"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "Treize",
+     "texte": "Treize clochettes",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Le 1er mai",
+   "texte": "Le 1er mai, on fête le travail et ceux qui ont demandé des journées plus justes.",
+   "image": "assets/images/cultures/cours-661.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.62,
+     "mot": "travail",
+     "texte": "La fête du travail",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 2.815
+    },
+    {
+     "type": "badge",
+     "au": 3.015,
+     "mot": "justes",
+     "texte": "Des journées plus justes",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le muguet",
+   "texte": "On offre du muguet, sans y goûter.",
+   "image": "assets/images/cultures/cours-712.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 1.8,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.2,
+     "mot": "offre",
+     "texte": "On l'offre",
+     "x": 0.372,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 0.9
+    },
+    {
+     "type": "badge",
+     "au": 1.1,
+     "mot": "goûter",
+     "texte": "On n'y goûte jamais !",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 1.67
+    }
+   ]
+  }
+ ]
+}

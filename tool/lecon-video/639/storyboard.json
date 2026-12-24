@@ -1,0 +1,115 @@
+{
+ "num": 639,
+ "titre": "Les fêtes autour du monde",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-639.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 639",
+   "texte": "Des lanternes, des couleurs, des masques : on fait la fête sur toute la Terre !",
+   "image": "assets/images/cultures/cours-639.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les fêtes autour du monde"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Lanternes",
+       1.85
+      ],
+      [
+       "Couleurs",
+       1.9700000000000002
+      ],
+      [
+       "Masques",
+       2.09
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "D'un pays à l'autre",
+   "texte": "Lanternes en Chine, couleurs en Inde, carnaval au Brésil : partout, on fête avec de la musique, un repas et ceux qu'on aime.",
+   "image": "assets/images/cultures/cours-720.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 6.19,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.225,
+     "mot": "Lanternes",
+     "texte": "Chine : les lanternes",
+     "x": 0.264,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 1.145
+    },
+    {
+     "type": "badge",
+     "au": 1.345,
+     "mot": "couleurs",
+     "texte": "Inde : les couleurs",
+     "x": 0.284,
+     "y": 0.872,
+     "couleur": "#E8731A",
+     "fin": 2.065
+    },
+    {
+     "type": "badge",
+     "au": 2.265,
+     "mot": "carnaval",
+     "texte": "Brésil : le carnaval",
+     "x": 0.274,
+     "y": 0.872,
+     "couleur": "#2B6CD4",
+     "fin": 4.825
+    },
+    {
+     "type": "badge",
+     "au": 5.025,
+     "mot": "musique",
+     "texte": "Musique, repas et amis",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#2F9E6E"
+    },
+    {
+     "type": "confettis",
+     "au": 6.69
+    }
+   ],
+   "image2": {
+    "nom": "assets/images/cultures/cours-639.webp",
+    "au": 1.345,
+    "mot": "couleurs"
+   }
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "num": 698,
+ "titre": "Ma famille en hindi",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-698.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 698",
+   "texte": "Dada, dadi, nana, nani : quatre grands-parents, quatre mots !",
+   "image": "assets/images/langues/cours-698.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Ma famille en hindi"
+    },
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Dada",
+       1.85
+      ],
+      [
+       "Dadi",
+       1.9700000000000002
+      ],
+      [
+       "Nana",
+       2.09
+      ],
+      [
+       "Nani",
+       2.21
+      ]
+     ],
+     "au": 1.85
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Les parents de papa",
+   "texte": "Dada et dadi : les parents de papa.",
+   "image": "assets/images/langues/cours-698.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.345,
+     "mot": "Dada",
+     "texte": "Dada et Dadi",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Les parents de maman",
+   "texte": "Nana et nani : les parents de maman. En hindi, chaque grand-parent a son mot !",
+   "image": "assets/images/langues/cours-700.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 4.12,
+     "geste": "Applaudir"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.295,
+     "mot": "Nana",
+     "texte": "Nana et Nani",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 3.725
+    },
+    {
+     "type": "badge",
+     "au": 3.925,
+     "mot": "mot",
+     "texte": "Un mot pour chacun",
+     "x": 0.294,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 4.62
+    }
+   ]
+  }
+ ]
+}

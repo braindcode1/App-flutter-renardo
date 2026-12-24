@@ -1,0 +1,104 @@
+{
+ "num": 715,
+ "titre": "Les deux fêtes de l'Aïd",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/atelier.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-715.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 715",
+   "texte": "Des petits gâteaux pour les voisins : on sonne à toutes les portes !",
+   "image": "assets/images/cultures/cours-715.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Les deux fêtes de l'Aïd"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "voisins",
+     "texte": "Des gâteaux pour les voisins",
+     "x": 0.195,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Deux fêtes",
+   "texte": "L'Aïd el-Fitr fête la fin du ramadan. L'Aïd al-Adha rappelle l'histoire d'Abraham.",
+   "image": "assets/images/cultures/cours-714.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "MontrerEnHaut"
+    },
+    {
+     "au": 2.95,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.585,
+     "mot": "el-Fitr",
+     "texte": "L'Aïd el-Fitr : fin du ramadan",
+     "x": 0.176,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 2.945
+    },
+    {
+     "type": "badge",
+     "au": 3.145,
+     "mot": "al-Adha",
+     "texte": "L'Aïd al-Adha : récit d'Abraham",
+     "x": 0.166,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Partager",
+   "texte": "On partage, et on pense à chacun.",
+   "image": "assets/images/cultures/cours-715.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "LeverLaMain"
+    },
+    {
+     "au": 1.8,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 1.1,
+     "mot": "chacun",
+     "texte": "On pense à chacun",
+     "x": 0.304,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  }
+ ]
+}

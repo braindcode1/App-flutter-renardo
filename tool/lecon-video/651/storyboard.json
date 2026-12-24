@@ -1,0 +1,124 @@
+{
+ "num": 651,
+ "titre": "Judaïsme, christianisme, islam",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-651.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 651",
+   "texte": "Trois religions, trois livres, et un même ancêtre dans leurs récits : Abraham.",
+   "image": "assets/images/cultures/cours-651.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Judaïsme, christianisme, islam"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "livres",
+     "texte": "Trois livres",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 3.27
+    },
+    {
+     "type": "badge",
+     "au": 3.47,
+     "mot": "Abraham",
+     "texte": "Un même ancêtre : Abraham",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Trois religions",
+   "texte": "Judaïsme, christianisme, islam : trois religions d'un seul Dieu, trois livres, une longue histoire.",
+   "image": "assets/images/cultures/cours-640.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    },
+    {
+     "au": 3.64,
+     "geste": "PresenterEcran"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Judaïsme",
+       0.31
+      ],
+      [
+       "Christianisme",
+       1.11
+      ],
+      [
+       "Islam",
+       2.11
+      ]
+     ],
+     "au": 0.31,
+     "fin": 3.63
+    },
+    {
+     "type": "badge",
+     "au": 3.83,
+     "mot": "seul",
+     "texte": "Un seul Dieu",
+     "x": 0.353,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Pour se comprendre",
+   "texte": "On les étudie pour mieux se comprendre.",
+   "image": "assets/images/cultures/cours-651.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    },
+    {
+     "au": 1.8,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.495,
+     "mot": "étudie",
+     "texte": "On les étudie",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ]
+  }
+ ]
+}

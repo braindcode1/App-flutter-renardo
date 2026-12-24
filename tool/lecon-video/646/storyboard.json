@@ -1,0 +1,110 @@
+{
+ "num": 646,
+ "titre": "Croire ou ne pas croire : chacun est libre",
+ "matiere": "Le monde et nous",
+ "couleur": "#C2255C",
+ "musique": "assets/musique/reflexion.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-646.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 646",
+   "texte": "Mon ami prie, moi non. On joue ensemble quand même ? Bien sûr !",
+   "image": "assets/images/cultures/cours-646.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "Croire ou ne pas croire : chacun est libre"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "prie",
+     "texte": "Prier, ou pas",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#C2255C"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "Chacun est libre",
+   "texte": "Croire, ne pas croire, changer d'avis : chacun est libre.",
+   "image": "assets/images/cultures/cours-640.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    }
+   ],
+   "elements": [
+    {
+     "type": "puces",
+     "y": 0.8,
+     "liste": [
+      [
+       "Croire",
+       0.285
+      ],
+      [
+       "Ne pas croire",
+       1.085
+      ],
+      [
+       "Changer d'avis",
+       2.045
+      ]
+     ],
+     "au": 0.285
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Toujours le respect",
+   "texte": "Personne ne peut obliger quelqu'un, et l'on respecte toujours les personnes.",
+   "image": "assets/images/cultures/cours-643.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PresenterEcran"
+    },
+    {
+     "au": 2.67,
+     "geste": "Coeur"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.93,
+     "mot": "obliger",
+     "texte": "Personne ne peut obliger",
+     "x": 0.235,
+     "y": 0.872,
+     "couleur": "#C2255C",
+     "fin": 2.09
+    },
+    {
+     "type": "badge",
+     "au": 2.29,
+     "mot": "respecte",
+     "texte": "Je respecte les personnes",
+     "x": 0.225,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    }
+   ]
+  }
+ ]
+}

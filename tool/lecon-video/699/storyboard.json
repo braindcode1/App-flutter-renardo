@@ -1,0 +1,104 @@
+{
+ "num": 699,
+ "titre": "L'écriture du hindi : la devanagari",
+ "matiere": "Les langues du monde",
+ "couleur": "#6741B8",
+ "musique": "assets/musique/langues.mp3",
+ "voix": "Simon (ElevenLabs, eleven_v4)",
+ "statut": "écrit",
+ "deja_dit": "assets/voix/cours-699.mp3",
+ "scenes": [
+  {
+   "clip": "scene-1",
+   "chapitre": "Leçon 699",
+   "texte": "Des lettres suspendues à une ligne, comme sur un fil à linge !",
+   "image": "assets/images/langues/cours-699.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [],
+   "elements": [
+    {
+     "type": "titre",
+     "au": -0.6,
+     "fin": 1.5,
+     "texte": "L'écriture du hindi : la devanagari"
+    },
+    {
+     "type": "badge",
+     "au": 1.85,
+     "mot": "ligne",
+     "texte": "Suspendues à une ligne",
+     "x": 0.254,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ],
+   "entree": "coucou"
+  },
+  {
+   "clip": "scene-2",
+   "chapitre": "L'écriture du hindi",
+   "texte": "La dévanagari est l'écriture du hindi.",
+   "image": "assets/images/langues/cours-699.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "PouceLeve"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.455,
+     "mot": "dévanagari",
+     "texte": "La devanagari",
+     "x": 0.343,
+     "y": 0.872,
+     "couleur": "#6741B8"
+    }
+   ]
+  },
+  {
+   "clip": "scene-3",
+   "chapitre": "Le secret",
+   "texte": "Ses lettres pendent sous une ligne, et chaque consonne porte déjà un petit a.",
+   "image": "assets/images/cultures/cours-657.webp",
+   "presenter": "PresenterADroite",
+   "gestes": [
+    {
+     "au": 0.6,
+     "geste": "Compter"
+    },
+    {
+     "au": 3.46,
+     "geste": "Hourra"
+    }
+   ],
+   "elements": [
+    {
+     "type": "badge",
+     "au": 0.465,
+     "mot": "lettres",
+     "texte": "कमल  (kamal) : le lotus",
+     "x": 0.245,
+     "y": 0.872,
+     "couleur": "#6741B8",
+     "fin": 2.265
+    },
+    {
+     "type": "badge",
+     "au": 2.465,
+     "mot": "consonne",
+     "texte": "क  se lit « ka »",
+     "x": 0.313,
+     "y": 0.872,
+     "couleur": "#E8731A"
+    },
+    {
+     "type": "confettis",
+     "au": 3.96
+    }
+   ]
+  }
+ ]
+}
